@@ -1,0 +1,517 @@
+{
+ "name": "Carbon TCG",
+ "aliases": [],
+ "context": "旧営業リスト｜Carbon/CNT/Composite｜未接触",
+ "researched_at": "2026-12-01T14:41:52.176788+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Carbon Show on X: \"@Soda1_GD Yall are so dramatic how does ... Sep 29, 2026 · Crypto platform Coinbase will soon join the Pokémon TCG craze with digital packs backed by real cards Collectors can vault their pulls or have them shipped to their homes",
+    "url": "https://x.com/Carbon_Show/status/2105091660015124591",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Carbon Collectibles | Miami Lakes FL - FacebookSHOP T JEUX | Carbon-Blanc - FacebookPSA Carbon TCG Display Frame - Sports Trading Cards - Manila ...Carbon Fiber Pattern Portable Trading Card Game TCG Case with ...Carbon Fiber Pattern Portable Trading Card Game TCG Case witThaiCarbon-Graphite Tcg - FacebookOdyssey TCG - NOW IN STOCK Our Carbon ... - Facebook Apr 4, 2024 · Carbon Collectibles, Miami",
+    "url": "https://www.facebook.com/CarbonCollectibles/",
+    "pass": 3
+   },
+   {
+    "quote": "SHOP T JEUX | Carbon-Blanc - Facebook QUE NOUS RÉSERVENT TES BOUTIQUES TCG ?! 🃏🔥 🎌 Nouvelle destination, nouvelle mission pour SHOP T JEUX ! 💥 Cette fois, direction les rues d’OSAKA, au cœur du Japon, à la recherche de boutiques TCG et de leurs trésors cachés… 💎 👀 Des cartes rares ?",
+    "url": "https://www.facebook.com/61554778810861/",
+    "pass": 3
+   },
+   {
+    "quote": "PSA Carbon TCG Display Frame - Sports Trading Cards - Manila ... Carbon TCG Display Frame - PSA Size Php 2200 each - 9 Slots - PSA Size - Carbon Finish, EVA Foam Internal Taguig Area, Lalamove / Grab",
+    "url": "https://www.facebook.com/marketplace/item/1671621097402561/",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon Fiber Pattern Portable Trading Card Game TCG Case with ... TCG games and accessories. Features a black carbon -fiber pattern exterior and reinforced corners. Integrated combination locks provide added security. Comfortable molded handle for easy transport. Sleek black finish complements any gaming setup. Great, secure case to protect sports trading cards, rare or holographic Pokémon cards, ",
+    "url": "https://www.facebook.com/marketplace/item/1333344555429961/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.torecataru.com/?p=726",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metabon-tcg.com/releases",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/hot_eider2340/n/n8ae9ae4ebc5a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takaratomy.co.jp/products/disneylorcana/news/other/66614/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.c-labo.jp/tcg/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thai-carbon.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.advantagetcg.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mint-web.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tcgjapan.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tcg-japan.com/en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tcg-japan.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://japantcgdirect.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tcgls.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tcgdigital.com/category/case-studies/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tcgenterprise.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tcgenterprise.com/dev/new-pages/case-studies-v2",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/carbon/__-v6nRCRKFiXBSZ9r8T0Bxs_SgQB8tsOJwvSerV-AytI",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://getlatka.com/companies/carbonhealth.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/carbon",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/carbon-profile_b58f51c2f6da141d",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Carbon_Show/status/2105091660015124591",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/CarbonCollectibles/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/61554778810861/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/marketplace/item/1671621097402561/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/marketplace/item/1333344555429961/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Carbon TCG",
+   "results": [
+    "https://www.thai-carbon.com/",
+    "https://www.tcg.com/reducing-our-carbon-footprint/",
+    "https://www.thai-carbon.com/about-us",
+    "https://www.tokaicarbongraphitesolutions.com/",
+    "https://yugipedia.com/wiki/World_Soul_-_Carbon",
+    "https://tcgenergy.com/",
+    "https://www.facebook.com/CarbonCollectibles/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社Carbon TCG",
+   "results": [
+    "https://www.tcg-corp.net/",
+    "https://www.tcg39.jp/",
+    "http://www.tani85.jp/",
+    "https://www.tcg-corp.net/aboutus",
+    "https://tcginc.co.jp/aboutus/",
+    "https://en.tcg-corp.net/aboutus",
+    "https://cardon.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Carbon TCG 株式会社",
+   "results": [
+    "https://www.tcg39.jp/",
+    "https://www.tcg-corp.net/",
+    "https://www.tcg-corp.net/business",
+    "https://tsuruconstruction.com/",
+    "https://carbon-inc.com/",
+    "https://tcginc.co.jp/aboutus/",
+    "https://tcginc.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ｃａｒｂｏｎ　ＴＣＧ",
+   "results": [
+    "https://www.youtube.com/shorts/S-DndsViGb0",
+    "https://tcg.fandom.com/wiki/Carbon_Beauty_Forums",
+    "https://www.thai-carbon.com/",
+    "https://www.youtube.com/watch?v=vkrjEevWWSA",
+    "https://yugipedia.com/wiki/World_Soul_-_Carbon",
+    "https://www.thai-carbon.com/about-us",
+    "https://www.tokaicarbongraphitesolutions.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CarbonTCG",
+   "results": [
+    "https://www.facebook.com/CarBonTCG-1668372966751979/",
+    "https://github.com/orgs/CarbonTCG/repositories",
+    "https://www.facebook.com/CarbonCollectibles/",
+    "https://www.similarweb.com/website/carbontcg.com/competitors/",
+    "https://www.tokaicarbongraphitesolutions.com/",
+    "https://tgcarbon.com/",
+    "https://carbonconceptz.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Carbon TCG Japan",
+   "results": [
+    "https://www.tcgjapan.com/",
+    "https://tcg-japan.com/en",
+    "https://tcg-japan.com/",
+    "https://japantcgdirect.com/",
+    "https://www.cardova.co.jp/en",
+    "https://store.tcg-japan.com/store",
+    "https://cardon.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Carbon TCG 日本",
+   "results": [
+    "https://tcg-japan.com/ja",
+    "https://tcg-japan.com/",
+    "https://www.carbon.co.jp/",
+    "https://cardon.jp/",
+    "https://carbontrade.co.jp/",
+    "https://www.tcgjapan.com/",
+    "https://chai-tcg-jp.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Carbon TCG K.K.",
+   "results": [
+    "https://www.instagram.com/kcarbon__/",
+    "https://www.instagram.com/gatcarbonkk/",
+    "https://www.tiktok.com/@kcarbon__",
+    "https://carbon-k.com/",
+    "https://www.youtube.com/@kcarbon_",
+    "https://x.com/carbon_kk",
+    "https://carbon-k.com/shop/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Carbon TCG 日本 導入",
+   "results": [
+    "https://www.torecataru.com/?p=726",
+    "https://metabon-tcg.com/releases",
+    "https://note.com/hot_eider2340/n/n8ae9ae4ebc5a",
+    "https://www.takaratomy.co.jp/products/disneylorcana/news/other/66614/",
+    "https://www.c-labo.jp/special/2028/",
+    "https://www.carbon.co.jp/",
+    "https://tocage.jp/release"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Carbon TCG 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.c-labo.jp/tcg/",
+    "https://www.thai-carbon.com/",
+    "https://www.advantagetcg.jp/",
+    "https://mint-web.jp/",
+    "https://www.tcgjapan.com/",
+    "https://www.bigweb.co.jp/",
+    "https://www.target.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Carbon TCG Japan",
+   "results": [
+    "https://www.tcgjapan.com/",
+    "https://tcg-japan.com/en",
+    "https://tcg-japan.com/",
+    "https://japantcgdirect.com/",
+    "https://www.cardova.co.jp/en",
+    "https://store.tcg-japan.com/store",
+    "https://cardon.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Carbon TCG manufacturing customer case study",
+   "results": [
+    "https://tcgls.com/case-studies",
+    "https://www.tcgdigital.com/category/case-studies/",
+    "https://tcgenterprise.com/case-studies",
+    "https://tcgenterprise.com/dev/new-pages/case-studies-v2",
+    "https://www.carbon3d.com/",
+    "https://www.tcgprocess.com/en-en/learning/resources/page-5/",
+    "https://www.tcgdigital.com/insights/case-studies/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Carbon TCG white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.seoreseller.com/",
+    "https://www.superantispyware.com/reseller-program",
+    "https://learn.g2.com/what-is-a-partner-program"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Carbon TCG founded funding employees revenue",
+   "results": [
+    "https://tracxn.com/d/companies/carbon/__-v6nRCRKFiXBSZ9r8T0Bxs_SgQB8tsOJwvSerV-AytI",
+    "https://getlatka.com/companies/carbonhealth.com",
+    "https://compworth.com/company/carbon",
+    "https://rocketreach.co/carbon-profile_b58f51c2f6da141d",
+    "https://pitchbook.com/profiles/company/166357-54",
+    "https://prospeo.io/c/tcg-revenue",
+    "https://tracxn.com/d/companies/carbon/__7oh0WQaJoYYNHuYWI8NAxvYWxJs0wCgJuUQjIyqiZ_Q"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Carbon TCG",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/toinomori",
+    "https://note.com/dashboard",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/take1029tomar/n/necbf91c49751",
+    "https://note.com/taida_reizi/n/nce434b91bd49",
+    "https://note.com/quruli/n/n35d2b6cdc37a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Carbon TCG",
+   "results": [
+    "https://x.com/Carbon_Show/status/2105091660015124591",
+    "https://x.com/Cyberpunk_TCG",
+    "https://jf.x.com/images/media-preview/2114831357381640556",
+    "https://jf.x.com/images/media-preview/2093845093136650545",
+    "https://about.x.com/en",
+    "https://x.com/carbon8tion/status/2121784486434132115",
+    "https://help.x.com/zh-cn/managing-your-account"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Carbon TCG",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Carbon TCG",
+   "results": [
+    "https://www.facebook.com/CarbonCollectibles/",
+    "https://www.facebook.com/61554778810861/",
+    "https://www.facebook.com/marketplace/item/1671621097402561/",
+    "https://www.facebook.com/marketplace/item/1333344555429961/",
+    "https://www.facebook.com/marketplace/item/916887928123252/",
+    "https://www.facebook.com/thaicarbongraphite.tcg/",
+    "https://www.facebook.com/OdysseyTCG/posts/-now-in-stock-our-carbon-fibre-deck-boxes-have-officially-landed-at-odyssey-tcgb/841158425343930/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Carbon TCG note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/sadaaki",
+    "https://note.com/koala_president",
+    "https://note.jp/n/n51b6ea4b0bd6"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Carbon TCG X 投稿",
+   "results": [
+    "https://www.patreon.com/cw/carbon_official/posts?l=ja-JP",
+    "https://x.com/carbon_carlia/status/2127351227105292506",
+    "https://x.com/kamitsubaki_tcg/status/2116367052810424351",
+    "https://x.com/T_MIYAKO_TCG/status/2126918134078812229",
+    "https://x.com/CONAN_tcg/status/2049821072971715041",
+    "https://www.takaratomy.co.jp/products/conan-cardgame/news_detail/post_part2025",
+    "https://photo-tools.tech/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）"
+ }
+}

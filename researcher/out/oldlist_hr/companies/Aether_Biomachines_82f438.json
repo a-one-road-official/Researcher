@@ -1,0 +1,318 @@
+{
+ "name": "Aether Biomachines",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T14:42:50.503104+00:00",
+ "official_url": "https://aetherbio.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Protein Function Model",
+    "url": "https://aetherbio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "that discovers novel proteins with novel functions.",
+    "url": "https://aetherbio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "makes protein function searchable, predictable, and scalable. Automated experimentation and fast iteration validate performance, advancing novel proteins from discovery to prototype to production.",
+    "url": "https://aetherbio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Even recent improvements to automation fall short of the throughputs required to index sequence space.",
+    "url": "https://aetherbio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Aether’s proprietary hardware allows massively parallelized experimentation, generating datasets orders of magnitude larger than the competition.",
+    "url": "https://aetherbio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Innovative products for the next generation of manufacturing",
+    "url": "https://aetherbio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "From reinforced nylons for additive manufacturing to efficient methods for processing critical minerals, Aether’s products are ushering in the next industrial revolution.",
+    "url": "https://aetherbio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Reinforced nylon filaments containing Aether’s proprietary additive for faster, stronger FFF/FDM based additive manufacturing, boosting throughput and productivity across defense, aerospace, and industrial manufacturing.",
+    "url": "https://aetherbio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "High carbon fiber loaded filaments containing Aether’s proprietary additive for FFF/FDM based additive manufacturing of components used in demanding applications, delivering exceptional stiffness and durability.",
+    "url": "https://aetherbio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Critical Minerals Processing",
+    "url": "https://aetherbio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Aether’s AI-designed proteins in development for selective extraction and separation of critical minerals, including rare earths, lithium, nickel, germanium from domestic resources.",
+    "url": "https://aetherbio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Why validating the data behind protein models takes more than a strong correlation.",
+    "url": "https://aetherbio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Confident & Wrong: Structure Confidence Is a Poor Selection Filter for Protein Function",
+    "url": "https://aetherbio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Aether's first paper shows that structure confidence scores are a poor filter for protein function: the designs that looked most confident produced the fewest working proteins, while a model trained on measured binding data produced the most.",
+    "url": "https://aetherbio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Next-Gen Aerospace Materials Developed With AI Go Into Mass Production",
+    "url": "https://aetherbio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Aethers protein function model",
+    "url": "https://aetherbio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Aethers Protein Function Model is trained on millions of reactions across the universe of possible chemistry. As Google mapped the internet, ChatGPT mapped language, Aether maps all possible chemistry.",
+    "url": "https://aetherbio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "About Aether Bio | Accelerating Human Progress",
+    "url": "https://aetherbio.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Proteins, when engineered at scale, can outperform traditional chemistry across every dimension that matters: speed, cost, durability, and sustainability.",
+    "url": "https://aetherbio.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Co-Founder & President",
+    "url": "https://aetherbio.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "VP of Product Development",
+    "url": "https://aetherbio.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Associate Director of Product Development",
+    "url": "https://aetherbio.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Process & Application Engineer",
+    "url": "https://aetherbio.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Protein Biochemist II",
+    "url": "https://aetherbio.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Principal, Analytical Scientist",
+    "url": "https://aetherbio.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Technical Program Manager",
+    "url": "https://aetherbio.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Every product we release makes the system smarter, accelerating the next wave of breakthroughs.",
+    "url": "https://aetherbio.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "The future of materials, minerals processing, and manufacturing are programmable.",
+    "url": "https://aetherbio.com/about",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Innovative products for the next generation of manufacturing",
+    "url": "https://aetherbio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "From reinforced nylons for additive manufacturing to efficient methods for processing critical minerals, Aether’s products are ushering in the next industrial revolution.",
+    "url": "https://aetherbio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Reinforced nylon filaments containing Aether’s proprietary additive for faster, stronger FFF/FDM based additive manufacturing, boosting throughput and productivity across defense, aerospace, and industrial manufacturing.",
+    "url": "https://aetherbio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "High carbon fiber loaded filaments containing Aether’s proprietary additive for FFF/FDM based additive manufacturing of components used in demanding applications, delivering exceptional stiffness and durability.",
+    "url": "https://aetherbio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Aether’s additives in development that will enable an aerospace grade aluminum-replacing polymer series for lightweighting use cases.",
+    "url": "https://aetherbio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Latest announcements, milestones, and momentum powering the next generation of American manufacturing.",
+    "url": "https://aetherbio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Next-Gen Aerospace Materials Developed With AI Go Into Mass Production",
+    "url": "https://aetherbio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Aether scales novel materials to industrial quantities bridging discovery and manufacturing.",
+    "url": "https://aetherbio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We are backed by an incredible roster of investors who understand our boundary-pushing work and see its potential to trigger a new industrial revolution.",
+    "url": "https://aetherbio.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Senior Director of Manufacturing and Operations",
+    "url": "https://aetherbio.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "The future of materials, minerals processing, and manufacturing are programmable.",
+    "url": "https://aetherbio.com/about",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://aetherbio.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aetherbio.com/about",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://cdn.prod.website-files.com/693839bb65b9bdaa8d3db9d9/6942f432a49811b9b0a7f6d9_Unless%20Partners.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": []
+ },
+ "search_log": [
+  {
+   "query": "Aether Biomachines 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Aether Biomachines 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Aether Biomachines Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Aether Biomachines manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Aether Biomachines white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Aether Biomachines founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com Aether Biomachines",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com Aether Biomachines",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Aether Biomachines",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Aether Biomachines",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Aether Biomachines note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Aether Biomachines X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部0頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部0頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部0頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部0頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部0頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部0頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部0頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部0頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部0頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部0頁・検索12回）"
+ }
+}

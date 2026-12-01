@@ -1,0 +1,630 @@
+{
+ "name": "株式会社三機",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T14:54:04.245448+00:00",
+ "official_url": "http://www.sanki-shoji.co.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製品分野": [
+   {
+    "quote": "産業空調設備、クリーンルーム設備、環境制御装置、医薬・食品製造施設、冷凍・冷蔵装置、半導体製造設備、電池製造設備",
+    "url": "https://www.sanki.co.jp/corporate/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車＆航空宇宙産業用(治具・型・精密部品・ゲージ)",
+    "url": "https://www.sanki1948.co.jp/about/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "SANKI NORTH AMERICA,INC.",
+    "url": "https://www.sanki1948.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "■ 国内の M&amp;A・TOB・事業承継を、当事者の開示資料と報道をもとに毎日分析します（1日1…",
+    "url": "https://note.com/ma_strategynews/n/n9cca0613e6d2",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "三機工業 - Wikipedia — 概要 三機大和ビル（旧・ IBM大和事業所） 空気調和設備、給排水衛生設備、電気設備、厨房設備、水処理施設、原子力関連施設、防災設備等の請負工事を行う [1]。 三井物産機械部 を母体として独立した三井系企業である。",
+    "url": "https://ja.wikipedia.org/wiki/三機工業",
+    "pass": 3
+   },
+   {
+    "quote": "OUTLINE - 会社概要 - 三機工業株式会社 — スマートビルソリューション事業 中央監視・自動制御システム、情報通信ソリューション、危機管理（BCP）ソリューション、IP電話ソリューション、セキュリティ関連ソリューション",
+    "url": "https://www.sanki.co.jp/corporate/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 株式会社三機 — 自動車＆航空宇宙産業用 (治具・型・精密部品・ゲージ) モノづくり事業 FA用検査装置・専用機・工場IOT化対応・OEM製作 研究開発支援業務 (各種試験装置開発・PCB製作・モックアップ) 自動販売機事業 自動販売機の設置・管理及び販売 グローバル事業",
+    "url": "https://www.sanki1948.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "会社情報 - 三機工業株式会社 — 三機工業、会社情報のページ。会社概要、事業所、三機工業グループ経営理念などについてご紹介します。",
+    "url": "https://www.sanki.co.jp/corporate/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社三機 — 01 FA機器販売事業 工作機械・工具を中心とした、各メーカの商品販売を行っております。 （メーカ商品+特殊形状も対応しますので、お気軽にご相談下さい。 ）また、協働ロボットに特化して、国内外のロボット販売も行っています。",
+    "url": "https://www.sanki1948.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ・資料請求 - 三機工業株式会社 — また、お問い合わせの内容によっては、お答えしかねる場合がございますので、あらかじめご了承ください。 電子メールでの返信が不達の場合、また内容によっては電話での確認や電話・郵送にて返信させていただきます。",
+    "url": "https://www.sanki.co.jp/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社三機お問い合わせ | 株式会社三機事業・サービスに関するお問い合わせ | 株式会社 三機サービス【ビル...お問い合わせ | 株式会社三機工お問い合わせ | 三機テクノサポートお問い合わせ | 株式会社三機コンシス — Contact お問い合わせ 三機へのお問い合わせは、以下のお問い合わせフォームまたは、お電話・Faxよりご連絡ください。 各事業に関してのご質問など、お気軽にご相談ください。 フォームによるお問い合わせ ... 内容を確認する 株式会社三機 〒456-0035 愛知県名古屋市熱田区白鳥2丁目8番24号 トップページ 企業情報 国内・海外拠点・関連会社 事業紹介 採用情報 お知らせ お問い合わせ 会社資料ダウンロード（JP） 会社資料ダウンロード（EN） お問い合わせ先 [必須] トータルメンテナンス 空調・保守メンテナンス 設備・環境ソリューショ",
+    "url": "https://www.sanki1948.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社三機 — 株式会社三機 〒456-0035 愛知県名古屋市熱田区白鳥2丁目8番24号 トップページ 企業情報 国内・海外拠点・関連会社 事業紹介 採用情報 お知らせ お問い合わせ 会社資料ダウンロード（JP） 会社資料ダウンロード（EN）",
+    "url": "https://www.sanki1948.co.jp/contact/conf/",
+    "pass": 3
+   },
+   {
+    "quote": "事業・サービスに関するお問い合わせ | 株式会社 三機サービス【ビル... — お問い合わせ先 [必須] トータルメンテナンス 空調・保守メンテナンス 設備・環境ソリューション メンテナンスサービス サイトポリシー・プライバシーポリシー等 会社名／団体名 [必須] お名前 [必須] フリガナ [必須] メールアドレス [必須] 電話番号 [必須]",
+    "url": "https://www.sanki-s.co.jp/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社三機工 — お問い合わせ メールアドレス affairs3@san-kiko.co.jp 三機工 本社 〒370-3504 群馬県北群郡 榛東村広馬場308 電話 TEL: 0279-54-7345 FAX: 0279-54-5367 前橋営業所 〒371-0855 前橋市問屋町2丁目4-4 電話 TEL: 027-212-3600 FAX: 027-212-3601",
+    "url": "https://www.san-kiko.com/contact",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ・資料請求 - 三機工業株式会社",
+    "url": "https://www.sanki.co.jp/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせにつきましては順次対応させていただいておりますが、社内確認に時間を要するため、返信までに日数がかかる場合があります",
+    "url": "https://www.sanki.co.jp/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "また、お問い合わせの内容によっては、お答えしかねる場合がございますので、あらかじめご了承ください",
+    "url": "https://www.sanki.co.jp/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "電子メールでの返信が不達の場合、また内容によっては電話での確認や電話・郵送にて返信させていただきます",
+    "url": "https://www.sanki.co.jp/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせの内容によっては、適切な対応を行うため、必要に応じて三機工業グループ会社よりご連絡させていただく場合もございますので、あらかじめご了承ください",
+    "url": "https://www.sanki.co.jp/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "当社からの返信電子メールは、お問い合わせいただいたお客さまの特定のご質問にお答えするものです",
+    "url": "https://www.sanki.co.jp/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "電子メールの一部または全部の転用や二次利用はご遠慮ください",
+    "url": "https://www.sanki.co.jp/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "三機へのお問い合わせは、以下のお問い合わせフォームまたは、お電話・Faxよりご連絡ください",
+    "url": "https://www.sanki1948.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "三機サービス（6044）最新株価・配当情報と今後の見通し | noteマネー 三機サービス（6044）の最新株価、配当情報、業績動向を徹底解説！ 今後の見通しや投資のポイントを専門家視点でわかりやすく紹介。 初心者から上級者まで役立つnoteの記事が満載！",
+    "url": "https://money.note.com/companies/6044",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社三機サービス｜note 株式会社三機サービスのIR情報を発信する公式アカウントです。 当社は、「空間インフラのもっと快適・ずっと安心を提供すること」をミッションに、空調機器など幅広い設備のメンテナンスサービスを提供しております。 https://www.sanki-s.co.jp/",
+    "url": "https://note.com/sanki_service",
+    "pass": 3
+   },
+   {
+    "quote": "三機サービス1株にシンメンテHD株1.920株を交付、2026年11月27日に上... Oct 25, 2026 · 本案件の主題は、シンメンテHDが株式交換で三機サービスを完全子会社化し、「対等」という看板の下で3社を束ねる持株会社へ移る際に、誰がどの価値を受け取るのかという点にある。",
+    "url": "https://note.com/ma_strategynews/n/n9cca0613e6d2",
+    "pass": 3
+   },
+   {
+    "quote": "「人の三機」で加速する成長 ～人財育成強化を本中期の最重要戦略に据... Oct 3, 2025 · 人が育たなければ、未来は拓けない。 今年7月に発表した中期経営計画「2026-2028【人の三機】～『ビジョン2030』実現に向けた成長加速～」で、当社は「人財育成・教育の強化」を最重要戦略に掲げました。",
+    "url": "https://note.com/sanki_service/n/ne4a8a9981072",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "三機サービス（6044）株価・今後の見通し・予想｜noteマネー",
+    "url": "https://money.note.com/companies/6044",
+    "pass": 3
+   },
+   {
+    "quote": "【DOE3％時代の衝撃】三機サービスの増配IRから読み解く「日本株の新ルール」──なぜ“ただ儲かる会社”はもう評価されないのか？",
+    "url": "https://money.note.com/companies/6044",
+    "pass": 3
+   },
+   {
+    "quote": "[書き起こし]三機サービス(6044)IRセミナー&質疑応答 2025.11.25",
+    "url": "https://money.note.com/companies/6044",
+    "pass": 3
+   },
+   {
+    "quote": "三機サービス（6044）——「更新で取り、保守で稼ぐ」。静かな主役の物語",
+    "url": "https://money.note.com/companies/6044",
+    "pass": 3
+   },
+   {
+    "quote": "三機サービス〈6044〉2025年5月期 決算",
+    "url": "https://money.note.com/companies/6044",
+    "pass": 3
+   },
+   {
+    "quote": "三機サービス【6044】徹底解剖：「あってあたりまえ」を支える隠れたインフラ企業。全国チェーン店が絶大な信頼を寄せるストックビジネスの神髄",
+    "url": "https://money.note.com/companies/6044",
+    "pass": 3
+   },
+   {
+    "quote": "中計まとめ001 三機サービス（3年で売上58%増加を目指す）",
+    "url": "https://money.note.com/companies/6044",
+    "pass": 3
+   },
+   {
+    "quote": "【6044】株式会社三機サービス 2025年５月期 決算短信の解説と投資戦略",
+    "url": "https://money.note.com/companies/6044",
+    "pass": 3
+   },
+   {
+    "quote": "「手に職をつけたい」から始まったキャリア。社長・越智玲緒奈が若手時代に学んだ、仕事の視野を広げる大切さ",
+    "url": "https://note.com/sanki_service",
+    "pass": 3
+   },
+   {
+    "quote": "【人の三機】中計・最重要戦略の目玉「内製工事研修」に密着！（三機サービス）",
+    "url": "https://note.com/sanki_service",
+    "pass": 3
+   },
+   {
+    "quote": "2026年５月期末配当予想の修正に関するお知らせ",
+    "url": "https://note.com/sanki_service",
+    "pass": 3
+   },
+   {
+    "quote": "個人投資家向けIRセミナー質疑応答まとめ（2026年４月分）",
+    "url": "https://note.com/sanki_service",
+    "pass": 3
+   },
+   {
+    "quote": "【三機サービス】入社1年目で甲子園のマウンドへ――準硬式野球出身者が持つ『主体性』が、会社を変える",
+    "url": "https://note.com/sanki_service",
+    "pass": 3
+   },
+   {
+    "quote": "【三機サービス】メディア掲載（2026年5月期3Q決算開示）",
+    "url": "https://note.com/sanki_service",
+    "pass": 3
+   },
+   {
+    "quote": "【三機サービス】2026年4月個人投資家説明会の登壇予定",
+    "url": "https://note.com/sanki_service",
+    "pass": 3
+   },
+   {
+    "quote": "【三機サービス】「健康経営優良法人～ホワイト500～」に３年連続で認定",
+    "url": "https://note.com/sanki_service",
+    "pass": 3
+   },
+   {
+    "quote": "三機サービス1株にシンメンテHD株1.920株を交付、2026年11月27日に上場廃止へ——シンメンテHDによる三機サービス買収の深層【M&A戦略分析レポート】｜M&A戦略ニュース",
+    "url": "https://note.com/ma_strategynews/n/n9cca0613e6d2",
+    "pass": 3
+   },
+   {
+    "quote": "三機サービス1株にシンメンテHD株1.920株を交付、2026年11月27日に上場廃止へ——シンメンテHDによる三機サービス買収の深層【M&A戦略分析レポート】",
+    "url": "https://note.com/ma_strategynews/n/n9cca0613e6d2",
+    "pass": 3
+   },
+   {
+    "quote": "株式交換で現金を使わず、割当比率が価値を決める（シンメンテHDによる三機サービス買収）",
+    "url": "https://note.com/ma_strategynews/n/n9cca0613e6d2",
+    "pass": 3
+   },
+   {
+    "quote": "「対等」を掲げた統合なのに、なぜ純資産で上回る三機サービスだけが上場を失うのか。しかもシンメンテHDは現金を一円も払わず、自社株を渡すだけで三機サービスを完全子会社にする。",
+    "url": "https://note.com/ma_strategynews/n/n9cca0613e6d2",
+    "pass": 3
+   },
+   {
+    "quote": "本案件の主題は、シンメンテHDが株式交換で三機サービスを完全子会社化し、「対等」という看板の下で3社を束ねる持株会社へ移る際に、誰がどの価値を受け取るのかという点にある。",
+    "url": "https://note.com/ma_strategynews/n/n9cca0613e6d2",
+    "pass": 3
+   },
+   {
+    "quote": "この記事の無料パートでは、取引の骨格と、株式交換比率（三機サービス株1株に対するシンメンテHD株の交付数）を評価するうえでの論点を整理する。有料パートでは、財務とシナジー、同業との位置づけ、統合後のシナリオを扱う。読み終えると、投資家・M&A実務家は、株式交換型の統合を見るときに確認すべき数字の順番を持ち帰れる。",
+    "url": "https://note.com/ma_strategynews/n/n9cca0613e6d2",
+    "pass": 3
+   },
+   {
+    "quote": "〔確定〕スキームは、シンメンテホールディングスを株式交換完全親会社、三機サービスを株式交換完全子会社とする株式交換である。開示は2026年7月15日18:00である。",
+    "url": "https://note.com/ma_strategynews/n/n9cca0613e6d2",
+    "pass": 3
+   },
+   {
+    "quote": "〔確定〕割当比率は三機サービス1株に対してシンメンテHD株1.920株である。交付予定株式数は11,179,572株である。",
+    "url": "https://note.com/ma_strategynews/n/n9cca0613e6d2",
+    "pass": 3
+   },
+   {
+    "quote": "「人の三機」で加速する成長 ～人財育成強化を本中期の最重要戦略に据える理由～【社長インタビュー】｜株式会社三機サービス",
+    "url": "https://note.com/sanki_service/n/ne4a8a9981072",
+    "pass": 3
+   },
+   {
+    "quote": "「人の三機」で加速する成長 ～人財育成強化を本中期の最重要戦略に据える理由～【社長インタビュー】",
+    "url": "https://note.com/sanki_service/n/ne4a8a9981072",
+    "pass": 3
+   },
+   {
+    "quote": "「2026-2028【人の三機】～『ビジョン2030』実現に向けた成長加速～」",
+    "url": "https://note.com/sanki_service/n/ne4a8a9981072",
+    "pass": 3
+   },
+   {
+    "quote": "「基盤強化期」と位置づけた前中期からの「成長加速」を図る本３か年において、なぜ今、改めて人財に焦点を当てるのか――。",
+    "url": "https://note.com/sanki_service/n/ne4a8a9981072",
+    "pass": 3
+   },
+   {
+    "quote": "人財育成にかける想いを、代表取締役社長・北越に語ってもらいました。",
+    "url": "https://note.com/sanki_service/n/ne4a8a9981072",
+    "pass": 3
+   },
+   {
+    "quote": "新たなステージに向け、当社の原点である強みに立ち返ること大事",
+    "url": "https://note.com/sanki_service/n/ne4a8a9981072",
+    "pass": 3
+   },
+   {
+    "quote": "――中期経営計画で「人財育成・教育の強化」を最重要戦略に掲げた理由は何ですか？",
+    "url": "https://note.com/sanki_service/n/ne4a8a9981072",
+    "pass": 3
+   },
+   {
+    "quote": "三機サービスは創業以来、サービスエンジニアの力で成長してきた会社です。近年は「トータルメンテナンス事業」を立ち上げ、協力パートナーとともに事業を広げてきた一方で、この事業では自社エンジニアが活躍できる場面は限られています。",
+    "url": "https://note.com/sanki_service/n/ne4a8a9981072",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "この記事だけ読みたい方は、単品¥1,980でも購入できます",
+    "url": "https://note.com/ma_strategynews/n/n9cca0613e6d2",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "神戸新聞 on X: \"三機サービス、同業と経営統合へ 越智副社長が社長に... 三機サービス、同業と経営統合へ 越智副社長が社長に昇格 11月上場廃止 https://t.co/KvE0hpCwY1 建物設備保守の三機サービス（姫路市）は15日、同業のシンメンテホールディングス（HD、東京）と12月1日付で経営統合すると発表した。",
+    "url": "https://x.com/kobeshinbun/status/2077372643221852179",
+    "pass": 3
+   },
+   {
+    "quote": "三機MIRAIスポーツセンター大和（大和スポーツセンター） (@y_sportsc... 神奈川県大和市の中心にある複合スポーツ施設です。 三機MIRAIアリーナ（体育会館）、大和なでしこ三機スタジアム（競技場）、武道場、弓道場、トレーニング室があり、様々な種類のスポーツを行うことができます。 魅力的な教室も多数開催しています。",
+    "url": "https://x.com/y_sportscenter",
+    "pass": 3
+   },
+   {
+    "quote": "三機MIRAIスポーツセンター大和（大和スポーツセンター） on X: \"大和... 大和市は大和スポーツセンターについて三機工業株式会社とネーミングライツスポンサー契約を締結しました。 2026年 (令和8年)4月1日から「三機MIRAIスポーツセンター大和」等の愛称を皆様に親しんでいただけるよう広く周知していきます。",
+    "url": "https://x.com/y_sportscenter/status/2039155420993114256",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "清水 哲 - 三機工業株式会社 - コーポレート本部 副本部長 | LinkedInWebComm Technology - LinkedInMetaAge 邁達特 | LinkedInLinkedIn: Log In or Sign Up柴田 一栄 - 三機工業株式会社 | LinkedIn後藤 尊一郎 - 株式会社三機サービス - 執行役員 上場企業の経営企画... 三機工業株式会社 - コーポレート本部 副本部長 · 職歴: 三機工業株式会社 · 学歴: 長田南小学校 · 場所: 1510071 · LinkedInのつながり1人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで清水 哲さんのプロフィールを閲覧しましょう。 WebComm Technology | 2,574 followers on LinkedIn. We make your b",
+    "url": "https://jp.linkedin.com/in/哲-清水-a733a4291",
+    "pass": 3
+   },
+   {
+    "quote": "LinkedIn: Log In or Sign Up柴田 一栄 - 三機工業株式会社 | LinkedIn後藤 尊一郎 - 株式会社三機サービス - 執行役員 上場企業の経営企画... Explore top LinkedIn content Discover relevant posts and expert insights — curated by topic and in one place. 三機工業株式会社 · 職歴: 三機工業（株） · 学歴: 慶應義塾大学 · 場所: 神奈川県 · LinkedInのつながり16人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで柴田 一栄さんのプロフィールを閲覧しましょう。 · 職歴: 株式会社三機サービス · 学歴: グロービス経営大学院 · 場所: 日本 · LinkedInのつながり3人。 10億",
+    "url": "https://cn.linkedin.com/in/义平-刘-23a022a2",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "三支小機 | Kaohsiung - Facebook街機三國 - Facebook三機理工株式会社 | Hioki-shi Kagoshima - Facebook3HK - Facebook三禾電氣 Trinity Electronic Company | Hong Kong Hong Kong台灣三豐儀器股份有限公司Mitutoyo Taiwan | Taipei 三支小機, Kaohsiung. 1,817 followers · 9 talking about this · 576 were here. 門號健診、續約攜碼、手機維修、免卡現金分期、 中古二手機買賣、3C相關 Aug 14, 2014 · 街機三國. 10,931 followers. 《街機三國》——最具人氣ARPG橫版街機格鬥網頁遊戲，不一樣の三國，再現經典街機時代。 官網鏈接>>>http://pk.kimi",
+    "url": "https://www.facebook.com/threesmallphone/",
+    "pass": 3
+   },
+   {
+    "quote": "街機三國 - Facebook三機理工株式会社 | Hioki-shi Kagoshima - Facebook3HK - Facebook三禾電氣 Trinity Electronic Company | Hong Kong Hong Kong台灣三豐儀器股份有限公司Mitutoyo Taiwan | Taipei Aug 14, 2014 · 街機三國. 10,931 followers. 《街機三國》——最具人氣ARPG橫版街機格鬥網頁遊戲，不一樣の三國，再現經典街機時代。 官網鏈接>>>http://pk.kimi.com.tw/ Sep 11, 2016 · 三機理工株式会社, Hioki-shi. 8 likes. - 伊集院町郡1-30, Hioki-shi, Kagoshima, Japan, 899-2504 Nov 24, 2026 · 【vivo V80】星願紫顏值天",
+    "url": "https://www.facebook.com/pk.kimi.com.tw/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.sanki-shoji.co.jp",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://san-kk.co.jp/technical/item/test/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zen.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sanko-kikai.co.jp/usage/model-for-small-lots?post_types=products",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E6%A9%9F%E5%B7%A5%E6%A5%AD",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sanki.co.jp/corporate/outline/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sanki1948.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sanki.co.jp/inquiry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sanki1948.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sanki1948.co.jp/contact/conf/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://money.note.com/companies/6044",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/sanki_service",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ma_strategynews/n/n9cca0613e6d2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sanki_service/n/ne4a8a9981072",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/kobeshinbun/status/2077372643221852179",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/y_sportscenter",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/y_sportscenter/status/2039155420993114256",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/哲-清水-a733a4291",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://cn.linkedin.com/in/义平-刘-23a022a2",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/threesmallphone/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pk.kimi.com.tw/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "三機 取扱製品 試作 小ロット",
+   "results": [
+    "https://san-kk.co.jp/technical/item/test/",
+    "https://www.zen.co.jp/",
+    "https://www.sanko-kikai.co.jp/usage/model-for-small-lots?post_types=products",
+    "https://www.sm-tech.co.jp/column/prototype-small-lot/",
+    "https://www.tec-miki.com/lot",
+    "https://www.miyamaseiki.co.jp/lot/",
+    "https://mono.ipros.com/product/detail/2000028721/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三機 会社概要 事業内容",
+   "results": [
+    "https://ja.wikipedia.org/wiki/三機工業",
+    "https://www.sanki.co.jp/corporate/outline/",
+    "https://www.sanki1948.co.jp/about/",
+    "https://www.sanki.co.jp/corporate/index.html",
+    "https://www.sanki1948.co.jp/",
+    "https://www.sanki-s.co.jp/company/",
+    "https://www.firstcvc.jp/company/sanki.co.jp"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三機 お問い合わせ メール",
+   "results": [
+    "https://www.sanki.co.jp/inquiry/",
+    "https://www.sanki1948.co.jp/contact/",
+    "https://www.sanki1948.co.jp/contact/conf/",
+    "https://www.sanki-s.co.jp/inquiry/",
+    "https://www.san-kiko.com/contact",
+    "https://www.sanki.co.jp/sts/contact/",
+    "https://www.sankiconsys.jp/contact"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 三機",
+   "results": [
+    "https://money.note.com/companies/6044",
+    "https://note.com/sanki_service",
+    "https://note.com/ma_strategynews/n/n9cca0613e6d2",
+    "https://note.com/sanki_service/n/ne4a8a9981072",
+    "https://note.com/sanki_service/n/n032819957b46",
+    "https://note.com/sanki_service/n/ne175affd6cd5",
+    "https://note.com/biz_analysis_y/n/na04ee478b077"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 三機",
+   "results": [
+    "https://x.com/kobeshinbun/status/2077372643221852179",
+    "https://x.com/y_sportscenter",
+    "https://help.x.com/zh-tw",
+    "https://x.com/y_sportscenter/status/2039155420993114256",
+    "https://x.com/ryoghanku/status/2126961040839807233",
+    "https://x.com/sanki_kiko",
+    "https://x.com/nikkei_ad_flash/status/2046789741606232105"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 三機",
+   "results": [
+    "https://jp.linkedin.com/in/哲-清水-a733a4291",
+    "https://www.linkedin.com/company/webcommtechnology",
+    "https://www.linkedin.com/company/metaagecorporation",
+    "https://cn.linkedin.com/in/义平-刘-23a022a2",
+    "https://jp.linkedin.com/in/一栄-柴田-60070b257",
+    "https://jp.linkedin.com/company/三機工業（株）",
+    "https://jp.linkedin.com/in/尊一郎-後藤-64b99aaa"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 三機",
+   "results": [
+    "https://www.facebook.com/",
+    "https://www.facebook.com/threesmallphone/",
+    "https://www.facebook.com/pk.kimi.com.tw/",
+    "https://www.facebook.com/threeHK/",
+    "https://www.facebook.com/Trinityelectronic/",
+    "https://www.facebook.com/p/三機理工株式会社-100069615253683/",
+    "https://www.facebook.com/mitutoyotaiwan/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三機 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ノート:三機",
+    "https://the-shashi.com/tse/1961/ceo/",
+    "https://the-shashi.com/tse/1961/executives/ceo/nagoya-kazuhiro/",
+    "https://www.sanki.co.jp/corporate/exective/",
+    "https://note.com/sanki_service/n/ne4a8a9981072",
+    "https://note.com/sanki_service/n/ne175affd6cd5",
+    "https://kigyo-scope.jp/company/1961/ceo/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三機 X 投稿",
+   "results": [
+    "https://addness.co.jp/media/x-publishing-post/",
+    "https://help.x.com/zh-tw/using-x",
+    "https://labomipost.com/",
+    "https://help.x.com/ja/using-x/how-to-post",
+    "https://x.com/i/trending/2056857573471445434",
+    "https://photo-tools.tech/",
+    "https://note.com/aishikumi_lab/n/n7f85f36e302b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索9回）",
+  "取扱製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索9回）"
+ }
+}

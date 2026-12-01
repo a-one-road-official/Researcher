@@ -1,0 +1,615 @@
+{
+ "name": "日駿株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T14:43:54.077008+00:00",
+ "official_url": "https://www.championasia.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "〒600-8074　京都市西京区桂芝ノ下町3番地８",
+    "url": "https://www.championasia.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "京都営業所",
+    "value": "〒600-8146　京都市下京区七条東入材木町499 京都駅前第7ビル6階 TEL: 075-365-3305",
+    "url": "https://www.championasia.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "工場総敷地面積",
+    "value": "183479.26 m²",
+    "url": "https://www.championasia.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役社長　張　奏明 取締役　　　　　叶　宇鵬 取締役　　　　　王　紫翰 監査役　　　　　李　香蘭",
+    "url": "https://www.championasia.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "連結：4,700名（2025年4月現在）",
+    "url": "https://www.championasia.co.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "プリント基板の試作から中小量生産、大量生産・SMT・組立のワンストップ サービスが可能です",
+    "url": "https://www.championasia.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "現在、中国華南（広東省恵州、珠海）、華中（湖南省長沙、江西龍南）、華東（広徳）に5つの生産拠点を持ち、「基板設計」「基板試作」「中小量産」「大量産」「リジット基板」「FPC&RFPC基板」と「SMTアセンブリ組立」まで幅広く、ワンストップサービスを提供できるメーカーです",
+    "url": "https://www.championasia.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "幅広いプリント基板製品の試作・小ロット・中ロット・大ロットをそれぞれ専門の工場で対応致します",
+    "url": "https://www.championasia.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "6拠点8工場を持つ駿亜科技グループの日駿なら、試作から中小量生産、大量生産まで、ご要望に対応できる工場をマッチングいたします",
+    "url": "https://www.championasia.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "基板設計・試作・基板製造・SMT実装・組み立て・部品調達まで、ワンストップサービスを実現しています",
+    "url": "https://www.championasia.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "技術能力（サンプル / 中小ロット＿PCB）",
+    "url": "https://www.championasia.co.jp/file/spec_02.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "幅広いプリント基板製品の試作・小ロット・中ロット・大ロットを",
+    "url": "https://mono.ipros.com/company/detail/2116463/category/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "ALL | 製品紹介｜日駿株式会社｜チャンピオンアジアグループ｜プリント基板・SMT",
+    "url": "https://www.championasia.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "業界をリードするPCB生産設備と高精度試験装置、および物理的および化学研究所の設備を有し、ISO9001、ISO14001、IATF16949、ISO13485、OHSAS45001、QC080000、ISO27001、CQC、UL、RoHS、REACH、などの国内外の製品品質および安全､環境等各種の認証を取得しています",
+    "url": "https://www.championasia.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "日中産業界の橋渡しとして、日本のお客様へより良い製品とサービスを提供させて頂きます",
+    "url": "https://www.championasia.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "2~16層貫通板、主に車載、セキュリティ、FA関連、マザーボード、サーバー、家電製品等",
+    "url": "https://www.championasia.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "2~16層貫通板、家電製品、通信、、家電製品、通□、FA関連、サーバー、車載等",
+    "url": "https://www.championasia.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "HUAWEIの一級サプライヤーとなり、通信製品の市場シェアを拡大する",
+    "url": "https://www.championasia.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "幅広いプリント基板製品の試作・小ロット・中ロット・大ロットをそれぞれ専門の工場で対応致します",
+    "url": "https://www.championasia.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "日駿の製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2116463/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2116463/category/",
+    "pass": 3
+   },
+   {
+    "quote": "幅広いプリント基板製品の試作・小ロット・中ロット・大ロットを",
+    "url": "https://mono.ipros.com/company/detail/2116463/category/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "2~16層貫通板、主に自動車電子、FA、セキュリティ、通信、電源、エネルギー等",
+    "url": "https://www.championasia.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "GUANGDONG CHAMPION ASIA ELECTRONICS CO., LTD.",
+    "url": "https://www.championasia.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Guangdong Champion Asia Electronics",
+    "url": "https://www.championasia.co.jp/file/certification-1.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Huizhou Champion Asia Digital",
+    "url": "https://www.championasia.co.jp/file/certification-1.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Guangdong Champion Asia Electronics",
+    "url": "https://www.championasia.co.jp/file/certification-2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Huizhou Champion Asia Digital",
+    "url": "https://www.championasia.co.jp/file/certification-2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Guangdong Champion Asia Electronics Co., Ltd.",
+    "url": "https://www.championasia.co.jp/file/certification-3.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "NQAis a trading name of NOA Certification Limited, Registration No. 09351758. Registered Office: Warwick House, Houghton Hall Park, Houghton Regis, Dunstable LU5 5ZX.",
+    "url": "https://www.championasia.co.jp/file/certification-3.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Huizhou Champion Asia Precision Circuit Co.,Ltd.",
+    "url": "https://www.championasia.co.jp/file/certification-4.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "www.axe-register.com by using the organization name or the certificate number.",
+    "url": "https://www.championasia.co.jp/file/certification-4.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Guangdong Champion Asia Electronics Co.,Ltd.",
+    "url": "https://www.championasia.co.jp/file/certification-5.pdf",
+    "pass": 2
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "セラミック基板（AL2O3）",
+    "url": "https://www.championasia.co.jp/about/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "For further and updated information regarding any changes in the status of this certification please contact via phone",
+    "url": "https://www.championasia.co.jp/file/certification-4.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "under +355696037861 / +39 0296368458 or via email to info@axe-register.com or verify directly on the website",
+    "url": "https://www.championasia.co.jp/file/certification-4.pdf",
+    "pass": 2
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "日駿の製品・サービス一覧｜イプロスものづくり — Apr 9, 2025 · 幅広いプリント基板製品の試作・小ロット・中ロット・大ロットを それぞれ専門の工場で対応し、ご要求に沿い好適な提案をさせて いただきますので、ご要望の際はお気軽にお問い合わせください。",
+    "url": "https://mono.ipros.com/company/detail/2116463/category/",
+    "pass": 3
+   },
+   {
+    "quote": "ALL | 製品紹介｜日駿株式会社｜チャンピオンアジアグループ｜プリン... — 日駿株式会社へのお問い合わせ/ お見積もり Contact お電話でのお問い合わせ 075-365-3305 営業時間／9:00-18:00 土日祝休み 基板の試作・製作・SMT・組立の ワンストップサービスなら",
+    "url": "https://www.championasia.co.jp/products/",
+    "pass": 3
+   },
+   {
+    "quote": "半導体 | 製品紹介｜日駿株式会社｜チャンピオンアジアグループ｜プリ... — Contact 日駿へのお問い合わせ お電話でのお問い合わせ 075-365-3305 営業時間／9:00-18:00 土日祝休み 基板の試作・製作・SMT・組立の ワンストップサービスなら 〒600-8146 京都市下京区東洞院七条東入材木町499番地 京都駅前第7ビル6階 電話：075-365-3305／FAX ：075-365-3306",
+    "url": "https://www.championasia.co.jp/products/?ca=1",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | NISSHA株式会社日駿株式会社 - 機械業界の会社の企業情報 | Baseconnect日駿株式会社 | 京都府電子機器工業会会社概要 - 日駿タクシー株式会社会社概要 | NISSEI — NISSHAの所在地、設立、資本金、事業内容、グループ会社などの基本情報を掲載しています。 日駿株式会社の企業情報ページ。機械業界の会社・従業員数6名。事業内容・役員・連絡先をBaseconnectで確認できます。 どうぞ宜しく申し上げます。 会社概要 プリント基板のアートワーク設計 製造、SMT実装（部品調達も可能） 基板アートワーク設計 リジット基板（片面～108層） フレキシブル基板（FPC） リジット－フレキシブル基板（RFPC） SMT実装、組み立て、部品調達 日駿タクシーでは、 一緒に働く仲間を募集しております。 経験の有無を問わず、やる気と責任感のある方を歓迎いたします。",
+    "url": "https://www.nissha.com/company/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 日駿タクシー株式会社 — 日駿タクシーでは、 一緒に働く仲間を募集しております。 経験の有無を問わず、やる気と責任感のある方を歓迎いたします。 未経験の方でも安心してスタートできるよう、しっかりサポートいたします。",
+    "url": "http://nisun.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "日駿株式会社 - 機械業界の会社の企業情報 | Baseconnect — 日駿株式会社の企業情報ページ。機械業界の会社・従業員数6名。事業内容・役員・連絡先をBaseconnectで確認できます。",
+    "url": "https://baseconnect.in/companies/3bb3778c-da39-421b-92ce-a24e94a585b0",
+    "pass": 3
+   },
+   {
+    "quote": "日駿株式会社 | 京都府電子機器工業会 — どうぞ宜しく申し上げます。 会社概要 プリント基板のアートワーク設計 製造、SMT実装（部品調達も可能） 基板アートワーク設計 リジット基板（片面～108層） フレキシブル基板（FPC） リジット－フレキシブル基板（RFPC） SMT実装、組み立て、部品調達",
+    "url": "https://kyodenko.net/nisyun/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜日駿株式会社｜チャンピオンアジアグループ｜プリント... — その場合は075-365-3305までお問い合わせ下さい。 尚、当社よりメールの返信後、数日間お返事がない場合や、 当店からメールが送れなかった場合は、 お電話にてご連絡させて頂く場合があります。",
+    "url": "https://www.championasia.co.jp/toiawase/",
+    "pass": 3
+   },
+   {
+    "quote": "カスタマー連絡QR - 日駿タクシー株式会社 — ホーム 会社概要 サービス 車種一覧 募集要項 お問い合わせ 日本語 📞 072-273-1885 〒593-8311 大阪府堺市西区上643−1 Copyright ©NISUN TAXI . 2025",
+    "url": "http://nisun.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Ri Jun【日駿車業】 | Hsinchu - FacebookRi Jun【日駿車業】 | Hsinchu - FacebookLog Into FacebookRi Jun【日駿車業】 - 除了我們賣的車外，我們當然也有接行車紀錄器安...Ri Jun【日駿車業】 - Ri Jun【日駿車業】 門市休假公告 8/22 (六)～8...Ri Jun【日駿車業】 - Ri Jun【日駿車業】 門市休假公告 5/2 (六)～5/...Ri Jun【日駿車業】 - Ri Jun【日駿車業】 added a new photo — at Ri... 誠徵 機車半技師、專業技師 ∙ 工作內容 ：電動機車、速克達、大型重型機車 -維修/改裝/保養/銷售 ∙ 徵求條件 ：有興趣、吃苦耐勞、謝絕媽寶及無責任感、希望能正 常與人溝通 ∙ 需求人數 ：1-2人 ∙ 工作地點 ：新竹市埔頂路220號（Cos",
+    "url": "https://www.facebook.com/p/Ri-Jun日駿車業-100064175824415/",
+    "pass": 3
+   },
+   {
+    "quote": "Ri Jun【日駿車業】 | Hsinchu - FacebookLog Into FacebookRi Jun【日駿車業】 - 除了我們賣的車外，我們當然也有接行車紀錄器安...Ri Jun【日駿車業】 - Ri Jun【日駿車業】 門市休假公告 8/22 (六)～8...Ri Jun【日駿車業】 - Ri Jun【日駿車業】 門市休假公告 5/2 (六)～5/...Ri Jun【日駿車業】 - Ri Jun【日駿車業】 added a new photo — at Ri... Nov 19, 2026 · Ri Jun【日駿車業】, Hsinchu. 1,882 followers · 35 talking about this · 3,119 were here. 服務項目：各廠牌新舊車買賣／快速保養／機車維修／消費分期／行車紀錄 Log into Facebook to start",
+    "url": "https://www.facebook.com/people/Ri-Jun日駿車業/100064175824415/",
+    "pass": 3
+   },
+   {
+    "quote": "Ri Jun【日駿車業】 - 除了我們賣的車外，我們當然也有接行車紀錄器安... Jun 24, 2025 · 開開心心囉 －－－－－－－－－－－－－－－－－－－－－－－－ － 提供線上購車服務／專人即時服務 超高分期過件率／超高分期過件率 SYM原廠保固判定 SYM原場維修紀錄 完整登錄 日駿車業專屬售後服務 新竹縣市免費道路救援 🔘三陽原廠授權-展售門市🔘 ...",
+    "url": "https://www.facebook.com/100064175824415/posts/除了我們賣的車外我們當然也有接行車紀錄器安裝的工程喔誰說只有新車要安裝紀錄器kymco光陽g5polaroidms279wg-wifi-1080p前後行車紀錄器/1120617403420777/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.championasia.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.championasia.co.jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.championasia.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.championasia.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.championasia.co.jp/file/spec_01.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.championasia.co.jp/file/spec_02.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.championasia.co.jp/file/spec_03.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.championasia.co.jp/file/certification-1.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.championasia.co.jp/file/certification-2.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.championasia.co.jp/file/certification-3.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.championasia.co.jp/file/certification-4.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.championasia.co.jp/file/certification-5.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.championasia.co.jp/products/up_img/1685352455-991708_1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.championasia.co.jp/products/up_img/1685351674-733916_1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.championasia.co.jp/products/up_img/1685350452-567079_1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.championasia.co.jp/products/up_img/1684894924-337643_1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.championasia.co.jp/products/up_img/1684892781-939661_1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.championasia.co.jp/products/up_img/1682553770-659626_1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.championasia.co.jp/products/up_img/1682553709-031057_1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.championasia.co.jp/products/up_img/1682553636-260173_1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.championasia.co.jp/products/up_img/1682553579-538050_1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.championasia.co.jp/products/up_img/1682553526-136150_1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.championasia.co.jp/products/up_img/1682553464-212829_1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.championasia.co.jp/products/up_img/1682553374-276744_1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://nihonyoki.co.jp/sisaku/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.signus.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2116463/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nissha.com/company/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nissei-com.co.jp/ab_company.jsp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://nisun.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nissei-com.co.jp/inquiry.jsp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nihon-kotsu.co.jp/contact/inquiry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/p/Ri-Jun日駿車業-100064175824415/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/people/Ri-Jun日駿車業/100064175824415/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/100064175824415/posts/除了我們賣的車外我們當然也有接行車紀錄器安裝的工程喔誰說只有新車要安裝紀錄器kymco光陽g5polaroidms279wg-wifi-1080p前後行車紀錄器/1120617403420777/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "日駿 取扱製品 試作 小ロット",
+   "results": [
+    "https://nihonyoki.co.jp/sisaku/",
+    "https://www.signus.co.jp/",
+    "https://mono.ipros.com/company/detail/2116463/category/",
+    "https://www.championasia.co.jp/products/",
+    "https://www.championasia.co.jp/products/?ca=1",
+    "https://mono.ipros.com/company/detail/2116463/catalog/",
+    "https://www.nikkoinc.com/products/1016/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "日駿 会社概要 事業内容",
+   "results": [
+    "https://www.nissha.com/company/outline.html",
+    "https://www.nissei-com.co.jp/ab_company.jsp",
+    "http://nisun.co.jp/company/",
+    "https://baseconnect.in/companies/3bb3778c-da39-421b-92ce-a24e94a585b0",
+    "https://kyodenko.net/nisyun/",
+    "https://www.championasia.co.jp/company/",
+    "https://www.championasia.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "日駿 お問い合わせ メール",
+   "results": [
+    "https://www.championasia.co.jp/toiawase/",
+    "https://www.nissei-com.co.jp/inquiry.jsp",
+    "https://www.nihon-kotsu.co.jp/contact/inquiry/",
+    "https://www.hino.co.jp/inquiry/index.html",
+    "http://nisun.co.jp/contact/",
+    "https://www.championasia.co.jp/",
+    "http://nisun.co.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 日駿",
+   "results": [
+    "https://tales.note.com/mokasanhamamatsu",
+    "https://tales.note.com/ruriiro_hitokoto/w8clkvyxr73b8",
+    "https://note.com/toushinippou/n/n6d9fe509e193",
+    "https://note.com/toushinippou/n/nbadb26e71997",
+    "https://note.com/toushinippou/n/nd45c15c3260b",
+    "https://note.com/toushinippou/n/n6453d2887184",
+    "https://note.com/toushinippou/n/n80034038fb8c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 日駿",
+   "results": [
+    "https://x.com/",
+    "https://help.x.com/en/x-for-websites-ads-info-and-privacy",
+    "https://help.x.com/en/using-x",
+    "https://x.com/otokita",
+    "https://x.com/originalnasu_",
+    "https://x.com/YUSHUN_Magazine",
+    "https://x.com/shibatorakotsu/status/2069464378190262446"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 日駿",
+   "results": [
+    "https://tw.linkedin.com/in/christian-chu-5503b7",
+    "https://www.linkedin.com/in/shunkusakabe/ja",
+    "https://jp.linkedin.com/in/駿-伊藤-126ba8162",
+    "https://tw.linkedin.com/company/日盛台駿國際租賃",
+    "https://jp.linkedin.com/in/siyunkevin/ja",
+    "https://www.linkedin.com/posts/日盛台駿國際租賃_日盛台駿-日盛台駿-聯貸案-activity-7052084429925613568-ENZa",
+    "https://cn.linkedin.com/posts/日盛台駿國際租賃_儲備幹部-ma-保障年薪-activity-7315207098219315202-DhN_"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 日駿",
+   "results": [
+    "https://www.facebook.com/p/Ri-Jun日駿車業-100064175824415/",
+    "https://www.facebook.com/people/Ri-Jun日駿車業/100064175824415/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/100064175824415/posts/除了我們賣的車外我們當然也有接行車紀錄器安裝的工程喔誰說只有新車要安裝紀錄器kymco光陽g5polaroidms279wg-wifi-1080p前後行車紀錄器/1120617403420777/",
+    "https://www.facebook.com/100064175824415/posts/ri-jun日駿車業-門市休假公告822六823日-824一正常營業休假期間門市維修暫停但是新車線上諮詢訂購一樣正常營運唷新版sl-全新迪爵-迪爵-試乘車現車在/1464813475667833/",
+    "https://www.facebook.com/100064175824415/posts/ri-jun日駿車業-門市休假公告52六53日-54一正常營業-休假期間門市維修暫停但是新車線上諮詢訂購一樣正常營運唷提供線上購車服務專人即時服務超高分期過件率/1368394901976358/",
+    "https://www.facebook.com/100064175824415/photos/897347472414439/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "日駿 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://x.com/jin_ai_shacho/status/2127249987960782930",
+    "https://www.championasia.co.jp/company/",
+    "https://www.championasia.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "日駿 X 投稿",
+   "results": [
+    "https://x.com/shun50002777633",
+    "https://x.com/originalnasu_",
+    "https://note.com/miyabi_g_k/m/m6d4580fe185c/archive/2026-08",
+    "https://www.yushunweb.jp/post/",
+    "https://search.yahoo.co.jp/realtime/search/音喜多駿/",
+    "https://note.com/miyabi_g_k/n/n2ce575e1fbee",
+    "https://www.championasia.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式4頁／PDF・画像20件／外部11頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像20件／外部11頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式4頁／PDF・画像20件／外部11頁・検索9回）"
+ }
+}

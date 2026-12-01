@@ -1,0 +1,937 @@
+{
+ "name": "株式会社大成モナック",
+ "aliases": [],
+ "context": "ipros_all:小ロット",
+ "researched_at": "2026-12-01T14:49:15.487681+00:00",
+ "official_url": "http://taisei-monac.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "住所",
+    "value": "日本 大阪府 東大阪市 [地図を見る] 担当者 石川　大芽",
+    "url": "https://ja.nc-net.or.jp/company/5317/",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "年間売上高",
+    "value": "260,000 万円 エミダス会員番号 5317",
+    "url": "https://ja.nc-net.or.jp/company/5317/",
+    "pass": 3
+   }
+  ],
+  "取引先": [
+   {
+    "label": "納入先",
+    "value": "汎用エンジン、重工業、電動工具、農業・産業機械メーカーなど",
+    "url": "https://ja.nc-net.or.jp/company/5317/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "また開発部門、製造部門も有し、製品の共同開発から委託生産まで承ります",
+    "url": "http://taisei-monac.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "プロダクトモデル部門は、製品の開発設計業務を始め、",
+    "url": "http://taisei-monac.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "万能散布ホース、ノングリースフレキシブルシャフトなど数々の新製品を世に送り出してまいりました",
+    "url": "http://taisei-monac.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "アクリル枠で型を保持した状態で注型するため、シリコン型の変形を抑え、寸法精度に優れた製品づくりが可能です",
+    "url": "http://taisei-monac.co.jp/productmodel/",
+    "pass": 1
+   },
+   {
+    "quote": "一般的な注型品は、マスターモデルを基に簡易型枠でシリコンゴム型を作製し、液状の樹脂を注入し硬化させた製品ですが、弊社特長の一つ、「アクリル型枠式シリコン型」とは、全方向をアクリル板で囲みシリコン型を作製します",
+    "url": "http://taisei-monac.co.jp/productmodel/",
+    "pass": 1
+   },
+   {
+    "quote": "その型枠を使用して注型品を製作するため、寸法精度に優れた製品が作製できます",
+    "url": "http://taisei-monac.co.jp/productmodel/",
+    "pass": 1
+   },
+   {
+    "quote": "一般的には、樹脂硬化の加温のみのため、成型品の課題となる気泡についても、弊社は、加温時同時に加圧をおこなうため、製品内に隠れた気泡を抑えること可能としました",
+    "url": "http://taisei-monac.co.jp/productmodel/",
+    "pass": 1
+   },
+   {
+    "quote": "少量生産向き：1型あたり10～20個程度の製品を作れるため、試作品や小ロット製品に最適です",
+    "url": "http://taisei-monac.co.jp/productmodel/",
+    "pass": 1
+   },
+   {
+    "quote": "最終製品への適用可否や評価条件については、用途・使用環境を確認したうえで検討することをおすすめします",
+    "url": "http://taisei-monac.co.jp/productmodel/",
+    "pass": 1
+   },
+   {
+    "quote": " マスターモデル作製：3Dプリンターや切削加工により、製品形状の原型を作製します",
+    "url": "http://taisei-monac.co.jp/productmodel/",
+    "pass": 1
+   },
+   {
+    "quote": "文化財の保存目的だけでなく工業製品を3Dスキャンすることで、現状の形状確認や簡単には測れない部位の寸法計測など用途は多岐にわたります",
+    "url": "http://taisei-monac.co.jp/productmodel/3d.html",
+    "pass": 1
+   },
+   {
+    "quote": "我々は3Dプリンタが一般普及する前から扱ってきましたので、3Dプリントについて詳しくないお客様でも製品に対して最適な造形方法をご提示します",
+    "url": "http://taisei-monac.co.jp/productmodel/3d.html",
+    "pass": 1
+   },
+   {
+    "quote": "機械加工や3Dプリンタで、そのまま製品の作成まで一貫して対応いたします",
+    "url": "http://taisei-monac.co.jp/productmodel/3d.html",
+    "pass": 1
+   },
+   {
+    "quote": "ブロック材から多様なエンドミルを用いて製品形状を削り出す方法",
+    "url": "http://taisei-monac.co.jp/productmodel/machining.html",
+    "pass": 1
+   },
+   {
+    "quote": "材料が限られる3Dプリンタや真空注型と比べ、量産品と同じ素材を使うことで最終製品を想定した試作が可能です",
+    "url": "http://taisei-monac.co.jp/productmodel/machining.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作業であらゆる製品ジャンル・形状・サイズを製作してきた経験があります",
+    "url": "http://taisei-monac.co.jp/productmodel/machining.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(7)",
+    "url": "https://mono.ipros.com/company/detail/336703/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(7)",
+    "url": "https://mono.ipros.com/company/detail/336703/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (7)",
+    "url": "https://mono.ipros.com/company/detail/336703/",
+    "pass": 3
+   },
+   {
+    "quote": "製品、部品設計",
+    "url": "https://ja.nc-net.or.jp/company/5317/",
+    "pass": 3
+   },
+   {
+    "quote": "イチ推し製品の説明は、動画をご覧下さい",
+    "url": "https://note.com/mobio_osaka/n/nca79cd925f75",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "弊社オリジナル150℃耐熱樹脂と精密注型技術でバスバー間0.5mm維持を達成、絶縁耐圧試験も実施しました",
+    "url": "http://taisei-monac.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "精密バスバーインサート耐熱樹脂注型サンプル",
+    "url": "http://taisei-monac.co.jp/productmodel/",
+    "pass": 1
+   },
+   {
+    "quote": "精密バスバーインサート耐熱樹脂注型品 概要",
+    "url": "http://taisei-monac.co.jp/productmodel/",
+    "pass": 1
+   },
+   {
+    "quote": "一般的な注型品は、マスターモデルを基にシリコンゴム型を作製し、液状樹脂を注入・硬化させて成形します",
+    "url": "http://taisei-monac.co.jp/productmodel/",
+    "pass": 1
+   },
+   {
+    "quote": "また、樹脂硬化時に「加圧」と「加温」を同時に行える設備を保有しており、成形品内部に発生しやすい微細な気泡を抑制します",
+    "url": "http://taisei-monac.co.jp/productmodel/",
+    "pass": 1
+   },
+   {
+    "quote": "一般的な注型品は、マスターモデルを基に簡易型枠でシリコンゴム型を作製し、液状の樹脂を注入し硬化させた製品ですが、弊社特長の一つ、「アクリル型枠式シリコン型」とは、全方向をアクリル板で囲みシリコン型を作製します",
+    "url": "http://taisei-monac.co.jp/productmodel/",
+    "pass": 1
+   },
+   {
+    "quote": "一般的には、樹脂硬化の加温のみのため、成型品の課題となる気泡についても、弊社は、加温時同時に加圧をおこなうため、製品内に隠れた気泡を抑えること可能としました",
+    "url": "http://taisei-monac.co.jp/productmodel/",
+    "pass": 1
+   },
+   {
+    "quote": "HEV・PHEV・EVなどの車載向けモジュールケース、モールドバスバー、モーター結線部品のバスリング試作品をはじめ、産業機器向けモジュールケースや配線導体付き端子台など、導体インサートを伴う耐熱樹脂部品の試作・小ロット製作に対応しています",
+    "url": "http://taisei-monac.co.jp/productmodel/",
+    "pass": 1
+   },
+   {
+    "quote": "また、注型材は量産用の射出成形で使用される熱可塑性樹脂とは物性が異なります",
+    "url": "http://taisei-monac.co.jp/productmodel/",
+    "pass": 1
+   },
+   {
+    "quote": " 注型成形：アクリル型枠式シリコン型を注型機にセットし、液状樹脂を注入して硬化させます",
+    "url": "http://taisei-monac.co.jp/productmodel/",
+    "pass": 1
+   },
+   {
+    "quote": "複雑形状や特殊材料(スーパーエンプラ)でもご相談ください",
+    "url": "http://taisei-monac.co.jp/productmodel/machining.html",
+    "pass": 1
+   },
+   {
+    "quote": "中国工場は機械加工、アルミ押出、樹脂押出、フレキシャフト製造",
+    "url": "https://ja.nc-net.or.jp/company/5317/",
+    "pass": 3
+   },
+   {
+    "quote": "熱処理：シンターハードニング、浸炭焼入、樹脂含浸、銅溶浸など",
+    "url": "https://ja.nc-net.or.jp/company/5317/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "試作モデル製造まで、お客様の",
+    "url": "http://taisei-monac.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "2006年には、3Dプリンターや注型、マシニング技術を有する工業モデル、試作メーカーを吸収合併し、",
+    "url": "http://taisei-monac.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ブースでは試作機サンプルを用意しております",
+    "url": "http://taisei-monac.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "耐熱性・耐摩耗性が求められる車載用・産業機器用の試作部品や小ロット部品に対応する、精密バスバーインサート注型品です",
+    "url": "http://taisei-monac.co.jp/productmodel/",
+    "pass": 1
+   },
+   {
+    "quote": "これにより、複雑形状品や細部の再現性が求められる試作品にも対応できます",
+    "url": "http://taisei-monac.co.jp/productmodel/",
+    "pass": 1
+   },
+   {
+    "quote": "HEV・PHEV・EVなどの車載向けモジュールケース、モールドバスバー、モーター結線部品のバスリング試作品をはじめ、産業機器向けモジュールケースや配線導体付き端子台など、導体インサートを伴う耐熱樹脂部品の試作・小ロット製作に対応しています",
+    "url": "http://taisei-monac.co.jp/productmodel/",
+    "pass": 1
+   },
+   {
+    "quote": "30年以上にわたり培ってきた試作製造の実績を活かし、形状検証から機能確認、展示・評価用サンプルまで、お客様の開発段階に合わせた製作をご提案します",
+    "url": "http://taisei-monac.co.jp/productmodel/",
+    "pass": 1
+   },
+   {
+    "quote": "少量生産向き：1型あたり10～20個程度の製品を作れるため、試作品や小ロット製品に最適です",
+    "url": "http://taisei-monac.co.jp/productmodel/",
+    "pass": 1
+   },
+   {
+    "quote": "材料が限られる3Dプリンタや真空注型と比べ、量産品と同じ素材を使うことで最終製品を想定した試作が可能です",
+    "url": "http://taisei-monac.co.jp/productmodel/machining.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作業であらゆる製品ジャンル・形状・サイズを製作してきた経験があります",
+    "url": "http://taisei-monac.co.jp/productmodel/machining.html",
+    "pass": 1
+   },
+   {
+    "quote": "また、連続する曲面を1度の加工で追従できることはデザイン試作においてとても重要です",
+    "url": "http://taisei-monac.co.jp/productmodel/machining.html",
+    "pass": 1
+   },
+   {
+    "quote": "台湾生産による低コスト（特に金型）、小ロット生産が可能です",
+    "url": "https://mono.ipros.com/company/detail/336703/",
+    "pass": 3
+   },
+   {
+    "quote": "また、プロダクトモデル事業部では、シリコン注型、切削、3Dプリンター、塗装などの技術を用いて、造形モデル、機能サンプル、レプリカ、小ロット部品生産を行っています",
+    "url": "https://mono.ipros.com/company/detail/336703/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロット（1000～）、低コストの焼結部品、振れ精度の高い長尺シャフト、フレキシブルシャフト、加工品、ADC、焼結材料はコストと小ロットに強みあり",
+    "url": "https://ja.nc-net.or.jp/company/5317/",
+    "pass": 3
+   },
+   {
+    "quote": "機械加工／小ロット（1個から）対応",
+    "url": "https://ja.nc-net.or.jp/company/5317/",
+    "pass": 3
+   },
+   {
+    "quote": "できます！試作も量産も、焼結も耐熱注型も／マイドームおおさかに展示された(株)大成モナック｜MOBIO（ものづくりビジネスセンター大阪）公式note",
+    "url": "https://note.com/mobio_osaka/n/nb3613b5b73fa",
+    "pass": 3
+   },
+   {
+    "quote": "できます！試作も量産も、焼結も耐熱注型も／マイドームおおさかに展示された(株)大成モナック",
+    "url": "https://note.com/mobio_osaka/n/nb3613b5b73fa",
+    "pass": 3
+   },
+   {
+    "quote": "3Dテクノロジーサービスも駆使した、一気通貫の工業デザインモデル試作｜MOBIO（ものづくりビジネスセンター大阪）公式note",
+    "url": "https://note.com/mobio_osaka/n/nca79cd925f75",
+    "pass": 3
+   },
+   {
+    "quote": "3Dテクノロジーサービスも駆使した、一気通貫の工業デザインモデル試作",
+    "url": "https://note.com/mobio_osaka/n/nca79cd925f75",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "2026年1月21日(水)～23日(金)に東京ビッグサイトで開催される「自動車部品＆加工 EXPO」に出展します",
+    "url": "http://taisei-monac.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "低コスト：金型を作らずシリコン型を使用するため、射出成形に比べて製造コストを大幅に削減できます",
+    "url": "http://taisei-monac.co.jp/productmodel/",
+    "pass": 1
+   },
+   {
+    "quote": "シリコン型は金型に比べて耐久性が低く、製作数量の目安は1型あたり約15ショット程度です",
+    "url": "http://taisei-monac.co.jp/productmodel/",
+    "pass": 1
+   },
+   {
+    "quote": "「設計の変更」や「金型データの作成」が必要な場合は3Dスキャンと合わせてご利用いただく事をおすすめします",
+    "url": "http://taisei-monac.co.jp/productmodel/3d.html",
+    "pass": 1
+   },
+   {
+    "quote": "モーターの新たな選択肢として、自動車業界の一部で量産が始まっています",
+    "url": "https://taisei-monac.co.jp/images/news/101news382_1.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "焼結、粉末冶金においては、自社台湾工場で成型、焼結、熱処理炉などの粉末冶金製造設備を備え、 主にクラッチ、ギヤ、スプロケット、ロータポンプ、カム、含油軸受などの焼結部品を内製しています",
+    "url": "https://mono.ipros.com/company/detail/336703/",
+    "pass": 3
+   },
+   {
+    "quote": "台湾生産による低コスト（特に金型）、小ロット生産が可能です",
+    "url": "https://mono.ipros.com/company/detail/336703/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "私たちは、粉末冶金・焼結、フレキシブルシャフト、アルミ押出、OEM受託生産、プロダクトモデルの技術を、汎用エンジン、小型屋外作業機械、産業機械、農業機械、電動工具など幅広い業界に提供する研究開発型の企業です",
+    "url": "http://taisei-monac.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "2006年には、3Dプリンターや注型、マシニング技術を有する工業モデル、試作メーカーを吸収合併し、",
+    "url": "http://taisei-monac.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "現在は「焼結・粉末冶金」「フレキシブルシャフト」「アルミ押出」「屋外作業機OEM受託生産」「プロダクトモデル」を事業の柱とし、さらなる研究開発に注力しています",
+    "url": "http://taisei-monac.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "Beginning in 1989, we expanded our business overseas, exporting to Europe and North America. We established manufacturing facilities in Taiwan in 1997 and in China in 1999. Through active investment in research and development and global expansion, we have grown into an international manufacturing company.",
+    "url": "http://taisei-monac.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "Prototype samples will be available at our booth.",
+    "url": "http://taisei-monac.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "We will also present cost-reduction examples of switching from machining to sintering.",
+    "url": "http://taisei-monac.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "We have become an official partner of the Hanazono Kintetsu Liners, a team in the Japan Rugby League One.",
+    "url": "http://taisei-monac.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当日、5つの焼結・粉末冶金技術プレゼンテーションを行います",
+    "url": "http://taisei-monac.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "We will also be showcasing cost-saving examples achieved by switching from machining to sintering.",
+    "url": "http://taisei-monac.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタを",
+    "url": "http://taisei-monac.co.jp/productmodel/",
+    "pass": 1
+   },
+   {
+    "quote": " マスターモデル作製：3Dプリンターや切削加工により、製品形状の原型を作製します",
+    "url": "http://taisei-monac.co.jp/productmodel/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社所有の3Dプリンタは表面品質はもちろんのこと、光造形方式では材料種類が豊富、インクジェット方式では造形速度が速く、サポート処理が簡単",
+    "url": "http://taisei-monac.co.jp/productmodel/3d.html",
+    "pass": 1
+   },
+   {
+    "quote": "我々は3Dプリンタが一般普及する前から扱ってきましたので、3Dプリントについて詳しくないお客様でも製品に対して最適な造形方法をご提示します",
+    "url": "http://taisei-monac.co.jp/productmodel/3d.html",
+    "pass": 1
+   },
+   {
+    "quote": "機械加工や3Dプリンタで、そのまま製品の作成まで一貫して対応いたします",
+    "url": "http://taisei-monac.co.jp/productmodel/3d.html",
+    "pass": 1
+   },
+   {
+    "quote": "材料が限られる3Dプリンタや真空注型と比べ、量産品と同じ素材を使うことで最終製品を想定した試作が可能です",
+    "url": "http://taisei-monac.co.jp/productmodel/machining.html",
+    "pass": 1
+   },
+   {
+    "quote": "焼結、粉末冶金においては、自社台湾工場で成型、焼結、熱処理炉などの粉末冶金製造設備を備え、 主にクラッチ、ギヤ、スプロケット、ロータポンプ、カム、含油軸受などの焼結部品を内製しています",
+    "url": "https://mono.ipros.com/company/detail/336703/",
+    "pass": 3
+   },
+   {
+    "quote": "また、プロダクトモデル事業部では、シリコン注型、切削、3Dプリンター、塗装などの技術を用いて、造形モデル、機能サンプル、レプリカ、小ロット部品生産を行っています",
+    "url": "https://mono.ipros.com/company/detail/336703/",
+    "pass": 3
+   },
+   {
+    "quote": "本社工場では、フレキシブルシャフト、ゴム成型、機械加工、3Dプリンター、スキャナーによる造形、注型",
+    "url": "https://ja.nc-net.or.jp/company/5317/",
+    "pass": 3
+   },
+   {
+    "quote": "台湾工場では成型、焼結、熱処理炉などの粉末冶金",
+    "url": "https://ja.nc-net.or.jp/company/5317/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンター",
+    "url": "https://ja.nc-net.or.jp/company/5317/",
+    "pass": 3
+   },
+   {
+    "quote": "5つの事業柱（粉末冶金・焼結、プロダクトモデル、フレキシブルシャフト、アルミ押出、OEM受託生産）から、各種焼結部品や精密耐熱注型などのサンプルを展示しています",
+    "url": "https://note.com/mobio_osaka/n/nb3613b5b73fa",
+    "pass": 3
+   },
+   {
+    "quote": "From their five business pillars (powder metallurgy/sintering, product models, flexible shafts, aluminum extrusion, and OEM contract production), they are displaying samples such as various sintered parts and precision heat-resistant castings.",
+    "url": "https://note.com/mobio_osaka/n/nb3613b5b73fa?hl=en",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ホーム | 株式会社大成モナック — 大成モナックは、粉末冶金による焼結部品、フレキシブルシャフト、ドライブシャフト、アルミ押出などの機械部品の量産及び、3Dプリンター、切削加工、真空注型による工業デザインモデル、試作を取り扱います。",
+    "url": "http://taisei-monac.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "グリーンマシントップ | 株式会社大成モナック — 大成モナックは、粉末冶金による焼結部品、フレキシブルシャフト、ドライブシャフト、アルミ押出などの機械部品の量産及び、3Dプリンター、切削加工、真空注型による工業デザインモデル、試作を取り扱います。",
+    "url": "https://taisei-monac.co.jp/greenmachine/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "大成モナックのカタログ一覧 | イプロスものづくり — Mar 7, 2025 · 台湾生産による低コスト（特に金型）、小ロット生産が可能です。 開発型企業として、昨今、軟磁性材で成型した圧粉磁心、焼結接合、密度7.5g/m3以上を実現する高密度焼結の研究開発に取り組んでいます。",
+    "url": "https://mono.ipros.com/company/detail/336703/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "大成モナックの製品・サービス一覧｜イプロスものづくり — Mar 7, 2025 · 台湾生産による低コスト（特に金型）、小ロット生産が可能です。 開発型企業として、昨今、軟磁性材で成型した圧粉磁心、焼結接合、密度7.5g/m3以上を実現する高密度焼結の研究開発に取り組んでいます。",
+    "url": "https://mono.ipros.com/company/detail/336703/category/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 大成モナック 大阪府 東大阪市 — Mar 22, 2022 · 主に汎用エンジン、農業機械、産業機械、電動工具業界に部品供給。 小ロット（1000～）、低コストの焼結部品、振れ精度の高い長尺シャフト、フレキシブルシャフト、加工品、ADC、焼結材料はコストと小ロットに強みあり",
+    "url": "https://ja.nc-net.or.jp/company/5317/",
+    "pass": 3
+   },
+   {
+    "quote": "会社情報 | 株式会社大成モナック — 大成モナックは、粉末冶金による焼結部品、フレキシブルシャフト、ドライブシャフト、アルミ押出などの機械部品の量産及び、3Dプリンター、切削加工、真空注型による工業デザインモデル、試作を取り扱います。",
+    "url": "https://taisei-monac.co.jp/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "大成モナック | 企業情報 | イプロスものづくり株式会社大成モナック（大阪府）の会社概要・役員 | Compalyze株式会社 大成モナック 大阪府 東大阪市株式会社大成モナック - OSAKA匠企業ポータル株式会社大成モナック（大阪府東大阪市、1969年設立）の会社概要【202... — Mar 7, 2025 · 大成モナックの企業情報や製品・サービス、関連カタログをご紹介。 『汗かき知恵しぼる』株式会社 大成モナック イプロスものづくりでは、機械要素・部品など製造業向けの情報を多数掲載。 同社はプロダクトモデル事業部とグリーンマシン事業部の二つの柱で事業を展開しており、日々進化する先端設備と熟練したエンジニアの経験、想像力、実行力を融合させ、多岐にわたるモノづくりに対応しています。 Mar 22, 2022 · 密度：~7.2g/cm3可 ロット： MOQ1000~ 設備：プレス3",
+    "url": "https://mono.ipros.com/company/detail/336703/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 大成モナック 大阪府 東大阪市 — Mar 22, 2022 · 密度：~7.2g/cm3可 ロット： MOQ1000~ 設備：プレス30t, 50t, 60t, 100t、焼結炉、焼戻炉、サンドブラス、バレル研磨 製造実績：約560万ヶ/2019年 製造：大成モナック台湾工場内製 （台湾新竹市） 納入先：汎用エンジン、重工業、電動工具、農業・産業機械メーカーなど",
+    "url": "https://ja.nc-net.or.jp/company/5317/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社大成モナック（大阪府東大阪市、1969年設立）の会社概要【202... — Nov 9, 2026 · 株式会社大成モナックの所在地は大阪府東大阪市です。 1969年7月設立。 正社員規模（推定）は約59名。 求人情報も確認できます。 SalesNow DBで企業データを無料で確認。",
+    "url": "https://salesnow.jp/db/companies/jcbwusehen3g1evr",
+    "pass": 3
+   },
+   {
+    "quote": "ホーム | 株式会社大成モナック — 試作から量産まで一貫した体制を確立。 現在は「焼結・粉末冶金」「フレキシブルシャフト」「アルミ押出」「屋外作業機OEM受託生産」「プロダクトモデル」を事業の柱とし、さらなる研究開発に注力しています。",
+    "url": "https://taisei-monac.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社大成モナック — 大成モナックは、粉末冶金による焼結部品、フレキシブルシャフト、ドライブシャフト、アルミ押出などの機械部品の量産及び、3Dプリンター、切削加工、真空注型による工業デザインモデル、試作を取り扱います。",
+    "url": "https://taisei-monac.co.jp/productmodel/contact.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "できます！試作も量産も、焼結も耐熱注型も／マイドームおおさかに展... Sep 18, 2026 · 今回展示されたのは、株式会社大成モナックさん。 5つの事業柱（粉末冶金・焼結、プロダクトモデル、フレキシブルシャフト、アルミ押出、OEM受託生産）から、各種焼結部品や精密耐熱注型などのサンプルを展示しています。",
+    "url": "https://note.com/mobio_osaka/n/nb3613b5b73fa",
+    "pass": 3
+   },
+   {
+    "quote": "We can do it! From prototyping to mass production, sintering ... #大阪 #中小企業 #ものづくり #製造業 #展示 #mobio #マイドームおおさか #焼結部品 #大成モナック #精密耐熱注型 #大阪 #中小企業 #ものづくり #製造業 #展示 #mobio #マイドームおおさか #焼結部品 #大成モナック #精密耐熱注型 MOBIO（ものづくりビジネスセンター ...",
+    "url": "https://note.com/mobio_osaka/n/nb3613b5b73fa?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "3Dテクノロジーサービスも駆使した、一気通貫の工業デザインモデル試... Jan 14, 2025 · MOBIO常設展示場では、ビックリするスゴ技を発見できます。 出展企業様による『イチ推し』情報を紹介するコーナーに、今月展示されたのは株式会社大成モナック。 商品開発に最適なモデリングサービスを提供できる一貫体制が強みの企業です。",
+    "url": "https://note.com/mobio_osaka/n/nca79cd925f75",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "できます！試作も量産も、焼結も耐熱注型も／マイドームおおさかに展示された(株)大成モナック｜MOBIO（ものづくりビジネスセンター大阪）公式note",
+    "url": "https://note.com/mobio_osaka/n/nb3613b5b73fa",
+    "pass": 3
+   },
+   {
+    "quote": "できます！試作も量産も、焼結も耐熱注型も／マイドームおおさかに展示された(株)大成モナック",
+    "url": "https://note.com/mobio_osaka/n/nb3613b5b73fa",
+    "pass": 3
+   },
+   {
+    "quote": "MOBIO（ものづくりビジネスセンター大阪）公式note",
+    "url": "https://note.com/mobio_osaka/n/nb3613b5b73fa",
+    "pass": 3
+   },
+   {
+    "quote": "その玄関ホールにはMOBIOの展示台「出前ブース」があり、MOBIO展示場の出展企業が交代で展示されています。",
+    "url": "https://note.com/mobio_osaka/n/nb3613b5b73fa",
+    "pass": 3
+   },
+   {
+    "quote": "5つの事業柱（粉末冶金・焼結、プロダクトモデル、フレキシブルシャフト、アルミ押出、OEM受託生産）から、各種焼結部品や精密耐熱注型などのサンプルを展示しています。",
+    "url": "https://note.com/mobio_osaka/n/nb3613b5b73fa",
+    "pass": 3
+   },
+   {
+    "quote": "マイドームおおさかに行かれた際には、ぜひご覧ください。",
+    "url": "https://note.com/mobio_osaka/n/nb3613b5b73fa",
+    "pass": 3
+   },
+   {
+    "quote": "■MOBIO常設展示場は、企業研修にも活用いただけます！",
+    "url": "https://note.com/mobio_osaka/n/nb3613b5b73fa",
+    "pass": 3
+   },
+   {
+    "quote": "We can do it! From prototyping to mass production, sintering to heat-resistant casting / Taisei Monac Co., Ltd. exhibited at MyDome Osaka｜MOBIO（ものづくりビジネスセンター大阪）公式note",
+    "url": "https://note.com/mobio_osaka/n/nb3613b5b73fa?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "We can do it! From prototyping to mass production, sintering to heat-resistant casting / Taisei Monac Co., Ltd. exhibited at MyDome Osaka",
+    "url": "https://note.com/mobio_osaka/n/nb3613b5b73fa?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "MOBIO（ものづくりビジネスセンター大阪）公式note",
+    "url": "https://note.com/mobio_osaka/n/nb3613b5b73fa?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "MyDome Osaka, located in Osaka City.",
+    "url": "https://note.com/mobio_osaka/n/nb3613b5b73fa?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In its entrance hall, there is a MOBIO display stand called the \"Delivery Booth,\" where companies exhibiting at the MOBIO exhibition hall take turns showcasing their products.",
+    "url": "https://note.com/mobio_osaka/n/nb3613b5b73fa?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This time, the exhibitor is",
+    "url": "https://note.com/mobio_osaka/n/nb3613b5b73fa?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Taisei Monac Co., Ltd.",
+    "url": "https://note.com/mobio_osaka/n/nb3613b5b73fa?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "From their five business pillars (powder metallurgy/sintering, product models, flexible shafts, aluminum extrusion, and OEM contract production), they are displaying samples such as various sintered parts and precision heat-resistant castings.",
+    "url": "https://note.com/mobio_osaka/n/nb3613b5b73fa?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "3Dテクノロジーサービスも駆使した、一気通貫の工業デザインモデル試作｜MOBIO（ものづくりビジネスセンター大阪）公式note",
+    "url": "https://note.com/mobio_osaka/n/nca79cd925f75",
+    "pass": 3
+   },
+   {
+    "quote": "3Dテクノロジーサービスも駆使した、一気通貫の工業デザインモデル試作",
+    "url": "https://note.com/mobio_osaka/n/nca79cd925f75",
+    "pass": 3
+   },
+   {
+    "quote": "MOBIO（ものづくりビジネスセンター大阪）公式note",
+    "url": "https://note.com/mobio_osaka/n/nca79cd925f75",
+    "pass": 3
+   },
+   {
+    "quote": "MOBIO常設展示場では、ビックリするスゴ技を発見できます。",
+    "url": "https://note.com/mobio_osaka/n/nca79cd925f75",
+    "pass": 3
+   },
+   {
+    "quote": "出展企業様による『イチ推し』情報を紹介するコーナーに、今月展示されたのは株式会社大成モナック。",
+    "url": "https://note.com/mobio_osaka/n/nca79cd925f75",
+    "pass": 3
+   },
+   {
+    "quote": "商品開発に最適なモデリングサービスを提供できる一貫体制が強みの企業です。",
+    "url": "https://note.com/mobio_osaka/n/nca79cd925f75",
+    "pass": 3
+   },
+   {
+    "quote": "1）注型：成形時に発生する気泡を極限まで低減できる真空注型",
+    "url": "https://note.com/mobio_osaka/n/nca79cd925f75",
+    "pass": 3
+   },
+   {
+    "quote": "2）塗装：専用調色室もあり、社内で調色から塗装まで一貫",
+    "url": "https://note.com/mobio_osaka/n/nca79cd925f75",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "MOBIOものづくりビジネスセンター大阪 (@MOBIO_) on X できます！ 試作も量産も、焼結も耐熱注型も／マイドームおおさかに展示された (株)大成モナックさん https://t.co/nCL0dlFHWY モーターの磁心、異種金属焼結接合、高密度焼結など s詳細は https://t.co/BfAUTsW4Cv ＃MOBIO #大成モナック #焼結金属 #プロダクトモデル",
+    "url": "https://x.com/MOBIO_/status/2102921158383567102",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社大成モナック - Facebook 株式会社大成モナック. Local business",
+    "url": "https://www.facebook.com/p/株式会社大成モナック-100067731879674/",
+    "pass": 3
+   },
+   {
+    "quote": "大成 モナック - Facebook Oct 29, 2011 · Facebook is showing information to help you better understand the purpose of a Page. See actions taken by the people who manage and post content.",
+    "url": "https://www.facebook.com/pages/大成-モナック/311362858879500/",
+    "pass": 3
+   },
+   {
+    "quote": "大成モナック - Facebook 大成モナック",
+    "url": "https://www.facebook.com/大成モナック-1388933891329068/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社大成モナック - Facebook 株式会社大成モナック. Local business Photos See all photos No posts available 株式会社大成モナック 0 likes • 0 followers 株式会社大成モナック",
+    "url": "https://www.facebook.com/people/株式会社大成モナック/100067731879674/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://taisei-monac.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://taisei-monac.co.jp/productmodel/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://taisei-monac.co.jp/productmodel/3d.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://taisei-monac.co.jp/productmodel/machining.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://taisei-monac.co.jp/images/news/101news953_1.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://taisei-monac.co.jp/images/news/101news382_1.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "http://taisei-monac.co.jp/productmodel/images/c_image02010387.png?1787038488",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://taisei-monac.co.jp/productmodel/images/c_image02010385.png?1787038488",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://taisei-monac.co.jp/productmodel/images/c_image02010386.jpg?1787038488",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://taisei-monac.co.jp/images/contents/c_image01020220.jpg?1792629675",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/336703/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/336703/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/5317/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taisei-bm.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/mobio_osaka/n/nb3613b5b73fa",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/mobio_osaka/n/nb3613b5b73fa?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/mobio_osaka/n/nca79cd925f75",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/MOBIO_/status/2102921158383567102",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/株式会社大成モナック-100067731879674/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/大成-モナック/311362858879500/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/大成モナック-1388933891329068/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/people/株式会社大成モナック/100067731879674/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "大成モナック 取扱製品 試作 小ロット",
+   "results": [
+    "http://taisei-monac.co.jp/",
+    "https://taisei-monac.co.jp/greenmachine/index.html",
+    "https://mono.ipros.com/company/detail/336703/catalog/",
+    "https://mono.ipros.com/company/detail/336703/category/",
+    "https://ja.nc-net.or.jp/company/5317/",
+    "https://3d-moroto.com/prototype/",
+    "https://denken-ec.com/trial/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "大成モナック 会社概要 事業内容",
+   "results": [
+    "https://taisei-monac.co.jp/about.html",
+    "https://mono.ipros.com/company/detail/336703/",
+    "https://ja.nc-net.or.jp/company/5317/",
+    "https://salesnow.jp/db/companies/jcbwusehen3g1evr",
+    "https://taisei-monac.co.jp/",
+    "https://compalyze.co.jp/company/4122001004419",
+    "https://osaka-takumi-monodzukuri.com/company/109029/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "大成モナック お問い合わせ メール",
+   "results": [
+    "https://taisei-monac.co.jp/productmodel/contact.html",
+    "https://www.taisei-bm.co.jp/contact/",
+    "http://taisei-monac.co.jp/",
+    "https://www.daiken.jp/forms/",
+    "https://www.taisei.co.jp/contact/",
+    "https://www.taisei-oncho.co.jp/inquiry/",
+    "https://www.taisei-holdings.co.jp/contact/confirmation.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 大成モナック",
+   "results": [
+    "https://note.com/tag/DQM",
+    "https://note.com/mobio_osaka/n/nb3613b5b73fa",
+    "https://note.com/mobio_osaka/n/nb3613b5b73fa?hl=en",
+    "https://note.com/mobio_osaka/n/nca79cd925f75",
+    "https://note.com/mobio_osaka/n/n98a2bd464f1f",
+    "https://note.com/mobio_osaka/n/n62b26ed21c92",
+    "https://note.com/take_judge/n/n77de71f587fd"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 大成モナック",
+   "results": [
+    "https://x.com/MOBIO_/status/2102921158383567102",
+    "https://x.com/MOBIO_",
+    "https://x.com/taiseishogunate",
+    "https://x.com/Masapon78/status/2127404312850772292",
+    "https://x.com/okimatsumoto",
+    "https://x.com/MOHANAK_info",
+    "https://x.com/motonak_jp"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 大成モナック",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 大成モナック",
+   "results": [
+    "https://www.facebook.com/p/株式会社大成モナック-100067731879674/",
+    "https://www.facebook.com/pages/大成-モナック/311362858879500/",
+    "https://www.facebook.com/大成モナック-1388933891329068/",
+    "https://www.facebook.com/people/株式会社大成モナック/100067731879674/",
+    "https://www.facebook.com/mobio.osaka/videos/一気通貫の工業デザインモデル試作/632353302449243/",
+    "https://www.facebook.com/mobio.osaka/videos/極限まで気泡発生を低減した真空注型/3694681707441576/",
+    "https://www.facebook.com/mohanak087/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "大成モナック note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://taisei-monac.co.jp/about.html",
+    "http://taisei-monac.co.jp/",
+    "https://compalyze.co.jp/company/4122001004419",
+    "https://ja.nc-net.or.jp/company/5317/history/",
+    "http://hocci.or.jp/wp/wp-content/uploads/2024/11/monodukuri_2020_silver.pdf",
+    "https://www.m-osaka.com/en/exhibitors/244/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "大成モナック X 投稿",
+   "results": [
+    "http://taisei-monac.co.jp/",
+    "https://taisei-monac.co.jp/about.html",
+    "https://www.youtube.com/watch?v=xyAUu_P30Tk",
+    "https://www.youtube.com/watch?v=Z5JMP7IbE4o",
+    "https://x.com/MOBIO_/status/2102921158383567102",
+    "https://x.com/o_shimbun/status/2127348275829440961",
+    "https://wolf-fun.secret.jp/?cmd=stock_detail&code=1801"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式4頁／PDF・画像6件／外部12頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式4頁／PDF・画像6件／外部12頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像6件／外部12頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式4頁／PDF・画像6件／外部12頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式4頁／PDF・画像6件／外部12頁・検索9回）"
+ }
+}

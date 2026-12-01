@@ -1,0 +1,826 @@
+{
+ "name": "SAMYOUNG",
+ "aliases": [],
+ "context": "旧営業リスト｜Carbon/CNT/Composite｜未接触",
+ "researched_at": "2026-12-01T14:38:28.212064+00:00",
+ "official_url": "https://www.samyoung.co.kr/",
+ "identified_by": "search:yahoo_jp:SAMYOUNG",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "Samyoung Electronics 代理店 価格 - 電子部品の検索エンジン — Samyoung Electronics 代理店 価格 - 電子部品の検索エンジン 采芯网FindIC https://jpm.findic.com > samyoung-electronics-5eQgG7R5L",
+    "url": "https://jpm.findic.com/manufacturer/samyoung-electronics-5eQgG7R5L.html",
+    "pass": 3
+   },
+   {
+    "quote": "SY-DS-1N SAMYOUNG - センサー: 湿度 | 0÷100%RH - Tme.eu — SY-DS-1N SAMYOUNG - センサー: 湿度 | 0÷100%RH - Tme.eu TME https://www.tme.com > ... > 湿度センサー",
+    "url": "https://www.tme.com/jp/ja/details/sy-ds-1n/shi-du-sensa/samyoung/",
+    "pass": 3
+   },
+   {
+    "quote": "History - SAMYOUNG ELECTRONICS — History - SAMYOUNG ELECTRONICS SAMYOUNG ELECTRONICS https://www.samyoung.co.kr > history",
+    "url": "https://www.samyoung.co.kr/eng/company/history.asp",
+    "pass": 3
+   },
+   {
+    "quote": "Samyoung Electronics Co.,Ltd. - LinkedIn — Samyoung Electronics Co.,Ltd. - LinkedIn LinkedIn https://hk.linkedin.com > company",
+    "url": "https://hk.linkedin.com/company/samyoung-hong-kong-limited",
+    "pass": 3
+   },
+   {
+    "quote": "Location - 삼영기업 SAMYOUNG CORPORATION — Location - 삼영기업 SAMYOUNG CORPORATION samyoungco.com https://www.samyoungco.com > sub",
+    "url": "https://www.samyoungco.com/en/sub/company/location.php",
+    "pass": 3
+   },
+   {
+    "quote": "삼영전자 - SAMYOUNG ELECTRONICS — 삼영전자 - SAMYOUNG ELECTRONICS SAMYOUNG ELECTRONICS https://www.samyoung.co.kr > eng",
+    "url": "https://www.samyoung.co.kr/eng/",
+    "pass": 3
+   },
+   {
+    "quote": "Samyoung Electronics - NamuWiki — Samyoung Electronics - NamuWiki NamuWiki https://en.namu.wiki > 삼영전자",
+    "url": "https://en.namu.wiki/w/%EC%82%BC%EC%98%81%EC%A0%84%EC%9E%90",
+    "pass": 3
+   },
+   {
+    "quote": "Samyoung - Leader of Innovative Technology — Samyoung - Leader of Innovative Technology 삼영기계 https://www.sym.co.kr",
+    "url": "https://www.sym.co.kr/",
+    "pass": 3
+   },
+   {
+    "quote": "Ropla Elektronik Sp. z o.o. | SamYoung Electronics Co., Ltd. — Ropla Elektronik Sp. z o.o. | SamYoung Electronics Co., Ltd. Ropla Elektronik https://www.elektronik.ropla.eu > sam...",
+    "url": "https://www.elektronik.ropla.eu/en/dystrybucje/samyoung/",
+    "pass": 3
+   },
+   {
+    "quote": "Samyoung Electronics 2026 Company Profile - PitchBook — Samyoung Electronics 2026 Company Profile - PitchBook PitchBook https://pitchbook.com > company",
+    "url": "https://pitchbook.com/profiles/company/165635-11",
+    "pass": 3
+   },
+   {
+    "quote": "Samyoung Electronics Co., Ltd (005680.KS) - Yahoo Finance — Samyoung Electronics Co., Ltd (005680.KS) - Yahoo Finance Yahoo Finance https://finance.yahoo.com > profile",
+    "url": "https://finance.yahoo.com/quote/005680.KS/profile/",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "Direct Mold Production service",
+    "url": "https://www.sym.co.kr/en/main/main.php",
+    "pass": 3
+   },
+   {
+    "quote": "Samyoung products have more reliability,",
+    "url": "https://www.sym.co.kr/en/main/main.php",
+    "pass": 3
+   },
+   {
+    "quote": "longer life expectancy and price competitiveness.",
+    "url": "https://www.sym.co.kr/en/main/main.php",
+    "pass": 3
+   },
+   {
+    "quote": "variety of casting products as per customer’s need.",
+    "url": "https://www.sym.co.kr/en/main/main.php",
+    "pass": 3
+   },
+   {
+    "quote": "Direct Mold Production Service,",
+    "url": "https://www.sym.co.kr/en/main/main.php",
+    "pass": 3
+   },
+   {
+    "quote": "Rapid Prototyping Service",
+    "url": "https://www.sym.co.kr/en/main/main.php",
+    "pass": 3
+   },
+   {
+    "quote": "Samyoung produces high-precision and",
+    "url": "https://www.sym.co.kr/en/main/main.php",
+    "pass": 3
+   },
+   {
+    "quote": "high-quality customized products in a short time",
+    "url": "https://www.sym.co.kr/en/main/main.php",
+    "pass": 3
+   },
+   {
+    "quote": "at low costs with sand 3D printing technique.",
+    "url": "https://www.sym.co.kr/en/main/main.php",
+    "pass": 3
+   },
+   {
+    "quote": "Prosperity Dielectrics",
+    "url": "https://www.elektronik.ropla.eu/en/dystrybucje/samyoung/",
+    "pass": 3
+   },
+   {
+    "quote": "The company specializes in the production of aluminum electrolytic capacitors, including polymer capacitors. The wide range of products of the company includes polymer capacitors for SMD and THT mounting, electrolytic capacitors",
+    "url": "https://www.elektronik.ropla.eu/en/dystrybucje/samyoung/",
+    "pass": 3
+   },
+   {
+    "quote": ", load life time of up to 10,000 hours and operating temperature of up to 150°C. Apart from the standard series of general purpose capacitors the manufacturer offers a wide range of capacitors of the Low Impedance and Long Life type. One of the strengths of the company is the production of capacitors with terminals of the snap-in type for voltage of up to 500V,",
+    "url": "https://www.elektronik.ropla.eu/en/dystrybucje/samyoung/",
+    "pass": 3
+   },
+   {
+    "quote": "and production of large capacitors with screw terminals of the load life time of up to",
+    "url": "https://www.elektronik.ropla.eu/en/dystrybucje/samyoung/",
+    "pass": 3
+   },
+   {
+    "quote": "Samyoung Electronics 2026 Company Profile: Stock Performance & Earnings | PitchBook",
+    "url": "https://pitchbook.com/profiles/company/165635-11",
+    "pass": 3
+   },
+   {
+    "quote": "Samyoung Electronics Co Ltd is a Korea-based company engaged in the business such as research, development, manufacturing, and sales of various capacitors. It consists of the capacitor product business, which produces and sells aluminum electrolytic capacitors and solid capacitors, and the capacitor material business, which produces and sells capacitor materials.",
+    "url": "https://pitchbook.com/profiles/company/165635-11",
+    "pass": 3
+   },
+   {
+    "quote": "Want to dig into this profile?",
+    "url": "https://pitchbook.com/profiles/company/165635-11",
+    "pass": 3
+   },
+   {
+    "quote": "As of 30-Nov-2026, Samyoung Electronics’s stock price is $8.50. Its current market cap is $162M with 19M shares.",
+    "url": "https://pitchbook.com/profiles/company/165635-11",
+    "pass": 3
+   },
+   {
+    "quote": "Public Fundamental Data provided by Morningstar, Inc.",
+    "url": "https://pitchbook.com/profiles/company/165635-11",
+    "pass": 3
+   },
+   {
+    "quote": "This information is available in the PitchBook Platform. To explore Samyoung Electronics‘s full profile, request access.",
+    "url": "https://pitchbook.com/profiles/company/165635-11",
+    "pass": 3
+   },
+   {
+    "quote": "PitchBook’s non-financial metrics help you gauge a company’s traction and growth using web presence and social reach.",
+    "url": "https://pitchbook.com/profiles/company/165635-11",
+    "pass": 3
+   },
+   {
+    "quote": "Peer performance insights compare the company’s ESG performance to the performance of selected peers to help inform future ESG decisions and drive internal performance improvements.",
+    "url": "https://pitchbook.com/profiles/company/165635-11",
+    "pass": 3
+   },
+   {
+    "quote": "Samyoung Electronics’s primary industry is Electronic Equipment and Instruments.",
+    "url": "https://pitchbook.com/profiles/company/165635-11",
+    "pass": 3
+   },
+   {
+    "quote": "Is Samyoung Electronics a private or public company?",
+    "url": "https://pitchbook.com/profiles/company/165635-11",
+    "pass": 3
+   },
+   {
+    "quote": "What is the current stock price of Samyoung Electronics?",
+    "url": "https://pitchbook.com/profiles/company/165635-11",
+    "pass": 3
+   },
+   {
+    "quote": "As of 30-Nov-2026 the stock price of Samyoung Electronics is $8.50.",
+    "url": "https://pitchbook.com/profiles/company/165635-11",
+    "pass": 3
+   },
+   {
+    "quote": "Opt out of sale of personal data and targeted advertising",
+    "url": "https://pitchbook.com/profiles/company/165635-11",
+    "pass": 3
+   },
+   {
+    "quote": "Manage Consent Preferences",
+    "url": "https://pitchbook.com/profiles/company/165635-11",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/165635-11",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": ", load life time of up to 10,000 hours and operating temperature of up to 150°C. Apart from the standard series of general purpose capacitors the manufacturer offers a wide range of capacitors of the Low Impedance and Long Life type. One of the strengths of the company is the production of capacitors with terminals of the snap-in type for voltage of up to 500V,",
+    "url": "https://www.elektronik.ropla.eu/en/dystrybucje/samyoung/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturers' certificates:",
+    "url": "https://www.elektronik.ropla.eu/en/dystrybucje/samyoung/",
+    "pass": 3
+   },
+   {
+    "quote": "Samyoung Electronics Co Ltd is a Korea-based company engaged in the business such as research, development, manufacturing, and sales of various capacitors.",
+    "url": "https://pitchbook.com/profiles/company/165635-11",
+    "pass": 3
+   },
+   {
+    "quote": "Samyoung Electronics Co Ltd is a Korea-based company engaged in the business such as research, development, manufacturing, and sales of various capacitors. It consists of the capacitor product business, which produces and sells aluminum electrolytic capacitors and solid capacitors, and the capacitor material business, which produces and sells capacitor materials.",
+    "url": "https://pitchbook.com/profiles/company/165635-11",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "As of 30-Sep-2026, Samyoung Electronics has a trailing 12-month revenue of $111M.",
+    "url": "https://pitchbook.com/profiles/company/165635-11",
+    "pass": 3
+   },
+   {
+    "quote": "Samyoung Electronics has 319 total employees.",
+    "url": "https://pitchbook.com/profiles/company/165635-11",
+    "pass": 3
+   },
+   {
+    "quote": "What is Samyoung Electronics’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/165635-11",
+    "pass": 3
+   },
+   {
+    "quote": "The trailing twelve month revenue for Samyoung Electronics is $111M.",
+    "url": "https://pitchbook.com/profiles/company/165635-11",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/165635-11",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Sam Young (@djsamyoung) / X Sam Young (@djsamyoung) / X X https://x.com > djsamyoung",
+    "url": "https://x.com/djsamyoung",
+    "pass": 3
+   },
+   {
+    "quote": "Sam Young (@sam_y0ung) / X Sam Young (@sam_y0ung) / X X https://x.com > ...",
+    "url": "https://x.com/sam_y0ung",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Samyoung America - LinkedIn Samyoung America - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/samyoung-america",
+    "pass": 3
+   },
+   {
+    "quote": "SAMYOUNG ENGINEERING CO., LTD. | LinkedIn SAMYOUNG ENGINEERING CO., LTD. | LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/samyoung-engineering-co-ltd-",
+    "pass": 3
+   },
+   {
+    "quote": "SAMYOUNG S&C - LinkedIn SAMYOUNG S&C - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/samyoung-s-c",
+    "pass": 3
+   },
+   {
+    "quote": "Samyoung Unitech | LinkedIn Samyoung Unitech | LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/samyoung-unitech",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Sam Young (@sy4x4) - Facebook Sam Young (@sy4x4) - Facebook Facebook https://www.facebook.com > Pages > Other > Brand > Cars",
+    "url": "https://www.facebook.com/sy4x4/",
+    "pass": 3
+   },
+   {
+    "quote": "Samyoung Saudi Arabia - Facebook Samyoung Saudi Arabia - Facebook Facebook https://www.facebook.com > posts",
+    "url": "https://www.facebook.com/100028989564418/posts/1946810598938281/",
+    "pass": 3
+   },
+   {
+    "quote": "Samyoung Saudi Arabia - Facebook Samyoung Saudi Arabia - Facebook Facebook https://www.facebook.com > Samyoung-Saudi-Arabia-10...",
+    "url": "https://www.facebook.com/p/Samyoung-Saudi-Arabia-100028989564418/",
+    "pass": 3
+   },
+   {
+    "quote": "Sam Young -Artist Page- (@SamYoungArtist) - Facebook Sam Young -Artist Page- (@SamYoungArtist) - Facebook Facebook https://www.facebook.com > Pages > Public figure > Artist",
+    "url": "https://www.facebook.com/SamYoungArtist/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.samyoung.co.kr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.samyoung.co.kr/company/partners.asp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.samyoung.co.kr/company/ceo.asp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.samyoung.co.kr/company/ethics.asp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.samyoung.co.kr/company/public.asp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.samyoung.co.kr/company/history.asp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.samyoung.co.kr/company/research.asp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.samyoung.co.kr/company/certification.asp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.samyoung.co.kr/company/environment_product.asp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.samyoung.co.kr/company/location01.asp",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.samyoung.co.kr/images/company/partners_img01.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.samyoung.co.kr/images/company/partners_img02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.samyoung.co.kr/images/company/partners_img03.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.samyoung.co.kr/images/company/partners_img04.gif",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000102.000056173.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000001159.000155396.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.digitaltoday.co.kr/jp/view/42328/samyang-foods-launches-japan-only-new-buldak-curry",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/tokosai_waseda/status/2112464778623140135",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jpm.findic.com/manufacturer/samyoung-electronics-5eQgG7R5L.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.tme.com/jp/ja/details/sy-ds-1n/shi-du-sensa/samyoung/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://hk.linkedin.com/company/samyoung-hong-kong-limited",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://en.namu.wiki/w/%EC%82%BC%EC%98%81%EC%A0%84%EC%9E%90",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.sym.co.kr/en/main/main.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.elektronik.ropla.eu/en/dystrybucje/samyoung/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E9620ue7zu51_-yG1LRUrsSqhOofW_B3XMlbOymHs4TiwhPx5GBXX",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.flexwareinnovation.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mceneryautomation.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.athenaswc.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mycompanyworks.com/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suitedash.com/reseller-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/in/samtyoung",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/165635-11",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://finance.yahoo.com/quote/005680.KS/profile/",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.samyang.com/en/media/newsroom/view?idx=10992",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://x.com/djsamyoung",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/sam_y0ung",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/samyoung-america",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/samyoung-engineering-co-ltd-",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/samyoung-s-c",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/samyoung-unitech",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/sy4x4/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/100028989564418/posts/1946810598938281/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Samyoung-Saudi-Arabia-100028989564418/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SamYoungArtist/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "SAMYOUNG",
+   "results": [
+    "https://www.samyoung.co.kr/eng/",
+    "https://samyoungco.com/en/sub/company/history.php",
+    "https://www.linkedin.com/company/samyoung-america",
+    "http://www.symtek.co.kr/eng/",
+    "https://www.syf30.co.kr/",
+    "http://www.sycc.co.kr/e_sub01/sub01.php",
+    "https://www.linkedin.com/company/samyoung-engineering-co-ltd-",
+    "https://finance.yahoo.com/quote/003720.KS/profile/",
+    "https://ja.wikipedia.org/wiki/Samsung_Galaxy",
+    "https://grokipedia.com/page/Samyoung_Co_Ltd"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "SAMYOUNG 日本 導入",
+   "results": [
+    "https://prtimes.jp/main/html/rd/p/000000102.000056173.html",
+    "https://prtimes.jp/main/html/rd/p/000001159.000155396.html",
+    "https://www.digitaltoday.co.kr/jp/view/42328/samyang-foods-launches-japan-only-new-buldak-curry",
+    "https://x.com/tokosai_waseda/status/2112464778623140135",
+    "https://samyangfoods.co.jp/news/",
+    "https://www.kenko-tokina.co.jp/information/samyang_201605.html",
+    "https://www.lksamyang.com/ja/company/history",
+    "https://sp.m.jiji.com/article/show/3862352?free=1",
+    "https://www.marklines.com/ja/news/296954",
+    "https://maonline.jp/kabuhoyu/sh-s100s6og"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "SAMYOUNG 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://jpm.findic.com/manufacturer/samyoung-electronics-5eQgG7R5L.html",
+    "https://www.tme.com/jp/ja/details/sy-ds-1n/shi-du-sensa/samyoung/",
+    "https://www.samyoung.co.kr/eng/company/history.asp",
+    "https://hk.linkedin.com/company/samyoung-hong-kong-limited",
+    "https://www.samyoungco.com/en/sub/company/location.php",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=4493",
+    "http://www.symtek.co.kr/eng/?pCode=intro",
+    "https://jaryo.org/kr/129-81-00372/",
+    "https://metoree.com/companies/81130/distributors/",
+    "https://ja.wikipedia.org/wiki/日本サムスン"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "SAMYOUNG Japan",
+   "results": [
+    "https://www.samyoung.co.kr/eng/",
+    "https://en.namu.wiki/w/%EC%82%BC%EC%98%81%EC%A0%84%EC%9E%90",
+    "https://www.sym.co.kr/",
+    "https://www.elektronik.ropla.eu/en/dystrybucje/samyoung/",
+    "https://hk.linkedin.com/company/samyoung-hong-kong-limited",
+    "https://www.theworldfolio.com/interviews/samyoung-electronics-investment-in-future-mobility-technologies/6378/",
+    "http://www.sye.co.kr/english/introduce/index.html",
+    "http://www.symtek.co.kr/eng/?pCode=intro",
+    "https://samyoung.co.kr/eng/",
+    "https://samyoung.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "SAMYOUNG manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E9620ue7zu51_-yG1LRUrsSqhOofW_B3XMlbOymHs4TiwhPx5GBXX",
+    "https://www.flexwareinnovation.com/case-studies/",
+    "https://www.mceneryautomation.com/case-studies",
+    "https://www.athenaswc.com/case-studies/",
+    "https://resources.sw.siemens.com/en-US/case-study-sumida/",
+    "https://www.advantech.com/en-us/resources/case-study/explore-success-stories-for-smart-manufacturing",
+    "https://www.lumafield.com/case-studies",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.blueprism.com/resources/case-studies/",
+    "https://www.innobase.net/eng/customer-detail-2.php"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "SAMYOUNG white label OR reseller OR partner program",
+   "results": [
+    "https://www.mycompanyworks.com/reseller",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://suitedash.com/reseller-program/",
+    "https://webinone.com/reseller-program",
+    "https://wayfront.com/features/resellers",
+    "https://bidscube.com/blog/how-to-choose-white-label-reseller-program/",
+    "https://whitelabelapps.ca/blog/top-white-label-reseller-programs/",
+    "https://www.cookieyes.com/partners/blog/top-saas-reseller-programs-for-agencies/",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://www.databricks.com/partners/partner-program"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "SAMYOUNG founded funding employees revenue",
+   "results": [
+    "https://www.linkedin.com/in/samtyoung",
+    "https://pitchbook.com/profiles/company/165635-11",
+    "https://finance.yahoo.com/quote/005680.KS/profile/",
+    "https://www.samyang.com/en/media/newsroom/view?idx=10992",
+    "https://www.revenue.io/revenue-investors",
+    "https://p2pmarketdata.com/companies/sam-of-usa",
+    "https://gaps.com/recruiting/",
+    "https://bullfincher.io/",
+    "https://www.youtube.com/watch?v=HI7Fwn2Sd2U",
+    "https://prospeo.io/c/samyoung-revenue"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com SAMYOUNG",
+   "results": [
+    "https://note.com/qy_research/n/n616c6f9b3e03?hl=en",
+    "https://note.com/siri1101/n/nbb1aa0b0a329?hl=en",
+    "https://note.com/igkogyo/n/nbcf092c2d43b",
+    "https://note.com/webwriter_chi_yu/n/n5ad6e071b330",
+    "https://note.com/webwriter_chi_yu",
+    "https://note.com/reirain213/n/n44fd17f41ab8",
+    "https://note.com/hotel_bubbler/n/n4e2707d66948",
+    "https://note.com/asukadesignlab/n/n14265c26b76a",
+    "https://note.com/jitsumuka/n/nd2ec81cfb714",
+    "https://note.com/fab_kanano"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com SAMYOUNG",
+   "results": [
+    "https://x.com/djsamyoung",
+    "https://x.com/sy3man",
+    "https://x.com/sam_y0ung",
+    "https://x.com/Lieryn/status/2121474999869489413",
+    "https://x.com/Morton_FC/status/2119105958567948740",
+    "https://x.com/PartickThistle/status/2099951098639392858",
+    "https://x.com/StenhousemuirFC/status/2126697616888987835",
+    "https://x.com/StenhousemuirFC/status/2098499420207673674",
+    "https://x.com/StenhousemuirFC/status/2103584118567059930",
+    "https://x.com/SamYoungtmhx"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com SAMYOUNG",
+   "results": [
+    "https://www.linkedin.com/company/samyoung-america",
+    "https://www.linkedin.com/company/samyoung-engineering-co-ltd-",
+    "https://www.linkedin.com/company/samyoung-s-c",
+    "https://www.linkedin.com/company/samyoung-unitech",
+    "https://hk.linkedin.com/company/samyoung-hong-kong-limited",
+    "https://www.linkedin.com/in/sam-young-41b230209",
+    "https://kr.linkedin.com/company/samyoung-chemical",
+    "https://www.linkedin.com/company/samyoung-technology-co-ltd-",
+    "https://www.linkedin.com/in/samyoungworkinginla",
+    "https://kr.linkedin.com/in/khhan"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:facebook.com SAMYOUNG",
+   "results": [
+    "https://www.facebook.com/sy4x4/",
+    "https://www.facebook.com/100028989564418/posts/1946810598938281/",
+    "https://www.facebook.com/p/Samyoung-Saudi-Arabia-100028989564418/",
+    "https://www.facebook.com/SamYoungArtist/",
+    "https://www.facebook.com/SamYoungAuthor/",
+    "https://www.facebook.com/samuel.young.9469/",
+    "https://www.facebook.com/public/Sam-Young/",
+    "https://www.facebook.com/Samyoungglobal/",
+    "https://m.facebook.com/profile.php?id=340680916067858",
+    "https://l.facebook.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "SAMYOUNG note 社長",
+   "results": [
+    "https://x.com/sadaaki",
+    "https://note.com/sadaaki",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://kitaishihon.com/company/5243/board-of-director",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://diamond.jp/articles/-/388572",
+    "https://www.samyoung.co.kr/eng/company/ceo.asp",
+    "https://lp.startup-db.com/media/articles/piece-of-cake",
+    "https://www.youtube.com/watch?v=xPafg3yYObE"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "SAMYOUNG X 投稿",
+   "results": [
+    "https://x.com/Samsung",
+    "https://www.reddit.com/r/fujix/comments/1ttzw6a/samyang_75mm_18_on_fuji_hidden_gem_or_not_worth_it/",
+    "https://www.instagram.com/samyoung/",
+    "https://www.youtube.com/@SamYoung4x4",
+    "https://www.tiktok.com/@samm.young",
+    "https://x.com/samdoesarts",
+    "https://samnyoung.com/",
+    "https://videosalon.jp/report/samyang_f28/",
+    "https://x.com/SamYoungtmhx",
+    "https://x.com/SMSamYoung/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式10頁／PDF・画像4件／外部32頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式10頁／PDF・画像4件／外部32頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式10頁／PDF・画像4件／外部32頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式10頁／PDF・画像4件／外部32頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式10頁／PDF・画像4件／外部32頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式10頁／PDF・画像4件／外部32頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式10頁／PDF・画像4件／外部32頁・検索13回）",
+  "日本の担い手": "記載なし（3回確認済み：公式10頁／PDF・画像4件／外部32頁・検索13回）"
+ }
+}

@@ -1,0 +1,649 @@
+{
+ "name": "拡伸工業株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T14:33:39.222591+00:00",
+ "official_url": "http://www.kakushin.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　藤田 和宏",
+    "url": "https://kakushin.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "代表取締役 榛葉 陸夫",
+    "url": "https://www.openwork.jp/company.php?m_id=a0C1000000tfMf8",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "26名",
+    "url": "https://kakushin.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "社員数",
+    "value": "30〜99人",
+    "url": "https://www.openwork.jp/company.php?m_id=a0C1000000tfMf8",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "試作プレス品製作 (仮型製作～プレス加工～レーザー加工～各種ASSY組立て) 量産プレス金型・各種治工具製作 (溶接治具・検査治具・組立 / 塗装治具) 輸送機部品・家電部品の量産プレス 試作量産プレス・少ロット量産プレス 各種ロボット溶接 (ARC溶接 / スポット溶接)",
+    "url": "https://kakushin.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒436-0038　静岡県掛川市領家735-1 TEL 0537-23-5680　FAX 0537-62-3457",
+    "url": "https://kakushin.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "静岡県掛川市領家735-1",
+    "url": "https://www.openwork.jp/company.php?m_id=a0C1000000tfMf8",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "現在では試作型を使用した自動車部品や弱電部品の試作板金プレス製造を主な事業としており、創業当時よりの金型技術を活かし、量産プレス生産も承っております",
+    "url": "https://kakushin.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "近年は日々変化します客先からの要望に応えるべく、少量号口品、試作量産品、限定生産品製造への取組みを強化中です",
+    "url": "https://kakushin.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "保護中: 試作品製作時、技術提案で図面が変更、量産へ",
+    "url": "https://kakushin.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "少量号口を見据え二次元ファイバーレーザー加工機導入",
+    "url": "https://kakushin.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "設計から試作、量産まで一貫して対応できる体制を整え、少量多品種から大量生産まで柔軟にサポート",
+    "url": "https://kakushin.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "3DCAD/CAMで試作型設計",
+    "url": "https://kakushin.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "保護中: 試作品製作時、技術提案で図面が変更、量産へ",
+    "url": "https://kakushin.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "保護中: 試作品製作時、技術提案で図面が変更、量産へ",
+    "url": "https://kakushin.co.jp/work/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品製作時、技術提案で図面が変更、量産へ | 拡伸工業株式会社",
+    "url": "https://kakushin.co.jp/works/work01/",
+    "pass": 1
+   },
+   {
+    "quote": "保護中: 試作品製作時、技術提案で図面が変更、量産へ",
+    "url": "https://kakushin.co.jp/works/work01/",
+    "pass": 1
+   },
+   {
+    "quote": "保護中: 試作品製作時、技術提案で図面が変更、量産へ",
+    "url": "https://kakushin.co.jp/category/works/",
+    "pass": 1
+   },
+   {
+    "quote": "試作板金プレス品製作から量産金型製作、量産プレスまでお客様のお困りごとに応えます！ 少量号口・試作量産品もご相談ください！",
+    "url": "https://mono.ipros.com/company/detail/2093337/",
+    "pass": 3
+   },
+   {
+    "quote": "現在では試作型を使用した自動車部品や弱電部品の試作板金プレス製造を主な事業としております",
+    "url": "https://mono.ipros.com/company/detail/2093337/",
+    "pass": 3
+   },
+   {
+    "quote": "近年は日々変化します客先からの要望に応えるべく、少量号口品、試作量産品、限定生産品製造への取組みを強化中です",
+    "url": "https://mono.ipros.com/company/detail/2093337/",
+    "pass": 3
+   },
+   {
+    "quote": "１. 試作プレス板金製作（仮型製作～ レーザー加工～ 各種ASSY組み立て）",
+    "url": "https://mono.ipros.com/company/detail/2093337/",
+    "pass": 3
+   },
+   {
+    "quote": "４. 試作量産プレス・少ロット量産",
+    "url": "https://mono.ipros.com/company/detail/2093337/",
+    "pass": 3
+   },
+   {
+    "quote": "【工作機械向け】輸送機用部品の試作量産プレス",
+    "url": "https://mono.ipros.com/company/detail/2093337/",
+    "pass": 3
+   },
+   {
+    "quote": "【自動車部品向け】小ロット量産品を最適価格で",
+    "url": "https://mono.ipros.com/company/detail/2093337/",
+    "pass": 3
+   },
+   {
+    "quote": "【農業機械向け】試作板金プレス品 短納期対応",
+    "url": "https://mono.ipros.com/company/detail/2093337/",
+    "pass": 3
+   },
+   {
+    "quote": "【自動車 衝突安全向け】試作板金プレス品 短納期対応",
+    "url": "https://mono.ipros.com/company/detail/2093337/",
+    "pass": 3
+   },
+   {
+    "quote": "【会社案内】試作から量産まで対応するプレス板金加工メーカー│拡伸工業株式会社 会社案内",
+    "url": "https://mono.ipros.com/company/detail/2093337/",
+    "pass": 3
+   },
+   {
+    "quote": "【紹介資料】試作から量産まで対応するプレス板金加工メーカー│拡伸工業株式会社 設備一覧",
+    "url": "https://mono.ipros.com/company/detail/2093337/",
+    "pass": 3
+   },
+   {
+    "quote": "【事例集】試作から量産まで対応するプレス板金加工メーカー│拡伸工業株式会社 制作事例集",
+    "url": "https://mono.ipros.com/company/detail/2093337/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "当社は、1973年にプレス用金型製作を事業として創業しました",
+    "url": "https://kakushin.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "現在では試作型を使用した自動車部品や弱電部品の試作板金プレス製造を主な事業としており、創業当時よりの金型技術を活かし、量産プレス生産も承っております",
+    "url": "https://kakushin.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "スポット溶接、ARC溶接ロボット導入",
+    "url": "https://kakushin.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "(溶接治具・検査治具・組立 / 塗装治具)",
+    "url": "https://kakushin.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "各種ロボット溶接（ARC溶接 / スポット溶接）",
+    "url": "https://kakushin.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "創業当時からの金型製作のノウハウを活かし、金型設計から加工・プレストライ・生産まで社内で一貫生産します",
+    "url": "https://kakushin.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "金型設計・加工をはじめプレストライを含めて社内対応",
+    "url": "https://kakushin.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "試作板金プレス品製作から量産金型製作、量産プレスまでお客様のお困りごとに応えます！ 少量号口・試作量産品もご相談ください！",
+    "url": "https://mono.ipros.com/company/detail/2093337/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、1975年にプレス用金型製作を事業として創業しました",
+    "url": "https://mono.ipros.com/company/detail/2093337/",
+    "pass": 3
+   },
+   {
+    "quote": "現在では試作型を使用した自動車部品や弱電部品の試作板金プレス製造を主な事業としております",
+    "url": "https://mono.ipros.com/company/detail/2093337/",
+    "pass": 3
+   },
+   {
+    "quote": "また創業当時よりの金型技術を活かし、量産プレス生産も承っております",
+    "url": "https://mono.ipros.com/company/detail/2093337/",
+    "pass": 3
+   },
+   {
+    "quote": "２. 量産プレス金型製作",
+    "url": "https://mono.ipros.com/company/detail/2093337/",
+    "pass": 3
+   },
+   {
+    "quote": "５. 各種ロボット溶接（ARC溶接 / スポット溶接）",
+    "url": "https://mono.ipros.com/company/detail/2093337/",
+    "pass": 3
+   },
+   {
+    "quote": "【自動車部品向け】小ロット量産品を最適価格で",
+    "url": "https://mono.ipros.com/company/detail/2093337/",
+    "pass": 3
+   },
+   {
+    "quote": "【自動車 衝突安全向け】試作板金プレス品 短納期対応",
+    "url": "https://mono.ipros.com/company/detail/2093337/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "拡伸工業株式会社は、輸送機部品を中心に多様な産業分野へ高品質な製品を提供しています",
+    "url": "https://kakushin.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "製品データ受領後、型設計→型加工→プレス・レーザー加工→品質保証までの一貫生産を、最短３日で！",
+    "url": "https://kakushin.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "５台の3Dレーザー加工機で製品化",
+    "url": "https://kakushin.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "量産と言っても製品によって製作数、１ロット生産数など求められることは様々",
+    "url": "https://kakushin.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(13)",
+    "url": "https://mono.ipros.com/company/detail/2093337/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (13)",
+    "url": "https://mono.ipros.com/company/detail/2093337/",
+    "pass": 3
+   },
+   {
+    "quote": "【大阪/独立系商社】鋼材・鋼製加工製品の営業",
+    "url": "https://www.openwork.jp/company.php?m_id=a0C1000000tfMf8",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "3DCAD/CAMで試作型設計",
+    "url": "https://kakushin.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "2D CAD/CAM",
+    "url": "https://kakushin.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "3D CAD/CAM",
+    "url": "https://kakushin.co.jp/business/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "拡伸工業 | 企業情報 - イプロス ものづくり — 拡伸工業 | 企業情報 - イプロス ものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2093337/",
+    "pass": 3
+   },
+   {
+    "quote": "BUSINESS | 拡伸工業 株式会社 — BUSINESS | 拡伸工業 株式会社 拡伸工業株式会社 https://kakushin.co.jp > business",
+    "url": "https://kakushin.co.jp/business/",
+    "pass": 3
+   },
+   {
+    "quote": "COMPANY | 拡伸工業 株式 会社 — COMPANY | 拡伸工業 株式 会社 拡伸工業株式会社 https://kakushin.co.jp > company",
+    "url": "https://kakushin.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "拡伸工業 | 企業 情報 - イプロス ものづくり — 拡伸工業 | 企業 情報 - イプロス ものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2093337/",
+    "pass": 3
+   },
+   {
+    "quote": "拡伸工業 「社員クチコミ」 就職・転職の採用企業 ... - OpenWork — 拡伸工業 「社員クチコミ」 就職・転職の採用企業 ... - OpenWork OpenWork https://www.openwork.jp > 鉄鋼、非鉄金属",
+    "url": "https://www.openwork.jp/company.php?m_id=a0C1000000tfMf8",
+    "pass": 3
+   },
+   {
+    "quote": "拡伸工業 株式 会社 | 加工 会社 ナビ - 営業製作所 — 拡伸工業 株式 会社 | 加工 会社 ナビ - 営業製作所 営業製作所株式会社 https://eigyo-mfg.com > TOP > 静岡県の加工会社",
+    "url": "https://eigyo-mfg.com/service/navi/company/9s75VqCk0V6N",
+    "pass": 3
+   },
+   {
+    "quote": "BUSINESS | 拡伸工業 株式 会社 — BUSINESS | 拡伸工業 株式 会社 拡伸工業株式会社 https://kakushin.co.jp > business",
+    "url": "https://kakushin.co.jp/business/",
+    "pass": 3
+   },
+   {
+    "quote": "拡伸工業 (カクシンコウギョウ) (@kakushin.industryco.l) — 拡伸工業 (カクシンコウギョウ) (@kakushin.industryco.l) Instagram https://www.instagram.com > kakushin.industryco.l",
+    "url": "https://www.instagram.com/kakushin.industryco.l/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "拡伸工業株式会社をフォローすると、こちらの会社に新しく会社評価レポートが追加されたときにお知らせメールを受信することができます",
+    "url": "https://www.openwork.jp/company.php?m_id=a0C1000000tfMf8",
+    "pass": 3
+   },
+   {
+    "quote": "新着クチコミの通知メールを受け取りませんか？",
+    "url": "https://www.openwork.jp/company.php?m_id=a0C1000000tfMf8",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://kakushin.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kakushin.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kakushin.co.jp/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kakushin.co.jp/work/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kakushin.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kakushin.co.jp/work/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kakushin.co.jp/works/work01/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kakushin.co.jp/news/%E6%8E%A1%E7%94%A8%E6%83%85%E5%A0%B1%E3%82%92%E6%9B%B4%E6%96%B0%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kakushin.co.jp/category/works/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2093337/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kakushin.co.jp/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kakushin.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2093337/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.openwork.jp/company.php?m_id=a0C1000000tfMf8",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2093337/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyoshin-kogyo.co.jp/contact.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.instagram.com/kakushin.industryco.l/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "拡伸工業 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/company/detail/2093337/",
+    "https://kakushin.co.jp/business/",
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.youtube.com/watch?v=hUn4tT9VgWU",
+    "https://shinko56.com/plastic.html",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.instagram.com/kakushin.industryco.l/",
+    "https://kishimotokogyo.co.jp/archives/prototype/",
+    "https://www.xeffect.com/small/",
+    "https://pr.mono.ipros.com/kakushinkogyo/product/detail/2001614570/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "拡伸工業 会社概要 事業内容",
+   "results": [
+    "https://kakushin.co.jp/company/",
+    "https://mono.ipros.com/company/detail/2093337/",
+    "https://www.openwork.jp/company.php?m_id=a0C1000000tfMf8",
+    "https://eigyo-mfg.com/service/navi/company/9s75VqCk0V6N",
+    "https://kakushin.co.jp/business/",
+    "https://freejob.work/FJAC33030328576/",
+    "https://www.koyou.pref.shizuoka.jp/employment/detail/8302",
+    "https://jp.indeed.com/cmp/%E6%8B%A1%E4%BC%B8%E5%B7%A5%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE",
+    "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=6080401014247",
+    "https://compalyze.co.jp/company/6080401014247"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "拡伸工業 お問い合わせ メール",
+   "results": [
+    "https://mono.ipros.com/company/detail/2093337/",
+    "https://www.kyoshin-kogyo.co.jp/contact.html",
+    "https://www.instagram.com/kakushin.industryco.l/",
+    "https://www.kuzumi-denshi.co.jp/estimate.html",
+    "https://ec.heianshindo.co.jp/pages/contact?srsltid=AY6E960LqjaGLHtmmR2tIXtzKmlqA5XUCPXYBxeVBGcFGxrFYHV9tFV6",
+    "https://www.sekisui.co.jp/contact_us/",
+    "https://www.zuken.co.jp/contact/",
+    "https://kk-sousin.com/pages/5/",
+    "https://kakushin.co.jp/contact/",
+    "https://kakushin.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com 拡伸工業",
+   "results": [
+    "https://note.com/kabuya66/n/n6f78a8f8b385",
+    "https://note.com/good_dill292/n/n5d57d1ba284e",
+    "https://note.com/powerpoint_jp/n/n4601fd94e00a",
+    "https://note.com/kabutabi2000/n/nfb0713e1586a",
+    "https://note.com/anozaki/n/n5754985f3630",
+    "https://note.com/o_ob/n/n2d85f8609fc6",
+    "https://note.com/powerpoint_jp/n/n19840a713886",
+    "https://note.com/hatugenchu/n/nb7093564efa5",
+    "https://note.com/xoperation/n/n93109494872d",
+    "https://note.com/jony_fujimura/n/nf69e8ac3915f"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com 拡伸工業",
+   "results": [
+    "https://x.com/Nishimura_law/status/2120796162366328883",
+    "https://x.com/Nishimura_law/status/1887431987117629652",
+    "https://x.com/Nishimura_law/all",
+    "https://x.com/Nishimura_law",
+    "https://x.com/DAIDO_SIGNAL",
+    "https://x.com/ekiden_navi/status/1843322425578291626",
+    "https://x.com/otakutoshika",
+    "https://x.com/hirakata_city",
+    "https://x.com/aeka77777?lang=mr",
+    "https://x.com/fukuiunited_oh"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com 拡伸工業",
+   "results": [
+    "https://www.linkedin.com/pub/dir/+/%E6%96%B0%E6%B5%B7",
+    "https://jp.linkedin.com/in/dwi-suprayitno-suhadi-6891692b",
+    "https://jp.linkedin.com/in/%E8%8E%89%E4%BA%BA-%E5%B1%B1%E5%B2%A1-098237320",
+    "https://www.linkedin.com/pub/dir/拡/",
+    "https://es.linkedin.com/in/jorge-abraham-ramos-aniceto-13a63b155",
+    "https://jp.linkedin.com/company/伸興工業（株）",
+    "https://www.linkedin.com/",
+    "https://tw.linkedin.com/company/primax",
+    "https://jp.linkedin.com/in/拡-長田-808313328",
+    "https://cn.linkedin.com/pulse/全台購買承租老舊廠房廠辦轉型活化建築師推薦企業購買承租中古廠房廠辦辦公空間商業空間改造用途變更變更使用執-周-yjnyc"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com 拡伸工業",
+   "results": [
+    "https://www.facebook.com/iemonogatari.saitama/posts/%E6%86%A7%E3%82%8C%E3%82%92%E3%81%A1%E3%82%83%E3%82%93%E3%81%A8%E6%9A%AE%E3%82%89%E3%81%97%E3%81%AB%E3%81%99%E3%82%8B%E5%BA%83%E3%81%84%E5%9C%9F%E9%96%93%E3%81%A8%E9%96%93%E6%8E%A5%E7%85%A7%E6%98%8E%E3%81%93%E3%81%A0%E3%82%8F%E3%82%8A%E3%82%92%E9%87%8D%E3%81%AD%E3%81%9F%E3%82%84%E3%81%95%E3%81%97%E3%81%84%E5%B9%B3%E5%B1%8B%E3%81%A7%E3%81%99%E6%89%89%E3%82%92%E9%96%8B%E3%81%91%E3%82%8B%E3%81%A8%E5%9C%9F%E9%96%93%E3%81%AE%E5%BA%83%E3%81%8C%E3%82%8A%E7%99%BD%E3%81%A8%E6%9C%A8%E7%9B%AE%E3%81%AE%E3%83%AF%E3%83%B3%E3%83%88%E3%83%BC%E3%83%B3%E3%81%A7%E3%81%BE%E3%81%A8%E3%82%81%E3%81%9F%E5%AE%A4%E5%86%85%E3%81%AF%E8%87%AA%E7%84%B6%E7%B4%A0%E6%9D%90%E3%81%AE%E3%81%AC%E3%81%8F%E3%82%82%E3%82%8A%E3%81%8C%E3%81%99%E3%81%A3/1663806381831269/",
+    "https://www.facebook.com/JapanMaritimeDaily/posts/2026%E5%B9%B404%E6%9C%8809%E6%97%A5%E4%BB%98%E3%81%AE%E3%83%98%E3%83%83%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3%E3%82%A4%E3%83%A9%E3%83%B3%E5%81%9C%E6%88%A6%E5%90%88%E6%84%8F%E6%B5%B7%E9%81%8B%E3%81%AF%E6%85%8E%E9%87%8D%E5%A7%BF%E5%8B%A2%E5%AE%89%E5%85%A8%E7%A2%BA%E8%AA%8D%E6%9C%80%E5%84%AA%E5%85%88%E6%BB%9E%E7%95%99%E8%88%B9%E9%80%80%E9%81%BF%E3%81%AB%E6%9C%9F%E5%BE%85%E3%82%82%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC-%E5%86%85%E8%88%AA%E8%88%B9%E7%A4%BE%E3%81%AE%E7%B5%8C%E5%96%B6%E6%88%A6%E7%95%A5%E6%98%AD%E5%92%8C%E6%97%A5%E3%82%BF%E3%83%B3%E7%A4%BE%E9%95%B7%E7%AD%92%E4%BA%95%E5%81%A5%E5%8F%B8%E6%B0%8F%E8%88%B9%E5%93%A1%E6%B4%BE/1607310091402872/",
+    "https://www.facebook.com/toitdesign/posts/%E3%81%93%E3%81%AE%E5%BA%A6%E5%BC%8A%E7%A4%BE%E3%81%A7%E8%A8%AD%E8%A8%88%E7%9B%A3%E7%90%86%E3%82%92%E3%81%95%E3%81%9B%E3%81%A6%E3%81%84%E3%81%9F%E3%81%A0%E3%81%84%E3%81%9F%E6%AD%AF%E7%A7%91%E5%8C%BB%E9%99%A2%E3%81%AA%E3%82%81%E3%82%8A%E3%81%8B%E3%82%8F%E3%83%95%E3%82%A1%E3%83%9F%E3%83%AA%E3%82%A2%E6%AD%AF%E7%A7%91%E3%81%8C%E6%9C%AC%E6%97%A5%E9%96%8B%E9%99%A2%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%99%E5%BB%BA%E8%A8%AD%E5%9C%B0%E3%81%AF%E5%AF%8C%E5%B1%B1%E7%9C%8C%E6%BB%91%E5%B7%9D%E5%B8%82%E3%81%AE315%E5%8F%B7%E7%B7%9A%E6%97%A7%E5%9B%BD%E9%81%938%E5%8F%B7%E7%B7%9A%E6%B2%BF%E3%81%84%E3%81%AE%E5%95%86%E6%A5%AD%E6%96%BD%E8%A8%AD%E3%81%8C%E5%BB%BA%E3%81%A1%E4%B8%A6%E3%81%B6%E5%88%A9/1737402321420778/",
+    "https://www.facebook.com/iemonogatari.saitama/posts/%E9%80%A0%E4%BD%9C%E6%B4%97%E9%9D%A2-%E7%85%A7%E6%98%8E%E3%82%84%E7%A9%BA%E9%96%93%E3%81%AE%E6%98%8E%E3%82%8B%E3%81%95%E3%81%AB%E3%82%88%E3%81%A3%E3%81%A6%E3%81%8A%E8%89%B2%E5%91%B3%E3%81%AE%E8%A6%8B%E3%81%88%E6%96%B9%E3%81%8C%E5%A4%89%E3%82%8F%E3%82%8A%E3%81%BE%E3%81%99-%E3%81%94%E5%8F%82%E8%80%83%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F%E3%82%89%E5%B9%B8%E3%81%84%E3%81%A7%E3%81%99-ji805k-tj887kt74-%E5%B0%8F%E6%9E%97%E5%B7%A5%E5%8B%99%E5%BA%97-%E5%AE%B6%E7%89%A9%E8%AA%9E-%E6%B3%A8%E6%96%87%E4%BD%8F%E5%AE%85-%E5%B7%A5/1473816474163595/",
+    "https://www.facebook.com/toyora.majun/videos/ai%E3%81%AF%E6%9C%AC%E5%BD%93%E3%81%ABsaas%E3%82%92%E6%BB%85%E3%81%BC%E3%81%99%E3%81%AE%E3%81%8Bai%E3%81%AE%E9%80%B2%E5%8C%96%E3%81%8C%E6%97%A9%E3%81%99%E3%81%8E%E3%81%A6%E4%BB%8A%E3%81%AE%E3%83%84%E3%83%BC%E3%83%AB%E3%82%84%E4%BB%95%E4%BA%8B%E3%81%8C%E3%81%AA%E3%81%8F%E3%81%AA%E3%82%8B%E3%81%8B%E3%82%82%E3%81%A8%E4%B8%8D%E5%AE%89%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%A6%E3%81%84%E3%81%BE%E3%81%9B%E3%82%93%E3%81%8B%E5%AE%9F%E3%81%AFai%E3%81%AFsaas%E3%82%92%E6%BB%85%E3%81%BC%E3%81%99%E8%84%85%E5%A8%81%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%8F%E4%BC%81%E6%A5%AD%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E3%82%92%E4%BE%A1/1024159833367076/",
+    "https://www.facebook.com/JapanMaritimeDaily/posts/2026%E5%B9%B410%E6%9C%8826%E6%97%A5%E4%BB%98%E3%81%AE%E3%83%98%E3%83%83%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3%E5%95%86%E8%88%B9%E4%B8%89%E4%BA%95lng%E8%88%B9%E3%81%AE%E5%8F%8E%E7%9B%8A%E5%8A%9B%E5%BC%B7%E5%8C%96%E4%B8%8A%E6%B5%81%E5%8F%82%E7%94%BB%E7%B5%84%E7%B9%94%E3%82%82%E6%94%B9%E7%B7%A8%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC-%E5%9B%BD%E5%86%85%E9%80%A0%E8%88%B9%E5%86%8D%E8%B5%B7%E5%8B%951%E4%B8%89%E8%8F%B1%E9%80%A0%E8%88%B9%E7%A4%BE%E9%95%B7%E4%B8%8A%E7%94%B0%E4%BC%B8%E6%B0%8F%E5%BB%BA%E9%80%A0%E8%83%BD%E5%8A%9B%E3%82%92%E5%80%8D%E5%A2%97%E3%82%B3%E3%83%B3%E3%83%86%E3%83%8A%E9%81%8B%E8%B3%83/1824029343064278/",
+    "https://www.facebook.com/JapanMaritimeDaily/posts/2026%E5%B9%B404%E6%9C%8808%E6%97%A5%E4%BB%98%E3%81%AE%E3%83%98%E3%83%83%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3one%E6%B5%B7%E4%B8%8A%E9%81%8B%E8%B3%83-%E3%82%AB%E3%83%BC%E3%83%89%E6%89%95%E3%81%84%E9%9B%BB%E5%AD%90%E6%B1%BA%E6%B8%88pf%E5%86%8D%E9%96%8B%E4%B8%AD%E5%B0%8F%E8%8D%B7%E4%B8%BB%E3%81%AE%E4%BA%8B%E5%8B%99%E8%B2%A0%E6%8B%85%E3%82%92%E8%BB%BD%E6%B8%9B%E5%9C%B0%E9%8A%80%E3%81%AB%E8%81%9E%E3%81%8F-%E8%88%B9%E8%88%B6%E8%9E%8D%E8%B3%87%E6%9C%80%E5%89%8D%E7%B7%9A8%E5%BE%B3%E5%B3%B6%E5%A4%A7%E6%AD%A3%E9%8A%80%E8%A1%8C-%E5%B8%B8%E5%8B%99%E5%9F%B7%E8%A1%8C%E5%BD%B9%E5%93%A1%E6%B3%95/1606140841519797/",
+    "https://www.facebook.com/groups/2469245866542275/posts/4280691585397685/",
+    "https://www.facebook.com/JapanMaritimeDaily/posts/2026%E5%B9%B410%E6%9C%8827%E6%97%A5%E4%BB%98%E3%81%AE%E3%83%98%E3%83%83%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3%E3%82%B3%E3%83%B3%E3%83%86%E3%83%8A%E8%88%B9%E6%97%A5%E6%9C%AC%E7%99%BA-%E8%88%B9%E7%A9%8D%E3%81%BF%E6%9E%A0%E9%80%BC%E8%BF%AB%E6%B7%B7%E9%9B%91%E5%BD%B1%E9%9F%BF%E6%A0%B9%E5%BA%95%E3%81%AB%E8%B2%B7%E3%81%84%E8%B2%A0%E3%81%91%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC-%E4%B8%8D%E5%AE%9A%E6%9C%9F%E8%88%B9%E7%A4%BE%E3%81%AE%E6%88%90%E9%95%B7%E6%88%A6%E7%95%A5%E5%95%86%E8%88%B9%E4%B8%89%E4%BA%95%E3%83%89%E3%83%A9%E3%82%A4%E3%83%90%E3%83%AB%E3%82%AF%E7%A4%BE%E9%95%B7%E7%A6%8F%E4%BA%95%E5%88%A9%E6%98%8E%E6%B0%8F%E8%A6%8F/1827220912745121/",
+    "https://www.facebook.com/npo.cncp/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "拡伸工業 note 社長",
+   "results": [
+    "https://syukatsu-kaigi.jp/companies/45603",
+    "https://note.com/sansanjapan/n/n8350338e9108",
+    "https://note.com/takeuchi_kayoko",
+    "https://cnavi.g-search.or.jp/detail/6080401014247.html",
+    "https://note.com/koushin_miyazawa/n/na7707430bb90",
+    "https://note.com/takumigiken/n/n6e5050022e07",
+    "https://note.jp/n/n51b6ea4b0bd6",
+    "https://note.com/soushin_holdings/n/n1af34c6d9e2e",
+    "https://www.facebook.com/nexway.jp/posts/note%E6%9B%B4%E6%96%B0%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B-%E4%BB%8A%E5%9B%9E%E3%81%AF%E7%89%B9%E9%9B%86%E8%A8%98%E4%BA%8B%E3%81%A8%E3%81%97%E3%81%A6%E4%BB%8A%E5%B9%B44%E6%9C%881%E6%97%A5%E3%81%AB%E5%B0%B1%E4%BB%BB%E3%81%97%E3%81%9F%E7%A4%BE%E9%95%B7-%E5%9D%82%E6%9C%AC%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E8%A8%98%E4%BA%8B%E3%82%92%E5%85%AC%E9%96%8B%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-%E3%83%8D%E3%82%AF%E3%82%B9%E3%82%A6%E3%82%A7%E3%82%A4%E3%81%AE%E5%B0%86%E6%9D%A5%E5%83%8F%E3%82%84%E5%BC%B7%E3%81%BF%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%81%BE%E3%81%9F%E5%B0%B1%E6%B4%BB%E7%94%9F%E3%81%AE/1148330193986116/",
+    "https://kakushin.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "拡伸工業 X 投稿",
+   "results": [
+    "https://syukatsu-kaigi.jp/companies/45603/word_mouths",
+    "https://www.kanto.meti.go.jp/seisaku/seizou/data/2020_gnt100_result_detail.pdf",
+    "https://www.mext.go.jp/content/20260831-mxt_chousei02-000051911_09.pdf",
+    "https://www.nedo.go.jp/content/100897618.pdf",
+    "https://www.nite.go.jp/data/000161578.pdf",
+    "https://www.ceatec.com/nj/exhibitor_list_ja",
+    "https://www.jim.or.jp/journal/m/pdf3/54/11/all-54-11.pdf",
+    "https://www.instagram.com/p/DOVayockdc1/",
+    "https://kakushin.co.jp/",
+    "https://www.instagram.com/p/DWS4_lekSR1/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部9頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部9頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部9頁・検索9回）"
+ }
+}

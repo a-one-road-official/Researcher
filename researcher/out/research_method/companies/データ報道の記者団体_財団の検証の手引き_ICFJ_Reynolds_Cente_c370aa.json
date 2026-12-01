@@ -8,134 +8,114 @@
  ],
  "context": "裏取り",
  "kind": "market",
- "researched_at": "2026-11-10T18:13:23.876717+00:00",
+ "researched_at": "2026-12-01T14:46:00.476819+00:00",
  "evidence": {},
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/masurakusuo/n/n9a7d3b11a395",
+    "url": "https://note.com/kazukio/n/n2a704557e23c",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/ichi_twnovel/n/n02363dc0f2b9",
+    "url": "https://note.com/kazukio/n/nf178e4d3f085",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
+    "url": "https://note.com/cityplanner_1972/n/n458b6e585af2",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/reading_monkey/n/n944c3dd88609",
+    "url": "https://note.com/strategy_shimura/n/ne5bffa7e3589",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/jsce/n/nb6ba4c9fbf3a",
+    "url": "https://note.com/strategy_shimura/n/n8695b1961aa1",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/ichi_twnovel/n/n56533998f7d3",
+    "url": "https://note.com/crisp_moraea843/n/n6be55f2b06fb",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/tag/%E3%83%87%E3%83%BC%E3%82%BF%E3%82%B8%E3%83%A3%E3%83%BC%E3%83%8A%E3%83%AA%E3%82%BA%E3%83%A0",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/asahi_ictrad/n/n47f391a81015",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/kazukio/n/n6d006d6486c3",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.nikkei.com/article/DGXNASFK0400F_U3A101C1000000/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/asahi_ictrad/n/n21e94fff2691",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://data.wingarc.com/open-data-handbook-50136",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.stat.go.jp/info/mdm/pdf/part3.pdf",
+    "url": "https://www.jstage.jst.go.jp/article/ssiproceedings/2024/0/2024_95/_pdf/-char/ja",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://j-forum.org/resource14-for-female-journalists/",
+    "url": "https://www.jstage.jst.go.jp/article/ssiproceedings/2024/0/2024_95/_article/-char/ja/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.nippon-foundation.or.jp/what/projects/media-solution",
+    "url": "https://note.com/cityplanner_1972/n/n7257df84d172",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.soumu.go.jp/main_content/000620312.pdf",
+    "url": "https://inods.co.jp/topics/experts/8947/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://researchmap.jp/fujisiro/presentations/52226880",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://researchmap.jp/fujisiro/presentations/54897284",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.factcheckcenter.jp/guidelines/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fij.info/introduction/guideline",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hbf.or.jp/grants/event/3220/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.soumu.go.jp/main_content/000948334.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.jams.media/20221111-koubunshokennshougatashuzai/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.pressnet.or.jp/statement/report/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.mhlw.go.jp/content/12300000/000943590.pdf",
+    "url": "https://www.wam.go.jp/gyoseiShiryou-files/documents/2007/10265/20070822_1shiryou2_5.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.asahishimbun-saiyou.com/company/datajournalism",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.chosakai.gr.jp/oshirase/%E3%80%8E%E8%A8%98%E8%80%85%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%87%E3%83%BC%E3%82%BF%E6%B4%BB%E7%94%A8%E3%83%8F%E3%83%B3%E3%83%89%E3%83%96%E3%83%83%E3%82%AF-3/%E8%A8%98%E8%80%85%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%87%E3%83%BC%E3%82%BF%E6%B4%BB%E7%94%A8%E3%83%8F%E3%83%B3%E3%83%89%E3%83%96%E3%83%83%E3%82%AF/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://mhlw-grants.niph.go.jp/project/172133",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Google",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.google.com/",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://gijn.org/stories/investigating-with-databases-verifying-data-quality/",
+    "url": "http://gijn.org/resource/guide",
     "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.icfj.org/news/working-data-heres-how-verify-your-sources-and-numbers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gijn.org/resource/data-journalism-the-gijn-collection/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://advisory.gijn.org/resources-2/",
+    "status": "ok",
     "method": "http"
    },
    {
@@ -144,22 +124,7 @@
     "method": "http"
    },
    {
-    "url": "https://www.icfj.org/our-work/icfj-international-scholarships-umds-howard-center-data-journalism-training-program",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://thetijproject.ca/guide/introduction/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://researchguides.journalism.cuny.edu/factchecking-verification/fact-check-your-work",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://datajournalism.com/",
+    "url": "https://www.icfj.org/news/essential-data-journalism-tips-and-resources",
     "status": "ok",
     "method": "http"
    }
@@ -169,244 +134,194 @@
   {
    "query": "データ報道の記者団体・財団の検証の手引き（ICFJ・Reynolds Center・GIJN：原典を示せない統計・自社の客だけの調査・メタデータの点検） site:note.com",
    "results": [
-    "https://note.com/masurakusuo/n/n9a7d3b11a395",
-    "https://note.com/ichi_twnovel/n/n02363dc0f2b9",
-    "https://note.com/ichi_twnovel/n/nf3812ef43dcb",
-    "https://note.com/reading_monkey/n/n944c3dd88609",
-    "https://note.com/jsce/n/nb6ba4c9fbf3a",
-    "https://note.com/ichi_twnovel/n/n56533998f7d3",
-    "https://note.com/_takumi_inoue_/n/nb1a6c688a16c",
-    "https://note.com/ichi_twnovel/n/n6451222506bb",
-    "https://note.com/dubooks/store",
-    "https://note.com/akikito/n/n4158dfbc8ec0"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 10
-  },
-  {
-   "query": "データ報道の記者団体・財団の検証の手引き（ICFJ・Reynolds Center・GIJN：原典を示せない統計・自社の客だけの調査・メタデータの点検） note",
-   "results": [
-    "https://note.com/tag/%E3%83%87%E3%83%BC%E3%82%BF%E3%82%B8%E3%83%A3%E3%83%BC%E3%83%8A%E3%83%AA%E3%82%BA%E3%83%A0",
-    "https://note.com/asahi_ictrad/n/n47f391a81015",
-    "https://note.com/kazukio/n/n6d006d6486c3",
-    "https://www.nikkei.com/article/DGXNASFK0400F_U3A101C1000000/",
-    "https://note.com/asahi_ictrad/n/n21e94fff2691",
-    "https://data.wingarc.com/open-data-handbook-50136",
-    "https://www.nhk.or.jp/bunken/d/research/focus/BUNA0000010760060009/",
-    "https://github.com/arcatdmz/blog/blob/main/src/ja/2022-07-27-data-journalism.md",
-    "https://ideasforgood.jp/matome/world-press-freedom-index-2025/",
-    "https://www.speedtest.net/"
-   ],
-   "engines": [
-    "ddgs:google",
-    "ddgs:yahoo",
-    "yahoo_jp"
-   ],
-   "n_hits": 29
-  },
-  {
-   "query": "データ報道の記者団体・財団の検証の手引き（ICFJ・Reynolds Center・GIJN：原典を示せない統計・自社の客だけの調査・メタデータの点検） やり方",
-   "results": [
-    "https://www.stat.go.jp/info/mdm/pdf/part3.pdf",
-    "https://j-forum.org/resource14-for-female-journalists/",
-    "https://www.nippon-foundation.or.jp/what/projects/media-solution",
-    "https://www.soumu.go.jp/main_content/000620312.pdf",
-    "https://www.jams.media/20221111-koubunshokennshougatashuzai/",
-    "https://data.wingarc.com/open-data-handbook-50136",
-    "https://www.pressnet.or.jp/statement/report/",
-    "http://jcej.info/lib/?doc=handbook",
-    "https://www.kyodonews.jp/guide.html",
-    "https://plantaddicts.com/are-nandina-deer-resistant/"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 29
-  },
-  {
-   "query": "データ報道の記者団体・財団の検証の手引き（ICFJ・Reynolds Center・GIJN：原典を示せない統計・自社の客だけの調査・メタデータの点検） 事例",
-   "results": [
-    "https://www.mhlw.go.jp/content/12300000/000943590.pdf",
-    "https://www.asahishimbun-saiyou.com/company/datajournalism",
-    "https://www.nippon-foundation.or.jp/what/projects/media-solution",
-    "https://www.stat.go.jp/info/mdm/pdf/part3.pdf",
-    "https://www.chosakai.gr.jp/oshirase/%E3%80%8E%E8%A8%98%E8%80%85%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%87%E3%83%BC%E3%82%BF%E6%B4%BB%E7%94%A8%E3%83%8F%E3%83%B3%E3%83%89%E3%83%96%E3%83%83%E3%82%AF-3/%E8%A8%98%E8%80%85%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%87%E3%83%BC%E3%82%BF%E6%B4%BB%E7%94%A8%E3%83%8F%E3%83%B3%E3%83%89%E3%83%96%E3%83%83%E3%82%AF/",
-    "https://www.jams.media/20221111-koubunshokennshougatashuzai/",
-    "https://www.soumu.go.jp/main_content/000620312.pdf",
-    "https://j-forum.org/resource14-for-female-journalists/",
-    "https://mhlw-grants.niph.go.jp/project/172133",
-    "https://en.wikipedia.org/wiki/Google"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "journalism foundation guide verifying statistics sources ICFJ Reynolds Center GIJN data quality",
-   "results": [
-    "https://gijn.org/stories/investigating-with-databases-verifying-data-quality/",
-    "https://guides.library.unlv.edu/c.php?g=332881&p=5025339",
-    "https://www.icfj.org/our-work/icfj-international-scholarships-umds-howard-center-data-journalism-training-program",
-    "https://thetijproject.ca/guide/introduction/",
-    "https://www.youtube.com/watch?v=Zo00y1gK_QQ",
-    "https://researchguides.journalism.cuny.edu/factchecking-verification/fact-check-your-work",
-    "https://datajournalism.com/",
-    "https://libguides.csun.edu/journalism/verification-and-digital-reporting",
-    "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php/",
-    "https://en.wikipedia.org/wiki/Journalism"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 19
-  },
-  {
-   "query": "site:note.com データ報道の記者団体・財団の検証の手引き（ICFJ・Reynolds Center・GIJN：原典を示せない統計・自社の客だけの調査・メタデータの点検）",
-   "results": [
-    "https://note.com/ichi_twnovel/n/n02363dc0f2b9",
-    "https://note.com/ichi_twnovel/n/n53b5aa039a0c",
-    "https://note.com/ichi_twnovel/n/ncbbb3b6bdd68",
-    "https://note.com/hankshih_/n/n6fb9b86014dd",
-    "https://note.com/lyco_pene/n/nd1230e17e3e3",
-    "https://note.com/ichi_twnovel/n/nab936bb5caf5",
-    "https://note.com/kunugiyama123/n/n207653cb77df",
-    "https://note.com/ichi_twnovel/n/nc49098104ba2",
-    "https://note.com/haradaiko1/n/nee30d9a777cc",
-    "https://note.com/inaka_ai_bocchi/n/n22d811ae50bf"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "ddgs:yahoo",
-    "yahoo_jp"
-   ],
-   "n_hits": 30
-  },
-  {
-   "query": "site:x.com データ報道の記者団体・財団の検証の手引き（ICFJ・Reynolds Center・GIJN：原典を示せない統計・自社の客だけの調査・メタデータの点検）",
-   "results": [
-    "https://x.com/minamibiwako/status/1240382885468598272?lang=ar",
-    "https://www.tiava.com/category/indonesian",
-    "https://xhamster.com/categories",
-    "https://xhamster.desi/most-viewed/daily",
-    "https://xhamster.com/",
-    "https://xhamster.tv/categories/",
-    "https://xhamster2.com/newest/2",
-    "https://es.xhamster.com/",
-    "https://xhamster2.com/tags/adult",
-    "https://xhamster.tv/de/"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 10
-  },
-  {
-   "query": "site:linkedin.com データ報道の記者団体・財団の検証の手引き（ICFJ・Reynolds Center・GIJN：原典を示せない統計・自社の客だけの調査・メタデータの点検）",
-   "results": [
-    "https://seattlelightrail.app/schedule",
-    "https://seattlelightrail.app/",
-    "https://www.soundtransit.org/",
-    "https://www.soundtransit.org/tripplanner",
-    "https://www.soundtransit.org/ride-with-us/routes-schedules",
-    "https://moovitapp.com/lightrail/seattle-tacoma-wa/en",
-    "https://kingcounty.gov/en/dept/metro/rider-tools/mobile-and-web-apps/about-trip-planner",
-    "https://www.findaride.org/regional-trip-planners",
-    "https://www.soundtransit.org/ride-with-us/schedules-maps",
-    "https://www.soundtransit.org/ride-with-us/routes-schedules/1-line"
-   ],
-   "engines": [
-    "ddgs:google",
-    "ddgs:yahoo"
-   ],
-   "n_hits": 20
-  },
-  {
-   "query": "site:facebook.com データ報道の記者団体・財団の検証の手引き（ICFJ・Reynolds Center・GIJN：原典を示せない統計・自社の客だけの調査・メタデータの点検）",
-   "results": [
-    "https://my.lastpass.com/vault/",
-    "https://my.lastpass.com/forgot.php",
-    "https://my.lastpass.com/",
-    "https://my.lastpass.com/login/",
-    "https://my.lastpass.com/php/blank.php"
+    "https://note.com/kazukio/n/n2a704557e23c",
+    "https://note.com/kazukio/n/nf178e4d3f085",
+    "https://note.com/cityplanner_1972/n/n458b6e585af2",
+    "https://note.com/strategy_shimura/n/ne5bffa7e3589",
+    "https://note.com/strategy_shimura/n/n8695b1961aa1",
+    "https://note.com/crisp_moraea843/n/n6be55f2b06fb",
+    "https://note.com/ryomakom/n/n2a463a9bdd77"
    ],
    "engines": [
     "ddgs:google"
    ],
-   "n_hits": 5
+   "n_hits": 7
   },
   {
-   "query": "データ報道の記者団体・財団の検証の手引き（ICFJ・Reynolds Center・GIJN：原典を示せない統計・自社の客だけの調査・メタデータの点検） note 社長",
+   "query": "データ報道の記者団体・財団の検証の手引き（ICFJ・Reynolds Center・GIJN：原典を示せない統計・自社の客だけの調査・メタデータの点検） note",
    "results": [
-    "https://note.com/tag/%E3%83%87%E3%83%BC%E3%82%BF%E3%82%B8%E3%83%A3%E3%83%BC%E3%83%8A%E3%83%AA%E3%82%BA%E3%83%A0",
-    "https://note.com/kazukio/n/n6d006d6486c3",
-    "https://note.com/asahi_ictrad/n/n47f391a81015",
-    "https://www.nikkei.com/article/DGXNASFK0400F_U3A101C1000000/",
-    "https://j-forum.org/resource14-for-female-journalists/",
-    "https://japan.zdnet.com/article/35252165/",
-    "https://data.wingarc.com/open-data-handbook-50136",
-    "https://www.ssf.or.jp/knowledge/spi/34.html",
-    "https://note.com/asahi_ictrad/n/n21e94fff2691"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
-  },
-  {
-   "query": "データ報道の記者団体・財団の検証の手引き（ICFJ・Reynolds Center・GIJN：原典を示せない統計・自社の客だけの調査・メタデータの点検） X 投稿",
-   "results": [
-    "https://www.pressnet.or.jp/news/headline/250612_15910.html",
-    "https://www.soumu.go.jp/main_content/000948334.pdf",
-    "https://www.nippon-foundation.or.jp/what/projects/media-solution",
-    "https://www.jams.media/20221111-koubunshokennshougatashuzai/",
-    "http://jcej.info/lib/?doc=handbook",
-    "https://jp.weforum.org/stories/industries-in-depth/social-media-incentive-structures-combat-misinformation",
-    "https://help.x.com/ja/rules-and-policies/twitter-rules",
-    "https://www.ppc.go.jp/personalinfo/legal/guidelines_tsusoku/",
-    "https://www.refugee.or.jp/contact/media/"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
-  },
-  {
-   "query": "journalism foundation guide verifying statistics sources ICFJ Reynolds Center GIJN data quality site:linkedin.com",
-   "results": [
-    "https://en.wikipedia.org/wiki/Journalism",
-    "https://www.britannica.com/topic/journalism",
-    "https://journals.sagepub.com/home/jou/",
-    "https://www.merriam-webster.com/dictionary/journalism",
-    "https://communicationtheory.org/journalism-definition-types-and-examples/",
-    "https://www.journalismjobs.com/",
-    "https://www.newworldencyclopedia.org/entry/Journalism",
-    "https://www.theknowledgeacademy.com/blog/what-is-journalism/",
-    "https://www.npr.org/",
-    "https://apnews.com/"
+    "https://www.jstage.jst.go.jp/article/ssiproceedings/2024/0/2024_95/_pdf/-char/ja",
+    "https://note.com/cityplanner_1972/n/n458b6e585af2",
+    "https://www.jstage.jst.go.jp/article/ssiproceedings/2024/0/2024_95/_article/-char/ja/",
+    "https://note.com/cityplanner_1972/n/n7257df84d172",
+    "https://inods.co.jp/topics/experts/8947/",
+    "https://researchmap.jp/fujisiro/presentations/52226880",
+    "https://researchmap.jp/fujisiro/presentations/54897284"
    ],
    "engines": [
     "ddgs:bing"
    ],
-   "n_hits": 10
+   "n_hits": 7
+  },
+  {
+   "query": "データ報道の記者団体・財団の検証の手引き（ICFJ・Reynolds Center・GIJN：原典を示せない統計・自社の客だけの調査・メタデータの点検） やり方",
+   "results": [
+    "https://www.jstage.jst.go.jp/article/ssiproceedings/2024/0/2024_95/_pdf/-char/ja",
+    "https://www.factcheckcenter.jp/guidelines/",
+    "https://fij.info/introduction/guideline",
+    "https://www.hbf.or.jp/grants/event/3220/",
+    "https://www.soumu.go.jp/main_content/000948334.pdf",
+    "https://www.wam.go.jp/gyoseiShiryou-files/documents/2007/10265/20070822_1shiryou2_5.pdf",
+    "https://inods.co.jp/topics/experts/8947/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "データ報道の記者団体・財団の検証の手引き（ICFJ・Reynolds Center・GIJN：原典を示せない統計・自社の客だけの調査・メタデータの点検） 事例",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "journalism foundation guide verifying statistics sources ICFJ Reynolds Center GIJN data quality",
+   "results": [
+    "http://gijn.org/resource/guide",
+    "https://www.icfj.org/news/working-data-heres-how-verify-your-sources-and-numbers",
+    "https://gijn.org/resource/data-journalism-the-gijn-collection/",
+    "https://advisory.gijn.org/resources-2/",
+    "https://guides.library.unlv.edu/c.php?g=332881&p=5025339",
+    "https://www.icfj.org/news/essential-data-journalism-tips-and-resources",
+    "https://www.re-check.ch/en/resources/guide-gijn/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com データ報道の記者団体・財団の検証の手引き（ICFJ・Reynolds Center・GIJN：原典を示せない統計・自社の客だけの調査・メタデータの点検）",
+   "results": [
+    "https://note.com/strategy_shimura/n/n8695b1961aa1",
+    "https://note.com/kazukio/n/n2a704557e23c",
+    "https://note.com/kazukio/n/nf178e4d3f085",
+    "https://note.com/strategy_shimura/n/ne5bffa7e3589",
+    "https://note.com/crisp_moraea843/n/n6be55f2b06fb",
+    "https://note.com/cityplanner_1972/n/n458b6e585af2",
+    "https://note.com/kazukio/n/nedb9fb057839"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com データ報道の記者団体・財団の検証の手引き（ICFJ・Reynolds Center・GIJN：原典を示せない統計・自社の客だけの調査・メタデータの点検）",
+   "results": [
+    "https://x.com/fact_check_jp",
+    "https://x.com/senkyo_kensyo",
+    "https://x.com/fujisiro/status/2098066117566828589",
+    "https://x.com/kobesyakai/status/1943192667082674503",
+    "https://x.com/Japan_AISI/status/2123249905544159362",
+    "https://x.com/nkinvestigation",
+    "https://x.com/ffwpu_spokesman/status/2060424675222819318"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com データ報道の記者団体・財団の検証の手引き（ICFJ・Reynolds Center・GIJN：原典を示せない統計・自社の客だけの調査・メタデータの点検）",
+   "results": [
+    "https://www.linkedin.com/help/linkedin/answer/a6222421?lang=ja-JP",
+    "https://uk.linkedin.com/in/graeme-cooke-69aa6931",
+    "https://uk.linkedin.com/in/jeff-browning-ba-mba-instlm-65182423",
+    "https://business.linkedin.com/hire/hiring-pro/pricing",
+    "https://jp.linkedin.com/posts/誠之-鈴木-6229041a5_地域ジャーナリズムデータ報道osintオープンソースインテリジェンス推進-activity-7482955138614087680-th58",
+    "https://jp.linkedin.com/pulse/how-data-shaping-future-foundations-ontnf?tl=ja",
+    "https://www.linkedin.com/posts/kenjiasada_17日土曜日日本記者クラブ土曜記者ゼミ調査報道でジャーナリスト記者向けに-activity-7012433755495694336-Pzqj"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com データ報道の記者団体・財団の検証の手引き（ICFJ・Reynolds Center・GIJN：原典を示せない統計・自社の客だけの調査・メタデータの点検）",
+   "results": [
+    "https://www.facebook.com/WatchdogAccuracyNewsJapan/",
+    "https://www.facebook.com/ffwpu.spokesperson/posts/upf-japan-official-20260526検証インタビュー客観的データが浮き彫りにする暴走報道の真実-著述家加藤文宏氏eng-sub2022年の安倍/957840017062866/",
+    "https://www.facebook.com/DataSocietyAlliance/posts/団体紹介資料更新詳細資料版a4横pdf24頁会費と会員種別をよりわかりやすく更新致しました入会案内頁も同内容で更新していますhttpsdata-society-/1087892401687005/",
+    "https://www.facebook.com/NipponZaidan/posts/1013火開催第5回社会課題解決のための報道手法研究会参加者募集-日本財団では報道を通じて社会課題の解決を目指す課題解決型報道プロジェクトの一環として連続研究会/1565723395581184/",
+    "https://www.facebook.com/100064683009054/",
+    "https://www.facebook.com/NipponZaidan/posts/914月開催第4回社会課題解決のための報道手法研究会のご案内長期連載8がけ社会がめざす課題解決型報道をテーマに第4回社会課題解決のための報道手法研究会を開催いた/1531898622296995/",
+    "https://www.facebook.com/WatchdogAccuracyNewsJapan/posts/お知らせ日本報道検証機構は諸般の事情から事業継続が困難となり2019年8月29日をもって解散することが決まりました皆様からいただきました多大なるご支援に心から御/3087986984606745/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "データ報道の記者団体・財団の検証の手引き（ICFJ・Reynolds Center・GIJN：原典を示せない統計・自社の客だけの調査・メタデータの点検） note 社長",
+   "results": [
+    "https://note.com/nikke_transcribe/n/nde400289a687",
+    "https://note.com/cityplanner_1972/n/n458b6e585af2",
+    "https://www.jstage.jst.go.jp/article/ssiproceedings/2024/0/2024_95/_article/-char/ja/",
+    "https://researchmap.jp/fujisiro/presentations/52226880",
+    "https://www.hbf.or.jp/grants/event/3220/",
+    "https://researchmap.jp/fujisiro/presentations/54897284",
+    "https://github.com/sgbms1/ja-news-skills/blob/main/skills/fact-checker-flo/SKILL.md"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "データ報道の記者団体・財団の検証の手引き（ICFJ・Reynolds Center・GIJN：原典を示せない統計・自社の客だけの調査・メタデータの点検） X 投稿",
+   "results": [
+    "https://www.jstage.jst.go.jp/article/ssiproceedings/2024/0/2024_95/_pdf/-char/ja",
+    "https://x.com/Japan_AISI/status/2123249905544159362",
+    "https://www.pressnet.or.jp/news/headline/250612_15910.html",
+    "https://x.com/X8iJg/status/2096389446006673782",
+    "https://www.asahi.com/articles/ASV801SS9V80BSDS008M.html",
+    "https://www.hbf.or.jp/grants/event/3220/",
+    "https://hacklife.jp/articles/jfc-funding-and-election-fact-check.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "journalism foundation guide verifying statistics sources ICFJ Reynolds Center GIJN data quality site:linkedin.com",
+   "results": [
+    "https://www.linkedin.com/advice/0/what-best-ways-verify-statistics-skills-journalism-sortf",
+    "https://www.linkedin.com/posts/global-investigative-journalism-network_10-practical-tips-for-verifying-scientific-activity-7495135581409140736-fFHn",
+    "https://pe.linkedin.com/pulse/essential-strategies-verifying-data-accuracy-nokuthaba-h-z-mathema-btwvf",
+    "https://pe.linkedin.com/advice/3/how-can-you-edit-statistics-accuracy-skills-journalism-b0yic",
+    "https://uk.linkedin.com/posts/global-investigative-journalism-network_top-10-guides-and-tipsheets-from-gijns-resource-activity-7011412226850873345-Lg_2",
+    "https://ca.linkedin.com/company/investigative-journalism-foundation",
+    "https://gt.linkedin.com/posts/global-investigative-journalism-network_gijn-updates-its-reporting-guide-for-investigating-activity-7034482242278019072-1Car"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
   }
  ],
  "missing": {
-  "手順・やり方": "記載なし（読んだ30頁・検索12回）",
-  "突き合わせ・推定": "記載なし（読んだ30頁・検索12回）",
-  "一次情報の探し方": "記載なし（読んだ30頁・検索12回）",
-  "失敗・落とし穴": "記載なし（読んだ30頁・検索12回）",
-  "実例": "記載なし（読んだ30頁・検索12回）"
+  "手順・やり方": "記載なし（読んだ23頁・検索12回）",
+  "突き合わせ・推定": "記載なし（読んだ23頁・検索12回）",
+  "一次情報の探し方": "記載なし（読んだ23頁・検索12回）",
+  "失敗・落とし穴": "記載なし（読んだ23頁・検索12回）",
+  "実例": "記載なし（読んだ23頁・検索12回）"
  },
  "new_this_run": {},
- "runs": 4,
+ "runs": 5,
  "first_researched_at": "2026-11-08T12:59:05.778504+00:00"
 }

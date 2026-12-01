@@ -1,0 +1,1111 @@
+{
+ "name": "Carbon Design",
+ "aliases": [],
+ "context": "旧営業リスト｜Carbon/CNT/Composite｜未接触",
+ "researched_at": "2026-12-01T15:16:52.373212+00:00",
+ "official_url": "https://www.carbondesignsystem.com/",
+ "identified_by": "search:ddgs:google:Carbon Design",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Carbon is IBM’s enterprise-ready, open-source design system, shaped by the IBM Design Language. Get started, and make with us.",
+    "url": "https://www.carbondesignsystem.com/",
+    "pass": 1
+   },
+   {
+    "quote": "with real-time access to components, tokens, icons, guidance, and code. Generate more consistent, Carbon-compliant experiences with accurate knowledge and best practices.",
+    "url": "https://www.carbondesignsystem.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Pre-built, reusable assets that enable teams to build consistent digital experiences faster.",
+    "url": "https://www.carbondesignsystem.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The Universal Experiences framework shapes user experiences across IBM through key moments and journeys. It provides guidance for onboarding, learning, adoption, and growth, helping teams create connected experiences that deliver value at every stage.",
+    "url": "https://www.carbondesignsystem.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Follow v12 progress",
+    "url": "https://www.carbondesignsystem.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Carbon is IBM’s open-source design system for products and digital experiences. Built on the",
+    "url": "https://www.carbondesignsystem.com/getting-started/about-carbon",
+    "pass": 1
+   },
+   {
+    "quote": ", it includes working code, design tools and resources, human interface guidelines, and a vibrant community of contributors. Carbon represents the digital expression of the IBM brand, the foundation upon which all products and digital experiences are built. It underpins every digital interaction people have throughout their relationship with IBM.",
+    "url": "https://www.carbondesignsystem.com/getting-started/about-carbon",
+    "pass": 1
+   },
+   {
+    "quote": "Our guiding principles",
+    "url": "https://www.carbondesignsystem.com/getting-started/about-carbon",
+    "pass": 1
+   },
+   {
+    "quote": "The design system is a distributed effort, guided by the principles of the open source movement. Carbon’s users are also its makers, and everyone is encouraged to contribute.",
+    "url": "https://www.carbondesignsystem.com/getting-started/about-carbon",
+    "pass": 1
+   },
+   {
+    "quote": "Carbon is not a single library, it is a foundation that multiple systems extend. Each expression shares the same core: IBM Design Language, universal components, and accessibility standards. They differ in the surface, audience, and use case they serve.",
+    "url": "https://www.carbondesignsystem.com/getting-started/about-carbon",
+    "pass": 1
+   },
+   {
+    "quote": "Carbon Core provides foundations, components, patterns, and code, along with guidance on how to design and build with them. It's assets are fundamental in nature, designed to serve as a base for the widest variety of situations.",
+    "url": "https://www.carbondesignsystem.com/getting-started/about-carbon",
+    "pass": 1
+   },
+   {
+    "quote": "Carbon for Products is the design system for building IBM software products. It provides code, design, and documentation for designers and developers working across App Modernization, Data and AI, IT Automation, Security, Sustainability Software, Infrastructure, Finance and Operations, and more.",
+    "url": "https://www.carbondesignsystem.com/getting-started/about-carbon",
+    "pass": 1
+   },
+   {
+    "quote": "The system is built upon the foundational components of Carbon Core, extended with additional components, styling, and guidance crafted specifically for software product use cases, it is not a replacement for Core, but a specialized layer on top of it.",
+    "url": "https://www.carbondesignsystem.com/getting-started/about-carbon",
+    "pass": 1
+   },
+   {
+    "quote": "Carbon for Products extends Carbon Core with additional components, styling, and guidance specifically for software product use cases. All components are built with React and are maintained with design, code, and documentation by a dedicated team.",
+    "url": "https://www.carbondesignsystem.com/getting-started/about-carbon",
+    "pass": 1
+   },
+   {
+    "quote": "The system is maintained by a dedicated team of designers, developers, and product managers, supported by contributors from across IBM software teams. Join our Slack channel",
+    "url": "https://www.carbondesignsystem.com/getting-started/about-carbon",
+    "pass": 1
+   },
+   {
+    "quote": "#carbon-for-ibm-products",
+    "url": "https://www.carbondesignsystem.com/getting-started/about-carbon",
+    "pass": 1
+   },
+   {
+    "quote": "Carbon for AI is an extension of the Carbon system, designed to give AI instances in IBM products a visually and behaviorally distinct identity. It is the framework for identifying AI-generated content and delivering explainability across IBM software experiences.",
+    "url": "https://www.carbondesignsystem.com/getting-started/about-carbon",
+    "pass": 1
+   },
+   {
+    "quote": "Carbon for AI provides guidelines, light-inspired style elements, new color and style tokens, and reusable components, including the AI label, AI chat framework, and AI-variant versions of Carbon Core components to support transparency and explainability across IBM products.",
+    "url": "https://www.carbondesignsystem.com/getting-started/about-carbon",
+    "pass": 1
+   },
+   {
+    "quote": "Carbon’s data visualization provides a comprehensive set of chart types to help teams communicate data clearly and consistently. Start by identifying the purpose of the visualization, then choose the appropriate chart type.",
+    "url": "https://www.carbondesignsystem.com/getting-started/about-carbon",
+    "pass": 1
+   },
+   {
+    "quote": "Beyond Carbon Core and Carbon for Products, the wider Carbon ecosystem is maintained by the community, for the community. Each package serves a specific audience and set of use cases, while remaining grounded in the fundamentals that Carbon Core provides.",
+    "url": "https://www.carbondesignsystem.com/getting-started/about-carbon",
+    "pass": 1
+   },
+   {
+    "quote": "Supports teams building product experiences within IBM Cloud.",
+    "url": "https://www.carbondesignsystem.com/getting-started/about-carbon",
+    "pass": 1
+   },
+   {
+    "quote": "Supports teams building IBM.com and marketing digital experiences.",
+    "url": "https://www.carbondesignsystem.com/getting-started/about-carbon",
+    "pass": 1
+   },
+   {
+    "quote": "Carbon serves designers, developers, marketers, and product owners across IBM and the open source community, anyone building digital experiences that express the IBM brand.",
+    "url": "https://www.carbondesignsystem.com/getting-started/about-carbon",
+    "pass": 1
+   },
+   {
+    "quote": "Developers use Carbon to build more product in less time with pre-built assets. It enables them to create cohesive, robust front-end experiences that share the IBM brand, without the need to reinvent base components. For those working on software products, the Carbon for Products React library provides additional components and patterns.",
+    "url": "https://www.carbondesignsystem.com/getting-started/about-carbon",
+    "pass": 1
+   },
+   {
+    "quote": "Carbon gives designers a resolved foundation of components, states, behaviors, and accessibility, so design effort goes toward decisions that are specific to the product rather than ones that are universal to all of them.",
+    "url": "https://www.carbondesignsystem.com/getting-started/about-carbon",
+    "pass": 1
+   },
+   {
+    "quote": "Marketers use Carbon to build experiences that differentiate IBM. Products built with Carbon provide interoperability of experience and visuals, making complex multi-product stories easier to tell. Most marketing experiences are built using Carbon Web components.",
+    "url": "https://www.carbondesignsystem.com/getting-started/about-carbon",
+    "pass": 1
+   },
+   {
+    "quote": "Consistent experiences reduce cognitive load, user errors, and the need for training and onboarding. Product experiences built on the same foundation work together seamlessly, reducing support escalations and enabling learning across spaces.",
+    "url": "https://www.carbondesignsystem.com/getting-started/about-carbon",
+    "pass": 1
+   },
+   {
+    "quote": "Interoperability across products:",
+    "url": "https://www.carbondesignsystem.com/getting-started/about-carbon",
+    "pass": 1
+   },
+   {
+    "quote": "Multi-product stories are easier to tell when product experiences share the same visual foundation and interact consistently whether built on Carbon Core or Carbon for Products.",
+    "url": "https://www.carbondesignsystem.com/getting-started/about-carbon",
+    "pass": 1
+   },
+   {
+    "quote": "Familiar, consistent patterns lower cognitive load, which directly reduces user errors, questions, and the need for extensive training and onboarding resources.",
+    "url": "https://www.carbondesignsystem.com/getting-started/about-carbon",
+    "pass": 1
+   },
+   {
+    "quote": "Carbon MCP (Model Context Protocol) connects AI clients directly to the Carbon Design System. It uses MCP, an open standard that enables AI tools to securely access external data and capabilities, to give AI clients access to current Carbon documentation, guidance, and code.",
+    "url": "https://www.carbondesignsystem.com/getting-started/carbon-mcp/overview",
+    "pass": 1
+   },
+   {
+    "quote": "AI clients typically rely on training data to answer questions. Because training data can become outdated, responses might not reflect the latest Carbon guidance, components, tokens, or code examples.",
+    "url": "https://www.carbondesignsystem.com/getting-started/carbon-mcp/overview",
+    "pass": 1
+   },
+   {
+    "quote": "Give AI clients access to Carbon documentation and code examples so they can generate UI code that follows Carbon design and development best practices.",
+    "url": "https://www.carbondesignsystem.com/getting-started/carbon-mcp/overview",
+    "pass": 1
+   },
+   {
+    "quote": "ここにWordpressやPHP、PythonフレームワークでCarbon Design〜を検索して来ました？",
+    "url": "https://qiita.com/nikosun/items/50d73e4439f6492b5f5c",
+    "pass": 3
+   },
+   {
+    "quote": "きっとWordpressを中心に活動されているデザイナーさんで、Jamstackな開発に親しんでないと、Netlify？Gatsby？何それ男性化粧品？だと思います",
+    "url": "https://qiita.com/nikosun/items/50d73e4439f6492b5f5c",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon for IBM Products",
+    "url": "https://v10.carbondesignsystem.com/case-studies/overview/",
+    "pass": 3
+   },
+   {
+    "quote": "Enterprise Design Thinking",
+    "url": "https://v10.carbondesignsystem.com/case-studies/overview/",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon in products and digital experiences.",
+    "url": "https://v10.carbondesignsystem.com/case-studies/overview/",
+    "pass": 3
+   },
+   {
+    "quote": "We have several case studies in progress, but if you have an idea for a case",
+    "url": "https://v10.carbondesignsystem.com/case-studies/overview/",
+    "pass": 3
+   },
+   {
+    "quote": "Furniture Design, Product Design, Industrial Design, Carbon Fiber Composites",
+    "url": "https://prospeo.io/c/carbon-design-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon Design specializes in modern, motorsports inspired furniture and product design, utilizing carbon fiber composites and machined aluminum alloys.",
+    "url": "https://prospeo.io/c/carbon-design-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/carbon-design-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon Design has approximately",
+    "url": "https://prospeo.io/c/carbon-design-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/carbon-design-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/carbon-design-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/carbon-design-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "次回IBMメンバーのUX関連noteとしてはメンバーの他己紹介（interviewee：ヒョンミンさん、interviewer：みっきさん）をスタートしたいと思います",
+    "url": "https://note.com/ibm_ux_community/n/nbd2f650b6d6a",
+    "pass": 3
+   },
+   {
+    "quote": "適切な期待値を設定する（Set appropriate expectations）",
+    "url": "https://note.com/seikei_kin/n/n726ab396c481",
+    "pass": 3
+   },
+   {
+    "quote": "AIへの過度な依存を防ぐ（Prevent overreliance on AI）",
+    "url": "https://note.com/seikei_kin/n/n726ab396c481",
+    "pass": 3
+   },
+   {
+    "quote": "ワークフローをプロアクティブにする（Make workflows proactive）",
+    "url": "https://note.com/seikei_kin/n/n726ab396c481",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "翻訳記事を除くと、英語圏に比べ日本語での「デザインシステム」の記事はまだ多くないですね",
+    "url": "https://qiita.com/nikosun/items/50d73e4439f6492b5f5c",
+    "pass": 3
+   },
+   {
+    "quote": "GitHubでの会話を見ていたら、いわゆる1バイト系のフォントだけでなく、ユニバーサルな CJK (Chinese, Japanese, Korean) の開発を進めている事も知り、日本語フォントがリリースされるのを心待ちにしていました",
+    "url": "https://qiita.com/nikosun/items/50d73e4439f6492b5f5c",
+    "pass": 3
+   },
+   {
+    "quote": "そしてついに2021年、日本語版のリリースがされました",
+    "url": "https://qiita.com/nikosun/items/50d73e4439f6492b5f5c",
+    "pass": 3
+   },
+   {
+    "quote": "日本語では「Google & Adobe」で開発した「Noto Sans / 源ノ角ゴシック」あたりが、特にウェブデザイン界隈ですぐ挙がってくると思います",
+    "url": "https://qiita.com/nikosun/items/50d73e4439f6492b5f5c",
+    "pass": 3
+   },
+   {
+    "quote": "フリーの日本語フォントファミリー、しかもウェイトやスタイル（セリフ・サンセリフ・モノスペース）が充実している書体となると、あまり多くはありません",
+    "url": "https://qiita.com/nikosun/items/50d73e4439f6492b5f5c",
+    "pass": 3
+   },
+   {
+    "quote": "そこにCJK（中国日本韓国）のみならず、タイ語、アラビア語など多言語にも対応",
+    "url": "https://qiita.com/nikosun/items/50d73e4439f6492b5f5c",
+    "pass": 3
+   },
+   {
+    "quote": "IBM Plex日本語フォントの字母（文字の基本デザイン）は少し前から",
+    "url": "https://qiita.com/nikosun/items/50d73e4439f6492b5f5c",
+    "pass": 3
+   },
+   {
+    "quote": "ウェブデザインで使う日本語フォントは、一般的にゴシック体が中心で、特殊な趣向のサイトでもない限り、明朝体やPop体などを使うことは少ないでしょう",
+    "url": "https://qiita.com/nikosun/items/50d73e4439f6492b5f5c",
+    "pass": 3
+   },
+   {
+    "quote": "日本語はゴシック体なら、まぁ見た目は大体同じ… などと乱暴なことは言いませんが、和文フォントだと欧文のように文字だけで印象の変化をつけるのは容易ではないですね",
+    "url": "https://qiita.com/nikosun/items/50d73e4439f6492b5f5c",
+    "pass": 3
+   },
+   {
+    "quote": "言い換えると、全体のトーンと印象を決める要素のうち、日本語のウェブサイトではカラーや写真の影響が大きいとも言えるでしょう",
+    "url": "https://qiita.com/nikosun/items/50d73e4439f6492b5f5c",
+    "pass": 3
+   },
+   {
+    "quote": "Firple - 欧文フォントFiraと日本語Plexをミックスし、バランスよく表示出来るよう工夫",
+    "url": "https://qiita.com/nikosun/items/50d73e4439f6492b5f5c",
+    "pass": 3
+   },
+   {
+    "quote": "個人的にプログラミングではコメントに日本語は書かないのですが、そんな要求も場合によってあると思います",
+    "url": "https://qiita.com/nikosun/items/50d73e4439f6492b5f5c",
+    "pass": 3
+   },
+   {
+    "quote": "IBM日本の、Plex日本語が発表された時の素敵なブログ記事です",
+    "url": "https://qiita.com/nikosun/items/50d73e4439f6492b5f5c",
+    "pass": 3
+   },
+   {
+    "quote": "IBM Think Blog Japan -",
+    "url": "https://qiita.com/nikosun/items/50d73e4439f6492b5f5c",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "デザインシステム：IBM Carbon Design System を少し深堀り - Qiita — Dec 28, 2023 · 本稿はタイトルどおり「デザインシステム」「IBM Carbon Design」にスポットを当てて書いたつもりです。 それに少し反するようですが、小規模で細部までしっかり仕様が決められてないのを使いたいケースは、実際あると思います。",
+    "url": "https://qiita.com/nikosun/items/50d73e4439f6492b5f5c",
+    "pass": 3
+   },
+   {
+    "quote": "Home | Carbon Design System — Discover the next major evolution of Carbon’s visual direction. Explore the ideas, experiments, and early decisions shaping Carbon v12 and the future of the Design System.",
+    "url": "https://www.carbondesignsystem.com/",
+    "pass": 3
+   },
+   {
+    "quote": "ReactにCarbon Design SystemのUIを導入してみた - Qiita知る・触れる・楽しむ carbon design system と design systemIBM Carbon Design Systemを活用したエンタープライズUIカスタマイズ...「復活きたー！」「絶対に買う」「500万円、600万円は軽く超えそう」...炭素設計の採用 - IBM — Carbon Design Systemをあまり聞いたことが無い方が多いと思いますが、IBMのオープンデザインシステムです。 Carbon Design System公式 こういった角張った？特徴的なデザインです。（キャプチャは公式サイトより） React、Vue、AngularといったメジャーなUIフレームワークで利用することが出来ます。 今回、関わっているプロジェクトでCarbon Design Syste",
+    "url": "https://qiita.com/kino15/items/57569211a3b66ca1be9c",
+    "pass": 3
+   },
+   {
+    "quote": "知る・触れる・楽しむ carbon design system と design system — Sep 4, 2023 · これからもデザインとtechnologyの進化に合わせてdesign systemも成長し続けると思います。 この記事をお読みいただいた皆様が、design systemの真の力を引き出し、知識と洞察を深めることで、一層効果的なデザインガイドラインの構築やユーザーエクスペリエンスの向上に向けて進んでいただけたらと思います。",
+    "url": "https://note.com/ibm_ux_community/n/ncbe8f14faacb",
+    "pass": 3
+   },
+   {
+    "quote": "IBM Carbon Design Systemを活用したエンタープライズUIカスタマイズ... — Jun 2, 2026 · IBM Carbon Design Systemは、デザイナーと開発者が共通で利用できるリソースを提供します。 このシステムは、イメージ、色、フォント、コンポーネントなど、ユーザーインターフェース（UI）の一貫性を維持するためのガイドラインを示します。",
+    "url": "https://it-notes.stylemap.co.jp/webservice/ibm-carbon-design-systemを活用したエンタープライズuiカスタマイズ/",
+    "pass": 3
+   },
+   {
+    "quote": "Home | Carbon Design System — Discover the next major evolution of Carbon’s visual direction. Explore the ideas, experiments, and early decisions shaping Carbon v12 and the future of the Design System.",
+    "url": "https://www.carbondesignsystem.com/?region=japan",
+    "pass": 3
+   },
+   {
+    "quote": "Composite parts and forged carbon manufacturing - Carbon Design — Composite parts in carbon fibre and other composite materials – from design and moulds to series production with quality control. We specialise in forged carbon (C-SMC) and in parts made from prepregs.",
+    "url": "https://carbon-design.eu/en/home/",
+    "pass": 3
+   },
+   {
+    "quote": "Overview – Carbon Design System — We’re currently developing case studies to explore the adoption and implementation of Carbon in products and digital experiences.",
+    "url": "https://v10.carbondesignsystem.com/case-studies/overview/",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon Design Revenue, Funding & Valuation - prospeo.io — Carbon Design generates an estimated annual revenue of $85,555. This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/carbon-design-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon - 2026 Company Profile, Team, Funding & Competitors ...Carbon Design 2026 Company Profile: Valuation, Investors ...Carbon Information - RocketReachCarbon Design Innovations 2026 Company Profile: Valuation ...Carbon – Industry Ranking & Company Valuation – 2026 — Oct 10, 2026 · It operates as a Provider of three-dimensional printing services using design software and advanced materials. Carb",
+    "url": "https://tracxn.com/d/companies/carbon/__-v6nRCRKFiXBSZ9r8T0Bxs_SgQB8tsOJwvSerV-AytI",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon Design 2026 Company Profile: Valuation, Investors ...Carbon Information - RocketReachCarbon Design Innovations 2026 Company Profile: Valuation ...Carbon – Industry Ranking & Company Valuation – 2026 — Information on acquisition, funding, investors, and executives for Carbon Design. Use the PitchBook Platform to explore the full profile. Carbon is a Manufacturing, Industrial Machinery & Equi",
+    "url": "https://pitchbook.com/profiles/company/64254-34",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon Information - RocketReachCarbon Design Innovations 2026 Company Profile: Valuation ...Carbon – Industry Ranking & Company Valuation – 2026 — Carbon is a Manufacturing, Industrial Machinery & Equipment, and Electrical Equipment company located in Sunnyvale, California with $135.8 million in revenue and 528 employees. Jun 16, 2009 · Information on valuation, funding, cap tables, investors, an",
+    "url": "https://rocketreach.co/carbon-profile_b58f51c2f6da141d",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Have questions? Email us",
+    "url": "https://v10.carbondesignsystem.com/case-studies/overview/",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/carbon-design-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Furniture Design, Product Design, Industrial Design, Carbon Fiber Composites",
+    "url": "https://prospeo.io/c/carbon-design-revenue",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Carbon Design Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/carbon-design-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon Design Revenue",
+    "url": "https://prospeo.io/c/carbon-design-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Carbon Design",
+    "url": "https://prospeo.io/c/carbon-design-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/carbon-design-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/carbon-design-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/carbon-design-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Carbon Design?",
+    "url": "https://prospeo.io/c/carbon-design-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon Design generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/carbon-design-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/carbon-design-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/carbon-design-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Carbon Design have?",
+    "url": "https://prospeo.io/c/carbon-design-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/carbon-design-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "知る・触れる・楽しむ carbon design system と design system Sep 4, 2023 · 対象ユーザー carbon design system IBMのcarbon design systemは、広範な領域でのデザインと開発に従事する人々を対象としています。 企業内の多様なプロジェクトやアプリケーションにおいて、一貫したデザインとエクスペリエンスを提供することを目指しています。",
+    "url": "https://note.com/ibm_ux_community/n/ncbe8f14faacb",
+    "pass": 3
+   },
+   {
+    "quote": "ビジネスとカーボンデザインシステムについてデザイナーが考えた｜IBM...主要10デザインシステムに見るAIへの向き合い方とそのトレンド世の中のデザインシステムを色々知ろう【海外記事メモ】Professional Engineer Oral Exam Preparation #39 ...System and Application Method for the Low-Carbon Building ...「デザインシステム」特集：注目の事例26選【2025年 最新版】 明けましておめでとうございます。今年もよろしくお願い致します。 みなさん、はじめまして！ IBM UX CommunityのUXデザイナー、前壮一郎です。 IBMの新しく立ち上がった部門でUXデザイナーをしています。 この記事では、弊社ブログでインタビュー形式で実施した記事について関連する内容を記載します。 詳しい内容が",
+    "url": "https://note.com/ibm_ux_community/n/nbd2f650b6d6a",
+    "pass": 3
+   },
+   {
+    "quote": "主要10デザインシステムに見るAIへの向き合い方とそのトレンド Aug 7, 2026 · Fluent 2 / Microsoft、IBM Carbon Design System、GitLab Pajamas、 PatternFly、Atlassian Design Systemの例をみると、 サービス・プロダクトの中でAI機能をどう見せ、どう振る舞わせるか といったガイドラインの整備が進んでいることがわかります。",
+    "url": "https://note.com/seikei_kin/n/n726ab396c481",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "知る・触れる・楽しむ carbon design system と design system｜IBM UX Community",
+    "url": "https://note.com/ibm_ux_community/n/ncbe8f14faacb",
+    "pass": 3
+   },
+   {
+    "quote": "知る・触れる・楽しむ carbon design system と design system",
+    "url": "https://note.com/ibm_ux_community/n/ncbe8f14faacb",
+    "pass": 3
+   },
+   {
+    "quote": "いつもIBM UX Communityをご覧いただきありがとうございます。",
+    "url": "https://note.com/ibm_ux_community/n/ncbe8f14faacb",
+    "pass": 3
+   },
+   {
+    "quote": "IBM UX CommunityのUXデザイナー、前壮一郎です。",
+    "url": "https://note.com/ibm_ux_community/n/ncbe8f14faacb",
+    "pass": 3
+   },
+   {
+    "quote": "現在、IBMの新しく立ち上がった部門ICE（ IBM Client Engineering ）でUXデザイナーをしています。",
+    "url": "https://note.com/ibm_ux_community/n/ncbe8f14faacb",
+    "pass": 3
+   },
+   {
+    "quote": "近年、デジタルプロダクトの世界は急速に進化しています。ユーザーはますます高い期待を持ち、多様なデバイスやプラットフォームを通じてシームレスな体験を求めています。私は、この複雑な環境で、デザインとユーザーエクスペリエンスの一貫性を保つことは、成功するために不可欠だと思っています。",
+    "url": "https://note.com/ibm_ux_community/n/ncbe8f14faacb",
+    "pass": 3
+   },
+   {
+    "quote": "プロジェクトが成長するにつれて、デザインの一貫性を保ちながらも柔軟性を保つことは難しい課題ですが、design systemはその難題に立ち向かう強力なツールとなっています。",
+    "url": "https://note.com/ibm_ux_community/n/ncbe8f14faacb",
+    "pass": 3
+   },
+   {
+    "quote": "この記事では、design systemの重要性、設計から実装、保守までの過程、そして成功するdesign systemの要素について記載しています。",
+    "url": "https://note.com/ibm_ux_community/n/ncbe8f14faacb",
+    "pass": 3
+   },
+   {
+    "quote": "ビジネスとカーボンデザインシステムについてデザイナーが考えた｜IBM UX Community",
+    "url": "https://note.com/ibm_ux_community/n/nbd2f650b6d6a",
+    "pass": 3
+   },
+   {
+    "quote": "ビジネスとカーボンデザインシステムについてデザイナーが考えた",
+    "url": "https://note.com/ibm_ux_community/n/nbd2f650b6d6a",
+    "pass": 3
+   },
+   {
+    "quote": "明けましておめでとうございます。今年もよろしくお願い致します。",
+    "url": "https://note.com/ibm_ux_community/n/nbd2f650b6d6a",
+    "pass": 3
+   },
+   {
+    "quote": "IBM UX CommunityのUXデザイナー、前壮一郎です。",
+    "url": "https://note.com/ibm_ux_community/n/nbd2f650b6d6a",
+    "pass": 3
+   },
+   {
+    "quote": "IBMの新しく立ち上がった部門でUXデザイナーをしています。",
+    "url": "https://note.com/ibm_ux_community/n/nbd2f650b6d6a",
+    "pass": 3
+   },
+   {
+    "quote": "この記事では、弊社ブログでインタビュー形式で実施した記事について関連する内容を記載します。",
+    "url": "https://note.com/ibm_ux_community/n/nbd2f650b6d6a",
+    "pass": 3
+   },
+   {
+    "quote": "詳しい内容が知りたい方は、弊社ブログをご覧頂けると幸いです。",
+    "url": "https://note.com/ibm_ux_community/n/nbd2f650b6d6a",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.ibm.com/blogs/solutions/jp-ja/iot-maehirayama/",
+    "url": "https://note.com/ibm_ux_community/n/nbd2f650b6d6a",
+    "pass": 3
+   },
+   {
+    "quote": "主要10デザインシステムに見るAIへの向き合い方とそのトレンド｜金 成奎",
+    "url": "https://note.com/seikei_kin/n/n726ab396c481",
+    "pass": 3
+   },
+   {
+    "quote": "主要10デザインシステムに見るAIへの向き合い方とそのトレンド",
+    "url": "https://note.com/seikei_kin/n/n726ab396c481",
+    "pass": 3
+   },
+   {
+    "quote": "最近、各社のデザインシステムを見てみると、着々とAI関連のアップデートが盛り込まれていることに気づきます。本記事ではその観点から各デザインシステムを調査して見えてきた、デザインシステムにおけるAIへの向き合い方とそのトレンドについて、考察してみます。",
+    "url": "https://note.com/seikei_kin/n/n726ab396c481",
+    "pass": 3
+   },
+   {
+    "quote": "デザインシステム内にAIを使った設計の原則をまとめたページを用意。「透明性を保つ」「適切な期待値を設定する」「AIへの過度な依存を防ぐ」「ユーザーの制御権を保つ」「出力へのフィードバックを集める」という5原則を軸に、具体例が豊富に用意されています。",
+    "url": "https://note.com/seikei_kin/n/n726ab396c481",
+    "pass": 3
+   },
+   {
+    "quote": "Responsible AI - Fluent 2 Design System",
+    "url": "https://note.com/seikei_kin/n/n726ab396c481",
+    "pass": 3
+   },
+   {
+    "quote": "https://fluent2.microsoft.design/responsible-AI",
+    "url": "https://note.com/seikei_kin/n/n726ab396c481",
+    "pass": 3
+   },
+   {
+    "quote": "信頼できるAIを構築するための5つの原則（透明性の確保、期待値の設定、過信の防止、ユーザーの主導権、フィードバック収集）と、それぞれを象徴する3Dイラスト。",
+    "url": "https://note.com/seikei_kin/n/n726ab396c481",
+    "pass": 3
+   },
+   {
+    "quote": "透明性を保つ（Be transparent）",
+    "url": "https://note.com/seikei_kin/n/n726ab396c481",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Carbon Design Group (@carbon_design) / X We're a product design and development consultancy. We partner with forward-looking companies to envision and create industry-leading products.",
+    "url": "https://x.com/carbon_design",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon Design & Architecture (@Carbon_AE) / Posts / X Oct 28, 2009 · Carbon Design & Architecture (@Carbon_AE) - Posts - Sustainable Design focused Architecture firm located in Sarasota FL, with project around the country... | X (formerly Twitter)",
+    "url": "https://x.com/carbon_ae",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon (@Carbon) / X Using Carbon’s Design Engine and EPU Pro, we’ve engineered an inflatable midsole that mimics the softness of marshmallows, without sacrificing strength. Watch the video to see how we did it!",
+    "url": "https://x.com/carbon",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon (@Carbon) / X We’ll be showcasing how leading brands are leveraging Carbon’s software-driven design and high-performance elastomers like EPU Pro to create the next generation of footwear.",
+    "url": "https://x.com/carbon",
+    "pass": 3
+   },
+   {
+    "quote": "@_carbondesign | X The latest posts from @_carbondesign",
+    "url": "https://x.com/_carbondesign",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Carbon Design LLC - LinkedIn If your pipeline looks healthy but deals keep stalling, Carbon Design can show you why — and what to do about it.",
+    "url": "https://www.linkedin.com/company/carbon-design-co",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon Design Group - LinkedIn Carbon is a full-service product development consultancy. We delight clients by blending insightful research, thoughtful design, and end-to-end engineering expertise.",
+    "url": "https://www.linkedin.com/company/carbon-design-group",
+    "pass": 3
+   },
+   {
+    "quote": "CarbonCraft | LinkedIn CarbonCraft is a Bangalore-based sustainable design and materials company that upcycles industrial carbon waste into Zero Cement, Zero Firing, Zero Clay based carbon-negative building materials...",
+    "url": "https://in.linkedin.com/company/carboncraftdesign",
+    "pass": 3
+   },
+   {
+    "quote": "Studio Carbon | LinkedIn Studio Carbon is an award-winning global design agency working at the intersection of technology, systems-thinking, and storytelling to design solutions for a better and harmonious future.",
+    "url": "https://in.linkedin.com/company/thestudiocarbon",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Carbon Design & Architecture | Downtown St. Petersburg FLCarbon Design - FacebookCarbon Graphic Design - FacebookCarbon Designs | Fayetteville AR - FacebookCarbon Design Group - FacebookFuture Design Carbon | Houston TX - FacebookCarbon Design - Facebook Sep 7, 2024 · Carbon Design & Architecture, Downtown St. Petersburg. 850 followers · 14 were here. Carbon Design & Architecture is a regional lea",
+    "url": "https://www.facebook.com/CarbonAE/",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon Design - FacebookCarbon Graphic Design - FacebookCarbon Designs | Fayetteville AR - FacebookCarbon Design Group - FacebookFuture Design Carbon | Houston TX - FacebookCarbon Design - Facebook May 9, 2023 · This tower utilizes two of my carbon fiber 175mm bass drivers, a 100mm midrange driver, and a 25mm HF driver. The drivers are mounted with machined Titanium rings which helps keep the driv",
+    "url": "https://www.facebook.com/carbondesignofficial/",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon Graphic Design - FacebookCarbon Designs | Fayetteville AR - FacebookCarbon Design Group - FacebookFuture Design Carbon | Houston TX - FacebookCarbon Design - Facebook Carbon Graphic Design. 1,049 followers · 6 talking about this. Providing graphic services specializing in custom vinyl signage options. Car decals,... Jan 28, 2026 · Carbon Designs Custom metal fabrication, specializing in cra",
+    "url": "https://www.facebook.com/CarbonGraphicDesign/",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon Designs | Fayetteville AR - Facebook Jan 28, 2026 · Carbon Designs Custom metal fabrication, specializing in crafted furniture, welded to perfection.",
+    "url": "https://www.facebook.com/p/Carbon-Designs-61550921591730/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.carbondesignsystem.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.carbondesignsystem.com/getting-started/about-carbon",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.carbondesignsystem.com/getting-started/carbon-mcp/overview",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.carbondesignsystem.com/api/logos/file/bee.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.carbondesignsystem.com/api/logos/file/storybook.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.carbondesignsystem.com/api/logos/file/Carbon-for-Cloud-light.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.carbondesignsystem.com/api/logos/file/github.svg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://qiita.com/nikosun/items/50d73e4439f6492b5f5c",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://qiita.com/kino15/items/57569211a3b66ca1be9c",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ibm_ux_community/n/ncbe8f14faacb",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://carbonex.co.jp/en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "http://toho-carbon.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tokyotanso.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.carbon.co.jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://six-design.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3ddesign.jp/english/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.carbon3d.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/carbon3d",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.autodesk.com/customer-stories/case-studies",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://v10.carbondesignsystem.com/case-studies/overview/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.carbon3d.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/carbon-design-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/carbon-by-design-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/carbon/__-v6nRCRKFiXBSZ9r8T0Bxs_SgQB8tsOJwvSerV-AytI",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/64254-34",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ibm_ux_community/n/ncbe8f14faacb",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ibm_ux_community/n/nbd2f650b6d6a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/seikei_kin/n/n726ab396c481",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/carbon_design",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/carbon_ae",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/carbon",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/carbon-design-co",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/carbon-design-group",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/carboncraftdesign",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/thestudiocarbon",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/CarbonAE/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/carbondesignofficial/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/CarbonGraphicDesign/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Carbon-Designs-61550921591730/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/carbon",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/_carbondesign",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Carbon Design",
+   "results": [
+    "https://grokipedia.com/page/Carbon_Design_System",
+    "https://www.carbondesignsystem.com/",
+    "https://carbondesign.com/",
+    "https://www.carbondesignsystem.com/getting-started/designing/overview",
+    "https://carbondesigns.com/",
+    "https://www.carbonbydesign.com/",
+    "https://carbon-design.eu/en/",
+    "https://react.carbondesignsystem.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "Carbon Design 日本 導入",
+   "results": [
+    "https://qiita.com/nikosun/items/50d73e4439f6492b5f5c",
+    "https://www.carbondesignsystem.com/",
+    "https://qiita.com/kino15/items/57569211a3b66ca1be9c",
+    "https://note.com/ibm_ux_community/n/ncbe8f14faacb",
+    "https://it-notes.stylemap.co.jp/webservice/ibm-carbon-design-systemを活用したエンタープライズuiカスタマイズ/",
+    "https://bike-news.jp/post/479155",
+    "https://www.ibm.com/docs/ja/cognos-analytics/12.0.x?topic=components-carbon-design-adoption"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Carbon Design 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://carbonex.co.jp/en",
+    "http://toho-carbon.com/",
+    "https://tokyotanso.com/",
+    "https://www.carbon.co.jp/products/",
+    "https://www.carbonmagic.com/",
+    "https://jpmktg.winbond.com/",
+    "https://www.ckd.co.jp/glblinfo/kiki/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Carbon Design Japan",
+   "results": [
+    "https://www.carbondesignsystem.com/?region=japan",
+    "https://six-design.com/",
+    "https://www.3ddesign.jp/english/",
+    "https://www.carbon3d.co.jp/",
+    "https://carbon-design.eu/en/home/",
+    "https://www.carbon.co.jp/",
+    "https://carbondesign.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Carbon Design manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/carbon3d",
+    "https://www.autodesk.com/customer-stories/case-studies",
+    "https://v10.carbondesignsystem.com/case-studies/overview/",
+    "https://www.carbon3d.com/",
+    "https://www.featuredcustomers.com/vendor/carbon3d/case-studies",
+    "https://www.carbonbydesign.com/",
+    "https://ic-ce.com/carbon-craft/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Carbon Design white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Carbon Design founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/carbon-design-revenue",
+    "https://prospeo.io/c/carbon-by-design-revenue",
+    "https://tracxn.com/d/companies/carbon/__-v6nRCRKFiXBSZ9r8T0Bxs_SgQB8tsOJwvSerV-AytI",
+    "https://pitchbook.com/profiles/company/64254-34",
+    "https://rocketreach.co/carbon-profile_b58f51c2f6da141d",
+    "https://pitchbook.com/profiles/company/389999-71",
+    "https://compworth.com/company/carbon"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Carbon Design",
+   "results": [
+    "https://note.com/ibm_ux_community/n/ncbe8f14faacb",
+    "https://note.com/ibm_ux_community/n/nbd2f650b6d6a",
+    "https://note.com/hojojo/n/nb87968601be9?hl=en",
+    "https://note.com/seikei_kin/n/n726ab396c481",
+    "https://note.com/maelop/n/nd6358668f1e5",
+    "https://note.com/sosou_nino/n/na651e2566484?hl=en",
+    "https://note.com/ts_design_lab/n/nf3e3c647750a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Carbon Design",
+   "results": [
+    "https://x.com/carbon_design",
+    "https://x.com/carbon_ae",
+    "https://x.com/carbon",
+    "https://x.com/carbon_app",
+    "https://x.com/DBCarbon",
+    "https://x.com/Carbonatedlight/status/2118949375611216209",
+    "https://x.com/Waguri_Kaoruko8/status/2116362413796663530"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Carbon Design",
+   "results": [
+    "https://www.linkedin.com/company/carbon-design-co",
+    "https://www.linkedin.com/company/carbon-design-group",
+    "https://in.linkedin.com/company/carboncraftdesign",
+    "https://in.linkedin.com/company/thestudiocarbon",
+    "https://ca.linkedin.com/company/carbon-drafting-design",
+    "https://uk.linkedin.com/in/adam-robertson-a7b558105",
+    "https://ca.linkedin.com/company/carbon-building-group"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Carbon Design",
+   "results": [
+    "https://www.facebook.com/CarbonAE/",
+    "https://www.facebook.com/carbondesignofficial/",
+    "https://www.facebook.com/CarbonGraphicDesign/",
+    "https://www.facebook.com/p/Carbon-Designs-61550921591730/",
+    "https://www.facebook.com/carbondesigngroup/",
+    "https://www.facebook.com/futuredesigncarbon/",
+    "https://www.facebook.com/p/Carbon-Design-100091285355303/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Carbon Design note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://carbondesign.com/scott-gillum/",
+    "https://carbondesign.com/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://www.carbondesignsystem.com/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/ceo/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Carbon Design X 投稿",
+   "results": [
+    "https://x.com/carbon",
+    "https://www.carbondesignsystem.com/",
+    "https://github.com/CarbonMatrixLab/carbondesign",
+    "https://x.com/_carbondesign",
+    "https://muchong.com/html/201607/10512473.html",
+    "https://www.sciencedirect.com/journal/carbon/publish/guide-for-authors",
+    "https://wenku.baidu.com/view/24418a19bd64783e08122b16.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式3頁／PDF・画像4件／外部34頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式3頁／PDF・画像4件／外部34頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像4件／外部34頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像4件／外部34頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式3頁／PDF・画像4件／外部34頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式3頁／PDF・画像4件／外部34頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式3頁／PDF・画像4件／外部34頁・検索13回）"
+ }
+}

@@ -1,0 +1,316 @@
+{
+ "name": "株式会社エミック 大阪本社",
+ "aliases": [],
+ "context": "ipros_all:オーダーメイド",
+ "researched_at": "2026-12-01T15:07:05.703441+00:00",
+ "official_url": "https://www.emicnet.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代 表 取 締 役 社 長",
+    "value": "濱田 広樹",
+    "url": "https://www.emicnet.co.jp/overview/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事 業 内 容",
+    "value": "精密機器輸送用キャリングケースの輸入販売 オーダーメイドアルミケースの製作販売 ポリエチレン、ウレタンの加工品の販売",
+    "url": "https://www.emicnet.co.jp/overview/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主 要 取 引 先",
+    "value": "NTTドコモ、NTTコミュニケーションズ、京セラメディカル、キヤノン、コニカミノルタセンシング、JFEアドバンテック、ジョンソン・エンド・ジョンソン、ソニー、スズケン、島津製作所、東芝、東京計器、東精エンジニアリング、東京エレクトロン、日本アビオニクス、日本コムシス、ニッタ、ニコン、富士通、非破壊検査、日立製作所、三菱電機、三菱重工業、横河電機、防衛省、警視庁、各都道府県警、独立行政法人宇宙開発機構、日本電計、千代田機工、桜護謨、銀一（順不同、敬称略）",
+    "url": "https://www.emicnet.co.jp/overview/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "お客様の大切な製品を守り抜くことにこだわり、",
+    "url": "https://www.emicnet.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "あらゆる製品を、あらゆる形で守り抜く、",
+    "url": "https://www.emicnet.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "エミックはこれまで、医療機器、防衛機器、撮影機器、産業機械など、安全を意識した製品にマッチしたケースをご提案させていただきました",
+    "url": "https://www.emicnet.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ヒアリングを大切にし、たくさんのアイデアを出し、徹底的にこだわった製品が完成するまでのストーリーをぜひご覧ください",
+    "url": "https://www.emicnet.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "エミックの製品は納品して終わりではありません",
+    "url": "https://www.emicnet.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "納品後、快適に製品をご使用いただくため、錠前の修理や内装変更など、必要に応じた「アフターサポート」を徹底しています",
+    "url": "https://www.emicnet.co.jp/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "エミックはこれまで、医療機器、防衛機器、撮影機器、産業機械など、安全を意識した製品にマッチしたケースをご提案させていただきました",
+    "url": "https://www.emicnet.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "NTTドコモ、NTTコミュニケーションズ、京セラメディカル、キヤノン、コニカミノルタセンシング、JFEアドバンテック、ジョンソン・エンド・ジョンソン、ソニー、スズケン、島津製作所、東芝、東京計器、東精エンジニアリング、東京エレクトロン、日本アビオニクス、日本コムシス、ニッタ、ニコン、富士通、非破壊検査、日立製作所、三菱電機、三菱重工業、横河電機、防衛省、警視庁、各都道府県警、独立行政法人宇宙開発機構、日本電計、千代田機工、桜護謨、銀一（順不同、敬称略）",
+    "url": "https://www.emicnet.co.jp/overview/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "エミックの事業内容やアクセス情報、お問い合わせ先などの会社概要をご紹介します",
+    "url": "https://www.emicnet.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "アルミトランクケース・ABS樹脂ケースの設計・製作販売を開始する",
+    "url": "https://www.emicnet.co.jp/history/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.emicnet.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emicnet.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emicnet.co.jp/item/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emicnet.co.jp/overview/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emicnet.co.jp/history/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.emicnet.co.jp/wp-content/themes/emic/img/index_img/point_img_sp.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.emicnet.co.jp/wp-content/themes/emic/img/index_img/option03_sp.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.emic-net.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emic-net.co.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://oem.uocc.co.jp/archives/516",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emic-net.co.jp/company/outline/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emic-net.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "エミック 大阪本社 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.emic-net.co.jp/",
+    "https://www.emic-net.co.jp/product/",
+    "https://oem.uocc.co.jp/archives/516",
+    "https://www.emicnet.co.jp/item/",
+    "https://im-plex.co.jp/",
+    "https://www.kknaigai.co.jp/",
+    "https://www.emicnet.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エミック 大阪本社 会社概要 事業内容",
+   "results": [
+    "https://www.emicnet.co.jp/overview/",
+    "https://www.emic-net.co.jp/company/outline/",
+    "https://www.emicnet.co.jp/company/",
+    "https://www.emic-net.co.jp/business/",
+    "https://www.atengineer.com/pr/emicnet/company",
+    "http://www.emic-g.jp/corporate+profile.html",
+    "https://emik.co.jp/company.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エミック 大阪本社 お問い合わせ メール",
+   "results": [
+    "https://www.emicnet.co.jp/contact_new/",
+    "https://www.emic-net.co.jp/contact/",
+    "https://www.emicnet.co.jp/新お問い合わせ/",
+    "http://www.emic-g.jp/question.html",
+    "https://www.emic.co.jp/contact/",
+    "https://www.emic-net.co.jp/contact/other/",
+    "https://corp.mic.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com エミック 大阪本社",
+   "results": [
+    "https://note.com/apiste/n/n552da716c9f4",
+    "https://note.com/eoriphoenix/all",
+    "https://note.com/takuzona",
+    "https://note.com/eminyurumazu",
+    "https://note.com/yamanaka_kan/n/nd3d63c856b3a",
+    "https://note.com/emi_scrum/n/n01128da54654",
+    "https://note.com/bravomusic/n/n2355ce9ffbec"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com エミック 大阪本社",
+   "results": [
+    "https://x.com/emic_vibration",
+    "https://x.com/emmikk199045",
+    "https://x.com/emic_vibration/reposts",
+    "https://x.com/emicda",
+    "https://x.com/hashtag/エミック",
+    "https://x.com/emic_vibration/status/1805750464828555700",
+    "https://help.x.com/zh-cn/using-x"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com エミック 大阪本社",
+   "results": [
+    "https://jp.linkedin.com/in/庸一-宇賀神-07b49443",
+    "https://www.linkedin.com/company/emicuae",
+    "https://business.linkedin.com/br/pt/hire/recruiter",
+    "https://it.linkedin.com/company/emicmanufatti",
+    "https://jp.linkedin.com/company/（株）アドミック",
+    "https://www.linkedin.com/company/emicnacorp",
+    "https://it.linkedin.com/in/cristian-rondina-2b77382a"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com エミック 大阪本社",
+   "results": [
+    "https://www.facebook.com/エミック株式会社-1618827768371744/",
+    "https://www.facebook.com/micimport39/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/amicmahoroba/",
+    "https://www.facebook.com/p/日高秀和-100010132784394/",
+    "https://www.facebook.com/p/Electrochem-Mktg-Industrial-Corporation-100064039417790/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エミック 大阪本社 note 社長",
+   "results": [
+    "https://www.emicnet.co.jp/overview/",
+    "https://www.emic-net.co.jp/company/message/",
+    "https://www.emicnet.co.jp/company/",
+    "https://compalyze.co.jp/company/2120001014423",
+    "https://www.emic-net.co.jp/archive/20250919/",
+    "https://emik.co.jp/company.html",
+    "https://emi-nk.com/aboutus/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エミック 大阪本社 X 投稿",
+   "results": [
+    "https://x.com/emicda",
+    "https://x.com/hashtag/エミック",
+    "https://www.emicnet.co.jp/",
+    "https://www.emic-net.co.jp/",
+    "https://www.emic-net.co.jp/contact/",
+    "https://www.emicnet.co.jp/organization/",
+    "https://www.emic.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式5頁／PDF・画像2件／外部5頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像2件／外部5頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像2件／外部5頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式5頁／PDF・画像2件／外部5頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式5頁／PDF・画像2件／外部5頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式5頁／PDF・画像2件／外部5頁・検索9回）"
+ }
+}

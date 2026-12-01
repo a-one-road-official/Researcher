@@ -2896,10 +2896,39 @@
 - 「Comprehensive Japanese Company Reports」（https://kor.bizdirlib.com/ja/node/66506）
 - 「Comprehensive Japanese Company Reports」（https://kor.bizdirlib.com/node/66506）
 
+## YSH CO.,LTD.（）
+- 「730-1, Kamitaka, Usa-shi, Oita, 879-0313, Japan」（https://www.yshmart.com/about/）
+
+## WONJIN ALUMINIUM（http://www.won-jin.net/）
+- 「ウォンジンアルミの日本語ホームページーです」（https://www.won-jin.net/jp/）
+- 「Chile,Japan」（https://wonjin.tradekorea.com/company.do）
+- 「１つ16万円もする超高級印鑑を作る日本の工場」（https://www.youtube.com/watch?v=I41bXy1Vun0）
+
 ## UNICAMP（https://www.unicamp.br/）
 - 「Universal Campus Japan (UNICAMP)」（https://www.unicamp-japan.com/）
 - 「Study in Japan | UNIcamp S」（https://unicampsca.com/en/japan）
 - 「Japan suits students looking for a distinctive academic experience with strong institutional quality.」（https://unicampsca.com/en/japan）
+
+## Sepoong Polymer（http://www.sppolymer.co.kr/）
+- 「extending our exports to Japan, China, Southeast Asia and Mexico.」（https://www.slideshare.net/slideshow/sepoong-catalog/35117580）
+
+## ThermVac Inc Co., Ltd.（https://thermvac.gobizkorea.com/）
+- 「(株)Thermvac从模仿制造进口真空炉开始进入真空炉产业领域，2007年以针对日本市场实现返销出口梦想为契机，作为真空炉国产开发的先行者，通过政府技术开发项目一直走one-step脱脂烧结炉、气氛压力烧结炉(GPS)、太阳能电池多晶炉、陶瓷气相合成炉(SiC CVD)等生产用真空炉开发之路」（http://thermvac.koreasme.com/c_company01.htm）
+
+## YULIM（https://yulimkorea.tradekorea.com/）
+- 「Exports to the United States, Brazil, and Japan」（http://www.yulim-mc.com/yurim_eng/contents/introduce/sub01_03.html）
+- 「Exports to Japan and China」（http://www.yulim-mc.com/yurim_eng/contents/introduce/sub01_03.html）
+
+## Carbon Design（https://www.carbondesignsystem.com/）
+- 「翻訳記事を除くと、英語圏に比べ日本語での「デザインシステム」の記事はまだ多くないですね」（https://qiita.com/nikosun/items/50d73e4439f6492b5f5c）
+- 「GitHubでの会話を見ていたら、いわゆる1バイト系のフォントだけでなく、ユニバーサルな CJK (Chinese, Japanese, Korean) の開発を進めている事も知り、日本語フォントがリリースされるのを心待ちにしていました」（https://qiita.com/nikosun/items/50d73e4439f6492b5f5c）
+- 「そしてついに2021年、日本語版のリリースがされました」（https://qiita.com/nikosun/items/50d73e4439f6492b5f5c）
+
+## HAEDO（）
+- 「, a Temperate island in the Japan Sea, part of the majestic Pacific Ocean. This guide offers a comprehensive overview of what makes Haedo unique – from its geography and climate to its population, infrastructure, and beyond. Dive into the details:」（https://world-islands.net/details/haedo/）
+
+## 先進複材科技股份有限公司（）
+- 「產品外銷歐美、日本等市場，廣泛應用於交通運輸、能源及高端製造產業」（https://www.518.com.tw/company-Q1w5Y6.html）
 
 ## Metalpine GmbH（https://www.metalpine.at）
 - 「METALPINE is part of the internationally represented htm Group (hightech metal invest) with locations in Germany, Austria, Bahrain and Japan.」（https://metalpine.at/）

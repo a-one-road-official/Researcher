@@ -1,0 +1,586 @@
+{
+ "name": "笙磨溶接",
+ "aliases": [],
+ "context": "ipros_all:一品物",
+ "researched_at": "2026-12-01T14:33:41.619042+00:00",
+ "official_url": "https://shoumayousetsu.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "溶接(作業) - メーカー・企業と業務用製品 | イプロスものづくり",
+    "url": "https://mono.ipros.com/cg1/%E6%BA%B6%E6%8E%A5/%E4%BD%9C%E6%A5%AD/",
+    "pass": 3
+   },
+   {
+    "quote": "薄物～厚物の立体製品（筐体・架台・角パイプや丸パイプの各種フレーム）の溶接が可能です",
+    "url": "https://mono.ipros.com/cg1/%E6%BA%B6%E6%8E%A5/%E4%BD%9C%E6%A5%AD/",
+    "pass": 3
+   },
+   {
+    "quote": "社内溶接規格検定を定期的に実施することで溶接作業者の技術向上を図り、さらに３Ｄ定盤の使用により歪みを少なくし、精度の高い製品に仕上げます",
+    "url": "https://mono.ipros.com/cg1/%E6%BA%B6%E6%8E%A5/%E4%BD%9C%E6%A5%AD/",
+    "pass": 3
+   },
+   {
+    "quote": "また、ロボット溶接機を積極的に活用することで製品の美観を大切にしております",
+    "url": "https://mono.ipros.com/cg1/%E6%BA%B6%E6%8E%A5/%E4%BD%9C%E6%A5%AD/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、大型製缶品から板金製品まで幅広く対応可能です",
+    "url": "https://mono.ipros.com/cg1/%E6%BA%B6%E6%8E%A5/%E4%BD%9C%E6%A5%AD/",
+    "pass": 3
+   },
+   {
+    "quote": "技術者が直接対応！製品に応じたベストな提案と施工で納期も短縮！",
+    "url": "https://mono.ipros.com/cg1/%E6%BA%B6%E6%8E%A5/%E4%BD%9C%E6%A5%AD/",
+    "pass": 3
+   },
+   {
+    "quote": "大阪の製缶加工・CO₂半自動溶接｜鉄製品の単品・小ロット製作",
+    "url": "https://mono.ipros.com/cg1/%E6%BA%B6%E6%8E%A5/%E4%BD%9C%E6%A5%AD/",
+    "pass": 3
+   },
+   {
+    "quote": "機械・設備用の架台やフレーム、ホッパー、タンク、ブラケットなど、さまざまな鉄製品の製作に対応しています",
+    "url": "https://mono.ipros.com/cg1/%E6%BA%B6%E6%8E%A5/%E4%BD%9C%E6%A5%AD/",
+    "pass": 3
+   },
+   {
+    "quote": "板厚0.1m～200mmのプロセスまで1台で対応可能！チャンバーの容量が1Lから600立方メートルまでのラインナップがあります",
+    "url": "https://mono.ipros.com/cg1/%E6%BA%B6%E6%8E%A5/%E4%BD%9C%E6%A5%AD/",
+    "pass": 3
+   },
+   {
+    "quote": "チャンバーの容量が1Lから600立方メートルまでのラインナップがあります",
+    "url": "https://mono.ipros.com/cg1/%E6%BA%B6%E6%8E%A5/%E4%BD%9C%E6%A5%AD/",
+    "pass": 3
+   },
+   {
+    "quote": "製品を運搬する専用パレット、専用台車を3DCADで設計製作",
+    "url": "https://mono.ipros.com/cg1/%E6%BA%B6%E6%8E%A5/%E4%BD%9C%E6%A5%AD/",
+    "pass": 3
+   },
+   {
+    "quote": "製品のサイズに合せて予熱炉を製作する事も可能です",
+    "url": "https://mono.ipros.com/cg1/%E6%BA%B6%E6%8E%A5/%E4%BD%9C%E6%A5%AD/",
+    "pass": 3
+   },
+   {
+    "quote": "パイプフランジ取付加工！製品要求によりパイプ裏波溶接加工も可能です",
+    "url": "https://mono.ipros.com/cg1/%E6%BA%B6%E6%8E%A5/%E4%BD%9C%E6%A5%AD/",
+    "pass": 3
+   },
+   {
+    "quote": "対応しており、製品要求によりパイプ裏波溶接加工も可能です",
+    "url": "https://mono.ipros.com/cg1/%E6%BA%B6%E6%8E%A5/%E4%BD%9C%E6%A5%AD/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(19)",
+    "url": "https://mono.ipros.com/company/detail/2102638/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (19)",
+    "url": "https://mono.ipros.com/company/detail/2102638/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "材質、溶接条件により最適な溶接手法を選択、３D溶接定盤を用い正確な位置決めと歪みのない溶接をご提供いたします",
+    "url": "https://mono.ipros.com/cg1/%E6%BA%B6%E6%8E%A5/%E4%BD%9C%E6%A5%AD/",
+    "pass": 3
+   },
+   {
+    "quote": "当社ではTIG溶接、MAG溶接、YAGレーザー溶接、アーク溶接など各種溶接設備を有しており、材質や溶接条件によって最適な溶接手法を用いる事ができます",
+    "url": "https://mono.ipros.com/cg1/%E6%BA%B6%E6%8E%A5/%E4%BD%9C%E6%A5%AD/",
+    "pass": 3
+   },
+   {
+    "quote": "■プラズマ溶接ロボット：狭く細い範囲や薄い材質同士の溶接に用いる",
+    "url": "https://mono.ipros.com/cg1/%E6%BA%B6%E6%8E%A5/%E4%BD%9C%E6%A5%AD/",
+    "pass": 3
+   },
+   {
+    "quote": "材質・板厚・寸法・重量・数量・用途などを確認し、当社で対応可能な加工内容をご案内いたします",
+    "url": "https://mono.ipros.com/cg1/%E6%BA%B6%E6%8E%A5/%E4%BD%9C%E6%A5%AD/",
+    "pass": 3
+   },
+   {
+    "quote": "キャンプ・アウトドア用品としてチタン製のペグを使いたいお客様、お気軽にご相談ください！",
+    "url": "https://mono.ipros.com/cg1/%E6%BA%B6%E6%8E%A5/%E4%BD%9C%E6%A5%AD/",
+    "pass": 3
+   },
+   {
+    "quote": "害獣対策(猿への対策)設備の一部として使われていますチタン製 ペグの",
+    "url": "https://mono.ipros.com/cg1/%E6%BA%B6%E6%8E%A5/%E4%BD%9C%E6%A5%AD/",
+    "pass": 3
+   },
+   {
+    "quote": "■材質：チタン TB340",
+    "url": "https://mono.ipros.com/cg1/%E6%BA%B6%E6%8E%A5/%E4%BD%9C%E6%A5%AD/",
+    "pass": 3
+   },
+   {
+    "quote": "■材質：アルミニウム、A5052",
+    "url": "https://mono.ipros.com/cg1/%E6%BA%B6%E6%8E%A5/%E4%BD%9C%E6%A5%AD/",
+    "pass": 3
+   },
+   {
+    "quote": "緩衝材に関してはワーク部品の重量・用途によって硬質樹脂から高発泡の樹脂の加工はもちろんのこと、ゴム系材料など様々な素材の取り扱いをしております",
+    "url": "https://mono.ipros.com/cg1/%E6%BA%B6%E6%8E%A5/%E4%BD%9C%E6%A5%AD/",
+    "pass": 3
+   },
+   {
+    "quote": "アルミやステンレス、チタン等の非鉄金属のTig溶接、銅合金の肉盛りなど",
+    "url": "https://mono.ipros.com/company/detail/2102638/",
+    "pass": 3
+   },
+   {
+    "quote": "・アルミ、ステンレス、チタン等の非鉄金属のTig溶接",
+    "url": "https://mono.ipros.com/company/detail/2102638/",
+    "pass": 3
+   },
+   {
+    "quote": "鉄、アルミ、ステンレス、チタン、銅",
+    "url": "https://www.city.kosai.shizuoka.jp/material/files/group/23/kinnzoku8syoumayousetu.pdf",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "弊社では新しい施策として、お客様への完全オーダーメイド商品などのご提供も視野に入れ、お客様に貢献致します",
+    "url": "https://mono.ipros.com/cg1/%E6%BA%B6%E6%8E%A5/%E4%BD%9C%E6%A5%AD/",
+    "pass": 3
+   },
+   {
+    "quote": "■ロット：1個（単品）",
+    "url": "https://mono.ipros.com/cg1/%E6%BA%B6%E6%8E%A5/%E4%BD%9C%E6%A5%AD/",
+    "pass": 3
+   },
+   {
+    "quote": "◆その5．小ロット対応",
+    "url": "https://mono.ipros.com/cg1/%E6%BA%B6%E6%8E%A5/%E4%BD%9C%E6%A5%AD/",
+    "pass": 3
+   },
+   {
+    "quote": "大阪の製缶加工・CO₂半自動溶接｜鉄製品の単品・小ロット製作",
+    "url": "https://mono.ipros.com/cg1/%E6%BA%B6%E6%8E%A5/%E4%BD%9C%E6%A5%AD/",
+    "pass": 3
+   },
+   {
+    "quote": "図面やスケッチからの単品製作もご相談ください",
+    "url": "https://mono.ipros.com/cg1/%E6%BA%B6%E6%8E%A5/%E4%BD%9C%E6%A5%AD/",
+    "pass": 3
+   },
+   {
+    "quote": "図面や寸法入りスケッチをもとに、試作・単品から小ロット、継続製作までご相談いただけます",
+    "url": "https://mono.ipros.com/cg1/%E6%BA%B6%E6%8E%A5/%E4%BD%9C%E6%A5%AD/",
+    "pass": 3
+   },
+   {
+    "quote": "アーク溶接やTIG溶接などの設備を保有！架台製作や板金試作も対応いたします",
+    "url": "https://mono.ipros.com/cg1/%E6%BA%B6%E6%8E%A5/%E4%BD%9C%E6%A5%AD/",
+    "pass": 3
+   },
+   {
+    "quote": "各種電気部品試作加工、治具・工具の設計製作から、",
+    "url": "https://mono.ipros.com/cg1/%E6%BA%B6%E6%8E%A5/%E4%BD%9C%E6%A5%AD/",
+    "pass": 3
+   },
+   {
+    "quote": "設備を保有しており、溶接・架台製作・板金試作などを承っております",
+    "url": "https://mono.ipros.com/cg1/%E6%BA%B6%E6%8E%A5/%E4%BD%9C%E6%A5%AD/",
+    "pass": 3
+   },
+   {
+    "quote": "人の手による溶接加工を主として多品種少量、短納期",
+    "url": "https://www.city.kosai.shizuoka.jp/material/files/group/23/kinnzoku8syoumayousetu.pdf",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "また、ロボット溶接機を積極的に活用することで製品の美観を大切にしております",
+    "url": "https://mono.ipros.com/cg1/%E6%BA%B6%E6%8E%A5/%E4%BD%9C%E6%A5%AD/",
+    "pass": 3
+   },
+   {
+    "quote": "半導体製造装置の部品など小さな物から、産業機器のフレームまで",
+    "url": "https://mono.ipros.com/cg1/%E6%BA%B6%E6%8E%A5/%E4%BD%9C%E6%A5%AD/",
+    "pass": 3
+   },
+   {
+    "quote": "手技と機械による溶接の技！ロボットには無い豊富な経験が、確かな技術を支えます",
+    "url": "https://mono.ipros.com/cg1/%E6%BA%B6%E6%8E%A5/%E4%BD%9C%E6%A5%AD/",
+    "pass": 3
+   },
+   {
+    "quote": "ロボット溶接機のプログラミングは、品質と生産性の向上に関わる",
+    "url": "https://mono.ipros.com/cg1/%E6%BA%B6%E6%8E%A5/%E4%BD%9C%E6%A5%AD/",
+    "pass": 3
+   },
+   {
+    "quote": "■TIG／MIG溶接ロボット：プログラムを打ち込んだ機械での溶接に用いる",
+    "url": "https://mono.ipros.com/cg1/%E6%BA%B6%E6%8E%A5/%E4%BD%9C%E6%A5%AD/",
+    "pass": 3
+   },
+   {
+    "quote": "■プラズマ溶接ロボット：狭く細い範囲や薄い材質同士の溶接に用いる",
+    "url": "https://mono.ipros.com/cg1/%E6%BA%B6%E6%8E%A5/%E4%BD%9C%E6%A5%AD/",
+    "pass": 3
+   },
+   {
+    "quote": "機械・設備用の架台やフレーム、ホッパー、タンク、ブラケットなど、さまざまな鉄製品の製作に対応しています",
+    "url": "https://mono.ipros.com/cg1/%E6%BA%B6%E6%8E%A5/%E4%BD%9C%E6%A5%AD/",
+    "pass": 3
+   },
+   {
+    "quote": "各種電気部品試作加工、治具・工具の設計製作から、",
+    "url": "https://mono.ipros.com/cg1/%E6%BA%B6%E6%8E%A5/%E4%BD%9C%E6%A5%AD/",
+    "pass": 3
+   },
+   {
+    "quote": "【溶接加工事例】半導体関連の部品 アルミA5052",
+    "url": "https://mono.ipros.com/cg1/%E6%BA%B6%E6%8E%A5/%E4%BD%9C%E6%A5%AD/",
+    "pass": 3
+   },
+   {
+    "quote": "半導体関連の部品のアルミA5052の溶接加工事例をご紹介いたします",
+    "url": "https://mono.ipros.com/cg1/%E6%BA%B6%E6%8E%A5/%E4%BD%9C%E6%A5%AD/",
+    "pass": 3
+   },
+   {
+    "quote": "最近では、半導体製造装置に関連した部品のご注文が増えてきました",
+    "url": "https://mono.ipros.com/cg1/%E6%BA%B6%E6%8E%A5/%E4%BD%9C%E6%A5%AD/",
+    "pass": 3
+   },
+   {
+    "quote": "他の溶接機にない特性を生かし、航空機、自動車、電気、医療産業等多岐に亘り使用されております",
+    "url": "https://mono.ipros.com/cg1/%E6%BA%B6%E6%8E%A5/%E4%BD%9C%E6%A5%AD/",
+    "pass": 3
+   },
+   {
+    "quote": "重電関連の部品溶接、航空機エンジンの溶接、理化学機器の溶接、半導体製造装置の溶接",
+    "url": "https://mono.ipros.com/cg1/%E6%BA%B6%E6%8E%A5/%E4%BD%9C%E6%A5%AD/",
+    "pass": 3
+   },
+   {
+    "quote": "主に自動車部品・農機・建機部品の用途、形状にあわせ、作業性ならびに輸送効率に優れた物流容器を提案・製作させていただいております",
+    "url": "https://mono.ipros.com/cg1/%E6%BA%B6%E6%8E%A5/%E4%BD%9C%E6%A5%AD/",
+    "pass": 3
+   },
+   {
+    "quote": "半導体製造装置の部品など小さな物から、産業機器のフレームまで",
+    "url": "https://mono.ipros.com/company/detail/2102638/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "■高エネルギーを持つ移行性プラズマアークを熱源に、材料である各種粉末を溶融し溶着していきます",
+    "url": "https://mono.ipros.com/cg1/%E6%BA%B6%E6%8E%A5/%E4%BD%9C%E6%A5%AD/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "笙磨溶接 ｜アルミ・ステンレス・チタン溶接 — 笙磨溶接 ｜アルミ・ステンレス・チタン溶接 笙磨溶接 https://shoumayousetsu.com",
+    "url": "https://shoumayousetsu.com/",
+    "pass": 3
+   },
+   {
+    "quote": "溶接のお困りごと、ご相談ください 笙磨溶接 — 溶接のお困りごと、ご相談ください 笙磨溶接 笙磨溶接 https://shoumayousetsu.com > ...",
+    "url": "https://shoumayousetsu.com/e9528103.html",
+    "pass": 3
+   },
+   {
+    "quote": "笙磨溶接 | 企業情報 - イプロス ものづくり — 笙磨溶接 | 企業情報 - イプロス ものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2102638/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 笙磨溶接｜アルミ・ステンレス・チタン溶接 — 会社概要 - 笙磨溶接｜アルミ・ステンレス・チタン溶接 笙磨溶接 https://shoumayousetsu.com > ...",
+    "url": "https://shoumayousetsu.com/e8117185.html",
+    "pass": 3
+   },
+   {
+    "quote": "笙磨溶接 - 静岡県商工会連合会 — 笙磨溶接 - 静岡県商工会連合会 静岡県商工会連合会 https://ssr.or.jp > 【経営革新】製造業",
+    "url": "https://ssr.or.jp/kakusin/%E3%81%B2%E3%81%AA%E3%81%8C%E3%81%9F-2/",
+    "pass": 3
+   },
+   {
+    "quote": "笙磨溶接 のカタログ一覧 | イプロスものづくり — 笙磨溶接 のカタログ一覧 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託 > 笙磨溶接",
+    "url": "https://mono.ipros.com/company/detail/2102638/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "笙磨溶接 - 湖西市 — 笙磨溶接 - 湖西市 湖西市 PDF https://www.city.kosai.shizuoka.jp > files > group",
+    "url": "https://www.city.kosai.shizuoka.jp/material/files/group/23/kinnzoku8syoumayousetu.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "よくある質問 Q＆A 笙磨溶接 — よくある質問 Q＆A 笙磨溶接 笙磨溶接 https://shoumayousetsu.com > ...",
+    "url": "https://shoumayousetsu.com/e9447965.html",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "担当者 笹瀬 優介 E-mail shouma-ys@office.tnc.ne.jp",
+    "url": "https://www.city.kosai.shizuoka.jp/material/files/group/23/kinnzoku8syoumayousetu.pdf",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "笙磨溶接 (@shouma_yousetsu) / X 笙磨溶接 (@shouma_yousetsu) / X X https://x.com > shouma_yousetsu",
+    "url": "https://x.com/shouma_yousetsu",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "笙磨溶接 - Facebook 笙磨溶接 - Facebook Facebook https://www.facebook.com > ... > Industrial Company",
+    "url": "https://www.facebook.com/p/%E7%AC%99%E7%A3%A8%E6%BA%B6%E6%8E%A5-100057610474039/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://shoumayousetsu.com",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/cg1/%E6%BA%B6%E6%8E%A5/%E4%BD%9C%E6%A5%AD/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2102638/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2102638/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.city.kosai.shizuoka.jp/material/files/group/23/kinnzoku8syoumayousetu.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://x.com/shouma_yousetsu",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/%E7%AC%99%E7%A3%A8%E6%BA%B6%E6%8E%A5-100057610474039/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "笙磨溶接 取扱製品 試作 小ロット",
+   "results": [
+    "https://shoumayousetsu.com/",
+    "https://shoumayousetsu.com/e9528103.html",
+    "https://mono.ipros.com/cg1/%E6%BA%B6%E6%8E%A5/%E4%BD%9C%E6%A5%AD/",
+    "https://www.yasuhisa.co.jp/metal_processing_prototype/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://selco-coil.com/column_0609/",
+    "https://www.sumidabyora.co.jp/blog/%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E3%81%AD%E3%81%98%E8%A3%BD%E4%BD%9C%E3%82%AC%E3%82%A4%E3%83%89%EF%BD%9C%E8%A9%A6%E4%BD%9C1%E6%9C%AC%E3%81%8B%E3%82%89%E7%89%B9%E6%B3%A8%E3%81%A7%E3%81%8D%E3%82%8B/",
+    "https://www.marusank.com/case/small-lot/",
+    "https://mono.ipros.com/company/detail/2102638/category/",
+    "https://mono.ipros.com/company/detail/2102638/catalog/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "笙磨溶接 会社概要 事業内容",
+   "results": [
+    "https://shoumayousetsu.com/",
+    "https://mono.ipros.com/company/detail/2102638/",
+    "https://shoumayousetsu.com/e8117185.html",
+    "https://ssr.or.jp/kakusin/%E3%81%B2%E3%81%AA%E3%81%8C%E3%81%9F-2/",
+    "https://mono.ipros.com/company/detail/2102638/catalog/",
+    "https://www.facebook.com/p/%E7%AC%99%E7%A3%A8%E6%BA%B6%E6%8E%A5-100057610474039/",
+    "https://www.hamamatsu-bmf.jp/past2018/search2018/detail.html?id=1683",
+    "https://www.instagram.com/p/DgWYgLaGuAn/",
+    "https://shoumayousetsu.com/e9936455.html",
+    "https://mono.ipros.com/product/detail/2000725968/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "笙磨溶接 お問い合わせ メール",
+   "results": [
+    "https://shoumayousetsu.com/e8117185.html",
+    "https://mono.ipros.com/company/detail/2102638/",
+    "https://www.city.kosai.shizuoka.jp/material/files/group/23/kinnzoku8syoumayousetu.pdf",
+    "https://shoumayousetsu.com/e9528103.html",
+    "https://shoumayousetsu.com/e9447965.html",
+    "https://ando-hazama-contact.spiral-site.com/contact",
+    "https://www.sanwashoko.co.jp/contact.html",
+    "http://imakuru.co.jp/contact/",
+    "https://shoumayousetsu.com/contact",
+    "https://shoumayousetsu.com/e10012127.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com 笙磨溶接",
+   "results": [
+    "https://note.com/kazumachiba/n/n0c00f1d8ff6f",
+    "https://note.com/monokaki_jp/magazines",
+    "https://note.com/wagnus/n/n7e42a0871020",
+    "https://note.com/muratsubaki/n/nca6af63666cd",
+    "https://note.com/mobio_osaka/n/n4eacd07874c0",
+    "https://note.com/bizidibabidiboo/n/na29652227af5",
+    "https://note.com/novalisnova/n/n38c0c8cab60e",
+    "https://note.com/saorange_hoshino/n/ne786775a3f32",
+    "https://note.com/yamaguchichiyuki/n/n3b4b58d037f2",
+    "https://note.com/nes876/n/ne72f29389966"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com 笙磨溶接",
+   "results": [
+    "https://x.com/shouma_yousetsu",
+    "https://x.com/bukotunacamp",
+    "https://x.com/eiitirou/status/914836456702599168",
+    "https://x.com/4BwhdKr4FmGbWZ5",
+    "https://x.com/TWMachineTools",
+    "https://x.com/Rf_now/status/1842695711365976384",
+    "https://x.com/joetsu_techno",
+    "https://x.com/musashino_c_w",
+    "https://x.com/Rf_now/status/1899256921296969999",
+    "https://x.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com 笙磨溶接",
+   "results": [
+    "https://jp.linkedin.com/in/yuzu-saito-97912b156",
+    "https://jp.linkedin.com/pulse/%E9%87%91%E5%B1%9E%E7%B2%89%E6%9C%AB%E3%81%AE%E5%8E%9F%E5%AD%90%E5%8C%96%E5%B8%82%E5%A0%B4%E3%81%AE%E6%88%90%E9%95%B7%E5%88%86%E6%9E%90%E5%9C%B0%E5%9F%9F%E8%A3%BD%E9%80%A0%E6%A5%AD%E8%80%85%E7%A8%AE%E9%A1%9E%E7%94%A8%E9%80%94%E5%88%A5%E3%81%AE2026%E5%B9%B4%E3%81%8B%E3%82%892033%E5%B9%B4%E3%81%BE%E3%81%A7%E3%81%AE%E4%BA%88%E6%B8%AC%E5%B9%B4%E5%B9%B3%E5%9D%87%E6%88%90%E9%95%B7%E7%8E%8756-tyndryx-nexus-8c3pe",
+    "https://jp.linkedin.com/in/ito-yusuke-96bb311b1",
+    "https://jp.linkedin.com/pulse/complete-analysis-%E5%B7%A5%E6%A5%AD%E7%94%A8%E9%A3%9F%E5%93%81%E3%82%B0%E3%83%AC%E3%83%BC%E3%83%89%E3%81%AE%E3%82%B3%E3%83%B3%E3%83%99%E3%83%A4%E3%83%BC%E3%83%99%E3%83%AB%E3%83%88-market-size-segments-81-m3gse",
+    "https://jp.linkedin.com/in/shiroe-yoshimura-32ba12260/ja",
+    "https://jp.linkedin.com/in/hirotake-masamitsu",
+    "https://jp.linkedin.com/in/hitonoikusei115",
+    "https://jp.linkedin.com/in/elixence-yokoyama",
+    "https://jp.linkedin.com/in/%E5%B9%B4%E9%80%9A%E3%80%80toshimichi-%E9%95%B7%E5%B0%BE%E3%80%80nagao-770396234",
+    "https://jp.linkedin.com/in/%E5%95%93%E6%96%87-%E5%B1%B1%E5%AE%88-986583206/en"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com 笙磨溶接",
+   "results": [
+    "https://www.facebook.com/p/%E7%AC%99%E7%A3%A8%E6%BA%B6%E6%8E%A5-100057610474039/",
+    "https://www.facebook.com/ironworkshopshouma/",
+    "https://www.facebook.com/100011088037537/posts/%E3%81%93%E3%82%93%E3%81%AA%E8%A9%B1%E3%82%92%E7%9F%A5%E3%82%8A%E5%90%88%E3%81%84%E3%81%8B%E3%82%89%E8%81%9E%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F-50%E6%AD%B3%E3%81%AB%E3%82%82%E3%81%AA%E3%82%8B%E3%81%AE%E3%81%AB%E5%AE%9A%E8%81%B7%E3%82%82%E7%84%A1%E3%81%8F-%E9%9B%A8%E3%81%AE%E6%97%A5%E3%81%AF%E4%BB%95%E4%BA%8B%E3%81%8C%E7%84%A1%E3%81%8F-%E7%9F%A5%E3%82%8A%E5%90%88%E3%81%84%E3%81%8B%E3%82%89%E9%80%A3%E7%B5%A1%E3%81%82%E3%82%8B%E3%81%A8%E4%BB%95%E4%BA%8B%E3%81%AB%E8%A1%8C%E3%81%8F-10%E5%B9%B4%E5%85%8820%E5%B9%B4%E5%85%88%E3%81%AE%E4%BA%BA%E7%94%9F%E8%A8%88%E7%94%BB%E3%82%82%E7%84%A1%E3%81%8F-%E6%97%A5%E9%9B%87%E3%81%84%E7%94%9F/2950559265323646/",
+    "https://www.facebook.com/tiengnhathay/posts/c%C3%B2n-%C4%91%C3%A2y-l%C3%A0-t%E1%BB%AB-v%E1%BB%B1ng-chuy%C3%AAn-ng%C3%A0nh-h%C3%A0n-%E6%BA%B6%E6%8E%A5%E5%B0%82%E9%96%80%E7%94%A8%E8%AA%9E-1-%E6%BA%B6%E6%8E%A5-%E3%82%88%E3%81%86%E3%81%9B%E3%81%A4-h%C3%A0n-2-%E3%83%9E%E3%82%B0%E6%BA%B6%E6%8E%A5-%E3%83%9E%E3%82%B0%E3%82%88%E3%81%86%E3%81%9B%E3%81%A4-h%C3%A0n-mag-3/2203958179750766/",
+    "https://www.facebook.com/yosetubenriya/",
+    "https://www.facebook.com/100057072625267/posts/%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%82%8F%E4%B8%89%E8%91%89%E7%94%A3%E6%A5%AD%E3%81%A7%E3%81%99%EF%B8%8F%E4%BB%8A%E5%9B%9E%E3%81%AF%E3%83%97%E3%83%AC%E3%83%95%E3%82%A1%E3%83%96%E8%AA%B2%E3%81%AE%E4%BB%95%E4%BA%8B%E5%86%85%E5%AE%B9%E3%82%92%E3%81%94%E7%B4%B9%E4%BB%8B%E3%81%97%E3%81%BE%E3%81%99%E4%B8%89%E8%91%89%E7%94%A3%E6%A5%AD%E3%81%AE%E3%83%97%E3%83%AC%E3%83%95%E3%82%A1%E3%83%96%E8%AA%B2%E3%81%A7%E3%81%AF%E3%82%AA%E3%83%95%E3%82%A3%E3%82%B9%E3%82%84%E5%95%86%E6%A5%AD%E6%96%BD%E8%A8%AD%E3%81%AA%E3%81%A9%E3%81%AE%E4%B8%80%E8%88%AC%E7%9A%84%E3%81%AA%E5%B1%8B%E5%86%85%E3%81%B8%E8%A8%AD%E7%BD%AE%E3%81%95%E3%82%8C%E3%82%8B%E3%82%B9%E3%83%97%E3%83%AA%E3%83%B3%E3%82%AF%E3%83%A9%E3%83%BC%E8%A8%AD%E5%82%99%E3%81%AE/1559631059282633/",
+    "https://www.facebook.com/SUS441/posts/%E5%AE%9F%E3%81%AF%E6%BA%B6%E6%8E%A5%E4%BF%AE%E7%90%86%E3%81%97%E3%81%9F%E3%82%AF%E3%83%A9%E3%83%83%E3%83%81%E3%82%AB%E3%83%90%E3%83%BC%E3%81%AFhrc%E8%A3%BDf-3%E5%B0%82%E7%94%A8%E5%93%81%E3%81%A0%E3%81%A3%E3%81%9F%E3%82%93%E3%81%A7%E3%81%99/4969830386420448/",
+    "https://www.facebook.com/Beckhoff.Automation.KK/videos/pvc%E7%AA%93%E8%A3%BD%E9%80%A0%E5%90%91%E3%81%91%E3%81%AE%E6%A9%9F%E6%A2%B0%E3%82%92%E6%89%8B%E3%81%8C%E3%81%91%E3%82%8Bjoseph-machine-company%E3%81%AF%E3%83%99%E3%83%83%E3%82%B3%E3%83%95%E3%81%AEpc%E5%88%B6%E5%BE%A1%E3%82%92%E6%8E%A1%E7%94%A8%E3%81%97%E6%9F%94%E8%BB%9F%E6%80%A7%E3%81%A8%E5%B8%82%E5%A0%B4%E7%AB%B6%E4%BA%89%E5%8A%9B%E3%82%92%E5%85%BC%E3%81%AD%E5%82%99%E3%81%88%E3%81%9F%E6%A9%9F%E6%A2%B0%E3%82%92%E5%AE%9F%E7%8F%BE%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99-%E5%88%87%E6%96%AD/947854455062531/",
+    "https://www.facebook.com/redwingheritage.japan/videos/%E5%A4%A7%E3%81%8D%E3%81%8F%E3%81%AA%E3%81%A3%E3%81%9F%E3%82%89%E4%BD%95%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%9F%E3%81%84-%E6%B6%88%E9%98%B2%E5%A3%AB%E5%BB%BA%E8%A8%AD%E4%BD%9C%E6%A5%AD%E5%93%A1%E9%9B%BB%E6%B0%97%E5%B7%A5%E4%BA%8B%E5%A3%AB%E6%BA%B6%E6%8E%A5%E5%B7%A5%E5%A4%A7%E5%B7%A5%E3%81%AA%E3%81%A9%E7%A7%81%E3%81%9F%E3%81%A1%E3%81%AE%E6%9A%AE%E3%82%89%E3%81%97%E3%82%92%E6%94%AF%E3%81%88%E3%82%8B%E4%BB%95%E4%BA%8B%E3%81%9D%E3%81%AE%E8%83%8C%E4%B8%AD%E3%82%92%E8%A6%8B%E3%81%A6%E8%82%B2%E3%81%A3%E3%81%9F%E5%AD%90%E3%81%A9%E3%82%82%E3%81%9F%E3%81%A1%E3%81%AF%E5%83%8D%E3%81%8F%E5%A4%A7%E4%BA%BA%E3%81%9F%E3%81%A1%E3%81%AB%E6%86%A7%E3%82%8C%E3%82%92%E6%8A%B1%E3%81%84%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99/1704958843790606/",
+    "https://www.facebook.com/600509313462873/posts/合同会社ナミレ様からご依頼をいただき製作したsus製ブラケットですキャンピングカー用で軽トラックの荷台部分と居住部を連結するための部品だそうですありがとうござい/1854769364703522/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "笙磨溶接 note 社長",
+   "results": [
+    "https://shoumayousetsu.com/e8117185.html",
+    "https://mono.ipros.com/company/detail/2102638/",
+    "https://shoumayousetsu.com/",
+    "https://note.com/arcmasters/n/nc535d3d74336",
+    "https://note.com/tag/%E6%BA%B6%E6%8E%A5",
+    "https://note.com/xborder/n/nc67b6258a5f7",
+    "https://note.com/arcmasters/n/n3326bfb1175d",
+    "https://www.instagram.com/reel/DR6h6OLjxfJ/",
+    "https://www.city.kosai.shizuoka.jp/cgi-bin/recruit.php/1/detail/24",
+    "https://shoumayousetsu.com/e9936455.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "笙磨溶接 X 投稿",
+   "results": [
+    "https://www.instagram.com/p/DEoz4QxP2A_/",
+    "https://www.instagram.com/reel/C6vaiFIvdtY/",
+    "https://www.chunichi.co.jp/article/652839",
+    "https://x.com/shiralan/status/2126536612511449425",
+    "http://twitter.com/kzk_mover/statuses/782513170",
+    "https://www.reddit.com/r/metalworking/comments/eumv1w/progress_on_learning_to_weld_now_the_metal_breaks/?tl=ja",
+    "https://translate.google.cz/?hl=ja&tl=sv",
+    "https://shoumayousetsu.com/",
+    "https://www.facebook.com/p/笙磨溶接-100057610474039/",
+    "https://www.facebook.com/100057610474039/posts/jr新居町駅ロータリーにて新居町商工会商業部と有志によるパネル写真展が開催されております当社はパネルを入れるアルミ製の枠を製作させていただきましたありがとうござ/2130329713814151/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）"
+ }
+}

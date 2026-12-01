@@ -1,0 +1,904 @@
+{
+ "name": "株式会社有田製作所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T15:02:15.640738+00:00",
+ "official_url": "http://www.arita-fct.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒601-8356 京都市南区吉祥院石原京道町19-1",
+    "url": "https://arita-fct.com/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "それら組み合わせられる技術とともに、日々の作業の中で職人の工夫とアイデアを持ってスピード感と、コストを考えた製品を産み出しております",
+    "url": "https://arita-fct.com/",
+    "pass": 1
+   },
+   {
+    "quote": "お見積りのご依頼をいただきましてから、60分以内の見積りの回答を目指す有田製作所の「受注」から、金属加工製品の完成・納品までの流れを簡単ではありますが、こちらに掲載しております",
+    "url": "https://arita-fct.com/",
+    "pass": 1
+   },
+   {
+    "quote": "見積りのご回答・納期のご回答をスピーディに行っておりますが、それ以外も熟練の職人の挑戦により少しでも早く、それでいて質の高い製品をご提供できる体制でお客さまのご希望にお応えしております！",
+    "url": "https://arita-fct.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ご依頼いただきました製品は下記のような手順で、お見積りから納品まで責任を持って対応させていただきます",
+    "url": "https://arita-fct.com/flow/",
+    "pass": 1
+   },
+   {
+    "quote": "ご依頼いただいた製品を納品するためには、元となる材料がなければ、金属加工はできません",
+    "url": "https://arita-fct.com/flow/",
+    "pass": 1
+   },
+   {
+    "quote": "ご依頼いただいた製品が図面通りにできているか",
+    "url": "https://arita-fct.com/flow/",
+    "pass": 1
+   },
+   {
+    "quote": "検品体制もしっかり整え、安心してお使いいただける製品が完成します",
+    "url": "https://arita-fct.com/flow/",
+    "pass": 1
+   },
+   {
+    "quote": "有田製作所のスタッフ・職人が一人ひとり自らの持てる技術・頭脳・アイデアを持ち寄り完成させる製品は丁寧に梱包され、お客さまのもとへお届けしております",
+    "url": "https://arita-fct.com/flow/",
+    "pass": 1
+   },
+   {
+    "quote": "すべては、お客さまのご満足いただける製品のためにー",
+    "url": "https://arita-fct.com/flow/",
+    "pass": 1
+   },
+   {
+    "quote": "加工製品の仕上り・精度には圧倒的な自信を持っておりますが、それだけではない！",
+    "url": "https://arita-fct.com/feature/",
+    "pass": 1
+   },
+   {
+    "quote": "皆さまの製品を作る熟練の職人は、新しいことを考え・発見することが大好きです",
+    "url": "https://arita-fct.com/feature/",
+    "pass": 1
+   },
+   {
+    "quote": "さまざまな製品で「あれもできる・これもできる」というように“複雑化”が進むあらゆる現代社会",
+    "url": "https://arita-fct.com/feature/",
+    "pass": 1
+   },
+   {
+    "quote": "お客さまからのご要望は多岐に渡ると同時に、お客さまの製品などによって異なります",
+    "url": "https://arita-fct.com/feature/",
+    "pass": 1
+   },
+   {
+    "quote": "機械部品以外にも多くの製品を製作しております",
+    "url": "https://arita-fct.com/feature/",
+    "pass": 1
+   },
+   {
+    "quote": "あなたの想い、新しい商品・製品を共に作り上げてみましょう",
+    "url": "https://arita-fct.com/feature/",
+    "pass": 1
+   },
+   {
+    "quote": "その製品が完成することで、お客さまの製品のクオリティもさらに向上するかもしれません",
+    "url": "https://arita-fct.com/feature/feature01.html",
+    "pass": 1
+   },
+   {
+    "quote": "現代を見渡してみた時、さまざまな製品で「あれもできる・これもできる」というように“複雑化”が進むあらゆる業界の機器において、必ず必要になっているのが・・・",
+    "url": "https://arita-fct.com/feature/feature02.html",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは、お客さまのご要望の製品をよりスピーディに、より安価にご提供できるように知恵を働かせ、工夫を凝らし対応していきたいと常に考え、挑戦しております",
+    "url": "https://arita-fct.com/feature/feature02.html",
+    "pass": 1
+   },
+   {
+    "quote": "私たちが実際に行っている工夫の一つとして、より複雑な製品の場合、複合旋盤でも装着できる刃物の数に限界があります",
+    "url": "https://arita-fct.com/feature/feature02.html",
+    "pass": 1
+   },
+   {
+    "quote": "多くのお客さまの製品を製造しており、現代生活になくてはならない半導体や医療に関わる大切な「ものづくり」の一翼を担っております",
+    "url": "https://arita-fct.com/company/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "どれも小さなもの最終的に多くの皆さまが生活の中で見ることのない部品ですが、これらがなければ半導体も医療機器も製品も産み出されないのです",
+    "url": "https://arita-fct.com/company/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "そして私たちの造り出す製品・部品の精度が高くなければ、より良い製品が作られないと自負しております",
+    "url": "https://arita-fct.com/company/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "だからこそ有田製作所は高い品質の製品を造っております",
+    "url": "https://arita-fct.com/company/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では材料から製品に仕上げて出荷するまでのほぼすべての工程を自社で行うことが可能です",
+    "url": "https://arita-ss.com/process/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "そのため、工程の多い製品でも注文から出荷までをスムーズに行うことができ短納期にも対応しています",
+    "url": "https://arita-ss.com/process/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "小ロット・中ロットの加工製品に対応できます",
+    "url": "https://arita-ss.com/process/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "小ロット・中ロットの丸物の加工製品に対応できます",
+    "url": "https://arita-ss.com/process/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "また、汎用旋盤と使い分けることでさまざまな製品、ロット数の加工も可能です",
+    "url": "https://arita-ss.com/process/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "単品・小ロットの丸物の加工製品に対応できます",
+    "url": "https://arita-ss.com/process/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス一覧 (23)",
+    "url": "https://mono.ipros.com/product/detail/2000353928/",
+    "pass": 3
+   },
+   {
+    "quote": "【加工技術コラム】試作を繰り返すことは新製品開発では極めて重要",
+    "url": "https://mono.ipros.com/product/detail/2000353928/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・研究開発（建築・土木・プラント・設備）",
+    "url": "https://ja.nc-net.or.jp/company/80229/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "細物旋盤加工・複合加工の試作品から量産まで［株式会社有田製作所］",
+    "url": "https://arita-fct.com/",
+    "pass": 1
+   },
+   {
+    "quote": "京都の地で60年を超え、細物旋盤加工・微細加工の分野で技術を磨き、試作品から量産品まで対応可能な体制で皆さまのご希望にお応えしております",
+    "url": "https://arita-fct.com/",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要・アクセス | 細物旋盤加工・複合加工の試作品から量産まで［株式会社有田製作所］",
+    "url": "https://arita-fct.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "発注から納品までの流れ | 細物旋盤加工・複合加工の試作品から量産まで［株式会社有田製作所］",
+    "url": "https://arita-fct.com/flow/",
+    "pass": 1
+   },
+   {
+    "quote": "細物旋盤・微細加工を得意とし、試作品から量産まで可能な体制を整えた有田製作所では関西、京都で創業から60年を超え、その培われた技術と下記にご案内しているように“スピーディ”な対応で顧客満足度を高めていきます",
+    "url": "https://arita-fct.com/flow/",
+    "pass": 1
+   },
+   {
+    "quote": "夏季休業日のお知らせ | トピックス［一覧］ | 細物旋盤加工・複合加工の試作品から量産まで［株式会社有田製作所］",
+    "url": "https://arita-fct.com/topics/detail.php?id=25",
+    "pass": 1
+   },
+   {
+    "quote": "ゴールデンウィーク期間休業のお知らせ | トピックス［一覧］ | 細物旋盤加工・複合加工の試作品から量産まで［株式会社有田製作所］",
+    "url": "https://arita-fct.com/topics/detail.php?id=24",
+    "pass": 1
+   },
+   {
+    "quote": "設備紹介 | 細物旋盤加工・複合加工の試作品から量産まで［株式会社有田製作所］",
+    "url": "https://arita-fct.com/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "有田製作所の特長 | 細物旋盤加工・複合加工の試作品から量産まで［株式会社有田製作所］",
+    "url": "https://arita-fct.com/feature/",
+    "pass": 1
+   },
+   {
+    "quote": "社内では対応できないサイズ、数量の加工（大径の旋盤加工や単品から数万個ロットの加工）",
+    "url": "https://arita-fct.com/feature/",
+    "pass": 1
+   },
+   {
+    "quote": "細物旋盤加工 | 有田製作所の特長 | 細物旋盤加工・複合加工の試作品から量産まで［株式会社有田製作所］",
+    "url": "https://arita-fct.com/feature/feature01.html",
+    "pass": 1
+   },
+   {
+    "quote": "複合旋盤加工 | 有田製作所の特長 | 細物旋盤加工・複合加工の試作品から量産まで［株式会社有田製作所］",
+    "url": "https://arita-fct.com/feature/feature02.html",
+    "pass": 1
+   },
+   {
+    "quote": "業務内容 | 会社概要・アクセス | 細物旋盤加工・複合加工の試作品から量産まで［株式会社有田製作所］",
+    "url": "https://arita-fct.com/company/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "細物旋盤・微細加工を得意としており、試作品・一品ものから大量生産品まで製作可能な体制を整えた有田製作所の具体的な業務内容です",
+    "url": "https://arita-fct.com/company/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "複数台のNCフライス盤を保有しているため、単品物の短納期も可能です",
+    "url": "https://arita-ss.com/process/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "小ロット・中ロットの加工製品に対応できます",
+    "url": "https://arita-ss.com/process/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "小ロット・中ロットの丸物の加工製品に対応できます",
+    "url": "https://arita-ss.com/process/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "単品・小ロットの丸物の加工製品に対応できます",
+    "url": "https://arita-ss.com/process/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "細物旋盤加工【小ロットにも対応！】 有田製作所 | イプロスものづくり",
+    "url": "https://mono.ipros.com/product/detail/2000353928/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社有田製作所は、細物旋盤・複合旋盤加工を得意とし、試作品から量産まで可能な体制を整えています",
+    "url": "https://mono.ipros.com/product/detail/2000353928/",
+    "pass": 3
+   },
+   {
+    "quote": "【加工技術コラム】試作を繰り返すことは新製品開発では極めて重要",
+    "url": "https://mono.ipros.com/product/detail/2000353928/",
+    "pass": 3
+   },
+   {
+    "quote": "木型費で断られた試作鋳物を1個から｜オイルフィルター事例",
+    "url": "https://mono.ipros.com/product/detail/2000353928/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 細物旋盤加工・複合加工の試作品から量産まで［株式会社有田製作所］",
+    "url": "https://arita-fct.com/contact/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせいただいた際は、8月17・・・",
+    "url": "https://arita-fct.com/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせいただいた件は、5月8日以・・・",
+    "url": "https://arita-fct.com/",
+    "pass": 1
+   },
+   {
+    "quote": "お急ぎの加工・お困りごとのある方、有田製作所に対しお問い合わせの際はこちらのフォームに必要事項をご入力いただき、ご確認・送信を完了していただけますようお願いいたします",
+    "url": "https://arita-fct.com/",
+    "pass": 1
+   },
+   {
+    "quote": "お急ぎの加工・お困りごとのある方、有田製作所に対しお問い合わせの際はこちらのフォームに必要事項をご入力いただき、ご確認・送信を完了していただけますようお願いいたします",
+    "url": "https://arita-fct.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせいただいた際は、8月17日以降に回答いたします",
+    "url": "https://arita-fct.com/topics/detail.php?id=25",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせいただいた件は、5月8日以降回答させていただきます",
+    "url": "https://arita-fct.com/topics/detail.php?id=24",
+    "pass": 1
+   },
+   {
+    "quote": "お急ぎの加工・お困りごとのある方、有田製作所に対しお問い合わせの際はこちらのフォームに必要事項をご入力いただき、ご確認・送信を完了していただけますようお願いいたします",
+    "url": "https://arita-fct.com/feature/feature01.html",
+    "pass": 1
+   },
+   {
+    "quote": "お急ぎの加工・お困りごとのある方、有田製作所に対しお問い合わせの際はこちらのフォームに必要事項をご入力いただき、ご確認・送信を完了していただけますようお願いいたします",
+    "url": "https://arita-fct.com/feature/feature02.html",
+    "pass": 1
+   },
+   {
+    "quote": "お急ぎの加工・お困りごとのある方、有田製作所に対しお問い合わせの際はこちらのフォームに必要事項をご入力いただき、ご確認・送信を完了していただけますようお願いいたします",
+    "url": "https://arita-fct.com/company/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "※関西、近畿圏、京都のお客様はもとより、全国からお問い合わせを頂いております",
+    "url": "https://mono.ipros.com/product/detail/2000353928/",
+    "pass": 3
+   },
+   {
+    "quote": "●詳しくはお問い合わせ、もしくはカタログをご覧ください",
+    "url": "https://mono.ipros.com/product/detail/2000353928/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 細物旋盤加工・複合加工の試作品から量産まで［株式会社有田製作所］",
+    "url": "https://arita-fct.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせいただいた内容につきましては、弊社にて内容を確認後、速やかにご返事させていただきます",
+    "url": "https://arita-fct.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "メールでお問い合わせの方は下記フォームより",
+    "url": "https://www.arita-ss.com/contact/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "お客さまからお預かりした個人情報は、当社からのご連絡や業務のご案内やご質問に対する回答として、電子メールや資料のご送付に利用いたします",
+    "url": "https://www.arita-ss.com/contact/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社 有田製作所 京都府 京都市南区",
+    "url": "https://ja.nc-net.or.jp/company/80229/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社からの連絡に必要な電子メールアドレスを用意してそのアドレスを当社に対して登録すること",
+    "url": "https://ja.nc-net.or.jp/company/80229/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、会員に対し、会員が登録情報として提供した電子メールアドレス宛に電子メールにより随時必要な事項の通知または連絡を行うものとします",
+    "url": "https://ja.nc-net.or.jp/company/80229/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "かかる連絡は、通常電子メールが到達する期間が経過した時に会員に到達したものとします",
+    "url": "https://ja.nc-net.or.jp/company/80229/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "樹脂加工、切削品の溶接、板金加工、プレス加工、キー加工、歯切り加工、ワイヤーカット、各種めっき、アルマイト、塗装、熱処理、研磨",
+    "url": "https://arita-fct.com/feature/",
+    "pass": 1
+   },
+   {
+    "quote": "鉄・ステンレス・アルミニウム・銅・真鍮・樹脂など",
+    "url": "https://arita-fct.com/company/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では、材質を選ばずさまざまな材料の加工を得意としています",
+    "url": "https://arita-ss.com/process/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "材質別に材料の在庫保持もしていますので、ご依頼の内容によっては特急品の対応も可能です",
+    "url": "https://arita-ss.com/process/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "材質を問わず0.1μまで精密な研削が可能です",
+    "url": "https://arita-ss.com/process/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "材質且つ、硬さを問わず複雑で超高精度な加工を可能としています",
+    "url": "https://arita-ss.com/process/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "材質は鉄・ステンレス・アルミはもちろん銅・真鍮・樹脂にも対応しており、",
+    "url": "https://mono.ipros.com/product/detail/2000353928/",
+    "pass": 3
+   },
+   {
+    "quote": "→鉄・ステンレス・アルミニウム・銅・真鍮・樹脂など",
+    "url": "https://mono.ipros.com/product/detail/2000353928/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "さらに、治具製作等、常に工程の見直しを行い、リピート品のコストダウンに寄与しています",
+    "url": "https://arita-fct.com/feature/feature02.html",
+    "pass": 1
+   },
+   {
+    "quote": "多くのお客さまの製品を製造しており、現代生活になくてはならない半導体や医療に関わる大切な「ものづくり」の一翼を担っております",
+    "url": "https://arita-fct.com/company/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "半導体を作るための機械の部品、医療に使用される機器の部品、さまざまな産業用機械の部品",
+    "url": "https://arita-fct.com/company/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "どれも小さなもの最終的に多くの皆さまが生活の中で見ることのない部品ですが、これらがなければ半導体も医療機器も製品も産み出されないのです",
+    "url": "https://arita-fct.com/company/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "産業用機械部品や半導体製造装置、医療用機器など、様々な細物旋盤加工の実績がございます",
+    "url": "https://mono.ipros.com/product/detail/2000353928/",
+    "pass": 3
+   },
+   {
+    "quote": "砂型アルミ鋳物 ブラケット｜1個から月産30個まで 木型から一貫",
+    "url": "https://mono.ipros.com/product/detail/2000353928/",
+    "pass": 3
+   },
+   {
+    "quote": "アルミ金型鋳物｜砂型では多くダイカストでは少ない数量に",
+    "url": "https://mono.ipros.com/product/detail/2000353928/",
+    "pass": 3
+   },
+   {
+    "quote": "プリンス自動車工業株式会社の協力工場となる",
+    "url": "http://www.arita-ss.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "精密治具、精密部品の加工、切削加工・研削加工・ワイヤー放電加工・熱処理・",
+    "url": "https://www.arita-ss.com/profile/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "許認可を得ていない自動車やバイク改造のための部品、エアガン・モデルガン等に関わる部品の製作や追加工など、各種法令に違反すると思われるものはお受けいたしかねます",
+    "url": "https://arita-fct.com/contact/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "細物旋盤加工・複合加工の試作品から量産まで[株式会社有田製作所] — 有田製作所の最も得意とする加工、それは「小径物・細物旋盤加工」。 あらゆる機器製造に必ず必要になるこの小径部品。 私たちは確かな技術でお客さまのご要望にお応えいたします。",
+    "url": "https://arita-fct.com/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社有田製作所｜製造工程 - arita-ss.com — 小ロット・中ロットの加工製品に対応できます。 また、円テーブルを使用した加工を得意としています。 小ロット・中ロットの丸物の加工製品に対応できます。 また、汎用旋盤と使い分けることでさまざまな製品、ロット数の加工も可能です。",
+    "url": "https://arita-ss.com/process/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "細物旋盤加工【小ロットにも対応！】 有田製作所 | イプロスものづく... — Jan 28, 2019 · 株式会社有田製作所は、細物旋盤・複合旋盤加工を得意とし、試作品から量産まで可能な体制を整えています。 京都で創業から50年を超え、その培われた技術とスピーディな対応で顧客満足度を高めます。",
+    "url": "https://mono.ipros.com/product/detail/2000353928/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社有田製作所｜京都試作ネット — デザイン試作 デザインの凝った雑貨やアート作品など、複雑な形状の試作を承ります。 趣味やレース用の自転車・自動車の1点もの部品、楽器の部品など、小ロットの部品製作にも力を入れています。 もちろん材質や形状など細かくご指定いただけます。",
+    "url": "https://kyoto-shisaku.com/members/aritasesakusho/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 株式会社 有田製作所 — 株式会社 有田製作所 株式会社有田製作所は製缶板金、組立を主に得意とする会社です TEL.042-552-0701 〒205-0023 東京都羽村市神明台4-10-5",
+    "url": "http://www.arita-ss.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "業務内容 | 会社概要・アクセス | 細物旋盤加工・複合加工の試作品か... — 細物旋盤・微細加工を得意とし、試作品・一品ものから大量生産品まで製作可能な体制を整えた有田製作所の業務内容です。多くのお客さまの製品を製造しており、現代生活になくてはならない半導体や医療に関わり、高い精度を求められる大切な「ものづくり」の一翼を担っております。",
+    "url": "https://arita-fct.com/company/business.html",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社有田製作所｜会社概要 - arita-ss.com会社概要・アクセス | 細物旋盤加工・複合加工の試作品から量産まで[...業務内容 | 株式会社 有田製作所有限会社有田製作所｜事業内容 - arita-ss.com株式会社有田製作所 - 会社概要 — 有限会社有田製作所は1970年に創業して以来、さまざまなモノづくりを経験しています。 後世へ技術を伝え、人が成長し、企業も成長し、幸を得ることができ、その中で社会に貢献できると考えています。 株式会社 有田製作所の会社概要です。 京都で創業し長年培った確かな旋盤技術で、これまでに多くのお客さまのご要望にお応えいたしております。 特に細物加工技術は有田製作所の最も得意な加工技術。 株式会社 有田製作所 株式会社有田製作所は製缶板金、組立を主に得意とする会社です TEL.042-552-0701 〒205-0023 東京都羽村市神明台4",
+    "url": "https://www.arita-ss.com/profile/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要・アクセス | 細物旋盤加工・複合加工の試作品から量産まで[...業務内容 | 株式会社 有田製作所有限会社有田製作所｜事業内容 - arita-ss.com株式会社有田製作所 - 会社概要 — 株式会社 有田製作所の会社概要です。 京都で創業し長年培った確かな旋盤技術で、これまでに多くのお客さまのご要望にお応えいたしております。 特に細物加工技術は有田製作所の最も得意な加工技術。 株式会社 有田製作所 株式会社有田製作所は製缶板金、組立を主に得意とする会社です TEL.042-552-0701 〒205-0023 東京都羽村市神明台4-10-5 自動車分野に於ける、生産工程治具（検査治具、搬送治具、セット治具、機械装置品）、巻線機関連部品（治具芯、スピンドル治具、治具ホルダー）の多品種単品、多品種小ロット、中ロットの精密治具、精密部品加工を主業とし、特にNC円テーブルを使用した加",
+    "url": "https://arita-fct.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "業務内容 | 株式会社 有田製作所 — 株式会社 有田製作所 株式会社有田製作所は製缶板金、組立を主に得意とする会社です TEL.042-552-0701 〒205-0023 東京都羽村市神明台4-10-5",
+    "url": "http://www.arita-ss.co.jp/company1.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 細物旋盤加工・複合加工の試作品から量産まで[株式会... — 小径物・細物旋盤加工を得意とする有田製作所へのお問い合わせはこちらのフォームよりお願いしております。 入力欄に必要事項をご入力いただき、送信を完了いただけましたら、弊社にて内容を確認させていただき、速やかにご返事させていただきます。",
+    "url": "https://arita-fct.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社有田製作所｜お問い合せ — 個人情報の利用目的 お客さまからお預かりした個人情報は、当社からのご連絡や業務のご案内やご質問に対する回答として、電子メールや資料のご送付に利用いたします。 個人情報の第三者への開示・提供の禁止",
+    "url": "https://www.arita-ss.com/contact/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社 有田製作所 京都府 京都市南区 — 株式会社 有田製作所へのお問い合わせ 会員の方はこちら ログイン後、お問い合わせ頂けます。 電話でお問合せ メールでのお問い合わせ お問い合わせ内容 区分 (必須) 資料請求 お見積り依頼 お問い合わせ その他 件名 (必須) 本文 (必須) 添付ファイル",
+    "url": "https://ja.nc-net.or.jp/company/80229/inquiry/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "有限会社 有田製作所 (@ARITA_SSS) / Posts / X 有限会社 有田製作所 (@ARITA_SSS) - Posts - 多品種小ロット、中ロットの生産工程治具、治具芯、スピンドル治具の製作を主業とし、マシニング、フライス加工、平面、円筒、内面研削、ワイヤーカット等の加工を得意としています。 | X (formerly Twitter)",
+    "url": "https://x.com/ARITA_SSS",
+    "pass": 3
+   },
+   {
+    "quote": "DUFP 同志社学生フォーミュラ on X: \"株式会社有田製作所様より、サス... 株式会社有田製作所様より、サスペンション用スペーサーを協賛価格にてご支援いただきました。 ご支援いただいた部品は今年度車両に搭載させていただきます。 この度はご支援誠にありがとうございます。 #学生フォーミュラ #FSAEJ #自動車技術会 #FormulaSAE",
+    "url": "https://x.com/kikaiken/status/2067835761458823485",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社 有田製作所 (@ARITA_SSS) / Posts / X Jan 27, 2021 · 有限会社 有田製作所 (@ARITA_SSS) - Posts - 多品種小ロット、中ロットの生産工程治具、治具芯、スピンドル治具の製作を主業とし、マシニング、フライス加工、平面、円筒、内面研削、ワイヤーカット等の加工を得意としています。 | X (formerly Twitter)",
+    "url": "https://x.com/ARITA_SSS",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "細物旋盤・複合旋盤加工の株式会社有田製作所 | Kyoto-shi Kyoto有限会社有田製作所有田製作所 - Facebook細物旋盤・複合旋盤加工の株式会社有田製作所 - 弊社は本日2021年5月1...弊社が参画している京都試作ネットが、... - 細物旋盤・複合旋盤加工...有限会社有田製作所 - #マシニングセンタ #キタムラ機械 #お世話にな...弊社は本日17時で本年の業務を終了いたしました。... - 細物旋盤・複... May 10, 2021 · 細物旋盤・複合旋盤加工の株式会社有田製 作所 is at 赤坂サカス akasaka Sacas. 東京の赤坂サカスで開催中のCOOL京都2012 一般来場者の方が多いので、 当社は竹風のお箸と箸置き、キャンドルホルダーをつ くり、出品しております。 Jan 4, 2024 · 有限会社有田製作所, Kitakami-shi.",
+    "url": "https://www.facebook.com/aritaMFG/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社有田製作所 Jan 4, 2024 · 有限会社有田製作所, Kitakami-shi. 64 likes. 多品種単品、少量の生産工程治具、治具芯、スピンドル治具などの加工を",
+    "url": "https://www.facebook.com/people/有限会社有田製作所/100064047306909/",
+    "pass": 3
+   },
+   {
+    "quote": "有田製作所 - Facebook 有田製作所 - Facebook ... 有田製作所",
+    "url": "https://www.facebook.com/有田製作所-216994751668921/",
+    "pass": 3
+   },
+   {
+    "quote": "細物旋盤・複合旋盤加工の株式会社有田製作所 - 弊社は本日2021年5月1... May 10, 2021 · 細物旋盤・複合旋盤加工の株式会社有田製作所 - 弊社は本日2021年5月10日に新社屋に移転いたしました。 新所在地は、京都市南区吉祥院石原京道町19-1となります。 旧社屋から700m南です。 電話、FAX番号に変更ありません。 今後ともよろしくお願いいたします。",
+    "url": "https://www.facebook.com/aritaMFG/photos/弊社は本日2021年5月10日に新社屋に移転いたしました-新所在地は京都市南区吉祥院石原京道町19-1となります旧社屋から700m南です電話fax番号に変更あり/4251722808194395/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://arita-fct.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arita-fct.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arita-fct.com/flow/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arita-fct.com/topics/detail.php?id=25",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arita-fct.com/topics/detail.php?id=24",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arita-fct.com/equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arita-fct.com/feature/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arita-fct.com/feature/feature01.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arita-fct.com/feature/feature02.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arita-fct.com/company/business.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://arita-fct.com/feature/img/img_featurefr_01.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://arita-fct.com/feature/img/img_feature01_02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://arita-fct.com/company/img/p_business_01.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://arita-fct.com/img/img_home_01.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://arita-fct.com/img/img_home_02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://arita-fct.com/img/h2_home_02.svg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://arita-fct.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arita-ss.com/process/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/product/detail/2000353928/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.arita-ss.co.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arita-fct.com/company/business.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arita-ss.com/profile/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arita-fct.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arita-ss.com/contact/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/80229/inquiry/input/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/ARITA_SSS",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kikaiken/status/2067835761458823485",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/aritaMFG/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/people/有限会社有田製作所/100064047306909/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/有田製作所-216994751668921/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/aritaMFG/photos/弊社は本日2021年5月10日に新社屋に移転いたしました-新所在地は京都市南区吉祥院石原京道町19-1となります旧社屋から700m南です電話fax番号に変更あり/4251722808194395/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ARITA_SSS",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "有田製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://arita-fct.com/",
+    "https://arita-ss.com/process/index.html",
+    "https://mono.ipros.com/product/detail/2000353928/",
+    "https://eht.co.jp/small-lot/",
+    "https://kyoto-shisaku.com/members/aritasesakusho/",
+    "http://www.arita-ss.co.jp/company.html",
+    "https://arita-fct.com/company/business.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "有田製作所 会社概要 事業内容",
+   "results": [
+    "http://www.arita-ss.co.jp/company.html",
+    "https://arita-fct.com/company/business.html",
+    "https://www.arita-ss.com/profile/index.html",
+    "https://arita-fct.com/company/",
+    "http://www.arita-ss.co.jp/company1.html",
+    "https://www.atengineer.com/pr/arita-ss/company",
+    "https://www.arita-ss.com/business/index.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "有田製作所 お問い合わせ メール",
+   "results": [
+    "https://arita-fct.com/contact/",
+    "https://www.arita-ss.com/contact/index.html",
+    "https://ja.nc-net.or.jp/company/80229/inquiry/",
+    "https://www.iwata-seisakusyo.co.jp/contact",
+    "https://ashida-mfg.co.jp/contact/",
+    "https://www.arita-k.co.jp/contact/",
+    "https://www.iwata-fa.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 有田製作所",
+   "results": [
+    "https://note.com/recycle_hokkaido/n/n2da125cab5a2",
+    "https://note.com/kazuari",
+    "https://note.com/gyokuyu",
+    "https://note.com/note_yamaguchi/n/n818c64adc086",
+    "https://note.com/calm_fowl8304/n/n82a2612bc387",
+    "https://note.com/rengetsu_shiga/n/ndfb4ceddfd73",
+    "https://note.com/iichi/n/n9423407ccae9"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 有田製作所",
+   "results": [
+    "https://x.com/ARITA_SSS",
+    "https://x.com/kikaiken/status/2067835761458823485",
+    "https://x.com/Aridaria3232",
+    "https://x.com/netatank",
+    "https://x.com/aritayuki",
+    "https://x.com/hashtag/自作チャック",
+    "https://x.com/RyoArita0828"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 有田製作所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 有田製作所",
+   "results": [
+    "https://www.facebook.com/aritaMFG/",
+    "https://www.facebook.com/people/有限会社有田製作所/100064047306909/",
+    "https://www.facebook.com/有田製作所-216994751668921/",
+    "https://www.facebook.com/aritaMFG/photos/弊社は本日2021年5月10日に新社屋に移転いたしました-新所在地は京都市南区吉祥院石原京道町19-1となります旧社屋から700m南です電話fax番号に変更あり/4251722808194395/",
+    "https://www.facebook.com/100064047306909/posts/マシニングセンタ-キタムラ機械-お世話になりました-良いお年をお迎えください/270651235051026/",
+    "https://www.facebook.com/aritaMFG/posts/弊社が参画している京都試作ネットが関西設計製造ソリューション展に出展致しますブース番号は5号館-a4-06です弊社でご招待券をご用意しておりますご来場お待ちして/490008384351547/",
+    "https://www.facebook.com/aritaMFG/posts/弊社は本日17時で本年の業務を終了いたしました-本年もお世話になり誠にありがとうございました-年始は1月6日から営業となっております-来年もどうぞよろしくお願い/691266220906756/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "有田製作所 note 社長",
+   "results": [
+    "http://www.arita-ss.co.jp/company.html",
+    "https://arita-fct.com/company/",
+    "https://compalyze.co.jp/company/2013101000452",
+    "https://www.arita-ss.com/profile/index.html",
+    "http://www.arita-ss.co.jp/concept.html",
+    "https://note.com/kazuari",
+    "https://www.hiroshima.doyu.jp/activity-report/a35343/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "有田製作所 X 投稿",
+   "results": [
+    "https://x.com/ARITA_SSS",
+    "https://arita-fct.com/",
+    "http://www.arita-ss.co.jp/company.html",
+    "https://arita-fct.com/topics/",
+    "https://x.com/netatank",
+    "https://search.yahoo.co.jp/realtime/search/有田/",
+    "https://www.instagram.com/p/DgT_XhFk2xr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式10頁／PDF・画像6件／外部16頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式10頁／PDF・画像6件／外部16頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式10頁／PDF・画像6件／外部16頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式10頁／PDF・画像6件／外部16頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式10頁／PDF・画像6件／外部16頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式10頁／PDF・画像6件／外部16頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式10頁／PDF・画像6件／外部16頁・検索9回）"
+ }
+}

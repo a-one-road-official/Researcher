@@ -1,0 +1,1005 @@
+{
+ "name": "田中精工株式会社",
+ "aliases": [],
+ "context": "ipros_all:受注生産",
+ "researched_at": "2026-12-01T14:56:09.158148+00:00",
+ "official_url": "https://tanakaseiko.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表取締役社長",
+    "value": "田中　智寿",
+    "url": "https://tanakaseiko.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "150名",
+    "url": "https://tanakaseiko.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "・ 精密ダイカスト金型、トリミングプレス金型、治工具の設計・製作 ・ 精密ダイカスト部品、高品位ダイカスト完成部品 ・ 電気電子機器 (OA・FA) の精密部品 ・ 精密機器の部品加工",
+    "url": "https://tanakaseiko.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "事業所",
+    "value": "本社工場（本館、第一工場、第二工場、第三工場、第四工場） 〒611-0041　京都府宇治市槙島町目川129-1 地図はこちら > 宇治田原工場 〒610-0261　京都府綴喜郡宇治田原町岩山釜井谷２１−１５ 地図はこちら >",
+    "url": "https://tanakaseiko.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "オムロングループ各社 パナソニックグループ各社 日本電産グループ各社 フジクラグループ各社 堀場グループ各社 オプテックスグループ各社",
+    "url": "https://tanakaseiko.co.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "ダイカスト鋳造、精密機械加工、外装まで製品の",
+    "url": "https://tanakaseiko.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は、金型設計・製作からダイカスト鋳造、精密機械加工、外装まで、製品の一貫生産を得意としております",
+    "url": "https://tanakaseiko.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作から量産までを一貫生産することができ、さまざまなニーズに適した製品の提案・工夫が可能になります",
+    "url": "https://tanakaseiko.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "エレクトロニクス製品においては、高品質、高精度、",
+    "url": "https://tanakaseiko.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "このように弊社の高品位部品は、より付加価値のある製品づくりのために",
+    "url": "https://tanakaseiko.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "エレクトロニクス製品においては、高品質、高精度、高機能が求められています",
+    "url": "https://tanakaseiko.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "このように弊社の高品位部品は、より付加価値のある製品づくりのために生産技術の革新に取組み、妥協を決して許さない厳しさの中で造り出されたものです",
+    "url": "https://tanakaseiko.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "量産性と高精度を併せ持った工法によるダイカスト製品の製造に半世紀以上前から取り組んできた弊社が保有する、",
+    "url": "https://tanakaseiko.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "量産性と高精度を併せ持った工法によるダイカスト製品",
+    "url": "https://tanakaseiko.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は金型設計から製品まで一貫生産で行っているので、部門間の連携が取りやすく、問題が発生した際には迅速な対応ができるのも強みです",
+    "url": "https://tanakaseiko.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "な精密な製品もありますが、チャレンジすることによって、自分自身",
+    "url": "https://tanakaseiko.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "ダイカスト製品の一貫生産を行なっているため、",
+    "url": "https://tanakaseiko.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の一貫生産をしていることが強みだと思います",
+    "url": "https://tanakaseiko.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "各部署と直接やりとりしてどのように製品を作って行くのか考えていけるので、一貫生産している会社ならではの経験が出来て製造業に携わるうえで勉強になると思います",
+    "url": "https://tanakaseiko.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "また、製品加工をする上で問題がある場合、",
+    "url": "https://tanakaseiko.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "設計の会社や鋳造の会社などあると思いますが、田中精工は全てを自社で行っているため部署間で話し合うことで現場の意見を直ぐに拾い上げ高精度の製品を作ることに長けています",
+    "url": "https://tanakaseiko.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "具体的には、製品を作る過程で起こる問題に対して原因調査・対策検討、問題に対して社外から不具合の連絡があった際も同様に原因調査を行います",
+    "url": "https://tanakaseiko.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の検査・測定や、不具合が発生した際の原因調査・対策など、製品の品質を管理する仕事です",
+    "url": "https://tanakaseiko.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "多仕様の製品をフレキシブルな検査ができる治具を作りたい",
+    "url": "https://www.tanakaseikou.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "「変えていかなければならないもの」とは、お客様のニーズにお応えするために、今まで多様な経験から得た、技術を駆使し固定概念にとらわれず、“構想”、“設計”、“製作”し、お客様により安価な良い製品で、より使い勝手の良い物を提供し続けると言うことです",
+    "url": "https://www.tanakaseikou.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "製造部一同が各々の受け継がれた知識や技術を最大限に活かし、現状で満足することなく、日々一人一人が技術力の向上を念頭に置き、より良い製品の「作り込み」を目指しております",
+    "url": "https://www.tanakaseikou.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "当社の技術部は、お客様と直接コンタクトを取り、お客様のニーズにあった品質の良い製品の提案、設計を担っています",
+    "url": "https://www.tanakaseikou.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "製品・研究開発（建築・土木・プラント・設備）",
+    "url": "https://ja.nc-net.or.jp/company/3030/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "自社製品をつくるというより、お客さんの製品づくりの「一部を任せてもらっている」感覚です",
+    "url": "https://note.com/kotobano_temae/n/n53ab2bc50d30",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "試作から量産までを一貫生産することができ、さまざまなニーズに適した製品の提案・工夫が可能になります",
+    "url": "https://tanakaseiko.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "主にアルミダイカスト部品の受注生産を行ってきました",
+    "url": "https://tanakaseiko.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "そしてこれからも変わらず、精密ダイカスト複合部品、高性能精密金型、精密機械加工、試作品から量産品まで、",
+    "url": "https://tanakaseiko.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は、1946年に創業し、主にアルミダイカスト部品の受注生産を行ってきました",
+    "url": "https://tanakaseiko.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "そしてこれからも変わらず、精密ダイカスト複合部品、高性能精密金型、精密機械加工、試作品から量産品まで、顧客とともに技術の開発と創造に挑戦していきます",
+    "url": "https://tanakaseiko.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は多品種少量生産を強みにしているため、日常的に量産の段取り",
+    "url": "https://tanakaseiko.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "田中精工｜三重県四日市市、検査治具、溶接治具、試作治具、検具",
+    "url": "https://www.tanakaseikou.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "各種機械加工、NCフライス加工などによる単品物の製作、大物の機械加工による部品加工、一般治具設計製作など株式会社田中精工にお任せください",
+    "url": "https://www.tanakaseikou.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内｜田中精工｜三重県四日市市、検査治具、溶接治具、試作治具、検具",
+    "url": "https://www.tanakaseikou.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜田中精工｜三重県四日市市、検査治具、溶接治具、試作治具、検具",
+    "url": "https://tanakaseikou.co.jp/contact",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "モデリング・シミュレーションによる金型設計から、",
+    "url": "https://tanakaseiko.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では、3次元CAD／CAM／CAEシステムを利用したモデリング・シミュレーションによる金型設計を展開",
+    "url": "https://tanakaseiko.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "長年の実績と経験から得たノウハウとともに製造された精密金型を用い、",
+    "url": "https://tanakaseiko.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "営業提案から金型製作、鋳造、量産まで",
+    "url": "https://tanakaseiko.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は、金型設計・製作からダイカスト鋳造、精密機械加工、外装まで、製品の一貫生産を得意としております",
+    "url": "https://tanakaseiko.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ミクロンの単位が追求される金型技術、田中精工は新しい設備と高い技術、",
+    "url": "https://tanakaseiko.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "精密ダイカスト金型の設計・製作、ダイカスト鋳造、機械",
+    "url": "https://tanakaseiko.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "ユーザー本位の体制で高性能な精密金型を製作",
+    "url": "https://tanakaseiko.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "ミクロンの単位が追求される金型技術に新しい設備と高い技術、",
+    "url": "https://tanakaseiko.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では、金型技術の開発に力を注ぎ、",
+    "url": "https://tanakaseiko.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "そしてこれからも変わらず、精密ダイカスト複合部品、高性能精密金型、精密機械加工、試作品から量産品まで、",
+    "url": "https://tanakaseiko.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "創業以来、”品質第一” を基本方針に、ユーザー本位の体制で高性能な精密金型を製作",
+    "url": "https://tanakaseiko.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "ミクロンの単位が追求される金型技術に新しい設備と高い技術、蓄積された技能を駆使して、時代の二ーズにお応えしています",
+    "url": "https://tanakaseiko.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では、金型技術の開発に力を注ぎ、MCやNCを活用した生産体制の確立に全力を注いでまいりました",
+    "url": "https://tanakaseiko.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "そしてこれからも変わらず、精密ダイカスト複合部品、高性能精密金型、精密機械加工、試作品から量産品まで、顧客とともに技術の開発と創造に挑戦していきます",
+    "url": "https://tanakaseiko.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "・ 精密ダイカスト金型、トリミングプレス金型、治工具の設計・製作",
+    "url": "https://tanakaseiko.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では高精度ダイカストの金型から量産までの一貫生産を行っています",
+    "url": "https://tanakaseiko.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "精密ダイカストの金型の設計からライン量産まで",
+    "url": "https://tanakaseiko.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "精密ダイカスト金型の設計・製作、ダイカスト鋳造、",
+    "url": "https://tanakaseiko.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "ミクロンの単位が追求される金型技術、",
+    "url": "https://tanakaseiko.co.jp/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "ダイカストマシン自動取出し多関節ロボット 3台",
+    "url": "https://tanakaseiko.co.jp/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車・半導体製造装置・ロボットなどに使われる部品を製造しています",
+    "url": "https://tanakaseiko.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は金型設計から製品まで一貫生産で行っているので、部門間の連携が取りやすく、問題が発生した際には迅速な対応ができるのも強みです",
+    "url": "https://tanakaseiko.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "技術部で治具の設計や図面の作成を担当しています",
+    "url": "https://tanakaseiko.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "原因をデータ集計して治具の修正案を考えたりしています",
+    "url": "https://tanakaseiko.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "私自身、設計や金型の知識がほぼゼロの状態から、ひとつひとつ先輩方から指導いただいて設計しています",
+    "url": "https://tanakaseiko.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "礎を学んでから田中精工に入社しましたが、金型や治具の設計につい",
+    "url": "https://tanakaseiko.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "1） 金型設計・製作技術者",
+    "url": "https://tanakaseiko.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "1）金型設計・製作技術者",
+    "url": "https://tanakaseiko.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "CAD/CAMを使用したダイカスト金型の設計や、工作機械（マシニングセンタなど）を使用した金型の製作を行います",
+    "url": "https://tanakaseiko.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "田中精工｜三重県四日市市、検査治具、溶接治具、試作治具、検具",
+    "url": "https://www.tanakaseikou.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "治具のことなら三重県四日市市田中精工へお任せください",
+    "url": "https://www.tanakaseikou.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "検査治具、溶接治具、各種専用機の設計・製作",
+    "url": "https://www.tanakaseikou.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、昭和39年（1964年）に創業以来、検査治具・溶接治具・専用機などの設計・製造や各種精密小物部品などを製造して参りました",
+    "url": "https://www.tanakaseikou.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "是非、治具の製造・専用機でお困りの際は、お気軽にご相談ください",
+    "url": "https://www.tanakaseikou.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "各種検査治具（試験用治具）の設計・製作をいたします",
+    "url": "https://www.tanakaseikou.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "多仕様の製品をフレキシブルな検査ができる治具を作りたい",
+    "url": "https://www.tanakaseikou.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "各種機械加工、NCフライス加工などによる単品物の製作、大物の機械加工による部品加工、一般治具設計製作など株式会社田中精工にお任せください",
+    "url": "https://www.tanakaseikou.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内｜田中精工｜三重県四日市市、検査治具、溶接治具、試作治具、検具",
+    "url": "https://www.tanakaseikou.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "治具のことなら三重県四日市市田中精工へお任せください",
+    "url": "https://www.tanakaseikou.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "検査治具、溶接治具、各種専用機の設計・製作",
+    "url": "https://www.tanakaseikou.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "検具、治具メーカーとして、常に新しい発想をもってお客様のご要望に対応する",
+    "url": "https://www.tanakaseikou.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "検査治具、溶接治具、各種専用機の設計製作",
+    "url": "https://www.tanakaseikou.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "田中義雄が金型製作を四日市市日永3丁目2-43にて始める",
+    "url": "https://www.tanakaseikou.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜田中精工｜三重県四日市市、検査治具、溶接治具、試作治具、検具",
+    "url": "https://tanakaseikou.co.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "治具のことなら三重県四日市市田中精工へお任せください",
+    "url": "https://tanakaseikou.co.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "検査治具、溶接治具、各種専用機の設計・製作",
+    "url": "https://tanakaseikou.co.jp/contact",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "弊社は3次元CAD／CAM／CAEを利用した",
+    "url": "https://tanakaseiko.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "3次元CAD/CAM/CAEシステムによる",
+    "url": "https://tanakaseiko.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では、3次元CAD／CAM／CAEシステムを利用したモデリング・シミュレーションによる金型設計を展開",
+    "url": "https://tanakaseiko.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "3次元CAD／CAM／CAE",
+    "url": "https://tanakaseiko.co.jp/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "3次元 CAD／CAM／CAE 生産技術",
+    "url": "https://tanakaseiko.co.jp/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "2次元CAD／CAM、3次元CAD／CAM 8台",
+    "url": "https://tanakaseiko.co.jp/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンター 1台",
+    "url": "https://tanakaseiko.co.jp/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "CAD/CAMを使用したダイカスト金型の設計や、工作機械（マシニングセンタなど）を使用した金型の製作を行います",
+    "url": "https://tanakaseiko.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "40数年の受け継がれた経験を生かしつつ、現在のお客様のニーズに対応出来る様、高い精度での加工を、手掛け、その技術力を生かし現在では、「2次元、3次元CAD/CAM」「マシニングセンター」「フライス機」「旋盤」「円筒研磨機」「ワイヤー放電加工機」などを導入し、より幅広いご要望にお答え出来る体制が整っております",
+    "url": "https://www.tanakaseikou.co.jp/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "製品事例のご紹介 – 田中精工株式会社 — 製品事例のご紹介 製品の事例 精密ダイカスト金型の設計・製作、ダイカスト鋳造、機械 加工、外装（化成皮膜処理・塗装、メッキ）までの 一貫生産によりつくりだされる高品位ダイカスト完成部品 多品種小ロット センサー 車載部品 照明",
+    "url": "https://tanakaseiko.co.jp/product/",
+    "pass": 3
+   },
+   {
+    "quote": "田中精工｜三重県四日市市、検査治具、溶接治具、試作治具、検具 — 治具のことなら三重県四日市市田中精工へお任せください。 検査治具（検具）、溶接治具、試作治具、ゲージなど各種専用機の設計製作のことならお気軽にご相談ください。 40年の技術がお客様の信頼です。",
+    "url": "https://www.tanakaseikou.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "田中精工株式会社 — トータルで対応します。 弊社は、金型設計・製作からダイカスト鋳造、精密機械加工、外装まで、製品の一貫生産を得意としております。 試作から量産までを一貫生産することができ、さまざまなニーズに適した製品の提案・工夫が可能になります。",
+    "url": "https://tanakaseiko.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ダイカスト 製造サービス 田中精工 | イプロスものづくり — 弊社は3次元CAD／CAM／CAEを利用したモデリング・シミュレーションによる金型設計から、ダイカスト鋳造、精密機械加工、外装まで製品の一貫生産を得意としています。 創業以来、\"品質第一\" を基本方針に、ユーザー本位の体制で高性能な 精密金型を製作。",
+    "url": "https://mono.ipros.com/product/detail/2001236935/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 田中精工株式会社田中精工株式会社会社案内｜田中精工｜三重県四日市市、検査治具、溶接治具、試作治具...会社概要 | 田中精密工業について | 田中精密工業株式会社田中精密工業株式会社田中精工株式会社 - 会社概要ホーム - 田中精機株式会社 — 会社概要 弊社は、1946年に創業し、 主にアルミダイカスト部品の受注生産を行ってきました。 創業以来、”品質第一” を基本方針に、 ユーザー本位の体制で高性能な精密金型を製作。 ミクロンの単位が追求される金型技術に新しい設備と高い技術、 田中精工は高品位ダイカスト部品の完全内製一貫生産メーカーです弊社は3次元CAD／CAM／CAEを利用したモデリング・シミュレーションによる金型設計から、ダイカスト鋳造、精密機械加工、外装まで製品の一貫生産を得意としています。 弊社は、あくまでも「ものづくり」という事にこだわり、職人集団の会社を目指し",
+    "url": "https://tanakaseiko.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "田中精工株式会社 — 田中精工は高品位ダイカスト部品の完全内製一貫生産メーカーです弊社は3次元CAD／CAM／CAEを利用したモデリング・シミュレーションによる金型設計から、ダイカスト鋳造、精密機械加工、外装まで製品の一貫生産を得意としています。",
+    "url": "https://tanakaseiko.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内｜田中精工｜三重県四日市市、検査治具、溶接治具、試作治具...会社概要 | 田中精密工業について | 田中精密工業株式会社田中精密工業株式会社田中精工株式会社 - 会社概要ホーム - 田中精機株式会社 — 弊社は、あくまでも「ものづくり」という事にこだわり、職人集団の会社を目指し、日々努力しております。 職人技で成し得る感性と急速に進化するIT技術を活用し、良いものをより確実にお客様にお届けしております。 2026年 (令和8年) 4月1日 中間持株会社「ティースタート株式会社」を設立し、株式会社ホンダ自販タナカおよびティーアーク株式会社を同社傘下に再編（ティーアーク株式会社は同日付で全株式を取得し完全子会社化） 田中精密工業はこれまで蓄積してきたテクノロジーを駆使し、“無限の創造”を描き進化します。 高性能・高品質な当社製品や確かなサービスを通じて、モビリティの持つ限りない可能性",
+    "url": "https://www.tanakaseikou.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "田中精工株式会社 - 会社概要 — 田中精工株式会社の製品・技術・サービス ☆ 得意とする製品 ☆ ①精密ダイカスト製品 ②高耐熱エンプラ部品 ③エンプラ、ダイカスト複合部品 ④高性能精密金型 ⑤精密機械加工、試作から量産品まで",
+    "url": "https://www.atengineer.com/pr/tanakaseiko/company",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ – 田中精工株式会社 — ご相談・お問い合わせ 下記フォームに必要事項をご記入の上、 「この内容で確認する」をクリックしてください。 なお、お急ぎのご相談については、お電話にてお問い合わせください。 お電話でのお問い合わせはこちら 0774-25-1166",
+    "url": "https://tanakaseiko.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜田中精工｜三重県四日市市、検査治具、溶接治具、試作... — Home お問い合わせ お問い合わせ お問い合わせはフォームメールまたはお電話（059-330-6090）、FAX（059-330-6091）にて承っております。 内容によっては回答をさしあげるのにお時間をいただくこともございますのでご了承ください。",
+    "url": "https://tanakaseikou.co.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 田中精工 株式会社 京都府 宇治市 — 田中精工 株式会社へのお問い合わせ 会員の方はこちら ログイン後、お問い合わせ頂けます。 電話でお問合せ メールでのお問い合わせ お問い合わせ内容 区分 (必須) 資料請求 お見積り依頼 お問い合わせ その他 件名 (必須) 本文 (必須) 添付ファイル",
+    "url": "https://ja.nc-net.or.jp/company/3030/inquiry/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ｜田中精工｜三重県四日市市、検査治具、溶接治具、試作治具、検具",
+    "url": "https://tanakaseikou.co.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせはフォームメールまたはお電話（059-330-6090）、FAX（059-330-6091）にて承っております",
+    "url": "https://tanakaseikou.co.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "下記のフォームメールに必要事項をご入力の上、確認するボタンをクリックしてください",
+    "url": "https://tanakaseikou.co.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "下記のフォームメールに必要事項をご入力の上、【送信】ボタンをクリックしてください",
+    "url": "https://tanakaseikou.co.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 田中精工 株式会社 京都府 宇治市",
+    "url": "https://ja.nc-net.or.jp/company/3030/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社からの連絡に必要な電子メールアドレスを用意してそのアドレスを当社に対して登録すること",
+    "url": "https://ja.nc-net.or.jp/company/3030/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、会員に対し、会員が登録情報として提供した電子メールアドレス宛に電子メールにより随時必要な事項の通知または連絡を行うものとします",
+    "url": "https://ja.nc-net.or.jp/company/3030/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "かかる連絡は、通常電子メールが到達する期間が経過した時に会員に到達したものとします",
+    "url": "https://ja.nc-net.or.jp/company/3030/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "サンプル記事｜ことばの手前｜カナ｜note 【サンプル記事①】「できる言うて、できへん方があかん」——父から受け継いだ、田中精工の“普通” ことばの手前 ...",
+    "url": "https://note.com/kotobano_temae/m/m7b2aea9ea922",
+    "pass": 3
+   },
+   {
+    "quote": "サンプル記事 - 2026-08｜ことばの手前｜カナ｜note 【サンプル記事①】「できる言うて、できへん方があかん」——父から受け継いだ、田中精工の“普通” ことばの手前 ...",
+    "url": "https://note.com/kotobano_temae/m/m7b2aea9ea922/archive/2026-08",
+    "pass": 3
+   },
+   {
+    "quote": "（サンプル記事）「できる言うて、できへん方があかん」——父から受け... 田中精工は、機械部品を加工する会社です。 鉄やステンレスを削り、図面どおりの形に仕上げる。 自社製品をつくるというより、お客さんの製品づくりの「一部を任せてもらっている」感覚です。 今は8人で仕事をしています。",
+    "url": "https://note.com/kotobano_temae/n/n53ab2bc50d30",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【サンプル記事①】「できる言うて、できへん方があかん」——父から受け継いだ、田中精工の“普通”",
+    "url": "https://note.com/kotobano_temae/m/m7b2aea9ea922",
+    "pass": 3
+   },
+   {
+    "quote": "【サンプル記事②】「店を変えただけでは、自分のやり方は変わらない」――僕がたどり着いた、nicoのお客様との距離",
+    "url": "https://note.com/kotobano_temae/m/m7b2aea9ea922",
+    "pass": 3
+   },
+   {
+    "quote": "【サンプル記事③】散らかっても、また戻せればいい ——「ちゃんとできる人」を目指した私が見つけた片づけ",
+    "url": "https://note.com/kotobano_temae/m/m7b2aea9ea922",
+    "pass": 3
+   },
+   {
+    "quote": "サンプル記事｜ことばの手前｜カナ｜note",
+    "url": "https://note.com/kotobano_temae/m/m7b2aea9ea922",
+    "pass": 3
+   },
+   {
+    "quote": "サンプル記事の2026年8月の記事｜ことばの手前｜カナ｜note",
+    "url": "https://note.com/kotobano_temae/m/m7b2aea9ea922/archive/2026-08",
+    "pass": 3
+   },
+   {
+    "quote": "【サンプル記事①】「できる言うて、できへん方があかん」——父から受け継いだ、田中精工の“普通”",
+    "url": "https://note.com/kotobano_temae/m/m7b2aea9ea922/archive/2026-08",
+    "pass": 3
+   },
+   {
+    "quote": "【サンプル記事②】「店を変えただけでは、自分のやり方は変わらない」――僕がたどり着いた、nicoのお客様との距離",
+    "url": "https://note.com/kotobano_temae/m/m7b2aea9ea922/archive/2026-08",
+    "pass": 3
+   },
+   {
+    "quote": "【サンプル記事③】散らかっても、また戻せればいい ——「ちゃんとできる人」を目指した私が見つけた片づけ",
+    "url": "https://note.com/kotobano_temae/m/m7b2aea9ea922/archive/2026-08",
+    "pass": 3
+   },
+   {
+    "quote": "【サンプル記事①】「できる言うて、できへん方があかん」——父から受け継いだ、田中精工の“普通”｜ことばの手前｜カナ",
+    "url": "https://note.com/kotobano_temae/n/n53ab2bc50d30",
+    "pass": 3
+   },
+   {
+    "quote": "【サンプル記事①】「できる言うて、できへん方があかん」——父から受け継いだ、田中精工の“普通”",
+    "url": "https://note.com/kotobano_temae/n/n53ab2bc50d30",
+    "pass": 3
+   },
+   {
+    "quote": "小さな町工場の二代目経営者へのインタビュー記事です。",
+    "url": "https://note.com/kotobano_temae/n/n53ab2bc50d30",
+    "pass": 3
+   },
+   {
+    "quote": "事前アンケートでは、ご本人から「会社として特別なことはしていない」というお話がありました。",
+    "url": "https://note.com/kotobano_temae/n/n53ab2bc50d30",
+    "pass": 3
+   },
+   {
+    "quote": "そこで60分のインタビューでは、日々の仕事で大切にしていることや、お客様とのやり取り、父親から受け継いだ仕事への考え方を中心に伺いました。",
+    "url": "https://note.com/kotobano_temae/n/n53ab2bc50d30",
+    "pass": 3
+   },
+   {
+    "quote": "「できる言うて、できへん方があかん」という言葉を軸に、一本の記事として構成しています。",
+    "url": "https://note.com/kotobano_temae/n/n53ab2bc50d30",
+    "pass": 3
+   },
+   {
+    "quote": "※人物・会社はサンプル用の架空設定です。実際のサービスと同じ「事前アンケート→質問設計→60分インタビュー→構成・執筆」の流れで制作しています。",
+    "url": "https://note.com/kotobano_temae/n/n53ab2bc50d30",
+    "pass": 3
+   },
+   {
+    "quote": "「できる言うて、できへん方があかん」——父から受け継いだ、田中精工の“普通”",
+    "url": "https://note.com/kotobano_temae/n/n53ab2bc50d30",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "TAKAYUKI KOBAYASHI - 株式会社 田中精工 - 専務取締役 | LinkedIn 株式会社 田中精工 - 専務取締役 · 職歴: 株式会社 田中精工 · 場所: 三重 · LinkedInのつながり1人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInでTAKAYUKI KOBAYASHIさんのプロフィールを閲覧しましょう。",
+    "url": "https://jp.linkedin.com/in/takayuki-kobayashi-b32948b5",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "田中精工 - Facebook 田中精工 - Facebook ... 田中精工",
+    "url": "https://www.facebook.com/田中精工-1799352240349227/",
+    "pass": 3
+   },
+   {
+    "quote": "田中精工株式会社 - Facebook 田中精工株式会社",
+    "url": "https://www.facebook.com/田中精工株式会社-103884722794762/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://tanakaseiko.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tanakaseiko.co.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tanakaseiko.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tanakaseiko.co.jp/service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tanakaseiko.co.jp/facility/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tanakaseiko.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://tanakaseiko.co.jp/wp-content/uploads/2024/01/products-1920x951.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://tanakaseiko.co.jp/wp-content/uploads/2024/01/products01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://tanakaseiko.co.jp/wp-content/uploads/2024/01/products02-1024x569.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://tanakaseiko.co.jp/wp-content/uploads/2024/01/products03-1024x568.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://tanakaseiko.co.jp/wp-content/uploads/2024/01/products05-1024x569.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://tanakaseiko.co.jp/wp-content/uploads/2024/01/products06-1024x568.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://tanakaseiko.co.jp/wp-content/uploads/2024/02/OUTLINE_b.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://tanakaseiko.co.jp/wp-content/uploads/2023/12/example-products.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.tanakaseikou.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tanakaseikou.co.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tanakaseikou.co.jp/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/3030/inquiry/input/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kotobano_temae/m/m7b2aea9ea922",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kotobano_temae/m/m7b2aea9ea922/archive/2026-08",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kotobano_temae/n/n53ab2bc50d30",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/in/takayuki-kobayashi-b32948b5",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/田中精工-1799352240349227/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/田中精工株式会社-103884722794762/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "田中精工 取扱製品 試作 小ロット",
+   "results": [
+    "https://tanakaseiko.co.jp/product/",
+    "https://www.tanakaseikou.co.jp/",
+    "https://tanakaseiko.co.jp/",
+    "https://www.zen.co.jp/",
+    "https://mono.ipros.com/product/detail/2001236935/",
+    "https://tanaka-seiki.co.jp/",
+    "https://www.tanasei.co.jp/products/solution/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "田中精工 会社概要 事業内容",
+   "results": [
+    "https://tanakaseiko.co.jp/company/",
+    "https://tanakaseiko.co.jp/",
+    "https://www.tanakaseikou.co.jp/company",
+    "https://www.atengineer.com/pr/tanakaseiko/company",
+    "https://www.tanasei.co.jp/about/introduction/",
+    "https://www.tanasei.co.jp/",
+    "https://tanaka-seiki.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "田中精工 お問い合わせ メール",
+   "results": [
+    "https://tanakaseiko.co.jp/contact/",
+    "https://tanakaseikou.co.jp/contact",
+    "https://ja.nc-net.or.jp/company/3030/inquiry/",
+    "https://tanaka-seiki.co.jp/contact",
+    "https://www.tanakaseiki.co.jp/?page_id=90",
+    "https://ja.nc-net.or.jp/company/3030/inquiry/input/",
+    "https://tanakakougyou.jp/inquiry/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 田中精工",
+   "results": [
+    "https://note.com/kotobano_temae/m/m7b2aea9ea922",
+    "https://note.com/kotobano_temae/m/m7b2aea9ea922/archive/2026-08",
+    "https://note.com/keiichisennsei",
+    "https://note.com/kotobano_temae/n/n53ab2bc50d30",
+    "https://note.com/paul1211/n/nffe9c9af75b7",
+    "https://note.com/kawadai41/n/nef4b9f23226c",
+    "https://note.com/nasuchin331/n/n3fcd0c2aed6e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 田中精工",
+   "results": [
+    "https://x.com/tlo_zf/status/2112160896428773606",
+    "https://x.com/tanakatetsuya2",
+    "https://x.com/tanakatetsuya2/status/2116873387373207965",
+    "https://x.com/nagatoseikou",
+    "https://x.com/gsc_hiro/status/1914530747043762266",
+    "https://x.com/osk_official/status/2114864816888406093",
+    "https://x.com/mems6934"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 田中精工",
+   "results": [
+    "https://jp.linkedin.com/in/takayuki-kobayashi-b32948b5",
+    "https://jp.linkedin.com/in/肇-田中-2552a6341",
+    "https://www.linkedin.com/pub/dir/隆一/田中",
+    "https://ro.linkedin.com/in/ana-cristina-varga-0376257b",
+    "https://za.linkedin.com/company/mibfa",
+    "https://ch.linkedin.com/in/melissa-mulholland",
+    "https://www.linkedin.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 田中精工",
+   "results": [
+    "https://www.facebook.com/田中精工-1799352240349227/",
+    "https://www.facebook.com/田中精工株式会社-103884722794762/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/profile.php/?id=100069184970150",
+    "https://www.facebook.com/matsutaro.tanaka/",
+    "https://www.facebook.com/BraveBearies/posts/-退団選手よりファンの皆様へ-田中瑠莉背番号-9-ポジション-外野手リーグ在籍7年-sgホールディングス-20162020-日本精工-20212022この度引退/5966021776793658/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "田中精工 note 社長",
+   "results": [
+    "https://the-shashi.com/tse/7927/ceo/",
+    "https://kigyo-scope.jp/company/7927/ceo/",
+    "https://shachojp.com/p/muto-seiko",
+    "https://the-shashi.com/tse/7927/executives/",
+    "https://www.muto.co.jp/company/message",
+    "https://jp.linkedin.com/in/肇-田中-2552a6341",
+    "https://irbank.net/E01032/officer?m=田中肇"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "田中精工 X 投稿",
+   "results": [
+    "https://tanakaseiko.co.jp/",
+    "https://www.tanakaseikou.co.jp/",
+    "https://tanakaseiko.co.jp/company/",
+    "https://www.tanakaseikou.net/",
+    "https://x.com/sugurutanaka16/status/2127709981265002712",
+    "https://x.com/san_kodai/status/2126857761665474686",
+    "https://search.yahoo.co.jp/realtime/search/日本精工/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式6頁／PDF・画像8件／外部10頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像8件／外部10頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式6頁／PDF・画像8件／外部10頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式6頁／PDF・画像8件／外部10頁・検索9回）"
+ }
+}

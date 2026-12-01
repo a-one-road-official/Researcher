@@ -1,0 +1,461 @@
+{
+ "name": "川本研磨株式会社",
+ "aliases": [],
+ "context": "ipros_all:単品",
+ "researched_at": "2026-12-01T15:08:28.755598+00:00",
+ "official_url": "http://www.kawamotokenma.com",
+ "identified_by": "given",
+ "profile": {
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "15名",
+    "url": "https://www.kawamotokenma.com/company/",
+    "pass": 1
+   },
+   {
+    "label": "従業員",
+    "value": "15名",
+    "url": "https://kawamotokenma.com/company/",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社・工場",
+    "value": "〒571-0017 大阪府門真市四宮3-9-29",
+    "url": "https://www.kawamotokenma.com/company/",
+    "pass": 1
+   },
+   {
+    "label": "本社・工場",
+    "value": "〒571-0017 大阪府門真市四宮3-9-29",
+    "url": "https://kawamotokenma.com/company/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "高精度な平面加工技術で日本製品の高品質を支える",
+    "url": "https://www.kawamotokenma.com/",
+    "pass": 1
+   },
+   {
+    "quote": "厚さ0.07mmから200mmくらいまでの板状の製品が対象です",
+    "url": "https://www.kawamotokenma.com/",
+    "pass": 1
+   },
+   {
+    "quote": "より加工の幅を広げ、対応できる材料をより増やすことで、より多様なお客様の製品の高機能化を支えます",
+    "url": "https://www.kawamotokenma.com/",
+    "pass": 1
+   },
+   {
+    "quote": "研磨加工会社の中でも珍しく、板状の薄物製品の鏡面研磨加工を専門に行っており、ラッピング加工とポリシング加工の2種類の特殊加工をニーズに応じて使い分けています",
+    "url": "https://www.kawamotokenma.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "砥石で削る研削研磨に比べて製品へのダメージが少なく、より滑らかで精密な平面を作り出すことができ、日本の製造業の高品質の一役を担っています",
+    "url": "https://www.kawamotokenma.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "厚さ0.07mm～200mmくらいまでの板状の製品が対象で、金属やセラミックス、光学用ガラスなど、さまざまな素材に対応可能です",
+    "url": "https://www.kawamotokenma.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の性能向上につれて加工精度の高度化が求められるようになり、ラッピング加工の後工程として、より表面の仕上がりのきめが細かいポリシング加工（超精密平面鏡面加工）にも展開しています",
+    "url": "https://www.kawamotokenma.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "電気製品の小型化と高機能化に伴い、内蔵する電子部品もどんどん小型で精密なものになっています",
+    "url": "https://www.kawamotokenma.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "製品を載せる治具の表面にゆがみがあれば、表面は滑らかに仕上がっても全体に曲がりが発生して平坦度が下がり、平面加工と言えなくなってしまうため、治具の表面にも高精度の加工が必要になり、そこに当社の技術を活かしています",
+    "url": "https://www.kawamotokenma.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "「当社の加工精度がなければ製品の機能が発揮できない」という意識で加工に臨んでいます",
+    "url": "https://www.kawamotokenma.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "スマートフォンなどの最先端機器に使用される電子部品の高精度研磨を手掛けるなど、時代のニーズに応じて製品の研磨を請け負っております",
+    "url": "https://www.kawamotokenma.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "研磨加工会社の中でも珍しく、板状の薄物製品の鏡面研磨加工を専門に行っており、ラッピング加工とポリシング加工の2種類の特殊加工をニーズに応じて使い分けています",
+    "url": "https://kawamotokenma.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "砥石で削る研削研磨に比べて製品へのダメージが少なく、より滑らかで精密な平面を作り出すことができ、日本の製造業の高品質の一役を担っています",
+    "url": "https://kawamotokenma.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "高精度な仕上げを必要とする製品の加工や、特殊な表面処理を提供しています",
+    "url": "https://salesnow.jp/db/companies/jcbvgbtr88x3xagt",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "電子部品の基板や金属部品、機械部品などの研磨加工を手掛け、金属やセラミックス、光学用ガラスなど様々な素材を高精度に研磨加工いたします",
+    "url": "https://www.kawamotokenma.com/",
+    "pass": 1
+   },
+   {
+    "quote": "厚さ0.07mm～200mmくらいまでの板状の製品が対象で、金属やセラミックス、光学用ガラスなど、さまざまな素材に対応可能です",
+    "url": "https://www.kawamotokenma.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "100種類以上のセラミックスや半導体結晶素材など、材質が変わっても常に高精度の加工を実現しています",
+    "url": "https://www.kawamotokenma.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、テフロンなど樹脂系の加工にも取り組んでいます",
+    "url": "https://www.kawamotokenma.com/business/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "100種類以上のセラミックスや半導体結晶素材など、材質が変わっても常に高精度の加工を実現しています",
+    "url": "https://www.kawamotokenma.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "精密な平面加工を実現するために、加工時に使用する治具も自社で開発しています",
+    "url": "https://www.kawamotokenma.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "製品を載せる治具の表面にゆがみがあれば、表面は滑らかに仕上がっても全体に曲がりが発生して平坦度が下がり、平面加工と言えなくなってしまうため、治具の表面にも高精度の加工が必要になり、そこに当社の技術を活かしています",
+    "url": "https://www.kawamotokenma.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "川本研磨株式会社には治具製作事業、電子部品製造加工事業、工作機械部品製造事業、表面処理業、測定器販売事業などの事業タグが紐づいています",
+    "url": "https://salesnow.jp/db/companies/jcbvgbtr88x3xagt",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "川本研磨株式会社 — 電子部品の基板や金属部品、機械部品などの研磨加工を手掛け、金属やセラミックス、光学用ガラスなど様々な素材を高精度に研磨加工いたします。 厚さ0.07mmから200mmくらいまでの板状の製品が対象です。 特殊な表面処理をお探しの方はぜひご相談ください。",
+    "url": "https://kawamotokenma.com/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 | 川本研磨株式会社 - kawamotokenma.com川本研磨株式会社の大阪府・製造の会社概要【2026年時点】| SalesNow ...川本研磨株式会社の会社概要とプレスリリース川本研磨株式会社（大阪府）の会社概要・役員 | Compalyze川本研磨株式会社 | 加工会社ナビ川本研磨 | 企業情報 | イプロスものづくり — 砥石で削る研削研磨に比べて製品へのダメージが少なく、より滑らかで精密な平面を作り出すことができ、日本の製造業の高品質の一役を担っています。 高精度・高品質の加工を行っているため、技術と品質の確保が最優先です。 Oct 11, 2026 · 川本研磨株式会社 を含む企業リスト 18,664 社がヒット 大阪府で正社員規模（推定）10人以上〜20人未満の企業リスト 有料版で全て見る 27,837 社がヒット 金属加工請負の企業リスト 法人概要 川本研",
+    "url": "https://kawamotokenma.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "川本研磨株式会社の大阪府・製造の会社概要【2026年時点】| SalesNow ... — Oct 11, 2026 · 川本研磨株式会社 を含む企業リスト 18,664 社がヒット 大阪府で正社員規模（推定）10人以上〜20人未満の企業リスト 有料版で全て見る 27,837 社がヒット 金属加工請負の企業リスト",
+    "url": "https://salesnow.jp/db/companies/jcbvgbtr88x3xagt",
+    "pass": 3
+   },
+   {
+    "quote": "川本研磨株式会社の会社概要とプレスリリース — 法人概要 川本研磨株式会社（カワモトケンマ）は、2015年設立の大阪府門真市四宮3丁目9番29号に所在する法人です（法人番号: 1120001157272）。 最終登記更新は2018/04/24で、新規を実施しました。 掲載中の法令違反/処分/ブラック情報はありません。",
+    "url": "https://companydata.tsujigawa.com/company2/1120001157272/",
+    "pass": 3
+   },
+   {
+    "quote": "川本研磨株式会社 | 加工会社ナビ — 川本研磨株式会社の 概要 板状の薄物製品に特化した鏡面研磨加工を手がけています。 ラッピング加工とポリシング加工の2種類の特殊加工を駆使し、高精度で滑らかな平面を実現します。",
+    "url": "https://eigyo-mfg.com/service/navi/company/pGgS6PaTTvev",
+    "pass": 3
+   },
+   {
+    "quote": "川本研磨 | 企業情報 | イプロスものづくり — 川本研磨の会社概要 精密平面研磨のスペシャリスト。 半導体ウエハ・各種金属研磨 お任せください。 当社は創業以来、40年以上に渡り 平面研磨技術 を培って参りました。",
+    "url": "https://mono.ipros.com/company/detail/2054780/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 川本研磨株式会社 — メールフォーム 下記のお問い合わせフォームに必要事項を入力していただき、送信してください。 ※ 印の項目は、入力必須項目です。 [contact-form-7 id=”91″ title=”コンタクトフォーム 1″]",
+    "url": "https://kawamotokenma.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "川本サービス - %{ROOT BLOG NAME}川本研磨株式会社お問合せ - kawamoto-kk-jp.prm-ssl.jpお問い合わせ – 川本工業 株式会社お問合せ - kawamoto-e.co.jp — お問い合わせ お問い合わせは全て無料です。 必要事項をご記入の上、お気軽にお問い合わせ下さい。 各種サービスのご相談や御見積のご依頼、資料のご請求は以下のお問い合わせフォームよりお願い致します。 電子部品の基板や金属部品、機械部品などの研磨加工を手掛け、金属やセラミックス、光学用ガラスなど様々な素材を高精度に研磨加工いたします。 厚さ0.07mmから200mmくらいまでの板状の製品が対象です。 特殊な表面処理をお探しの方はぜひご相談ください。 お問合せ 当社への問合せは、こちらからお願いいたします。 半角カタカナはご使用にならないでください。 ※は必須項目 ... CONT",
+    "url": "https://www.kawamoto.co.jp/ks/contact/index.php",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "https://www.kawamotokenma.com/",
+    "url": "https://salesnow.jp/db/companies/jcbvgbtr88x3xagt",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "決済画面でご入力いただいたメールアドレス宛にPDFダウンロード案内をお送りいたします",
+    "url": "https://companydata.tsujigawa.com/company2/1120001157272/",
+    "pass": 3
+   },
+   {
+    "quote": "メールアドレスにお間違いがある場合、PDFをお届けできない可能性がございます",
+    "url": "https://companydata.tsujigawa.com/company2/1120001157272/",
+    "pass": 3
+   },
+   {
+    "quote": "誠に恐れ入りますが、決済リンク先でのメールアドレスのご入力に十分ご注意くださいますようお願い申し上げます",
+    "url": "https://companydata.tsujigawa.com/company2/1120001157272/",
+    "pass": 3
+   },
+   {
+    "quote": "下記のお問い合わせフォームに必要事項を入力していただき、送信してください",
+    "url": "https://kawamotokenma.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "[contact-form-7 id=”91″ title=”コンタクトフォーム 1″]",
+    "url": "https://kawamotokenma.com/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "門真市中小企業サポートセンター - 門真市四宮にある川本研磨（株）さ... 門真市四宮にある川本研磨（株）さんです😁 電子部品の基盤や金属・機会部品の高精度研磨加工を得意とされています 加工素材も幅広くなかなか他社さんが手掛けない様な素材も研磨されています😆...",
+    "url": "https://www.facebook.com/kadomacity2021/posts/門真市四宮にある川本研磨株さんです電子部品の基盤や金属機会部品の高精度研磨加工を得意とされています加工素材も幅広くなかなか他社さんが手掛けない様な素材も研磨され/538447925043808/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.kawamotokenma.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kawamotokenma.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kawamotokenma.com/business/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.kawamotokenma.com/wp2/wp-content/themes/kawamotokenma/images/navi03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://matsumoto-kenma.co.jp/column/small-lot-polishing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://matsumoto-kenma.co.jp/column/buff-polishing-small-lot-prototype/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lefixea.jp/mfg/articles/polishing-service-request9",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kawamotokenma.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://salesnow.jp/db/companies/jcbvgbtr88x3xagt",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://companydata.tsujigawa.com/company2/1120001157272/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kawamotokenma.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kawamoto.co.jp/ks/contact/index.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kawamoto-ind.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/kadomacity2021/posts/門真市四宮にある川本研磨株さんです電子部品の基盤や金属機会部品の高精度研磨加工を得意とされています加工素材も幅広くなかなか他社さんが手掛けない様な素材も研磨され/538447925043808/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "川本研磨 取扱製品 試作 小ロット",
+   "results": [
+    "https://matsumoto-kenma.co.jp/column/small-lot-polishing/",
+    "https://matsumoto-kenma.co.jp/column/buff-polishing-small-lot-prototype/",
+    "https://lefixea.jp/mfg/articles/polishing-service-request9",
+    "https://jp.sr-mfg.com/ステンレス鋼-研磨-moq-試作-少ロット/",
+    "https://kawamotokenma.com/",
+    "https://shinko56.com/rubber.html",
+    "https://kouno-ss.com/small-lot/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "川本研磨 会社概要 事業内容",
+   "results": [
+    "https://kawamotokenma.com/company/",
+    "https://salesnow.jp/db/companies/jcbvgbtr88x3xagt",
+    "https://companydata.tsujigawa.com/company2/1120001157272/",
+    "https://eigyo-mfg.com/service/navi/company/pGgS6PaTTvev",
+    "https://mono.ipros.com/company/detail/2054780/",
+    "https://kawamotokenma.com/",
+    "https://compalyze.co.jp/company/1120001157272"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "川本研磨 お問い合わせ メール",
+   "results": [
+    "https://kawamotokenma.com/contact/",
+    "https://www.kawamoto.co.jp/ks/contact/index.php",
+    "https://www.kawamoto-ind.co.jp/contact/",
+    "https://kawamotokenma.com/",
+    "https://www.kawamoto.co.jp/contact/mail.php",
+    "http://www.kawamoto-e.co.jp/contact.html",
+    "https://kawamoto-kk-jp.prm-ssl.jp/contact.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 川本研磨",
+   "results": [
+    "https://note.com/kawamotonaochan",
+    "https://note.com/t_kawamoto27_2",
+    "https://note.com/chkwmt",
+    "https://note.com/koji_kawamoto_sm",
+    "https://note.com/qy_research/n/n57673f04af3d",
+    "https://tales.note.com/",
+    "https://note.com/atelier_ishtaria/n/n81eaf07bf20e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 川本研磨",
+   "results": [
+    "https://x.com/kenmanootakebi/status/2106348034951172496",
+    "https://x.com/i/status/2097274497464488242",
+    "https://x.com/KawamotoNao11",
+    "https://x.com/kawa0060",
+    "https://x.com/kawamoto2d",
+    "https://x.com/Runarurunaru",
+    "https://x.com/TheArchivistLC/status/2124685679187939650"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 川本研磨",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 川本研磨",
+   "results": [
+    "https://www.facebook.com/kadomacity2021/posts/門真市四宮にある川本研磨株さんです電子部品の基盤や金属機会部品の高精度研磨加工を得意とされています加工素材も幅広くなかなか他社さんが手掛けない様な素材も研磨され/538447925043808/",
+    "https://www.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/people/川本陸/61555525341035/",
+    "https://www.facebook.com/hiroyuki.kawamoto.92/",
+    "https://www.facebook.com/norio.kawamoto.3/",
+    "https://www.facebook.com/makoto.oogishi.3/videos/研磨にも押し研磨と引き研磨があって状況や目的によって使い分ける専門店でも技術があるshopさんはこの違いを教えるけどほとんど教わる事もない技術だと思いますそして/2512380829251503/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "川本研磨 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/川本信彦",
+    "https://note.com/soramichicoltd/m/m58bf1b7d4aae",
+    "https://note.com/soramichicoltd/m/m58bf1b7d4aae/archive/2025-06",
+    "https://kawamotokenma.com/company/",
+    "https://ir.note.jp/message",
+    "https://kawamotokenma.com/",
+    "https://compalyze.co.jp/company/1120001157272"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "川本研磨 X 投稿",
+   "results": [
+    "https://kawamotokenma.com/",
+    "https://x.com/kenmanootakebi/status/2106348034951172496",
+    "https://x.com/notf/status/2127595402706972796",
+    "https://x.com/_MarbleMarble_/status/2111501737341407365",
+    "https://x.com/grok/status/2127361065138725054",
+    "https://x.com/gammabot/status/2125531691053711617",
+    "https://kemono.cr/patreon/user/148950296/post/145265023"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部10頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部10頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部10頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部10頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部10頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部10頁・検索9回）"
+ }
+}

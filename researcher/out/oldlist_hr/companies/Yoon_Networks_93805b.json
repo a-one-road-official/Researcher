@@ -1,0 +1,503 @@
+{
+ "name": "Yoon Networks",
+ "aliases": [],
+ "context": "旧営業リスト｜Carbon/CNT/Composite｜未接触",
+ "researched_at": "2026-12-01T14:37:00.065607+00:00",
+ "official_url": "https://yoonets.com/",
+ "identified_by": "search:ddgs:bing:Yoon Networks",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "We Provide the best Yarn & Fiber",
+    "url": "https://yoonets.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Yoon Networks Profile",
+    "url": "https://yoonets.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Chemicals, Construction & Decoration, Packaging & Printing, Textile",
+    "url": "https://www.made-in-china.com/showroom/grapevine2012/",
+    "pass": 3
+   },
+   {
+    "quote": "Yoon Networks (Shanghai) Co., Ltd. Is a South Korea sole_source investment enterprise. We devote ourselves to international and domestic import and export trade, domestic distribution, Retail business, Industrial investment and etc., ranging from Textile raw materials, High performance fiber, Chemicals material, Construction materials, Minerals and etc. We have established long-term and stable ...",
+    "url": "https://www.made-in-china.com/showroom/grapevine2012/",
+    "pass": 3
+   },
+   {
+    "quote": "Wood Processing Machine, Plastic Processing Machine, Charcoal Processing Machine, Food Processing Machine, Waste Recycling Machine, Packing Machine, Agricultural Machine, Egg Tray Machine, Metal Processing Machine",
+    "url": "https://www.made-in-china.com/showroom/grapevine2012/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "EPS Manufacturer, Expandable Polystyrene, EPS Resin Supplier - Yoon Networks (Shanghai) Co. Ltd.",
+    "url": "https://www.made-in-china.com/showroom/grapevine2012/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturers/Suppliers",
+    "url": "https://www.made-in-china.com/showroom/grapevine2012/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturer/Factory, Trading Company",
+    "url": "https://www.made-in-china.com/showroom/grapevine2012/",
+    "pass": 3
+   },
+   {
+    "quote": "Yoon Networks (Shanghai) Co., Ltd. Is a South Korea sole_source investment enterprise. We devote ourselves to international and domestic import and export trade, domestic distribution, Retail business, Industrial investment and etc., ranging from Textile raw materials, High performance fiber, Chemicals material, Construction materials, Minerals and etc. We have established long-term and stable ...",
+    "url": "https://www.made-in-china.com/showroom/grapevine2012/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturer/Factory & Trading Company",
+    "url": "https://www.made-in-china.com/showroom/grapevine2012/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Yoon Networks (Shanghai) Co. Ltd. — Yoon Networks (Shanghai) Co. Ltd. Made-in-China.com https://www.made-in-china.com > gra...",
+    "url": "https://www.made-in-china.com/showroom/grapevine2012/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "David Yoon - Palo Alto Networks | LinkedIn David Yoon - Palo Alto Networks | LinkedIn LinkedIn https://www.linkedin.com > dyoon7",
+    "url": "https://www.linkedin.com/in/dyoon7",
+    "pass": 3
+   },
+   {
+    "quote": "Hank Yoon - Sales Consultant at Fareast Freight Networks Hank Yoon - Sales Consultant at Fareast Freight Networks LinkedIn https://www.linkedin.com > hank-yoo...",
+    "url": "https://www.linkedin.com/in/hank-yoon-62b269155",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://yoonets.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yoonets.com/about/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://jp.linkedin.com/in/junsup-yoon-a46738262",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.keysight.com/jp/ja/about/keysight-executive-biographies/steve-yoon.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.txone.com/ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.itmedia.co.jp/news/article/2202/28/1220228008/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.engeniustech.com/jp/where-to-buy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://usen-networks.co.jp/agent.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://usen-networks.ne.jp/agent/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/in/jhyoon1",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.reuters.com/world/asia-pacific/south-koreas-yoon-says-he-will-order-japan-back-trade-white-list-2023-03-21/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.korea.net/NewsFocus/policies/view?articleId=233492",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ip.kimchang.com/en/professionals/view/skyoon",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.made-in-china.com/showroom/grapevine2012/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eyelit.com/resource/samsung-network-supply-chain-planning-case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://drpress.org/ojs/index.php/fbem/article/download/27652/27179",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://syscomgs.com/en/client-stories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/en-us/products/nx-manufacturing/customer-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ayoune.com/en/partner/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.younea.ai/become-a-partner/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://resources.rework.com/libraries/partnership-management/white-label-partnership",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://whitelabelapps.ca/blog/top-white-label-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/mighty-networks",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/52927-39",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/ana-yoon-faria-de-lima_we-45xd-our-revenue-in-the-two-weeks-after-activity-7467656767834042369-r-DL",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://epodcastnetwork.com/yoon-kim-discusses-why-he-left-hedge-funds-to-launch-his-own-business-platforms/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/in/dyoon7",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/hank-yoon-62b269155",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Yoon Networks",
+   "results": [
+    "https://www.chinatexnet.com/ChinaSuppliers/15924/",
+    "https://www.made-in-china.com/showroom/grapevine2012/",
+    "https://www.yoonnetwork.com/",
+    "https://www.tradeeasy.com/supplier/695258/yoon-networks.html",
+    "https://www.facebook.com/yoonnetwork/",
+    "https://www.instagram.com/yoon_network/",
+    "https://freshdi.com/supplier/Yoon-Networks-Shanghai-Co-Ltd-",
+    "https://www.totalcredit.hk/companies/6k0y5xh3/",
+    "https://yoonlabs.io/",
+    "https://www.bloomberg.com/profile/company/2415344D:CH"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Yoon Networks 日本 導入",
+   "results": [
+    "https://jp.linkedin.com/in/junsup-yoon-a46738262",
+    "https://www.keysight.com/jp/ja/about/keysight-executive-biographies/steve-yoon.html",
+    "https://www.txone.com/ja/",
+    "https://www.itmedia.co.jp/news/article/2202/28/1220228008/",
+    "https://businessnetwork.jp/article/6295/",
+    "https://group.ntt/jp/group/iown/",
+    "https://www.nttdata.com/jp/ja/trends/data-insight/2025/0403/",
+    "https://finance.biggo.jp/news/e4fafe1f-0778-41d0-9b45-b00800109ceb",
+    "https://www.enecho.meti.go.jp/committee/council/basic_policy_subcommittee/2024/056/056_008.pdf",
+    "https://ja.nozominetworks.com/customer-stories"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Yoon Networks 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.engeniustech.com/jp/where-to-buy/",
+    "https://usen-networks.co.jp/agent.php",
+    "https://usen-networks.ne.jp/agent/",
+    "https://www.linkedin.com/in/jhyoon1",
+    "https://www.hms-networks.com/ja/contact/contact/-contact-find-distributor",
+    "https://www.netskope.com/jp/partners/partner-list",
+    "https://tk-network.jp/optage/",
+    "https://www.cloudbric.jp/new/2021/08/partnersip-zero-networks/",
+    "https://www.teldevice.co.jp/pro_info/2024/press_240508.php",
+    "https://usen-networks.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Yoon Networks Japan",
+   "results": [
+    "https://www.reuters.com/world/asia-pacific/south-koreas-yoon-says-he-will-order-japan-back-trade-white-list-2023-03-21/",
+    "https://www.korea.net/NewsFocus/policies/view?articleId=233492",
+    "https://www.ip.kimchang.com/en/professionals/view/skyoon",
+    "https://www.made-in-china.com/showroom/grapevine2012/",
+    "https://responsiblestatecraft.org/2023/03/10/yoons-us-backed-forced-labor-agreement-with-japan-is-a-sham/",
+    "https://www.tokyoreview.net/2022/05/the-steep-challenge-of-mending-japan-south-korea-relations/",
+    "https://www.japantimes.co.jp/news/2023/03/09/asia-pacific/new-party-leader-boosts-yoon/",
+    "https://www.womensfundingnetwork.org/member/soon-young-yoon/",
+    "https://www.instagram.com/yoon_ambush/",
+    "https://www.made-in-china.com/showroom/yoonets11"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Yoon Networks manufacturing customer case study",
+   "results": [
+    "https://www.eyelit.com/resource/samsung-network-supply-chain-planning-case-study",
+    "https://drpress.org/ojs/index.php/fbem/article/view/27652/27179",
+    "https://syscomgs.com/en/client-stories/",
+    "https://www.siemens.com/en-us/products/nx-manufacturing/customer-case-studies/",
+    "https://www.semanticscholar.org/paper/Service-provider-recommendation-system-in-shared-a-Kim-Jung/d6ad2183107f43e9cb59f1c4909f13db2b7dc5f2",
+    "https://oden.io/case-studies/",
+    "https://appliedmfg.com/case-studies/",
+    "https://www.wwt.com/profile/haeon-yoon/bio",
+    "https://www.neotech.com/case-studies/",
+    "https://www.casestudies.com/customer/yoon"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Yoon Networks white label OR reseller OR partner program",
+   "results": [
+    "https://ayoune.com/en/partner/reseller",
+    "https://www.younea.ai/become-a-partner/",
+    "https://resources.rework.com/libraries/partnership-management/white-label-partnership",
+    "https://whitelabelapps.ca/blog/top-white-label-reseller-programs/",
+    "https://netrouting.com/partners/",
+    "https://www.mywifinetworks.com/blog/best-white-label-wifi-platform",
+    "https://www.agentz.ai/partners",
+    "https://whitelabelpartner.com/white-label-reseller-programs/",
+    "https://www.skyetel.com/solutions/resellers",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Yoon Networks founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/mighty-networks",
+    "https://pitchbook.com/profiles/company/52927-39",
+    "https://www.linkedin.com/posts/ana-yoon-faria-de-lima_we-45xd-our-revenue-in-the-two-weeks-after-activity-7467656767834042369-r-DL",
+    "https://epodcastnetwork.com/yoon-kim-discusses-why-he-left-hedge-funds-to-launch-his-own-business-platforms/",
+    "https://growjo.com/company/Mighty_Networks",
+    "https://lionpublishers.com/philanthropy-overtakes-advertising-as-most-common-revenue-stream-for-lions/",
+    "https://en.wikipedia.org/wiki/Songyee_Yoon",
+    "https://tracxn.com/d/companies/yunshan-networks/___zHYV5sEzcVM1D9KasUXfAedFLy9X-eY06CW939JS0s",
+    "https://www.sagemount.com/team/gene-yoon",
+    "https://www.zoominfo.com/c/yoon-networks-corp/365434185"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com Yoon Networks",
+   "results": [
+    "https://note.com/riiiiiii1116/n/n1ff0ed5ab00c?hl=en",
+    "https://note.com/app_pippin/n/n79764aa865a5?hl=en",
+    "https://note.com/dryuncoffeelab/n/n08ab57fb186b?hl=en",
+    "https://note.com/masayakondo/n/na140d4ee66d7",
+    "https://note.com/yukoyoon/n/n174e241ed873",
+    "https://note.com/nemo7842/n/n0d610e0b3e80?hl=en",
+    "https://note.com/yukoyoon/n/n48783aee9dad",
+    "https://note.com/yukoyoon/n/n56686e21c6f7",
+    "https://note.com/dryuncoffeelab/n/n1b9cf6952a14?hl=en",
+    "https://note.com/commonerd/n/na2a36826e0f4"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com Yoon Networks",
+   "results": [
+    "https://x.com/MinjiYoon90",
+    "https://x.com/realsamyoon",
+    "https://x.com/sortitoutsi/status/2126621881805500894",
+    "https://x.com/jaysyoon/status/2122327899298578904",
+    "https://x.com/GolfReviews__/status/2127009696330715636",
+    "https://x.com/TouringAsiaPop/status/1977547300294848797",
+    "https://x.com/onlywithsanha/status/1914998597457961144",
+    "https://x.com/_cathyyoon",
+    "https://x.com/jwyoonspine",
+    "https://x.com/seyoonnetworks"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com Yoon Networks",
+   "results": [
+    "https://www.linkedin.com/in/dyoon7",
+    "https://www.linkedin.com/in/hank-yoon-62b269155",
+    "https://www.linkedin.com/in/joseph-sangpil-yoon-b561ba52",
+    "https://www.linkedin.com/in/chris-yoon-46285310",
+    "https://www.linkedin.com/in/yoonahn",
+    "https://www.linkedin.com/posts/ari-redbord_a-recent-in-depth-wall-street-journal-activity-7420153157449715713-DR2B",
+    "https://www.linkedin.com/in/marcus-yoon-b1815312",
+    "https://kr.linkedin.com/in/yoon-yoon-bb9b5a12",
+    "https://www.linkedin.com/in/yoon-kim-98502683",
+    "https://www.linkedin.com/in/yoonseri"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com Yoon Networks",
+   "results": [
+    "https://www.facebook.com/yoonnetwork/",
+    "https://www.facebook.com/p/Yoon-Network-Empresa-100086581576522/",
+    "https://www.facebook.com/MagnoBranding/posts/redise%C3%B1o-de-logo-para-yoon-network-zamora-chinchipe/2659144894389498/",
+    "https://www.facebook.com/yoongroup/",
+    "https://www.facebook.com/WSJ/posts/wsjs-dasl-yoon-explores-a-north-korean-smartphone-that-looks-familiar-at-first-g/1459953682657891/",
+    "https://www.facebook.com/KapusoAsianovelas/posts/wishing-a-very-happy-birthday-to-the-multi-talented-and-beloved-queen-of-k-drama/1548371007315320/",
+    "https://www.facebook.com/61559634771313/posts/just-days-after-completing-his-mandatory-service-btss-suga-min-yoon-gi-made-a-qu/122187365330321159/",
+    "https://www.facebook.com/crimeworldcom/posts/revealed-the-computer-geek-behind-the-encrypted-phone-network-busted-by-gardai-j/929342485894569/",
+    "https://www.facebook.com/kellycoferredfin/",
+    "https://www.facebook.com/profile.php/?id=100086581576522"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Yoon Networks note 社長",
+   "results": [
+    "https://www.linkedin.com/in/junseokyoon",
+    "https://milkeninstitute.org/events/global-conference-2024/speakers/songyee-yoon",
+    "https://www.fatf-gafi.org/en/publications/Fatfgeneralnote-un-fatf-open-briefing-apr-2016.html",
+    "https://science.tcnj.edu/science_faculty/sejong-yoon/",
+    "https://www.sutterhealth.org/find-provider/dr-john-k-yoon-2025577479",
+    "https://www.dentons.com/en/matthew-yoon",
+    "https://arxiv.org/abs/1408.5882",
+    "https://www.medstarhealth.org/doctors/william-jhonghoon-yoon-md",
+    "https://www.jeffersonhealth.org/find-a-doctor/y/yoon-uzung"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Yoon Networks X 投稿",
+   "results": [
+    "https://x.com/yoonvvs",
+    "https://x.com/yoononymous",
+    "https://mobile.twitter.com/uryan/status/1619222587061706752",
+    "https://nokuro-yunn.fanbox.cc/",
+    "https://www.cinemacafe.net/article/2026/08/03/111456.html",
+    "https://www.youtube.com/watch?v=RTfcd8DwAQY",
+    "https://saizenseki.com/oochi/post20260131/",
+    "https://x.com/pagesofyoon",
+    "https://www.facebook.com/yoonnetwork/reels/",
+    "https://yoonets.com/en/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索13回）",
+  "連絡先": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索13回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索13回）",
+  "規模・親会社": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索13回）"
+ }
+}

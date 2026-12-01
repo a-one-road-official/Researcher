@@ -1,0 +1,753 @@
+{
+ "name": "エム･ケー･パビック株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T14:39:37.420668+00:00",
+ "official_url": "https://www.mkpabic.net",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製品分野": [
+   {
+    "quote": "​エムケーパビック/ エムケーピー / MKP / エムケーパビック株式会社 / 三重 / 成形 / プラスチック成形 / プラスチック射出成形 / プレス / 金型 / 成形金型 / 射出成形金型 / 自動機 / 製造業 / 防犯タグ / 成形メーカー / プレスメーカー / 自動機メーカー",
+    "url": "https://www.mkpabic.net/",
+    "pass": 1
+   },
+   {
+    "quote": "精密金型設計製作（樹脂/金属）・設備設計製作（冶具/自動機etc）・開発設計支援・​試作品製作（樹脂/金属/3Dプリンターetc）・セキュリティ関連商品の製作販売",
+    "url": "https://www.mkpabic.net/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85",
+    "pass": 1
+   },
+   {
+    "quote": "​射出成形金型の設計･製作･販売および 各種冶具・自動機の設計･製作･販売および",
+    "url": "https://www.mkpabic.net/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85",
+    "pass": 1
+   },
+   {
+    "quote": "自社で商品を設計し、金型を造り、生産して、試験をおこない、出荷する",
+    "url": "https://www.mkpabic.net/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5",
+    "pass": 1
+   },
+   {
+    "quote": "自社で商品設計・樹脂流動解析や金型設計から工程設計まで可能！さらには各種試験まで！お客様をトータルサポートします",
+    "url": "https://www.mkpabic.net/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5",
+    "pass": 1
+   },
+   {
+    "quote": "弊社グループ創業時の業態は「金型屋」でした",
+    "url": "https://www.mkpabic.net/%E8%A4%87%E8%A3%BD-%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5",
+    "pass": 1
+   },
+   {
+    "quote": "長年蓄積されてきた確かな金型技術を基盤にお客様をお支えして早幾年",
+    "url": "https://www.mkpabic.net/%E8%A4%87%E8%A3%BD-%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5",
+    "pass": 1
+   },
+   {
+    "quote": "​プレス金型や成形金型と比べて比較的安価でコストパフォーマンスは高いのですが、一般的には、薄い紙やフィルム・ゴム素材などの薄く柔らかい素材を打抜くのに向いていて、これまでは基本的に、3mm以上の樹脂や金属素材は打抜く事ができませんでした",
+    "url": "https://www.mkpabic.net/%E8%A4%87%E8%A3%BD-%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5-1",
+    "pass": 1
+   },
+   {
+    "quote": "0.001mmの精度が必要とされる金型の加工を積み重ねて早幾年",
+    "url": "https://www.mkpabic.net/%E8%A4%87%E8%A3%BD-%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5-2",
+    "pass": 1
+   },
+   {
+    "quote": "弊社グループの創業時の業態は「金型屋」でした",
+    "url": "https://www.mkpabic.net/%E8%A4%87%E8%A3%BD-%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5-2",
+    "pass": 1
+   },
+   {
+    "quote": "安定した製品を造るための金型は、0.001mmレベルの寸法精度が求められるため、我々は常に機械加工の技術を高めてまいりました",
+    "url": "https://www.mkpabic.net/%E8%A4%87%E8%A3%BD-%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5-2",
+    "pass": 1
+   },
+   {
+    "quote": "各種金型 設計製作 | エム・ケー・パビック株式会社",
+    "url": "https://www.mkpabic.net/%E8%A4%87%E8%A3%BD-%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5-3",
+    "pass": 1
+   },
+   {
+    "quote": "​金型その他に関するお問い合わせ等は、下記の電話番号までご連絡ください",
+    "url": "https://www.mkpabic.net/%E8%A4%87%E8%A3%BD-%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5-3",
+    "pass": 1
+   },
+   {
+    "quote": "当社はプラスチック成形加工、金属プレス加工、精密機械加工、各種金型・自動機・冶具の製作など、試作・量産を問わず様々な製品の生産・組立・検査に対応しております",
+    "url": "https://mono.ipros.com/company/detail/2072632/",
+    "pass": 3
+   },
+   {
+    "quote": "グループを通して70年以上、日本のものづくりに従事し、大手メーカー様（車載・産業機器・医療・家電など）をはじめ多数の量産部品で豊富な実績がございます！",
+    "url": "https://mono.ipros.com/company/detail/2072632/",
+    "pass": 3
+   },
+   {
+    "quote": "当社はプラスチック成形加工、金属プレス加工、精密機械加工、各種金型・自動機・冶具の製作など、試作・量産を問わず様々な製品の生産・組立・検査に対応しております",
+    "url": "https://www.ipros.com/product/detail/2001192814/",
+    "pass": 3
+   },
+   {
+    "quote": "グループを通して70年以上、日本のものづくりに従事し、大手メーカー様（車載・産業機器・医療・家電など）をはじめ多数の量産部品で豊富な実績がございます！",
+    "url": "https://www.ipros.com/product/detail/2001192814/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "当社に対するお問い合わせは、下記に記載の",
+    "url": "https://www.mkpabic.net/",
+    "pass": 1
+   },
+   {
+    "quote": "【メールでのお問い合わせ】または【お電話でのお問い合わせ】よりお気軽にお問合せください",
+    "url": "https://www.mkpabic.net/",
+    "pass": 1
+   },
+   {
+    "quote": "​※メールでのお問い合わせは担当者が確認次第、別途ご連絡差し上げます",
+    "url": "https://www.mkpabic.net/",
+    "pass": 1
+   },
+   {
+    "quote": "その際は恐れ入りますがメールでのお問い合わせを宜しくお願い致します",
+    "url": "https://www.mkpabic.net/",
+    "pass": 1
+   },
+   {
+    "quote": "※お電話でのお問い合わせボタンから通話アプリが起動しない場合は、恐れ入りますが TEL 059-225-3580 までお電話ください",
+    "url": "https://www.mkpabic.net/",
+    "pass": 1
+   },
+   {
+    "quote": "​設備その他に関するお問い合わせ等は、下記の電話番号までご連絡ください",
+    "url": "https://www.mkpabic.net/%E8%A4%87%E8%A3%BD-%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5-4",
+    "pass": 1
+   },
+   {
+    "quote": "​金型その他に関するお問い合わせ等は、下記の電話番号までご連絡ください",
+    "url": "https://www.mkpabic.net/%E8%A4%87%E8%A3%BD-%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5-3",
+    "pass": 1
+   },
+   {
+    "quote": "​商品の生産その他に関するお問い合わせ等は、下記の電話番号までご連絡ください",
+    "url": "https://www.mkpabic.net/%E8%A4%87%E8%A3%BD-%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5-5",
+    "pass": 1
+   },
+   {
+    "quote": "​各種試験その他に関するお問い合わせ等は、下記の電話番号までご連絡ください",
+    "url": "https://www.mkpabic.net/%E8%A4%87%E8%A3%BD-%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5-6",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "製品事例 | エム・ケー・パビック株式会社",
+    "url": "https://www.mkpabic.net/about-1",
+    "pass": 1
+   },
+   {
+    "quote": "​このように設計初期～出荷まで全ての工程をトータルして自社で完結できるから、MKPのプラスチック製品は安定した品質と優れたコストパフォーマンスを実現する事が可能なのです",
+    "url": "https://www.mkpabic.net/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5",
+    "pass": 1
+   },
+   {
+    "quote": "弊社グループで生産している製品の一例をご紹介しております",
+    "url": "https://www.mkpabic.net/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5",
+    "pass": 1
+   },
+   {
+    "quote": "​積み重ねられてきた技術力で良い製品を造り続けています",
+    "url": "https://www.mkpabic.net/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5",
+    "pass": 1
+   },
+   {
+    "quote": "製品に携わってこれたのは、他社にマネできない技術力とひたむきな努力の結晶です",
+    "url": "https://www.mkpabic.net/%E8%A4%87%E8%A3%BD-%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5",
+    "pass": 1
+   },
+   {
+    "quote": "弊社グループで生産している製品の一例をご紹介しております",
+    "url": "https://www.mkpabic.net/%E8%A4%87%E8%A3%BD-%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5",
+    "pass": 1
+   },
+   {
+    "quote": "​積み重ねられてきた技術力で良い製品を造り続けています",
+    "url": "https://www.mkpabic.net/%E8%A4%87%E8%A3%BD-%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5",
+    "pass": 1
+   },
+   {
+    "quote": "安定した製品を造るための金型は、0.001mmレベルの寸法精度が求められるため、我々は常に機械加工の技術を高めてまいりました",
+    "url": "https://www.mkpabic.net/%E8%A4%87%E8%A3%BD-%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5-2",
+    "pass": 1
+   },
+   {
+    "quote": "​今では、その加工技術が認められ、産業機器や通信機器などをはじめとした多くの製品にエム・ケー・パビックの精密加工部品が使用されています",
+    "url": "https://www.mkpabic.net/%E8%A4%87%E8%A3%BD-%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5-2",
+    "pass": 1
+   },
+   {
+    "quote": "複雑な形状や難加工が必要とされる製品、小ロット製品や、大量生産が必要な製品も御相談ください",
+    "url": "https://www.mkpabic.net/%E8%A4%87%E8%A3%BD-%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5-2",
+    "pass": 1
+   },
+   {
+    "quote": "弊社グループで生産している製品の一例をご紹介しております",
+    "url": "https://www.mkpabic.net/%E8%A4%87%E8%A3%BD-%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5-2",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(6)",
+    "url": "https://mono.ipros.com/company/detail/2072632/",
+    "pass": 3
+   },
+   {
+    "quote": "当社はプラスチック成形加工、金属プレス加工、精密機械加工、各種金型・自動機・冶具の製作など、試作・量産を問わず様々な製品の生産・組立・検査に対応しております",
+    "url": "https://mono.ipros.com/company/detail/2072632/",
+    "pass": 3
+   },
+   {
+    "quote": "某大手メーカー様をはじめ、驚きの新技術で多くの製品をご採用頂いている、いま大変熱い新技術です！ご検討中の商品を大幅にコストカットできるかもしれません！是非ご相談ください！",
+    "url": "https://mono.ipros.com/company/detail/2072632/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (6)",
+    "url": "https://mono.ipros.com/company/detail/2072632/",
+    "pass": 3
+   },
+   {
+    "quote": "当社では様々な機械加工製品に対応可能です！",
+    "url": "https://www.ipros.com/product/detail/2001192814/",
+    "pass": 3
+   },
+   {
+    "quote": "この製品に関するニュース（1）",
+    "url": "https://www.ipros.com/product/detail/2001192814/",
+    "pass": 3
+   },
+   {
+    "quote": "当社はプラスチック成形加工、金属プレス加工、精密機械加工、各種金型・自動機・冶具の製作など、試作・量産を問わず様々な製品の生産・組立・検査に対応しております",
+    "url": "https://www.ipros.com/product/detail/2001192814/",
+    "pass": 3
+   },
+   {
+    "quote": "某大手メーカー様をはじめ、驚きの新技術で多くの製品をご採用頂いている、いま大変熱い新技術です！ご検討中の商品を大幅にコストカットできるかもしれません！是非ご相談ください！",
+    "url": "https://www.ipros.com/product/detail/2001192814/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス一覧 (6)",
+    "url": "https://www.ipros.com/product/detail/2001192814/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "材質：ABS + S55C",
+    "url": "https://www.mkpabic.net/about-1",
+    "pass": 1
+   },
+   {
+    "quote": "材質 ： C1100",
+    "url": "https://www.mkpabic.net/about-1",
+    "pass": 1
+   },
+   {
+    "quote": "材質 ： SUS301",
+    "url": "https://www.mkpabic.net/about-1",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック成形加工・金属プレス加工・打ち抜き/樹脂曲げ加工・精密機械加工・部品組立・検査・",
+    "url": "https://www.mkpabic.net/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85",
+    "pass": 1
+   },
+   {
+    "quote": "精密金型設計製作（樹脂/金属）・設備設計製作（冶具/自動機etc）・開発設計支援・​試作品製作（樹脂/金属/3Dプリンターetc）・セキュリティ関連商品の製作販売",
+    "url": "https://www.mkpabic.net/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85",
+    "pass": 1
+   },
+   {
+    "quote": "MKPでは世の中に流通している多くのプラスチック樹脂材料に対応しています",
+    "url": "https://www.mkpabic.net/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5",
+    "pass": 1
+   },
+   {
+    "quote": "​もちろん記載にない樹脂材料でも対応可能です",
+    "url": "https://www.mkpabic.net/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5",
+    "pass": 1
+   },
+   {
+    "quote": "自社で商品設計・樹脂流動解析や金型設計から工程設計まで可能！さらには各種試験まで！お客様をトータルサポートします",
+    "url": "https://www.mkpabic.net/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5",
+    "pass": 1
+   },
+   {
+    "quote": "例：SPC / SPH / SAPH / SPFC / S-C / SCr / SCM / SUS / SKD / SUJ / SK / SKH材などの他、各種アルミニウム材 / 各種銅合金材 / 各種チタン材 / 各種マグネシウム材など...",
+    "url": "https://www.mkpabic.net/%E8%A4%87%E8%A3%BD-%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5",
+    "pass": 1
+   },
+   {
+    "quote": "打ち抜き・樹脂曲げ加工 | エム・ケー・パビック株式会社",
+    "url": "https://www.mkpabic.net/%E8%A4%87%E8%A3%BD-%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5-1",
+    "pass": 1
+   },
+   {
+    "quote": "エム・ケー・パビック株式会社の打ち抜き加工・樹脂曲げ品は、",
+    "url": "https://www.mkpabic.net/%E8%A4%87%E8%A3%BD-%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5-1",
+    "pass": 1
+   },
+   {
+    "quote": "​プレス金型や成形金型と比べて比較的安価でコストパフォーマンスは高いのですが、一般的には、薄い紙やフィルム・ゴム素材などの薄く柔らかい素材を打抜くのに向いていて、これまでは基本的に、3mm以上の樹脂や金属素材は打抜く事ができませんでした",
+    "url": "https://www.mkpabic.net/%E8%A4%87%E8%A3%BD-%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5-1",
+    "pass": 1
+   },
+   {
+    "quote": "他社の樹脂曲げは、曲げた跡が白く変色しやすいデメリットがありますが、弊社の対応している曲げ加工品は白化しにくい特殊技術を使用しており、仕上がりが綺麗です",
+    "url": "https://www.mkpabic.net/%E8%A4%87%E8%A3%BD-%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5-1",
+    "pass": 1
+   },
+   {
+    "quote": "■ 打抜き・樹脂曲げ加工 ■ の​ さらに詳しい資料がDLできます！",
+    "url": "https://www.mkpabic.net/%E8%A4%87%E8%A3%BD-%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5-1",
+    "pass": 1
+   },
+   {
+    "quote": "特殊鋼：SKD11、SLD-F、SLD-F60、プリハードン鋼、TP340、64チタン、インコネル600、超硬など",
+    "url": "https://www.mkpabic.net/%E8%A4%87%E8%A3%BD-%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5-2",
+    "pass": 1
+   },
+   {
+    "quote": "​その他：亜鉛合金鋳物、アルミ鋳物、樹脂、セラミック、ゴムなど",
+    "url": "https://www.mkpabic.net/%E8%A4%87%E8%A3%BD-%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5-2",
+    "pass": 1
+   },
+   {
+    "quote": "【金属でも樹脂でも！驚きの新工法！】ものづくりの総合メーカー！",
+    "url": "https://mono.ipros.com/company/detail/2072632/",
+    "pass": 3
+   },
+   {
+    "quote": "成形品・プレス品や機械加工品に代わる新たな加工法として、打ち抜き加工品、樹脂曲げ加工品などのご提案も可能です！",
+    "url": "https://mono.ipros.com/company/detail/2072632/",
+    "pass": 3
+   },
+   {
+    "quote": "エム・ケー・パビック株式会社 打ち抜き・樹脂曲げ加工ご紹介資料",
+    "url": "https://mono.ipros.com/company/detail/2072632/",
+    "pass": 3
+   },
+   {
+    "quote": "6：世の中に流通している多くの金属材料・樹脂材料に対応可能です！",
+    "url": "https://www.ipros.com/product/detail/2001192814/",
+    "pass": 3
+   },
+   {
+    "quote": "成形品・プレス品や機械加工品に代わる新たな加工法として、打ち抜き加工品、樹脂曲げ加工品などのご提案も可能です！",
+    "url": "https://www.ipros.com/product/detail/2001192814/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "精密金型設計製作（樹脂/金属）・設備設計製作（冶具/自動機etc）・開発設計支援・​試作品製作（樹脂/金属/3Dプリンターetc）・セキュリティ関連商品の製作販売",
+    "url": "https://www.mkpabic.net/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85",
+    "pass": 1
+   },
+   {
+    "quote": "試作～量産まで一貫した対応力で、さまざまな",
+    "url": "https://www.mkpabic.net/%E8%A4%87%E8%A3%BD-%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5",
+    "pass": 1
+   },
+   {
+    "quote": "少量試作～大量生産が必要な量産対応まで、一貫してお客様をサポートいたします",
+    "url": "https://www.mkpabic.net/%E8%A4%87%E8%A3%BD-%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5",
+    "pass": 1
+   },
+   {
+    "quote": "複雑な形状や難加工が必要とされる製品、小ロット製品や、大量生産が必要な製品も御相談ください",
+    "url": "https://www.mkpabic.net/%E8%A4%87%E8%A3%BD-%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5-2",
+    "pass": 1
+   },
+   {
+    "quote": "当社はプラスチック成形加工、金属プレス加工、精密機械加工、各種金型・自動機・冶具の製作など、試作・量産を問わず様々な製品の生産・組立・検査に対応しております",
+    "url": "https://mono.ipros.com/company/detail/2072632/",
+    "pass": 3
+   },
+   {
+    "quote": "商品設計～量産対応まで、単発・小ロット品や大量生産にも対応可能です！",
+    "url": "https://mono.ipros.com/company/detail/2072632/",
+    "pass": 3
+   },
+   {
+    "quote": "2：小ロット生産にも対応可能！",
+    "url": "https://www.ipros.com/product/detail/2001192814/",
+    "pass": 3
+   },
+   {
+    "quote": "１：試作～量産まで一貫対応可能！少量試作～大量生産まで一貫して対応可能です！",
+    "url": "https://www.ipros.com/product/detail/2001192814/",
+    "pass": 3
+   },
+   {
+    "quote": "当社はプラスチック成形加工、金属プレス加工、精密機械加工、各種金型・自動機・冶具の製作など、試作・量産を問わず様々な製品の生産・組立・検査に対応しております",
+    "url": "https://www.ipros.com/product/detail/2001192814/",
+    "pass": 3
+   },
+   {
+    "quote": "商品設計～量産対応まで、単発・小ロット品や大量生産にも対応可能です！",
+    "url": "https://www.ipros.com/product/detail/2001192814/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "精密金型設計製作（樹脂/金属）・設備設計製作（冶具/自動機etc）・開発設計支援・​試作品製作（樹脂/金属/3Dプリンターetc）・セキュリティ関連商品の製作販売",
+    "url": "https://www.mkpabic.net/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85",
+    "pass": 1
+   },
+   {
+    "quote": "【サンプル無料進呈！】形が飛び出る!?３D立体造形トリックアート",
+    "url": "https://www.ipros.com/product/detail/2001192814/",
+    "pass": 3
+   },
+   {
+    "quote": "大型金属3Dプリンターを用いた受託造形サービス",
+    "url": "https://www.ipros.com/product/detail/2001192814/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "精密機械加工 - エム・ケー・パビック株式会社 — 精密機械加工 - エム・ケー・パビック株式会社 エム・ケー・パビック株式会社 https://www.mkpabic.net > 複製-プラスチック射出成形加...",
+    "url": "https://www.mkpabic.net/%E8%A4%87%E8%A3%BD-%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5-2",
+    "pass": 3
+   },
+   {
+    "quote": "会社 案内 - エム・ケー・パビック株式会社 — 会社 案内 - エム・ケー・パビック株式会社 エム・ケー・パビック株式会社 https://www.mkpabic.net > 会社案内",
+    "url": "https://www.mkpabic.net/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85",
+    "pass": 3
+   },
+   {
+    "quote": "エム ・ ケー ・ パビック | 企業情報 | イプロスものづくり — エム ・ ケー ・ パビック | 企業情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2072632/",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容 - エム・ケー・パビック株式会社 — 事業内容 - エム・ケー・パビック株式会社 エム・ケー・パビック株式会社 https://www.mkpabic.net > 事業内容",
+    "url": "https://www.mkpabic.net/%E4%BA%8B%E6%A5%AD%E5%86%85%E5%AE%B9",
+    "pass": 3
+   },
+   {
+    "quote": "エム ・ ケー ・ パビック 株式会社（三重県）の 会社概要 ・役員 — エム ・ ケー ・ パビック 株式会社（三重県）の 会社概要 ・役員 Compalyze https://compalyze.co.jp > 企業検索 > 化学・素材",
+    "url": "https://compalyze.co.jp/company/2190001000177",
+    "pass": 3
+   },
+   {
+    "quote": "エム ・ ケー ・ パビック 株式 会社 の企業情報 - バフェット・コード — エム ・ ケー ・ パビック 株式 会社 の企業情報 - バフェット・コード バフェット・コード https://www.buffett-code.com > company",
+    "url": "https://www.buffett-code.com/company/7mgceaimf5/",
+    "pass": 3
+   },
+   {
+    "quote": "エム ・ ケー ・ パビック 株式会社: 公式：ものづくりの総合 ... — エム ・ ケー ・ パビック 株式会社: 公式：ものづくりの総合 ... エム・ケー・パビック株式会社 https://www.mkpabic.net",
+    "url": "https://www.mkpabic.net/",
+    "pass": 3
+   },
+   {
+    "quote": "MKPの精密機械加工 エム ・ ケー ・ パビック | イプロス — MKPの精密機械加工 エム ・ ケー ・ パビック | イプロス 製造業向け情報検索サイト イプロスものづくり https://www.ipros.com > ... > その他サービス・技術",
+    "url": "https://www.ipros.com/product/detail/2001192814/",
+    "pass": 3
+   },
+   {
+    "quote": "自社商品 - エム・ケー・パビック株式会社 — 自社商品 - エム・ケー・パビック株式会社 エム・ケー・パビック株式会社 https://www.mkpabic.net > 防犯タグ",
+    "url": "https://www.mkpabic.net/%E9%98%B2%E7%8A%AF%E3%82%BF%E3%82%B0",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "エム ・ ケー ・ パビック 株式会社 - Home | Facebook エム ・ ケー ・ パビック 株式会社 - Home | Facebook Facebook https://www.facebook.com > エムケーパビック株式会社",
+    "url": "https://www.facebook.com/pages/%E3%82%A8%E3%83%A0%E3%82%B1%E3%83%BC%E3%83%91%E3%83%93%E3%83%83%E3%82%AF%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/258500891188093",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.mkpabic.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mkpabic.net/about-1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mkpabic.net/%E8%A4%87%E8%A3%BD-%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5-4",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mkpabic.net/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mkpabic.net/%E4%BA%8B%E6%A5%AD%E5%86%85%E5%AE%B9",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mkpabic.net/%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mkpabic.net/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mkpabic.net/%E8%A4%87%E8%A3%BD-%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mkpabic.net/%E8%A4%87%E8%A3%BD-%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5-1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mkpabic.net/%E8%A4%87%E8%A3%BD-%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5-2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mkpabic.net/%E8%A4%87%E8%A3%BD-%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5-3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mkpabic.net/%E8%A4%87%E8%A3%BD-%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5-5",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mkpabic.net/%E8%A4%87%E8%A3%BD-%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5-6",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DrL1D8Ah3h3g&q=EgQUq0fgGL-4u9gGIjD43zfgsyxdkLaEgT_MZwe27R6QoKJLJ7AAyInlJBbZ2F9nT-jd2kehZuiYGn3kSCgyAnJSWgFDYNGm1oW9zYjQtQE",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2072632/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipros.com/product/detail/2001192814/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/pages/%E3%82%A8%E3%83%A0%E3%82%B1%E3%83%BC%E3%83%91%E3%83%93%E3%83%83%E3%82%AF%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/258500891188093",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/%E3%82%A8%E3%83%A0%E3%82%B1%E3%83%BC%E3%83%91%E3%83%93%E3%83%83%E3%82%AF%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/258500891188093",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "エム・ケー・パビック 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://www.mkpabic.net/%E8%A4%87%E8%A3%BD-%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E5%8A%A0%E5%B7%A5-2",
+    "https://shinko56.com/plastic.html",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://yumoparts.com/resources/blog/high-mix-low-volume-machining",
+    "https://www.xeffect.com/small/",
+    "https://kanto-seisakusyo.jp/en/information/%E3%80%90youtube%E6%9B%B4%E6%96%B0%E3%80%91%E3%80%8C%E7%B7%8F%E9%9B%86%E7%B7%A8%EF%BC%9A%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E3%81%AE%E6%88%90%E5%BD%A2%E4%B8%8D%E8%89%AF%E3%80%8D.html",
+    "https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C/%E6%A8%B9%E8%84%82/",
+    "https://www.mkpabic.net/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "エム・ケー・パビック 会社概要 事業内容",
+   "results": [
+    "https://www.mkpabic.net/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85",
+    "https://mono.ipros.com/company/detail/2072632/",
+    "https://www.mkpabic.net/%E4%BA%8B%E6%A5%AD%E5%86%85%E5%AE%B9",
+    "https://compalyze.co.jp/company/2190001000177",
+    "https://www.buffett-code.com/company/7mgceaimf5/",
+    "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=2190001000177",
+    "https://baseconnect.in/companies/bac2330d-aa0e-4f37-b11c-a7b4473c14b1",
+    "https://www.ipros.com/product/detail/2001192814/",
+    "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=201105062916463479",
+    "https://www.mkpabic.net/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "エム・ケー・パビック お問い合わせ メール",
+   "results": [
+    "https://www.mkpabic.net/",
+    "https://www.ipros.com/product/detail/2001192814/",
+    "https://www.mkpabic.net/%E9%98%B2%E7%8A%AF%E3%82%BF%E3%82%B0",
+    "https://www.shinkumi.jp/ssl/24421s/inquiry_mo/mailform.php",
+    "https://www.mkseiko.co.jp/ls/contact/form/",
+    "https://mono.ipros.com/company/detail/2072632/",
+    "https://www.otsuka-shokai.co.jp/contact/form/X0141/",
+    "https://ssl.attend.jp/e13122/contact/",
+    "https://secure.okbiz.jp/question-kashiwa/helpdesk?category_id=449&site_domain=default",
+    "https://mk-corp.co.jp/contact"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com エム・ケー・パビック",
+   "results": [
+    "https://note.com/",
+    "https://note.com/tender_plover13/n/n3024a4c2448a",
+    "https://note.com/china_case/n/ne93b7a171eab",
+    "https://note.com/good_clover2228/n/n2c30d6568399",
+    "https://note.com/tyusya_ingai/n/n2e8665964a27",
+    "https://note.com/wise_hippo6988/n/n350f5e573685",
+    "https://note.com/tomatous/n/n39feb9cc1a3e"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com エム・ケー・パビック",
+   "results": [
+    "https://x.com/Veertien_LVC/status/2125536637065335142",
+    "https://x.com/Veertien_LVC/status/1926966095971246110",
+    "https://x.com/Veertien_LVC/all",
+    "https://x.com/memories_vbtk/all",
+    "https://x.com/Veertien_LVC/status/1879317575626113475",
+    "https://x.com/Veertien_LVC",
+    "https://x.com/movic_jp",
+    "https://x.com/mskhaikan",
+    "https://x.com/Feinsand/status/2118432594509389843",
+    "https://x.com/ochinpokimajime/status/2127347800866431426"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com エム・ケー・パビック",
+   "results": [
+    "https://jp.linkedin.com/in/久恵-小林-bba851100",
+    "https://www.linkedin.com/company/mckesson",
+    "https://in.linkedin.com/in/nivitha-ashok-672101240",
+    "https://www.linkedin.com/",
+    "https://jp.linkedin.com/company/kmf-co-jp",
+    "https://uk.linkedin.com/in/niki-karavitaki-5033643b5",
+    "https://in.linkedin.com/in/nirmal-kumar-s-48739592"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com エム・ケー・パビック",
+   "results": [
+    "https://www.facebook.com/pages/%E3%82%A8%E3%83%A0%E3%82%B1%E3%83%BC%E3%83%91%E3%83%93%E3%83%83%E3%82%AF%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/258500891188093",
+    "https://www.facebook.com/public/%E6%9C%AC%E5%A4%9A%E8%AC%99/?locale=ja_JP"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 2
+  },
+  {
+   "query": "エム・ケー・パビック note 社長",
+   "results": [
+    "https://www.mkpabic.net/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85",
+    "https://mono.ipros.com/company/detail/2072632/",
+    "https://www.facebook.com/pages/%E3%82%A8%E3%83%A0%E3%82%B1%E3%83%BC%E3%83%91%E3%83%93%E3%83%83%E3%82%AF%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/258500891188093",
+    "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=2190001000177",
+    "https://www.buffett-code.com/company/7mgceaimf5/",
+    "https://mapfan.com/spots/S5AIA,J,19YIP0",
+    "https://note.com/tag/%E3%82%A8%E3%83%A0%E3%82%B1%E3%83%BC%E7%B2%BE%E5%B7%A5",
+    "https://www.mkpabic.net/%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.mkpabic.net/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "エム・ケー・パビック X 投稿",
+   "results": [
+    "https://x.com/MKParliament",
+    "https://www.youtube.com/@MKPROJECT-DOBOKU",
+    "https://x.com/MKMagazine_/status/2126998084483776520",
+    "https://x.com/MKParliament/status/2125256465468264454/video/1",
+    "https://x.com/MKParliament/status/2125522289534124492/video/1",
+    "https://x.com/mkmk_0608",
+    "https://x.com/MKParliament/status/2126208214903525785/video/1",
+    "https://x.com/MKParliament/status/2126262026452516908/video/1",
+    "https://piensosavila.com/pin/2160819116",
+    "https://www.mkpabic.net/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部6頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部6頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部6頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部6頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部6頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部6頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部6頁・検索9回）"
+ }
+}

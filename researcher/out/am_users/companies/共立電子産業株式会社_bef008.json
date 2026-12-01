@@ -1,0 +1,916 @@
+{
+ "name": "共立電子産業株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T14:48:45.963392+00:00",
+ "official_url": "http://kyohritsu.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "〒556-0004　大阪市浪速区日本橋西2-5-1 周辺マップ >>",
+    "url": "https://www.kyohritsu.com/corporateprofile.html",
+    "pass": 1
+   },
+   {
+    "label": "本社所在地",
+    "value": "〒556-0004　大阪市浪速区日本橋西2-5-1 周辺マップ >>",
+    "url": "https://silicon.kyohritsu.com/corporateprofile.html",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "年商：",
+    "value": "12億円(2015年度)",
+    "url": "https://www.kyohritsu.com/corporateprofile.html",
+    "pass": 1
+   },
+   {
+    "label": "年商：",
+    "value": "12億円(2015年度)",
+    "url": "https://silicon.kyohritsu.com/corporateprofile.html",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "50名",
+    "url": "https://www.kyohritsu.com/corporateprofile.html",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "50名",
+    "url": "https://silicon.kyohritsu.com/corporateprofile.html",
+    "pass": 3
+   }
+  ],
+  "取引先": [
+   {
+    "label": "■主な仕入先",
+    "value": "(順不同,敬称略)\t因幡電機産業、ダイワボウ情報システム、ソフトバンクBB、村田製作所、浜松ホトニクス、ラトックシステム、大塚商会、他",
+    "url": "https://www.kyohritsu.com/corporateprofile.html",
+    "pass": 1
+   },
+   {
+    "label": "■主な販売先",
+    "value": "(順不同,敬称略)\t国立大学法人、独立行政法人国立高等専門学校、工業/工科高等学校、職業能力開発促進センター(ポリテク)、理化学研究所(X線自由電子レーザー施設SACLA)、ベネッセコーポレーション、パナソニック、角田無線電機、店頭一般顧客、通信販売一般顧客、他",
+    "url": "https://www.kyohritsu.com/corporateprofile.html",
+    "pass": 1
+   },
+   {
+    "label": "■主な仕入先",
+    "value": "(順不同,敬称略)\t因幡電機産業、ダイワボウ情報システム、ソフトバンクBB、村田製作所、浜松ホトニクス、ラトックシステム、大塚商会、他",
+    "url": "https://silicon.kyohritsu.com/corporateprofile.html",
+    "pass": 3
+   },
+   {
+    "label": "■主な販売先",
+    "value": "(順不同,敬称略)\t国立大学法人、独立行政法人国立高等専門学校、工業/工科高等学校、職業能力開発促進センター(ポリテク)、理化学研究所(X線自由電子レーザー施設SACLA)、ベネッセコーポレーション、パナソニック、角田無線電機、店頭一般顧客、通信販売一般顧客、他",
+    "url": "https://silicon.kyohritsu.com/corporateprofile.html",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "共立プロダクツ事業所(ワンダーキット、ケイシーズ製品および特機・受託開発)",
+    "url": "https://www.kyohritsu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちはこれからの製品に欠かす事ができないエレクトロニクスパーツで\"ものづくり\"を支援する企業です",
+    "url": "https://www.kyohritsu.com/corporateprofile.html",
+    "pass": 1
+   },
+   {
+    "quote": "その歩みは、多分野にわたる開発製品により理解していただけると思います",
+    "url": "https://www.kyohritsu.com/corporateprofile.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品の開発から部品調達、実装・組み立て、ケース加工、販売支援に至るまで、",
+    "url": "https://mono.ipros.com/product/detail/2000435972/",
+    "pass": 3
+   },
+   {
+    "quote": "ご注文の製品をワンストップで行い貴社のビジネスをサポート致します",
+    "url": "https://mono.ipros.com/product/detail/2000435972/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス一覧 (4)",
+    "url": "https://mono.ipros.com/product/detail/2000435972/",
+    "pass": 3
+   },
+   {
+    "quote": "【組立製造技術紹介】製品をコントロールする「デバイス製造技術」",
+    "url": "https://mono.ipros.com/product/detail/2000435972/",
+    "pass": 3
+   },
+   {
+    "quote": "共立電子産業の製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2077392/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(4)",
+    "url": "https://mono.ipros.com/company/detail/2077392/category/",
+    "pass": 3
+   },
+   {
+    "quote": "共立プロダクツ 製品カタログ 2024 Vol.1",
+    "url": "https://mono.ipros.com/company/detail/2077392/category/",
+    "pass": 3
+   },
+   {
+    "quote": "その歩みは、多分野にわたる開発製品により理解していただけると思います",
+    "url": "https://silicon.kyohritsu.com/corporateprofile.html",
+    "pass": 3
+   },
+   {
+    "quote": "回路設計、製品開発・試作、基板アートワーク、実装、基板製作、部品調達、",
+    "url": "https://silicon.kyohritsu.com/TSC2024/",
+    "pass": 3
+   },
+   {
+    "quote": "USBI/O基板、オーディオ製品、タイマー装置、学校教材向け実験製品",
+    "url": "https://silicon.kyohritsu.com/TSC2024/",
+    "pass": 3
+   },
+   {
+    "quote": "クラフトオーディオブランド「WonderPure」の試聴＆製品紹介を行います",
+    "url": "https://note.com/398se2121pwpom/n/n1ac8df538c61",
+    "pass": 3
+   },
+   {
+    "quote": "新製品のMOS FETを使用したA級動作アンプ",
+    "url": "https://note.com/398se2121pwpom/n/n1ac8df538c61",
+    "pass": 3
+   },
+   {
+    "quote": "6月末には新製品を含む最新スピーカーの試聴会を、7月上旬にはご好評にお応えして第3回目となるスピーカー工作教室を実施いたします",
+    "url": "https://note.com/brave_hare3722/n/n4ce7a4fab3c1",
+    "pass": 3
+   },
+   {
+    "quote": "・GX160BJ（スピーカーシステム） ※新製品",
+    "url": "https://note.com/brave_hare3722/n/n4ce7a4fab3c1",
+    "pass": 3
+   },
+   {
+    "quote": "・GS83A-VB（スピーカーシステム） ※新製品",
+    "url": "https://note.com/brave_hare3722/n/n4ce7a4fab3c1",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "共立電子産業株式会社---LED,半導体,電子部品,電子工作＆ロボットキットでものづくり支援",
+    "url": "https://www.kyohritsu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "更にロボット/メカトロニクス分野への取り組みを深めながら",
+    "url": "https://www.kyohritsu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "共立電子産業株式会社---LED,半導体,電子部品,電子工作＆ロボットキットでものづくり支援",
+    "url": "https://www.kyohritsu.com/corporateprofile.html",
+    "pass": 1
+   },
+   {
+    "quote": "業界初の3万円を切る本格二足歩行ロボットキット発売開始",
+    "url": "https://www.kyohritsu.com/corporateprofile.html",
+    "pass": 1
+   },
+   {
+    "quote": "電子工作キット／ロボットキットの製造・販売",
+    "url": "https://www.kyohritsu.com/corporateprofile.html",
+    "pass": 1
+   },
+   {
+    "quote": "共立電子産業株式会社---LED,半導体,電子部品,電子工作＆ロボットキットでものづくり支援",
+    "url": "https://www.kyohritsu.com/info/holiday.html",
+    "pass": 1
+   },
+   {
+    "quote": "また、売掛対応・法人向け電子部品通販・半導体・パソコン周辺機器など",
+    "url": "https://mono.ipros.com/product/detail/2000435972/",
+    "pass": 3
+   },
+   {
+    "quote": "業界初の3万円を切る本格二足歩行ロボットキット発売開始",
+    "url": "https://silicon.kyohritsu.com/corporateprofile.html",
+    "pass": 3
+   },
+   {
+    "quote": "電子工作キット／ロボットキットの製造・販売",
+    "url": "https://silicon.kyohritsu.com/corporateprofile.html",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "各営業所・事業所のお問い合わせ窓口一覧 >>",
+    "url": "https://www.kyohritsu.com/info/holiday.html",
+    "pass": 1
+   },
+   {
+    "quote": "予め案内メールが届きましたので予約済みです",
+    "url": "https://note.com/398se2121pwpom/n/n1ac8df538c61",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "少量生産からの基板実装サービス 共立電子産業 | イプロスものづくり",
+    "url": "https://mono.ipros.com/product/detail/2000435972/",
+    "pass": 3
+   },
+   {
+    "quote": "試作・少量生産のお悩み解決します！SMD部品実装基板の小ロット生産をお手伝い！",
+    "url": "https://mono.ipros.com/product/detail/2000435972/",
+    "pass": 3
+   },
+   {
+    "quote": "『基板実装サービス』を少量生産からでも承っています",
+    "url": "https://mono.ipros.com/product/detail/2000435972/",
+    "pass": 3
+   },
+   {
+    "quote": "当社では、SMD部品実装基板の小ロット生産をお手伝いします",
+    "url": "https://mono.ipros.com/product/detail/2000435972/",
+    "pass": 3
+   },
+   {
+    "quote": "試作・少量生産のお悩み解決します！SMD部品実装基板の小ロット生産をお手伝い！",
+    "url": "https://mono.ipros.com/company/detail/2077392/category/",
+    "pass": 3
+   },
+   {
+    "quote": "『基板実装サービス』を少量生産からでも承っています",
+    "url": "https://mono.ipros.com/company/detail/2077392/category/",
+    "pass": 3
+   },
+   {
+    "quote": "当社では、SMD部品実装基板の小ロット生産をお手伝いします",
+    "url": "https://mono.ipros.com/company/detail/2077392/category/",
+    "pass": 3
+   },
+   {
+    "quote": "当サービスの設計・開発から試作、生産までの流れをご紹介します",
+    "url": "https://mono.ipros.com/company/detail/2077392/category/",
+    "pass": 3
+   },
+   {
+    "quote": "受注してから開発・試作を行い、動作確認をしていただける",
+    "url": "https://mono.ipros.com/company/detail/2077392/category/",
+    "pass": 3
+   },
+   {
+    "quote": "試作機を1セットお送りします",
+    "url": "https://mono.ipros.com/company/detail/2077392/category/",
+    "pass": 3
+   },
+   {
+    "quote": "【設計・開発から試作、生産までの流れ】",
+    "url": "https://mono.ipros.com/company/detail/2077392/category/",
+    "pass": 3
+   },
+   {
+    "quote": "・試作、少ロット特急対応に好適な工場(国内5社)",
+    "url": "https://mono.ipros.com/company/detail/2077392/category/",
+    "pass": 3
+   },
+   {
+    "quote": "回路設計、製品開発・試作、基板アートワーク、実装、基板製作、部品調達、",
+    "url": "https://silicon.kyohritsu.com/TSC2024/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "共立電子産業株式会社【取扱商品情報】 — それらの商品は一般家庭、ホビー、教育・研修、小ロット生産者、試作事業者、研究者、ベンチャー企業、工場等あらゆるカスタマーに向け、店頭 (小売)販売から卸・ロット販売に至るまで各方面のご要望にお応えしながらご提供致しております。",
+    "url": "https://www.kyohritsu.com/info/products.html",
+    "pass": 3
+   },
+   {
+    "quote": "少量生産からの基板実装サービス 共立電子産業 | イプロスものづくり — 試作・少量生産のお悩み解決します！ SMD部品実装基板の小ロット生産をお手伝い！ コンピュータハードウェア/ソフトウェアや、セキュリティセンサ/ システム開発・設計・製造・販売を行う当社では、 『基板実装サービス』を少量生産からでも承ってい ...",
+    "url": "https://mono.ipros.com/product/detail/2000435972/",
+    "pass": 3
+   },
+   {
+    "quote": "共立電子産業の製品・サービス一覧｜イプロスものづくり — 試作・少量生産のお悩み解決します！ SMD部品実装基板の小ロット生産をお手伝い！ コンピュータハードウェア/ソフトウェアや、セキュリティセンサ/ システム開発・設計・製造・販売を行う当社では、 『基板実装サービス』を少量生産からでも承ってい ...",
+    "url": "https://mono.ipros.com/company/detail/2077392/category/",
+    "pass": 3
+   },
+   {
+    "quote": "共立電子産業株式会社---LED,半導体,電子部品,電子工作＆ロボットキッ... — 〒556-0005 大阪市浪速区日本橋5-8-26 TEL 06-6646-0707 / Website techno.kyohritsu.com ※学校・官公庁様向け窓口もこちらです。 共立プロダクツ事業所 (ワンダーキット、ケイシーズ製品および特機・受託開発) 〒556-0005 大阪市浪速区日本橋5-8-26 TEL 06-6644-4447 / Website prod ...",
+    "url": "http://www.kyohritsu.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "共立電子産業 - Wikipedia — 現在は、電子部品・工具を扱う旗艦店「シリコンハウス共立」、ジャンク・マニアック部品を扱う「デジット」、通販サイト「エレショップ」を中心に事業を展開している [1]。",
+    "url": "https://ja.wikipedia.org/wiki/共立電子産業",
+    "pass": 3
+   },
+   {
+    "quote": "共立電子産業株式会社---LED,半導体,電子部品,電子工作＆ロボットキッ... — 創業から現在までおかげさまで半世紀近く、共立電子産業はエレクトロニクス、コンピュータの発展と、常にオーバーラップした形で事業を展開してきました。 その歩みは、多分野にわたる開発製品により理解していただけると思います。",
+    "url": "https://www.kyohritsu.com/corporateprofile.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内/会社概要/シリコンハウス 共立電子産業株式会社共立電子産業株式会社---LED,半導体,電子部品,電子工作＆ロボットキッ...会社案内 会社概要/共立プロダクツ事業所 共立電子産業株式会社共立電子産業 - Wikipedia会社案内 会社概要/デジット 共立電子産業株式会社会社案内/会社概要 - 法人営業部/共立電子産業株式会社 — 創業から現在までおかげさまで45年、共立電子産業はエレクトロニクス、コンピュータの発展と、常にオーバーラップした形で事業を展開してきました。 その歩みは、多分野にわたる開発製品により理解していただけると思います。 〒556-0005 大阪市浪速区日本橋5-8-26 TEL 06-6646-0707 / Website techno.kyohritsu.com ※学校・官公庁様向け窓口もこちらです。 共立プロダクツ事業所 (ワンダーキット、ケイシーズ製",
+    "url": "https://silicon.kyohritsu.com/corporateprofile.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 会社概要/共立プロダクツ事業所 共立電子産業株式会社共立電子産業 - Wikipedia会社案内 会社概要/デジット 共立電子産業株式会社会社案内/会社概要 - 法人営業部/共立電子産業株式会社 — 創業から現在までおかげさまで45年、共立電子産業はエレクトロニクス、コンピュータの発展と、常にオーバーラップした形で事業を展開してきました。 その歩みは、多分野にわたる開発製品により理解していただけると思います。 現在は、電子部品・工具を扱う旗艦店「シリコンハウス共立」、ジャンク・マニアック部品を扱う「デジット」、通販サイト「エレショップ」を中心に事業を展開している [1]。 創業から現在までおかげさまで45年、共立電子産業はエレクトロニクス、コンピュータの発展と、常にオーバーラップした形で事業を展開してきました。 その歩みは、多分野にわたる開発製品により理解していただけると思います",
+    "url": "https://prod.kyohritsu.com/corporateprofile.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 会社概要/デジット 共立電子産業株式会社 — 創業から現在までおかげさまで45年、共立電子産業はエレクトロニクス、コンピュータの発展と、常にオーバーラップした形で事業を展開してきました。 その歩みは、多分野にわたる開発製品により理解していただけると思います。",
+    "url": "https://digit.kyohritsu.com/corporateprofile.html",
+    "pass": 3
+   },
+   {
+    "quote": "お客様お問合せページ-【共立電子産業株式会社】 — メールでの問合せ 時間：予約制 対応時間：10:00～17:00の間でご指定ください。 ※土日祝祭日・弊社指定休日は除く ご希望の方は、 [申込フォームに進む]ボタンを押して次ページに進み、項目にご記入の上 最後の [申し込み]ボタンを押してください。",
+    "url": "https://silicon.kyohritsu.com/TSC2024/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 共立電子産業法人営業部 — 大阪日本橋にある共立プロダクツ事業所では電子工作キット、クラフトオーディオ等ユーザーのニーズをとらえた製品をリーズナブルな価格でご提供いたしておりましす。",
+    "url": "https://techno.kyohritsu.com/contact.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "フィディリティムサウンド・共立電子産業・stereo 3社共催試聴会 2025... Nov 16, 2025 · ☆共立電子産業 クラフトオーディオブランド「WonderPure」の試聴＆製品紹介を行います。 新製品のMOS FETを使用したA級動作アンプ。 今冬に発売予定の新型ツィーターなどをお聞き頂けます。",
+    "url": "https://note.com/398se2121pwpom/n/n1ac8df538c61",
+    "pass": 3
+   },
+   {
+    "quote": "大阪・共立電子産業にて「 FOSTEX クラフトオーディオ試聴会 」および... Jun 15, 2026 · 大阪・日本橋の共立電子産業株式会社にて、2週にわたりFOSTEXのイベントを開催いたします。 6月末には新製品を含む最新スピーカーの試聴会を、7月上旬にはご好評にお応えして第3回目となるスピーカー工作教室を実施いたします。",
+    "url": "https://note.com/brave_hare3722/n/n4ce7a4fab3c1",
+    "pass": 3
+   },
+   {
+    "quote": "ステレオ｜note 「フィディリティムサウンド・共立電子産業・stereo3社共催試聴会 2026秋」が11/21に開催！ 大阪ハイエンドオーディオショウ2026、10月13・14・15日に心斎橋で開催！ 第40回オーディオ＆ヴィジュアルフェア、10月30・31・11月1日に小倉で開催！",
+    "url": "https://note.com/stereo_since1963",
+    "pass": 3
+   },
+   {
+    "quote": "大阪・日本橋で半世紀――共立電子産業が時代の変化を越えて受け継ぐ、... Jul 25, 2026 · 電子部品は、いまではスマートフォンから注文すれば翌日に届き、海外の通販サイトを使えば中国の工場から直接取り寄せることもできる。 それでも大阪・日本橋（にっぽんばし）の電気街には、店員に相談しに通う人が絶えない電子部品店がある。",
+    "url": "https://note.com/brave_hare3722/n/n481d45df3a53",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "フィディリティムサウンド・共立電子産業・stereo 3社共催試聴会 2025秋｜こばち",
+    "url": "https://note.com/398se2121pwpom/n/n1ac8df538c61",
+    "pass": 3
+   },
+   {
+    "quote": "フィディリティムサウンド・共立電子産業・stereo 3社共催試聴会 2025秋",
+    "url": "https://note.com/398se2121pwpom/n/n1ac8df538c61",
+    "pass": 3
+   },
+   {
+    "quote": "予め案内メールが届きましたので予約済みです",
+    "url": "https://note.com/398se2121pwpom/n/n1ac8df538c61",
+    "pass": 3
+   },
+   {
+    "quote": "「Wonder Pure」の新作発表となります",
+    "url": "https://note.com/398se2121pwpom/n/n1ac8df538c61",
+    "pass": 3
+   },
+   {
+    "quote": "1．フィディリティムサウンドの Alpair5G採用の3機種の試聴",
+    "url": "https://note.com/398se2121pwpom/n/n1ac8df538c61",
+    "pass": 3
+   },
+   {
+    "quote": "(1) NC5H_UTAG_Mahogany",
+    "url": "https://note.com/398se2121pwpom/n/n1ac8df538c61",
+    "pass": 3
+   },
+   {
+    "quote": "2. 47研究所4754Limitedを使用しますが、このモデルは",
+    "url": "https://note.com/398se2121pwpom/n/n1ac8df538c61",
+    "pass": 3
+   },
+   {
+    "quote": "クラウドファンディングで登場した4754の電源部をKenneth Wong氏の手巻きのEIコアトランスにアップグレードした新作4754Limited Editionを使用します。",
+    "url": "https://note.com/398se2121pwpom/n/n1ac8df538c61",
+    "pass": 3
+   },
+   {
+    "quote": "大阪・共立電子産業にて「 FOSTEX クラフトオーディオ試聴会 」および「第3回 スピーカー工作教室」開催のお知らせ｜【raison d'être】",
+    "url": "https://note.com/brave_hare3722/n/n4ce7a4fab3c1",
+    "pass": 3
+   },
+   {
+    "quote": "大阪・共立電子産業にて「 FOSTEX クラフトオーディオ試聴会 」および「第3回 スピーカー工作教室」開催のお知らせ",
+    "url": "https://note.com/brave_hare3722/n/n4ce7a4fab3c1",
+    "pass": 3
+   },
+   {
+    "quote": "大阪・日本橋の共立電子産業株式会社にて、2週にわたりFOSTEXのイベントを開催いたします。",
+    "url": "https://note.com/brave_hare3722/n/n4ce7a4fab3c1",
+    "pass": 3
+   },
+   {
+    "quote": "6月末には新製品を含む最新スピーカーの試聴会を、7月上旬にはご好評にお応えして第3回目となるスピーカー工作教室を実施いたします。皆様のご来場を心よりお待ちしております。",
+    "url": "https://note.com/brave_hare3722/n/n4ce7a4fab3c1",
+    "pass": 3
+   },
+   {
+    "quote": "・GX160BJ（スピーカーシステム） ※新製品",
+    "url": "https://note.com/brave_hare3722/n/n4ce7a4fab3c1",
+    "pass": 3
+   },
+   {
+    "quote": "・GS83A-VB（スピーカーシステム） ※新製品",
+    "url": "https://note.com/brave_hare3722/n/n4ce7a4fab3c1",
+    "pass": 3
+   },
+   {
+    "quote": "・GS103A-VB（スピーカーシステム）",
+    "url": "https://note.com/brave_hare3722/n/n4ce7a4fab3c1",
+    "pass": 3
+   },
+   {
+    "quote": "・FE203Σ-RE（バックロードホーン実演）",
+    "url": "https://note.com/brave_hare3722/n/n4ce7a4fab3c1",
+    "pass": 3
+   },
+   {
+    "quote": "森の精霊をイメージした「AWAGA Spirit」シリーズ第2弾広帯域リファレンススピーカー「AWAGA Spirit-Re」登場",
+    "url": "https://note.com/stereo_since1963",
+    "pass": 3
+   },
+   {
+    "quote": "ガラスのスピーカー10cmモデルが大阪初上陸！ 「フィディリティムサウンド・共立電子産業・stereo3社共催試聴会 2026秋」が11/21に開催！",
+    "url": "https://note.com/stereo_since1963",
+    "pass": 3
+   },
+   {
+    "quote": "大阪ハイエンドオーディオショウ2026、10月13・14・15日に心斎橋で開催！",
+    "url": "https://note.com/stereo_since1963",
+    "pass": 3
+   },
+   {
+    "quote": "第40回オーディオ＆ヴィジュアルフェア、10月30・31・11月1日に小倉で開催！",
+    "url": "https://note.com/stereo_since1963",
+    "pass": 3
+   },
+   {
+    "quote": "stereo 2026年11月号の特集は「Bowers & Wilkins 60周年」",
+    "url": "https://note.com/stereo_since1963",
+    "pass": 3
+   },
+   {
+    "quote": "オーディオサークル「ミューズの方舟」主催「自作スピーカーコンテスト2026」開催のお知らせ",
+    "url": "https://note.com/stereo_since1963",
+    "pass": 3
+   },
+   {
+    "quote": "2026東京インターナショナルオーディオショウ、10月23・24・25日に東京国際フォーラムで開催！",
+    "url": "https://note.com/stereo_since1963",
+    "pass": 3
+   },
+   {
+    "quote": "矢代秋雄 没後50年記念コンサート 10月18日に浜離宮朝日ホールで開催",
+    "url": "https://note.com/stereo_since1963",
+    "pass": 3
+   },
+   {
+    "quote": "大阪・日本橋で半世紀――共立電子産業が時代の変化を越えて受け継ぐ、創業者のDNA｜【raison d'être】",
+    "url": "https://note.com/brave_hare3722/n/n481d45df3a53",
+    "pass": 3
+   },
+   {
+    "quote": "大阪・日本橋で半世紀――共立電子産業が時代の変化を越えて受け継ぐ、創業者のDNA",
+    "url": "https://note.com/brave_hare3722/n/n481d45df3a53",
+    "pass": 3
+   },
+   {
+    "quote": "電子部品は、いまではスマートフォンから注文すれば翌日に届き、海外の通販サイトを使えば中国の工場から直接取り寄せることもできる。",
+    "url": "https://note.com/brave_hare3722/n/n481d45df3a53",
+    "pass": 3
+   },
+   {
+    "quote": "それでも大阪・日本橋（にっぽんばし）の電気街には、店員に相談しに通う人が絶えない電子部品店がある。1970年創業の共立電子産業だ。3フロアから成る店舗内には、常時約4万点の在庫がそろい、ネット通販での在庫や取り寄せも含めれば50万点近い商品を扱う。",
+    "url": "https://note.com/brave_hare3722/n/n481d45df3a53",
+    "pass": 3
+   },
+   {
+    "quote": "創業者の蘇建源（そ・けんげん）氏が店頭で貫いた流儀は、ネット通販や海外ECといった時代の変化を越えて、いまも社員に受け継がれている。",
+    "url": "https://note.com/brave_hare3722/n/n481d45df3a53",
+    "pass": 3
+   },
+   {
+    "quote": "ジャンク部門から社長になった岩田健氏と、シリコンハウス一筋30年の四元徹氏に、大阪から見た電子部品流通の半世紀を聞いた。",
+    "url": "https://note.com/brave_hare3722/n/n481d45df3a53",
+    "pass": 3
+   },
+   {
+    "quote": "コサギは小さくて いろんな部屋に置けそうだ",
+    "url": "https://note.com/brave_hare3722/n/n481d45df3a53",
+    "pass": 3
+   },
+   {
+    "quote": "ベタ置きとインシュレーター 部屋に応じて試してみよう",
+    "url": "https://note.com/brave_hare3722/n/n481d45df3a53",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "共立電子産業 法人営業部 (@techno_base) / Posts / X 共立電子産業 法人営業部 (@techno_base) - Posts - 共立電子の店舗を持たない営業部門です。 シリコンハウス、デジット、共立エレショップや共立プロダクツと連携を取りながらこれまでにないサービスを展開中です。 | X (formerly Twitter)",
+    "url": "https://x.com/techno_base",
+    "pass": 3
+   },
+   {
+    "quote": "共立電子産業も取材してます！ ぜひ併せてご覧ください。 とにかく品揃えと自社キット等の品種の多さ、対する西の秋月なら、シリコンハウス共立でお馴染みの共立電子産業か？ ・・・ (笑) 「オープンソース」以前から回路図を公開——眠らない情熱に彩られた秋月電子通商の55年 fabscene.com/new/interview/… @FabScenejp ...",
+    "url": "https://x.com/FabSceneJp/status/2071403647377059925",
+    "pass": 3
+   },
+   {
+    "quote": "シリコンハウス共立 on X: \"NXP × 共立電子産業 共催ハンズオン！ 最... NXP × 共立電子産業 共催ハンズオン！ 最新MCX搭載「FRDM-MCXA153」とArduino IDEを使って、次世代シリアルバス「I3C」を体験します！ 温度センサーからの情報取得にチャレンジ💡 定員10名／参加費2,000円 ぜひご参加ください！ connpass.com/event/405686/",
+    "url": "https://x.com/kyohritsu/status/2106296936647258151",
+    "pass": 3
+   },
+   {
+    "quote": "シリコンハウス共立 on X: \"『2027年 共立電子産業オリジナル卓上カレ... 『2027年 共立電子産業オリジナル卓上カレンダー』 本日（11/27）より店頭にて配布開始です！ 1500円以上お買い上げのお客様に配布となります。 充分な数をご用意しておりますが、無くなり次第配布終了となりますのでお早めに！ 27 Nov 2026 01:30:00",
+    "url": "https://x.com/kyohritsu/status/2126126360993153385",
+    "pass": 3
+   },
+   {
+    "quote": "共立電子産業 法人営業部 (@techno_base) / Posts / X Jul 1, 2009 · 共立電子産業 法人営業部 (@techno_base) - Posts - 共立電子の店舗を持たない営業部門です。 シリコンハウス、デジット、共立エレショップや共立プロダクツと連携を取りながらこれまでにないサービスを展開中です。 | X (formerly Twitter)",
+    "url": "https://x.com/techno_base",
+    "pass": 3
+   },
+   {
+    "quote": "\"#共立電子産業\" - Results on X | Live Posts & Updates Results for \"#共立電子産業\" on X (Twitter). Find the latest posts, discussions, and updates about #共立電子産業. 19 results found.",
+    "url": "https://x.com/hashtag/共立電子産業",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "北田 賢太郎 - 共立電子産業株式会社 - 専務取締役 | LinkedIn實 小椋 - 共立電子産業株式会社 - スーパーバイザー | LinkedInRapidus Corporation: Jobs | LinkedInLinkedInPKSHA Technology - LinkedIn犬塚梅一郎様 共立電子産業 - hq at Kyohritsu | LinkedIn日本の電子部品流通における80年の歩みと、それに関わる主要企業の変... 共立電子産業株式会社 - 専務取締役 · 職歴: 共立電子産業株式会社 · 場所: 大阪 · LinkedInのつながり8人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで北田 賢太郎さんのプロフィールを閲覧しましょう。 共立電子産業株式会社 - スーパーバイザー · 職歴: 共立電子産業株式会社 · 場所:",
+    "url": "https://jp.linkedin.com/in/賢太郎-北田-44a37a49",
+    "pass": 3
+   },
+   {
+    "quote": "實 小椋 - 共立電子産業株式会社 - スーパーバイザー | LinkedInRapidus Corporation: Jobs | LinkedInLinkedInPKSHA Technology - LinkedIn犬塚梅一郎様 共立電子産業 - hq at Kyohritsu | LinkedIn日本の電子部品流通における80年の歩みと、それに関わる主要企業の変... 共立電子産業株式会社 - スーパーバイザー · 職歴: 共立電子産業株式会社 · 場所: 兵庫県 · LinkedInのつながり1人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで實 小椋さんのプロフィールを閲覧しましょう。 Rapidus Corporation | 11,732 followers on LinkedIn. 半導体を通して人々を幸せに、豊かにし、人生を充実したもの",
+    "url": "https://jp.linkedin.com/in/小椋-實-5126b041",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "共立電子産業株式会社 - Facebook共立電子産業株式会社 - FabSceneにて、共立電子産業の歩みや創業者の...共立電子産業株式会社 - 共立プロダクツblog更新 導電糸新色追加 | Fa...共立電子産業株式会社 - デジット新店舗オープンしました。... | Face...共立電子産業株式会社 - ★シリコンハウス＆デジット商品情報★... | Fa...共立電子産業株式会社 - フィディリティムサウンド・共立電子産業・st...共立電子産業株式会社 - フィディリティムサウンド・共立電子産業・st... Jul 7, 2026 · FabSceneにて、共立電子産業の歩みや創業者の想い、 そして現在も受け継がれる「ものづくり」を支える取 り組みについてご紹介いただきました。 ぜひご覧ください！ 大阪・日本橋で半世紀――共立電子産業が時代の変化 を越えて受け継ぐ、創業者の",
+    "url": "https://www.facebook.com/kyohritsuele/",
+    "pass": 3
+   },
+   {
+    "quote": "共立電子産業株式会社 - FabSceneにて、共立電子産業の歩みや創業者の... FabSceneにて、共立電子産業の歩みや創業者の想い、そして現在も受け継がれる「ものづくり」を支える取り組みについてご紹介いただきました。 ぜひご覧ください！ 大阪・日本橋で半世紀――共立電子産業が時代の変化を越えて受け継ぐ、創業者のDNA",
+    "url": "https://www.facebook.com/kyohritsuele/posts/fabsceneにて共立電子産業の歩みや創業者の想いそして現在も受け継がれるものづくりを支える取り組みについてご紹介いただきましたぜひご覧ください大阪日本橋で半/1534495035137210/",
+    "pass": 3
+   },
+   {
+    "quote": "共立電子産業株式会社 - 共立プロダクツblog更新 導電糸新色追加 | Fa... Apr 23, 2018 · 1 20w · Public FabSceneにて、共立電子産業の歩みや創業者の想い、 そして現在も受け継がれる「ものづくり」を支える取 り組みについてご紹介いただきました。 ぜひご覧ください！ 大阪・日本橋で半世紀――共立電子産業が時代の変化 を越えて受け継ぐ ...",
+    "url": "https://www.facebook.com/kyohritsuele/posts/共立プロダクツblog更新導電糸新色追加/1596218497093508/",
+    "pass": 3
+   },
+   {
+    "quote": "共立電子産業株式会社 - ★シリコンハウス＆デジット商品情報★... | Fa... Jan 4, 2022 · フィディリティムサウンド・共立電子産業・stereo 3社共催試聴会 2025秋 https://silicon.kyohritsu.com/ONfdKYO- 202511/index.php 今秋も試聴会開催します。",
+    "url": "https://www.facebook.com/kyohritsuele/posts/シリコンハウスデジット商品情報2022福袋補充しましたのでまだまだ在庫ありますこの時期だけのお得価格セット品お見逃しなく日本橋店頭限定品/397877485465643/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.kyohritsu.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyohritsu.com/corporateprofile.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyohritsu.com/info/holiday.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyohritsu.com/info/holiday.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.kyohritsu.com/images/products.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.kyohritsu.com/info/products.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/product/detail/2000435972/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2077392/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E5%85%B1%E7%AB%8B%E9%9B%BB%E5%AD%90%E7%94%A3%E6%A5%AD",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyohritsu.com/corporateprofile.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://silicon.kyohritsu.com/corporateprofile.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://silicon.kyohritsu.com/TSC2024/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyoritsusangyo.co.jp/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kew-ltd.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/398se2121pwpom/n/n1ac8df538c61",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/brave_hare3722/n/n4ce7a4fab3c1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/stereo_since1963",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/brave_hare3722/n/n481d45df3a53",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/techno_base",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/FabSceneJp/status/2071403647377059925",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kyohritsu/status/2106296936647258151",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kyohritsu/status/2126126360993153385",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/賢太郎-北田-44a37a49",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/小椋-實-5126b041",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kyohritsuele/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kyohritsuele/posts/fabsceneにて共立電子産業の歩みや創業者の想いそして現在も受け継がれるものづくりを支える取り組みについてご紹介いただきましたぜひご覧ください大阪日本橋で半/1534495035137210/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kyohritsuele/posts/共立プロダクツblog更新導電糸新色追加/1596218497093508/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kyohritsuele/posts/シリコンハウスデジット商品情報2022福袋補充しましたのでまだまだ在庫ありますこの時期だけのお得価格セット品お見逃しなく日本橋店頭限定品/397877485465643/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/techno_base",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/共立電子産業",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "共立電子産業 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.kyohritsu.com/info/products.html",
+    "https://mono.ipros.com/product/detail/2000435972/",
+    "https://mono.ipros.com/company/detail/2077392/category/",
+    "http://www.kyohritsu.jp/",
+    "https://denken-ec.com/trial/",
+    "https://techno.kyohritsu.com/kiban.html",
+    "https://prod.kyohritsu.com/wonderkit.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "共立電子産業 会社概要 事業内容",
+   "results": [
+    "https://ja.wikipedia.org/wiki/共立電子産業",
+    "https://www.kyohritsu.com/corporateprofile.html",
+    "https://silicon.kyohritsu.com/corporateprofile.html",
+    "https://prod.kyohritsu.com/corporateprofile.html",
+    "https://digit.kyohritsu.com/corporateprofile.html",
+    "https://techno.kyohritsu.com/corporateprofile.html",
+    "http://www.kyohritsu.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "共立電子産業 お問い合わせ メール",
+   "results": [
+    "https://silicon.kyohritsu.com/TSC2024/",
+    "https://www.kyoritsusangyo.co.jp/contact.html",
+    "https://www.kew-ltd.co.jp/contact/",
+    "https://www.kyouritudenki.com/contact/",
+    "https://techno.kyohritsu.com/contact.html",
+    "https://www.techno.kyohritsu.com/CONTACT/index.php",
+    "https://www.kew-ltd.co.jp/contact/inquiry_form/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 共立電子産業",
+   "results": [
+    "https://note.com/398se2121pwpom/n/n1ac8df538c61",
+    "https://note.com/brave_hare3722/n/n4ce7a4fab3c1",
+    "https://note.com/stereo_since1963",
+    "https://note.com/brave_hare3722/n/n481d45df3a53",
+    "https://note.com/schoomy/n/n91779d1d24d9",
+    "https://note.com/sbskgng/n/nde5752610029",
+    "https://note.com/stereo_since1963/n/n63bf7d5cba5b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 共立電子産業",
+   "results": [
+    "https://x.com/techno_base",
+    "https://x.com/FabSceneJp/status/2071403647377059925",
+    "https://x.com/kyohritsu/status/2106296936647258151",
+    "https://x.com/kyohritsu/status/2126126360993153385",
+    "https://x.com/eleshop/status/2071836130958315671",
+    "https://x.com/kyohritsu_pro",
+    "https://x.com/kyohritsu"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 共立電子産業",
+   "results": [
+    "https://jp.linkedin.com/in/賢太郎-北田-44a37a49",
+    "https://jp.linkedin.com/in/小椋-實-5126b041",
+    "https://www.linkedin.com/company/rapidus-corporation/jobs",
+    "https://www.linkedin.com/\"",
+    "https://ae.linkedin.com/company/pkshatech",
+    "https://jp.linkedin.com/in/共立電子産業-犬塚梅一郎様-8255373a",
+    "https://jp.linkedin.com/posts/ryuk1957-75a699a7_日本の電子部品流通における80年の歩みとそれに関わる主要企業の変遷を解説した動画-activity-7497606738125455360-pc8Z"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 共立電子産業",
+   "results": [
+    "https://www.facebook.com/kyohritsuele/",
+    "https://www.facebook.com/kyohritsuele/posts/fabsceneにて共立電子産業の歩みや創業者の想いそして現在も受け継がれるものづくりを支える取り組みについてご紹介いただきましたぜひご覧ください大阪日本橋で半/1534495035137210/",
+    "https://www.facebook.com/kyohritsuele/posts/共立プロダクツblog更新導電糸新色追加/1596218497093508/",
+    "https://www.facebook.com/kyohritsuele/posts/シリコンハウスデジット商品情報2022福袋補充しましたのでまだまだ在庫ありますこの時期だけのお得価格セット品お見逃しなく日本橋店頭限定品/397877485465643/",
+    "https://www.facebook.com/kyohritsuele/posts/フィディリティムサウンド共立電子産業stereo-3社共催試聴会-2025秋httpssiliconkyohritsucomonfdkyo-202511inde/1319899146596801/",
+    "https://www.facebook.com/kyohritsuele/photos/フィディリティムサウンド共立電子産業stereo-3社共催試聴会-2025秋httpssiliconkyohritsucomonfdkyo-202511inde/1319898946596821/",
+    "https://www.facebook.com/kyohritsuele/posts/デジット新店舗オープンしましたまだまだ未完成な部分も多いですが今まで出していなかったセール品などもご用意しておりますぜひこの週末はデジットにお越しください新店舗/263184682268258/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "共立電子産業 note 社長",
+   "results": [
+    "https://fabscene.com/new/interview/kyohritsu-electronics-history2026/",
+    "https://shachomeikan.jp/corporations/26266",
+    "https://www.kyohritsu.com/corporateprofile.html",
+    "https://www.kyohritsu.com/55/information.html",
+    "https://note.com/brave_hare3722/n/n481d45df3a53",
+    "https://shachomeikan.jp/industry_article/6123",
+    "https://note.com/schoomy/n/n91779d1d24d9"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "共立電子産業 X 投稿",
+   "results": [
+    "https://x.com/techno_base",
+    "https://x.com/hashtag/共立電子産業",
+    "https://silicon.kyohritsu.com/SPRESENSE-202607/index.php",
+    "http://www.kyohritsu.jp/",
+    "https://silicon.kyohritsu.com/YAMAHAcraft-202603/index.php",
+    "https://search.yahoo.co.jp/realtime/search/共立電子/",
+    "https://www.kyoritsu-po.co.jp/blog/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部25頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部25頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部25頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部25頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部25頁・検索9回）"
+ }
+}

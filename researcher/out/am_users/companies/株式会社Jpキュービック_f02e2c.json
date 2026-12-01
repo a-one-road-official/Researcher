@@ -1,0 +1,346 @@
+{
+ "name": "株式会社Jpキュービック",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T14:35:59.108526+00:00",
+ "official_url": "http://www.jp3.co.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "【 Website 】製品ギャラリーを開設",
+    "url": "http://www.jp3.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2095907/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/2095907/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "【 Exhibition 】試作市場＆微細・精密加工技術展 2023",
+    "url": "http://www.jp3.co.jp/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "◆ 造形 [光造形(ABSライク/PPライク）・粉末造形(ナイロン/ガラス入りナイロン)・シリコン造形・アクリル造形・光造形・真空注型]",
+    "url": "http://www.jp3.co.jp/profile/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "・造形［光造形（ABSライク/PPライク）・粉末造形（ナイロン/ガラス入り",
+    "url": "https://mono.ipros.com/company/detail/2095907/",
+    "pass": 3
+   },
+   {
+    "quote": "ナイロン）・シリコン造形・アクリル造形・光造形・真空注型］",
+    "url": "https://mono.ipros.com/company/detail/2095907/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "PROFILE 会社概要 ｜ Jp Cubic - Jpキュービック — PROFILE 会社概要 ｜ Jp Cubic - Jpキュービック Jpキュービック https://www.jp3.co.jp > profile",
+    "url": "https://www.jp3.co.jp/profile/index.php",
+    "pass": 3
+   },
+   {
+    "quote": "Jpキュービック | 企業 情報 - イプロス ものづくり — Jpキュービック | 企業 情報 - イプロス ものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > その他製造",
+    "url": "https://mono.ipros.com/company/detail/2095907/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 Jpキュービック （愛知県）の 会社概要 ・役員 — 株式会社 Jpキュービック （愛知県）の 会社概要 ・役員 Compalyze https://compalyze.co.jp > 企業検索 > 精密機器・光学",
+    "url": "https://compalyze.co.jp/company/3180301011683",
+    "pass": 3
+   },
+   {
+    "quote": "CONTCT お問い合わせ ｜ Jp Cubic — CONTCT お問い合わせ ｜ Jp Cubic Jpキュービック https://www.jp3.co.jp > contact",
+    "url": "https://www.jp3.co.jp/contact/index.html",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.jp3.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.jp3.co.jp/profile/index.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.jp3.co.jp/product/index.html",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://www.jp3.co.jp/profile/images/title.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.jp3.co.jp/profile/images/title-sp.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.jp3.co.jp/common/images/f-nav01.svg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zen.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2095907/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cuebic.co.jp/company/profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sp.ts3card.com/point_enquete_input.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://faq.toyota-finance.co.jp/faq/show/5393?site_domain=ts3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tscubic.com/inquiry/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Jpキュービック 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.zen.co.jp/",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://yumoparts.com/resources/blog/high-mix-low-volume-machining",
+    "https://www.minamidesign.co.jp/review/984/",
+    "https://kishimotokogyo.co.jp/archives/prototype/",
+    "https://kyoeidesign.co.jp/lot-production/",
+    "https://bizexpo.jp/companies/jp3"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Jpキュービック 会社概要 事業内容",
+   "results": [
+    "https://www.jp3.co.jp/profile/index.php",
+    "https://mono.ipros.com/company/detail/2095907/",
+    "https://cuebic.co.jp/company/profile/",
+    "https://www.cubic-corp.co.jp/",
+    "https://compalyze.co.jp/company/3180301011683",
+    "https://www.aiweb.or.jp/mono/detail/166",
+    "http://www.cubicnetworks.co.jp/company/company.html",
+    "https://www.atpress.ne.jp/news/284823",
+    "https://www.instagram.com/jpcubic/",
+    "https://jp3.co.jp/profile/index.php"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Jpキュービック お問い合わせ メール",
+   "results": [
+    "https://sp.ts3card.com/point_enquete_input.php",
+    "https://faq.toyota-finance.co.jp/faq/show/5393?site_domain=ts3",
+    "https://tscubic.com/inquiry/",
+    "https://cubic.jp/contact",
+    "https://www.jp3.co.jp/contact/index.html",
+    "https://cubic-gr.co.jp/contact/contact.html",
+    "https://mono.ipros.com/company/detail/2095907/",
+    "https://cubic-co.jp/contact/",
+    "https://www.antiphishing.jp/news/alert/ts_cubic_card_20220204.html",
+    "https://www.cubic-gr.co.jp/contact/contact.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:note.com Jpキュービック",
+   "results": [
+    "https://note.com/iwatatool_mgzn/n/n33a362805f70",
+    "https://note.com/iwatatool_mgzn/n/n4e75db4ee649",
+    "https://note.com/iwatatool_mgzn/n/na00a1ee2cd68",
+    "https://note.com/iwatatool_mgzn/n/n2aaa642705ee",
+    "https://note.com/iwatatool_mgzn/n/n8cd17a9dc05e",
+    "https://note.com/iwatatool_mgzn",
+    "https://note.com/kurumeshi_story/n/n3e63a9f63853",
+    "https://note.com/agent7/n/na2448c542f64",
+    "https://note.com/cuebic_intern/n/n2632a6725a81",
+    "https://note.com/hashtag/キュービック"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:x.com Jpキュービック",
+   "results": [
+    "https://x.com/OSGCorporation/status/2126190803081199918",
+    "https://x.com/OSGCorporation/status/2126188299509538945",
+    "https://x.com/OSGCorporation",
+    "https://x.com/LITE_JP/status/2127357452492689450",
+    "https://x.com/CUEBiC1024",
+    "https://x.com/chubu_yomi/status/1544790791679139840",
+    "https://x.com/partsclubonline/status/2127670282970440161",
+    "https://x.com/NINE_PIERCING/status/2113893714657718568",
+    "https://x.com/cubic_plaza/status/1881537208710304245",
+    "https://x.com/hashtag/jpキュービック"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com Jpキュービック",
+   "results": [
+    "https://jp.linkedin.com/company/cubic",
+    "https://jp.linkedin.com/company/cubictransportationsystems/?trk=organization-update_share-update_actor-image",
+    "https://jp.linkedin.com/company/info-cubic-japan",
+    "https://jp.linkedin.com/company/cuebic-inc",
+    "https://au.linkedin.com/in/yusuke-j-2b145a161/ja",
+    "https://jp.linkedin.com/in/yutaka-kumagai-57719388",
+    "https://jp.linkedin.com/company/cubic3connectivity",
+    "https://au.linkedin.com/company/cubic-innov8",
+    "https://www.linkedin.com/company/cubicdefense",
+    "https://jp.linkedin.com/in/jpキュービック-株式会社-71a57a35a"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com Jpキュービック",
+   "results": [
+    "https://www.facebook.com/IWATATOOL/posts/%E7%A9%B4%E3%81%AF%E7%9C%9F%E5%86%86%E5%86%86%E7%AD%92-%E3%81%9D%E3%81%AE%E5%B8%B8%E8%AD%98%E3%82%92%E7%96%91%E3%81%A3%E3%81%9F%E3%81%93%E3%81%A8%E3%81%AF%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%81%8B-%E5%8A%A0%E5%B7%A5%E3%81%A7%E3%81%8D%E3%81%AA%E3%81%84%E3%81%9D%E3%81%AE%E5%89%8D%E3%81%AB%E3%81%94%E7%9B%B8%E8%AB%87%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84-%E3%82%A4%E3%83%AF%E3%82%BF%E3%83%84%E3%83%BC%E3%83%AB-jp%E3%82%AD%E3%83%A5%E3%83%BC%E3%83%93%E3%83%83%E3%82%AF-%E7%A2%8C%E3%80%85%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%88%E3%83%86%E3%82%AF%E3%83%8E%E3%83%AD%E3%82%B8%E3%83%BC-%E5%BE%AE%E7%B4%B0%E5%8A%A0%E5%B7%A5/1668865245239857/",
+    "https://www.facebook.com/InfoCubicJapan/",
+    "https://www.facebook.com/JapanEmb.Zim/posts/did-you-know-that-in-japan-you-can-buy-cubic-watermelons/2833080466976874/",
+    "https://www.facebook.com/page.SHIPBUILDING/posts/japans-mitsui-osk-lines-mol-has-introduced-fujin-sailor-a-174000-cubic-metre-lng/1474908638160673/",
+    "https://www.facebook.com/events/%E5%B9%95%E5%BC%B5%E3%83%99%E3%82%A4%E3%82%BF%E3%82%A6%E3%83%B3%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%83%86%E3%82%A3%E3%82%B9%E3%83%9A%E3%83%BC%E3%82%B9%E7%B5%86/%E3%82%AD%E3%83%A5%E3%83%BC%E3%83%93%E3%83%83%E3%82%AFpresents%E9%96%8B%E9%81%8B%E3%83%97%E3%83%A9%E3%83%AC%E3%83%BC%E3%83%AB%E3%82%AB%E3%83%95%E3%82%A7/308504327094751/",
+    "https://www.facebook.com/respectygo/posts/now-on-sale-revolution-booster-cubic-marincess-ghostrick-time-to-grab-your-box-a/1813158430329037/",
+    "https://www.facebook.com/UTokyo.News.en/posts/utokyo-voicesthink-cubicutokyo-voices-008-atsushi-deguchi-professor-graduate-sch/1708481159174979/",
+    "https://www.facebook.com/cuebic.official/",
+    "https://www.facebook.com/scubic.kobe/",
+    "https://www.facebook.com/株jpキュービック-209441595763189/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Jpキュービック note 社長",
+   "results": [
+    "https://note.cuebic.co.jp/",
+    "https://note.com/odagitomoko/n/nf03840aa858a",
+    "https://note.com/41hide/n/n713080123bb0",
+    "https://www.jp3.co.jp/profile/index.php",
+    "https://x.com/41hide",
+    "https://note.com/naokyonwww/m/mababa536b844",
+    "https://ourly.jp/case/cuebic-interview/",
+    "https://www.nikkei.com/article/DGXMZO48317190X00C19A8000000/",
+    "https://note.com/naokyonwww/m/m5256bd23d404",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Jpキュービック X 投稿",
+   "results": [
+    "https://www.jp3.co.jp/",
+    "https://rakusta.cubic-corp.co.jp/",
+    "https://www.instagram.com/jpcubic/",
+    "https://www.adfwebmagazine.jp/ja/art/ultra-realistic-insect-picture-book-by-jp-cubic-using-its-microfabrication-technology/",
+    "https://www.youtube.com/watch?v=v1pO8_OH_oA",
+    "https://x.com/9bic_official",
+    "https://prtimes.jp/main/html/rd/p/000000013.000081455.html",
+    "https://www.navicus.jp/event/seminar_261005/",
+    "https://syncad.jp/news/56885/",
+    "http://www.jp3.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式3頁／PDF・画像3件／外部8頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式3頁／PDF・画像3件／外部8頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式3頁／PDF・画像3件／外部8頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像3件／外部8頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像3件／外部8頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式3頁／PDF・画像3件／外部8頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式3頁／PDF・画像3件／外部8頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式3頁／PDF・画像3件／外部8頁・検索9回）",
+  "製品分野": "記載なし（3回確認済み：公式3頁／PDF・画像3件／外部8頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式3頁／PDF・画像3件／外部8頁・検索9回）"
+ }
+}

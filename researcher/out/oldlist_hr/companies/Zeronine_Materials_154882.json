@@ -1,0 +1,547 @@
+{
+ "name": "Zeronine Materials",
+ "aliases": [],
+ "context": "旧営業リスト｜Carbon/CNT/Composite｜未接触",
+ "researched_at": "2026-12-01T14:37:26.296112+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Compare products list",
+    "url": "https://www.materialsolutions.ie/zero-nine",
+    "pass": 3
+   },
+   {
+    "quote": "LED Lighting products",
+    "url": "https://www.materialsolutions.ie/zero-nine",
+    "pass": 3
+   },
+   {
+    "quote": "bsmart Sign Channel Profiles",
+    "url": "https://www.materialsolutions.ie/zero-nine",
+    "pass": 3
+   },
+   {
+    "quote": "ZeroNine® foils are high-quality thermal transfer ribbons for printing on vinyl in Gerber Edge®, Edge®2, and Edge® FX™ printers. Their foils are made in the USA and are used",
+    "url": "https://www.materialsolutions.ie/zero-nine",
+    "pass": 3
+   },
+   {
+    "quote": "Recently viewed products",
+    "url": "https://www.materialsolutions.ie/zero-nine",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Unit 12, Knockmitten Lane, Western Industrial Estate, D12 YPH9",
+    "url": "https://www.materialsolutions.ie/zero-nine",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "worldwide in a variety of applications - signs, decals, window lettering, auto graphics...etc. Save up to 30% over OEM when using ZeroNine® and save the environment by reloading your existing cartridges with our refill foils.",
+    "url": "https://www.materialsolutions.ie/zero-nine",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://jp.dotdata.com/resources/case-study/accelerate-materials-informatics-innovation-with-a-new-infrastructure-for-research-and-development/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zeon-solutions.com/solutions/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://japan.zdnet.com/article/35226837/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zeon.co.jp/news/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://zeronine.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://compalyze.co.jp/company/3010901053621",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://product.torexsemi.com/ja/sample-and-purchase/distributor?_pid=444138926592_1777680000241",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=6010401153282",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://zeronine.com/?srsltid=AY6E960hZNhpiFiv2llnChbrp4bPsPbo38kD4i_o15CJCjqjyHhCg4DZ",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://zeronineapparel.com/?srsltid=AY6E962WdZj30Em2HCHbEqccTjJ_hUtpsT1K2nln1iNTD5LmkMlQAXzq",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/zeronineofficial/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.materialsolutions.ie/zero-nine",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E961jSoc0NGdFxxBntkIyAr23JvXSyPyuDXbd2FPlHzND7iEF922l",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.xometry.com/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3deo.co/metal-3d-printing-applications-customer-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://markforged.com/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.10comwebdevelopment.com/whitelabel-reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://help.salesplay.com/help/introducing-the-salesplay-partner-white-label-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://zeronetworks.com/partner",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/zeronines/__KYHEFTO6EVE9M-wAVIpkDc-ywgKsRMxSvCYG-T6XNBE",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/491299-21",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.owler.com/company/materialplus",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.healthcareitleaders.com/podcast/why-health-systems-are-betting-big-on-erp/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Zeronine Materials",
+   "results": [
+    "https://zeronine.com/?srsltid=AY6E960WVAJNAKCPDsBjsFFiu_lEWxpDGDRSfRhdXjx6J0P1lD3CMiDh",
+    "https://09design.com/?srsltid=AY6E961_d3kyS4pfPHfUHUtWb9ZK_Tp-usR6RH_uPhyzSnwz1OMCE-hn",
+    "https://zeronineapparel.com/?srsltid=AY6E963CZWs0KLvjP9Idld4eq9AFcp_A5CP6vMMzbf1tbpjMauZ4eiWX",
+    "https://bmxmuseum.com/bikes/zeronine/105287",
+    "https://bciimage.com/product-category/shop-by-brand/zeronine/?srsltid=AY6E960ioX05fcsZGu0a6mX4BjX291PCy-sxuqwREBnsB4Q--EJNe2Za",
+    "https://www.materialsolutions.ie/zero-nine",
+    "https://www.facebook.com/groups/947984891919947/posts/7592975054087531/",
+    "https://vuduperformance.com/collections/09-design?srsltid=AY6E962h2mD-H-xs1_Y_yWi76E3befRMFV95fHSFfJfRzm2vtfpAcyXj",
+    "https://zeronineapparel.com/pages/home",
+    "https://zeronineapparel.com/collections/all"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "株式会社Zeronine Materials",
+   "results": [
+    "https://zeonsmi.com/",
+    "https://www.materion.com/ja",
+    "https://zeronine.jp/",
+    "https://www.zeon.co.jp/en/business/enterprise/electronic/",
+    "https://www.celanese.co.jp/about-us/celanese-japan",
+    "https://www.nouryon.com/",
+    "https://www.shinkot.com/en/products-en/",
+    "https://www.youtube.com/watch?v=t5YQ0a5EorA",
+    "https://www.metals.proterial.com/",
+    "https://companydata.tsujigawa.com/company2/3010901053621/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Zeronine Materials 株式会社",
+   "results": [
+    "https://zeronine.com/?srsltid=AY6E963522GGGKQskjc6gmv2G-nmyynMwzRP6eXSitb4us7DXpwJVVWR",
+    "https://www.materialsolutions.ie/zero-nine",
+    "https://www.nscm.nipponsteel.com/index.html",
+    "https://cerionnano.com/materials/",
+    "http://www.nikko-materials.com/company",
+    "https://www.eneos-materials.com/company/group/",
+    "https://www.zirpro.com/ceramic-media-microgrinding/applications/battery-materials",
+    "https://www.niterramaterials.co.jp/corp/eco.htm",
+    "https://zeronine.com/pages/contact-us?srsltid=AY6E9615zXa8YwlwTv6HaF6CK8zc1s1eaL9196l-SEJ3NjUly6Z5Y5iw",
+    "https://kaisharesearch.com/company/detail/6010401153282/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Ｚｅｒｏｎｉｎｅ　Ｍａｔｅｒｉａｌｓ",
+   "results": [
+    "https://zeronine.com/?srsltid=AY6E960ZVlLzcUSkuH05kL-ZWIkxkttAWfp-VhFkfktqLlyqbmNxVMYy",
+    "https://zeronineapparel.com/?srsltid=AY6E962OCy9d8Y-FcaN6ryv7b7FD8LE73kj6-ZR2Vy9j5o_VT1OZp6ox",
+    "https://www.shopgms.com/foils/zeronine/zeronine-for-fx.html?srsltid=AY6E961NaeLH6vBZZgVBIMad3xwxdudOVJHizNZWoFYsMifiAEAEfKMY",
+    "https://www.materialsolutions.ie/zero-nine",
+    "https://09design.com/?srsltid=AY6E961MZLnOIEgzoTQMXMcHY-polCzJkAfA-fRjUFZ_LvLZTwIrkSj-",
+    "https://www.instagram.com/zero.nineofficial/",
+    "https://www.zeroninemagazine.com/",
+    "https://bciimage.com/product-category/shop-by-brand/zeronine/?srsltid=AY6E9638VNfFryHz5UKkY4pMsvm2gyX6QNkk12hosZGXggh16nGEElLm"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "ZeronineMaterials",
+   "results": [
+    "https://cerionnano.com/",
+    "https://www.azonano.com/nanotechnology-news.aspx?CatID=33",
+    "https://www.imerys.com/product-ranges/zionic-nano",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7460444/",
+    "https://www.asminternational.org/video/2d-materials-and-the-weird-concept-of-zero-dimensions/",
+    "https://www.youtube.com/watch?v=-i2kJMJz7Wg",
+    "https://regenesis.com/en/technology/zero-valent-iron-new/",
+    "https://tangible.media.mit.edu/project/zeron-levitated-interaction-element/",
+    "https://criticalmaterials.energypolicy.columbia.edu/minerals/Zr/",
+    "https://zeronine.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Zeronine Materials Japan",
+   "results": [
+    "https://zeronine.com/?srsltid=AY6E960fPNHISPSxZNh7YRHvRXwaNaxFEEWSDHWSAhJmgwLF_DeGR5ty",
+    "https://www.materialsolutions.ie/zero-nine",
+    "https://www.youtube.com/watch?v=t5YQ0a5EorA",
+    "https://09design.com/?srsltid=AY6E963kBa1HUJ3ehuHC6hPlAJaxowKM7FLmmVihTKokQoIUGJkBD-Uh",
+    "https://www.youtube.com/shorts/i_gV-2eShlg",
+    "https://www.linkedin.com/in/owen-scheppman-11918a57",
+    "https://zerojapan.eu/pages/why-zero-japan-lasts?srsltid=AY6E960D33bmnWQkXOEYfnyEkkqStecFPzqqbGJ5zd_HTc8hfudN7w-I",
+    "https://zeronineapparel.com/products/geo-cluster-tee?srsltid=AY6E962-P2U2DcglSSjunVOBYIgAPQLnibxu92D1UiKaAw4j81-ycbDs",
+    "https://www.facebook.com/AllAboutRock2020/posts/zero-nine-break-two-decades-of-silence-with-dreaming-after-more-than-20-years-wi/1662441389219135/",
+    "https://zeronine.com/pages/about-us"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Zeronine Materials 日本",
+   "results": [
+    "https://www.zeon.co.jp/",
+    "https://jp.dotdata.com/resources/case-study/accelerate-materials-informatics-innovation-with-a-new-infrastructure-for-research-and-development/",
+    "https://www.chemmate.jp/exhibitor-list/174",
+    "https://www.zeon-solutions.com/solutions/",
+    "https://www.tokyozairyo.co.jp/",
+    "https://www.linkedin.com/in/owen-scheppman-11918a57",
+    "https://www.momentive.com/ja-jp/Company/Company1",
+    "https://www.j-materials.jp/",
+    "https://www.youtube.com/watch?v=Ed_Nw3uxvik",
+    "https://onecera-m.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Zeronine Materials K.K.",
+   "results": [
+    "https://zeronine.com/?srsltid=AY6E960QSfFHZQSxb5IYCtJKitD07Rr4Idxaara-jyyNZD5_xYf-sd6q",
+    "https://zeronineapparel.com/?srsltid=AY6E963rUfgC4VvYsf_ATRDyVlJDD9Aaf5wbVIJx1bNV7Krywrfe25RN",
+    "https://www.materialsolutions.ie/zero-nine",
+    "https://www.facebook.com/ZeronineBmx/",
+    "https://www.sugarcayne.com/2026/05/zeronine-drk-mtr/",
+    "https://09design.com/?srsltid=AY6E9639ZDDN-SLQW-UAjld4MgL0Z3T0rZzNoJ2MH2Fjpx1VWI8Bry28",
+    "https://zeronine.com/pages/contact-us?srsltid=AY6E962CMJtDg-wGpOMdIwms53ND6fMKpvb8iWJIx7b--orLTwJUX1iL",
+    "https://www.zeroninestudio.com/",
+    "https://www.instagram.com/zero.nineofficial/",
+    "https://www.youtube.com/@zeronineskk2463/playlists"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Zeronine Materials 日本 導入",
+   "results": [
+    "https://jp.dotdata.com/resources/case-study/accelerate-materials-informatics-innovation-with-a-new-infrastructure-for-research-and-development/",
+    "https://www.zeon-solutions.com/solutions/",
+    "https://japan.zdnet.com/article/35226837/",
+    "https://www.zeon.co.jp/news/",
+    "https://www.chemmate.jp/exhibitor-list/174",
+    "https://www.youtube.com/watch?v=Ed_Nw3uxvik",
+    "https://www8.cao.go.jp/cstp/material/6kai/siryo4.pdf",
+    "https://www.campuscreate.com/column/7178/",
+    "https://www.appliedmaterials.com/jp/ja/news-and-media/press-releases/251008-next-gen-chipmaking-products-to-supercharge-ai-performance-jp.html",
+    "https://onecera-m.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Zeronine Materials 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://zeronine.jp/",
+    "https://compalyze.co.jp/company/3010901053621",
+    "https://product.torexsemi.com/ja/sample-and-purchase/distributor?_pid=444138926592_1777680000241",
+    "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=6010401153282",
+    "https://www.moriroku.co.jp/business/chemicals/business_field/Japan_exclusive_distributor.html",
+    "https://www.kinokuni-ya.ne.jp/group/%E3%82%B1%E3%83%9F%E3%82%AB%E3%83%AB%E5%95%86%E5%93%81/",
+    "https://www.tokyozairyo.co.jp/",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=390",
+    "https://www.cosmobio.co.jp/agency/agency.asp",
+    "https://www.dell.com/ja-jp/blog/837894/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Zeronine Materials Japan",
+   "results": [
+    "https://zeronine.com/?srsltid=AY6E960hZNhpiFiv2llnChbrp4bPsPbo38kD4i_o15CJCjqjyHhCg4DZ",
+    "https://zeronineapparel.com/?srsltid=AY6E962WdZj30Em2HCHbEqccTjJ_hUtpsT1K2nln1iNTD5LmkMlQAXzq",
+    "https://www.instagram.com/zeronineofficial/",
+    "https://www.materialsolutions.ie/zero-nine",
+    "https://www.youtube.com/watch?v=t5YQ0a5EorA",
+    "https://09design.com/?srsltid=AY6E961bhiJUUaYG2r-BM1JCWbXGbCc_kGOwStj9ctM_iUlzDjX6xSys",
+    "https://www.facebook.com/ZeronineBmx/",
+    "https://zeonsmi.com/about/",
+    "https://nishimuraac.com/material/n-600/",
+    "https://zeronine.com/pages/about-us"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Zeronine Materials manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E961jSoc0NGdFxxBntkIyAr23JvXSyPyuDXbd2FPlHzND7iEF922l",
+    "https://www.xometry.com/resources/case-studies/",
+    "https://www.3deo.co/metal-3d-printing-applications-customer-case-studies/",
+    "https://markforged.com/resources/case-studies",
+    "https://www.youtube.com/watch?v=ZpvEYGU7T3Y",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://thevirtualfoundry.com/manufacturing-using-3d-printing/",
+    "https://proto3000.com/resources/case_studies/",
+    "https://www.exone.com/en/ressources/case-studies/",
+    "https://zeronine.com/pages/about-us"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Zeronine Materials white label OR reseller OR partner program",
+   "results": [
+    "https://webinone.com/reseller-program",
+    "https://www.10comwebdevelopment.com/whitelabel-reseller-program",
+    "https://help.salesplay.com/help/introducing-the-salesplay-partner-white-label-program/",
+    "https://zeronetworks.com/partner",
+    "https://wayfront.com/features/resellers",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://www.agentz.ai/partners",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://www.makeitapp.com/en/reseller",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Zeronine Materials founded funding employees revenue",
+   "results": [
+    "https://tracxn.com/d/companies/zeronines/__KYHEFTO6EVE9M-wAVIpkDc-ywgKsRMxSvCYG-T6XNBE",
+    "https://pitchbook.com/profiles/company/491299-21",
+    "https://www.owler.com/company/materialplus",
+    "https://www.healthcareitleaders.com/podcast/why-health-systems-are-betting-big-on-erp/",
+    "https://newmarketpitch.com/blogs/news/circular-economy-funding-trends",
+    "https://www.bleeckerstreetresearch.com/research/shaz",
+    "https://www.linkedin.com/in/carl-gorman-71ab0850",
+    "https://www.sec.gov/Archives/edgar/data/719274/000095017024044482/giga-20231231.htm",
+    "https://prospeo.io/c/zeronine-mfg-revenue",
+    "https://www.zoominfo.com/c/zeronine-mfg-co-inc/127582223"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com Zeronine Materials",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/diparururun",
+    "https://note.com/tbola/n/nfb0cb0948651",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/taida_reizi/n/nce434b91bd49",
+    "https://note.com/suzukan01/n/n03dd42e7794c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Zeronine Materials",
+   "results": [
+    "https://x.com/scievision369/status/2071205709115801900",
+    "https://x.com/AGW_Bot",
+    "https://x.com/ZeronineBMX",
+    "https://x.com/Zeronine3105",
+    "https://x.com/zeronineb",
+    "https://x.com/optionszero9",
+    "https://x.com/kjzeronine",
+    "https://x.com/ZeronineN",
+    "https://x.com/zero9_official"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:linkedin.com Zeronine Materials",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Zeronine Materials",
+   "results": [
+    "https://www.facebook.com/Zeronineofficial/",
+    "https://www.facebook.com/ZeronineBmx/",
+    "https://www.facebook.com/p/Zeronine-61566989157669/",
+    "https://www.facebook.com/ZeroNinewear/",
+    "https://www.facebook.com/ZERONINE.nz/",
+    "https://www.facebook.com/Jkzeronine/",
+    "https://www.facebook.com/09zeronine09/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Zeronine Materials note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Zeronine Materials X 投稿",
+   "results": [
+    "https://x.com/ZeronineBMX",
+    "https://zeronine.com/",
+    "https://www.instagram.com/zeronineofficial/",
+    "https://zeronineapparel.com/pages/home",
+    "https://x.com/Zeronine3105",
+    "https://zeronine.com/collections",
+    "https://www.youtube.com/@ZeroNine_X"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

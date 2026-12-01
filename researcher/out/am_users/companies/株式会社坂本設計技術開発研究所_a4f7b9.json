@@ -1,0 +1,1711 @@
+{
+ "name": "株式会社坂本設計技術開発研究所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T15:02:22.319254+00:00",
+ "official_url": "https://s-sst.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒573-0128　大阪府枚方市津田山手2丁目20－1",
+    "url": "https://www.s-sst.com/company/overview/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "大阪府枚方市津田山手2丁目20－1",
+    "url": "https://www.s-sst.com/company/office/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "大阪府枚方市津田山手 2丁目 20-1",
+    "url": "https://www.s-sst.com/wp-content/uploads/2020/12/2db223a04d43137c1bc7f235bea9abc8.pdf",
+    "pass": 2
+   },
+   {
+    "label": "住所",
+    "value": "大阪府枚方市津田山手2丁目20-1",
+    "url": "https://www.s-sst.com/wp-content/uploads/2020/12/0b5bbbb65cf6089a32ce109766cce05a.pdf",
+    "pass": 2
+   },
+   {
+    "label": "住所",
+    "value": "大阪府枚方市津田山手2丁目20−1",
+    "url": "https://www.tsuda-science.jp/company/s-sst/",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "◆自動車・弱電・航空機・農機具・電車・軍需等のプレス金型設計 ◆樹脂金型設計・製作 ◆各種2D・３D設計 ◆３Dスキャン・モデリング ◆リバースエンジニアリング ◆NCデータ作成・NC加工 ◆３D設計技術を活用した製品開発支援 ◆医療・介護用製品の開発・製造（医療機器製造業登録番号：27BZ200271） ◆キャラクターグッズの製造・販売",
+    "url": "https://www.s-sst.com/company/overview/",
+    "pass": 1
+   },
+   {
+    "label": "該当事業名",
+    "value": "システムインテグレーション事業",
+    "url": "https://www.s-sst.com/company/history/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "自動車・弱電・航空機・農機具・電車・軍需等のプレス金型設計及び研究開発　ほか",
+    "url": "https://www.tsuda-science.jp/company/s-sst/",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "12名",
+    "url": "https://mono.ipros.com/company/detail/2067856/",
+    "pass": 3
+   },
+   {
+    "label": "従業員数",
+    "value": "18名",
+    "url": "https://www.tsuda-science.jp/company/s-sst/",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "坂本 喜晴",
+    "url": "https://www.tsuda-science.jp/company/s-sst/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "プレス製品の工程計画・加工要領図、金型の設計まで",
+    "url": "https://www.s-sst.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ゼロからカタチにする、製品化支援",
+    "url": "https://www.s-sst.com/",
+    "pass": 1
+   },
+   {
+    "quote": "技術的な壁をクリアし、確かな製品化へとカタチにします",
+    "url": "https://www.s-sst.com/",
+    "pass": 1
+   },
+   {
+    "quote": "どのように製品やデータへと変わっていったのか",
+    "url": "https://www.s-sst.com/",
+    "pass": 1
+   },
+   {
+    "quote": "産業用製品メーカー比較の「メトリー（Metoree）」で紹介されました",
+    "url": "https://www.s-sst.com/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車業界で培った豊富な経験と高度な３D設計技術で、製品開発をお手伝いします",
+    "url": "https://www.s-sst.com/",
+    "pass": 1
+   },
+   {
+    "quote": "(1)実製品と缶コーヒー（185g）",
+    "url": "https://www.s-sst.com/service/design-technology/modering%EF%BC%86nc/production-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "展示用に製品の鋳物部分を発泡スチロールに変えてモデルを軽量化しました",
+    "url": "https://www.s-sst.com/service/design-technology/modering%EF%BC%86nc/production-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "小型製品の筐体の構造確認や、中の部品の組付けイメージの確認などに使用しています",
+    "url": "https://www.s-sst.com/service/design-technology/modering%EF%BC%86nc/production-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "製品開発における各種評価・検証用モデルとして用途に応じた形状を実現します",
+    "url": "https://www.s-sst.com/service/design-technology/modering%EF%BC%86nc/production-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "「既製品がないなら、自分たちの技術でカタチにしよう！」",
+    "url": "https://www.s-sst.com/service/product-development/medical-devices/",
+    "pass": 1
+   },
+   {
+    "quote": "大学や研究機関が掲げる「誰もやったことのない挑戦」には、既製品の枠を超えた特注のボディや造形が不可欠です",
+    "url": "https://www.s-sst.com/service/product-development/university/",
+    "pass": 1
+   },
+   {
+    "quote": "◆３D設計技術を活用した製品開発支援",
+    "url": "https://www.s-sst.com/company/overview/",
+    "pass": 1
+   },
+   {
+    "quote": "◆医療・介護用製品の開発・製造（医療機器製造業登録番号：27BZ200271）",
+    "url": "https://www.s-sst.com/company/overview/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車業界で培った豊富な経験と高度な３D設計技術で、製品開発をお手伝いします",
+    "url": "https://www.s-sst.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "製品開発支援 | 株式会社 坂本設計技術開発研究所",
+    "url": "https://www.s-sst.com/productdevelopmentsupport/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社坂本設計技術開発研究所は、自動車業界で培った豊富な経験と高度な３D設計技術で、製品開発をお手伝いします",
+    "url": "https://www.s-sst.com/productdevelopmentsupport/",
+    "pass": 1
+   },
+   {
+    "quote": "自社開発製品 | 株式会社 坂本設計技術開発研究所",
+    "url": "https://www.s-sst.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "ジャンルを問わず、「こんなものを作りたい」という外部からのアイデアや想いを受け止め、設計・モデリング・加工から商品化までを一貫して手がけ、二人三脚で世の中に送り出したオリジナル製品を販売しています",
+    "url": "https://www.s-sst.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "☆「あったらいいな」のアイデアから生まれた製品です",
+    "url": "https://www.s-sst.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車業界で培った豊富な経験と高度な３D設計技術で、製品開発をお手伝いします",
+    "url": "https://www.s-sst.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車業界で培った豊富な経験と高度な３D設計技術で、製品開発をお手伝いします",
+    "url": "https://www.s-sst.com/service/design-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車業界で培った豊富な経験と高度な３D設計技術で、製品開発をお手伝いします",
+    "url": "https://www.s-sst.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "坂本設計技術開発研究所では、3Dスキャンデータを基に、製品開発やリバース・エンジニアリングなどを行います",
+    "url": "https://www.s-sst.com/service/design-technology/modering%EF%BC%86nc/",
+    "pass": 1
+   },
+   {
+    "quote": "3D CADデータと、実製品のスキャンデータの比較・検証",
+    "url": "https://www.s-sst.com/service/design-technology/modering%EF%BC%86nc/",
+    "pass": 1
+   },
+   {
+    "quote": "通常、製品や機械などを開発・製造する時は、まず図面や3DCADモデリングを設計し、それを基に部品を製作して組み立て製品化します",
+    "url": "https://www.s-sst.com/service/design-technology/modering%EF%BC%86nc/reverse-engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "モノづくりでのリバースエンジニアリングは、既存の製品や機械を分解して、部品の分析，図面化，複製などを行うことを指します",
+    "url": "https://www.s-sst.com/service/design-technology/modering%EF%BC%86nc/reverse-engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "モデリングデータ作成のみのご依頼や、製品である成形品や修復希望部品をお預かりし、3D-SCANから加工までのご依頼など様々です",
+    "url": "https://www.s-sst.com/service/design-technology/modering%EF%BC%86nc/reverse-engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "図面では形状の理解が困難な上、強度などの製品要求の確認がし難い場合の検証モデルとしてご利用いただけます",
+    "url": "https://www.s-sst.com/nc-data%E3%83%BBnumerical-control-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "製品開発段階での構造検討・確認や、組付けイメージの確認などにご利用いただけます",
+    "url": "https://www.s-sst.com/nc-data%E3%83%BBnumerical-control-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "小さな製品を拡大してわかりやすく、大きな製品はスペースに合わせて縮小するなど、状況に応じた展示をすることが可能です",
+    "url": "https://www.s-sst.com/nc-data%E3%83%BBnumerical-control-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "軽いため、大型製品でも持ち運びが容易に行えます",
+    "url": "https://www.s-sst.com/nc-data%E3%83%BBnumerical-control-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "弱電製品 （冷蔵庫，テレビ，温水洗浄便座 など）",
+    "url": "https://www.s-sst.com/service/design-technology/die-design/",
+    "pass": 1
+   },
+   {
+    "quote": "上記の画像（「NX10」と「SPEEDY」のPC画面）は同じ製品（自動車部品）の同じ加工工程（絞り型）です",
+    "url": "https://www.s-sst.com/service/design-technology/die-design/",
+    "pass": 1
+   },
+   {
+    "quote": "製品成形時に設定する二次元(2D)データの造形面を三次元(3D)データ化いたします",
+    "url": "https://www.s-sst.com/service/design-technology/die-design/",
+    "pass": 1
+   },
+   {
+    "quote": "大昔には無かった文房具、家電製品、自動車や電車や船や飛行機など、様々な工業製品が世の中にあります",
+    "url": "https://www.s-sst.com/service/design-technology/die-design/whats-a-diemold/",
+    "pass": 1
+   },
+   {
+    "quote": "時代の変化と共に新しく生まれる「今までなかった製品」や、衰退し無くなる製品、必要とされ進化し続ける製品など数え切れません",
+    "url": "https://www.s-sst.com/service/design-technology/die-design/whats-a-diemold/",
+    "pass": 1
+   },
+   {
+    "quote": "そのような工業製品を大量生産するのに欠かせないのが、金型です",
+    "url": "https://www.s-sst.com/service/design-technology/die-design/whats-a-diemold/",
+    "pass": 1
+   },
+   {
+    "quote": "金型とは、素材の塑性*¹や流動*²の性質を利用した成形加工により製品パーツを作り出す型です",
+    "url": "https://www.s-sst.com/service/design-technology/die-design/whats-a-diemold/",
+    "pass": 1
+   },
+   {
+    "quote": "建設機械の部品等、強度を求められる製品",
+    "url": "https://www.s-sst.com/service/design-technology/die-design/whats-a-diemold/",
+    "pass": 1
+   },
+   {
+    "quote": "工業製品の品質を大きく左右し、大量生産に耐える強度を要求される金型ですが、製品ごとに専用設計されるため「少量多品種」が多く、その製造の多くは国内の中小製造業や金型メーカーが担っています",
+    "url": "https://www.s-sst.com/service/design-technology/die-design/whats-a-diemold/",
+    "pass": 1
+   },
+   {
+    "quote": "もしかしたら、家の近くの工場で金型が製作されているかも？ もしかしたら、その工場で製作された金型で作られた製品（文房具・家電・車など）を使って生活しているかも？",
+    "url": "https://www.s-sst.com/service/design-technology/die-design/whats-a-diemold/",
+    "pass": 1
+   },
+   {
+    "quote": "また、手に取ったモノが手作りのモノなのか？ 金型で作られたモノなのか？ 時々、気になりますし、その製品の出来栄え（精度）が良く、提供価格を見て関心することもあります",
+    "url": "https://www.s-sst.com/service/design-technology/die-design/whats-a-diemold/",
+    "pass": 1
+   },
+   {
+    "quote": "世の中にある製品（クルマ・家電・雑貨・玩具・カーブミラーなどの公共物 など）は、人々の役に立つために操作性や安全性など良く考えられています",
+    "url": "https://www.s-sst.com/service/design-technology/die-design/whats-a-diemold/",
+    "pass": 1
+   },
+   {
+    "quote": "その製品をつくるための金型も人が使い、金型を製作するのも人のため、金型にも操作性や安全性などが考慮されており、知恵と工夫が凝らされています",
+    "url": "https://www.s-sst.com/service/design-technology/die-design/whats-a-diemold/",
+    "pass": 1
+   },
+   {
+    "quote": "ベンド（曲げ）加工で右側のベロ部（トリム加工できるように展開していた部分）を下方向に曲げ、リスト（整形）加工で製品形状を整えます",
+    "url": "https://www.s-sst.com/service/design-technology/die-design/press-die-design/",
+    "pass": 1
+   },
+   {
+    "quote": "この部品（製品）の場合、カムピアス加工が必要です",
+    "url": "https://www.s-sst.com/service/design-technology/die-design/press-die-design/",
+    "pass": 1
+   },
+   {
+    "quote": "リスト（整形）加工で製品形状を整えた後、残りのピアス加工をします",
+    "url": "https://www.s-sst.com/service/design-technology/die-design/press-die-design/",
+    "pass": 1
+   },
+   {
+    "quote": "穴の要求精度にもよりますが、基本的に製品形状が整ってからピアス加工を行います",
+    "url": "https://www.s-sst.com/service/design-technology/die-design/press-die-design/",
+    "pass": 1
+   },
+   {
+    "quote": "被加工材のロール状の鋼板からブランク材を抜き出し、成形や抜きなどの複数の加工工程を経てクルマの部品（製品）ができます",
+    "url": "https://www.s-sst.com/service/design-technology/die-design/press-die-design/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス機械とは、金型で部品（製品）を生産するときに必要な圧力を与える（押す）機械です",
+    "url": "https://www.s-sst.com/service/design-technology/die-design/press-die-design/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス機械のton数は製品を加工する時に必要な力よりも上回っていなければなりません",
+    "url": "https://www.s-sst.com/service/design-technology/die-design/press-die-design/",
+    "pass": 1
+   },
+   {
+    "quote": "どのプレス機械で生産するかは、製品の生産量や加工工程の設定などで決まります",
+    "url": "https://www.s-sst.com/service/design-technology/die-design/press-die-design/",
+    "pass": 1
+   },
+   {
+    "quote": "製品（銀色）のサイズが大きいのが分かります",
+    "url": "https://www.s-sst.com/service/design-technology/die-design/press-die-design/",
+    "pass": 1
+   },
+   {
+    "quote": "写真 3⃣：4台のプレス間（黄色の枠/台）で水平に製品を自動搬送して加工を行います",
+    "url": "https://www.s-sst.com/service/design-technology/die-design/press-die-design/",
+    "pass": 1
+   },
+   {
+    "quote": "プレスに取り付けられているグレー色のアームで製品を自動搬送して加工を行います",
+    "url": "https://www.s-sst.com/service/design-technology/die-design/press-die-design/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボット機能にもよりますが、製品を平面的に回転させたり、上下方向に回転させたりもできます",
+    "url": "https://www.s-sst.com/service/design-technology/die-design/press-die-design/",
+    "pass": 1
+   },
+   {
+    "quote": "金型の手前に橋渡しされているバー（フィードバー）にFINGER（搬送するために製品をつかむ爪）を取り付け、バーの動き（x,y,z方向）により製品を自動搬送して加工を行います",
+    "url": "https://www.s-sst.com/service/design-technology/die-design/press-die-design/",
+    "pass": 1
+   },
+   {
+    "quote": "写真 7⃣：このプレスは1台のプレスに1つの金型がセットされていますが、金型の中に複数の加工工程が設定されており、 ロール状の鋼板を同じ間隔（ピッチ）で型内に送り込み、順々に加工工程を経てブランク材や製品として加工生産されます",
+    "url": "https://www.s-sst.com/service/design-technology/die-design/press-die-design/",
+    "pass": 1
+   },
+   {
+    "quote": "こちらもプレス機の大きさにもよりますが、生産される製品のサイズは様々で、小さい製品を生産している様子はまるでマシンガンの様です",
+    "url": "https://www.s-sst.com/service/design-technology/die-design/press-die-design/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "3Dデータをもとに、発泡スチロールや樹脂、木材を多彩な切削・積層技術で自由自在に立体化します",
+    "url": "https://www.s-sst.com/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス金型設計・モデリング・NCデータ作成・樹脂金型設計・樹脂金型製作・樹脂成形・FA事業",
+    "url": "https://www.s-sst.com/",
+    "pass": 1
+   },
+   {
+    "quote": "手の平サイズの樹脂部品を8倍に拡大しました",
+    "url": "https://www.s-sst.com/service/design-technology/modering%EF%BC%86nc/production-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "積層ピッチ：Z軸 14μm(硬質樹脂のみ)、28μm、36μm（ドラフトモード）",
+    "url": "https://www.s-sst.com/processing-equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "モデル材料：Vero（硬質樹脂：白、グレイ、黒、青、透明)",
+    "url": "https://www.s-sst.com/processing-equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "RGD525（耐熱樹脂：アイボリー)",
+    "url": "https://www.s-sst.com/processing-equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "Tango（ゴムライク樹脂：黒、グレイ）",
+    "url": "https://www.s-sst.com/processing-equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "RGD720（硬質樹脂：透明)",
+    "url": "https://www.s-sst.com/processing-equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "RGD610（生体適合性樹脂：透明）",
+    "url": "https://www.s-sst.com/processing-equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "また、12種類のモデル樹脂材料に対応した3Dプリンタです",
+    "url": "https://www.s-sst.com/processing-equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス金型設計・モデリング・NCデータ作成・樹脂金型設計・樹脂金型製作・樹脂成形・FA事業",
+    "url": "https://www.s-sst.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス金型設計・モデリング・NCデータ作成・樹脂金型設計・樹脂金型製作・樹脂成形・FA事業",
+    "url": "https://www.s-sst.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス金型設計・モデリング・NCデータ作成・樹脂金型設計・樹脂金型製作・樹脂成形・FA事業",
+    "url": "https://www.s-sst.com/service/design-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス金型設計・モデリング・NCデータ作成・樹脂金型設計・樹脂金型製作・樹脂成形・FA事業",
+    "url": "https://www.s-sst.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "NC切削加工機,6軸ロボット加工機,高精度小型切削加工機で加工可能な材質",
+    "url": "https://www.s-sst.com/nc-data%E3%83%BBnumerical-control-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "ケミカルウッドはウレタン系の合成樹脂で、人工的に作られた木材のようなもので、合成木材と言われています",
+    "url": "https://www.s-sst.com/nc-data%E3%83%BBnumerical-control-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "アクリル、ポリカーボネート、塩ビ等の硬質樹脂の加工を行っております",
+    "url": "https://www.s-sst.com/nc-data%E3%83%BBnumerical-control-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "学生が開発するの電気自動車等の車体のマスターモデル（FRP,CFRP成形時の型）を製作しました",
+    "url": "https://www.s-sst.com/nc-data%E3%83%BBnumerical-control-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "木材、発泡スチロールなど 材質はご相談ください",
+    "url": "https://www.s-sst.com/nc-data%E3%83%BBnumerical-control-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "、樹脂に比べると",
+    "url": "https://www.s-sst.com/nc-data%E3%83%BBnumerical-control-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "材質、硬さ、難燃、塗装や仕上げのことなど、なんでもご相談ください",
+    "url": "https://www.s-sst.com/nc-data%E3%83%BBnumerical-control-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "※発泡スチロール以外（ケミカルウッド、樹脂等）の素材も切削可能です",
+    "url": "https://www.s-sst.com/nc-data%E3%83%BBnumerical-control-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "そして、その金属板の材質も 軟鋼板（軟材 270 MPa 級材 ）と呼ばれるものから、高張力鋼板（ハイテン材：High Tensile Strength Steel、 440 MPa / 590 MPa / 780 MPa / 980 MPa / 1180 MPa ）と呼ばれるものまで様々で、材質の設定も部品となる部位によって変わります",
+    "url": "https://www.s-sst.com/service/design-technology/die-design/press-die-design/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の材質，板厚，板基準，派生（1つの部品をベースにして別の部品にもなる）の有無などを確認します",
+    "url": "https://www.s-sst.com/service/design-technology/die-design/press-die-design/",
+    "pass": 1
+   },
+   {
+    "quote": "以前、類似部品を設計したとしても、 製品の材質，板厚， 形状が違えば条件が同じではありません",
+    "url": "https://www.s-sst.com/service/design-technology/die-design/press-die-design/",
+    "pass": 1
+   },
+   {
+    "quote": "手の平サイズの樹脂部品を8倍に拡大しました",
+    "url": "https://www.s-sst.com/service/design-technology/modering%ef%bc%86nc/production-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "・発泡スチロールをはじめ、ウレタン、木材、樹脂等様々な材質の切削",
+    "url": "https://mono.ipros.com/company/detail/2067856/",
+    "pass": 3
+   },
+   {
+    "quote": "プレス金型設計・モデリング・NCデータ作成・樹脂金型設計・樹脂金型製作・樹脂成形・FA事業",
+    "url": "https://www.s-sst.com/contact/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "試作、造形など、お客様のモノづくりをトータルにサポートします",
+    "url": "https://www.s-sst.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ドクターのひらめきを、アイデアから試作・カタチまで伴走サポート",
+    "url": "https://www.s-sst.com/service/product-development/",
+    "pass": 1
+   },
+   {
+    "quote": "試作モデル・工程検討用モデル・デザイン検討用モデル",
+    "url": "https://www.s-sst.com/service/design-technology/modering%EF%BC%86nc/production-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "大学や研究機関が掲げる「誰もやったことのない挑戦」には、既製品の枠を超えた特注のボディや造形が不可欠です",
+    "url": "https://www.s-sst.com/service/product-development/university/",
+    "pass": 1
+   },
+   {
+    "quote": "『ものづくり中小企業・小規模事業者試作開発等支援補助金』",
+    "url": "https://www.s-sst.com/company/overview/",
+    "pass": 1
+   },
+   {
+    "quote": "柔軟なモデルや特殊モデル、小さなモデルや、試作・検証用モデル、建築模型や医療モデルの製作が可能です",
+    "url": "https://www.s-sst.com/processing-equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "２D/3D設計、CADデータ作成、３Dスキャン・モデリング、試作から量産までモノづくりをトータルにサポート",
+    "url": "https://www.s-sst.com/productdevelopmentsupport/",
+    "pass": 1
+   },
+   {
+    "quote": "◆3Dプリント・NC加工技術を活用した試作品製作、小ロット生産",
+    "url": "https://www.s-sst.com/productdevelopmentsupport/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dデータ・試作モデル・サンプルモデル ～お見積もりの流れ～",
+    "url": "https://www.s-sst.com/service/design-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "『平成24年度補正 ものづくり中小企業・小規模事業者試作開発等支援補助金』 採択",
+    "url": "https://www.s-sst.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "・試作モデル、工程検討用モデルなど、開発段階に使用するモデル",
+    "url": "https://www.s-sst.com/nc-data%E3%83%BBnumerical-control-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "・立体的なグッズの試作、少量生産",
+    "url": "https://www.s-sst.com/nc-data%E3%83%BBnumerical-control-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "・試作モデル、プロダクトモデル など",
+    "url": "https://www.s-sst.com/nc-data%E3%83%BBnumerical-control-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dデータ・試作モデル・サンプルモデル ～お見積もりの流れ～はこちら",
+    "url": "https://www.s-sst.com/nc-data%E3%83%BBnumerical-control-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "試作段階で細かい形状や動きの確認ができ、組立ても可能なため量産前の事前検証にも最適です",
+    "url": "https://www.s-sst.com/nc-data%E3%83%BBnumerical-control-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "組立図面から各部品の単品図面を作成いたします",
+    "url": "https://www.s-sst.com/service/design-technology/die-design/",
+    "pass": 1
+   },
+   {
+    "quote": "単品モデル（3D）",
+    "url": "https://www.s-sst.com/service/design-technology/die-design/",
+    "pass": 1
+   },
+   {
+    "quote": "二次元(2D)組立図面から各部品の単品三次元(3D) モデルを作成いたします",
+    "url": "https://www.s-sst.com/service/design-technology/die-design/",
+    "pass": 1
+   },
+   {
+    "quote": "（4）試作車を製作して精度確認",
+    "url": "https://www.s-sst.com/service/design-technology/die-design/whats-a-diemold/",
+    "pass": 1
+   },
+   {
+    "quote": "工業製品の品質を大きく左右し、大量生産に耐える強度を要求される金型ですが、製品ごとに専用設計されるため「少量多品種」が多く、その製造の多くは国内の中小製造業や金型メーカーが担っています",
+    "url": "https://www.s-sst.com/service/design-technology/die-design/whats-a-diemold/",
+    "pass": 1
+   },
+   {
+    "quote": "試作モデル・工程検討用モデル・デザイン検討用モデル",
+    "url": "https://www.s-sst.com/service/design-technology/modering%ef%bc%86nc/production-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、自動車業界で長年培った３D設計技術を活用し、２D及び３D設計、CADデータ作成、３Dスキャン、３Dモデリング、試作、NCデータ加工、３D造形などのサービスで、モノづくりをトータルにサポートします",
+    "url": "https://mono.ipros.com/company/detail/2067856/",
+    "pass": 3
+   },
+   {
+    "quote": "■３D技術を活用した製品開発支援・試作",
+    "url": "https://mono.ipros.com/company/detail/2067856/",
+    "pass": 3
+   },
+   {
+    "quote": "また、「S・S・Tグループ」を結成し、広告、都市開発、デザイナー、試作、金型製作、成形、塗装、 菓子製造などさまざまな業種と連携を行っています",
+    "url": "https://www.tsuda-science.jp/company/s-sst/",
+    "pass": 3
+   },
+   {
+    "quote": "構想・試作から量産まで何でもご相談ください",
+    "url": "https://www.tsuda-science.jp/company/s-sst/",
+    "pass": 3
+   },
+   {
+    "quote": "NC加工造形技術を応用した発泡スチロール・3Dプリンタによる鋳造用消失モデル・検討用プレゼンモデル・サンプルモデル（試作モデル）を製作いたします",
+    "url": "https://www.tsuda-science.jp/company/s-sst/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "自動車業界で長年培った3D設計技術を活用し、",
+    "url": "https://www.s-sst.com/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス製品の工程計画・加工要領図、金型の設計まで",
+    "url": "https://www.s-sst.com/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車用プレス金型設計を軸に、あらゆるモノづくりに応えます",
+    "url": "https://www.s-sst.com/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス金型設計・モデリング・NCデータ作成・樹脂金型設計・樹脂金型製作・樹脂成形・FA事業",
+    "url": "https://www.s-sst.com/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車業界で培った豊富な経験と高度な３D設計技術で、製品開発をお手伝いします",
+    "url": "https://www.s-sst.com/",
+    "pass": 1
+   },
+   {
+    "quote": "産業と産業をはじめ、医療と産業、学校と産業、官公庁と産業など 様々な業界とモノづくりを",
+    "url": "https://www.s-sst.com/",
+    "pass": 1
+   },
+   {
+    "quote": "『こんな医療器具、作れない？』",
+    "url": "https://www.s-sst.com/service/product-development/",
+    "pass": 1
+   },
+   {
+    "quote": "自律走行ロボット「ベルカ」「プロキオン」プロジェクト",
+    "url": "https://www.s-sst.com/service/product-development/",
+    "pass": 1
+   },
+   {
+    "quote": "エコカーレースに向けて、車体の軽量化と省エネを追及した電気自動車の開発",
+    "url": "https://www.s-sst.com/service/design-technology/modering%EF%BC%86nc/production-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "（1）電気自動車のマスターモデル",
+    "url": "https://www.s-sst.com/service/design-technology/modering%EF%BC%86nc/production-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社坂本設計技術研究所では、自動車部品のパネル形状の姿勢を加工方向に設定し、工程，構造などの検討用として使用しています",
+    "url": "https://www.s-sst.com/service/design-technology/modering%EF%BC%86nc/production-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "医療現場の「こんなふうにできないか」を、ものづくりの技術で現実へ",
+    "url": "https://www.s-sst.com/service/product-development/medical-devices/",
+    "pass": 1
+   },
+   {
+    "quote": "日々の処置や手術、そして未来の医療を支える教育の現場まで",
+    "url": "https://www.s-sst.com/service/product-development/medical-devices/",
+    "pass": 1
+   },
+   {
+    "quote": "過酷な砂漠に挑むソーラーカー、つくばを駆ける自律移動ロボット、人々に寄り添う案内ロボット",
+    "url": "https://www.s-sst.com/service/product-development/university/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは、自動車プレス金型で極めた「曲面」の技術と最先端の3D設計・SCAN技術を融合させ、学生・研究者たちのひらめきや壮大な計画を確かなカタチにしてきました",
+    "url": "https://www.s-sst.com/service/product-development/university/",
+    "pass": 1
+   },
+   {
+    "quote": "大気を汚染しないエネルギー・・・坂本設計技術開発研究所は、大阪産業大学との産学連携の一環として、太陽電池で動くソーラーカーや電気自動車の開発をサポートさせていただきました",
+    "url": "https://www.s-sst.com/service/product-development/university/",
+    "pass": 1
+   },
+   {
+    "quote": "各関係機関との協力で2005年に行われた「シルクロード横断プロジェクト」では、この大阪産業大学の電気自動車とソーラーカーが、西安から敦煌までの中国大陸約2000キロを走破しました",
+    "url": "https://www.s-sst.com/service/product-development/university/",
+    "pass": 1
+   },
+   {
+    "quote": "『国際自動車連盟(FIA)公認 Dream Cup ソーラーカーレース鈴鹿 2010』にて優勝",
+    "url": "https://www.s-sst.com/service/product-development/university/",
+    "pass": 1
+   },
+   {
+    "quote": "大阪工業大学 自律走行ロボット「ベルカ」「プロキオン」プロジェクト",
+    "url": "https://www.s-sst.com/service/product-development/university/",
+    "pass": 1
+   },
+   {
+    "quote": "2007年より毎年行われている、「人々が生活している空間の中で、ロボットが確実に自律的に動き回って働くための技術を追求すること」を目的とした“つくばチャレンジ”",
+    "url": "https://www.s-sst.com/service/product-development/university/",
+    "pass": 1
+   },
+   {
+    "quote": "SSTグループの各企業と、大阪工業大学情報科学部が連携して製作した自律走行ロボット「ベルカ」「プロキオン」で、2009年開催の“つくばチャレンジ2009”、2010年の“つくばチャレンジ2010”に参加しました",
+    "url": "https://www.s-sst.com/service/product-development/university/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは自動車プレス金型で極めた「曲面」の技術と最先端のデジタル造形力を活かし、",
+    "url": "https://www.s-sst.com/service/product-development/government-office/",
+    "pass": 1
+   },
+   {
+    "quote": "そんな思いから、当社の金型設計技術を活かして誕生したのが、 『おりひめちゃん』『ひこぼしくん』『おうしさん』です",
+    "url": "https://www.s-sst.com/service/product-development/government-office/",
+    "pass": 1
+   },
+   {
+    "quote": "◆自動車・弱電・航空機・農機具・電車・軍需等のプレス金型設計",
+    "url": "https://www.s-sst.com/company/overview/",
+    "pass": 1
+   },
+   {
+    "quote": "◆医療・介護用製品の開発・製造（医療機器製造業登録番号：27BZ200271）",
+    "url": "https://www.s-sst.com/company/overview/",
+    "pass": 1
+   },
+   {
+    "quote": "『平成24年度課題解決型医療機器等開発事業』",
+    "url": "https://www.s-sst.com/company/overview/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車1台分を丸ごとセットできる巨大なテーブルサイズ",
+    "url": "https://www.s-sst.com/processing-equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "柔軟なモデルや特殊モデル、小さなモデルや、試作・検証用モデル、建築模型や医療モデルの製作が可能です",
+    "url": "https://www.s-sst.com/processing-equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社坂本設計技術研究所の原点は『曲面』を極めた自動車プレス金型設計",
+    "url": "https://www.s-sst.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス金型設計・モデリング・NCデータ作成・樹脂金型設計・樹脂金型製作・樹脂成形・FA事業",
+    "url": "https://www.s-sst.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車業界で培った豊富な経験と高度な３D設計技術で、製品開発をお手伝いします",
+    "url": "https://www.s-sst.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "産業と産業をはじめ、医療と産業、学校と産業、官公庁と産業など 様々な業界とモノづくりを",
+    "url": "https://www.s-sst.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社坂本設計技術開発研究所は、自動車業界で培った豊富な経験と高度な３D設計技術で、製品開発をお手伝いします",
+    "url": "https://www.s-sst.com/productdevelopmentsupport/",
+    "pass": 1
+   },
+   {
+    "quote": "◆意匠データをベースに、量産可能な設計へ最適化（組立性・加工性・金型条件等を考慮）",
+    "url": "https://www.s-sst.com/productdevelopmentsupport/",
+    "pass": 1
+   },
+   {
+    "quote": "◆各種金型製作、成型",
+    "url": "https://www.s-sst.com/productdevelopmentsupport/",
+    "pass": 1
+   },
+   {
+    "quote": "磁気式アタッチメントデバイス「スイッチングマグホルダー（SMH）」（下西技研工業株式会社）を利用したデモンストレーション用の忍者ロボットを、下西技研工業株式会社様、大阪工業大学様と共同開発させていただきました",
+    "url": "https://www.s-sst.com/productdevelopmentsupport/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス金型設計・モデリング・NCデータ作成・樹脂金型設計・樹脂金型製作・樹脂成形・FA事業",
+    "url": "https://www.s-sst.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車業界で培った豊富な経験と高度な３D設計技術で、製品開発をお手伝いします",
+    "url": "https://www.s-sst.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "産業と産業をはじめ、医療と産業、学校と産業、官公庁と産業など 様々な業界とモノづくりを",
+    "url": "https://www.s-sst.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "金型設計技術 | 事業内容 | 株式会社 坂本設計技術開発研究所",
+    "url": "https://www.s-sst.com/service/design-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社坂本設計技術研究所では、現場の声をくみ取り、トラブルのない優れた生産性と安全性を両立する金型設計を追求し続けます",
+    "url": "https://www.s-sst.com/service/design-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス金型設計・モデリング・NCデータ作成・樹脂金型設計・樹脂金型製作・樹脂成形・FA事業",
+    "url": "https://www.s-sst.com/service/design-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車業界で培った豊富な経験と高度な３D設計技術で、製品開発をお手伝いします",
+    "url": "https://www.s-sst.com/service/design-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "産業と産業をはじめ、医療と産業、学校と産業、官公庁と産業など 様々な業界とモノづくりを",
+    "url": "https://www.s-sst.com/service/design-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社坂本設計技術開発研究所は、日本自動車産業における自動車用プレス金型設計を主軸とし、",
+    "url": "https://www.s-sst.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス金型設計・モデリング・NCデータ作成・樹脂金型設計・樹脂金型製作・樹脂成形・FA事業",
+    "url": "https://www.s-sst.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車業界で培った豊富な経験と高度な３D設計技術で、製品開発をお手伝いします",
+    "url": "https://www.s-sst.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "産業と産業をはじめ、医療と産業、学校と産業、官公庁と産業など 様々な業界とモノづくりを",
+    "url": "https://www.s-sst.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "◆金型設計技術を応用したモノづくりを提供します",
+    "url": "https://www.s-sst.com/company/mission/",
+    "pass": 1
+   },
+   {
+    "quote": "私が就職したての1970年当時の金型製造現場は、何年も経験を積んだ人たちが主流で、手描きの図面を見て目盛りで操作する機械を使い金型を製作していました",
+    "url": "https://www.s-sst.com/company/mission/",
+    "pass": 1
+   },
+   {
+    "quote": "製造現場の苦労を少しでも楽にして、職人さんや現場の人から“うまくいったよ”“よく考えたな”と言って喜んでもらえたら良いと、金型設計専門の設計会社をつくろうと小さな人生を賭けて独立しました",
+    "url": "https://www.s-sst.com/company/mission/",
+    "pass": 1
+   },
+   {
+    "quote": "それから15年位経った頃CAD/CAMに出会い、以前から考えていた“人間の感覚に頼らない金型製造技術の時代がやってきた”と思い、CAD/CAMに飛びつきました",
+    "url": "https://www.s-sst.com/company/mission/",
+    "pass": 1
+   },
+   {
+    "quote": "全ての産業の要とも言える金型設計には、CAD/CAM技術の進歩とは逆に、長い経験と創意工夫，日々地道な努力，旺盛な探究心や好奇心，分析能力，アイデア，研究開発能力，そして『優しい気持ち』を持った人材が求められています",
+    "url": "https://www.s-sst.com/company/mission/",
+    "pass": 1
+   },
+   {
+    "quote": "そして、自動車生産技術，金型設計技術，応用生産技術の研究開発と提案を重ね、たとえ小さくとも自動車工業界、そして社会に貢献できる世界一の技術者集団になりたいと思います",
+    "url": "https://www.s-sst.com/company/mission/",
+    "pass": 1
+   },
+   {
+    "quote": "パナソニック電工株式会社 超精密金型取引開始",
+    "url": "https://www.s-sst.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "『平成24年度課題解決型医療機器等開発事業』 採択",
+    "url": "https://www.s-sst.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器製造業許可（許可番号：27BZ200271） 取得",
+    "url": "https://www.s-sst.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "KUKA製６軸ロボット切削システム 導入",
+    "url": "https://www.s-sst.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "金型技術をベースに、新しい発想と技術でモノづくりにチャレンジしてみませんか？",
+    "url": "https://www.s-sst.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車用プレス金型設計で培った、３次元設計技術と創造力で、イメージを形にするお手伝いをいたします",
+    "url": "https://www.s-sst.com/service/design-technology/modering%EF%BC%86nc/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "試作、造形など、お客様のモノづくりをトータルにサポートします",
+    "url": "https://www.s-sst.com/",
+    "pass": 1
+   },
+   {
+    "quote": "製作事例 ～切削造形～ | 事業内容 | 株式会社 坂本設計技術開発研究所",
+    "url": "https://www.s-sst.com/service/design-technology/modering%EF%BC%86nc/production-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "写真（2）はその一部で、とても大きな造形物です",
+    "url": "https://www.s-sst.com/service/design-technology/modering%EF%BC%86nc/production-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "建築物・商用スペース・舞台セット等のオブジェ・造形物",
+    "url": "https://www.s-sst.com/service/design-technology/modering%EF%BC%86nc/production-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "病院にCT画像を処理するソフトとか、3Dプリンターがあるんだけど、実務が忙しくて手が回らず使いこなされていないんだよね",
+    "url": "https://www.s-sst.com/service/product-development/medical-devices/",
+    "pass": 1
+   },
+   {
+    "quote": "造形する骨のサイズに合わせて、積層と発泡スチロール切削加工で使い分けしたら良いんちゃうかな？",
+    "url": "https://www.s-sst.com/service/product-development/medical-devices/",
+    "pass": 1
+   },
+   {
+    "quote": "大学や研究機関が掲げる「誰もやったことのない挑戦」には、既製品の枠を超えた特注のボディや造形が不可欠です",
+    "url": "https://www.s-sst.com/service/product-development/university/",
+    "pass": 1
+   },
+   {
+    "quote": "『国際自動車連盟(FIA)公認 Dream Cup ソーラーカーレース鈴鹿 2010』にて優勝",
+    "url": "https://www.s-sst.com/service/product-development/university/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは自動車プレス金型で極めた「曲面」の技術と最先端のデジタル造形力を活かし、",
+    "url": "https://www.s-sst.com/service/product-development/government-office/",
+    "pass": 1
+   },
+   {
+    "quote": "造形解像度：(X)600dpi x (Y)600dpi x (Z)1800dpi",
+    "url": "https://www.s-sst.com/processing-equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "造形エリア：(X)294mm x (Y)192.6mm x (Z)148.6mm",
+    "url": "https://www.s-sst.com/processing-equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "また、12種類のモデル樹脂材料に対応した3Dプリンタです",
+    "url": "https://www.s-sst.com/processing-equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "◆FRP造形、特殊塗装、蒸着メッキ加工、水圧転写、静電植毛（フロッキー加工）等の仕上げ、表面処理、組立て、緩衝材加工、パッケージ製作までワンストップで提案",
+    "url": "https://www.s-sst.com/productdevelopmentsupport/",
+    "pass": 1
+   },
+   {
+    "quote": "それから15年位経った頃CAD/CAMに出会い、以前から考えていた“人間の感覚に頼らない金型製造技術の時代がやってきた”と思い、CAD/CAMに飛びつきました",
+    "url": "https://www.s-sst.com/company/mission/",
+    "pass": 1
+   },
+   {
+    "quote": "昼は手で図面を描き、夜はCAD/CAMの訓練を2年半続けました",
+    "url": "https://www.s-sst.com/company/mission/",
+    "pass": 1
+   },
+   {
+    "quote": "今ではCAD/CAM技術も目覚しい発展を遂げました",
+    "url": "https://www.s-sst.com/company/mission/",
+    "pass": 1
+   },
+   {
+    "quote": "全ての産業の要とも言える金型設計には、CAD/CAM技術の進歩とは逆に、長い経験と創意工夫，日々地道な努力，旺盛な探究心や好奇心，分析能力，アイデア，研究開発能力，そして『優しい気持ち』を持った人材が求められています",
+    "url": "https://www.s-sst.com/company/mission/",
+    "pass": 1
+   },
+   {
+    "quote": "3D積層造形機 DICO製Z Printer310 1台導入",
+    "url": "https://www.s-sst.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "・2D CAD/CAM",
+    "url": "https://www.s-sst.com/company/system/",
+    "pass": 1
+   },
+   {
+    "quote": "SPEEDY/MILL DOS [CAMTUS]",
+    "url": "https://www.s-sst.com/company/system/",
+    "pass": 1
+   },
+   {
+    "quote": "SPEEDY MILL 3D SOLID [CAMTUS]",
+    "url": "https://www.s-sst.com/company/system/",
+    "pass": 1
+   },
+   {
+    "quote": "・3D CAD/CAM",
+    "url": "https://www.s-sst.com/company/system/",
+    "pass": 1
+   },
+   {
+    "quote": "Space-E/Modeler・CAM・SolidCAM",
+    "url": "https://www.s-sst.com/company/system/",
+    "pass": 1
+   },
+   {
+    "quote": "・3Dプリンタ",
+    "url": "https://www.s-sst.com/company/system/",
+    "pass": 1
+   },
+   {
+    "quote": "3D CADや3Dスキャンなどのデジタル技術を活用したデータ作成や設計から、データを実際のカタチにする加工・造形まで、幅広いものづくりに携わります",
+    "url": "https://www.s-sst.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "3D CADやCAD・CAM、3Dスキャン、モデリングなど、これまでに身につけた技術や経験を活かして、即戦力として活躍いただける方、さらに幅広いものづくりに挑戦したい方を歓迎します",
+    "url": "https://www.s-sst.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "このモデルデータを基に、CAM（ Computer-aided manufacturing：コンピュータ支援製造）上で工具や座標系、加工条件などを設定してNCデータを作成します",
+    "url": "https://www.s-sst.com/nc-data%E3%83%BBnumerical-control-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリント造形",
+    "url": "https://www.s-sst.com/nc-data%E3%83%BBnumerical-control-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "比較的小さなモデルの製作や、切削では表現が難しい形状の造形に向いています",
+    "url": "https://www.s-sst.com/nc-data%E3%83%BBnumerical-control-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "立体造形業者様からはこちらのご依頼があります",
+    "url": "https://www.s-sst.com/nc-data%E3%83%BBnumerical-control-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "また、DRAW（絞り）工程の造形形状で製作し、D/F（ダイフェース）,P/F（パンチプロファイル）などの確認などに使用しています",
+    "url": "https://www.s-sst.com/nc-data%E3%83%BBnumerical-control-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタを用いたモデル製作",
+    "url": "https://www.s-sst.com/nc-data%E3%83%BBnumerical-control-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "14μm（0.014ｍｍ）の超高精度3Dプリントで、柔軟なモデルや特殊モデルの造形が可能です",
+    "url": "https://www.s-sst.com/nc-data%E3%83%BBnumerical-control-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンターによるモデルは、発泡モデルでは表現しきれない細かい部分の造形が可能です",
+    "url": "https://www.s-sst.com/nc-data%E3%83%BBnumerical-control-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "50倍：一般的な造形加工用",
+    "url": "https://www.s-sst.com/service/design-technology/modering%EF%BC%86nc/styrofoam/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dモデリング（※複雑な造形はNC部門の「Space-E」で行います）",
+    "url": "https://www.s-sst.com/service/design-technology/die-design/",
+    "pass": 1
+   },
+   {
+    "quote": "その他（室外機，調理器具，シンク，浴槽，コンセント，ガスタービン，ガスボンベの下部のハチマキ，屋根瓦，ガードレール，文具，反転機，CAM（金型部品）など）",
+    "url": "https://www.s-sst.com/service/design-technology/die-design/",
+    "pass": 1
+   },
+   {
+    "quote": "造形面作成（3D）",
+    "url": "https://www.s-sst.com/service/design-technology/die-design/",
+    "pass": 1
+   },
+   {
+    "quote": "製品成形時に設定する二次元(2D)データの造形面を三次元(3D)データ化いたします",
+    "url": "https://www.s-sst.com/service/design-technology/die-design/",
+    "pass": 1
+   },
+   {
+    "quote": "（2）プレスした部品（納入された）を溶接し、自動車のボデーを造形",
+    "url": "https://www.s-sst.com/service/design-technology/die-design/whats-a-diemold/",
+    "pass": 1
+   },
+   {
+    "quote": "製作事例 ～切削造形～ | 事業内容 | 株式会社 坂本設計技術開発研究所",
+    "url": "https://www.s-sst.com/service/design-technology/modering%ef%bc%86nc/production-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "写真（2）はその一部で、とても大きな造形物です",
+    "url": "https://www.s-sst.com/service/design-technology/modering%ef%bc%86nc/production-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "建築物・商用スペース・舞台セット等のオブジェ・造形物",
+    "url": "https://www.s-sst.com/service/design-technology/modering%ef%bc%86nc/production-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、自動車業界で長年培った３D設計技術を活用し、２D及び３D設計、CADデータ作成、３Dスキャン、３Dモデリング、試作、NCデータ加工、３D造形などのサービスで、モノづくりをトータルにサポートします",
+    "url": "https://mono.ipros.com/company/detail/2067856/",
+    "pass": 3
+   },
+   {
+    "quote": "NC加工造形技術を応用した発泡スチロール・3Dプリンタによる鋳造用消失モデル・検討用プレゼンモデル・サンプルモデル（試作モデル）を製作いたします",
+    "url": "https://www.tsuda-science.jp/company/s-sst/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "MAIL：otomak@s-sst.com",
+    "url": "https://www.s-sst.com/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ時の参考にしていただければと思います",
+    "url": "https://www.s-sst.com/service/design-technology/modering%EF%BC%86nc/production-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "MAIL：otomak@s-sst.com",
+    "url": "https://www.s-sst.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "MAIL：otomak@s-sst.com",
+    "url": "https://www.s-sst.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "MAIL：otomak@s-sst.com",
+    "url": "https://www.s-sst.com/service/design-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "MAIL：otomak@s-sst.com",
+    "url": "https://www.s-sst.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "電話，メール，郵便のいずれかで、弊社までご連絡下さい",
+    "url": "https://www.s-sst.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "※用途によって適正な倍率がありますので、お問い合わせの際に相談していただくことをお勧めしております",
+    "url": "https://www.s-sst.com/service/design-technology/modering%EF%BC%86nc/styrofoam/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ時の参考にしていただければと思います",
+    "url": "https://www.s-sst.com/service/design-technology/modering%ef%bc%86nc/production-examples/",
+    "pass": 1
+   },
+   {
+    "quote": "Mail: keiki_otomak@s-sst.com",
+    "url": "https://www.s-sst.com/wp-content/uploads/2020/12/69791ea27a0ad2d56d6a1991439b66e1.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Mail: keiki_otomak@s-sst.com",
+    "url": "https://www.s-sst.com/wp-content/uploads/2020/12/61b818040c30b5c9e3ce841d705f432e.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "お問い合わせ | 株式会社 坂本設計技術開発研究所",
+    "url": "https://www.s-sst.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "製品、サービス等に関するお問い合わせは、以下フォームをご利用ください",
+    "url": "https://www.s-sst.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お急ぎの場合は営業時間内に072-897-5311（代表）にお電話にてお問い合わせをお願いいたします",
+    "url": "https://www.s-sst.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "・お客さまからお預かりした個人情報は、株式会社坂本設計技術開発研究所からのご連絡や業務のご案内やご質問に対する回答として、電子メールや資料のご送付に利用いたします",
+    "url": "https://www.s-sst.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "MAIL：otomak@s-sst.com",
+    "url": "https://www.s-sst.com/contact/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社 坂本設計技術開発研究所 — 3D設計技術で、モノづくりをトータルにサポート 私たち、坂本設計技術開発研究所は 自動車業界で長年培った3D設計技術を活用し、 2D/3D設計・CADデータ作成・3Dスキャン、3Dモデリング、 試作、造形など、お客様のモノづくりをトータルにサポートします",
+    "url": "https://www.s-sst.com/",
+    "pass": 3
+   },
+   {
+    "quote": "坂本設計技術開発研究所のカタログ一覧 | イプロスものづくり — May 25, 2026 · 坂本設計技術開発研究所は、3D設計技術で、モノづくりをトータルにサポート当社は、自動車業界で長年培った3D設計技術を活用し、2D及び3D設計、CADデータ作成、3Dスキャン、3Dモデリング、試作、NCデータ加工、3D造形などのサービスで、モノづくりを ...",
+    "url": "https://mono.ipros.com/company/detail/2067856/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社坂本設計技術開発研究所のカタログ無料ダウンロード・会社概...坂本設計技術開発研究所の製品・サービス一覧｜イプロス坂本設計技術開発研究所のカタログ一覧 | イプロス — 株式会社坂本設計技術開発研究所は1978年に設立された大阪府枚方市津田山手2丁目20－1に本社が所在する会社です。 3Dモデリング、NC加工、発泡スチロール加工、試作サービス、3Dスキャンサービス等を取り扱っています。 3D設計技術で、モノづくりをトータルにサポート 当社は、自動車業界で長年培った3D設計技術を活用し、2D及び3D設計、CADデータ作成、3Dスキャン、3Dモデリング、試作、NCデータ加工、3D造形などのサービスで、モノづくりをトータルにサポートします。 坂本設計技術開発研究所は、3D設計技術で、モノづくりをトータルにサポート当社は、自動車業界で長年培った3D設計技術を活用し、2D及び3D設計、CAD",
+    "url": "https://metoree.com/companies/30488/",
+    "pass": 3
+   },
+   {
+    "quote": "坂本設計技術開発研究所のカタログ一覧 | イプロス — 坂本設計技術開発研究所は、3D設計技術で、モノづくりをトータルにサポート当社は、自動車業界で長年培った3D設計技術を活用し、2D及び3D設計、CADデータ作成、3Dスキャン、3Dモデリング、試作、NCデータ加工、3D造形などのサービスで、モノづくりを ...",
+    "url": "https://www.ipros.com/company/detail/2067856/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "製品開発支援 | 株式会社 坂本設計技術開発研究所 — 2D/3D設計、CADデータ作成、3Dスキャン・モデリング、試作から量産までモノづくりをトータルにサポート。 さらに、信頼でつながる『人情の』異業種モノづくりネットワークを活かし、1社では実現できないモノづくりもワンストップでカタチ",
+    "url": "https://www.s-sst.com/productdevelopmentsupport/",
+    "pass": 3
+   },
+   {
+    "quote": "坂本設計技術開発研究所 | 企業情報 | イプロスものづくり(株)坂本設計技術開発研究所 | 関西文化学術研究都市 津田サイエンス...株式会社坂本設計技術開発研究所の会社概要とプレスリリース株式会社坂本設計技術開発研究所（大阪府枚方市） 概要 - 企業情報会社案内 | 株式会社坂本技研 — May 25, 2026 · 当社は、自動車業界で長年培った3D設計技術を活用し、2D及び3D設計、CADデータ作成、3Dスキャン、3Dモデリング、試作、NCデータ加工、3D造形などのサービスで、モノづくりをトータルにサポートします。 短納期、高品質に対応するため、設計前に不具合や問題点を発見・解決できる体制を整えております。 また、「S・S・Tグループ」を結成し、広告、都市開発、デザイナー、試作、金型製作、成形、塗装、 菓子製造などさまざまな業種と連携を行っています。 法人概要 株式会社坂本設計技術",
+    "url": "https://mono.ipros.com/company/detail/2067856/",
+    "pass": 3
+   },
+   {
+    "quote": "(株)坂本設計技術開発研究所 | 関西文化学術研究都市 津田サイエンス...株式会社坂本設計技術開発研究所の会社概要とプレスリリース株式会社坂本設計技術開発研究所（大阪府枚方市） 概要 - 企業情報会社案内 | 株式会社坂本技研 — 短納期、高品質に対応するため、設計前に不具合や問題点を発見・解決できる体制を整えております。 また、「S・S・Tグループ」を結成し、広告、都市開発、デザイナー、試作、金型製作、成形、塗装、 菓子製造などさまざまな業種と連携を行っています。 法人概要 株式会社坂本設計技術開発研究所（サカモトセッケイギジュツカイハツケンキュウショ）は、2015年設立の大阪府枚方市津田山手2丁目20番1号に所在する法人です（法人番号: 2120001151992）。 最終登記更新は2025/11/17で、新規を実施しました。 Oct 5, 2015 · 法人番号は212000115",
+    "url": "https://www.tsuda-science.jp/company/s-sst/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社坂本設計技術開発研究所の会社概要とプレスリリース — 法人概要 株式会社坂本設計技術開発研究所（サカモトセッケイギジュツカイハツケンキュウショ）は、2015年設立の大阪府枚方市津田山手2丁目20番1号に所在する法人です（法人番号: 2120001151992）。 最終登記更新は2025/11/17で、新規を実施しました。",
+    "url": "https://companydata.tsujigawa.com/company2/2120001151992/",
+    "pass": 3
+   },
+   {
+    "quote": "会社情報 | 株式会社 坂本設計技術開発研究所 — プレス金型設計・モデリング・NCデータ作成・樹脂金型設計・樹脂金型製作・樹脂成形・FA事業 自動車業界で培った豊富な経験と高度な3D設計技術で、製品開発をお手伝いします",
+    "url": "https://www.s-sst.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社 坂本設計技術開発研究所 — 製品、サービス等に関するお問い合わせは、以下フォームをご利用ください。 メールでも受け付けております。 お急ぎの場合は営業時間内に072-897-5311（代表）にお電話にてお問い合わせをお願いいたします。 受付時間：8:30～17：00",
+    "url": "https://www.s-sst.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 坂本工業株式会社坂本設計技術開発研究所 | 企業情報 | イプロスものづくり産業用制御機器に関するお問い合わせ | 株式会社坂本電機製作所 — ご提供いただいた個人情報については、お問合せに対するご回答、その他の正当な理由のある場合を除き、第三者に提供いたしません。 お客様の不注意等による個人情報の漏洩、またはそれが原因で生じた損害について、弊社は一切の責任を負いません。 May 25, 2026 · 当社は、自動車業界で長年培った3D設計技術を活用し、2D及び3D設計、CADデータ作成、3Dスキャン、3Dモデリング、試作、NCデータ加工、3D造形などのサービスで、モノづくりをトータルにサポートします。 株式会社坂本電機製作所 代表取締役 社長 永田 真一 5．個人情報の管理について アルコニックスグループは、ご提供いただいた個人情報について、漏えい、滅失または毀損の防止",
+    "url": "https://sakamoto1956.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 坂本技研 | Nankoku-shi Kochi - FacebookLog Into FacebookFacebookAtsuhiko Sakamoto - FacebookYasuo Sakamoto (@yasuo.sakamoto) • Facebook, Connect with friends青春 学生通信社 - 「青春学生通信社」10月24日の放送では、井上直紀... Oct 6, 2019 · 株式会社 坂本技研, Nankoku. 63 followers. 高知県の中央、南国市にある機械加工メーカーです。 ファインバブル発生器の製造販売もしております。 Log into Facebook to start sharing and connecting with your friends, family, and people you know. Connect",
+    "url": "https://www.facebook.com/sakamotogiken/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.s-sst.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.s-sst.com/service/product-development/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.s-sst.com/service/design-technology/modering%EF%BC%86nc/production-examples/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.s-sst.com/service/product-development/medical-devices/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.s-sst.com/service/product-development/university/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.s-sst.com/service/product-development/government-office/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.s-sst.com/company/overview/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.s-sst.com/processing-equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.s-sst.com/company/office/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.s-sst.com/service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.s-sst.com/productdevelopmentsupport/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.s-sst.com/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.s-sst.com/service/design-technology/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.s-sst.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.s-sst.com/company/mission/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.s-sst.com/company/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.s-sst.com/company/system/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.s-sst.com/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.s-sst.com/service/design-technology/modering%EF%BC%86nc/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.s-sst.com/service/design-technology/modering%EF%BC%86nc/reverse-engineering/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.s-sst.com/nc-data%E3%83%BBnumerical-control-machining/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.s-sst.com/service/design-technology/modering%EF%BC%86nc/styrofoam/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.s-sst.com/service/design-technology/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.s-sst.com/service/design-technology/die-design/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.s-sst.com/service/design-technology/die-design/whats-a-diemold/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.s-sst.com/service/design-technology/die-design/press-die-design/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.s-sst.com/service/design-technology/modering%ef%bc%86nc/production-examples/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.s-sst.com/wp-content/uploads/2020/12/2db223a04d43137c1bc7f235bea9abc8.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.s-sst.com/wp-content/uploads/2020/12/0b5bbbb65cf6089a32ce109766cce05a.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.s-sst.com/wp-content/uploads/2020/12/69791ea27a0ad2d56d6a1991439b66e1.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.s-sst.com/wp-content/uploads/2020/12/61b818040c30b5c9e3ce841d705f432e.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.s-sst.com/wp-content/uploads/2020/12/MC_Bonemodel_20131203.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABLAAAAJ2AQAAAABnO0bxAAAAAnRSTlMAAHaTzTgAAABzSURBVHja7cEBDQAAAMKg909tDjegAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABeDXOpAAHpGow8AAAAAElFTkSuQmCC",
+    "status": "error",
+    "method": ""
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.s-sst.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2067856/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/30488/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.s-sst.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2067856/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsuda-science.jp/company/s-sst/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.s-sst.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.s-sst.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sakamoto-archi.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/sakamotogiken/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "坂本設計技術開発研究所 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.s-sst.com/",
+    "https://mono.ipros.com/company/detail/2067856/catalog/",
+    "https://metoree.com/companies/30488/",
+    "https://www.ipros.com/company/detail/2067856/catalog/",
+    "https://www.s-sst.com/productdevelopmentsupport/",
+    "https://mono.ipros.com/company/detail/2067856/category/",
+    "https://www.ipros.com/company/detail/2067856/category/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "坂本設計技術開発研究所 会社概要 事業内容",
+   "results": [
+    "https://www.s-sst.com/",
+    "https://mono.ipros.com/company/detail/2067856/",
+    "https://www.tsuda-science.jp/company/s-sst/",
+    "https://companydata.tsujigawa.com/company2/2120001151992/",
+    "https://www.s-sst.com/company/",
+    "https://data-link-plus.com/jp/corporation/2120001151992",
+    "https://www.sakamotogiken.com/company"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "坂本設計技術開発研究所 お問い合わせ メール",
+   "results": [
+    "https://www.s-sst.com/contact/",
+    "https://www.s-sst.com/",
+    "https://sakamoto-archi.com/contact/",
+    "http://rdi-japan.com/contact.html",
+    "https://sakamoto1956.co.jp/contact/",
+    "https://mono.ipros.com/company/detail/2067856/",
+    "https://www.sem-sakamoto.co.jp/controldevice/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 坂本設計技術開発研究所",
+   "results": [
+    "https://note.com/_____noma/n/nd9884347bff2",
+    "https://note.com/muneto_sakamoto/n/n855dc747afdd",
+    "https://note.com/opluse_note/n/n065c940acf2e",
+    "https://note.com/fuusekkei_/n/n260cfe3a3f2c",
+    "https://note.com/sk_motovlog224/n/nd452dd58ec4f",
+    "https://note.com/_____noma/n/n89669e749600",
+    "https://note.com/takumi_fukuhara/n/n972810e48ca6"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 坂本設計技術開発研究所",
+   "results": [
+    "https://x.com/TJ_Yasbee/status/2055430693736587671",
+    "https://x.com/sddltokyotech",
+    "https://x.com/ds_achitect",
+    "https://x.com/hiroshi00jp",
+    "https://x.com/UTokyo_IIS/status/2127236188264419388",
+    "https://x.com/qst_japan/status/1360054112956542978",
+    "https://x.com/ias_web"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 坂本設計技術開発研究所",
+   "results": [
+    "https://jp.linkedin.com/in/秀之-坂本-5a7506262",
+    "https://jp.linkedin.com/in/達俊-坂本-b812161a8",
+    "https://www.linkedin.com/pub/dir/匡史/坂本",
+    "https://www.linkedin.com/pub/dir/Yuu/Sakamoto",
+    "https://bm.linkedin.com/in/slottimore",
+    "https://business.linkedin.com/fr/fr/advertise/linkedin-pages",
+    "https://business.linkedin.com/de/de/advertise/linkedin-pages"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 坂本設計技術開発研究所",
+   "results": [
+    "https://www.facebook.com/sakamotogiken/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/",
+    "https://www.facebook.com/Sakamoto.gd/",
+    "https://www.facebook.com/atsuhiko.sakamoto.1/",
+    "https://www.facebook.com/yasuo.sakamoto/",
+    "https://www.facebook.com/gakusei.radio/posts/青春学生通信社10月24日の放送では井上直紀記者が株坂本設計技術開発研究所の坂本喜晴社長をご紹介しましたもともと自動車の金型の設計を行っていた坂本設計技術開発研/193411384185198/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "坂本設計技術開発研究所 note 社長",
+   "results": [
+    "http://cu-pro.com/m/57_1.php",
+    "https://kocc80a0.ssw48.secure-cms.net/voice/interview/2025/12/91429/",
+    "https://compalyze.co.jp/company/2120001151992",
+    "http://cu-pro.com/57_1.html",
+    "https://www.kocci.or.jp/news/2025/12/91430/",
+    "https://www.s-sst.com/company/",
+    "https://www.s-sst.com/company/mission/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "坂本設計技術開発研究所 X 投稿",
+   "results": [
+    "https://www.s-sst.com/",
+    "https://companydata.tsujigawa.com/company2/2120001151992/",
+    "https://www.s-sst.com/products/",
+    "https://www.tsuda-science.jp/company/s-sst/",
+    "https://x.com/UTokyo_IIS/status/2127236188264419388",
+    "https://x.com/shi_Eagles/status/2107092429438644282",
+    "https://www.instagram.com/p/DbprIpnoI1b/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式27頁／PDF・画像6件／外部10頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式27頁／PDF・画像6件／外部10頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式27頁／PDF・画像6件／外部10頁・検索9回）"
+ }
+}

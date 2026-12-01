@@ -1,0 +1,427 @@
+{
+ "name": "株式会社ヒューマンフォレスト",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T14:40:12.509365+00:00",
+ "official_url": "http://www.humanforest.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "川人 正臣",
+    "url": "https://humanforest.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "電子機器事業 ・設計開発（回路設計/基板設計/CAD設計/CAM設計/ソフト設計/機構設計） ・プリント基板製造 ・電子部品実装 ・組立検査",
+    "url": "https://humanforest.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "20名 ※2022年3月31日現在",
+    "url": "https://humanforest.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒574-0046　大阪府大東市赤井1-15-21　住道グランドビル601号",
+    "url": "https://humanforest.co.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "株式会社ヒューマンフォレスト | 電子機器の試作開発",
+    "url": "https://humanforest.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ものづくりのアイデア段階から開発・試作・量産まで、一括トータルサポート",
+    "url": "https://humanforest.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "パターン設計、基板作成、部品実装の3つを軸に、豊富な経験で量産を視野に入れた高度な試作サービス",
+    "url": "https://humanforest.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作用に足りない部品を少量だけ調達できますか？少量の支給でも実装可能ですか？",
+    "url": "https://humanforest.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "調達ネットワークを駆使して少量の調達が可能です",
+    "url": "https://humanforest.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "電子機器事業は、大阪府大東市を拠点に行っており、国内はもとより、ヒューマンフォレスト独自の試作専門ものづくりネットワークを駆使し、効率化・低コスト化を図っています",
+    "url": "https://humanforest.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "商品開発の試作から量産移行まで、お客様のニーズにあった開発業務をトータルでサポート致します",
+    "url": "https://humanforest.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "国内・海外の基板メーカーとの提携により基材の調達はもちろん、試作1シートから対応可能です",
+    "url": "https://humanforest.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "多品種小ロット生産に対応できるフレキシブルな生産体制と管理体制を備えています",
+    "url": "https://humanforest.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "開発設計から試作、量産まで、ワンストップで製品の企画・開発から製造まで一貫サポート致します",
+    "url": "https://humanforest.co.jp/totalsolution/",
+    "pass": 1
+   },
+   {
+    "quote": "試作の第一段階として、実際に基板を作るために、回路設計に基づきパターン設計を行います",
+    "url": "https://humanforest.co.jp/totalsolution/",
+    "pass": 1
+   },
+   {
+    "quote": "動作検査、各種試験をして試作品の評価をします",
+    "url": "https://humanforest.co.jp/totalsolution/",
+    "pass": 1
+   },
+   {
+    "quote": "量産に向け、試作品における問題点や改善点を洗い出し、設計変更、部品変更、製造方法の変更などを行います",
+    "url": "https://humanforest.co.jp/totalsolution/",
+    "pass": 1
+   },
+   {
+    "quote": "量産試作で製作した製品に問題がないかどうか、最終チェックを行います",
+    "url": "https://humanforest.co.jp/totalsolution/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "近畿自動車道「門真」出口、中央環状線（2号線）と阪奈道路（8号線）を進む",
+    "url": "https://humanforest.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "各種家電製品・産業機器・医療健康機器にいたる 各分野の開発から組立完成までを完全トータルでサポート致します",
+    "url": "https://humanforest.co.jp/service/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "・設計開発（回路設計/基板設計/CAD設計/CAM設計/ソフト設計/機構設計）",
+    "url": "https://humanforest.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "各種家電製品・産業機器・医療健康機器にいたる 各分野の開発から組立完成までを完全トータルでサポート致します",
+    "url": "https://humanforest.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "製品開発トータルサポート | 株式会社ヒューマンフォレスト",
+    "url": "https://humanforest.co.jp/totalsolution/",
+    "pass": 1
+   },
+   {
+    "quote": "ヒューマンフォレストが提供する「製品開発トータルサポート」は、",
+    "url": "https://humanforest.co.jp/totalsolution/",
+    "pass": 1
+   },
+   {
+    "quote": "開発設計から試作、量産まで、ワンストップで製品の企画・開発から製造まで一貫サポート致します",
+    "url": "https://humanforest.co.jp/totalsolution/",
+    "pass": 1
+   },
+   {
+    "quote": "外観や操作性を重視される場合は、製品化が可能な設計をご提案致します",
+    "url": "https://humanforest.co.jp/totalsolution/",
+    "pass": 1
+   },
+   {
+    "quote": "・性能・・・製品の仕様に基づき、性能を発揮できる部品を選定します",
+    "url": "https://humanforest.co.jp/totalsolution/",
+    "pass": 1
+   },
+   {
+    "quote": "量産試作で製作した製品に問題がないかどうか、最終チェックを行います",
+    "url": "https://humanforest.co.jp/totalsolution/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社ヒューマンフォレスト | 電子機器の試作開発 — 事業内容 Service 製品開発ソリューション ものづくりのアイデア段階から開発・試作・量産まで、一括トータルサポート。 電子機器はもちろん、ソフトやハード単体のお困りごとも解決。",
+    "url": "https://humanforest.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "企業情報 | 株式会社ヒューマンフォレスト会社概要 | 株式会社ヒューマンフォース株式会社ヒューマンフォレスト（大阪府）の会社概要・役員 | Compalyz...会社概要 | ヒューマンファースト会社概要 - サイバーフォレスト株式会社会社概要 | 会社情報 | forest株式会社 — 本社 電車でお越しの方 大阪市内から… JR大阪環状線「京橋駅」より、JR学研都市線「住道駅」下車、 北側出口より徒歩8分。 車でお越しの方 大阪方面から… 阪神高速東大阪線「中野」出口、八尾枚方線（21号線）を進む。 または、 近畿自動車道「門真」出口、中央環状線（2号線）と阪奈道路 ... Sep 9, 2025 · 会社概要 特定技能について ヒューマンフォースのコンセプト 企業様向け役に立つ情報 サイトマップ プライバシーポリシー 0561-42-6599 受付時間 9:00 - 17:00 定",
+    "url": "https://humanforest.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ヒューマンフォレスト（大阪府）の会社概要・役員 | Compalyz... — 〒574-0046 大阪府大東市に本社を置く株式会社ヒューマンフォレストの企業情報。株式会社ヒューマンフォレストは、製品開発支援と基板試作関連サービスを主軸に、ものづくりの企画段階から開発、試作。製造業 (電気・電子機器)、社会保険被保険者数12名。代表者 川人正臣。役員1名。",
+    "url": "https://compalyze.co.jp/company/5122001023327",
+    "pass": 3
+   },
+   {
+    "quote": "お問合せ | 株式会社ヒューマンフォレスト — ※登録いただきましたお客様情報に関しましては、取扱いに十分に注意し、弊社がご意見やお問い合わせについて回答するため以外の目的で使用することはありません。 お電話でもお気軽にお問い合わせ下さい。 本社 072 - 870 - 8288受付",
+    "url": "https://humanforest.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "意見やお問い合わせについて回答するため以外の目的で使用することはありません",
+    "url": "https://humanforest.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "ヒューマンフォレスト - Facebook Facebook is showing information to help you better understand the purpose of a Page. See actions taken by the people who manage and post content.",
+    "url": "https://www.facebook.com/ヒューマンフォレスト-293325670703645/",
+    "pass": 3
+   },
+   {
+    "quote": "The Human Forest Project | Melbourne VIC - FacebookHuman Forest - Facebook株式会社ヒューマンフォレスト - FacebookThe Human Forest Experience | Melbourne VIC - Facebook Jan 28, 2026 · The Human Forest Project, Melbourne. 1,713 likes · 2 talking about this · 5 were here. HOME OF THE TOUCH REVOLUTION Become a Human Forest Loving Touch Facilitator at:... Human Forest. Gathering place for people seeking and sharing ",
+    "url": "https://www.facebook.com/thehumanforestproject/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://humanforest.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://humanforest.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://humanforest.co.jp/service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://humanforest.co.jp/totalsolution/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://humanforest.co.jp/it/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://humanforest.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://humanforest.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://human-forces.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://humanforest.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://human-f.net/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://human-force.jp/contact-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/ヒューマンフォレスト-293325670703645/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/thehumanforestproject/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ヒューマンフォレスト 取扱製品 試作 小ロット",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ヒューマンフォレスト 会社概要 事業内容",
+   "results": [
+    "https://humanforest.co.jp/",
+    "https://humanforest.co.jp/company/",
+    "https://human-forces.com/company/",
+    "https://compalyze.co.jp/company/5122001023327",
+    "http://h-1st.com/company/index.html",
+    "https://cyber-forest.jp/company/",
+    "https://www.forest-inc.jp/company/company_info"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ヒューマンフォレスト お問い合わせ メール",
+   "results": [
+    "https://humanforest.co.jp/contact/",
+    "https://human-f.net/contact/",
+    "https://human-force.jp/contact-us/",
+    "https://human-forces.com/contact/",
+    "https://www.humanforum.co.jp/contact/",
+    "https://j-forest.com/contact/",
+    "https://www.forest-inc.jp/contact"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ヒューマンフォレスト",
+   "results": [
+    "https://note.com/mono_essay_jp/m/mfdc9d8e03f6b/archive/2026-04",
+    "https://note.com/magic_oxalis7863/n/ncb9091b5debd",
+    "https://note.com/mypcy115/n/ne190eae5a001",
+    "https://note.com/zenbu_miru/n/nef08a8e62d8f",
+    "https://note.com/tbs_docs/n/n27249569e504",
+    "https://note.com/_azinaka/n/n4566da6679ab",
+    "https://note.com/forestpub/n/n3ab485cb6152"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ヒューマンフォレスト",
+   "results": [
+    "https://x.com/thehumanforest",
+    "https://x.com/ThehumanForest1",
+    "https://x.com/ForestHuman123/status/2113473839854412066",
+    "https://x.com/tyuutokakusei/status/2032114495435522505",
+    "https://x.com/moriforest1040/status/2119829112034664636",
+    "https://x.com/4earth4human/status/2124666869034721738",
+    "https://x.com/athumanofficial"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ヒューマンフォレスト",
+   "results": [
+    "https://www.linkedin.com/company/human-forest-colombia",
+    "https://www.linkedin.com/pub/dir/Human/Forest",
+    "https://co.linkedin.com/in/human-forest",
+    "https://uk.linkedin.com/in/agustinguilisasti",
+    "https://co.linkedin.com/in/shirleyacostal/en",
+    "https://uk.linkedin.com/in/agustin-guilisasti-88ab39230",
+    "https://cm.linkedin.com/company/human-rigths-and-forest-brain-africa"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ヒューマンフォレスト",
+   "results": [
+    "https://www.facebook.com/humanforestcol/",
+    "https://www.facebook.com/HumanForestColombia/",
+    "https://www.facebook.com/ヒューマンフォレスト-293325670703645/",
+    "https://www.facebook.com/thehumanforestproject/",
+    "https://www.facebook.com/pages/株式会社ヒューマンフォレスト/180040885372066/",
+    "https://www.facebook.com/people/Human-Forest/61590423758246/",
+    "https://www.facebook.com/61576004665505/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ヒューマンフォレスト note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://humanforest.co.jp/company/",
+    "https://www.forest-note.co.jp/company",
+    "https://www.green-japan.com/company/893/interview",
+    "https://www.nikkan.co.jp/articles/view/109624",
+    "https://note.com/brainforest",
+    "https://www.nikkan.co.jp/articles/view/00109624"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ヒューマンフォレスト X 投稿",
+   "results": [
+    "https://humanforest.co.jp/",
+    "https://x.com/CHOME_OnceHuman/status/2127755021462991341",
+    "https://x.com/maplefanbook/status/2127057832399012178",
+    "https://search.yahoo.co.jp/realtime/search/ヒューマン/",
+    "https://x.com/0401Kkp/status/1648627564238471170",
+    "https://x.com/Human_2026_mnv/status/2089985830249234504",
+    "https://search.yahoo.co.jp/realtime/search/＃アニマルフォレスト/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部8頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部8頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部8頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部8頁・検索9回）"
+ }
+}

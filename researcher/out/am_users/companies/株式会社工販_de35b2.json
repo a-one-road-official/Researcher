@@ -1,0 +1,998 @@
+{
+ "name": "株式会社工販",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T15:07:10.206917+00:00",
+ "official_url": "http://www.kabu-kohan.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社",
+    "value": "〒651-0061　神戸市中央区上筒井通3丁目5番5号 ※地図内住居表示 1番3号",
+    "url": "https://kabu-kohan.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "12名(2026年3月現在)",
+    "url": "https://kabu-kohan.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "プラスチック金型、ゴム金型・射出成形品（小型、中型、大型、金具インサート）・回転成形品、FRP成形品・真空成形品、圧空成形品、中空成形品・押出成形品・試作型、試作品、注型品、切削加工品、各種モデル・熱硬化性樹脂成形品・ゴム成形品、スポンジ製品",
+    "url": "https://kabu-kohan.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "福伸電機株式会社 / 光菱電機株式会社 / 三相電機株式会社 / 株式会社ハイレックスコーポレーション / JFEアドバンテック株式会社 / 株式会社ニッコー / 気高電機株式会社  / 株式会社 Fujitaka / 株式会社福原精機製作所 / 株式会社ノーケン他",
+    "url": "https://kabu-kohan.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "樹脂成形工場",
+    "value": "兵庫県神崎郡福崎町福崎新 316-1",
+    "url": "https://kabu-kohan.co.jp/dist/img/about/iso-14001.pdf",
+    "pass": 2
+   },
+   {
+    "label": "樹脂成形工場",
+    "value": "兵庫県神崎郡福崎町福崎新 316-1",
+    "url": "https://kabu-kohan.co.jp/dist/img/about/iso-9001.pdf",
+    "pass": 2
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "お客様のニーズや理想とする製品像を的確につかみ、使用材料選びから成形方法にいたるまで、ご提案させていただきます",
+    "url": "https://kabu-kohan.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金具インサート成形においては、金属部とプラスチック部分との接合性と機械的強度を保持する技術の研究を重ね、信頼性の高い製品作りを実現しております",
+    "url": "https://kabu-kohan.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "小型の精密部品から大型製品まで幅広いサイズに対応でき、熱可塑性樹脂ならほとんどの材質に対応が可能です",
+    "url": "https://kabu-kohan.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "シリコンゴム、ウレタンゴム、クロロプレンゴム、エチレンプロピレンゴムなどのゴム製品の製造･販売をいたしております",
+    "url": "https://kabu-kohan.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "二輪車、産業用機械、医療・健康関連分野への製品提供を行なっております",
+    "url": "https://kabu-kohan.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様のニーズや理想とする製品像を的確につかみ、使用材料選びから成形方法にいたるまで、ご提案させていただきます",
+    "url": "https://kabu-kohan.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "医療関連機器、産業用機械などの分野はもちろん、他分野製品の開発もお気軽にご相談ください",
+    "url": "https://kabu-kohan.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介 | 株式会社 工販｜プラスチック・ゴム成形品のスペシャリスト",
+    "url": "https://kabu-kohan.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "今後も高品質で安全・安心な製品作りに妥協せず、各種測定器を用いた厳しい検査をクリアした、精度の高い製品を作ってまいります",
+    "url": "https://kabu-kohan.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "他で製造が不可能とされた製品などのご相談も承ります",
+    "url": "https://kabu-kohan.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "製品仕様決定 / 他部品との組合せ確認 / 機能性確認",
+    "url": "https://kabu-kohan.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "品質・納期・価格面でお客様が満足する製品を提供する",
+    "url": "https://kabu-kohan.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック金型、ゴム金型・射出成形品（小型、中型、大型、金具インサート）・回転成形品、FRP成形品・真空成形品、圧空成形品、中空成形品・押出成形品・試作型、試作品、注型品、切削加工品、各種モデル・熱硬化性樹脂成形品・ゴム成形品、スポンジ製品",
+    "url": "https://kabu-kohan.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "今では製品の品質をより向上するために、自分で試行錯誤しながら成形条件を日々学んでいます",
+    "url": "https://kabu-kohan.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介｜医療用クリップ | 株式会社 工販｜プラスチック・ゴム成形品のスペシャリスト",
+    "url": "https://kabu-kohan.co.jp/products/450/",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介｜プラスチック製品 | 株式会社 工販｜プラスチック・ゴム成形品のスペシャリスト",
+    "url": "https://kabu-kohan.co.jp/type/plastic/",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介｜工作機械用パネル | 株式会社 工販｜プラスチック・ゴム成形品のスペシャリスト",
+    "url": "https://kabu-kohan.co.jp/products/447/",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介｜自動車部品｜建設機械部品 | 株式会社 工販｜プラスチック・ゴム成形品のスペシャリスト",
+    "url": "https://kabu-kohan.co.jp/products/445/",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介｜自動車部品 | 株式会社 工販｜プラスチック・ゴム成形品のスペシャリスト",
+    "url": "https://kabu-kohan.co.jp/product-cat/auto/",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介｜その他成形品｜簡易定規 | 株式会社 工販｜プラスチック・ゴム成形品のスペシャリスト",
+    "url": "https://kabu-kohan.co.jp/products/434/",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介｜その他成形品 | 株式会社 工販｜プラスチック・ゴム成形品のスペシャリスト",
+    "url": "https://kabu-kohan.co.jp/product-cat/others/",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介｜産業用機械部品 | 株式会社 工販｜プラスチック・ゴム成形品のスペシャリスト",
+    "url": "https://kabu-kohan.co.jp/product-cat/industrial/",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介｜医療・健康機器部品 | 株式会社 工販｜プラスチック・ゴム成形品のスペシャリスト",
+    "url": "https://kabu-kohan.co.jp/product-cat/healthcare/",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介｜輸送機器部品 | 株式会社 工販｜プラスチック・ゴム成形品のスペシャリスト",
+    "url": "https://kabu-kohan.co.jp/product-cat/transport/",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介｜電気機器部品 | 株式会社 工販｜プラスチック・ゴム成形品のスペシャリスト",
+    "url": "https://kabu-kohan.co.jp/product-cat/electrical/",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介｜ゴム製品 | 株式会社 工販｜プラスチック・ゴム成形品のスペシャリスト",
+    "url": "https://kabu-kohan.co.jp/type/rubber/",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介｜電気機器部品｜充電器ケース | 株式会社 工販｜プラスチック・ゴム成形品のスペシャリスト",
+    "url": "https://kabu-kohan.co.jp/products/236/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様よりいただいた計画図面を元に製品設計のお手伝いからモデル製作、金型製作、量産までワンストップで対応させていただきました",
+    "url": "https://kabu-kohan.co.jp/products/236/",
+    "pass": 1
+   },
+   {
+    "quote": "その他、製品に関するご相談やお見積りのご依頼はお電話か下記のメールフォームにてお受けしております",
+    "url": "https://f-kohan.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "現在当社は新型コロナウイルスと闘う医療従事者向けのフェイスシールドのフレームをクラウドファンディ...",
+    "url": "https://kabu-kohan.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "二輪車、産業用機械、医療・健康関連分野への製品提供を行なっております",
+    "url": "https://kabu-kohan.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "医療関連機器、産業用機械などの分野はもちろん、他分野製品の開発もお気軽にご相談ください",
+    "url": "https://kabu-kohan.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "切削・接着加工 / 真空注型 / 光造形 / 粉末積層造形（3Dプリンター） / 射出成形（試作金型による）",
+    "url": "https://kabu-kohan.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "産業用機械、医療機器、自動車や二輪車など",
+    "url": "https://kabu-kohan.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "最終仕様確認 / 金型等製作 / 正式図面完成",
+    "url": "https://kabu-kohan.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "加えて、プラスチックと金属部品の一体成形にも対応し、産業用機械、測定機器、医療・健康機器、自動車、二輪車、家電向けの精密部品を手掛けております",
+    "url": "https://kabu-kohan.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック金型、ゴム金型・射出成形品（小型、中型、大型、金具インサート）・回転成形品、FRP成形品・真空成形品、圧空成形品、中空成形品・押出成形品・試作型、試作品、注型品、切削加工品、各種モデル・熱硬化性樹脂成形品・ゴム成形品、スポンジ製品",
+    "url": "https://kabu-kohan.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "機械で金型を用いて、プラスチックの成形を行っています",
+    "url": "https://kabu-kohan.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "今でもテレビでモノづくり特集をしているとつい見てしまうほどモノをつくることが好きなので、機械や金型でもうまくつくれない複雑な形状の部品を、自分で研究しながらキレイな形にできたときは大きな達成感を感じます",
+    "url": "https://kabu-kohan.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "金型と成形機を用い、成形部品の生産をおこないます",
+    "url": "https://kabu-kohan.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介｜医療用クリップ | 株式会社 工販｜プラスチック・ゴム成形品のスペシャリスト",
+    "url": "https://kabu-kohan.co.jp/products/450/",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介｜自動車部品｜建設機械部品 | 株式会社 工販｜プラスチック・ゴム成形品のスペシャリスト",
+    "url": "https://kabu-kohan.co.jp/products/445/",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介｜自動車部品 | 株式会社 工販｜プラスチック・ゴム成形品のスペシャリスト",
+    "url": "https://kabu-kohan.co.jp/product-cat/auto/",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介｜医療・健康機器部品 | 株式会社 工販｜プラスチック・ゴム成形品のスペシャリスト",
+    "url": "https://kabu-kohan.co.jp/product-cat/healthcare/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様よりいただいた計画図面を元に製品設計のお手伝いからモデル製作、金型製作、量産までワンストップで対応させていただきました",
+    "url": "https://kabu-kohan.co.jp/products/236/",
+    "pass": 1
+   },
+   {
+    "quote": "1995年の日米自動車協議では「新国際ビジネスプラン」を提示",
+    "url": "https://note.com/jk1007kd/n/n7699ca1a4277",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "小型の精密部品から大型製品まで幅広いサイズに対応でき、熱可塑性樹脂ならほとんどの材質に対応が可能です",
+    "url": "https://kabu-kohan.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "AAS（ASA）樹脂 / AS樹脂 / ABS樹脂 / PVC（塩化ビニル）樹脂 / ポリプロピレン樹脂 / メタクリル樹脂 / フッ素樹脂 / ポリアセタール樹脂 / ポリアミド（ナイロン）樹脂 / 熱可塑性エラストマー（TPU,TPE） / ポリエチレン樹脂 / PET樹脂 / ポリカーボネイト樹脂 / ポリスチレン樹脂 / 変性PPO樹脂 / PPS樹脂 / PBT樹脂 / エポキシ樹脂 / シリコーン樹脂 / フェノール樹脂 / 不飽和ポリエステル樹脂 / ポリウレタン樹脂 他",
+    "url": "https://kabu-kohan.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック金型、ゴム金型・射出成形品（小型、中型、大型、金具インサート）・回転成形品、FRP成形品・真空成形品、圧空成形品、中空成形品・押出成形品・試作型、試作品、注型品、切削加工品、各種モデル・熱硬化性樹脂成形品・ゴム成形品、スポンジ製品",
+    "url": "https://kabu-kohan.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "日精樹脂NEX30IV－3EG 30t",
+    "url": "https://kabu-kohan.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "日精樹脂TNX75R9V 75t",
+    "url": "https://kabu-kohan.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂成形工場：兵庫県神崎郡福崎町福崎新 316-1",
+    "url": "https://kabu-kohan.co.jp/dist/img/about/iso-14001.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "樹脂成形工場：兵庫県神崎郡福崎町福崎新 316-1",
+    "url": "https://kabu-kohan.co.jp/dist/img/about/iso-9001.pdf",
+    "pass": 2
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "試作型 / 射出成形型 / ブロー成形型 / 真空・圧空成形型 / 押出成形型 / 回転成形型 / FRP成形型 / ディップ成形型",
+    "url": "https://kabu-kohan.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "切削・接着加工 / 真空注型 / 光造形 / 粉末積層造形（3Dプリンター） / 射出成形（試作金型による）",
+    "url": "https://kabu-kohan.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "正式見積提出 / 量産試作品による最終確認",
+    "url": "https://kabu-kohan.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック金型、ゴム金型・射出成形品（小型、中型、大型、金具インサート）・回転成形品、FRP成形品・真空成形品、圧空成形品、中空成形品・押出成形品・試作型、試作品、注型品、切削加工品、各種モデル・熱硬化性樹脂成形品・ゴム成形品、スポンジ製品",
+    "url": "https://kabu-kohan.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "切削・接着加工 / 真空注型 / 光造形 / 粉末積層造形（3Dプリンター） / 射出成形（試作金型による）",
+    "url": "https://kabu-kohan.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "3-5-5 Kamitsutsuidori, Chuo-Ku, Kobe-Shi, Hyogo Pref., Japan",
+    "url": "https://kabu-kohan.co.jp/dist/img/about/iso-14001.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "3-5-5 Kamitsutsuidori, Chuo-Ku, Kobe-Shi, Hyogo Pref., Japan",
+    "url": "https://kabu-kohan.co.jp/dist/img/about/iso-9001.pdf",
+    "pass": 2
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Validity may be confirmed via email at certificate.validation@intertek.com or by scanning the code to the right with a smartphone. Th e certificate remains the",
+    "url": "https://kabu-kohan.co.jp/dist/img/about/iso-14001.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "may be confirmed via email at certificate.validation@intertek.com or by scanning the code to the right with a smartphone. The certificate remains the prop erty of Intertek,",
+    "url": "https://kabu-kohan.co.jp/dist/img/about/iso-14001.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Validity may be confirmed via email at certificate.validation@intertek.com or by scanning the code to the right with a smar tphone. The certificate remains the",
+    "url": "https://kabu-kohan.co.jp/dist/img/about/iso-9001.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "may be confirmed via email at certificate.validation@intertek.com or by scanning the code to the right with a smartphone. The certificate remains the p roperty of Intertek,",
+    "url": "https://kabu-kohan.co.jp/dist/img/about/iso-9001.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "may be confirmed via email at certificate.validation@intertek.com or by scanning the code to the right with a smartphone. The certificate remains the property of Intertek,",
+    "url": "https://kabu-kohan.co.jp/dist/img/about/iso-9001.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "お問い合わせ | 耐蝕設備に関するご相談はこちら | 極東工販株式会社",
+    "url": "https://kyokutokohan.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "ご連絡先とお問い合わせ内容をご入力の上で「入力内容を確認する」ボタンをクリックしてください",
+    "url": "https://kyokutokohan.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせの内容によっては、ご連絡までにお時間をいただく場合がございます",
+    "url": "https://kyokutokohan.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "ご入力内容は、お問い合わせへの回答目的で使用いたします",
+    "url": "https://kyokutokohan.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜ハシモト工販株式会社（公式ホームページ）",
+    "url": "https://hashimoto-ip.co.jp/pages/4/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせの際は「個人情報保護方針」をお読みになり、同意のうえご記入ください",
+    "url": "https://hashimoto-ip.co.jp/pages/4/",
+    "pass": 3
+   },
+   {
+    "quote": "返信メールをお受け取りいただけるよう、受信設定（迷惑メール設定）等をお確かめください",
+    "url": "https://hashimoto-ip.co.jp/pages/4/",
+    "pass": 3
+   },
+   {
+    "quote": "当フォームはお客様からのお問い合わせを目的として設置しております",
+    "url": "https://hashimoto-ip.co.jp/pages/4/",
+    "pass": 3
+   },
+   {
+    "quote": "営業を目的としたお問い合わせについては返信いたしかねます",
+    "url": "https://hashimoto-ip.co.jp/pages/4/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | インサートねじ・工具のご相談 | ファスナー工販",
+    "url": "https://f-kohan.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "その他、製品に関するご相談やお見積りのご依頼はお電話か下記のメールフォームにてお受けしております",
+    "url": "https://f-kohan.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "事業内容 - 環境工販株式会社 — 事業内容 「Ecology」をテーマに、2つの事業を展開しています。 当社の使命は、持続可能なエネルギーと快適な生活空間の提供を通じて社会課題の解決に取り組み、地域社会の豊かな未来を追求することです。",
+    "url": "https://kankyokohan.com/ja/about/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 新日本工販 — 会社名： 有限会社新日本工販 法人情報： 経済産業省法人インフォで確認 法人番号： 9011702005582 設立： 本社 1996年（平成8年） 11月 水戸支店 2014年（平成26年） 7月 代表取締役： 岩上 隆司（いわかみ りゅうじ） 社員： 25名 東京都知事許可： とび土工工事業及び解体工事業 （般ー4） 第117634号",
+    "url": "https://www.snk-anchor.co.jp/会社概要/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 工販｜プラスチック・ゴム成形品のスペシャリスト — 株式会社 工販 〒651-0061 神戸市中央区上筒井通3丁目5番5号 TEL 078-242-1556 FAX 078-221-2391 トップ 工販について 事業内容 樹脂成形 ゴム成形 製品開発 加工分類表 製品紹介 産業用機械部品 医療・健康機器部品 輸送機器部品 電気機器部品 自動車部品 その他成形品 ...",
+    "url": "https://kabu-kohan.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 | 耐蝕関連のトータルサプライヤー | 極東工販株式会社 — entry 事業内容 納入・施工実績 会社案内 代表挨拶 会社概要 アクセスマップ 採用情報 採用メッセージ・募集要項 社員インタビュー お仕事紹介 お知らせ 極東工販株式会社 〒550-0013 大阪府大阪市西区新町1-3-12 四ツ橋セントラルビル TEL.06-6533-1228 FAX.06-6535-1826",
+    "url": "https://kyokutokohan.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社情報 | 株式会社 工販｜プラスチック・ゴム成形品のスペシャリス... — 当社は環境保全の為に事業活動において次の項目に取り組みます。 （1）環境への負荷を出来る限り低減します。 （2）再生資源の利用を推進します。 （3）国又は地方公共団体の定める環境保全対策に協力します。",
+    "url": "https://kabu-kohan.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 耐蝕設備に関するご相談はこちら | 極東工販株式会社 — contact お問い合わせ メールでのお問い合わせ mail Tel.06-6533-1228 営業時間 9:00〜17:30（土日祝を除く） 採用エントリー entry 事業内容 納入・施工実績 会社案内 代表挨拶 会社概要 アクセスマップ 採用情報 採用メッセージ・募集要項 社員インタビュー お仕事 ...",
+    "url": "https://kyokutokohan.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜ハシモト工販株式会社（公式ホームページ） — 返信メールをお受け取りいただけるよう、受信設定（迷惑メール設定）等をお確かめください。 万一、こちらから返信がない場合は、大変お手数ですが再度ご連絡ください。 ハシモト工販株式会社 TEL：086-456-2511",
+    "url": "https://hashimoto-ip.co.jp/pages/4/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | インサートねじ・工具のご相談 | ファスナー工販 — 当社へのお問い合わせについてHOW TO 製品のご注文は オンラインショップ から承っております。 その他、製品に関するご相談やお見積りのご依頼はお電話か下記のメールフォームにてお受けしております。 どうぞお気軽にお問い合わせください。 TEL.0258-89-8789",
+    "url": "https://f-kohan.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社 工販｜プラスチック・ゴム成形品のスペシャ... — 株式会社 工販 〒651-0061 神戸市中央区上筒井通3丁目5番5号 TEL 078-242-1556 FAX 078-221-2391 トップ 工販について 事業内容 樹脂成形 ゴム成形 製品開発 加工分類表 製品紹介 産業用機械部品 医療・健康機器部品 輸送機器部品 電気機器部品 自動車部品 その他成形品 ...",
+    "url": "https://kabu-kohan.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 四国工販株式会社 — 四国工販株式会社は、社会の快適空間という分野に携わりながら、技術力及び人間力を磨き、快適空間の「提供」から「創造」へ、仕事の内容を高めて行くことを追求し続け、社会の一員としての貢献を常に意識しています。",
+    "url": "https://www.kouhan.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "エヤー工販事件（最決平成10年12月18日）｜ルールで読む世界 Dec 18, 2010 · こんにちは。 今日は、請負代金と物上代位との関係が問題となった最決平成10年12月18日を紹介したいと思います。 裁判例結果詳細 | 裁判所 - Courts in Japan www.courts.go.jp 1 どんな事件だったのか エヤー工販株式会社は、松下電子部品株式会社からターボコンプレッサーの設置工事を代金2080万円で ...",
+    "url": "https://note.com/treundglauben/n/na57f990c4fbc",
+    "pass": 3
+   },
+   {
+    "quote": "【DHM上田店】イベント出店します！Snap-on GARAGE SALE Oct 20, 2025 · 上田市でSnap-on正規販売代理店“六花堂工販”様で開催されるイベントに DHM上田店も、ブース出店致します！ 開催場所は、DHM上田店から車で10分ほどです！",
+    "url": "https://note.com/theflathead1996/n/nc90d7ef732e6",
+    "pass": 3
+   },
+   {
+    "quote": "【左遷からの大逆転】トヨタ「中興の祖」奥田碩は、なぜ社内の大反対... Aug 19, 2026 · 1982年の工販合併を機に、取締役へ抜擢されました。 ⛏️ 🤝 ブレアもプーチンも動かした、規格外の「タフネゴシエーター」 奥田氏の最大の功は、トヨタを一気に世界企業へ押し上げたことです。 海外生産は約150万台から約410万台。 3倍近い急拡大でした。",
+    "url": "https://note.com/jk1007kd/n/n7699ca1a4277",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "エヤー工販事件（最決平成10年12月18日）｜ルールで読む世界",
+    "url": "https://note.com/treundglauben/n/na57f990c4fbc",
+    "pass": 3
+   },
+   {
+    "quote": "エヤー工販事件（最決平成10年12月18日）",
+    "url": "https://note.com/treundglauben/n/na57f990c4fbc",
+    "pass": 3
+   },
+   {
+    "quote": "今日は、請負代金と物上代位との関係が問題となった最決平成10年12月18日を紹介したいと思います。",
+    "url": "https://note.com/treundglauben/n/na57f990c4fbc",
+    "pass": 3
+   },
+   {
+    "quote": "エヤー工販株式会社は、松下電子部品株式会社からターボコンプレッサーの設置工事を代金2080万円で請け負い、設置する機械を1575万円で商船三井興業株式会社に発注しました。その後、商船三井興業は、エヤー工販の指示で、松下電子部品に納品しましたが、機械の代金の支払を受けていませんでした。その見積書によれば、2080万円の請負代金のうち1740万円は機械の代金とされていました。エヤー工販がまだ松下電子部品から請負代金を受領していなかったことから、商船三井興業は、動産売買の先取特権に基づいてその請負代金を差押えました。すると、松下電子部品は遅延損害金を加えた約1576万円を供託し、その後にエヤー工販は破産しました。破産管財人は、自身が有する供託金還付請求権について商船三井興業が差押え、転付命令を得たことについて、執行抗告を申し立てました。",
+    "url": "https://note.com/treundglauben/n/na57f990c4fbc",
+    "pass": 3
+   },
+   {
+    "quote": "原審は、商船三井興業による物上代位権の行使を認め、最高裁も次のような理由で、破産管財人の抗告を棄却しました。",
+    "url": "https://note.com/treundglauben/n/na57f990c4fbc",
+    "pass": 3
+   },
+   {
+    "quote": "動産の買主がこれを他に転売することによって取得した売買代金債権は、当該動産に代わるものとして動産売買の先取特権に基づく物上代位権の行使の対象となる（民法304条）。これに対し、動産の買主がこれを用いて請負工事を行ったことによって取得する請負代金債権は、仕事の完成のために用いられた材料や労力等に対する対価をすべて包含するものであるから、当然にはその一部が右動産の転売による代金債権に相当するものということはできない。したがって、請負工事に用いられた動産の売主は、原則として、請負人が注文者に対して有する請負代金債権に対して動産売買の先取特権に基づく物上代位権を行使することができないが、請負代金全体に占める当該動産の価額の割合や請負契約における請負人の債務の内容等に照らして請負代金債権の全部又は一部を右動産の転売による代金債権と同視するに足りる特段の事情がある場合には、右部分の請負代金債権に対して",
+    "url": "https://note.com/treundglauben/n/na57f990c4fbc",
+    "pass": 3
+   },
+   {
+    "quote": "これを本件について見ると、記録によれば、破産者エヤー工販株式会社は、申立外松下電子部品株式会社からターボコンプレッサーの設置工事を代金2080万円で請け負い、右債務の履行のために代金1575万円で右機械を相手方に発注し、相手方は破産会社の指示に基づいて右機械を申立外会社に引き渡したものであり、また、右工事の見積書によれば、2080万円の請負代金のうち1740万円は右機械の代金に相当することが明らかである。右の事実関係の下においては、右の請負代金債権を相手方が破産会社に売り渡した右機械の転売による代金債権と同視するに足りる特段の事情があるということができ、申立外会社が仮差押命令の第三債務者として右1740万円の一部に相当する1575万円を供託したことによって破産会社が取得した供託金還付請求権が相手方の動産売買の先取特権に基づく物上代位権の行使の対象となるとした原審の判断は、正当として是認する",
+    "url": "https://note.com/treundglauben/n/na57f990c4fbc",
+    "pass": 3
+   },
+   {
+    "quote": "よって、エヤー工販株式会社破産管財人の抗告を棄却する。",
+    "url": "https://note.com/treundglauben/n/na57f990c4fbc",
+    "pass": 3
+   },
+   {
+    "quote": "【DHM上田店】イベント出店します！Snap-on GARAGE SALE｜THE FLAT HEAD",
+    "url": "https://note.com/theflathead1996/n/nc90d7ef732e6",
+    "pass": 3
+   },
+   {
+    "quote": "【DHM上田店】イベント出店します！Snap-on GARAGE SALE",
+    "url": "https://note.com/theflathead1996/n/nc90d7ef732e6",
+    "pass": 3
+   },
+   {
+    "quote": "10/26(日)～10/28(火)の3日間で開催されるSnap-on GARAGE SALEにデザートヒルズマーケット上田店が出店致します！",
+    "url": "https://note.com/theflathead1996/n/nc90d7ef732e6",
+    "pass": 3
+   },
+   {
+    "quote": "上田市でSnap-on正規販売代理店“六花堂工販”様で開催されるイベントに",
+    "url": "https://note.com/theflathead1996/n/nc90d7ef732e6",
+    "pass": 3
+   },
+   {
+    "quote": "開催場所は、DHM上田店から車で10分ほどです！",
+    "url": "https://note.com/theflathead1996/n/nc90d7ef732e6",
+    "pass": 3
+   },
+   {
+    "quote": "イベント当日は飲食ブースもあり、お買い物やお食事も楽しめる内容となっておりますので、ぜひ皆様お気軽に遊びにいらしてください！",
+    "url": "https://note.com/theflathead1996/n/nc90d7ef732e6",
+    "pass": 3
+   },
+   {
+    "quote": "開催日時 10月26日（日）11：00 ～10月28日（火）21:00",
+    "url": "https://note.com/theflathead1996/n/nc90d7ef732e6",
+    "pass": 3
+   },
+   {
+    "quote": "開催場所 六花堂工販 長野県上田市常磐城1469-11",
+    "url": "https://note.com/theflathead1996/n/nc90d7ef732e6",
+    "pass": 3
+   },
+   {
+    "quote": "🌈 【左遷からの大逆転】トヨタ「中興の祖」奥田碩は、なぜ社内の大反対を押し切ってプリウスを1年で出せたのか？｜jun-kou-dai",
+    "url": "https://note.com/jk1007kd/n/n7699ca1a4277",
+    "pass": 3
+   },
+   {
+    "quote": "🌈 【左遷からの大逆転】トヨタ「中興の祖」奥田碩は、なぜ社内の大反対を押し切ってプリウスを1年で出せたのか？",
+    "url": "https://note.com/jk1007kd/n/n7699ca1a4277",
+    "pass": 3
+   },
+   {
+    "quote": "会社で働いていれば、一度は思うことだと思います。人事の紙が1枚出るだけで、人生が決まるように感じます。",
+    "url": "https://note.com/jk1007kd/n/n7699ca1a4277",
+    "pass": 3
+   },
+   {
+    "quote": "そう思ったあなた。実は、その常識を真正面からひっくり返した男が、トヨタにいました。",
+    "url": "https://note.com/jk1007kd/n/n7699ca1a4277",
+    "pass": 3
+   },
+   {
+    "quote": "上層部から「煙たい奴」と嫌われ、フィリピンへ飛ばされた経理マン。のちの社長・会長、",
+    "url": "https://note.com/jk1007kd/n/n7699ca1a4277",
+    "pass": 3
+   },
+   {
+    "quote": "この記事では、彼がなぜ世界を動かせたのかを解きます。そして、彼が残した「罪」まで、正直に見ていきます。",
+    "url": "https://note.com/jk1007kd/n/n7699ca1a4277",
+    "pass": 3
+   },
+   {
+    "quote": "🔥 結論：奥田碩の武器は、才能ではなく「嫌われる覚悟」だった",
+    "url": "https://note.com/jk1007kd/n/n7699ca1a4277",
+    "pass": 3
+   },
+   {
+    "quote": "先に答えを言います。奥田氏の強さは、学歴でも家柄でもありませんでした。",
+    "url": "https://note.com/jk1007kd/n/n7699ca1a4277",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "【企業公式】有限会社 ヤヘイ工販 ～IMT企業～ (@yaheikohan) / Posts... 【企業公式】有限会社 ヤヘイ工販 ～IMT企業～ yaheikohan May 17 実はｳﾁは工具屋でｽﾀｰﾄしてるんですけど、 今は工具だけじゃなく #加工商談 まで出来ちゃってるって話😃 だからこそいろんな事に触れて、やってみたいことが出来ちゃう環境🌞",
+    "url": "https://x.com/yaheikohan",
+    "pass": 3
+   },
+   {
+    "quote": "官報決算データベース on X: \"株式会社工販 第54期決算公告 兵庫県神... 株式会社工販 第54期決算公告 兵庫県神戸市中央区 純利益： 1875万1799円 利益剰余金： 7004万7314円 総資産：1億5756万5441円 https://t.co/gAZsrurrqS 30 Sep 2026 00:11:41",
+    "url": "https://x.com/kessan_db/status/2105088156156739854",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社ピーエス工販 - Facebook東洋工販株式会社 - FacebookLog Into FacebookFacebook - log in or sign up四国工販株式会社 | Tokushima-shi Tokushima - Facebook美和工販株式会社 - FacebookHiroshi Kanai - Facebook Apr 22, 2025 · 株式会社ピーエス工販. 71 likes. 株式会社ピーエス工販【GOODAIRMAKERS】は、群馬県高崎市にて各種エアコン、洗濯機の完全分解を通して、皆様に安心、安全で快適な住空間をお届けいたします。instagram@psk.inc Jul 22, 2026 · 東洋工販株式会社. 7 followers. 機械工作用測定機器・切削工具・工作機械・発電機・機械工具（ツーリング）・建築測量器・オートレベルなどそれに",
+    "url": "https://www.facebook.com/psk.inc.ishikawa/",
+    "pass": 3
+   },
+   {
+    "quote": "東洋工販株式会社 - FacebookLog Into FacebookFacebook - log in or sign up四国工販株式会社 | Tokushima-shi Tokushima - Facebook美和工販株式会社 - FacebookHiroshi Kanai - Facebook Jul 22, 2026 · 東洋工販株式会社. 7 followers. 機械工作用測定機器・切削工具・工作機械・発電機・機械工具（ツーリング）・建築測量器・オートレベルなどそれにまつわる計測器を通信販売しております。 HP Start Since1998/07/15－ Log into Facebook to start sharing and connecting with your friends, family, and people you know. Connect with",
+    "url": "https://www.facebook.com/toyokohancom/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://kabu-kohan.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kabu-kohan.co.jp/service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kabu-kohan.co.jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kabu-kohan.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kabu-kohan.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kabu-kohan.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kabu-kohan.co.jp/products/450/",
+    "status": "http_500",
+    "method": "http"
+   },
+   {
+    "url": "https://kabu-kohan.co.jp/type/plastic/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kabu-kohan.co.jp/products/447/",
+    "status": "http_500",
+    "method": "http"
+   },
+   {
+    "url": "https://kabu-kohan.co.jp/products/445/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kabu-kohan.co.jp/product-cat/auto/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kabu-kohan.co.jp/products/434/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kabu-kohan.co.jp/product-cat/others/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kabu-kohan.co.jp/product-cat/industrial/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kabu-kohan.co.jp/product-cat/healthcare/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kabu-kohan.co.jp/product-cat/transport/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kabu-kohan.co.jp/product-cat/electrical/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kabu-kohan.co.jp/type/rubber/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kabu-kohan.co.jp/products/236/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://kabu-kohan.co.jp/dist/img/about/iso-14001.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://kabu-kohan.co.jp/dist/img/about/iso-9001.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://newji.ai/procurement-purchasing/prototype-requests-bring-ideas-to-life-small-batch-production-success-steps/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sm-tech.co.jp/column/prototype-small-lot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kankyokohan.com/ja/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.snk-anchor.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kabu-kohan.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyokutokohan.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hashimoto-ip.co.jp/pages/4/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://f-kohan.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/treundglauben/n/na57f990c4fbc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/theflathead1996/n/nc90d7ef732e6",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/jk1007kd/n/n7699ca1a4277",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/yaheikohan",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kessan_db/status/2105088156156739854",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/psk.inc.ishikawa/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/toyokohancom/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "工販 取扱製品 試作 小ロット",
+   "results": [
+    "https://newji.ai/procurement-purchasing/prototype-requests-bring-ideas-to-life-small-batch-production-success-steps/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://www.sm-tech.co.jp/column/prototype-small-lot/",
+    "https://www.lead-ems.com/knowledge/small-lot.html",
+    "https://i-ota.jp/small-lot-production/",
+    "https://www.dokko.com/product.html",
+    "https://newji.ai/procurement-purchasing/prototyping-ideas-to-reality-low-risk-small-batch-production-guide/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "工販 会社概要 事業内容",
+   "results": [
+    "https://kankyokohan.com/ja/about/",
+    "https://www.snk-anchor.co.jp/会社概要/",
+    "https://kabu-kohan.co.jp/",
+    "https://kyokutokohan.co.jp/company/",
+    "https://kabu-kohan.co.jp/company/",
+    "https://kyokutokohan.co.jp/",
+    "https://eigyo-mfg.com/service/navi/company/jZqKHQ466f7B"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "工販 お問い合わせ メール",
+   "results": [
+    "https://kyokutokohan.co.jp/contact/",
+    "https://hashimoto-ip.co.jp/pages/4/",
+    "https://f-kohan.co.jp/contact/",
+    "https://kabu-kohan.co.jp/contact/",
+    "https://www.kouhan.jp/contact/",
+    "https://kankyokohan.com/ja/contact/",
+    "https://www.tsurumotoko-han.com/contact"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 工販",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/treundglauben/n/na57f990c4fbc",
+    "https://note.com/theflathead1996/n/nc90d7ef732e6",
+    "https://note.com/jk1007kd/n/n7699ca1a4277",
+    "https://note.com/shoboicycle/n/ndd67c60f5b91",
+    "https://note.com/ctrl_career/n/na8a563d70cee",
+    "https://note.com/boueki_tsuukan/n/nbc5fc1127752"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 工販",
+   "results": [
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/yaheikohan",
+    "https://x.com/kessan_db/status/2105088156156739854",
+    "https://help.x.com/zh-cn/using-x",
+    "https://x.com/koji_gp/status/1882186302659215708",
+    "https://x.com/mitsuru_321/status/1857983154222674241",
+    "https://x.com/ceo_kotoba/status/1473857567822860291"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 工販",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 工販",
+   "results": [
+    "https://www.facebook.com/psk.inc.ishikawa/",
+    "https://www.facebook.com/toyokohancom/",
+    "https://secure.facebook.com/login/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/shikokukouhan/",
+    "https://www.facebook.com/miwakohan.team.bluck.face/",
+    "https://www.facebook.com/rockadow/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "工販 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.com/sadaaki",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://business.nikkei.com/atcl/gen/19/00298/063000015/",
+    "https://diamond.jp/articles/-/388572"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "工販 X 投稿",
+   "results": [
+    "https://x.com/iiko88/status/2127730211160789264",
+    "https://x.com/grok/status/2029230307006689649",
+    "https://labomipost.com/",
+    "https://addness.co.jp/media/x-publishing-post/",
+    "https://topics.smt.docomo.ne.jp/topnews/entertainment/999/f1260e2f8a988ef1a3f5e86642f876ab",
+    "https://www.koukoku.jp/service/suketto/marketer/learn/【x｜投稿作成】xで投稿してみよう/",
+    "https://colet-lab.jp/column/sns/x-scheduled-post-pc-smartphone-guide/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "代表者": "記載なし（3回確認済み：公式19頁／PDF・画像2件／外部16頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式19頁／PDF・画像2件／外部16頁・検索9回）"
+ }
+}

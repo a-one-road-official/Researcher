@@ -1,0 +1,613 @@
+{
+ "name": "株式会社エーユー",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T14:40:49.311328+00:00",
+ "official_url": "http://www.au-monodukuri.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒410-1105　静岡県裾野市下和田82−9 TEL： 055-997-6000 FAX：055-997-6006",
+    "url": "https://www.au-monodukuri.com/profile/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者名",
+    "value": "代表取締役社長 青木 一平",
+    "url": "https://www.au-monodukuri.com/profile/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主な取引先",
+    "value": "株式会社ミスミ 広島アルミニウム工業株式会社 株式会社ソマールゴム 住友重機械工業株式会社 サンユー技研工業株式会社",
+    "url": "https://www.au-monodukuri.com/profile/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "株式会社エーユー・各種鋼管パイプ材在庫・フレキスブル加工製品・金型冷却部品",
+    "url": "https://www.au-monodukuri.com/",
+    "pass": 1
+   },
+   {
+    "quote": "寸法を任意に指定して製作できる汎用性のある製品です",
+    "url": "https://www.au-monodukuri.com/",
+    "pass": 1
+   },
+   {
+    "quote": "フレキシブル加工製品のフリープレートを簡単に設計して見積り・注文ができます",
+    "url": "https://www.au-monodukuri.com/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社の製品をお選びいただく際の参考にしてください",
+    "url": "https://www.au-monodukuri.com/",
+    "pass": 1
+   },
+   {
+    "quote": "寸法を任意に指定して製作できる汎用性のある製品です",
+    "url": "https://www.au-monodukuri.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "フレキシブル加工製品 - 株式会社エーユー",
+    "url": "https://www.au-monodukuri.com/products/processed-products/",
+    "pass": 1
+   },
+   {
+    "quote": "エーユーは高付加価値な金属加工製品を製造する会社です",
+    "url": "https://www.au-monodukuri.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "日々、技術力とクリエイティビティを発揮し、お客様の期待を超える製品を提供することをポリシーとし、社員はチームワークを大切にお互いを尊重し合いながら課題と向き合っています",
+    "url": "https://www.au-monodukuri.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "技術知識と人間関係の両面でスキルを磨き、クライアントと信頼関係を築きながら、製品やサービスの提案を行います",
+    "url": "https://www.au-monodukuri.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "４．受注（製品内容・受注金額・納期などの確認/決定）",
+    "url": "https://www.au-monodukuri.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "４．製品の品質チェック",
+    "url": "https://www.au-monodukuri.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "製品製造における多様な製造プロセスを学び、部門間の情報とモノの移動のファシリテートから調整力を磨き、自己成長しながらの生産管理の革新を推進するポジションです",
+    "url": "https://www.au-monodukuri.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "５．出荷製品の仕向地別での荷造り、",
+    "url": "https://www.au-monodukuri.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "６．出荷製品の出荷処理および最終品質チェック、",
+    "url": "https://www.au-monodukuri.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "当社加工製品の品質を追求し、クライアントの当社に対する満足度を向上させる業務です",
+    "url": "https://www.au-monodukuri.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の品質を保証し管理する仕組みを学び、クライアントの品質要求を製造プロセスへ落し込むことで、自己成長しながら革新的なアプローチで品質管理を推進するポジションです",
+    "url": "https://www.au-monodukuri.com/recruit/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "適切に管理された各種鋼管、特注パイプ材を常備し、弊社が得意とするフレキシブルに対応できる製造工程を駆使して生産いたします",
+    "url": "https://www.au-monodukuri.com/",
+    "pass": 1
+   },
+   {
+    "quote": "適切に管理された各種鋼管、特注パイプ材を常備し、弊社が得意とするフレキシブルに対応できる製造工程を駆使して生産いたします",
+    "url": "https://www.au-monodukuri.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社の強みは多品種、少量、短納期、高品質です",
+    "url": "https://www.au-monodukuri.com/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "今まで培ってきた多品種、小ロット、短納期生産を極限まで突き詰める",
+    "url": "https://www.au-monodukuri.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "高い精度とともに、短納期、小ロット、多品種などお客様の多様なニーズに迅速に応えるための、総合的な製造技術・サービスの革新に取り組みます",
+    "url": "https://www.au-monodukuri.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "クライアントの多品種・少量・短納期の要望に、生産計画やリソースを最適化して期待に応える業務です",
+    "url": "https://www.au-monodukuri.com/recruit/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "株式会社エーユー・各種鋼管パイプ材在庫・フレキスブル加工製品・金型冷却部品",
+    "url": "https://www.au-monodukuri.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ダイカスト金型の冷却に必要な部品を各種取り揃えています",
+    "url": "https://www.au-monodukuri.com/",
+    "pass": 1
+   },
+   {
+    "quote": "金型にセットする手間を省ける冷却管も提案できます",
+    "url": "https://www.au-monodukuri.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ダイカスト金型の冷却に必要な部品を各種取り揃えています",
+    "url": "https://www.au-monodukuri.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "金型にセットする手間を省ける冷却管も提案できます",
+    "url": "https://www.au-monodukuri.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "金型の流路に入れて仕切り板として使用します",
+    "url": "https://www.au-monodukuri.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "金型標準部品、アルミ・ダイカスト金型用冷却部品、空圧機器部品、さらに様々な市場で使用されている精密シャフトをはじめとした高度な精密金属部品にも携わってこれたのは、とても幸せなことだと感じています",
+    "url": "https://www.au-monodukuri.com/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "創業以来、精密加工メーカーとしてレコードプレイヤーに使われる精密シャフトなどの音響機器部品、金型位置決めピンなどの金型関連部品を、職人の自己研鑽による技術力で製作してきました",
+    "url": "https://www.au-monodukuri.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "ＣＮＣ工作機械を用いて高精度な治具や金属部品の製作を行います",
+    "url": "https://www.au-monodukuri.com/recruit/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "３D CAD/CAM",
+    "url": "https://www.au-monodukuri.com/manufacturing/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "汎用旋盤 池貝 AM-20",
+    "url": "https://www.au-monodukuri.com/manufacturing/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "＜優遇＞①機械加工技能士②CAD/CAMの実務経験者③旋盤、マシニング、フライス等の工作機械業務の経験者",
+    "url": "https://www.au-monodukuri.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "X（twitter）とかinstgramとかfacebookなどなどインターネット上のコミュニティサイトのこと",
+    "url": "https://note.com/bridge_print11/n/n1222f23e6193",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "＜応募書類＞写真付き履歴書、職務経歴書（郵送、またはメール添付可）",
+    "url": "https://www.au-monodukuri.com/recruit/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "au (携帯電話) - Wikipedia — au （エーユー）は、 KDDI株式会社 および 沖縄セルラー電話株式会社 のサービス ブランド 名で、 携帯電話 を含む 移動体通信 事業、ならびにKDDIの提供する コンシューマー （個人）向け・ビジネスソリューション（法人）向け ITサービス 事業を行っている。",
+    "url": "https://ja.wikipedia.org/wiki/Au_(携帯電話)",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | auフィナンシャルホールディングス会社案内 - 株式会社エーユー会社概要｜株式会社エーユープラス — Apr 1, 2019 · 会社概要、役員構成、組織図を掲載しています。 代表取締役社長 青木 一平 会社概要 ... アクセスマップ 健康経営への取組 ・従業員は会社の大切な財産であると同時に、従業員の健康なくして会社の発展はないとの考えのもと、従業員の働きやすい環境づくりと、健康管理を実施します。 株式会社エーユープラス ユーザーの信頼を第一に考える会社 phone_in_talk TEL お電話でのお問い合わせ 03-6912-5903 株式会社エーユープラス 〒171-0022 東京都豊島区南池袋3-15-13 第2前田ビル4階 Copyright AuPlus Co.,ltd. All Rights Reserved.",
+    "url": "https://www.au-financial.com/corporate_overview.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 - 株式会社エーユー — 代表取締役社長 青木 一平 会社概要 ... アクセスマップ 健康経営への取組 ・従業員は会社の大切な財産であると同時に、従業員の健康なくして会社の発展はないとの考えのもと、従業員の働きやすい環境づくりと、健康管理を実施します。",
+    "url": "https://www.au-monodukuri.com/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜株式会社エーユープラス — 株式会社エーユープラス ユーザーの信頼を第一に考える会社 phone_in_talk TEL お電話でのお問い合わせ 03-6912-5903 株式会社エーユープラス 〒171-0022 東京都豊島区南池袋3-15-13 第2前田ビル4階 Copyright AuPlus Co.,ltd. All Rights Reserved.",
+    "url": "https://auplus.jp/company.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "いろいろな略称｜ブリッジぷりんと Sep 28, 2025 · AU （エーユー）・アフリカ連合 アフリカ大陸に位置する55の加盟国からなる大陸連合 APEC （エイペック）・アジア太平洋経済協力会議 太平洋を取り囲む21の国と地域の経済協力枠組み。 ASEAN （アセアン）・東南アジア諸国連合 東南アジア10か国から成る。",
+    "url": "https://note.com/bridge_print11/n/n1222f23e6193",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "中学社会で学習するいろいろな略称をまとめてみました。",
+    "url": "https://note.com/bridge_print11/n/n1222f23e6193",
+    "pass": 3
+   },
+   {
+    "quote": "アフリカ大陸に位置する55の加盟国からなる大陸連合",
+    "url": "https://note.com/bridge_print11/n/n1222f23e6193",
+    "pass": 3
+   },
+   {
+    "quote": "太平洋を取り囲む21の国と地域の経済協力枠組み。",
+    "url": "https://note.com/bridge_print11/n/n1222f23e6193",
+    "pass": 3
+   },
+   {
+    "quote": "東南アジア10か国から成る。1967年に設立。",
+    "url": "https://note.com/bridge_print11/n/n1222f23e6193",
+    "pass": 3
+   },
+   {
+    "quote": "加盟国間の貿易の関税をなくすなどの結びつきを強めている。",
+    "url": "https://note.com/bridge_print11/n/n1222f23e6193",
+    "pass": 3
+   },
+   {
+    "quote": "（ブリックス）・ブラジル・ロシア・インド・中国南アフリカの5 か国の総称",
+    "url": "https://note.com/bridge_print11/n/n1222f23e6193",
+    "pass": 3
+   },
+   {
+    "quote": "※2024年、イラン、エジプト、アラブ首長国連邦、エチオピア、インドネシア",
+    "url": "https://note.com/bridge_print11/n/n1222f23e6193",
+    "pass": 3
+   },
+   {
+    "quote": "（シーアールエス）・Corporate Social Responsibilityの略 企業の社会的責任",
+    "url": "https://note.com/bridge_print11/n/n1222f23e6193",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Eric Au - Senior Software Engineer, Full Stack | LinkedIn安達義雄 yoshio - 株式会社 エーユーイー研究所 - 代表取締役 | Link...Aureus Group Pte. Ltd. | LinkedInEdward Au - IEEE Communications Society | LinkedInAndrew Au - I'm fascinated how technology creates better ...Kenny Au - We don’t run operations, we transform them. | LinkedIn中西 雅彦 - Executive Officer | LinkedIn Mar 24, 2026 · Senior Software Engineer, Full Stack ",
+    "url": "https://www.linkedin.com/in/edotau",
+    "pass": 3
+   },
+   {
+    "quote": "安達義雄 yoshio - 株式会社 エーユーイー研究所 - 代表取締役 | Link...Aureus Group Pte. Ltd. | LinkedInEdward Au - IEEE Communications Society | LinkedInAndrew Au - I'm fascinated how technology creates better ...Kenny Au - We don’t run operations, we transform them. | LinkedIn中西 雅彦 - Executive Officer | LinkedIn 株式会社 エーユーイー研究所 - 代表取締役 · 職歴: 株式会社 エーユーイー研究所 · 場所: 東京都 · LinkedInのつながり1人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinke",
+    "url": "https://jp.linkedin.com/in/yoshio-安達義雄-9536a2142",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "エーユーツーリスト ・株式会社アコード株式会社エーユー | Susono-shi Shizuoka - FacebookFacebookFacebookClassic Hits 2UE - FacebookEden Brewery - FacebookAUDA - .au Domain Administration - Facebook Sep 9, 2026 · それでもその時間はきっと、 将来に繋がる大事な経験になっているはずです。 ぜひご覧ください‼ ↓↓記事はこちら↓↓ https://au-tourist.com/club-79/ayano-iwakuro/ 2025年もお世話になりました。 ありがとうございました。 良いお年をお迎えください！ Mar 6, 2026 · 株式会社エーユー, Susono. 29 likes · 1 was here. 株式会社エーユーは金型用冷",
+    "url": "https://www.facebook.com/au.accordgroup/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社エーユー | Susono-shi Shizuoka - FacebookFacebookFacebookClassic Hits 2UE - FacebookEden Brewery - FacebookAUDA - .au Domain Administration - Facebook Mar 6, 2026 · 株式会社エーユー, Susono. 29 likes · 1 was here. 株式会社エーユーは金型用冷却部品・FA関連部品作りに最短納期でチャレ Log into Facebook to connect with friends, family, and people you know. When this happens, it's usually because the owner only shared it with a small group of ",
+    "url": "https://www.facebook.com/au.monodukuri/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "エーユーツーリスト【公式】 on X: \"実は添乗中の社員からリアルタイ... 5 days ago · 🆕 #エーユー添乗レポ 🆕 今週末に開催される、 #全日本マーチングコンテスト in大阪城ホール遠征に添乗中です💪 マーチングコンテストは夏のコンクールとは異なり、前日に場当たり (リハーサル)が行われます！",
+    "url": "https://x.com/au_accord/status/2125887927926591546",
+    "pass": 3
+   },
+   {
+    "quote": "AU（エーユー） on X: \"しょうもない投稿とかにいちいち噛みつい てる... しょうもない投稿とかにいちいち噛みつい てる人多すぎて、関わらんでくだらなってスクロールだけすればいいじゃん。 ストレス溜まってるのかな？ 外でも走ってこいよ 21 Nov 2026 17:05:59",
+    "url": "https://x.com/tqAQZQfu8hdRJ8R/status/2124187580019401122",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.au-monodukuri.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.au-monodukuri.com/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.au-monodukuri.com/products/processed-products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.au-monodukuri.com/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.au-monodukuri.com/profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.au-monodukuri.com/manufacturing/facility/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.au-monodukuri.com/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.au-monodukuri.com/products/aluminum-die-casting-cooling-parts/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/cg2/%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E9%87%8F%E7%94%A3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipros.com/cg1/%E6%88%90%E5%BD%A2/%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.zen.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/Au_(%E6%90%BA%E5%B8%AF%E9%9B%BB%E8%A9%B1)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/KDDI",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.au-financial.com/corporate_overview.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.au.com/support/inquiry/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.aufs.co.jp/contact/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.kddi.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/bridge_print11/n/n1222f23e6193",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/in/edotau",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/yoshio-安達義雄-9536a2142",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/au.accordgroup/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/au.monodukuri/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/au_accord/status/2125887927926591546",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/tqAQZQfu8hdRJ8R/status/2124187580019401122",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "エーユー 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/cg2/小ロット量産/",
+    "https://www.ipros.com/cg1/成形/小ロット/",
+    "http://www.zen.co.jp/",
+    "http://www.sanko2000.com/manufacturer/m02",
+    "https://www.sm-tech.co.jp/column/prototype-small-lot/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://mono.ipros.com/cg1/試作/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エーユー 会社概要 事業内容",
+   "results": [
+    "https://ja.wikipedia.org/wiki/Au_(携帯電話)",
+    "https://ja.wikipedia.org/wiki/KDDI",
+    "https://www.au-financial.com/corporate_overview.html",
+    "https://www.au-monodukuri.com/profile/",
+    "https://auplus.jp/company.html",
+    "https://www.kddi.com/corporate/",
+    "https://www.kddi.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エーユー お問い合わせ メール",
+   "results": [
+    "https://www.au.com/support/inquiry/",
+    "https://www.aufs.co.jp/contact/",
+    "https://www.kddi.com/contact/",
+    "https://portal.auone.jp/contact",
+    "https://www.au.com/support/inquiry/message/",
+    "https://www.au.com/support/inquiry/message/web-message/",
+    "https://www.au.com/support/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com エーユー",
+   "results": [
+    "https://note.com/",
+    "https://note.com/ntt_inc/n/n6d0a5f90564d",
+    "https://note.com/bridge_print11/n/n1222f23e6193",
+    "https://note.com/fclcommunication/n/n725176383e2f",
+    "https://tales.note.com/famous_cosmos822/wgrt2nwhf1eyu/episodes/eahpauwork7ra",
+    "https://tales.note.com/",
+    "https://note.com/tac_life/n/n0b5d1b1b42a4"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com エーユー",
+   "results": [
+    "https://about.x.com/",
+    "https://blog.x.com/",
+    "https://x.com/au_Online_Shop",
+    "https://help.x.com/en/using-x/subscriptions-creator",
+    "https://help.x.com/en/rules-and-policies/copyright-policy",
+    "https://x.com/au_official",
+    "https://x.com/au_official/status/2127613714472083813"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com エーユー",
+   "results": [
+    "https://www.linkedin.com/in/edotau",
+    "https://jp.linkedin.com/in/yoshio-安達義雄-9536a2142",
+    "https://www.linkedin.com/company/aureusgroup",
+    "https://ca.linkedin.com/in/edwardau",
+    "https://ca.linkedin.com/in/auandrew",
+    "https://hk.linkedin.com/in/kennyau",
+    "https://jp.linkedin.com/in/masahikonakanishi1101"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com エーユー",
+   "results": [
+    "https://www.facebook.com/au.accordgroup/",
+    "https://www.facebook.com/au.monodukuri/",
+    "https://l.facebook.com/",
+    "https://www.facebook.com/Martha135/",
+    "https://www.facebook.com/classichits2ue/",
+    "https://www.facebook.com/edenbrewery.au/",
+    "https://www.facebook.com/auDomainAdmin/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エーユー note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.com/sadaaki",
+    "https://x.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エーユー X 投稿",
+   "results": [
+    "https://x.com/au_accord/status/2125887927926591546",
+    "https://x.com/tqAQZQfu8hdRJ8R/status/2124187580019401122",
+    "https://x.com/au_official",
+    "https://x.com/sorairo_au/status/2122300938811736187",
+    "https://x.com/au_official/status/2043844721777487939",
+    "https://search.yahoo.co.jp/realtime/search/au/",
+    "https://x.com/_murayama/status/2043844883488878624"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部16頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部16頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部16頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部16頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部16頁・検索9回）"
+ }
+}

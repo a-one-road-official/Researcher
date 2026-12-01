@@ -1,0 +1,448 @@
+{
+ "name": "RSP Co., Ltd",
+ "aliases": [],
+ "context": "旧営業リスト｜Carbon/CNT/Composite｜未接触",
+ "researched_at": "2026-12-01T14:51:44.009813+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Rsp Co., Ltd. (Ansan) Company Profile - South Korea | Financials & Key Executives | EMIS",
+    "url": "https://www.emis.com/php/company-profile/KR/Rsp_Co_Ltd__Ansan__en_13820465.html",
+    "pass": 3
+   },
+   {
+    "quote": "Rsp Co., Ltd. (Ansan) is a company based in South Korea, with its head office in Ansan. The enterprise currently operates in the All Other Business Support Services sector. It was incorporated on 2005. It currently has a total number of 36 (estimated) employees.",
+    "url": "https://www.emis.com/php/company-profile/KR/Rsp_Co_Ltd__Ansan__en_13820465.html",
+    "pass": 3
+   },
+   {
+    "quote": "EMIS company profiles are part of a larger information service which combines company, industry and country data and analysis for over 145 emerging markets.",
+    "url": "https://www.emis.com/php/company-profile/KR/Rsp_Co_Ltd__Ansan__en_13820465.html",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Rsp Co., Ltd. (Ansan) is a company based in South Korea, with its head office in Ansan. The enterprise currently operates in the All Other Business Support Services sector. It was incorporated on 2005. It currently has a total number of 36 (estimated) employees.",
+    "url": "https://www.emis.com/php/company-profile/KR/Rsp_Co_Ltd__Ansan__en_13820465.html",
+    "pass": 3
+   },
+   {
+    "quote": "EMIS company profiles are part of a larger information service which combines company, industry and country data and analysis for over 145 emerging markets.",
+    "url": "https://www.emis.com/php/company-profile/KR/Rsp_Co_Ltd__Ansan__en_13820465.html",
+    "pass": 3
+   },
+   {
+    "quote": "Total Operating Revenue",
+    "url": "https://www.emis.com/php/company-profile/KR/Rsp_Co_Ltd__Ansan__en_13820465.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Rsp Co., Ltd. Company Profile - South Korea | Financials ... — Report with financial data, key executives contacts, ownership details & and more for Rsp Co., Ltd. in South Korea. Report is available for immediate purchase & download from EMIS.",
+    "url": "https://www.emis.com/php/company-profile/KR/Rsp_Co_Ltd_en_13820465.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "RSP International | Ho Chi Minh City - FacebookHuangshan RSP Manufacturing CO., LTD - FacebookRSP - FacebookRail Signalling and Power | Saltash - FacebookRSP Architects | Minneapolis MN - FacebookRSP Inc. | Brookfield WI - FacebookRSP - Reserve Secured Power Pte Ltd. - Facebook RSP International, Ho Chi Minh City. 173 followers. We are a Management Consultancy firm based in HCMC, Vietnam, offering",
+    "url": "https://www.facebook.com/RSPInternational/",
+    "pass": 3
+   },
+   {
+    "quote": "Huangshan RSP Manufacturing CO., LTD - Facebook Jan 21, 2026 · RSP has mastered vacuum pump manufacturing, and we’re proud to share the craftsmanship behind our products. Comment below if you want to learn more about our solutions!",
+    "url": "https://www.facebook.com/p/Huangshan-RSP-Manufacturing-COLTD-61573642147166/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.rspinc.com/content-type/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rspinc.cn/blog/category/case-studies/",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rspinc.com/content-type/case-studies/feed/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://rajpolymers.com/index-4.html",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.seoreseller.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/rsp-nutrition-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/KR/Rsp_Co_Ltd__Ansan__en_13820465.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/rsp-nutrition",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/rsp-profile_b4581af4fc5ecb3f",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/RSPInternational/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Huangshan-RSP-Manufacturing-COLTD-61573642147166/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "RSP Co., Ltd",
+   "results": [
+    "http://rsp.co.kr/eng/s2/s2_8.php",
+    "https://www.emis.com/php/company-profile/KR/Mirae_Rsp_CoLtd_en_23315364.html",
+    "https://www.emis.com/php/company-profile/KR/Rsp_Co_Ltd_en_13820465.html",
+    "https://www.bloomberg.com/profile/company/1719160D:TB",
+    "https://www.rsppump.com/",
+    "http://rsp.co.kr/eng/",
+    "https://www.rsp-corp.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社RSP Co., Ltd",
+   "results": [
+    "https://www.rsp-web.jp/",
+    "http://rsp.co.kr/eng/",
+    "https://data-link-plus.com/jp/corporation/7010001124550",
+    "https://www.rsp-corp.com/",
+    "https://www.rsp-corp.com/company/",
+    "https://rsp-consul.com/about/",
+    "https://rsp-inc.jp/company"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "RSP Co., Ltd 株式会社",
+   "results": [
+    "https://www.rsp-corp.com/",
+    "https://www.rsp-corp.com/company/",
+    "http://www.rsp-web.jp/",
+    "http://rsp.co.kr/eng/",
+    "https://data-link-plus.com/jp/corporation/7010001124550",
+    "https://rsp-inc.jp/",
+    "http://rsp.co.kr/eng/s3/s3_2.php"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＲＳＰ　Ｃｏ．，　Ｌｔｄ",
+   "results": [
+    "http://rsp.co.kr/eng/",
+    "http://rsp.co.kr/eng/s2/s2_8.php",
+    "https://www.rsppump.com/",
+    "https://www.rsp.com/en/",
+    "https://www.rsp-corp.com/",
+    "https://www.rspinc.com/",
+    "https://www.emis.com/php/company-profile/KR/Rsp_Co_Ltd_en_13820465.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "RSPCo.,Ltd",
+   "results": [
+    "https://www.emis.com/php/company-profile/KR/Rsp_Co_Ltd_en_13820465.html",
+    "https://www.emis.com/php/company-profile/KR/Rsp_Co_Ltd__Sejong__en_23281663.html",
+    "https://www.bloomberg.com/profile/company/1719160D:TB",
+    "https://industry.aigalaxy-map.com/companies/rsp-co-ltd",
+    "http://rsp.co.kr/eng/",
+    "http://rsp.co.kr/eng/s2/s2_1.php",
+    "https://www.rspco.com:8443/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "RSP Co., Ltd Japan",
+   "results": [
+    "https://www.emis.com/php/company-profile/KR/Rsp_Co_Ltd_en_13820465.html",
+    "https://www.dnb.com/business-directory/company-profiles.rsp_kk.d48a138a0e004ada7420b55d6d6bf5d0.html",
+    "https://shusmd.wixsite.com/rspco",
+    "https://www.rsp-corp.com/",
+    "https://www.rsp-corp.com/company/",
+    "http://rsp.co.kr/eng/",
+    "http://rsp.co.kr/eng/s3/s3_2.php"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "RSP Co., Ltd 日本",
+   "results": [
+    "https://www.rsp-corp.com/",
+    "https://www.rsp.co.jp/company/",
+    "https://www.rsp-michinoeki.com/company/profile/",
+    "https://www.rsp-corp.com/company/",
+    "http://rsp.co.kr/eng/s3/s3_2.php",
+    "https://www.buffett-code.com/company/2vc86ypay9/",
+    "https://www.kensetumap.com/company/588879/profile.php"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "RSP Co., Ltd K.K.",
+   "results": [
+    "http://rsp.co.kr/eng/s2/s2_8.php",
+    "https://www.emis.com/php/company-profile/KR/Rsp_Co_Ltd_en_13820465.html",
+    "https://www.emis.com/php/company-profile/KR/Rsp_Co_Ltd__Ansan__en_13820465.html",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=761644",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=418337",
+    "https://www.dnb.com/business-directory/company-profiles.rsp_kk.d48a138a0e004ada7420b55d6d6bf5d0.html",
+    "http://rsp.co.kr/eng/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "RSP Co., Ltd 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "RSP Co., Ltd 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "RSP Co., Ltd Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "RSP Co., Ltd manufacturing customer case study",
+   "results": [
+    "https://www.rspinc.com/content-type/case-studies/",
+    "https://www.rspinc.cn/blog/category/case-studies/",
+    "https://www.rspinc.com/content-type/case-studies/feed/",
+    "http://rajpolymers.com/index-4.html",
+    "https://www.rsp-systems.com/case-studies",
+    "https://www.casestudies.com/company/blue-beetle/case-study/rsp-customer-case-study",
+    "https://www.thevision-mag.com/case-studies/rsp-inc/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "RSP Co., Ltd white label OR reseller OR partner program",
+   "results": [
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.seoreseller.com/",
+    "https://www.servicenow.com/partners.html",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.housecallpro.com/partner/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "RSP Co., Ltd founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/rsp-nutrition-revenue",
+    "https://www.emis.com/php/company-profile/KR/Rsp_Co_Ltd_en_13820465.html",
+    "https://compworth.com/company/rsp-nutrition",
+    "https://rocketreach.co/rsp-profile_b4581af4fc5ecb3f",
+    "https://pitchbook.com/profiles/company/327412-54",
+    "https://growjo.com/company/RSP",
+    "https://prospeo.io/c/rsp-systems-revenue"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com RSP Co., Ltd",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/seigo77",
+    "https://note.com/qy_research/n/nf4615576f3c5?hl=en",
+    "https://note.com/hijiki06/n/na680ba6c0bca",
+    "https://note.com/mediafusion_eng/n/nda137aa675a3",
+    "https://note.com/daikidomon/n/n238268ba8967",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com RSP Co., Ltd",
+   "results": [
+    "https://x.com/RSP_Ltd",
+    "https://x.com/Rossprojectsltd",
+    "https://x.com/rspsupply",
+    "https://x.com/RSPManston",
+    "https://x.com/rspunderground",
+    "https://x.com/sailrsp1",
+    "https://x.com/RspPvt"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com RSP Co., Ltd",
+   "results": [
+    "https://www.linkedin.com/company/rspdesigners",
+    "https://in.linkedin.com/company/rspdesigners",
+    "https://vn.linkedin.com/company/rspdesigners",
+    "https://www.linkedin.com/company/rsp-inc",
+    "https://in.linkedin.com/company/rsp-home",
+    "https://my.linkedin.com/company/rspdesigners",
+    "https://ae.linkedin.com/company/rspdesigners"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com RSP Co., Ltd",
+   "results": [
+    "https://www.facebook.com/RSPInternational/",
+    "https://www.facebook.com/p/Huangshan-RSP-Manufacturing-COLTD-61573642147166/",
+    "https://www.facebook.com/rspdesigners/",
+    "https://www.facebook.com/rsprail/",
+    "https://www.facebook.com/RSPArchitectsLtd/",
+    "https://www.facebook.com/RSPglobalsupply/",
+    "https://www.facebook.com/profile.php/?id=100050839792661"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "RSP Co., Ltd note 社長",
+   "results": [
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=G80854",
+    "https://www.emis.com/php/company-profile/KR/Mirae_Rsp_CoLtd_en_23315364.html",
+    "https://www.rsp-corp.com/",
+    "https://www.rsp.com/en/",
+    "https://www.rsppump.com/",
+    "https://rsp-uk.co.uk/",
+    "http://rsp.ltd/",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "http://rsp.co.kr/eng/s2/s2_8.php",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=418337"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "RSP Co., Ltd X 投稿",
+   "results": [
+    "https://search.yahoo.co.jp/realtime/search/#RSP/",
+    "https://www.instagram.com/rsp_creation.x/",
+    "https://www.rsp-corp.com/",
+    "http://rsp.co.kr/eng/",
+    "http://rsp.co.kr/",
+    "https://x.com/RSP72",
+    "https://x.com/sweetcdy_/status/2127618618796233138"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部14頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部14頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部14頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部14頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部14頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部14頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部14頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部14頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部14頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部14頁・検索20回）"
+ }
+}

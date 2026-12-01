@@ -1,0 +1,1032 @@
+{
+ "name": "有限会社アイ・シー・アイデザイン研究所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T14:44:58.699754+00:00",
+ "official_url": "https://www.ici-design.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒570-0021　大阪府守口市八雲東町2丁目82-21-705号 TEL 06-6909-5095(代)　　FAX 06-6909-8412 所在地地図はこちらから",
+    "url": "https://www.ici-design.co.jp/profile/index.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "適格請求書発行事業者登録番号",
+    "value": "2120002077915",
+    "url": "https://www.ici-design.co.jp/profile/index.html",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "商品企画 製品デザイン 製品設計・機構設計 モデルデータ製作・モデル製作支援 製造支援 CADデータ作成/CG・3DCG Movie制作 詳しくはサービス紹介をご覧ください。 ICI会社概要の PDF は こちら からダウンロードしてください。",
+    "url": "https://www.ici-design.co.jp/profile/index.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "3名",
+    "url": "https://mono.ipros.com/company/detail/11844/",
+    "pass": 3
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "日用品・雑貨メーカー\n産業機器メーカー\n医療機器メーカー\n装置メーカー　他 (順不同・敬称略) ※企業規模・業種をとわず、多くの企業様の新規開発商品のデザイン・製品設計を支援しております。\nまた、ご希望により素材提案、試作・量産先のご紹介もいたします。\n技術や素材を活用した展開をご検討の企業様、商品化のアイデア展開からのご支援も可能です。",
+    "url": "https://mono.ipros.com/company/detail/11844/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "3D CADによる製品設計、試作、量産化まで",
+    "url": "https://www.ici-design.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "倒れてもこぼれにくく、取り付けたまま飲める構造で、日常の使いにくさを改善した製品です",
+    "url": "https://www.ici-design.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "たとえ高価な製品であっても、心が動かされる体験があれば「それだけの価値がある」と感じられます",
+    "url": "https://www.ici-design.co.jp/profile/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "アイ・シー・アイデザイン研究所は、大阪を拠点に、商品開発の初期段階からデザイン、製品設計、量産支援まで一貫して関わるプロダクトデザイン事務所です",
+    "url": "https://www.ici-design.co.jp/profile/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "日用品・家庭用品・教育分野を中心に、家電、医療機器、産業機器など、使いやすさと実現性の両立が求められる製品開発に携わってきました",
+    "url": "https://www.ici-design.co.jp/profile/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "スロットマシン・パチンコ筐体・ゲーム機器・血流認証システム・電子顕微鏡・PCアクセサリ・無線LAN関連製品・レーザーマーカー・レーザーカッター・など",
+    "url": "https://www.ici-design.co.jp/profile/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "そして、お客様よりの高い信頼に応え、お客様に本当に評価される製品を作り続ける",
+    "url": "https://www.ici-design.co.jp/profile/recruit.html",
+    "pass": 1
+   },
+   {
+    "quote": "携わった製品は、幅広く、同じものはありません",
+    "url": "https://www.ici-design.co.jp/profile/recruit.html",
+    "pass": 1
+   },
+   {
+    "quote": "デザイナーとして、創造性にあふれた商品を、設計・開発のエンジニアとして、最先端の製品を世の中に送りだすことのできる方を求めます",
+    "url": "https://www.ici-design.co.jp/profile/recruit.html",
+    "pass": 1
+   },
+   {
+    "quote": "業務を遂行する上では、お客様の立場、そして製品を使うユーザの立場に立つことが必要不可欠です",
+    "url": "https://www.ici-design.co.jp/profile/recruit.html",
+    "pass": 1
+   },
+   {
+    "quote": "デザインから構造・機構設計、製品設計、量産までを見据えながら、実現できる商品づくりを支援します",
+    "url": "https://www.ici-design.co.jp/service/index.htm",
+    "pass": 1
+   },
+   {
+    "quote": "製品のかたちや色といった外観だけでなく、使用シーンや使用者の行動、環境まで含めてトータルに設計することを大切にしています",
+    "url": "https://www.ici-design.co.jp/service/design.html",
+    "pass": 1
+   },
+   {
+    "quote": "背景やストーリーが明確であるほど、デザインには一貫性が生まれ、使い手の信頼感や製品価値につながると考えています",
+    "url": "https://www.ici-design.co.jp/service/design.html",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは生活者としての視点を大切にし、人の動きや表情、使い方の癖、使用環境などを観察することで、製品への洞察を深めています",
+    "url": "https://www.ici-design.co.jp/service/design.html",
+    "pass": 1
+   },
+   {
+    "quote": "ユーザーのリアルな体験と、製造現場での実現可能性を両立することが、製品の完成度と使いやすさを高める鍵になると考えています",
+    "url": "https://www.ici-design.co.jp/service/design.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品開発では、コンセプトをかたちに落とし込む過程で、デザインモデルや機能モデルといった試作を活用します",
+    "url": "https://www.ici-design.co.jp/service/design.html",
+    "pass": 1
+   },
+   {
+    "quote": "商品開発・製品設計・プロダクトデザイン支援｜アイ・シー・アイデザイン研究所〔大阪〕",
+    "url": "https://www.ici-design.co.jp/service/engineering.html",
+    "pass": 1
+   },
+   {
+    "quote": "アイデアや課題を整理し、製品化までの道筋をつくります",
+    "url": "https://www.ici-design.co.jp/service/engineering.html",
+    "pass": 1
+   },
+   {
+    "quote": "デザインだけ、設計だけを考えるのではなく、製品として実現するところまでを見据えながら、開発の道筋を一緒につくります",
+    "url": "https://www.ici-design.co.jp/service/engineering.html",
+    "pass": 1
+   },
+   {
+    "quote": "良い製品は、使う人にとって魅力的であるだけでは成立しません",
+    "url": "https://www.ici-design.co.jp/service/engineering.html",
+    "pass": 1
+   },
+   {
+    "quote": "見た目だけではなく、実際に製品として成立することを大切にしています",
+    "url": "https://www.ici-design.co.jp/service/engineering.html",
+    "pass": 1
+   },
+   {
+    "quote": "この繰り返しによって、製品の完成度を高めていきます",
+    "url": "https://www.ici-design.co.jp/service/engineering.html",
+    "pass": 1
+   },
+   {
+    "quote": "必要に応じて、その先の製品設計や量産についても支援します",
+    "url": "https://www.ici-design.co.jp/service/engineering.html",
+    "pass": 1
+   },
+   {
+    "quote": "商品設計・製品設計についてもご相談いただけます",
+    "url": "https://www.ici-design.co.jp/service/engineering.html",
+    "pass": 1
+   },
+   {
+    "quote": "豊富な経験と知識、モノづくりネットワークにより新製品開発をプロデュースをいたします アイ・シー・アイデザイン研究所〔大阪〕",
+    "url": "https://www.ici-design.co.jp/service/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品の図面は、単にイメージを寸法に置き換えれば完成するものではありません",
+    "url": "https://www.ici-design.co.jp/service/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "といった条件によって、製品の形や設計は変わります",
+    "url": "https://www.ici-design.co.jp/service/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "アイ・シー・アイデザイン研究所は、長年さまざまな製品開発に携わるなかで、素材の特性、製品精度、金型、加工方法など、ものづくりに関する知識と経験を蓄積してきました",
+    "url": "https://www.ici-design.co.jp/service/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "製造方法も、製品に合わせて考えます",
+    "url": "https://www.ici-design.co.jp/service/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "同じ形の製品でも、生産数量や素材、求められる品質によって、適した製造方法は異なります",
+    "url": "https://www.ici-design.co.jp/service/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは、製品の目的や生産数量、コストなどを確認しながら、金型を使う方法だけでなく、製品に適した素材や加工方法を検討します",
+    "url": "https://www.ici-design.co.jp/service/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "ひとつの製品をつくるためには、材料、加工、金型、成形、表面処理、組立など、複数の専門分野が関わることがあります",
+    "url": "https://www.ici-design.co.jp/service/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "アイ・シー・アイデザイン研究所では、これまでの製品開発で培ってきたものづくりのネットワークを活用し、必要に応じて製造先の検討や調整も行います",
+    "url": "https://www.ici-design.co.jp/service/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "デザインと製造の間に入り、双方の条件を整理しながら、製品化を支援します",
+    "url": "https://www.ici-design.co.jp/service/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "アイ・シー・アイデザイン研究所では、機能、素材特性、製品精度、金型、加工法などへの知識と、多くの企業とのものづくりで培った経験を活かし、開発プロセスに沿って課題を整理しながら、ロスの少ない商品化を支援します",
+    "url": "https://www.ici-design.co.jp/service/kaihatu.html",
+    "pass": 1
+   },
+   {
+    "quote": "□製品開発の具体的な依頼内容・スケジュール・ご要望をお伺いいたします",
+    "url": "https://www.ici-design.co.jp/service/flow.html",
+    "pass": 1
+   },
+   {
+    "quote": "- 製品仕様（使用環境・コスト・品質・価格など）",
+    "url": "https://www.ici-design.co.jp/service/flow.html",
+    "pass": 1
+   },
+   {
+    "quote": "□3次元CAD製品データ作成",
+    "url": "https://www.ici-design.co.jp/service/flow.html",
+    "pass": 1
+   },
+   {
+    "quote": "日用品から産業機器まで 幅広い製品のデザイン・設計を手掛けています",
+    "url": "https://www.ici-design.co.jp/project/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "しかし、事故が繰り返し起きているのであれば、使う人の注意だけに頼るのではなく、製品そのものを変えることで被害を小さくできないか",
+    "url": "https://www.ici-design.co.jp/project/magaru-toothbrush.html",
+    "pass": 1
+   },
+   {
+    "quote": "子どもの行動を完全に止めることはできなくても、事故が起きたときの衝撃を、製品の構造によって小さくすることはできるかもしれない",
+    "url": "https://www.ici-design.co.jp/project/magaru-toothbrush.html",
+    "pass": 1
+   },
+   {
+    "quote": "まがるハブラシの開発では、製品の外観だけでなく、商品として成立するまでの一連の工程に関わりました",
+    "url": "https://www.ici-design.co.jp/project/magaru-toothbrush.html",
+    "pass": 1
+   },
+   {
+    "quote": "日用品から産業機器まで 幅広い製品のデザイン・設計を手掛けています",
+    "url": "https://www.ici-design.co.jp/project/magaru-toothbrush.html",
+    "pass": 1
+   },
+   {
+    "quote": "3次元CAD( SolidWorks 他）で３Dプリンターや製品製造につかえる３DCADデータを作成します",
+    "url": "https://www.ici-design.co.jp/service/3ddata.html",
+    "pass": 1
+   },
+   {
+    "quote": "永年、多くのモノづくりに携わる中から蓄積した機能、素材特性、製品精度や金型、加工法に対する豊富な知識・経験をいかしトータルな視点で、 貴社の開発業務を支援します",
+    "url": "https://www.ici-design.co.jp/service/idea.html",
+    "pass": 1
+   },
+   {
+    "quote": "デザインから構造・機構設計、製品設計、量産までを見据えながら、実現できる商品づくりを支援します",
+    "url": "https://www.ici-design.co.jp/service/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック製品の小ロット生産の選び方 アイ・シー・アイデザイン研究所 | イプロスものづくり",
+    "url": "https://mono.ipros.com/product/detail/2001217714/",
+    "pass": 3
+   },
+   {
+    "quote": "製造する製品の、生産・出荷の最小単位」を意味します",
+    "url": "https://mono.ipros.com/product/detail/2001217714/",
+    "pass": 3
+   },
+   {
+    "quote": "私たちは、デザイン×製品設計の力で、企業資源を最大限に活かす商品開発を支援するデザインエンジニア集団です",
+    "url": "https://mono.ipros.com/product/detail/2001217714/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス一覧 (27)",
+    "url": "https://mono.ipros.com/product/detail/2001217714/",
+    "pass": 3
+   },
+   {
+    "quote": "3D CADによる製品設計、試作、量産化まで",
+    "url": "https://ici-design.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "倒れてもこぼれにくく、取り付けたまま飲める構造で、日常の使いにくさを改善した製品です",
+    "url": "https://ici-design.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(27)",
+    "url": "https://mono.ipros.com/company/detail/11844/",
+    "pass": 3
+   },
+   {
+    "quote": "「想いをカタチに、事業を未来へ」 – 製品開発の戦略パートナー、ICIデザイン研究所 –",
+    "url": "https://mono.ipros.com/company/detail/11844/",
+    "pass": 3
+   },
+   {
+    "quote": "私たちは、デザイン×製品設計の力で、企業資源を最大限に活かす商品開発を支援するデザインエンジニア集団です",
+    "url": "https://mono.ipros.com/company/detail/11844/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (27)",
+    "url": "https://mono.ipros.com/company/detail/11844/",
+    "pass": 3
+   },
+   {
+    "quote": "開発・製造と連携し、製品の形と体験を設計する",
+    "url": "https://mono.ipros.com/company/detail/11844/",
+    "pass": 3
+   },
+   {
+    "quote": "※企業規模・業種をとわず、多くの企業様の新規開発商品のデザイン・製品設計を支援しております",
+    "url": "https://mono.ipros.com/company/detail/11844/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "3D CADによる製品設計、試作、量産化まで",
+    "url": "https://www.ici-design.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ご相談から提案、試作、設計、量産まで、各段階で何を確認しながら進めるのかをご案内します",
+    "url": "https://www.ici-design.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "構想段階での方向性整理から、試作・設計・量産支援まで、状況に応じて伴走できることが強みです",
+    "url": "https://www.ici-design.co.jp/profile/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作・検証から「納得できる解決」を導く スピーディーにデザインを実現する技術と商品製造に関する情報の提供",
+    "url": "https://www.ici-design.co.jp/service/design.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品開発では、コンセプトをかたちに落とし込む過程で、デザインモデルや機能モデルといった試作を活用します",
+    "url": "https://www.ici-design.co.jp/service/design.html",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは、試作の目的や評価ポイントをクライアントと丁寧に共有し、複数の選択肢を比較しながら、関わる全員が納得できる形へと調整していきます",
+    "url": "https://www.ici-design.co.jp/service/design.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作品はあるが、どこを評価すればよいかわからない",
+    "url": "https://www.ici-design.co.jp/service/engineering.html",
+    "pass": 1
+   },
+   {
+    "quote": "アイ・シー・アイデザイン研究所では、スケッチやデザイン検討だけでなく、3D CADや試作も活用しながら、考えていることを確認できる形にしていきます",
+    "url": "https://www.ici-design.co.jp/service/engineering.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作品をつくったが、次に何を検討すればよいかわからない",
+    "url": "https://www.ici-design.co.jp/service/engineering.html",
+    "pass": 1
+   },
+   {
+    "quote": "・試作品はあるけれど、このまま量産できるのかわからない",
+    "url": "https://www.ici-design.co.jp/service/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "つくりたいものや目的を伺い、必要な条件を整理しながら、デザイン・設計・試作を行い、製造会社と具体的な話ができる状態まで一緒に進めます",
+    "url": "https://www.ici-design.co.jp/service/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "すでに試作品や図面がある場合には、それらを確認したうえで、量産に向けた課題を整理することも可能です",
+    "url": "https://www.ici-design.co.jp/service/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "イメージ画像、試作品、参考商品などがあれば拝見し、",
+    "url": "https://www.ici-design.co.jp/service/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "方向性の整理、試作による確認、設計との整合を重ねながら、納得できる商品へと近づけていきます",
+    "url": "https://www.ici-design.co.jp/service/flow.html",
+    "pass": 1
+   },
+   {
+    "quote": "□量産試作・生産初ロットの評価などフォローアップ",
+    "url": "https://www.ici-design.co.jp/service/flow.html",
+    "pass": 1
+   },
+   {
+    "quote": "商品企画／プロダクトデザイン／構造検討／試作／検証／量産化支援",
+    "url": "https://www.ici-design.co.jp/project/magaru-toothbrush.html",
+    "pass": 1
+   },
+   {
+    "quote": "蛇腹状に曲がるもの、柄全体が柔らかいもの、持ち手の太さや形を変えたものなど、さまざまな試作品を制作しました",
+    "url": "https://www.ici-design.co.jp/project/magaru-toothbrush.html",
+    "pass": 1
+   },
+   {
+    "quote": "ところが、試作品を使って仕上げ磨きをすると、歯ブラシのネックが大きく曲がりました",
+    "url": "https://www.ici-design.co.jp/project/magaru-toothbrush.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作品を実際の生活で使ったことで、事故の予防とは別の、",
+    "url": "https://www.ici-design.co.jp/project/magaru-toothbrush.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作し、確かめ、専門家とともに判断する",
+    "url": "https://www.ici-design.co.jp/project/magaru-toothbrush.html",
+    "pass": 1
+   },
+   {
+    "quote": "そこで見つかった問題を、次の試作品に反映する",
+    "url": "https://www.ici-design.co.jp/project/magaru-toothbrush.html",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック製品の小ロット生産の選び方 アイ・シー・アイデザイン研究所 | イプロスものづくり",
+    "url": "https://mono.ipros.com/product/detail/2001217714/",
+    "pass": 3
+   },
+   {
+    "quote": "少ない数量でも手軽に製造できる小ロット対応のプラスチック成型についてご紹介！",
+    "url": "https://mono.ipros.com/product/detail/2001217714/",
+    "pass": 3
+   },
+   {
+    "quote": "企画段階から設計・試作・量産まで一貫して伴走し、「想いが伝わる」プロダクトを共に創り上げます",
+    "url": "https://mono.ipros.com/product/detail/2001217714/",
+    "pass": 3
+   },
+   {
+    "quote": "3D CADによる製品設計、試作、量産化まで",
+    "url": "https://ici-design.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ご相談から提案、試作、設計、量産まで、各段階で何を確認しながら進めるのかをご案内します",
+    "url": "https://ici-design.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "企画段階から設計・試作・量産まで一貫して伴走し、「想いが伝わる」プロダクトを共に創り上げます",
+    "url": "https://mono.ipros.com/company/detail/11844/",
+    "pass": 3
+   },
+   {
+    "quote": "また、ご希望により素材提案、試作・量産先のご紹介もいたします",
+    "url": "https://mono.ipros.com/company/detail/11844/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "家庭用品、日用品、教育・知育分野をはじめ、家電、医療機器、産業機器など、幅広い開発に携わってきました",
+    "url": "https://www.ici-design.co.jp/profile/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "日用品・家庭用品・教育分野を中心に、家電、医療機器、産業機器など、使いやすさと実現性の両立が求められる製品開発に携わってきました",
+    "url": "https://www.ici-design.co.jp/profile/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "アイ・シー・アイデザイン研究所は、長年さまざまな製品開発に携わるなかで、素材の特性、製品精度、金型、加工方法など、ものづくりに関する知識と経験を蓄積してきました",
+    "url": "https://www.ici-design.co.jp/service/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは、製品の目的や生産数量、コストなどを確認しながら、金型を使う方法だけでなく、製品に適した素材や加工方法を検討します",
+    "url": "https://www.ici-design.co.jp/service/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "ひとつの製品をつくるためには、材料、加工、金型、成形、表面処理、組立など、複数の専門分野が関わることがあります",
+    "url": "https://www.ici-design.co.jp/service/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "アイ・シー・アイデザイン研究所では、機能、素材特性、製品精度、金型、加工法などへの知識と、多くの企業とのものづくりで培った経験を活かし、開発プロセスに沿って課題を整理しながら、ロスの少ない商品化を支援します",
+    "url": "https://www.ici-design.co.jp/service/kaihatu.html",
+    "pass": 1
+   },
+   {
+    "quote": "□金型手配、量産指示",
+    "url": "https://www.ici-design.co.jp/service/flow.html",
+    "pass": 1
+   },
+   {
+    "quote": "これは、歯科医や歯科衛生士の皆さんへのヒアリングからでてきた「気づき」です",
+    "url": "https://www.ici-design.co.jp/project/magaru-toothbrush.html",
+    "pass": 1
+   },
+   {
+    "quote": "産業技術総合研究所の研究者や歯科関係者、歯ブラシ製造の専門家と連携しながら、検証方法から検討しました",
+    "url": "https://www.ici-design.co.jp/project/magaru-toothbrush.html",
+    "pass": 1
+   },
+   {
+    "quote": "永年、多くのモノづくりに携わる中から蓄積した機能、素材特性、製品精度や金型、加工法に対する豊富な知識・経験をいかしトータルな視点で、 貴社の開発業務を支援します",
+    "url": "https://www.ici-design.co.jp/service/idea.html",
+    "pass": 1
+   },
+   {
+    "quote": "近畿自動車道 北行 門真出口より 約10分",
+    "url": "https://www.ici-design.co.jp/about/map.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "はじめてプラスチック成型品を製作する企業必見！金型製作も安心です",
+    "url": "https://mono.ipros.com/product/detail/2001217714/",
+    "pass": 3
+   },
+   {
+    "quote": "■商品企画、量産方法の検討、量産支援（金型手配など）、販売などものづくりコンサルティング",
+    "url": "https://mono.ipros.com/company/detail/11844/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "CAD/CAMシステム及び自動プログラミングによるNC加工",
+    "url": "https://www.ici-design.co.jp/profile/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "3次元CADでの3Dデータ作成、3Dプリンターでのモデル作成いたします アイ・シー・アイデザイン研究所〔大阪〕",
+    "url": "https://www.ici-design.co.jp/service/3ddata.html",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "電子メールに添付できる容量ですので、 遠隔地のクライアント様や顧客とのデータ確認にもご利用いただけます",
+    "url": "https://www.ici-design.co.jp/service/3ddata.html",
+    "pass": 1
+   },
+   {
+    "quote": "メール本文に志望動機をお書きいただき、下記書類をメール添付でお送りください",
+    "url": "https://www.ici-design.co.jp/profile/fresh.html",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "樹脂原料の調合、着色コンパウンドグループ",
+    "url": "https://mono.ipros.com/product/detail/2001217714/",
+    "pass": 3
+   },
+   {
+    "quote": "プラスチック（樹脂）成型品１",
+    "url": "https://mono.ipros.com/product/detail/2001217714/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "プラスチック製品の小ロット生産の選び方 アイ・シー・アイデザイン研... — アイ・シー・アイデザイン研究所のプラスチック製品の小ロット生産の選び方の技術や価格情報などをご紹介。 少ない数量でも手軽に製造できる小ロット対応のプラスチック成型についてご紹介！",
+    "url": "https://mono.ipros.com/product/detail/2001217714/",
+    "pass": 3
+   },
+   {
+    "quote": "大阪のプロダクトデザイン会社 | アイ・シー・アイデザイン研究所 — 企業の技術やアイデアを活かした新商品開発を支援しています。 商品企画からプロダクトデザイン、 3D CADによる製品設計、試作、量産化まで。 一貫したものづくりで、アイデアを使う人に選ばれる商品へと育てます。 商品開発について相談する",
+    "url": "https://ici-design.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "アイ・シー・アイデザイン研究所の製品・サービス一覧｜イプロスもの... — 製品開発をしよう、新しい製品企画をすすめよう、と 考えているということは新しいアイデアや改良したい製品、 きっかけがあるはずです。 それぞれの企業にさまざまな背景と事情があると思います。",
+    "url": "https://mono.ipros.com/company/detail/11844/category/",
+    "pass": 3
+   },
+   {
+    "quote": "アイ・シー・アイデザイン研究所 | 企業情報 | イプロスものづくり会社概要 | 株式会社アイ・シー・アイ有限会社アイシーアイデザイン研究所 - 会社概要有限会社アイ・シー・アイデザイン研究所（大阪府・サービス業）の会...株式会社アイデザイン研究所 - 会社概要 — アイ・シー・アイデザイン研究所の会社概要 「想いをカタチに、事業を未来へ」 – 製品開発の戦略パートナー、ICIデザイン研究所 – 私たちは、デザイン×製品設計の力で、企業資源を最大限に活かす商品開発を支援するデザインエンジニア集団です。 Apr 1, 2009 · ICIは、ビジネスプロセス・アーキテクト協会の活動内容に共感し、認定会員として活動しています。 ITのプロフェッショナルとして情報の発信・普及を行うことで、IT業界だけでなく、わが国全体の振興と発展に貢献して参ります。 有限会社アイシーアイデザイン研究所の事業概",
+    "url": "https://mono.ipros.com/company/detail/11844/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 株式会社アイ・シー・アイ有限会社アイシーアイデザイン研究所 - 会社概要有限会社アイ・シー・アイデザイン研究所（大阪府・サービス業）の会...株式会社アイデザイン研究所 - 会社概要 — Apr 1, 2009 · ICIは、ビジネスプロセス・アーキテクト協会の活動内容に共感し、認定会員として活動しています。 ITのプロフェッショナルとして情報の発信・普及を行うことで、IT業界だけでなく、わが国全体の振興と発展に貢献して参ります。 有限会社アイシーアイデザイン研究所の事業概要 工業製品のデザイン開発、製品開発を主とし、試作、量産まで対応可能です。 幅広い製品化を手がけてきたノウハウを活かし、迅速かつ強力に開発支援させていただいておりま す。 クライアント様の御要望をもとに商品企画・製品デザイン・工業デザイン（インダストリアルデザイン）・機構設計・筐体設計、御要望により生産まで",
+    "url": "https://i-c-i.jp/company/info/",
+    "pass": 3
+   },
+   {
+    "quote": "大阪のプロダクトデザイン会社 | アイ・シー・アイデザイン研究所 — 企業の技術を、使う人に選ばれる商品へとつなぐデザイン会社 ICIデザイン研究所は、大阪を拠点に 企業の技術やアイデアを活かした新商品開発を支援しています。 商品企画からプロダクトデザイン、 3D CADによる製品設計、試作、量産化まで。",
+    "url": "https://ici-design.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "大阪のプロダクトデザイン事務所｜アイ・シー・アイデザイン研究所 — 商品開発に関するお問い合わせ 商品開発お問い合わせフォーム はこちら 送信がうまいかない場合、添付ファイルがある場合は、件名を「ものづくり相談」とし、 inf＠ici-design.co.jp へメールを送信ください。",
+    "url": "https://www.ici-design.co.jp/inquiry.html",
+    "pass": 3
+   },
+   {
+    "quote": "大阪のプロダクトデザイン会社 | アイ・シー・アイデザイン研究所 — 新しい商品の開発をお考えの企業様へ 自社の技術や素材を活かした商品開発、アイデアの具体化、既存商品の改良など、開発の段階に応じてご相談いただけます。 企画の方向性が定まっていない場合も、まずは現状の課題をお聞かせください。",
+    "url": "https://ici-design.co.jp/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "飯田 吉秋 - 代表取締役 - 有限会社 アイ・シー・アイデザイン研究所 ...Yayoi Kuroda - manager/product designer - ICI Design Instiute ...2 \"飯田吉秋\" profiles | LinkedInAnuncie no LinkedIn | LinkedIn AdsLinkedIn Recruiter | Personalsuche auf LinkedInCristina Thorbjörnsen - CEO @ JSL Material Eléctrico SA ... 代表取締役 - 有限会社 アイ・シー・アイデザイン研究所 · 工業製品のデザイン開発、製品開発を主とし、試作、量産まで対応可能です。 幅広い製品化を手がけてきたノウハウを活かし、迅速かつ強力に開発支援させていただいております。 見た目、製造コスト、量産",
+    "url": "https://jp.linkedin.com/in/吉秋-飯田-9a2a3542",
+    "pass": 3
+   },
+   {
+    "quote": "2 \"飯田吉秋\" profiles | LinkedIn 代表取締役 - 有限会社 アイ・シー・アイデザイン研究所 Osaka, Japan 有限会社 アイ・シー・アイデザイン研究所",
+    "url": "https://www.linkedin.com/pub/dir/吉秋/飯田",
+    "pass": 3
+   },
+   {
+    "quote": "飯田 吉秋 - 代表取締役 - 有限会社 アイ・シー・アイデザイン研究所 ... 代表取締役 - 有限会社 アイ・シー・アイデザイン研究所 · 工業製品のデザイン開発、製品開発を主とし、試作、量産まで対応可能です。 幅広い製品化を手がけてきたノウハウを活かし、迅速かつ強力に開発支援させていただいております。",
+    "url": "https://jp.linkedin.com/in/吉秋-飯田-9a2a3542",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "ICIデザイン研究所 | Moriguchi-shi Osaka - Facebook株式会社アイデザイン研究所 | Suzuka-shi MieICIデザイン研究所 - 特許庁から「意匠出願動向調査」でアイ・シー・...ICIデザイン研究所 - モノが語る＝モノがたる商品をデザインする。...ICIデザイン研究所 - 茶運び人形 SOLIDWORKS で設計 3Dプリンターで作...ICIデザイン研究所 - デザイン設計を手掛けた取出機が掲載された ドイ...ICIデザイン研究所 - アイ・シー・アイデザイン研究所の自社研究課題... Oct 9, 2026 · 開発・製造と連携し、製品の形と体験を設計する プロダクトデザイン会社6社による合同出展です。 弊社は 「想いを伝える、想いが伝わるデザイン」をテーマに 、 生活者視点から導いた開発事例や最近の取り組みをご 紹介いたします。 Ap",
+    "url": "https://www.facebook.com/icidesign/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社アイデザイン研究所 | Suzuka-shi MieICIデザイン研究所 - 特許庁から「意匠出願動向調査」でアイ・シー・...ICIデザイン研究所 - モノが語る＝モノがたる商品をデザインする。...ICIデザイン研究所 - 茶運び人形 SOLIDWORKS で設計 3Dプリンターで作...ICIデザイン研究所 - デザイン設計を手掛けた取出機が掲載された ドイ...ICIデザイン研究所 - アイ・シー・アイデザイン研究所の自社研究課題... Apr 13, 2023 · 株式会社アイデザイン研究所 PC事業部 - 三重県鈴鹿市岸岡町のパソコン専門店 株式会社アイデザイン研究所 PC事業部 - 三重県鈴鹿市岸岡町のパソコン専門店 See more at idk-pc.business.site Dec 25, 2012 · 特許庁から「意匠出願動向調査」でアイ・シー・アイデザイン",
+    "url": "https://www.facebook.com/idk.mie/",
+    "pass": 3
+   },
+   {
+    "quote": "ICIデザイン研究所 - アイ・シー・アイデザイン研究所の自社研究課題... アイ・シー・アイデザイン研究所の自社研究課題のひとつである「モノ作りにおける素材と加工法」について、様々な雑誌などで紹介させていただいた内容中心に加筆し、2010年2月に1冊の本にまとめて出版。",
+    "url": "https://www.facebook.com/icidesign/posts/アイシーアイデザイン研究所の自社研究課題のひとつであるモノ作りにおける素材と加工法について様々な雑誌などで紹介させていただいた内容中心に加筆し2010年2月に1/220889861310387/",
+    "pass": 3
+   },
+   {
+    "quote": "ICIデザイン研究所 - 特許庁から「意匠出願動向調査」でアイ・シー・... Dec 25, 2012 · 特許庁から「意匠出願動向調査」でアイ・シー・アイデザイン研究所にイインタビュー調査にこられました。 アイ・シー・アイデザイン研究所としての考えをお伝えしましたが、少しでもお役に立てれば嬉しいです。",
+    "url": "https://www.facebook.com/icidesign/posts/404816559596796/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.ici-design.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ici-design.co.jp/profile/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ici-design.co.jp/profile/map.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ici-design.co.jp/profile/recruit.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ici-design.co.jp/service/index.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ici-design.co.jp/service/design.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ici-design.co.jp/service/engineering.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ici-design.co.jp/service/products.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ici-design.co.jp/service/kaihatu.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ici-design.co.jp/service/flow.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ici-design.co.jp/project/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ici-design.co.jp/project/magaru-toothbrush.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ici-design.co.jp/service/3ddata.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ici-design.co.jp/profile/fresh.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ici-design.co.jp/service/idea.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ici-design.co.jp/project/index.htm",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ici-design.co.jp/service/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ici-design.co.jp/service/engineering.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ici-design.co.jp/service/products.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ici-design.co.jp/service/idea.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ici-design.co.jp/project/index.htm",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ici-design.co.jp/project/design.html",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ici-design.co.jp/project/engineering.html",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ici-design.co.jp/project/products.html",
+    "status": "http_404",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.ici-design.co.jp/about/map.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.ici-design.co.jp/profile/profile.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/product/detail/2001217714/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyoeidesign.co.jp/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://ici-design.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/11844/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://i-c-i.jp/company/info/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atengineer.com/pr/ici-design/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ici-co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://idesign-web.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/in/吉秋-飯田-9a2a3542",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/pub/dir/吉秋/飯田",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/icidesign/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/idk.mie/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/icidesign/posts/アイシーアイデザイン研究所の自社研究課題のひとつであるモノ作りにおける素材と加工法について様々な雑誌などで紹介させていただいた内容中心に加筆し2010年2月に1/220889861310387/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/icidesign/posts/404816559596796/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/吉秋-飯田-9a2a3542",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "アイ・シー・アイデザイン研究所 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/product/detail/2001217714/",
+    "https://kyoeidesign.co.jp/",
+    "https://ici-design.co.jp/",
+    "https://mono.ipros.com/company/detail/11844/category/",
+    "https://image-khobho.jp/home/list-of-services/prototypes-smalllots-models/",
+    "https://ja.nc-net.or.jp/company/68430/product/1/",
+    "https://www.ici-design.co.jp/pub/products.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アイ・シー・アイデザイン研究所 会社概要 事業内容",
+   "results": [
+    "https://mono.ipros.com/company/detail/11844/",
+    "https://i-c-i.jp/company/info/",
+    "https://www.atengineer.com/pr/ici-design/company",
+    "https://www.atengineer.com/pr/idesignkenkyujo/company",
+    "https://ici-design.co.jp/",
+    "https://www.ici-design.co.jp/profile/index.html",
+    "https://www.innovations-i.com/is/8863.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アイ・シー・アイデザイン研究所 お問い合わせ メール",
+   "results": [
+    "https://www.ici-design.co.jp/inquiry.html",
+    "https://ici-co.jp/contact/",
+    "https://idesign-web.jp/contact/",
+    "https://iec.co.jp/contact",
+    "https://ici-design.co.jp/",
+    "https://www.icd-tokyo.com/contact",
+    "https://i-c-i.jp/inquiry/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com アイ・シー・アイデザイン研究所",
+   "results": [
+    "https://note.com/kuroda841/store",
+    "https://note.com/i3design_jp",
+    "https://note.com/kuroda841/all",
+    "https://note.com/1947iida/n/n4f6d9b25e944",
+    "https://note.com/osakadc/n/n3d4d2f6de3a9",
+    "https://note.com/1947iida/n/n3ff527b8cfed",
+    "https://note.com/kuroda841/n/ndac6e3c7e0e3"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com アイ・シー・アイデザイン研究所",
+   "results": [
+    "https://x.com/odc_osakadesign/status/2046061362401665204",
+    "https://x.com/irie_design_com",
+    "https://x.com/idesignf",
+    "https://x.com/i3design_jp",
+    "https://x.com/icengineering_J",
+    "https://x.com/icdiTuneUp",
+    "https://x.com/idesign7656"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com アイ・シー・アイデザイン研究所",
+   "results": [
+    "https://jp.linkedin.com/company/icidesign",
+    "https://jp.linkedin.com/in/吉秋-飯田-9a2a3542",
+    "https://www.linkedin.com/pub/dir/吉秋/飯田",
+    "https://business.linkedin.com/br/pt/advertise/ads",
+    "https://business.linkedin.com/de/de/hire/recruiter",
+    "https://pt.linkedin.com/in/cristina-thorbjörnsen-32951794",
+    "https://www.linkedin.com/pub/dir/弥生/飯田"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com アイ・シー・アイデザイン研究所",
+   "results": [
+    "https://www.facebook.com/icidesign/",
+    "https://www.facebook.com/idk.mie/",
+    "https://www.facebook.com/icidesign/posts/アイシーアイデザイン研究所の自社研究課題のひとつであるモノ作りにおける素材と加工法について様々な雑誌などで紹介させていただいた内容中心に加筆し2010年2月に1/220889861310387/",
+    "https://www.facebook.com/icidesign/posts/404816559596796/",
+    "https://www.facebook.com/icidesign/posts/茶運び人形solidworks-で設計3dプリンターで作りました明日からの設計製造ソリューション展でご覧いただけます/2058540114224424/",
+    "https://www.facebook.com/icidesign/posts/モノが語るモノがたる商品をデザインする企業が培ってきた伝統や由来するこだわりスピリットを商品に込め使い手に語りかけるモノ語る商品とするデザインはそれらスピリット/773606012717847/",
+    "https://www.facebook.com/icidesign/posts/デザイン設計を手掛けた取出機が掲載されたドイツreddotデザイン賞の賞状とイヤーブックをいただきました受賞したマシンが大きく1ページで掲載されていましたかなり/2395223320556100/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アイ・シー・アイデザイン研究所 note 社長",
+   "results": [
+    "https://ici-design.co.jp/",
+    "https://compalyze.co.jp/company/2120002077915",
+    "https://jp.linkedin.com/in/吉秋-飯田-9a2a3542",
+    "https://www.ici-design.co.jp/profile/index.html",
+    "https://note.com/1947iida/n/n4f6d9b25e944",
+    "https://jp.linkedin.com/in/弥生-黒田-08219081",
+    "https://note.com/kuroda841/n/ndac6e3c7e0e3"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アイ・シー・アイデザイン研究所 X 投稿",
+   "results": [
+    "https://mono.ipros.com/en/company/detail/11844/",
+    "https://mono.ipros.com/company/detail/11844/",
+    "https://ici-design.co.jp/",
+    "https://www.mebic.com/cluster/ici-design.html",
+    "https://www.ici-design.co.jp/profile/index.html",
+    "https://x.com/pokepokepokeca0/status/2127682231791743004",
+    "https://www.weather-forecast.com/locations/Moses-Lake/forecasts/latest"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "代表者": "記載なし（3回確認済み：公式24頁／PDF・画像2件／外部15頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式24頁／PDF・画像2件／外部15頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式24頁／PDF・画像2件／外部15頁・検索9回）"
+ }
+}

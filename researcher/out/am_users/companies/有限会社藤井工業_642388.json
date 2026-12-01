@@ -1,0 +1,620 @@
+{
+ "name": "有限会社藤井工業",
+ "aliases": [],
+ "context": "ipros_all:単品",
+ "researched_at": "2026-12-01T14:33:49.036908+00:00",
+ "official_url": "http://f-industry.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役 藤井隆弘",
+    "url": "http://f-industry.jp/",
+    "pass": 1
+   },
+   {
+    "label": "【代表者】",
+    "value": "代表取締役　藤井隆弘",
+    "url": "http://f-industry.jp/overview",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒504-0015 岐阜県各務原市那加西市場町5-194-2",
+    "url": "http://f-industry.jp/",
+    "pass": 1
+   },
+   {
+    "label": "【所在地】",
+    "value": "〒504-0015 岐阜県各務原市那加西市場町5-194-2 TEL　058-389-4122 FAX　058-389-3288",
+    "url": "http://f-industry.jp/overview",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "【従業員数】",
+    "value": "7名",
+    "url": "http://f-industry.jp/overview",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "【事業内容】",
+    "value": "治具製作／機械加工／製缶→加工→測定→組立／ファロー測定",
+    "url": "http://f-industry.jp/overview",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "弊社が導入しているファローアーム（FARO Fusion ／6フィート／６軸）を活用して、機械部品や製品組付け後の測定をしております",
+    "url": "http://f-industry.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "治具を導入するメリットは、同一形状の製品ならば、高度な熟練技術を用いずとも製品のバラツキを最小限に抑え、迅速に大量生産することを可能にする点にあります",
+    "url": "http://f-industry.jp/products",
+    "pass": 1
+   },
+   {
+    "quote": "／6フィート／6軸）を活用して、機械部品や製品組付け後の測定をしております",
+    "url": "http://f-industry.jp/products",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "組み付けの作業の中で培ってきた加工技術を活かし、職人の技と経験で、精度の高い一品物の治具、部品類から、その他、機械加工部品等おつくりします",
+    "url": "http://f-industry.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "組み付けの作業の中で培ってきた加工技術を活かし、職人の技と経験で、精度の高い一品物、治具、部品類から、その他、機械加工部品等おつくりします",
+    "url": "http://f-industry.jp/products",
+    "pass": 1
+   },
+   {
+    "quote": "組み付けの作業の中で培ってきた加工技術を活かし、職人の技と経験で、精度の高い一品物の治具、部品類から、その他、機械加工部品等おつくりします",
+    "url": "http://f-industry.jp/products",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "有限会社 藤井工業：岐阜県各務原市、治具製造で確かな実績",
+    "url": "http://f-industry.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "藤井工業は、岐阜県各務原に工場を構える治具製造のスペシャリスト集団です",
+    "url": "http://f-industry.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車や航空機製造の治具をはじめ、幅広い製造分野において高く評価される品質のパーツを送り出しています",
+    "url": "http://f-industry.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "治具製造、輸出入、採用等 各種お問い合わせはこちらのフォームまでお願いします",
+    "url": "http://f-industry.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では、検査治具・溶接治具・組立治具・加工治具などを中心に、お客さまからお預かりした図面から、製缶・機械加工・組付け・測定までを一貫して承っております",
+    "url": "http://f-industry.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "特に自動車製造工程におけるボディの検査治具については、これまで多くの実績とノウハウを積み重ねています",
+    "url": "http://f-industry.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "組み付けの作業の中で培ってきた加工技術を活かし、職人の技と経験で、精度の高い一品物の治具、部品類から、その他、機械加工部品等おつくりします",
+    "url": "http://f-industry.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "また、測定をして品質の保証をするだけでなく、ファローアームを３Ｄ定規として使用して部品や治具を作る事も可能です",
+    "url": "http://f-industry.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "精密でなければならない治具の部品のアラインメントにおいても、不一致、再製造、スクラップを削減することが可能となっております",
+    "url": "http://f-industry.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "有限会社 藤井工業：岐阜県各務原市、治具製造で確かな実績",
+    "url": "http://f-industry.jp/products",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では、検査治具・溶接治具・組立治具・加工治具などを中心に、お客さまからお預かりした図面から、製缶・機械加工・組付け・測定までを一貫して承っております",
+    "url": "http://f-industry.jp/products",
+    "pass": 1
+   },
+   {
+    "quote": "特に自動車製造工程におけるボディの検査治具については、これまで多くの実績とノウハウを積み重ねています",
+    "url": "http://f-industry.jp/products",
+    "pass": 1
+   },
+   {
+    "quote": "組み付けの作業の中で培ってきた加工技術を活かし、職人の技と経験で、精度の高い一品物、治具、部品類から、その他、機械加工部品等おつくりします",
+    "url": "http://f-industry.jp/products",
+    "pass": 1
+   },
+   {
+    "quote": "組み付けの作業の中で培ってきた加工技術を活かし、職人の技と経験で、精度の高い一品物の治具、部品類から、その他、機械加工部品等おつくりします",
+    "url": "http://f-industry.jp/products",
+    "pass": 1
+   },
+   {
+    "quote": "治具（じぐ）は、加工や組立ての際、部品や工具の作業位置を指示・誘導するために用いる器具の総称です",
+    "url": "http://f-industry.jp/products",
+    "pass": 1
+   },
+   {
+    "quote": "「治具」という日本語は同義の英単語 “jig” に漢字を当てたものです",
+    "url": "http://f-industry.jp/products",
+    "pass": 1
+   },
+   {
+    "quote": "治具を導入するメリットは、同一形状の製品ならば、高度な熟練技術を用いずとも製品のバラツキを最小限に抑え、迅速に大量生産することを可能にする点にあります",
+    "url": "http://f-industry.jp/products",
+    "pass": 1
+   },
+   {
+    "quote": "また、測定をして品質の保証をするだけでなく、ファローアームを３Ｄ定規として使用して部品や治具を作る事も可能です",
+    "url": "http://f-industry.jp/products",
+    "pass": 1
+   },
+   {
+    "quote": "精密でなければならない治具の部品のアラインメントにおいても、不一致、再製造、スクラップを削減することが可能となります",
+    "url": "http://f-industry.jp/products",
+    "pass": 1
+   },
+   {
+    "quote": "有限会社 藤井工業：岐阜県各務原市、治具製造で確かな実績",
+    "url": "http://f-industry.jp/overview",
+    "pass": 1
+   },
+   {
+    "quote": "藤井工業は、岐阜県各務原に工場を構える治具製造のスペシャリスト集団です",
+    "url": "http://f-industry.jp/overview",
+    "pass": 1
+   },
+   {
+    "quote": "治具製作／機械加工／製缶→加工→測定→組立／ファロー測定",
+    "url": "http://f-industry.jp/overview",
+    "pass": 1
+   },
+   {
+    "quote": "有限会社 藤井工業：岐阜県各務原市、治具製造で確かな実績",
+    "url": "http://f-industry.jp/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "有限会社 藤井工業：岐阜県各務原市、治具製造で確かな実績",
+    "url": "http://f-industry.jp/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は自動車溶接治具の機械加工から始まり以来、溶接、機械加工、組付け、測定と一貫してやっています",
+    "url": "http://f-industry.jp/recruit",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "治具製造、輸出入、採用等 各種お問い合わせはこちらのフォームまでお願いします",
+    "url": "http://f-industry.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社藤井工業では、メールやお電話での求人ご応募・お問い合わせを承っております",
+    "url": "https://www.fujiikougyou.info/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせの際は下記の「個人情報保護方針」をご確認ください",
+    "url": "https://www.fujiikougyou.info/contact",
+    "pass": 3
+   },
+   {
+    "quote": "個人情報の利用目的：お問い合わせへの回答にご利用させていただく場合があります",
+    "url": "https://www.fujiikougyou.info/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせは後日メールにてお返事させていただきます",
+    "url": "https://www.fujii-net.jp/inquiry/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "(株) 藤井工業 の新卒採用・ 会社概要 | マイナビ2027 — (株) 藤井工業 の新卒採用・ 会社概要 | マイナビ2027 マイナビ https://job.mynavi.jp > search > corp225317 > outline",
+    "url": "https://job.mynavi.jp/27/pc/search/corp225317/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社 沿革 - 株式会社藤井工業 — 会社 沿革 - 株式会社藤井工業 株式会社藤井工業 https://fujiikogyo.jp > about > history",
+    "url": "https://fujiikogyo.jp/about/history/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 藤井工業株式会社 — 会社概要 - 藤井工業株式会社 fujii-kogyo.com https://www.fujii-kogyo.com > company",
+    "url": "https://www.fujii-kogyo.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "会社情報 | 藤井工業 - 岡山の金属加工 — 会社情報 | 藤井工業 - 岡山の金属加工 fujii-ind.jp https://www.fujii-ind.jp > company",
+    "url": "https://www.fujii-ind.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "藤井工業 株式 会社 - SalesNow — 藤井工業 株式 会社 - SalesNow SalesNow https://salesnow.jp > トップ > 都道府県 > 福島県",
+    "url": "https://salesnow.jp/db/companies/jcbrtt0mv0t7unhe",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社 藤井工業 — お問い合わせ | 株式会社 藤井工業 fujiikougyou.info https://www.fujiikougyou.info > contact",
+    "url": "https://www.fujiikougyou.info/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 有限会社 藤井工業 — お問い合わせ | 有限会社 藤井工業 有限会社 藤井工業 http://f-industry.jp > contact",
+    "url": "http://f-industry.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合せ - 藤井工業 株式会社 — お問い合せ - 藤井工業 株式会社 fujii-net.jp https://www.fujii-net.jp > inquiry",
+    "url": "https://www.fujii-net.jp/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 藤井工業 — お問い合わせ | 藤井工業 fujii-ind.jp https://www.fujii-ind.jp > contact",
+    "url": "https://www.fujii-ind.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "個人情報保護方針Privacy policy - 藤井工業 — 個人情報保護方針Privacy policy - 藤井工業 fujii-industry.co.jp https://fujii-industry.co.jp > privacy",
+    "url": "https://fujii-industry.co.jp/privacy.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "小西 文明 - 有限会社 藤井工業 - 従業員 - LinkedIn 小西 文明 - 有限会社 藤井工業 - 従業員 - LinkedIn LinkedIn https://jp.linkedin.com > 文明-小西-b5978b206",
+    "url": "https://jp.linkedin.com/in/%E6%96%87%E6%98%8E-%E5%B0%8F%E8%A5%BF-b5978b206",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "藤井工業 - Home | Facebook 藤井工業 - Home | Facebook Facebook https://www.facebook.com > pages > 藤井工業",
+    "url": "https://www.facebook.com/pages/%E8%97%A4%E4%BA%95%E5%B7%A5%E6%A5%AD/308747843189186",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 藤井工業 (@fujiikougyou) - About | Facebook 株式会社 藤井工業 (@fujiikougyou) - About | Facebook Facebook https://www.facebook.com > ... > 株式会社藤井工業",
+    "url": "https://www.facebook.com/fujiikougyou/about/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 藤井工業 - Facebook 株式会社 藤井工業 - Facebook Facebook https://www.facebook.com > ... > ビジネス > 商業・工業",
+    "url": "https://www.facebook.com/fujiikougyou/?locale=ja_JP",
+    "pass": 3
+   },
+   {
+    "quote": "藤井工業 有限会社 - Facebook 藤井工業 有限会社 - Facebook Facebook https://www.facebook.com > ... > Industrial Company",
+    "url": "https://www.facebook.com/p/%E8%97%A4%E4%BA%95%E5%B7%A5%E6%A5%AD%E6%9C%89%E9%99%90%E4%BC%9A%E7%A4%BE-61576713136884/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://f-industry.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://f-industry.jp/products",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://f-industry.jp/overview",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://f-industry.jp/equipment",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://f-industry.jp/recruit",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://f-industry.jp/wp-content/uploads/2018/03/products_pho2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://f-industry.jp/wp-content/uploads/2018/03/products_pho.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://fujii-kogyo.co.jp/faq/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://injection-lab.com/download/1955-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shinko56.com/trial.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://job.mynavi.jp/27/pc/search/corp225317/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fujiikogyo.jp/about/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fujii-kogyo.com/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fujiikougyou.info/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fujii-net.jp/inquiry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/in/%E6%96%87%E6%98%8E-%E5%B0%8F%E8%A5%BF-b5978b206",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/%E8%97%A4%E4%BA%95%E5%B7%A5%E6%A5%AD/308747843189186",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/fujiikougyou/about/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/fujiikougyou/?locale=ja_JP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/%E8%97%A4%E4%BA%95%E5%B7%A5%E6%A5%AD%E6%9C%89%E9%99%90%E4%BC%9A%E7%A4%BE-61576713136884/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "藤井工業 取扱製品 試作 小ロット",
+   "results": [
+    "https://fujii-kogyo.co.jp/faq/",
+    "https://injection-lab.com/download/1955-2.html",
+    "https://shinko56.com/trial.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.zen.co.jp/",
+    "https://www.22-56.jp/concept/",
+    "https://www.fujiiss.co.jp/",
+    "https://formlabs.com/jp/blog/low-volume-injection-molding/",
+    "https://www.few.co.jp/small-lot/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "藤井工業 会社概要 事業内容",
+   "results": [
+    "https://job.mynavi.jp/27/pc/search/corp225317/outline.html",
+    "https://fujiikogyo.jp/about/history/",
+    "https://www.fujii-kogyo.com/company",
+    "https://www.fujii-ind.jp/company",
+    "https://salesnow.jp/db/companies/jcbrtt0mv0t7unhe",
+    "https://plus-work.net/archives/introduce/260825fujii",
+    "https://fujiikogyo.jp/recruit/",
+    "https://fujii-industry.co.jp/company.html",
+    "https://www.fujii-net.jp/aboutus/",
+    "https://fujiikogyo.jp/about/information/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "藤井工業 お問い合わせ メール",
+   "results": [
+    "https://www.fujiikougyou.info/contact",
+    "http://f-industry.jp/contact/",
+    "https://www.fujii-net.jp/inquiry/",
+    "https://www.fujii-ind.jp/contact",
+    "https://fujii-industry.co.jp/privacy.html",
+    "https://fujiikougyou.jp/contact",
+    "https://www.fujii.co.jp/contact/",
+    "https://fujiikogyo.jp/headoffice_branch/",
+    "https://www.fujiikougyou-jp.com/privacy/",
+    "https://www.fujii-kogyo.com/contact"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "site:note.com 藤井工業",
+   "results": [
+    "https://note.com/umika_creative/n/n31f96d162136",
+    "https://note.com/lab_intro/n/nd56116a73c23",
+    "https://note.com/saydo/n/n002dbbc4ca55",
+    "https://note.com/tty__21_note",
+    "https://note.com/vlag_yokohama/n/nfd2f9ab3828d",
+    "https://note.com/saydo/n/n9a7349243e10",
+    "https://note.com/td_group_pr/n/n378386a36028",
+    "https://note.com/amauchi_industry/n/n30c574263571",
+    "https://note.com/_fujii/n/n69db2f52af19"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:x.com 藤井工業",
+   "results": [
+    "https://x.com/courage_kids1/status/880415066838802432",
+    "https://x.com/ryofujii2000",
+    "https://x.com/MeIInjWIQyFEfWj/status/1712080283082834298?ref_src=twsrc%5Etfw",
+    "https://x.com/Getsuriku/status/2038922929250177194",
+    "https://x.com/fujiiair/status/1922483253476524111",
+    "https://x.com/aisan_running/status/717167061147852801",
+    "https://x.com/chemicaldailyad/status/2015555692460130315",
+    "https://x.com/fujiiair",
+    "https://x.com/aisan_running/status/2038896560298484218",
+    "https://x.com/fujiikougyo"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com 藤井工業",
+   "results": [
+    "https://jp.linkedin.com/in/%E6%96%87%E6%98%8E-%E5%B0%8F%E8%A5%BF-b5978b206",
+    "https://jp.linkedin.com/pub/dir/George/Suzuki/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://www.linkedin.com/pub/dir/George/Suzuki",
+    "https://jp.linkedin.com/in/maki-koyama-0b082040",
+    "https://www.linkedin.com/in/hero-sakai-97198689",
+    "https://www.linkedin.com/in/hideo-fujii-503a15253",
+    "https://jp.linkedin.com/in/shuji-fujii-343270253",
+    "https://www.linkedin.com/pub/dir/Akira/Fujii",
+    "https://jp.linkedin.com/in/hiroyuki-fujii-38402752",
+    "https://jp.linkedin.com/in/光明-藤井-138156108"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com 藤井工業",
+   "results": [
+    "https://www.facebook.com/pages/%E8%97%A4%E4%BA%95%E5%B7%A5%E6%A5%AD/308747843189186",
+    "https://www.facebook.com/fujiikougyou/about/",
+    "https://www.facebook.com/fujiikougyou/?locale=ja_JP",
+    "https://www.facebook.com/p/%E8%97%A4%E4%BA%95%E5%B7%A5%E6%A5%AD%E6%9C%89%E9%99%90%E4%BC%9A%E7%A4%BE-61576713136884/",
+    "https://www.facebook.com/fujiikougyou/photos/%E6%98%A8%E6%97%A5%E3%81%AF%E8%97%A4%E4%BA%95%E5%B7%A5%E6%A5%AD%E3%81%AE23%E6%9C%9F%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88%E3%81%A8%E5%89%8D%E6%9C%9F%E9%81%8E%E5%8E%BB%E6%9C%80-%E9%AB%98%E5%A3%B2%E4%B8%8A%E3%82%92%E7%A5%9D%E3%81%97%E5%BE%93%E6%A5%AD%E5%93%A1%E4%B8%80%E5%90%8C%E3%81%A7%E8%97%A4%E4%BA%95%E5%B7%A5%E6%A5%AD%E6%B1%BA%E8%B5%B7%E4%BC%9A%E3%82%92%E9%96%8B-%E5%82%AC%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-%E4%BC%9A%E9%95%B7%E7%A4%BE%E9%95%B7%E3%81%8B%E3%82%89%E3%81%AE%E5%89%8D%E6%9C%9F%E7%B7%8F%E6%8B%AC%E3%81%A8%E4%BB%8A%E5%BE%8C%E3%81%AE%E8%A6%8B%E9%80%9A%E3%81%97%E3%81%AE%E3%81%8A-%E8%A9%B1%E3%82%82%E3%81%82%E3%82%8A%E7%BE%8E%E5%91%B3%E3%81%97%E3%81%84%E3%81%8A/1337134349715752/",
+    "https://www.facebook.com/nobuhide.fujii/",
+    "https://www.facebook.com/100084343087193/videos/ai%E3%81%AE%E8%84%85%E5%A8%81________%E5%B2%90%E9%98%9C%E7%9C%8C%E5%90%84%E5%8B%99%E5%8E%9F%E5%B8%82%E3%81%AB%E3%81%82%E3%82%8B-%E8%97%A4%E4%BA%95%E5%B7%A5%E6%A5%AD%E8%BB%8A%E8%88%AA%E7%A9%BA%E6%A9%9F%E3%81%AA%E3%81%A9%E3%81%AE%E6%A9%9F%E6%A2%B0%E9%83%A8%E5%93%81%E3%82%92%E6%9D%90%E6%96%99%E3%81%8B%E3%82%89%E6%A9%9F%E6%A2%B0%E5%8A%A0%E5%B7%A5%E7%B5%84%E4%BB%98%E3%81%91%E6%B8%AC%E5%AE%9A%E3%81%BE%E3%81%A7%E4%B8%80%E8%B2%AB%E3%81%97%E3%81%A6%E6%89%BF%E3%81%A3%E3%81%A6%E3%81%8A%E3%82%8A%E9%AB%98%E3%81%84%E6%8A%80%E8%A1%93%E3%82%92%E3%82%82%E3%81%A3%E3%81%9F%E8%81%B7%E4%BA%BA%E3%81%8C%E5%8B%A4%E5%8B%99%E3%81%97%E3%81%A6%E3%81%8A/1364085375269616/",
+    "https://www.facebook.com/media/set/?set=a.370334639729066.89510.247237465372118&type=3",
+    "https://www.facebook.com/331658366927587",
+    "https://www.facebook.com/fujiikougyou/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "藤井工業 note 社長",
+   "results": [
+    "https://note.com/momokof",
+    "https://note.com/tty__21_note",
+    "https://note.com/fujiikikai/n/n02ac6d60cae5",
+    "https://www.fujii-net.jp/",
+    "https://note.com/tag/%E8%97%A4%E4%BA%95%E4%BA%AE",
+    "https://www.fujii-ind.jp/company",
+    "https://www.nikkei.com/article/DGXZQOUE176CB0X10C23A4000000/",
+    "https://note.com/modern_lilac116",
+    "https://www.chutoku-g.co.jp/company/group/fujii",
+    "https://www.fujii-ind.jp/greetings"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "藤井工業 X 投稿",
+   "results": [
+    "https://www.fujii-net.jp/",
+    "https://fujiikogyo.jp/",
+    "https://www.fujiikougyou.info/archives/1128",
+    "https://www.instagram.com/p/DfZfznHoy64/",
+    "https://x.com/ryofujii2000?lang=ja",
+    "https://www.facebook.com/fujiikougyou/?locale=ja_JP",
+    "https://fujii-kogyo.co.jp/",
+    "https://www.fujii-ind.jp/greetings",
+    "https://www.instagram.com/fujii_kougyou/",
+    "https://www.instagram.com/reel/DYnriJfzW3b/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像2件／外部13頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式5頁／PDF・画像2件／外部13頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式5頁／PDF・画像2件／外部13頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式5頁／PDF・画像2件／外部13頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式5頁／PDF・画像2件／外部13頁・検索9回）"
+ }
+}

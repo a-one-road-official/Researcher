@@ -1,0 +1,406 @@
+{
+ "name": "24 VISION a.s.",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜AI送信済み",
+ "researched_at": "2026-12-01T14:33:47.283447+00:00",
+ "official_url": "https://24vs.cz/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "Exhibitor details of: 24 VISION a.s. - Control Messe — Exhibitor details of: 24 VISION a.s. - Control Messe Control Internationale Fachmesse für Qualitätssicherung https://www.control-messe.de > 9369...",
+    "url": "https://www.control-messe.de/en/Exhibitor-Index/93696-24-vision-a-s",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://24vs.cz/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://business.fitnessclub.jp/articles/-/2444",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.visionfitness.com/jpn",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://johnsonjapan.com/to_b_column/opened/vision_leplus?srsltid=AY6E9631PMvePMq1GyFlR7rDn8IPFK6yS1alzfxGz16STq8cZ1kYoPy0",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://vision24.jp/lp-kurume/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vehiclevision.jp/product/agent/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hanwhavision.com/jp/partners/our-distributor",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=1964",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://vision-group.co.jp/partner/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://24.fandom.com/wiki/Season_1/Japan",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/p/DebPOZ3oHsV/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://24.fandom.com/wiki/24/Japan",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=-Y5WDyw5vPY",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://24flow.eu/customer-success/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://crunch-is.com/blog/all-use-cases-for-computer-vision-in-manufacturing-across-every-production-stage/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.automate.org/vision/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.24-is.co.uk/manufacturing-case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ivisionmobile.com/white-label/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=K5irRmNExp4",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://intandem.vcita.com/blog/partners/different-types-of-white-label-partnerships",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ir.nationalvision.com/news-releases/news-release-details/national-vision-holdings-inc-reports-fourth-quarter-and-fiscal-7",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.visionmonday.com/business/financial/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bullfincher.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.owler.com/company/renewedvision",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "24 VISION a.s. 日本 導入",
+   "results": [
+    "https://business.fitnessclub.jp/articles/-/2444",
+    "https://www.visionfitness.com/jpn",
+    "https://johnsonjapan.com/to_b_column/opened/vision_leplus?srsltid=AY6E9631PMvePMq1GyFlR7rDn8IPFK6yS1alzfxGz16STq8cZ1kYoPy0",
+    "https://vision24.jp/lp-kurume/",
+    "https://www.fujifilm.com/jp/ja/business/signage/digital-signage/case-studies/ad-kintetsu",
+    "https://www.vision-net.co.jp/archive/ir/FY2026_Business_Overview_ja.pdf",
+    "https://visioniv.co.jp/%E4%BB%A3%E8%A1%A8%E5%8F%96%E7%B7%A0%E5%BD%B9%E7%A4%BE%E9%95%B7-%E5%B9%B4%E9%A0%AD%E3%81%94%E6%8C%A8%E6%8B%B6/",
+    "https://xtech.nikkei.com/atcl/nxt/column/18/00001/04373/",
+    "https://www.siemens.com/ja-jp/ecosystem/24-vision/",
+    "https://www.siemens.com/ja-jp/products/24-vision-system/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "24 VISION a.s. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.vehiclevision.jp/product/agent/",
+    "https://www.hanwhavision.com/jp/partners/our-distributor",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=1964",
+    "https://vision-group.co.jp/partner/",
+    "https://recruit.vision-net.co.jp/job/%E6%9D%B1%E4%BA%AC_%E6%AD%A3%E7%A4%BE%E5%93%A1_%E8%87%AA%E7%A4%BE%E5%95%86%E6%9D%90-%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%90%E3%83%ABwifi-%E3%81%AE%E4%BB%A3%E7%90%86%E5%BA%97%E5%96%B6%E6%A5%AD%E8%81%B7",
+    "https://www.wvision.co.jp/company/agency/",
+    "https://ledvision.irodorinet.jp/partner/",
+    "https://insurevision.co.jp/",
+    "https://jobtalk.jp/companies/10137695/answers",
+    "https://ja.wikipedia.org/wiki/太陽有限責任監査法人"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "24 VISION a.s. Japan",
+   "results": [
+    "https://24.fandom.com/wiki/Season_1/Japan",
+    "https://www.instagram.com/p/DebPOZ3oHsV/",
+    "https://24.fandom.com/wiki/24/Japan",
+    "https://www.youtube.com/watch?v=-Y5WDyw5vPY",
+    "https://www.control-messe.de/en/Exhibitor-Index/93696-24-vision-a-s",
+    "https://www.reddit.com/r/TwentyFour/comments/1ffbe6g/so_i_just_learned_about_24_japan/",
+    "https://tvtropes.org/pmwiki/pmwiki.php/Series/TwentyFourJapan",
+    "https://en.wikipedia.org/wiki/24_Japan",
+    "https://www.imdb.com/title/tt9563806/",
+    "https://24vs.io/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "24 VISION a.s. manufacturing customer case study",
+   "results": [
+    "https://24flow.eu/customer-success/",
+    "https://crunch-is.com/blog/all-use-cases-for-computer-vision-in-manufacturing-across-every-production-stage/",
+    "https://www.automate.org/vision/case-studies",
+    "https://www.24-is.co.uk/manufacturing-case-study",
+    "https://www.grantthornton.com/insights/articles/manufacturing/2026/25-manufacturing-ai-use-cases-that-drive-business-value",
+    "https://enaovision.com/blog/computer-vision-manufacturing-use-cases",
+    "https://www.nvidia.com/en-us/case-studies/pegatron-scales-factory-operations-with-visual-ai-digital-twins/",
+    "https://roboflow.com/blog/computer-vision-examples",
+    "https://yalantis.com/blog/computer-vision-in-manufacturing/",
+    "https://24vs.io/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "24 VISION a.s. white label OR reseller OR partner program",
+   "results": [
+    "https://ivisionmobile.com/white-label/",
+    "https://www.youtube.com/watch?v=K5irRmNExp4",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://intandem.vcita.com/blog/partners/different-types-of-white-label-partnerships",
+    "https://www.cloudcampaign.com/smm-tips/best-white-label-saas-companies-to-partner-with",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://content.platfio.com/blog/software-reseller-programs-worth-joining-2026",
+    "https://whitelabelapps.ca/blog/top-white-label-reseller-programs/",
+    "https://www.nuwebgroup.com/blog/entrepreneur/everything-you-need-to-know-about-white-label-reseller-programs",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "24 VISION a.s. founded funding employees revenue",
+   "results": [
+    "https://ir.nationalvision.com/news-releases/news-release-details/national-vision-holdings-inc-reports-fourth-quarter-and-fiscal-7",
+    "https://www.visionmonday.com/business/financial/",
+    "https://bullfincher.io/",
+    "https://www.owler.com/company/renewedvision",
+    "https://ceocoachinginternational.com/results/24-hour-home-care/",
+    "https://philanthropy.org/990/report/201442868/financials",
+    "https://nationalvision.gcs-web.com/news-releases/news-release-details/national-vision-holdings-inc-reports-fourth-quarter-and-fiscal-6",
+    "https://www.sba.gov/counseling/plan-your-business/",
+    "https://www.fiercehealthcare.com/digital-health/softbank-leads-alto-pharmacy-s-200m-series-e-as-prescription-delivery-unicorn",
+    "https://pitchbook.com/profiles/company/492820-03"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com 24 VISION a.s.",
+   "results": [
+    "https://note.com/cajon_kazu/n/nc1120a6385fa?hl=en",
+    "https://note.com/atsurae/n/n657ecdd8b40e?hl=en",
+    "https://note.com/uvc_staff/n/n26cbec6cb64a?hl=en",
+    "https://note.com/ryosukefujii_ad/n/nb50e7a762ef8?hl=en",
+    "https://note.com/apotheke_umschau/n/ne7ce93899c0f?hl=en",
+    "https://note.com/hotel_japan_log/n/n2e73156104c1?hl=en",
+    "https://note.com/junaso/n/n835e672efc86",
+    "https://note.com/koelnote/n/nf6e49a89ee05",
+    "https://note.com/reality_eng/n/n24d637603725?hl=en",
+    "https://note.com/fab_kanano"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com 24 VISION a.s.",
+   "results": [
+    "https://x.com/Bharat24Liv",
+    "https://x.com/WhatleyLeague/status/1921247954351882518",
+    "https://x.com/Bharat24Liv/status/2122936325510979788/photo/1",
+    "https://x.com/Bharat24Liv/status/2127602775873999032",
+    "https://x.com/Bharat24Liv/status/2126608856805732793/photo/1",
+    "https://x.com/Bharat24Liv/status/2122601539563102278/photo/1",
+    "https://x.com/Bharat24Liv/status/2125797354049859687",
+    "https://x.com/Bharat24Liv/status/2126644904797642811",
+    "https://x.com/Bharat24Liv/status/1568232979490820102",
+    "https://x.com/VisionOW24"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com 24 VISION a.s.",
+   "results": [
+    "https://cz.linkedin.com/company/24visiosystem",
+    "https://in.linkedin.com/company/24-vision-staffing-solutions",
+    "https://www.linkedin.com/posts/livelihood-impact-fund_vision-action-fund-awards-24-governments-activity-7526658010543316994-mK-a",
+    "https://in.linkedin.com/company/bharat-24-vision-of-new-india",
+    "https://in.linkedin.com/company/24-vision-hospitality-pvt-ltd",
+    "https://www.linkedin.com/posts/eyecare-partners-com_nationalclinicaltrialsmonth-clinicalresearch-activity-7462230550511124480-3bxi",
+    "https://www.linkedin.com/posts/maryann-etiebet-md_vision-action-fund-awards-24-governments-activity-7523497261348110336-gozy",
+    "https://www.linkedin.com/posts/briansheridan_for-decades-organizations-serving-people-activity-7475582169210363904-mfDT",
+    "https://www.linkedin.com/posts/alcoa_alcoa-vision-building-a-legacy-of-excellence-activity-7353817335960326145-buN9",
+    "https://www.linkedin.com/company/24visiosystem"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com 24 VISION a.s.",
+   "results": [
+    "https://www.facebook.com/p/Vision-Centre-Assemblies-of-GodArea-24-61579632966828/",
+    "https://www.facebook.com/LADbible/videos/how-different-levels-of-vision-see/919964189431152/",
+    "https://www.facebook.com/284BVI/videos/lions-club-of-tortola-vision-24-recap/1120797282414727/",
+    "https://www.facebook.com/284BVI/posts/lions-club-of-tortola-launches-vision-24-project/1018093046778098/",
+    "https://www.facebook.com/RoyalAssemblyMinistries/posts/today-we-celebrate-24-years-of-vision-impact-and-kingdom-advancement-as-we-honou/1481151547504694/",
+    "https://www.facebook.com/groups/727038686854053/posts/1133662939524957/",
+    "https://www.facebook.com/eye7hospitals/videos/eye-vision-test-%E0%A4%98%E0%A4%B0-%E0%A4%AA%E0%A4%B0-%E0%A4%A8%E0%A5%9B%E0%A4%B0-%E0%A4%95%E0%A5%80-%E0%A4%9C%E0%A4%BE%E0%A4%82%E0%A4%9A-%E0%A4%95%E0%A5%88%E0%A4%B8%E0%A5%87-%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%82-%E0%A4%AE%E0%A5%87%E0%A4%A1%E0%A4%BF%E0%A4%95%E0%A4%B2-%E0%A4%95%E0%A5%87-%E0%A4%B2%E0%A4%BF%E0%A4%8F-66-%E0%A4%AF%E0%A4%BE-69-%E0%A4%A8%E0%A5%9B%E0%A4%B0-%E0%A4%95%E0%A4%BE-%E0%A4%95%E0%A5%8D%E0%A4%AF%E0%A4%BE-%E0%A4%AE/488931935903372/",
+    "https://www.facebook.com/therealpompi/posts/if-you-can-see-it-then-you-have-2024-vision-heres-to-my-first-music-video-this-y/919713506192105/",
+    "https://www.facebook.com/EASPORTSNHL/videos/vision-passing-sytstem/188617330903696/",
+    "https://www.facebook.com/vision24tv/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "24 VISION a.s. note 社長",
+   "results": [
+    "https://x.com/sadaaki",
+    "https://plus-note.jp/en/ceo-message/",
+    "https://note.jp/n/n99e8b7430004",
+    "https://note.com/note_ir/n/n858393bef18a",
+    "https://www.youtube.com/watch?v=ukDOPFuGGAU",
+    "https://note.com/techocean_corp/n/nb03eb33df83b",
+    "https://www.dmv.virginia.gov/sites/default/files/forms/med4.pdf",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://24vs.io/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "24 VISION a.s. X 投稿",
+   "results": [
+    "https://x.com/munou_ac/article/2085685510241161253",
+    "https://www.siemens.com/ja-jp/ecosystem/24-vision/",
+    "https://www.instagram.com/24vision/",
+    "https://digimabox.com/x-regulations/",
+    "https://huggingface.co/blog/LiquidAI/lfm2-5-vl-dspark",
+    "https://x.com/munou_ac/article/2102362631264952601",
+    "https://openai.com/index/gpt-4-research/",
+    "https://www.reddit.com/r/MSI_Gaming/comments/1t6m0g8/just_bought_an_msi_meg_vision_x_ai_pc_and_im/?tl=ja",
+    "https://www.uniquevision.co.jp/beluga-portal/infomation/customstory-iw/",
+    "https://24vs.io/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

@@ -1,0 +1,416 @@
+{
+ "name": "F.R.P COMMERCIAL CO.,",
+ "aliases": [],
+ "context": "旧営業リスト｜Carbon/CNT/Composite｜未接触",
+ "researched_at": "2026-12-01T14:58:24.989072+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "Annual Revenue, Growth & Competitor Analysis Report for ...FRP Holdings, Inc. (FRPH) Stock Price, News, Quote & History ...F.R.P COMMERCIAL CO. Company Profile | Goyang-si, Gyeonggi ... — Nov 9, 2026 · A competitive analysis shows these companies are in the same general field as Foundry Commercial, even though they may not compete head-to-head. These are the largest companies by revenue. Find the ",
+    "url": "https://incfact.com/company/foundrycommercial-orlando-fl/",
+    "pass": 3
+   },
+   {
+    "quote": "F.R.P COMMERCIAL CO. Company Profile | Goyang-si, Gyeonggi ... — Find company research, competitor information, contact details & financial data for F.R.P COMMERCIAL CO. of Goyang-si, Gyeonggi. Get the latest business insights from Dun & Bradstreet.",
+    "url": "https://www.dnb.com/business-directory/company-profiles.frp_commercial_co.130acb56a38dbb5a5a18e558cb005026.html",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "http://www.frp.co.jp/services/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.frp.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nihonfrp.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.frp-r.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.frpadvisory.com/what-we-do/corporate-finance/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digitalcontent.alexandergroup.com/case-study-a-commercial-excellence-design-to-grow-revenue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.microsoft.com/en-us/customers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mycompanyworks.com/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://whop.com/blog/reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Ramp_(company)",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/r-p-funding",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/r-p-funding-profile_b5c25105f42e0e9e",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://incfact.com/company/foundrycommercial-orlando-fl/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "F.R.P COMMERCIAL CO.",
+   "results": [
+    "https://www.dnb.com/business-directory/company-profiles.frp_commercial_co.130acb56a38dbb5a5a18e558cb005026.html",
+    "https://www.frpconstruction.com/",
+    "https://www.dnb.com/business-directory/company-profiles.f_r_p_products_company_limited.f009af7357756d297589e0a90b2899d8.html",
+    "https://frpmasters.com/",
+    "https://investors.frpdev.com/",
+    "https://kal-lite.com/",
+    "https://www.fandr.com/",
+    "https://tchco.com/solutions/frp-doors",
+    "https://corrim.com/",
+    "https://foundationrp.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "株式会社F.R.P COMMERCIAL CO.",
+   "results": [
+    "https://www.dnb.com/business-directory/company-profiles.frp_commercial_co.130acb56a38dbb5a5a18e558cb005026.html",
+    "https://frr.co.jp/company/",
+    "https://companydata.tsujigawa.com/company2/4011001057776/",
+    "https://kaisharesearch.com/company/detail/4011001057776/",
+    "https://data-link-plus.com/jp/corporation/4011001057776",
+    "https://fpr-inc.com/",
+    "https://www.frp.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "F.R.P COMMERCIAL CO. 株式会社",
+   "results": [
+    "https://www.dnb.com/business-directory/company-profiles.frp_commercial_co.130acb56a38dbb5a5a18e558cb005026.html",
+    "https://frr.co.jp/company/",
+    "https://www.frp.co.jp/",
+    "https://companydata.tsujigawa.com/company2/4011001057776/",
+    "https://kaisharesearch.com/company/detail/4011001057776/",
+    "https://frr.co.jp/",
+    "http://frap.info/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ｆ．Ｒ．Ｐ　ＣＯＭＭＥＲＣＩＡＬ　ＣＯ．",
+   "results": [
+    "https://www.dnb.com/business-directory/company-profiles.frp_commercial_co.130acb56a38dbb5a5a18e558cb005026.html",
+    "https://maps.google.com/",
+    "https://foundationrp.com/",
+    "https://www.3ds.com/careers/jobs",
+    "https://www.youtube.com/watch?v=zRIbf6JqkNc",
+    "https://www.frpadvisory.com/",
+    "https://translate.google.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "F.R.PCOMMERCIALCO.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "F.R.P COMMERCIAL CO. Japan",
+   "results": [
+    "https://www.dnb.com/business-directory/company-profiles.frp_commercial_co.130acb56a38dbb5a5a18e558cb005026.html",
+    "http://frpjapan.com/",
+    "http://www.frp.co.jp/",
+    "https://nihonfrp.co.jp/",
+    "http://www.frpjapan.com/top1-2010.htm",
+    "https://www.frp-r.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 6
+  },
+  {
+   "query": "F.R.P COMMERCIAL CO. 日本",
+   "results": [
+    "https://www.dnb.com/business-directory/company-profiles.frp_commercial_co.130acb56a38dbb5a5a18e558cb005026.html",
+    "https://www.frp.co.jp/",
+    "https://nihonfrp.co.jp/",
+    "https://www.frp-r.jp/",
+    "https://www.ipros.com/en/company/detail/2052824/",
+    "https://nihonfrp.co.jp/about"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 6
+  },
+  {
+   "query": "F.R.P COMMERCIAL CO. K.K.",
+   "results": [
+    "https://www.dnb.com/business-directory/company-profiles.frp_commercial_co.130acb56a38dbb5a5a18e558cb005026.html",
+    "https://kor.bizdirlib.com/node/426353",
+    "https://www.dnb.com/business-directory/company-profiles.f_r_p_products_company_limited.f009af7357756d297589e0a90b2899d8.html",
+    "http://www.suhilfrp.com/",
+    "https://chemknock.com/view.do?no=194&pgMode=view&dvsn=cp&idx=SITE000390",
+    "https://hub-4.com/directory/business/f-r-p-co",
+    "https://www.frpadvisory.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "F.R.P COMMERCIAL CO. 日本 導入",
+   "results": [
+    "http://www.frp.co.jp/services/",
+    "https://www.frp.co.jp/",
+    "https://nihonfrp.co.jp/",
+    "https://www.frp-r.jp/",
+    "https://www.sanritsu-kakou.co.jp/frp.html",
+    "https://nihonfrp.co.jp/about"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 6
+  },
+  {
+   "query": "F.R.P COMMERCIAL CO. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "F.R.P COMMERCIAL CO. Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "F.R.P COMMERCIAL CO. manufacturing customer case study",
+   "results": [
+    "https://www.frpadvisory.com/what-we-do/corporate-finance/case-studies/",
+    "https://digitalcontent.alexandergroup.com/case-study-a-commercial-excellence-design-to-grow-revenue/",
+    "https://www.microsoft.com/en-us/customers/",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.rfmacdonald.com/boiler-case-studies/commercial/",
+    "https://corporatefinanceinstitute.com/resources/fpa/fpa-case-studies-top-companies/",
+    "https://www.govinfo.gov/app/collection/cfr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "F.R.P COMMERCIAL CO. white label OR reseller OR partner program",
+   "results": [
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://www.mycompanyworks.com/reseller",
+    "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "https://whop.com/blog/reseller-programs/",
+    "https://partners.livechat.com/blog/best-reseller-programs/",
+    "https://www.constantcontact.com/blog/reseller-partner-program/",
+    "https://www.psprint.com/resources/reseller-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "F.R.P COMMERCIAL CO. founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Ramp_(company)",
+    "https://compworth.com/company/r-p-funding",
+    "https://rocketreach.co/r-p-funding-profile_b5c25105f42e0e9e",
+    "https://incfact.com/company/foundrycommercial-orlando-fl/",
+    "https://www.dnb.com/business-directory/company-profiles.frp_commercial_co.130acb56a38dbb5a5a18e558cb005026.html",
+    "https://www.sec.gov/search-filings",
+    "https://finance.yahoo.com/__companyInsights/FRPH/?fr=sycsrp_catchall"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com F.R.P COMMERCIAL CO.",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/team_sanyu/n/ndc074b6614e9?hl=en",
+    "https://note.com/eager_tiger5557",
+    "https://note.com/tag/花緑青が明ける日に",
+    "https://note.com/kenhori2",
+    "https://note.com/cocoa369/n/nd7c786c96918",
+    "https://note.com/piamy_/n/na26c866d2274"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com F.R.P COMMERCIAL CO.",
+   "results": [
+    "https://x.com/commercialgroup",
+    "https://jf.x.com/images/media-preview/2103028000786976823",
+    "https://blog.x.com/en/product/introducing-a-new-twitter-dot-com",
+    "https://x.com/thecommcoop",
+    "https://x.com/_PCommercial",
+    "https://x.com/2GuysFRP",
+    "https://x.com/fp022903"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com F.R.P COMMERCIAL CO.",
+   "results": [
+    "https://www.linkedin.com/in/faustino-ramirez-6b818b58",
+    "https://www.linkedin.com/company/frp-group-holdings",
+    "https://br.linkedin.com/company/frp-services-&-co.-america-inc",
+    "https://nz.linkedin.com/company/frp-ltd",
+    "https://ca.linkedin.com/in/fritz-breuer-83a74831",
+    "https://pr.linkedin.com/company/frconstructiongroup",
+    "https://it.linkedin.com/company/f.p.r.-s.r.l."
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com F.R.P COMMERCIAL CO.",
+   "results": [
+    "https://www.facebook.com/frpphilscorp/",
+    "https://www.facebook.com/people/FRP-Services-Company/100068333726367/",
+    "https://www.facebook.com/frpapparel/",
+    "https://www.facebook.com/",
+    "https://www.facebook.com/idealfrp/",
+    "https://www.facebook.com/PremiumFRP/",
+    "https://www.facebook.com/frpphilscorp/posts/114887254975660/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "F.R.P COMMERCIAL CO. note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.dnb.com/business-directory/company-profiles.frp_commercial_co.130acb56a38dbb5a5a18e558cb005026.html",
+    "https://frr.co.jp/company/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "http://www.frp.co.jp/aboutus/",
+    "https://www.frp.co.jp/",
+    "https://companydata.tsujigawa.com/company2/4011001057776/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "F.R.P COMMERCIAL CO. X 投稿",
+   "results": [
+    "https://www.dnb.com/business-directory/company-profiles.frp_commercial_co.130acb56a38dbb5a5a18e558cb005026.html",
+    "https://www.instagram.com/p/DcsY4WVketm/",
+    "https://www.frontiersin.org/",
+    "https://www.frp.co.jp/",
+    "https://www.google.com/",
+    "https://x.com/F_ARWN_/status/1982009624766095466",
+    "https://x.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）"
+ }
+}

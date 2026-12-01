@@ -1,0 +1,865 @@
+{
+ "name": "幸和工業株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T14:50:17.866614+00:00",
+ "official_url": "http://www.kohwa.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役会長　内藤 真紀 取締役社長　　　本多 清彦",
+    "url": "https://kohwa.jp/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "73名 ※2025年3月現在",
+    "url": "https://kohwa.jp/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "自動車部品の試作・鈑金加工・簡易金型製作（金型、木型、ZAS型） プレス加工・レーザー加工・治具機械加工 パーソナルモビリティの組立 パレット製作 救急車及び特殊車両部品製造 ※トヨタ自動車㈱構内請負作業 ※の説明：現在、トヨタ自動車㈱の元町工場、堤工場にて、当社の社員が常駐し、プレス金型仕上げ、部品組付け、プレス製品測定などの請負作業をしています。",
+    "url": "https://kohwa.jp/company/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "豊田鉃工株式会社 株式会社協豊製作所 株式会社トヨタカスタマイジング＆ディべロップメント テクノエイト株式会社 株式会社FTS　他 （順不同・敬称略）",
+    "url": "https://kohwa.jp/company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "本社 〒471-0836 愛知県豊田市鴻ノ巣町5丁目9番地1 TEL：0565-28-7221　FAX：0565-27-3447 南工場 〒471-0836 愛知県豊田市鴻ノ巣町5丁目20番地16 北工場 〒471-0836 愛知県豊田市鴻ノ巣町5丁目9番地5",
+    "url": "https://kohwa.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "本社",
+    "value": "〒471-0836 愛知県豊田市鴻ノ巣町5丁目9番地1 TEL：0565-28-7221　FAX：0565-27-3447",
+    "url": "https://kohwa.jp/company/",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "関連会社",
+    "value": "株式会社コーワトライアルメイク",
+    "url": "https://kohwa.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "南工場",
+    "value": "〒471-0836 愛知県豊田市鴻ノ巣町5丁目20番地16",
+    "url": "https://kohwa.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "北工場",
+    "value": "〒471-0836 愛知県豊田市鴻ノ巣町5丁目9番地5",
+    "url": "https://kohwa.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "高品質・高精度な製品づくりを省コストで叶えるほか少数生産や設計からのプロジェクト参画などいま求められるニーズに柔軟かつ迅速に対応します",
+    "url": "http://kohwa.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "モビリティや自動車試作用製品、専用パレットなど、幅広いジャンルで高い技術力を発揮",
+    "url": "http://kohwa.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、カスタム仕様の製品開発や小ロット製品の製造にも柔軟に対応",
+    "url": "http://kohwa.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作段階から製品化に至るまで、お客様のニーズに合わせたオーダーメイドの対応が可能です",
+    "url": "https://kohwa.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車関連の製造設備や部品、その他鉄製品など、手作業では対応しきれない微細な部分のサビや汚れをスピーディかつ確実に清掃",
+    "url": "https://kohwa.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "※の説明：現在、トヨタ自動車㈱の元町工場、堤工場にて、当社の社員が常駐し、プレス金型仕上げ、部品組付け、プレス製品測定などの請負作業をしています",
+    "url": "https://kohwa.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "それが成せるのは、自動車試作部品生産の一貫体制と技術、そして自動車部品の製造工程や製品特性などを理解しているからこそ",
+    "url": "https://kohwa.jp/business02/",
+    "pass": 1
+   },
+   {
+    "quote": "スムーズな製品化のためのご提案なら、私たちにどうぞおまかせください",
+    "url": "https://kohwa.jp/business02/",
+    "pass": 1
+   },
+   {
+    "quote": "「複雑な加工や少量生産のため、製品化への壁がある」",
+    "url": "https://kohwa.jp/business01/",
+    "pass": 1
+   },
+   {
+    "quote": "幸和工業は、大手企業の電動モビリティのパーツ組付において高い技術力とノウハウを提供し、製品化実現の一翼を担っています",
+    "url": "https://kohwa.jp/business01/",
+    "pass": 1
+   },
+   {
+    "quote": "組立の前後を含めた製造プロセス全体を網羅し、製品開発をサポートいたします",
+    "url": "https://kohwa.jp/business01/",
+    "pass": 1
+   },
+   {
+    "quote": "人の手による組付など、製品化に最適な組立生産体制をご用意いたします",
+    "url": "https://kohwa.jp/business01/",
+    "pass": 1
+   },
+   {
+    "quote": "製品や部品の特徴、輸送方法、保管環境など、パレットに必要な要素をうかがいます",
+    "url": "https://kohwa.jp/business03/",
+    "pass": 1
+   },
+   {
+    "quote": "試作段階で実際に製品や部品を載せて、安定性や耐久性、強度など品質を検証します",
+    "url": "https://kohwa.jp/business03/",
+    "pass": 1
+   },
+   {
+    "quote": "パズル好きな社員のアイデアにより生まれたのが本製品",
+    "url": "https://kohwa.jp/business05/",
+    "pass": 1
+   },
+   {
+    "quote": "高品質・高精度な製品づくりを省コストで叶えるほか少数生産や設計からのプロジェクト参画などいま求められるニーズに柔軟かつ迅速に対応します",
+    "url": "https://kohwa.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "モビリティや自動車試作用製品、専用パレットなど、幅広いジャンルで高い技術力を発揮",
+    "url": "https://kohwa.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、カスタム仕様の製品開発や小ロット製品の製造にも柔軟に対応",
+    "url": "https://kohwa.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "製品紹介 | 株式会社幸和工業 | 食品・菓子機械製造メーカー",
+    "url": "http://k-w-k.co.jp/products",
+    "pass": 3
+   },
+   {
+    "quote": "既製品からオーダーメイド品まで、",
+    "url": "http://k-w-k.co.jp/products",
+    "pass": 3
+   },
+   {
+    "quote": "手焼きの形と風味をそのままに、むらのない製品を全自動で生産致します",
+    "url": "http://k-w-k.co.jp/products",
+    "pass": 3
+   },
+   {
+    "quote": "コンパクトでも高パフォーマンス、高クオリティの製品をお手軽にお届けします",
+    "url": "http://k-w-k.co.jp/products",
+    "pass": 3
+   },
+   {
+    "quote": "未来の暮らしを見据え、環境に配慮した製品の選定や施工を行うなど、持続可能な社会の実現に向け、積極的に活動しています",
+    "url": "https://k-k-kouwa.co.jp/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "日本の製造業／ものづくりを取り巻く時代の変化が激しい昨今、幸和工業は、設計から試作、量産、品質管理まで全工程を自社で完結する確かな生産体制を確立",
+    "url": "http://kohwa.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "モビリティや自動車試作用製品、専用パレットなど、幅広いジャンルで高い技術力を発揮",
+    "url": "http://kohwa.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、カスタム仕様の製品開発や小ロット製品の製造にも柔軟に対応",
+    "url": "http://kohwa.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "幸和工業は、自動車試作部品をはじめ",
+    "url": "https://kohwa.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "試作段階から製品化に至るまで、お客様のニーズに合わせたオーダーメイドの対応が可能です",
+    "url": "https://kohwa.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "幸和工業は、特殊な構造や仕様に応じたカスタム部品の製造など、自動車メーカーの試作段階で使用される部品を製造しています",
+    "url": "https://kohwa.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "試作車両における技術サポートや、製造プロセスにおいて信頼されるパートナーとしての役割を担っています",
+    "url": "https://kohwa.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品の試作・鈑金加工・簡易金型製作（金型、木型、ZAS型）",
+    "url": "https://kohwa.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車試作部品｜技術とサービス｜幸和工業株式会社",
+    "url": "https://kohwa.jp/business02/",
+    "pass": 1
+   },
+   {
+    "quote": "幸和工業では、鉄やZASなどの金型を使っての自動車試作用部品を製造",
+    "url": "https://kohwa.jp/business02/",
+    "pass": 1
+   },
+   {
+    "quote": "求められる精度と品質を確保し、かつ、お客様と緊密な連携を常に行いながら試作工程を全面的にサポートしています",
+    "url": "https://kohwa.jp/business02/",
+    "pass": 1
+   },
+   {
+    "quote": "それが成せるのは、自動車試作部品生産の一貫体制と技術、そして自動車部品の製造工程や製品特性などを理解しているからこそ",
+    "url": "https://kohwa.jp/business02/",
+    "pass": 1
+   },
+   {
+    "quote": "手加工の技術力と小ロット生産に対応できる体制がここにも生かされています",
+    "url": "https://kohwa.jp/business02/",
+    "pass": 1
+   },
+   {
+    "quote": "ラジエーターサポート、センターボディピラーリンフォースなど、さまざまな試作用部品を製作",
+    "url": "https://kohwa.jp/business02/",
+    "pass": 1
+   },
+   {
+    "quote": "「複雑な加工や少量生産のため、製品化への壁がある」",
+    "url": "https://kohwa.jp/business01/",
+    "pass": 1
+   },
+   {
+    "quote": "試作段階では、モーターやバッテリーの取付位置を何度も調整し、車体のバランスを最適化",
+    "url": "https://kohwa.jp/business01/",
+    "pass": 1
+   },
+   {
+    "quote": "叶えるオーダーメイドの1台をご提案",
+    "url": "https://kohwa.jp/business03/",
+    "pass": 1
+   },
+   {
+    "quote": "専用パレットは、お客様のあらゆるご要望を叶える、いわばオーダーメイドのパレット",
+    "url": "https://kohwa.jp/business03/",
+    "pass": 1
+   },
+   {
+    "quote": "試作段階で実際に製品や部品を載せて、安定性や耐久性、強度など品質を検証します",
+    "url": "https://kohwa.jp/business03/",
+    "pass": 1
+   },
+   {
+    "quote": "日本の製造業／ものづくりを取り巻く時代の変化が激しい昨今、幸和工業は、設計から試作、量産、品質管理まで全工程を自社で完結する確かな生産体制を確立",
+    "url": "https://kohwa.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "モビリティや自動車試作用製品、専用パレットなど、幅広いジャンルで高い技術力を発揮",
+    "url": "https://kohwa.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、カスタム仕様の製品開発や小ロット製品の製造にも柔軟に対応",
+    "url": "https://kohwa.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "既製品からオーダーメイド品まで、",
+    "url": "http://k-w-k.co.jp/products",
+    "pass": 3
+   },
+   {
+    "quote": "小ロット、省スペース、多品種に対応",
+    "url": "http://k-w-k.co.jp/products",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "モビリティや自動車試作用製品、専用パレットなど、幅広いジャンルで高い技術力を発揮",
+    "url": "http://kohwa.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "幸和工業は、自動車試作部品をはじめ",
+    "url": "https://kohwa.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "幸和工業は、特殊な構造や仕様に応じたカスタム部品の製造など、自動車メーカーの試作段階で使用される部品を製造しています",
+    "url": "https://kohwa.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "主に自動車メーカー向けの物流ソリューションの一環として、幸和工業は専用パレットの設計・製造を行っています",
+    "url": "https://kohwa.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "このパレットの特徴は、自動車部品の運搬効率を高めるためにカスタマイズされており、部品の形状やサイズに合わせて独自に設計されている点",
+    "url": "https://kohwa.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車関連の製造設備や部品、その他鉄製品など、手作業では対応しきれない微細な部分のサビや汚れをスピーディかつ確実に清掃",
+    "url": "https://kohwa.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "幸和工業は、独自の技術をベースとした新たな商品開発を模索しながら、自動車関連業界以外での新たな市場開拓にもチャレンジしています",
+    "url": "https://kohwa.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は1965年に創業して以来、幾度となく訪れた苦難を乗り越え、自動車関連会社の協力メーカー",
+    "url": "https://kohwa.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車産業を取り巻く環境は今、",
+    "url": "https://kohwa.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車産業の大変革時代においても、",
+    "url": "https://kohwa.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品の試作・鈑金加工・簡易金型製作（金型、木型、ZAS型）",
+    "url": "https://kohwa.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "※の説明：現在、トヨタ自動車㈱の元町工場、堤工場にて、当社の社員が常駐し、プレス金型仕上げ、部品組付け、プレス製品測定などの請負作業をしています",
+    "url": "https://kohwa.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "東名高速道路「豊田IC」より車で7分 伊勢湾岸自動車道「豊田南IC」より車で15分",
+    "url": "https://kohwa.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "アイシン精機㈱の自動車部品の研磨加工を主力に、個人にて創業",
+    "url": "https://kohwa.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "アイシン精機㈱の自動車部品の受注減を転機に㈱協豊製作所の自動車部品の研磨加工の受注を主力に転換",
+    "url": "https://kohwa.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "トヨタ自動車㈱貞宝工場DE部の構内常駐作業を開始",
+    "url": "https://kohwa.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "トヨタ自動車㈱元町工場ST部の構内常駐作業を開始",
+    "url": "https://kohwa.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "トヨタ自動車㈱堤工場車体部の構内常駐作業を開始",
+    "url": "https://kohwa.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "トヨタ自動車㈱高岡工場車体部の構内常駐作業を開始",
+    "url": "https://kohwa.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車試作部品｜技術とサービス｜幸和工業株式会社",
+    "url": "https://kohwa.jp/business02/",
+    "pass": 1
+   },
+   {
+    "quote": "幸和工業では、鉄やZASなどの金型を使っての自動車試作用部品を製造",
+    "url": "https://kohwa.jp/business02/",
+    "pass": 1
+   },
+   {
+    "quote": "それが成せるのは、自動車試作部品生産の一貫体制と技術、そして自動車部品の製造工程や製品特性などを理解しているからこそ",
+    "url": "https://kohwa.jp/business02/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様から提供されたデータを基に、精密な金型を製作します",
+    "url": "https://kohwa.jp/business02/",
+    "pass": 1
+   },
+   {
+    "quote": "特に、自動車関連の部品運搬に特化した専用パレットは、物流現場での作業効率の改善効果が顕著です",
+    "url": "https://kohwa.jp/business03/",
+    "pass": 1
+   },
+   {
+    "quote": "その製造過程には、各種治具の設計や組付作業で培ってきた幸和工業の技術とノウハウのすべてが活かされています",
+    "url": "https://kohwa.jp/business03/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品以外の専用パレットについても、お気軽にご相談ください",
+    "url": "https://kohwa.jp/business03/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品を飛び出し、さまざまな分野での商品開発にチャレンジしています",
+    "url": "https://kohwa.jp/business05/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品や専用パレットの製造、レーザークリーニングなど、幅広い技術分野に携わるチャンスがあるため、将来のものづくりのプロフェッショナルを目指せます",
+    "url": "https://kohwa.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "モビリティや自動車試作用製品、専用パレットなど、幅広いジャンルで高い技術力を発揮",
+    "url": "https://kohwa.jp/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "幸和工業株式会社 — さらに、カスタム仕様の製品開発や小ロット製品の製造にも柔軟に対応。 例えばベンチャー企業との連携も可能です。 機械に頼り切らない「人の手を重視したものづくり」で、1965年創業以来、多くのお客様に信頼され続けています。 詳しく見る",
+    "url": "https://kohwa.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロット小スペース焼成機 | 製品紹介 | 株式会社幸和工業 | 食品・菓...製品紹介 | 株式会社幸和工業 | 食品・菓子機械製造メーカー九州恒和工業｜射出成形｜試作品や小ロットから量産まで製品紹介 | 小ロット量産 | 株式会社トピア「試作」のリーディングカ...試作・小ロットプレス加工サービス | 株式会社福田工業 — KSシリーズの魂を受け継いだ兄弟機！ 納得のいく金型製作も可能 製品内容 コンパクトながらも確かな品質をお約束。 小ロット、省スペース、多品種に対応。 コンパクトでも高パフォーマンス、高クオリティの製品をお手軽にお届けします。 厚みの厚いもの薄い物はもちろん、曲げる、つまむ、巻くの細工が思い通り。 手焼きの形と風味をそのままに、むらのない製品を全自動で生産致します。 焼き型へのこだわりにより焼き上がり、熱効率、耐久性が高くなっております。 小ロットか […] 九州恒",
+    "url": "https://k-w-k.co.jp/archives/products/235",
+    "pass": 3
+   },
+   {
+    "quote": "製品紹介 | 株式会社幸和工業 | 食品・菓子機械製造メーカー — 厚みの厚いもの薄い物はもちろん、曲げる、つまむ、巻くの細工が思い通り。 手焼きの形と風味をそのままに、むらのない製品を全自動で生産致します。 焼き型へのこだわりにより焼き上がり、熱効率、耐久性が高くなっております。 小ロットか […]",
+    "url": "http://k-w-k.co.jp/products",
+    "pass": 3
+   },
+   {
+    "quote": "自動車試作部品｜技術とサービス｜幸和工業株式会社 — それが成せるのは、自動車試作部品生産の一貫体制と技術、そして自動車部品の製造工程や製品特性などを理解しているからこそ。 スムーズな製品化のためのご提案なら、私たちにどうぞおまかせください。",
+    "url": "https://kohwa.jp/business02/",
+    "pass": 3
+   },
+   {
+    "quote": "事業案内｜幸和工業株式会社 - kohwa.jp — 幸和工業では、簡易金型・治具の設計から、各種加工、組付け、検査まで、一連の流れすべてを自社工場内で行う一貫生産体制を確立。 QCDのあらゆる面において、お客様のご要望に真摯に、かつ、きめ細かにお応えしています。",
+    "url": "https://www.kohwa.jp/business.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 株式会社幸和工業 | 食品・菓子機械製造メーカー幸和工業株式会社株式会社幸和工業事業内容｜株式会社幸和工業会社概要｜株式会社幸和会社概要 - kowa-gp.co.jp — 株式会社幸和工業は、技術に関する特許出願数1,000件を超える食品・菓子機械製造メーカーです。 「至難技術への挑戦」を旗印に、唯一無二の技術力でお客様の「したい」を解決する技術集団です。 その技術力をさらに向上・発展させるため、近年では事業の多角化にも挑戦しています。 さらに、カスタム仕様の製品開発や小ロット製品の製造にも柔軟に対応。 例えばベンチャー企業との連携も可能です。 わたしたちの技術で暮らしの未来を守る。 群馬県伊勢崎市に拠点を置く幸和工業は、みなさまの暮らしをより安心・安全なものにするため、地下からライフラインの整備を行う会社です。 わたしたちの技術で、 暮らしの未来を守る。 幸和工業は、みな",
+    "url": "http://k-w-k.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社幸和工業 — わたしたちの技術で暮らしの未来を守る。 群馬県伊勢崎市に拠点を置く幸和工業は、みなさまの暮らしをより安心・安全なものにするため、地下からライフラインの整備を行う会社です。",
+    "url": "https://k-k-kouwa.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容｜株式会社幸和工業 — わたしたちの技術で、 暮らしの未来を守る。 幸和工業は、みなさまの暮らしを今よりももっと安心で安全なものにするため、上下水道、電気、ガス、電話などライフラインの整備や管理を行う会社です。",
+    "url": "https://www.k-k-kouwa.co.jp/business/",
+    "pass": 3
+   },
+   {
+    "quote": "幸和工業株式会社 — その技術力をさらに向上・発展させるため、近年では事業の多角化にも挑戦しています。 さらに、カスタム仕様の製品開発や小ロット製品の製造にも柔軟に対応。 例えばベンチャー企業との連携も可能です。",
+    "url": "https://kohwa.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜幸和工業株式会社 — 幸和工業株式会社 〒 471-0836 愛知県豊田市鴻ノ巣町5丁目9番地1 - 幸和工業について - 技術とサービス 自動車試作部品 モビリティ組立 専用パレット製造 レーザークリーナー その他 - 主要設備 - 企業情報 ご挨拶 会社概要 アクセス 沿革 - サステナビリティ ...",
+    "url": "https://kohwa.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "幸和工業 (株)お問い合わせ — お名前： メールアドレス： 電話番号： 郵便番号： 住所1： 住所2： (建物名も省略せずにご記入ください) お問い合わせ：",
+    "url": "https://www.kouwakougyou.co.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜株式会社幸和工業 — 株式会社幸和工業の業務に関するお見積り・ご質問等はこちらのページのフォームより随時受け付けております。 ご質問・ご相談等ありましたら、お気軽にお問い合わせください。 お電話での受付も可能です。",
+    "url": "https://k-k-kouwa.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社幸和工業 | 食品・菓子機械製造メーカー — 株式会社幸和工業は、技術に関する特許出願数1,000件を超える食品・菓子機械製造メーカーです。 「至難技術への挑戦」を旗印に、唯一無二の技術力でお客様の「したい」を解決する技術集団です。",
+    "url": "http://k-w-k.co.jp/contact",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "有限会社幸和工業 (@kouwakougyou) / X 次世代を担う技術者の募集を行っている幸和工業では、充実して働ける環境を用意しております。 当社の求人情報をご覧になって働いてみたいと思ってくださった方は、お電話またはフォームよりお問い合わせを受け付けております。",
+    "url": "https://x.com/kouwakougyou",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社幸和工業 (@kouwakougyou) / X Dec 15, 2021 · 次世代を担う技術者の募集を行っている幸和工業では、充実して働ける環境を用意しております。 当社の求人情報をご覧になって働いてみたいと思ってくださった方は、お電話またはフォームよりお問い合わせを受け付けております。",
+    "url": "https://x.com/kouwakougyou",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 幸和工業 | Osaka Osaka - Facebook幸和建設工業株式会社 - Facebook幸和工業株式会社 - Facebook株式会社 幸和工業 - 幸和工業製品、菓子焼成機、食品二軸エクストル...株式会社 幸和工業 - 幸和工業、食品二軸エクストルーダー... | Faceb...株式会社幸和工業 - Facebook幸和建設工業株式会社 - Facebook Mar 28, 2016 · 当社は、自動せんべい焼成機を開発、製造することを 初心として発足した町工業ですが、思えば、その当時 、自動せんべい焼成機など造るのは不可能だとされて いた風潮の中で、それを志すなら、独りでしなければ ならないという状態から事業がスタートされました。 すごすぎる。 。 人気の幸和ステッカーのミニサイズを作りました！ 幅100mm×縦33mm どこに貼ろうかなぁ😁 第37期 事業計",
+    "url": "https://www.facebook.com/kowakogyo/",
+    "pass": 3
+   },
+   {
+    "quote": "幸和建設工業株式会社 - Facebook幸和工業株式会社 - Facebook株式会社 幸和工業 - 幸和工業製品、菓子焼成機、食品二軸エクストル...株式会社 幸和工業 - 幸和工業、食品二軸エクストルーダー... | Faceb...株式会社幸和工業 - Facebook幸和建設工業株式会社 - Facebook すごすぎる。 。 人気の幸和ステッカーのミニサイズを作りました！ 幅100mm×縦33mm どこに貼ろうかなぁ😁 第37期 事業計画会議 令和2年9月1日より第37期がスタート致しました。 幸和工業株式会社 Jan 6, 2016 · 幸和工業製品、菓子焼成機、食品二軸エクストルーダー、アイスクリームコーン焼成機のカタログダウンロードページ http://kowa-kogyo.net/index.php?info%2Fdownload Feb 23, 2016 · 幸和工業",
+    "url": "https://www.facebook.com/kowasreform/",
+    "pass": 3
+   },
+   {
+    "quote": "幸和工業株式会社 - Facebook 幸和工業株式会社",
+    "url": "https://www.facebook.com/幸和工業株式会社-315859925119212/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 幸和工業 - 幸和工業製品、菓子焼成機、食品二軸エクストル... Jan 6, 2016 · 幸和工業製品、菓子焼成機、食品二軸エクストルーダー、アイスクリームコーン焼成機のカタログダウンロードページ http://kowa-kogyo.net/index.php?info%2Fdownload",
+    "url": "https://www.facebook.com/kowakogyo/posts/幸和工業製品菓子焼成機食品二軸エクストルーダーアイスクリームコーン焼成機のカタログダウンロードページhttpkowa-kogyonetindexphpinfo2/200280106988130/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://kohwa.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kohwa.jp/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kohwa.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kohwa.jp/business02/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kohwa.jp/business01/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kohwa.jp/business03/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kohwa.jp/business04/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kohwa.jp/business05/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kohwa.jp/equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kohwa.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kohwa.jp/news/%E5%81%A5%E5%BA%B7%E5%AE%A3%E8%A8%80%E3%83%81%E3%83%A3%E3%83%AC%E3%83%B3%E3%82%B8%E4%BA%8B%E6%A5%AD%E6%89%80%E3%81%AB%E8%AA%8D%E5%AE%9A%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://kohwa.jp/wp/wp-content/themes/wp_theme/img/business/takibi.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://kohwa.jp/wp/wp-content/uploads/2026/09/%E5%81%A5%E5%BA%B7%E5%AE%A3%E8%A8%80%E3%83%81%E3%83%A3%E3%83%AC%E3%83%B3%E3%82%B8%E4%BA%8B%E6%A5%AD%E6%89%80.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://kohwa.jp/wp/wp-content/uploads/2026/08/%E5%81%A5%E5%BA%B7%E5%AE%A3%E8%A8%80.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://kohwa.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://k-w-k.co.jp/archives/products/235",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "http://k-w-k.co.jp/products",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://k-w-k.co.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://k-k-kouwa.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kohwa.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kouwakougyou.co.jp/contact.html",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://k-k-kouwa.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/kouwakougyou",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kowakogyo/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kowasreform/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/幸和工業株式会社-315859925119212/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kowakogyo/posts/幸和工業製品菓子焼成機食品二軸エクストルーダーアイスクリームコーン焼成機のカタログダウンロードページhttpkowa-kogyonetindexphpinfo2/200280106988130/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kouwakougyou",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "幸和工業 取扱製品 試作 小ロット",
+   "results": [
+    "https://kohwa.jp/",
+    "https://k-w-k.co.jp/archives/products/235",
+    "http://k-w-k.co.jp/products",
+    "https://fukuda-kk.com/service/",
+    "https://kohwa.jp/business02/",
+    "https://www.plaskowa.jp/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "幸和工業 会社概要 事業内容",
+   "results": [
+    "https://www.kohwa.jp/business.html",
+    "http://k-w-k.co.jp/company",
+    "https://k-k-kouwa.co.jp/",
+    "https://www.k-k-kouwa.co.jp/business/",
+    "https://kohwa.jp/",
+    "https://kk-kowa.co.jp/company.html",
+    "https://www.kowa-gp.co.jp/company"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "幸和工業 お問い合わせ メール",
+   "results": [
+    "https://kohwa.jp/contact/",
+    "https://www.kouwakougyou.co.jp/contact.html",
+    "https://k-k-kouwa.co.jp/contact/",
+    "http://k-w-k.co.jp/contact",
+    "https://kouwacorporation.com/contact/",
+    "https://kk-kowa.co.jp/contact/",
+    "https://www.at-kowa.co.jp/factory/001/contact"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 幸和工業",
+   "results": [
+    "https://money.note.com/companies/7807",
+    "https://note.com/tag/vm/investment_money/company-7807",
+    "https://note.com/",
+    "https://note.com/seodoa_academy/n/n7b593c8b60a9",
+    "https://note.com/seodoa_academy/n/n5ec2cca44ecc",
+    "https://note.com/tousi525/n/naef8a700d412",
+    "https://note.com/optimize_biz/n/nc30c2b5174d1"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 幸和工業",
+   "results": [
+    "https://x.com/kouwakougyou",
+    "https://x.com/",
+    "https://x.com/Kowask6240",
+    "https://x.com/Kowask6240/status/2111966817132671348",
+    "https://x.com/kowa_seisakusho/status/2107662502431735919",
+    "https://x.com/kowa_seisakusho",
+    "https://x.com/sumainokowa"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 幸和工業",
+   "results": [
+    "https://jp.linkedin.com/in/yukio-sugawa-0799bb189",
+    "https://jp.linkedin.com/in/幸晴-重岡-596887b4",
+    "https://www.linkedin.com/in/john-danka-65b28614",
+    "https://www.linkedin.com/login/",
+    "https://ch.linkedin.com/in/dr-stefan-m-toth-2520481ba",
+    "https://ar.linkedin.com/in/danielsasia",
+    "https://es.linkedin.com/in/eduardo-césar-garrido-merchán-94628a346"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 幸和工業",
+   "results": [
+    "https://www.facebook.com/kowakogyo/",
+    "https://www.facebook.com/kowasreform/",
+    "https://www.facebook.com/幸和工業株式会社-315859925119212/",
+    "https://www.facebook.com/kowakogyo/posts/幸和工業製品菓子焼成機食品二軸エクストルーダーアイスクリームコーン焼成機のカタログダウンロードページhttpkowa-kogyonetindexphpinfo2/200280106988130/",
+    "https://www.facebook.com/kowakogyo/posts/幸和工業食品二軸エクストルーダーhttpkowa-kogyonetindexphpproducts2ftwinscrewextruder米粉だけでは煎餅など菓子/224620061220801/",
+    "https://www.facebook.com/株式会社幸和工業-1896145900628504/",
+    "https://www.facebook.com/pages/幸和建設工業株式会社/124079514423970/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "幸和工業 note 社長",
+   "results": [
+    "http://k-w-k.co.jp/company",
+    "https://www.kowtech.co.jp/about/",
+    "https://kohwa.jp/company/",
+    "https://kohwa.jp/",
+    "https://compalyze.co.jp/company/7120001012273",
+    "https://gyokai.media/articles/幸和産業が誠実さを大切にする理由は？社長が語/",
+    "https://www.kouwa.biz/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "幸和工業 X 投稿",
+   "results": [
+    "https://x.com/kouwakougyou",
+    "https://kohwa.jp/",
+    "http://k-w-k.co.jp/",
+    "https://www.instagram.com/reel/Dam_5yiSo-j/",
+    "https://k-k-kouwa.co.jp/",
+    "https://x.com/Kowask6240",
+    "https://www.kowa-gp.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式11頁／PDF・画像3件／外部14頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式11頁／PDF・画像3件／外部14頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式11頁／PDF・画像3件／外部14頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式11頁／PDF・画像3件／外部14頁・検索9回）"
+ }
+}

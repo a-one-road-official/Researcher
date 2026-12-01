@@ -1,0 +1,987 @@
+{
+ "name": "株式会社鬼頭精器製作所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T14:35:17.824579+00:00",
+ "official_url": "http://www.kitouseiki.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "鬼頭　明孝",
+    "url": "https://www.kitouseiki.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒473-0904　愛知県豊田市中町中根50番地 GoogleMap",
+    "url": "https://www.kitouseiki.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "本社所在地",
+    "value": "〒473-0904\n愛知県豊田市中町中根50番地",
+    "url": "https://www.uij-aichi.jp/introduction/kitouseiki/entry-3666.html",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "52名（2026年4月1日現在）",
+    "url": "https://www.kitouseiki.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "50名",
+    "url": "https://mono.ipros.com/company/detail/4272/",
+    "pass": 3
+   },
+   {
+    "label": "従業員数",
+    "value": "40名",
+    "url": "https://www.uij-aichi.jp/introduction/kitouseiki/entry-3666.html",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "自動車部品試作／工作機械部品／航空宇宙部品／建築機械部品金型部品／防衛省関連車／自動巻線機",
+    "url": "https://www.kitouseiki.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "営業品目",
+    "value": "工作機械部品(旋盤、M/C、プレス、その他) 治工具測定用ゲージ検査具、自動車部品試作品、専用工作機械設備製作、金属部品、旋盤用回転工具、航空機部品、その他(ねじ研磨、歯研、スプライン研磨) 回転工具（ミーリングユニット）再生修理（リビルド）、回転センター（ローリングセンター）再生修理（リビルド）",
+    "url": "https://www.kitouseiki.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "(株)豊田自動織機製作所\n村田機械株式会社\n富士機械\n宮川工業\nアイシン精機 (順不同・敬称略)",
+    "url": "https://mono.ipros.com/company/detail/4272/",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "売上",
+    "value": "6.6億円/年（2019/1月～12月合計）",
+    "url": "https://www.uij-aichi.jp/introduction/kitouseiki/entry-3666.html",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱材料": [
+   {
+    "quote": "チタン、インコネル、ハステロイ対応可",
+    "url": "https://www.kitouseiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "難削材 チタン、インコネル、ハステロイ対応可",
+    "url": "https://www.kitouseiki.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "チタン、インコネル、ハステロイ対応可",
+    "url": "https://www.kitouseiki.co.jp/advantage/milling/",
+    "pass": 1
+   },
+   {
+    "quote": "チタン、インコネル、ハステロイ対応可",
+    "url": "https://www.kitouseiki.co.jp/advantage/grinding/",
+    "pass": 1
+   },
+   {
+    "quote": "製品に求められる様々な材質で、超精密加工を実現します！",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   },
+   {
+    "quote": "アルミニウム、鉄、ステンレス、真鍮、樹脂はもちろん、幅広い材質に対応可能です",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   },
+   {
+    "quote": "材質：SS400P",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   },
+   {
+    "quote": "金属～樹脂までOK！試作・開発部品の切削加工はお任せください",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   },
+   {
+    "quote": "材質：鉄(SS400D FB)",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   },
+   {
+    "quote": "材質：SS400D FB",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "1個～単品対応可",
+    "url": "https://www.kitouseiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "10個～100個程度の少量品対応可",
+    "url": "https://www.kitouseiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "1個～単品対応可",
+    "url": "https://www.kitouseiki.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "10個～100個程度の少量品対応可",
+    "url": "https://www.kitouseiki.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "多品種、少量生産の自動車部品試作、工作機械部品、航空宇宙部品、防衛省向け部品等を当社の熟練した技能士が高精度の部品加工技術を提供し、業界を問わず、お客様から高く評価いただいております",
+    "url": "https://www.kitouseiki.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品試作／工作機械部品／航空宇宙部品／建築機械部品金型部品／防衛省関連車／自動巻線機",
+    "url": "https://www.kitouseiki.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "治工具測定用ゲージ検査具、自動車部品試作品、専用工作機械設備製作、金属部品、旋盤用回転工具、航空機部品、その他(ねじ研磨、歯研、スプライン研磨)",
+    "url": "https://www.kitouseiki.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "「ものづくり中小企業・小規模事業者試作開発等支援補助金」採択",
+    "url": "https://www.kitouseiki.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "試作市場2010",
+    "url": "https://www.kitouseiki.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "1000㎜の場合寸法公差±0.002mm～ 量産用のＣＮＣ円筒研削盤も保有しており、単品から数百個程度の量産まで対応可能です",
+    "url": "https://www.kitouseiki.co.jp/advantage/grinding/",
+    "pass": 1
+   },
+   {
+    "quote": "多品種少量ニーズに応えるトータルな生産体制",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、航空産業及び機械産業の基礎を支える治工具、取付具、研究試作部品、航空機器・部品などの製作を主として発展してきました",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   },
+   {
+    "quote": "最短半日見積り／マシニング加工部品の実績紹介！多品種少量１個から！最短半日で加工部品の見積もりいたします",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   },
+   {
+    "quote": "エージェンシーアシストは様々な業界の試作・開発分野への加工実績があります",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   },
+   {
+    "quote": "金属～樹脂までOK！試作・開発部品の切削加工はお任せください",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   },
+   {
+    "quote": "最短半日見積り／マシニング加工部品の実績紹介！多品種少量１個から！最短半日で加工部品を見積もりいたします",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   },
+   {
+    "quote": "国内工場で一貫工場を保有しており、製販一体を実現しました！短納期やオーダーメイド品に対応が可能です！",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   },
+   {
+    "quote": "■規格品からオーダーメイド品まで様々なご要望にお応えします！",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   },
+   {
+    "quote": "■小ロットから大ロットまで様々なロット数の案件はお任せください！",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   },
+   {
+    "quote": "短納期にて、試作品、機能部品、精度品等を加工いたします",
+    "url": "https://mono.ipros.com/company/detail/4272/",
+    "pass": 3
+   },
+   {
+    "quote": "超多品種、極少量生産の試作部品、工作機械部品、航空・宇宙部品など、高精度、高難度部品加工のことなら、ぜひ、鬼頭精器製作所にご相談下さい",
+    "url": "https://mono.ipros.com/company/detail/4272/",
+    "pass": 3
+   },
+   {
+    "quote": "・顧客担当を数社持ち、試作加工品の営業活動を実施",
+    "url": "https://www.uij-aichi.jp/introduction/kitouseiki/entry-3666.html",
+    "pass": 3
+   },
+   {
+    "quote": "・高難度な試作案件の工程設計から見積もり、進捗管理まで従事",
+    "url": "https://www.uij-aichi.jp/introduction/kitouseiki/entry-3666.html",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "「ものづくり中小企業製品開発等支援補助金」採択",
+    "url": "https://www.kitouseiki.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車、工作機械、産業機械など様々な分野の製品における主要部品である「スピンドル」や「シャフト」を数多く製造し、納入してきました",
+    "url": "https://www.kitouseiki.co.jp/advantage/milling/",
+    "pass": 1
+   },
+   {
+    "quote": "クランクシャフトなどの偏芯軸の製品や穴位置などに位相関係が必要な加工も対応します",
+    "url": "https://www.kitouseiki.co.jp/advantage/milling/",
+    "pass": 1
+   },
+   {
+    "quote": "丸物製品の溝形状に対する研磨仕上げで対称度0.005や、ステンレスSUS304のt=0.8㎜極薄板の研削加工で、平面度、平行度0.01mm精度対応実績あり",
+    "url": "https://www.kitouseiki.co.jp/advantage/grinding/",
+    "pass": 1
+   },
+   {
+    "quote": "ミクロン精度、仕上げを要する製品は研磨・研削加工で1μ単位で仕上げます",
+    "url": "https://www.kitouseiki.co.jp/advantage/production/",
+    "pass": 1
+   },
+   {
+    "quote": "治具、ユニット製品などの組立品もお任せください",
+    "url": "https://www.kitouseiki.co.jp/advantage/production/",
+    "pass": 1
+   },
+   {
+    "quote": "まとめてお任せいただくことで、お客様の管理コストを削減し、最短の納期、確かな品質で製品をお届けします",
+    "url": "https://www.kitouseiki.co.jp/advantage/production/",
+    "pass": 1
+   },
+   {
+    "quote": "工具(複合旋盤) - メーカー・企業と業務用製品 | イプロスものづくり",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   },
+   {
+    "quote": "同心度0.02 特殊治工具【幾何公差のある製品もご相談ください】",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   },
+   {
+    "quote": "本製品は鉄(S30CN)製治具です",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   },
+   {
+    "quote": "お客様の求めるスペックに応じて、5軸マシニングセンタや5軸複合旋盤など最新工作機械を用いて高品質な製品をご提供いたします",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   },
+   {
+    "quote": "製品の疲労強度と表面硬度を向上！ R形状にも対応OK ディープローリング 表面処理工具 工程集約 ECOROLL（エコロール）",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   },
+   {
+    "quote": "製品に求められる様々な材質で、超精密加工を実現します！",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   },
+   {
+    "quote": "精密加工まで、お客様に提案し共に考え、ご満足いただける製品づくりを",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   },
+   {
+    "quote": "主な加工製品として成型品測定用ゲージや切削加工品、旋盤とワイヤー",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   },
+   {
+    "quote": "■汎用加工用・ブローチングユニット用の刃先形状を標準ラインナップ",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   },
+   {
+    "quote": "特に、歯車加工においては、高精度な仕上がりと効率的なバリ取り作業が、製品の品質と生産ライン全体のスピードに大きく影響します",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   },
+   {
+    "quote": "不十分な加工やバリ残りは、後工程でのトラブルや製品寿命の低下につながる可能性があります",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   },
+   {
+    "quote": "MSギヤの開発は「良い製品を低コスト」で製作出来ることを実現させました",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   },
+   {
+    "quote": "・高精度なキー幅の実現による製品品質の向上",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   },
+   {
+    "quote": "製品の疲労強度と表面硬度を向上！長寿命化に貢献",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   },
+   {
+    "quote": "製品の疲労強度と表面硬度を向上！軽量化に貢献",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   },
+   {
+    "quote": "金型業界では、製品の品質と生産性を両立するために、金型の耐久性向上が求められます",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   },
+   {
+    "quote": "ロボット業界では、製品の小型化と高性能化が求められています",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車業界において、高精度な歯車加工は製品の性能と信頼性を左右する重要な要素です",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(10)",
+    "url": "https://mono.ipros.com/company/detail/4272/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (10)",
+    "url": "https://mono.ipros.com/company/detail/4272/",
+    "pass": 3
+   },
+   {
+    "quote": "それらのお客様に対して、製品を売るにとどまらず、当社の技術を活用していただく営業活動をしてもらいます",
+    "url": "https://www.uij-aichi.jp/introduction/kitouseiki/entry-3666.html",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "多品種、少量生産の自動車部品試作、工作機械部品、航空宇宙部品、防衛省向け部品等を当社の熟練した技能士が高精度の部品加工技術を提供し、業界を問わず、お客様から高く評価いただいております",
+    "url": "https://www.kitouseiki.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品試作／工作機械部品／航空宇宙部品／建築機械部品金型部品／防衛省関連車／自動巻線機",
+    "url": "https://www.kitouseiki.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "治工具測定用ゲージ検査具、自動車部品試作品、専用工作機械設備製作、金属部品、旋盤用回転工具、航空機部品、その他(ねじ研磨、歯研、スプライン研磨)",
+    "url": "https://www.kitouseiki.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "加賀産業(株)／三菱航空機(株)／三菱重工業(株)",
+    "url": "https://www.kitouseiki.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "VRテクノセンターと「見守りロボット」共同開発開始",
+    "url": "https://www.kitouseiki.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "国立長寿医療研究センター・健康長寿支援ロボットセンターと連携",
+    "url": "https://www.kitouseiki.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "あいち次世代ロボットフェスタ2011",
+    "url": "https://www.kitouseiki.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットシンポジウム2013名古屋",
+    "url": "https://www.kitouseiki.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "TECH Biz EXPO2014（ロボットシンポジウム2014名古屋）",
+    "url": "https://www.kitouseiki.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "2015福祉用具･介護ロボットフェア",
+    "url": "https://www.kitouseiki.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車、工作機械、産業機械など様々な分野の製品における主要部品である「スピンドル」や「シャフト」を数多く製造し、納入してきました",
+    "url": "https://www.kitouseiki.co.jp/advantage/milling/",
+    "pass": 1
+   },
+   {
+    "quote": "治具、ユニット製品などの組立品もお任せください",
+    "url": "https://www.kitouseiki.co.jp/advantage/production/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、航空産業及び機械産業の基礎を支える治工具、取付具、研究試作部品、航空機器・部品などの製作を主として発展してきました",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   },
+   {
+    "quote": "航空機を始めとする分野で培ったテクノロジーで、宇宙産業に挑みます",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   },
+   {
+    "quote": "本製品は鉄(S30CN)製治具です",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   },
+   {
+    "quote": "■精密部品加工、治工具、加工用治具",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   },
+   {
+    "quote": "機械要素部品【スプロケット】＊国内工場で製販一体！短納期に対応！",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   },
+   {
+    "quote": "多様化する業界と多様化するニーズの中でMSスプロケットホイール、",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   },
+   {
+    "quote": "【自動車部品向け】HORN NC旋盤用キー溝加工ブローチング工具",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車業界の駆動部品製造においては、部品の精度と耐久性が求められます",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   },
+   {
+    "quote": "【自動車業界向け】ECOROLL ディープローリング",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車業界では、車両の軽量化が燃費向上やCO2排出量削減のために求められています",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   },
+   {
+    "quote": "【金型向け】ECOROLL ローラーバニシング加工",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   },
+   {
+    "quote": "金型の長寿命化に貢献！研削工程を置き換える表面処理工具",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   },
+   {
+    "quote": "金型業界では、製品の品質と生産性を両立するために、金型の耐久性向上が求められます",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   },
+   {
+    "quote": "金型の表面処理は、摩耗や腐食を防ぎ、長寿命化に貢献します",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   },
+   {
+    "quote": "従来の研削工程は時間とコストがかかる場合がありますが、ECOROLL ローラーバニシング加工は、切削加工後の表面を均一に整え、面粗度を改善することで、金型の寿命を延ばすことができます",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   },
+   {
+    "quote": "【ロボット向け】超硬ギヤスカイビングカッター・ギヤバリ取り工具",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   },
+   {
+    "quote": "ロボット業界では、製品の小型化と高性能化が求められています",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   },
+   {
+    "quote": "特に、可動部となるギヤの精密な加工とバリ取りは、ロボットの小型化と信頼性向上に不可欠です",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   },
+   {
+    "quote": "HORN（ホーン）超硬ギヤスカイビングカッター・ギヤバリ取り工具は、最小モジュールm 0.2からの小径加工に対応し、ロボットの小型化ニーズに応える高精度な歯車加工を実現します",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   },
+   {
+    "quote": "・ロボットアームの小型化に伴う精密ギヤの加工",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   },
+   {
+    "quote": "・ギヤの精度向上によるロボットの動作性能向上",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   },
+   {
+    "quote": "【自動車業界向け】超硬ギヤスカイビングカッター・ギヤバリ取り工具",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車業界において、高精度な歯車加工は製品の性能と信頼性を左右する重要な要素です",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   },
+   {
+    "quote": "超多品種、極少量生産の試作部品、工作機械部品、航空・宇宙部品など、高精度、高難度部品加工のことなら、ぜひ、鬼頭精器製作所にご相談下さい",
+    "url": "https://mono.ipros.com/company/detail/4272/",
+    "pass": 3
+   },
+   {
+    "quote": "1ミクロン単位のオーダーを実現する加工技術があるため、自動車・航空宇宙・工作機械・自衛隊車輌・建設機械・検査機器等の多くの産業企業様から精密部品加工を受注しています",
+    "url": "https://www.uij-aichi.jp/introduction/kitouseiki/entry-3666.html",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "当社にお問い合わせ頂いているキーワード例）",
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "企業 情報 | 株式 会社鬼頭精器製作所 — 企業 情報 | 株式 会社鬼頭精器製作所 株式会社鬼頭精器製作所 https://www.kitouseiki.co.jp > company",
+    "url": "https://www.kitouseiki.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "鬼頭精器製作所 | 企業 情報 | イプロスものづくり — 鬼頭精器製作所 | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/4272/",
+    "pass": 3
+   },
+   {
+    "quote": "営業 | 株式 会社鬼頭精器製作所 - あいちUIJターン支援センター — 営業 | 株式 会社鬼頭精器製作所 - あいちUIJターン支援センター あいちUIJターン支援センター https://www.uij-aichi.jp > kitouseiki > entry-3666",
+    "url": "https://www.uij-aichi.jp/introduction/kitouseiki/entry-3666.html",
+    "pass": 3
+   },
+   {
+    "quote": "働く環境 | 採用 情報 - 株式会社鬼頭精器製作所 — 働く環境 | 採用 情報 - 株式会社鬼頭精器製作所 株式会社鬼頭精器製作所 https://www.kitouseiki.co.jp > 採用情報",
+    "url": "https://www.kitouseiki.co.jp/recruit/working/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社鬼頭精器製作所 の求人・中途採用 情報 - doda — 株式 会社鬼頭精器製作所 の求人・中途採用 情報 - doda doda https://doda.jp > CompanyJobs > j_id__10012451547",
+    "url": "https://doda.jp/DodaFront/View/CompanyJobs/j_id__10012451547/",
+    "pass": 3
+   },
+   {
+    "quote": "お問合せ - 株式会社鬼頭精器製作所 — お問合せ - 株式会社鬼頭精器製作所 株式会社鬼頭精器製作所 https://www.kitouseiki.co.jp > contact",
+    "url": "https://www.kitouseiki.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "企業情報 | 株式会社 鬼頭精器製作所 — 企業情報 | 株式会社 鬼頭精器製作所 株式会社鬼頭精器製作所 https://www.kitouseiki.co.jp > company",
+    "url": "https://www.kitouseiki.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "プライバシーポリシー - 株式会社鬼頭精器製作所 — プライバシーポリシー - 株式会社鬼頭精器製作所 株式会社鬼頭精器製作所 https://www.kitouseiki.co.jp > privacy",
+    "url": "https://www.kitouseiki.co.jp/privacy/",
+    "pass": 3
+   },
+   {
+    "quote": "EMIDASBLOG - 株式会社 鬼頭精器製作所 愛知県 豊田市 — EMIDASBLOG - 株式会社 鬼頭精器製作所 愛知県 豊田市 エミダス https://ja.nc-net.or.jp > company",
+    "url": "https://ja.nc-net.or.jp/company/83448/pr/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 鬼頭精器製作所 - Facebook 株式会社 鬼頭精器製作所 - Facebook Facebook https://www.facebook.com > ... > Industrial Company",
+    "url": "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E9%AC%BC%E9%A0%AD%E7%B2%BE%E5%99%A8%E8%A3%BD%E4%BD%9C%E6%89%80-100076651359449/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.kitouseiki.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kitouseiki.co.jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kitouseiki.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kitouseiki.co.jp/advantage/milling/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kitouseiki.co.jp/advantage/grinding/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kitouseiki.co.jp/advantage/production/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kitouseiki.co.jp/facility/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kitouseiki.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.kitouseiki.co.jp/wp/wp-content/uploads/2026/09/15c80dd00b0c8a8c32e6402e5ba54d44.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.kitouseiki.co.jp/wp/wp-content/themes/kitouseiki_2024/assets/pdf/facility_list.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.kitouseiki.co.jp/wp/wp-content/themes/kitouseiki_2024/assets/images/title/title_products.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kitouseiki.co.jp/wp/wp-content/themes/kitouseiki_2024/assets/images/page/cut_p01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kitouseiki.co.jp/wp/wp-content/themes/kitouseiki_2024/assets/images/page/cut_p02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kitouseiki.co.jp/wp/wp-content/themes/kitouseiki_2024/assets/images/page/cut_p03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kitouseiki.co.jp/wp/wp-content/themes/kitouseiki_2024/assets/images/page/cut_p04.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kitouseiki.co.jp/wp/wp-content/themes/kitouseiki_2024/assets/images/page/grind_p01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kitouseiki.co.jp/wp/wp-content/themes/kitouseiki_2024/assets/images/page/grind_p02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kitouseiki.co.jp/wp/wp-content/themes/kitouseiki_2024/assets/images/page/grind_p03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kitouseiki.co.jp/wp/wp-content/themes/kitouseiki_2024/assets/images/page/grind_p04.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kitouseiki.co.jp/wp/wp-content/uploads/2024/06/title_production.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kitouseiki.co.jp/wp/wp-content/themes/kitouseiki_2024/assets/images/page/production_flow01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kitouseiki.co.jp/wp/wp-content/themes/kitouseiki_2024/assets/images/page/production_flow02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aichi-nagoya-aerospace.jp/jp/companies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/categories/9026/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/4272/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.uij-aichi.jp/introduction/kitouseiki/entry-3666.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aichi-nagoya-aerospace.jp/companies/files/pdf/1c38d17a53b83b66b9d54b3cb2c32501e111f209.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E9%AC%BC%E9%A0%AD%E7%B2%BE%E5%99%A8%E8%A3%BD%E4%BD%9C%E6%89%80-100076651359449/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E9%AC%BC%E9%A0%AD%E7%B2%BE%E5%99%A8%E8%A3%BD%E4%BD%9C%E6%89%80-100076651359449/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "鬼頭精器製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/cg1/%E5%B7%A5%E5%85%B7/%E8%A4%87%E5%90%88%E6%97%8B%E7%9B%A4/",
+    "https://aichi-nagoya-aerospace.jp/jp/companies/",
+    "https://metoree.com/categories/9026/",
+    "https://mono.ipros.com/cg1/%E5%8A%A0%E5%B7%A5%E5%93%81/",
+    "https://yoishigotookoshifair.jp/storage/jsbank/files/event_content/PWD1OG2IQjBK3Isn6NMSwhm1gEZr6DTkVKcs3D7c.pdf",
+    "https://www.town.minowa.lg.jp/material/files/group/14/05guide_denki_7.pdf",
+    "https://hocci.or.jp/wp/wp-content/uploads/2026/10/tech26_guidebook.pdf",
+    "https://www.kcci.or.jp/wp/wp-content/uploads/2019/01/2306owarihattyuuitiran.pdf",
+    "https://kangyo.osaka.cci.or.jp/exhibitor/list",
+    "https://www.kitouseiki.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "鬼頭精器製作所 会社概要 事業内容",
+   "results": [
+    "https://www.kitouseiki.co.jp/company/",
+    "https://mono.ipros.com/company/detail/4272/",
+    "https://www.uij-aichi.jp/introduction/kitouseiki/entry-3666.html",
+    "https://www.kitouseiki.co.jp/recruit/working/",
+    "https://doda.jp/DodaFront/View/CompanyJobs/j_id__10012451547/",
+    "https://companydata.tsujigawa.com/company2/6180301018123/",
+    "https://eigyo-mfg.com/service/navi/company/5aGH6lcjN73Y",
+    "https://syukatsu-kaigi.jp/companies/25920",
+    "https://suwa.monozukuri.or.jp/detail/02389/",
+    "https://www.kitouseiki.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "鬼頭精器製作所 お問い合わせ メール",
+   "results": [
+    "https://www.kitouseiki.co.jp/contact/",
+    "https://www.kitouseiki.co.jp/company/",
+    "https://aichi-nagoya-aerospace.jp/companies/files/pdf/1c38d17a53b83b66b9d54b3cb2c32501e111f209.pdf",
+    "https://www.kitouseiki.co.jp/privacy/",
+    "https://ja.nc-net.or.jp/company/83448/pr/",
+    "https://platform-clover.net/user-page/post?type=organization&id=7bb43678-5ea5-46d2-bdee-7eb54a770ab9",
+    "https://www.nagoya-cci.or.jp/mono-matching/20230427.html",
+    "https://www.kitouseiki.co.jp/advantage/production/",
+    "https://www.instagram.com/p/DO-JI4Pj-zG/",
+    "https://www.kitouseiki.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com 鬼頭精器製作所",
+   "results": [
+    "https://note.com/aratamakimihide/n/n360134c54cbf",
+    "https://note.com/sms_gi/n/n910906ed6950",
+    "https://note.com/green_komatsu/n/n7be78565541d",
+    "https://note.com/michibata/n/naccef2310589",
+    "https://note.com/fumon_ryuko/n/nbb5255b1d2ac",
+    "https://note.com/clipcorporation/n/n265f7fe4f42f",
+    "https://note.com/clipcorporation/n/n1c9bfdb464b5",
+    "https://note.com/clipcorporation/n/n6aaf2c10e8e3",
+    "https://note.com/kogei_co/n/n2ce55100bf82",
+    "https://note.com/kogei_co"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:x.com 鬼頭精器製作所",
+   "results": [
+    "https://x.com/ohmura_hideaki/status/1644265330121007106",
+    "https://x.com/NIT_Toyota_MVC",
+    "https://x.com/crz_official/status/1963874748519325747",
+    "https://x.com/Green_Komatsu/status/1014088627817549824",
+    "https://x.com/ChillReactor/status/1418524584442089473",
+    "https://x.com/aiport7830",
+    "https://x.com/Green_Komatsu/status/997404926975164416",
+    "https://x.com/r_a_f_g_j",
+    "https://x.com/Ge_HIRANOBs6211/status/1972170832052211739",
+    "https://x.com/monniez/status/1799092886665097491"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com 鬼頭精器製作所",
+   "results": [
+    "https://jp.linkedin.com/pub/dir/Trung/Vu/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://jp.linkedin.com/in/thien-mechanical-engineer",
+    "https://uk.linkedin.com/company/precisiontoolingservicesltd",
+    "https://jp.linkedin.com/pub/dir/%E9%9A%86%E5%A4%AA/%E4%BC%8A%E8%97%A4/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://jp.linkedin.com/pub/dir/%E6%B5%A9%E4%BA%8C/%E4%BD%90%E8%97%A4/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://jp.linkedin.com/in/kazuhiro-kohno-4484463bb",
+    "https://jp.linkedin.com/company/sami-noiri-photography",
+    "https://jp.linkedin.com/in/%E9%9A%86%E5%A4%AA-%E4%BC%8A%E8%97%A4-5250a72b7",
+    "https://it.linkedin.com/in/lucio-manno-76a9021b8",
+    "https://jp.linkedin.com/in/広之-渡辺-75a069313"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com 鬼頭精器製作所",
+   "results": [
+    "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E9%AC%BC%E9%A0%AD%E7%B2%BE%E5%99%A8%E8%A3%BD%E4%BD%9C%E6%89%80-100076651359449/",
+    "https://www.facebook.com/100076651359449/posts/%E8%B1%8A%E7%94%B0%E9%AB%98%E7%AD%89%E7%89%B9%E5%88%A5%E6%94%AF%E6%8F%B4%E5%AD%A6%E6%A0%A1%E3%81%AE%E5%AD%A6%E7%94%9F%E3%81%95%E3%82%93%E3%81%8C%E5%AE%9F%E7%BF%92%E3%81%AB%E6%9D%A5%E3%81%A6%E3%81%8F%E3%82%8C%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99-10%E6%9C%8819%E6%97%A5%E6%9C%8830%E6%97%A5%E9%87%91%E3%81%AE10%E6%97%A5%E9%96%93%E8%B1%8A%E7%94%B0%E9%AB%98%E7%AD%89%E7%89%B9%E5%88%A5%E6%94%AF%E6%8F%B4%E5%AD%A6%E6%A0%A1%E3%81%8B%E3%82%892%E5%90%8D%E3%81%AE%E5%AD%A6%E7%94%9F%E3%81%95%E3%82%93%E3%82%92%E3%81%8A%E8%BF%8E%E3%81%88%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99-%E4%BB%8A%E5%9B%9E%E3%81%AE%E5%AE%9F%E7%BF%92%E3%81%A7%E3%81%AF/1137062438858791/",
+    "https://www.facebook.com/61557296175469/posts/%E7%99%BB%E5%A3%87%E5%A0%B1%E5%91%8Apost-sdgs%E3%82%BB%E3%83%9F%E3%83%8A%E3%83%BC%E3%81%AB%E4%BC%8A%E8%97%A4%E5%A4%A7%E6%82%9F%E3%81%8C%E7%99%BB%E5%A3%87%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E5%B0%8F%E5%8E%9F%E8%A6%B3%E5%85%89%E6%99%AF%E8%A6%B3%E7%99%BA%E5%B1%95%E4%BC%9A%E3%81%AE%E5%B9%B9%E4%BA%8B%E3%81%A7%E3%81%82%E3%82%8B%E4%BC%8A%E8%97%A4%E5%A4%A7%E6%82%9F%E3%81%8Cmsad%E6%A7%98%E4%B8%BB%E5%82%AC%E3%81%AEweb%E3%83%A9%E3%82%A4%E3%83%96%E9%85%8D%E4%BF%A1%E3%82%BB%E3%83%9F%E3%83%8A%E3%83%BCpost-sdgs%E6%99%82%E4%BB%A3/122335206704243205/",
+    "https://www.facebook.com/photo.php?fbid=3814106648696330&set=a.604921191337253&type=3",
+    "https://www.facebook.com/monozukurisozo/photos/1655608306355158/",
+    "https://www.facebook.com/mayor.toyota.city/videos/%E4%BB%A4%E5%92%8C6%E5%B9%B4%E5%BA%A6-%E8%B1%8A%E7%94%B0%E5%B8%82%E3%81%AF%E3%81%9F%E3%82%89%E3%81%8F%E4%BA%BA%E3%81%8C%E3%82%A4%E3%82%AD%E3%82%A4%E3%82%AD%E8%BC%9D%E3%81%8F%E4%BA%8B%E6%A5%AD%E6%89%80%E8%A1%A8%E5%BD%B0%E3%81%AE%E8%A1%A8%E5%BD%B0%E5%BC%8F%E5%8F%8A%E3%81%B3%E4%BA%A4%E6%B5%81%E4%BC%9A%E3%82%92%E9%96%8B%E5%82%AC%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E8%B1%8A%E7%94%B0%E5%B8%82%E3%81%AF%E8%AA%B0%E3%82%82%E3%81%8C%E5%83%8D%E3%81%8D%E3%82%84%E3%81%99%E3%81%8F%E5%83%8D%E3%81%8D%E3%81%8C%E3%81%84%E3%81%AE%E3%81%82%E3%82%8B%E8%81%B7%E5%A0%B4%E3%81%A5%E3%81%8F%E3%82%8A%E3%81%AB%E5%90%91%E3%81%91%E3%81%9F%E5%83%8D%E3%81%8D%E6%96%B9%E6%94%B9%E9%9D%A9%E3%81%AB%E7%A9%8D%E6%A5%B5%E7%9A%84%E3%81%AB/782829830687353/",
+    "https://www.facebook.com/trabody/videos/%E7%9C%9F%E7%A9%BA-%E7%A0%B4%E5%A3%8A%E9%87%91%E5%89%9B%E6%A9%9F%E6%A2%B0%E8%A3%BD%E4%BD%9C%E6%89%80%E3%81%95%E3%82%93%E3%81%AE%E3%83%9E%E3%82%B0%E3%83%8A%E3%82%B9%E3%83%80%E3%83%B3%E3%83%91%E3%83%BC%E3%82%92%E7%9C%9F%E7%A9%BA%E3%81%AB%E3%81%97%E3%81%A6%E7%A0%B4%E5%A3%8A%E3%81%AB%E3%83%81%E3%83%A3%E3%83%AC%E3%83%B3%E3%82%B8pto%E4%BD%9C%E5%8B%95ok%E3%82%B9%E3%82%A4%E3%83%83%E3%83%81%E3%82%AA%E3%83%B3%E3%83%99%E3%83%AB%E3%83%88%E3%81%8B%E3%82%89%E7%95%B0%E9%9F%B3%E3%81%8C%E3%81%97%E3%81%A6%E7%85%99%E3%82%92%E3%81%82%E3%81%92%E3%81%A6%E3%81%97%E3%81%BE%E3%81%86%E3%81%A9%E3%81%86%E3%82%84%E3%82%89%E3%83%9D%E3%83%B3%E3%83%97%E6%A9%9F%E8%83%BD%E3%81%8C%E3%83%80%E3%83%A1/1090400988965814/",
+    "https://www.facebook.com/aichi.chushokigyokinyu/",
+    "https://www.facebook.com/monozukurisozo/posts/%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8Asentan%E3%82%82%E3%81%AE%E3%81%A5%E3%81%8F%E3%82%8A%E3%83%A9%E3%83%9C-%E7%AC%AC1%E5%9B%9E%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%E3%82%92%E9%96%8B%E5%82%AC%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-11%E6%9C%887%E6%97%A5%E5%9C%9F%E3%82%82%E3%81%AE%E3%81%A5%E3%81%8F%E3%82%8A%E5%89%B5%E9%80%A0%E6%8B%A0%E7%82%B9sentan%E3%81%A7sentan%E3%82%82%E3%81%AE%E3%81%A5%E3%81%8F%E3%82%8A%E3%83%A9%E3%83%9C%E3%81%AE%E7%AC%AC1%E5%9B%9E%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%B7%E3%83%A7/1656635939585728/",
+    "https://www.facebook.com/p/株式会社鬼頭精器製作所-100076651359449/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "鬼頭精器製作所 note 社長",
+   "results": [
+    "https://note.com/aratamakimihide/n/n360134c54cbf",
+    "https://www.instagram.com/p/Cx2UpUvu3U5/",
+    "https://newswitch.jp/p/40091",
+    "https://www.chubu.meti.go.jp/merumaga/2024/1053chubu_merumaga.html",
+    "https://syukatsu-kaigi.jp/companies/25920/word_mouths/employee/ages/30",
+    "https://www.instagram.com/p/DZBjE7tgds_/",
+    "https://www.nikkan.co.jp/articles/view/00678075",
+    "https://www.pref.fukuoka.lg.jp/uploaded/life/849704_63125016_misc.pdf",
+    "https://www.kitouseiki.co.jp/",
+    "https://compalyze.co.jp/company/6180301018123"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "鬼頭精器製作所 X 投稿",
+   "results": [
+    "https://www.kitouseiki.co.jp/",
+    "https://www.instagram.com/kitouseiki/",
+    "https://sangyounavi.toyota.aichi.jp/kokosugo/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E9%AC%BC%E9%A0%AD%E7%B2%BE%E5%99%A8%E8%A3%BD%E4%BD%9C%E6%89%80/",
+    "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E9%AC%BC%E9%A0%AD%E7%B2%BE%E5%99%A8%E8%A3%BD%E4%BD%9C%E6%89%80-100076651359449/",
+    "https://syukatsu-kaigi.jp/companies/25920/word_mouths/employee/ages/30",
+    "https://platform-clover.net/user-page/post?type=organization&id=7bb43678-5ea5-46d2-bdee-7eb54a770ab9",
+    "https://mono.ipros.com/company/detail/4272/",
+    "https://www.youtube.com/channel/UCdD6T6Spfj84HyxPk7w_7qg",
+    "https://lit.link/kitouseiki",
+    "https://suwamesse.jp/hitowaza2026/shutten/?c=2389"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "拠点": "記載なし（3回確認済み：公式8頁／PDF・画像14件／外部8頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式8頁／PDF・画像14件／外部8頁・検索9回）"
+ }
+}

@@ -1,0 +1,1191 @@
+{
+ "name": "株式会社型システム",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T14:41:47.021176+00:00",
+ "official_url": "https://www.katasystems.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "〒501-0313 岐阜県瑞穂市十七条793番地",
+    "url": "https://www.katasystems.co.jp/about/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表",
+    "value": "代表取締役社長　堀之内 浩久",
+    "url": "https://www.katasystems.co.jp/about/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "75名",
+    "url": "https://www.katasystems.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "75名",
+    "url": "https://mono.ipros.com/company/detail/2110849/",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "射出成形用金型の製造販売、および射出成形機の保守、ならびにプラスチック製品の製造販売",
+    "url": "https://www.katasystems.co.jp/about/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "食品容器メーカー\n飲料水メーカー\n自動車部品メーカー\n医療機器メーカー　\n光学機器メーカー　他 (順不同・敬称略)",
+    "url": "https://mono.ipros.com/company/detail/2110849/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "お客様立ち会いでの即時修正が可能な体制で、迅速で確実な製品開発をお約束します",
+    "url": "https://www.katasystems.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "50年以上の技術蓄積で、製品開発から量産開始まで、ワンストップで対応いたします",
+    "url": "https://www.katasystems.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社メガハウス様のブースにて、当社製作金型による製品が出展されました",
+    "url": "https://www.katasystems.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "事業・製品案内 | 最大192個取り・1/1000mm精度の金型なら㈱型システム",
+    "url": "https://www.katasystems.co.jp/services/",
+    "pass": 1
+   },
+   {
+    "quote": "ペットボトルの中間製品であるプリフォームを製造・販売し、永年にわたり培ってきた金型製造のノウハウと成形技術を活かした事業を展開しています",
+    "url": "https://www.katasystems.co.jp/services/",
+    "pass": 1
+   },
+   {
+    "quote": "グループ会社からの委託生産を中心に、小型から大型容器まで幅広いプリフォームを手がけ、安定した品質と供給体制により信頼性の高い製品をお客様へお届けしています",
+    "url": "https://www.katasystems.co.jp/services/",
+    "pass": 1
+   },
+   {
+    "quote": "リサイクル材など環境に配慮した製品開発にも積極的",
+    "url": "https://www.katasystems.co.jp/services/",
+    "pass": 1
+   },
+   {
+    "quote": "4つの製品ラインナップ",
+    "url": "https://www.katasystems.co.jp/services/",
+    "pass": 1
+   },
+   {
+    "quote": "医療関連部品（高精度・高信頼性要求製品）、自動車関連部品（耐久性・安全性重視製品）、光学レンズ（超精密加工技術必須製品）に対応し、高品質かつ長寿命の金型を実現しています",
+    "url": "https://www.katasystems.co.jp/services/",
+    "pass": 1
+   },
+   {
+    "quote": "デザート容器、飲料カップ、各種食品容器、透明度·外観品質重視製品",
+    "url": "https://www.katasystems.co.jp/services/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様と共に課題を解決し、高品質な製品・サービスによってお客様の事業発展に貢献することを使命としています",
+    "url": "https://www.katasystems.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形用金型の製造販売、および射出成形機の保守、ならびにプラスチック製品の製造販売",
+    "url": "https://www.katasystems.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "製品開発から設計・金型製作·成形テストを行い",
+    "url": "https://www.katasystems.co.jp/catalog/",
+    "pass": 1
+   },
+   {
+    "quote": "し、多数個取り金型においても、すべての製品で",
+    "url": "https://www.katasystems.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "製品形状の開発から量産、メンテナンスまで一貫してサポートします",
+    "url": "https://www.katasystems.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "しかも重要なのは、ただ多数を作れるだけではなく、すべての製品で",
+    "url": "https://www.katasystems.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "設計から成形テストまで一貫した技術力で、お客様の製品成功を支える仲間になりませんか？",
+    "url": "https://www.katasystems.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "最高の技術を結集して一つの製品を生み出しています",
+    "url": "https://www.katasystems.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "TOKYOおもちゃショー2026株式会社メガハウス様のブースにて、当社製作金型による製品が出展されました ｜新着情報｜株式会社型システム",
+    "url": "https://www.katasystems.co.jp/news/%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/p6368/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社メガハウス様のブースにて、当社製作金型による製品が出展されました",
+    "url": "https://www.katasystems.co.jp/news/%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/p6368/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は本プロジェクトにおいて金型製作を担当し、製品開発の段階からサポートいたしました",
+    "url": "https://www.katasystems.co.jp/news/%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/p6368/",
+    "pass": 1
+   },
+   {
+    "quote": "今後も高品質な 金型づくりを通じて、お客様の製品開発とものづくりに貢献してまいります",
+    "url": "https://www.katasystems.co.jp/news/%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/p6368/",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形機でプリフォーム製造を行いながら、機械の異常確認、製品の目検、問題時の金型手入れや条件変更を担当しています",
+    "url": "https://www.katasystems.co.jp/interview/p5425/",
+    "pass": 1
+   },
+   {
+    "quote": "ペットボトル製造は人々の日常に欠かせない製品をつくる大きなやりがいがあります",
+    "url": "https://www.katasystems.co.jp/interview/p5425/",
+    "pass": 1
+   },
+   {
+    "quote": "夜勤では、静かな工場内で成形機の巡回や製品の片付け、樹脂補充を担当",
+    "url": "https://www.katasystems.co.jp/interview/p5425/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(54)",
+    "url": "https://mono.ipros.com/company/detail/2110849/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (54)",
+    "url": "https://mono.ipros.com/company/detail/2110849/",
+    "pass": 3
+   },
+   {
+    "quote": "当社金型の製品が「TOKYOおもちゃショー」に出展されました",
+    "url": "https://mono.ipros.com/company/detail/2110849/",
+    "pass": 3
+   },
+   {
+    "quote": "今回当社は、ユニークな技術を持つ中小製造業が集結する主催者企画「きらりと光る町工場コーナー」にブースを構え、多くのお客様に当社の技術・製品をご覧いただきました",
+    "url": "https://mono.ipros.com/company/detail/2110849/",
+    "pass": 3
+   },
+   {
+    "quote": "当社製作の金型を採用した製品が「TOKYOおもちゃショー2026」に出展されました",
+    "url": "https://mono.ipros.com/company/detail/2110849/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は本プロジェクトにおいて金型製作を担当し、製品開発の段階からサポートさせていただきました",
+    "url": "https://mono.ipros.com/company/detail/2110849/",
+    "pass": 3
+   },
+   {
+    "quote": "本製品の特長は、飲み終わったペットボトルのキャップがブロック形状になっており、集めることで多くの人が子どもの頃に親しんだブロック遊びを楽しめる点です",
+    "url": "https://mono.ipros.com/company/detail/2110849/",
+    "pass": 3
+   },
+   {
+    "quote": "本来であれば捨てられてしまうペットボトルキャップに新たな価値を持たせ、遊びへとつなげる発想は非常に魅力的であり、環境への配慮と楽しさを両立した製品だと感じました",
+    "url": "https://mono.ipros.com/company/detail/2110849/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は今後も高品質な金型づくりを通じて、お客様の製品開発とものづくりに貢献してまいります",
+    "url": "https://mono.ipros.com/company/detail/2110849/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "射出成形用金型の設計・製作からテストまで一貫対応｜株式会社型システム",
+    "url": "https://www.katasystems.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "型システムは、射出成形用金型の設計から製作、成形テストまでを一貫管理し、お客様のものづくりを強力にサポート",
+    "url": "https://www.katasystems.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "1/1000mmの精密加工技術・最大192個取りの多数個取り金型まで対応可能",
+    "url": "https://www.katasystems.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "創業53年の実績、全国で知られるような有名商品の金型を、数多く手がけてきた信頼と技術力が強みです",
+    "url": "https://www.katasystems.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ハイサイクル成形と高品質を両立する長寿命金型",
+    "url": "https://www.katasystems.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "食品容器から医療·光学部品まで、あらゆる分野でお客様の競争力強化と事業成長を力強くサポートします",
+    "url": "https://www.katasystems.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社メガハウス様のブースにて、当社製作金型による製品が出展されました",
+    "url": "https://www.katasystems.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "事業・製品案内 | 最大192個取り・1/1000mm精度の金型なら㈱型システム",
+    "url": "https://www.katasystems.co.jp/services/",
+    "pass": 1
+   },
+   {
+    "quote": "53年の豊富な歴史と実績を誇る金型製造販売事業は、当社の根幹をなしています",
+    "url": "https://www.katasystems.co.jp/services/",
+    "pass": 1
+   },
+   {
+    "quote": "など多様な分野で高品質な金型を提供しております",
+    "url": "https://www.katasystems.co.jp/services/",
+    "pass": 1
+   },
+   {
+    "quote": "により高品質·高信頼の金型を実現しています",
+    "url": "https://www.katasystems.co.jp/services/",
+    "pass": 1
+   },
+   {
+    "quote": "を活かした革新的な冷却性能を持つ高付加価値金型の開発に強みを持ち、金型の製造技術で業界をリードしています",
+    "url": "https://www.katasystems.co.jp/services/",
+    "pass": 1
+   },
+   {
+    "quote": "成形機だけでなく乾燥機や取出装置など周辺設備に関する豊富な知見を活かし、金型と成形機両面からトラブルの原因分析を行うことができます",
+    "url": "https://www.katasystems.co.jp/services/",
+    "pass": 1
+   },
+   {
+    "quote": "ペットボトルの中間製品であるプリフォームを製造・販売し、永年にわたり培ってきた金型製造のノウハウと成形技術を活かした事業を展開しています",
+    "url": "https://www.katasystems.co.jp/services/",
+    "pass": 1
+   },
+   {
+    "quote": "最小16個取りから最大96個取りまでの自社製プリフォーム金型を活用し、月産50万本から1,000万本規模まで柔軟に対応",
+    "url": "https://www.katasystems.co.jp/services/",
+    "pass": 1
+   },
+   {
+    "quote": "を構築し、射出成形機と自社製金型を活用した継続的な生産技術の開発を推進しています",
+    "url": "https://www.katasystems.co.jp/services/",
+    "pass": 1
+   },
+   {
+    "quote": "1.プリフォーム金型",
+    "url": "https://www.katasystems.co.jp/services/",
+    "pass": 1
+   },
+   {
+    "quote": "独自開発のコンパクト金型と冷却付取出装置を採用し、ハイサイクル成形を可能にしています",
+    "url": "https://www.katasystems.co.jp/services/",
+    "pass": 1
+   },
+   {
+    "quote": "ホットランナーによる充填バラツキの低減、高品質・長寿命、メンテナンス性の向上を実現した金型です",
+    "url": "https://www.katasystems.co.jp/services/",
+    "pass": 1
+   },
+   {
+    "quote": "2.医療・車両関連金型",
+    "url": "https://www.katasystems.co.jp/services/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器部品や自動車関連部品、光学レンズ用の金型",
+    "url": "https://www.katasystems.co.jp/services/",
+    "pass": 1
+   },
+   {
+    "quote": "医療関連部品（高精度・高信頼性要求製品）、自動車関連部品（耐久性・安全性重視製品）、光学レンズ（超精密加工技術必須製品）に対応し、高品質かつ長寿命の金型を実現しています",
+    "url": "https://www.katasystems.co.jp/services/",
+    "pass": 1
+   },
+   {
+    "quote": "3.容器金型",
+    "url": "https://www.katasystems.co.jp/services/",
+    "pass": 1
+   },
+   {
+    "quote": "ハイサイクル成形に耐える金型構造を実現する",
+    "url": "https://www.katasystems.co.jp/services/",
+    "pass": 1
+   },
+   {
+    "quote": "各種金型用ホットランナーの設計・製造、金型メンテナンス、精密部品加工、鏡面磨き",
+    "url": "https://www.katasystems.co.jp/services/",
+    "pass": 1
+   },
+   {
+    "quote": "会社案内 | 射出成形用金型を設計から一貫管理する株式会社型システム",
+    "url": "https://www.katasystems.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形用金型の製造販売、および射出成形機の保守、ならびにプラスチック製品の製造販売",
+    "url": "https://www.katasystems.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "製品開発から設計・金型製作·成形テストを行い",
+    "url": "https://www.katasystems.co.jp/catalog/",
+    "pass": 1
+   },
+   {
+    "quote": "量産開始まで一貫したサポート体制で、お客様の信頼できる金型パートナーに",
+    "url": "https://www.katasystems.co.jp/catalog/",
+    "pass": 1
+   },
+   {
+    "quote": "技術情報 | 1/1000mm高精度・多数個取り金型なら株式会社型システム",
+    "url": "https://www.katasystems.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "拡散接合技術を射出成形金型に活用し、",
+    "url": "https://www.katasystems.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "食品容器から医療機器、自動車部品、光学レンズまで",
+    "url": "https://www.katasystems.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "し、多数個取り金型においても、すべての製品で",
+    "url": "https://www.katasystems.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "金型完成後はすぐに量産テストへと移行し、スピーディーかつ確かな品質を保証します",
+    "url": "https://www.katasystems.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "精密加工技術により、医療現場で求められる高精度・高信頼性を実現した部品を提供します",
+    "url": "https://www.katasystems.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "衝撃、温度変化、振動などの過酷な環境に耐える高耐久性・高安全性の自動車部品を製造します",
+    "url": "https://www.katasystems.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "精密な金型づくりの成否を分けるのは、",
+    "url": "https://www.katasystems.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "CADmeister(国産3次元統合CAD/CAM/CAEシステム、金型冷却解析·応力解析対応)、CAM-TOOL(モールド金型向け高機能CAM)、3D TIMON(国産流動解析·熱流体解析ツール)といった",
+    "url": "https://www.katasystems.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "解析技術による事前検証を行うことでより高機能な金型製作を実現します",
+    "url": "https://www.katasystems.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "大量生産に適した「多数個取り金型」の設計製作は、当社が",
+    "url": "https://www.katasystems.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "特にペットボトル用プリフォーム金型では、",
+    "url": "https://www.katasystems.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "の採用で、必要に応じてキャビティ数を変更でき、同じ金型で少量から大量生産まで柔軟に対応します",
+    "url": "https://www.katasystems.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "高精度加工機で製作された金型部品により、超薄肉成形品の量産にも耐えうる",
+    "url": "https://www.katasystems.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "どれほど優れた技術で製作された金型でも、その品質が正確に測定・検証されなければ真の価値は発揮できません",
+    "url": "https://www.katasystems.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "製作した金型は、寸法測定だけでなく、",
+    "url": "https://www.katasystems.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、お客様への金型納入後、",
+    "url": "https://www.katasystems.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "食品容器や医療部品といった安全性重視分野でも厚い信頼",
+    "url": "https://www.katasystems.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "金型一式のご依頼はもちろん、",
+    "url": "https://www.katasystems.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形用金型の採用情報｜年間休日120日・残業月9h｜株式会社型システム",
+    "url": "https://www.katasystems.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "/ 技術開発部 / 技術課 / 課長 / 金型設計",
+    "url": "https://www.katasystems.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "匠の技で完成させる、精密金型の仕上げ職人",
+    "url": "https://www.katasystems.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "TOKYOおもちゃショー2026株式会社メガハウス様のブースにて、当社製作金型による製品が出展されました ｜新着情報｜株式会社型システム",
+    "url": "https://www.katasystems.co.jp/news/%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/p6368/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社メガハウス様のブースにて、当社製作金型による製品が出展されました",
+    "url": "https://www.katasystems.co.jp/news/%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/p6368/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社メガハウス様との共同開発のもと、当社が製作した金型で成形されたブロック一体型キャップが、TOKYOおもちゃショー2026",
+    "url": "https://www.katasystems.co.jp/news/%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/p6368/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は本プロジェクトにおいて金型製作を担当し、製品開発の段階からサポートいたしました",
+    "url": "https://www.katasystems.co.jp/news/%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/p6368/",
+    "pass": 1
+   },
+   {
+    "quote": "今後も高品質な 金型づくりを通じて、お客様の製品開発とものづくりに貢献してまいります",
+    "url": "https://www.katasystems.co.jp/news/%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/p6368/",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形機でプリフォーム製造を行いながら、機械の異常確認、製品の目検、問題時の金型手入れや条件変更を担当しています",
+    "url": "https://www.katasystems.co.jp/interview/p5425/",
+    "pass": 1
+   },
+   {
+    "quote": "型システムでは金型の修理と製造を担うシステムを有しています",
+    "url": "https://www.katasystems.co.jp/interview/p5425/",
+    "pass": 1
+   },
+   {
+    "quote": "昔は岐阜ハスキーという社名で金型メーカーとして活躍し、その時代から培った高い技術力が最大の強みです",
+    "url": "https://www.katasystems.co.jp/interview/p5425/",
+    "pass": 1
+   },
+   {
+    "quote": "生産技術課で使う金型も自社製なので、万が一問題が発生しても迅速に対応でき、生産ラインの安定稼働に大きく貢献しています",
+    "url": "https://www.katasystems.co.jp/interview/p5425/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "あらゆるPET樹脂に対応可能な成形実績を有し、",
+    "url": "https://www.katasystems.co.jp/services/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂補充や梱包作業を進めつつ、生産ライン全体の安定稼働をサポートします",
+    "url": "https://www.katasystems.co.jp/interview/p5425/",
+    "pass": 1
+   },
+   {
+    "quote": "夜勤では、静かな工場内で成形機の巡回や製品の片付け、樹脂補充を担当",
+    "url": "https://www.katasystems.co.jp/interview/p5425/",
+    "pass": 1
+   },
+   {
+    "quote": "生産終了後は樹脂搬入や機械停止作業を行い、翌シフトへ引き継ぎます",
+    "url": "https://www.katasystems.co.jp/interview/p5425/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "の採用で、必要に応じてキャビティ数を変更でき、同じ金型で少量から大量生産まで柔軟に対応します",
+    "url": "https://www.katasystems.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "研究開発・試作・困りごとの相談などもお気軽にお声かけください",
+    "url": "https://mono.ipros.com/company/detail/2110849/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "私たちは最新のCAD/CAMを駆使し、設計段階から",
+    "url": "https://www.katasystems.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "CADmeister(国産3次元統合CAD/CAM/CAEシステム、金型冷却解析·応力解析対応)、CAM-TOOL(モールド金型向け高機能CAM)、3D TIMON(国産流動解析·熱流体解析ツール)といった",
+    "url": "https://www.katasystems.co.jp/technology/",
+    "pass": 1
+   },
+   {
+    "quote": "/ 製造部 機械課 主任 / CAM・工程管理",
+    "url": "https://www.katasystems.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "/ 製造部 機械課 主任 / CAM・工程管理",
+    "url": "https://www.katasystems.co.jp/interview/p5425/",
+    "pass": 1
+   },
+   {
+    "quote": "ベースになっているのは Types and Programing Languages という書籍のようで、恥ずかしながら私は読んだことはないのですが、かなりの名著のようです",
+    "url": "https://note.com/naoki85/n/n09e0b37f2523",
+    "pass": 3
+   },
+   {
+    "quote": "[2] Jean Lave (1988) Cognition in Practice: Mind, Mathematics and Culture in Everyday Life, Cambridge University Press.",
+    "url": "https://note.com/sunekossuri/n/n2212e9453a3b",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "面接、会社説明会、職場見学、インターンシップ、実習、社員訪問、電話、メール、オンラインでのやり取り等において、不快又は不安に感じる言動があった場合は、次の窓口へご相談ください",
+    "url": "https://www.katasystems.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "本方針は、面接、会社説明会、職場見学、インターンシップ、実習、社員訪問等のほか、電話、メール、SNSその他オンライン上のやり取りを含み、場所や方法を問わず適用します",
+    "url": "https://www.katasystems.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "拡散接合や精密加工に関するご質問・ご相談がございましたら、当サイトのお問い合わせフォームよりお気軽にご連絡ください",
+    "url": "https://mono.ipros.com/company/detail/2110849/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社 案内 | 射出成形用金型を設計から一貫管理する株式 会社 型 ... — 会社 案内 | 射出成形用金型を設計から一貫管理する株式 会社 型 ... 株式会社型システム https://www.katasystems.co.jp > about",
+    "url": "https://www.katasystems.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "型システム | 企業 情報 | イプロスものづくり — 型システム | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2110849/",
+    "pass": 3
+   },
+   {
+    "quote": "事業 ・製品案内 | 最大192個取り・1/1000mm精度の金型なら ... — 事業 ・製品案内 | 最大192個取り・1/1000mm精度の金型なら ... 株式会社型システム https://www.katasystems.co.jp > services",
+    "url": "https://www.katasystems.co.jp/services/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社型システム の中途採用・転職・求人 情報 — 株式 会社型システム の中途採用・転職・求人 情報 リクルートエージェント https://www.r-agent.com > company",
+    "url": "https://www.r-agent.com/company/d8493/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "型システム のしくみを読みました｜naoki85 - note 型システム のしくみを読みました｜naoki85 - note note https://note.com > コンピュータ・IT > プログラミング",
+    "url": "https://note.com/naoki85/n/n09e0b37f2523",
+    "pass": 3
+   },
+   {
+    "quote": "圏論と 型システム とサイバネティクス - note 圏論と 型システム とサイバネティクス - note note https://note.com > 教育・学び > 教育・学び",
+    "url": "https://note.com/kasatatekingyo/n/n7eba76772fec",
+    "pass": 3
+   },
+   {
+    "quote": "プログラム×教育① 型システム と単位 - note プログラム×教育① 型システム と単位 - note note https://note.com > 教育・学び > 学び・受験",
+    "url": "https://note.com/sunekossuri/n/n2212e9453a3b",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "型システムのしくみを読みました｜naoki85",
+    "url": "https://note.com/naoki85/n/n09e0b37f2523",
+    "pass": 3
+   },
+   {
+    "quote": "RubyKaigi にて、コミッターの遠藤さんが本を出されるということで、興味を持って購入してみました。",
+    "url": "https://note.com/naoki85/n/n09e0b37f2523",
+    "pass": 3
+   },
+   {
+    "quote": "TypeScript をベースに、型検査器を作成して型に関して勉強していく、という流れになります。",
+    "url": "https://note.com/naoki85/n/n09e0b37f2523",
+    "pass": 3
+   },
+   {
+    "quote": "ベースになっているのは Types and Programing Languages という書籍のようで、恥ずかしながら私は読んだことはないのですが、かなりの名著のようです。",
+    "url": "https://note.com/naoki85/n/n09e0b37f2523",
+    "pass": 3
+   },
+   {
+    "quote": "手を動かしながら学習することはできましたが、やはり型を一般化していく、というのは私にとっては文章にするとスッと入ってこなく、コードと照らし合わせながらなんとか読み進めました。",
+    "url": "https://note.com/naoki85/n/n09e0b37f2523",
+    "pass": 3
+   },
+   {
+    "quote": "この辺りに関して、知識が不足しているな、と痛感した次第です。",
+    "url": "https://note.com/naoki85/n/n09e0b37f2523",
+    "pass": 3
+   },
+   {
+    "quote": "パーサー部分はライブラリが提供されておりましたが、こちらのコードも読んでみると勉強になります。",
+    "url": "https://note.com/naoki85/n/n09e0b37f2523",
+    "pass": 3
+   },
+   {
+    "quote": "eslint には typescript-estree という、TypeScript を",
+    "url": "https://note.com/naoki85/n/n09e0b37f2523",
+    "pass": 3
+   },
+   {
+    "quote": "圏論と型システムとサイバネティクス 〜圏論とサイバネティクス①〜｜kasatate",
+    "url": "https://note.com/kasatatekingyo/n/n7eba76772fec",
+    "pass": 3
+   },
+   {
+    "quote": "圏論と型システムとサイバネティクス 〜圏論とサイバネティクス①〜",
+    "url": "https://note.com/kasatatekingyo/n/n7eba76772fec",
+    "pass": 3
+   },
+   {
+    "quote": "オブジェクト指向プログラミングの大事なところは関数型でもできるらしい",
+    "url": "https://note.com/kasatatekingyo/n/n7eba76772fec",
+    "pass": 3
+   },
+   {
+    "quote": "オブジェクト指向はアランケイが考えたより煩雑になったのでは",
+    "url": "https://note.com/kasatatekingyo/n/n7eba76772fec",
+    "pass": 3
+   },
+   {
+    "quote": "以前以下のような記事を書きましたが、入力値の集合から出力値の集合への写像の集合と入力値の集合と出力値の集合をうまいことまとめるのに、本当にオブジェクト指向プログラミングで培われたデザインパターンの数々や様々な規則は必要なのでしょうか？",
+    "url": "https://note.com/kasatatekingyo/n/n7eba76772fec",
+    "pass": 3
+   },
+   {
+    "quote": "正直減らせそうな気がしてます。カギは圏論と型システムの気がしてますが、実装としては関数型プログラミングに収まるではないかと。",
+    "url": "https://note.com/kasatatekingyo/n/n7eba76772fec",
+    "pass": 3
+   },
+   {
+    "quote": "圏論なのかサイバネティクスなのか、いやその両方か",
+    "url": "https://note.com/kasatatekingyo/n/n7eba76772fec",
+    "pass": 3
+   },
+   {
+    "quote": "前節でぺたぺた張ったリンクの記事に書きましたが、内容が今読むと勉強不足でたどたどしいなという感じで恥ずかしいですが、オブジェクトとクラスが数学的にどうなるかというのが全然うまく捉えきれてなくて、結局ふわふわした記事になってます。",
+    "url": "https://note.com/kasatatekingyo/n/n7eba76772fec",
+    "pass": 3
+   },
+   {
+    "quote": "プログラム×教育① 型システムと単位｜すねこすりねこっと(本多廉)",
+    "url": "https://note.com/sunekossuri/n/n2212e9453a3b",
+    "pass": 3
+   },
+   {
+    "quote": "「2個で300円のトマト、5個で800円のトマト、どっちが安いでしょう。」",
+    "url": "https://note.com/sunekossuri/n/n2212e9453a3b",
+    "pass": 3
+   },
+   {
+    "quote": "小学校5年生の算数ではこういった問題が出ます。",
+    "url": "https://note.com/sunekossuri/n/n2212e9453a3b",
+    "pass": 3
+   },
+   {
+    "quote": "あなたはこれを見たときに、どのような計算を思い浮かべるでしょうか。",
+    "url": "https://note.com/sunekossuri/n/n2212e9453a3b",
+    "pass": 3
+   },
+   {
+    "quote": "「2+300」と「5+800」の結果を比べる",
+    "url": "https://note.com/sunekossuri/n/n2212e9453a3b",
+    "pass": 3
+   },
+   {
+    "quote": "、なんてことはしないのではないかと思います。",
+    "url": "https://note.com/sunekossuri/n/n2212e9453a3b",
+    "pass": 3
+   },
+   {
+    "quote": "それは、単位の持つ意味の違いによって計算を変えるという学習が行われているからです。",
+    "url": "https://note.com/sunekossuri/n/n2212e9453a3b",
+    "pass": 3
+   },
+   {
+    "quote": "冒頭の問題を含め、いくつか例を出してみましょう。",
+    "url": "https://note.com/sunekossuri/n/n2212e9453a3b",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "成果報酬 型システム 開発 / 組織コンサルタント (@vervekubo) / X 成果報酬 型システム 開発 / 組織コンサルタント (@vervekubo) / X X https://x.com > vervekubo",
+    "url": "https://x.com/vervekubo",
+    "pass": 3
+   },
+   {
+    "quote": "ばばdiy@頼れるバディ 型システム エンジニア (@bbtotak) / X ばばdiy@頼れるバディ 型システム エンジニア (@bbtotak) / X X https://x.com > bbtotak",
+    "url": "https://x.com/bbtotak",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "TypeScriptにおける 型システム の理解 - LinkedIn TypeScriptにおける 型システム の理解 - LinkedIn LinkedIn https://jp.linkedin.com > pulse",
+    "url": "https://jp.linkedin.com/pulse/understanding-type-system-typescript-prince-chaurasia-3mpjf?tl=ja",
+    "pass": 3
+   },
+   {
+    "quote": "型システム が形式検証に必要な世界モデルを表す理由 - LinkedIn 型システム が形式検証に必要な世界モデルを表す理由 - LinkedIn LinkedIn https://jp.linkedin.com > pulse > why-type-systems-repres...",
+    "url": "https://jp.linkedin.com/pulse/why-type-systems-represent-world-models-needed-formal-vibhav-joshi-vinuc?tl=ja",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "AIは再びIoTへ。なぜ「分散 型システム 」で日本企業が勝てる ... AIは再びIoTへ。なぜ「分散 型システム 」で日本企業が勝てる ... Facebook https://www.facebook.com > DataSocietyAlliance > posts",
+    "url": "https://www.facebook.com/DataSocietyAlliance/posts/ai%E3%81%AF%E5%86%8D%E3%81%B3iot%E3%81%B8%E3%81%AA%E3%81%9C%E5%88%86%E6%95%A3%E5%9E%8B%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%A7%E6%97%A5%E6%9C%AC%E4%BC%81%E6%A5%AD%E3%81%8C%E5%8B%9D%E3%81%A6%E3%82%8B%E3%81%AE%E3%81%8B%E8%B6%8A%E5%A1%9A%E6%95%99%E6%8E%88%E3%81%8C%E7%A4%BA%E3%81%99%E3%83%87%E3%83%BC%E3%82%BF%E5%85%B1%E5%89%B5%E3%81%AE%E6%9C%AA%E6%9D%A5-%E5%A4%A7%E5%AD%A6%E9%99%A2%E6%83%85%E5%A0%B1%E5%AD%A6%E7%92%B0%E5%AD%A6%E9%9A%9B%E6%83%85%E5%A0%B1%E5%AD%A6%E5%BA%9C-%E8%B6%8A%E5%A1%9A-%E7%99%BB-%E6%95%99%E6%8E%88/1506413774839082/",
+    "pass": 3
+   },
+   {
+    "quote": "不動産業界特化 型システム 開発/ホームページ制作の（株 ... 不動産業界特化 型システム 開発/ホームページ制作の（株 ... Facebook https://www.facebook.com > ... > インターネット関連企業",
+    "url": "https://www.facebook.com/servithink/?locale=ja_JP",
+    "pass": 3
+   },
+   {
+    "quote": "【看護部】次世代 型システム 「チームコンパス」操作 説明会 ... 【看護部】次世代 型システム 「チームコンパス」操作 説明会 ... Facebook https://www.facebook.com > hokutoo7 > posts > 看護部...",
+    "url": "https://www.facebook.com/hokutoo7/posts/%E7%9C%8B%E8%AD%B7%E9%83%A8%E6%AC%A1%E4%B8%96%E4%BB%A3%E5%9E%8B%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%83%81%E3%83%BC%E3%83%A0%E3%82%B3%E3%83%B3%E3%83%91%E3%82%B9%E6%93%8D%E4%BD%9C%E8%AA%AC%E6%98%8E%E4%BC%9A%E3%82%92%E9%96%8B%E5%82%AC%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-%E5%8C%97%E6%96%97%E7%97%85%E9%99%A2%E7%9C%8B%E8%AD%B7%E9%83%A8%E3%81%A7%E3%81%AF%E7%9C%8B%E8%AD%B7%E6%A5%AD%E5%8B%99%E3%81%AE%E5%8A%B9%E7%8E%87%E5%8C%96%E3%81%A8%E3%81%95%E3%82%89%E3%81%AA%E3%82%8B%E3%82%B1%E3%82%A2%E3%81%AE%E8%B3%AA%E5%90%91%E4%B8%8A%E3%82%92%E7%9B%AE%E6%8C%87%E3%81%97%E6%96%B0%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%83%81%E3%83%BC%E3%83%A0%E3%82%B3%E3%83%B3%E3%83%91%E3%82%B9%E3%81%AE%E5%B0%8E%E5%85%A5%E3%82%92%E9%80%B2/1571727158300860/",
+    "pass": 3
+   },
+   {
+    "quote": "有賀組です   橋梁母材保全 型システム つり足場「Gentlant ... 有賀組です   橋梁母材保全 型システム つり足場「Gentlant ... Facebook https://www.facebook.com > ... > 株式会社有賀組 > Videos",
+    "url": "https://www.facebook.com/100057038276631/videos/%E6%9C%89%E8%B3%80%E7%B5%84%E3%81%A7%E3%81%99-%E6%A9%8B%E6%A2%81%E6%AF%8D%E6%9D%90%E4%BF%9D%E5%85%A8%E5%9E%8B%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%A4%E3%82%8A%E8%B6%B3%E5%A0%B4gentlant%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88%E3%83%A9%E3%83%B3%E3%83%88%E3%82%92%E7%B4%B9%E4%BB%8B%E8%87%B4%E3%81%97%E3%81%BE%E3%81%99-%E6%95%B0%E5%A4%9A%E3%81%8F%E3%81%AE%E7%8F%BE%E5%A0%B4%E3%81%A7%E5%9F%B9%E3%81%A3%E3%81%9F%E7%B5%8C%E9%A8%93%E3%81%A8%E6%8A%80%E8%A1%93%E3%82%92%E3%82%82%E3%81%A8%E3%81%AB%E6%AC%A1%E4%B8%96%E4%BB%A3%E3%81%AE%E8%B6%B3%E5%A0%B4%E3%81%A5%E3%81%8F%E3%82%8A%E3%81%AB%E5%8F%96%E3%82%8A%E7%B5%84%E3%81%BF%E6%A9%8B%E6%A2%81%E6%9C%AC/946247058424895/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.katasystems.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.katasystems.co.jp/services/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.katasystems.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.katasystems.co.jp/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.katasystems.co.jp/technology/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.katasystems.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.katasystems.co.jp/news/%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/p6368/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.katasystems.co.jp/interview/p5425/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.katasystems.co.jp/wp/wp-content/uploads/2025/10/KATA-SYSTEMS.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.katasystems.co.jp/wp/wp-content/uploads/2025/10/KATA-SYSTEMS.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.katasystems.co.jp/wp/wp-content/uploads/2025/10/KATA-SYSTEMS.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.katasystems.co.jp/wp/wp-content/themes/standard_sass/images/top/icon-products-pet.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.katasystems.co.jp/wp/wp-content/themes/standard_sass/images/top/icon-products-med.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.katasystems.co.jp/wp/wp-content/themes/standard_sass/images/top/icon-products-par.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.katasystems.co.jp/wp/wp-content/themes/standard_sass/images/top/icon-products-mul.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.katasystems.co.jp/wp/wp-content/themes/standard_sass/images/top/icon-products-con.svg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://eht.co.jp/small-lot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ariel-inc.jp/manufacturing/mold-lot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nihonyoki.co.jp/sisaku/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2110849/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.jp.omsystem.com/jp/support/cs/digital/contact02.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.datasystem.co.jp/support/mail/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.p-portal.go.jp:443/sorry_m.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/naoki85/n/n09e0b37f2523",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kasatatekingyo/n/n7eba76772fec",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sunekossuri/n/n2212e9453a3b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/vervekubo",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/bbtotak",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/pulse/understanding-type-system-typescript-prince-chaurasia-3mpjf?tl=ja",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/pulse/why-type-systems-represent-world-models-needed-formal-vibhav-joshi-vinuc?tl=ja",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/DataSocietyAlliance/posts/ai%E3%81%AF%E5%86%8D%E3%81%B3iot%E3%81%B8%E3%81%AA%E3%81%9C%E5%88%86%E6%95%A3%E5%9E%8B%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%A7%E6%97%A5%E6%9C%AC%E4%BC%81%E6%A5%AD%E3%81%8C%E5%8B%9D%E3%81%A6%E3%82%8B%E3%81%AE%E3%81%8B%E8%B6%8A%E5%A1%9A%E6%95%99%E6%8E%88%E3%81%8C%E7%A4%BA%E3%81%99%E3%83%87%E3%83%BC%E3%82%BF%E5%85%B1%E5%89%B5%E3%81%AE%E6%9C%AA%E6%9D%A5-%E5%A4%A7%E5%AD%A6%E9%99%A2%E6%83%85%E5%A0%B1%E5%AD%A6%E7%92%B0%E5%AD%A6%E9%9A%9B%E6%83%85%E5%A0%B1%E5%AD%A6%E5%BA%9C-%E8%B6%8A%E5%A1%9A-%E7%99%BB-%E6%95%99%E6%8E%88/1506413774839082/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/servithink/?locale=ja_JP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/hokutoo7/posts/%E7%9C%8B%E8%AD%B7%E9%83%A8%E6%AC%A1%E4%B8%96%E4%BB%A3%E5%9E%8B%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%83%81%E3%83%BC%E3%83%A0%E3%82%B3%E3%83%B3%E3%83%91%E3%82%B9%E6%93%8D%E4%BD%9C%E8%AA%AC%E6%98%8E%E4%BC%9A%E3%82%92%E9%96%8B%E5%82%AC%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-%E5%8C%97%E6%96%97%E7%97%85%E9%99%A2%E7%9C%8B%E8%AD%B7%E9%83%A8%E3%81%A7%E3%81%AF%E7%9C%8B%E8%AD%B7%E6%A5%AD%E5%8B%99%E3%81%AE%E5%8A%B9%E7%8E%87%E5%8C%96%E3%81%A8%E3%81%95%E3%82%89%E3%81%AA%E3%82%8B%E3%82%B1%E3%82%A2%E3%81%AE%E8%B3%AA%E5%90%91%E4%B8%8A%E3%82%92%E7%9B%AE%E6%8C%87%E3%81%97%E6%96%B0%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%83%81%E3%83%BC%E3%83%A0%E3%82%B3%E3%83%B3%E3%83%91%E3%82%B9%E3%81%AE%E5%B0%8E%E5%85%A5%E3%82%92%E9%80%B2/1571727158300860/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/100057038276631/videos/%E6%9C%89%E8%B3%80%E7%B5%84%E3%81%A7%E3%81%99-%E6%A9%8B%E6%A2%81%E6%AF%8D%E6%9D%90%E4%BF%9D%E5%85%A8%E5%9E%8B%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%A4%E3%82%8A%E8%B6%B3%E5%A0%B4gentlant%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88%E3%83%A9%E3%83%B3%E3%83%88%E3%82%92%E7%B4%B9%E4%BB%8B%E8%87%B4%E3%81%97%E3%81%BE%E3%81%99-%E6%95%B0%E5%A4%9A%E3%81%8F%E3%81%AE%E7%8F%BE%E5%A0%B4%E3%81%A7%E5%9F%B9%E3%81%A3%E3%81%9F%E7%B5%8C%E9%A8%93%E3%81%A8%E6%8A%80%E8%A1%93%E3%82%92%E3%82%82%E3%81%A8%E3%81%AB%E6%AC%A1%E4%B8%96%E4%BB%A3%E3%81%AE%E8%B6%B3%E5%A0%B4%E3%81%A5%E3%81%8F%E3%82%8A%E3%81%AB%E5%8F%96%E3%82%8A%E7%B5%84%E3%81%BF%E6%A9%8B%E6%A2%81%E6%9C%AC/946247058424895/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/naoki85/n/n09e0b37f2523",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "型システム 取扱製品 試作 小ロット",
+   "results": [
+    "https://eht.co.jp/small-lot/",
+    "https://www.ariel-inc.jp/manufacturing/mold-lot/",
+    "https://nihonyoki.co.jp/sisaku/",
+    "https://www.zen.co.jp/area/tokyo/",
+    "https://partners.solize.com/manufacturing/technology/rapid-mold",
+    "https://www.kknaigai.co.jp/column/parts-prototypeproduction-smalllot/",
+    "https://pr.mono.ipros.com/do-naito/product/detail/2000648214/",
+    "https://kakounosusume.com/product/epomold/",
+    "http://shinei-sweet.co.jp/technology",
+    "https://www.ipros.com/cg1/成形/小ロット/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "型システム 会社概要 事業内容",
+   "results": [
+    "https://www.katasystems.co.jp/about/",
+    "https://mono.ipros.com/company/detail/2110849/",
+    "https://www.katasystems.co.jp/services/",
+    "https://www.r-agent.com/company/d8493/",
+    "http://www.imi-wwg.com/company/",
+    "https://toranet.jp/viewjob/a564ba394573598a/",
+    "https://www.tmcsystem.co.jp/service/kanagata.html",
+    "https://xtox.co.jp/kakouba/company/fb6a24a3bd/",
+    "https://www.kozo.co.jp/corporate.html",
+    "https://www.system-exe.co.jp/corporate-outline/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "型システム お問い合わせ メール",
+   "results": [
+    "https://support.jp.omsystem.com/jp/support/cs/digital/contact02.html",
+    "https://www.datasystem.co.jp/support/mail/index.html",
+    "https://www.p-portal.go.jp/pps-web-biz/UZA02/OZA0201",
+    "https://www.biprogy-uel.co.jp/inquiry/",
+    "https://www.kts.co.jp/support/contact-product",
+    "https://www.me-tec.co.jp/contact/",
+    "https://www.tpics.co.jp/contact-us/",
+    "https://www.iotcall.jp/contact.html",
+    "https://www.kentem.jp/form/",
+    "https://digi-mado.jp/articles/24f42f68-7229-4888-a415-5b5ac0370840/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com 型システム",
+   "results": [
+    "https://note.com/naoki85/n/n09e0b37f2523",
+    "https://note.com/kasatatekingyo/n/n7eba76772fec",
+    "https://note.com/sunekossuri/n/n2212e9453a3b",
+    "https://note.com/ripla_business/n/nfadeba286c69",
+    "https://note.com/henry_app/n/n16371b200d67",
+    "https://note.com/lpixel/n/n54a68bed51d4",
+    "https://note.com/_ikb_/n/n6c6c748c0b96",
+    "https://note.com/asahi_ictrad/n/n08061a964a07",
+    "https://note.com/ripla_business/n/nfc2ea827ac43",
+    "https://note.com/leapcell/n/na7c77cde5d57"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:x.com 型システム",
+   "results": [
+    "https://x.com/golden_lucky/status/2127677573937442911",
+    "https://x.com/vervekubo",
+    "https://x.com/mametter/status/1929454035800924280",
+    "https://x.com/bbtotak",
+    "https://x.com/golden_lucky/status/2117895728077152537",
+    "https://x.com/vervekubo/status/2122812523988591030",
+    "https://x.com/vervekubo/status/2121000333140955338",
+    "https://x.com/techracho/status/2066438159274275014?lang=bg",
+    "https://x.com/vervekubo/status/2099256982750540086",
+    "https://x.com/watasigomi/status/2124822920430318031"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com 型システム",
+   "results": [
+    "https://jp.linkedin.com/pulse/understanding-type-system-typescript-prince-chaurasia-3mpjf?tl=ja",
+    "https://jp.linkedin.com/pulse/why-type-systems-represent-world-models-needed-formal-vibhav-joshi-vinuc?tl=ja",
+    "https://ca.linkedin.com/in/edmiidz/ja",
+    "https://jp.linkedin.com/pulse/centralized-vs-decentralized-learning-systems-ispring-solutions-vlg7e?tl=ja",
+    "https://www.linkedin.com/in/chuck-chen-16a94a372/ja",
+    "https://jp.linkedin.com/learning/topics/ai-agents-and-agentic-systems",
+    "https://jp.linkedin.com/pulse/agentic-vs-prescriptive-multi-agent-systems-which-one-sinha--cjixf?tl=ja",
+    "https://www.linkedin.com/products/dialog-inc-saas%E5%9E%8B%E5%9C%A8%E5%BA%AB%E5%80%89%E5%BA%AB%E7%AE%A1%E7%90%86%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%80%8Cw3-mimosa%E3%80%8D/",
+    "https://jp.linkedin.com/pulse/linux-distributed-systems-substrate-nitin-bharadwaj-v28qc?tl=ja",
+    "https://jp.linkedin.com/pulse/difference-between-centralized-decentralized-systems-codegene-0l7we?tl=ja"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com 型システム",
+   "results": [
+    "https://www.facebook.com/DataSocietyAlliance/posts/ai%E3%81%AF%E5%86%8D%E3%81%B3iot%E3%81%B8%E3%81%AA%E3%81%9C%E5%88%86%E6%95%A3%E5%9E%8B%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%A7%E6%97%A5%E6%9C%AC%E4%BC%81%E6%A5%AD%E3%81%8C%E5%8B%9D%E3%81%A6%E3%82%8B%E3%81%AE%E3%81%8B%E8%B6%8A%E5%A1%9A%E6%95%99%E6%8E%88%E3%81%8C%E7%A4%BA%E3%81%99%E3%83%87%E3%83%BC%E3%82%BF%E5%85%B1%E5%89%B5%E3%81%AE%E6%9C%AA%E6%9D%A5-%E5%A4%A7%E5%AD%A6%E9%99%A2%E6%83%85%E5%A0%B1%E5%AD%A6%E7%92%B0%E5%AD%A6%E9%9A%9B%E6%83%85%E5%A0%B1%E5%AD%A6%E5%BA%9C-%E8%B6%8A%E5%A1%9A-%E7%99%BB-%E6%95%99%E6%8E%88/1506413774839082/",
+    "https://www.facebook.com/servithink/?locale=ja_JP",
+    "https://www.facebook.com/hokutoo7/posts/%E7%9C%8B%E8%AD%B7%E9%83%A8%E6%AC%A1%E4%B8%96%E4%BB%A3%E5%9E%8B%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%83%81%E3%83%BC%E3%83%A0%E3%82%B3%E3%83%B3%E3%83%91%E3%82%B9%E6%93%8D%E4%BD%9C%E8%AA%AC%E6%98%8E%E4%BC%9A%E3%82%92%E9%96%8B%E5%82%AC%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-%E5%8C%97%E6%96%97%E7%97%85%E9%99%A2%E7%9C%8B%E8%AD%B7%E9%83%A8%E3%81%A7%E3%81%AF%E7%9C%8B%E8%AD%B7%E6%A5%AD%E5%8B%99%E3%81%AE%E5%8A%B9%E7%8E%87%E5%8C%96%E3%81%A8%E3%81%95%E3%82%89%E3%81%AA%E3%82%8B%E3%82%B1%E3%82%A2%E3%81%AE%E8%B3%AA%E5%90%91%E4%B8%8A%E3%82%92%E7%9B%AE%E6%8C%87%E3%81%97%E6%96%B0%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%83%81%E3%83%BC%E3%83%A0%E3%82%B3%E3%83%B3%E3%83%91%E3%82%B9%E3%81%AE%E5%B0%8E%E5%85%A5%E3%82%92%E9%80%B2/1571727158300860/",
+    "https://www.facebook.com/100057038276631/videos/%E6%9C%89%E8%B3%80%E7%B5%84%E3%81%A7%E3%81%99-%E6%A9%8B%E6%A2%81%E6%AF%8D%E6%9D%90%E4%BF%9D%E5%85%A8%E5%9E%8B%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%A4%E3%82%8A%E8%B6%B3%E5%A0%B4gentlant%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88%E3%83%A9%E3%83%B3%E3%83%88%E3%82%92%E7%B4%B9%E4%BB%8B%E8%87%B4%E3%81%97%E3%81%BE%E3%81%99-%E6%95%B0%E5%A4%9A%E3%81%8F%E3%81%AE%E7%8F%BE%E5%A0%B4%E3%81%A7%E5%9F%B9%E3%81%A3%E3%81%9F%E7%B5%8C%E9%A8%93%E3%81%A8%E6%8A%80%E8%A1%93%E3%82%92%E3%82%82%E3%81%A8%E3%81%AB%E6%AC%A1%E4%B8%96%E4%BB%A3%E3%81%AE%E8%B6%B3%E5%A0%B4%E3%81%A5%E3%81%8F%E3%82%8A%E3%81%AB%E5%8F%96%E3%82%8A%E7%B5%84%E3%81%BF%E6%A9%8B%E6%A2%81%E6%9C%AC/946247058424895/",
+    "https://www.facebook.com/hide.yuzaki/posts/%E7%81%BD%E5%AE%B3%E3%81%8C%E9%A0%BB%E7%99%BA%E3%81%99%E3%82%8B%E6%98%A8%E4%BB%8A%E3%81%A7%E3%81%99%E3%81%8C%E7%81%BD%E5%AE%B3%E3%81%AB%E5%BC%B7%E3%81%84%E9%9B%A8%E6%B0%B4%E3%82%92%E5%88%A9%E7%94%A8%E3%81%99%E3%82%8B%E8%87%AA%E7%AB%8B%E5%88%86%E6%95%A3%E5%9E%8B%E3%81%AE%E6%B0%B4%E5%BE%AA%E7%92%B0%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%AEwota%E7%AB%B9%E5%8E%9F%E5%B8%82%E3%81%A7%E8%A1%8C%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B%E9%9B%86%E8%90%BD%E8%A6%8F%E6%A8%A1%E3%81%AE%E5%AE%9F%E8%A8%BC%E3%82%92%E8%A6%8B%E3%81%9B%E3%81%A6%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%E8%83%BD%E7%99%BB%E3%82%84%E7%86%8A%E6%9C%AC%E3%81%AE%E7%81%BD%E5%AE%B3%E6%96%AD%E6%B0%B4%E7%8F%BE/10226842392404096/",
+    "https://www.facebook.com/relipasoft/posts/%E3%83%A9%E3%83%9C%E5%9E%8B%E9%96%8B%E7%99%BA%E3%81%A8%E8%AB%8B%E8%B2%A0%E9%96%8B%E7%99%BA%E4%BD%95%E3%81%8C%E9%81%95%E3%81%86-%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E9%96%8B%E7%99%BA%E3%82%92%E5%A4%96%E9%83%A8%E3%81%AB%E5%A7%94%E8%A8%97%E3%81%99%E3%82%8B%E9%9A%9B%E5%A5%91%E7%B4%84%E5%BD%A2%E6%85%8B%E3%81%AE%E9%81%B8%E6%8A%9E%E3%81%AF%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%AE%E9%80%B2%E3%82%81%E6%96%B9%E3%81%AB%E5%A4%A7%E3%81%8D%E3%81%8F%E5%BD%B1%E9%9F%BF%E3%81%97%E3%81%BE%E3%81%99-%E3%83%A9%E3%83%9C%E5%9E%8B%E9%96%8B%E7%99%BA%E3%81%A8%E8%AB%8B%E8%B2%A0%E9%96%8B%E7%99%BA%E3%81%AB%E3%81%AF%E3%81%9D%E3%82%8C%E3%81%9E%E3%82%8C%E7%95%B0%E3%81%AA%E3%82%8B%E7%89%B9%E5%BE%B4%E3%81%8C/1668003308362802/",
+    "https://www.facebook.com/shifteeapp.jp/?locale=th_TH",
+    "https://www.facebook.com/TIJ.Designhints/posts/ticcstudio-%E9%96%8B%E7%99%BA%E3%82%A8%E3%82%B3%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%AE%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88%E5%9E%8Bai%E6%A9%9F%E8%83%BD%E3%82%92%E5%BC%B7%E5%8C%96-%E6%97%A5%E6%9C%ACti%E3%81%AF%E7%B5%84%E8%BE%BC%E3%81%BF%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E9%96%8B%E7%99%BA%E3%81%AE%E5%8A%B9%E7%8E%87%E5%8C%96%E3%82%92%E6%94%AF%E6%8F%B4%E3%81%99%E3%82%8B%E3%81%9F%E3%82%81ccstudio-%E9%96%8B%E7%99%BA%E3%82%A8%E3%82%B3%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%AE/1577297657750227/",
+    "https://www.facebook.com/events/%E3%82%B3%E3%83%A9%E3%83%9C%E3%83%AC%E3%82%A4%E3%83%86%E3%82%A3%E3%83%96%E3%82%AC%E3%83%90%E3%83%8A%E3%83%B3%E3%82%B9%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A9%E3%83%A0-%E6%97%A5%E6%9C%AC%E5%9E%8B%E6%94%BF%E7%AD%96%E5%BD%A2%E6%88%90%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%AE%E4%BD%99%E7%99%BD%E3%81%A8%E5%B1%95%E6%9C%9B/1693963392287962/",
+    "https://www.facebook.com/futabasystem/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "型システム note 社長",
+   "results": [
+    "https://note.com/naoki85/n/n09e0b37f2523",
+    "https://note.com/bubecode/n/n2a9ed912bf70",
+    "https://note.jp/n/ncc37a1d4aa0b",
+    "https://x.com/sadaaki",
+    "https://note.com/zest_nao/n/n932a3e489270",
+    "https://www.youtube.com/watch?v=xPafg3yYObE",
+    "https://tadaoyamaoka.hatenablog.com/entry/2025/04/13/233109",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.katasystems.co.jp/about/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "型システム X 投稿",
+   "results": [
+    "https://x.com/pal_system?lang=ja",
+    "https://www.palsystem-chiba.coop/news/detail/post-23447/",
+    "https://prtimes.jp/main/html/rd/p/000001224.000006976.html",
+    "https://www.ins-japan.com/xpost-generator/",
+    "https://www.palsystem-tokyo.coop/special/modoshitepal2026/",
+    "https://mizunashi-mana.github.io/blog/tag/xing-shisutemu.html",
+    "https://www.reddit.com/r/rust/comments/1ifurb2/i_thought_typescripts_type_system_was_powerful/?tl=ja",
+    "https://www.jacom.or.jp/articles/kpKjxHlBitM8KtlbeQiVR",
+    "https://tengux.com/articles/guide-x-content-repurposing-system-2026",
+    "https://www.careerkoumei.jp/articles/x-toukou-kakikata-complete-guide"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式8頁／PDF・画像8件／外部19頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式8頁／PDF・画像8件／外部19頁・検索9回）"
+ }
+}

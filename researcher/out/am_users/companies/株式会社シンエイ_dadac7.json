@@ -1,0 +1,1102 @@
+{
+ "name": "株式会社シンエイ",
+ "aliases": [],
+ "context": "ipros_all:小ロット",
+ "researched_at": "2026-12-01T15:08:22.439213+00:00",
+ "official_url": "http://www.t-shinei.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表取締役社長",
+    "value": "洞口勇士",
+    "url": "http://www.t-shinei.co.jp/company/index.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "(1)セラミックス製品の製造・販売 (2)各種金属、樹脂製品の製造・販売",
+    "url": "http://www.t-shinei.co.jp/company/index.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "100人",
+    "url": "http://www.t-shinei.co.jp/company/index.html",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "・日本特殊陶業株式会社 ・日本ガイシ株式会社 ・株式会社ノリタケカンパニーリミテド ・クアーズテック株式会社 その他数十社",
+    "url": "http://www.t-shinei.co.jp/company/index.html",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "工場顕微鏡",
+    "value": "移動量（XY）350×350 1",
+    "url": "http://www.t-shinei.co.jp/company/equipment.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱材料": [
+   {
+    "quote": "セラミックス加工 | 株式会社シンエイ 株式会社テクノシンエイ",
+    "url": "http://www.t-shinei.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "セラミックスから、",
+    "url": "http://www.t-shinei.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "(1)セラミックス製品の製造・販売",
+    "url": "http://www.t-shinei.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "(2)各種金属、樹脂製品の製造・販売",
+    "url": "http://www.t-shinei.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "セラミックスの研削・研磨・鏡面加工に必要な設備が、種類・数ともに充実しています",
+    "url": "http://www.t-shinei.co.jp/company/equipment.html",
+    "pass": 1
+   },
+   {
+    "quote": "加工材質 | 株式会社シンエイ 株式会社テクノシンエイ",
+    "url": "http://www.t-shinei.co.jp/company/material.html",
+    "pass": 1
+   },
+   {
+    "quote": "産業界で使用される主要なセラミックス材料の加工に対応しています",
+    "url": "http://www.t-shinei.co.jp/company/material.html",
+    "pass": 1
+   },
+   {
+    "quote": "金属からセラミックスへのリプレイスをお考えの場合の、最適な材質のご提案もお任せください",
+    "url": "http://www.t-shinei.co.jp/company/material.html",
+    "pass": 1
+   },
+   {
+    "quote": "セラミックスから、IoTを支えていく",
+    "url": "http://www.t-shinei.co.jp/company/message.html",
+    "pass": 1
+   },
+   {
+    "quote": "ニューセラミックスの登場とともにその加工を手がけ、技術を蓄積してまいりました",
+    "url": "http://www.t-shinei.co.jp/company/message.html",
+    "pass": 1
+   },
+   {
+    "quote": "当初は受電設備の絶縁スイッチに始まり、その後CPUのセラミックパッケージ、",
+    "url": "http://www.t-shinei.co.jp/company/message.html",
+    "pass": 1
+   },
+   {
+    "quote": "現在では多数のセラミックスメーカー様と取引いただいております",
+    "url": "http://www.t-shinei.co.jp/company/message.html",
+    "pass": 1
+   },
+   {
+    "quote": "セラミックスは焼成温度・焼成方法などの違いにより、同じ製品でも個体差が生じます",
+    "url": "http://www.t-shinei.co.jp/skills/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "それらを踏まえた加工を行えることが、長年のセラミックス加工ノウハウを持つ当社の特色",
+    "url": "http://www.t-shinei.co.jp/skills/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "加工スタッフに対しては、欠け・クラックが発生しやすいセラミックスならではの特性を体験させる教育に加え、マニュアルも整備し、ヒューマンエラーを最大限に防いでいます",
+    "url": "http://www.t-shinei.co.jp/skills/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは、セラミックスの研削（削る）や鏡面加工（磨く）などを行っています",
+    "url": "http://www.t-shinei.co.jp/recruit/message/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "そのセラミックスは、電子基板などの半導体をつくる装置や",
+    "url": "http://www.t-shinei.co.jp/recruit/message/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "使用する用途に応じて、セラミックスの加工内容を変え、",
+    "url": "http://www.t-shinei.co.jp/recruit/message/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "セラミックスの加工で、国内トップクラス",
+    "url": "http://www.t-shinei.co.jp/recruit/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "セラミックスは簡単に言うと焼物ですが、焼いただけでは表面がザラザラ",
+    "url": "http://www.t-shinei.co.jp/recruit/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "最初は金属加工を手がけていた当社ですが、セラミックスの登場とともに加工を手がけ始め、技術力を磨いてきました",
+    "url": "http://www.t-shinei.co.jp/recruit/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "任された仕事は、MC（マシニングセンタ）という機械を使って、直径15～30cmほどの板状のセラミック材料に、穴あけや切削加工をする工程です",
+    "url": "http://www.t-shinei.co.jp/recruit/interview/index.html",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "(1)セラミックス製品の製造・販売",
+    "url": "http://www.t-shinei.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "(2)各種金属、樹脂製品の製造・販売",
+    "url": "http://www.t-shinei.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "そして半導体製造装置へと、各時代の最先端製品の加工を手がけ、",
+    "url": "http://www.t-shinei.co.jp/company/message.html",
+    "pass": 1
+   },
+   {
+    "quote": "今後も5Gの普及やIoT化に伴い、半導体製品および製造装置の需要は、",
+    "url": "http://www.t-shinei.co.jp/company/message.html",
+    "pass": 1
+   },
+   {
+    "quote": "セラミックスは焼成温度・焼成方法などの違いにより、同じ製品でも個体差が生じます",
+    "url": "http://www.t-shinei.co.jp/skills/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "私たちが加工するのは、スマホやPC用の半導体基板をつくる装置や、太陽光パネル、自動車部品などに欠かせない製品です",
+    "url": "http://www.t-shinei.co.jp/recruit/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "そのためこれまで以上に半導体製品が必要となり、私たちが加工する製品のニーズも増えるというわけ",
+    "url": "http://www.t-shinei.co.jp/recruit/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "材料はすべてお客様から支給された製品なので、削りすぎは許されず、毎回ドキドキ",
+    "url": "http://www.t-shinei.co.jp/recruit/interview/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "同じモノをずっと作り続ける大量生産品ではなく、次々と製品が変わるのが、この仕事のおもしろいところ",
+    "url": "http://www.t-shinei.co.jp/recruit/interview/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "特に、新しい製品が来たとき、先輩から「これ、やってみる？」と言われて、教えてもらいながらプログラムを組んだときは、うれしい半面、思い通りに動くかどうか緊張感がすごかった（笑）",
+    "url": "http://www.t-shinei.co.jp/recruit/interview/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社シンエイ精工 | 高品質な空芯コイル・コイル製品はシンエイ精工にお任せください",
+    "url": "https://www.shineiseiko.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "昭和57年創立のシンエイ精工は埼玉県新座市に本社を構え、日本・中国・ベトナム・タイなどアジアの生産拠点にて「空芯コイル」「空芯連コイル」「ボビン巻コイル」「FPCコイルAssy」「光ピックアップコイル」「VCMコイル」「リニアモーターAssy」「コア巻コイル」等のコイル製品の製造を行なっております",
+    "url": "https://www.shineiseiko.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "設計から製造まで長年培ってきた確かな技術で高品質かつ、コストパフォーマンスの高い製品をご提供いたします",
+    "url": "https://www.shineiseiko.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "グローバルな生産体制を構築し、世界の多くの方々に当社製品を安定的に供給しております",
+    "url": "https://www.shineiseiko.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "自社の海外生産工場から世界と戦う「コスト」と「クオリティ」を備えた製品をお届けいたします",
+    "url": "https://www.shineiseiko.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "専任の担当がお客様のご要望に応じた最適な製品をご提案させて頂きますので、お気軽にご相談ください",
+    "url": "https://www.shineiseiko.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "高品質な空芯コイル・コイル製品をご提供する『シンエイ精工』です",
+    "url": "https://www.shineiseiko.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Topics「コイル製品のご相談、お見積りは無料にて承っております」を更新いたしました",
+    "url": "https://www.shineiseiko.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "コイル『空芯コイル』を設計から製造まで一貫対応！高品質でコストパフォーマンスの良い製品をご提供しております",
+    "url": "https://mono.ipros.com/product/detail/2000606993/",
+    "pass": 3
+   },
+   {
+    "quote": "これによって、高品質かつ、コストパフォーマンスの高い製品をご提供しております",
+    "url": "https://mono.ipros.com/product/detail/2000606993/",
+    "pass": 3
+   },
+   {
+    "quote": "コイル製品の製造を、日本国内をはじめ、中国、タイ、ベトナムなどアジア各地の自社工場にて、高品質な製品を適正な価格で提供しております",
+    "url": "https://mono.ipros.com/product/detail/2000606993/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス一覧 (12)",
+    "url": "https://mono.ipros.com/product/detail/2000606993/",
+    "pass": 3
+   },
+   {
+    "quote": "コイル『ボビン巻コイル』を設計から製造まで一貫対応！高品質でコストパフォーマンスの良い製品をご提供しております",
+    "url": "https://mono.ipros.com/product/detail/2000606996/",
+    "pass": 3
+   },
+   {
+    "quote": "これによって、高品質かつ、コストパフォーマンスの高い製品をご提供しております",
+    "url": "https://mono.ipros.com/product/detail/2000606996/",
+    "pass": 3
+   },
+   {
+    "quote": "コイル製品の製造を、日本国内をはじめ、中国、タイ、ベトナムなどアジア各地の自社工場にて、高品質な製品を適正な価格で提供しております",
+    "url": "https://mono.ipros.com/product/detail/2000606996/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス一覧 (12)",
+    "url": "https://mono.ipros.com/product/detail/2000606996/",
+    "pass": 3
+   },
+   {
+    "quote": "金型は同じ形の製品を何十万、何百万と作り出すための道具です",
+    "url": "https://se-kanagata.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "高精度な工作機械で鉄を製品形状に数ミクロンで作りだし熟練の磨き上げられた職人の手によりに最終仕上げを行います",
+    "url": "https://se-kanagata.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "最後は人の手により製品精度が保たれております",
+    "url": "https://se-kanagata.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "また、この問い合わせフォームおよびメールアドレスは、当社製品及びサービスに関するお問い合わせ専用です",
+    "url": "https://www.shinei-japan.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "ご入力頂きました個人情報は、ご回答を差し上げるためや当社が扱う製品及びサービスの情報提供（広告を含む）に必要な範囲で利用致します",
+    "url": "https://www.shinei-japan.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "製品のより詳しい情報はカタログでご覧いただけます",
+    "url": "https://www.shinei-japan.com/contact/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "自動車の金属部品加工業として1968年に創業し、半世紀の歴史を持つ当社は、",
+    "url": "http://www.t-shinei.co.jp/company/message.html",
+    "pass": 1
+   },
+   {
+    "quote": "そして半導体製造装置へと、各時代の最先端製品の加工を手がけ、",
+    "url": "http://www.t-shinei.co.jp/company/message.html",
+    "pass": 1
+   },
+   {
+    "quote": "今後も5Gの普及やIoT化に伴い、半導体製品および製造装置の需要は、",
+    "url": "http://www.t-shinei.co.jp/company/message.html",
+    "pass": 1
+   },
+   {
+    "quote": "そのセラミックスは、電子基板などの半導体をつくる装置や",
+    "url": "http://www.t-shinei.co.jp/recruit/message/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "太陽光パネル、自動車などに使われています",
+    "url": "http://www.t-shinei.co.jp/recruit/message/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "私たちが加工するのは、スマホやPC用の半導体基板をつくる装置や、太陽光パネル、自動車部品などに欠かせない製品です",
+    "url": "http://www.t-shinei.co.jp/recruit/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "工場の機械や自動車、家電など、あらゆるモノをインターネットにつなぎ、データを集めたり自動で操作したりする動きが、すでに始まっています",
+    "url": "http://www.t-shinei.co.jp/recruit/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "そのためこれまで以上に半導体製品が必要となり、私たちが加工する製品のニーズも増えるというわけ",
+    "url": "http://www.t-shinei.co.jp/recruit/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社は1981年の創業以来プレス金型の製造販売を中心に活動して参りました",
+    "url": "https://se-kanagata.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "金型は同じ形の製品を何十万、何百万と作り出すための道具です",
+    "url": "https://se-kanagata.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "プレス金型製作、各種精密加工",
+    "url": "https://se-kanagata.com/company/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "「試作品生産」「小～大ロット生産」「多品種少量生産」までお客様の様々なニーズにお応えいたします",
+    "url": "https://www.shineiseiko.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Topics「試作品生産から量産までご対応しております【埼玉県新座市 株式会社シンエイ精工】」を更新いたしました",
+    "url": "https://www.shineiseiko.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "各種コイルの設計・製造 『空芯コイル』※試作品・小ロット対応可 シンエイ精工 | イプロスものづくり",
+    "url": "https://mono.ipros.com/product/detail/2000606993/",
+    "pass": 3
+   },
+   {
+    "quote": "各種コイルの設計・製造 『空芯コイル』※試作品・小ロット対応可",
+    "url": "https://mono.ipros.com/product/detail/2000606993/",
+    "pass": 3
+   },
+   {
+    "quote": "試作、小ロット品にかかわらずお気軽にご相談ください！",
+    "url": "https://mono.ipros.com/product/detail/2000606993/",
+    "pass": 3
+   },
+   {
+    "quote": "各種コイルの設計・製造『リニアモーターAssy』※小ロット対応可",
+    "url": "https://mono.ipros.com/product/detail/2000606993/",
+    "pass": 3
+   },
+   {
+    "quote": "【海外製の輸入設備のオーダーメイド変圧器】産業機器編",
+    "url": "https://mono.ipros.com/product/detail/2000606993/",
+    "pass": 3
+   },
+   {
+    "quote": "各種コイルの設計・製造『ボビン巻コイル』※試作品・小ロット対応可 シンエイ精工 | イプロスものづくり",
+    "url": "https://mono.ipros.com/product/detail/2000606996/",
+    "pass": 3
+   },
+   {
+    "quote": "各種コイルの設計・製造『ボビン巻コイル』※試作品・小ロット対応可",
+    "url": "https://mono.ipros.com/product/detail/2000606996/",
+    "pass": 3
+   },
+   {
+    "quote": "試作、小ロット品にかかわらずお気軽にご相談ください！",
+    "url": "https://mono.ipros.com/product/detail/2000606996/",
+    "pass": 3
+   },
+   {
+    "quote": "【海外製の輸入設備のオーダーメイド変圧器】産業機器編",
+    "url": "https://mono.ipros.com/product/detail/2000606996/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "日本全国からのお問い合わせに対応し、オンライン相談も承っております",
+    "url": "https://www.shineiseiko.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "また、この問い合わせフォームおよびメールアドレスは、当社製品及びサービスに関するお問い合わせ専用です",
+    "url": "https://www.shinei-japan.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "営業・勧誘・宣伝を目的としたメール送信は固くお断りいたします",
+    "url": "https://www.shinei-japan.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ目的にチェックをお願いいたします",
+    "url": "https://www.shinei-japan.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "弊社へのお問い合わせは、お電話もしくは下記のフォームから送信してください",
+    "url": "https://sin-ei-neo.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "下記メールフォームに必要事項を入力し、送信してください",
+    "url": "https://sin-ei-neo.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "メールフォームの「お問い合わせ内容」の項目に、ご要望などをご入力ください",
+    "url": "https://sin-ei-neo.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ内容を確認後、担当者より折り返しご連絡いたします",
+    "url": "https://sin-ei-neo.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "数日経っても折り返しがない場合、システムの不具合によりお問い合わせメールが正常に届いていない可能性がございます",
+    "url": "https://sin-ei-neo.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "当社は，ユーザーが利用登録、お問合せメール送信をする際に氏名，生年月日，住所，電話番号，メールアドレス，銀行口座番号，クレジットカード番号，運転免許証番号などの個人情報をお尋ねすることがあります",
+    "url": "http://shinei-naisou.com/contact/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "（2）ユーザーにお知らせや連絡をするためにメールアドレスを利用する場合やユーザーに商品を送付したり必要に応じて連絡したりするため，氏名や住所などの連絡先情報を利用する目的",
+    "url": "http://shinei-naisou.com/contact/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "（7）ユーザーからのお問い合わせに対応するために，お問い合わせ内容や代金の請求に関する情報など当社がユーザーに対してサービスを提供するにあたって必要となる情報や，ユーザーのサービス利用状況，連絡先情報などを利用する目的",
+    "url": "http://shinei-naisou.com/contact/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "第９条（お問い合わせ窓口）",
+    "url": "http://shinei-naisou.com/contact/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "本ポリシーに関するお問い合わせは，下記の窓口までお願いいたします",
+    "url": "http://shinei-naisou.com/contact/index.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社シンエイ精工 | 高品質な空芯コイル・コイル製品はシンエイ精... — 試作品製作から 小ロット～大ロットまで 「試作品生産」「小～大ロット生産」「多品種少量生産」までお客様の様々なニーズにお応えいたします。 ISO取得の生産工場にて徹底した管理体制で確かな品質をお約束いたします。",
+    "url": "https://www.shineiseiko.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "各種コイルの設計・製造 『空芯コイル』※試作品・小ロット対応可 シン... — 株式会社シンエイ精工は、コイル・空芯コイルを主に関連したassyまで取扱っている会社です。 コイル製品の製造を、日本国内をはじめ、中国、タイ、ベトナムなどアジア各地の自社工場にて、高品質な製品を適正な価格で提供しております。",
+    "url": "https://mono.ipros.com/product/detail/2000606993/",
+    "pass": 3
+   },
+   {
+    "quote": "各種コイルの設計・製造『ボビン巻コイル』※試作品・小ロット対応可 ... — 株式会社シンエイ精工は、コイル・空芯コイルを主に関連したassyまで取扱っている会社です。 コイル製品の製造を、日本国内をはじめ、中国、タイ、ベトナムなどアジア各地の自社工場にて、高品質な製品を適正な価格で提供しております。",
+    "url": "https://mono.ipros.com/product/detail/2000606996/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社シンエイ精工｜シンエイ独自の技術 — 特徴 多品種・小ロット対応の簡易金型となり、金型の取り替えが簡単。 カセット金型80角・120角を使用することで、短い納期で高品質な成形品を提供が可能。 半導体・電子部品・医療関係のお客様に品質、価格、納期で実績を上げております。",
+    "url": "http://shinei-sweet.co.jp/technology",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社シンエイ精工｜試作金型・試作成形 — 見積ご依頼 当社は同業種の方からのご依頼も承ります 検査治具、治具工具、金型メンテナンス、修理に加え、 カセット金型母型や システムも販売、提供しております。 高品質な製品と柔軟なサービスで、製造業の成功に貢献します。 お気軽にご相談ください。",
+    "url": "http://shinei-sweet.co.jp/prototype",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 株式会社シンエイ - SHINEI — 所在地 【本社】 〒561-0842 大阪府豊中市今在家町19－41 電話：06-6866-1723 【第二工場】 〒561-0842 大阪府豊中市今在家町18－36 代表 代表取締役社長 綱島 満 設立 1984年8月1日 資本金 10,000,000円（2016年8月現在） 従業員数 9人 事業内容 プレス金型製作、各種精密加工",
+    "url": "https://se-kanagata.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 株式会社シンエイ会社概要 | 株式会社シンエイ会社概要 | 株式会社シンエイ 株式会社テクノシンエイ会社案内 -company- - 株式会社シンエイ会社概要 – フレキソ製版業界のパイオニア | シンエイグループ — 株式会社シンエイは北海道苫小牧市で舗装工事と外構工事をメインに、土木工事・築炉工事も手掛けている会社です。 現在会社を盛り上げてくれる方を募集しております。 ご興味ある方は求人にご応募ください。 〒596-0112 大阪府岸和田市神於町455-1 TEL: 072-479-2434 FAX: 072-479-1389 株式会社テクノシンエイ 設立 1968年4月 資本金 3,000万円 代表取締役社長 洞口勇士 事業内容 (1)セラミックス製品の製造・販売 (2)各種金属、樹脂製品の製造・販売 従業員数 100人 取引銀行 三菱UFJ（小牧支店） 東濃信用金庫",
+    "url": "https://www.shinei2020.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 株式会社シンエイ会社概要 | 株式会社シンエイ 株式会社テクノシンエイ会社案内 -company- - 株式会社シンエイ会社概要 – フレキソ製版業界のパイオニア | シンエイグループ — 〒596-0112 大阪府岸和田市神於町455-1 TEL: 072-479-2434 FAX: 072-479-1389 株式会社テクノシンエイ 設立 1968年4月 資本金 3,000万円 代表取締役社長 洞口勇士 事業内容 (1)セラミックス製品の製造・販売 (2)各種金属、樹脂製品の製造・販売 従業員数 100人 取引銀行 三菱UFJ（小牧支店） 東濃信用金庫（小牧支店） 主要取引先 ・日本 ... 弊社は昭和43年にLPガスの販売を開始し、現在は官公庁はじめ、集合住宅、店舗、戸建住宅、各種施設等の新築・改修現場において給排水衛生設備工事、空調換気設備工事、電気工事、ガス工事、また",
+    "url": "https://sinei.site/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 株式会社シンエイ 株式会社テクノシンエイ — 株式会社テクノシンエイ 設立 1968年4月 資本金 3,000万円 代表取締役社長 洞口勇士 事業内容 (1)セラミックス製品の製造・販売 (2)各種金属、樹脂製品の製造・販売 従業員数 100人 取引銀行 三菱UFJ（小牧支店） 東濃信用金庫（小牧支店） 主要取引先 ・日本 ...",
+    "url": "http://www.t-shinei.co.jp/company/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 – フレキソ製版業界のパイオニア | シンエイグループ — 創業半世紀を迎えて シンエイグループの新しい事への 挑戦は決して終わらない！",
+    "url": "https://shineigroup.jp/company-profile/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - シンエイ株式会社 — また、この問い合わせフォームおよびメールアドレスは、当社製品及びサービスに関するお問い合わせ専用です。 営業・勧誘・宣伝を目的としたメール送信は固くお断りいたします。 お問い合わせ目的にチェックをお願いいたします。",
+    "url": "https://www.shinei-japan.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ/技術と真心。「株式会社シンエイ」 — お問い合わせはメールで... お問い合わせ 下記フォームに必要事項を入力後、確認ボタンを押してください。 なお、フォームの「送信」ボタンを押していただいた後は、以下のプライバシーポリシーにご了解いただいたものとして取り扱わせていただきます。",
+    "url": "http://shinei-naisou.com/contact/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社シンエイ｜お問い合わせ — お問い合わせについて お問い合わせは下記のお問い合わせフォームの必要事項にご記入の上、送信ボタンを押して下さい。 電話でのお問い合せは0568-79-2300、担当：林、洞口克己までお願い致します。",
+    "url": "http://www.t-shinei.co.jp/inq.php",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社シンエイ - SHINEI — contact お問い合わせ 製品やサービスに関するお問合せは、こちらからお願いいたします。 ※ は必須項目です。 お名前 ※ 会社名 電話番号 ※ - - FAX - - メールアドレス ※ お問い合わせ内容 ※ 備考",
+    "url": "https://se-kanagata.com/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "シンエイ｜note noteプレミアム note pro ヘルプ プライバシー クリエイターへのお問い合わせ フィードバック ご利用規約 通常ポイント利用 ...",
+    "url": "https://note.com/shinnei",
+    "pass": 3
+   },
+   {
+    "quote": "シンエイ動画の人気・新着記事まとめ｜note シンエイ動画の感想・考察や体験談を、noteのクリエイターが発信しています。",
+    "url": "https://note.com/tag/シンエイ動画",
+    "pass": 3
+   },
+   {
+    "quote": "リサイクル着物シンエイ｜増田朋美 Aug 10, 2020 · 嘘じゃありません。 このサイトを見ればわかります。 確かめたい人は、リサイクル着物シンエイと検索してみてください。 今回の着物屋さん紹介は、インターネットの着物通販で、一度や二度は目にしただろうなと思われる、シンエイさんです。",
+    "url": "https://note.com/masubuchi85/n/nf122563e3895",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社シンエイ｜【いわきアカデミア】いわきの会社発見ガイドブッ... Aug 25, 2025 · もっとくわしく見てみよう！ 株式会社シンエイ 仮設足場架払工事に特化し福島県No.1の実績とシェアを誇ります。 建設現場に「安全で快適な空間を創造する」ことを使命とし、安 shinei-iwaki.jp",
+    "url": "https://note.com/iwaki_academia02/n/nf9c8dd6dec11",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "Live Forever（Oasis）歌詞の和訳",
+    "url": "https://note.com/shinnei",
+    "pass": 3
+   },
+   {
+    "quote": "シンエイ動画の人気・新着記事まとめ｜note",
+    "url": "https://note.com/tag/%E3%82%B7%E3%83%B3%E3%82%A8%E3%82%A4%E5%8B%95%E7%94%BB",
+    "pass": 3
+   },
+   {
+    "quote": "杉並アニメーションミュージアムに行った日記",
+    "url": "https://note.com/tag/%E3%82%B7%E3%83%B3%E3%82%A8%E3%82%A4%E5%8B%95%E7%94%BB",
+    "pass": 3
+   },
+   {
+    "quote": "ドラえもんに会いに行く ~杉並アニメーションミュージアム~",
+    "url": "https://note.com/tag/%E3%82%B7%E3%83%B3%E3%82%A8%E3%82%A4%E5%8B%95%E7%94%BB",
+    "pass": 3
+   },
+   {
+    "quote": "なぜ水田わさび版ドラえもんの第1話は『勉強べやの釣り堀』なのか――2005年4月15日の60分スペシャルを読み解く",
+    "url": "https://note.com/tag/%E3%82%B7%E3%83%B3%E3%82%A8%E3%82%A4%E5%8B%95%E7%94%BB",
+    "pass": 3
+   },
+   {
+    "quote": "アニメ『忍者ハットリくん』徹底解説 ～世代を超えて愛される忍者ギャグアニメの決定版～",
+    "url": "https://note.com/tag/%E3%82%B7%E3%83%B3%E3%82%A8%E3%82%A4%E5%8B%95%E7%94%BB",
+    "pass": 3
+   },
+   {
+    "quote": "『これ描いて死ね』――芽が出るかどうかが、全部じゃない",
+    "url": "https://note.com/tag/%E3%82%B7%E3%83%B3%E3%82%A8%E3%82%A4%E5%8B%95%E7%94%BB",
+    "pass": 3
+   },
+   {
+    "quote": "Netflix『パンどろぼう』は面白い？みんなの感想・評価まとめ【ネタバレなし】",
+    "url": "https://note.com/tag/%E3%82%B7%E3%83%B3%E3%82%A8%E3%82%A4%E5%8B%95%E7%94%BB",
+    "pass": 3
+   },
+   {
+    "quote": "『これ描いて死ね』2026年夏アニメで一番心惹かれたのは何故？",
+    "url": "https://note.com/tag/%E3%82%B7%E3%83%B3%E3%82%A8%E3%82%A4%E5%8B%95%E7%94%BB",
+    "pass": 3
+   },
+   {
+    "quote": "こんにちは。最近は暑いですね。わが家でもエアコンばかりです。最近、熱中症になり倒れそうになりました。ほんと、夏の暑さは、侮ってはいけませんね。慎重にいきましょう。",
+    "url": "https://note.com/masubuchi85/n/nf122563e3895",
+    "pass": 3
+   },
+   {
+    "quote": "さて、今年は、着物生活してると、お叱りを受けるような時世になりましたが、全然贅沢なことはありません。だって、着物の方が、洋服より安く買えるんですから。嘘じゃありません。このサイトを見ればわかります。確かめたい人は、リサイクル着物シンエイと検索してみてください。",
+    "url": "https://note.com/masubuchi85/n/nf122563e3895",
+    "pass": 3
+   },
+   {
+    "quote": "今回の着物屋さん紹介は、インターネットの着物通販で、一度や二度は目にしただろうなと思われる、シンエイさんです。実店舗はありませんが、リサイクル着物の通販サイトとしては、もっとも成功したのではないか、と思われるお店ですよね。",
+    "url": "https://note.com/masubuchi85/n/nf122563e3895",
+    "pass": 3
+   },
+   {
+    "quote": "品揃えは、とにかく膨大に売っています！たとえばアンティーク材料ようのカテゴリーをみても、4000枚近くあります。お値段は基本的には1500円からのスタートのようですが、頻繁にセールを開催しており、770円とか、990円など、千円を切る価格で着物を入手することができます。ただ、着物の格わけとか、着用例などはあまり詳しくありませんし、サイズも身丈、ゆき、袖丈だけであることが多いのが唯一の弱点でしょうか。その辺りはある程度知識がないといけないので、難しいと言えるかもしれません。これは訪問着だ、これは小紋だなどの判断は、こちらに任せ切りになります。なので、わからない人は、わかる人にみてもらうのが賢明です。格についてや、着用時などの質問もできないことが多いので、ある程度わかる人向きでしょうか。",
+    "url": "https://note.com/masubuchi85/n/nf122563e3895",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、品数の多さには感動してしまい、みているだけでもたのしめます。なかには、珍しい、マニアックなアンティーク着物を、格安で入手できたこともあり、そういうところは、バカにできないお店。また、何よりも価格の安さが、この店の最大の魅力であり、感謝しなくてはなりません。着物が必要になって、さあどうしようと悩んでいたとき、救ってくれた店でもあるのです。正しく、アメージング、グレイス。",
+    "url": "https://note.com/masubuchi85/n/nf122563e3895",
+    "pass": 3
+   },
+   {
+    "quote": "何回も利用させてもらっていますが、その中で、私が気に入っている着物をいくつか紹介します。",
+    "url": "https://note.com/masubuchi85/n/nf122563e3895",
+    "pass": 3
+   },
+   {
+    "quote": "礼装として、使用した小振袖です。古典柄がたくさんあって、すごい豪華ですよね。お値段は1500円。信じられないです。",
+    "url": "https://note.com/masubuchi85/n/nf122563e3895",
+    "pass": 3
+   },
+   {
+    "quote": "訪問着です。赤に、椿を枝ごと入れた、華やかだけど落ち着いた感じもするきものです。お値段はセールをしていたので、990円でした。",
+    "url": "https://note.com/masubuchi85/n/nf122563e3895",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社シンエイ｜【いわきアカデミア】いわきの会社発見ガイドブック",
+    "url": "https://note.com/iwaki_academia02/n/nf9c8dd6dec11",
+    "pass": 3
+   },
+   {
+    "quote": "【いわきアカデミア】いわきの会社発見ガイドブック",
+    "url": "https://note.com/iwaki_academia02/n/nf9c8dd6dec11",
+    "pass": 3
+   },
+   {
+    "quote": "工事現場で働く人々の安全・命を守っています!!",
+    "url": "https://note.com/iwaki_academia02/n/nf9c8dd6dec11",
+    "pass": 3
+   },
+   {
+    "quote": "の建設現場で『足場』を組立てる仕事をしています。",
+    "url": "https://note.com/iwaki_academia02/n/nf9c8dd6dec11",
+    "pass": 3
+   },
+   {
+    "quote": "２ｍ以上の高い所で作業をする場合、作業員の",
+    "url": "https://note.com/iwaki_academia02/n/nf9c8dd6dec11",
+    "pass": 3
+   },
+   {
+    "quote": "・修理・メンテナンス工場など実際の 現場を見学できます。",
+    "url": "https://note.com/iwaki_academia02/n/nf9c8dd6dec11",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "シンエイ動画【公式】 (@shin_ei_ani) / X 『ドラえもん』『クレヨンしんちゃん』のアニメ制作でおなじみシンエイ動画の公式アカウントです。 アニメの最新情報など、どんどんお送りします！ ※個別のお問い合わせにはご対応しかねます。 ご了承ください。 📺YouTube» https://t.co/rpoJplWVGT",
+    "url": "https://x.com/shin_ei_ani",
+    "pass": 3
+   },
+   {
+    "quote": "シンエイ動画【公式】 on X: \"㊗#シンエイ動画 50周年 名作アーカイブ... ㊗#シンエイ動画 50周年 名作アーカイブ ￣￣￣￣￣V￣￣￣￣￣￣ 【ジャングルはいつもハレのちグゥ】 01年4月～9月／テレビ東京系／全26話 ゲーム好きな少年ハレの前に突然現れた謎の少女グゥ。 平和なジャングルの村はグゥのおかげで大騒動！",
+    "url": "https://x.com/shin_ei_ani/status/2119731736439648756",
+    "pass": 3
+   },
+   {
+    "quote": "シンエイ動画50周年カウントダウン、記念サイト公開とモルカーコラボ シンエイ動画50周年カウントダウン、記念サイト公開とモルカーコラボ Last updated Apr 27, 2026 シンエイ動画が2026年9月9日の創立50周年を前に、記念サイトとPVを公開。 会社の歴史を年表で振り返り、『あたしンち』の設定資料などを順次アップ中だ。",
+    "url": "https://x.com/i/trending/2048322239582687671",
+    "pass": 3
+   },
+   {
+    "quote": "シンエイ動画【公式】 on X: \"㊗#シンエイ動画 50周年 名作アーカイブ... ㊗#シンエイ動画 50周年 名作アーカイブ ￣￣￣￣￣V￣￣￣￣￣ 【からかい上手の高木さん】 18年1月～3月／TOKYO MX ほか／全12話 隣の席になった女の子・高木さんに何かとからかわれる男の子・西片。 からかい返そうと日々奮闘するが･･･？",
+    "url": "https://x.com/shin_ei_ani/status/2114658303011881297",
+    "pass": 3
+   },
+   {
+    "quote": "シンエイ動画【公式】 on X: \"キャンペーン の概要は画像をチェック ️... Apr 27, 2026 · ㊗ #シンエイ動画50周年 🎉 50 ️50 ️ (ゴーゴー) プレゼントキャンペーン🎁 ￣￣V￣￣￣￣￣￣￣￣￣￣ 5️⃣0️⃣名様に 5️⃣0️⃣周年記念QUOカードが当たる🎯 【応募方法】 ① @ shin_ei_ani をフォロー ②この投稿をリポスト #シンエイ動画推しアニメ も ...",
+    "url": "https://x.com/shin_ei_ani/status/2048644129652187429",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Shin-ei Plastic Co., Ltd. | LinkedIn 概要 創業以来60年以上、新栄プラスチックはフロッキングを通じて日々技術を磨き、お客様と共に繁栄することを目指しています。 製品に驚きと感動と喜びをもたらしたいと考えています。 シンエイプラスチックスは静電フロッキングの会社です。",
+    "url": "https://jp.linkedin.com/company/shin-ei-plastic-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "金子 皓一 - シンエイ・リテイルマネジメント株式会社 | LinkedInLinkedIn: Log In or Sign UpLinkedIn | LinkedInSergei Turitsyn - Director of the Aston Institute of Photonic ...MIBFA - LinkedInAnlage Digital | LinkedIn シンエイ・リテイルマネジメント株式会社 · 職歴: シンエイ・リテイルマネジメント株式会社 · 学歴: グロービス経営大学院 · 場所: 名古屋 · LinkedInのつながり7人。 1 billion members | Manage your professional identity. Build and engage with your professional network. Access knowle",
+    "url": "https://jp.linkedin.com/in/皓一-金子-a4415142",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Shinei factory - Facebook株式会社シンエイ - FacebookFacebook - log in or sign upLog Into FacebookShinei 呉服・リサイクル着物・アンティーク 着物シンエイ - Facebook田中重臣 (@shineifactory) • Facebook, Connect with friends Sep 30, 2026 · お客様には大変ご迷惑をお掛け致しますが、今後とも 変わらぬご愛顧を賜りますよう、お願い申し上げます 。 シンエイファクトリー ＃シンエイファクトリー #sfインバイト #マシンカット #エリアトラウト Jan 20, 2026 · （株）MPCの田中です。 46期の経営指針書会議を行いました。 (有)ジャッ クスクリーン今岡社長、 (株)シンエイ鐘森社長よ り助言をいただきながら、前期の振り返り",
+    "url": "https://www.facebook.com/shineifactory3/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社シンエイ - FacebookFacebook - log in or sign upLog Into FacebookShinei 呉服・リサイクル着物・アンティーク 着物シンエイ - Facebook田中重臣 (@shineifactory) • Facebook, Connect with friends Jan 20, 2026 · （株）MPCの田中です。 46期の経営指針書会議を行いました。 (有)ジャッ クスクリーン今岡社長、 (株)シンエイ鐘森社長よ り助言をいただきながら、前期の振り返り、新た に2030ビジョンの作成や経営方針、業績計画につ いて議論しました。 Connect with friends and the world around you on Facebook. Log into Facebook to start sharing and conn",
+    "url": "https://www.facebook.com/shinei/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.t-shinei.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.t-shinei.co.jp/company/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.t-shinei.co.jp/company/equipment.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.t-shinei.co.jp/company/material.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.t-shinei.co.jp/company/message.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.t-shinei.co.jp/recruit/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.t-shinei.co.jp/skills/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.t-shinei.co.jp/recruit/message/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.t-shinei.co.jp/recruit/company/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.t-shinei.co.jp/recruit/company/environment.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.t-shinei.co.jp/recruit/interview/index.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.shineiseiko.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/product/detail/2000606993/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/product/detail/2000606996/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://se-kanagata.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinei2020.com/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sinei.site/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinei-japan.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sin-ei-neo.com/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://shinei-naisou.com/contact/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/shinnei",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tag/%E3%82%B7%E3%83%B3%E3%82%A8%E3%82%A4%E5%8B%95%E7%94%BB",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/masubuchi85/n/nf122563e3895",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/iwaki_academia02/n/nf9c8dd6dec11",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/shin_ei_ani",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/shin_ei_ani/status/2119731736439648756",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/i/trending/2048322239582687671",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/shin_ei_ani/status/2114658303011881297",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/shin-ei-plastic-co-ltd",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/皓一-金子-a4415142",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/shineifactory3/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/shinei/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/shin_ei_ani",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/shin_ei_ani/status/2048644129652187429",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "シンエイ 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.shineiseiko.co.jp/",
+    "https://mono.ipros.com/product/detail/2000606993/",
+    "https://mono.ipros.com/product/detail/2000606996/",
+    "http://shinei-sweet.co.jp/technology",
+    "http://shinei-sweet.co.jp/prototype",
+    "https://www.shineiseiko.co.jp/topics/各種コイル製品の小～大ロット生産までご相談く/",
+    "https://clover-1950.co.jp/column/oem-faq/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "シンエイ 会社概要 事業内容",
+   "results": [
+    "https://se-kanagata.com/company/",
+    "https://www.shinei2020.com/company",
+    "https://sinei.site/company/",
+    "http://www.t-shinei.co.jp/company/index.html",
+    "https://shineigroup.jp/company-profile/",
+    "https://shinei-corporation.co.jp/company/",
+    "https://www.shi-n-ei.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "シンエイ お問い合わせ メール",
+   "results": [
+    "https://www.shinei-japan.com/contact/",
+    "http://sin-ei-neo.com/contact",
+    "http://shinei-naisou.com/contact/index.html",
+    "http://www.t-shinei.co.jp/inq.php",
+    "https://se-kanagata.com/contact/",
+    "https://www.shinei-elec.jp/contact",
+    "https://shinei-neji.com/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com シンエイ",
+   "results": [
+    "https://note.com/shinnei",
+    "https://note.com/tag/シンエイ動画",
+    "https://note.com/masubuchi85/n/nf122563e3895",
+    "https://note.com/iwaki_academia02/n/nf9c8dd6dec11",
+    "https://note.com/nejimura89/n/n4ebdbca82650",
+    "https://note.com/148neo/n/n90a1b044d9e6",
+    "https://tales.note.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com シンエイ",
+   "results": [
+    "https://x.com/shin_ei_ani",
+    "https://x.com/shin_ei_ani/status/2119731736439648756",
+    "https://x.com/i/trending/2048322239582687671",
+    "https://x.com/shin_ei_ani/status/2114658303011881297",
+    "https://x.com/shineijapan",
+    "https://x.com/shin_ei_ani/status/2122974538237673865",
+    "https://x.com/KIMONO_Shinei"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com シンエイ",
+   "results": [
+    "https://jp.linkedin.com/company/shin-ei-plastic-co-ltd",
+    "https://jp.linkedin.com/in/皓一-金子-a4415142",
+    "https://www.linkedin.com/company/linkedin/?originalSubdomain=in",
+    "https://uk.linkedin.com/in/sergei-turitsyn-a0b7945",
+    "https://za.linkedin.com/company/mibfa",
+    "https://in.linkedin.com/company/anlage-gcc-services",
+    "https://www.linkedin.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com シンエイ",
+   "results": [
+    "https://www.facebook.com/shineifactory3/",
+    "https://www.facebook.com/shinei/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/Shinei.kimono/",
+    "https://www.facebook.com/shinei.suwa/",
+    "https://www.facebook.com/shineifactory/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "シンエイ note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.com/sadaaki",
+    "https://shinei-corporation.co.jp/company/",
+    "https://x.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "シンエイ X 投稿",
+   "results": [
+    "https://x.com/shin_ei_ani",
+    "https://x.com/shin_ei_ani/status/2048644129652187429",
+    "https://search.yahoo.co.jp/realtime/search/シンエイ/",
+    "https://www.koukoku.jp/service/suketto/marketer/learn/【x｜投稿作成】xで投稿してみよう/",
+    "https://help.x.com/ja/using-x/how-to-post",
+    "https://note.com/noble_sloth3322/n/n375f607f8e5d",
+    "https://www.comnico.jp/we-love-social/social-media-image-sizes-guide"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部23頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部23頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式11頁／PDF・画像0件／外部23頁・検索9回）"
+ }
+}

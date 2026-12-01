@@ -1,0 +1,368 @@
+{
+ "name": "株式会社吉見製作所 本社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T15:05:23.181315+00:00",
+ "official_url": "http://www.yoshimi-inc.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "■ 代表者",
+    "value": "代表取締役　坂 一宏　Kazuhiro Ban",
+    "url": "http://www.yoshimi-inc.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "■ 代表者",
+    "value": "代表取締役　坂 一宏　Kazuhiro Ban",
+    "url": "http://www.yoshimi-inc.co.jp/company/index.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "■ 所在地",
+    "value": "〒474-0038 愛知県大府市森岡町八丁目127番地 8-127,Morioka,Obu,Aichi,Japan 474-0038 TEL:0562-48-3890 FAX:0562-48-5641",
+    "url": "http://www.yoshimi-inc.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "■ 所在地",
+    "value": "〒474-0038 愛知県大府市森岡町八丁目127番地 8-127,Morioka,Obu,Aichi,Japan 474-0038 TEL:0562-48-3890 FAX:0562-48-5641",
+    "url": "http://www.yoshimi-inc.co.jp/company/index.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "■ 業務内容",
+    "value": "形状記憶合金(Shape Memory Alloy:SMA)の 加工販売",
+    "url": "http://www.yoshimi-inc.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "■ 業務内容",
+    "value": "形状記憶合金(Shape Memory Alloy:SMA)の 加工販売",
+    "url": "http://www.yoshimi-inc.co.jp/company/index.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "より生活に密着した形状記憶合金製品を販売しています",
+    "url": "http://www.yoshimi-inc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "「自社製品を持ちたい」という強い想いから、２代目社長吉見幸春の時に前職場の大同特殊鋼様と形状記憶合金の事業を立ち上げました",
+    "url": "http://www.yoshimi-inc.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "釣具など自社製品を製造しており、常に材料在庫を持っている",
+    "url": "http://www.yoshimi-inc.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "「自社製品を持ちたい」という強い想いから、２代目社長吉見幸春の時に前職場の大同特殊鋼様と形状記憶合金の事業を立ち上げました",
+    "url": "http://www.yoshimi-inc.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "釣具など自社製品を製造しており、常に材料在庫を持っている",
+    "url": "http://www.yoshimi-inc.co.jp/company/index.html",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "少量試作やオリジナル商品の開発、",
+    "url": "http://www.yoshimi-inc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器、航空宇宙など幅広い分野で試作開発・量産を進めております",
+    "url": "http://www.yoshimi-inc.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様からのお問い合わせ・試作依頼にスピーディーに対応できる",
+    "url": "http://www.yoshimi-inc.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器、航空宇宙など幅広い分野で試作開発・量産を進めております",
+    "url": "http://www.yoshimi-inc.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "お客様からのお問い合わせ・試作依頼にスピーディーに対応できる",
+    "url": "http://www.yoshimi-inc.co.jp/company/index.html",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "【シルバーウィーク休業および発送・お問い合わせに関するお知らせ】",
+    "url": "http://www.yoshimi-inc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "釣りは趣味として様々な職業の方がされており、「この材料はこれに使えるのでは」というお問い合わせも多く、",
+    "url": "http://www.yoshimi-inc.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様からのお問い合わせ・試作依頼にスピーディーに対応できる",
+    "url": "http://www.yoshimi-inc.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "【シルバーウィーク休業および発送・お問い合わせに関するお知らせ】｜株式会社吉見製作所｜ 形状記憶合金のことなら株式会社吉見製作所におまかせ下さい",
+    "url": "http://www.yoshimi-inc.co.jp/news-detail.php?id=69",
+    "pass": 1
+   },
+   {
+    "quote": "> 【シルバーウィーク休業および発送・お問い合わせに関するお知らせ】",
+    "url": "http://www.yoshimi-inc.co.jp/news-detail.php?id=69",
+    "pass": 1
+   },
+   {
+    "quote": "【シルバーウィーク休業および発送・お問い合わせに関するお知らせ】",
+    "url": "http://www.yoshimi-inc.co.jp/news-detail.php?id=69",
+    "pass": 1
+   },
+   {
+    "quote": "期間中もご注文およびお問い合わせの受け付けは行っておりますが、対応につきましては以下の通りとなります",
+    "url": "http://www.yoshimi-inc.co.jp/news-detail.php?id=69",
+    "pass": 1
+   },
+   {
+    "quote": "釣りは趣味として様々な職業の方がされており、「この材料はこれに使えるのでは」というお問い合わせも多く、",
+    "url": "http://www.yoshimi-inc.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "お客様からのお問い合わせ・試作依頼にスピーディーに対応できる",
+    "url": "http://www.yoshimi-inc.co.jp/company/index.html",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "医療機器、航空宇宙など幅広い分野で試作開発・量産を進めております",
+    "url": "http://www.yoshimi-inc.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器、航空宇宙など幅広い分野で試作開発・量産を進めております",
+    "url": "http://www.yoshimi-inc.co.jp/company/index.html",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.yoshimi-inc.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.yoshimi-inc.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.yoshimi-inc.co.jp/news-detail.php?id=69",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.yoshimi-inc.co.jp/company/index.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://yoshimi-inc.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yoshimi-inc.co.jp/collaboration/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hikaku-hub.com/sheet-metal-prototype/list/yoshimi/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yoshimi-inc.co.jp/contact/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yoshimi-ss.co.jp/form.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://e-ttoko.com/yoshimi/contact.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "吉見製作所 本社 取扱製品 試作 小ロット",
+   "results": [
+    "https://yoshimi-inc.co.jp/",
+    "https://yoshimi-inc.co.jp/collaboration/index.html",
+    "https://hikaku-hub.com/sheet-metal-prototype/list/yoshimi/",
+    "https://makerzukan.jp/m/yoshimi-b/",
+    "https://yoshimi-b.co.jp/sheetmetalforming/",
+    "https://stg.yoshimi-b.co.jp/",
+    "https://yoshimi-b.co.jp/products/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "吉見製作所 本社 会社概要 事業内容",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "吉見製作所 本社 お問い合わせ メール",
+   "results": [
+    "https://yoshimi-inc.co.jp/contact/index.html",
+    "https://www.yoshimi-ss.co.jp/form.htm",
+    "https://e-ttoko.com/yoshimi/contact.html",
+    "https://yoshimi.biz/inquiries",
+    "https://yoshimi-inc.co.jp/",
+    "http://www.yskw-ss.co.jp/contact/",
+    "https://yoshimasu.com/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 吉見製作所 本社",
+   "results": [
+    "https://note.com/24mtokyo/n/nae2e0012f357",
+    "https://note.com/",
+    "https://note.com/dashboard",
+    "https://note.com/daikidomon/n/n238268ba8967",
+    "https://tales.note.com/",
+    "https://note.com/sankituushin/n/ndac2b0ebeb5d",
+    "https://note.com/bostoncareer/n/n9314010eb801"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 吉見製作所 本社",
+   "results": [
+    "https://x.com/yoshimunc",
+    "https://x.com/yoshimunc/status/2100399917642797221",
+    "https://x.com/yoshimunc/status/2033776049205776503",
+    "https://x.com/yoshimin0903",
+    "https://x.com/Yoshimi_bk_PR",
+    "https://x.com/gaisyo_yoshimi",
+    "https://x.com/Yoshimi_bk_PR/status/2116092988560454022"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 吉見製作所 本社",
+   "results": [
+    "https://jp.linkedin.com/in/猛-吉見-61a431123",
+    "https://jp.linkedin.com/in/naoki-yoshimi-39a67852",
+    "https://mo.linkedin.com/in/正樹-吉見-a07368166",
+    "https://ch.linkedin.com/in/melissa-mulholland",
+    "https://www.linkedin.com/",
+    "https://bm.linkedin.com/in/slottimore",
+    "https://www.linkedin.com/jobs/view/【長野／上田市】製造職※基本土日祝休／残業20h／「製造業のテーマパーク」目指しモノ作りを楽しむ会社-at-株式会社吉見鈑金製作所-3929651607"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 吉見製作所 本社",
+   "results": [
+    "https://www.facebook.com/yoshimunc/",
+    "https://www.facebook.com/株式会社-吉見製作所-1493296437583740/",
+    "https://www.facebook.com/",
+    "https://www.facebook.com/yoshimunc/photos/こんにちは吉見製作所です️棚卸休業のお知らせですご迷惑をおかけしますが何卒よろしくお願いします吉見製作所吉見形状記憶合金形状記憶合金ワイヤー超弾性神経締め釣具海/122243855672033092/",
+    "https://www.facebook.com/jijianguangxuan/",
+    "https://www.facebook.com/YoshimiSheetmetal/",
+    "https://www.facebook.com/株式会社吉見鈑金製作所-109086328766164/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "吉見製作所 本社 note 社長",
+   "results": [
+    "https://yoshimi-b.co.jp/about/",
+    "https://yoshimi.biz/company",
+    "https://www.atengineer.com/pr/yoshimi-inc/company",
+    "https://yoshimi-inc.co.jp/company/index.html",
+    "https://yoshimi-inc.co.jp/",
+    "https://www.obu-cci.com/article_detail.asp?id=106&no=0",
+    "https://www.yoshimi-ss.co.jp/company.htm"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "吉見製作所 本社 X 投稿",
+   "results": [
+    "https://x.com/yoshimunc",
+    "https://x.com/yoshimunc/status/2125752604605174210",
+    "https://yoshimi-inc.co.jp/",
+    "https://yoshimi-inc.co.jp/company/index.html",
+    "https://search.yahoo.co.jp/realtime/search/吉見/",
+    "https://yoshimi-b.co.jp/news/",
+    "https://www.instagram.com/p/DeJanmaCf37/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部6頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部6頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部6頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部6頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部6頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部6頁・検索9回）"
+ }
+}

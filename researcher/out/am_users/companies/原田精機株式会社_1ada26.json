@@ -1,0 +1,1102 @@
+{
+ "name": "原田精機株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T14:38:41.400642+00:00",
+ "official_url": "https://haradaseiki.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "〒433-8104 静岡県浜松市中央区東三方町245-1",
+    "url": "https://haradaseiki.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "label": "本社",
+    "value": "〒433-8104 静岡県浜松市北区東三方町245-1",
+    "url": "https://haradaseiki.co.jp/guidelines3/",
+    "pass": 1
+   },
+   {
+    "label": "本社",
+    "value": "〒433-8104 静岡県浜松市北区東三方町245-1",
+    "url": "https://haradaseiki.co.jp/guidelines6/",
+    "pass": 1
+   },
+   {
+    "label": "本社所在地",
+    "value": "433-8104静岡県浜松市中央区東三方町２４５－１",
+    "url": "https://www.r-agent.com/company/b8620/",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者名",
+    "value": "原田 浩利",
+    "url": "https://haradaseiki.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "原田　浩利",
+    "url": "https://www.r-agent.com/company/b8620/",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "全29名",
+    "url": "https://haradaseiki.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "27人",
+    "url": "https://www.r-agent.com/company/b8620/",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "自動車、オートバイ、航空機、人工衛星などの精密部品設計・開発・製造ならびに競技用車両の試作開発、供給サポート",
+    "url": "https://www.r-agent.com/company/b8620/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "優美を極め、最高の製品を実現する",
+    "url": "https://haradaseiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "また、設計、製作の支援、新製品開発時のモデリング、NCデータの生成作業も手がけています",
+    "url": "https://haradaseiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "高精度、高品質の製品設計・開発・製造の早期の製品実現に貢献いたします",
+    "url": "https://haradaseiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では、お客様の細かいご要望や製品図面の詳細を正確につかみ、過去に製作した何千件にも及ぶ様々な実績のデータベースと経験を生かし、能率的に作業を進めるための加工法、設計・製作費の配分、日程等を検討し、品質を追及した最善の製作計画を作成いたします",
+    "url": "https://haradaseiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の期待とニーズを満たす製品をお届けいたします",
+    "url": "https://haradaseiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では、お客様が求める精度を確実に出せる作業環境を整え、高品質の製品加工を行っています",
+    "url": "https://haradaseiki.co.jp/business-content3/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の高性能化に伴い、形成する精密部品一つひとつに求められるものがシビアになる中、要求される仕様とご要望によりスムーズにそして確実に応えるべく、同時5軸加工機導入による段取りの低減、高精度に最適な環境で金属加工、切削加工等の作業効率向上に努めています",
+    "url": "https://haradaseiki.co.jp/business-content3/",
+    "pass": 1
+   },
+   {
+    "quote": "ものづくり中小企業製品開発等支援補助金制度にて「HSKローバー開発」が採択されました",
+    "url": "https://haradaseiki.co.jp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "朝日新聞「やらまいか精神」の製品集結をテーマに記事掲載",
+    "url": "https://haradaseiki.co.jp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "また、設計、製作の支援、新製品開発時のモデリング、NCデータの生成作業も手がけています",
+    "url": "https://haradaseiki.co.jp/ultra-precision-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "高精度、高品質の製品設計・開発・製造の早期の製品実現に貢献いたします",
+    "url": "https://haradaseiki.co.jp/ultra-precision-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "試作加工、部品加工など精度の高い製品を製作いたします",
+    "url": "https://haradaseiki.co.jp/ultra-precision-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の期待とニーズを満たす製品をお届けいたします",
+    "url": "https://haradaseiki.co.jp/ultra-precision-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "そんな人がお客様を喜ばすことができる製品を作り上げることが出来ると思います",
+    "url": "https://haradaseiki.co.jp/recruitment/",
+    "pass": 1
+   },
+   {
+    "quote": "製品イメージや具体的な図面に対する打ち合わせ",
+    "url": "https://haradaseiki.co.jp/business-content1/",
+    "pass": 1
+   },
+   {
+    "quote": "すでに製品イメージが固まっていて、計画図や開発設計図などに従って、イメージ通りに製品化することを求められる場合もあります",
+    "url": "https://haradaseiki.co.jp/business-content1/",
+    "pass": 1
+   },
+   {
+    "quote": "そして、他社には真似することができない難易度の高い設計と、切削加工で製品づくりを進めさせていただきます",
+    "url": "https://haradaseiki.co.jp/business-content1/",
+    "pass": 1
+   },
+   {
+    "quote": "進化を続ける製品に、品質、納期、コストのベストバランスを追求",
+    "url": "https://haradaseiki.co.jp/business-content2/",
+    "pass": 1
+   },
+   {
+    "quote": "実績を生かした高品質な製品づくりのために正確な工程設計を",
+    "url": "https://haradaseiki.co.jp/business-content2/",
+    "pass": 1
+   },
+   {
+    "quote": "工程設計ではお客様の細かいご要望や製品図面の詳細を正確につかみ、最適な製造工程を設計する必要があります",
+    "url": "https://haradaseiki.co.jp/business-content2/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では、高品質の製品を実現するのため、これまで蓄積したノウハウを基盤に納期やコストの管理も行います",
+    "url": "https://haradaseiki.co.jp/business-content2/",
+    "pass": 1
+   },
+   {
+    "quote": "現場と直結したデータから、最適な製品づくり",
+    "url": "https://haradaseiki.co.jp/business-content2/",
+    "pass": 1
+   },
+   {
+    "quote": "品質にこだわり、ハイクオリティな製品づくりを目指していますが、お客様からご指定いただいた納期に間に合わせることや不具合がない製品づくりをすることは当然のことと考えています",
+    "url": "https://haradaseiki.co.jp/business-content2/",
+    "pass": 1
+   },
+   {
+    "quote": "【高品質な製品づくりと、納期・コストの両立ができる理由】",
+    "url": "https://haradaseiki.co.jp/business-content2/",
+    "pass": 1
+   },
+   {
+    "quote": "正しい作業の維持管理と質へのこだわりが信頼の製品を生み出すと考えています",
+    "url": "https://haradaseiki.co.jp/business-content4/",
+    "pass": 1
+   },
+   {
+    "quote": "そうした徹底した品質管理により高品質な様々な製品が完成します",
+    "url": "https://haradaseiki.co.jp/business-content4/",
+    "pass": 1
+   },
+   {
+    "quote": "品質と安心に妥協をしていない製品のみを納品いたします",
+    "url": "https://haradaseiki.co.jp/business-content5/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は試作品製作において、図面やデータ等の情報の守秘は製品の品質と同様に非常に重要なことと考えています",
+    "url": "https://haradaseiki.co.jp/business-content5/",
+    "pass": 1
+   },
+   {
+    "quote": "難度の高いお客様のニーズに対しても、迅速かつ柔軟にニーズを満たす製品と、情報セキュリティの保護に関する安心を納品することが大切であると考えています",
+    "url": "https://haradaseiki.co.jp/business-content5/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の試作、商品開発、研究開発用のモデルリング製造から、自動車、オートバイの精密部品製造開発、レーシングカーの製造開発、航空宇宙機の精密部品製造開発、機密性・耐久性などの極限を追求するための高精度、かつ複雑な形状の設計･加工を可能にするための弊社の設備状況をご案内します",
+    "url": "https://haradaseiki.co.jp/machinery/",
+    "pass": 1
+   },
+   {
+    "quote": "原田精機の製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2080657/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(6)",
+    "url": "https://mono.ipros.com/company/detail/2080657/category/",
+    "pass": 3
+   },
+   {
+    "quote": "高精度、高品質の製品設計・開発・製造の早期の製品実現に貢献！提案からアフターフォローまでトータルサポート",
+    "url": "https://mono.ipros.com/company/detail/2080657/category/",
+    "pass": 3
+   },
+   {
+    "quote": "設計、製作の支援、新製品開発時のモデリング、NCデータの生成作業",
+    "url": "https://mono.ipros.com/company/detail/2080657/category/",
+    "pass": 3
+   },
+   {
+    "quote": "も手がけており、高精度、高品質の製品設計・開発・製造の早期の",
+    "url": "https://mono.ipros.com/company/detail/2080657/category/",
+    "pass": 3
+   },
+   {
+    "quote": "品質と安心に妥協をしていない製品のみを納品いたします！",
+    "url": "https://mono.ipros.com/company/detail/2080657/category/",
+    "pass": 3
+   },
+   {
+    "quote": "試作品製作において、図面やデータ等の情報の守秘は製品の品質と同様に",
+    "url": "https://mono.ipros.com/company/detail/2080657/category/",
+    "pass": 3
+   },
+   {
+    "quote": "」を追求した製品を納品させていただき、",
+    "url": "https://mono.ipros.com/company/detail/2080657/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■迅速かつ柔軟にニーズを満たす製品と情報セキュリティの",
+    "url": "https://mono.ipros.com/company/detail/2080657/category/",
+    "pass": 3
+   },
+   {
+    "quote": "胸を張って誇れるのは、製品の絶対的な品質！より充実した情報セキュリティの提供を図る",
+    "url": "https://mono.ipros.com/company/detail/2080657/category/",
+    "pass": 3
+   },
+   {
+    "quote": "【浜松市/営業】気象衛星「ひまわり」にも採用される超精密部品製造メーカー 機械/電気/電子製品法人営業",
+    "url": "https://www.r-agent.com/company/b8620/",
+    "pass": 3
+   },
+   {
+    "quote": "試作部品メーカーの為、毎回手掛ける製品が違います",
+    "url": "https://www.r-agent.com/company/b8620/",
+    "pass": 3
+   },
+   {
+    "quote": "次世代の製品に携わることが出来るのが魅力です",
+    "url": "https://www.r-agent.com/company/b8620/",
+    "pass": 3
+   },
+   {
+    "quote": "また、設計、製作の支援、新製品開発時のモデリング、NCデータの生成作業も手がけています",
+    "url": "https://www.r-agent.com/company/b8620/",
+    "pass": 3
+   },
+   {
+    "quote": "高精度、高品質の製品設計・開発・製造の早期の製品実現に貢献しております",
+    "url": "https://www.r-agent.com/company/b8620/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "原田精機は自動車、オートバイ、航空機、人工衛星などの精密部品の設計・開発・製造ならびに競技用車両の試作開発、供給のサポートを行っています",
+    "url": "https://haradaseiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ゼロ次試作や超精密加工のご依頼は原田精機へ",
+    "url": "https://haradaseiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "難解な試作開発を設計から一貫して短期間でカタチにするとともに、「お客様のニーズのさらに一歩先をいくものづくり」を目指しています",
+    "url": "https://haradaseiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ゼロ次試作や超精密加工を得意とする原田精機のものづくり",
+    "url": "https://haradaseiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "平成23年度試作・実証試験助成事業を交付されました",
+    "url": "https://haradaseiki.co.jp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "平成24年度ものづくり中小企業・小規模事業者試作開発用等支援補助金が採択されました",
+    "url": "https://haradaseiki.co.jp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "平成24年度ものづくり中小企業・小規模事業者試作開発等支援補助金を交付されました",
+    "url": "https://haradaseiki.co.jp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "平成24年度試作・実証試験助成事業（新成長産業枠）補助金を交付されました",
+    "url": "https://haradaseiki.co.jp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "平成26年度ものづくり中小企業・小規模事業者試作開発等支援補助金を交付されました",
+    "url": "https://haradaseiki.co.jp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "次試作開発から超精密加工、切削加工などの難易度の高い技術を提供します",
+    "url": "https://haradaseiki.co.jp/ultra-precision-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "※０次試作とは、最新技術の研究開発の初期段階における試作加工のことで、高度で精細な設計･加工技術が要求されるといわれています",
+    "url": "https://haradaseiki.co.jp/ultra-precision-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "原田精機は自動車、オートバイ、航空機、人工衛星などの精密部品の設計・開発・製造ならびに競技用車両の試作開発、供給のサポートを行っています",
+    "url": "https://haradaseiki.co.jp/ultra-precision-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "その技術力を生かし、ご提案からアフターフォローまで一貫した高い精度を保持したまま、試作品製作をいたします",
+    "url": "https://haradaseiki.co.jp/ultra-precision-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "詳細なご要望を汲み取り、試作・切削加工で難題を抱えた多くのお客様に選ばれてきた弊社ならではのご提案をいたします",
+    "url": "https://haradaseiki.co.jp/ultra-precision-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "試作加工、部品加工など精度の高い製品を製作いたします",
+    "url": "https://haradaseiki.co.jp/ultra-precision-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "これまでの試作・切削加工の実績がある弊社だからこそ、他社とは一味違ったご提案をさせていただきます",
+    "url": "https://haradaseiki.co.jp/business-content1/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は試作品製作において、図面やデータ等の情報の守秘は製品の品質と同様に非常に重要なことと考えています",
+    "url": "https://haradaseiki.co.jp/business-content5/",
+    "pass": 1
+   },
+   {
+    "quote": "鉄、チタン、インバー、アルミ等、幅広い金属の切削・機械加工により精密部品や各種試作品を製作を行っていただく「同じものは一つとない部品加工」となります",
+    "url": "https://haradaseiki.co.jp/guidelines3/",
+    "pass": 1
+   },
+   {
+    "quote": "鉄、チタン、インバー、アルミ等、幅広い金属の切削・機械加工により精密部品や各種試作品を製作を行っていただく「同じものは一つとない部品加工」となります",
+    "url": "https://haradaseiki.co.jp/guidelines6/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の試作、商品開発、研究開発用のモデルリング製造から、自動車、オートバイの精密部品製造開発、レーシングカーの製造開発、航空宇宙機の精密部品製造開発、機密性・耐久性などの極限を追求するための高精度、かつ複雑な形状の設計･加工を可能にするための弊社の設備状況をご案内します",
+    "url": "https://haradaseiki.co.jp/machinery/",
+    "pass": 1
+   },
+   {
+    "quote": "超精密加工にて、0次試作開発から小ロット量産までお任せください！",
+    "url": "https://mono.ipros.com/company/detail/2080657/category/",
+    "pass": 3
+   },
+   {
+    "quote": "精密部品の設計・開発・製造ならびに競技用車両の試作開発、供給のサポートを行っています",
+    "url": "https://mono.ipros.com/company/detail/2080657/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■競技用車両の試作開発、供給のサポート",
+    "url": "https://mono.ipros.com/company/detail/2080657/category/",
+    "pass": 3
+   },
+   {
+    "quote": "0次試作開発～超精密加工・切削加工までお任せください！",
+    "url": "https://mono.ipros.com/company/detail/2080657/category/",
+    "pass": 3
+   },
+   {
+    "quote": "設計・開発・製造ならびに競技用車両の試作開発、供給のサポートを",
+    "url": "https://mono.ipros.com/company/detail/2080657/category/",
+    "pass": 3
+   },
+   {
+    "quote": "※０次試作とは、最新技術の研究開発の初期段階における試作加工のことで、",
+    "url": "https://mono.ipros.com/company/detail/2080657/category/",
+    "pass": 3
+   },
+   {
+    "quote": "試作品製作において、図面やデータ等の情報の守秘は製品の品質と同様に",
+    "url": "https://mono.ipros.com/company/detail/2080657/category/",
+    "pass": 3
+   },
+   {
+    "quote": "0次試作開発から超精密加工、切削加工などの難易度の高い技術を提供します！",
+    "url": "https://mono.ipros.com/company/detail/2080657/category/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車、オートバイ、航空機、人工衛星などの精密部品設計・開発・製造ならびに競技用車両の試作開発、供給サポート",
+    "url": "https://www.r-agent.com/company/b8620/",
+    "pass": 3
+   },
+   {
+    "quote": "鉄、チタン、インバー、アルミ等、幅広い金属の切削・機械加工による精密部品や各種試作品などを営業していただきます",
+    "url": "https://www.r-agent.com/company/b8620/",
+    "pass": 3
+   },
+   {
+    "quote": "試作部品メーカーの為、毎回手掛ける製品が違います",
+    "url": "https://www.r-agent.com/company/b8620/",
+    "pass": 3
+   },
+   {
+    "quote": "必要な経験・能力等 【いずれか必須】■製造業での営業経験 ■図面が読み取れる方 ＜大企業ではありませんが、日本の産業になくてはならない企業です＞ 自動車、オートバイ、航空機、人工衛星などの精密部品の設計・開発・製造ならびに競技用車両の試作開発、供給のサポートを行っています",
+    "url": "https://www.r-agent.com/company/b8620/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "原田精機は自動車、オートバイ、航空機、人工衛星などの精密部品の設計・開発・製造ならびに競技用車両の試作開発、供給のサポートを行っています",
+    "url": "https://haradaseiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では2000年から宇宙分野の精密部品加工に取り組んでおり、大手メーカー様を中心に安定的にその技術力を高く評価いただいております",
+    "url": "https://haradaseiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "宇宙がより身近なものとなる時代を迎え、私たちが担う役割もますます重要になっています",
+    "url": "https://haradaseiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "宇宙という未知の世界へ向けて、超小型人工衛星の自社開発など日々新たな挑戦を続けています",
+    "url": "https://haradaseiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は主要な二輪・四輪メーカー、航空機メーカーなどからのご要望を的確に実現し、技術レベルの向上に努めています",
+    "url": "https://haradaseiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "輸送機産業から航空、宇宙領域でも活躍できる人材を育成しています",
+    "url": "https://haradaseiki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "航空宇宙防衛産業の分野を原田精機工業有限会社より分社化",
+    "url": "https://haradaseiki.co.jp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "ISTS(宇宙・科学の国際シンポジウム)つくば大会にブース出展",
+    "url": "https://haradaseiki.co.jp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "東京国際航空宇宙産業展2009に出展",
+    "url": "https://haradaseiki.co.jp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "FMラジオ「宇宙」をテーマに原田精機株式会社として出演しました",
+    "url": "https://haradaseiki.co.jp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "中日新聞年初め企業記事「宇宙」をテーマに記事掲載",
+    "url": "https://haradaseiki.co.jp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "週間ダイヤモンド誌特集「2010年宇宙ビジネスの旅」に掲載されました",
+    "url": "https://haradaseiki.co.jp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "日本宇宙少年団(YAC)はままつ水ロケット大会協賛",
+    "url": "https://haradaseiki.co.jp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "宇宙実験システム実現に向けた調査研究として、容器制御システムの設計・製作",
+    "url": "https://haradaseiki.co.jp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "JA2012年国際航空宇宙展にてハイブリットテレスコープを発表",
+    "url": "https://haradaseiki.co.jp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "日刊工業新聞2012年国際航空宇宙展注目企業として記事が掲載されました",
+    "url": "https://haradaseiki.co.jp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "2月20日 午前2時40分（日本時間）超小型人工衛星「HSK-SAT」搭載ロケット打上げ",
+    "url": "https://haradaseiki.co.jp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "11月27日 午前4時20分（日本時間）超小型人工衛星「KITSUNE」搭載ロケット打上げ",
+    "url": "https://haradaseiki.co.jp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "原田精機は自動車、オートバイ、航空機、人工衛星などの精密部品の設計・開発・製造ならびに競技用車両の試作開発、供給のサポートを行っています",
+    "url": "https://haradaseiki.co.jp/ultra-precision-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では、航空宇宙産業品質マネジメントシステム認証（AS/EN/JISQ9100)、品質マネジメントシステム認証（ISO9001）を取得し、品質検査者の個人の判断に依らない、厳正な品質管理を行うために、各検査における基準を明確化・視覚化しています",
+    "url": "https://haradaseiki.co.jp/business-content4/",
+    "pass": 1
+   },
+   {
+    "quote": "航空宇宙産業品質マネジメントシステム・品質マネジメントシステムについてはこちら",
+    "url": "https://haradaseiki.co.jp/business-content4/",
+    "pass": 1
+   },
+   {
+    "quote": "製造部にて、マシニングを使って自動車部品（エンジン、ミッション） 宇宙衛星部品を加工していただきます",
+    "url": "https://haradaseiki.co.jp/guidelines3/",
+    "pass": 1
+   },
+   {
+    "quote": "創業当初は二輪・四輪メーカーの部品加工・金属加工をメインに行っておりましたが、他の産業へ参入したいという想いから宇宙産業へ参入し、これまで実績を作っています",
+    "url": "https://haradaseiki.co.jp/guidelines3/",
+    "pass": 1
+   },
+   {
+    "quote": "驚く事に、宇宙航空研究開発機構（JAXA）などと協力を経て、これまで日本から打ち上げた人工衛星にはすべて同社の部品が使われています",
+    "url": "https://haradaseiki.co.jp/guidelines3/",
+    "pass": 1
+   },
+   {
+    "quote": "数億円に上る最新鋭の機械も備え、宇宙事業の発展に大きく寄与している企業です",
+    "url": "https://haradaseiki.co.jp/guidelines3/",
+    "pass": 1
+   },
+   {
+    "quote": "自社開発品としては、惑星探査用車両(ローバー)、超小型人工衛星、人工衛星追尾システム、光学系機器など宇宙技術の必要なアイテムを提供しています",
+    "url": "https://haradaseiki.co.jp/guidelines3/",
+    "pass": 1
+   },
+   {
+    "quote": "製造部にて、自動車部品（エンジン、ミッション）宇宙衛星部品の加工をしていただきます",
+    "url": "https://haradaseiki.co.jp/guidelines6/",
+    "pass": 1
+   },
+   {
+    "quote": "創業当初は二輪・四輪メーカーの部品加工・金属加工をメインに行っておりましたが、他の産業へ参入したいという想いから宇宙産業へ参入し、これまで実績を作っています",
+    "url": "https://haradaseiki.co.jp/guidelines6/",
+    "pass": 1
+   },
+   {
+    "quote": "驚く事に、宇宙航空研究開発機構（JAXA）などと協力を経て、これまで日本から打ち上げた人工衛星にはすべて同社の部品が使われています",
+    "url": "https://haradaseiki.co.jp/guidelines6/",
+    "pass": 1
+   },
+   {
+    "quote": "数億円に上る最新鋭の機械も備え、宇宙事業の発展に大きく寄与している企業です",
+    "url": "https://haradaseiki.co.jp/guidelines6/",
+    "pass": 1
+   },
+   {
+    "quote": "自社開発品としては、惑星探査用車両(ローバー)、超小型人工衛星、人工衛星追尾システム、光学系機器など宇宙技術の必要なアイテムを提供しています",
+    "url": "https://haradaseiki.co.jp/guidelines6/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の試作、商品開発、研究開発用のモデルリング製造から、自動車、オートバイの精密部品製造開発、レーシングカーの製造開発、航空宇宙機の精密部品製造開発、機密性・耐久性などの極限を追求するための高精度、かつ複雑な形状の設計･加工を可能にするための弊社の設備状況をご案内します",
+    "url": "https://haradaseiki.co.jp/machinery/",
+    "pass": 1
+   },
+   {
+    "quote": "人工衛星などの航空宇宙分野にも対応する超精密加工をご提供",
+    "url": "https://mono.ipros.com/company/detail/2080657/category/",
+    "pass": 3
+   },
+   {
+    "quote": "原田精機では自動車、オートバイ、船外機、航空機、人工衛星などの",
+    "url": "https://mono.ipros.com/company/detail/2080657/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■自動車、オートバイ、船外機、航空機、人工衛星などの精密部品の設計・開発・製造",
+    "url": "https://mono.ipros.com/company/detail/2080657/category/",
+    "pass": 3
+   },
+   {
+    "quote": "原田精機は自動車、オートバイ、航空機、人工衛星などの精密部品の",
+    "url": "https://mono.ipros.com/company/detail/2080657/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■自動車、オートバイ、航空機、人工衛星などの精密部品の設計・開発・製造",
+    "url": "https://mono.ipros.com/company/detail/2080657/category/",
+    "pass": 3
+   },
+   {
+    "quote": "当社では、ロボットアームを取り付け、粉砕や切断の作業を可能にした",
+    "url": "https://mono.ipros.com/company/detail/2080657/category/",
+    "pass": 3
+   },
+   {
+    "quote": "『ROVER(ローバー)』は、人型ロボットを搭載しているため、人が行けない",
+    "url": "https://mono.ipros.com/company/detail/2080657/category/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車、オートバイ、航空機、人工衛星などの精密部品設計・開発・製造ならびに競技用車両の試作開発、供給サポート",
+    "url": "https://www.r-agent.com/company/b8620/",
+    "pass": 3
+   },
+   {
+    "quote": "必要な経験・能力等 【いずれか必須】■製造業での営業経験 ■図面が読み取れる方 ＜大企業ではありませんが、日本の産業になくてはならない企業です＞ 自動車、オートバイ、航空機、人工衛星などの精密部品の設計・開発・製造ならびに競技用車両の試作開発、供給のサポートを行っています",
+    "url": "https://www.r-agent.com/company/b8620/",
+    "pass": 3
+   },
+   {
+    "quote": "学歴・資格 学歴：大学院 大学 高専 短大 専修学校 高校 語学力： 資格：第一種運転免許普通自動車",
+    "url": "https://www.r-agent.com/company/b8620/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "鈴鹿8時間耐久レースに社内レーシングチーム「TEAM HSK-Racing」として参戦",
+    "url": "https://haradaseiki.co.jp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "AMK11C",
+    "url": "https://haradaseiki.co.jp/machinery/",
+    "pass": 1
+   },
+   {
+    "quote": "3次元CAD/CAM",
+    "url": "https://haradaseiki.co.jp/machinery/",
+    "pass": 1
+   },
+   {
+    "quote": "2次元CAD/CAM",
+    "url": "https://haradaseiki.co.jp/machinery/",
+    "pass": 1
+   },
+   {
+    "quote": "AM6PD-6",
+    "url": "https://haradaseiki.co.jp/machinery/",
+    "pass": 1
+   },
+   {
+    "quote": "AM4PD-6",
+    "url": "https://haradaseiki.co.jp/machinery/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "次回のコメントで使用するためブラウザーに自分の名前、メールアドレス、サイトを保存する",
+    "url": "https://haradaseiki.co.jp/2025/11/30/%E6%A9%9F%E6%A2%B0-%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7%E3%82%92%E6%9B%B4%E6%96%B0%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F/",
+    "pass": 1
+   },
+   {
+    "quote": "次回のコメントで使用するためブラウザーに自分の名前、メールアドレス、サイトを保存する",
+    "url": "https://haradaseiki.co.jp/2024/10/01/%E6%A9%9F%E6%A2%B0-%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7%E3%82%92%E6%9B%B4%E6%96%B0%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "鉄、チタン、インバー、アルミ等、幅広い金属の切削・機械加工により精密部品や各種試作品を製作を行っていただく「同じものは一つとない部品加工」となります",
+    "url": "https://haradaseiki.co.jp/guidelines3/",
+    "pass": 1
+   },
+   {
+    "quote": "鉄、チタン、インバー、アルミ等、幅広い金属の切削・機械加工により精密部品や各種試作品を製作を行っていただく「同じものは一つとない部品加工」となります",
+    "url": "https://haradaseiki.co.jp/guidelines6/",
+    "pass": 1
+   },
+   {
+    "quote": "鉄、チタン、インバー、アルミ等、幅広い金属の切削・機械加工による精密部品や各種試作品などを営業していただきます",
+    "url": "https://www.r-agent.com/company/b8620/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "原田精機 の 製品 ・サービス一覧 - イプロス ものづくり — 原田精機 の 製品 ・サービス一覧 - イプロス ものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > ... > 原田精機株式会社",
+    "url": "https://mono.ipros.com/company/detail/2080657/category/",
+    "pass": 3
+   },
+   {
+    "quote": "HARADA SEIKI, Co., Ltd. – 静岡県浜松市の 原田精機 株式会社 — HARADA SEIKI, Co., Ltd. – 静岡県浜松市の 原田精機 株式会社 HARADA SEIKI, Co., Ltd. https://haradaseiki.co.jp",
+    "url": "https://haradaseiki.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "原田精機 の製品・サービス一覧 - イプロス ものづくり — 原田精機 の製品・サービス一覧 - イプロス ものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > ... > 原田精機株式会社",
+    "url": "https://mono.ipros.com/company/detail/2080657/category/",
+    "pass": 3
+   },
+   {
+    "quote": "原田精機 株式 会社 の中途採用・転職・求人 情報 — 原田精機 株式 会社 の中途採用・転職・求人 情報 リクルートエージェント https://www.r-agent.com > company",
+    "url": "https://www.r-agent.com/company/b8620/",
+    "pass": 3
+   },
+   {
+    "quote": "原田精機 株式会社（静岡県）の 会社概要 ・役員 | Compalyze — 原田精機 株式会社（静岡県）の 会社概要 ・役員 | Compalyze Compalyze https://compalyze.co.jp > 企業検索 > 機械・設備",
+    "url": "https://compalyze.co.jp/company/7080401013066",
+    "pass": 3
+   },
+   {
+    "quote": "原田精機 株式 会社 の転職・企業 概要 - doda — 原田精機 株式 会社 の転職・企業 概要 - doda doda https://doda.jp > View > Company > j_id__10128260258",
+    "url": "https://doda.jp/DodaFront/View/Company/j_id__10128260258/",
+    "pass": 3
+   },
+   {
+    "quote": "【 原田精機 】 お問合せ いただきありがとうございます — 【 原田精機 】 お問合せ いただきありがとうございます HARADA SEIKI, Co., Ltd. https://haradaseiki.co.jp > thanks",
+    "url": "https://haradaseiki.co.jp/thanks/",
+    "pass": 3
+   },
+   {
+    "quote": "原田精機 | NAGANOものづくり 諏訪圏企業ガイド — 原田精機 | NAGANOものづくり 諏訪圏企業ガイド NAGANOものづくり諏訪圏ガイド https://suwa.monozukuri.or.jp > detail",
+    "url": "https://suwa.monozukuri.or.jp/detail/01096/",
+    "pass": 3
+   },
+   {
+    "quote": "原田精機 株式会社 | 企業情報 - しずおか就職net - 静岡県 — 原田精機 株式会社 | 企業情報 - しずおか就職net - 静岡県 しずおか就職net https://www.koyou.pref.shizuoka.jp > employment > detail",
+    "url": "https://www.koyou.pref.shizuoka.jp/employment/detail/8577",
+    "pass": 3
+   },
+   {
+    "quote": "原田精機 (株) - 新成長産業戦略的育成事業 — 原田精機 (株) - 新成長産業戦略的育成事業 新成長産業戦略的育成事業 https://www.shizuoka-shinseicho.jp > 原田精機株",
+    "url": "https://www.shizuoka-shinseicho.jp/companies_article/%E5%8E%9F%E7%94%B0%E7%B2%BE%E6%A9%9F%E6%A0%AA/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "福田 義也 - 原田精機 株式会社 - 宇宙航空事業部長 | LinkedIn 福田 義也 - 原田精機 株式会社 - 宇宙航空事業部長 | LinkedIn LinkedIn https://jp.linkedin.com > 義也-福田-710669198",
+    "url": "https://jp.linkedin.com/in/%E7%BE%A9%E4%B9%9F-%E7%A6%8F%E7%94%B0-710669198",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://haradaseiki.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://haradaseiki.co.jp/profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://haradaseiki.co.jp/information/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://haradaseiki.co.jp/business-content3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://haradaseiki.co.jp/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://haradaseiki.co.jp/ultra-precision-machining/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://haradaseiki.co.jp/recruitment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://haradaseiki.co.jp/2025/11/30/%E6%A9%9F%E6%A2%B0-%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7%E3%82%92%E6%9B%B4%E6%96%B0%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://haradaseiki.co.jp/2024/10/01/%E6%A9%9F%E6%A2%B0-%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7%E3%82%92%E6%9B%B4%E6%96%B0%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://haradaseiki.co.jp/business-content1/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://haradaseiki.co.jp/business-content2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://haradaseiki.co.jp/business-content4/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://haradaseiki.co.jp/business-content5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://haradaseiki.co.jp/guidelines3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://haradaseiki.co.jp/guidelines6/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://haradaseiki.co.jp/machinery/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2080657/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2080657/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.r-agent.com/company/b8620/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suwa.monozukuri.or.jp/detail/01096/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/in/%E7%BE%A9%E4%B9%9F-%E7%A6%8F%E7%94%B0-710669198",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "原田精機 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://mono.ipros.com/company/detail/2080657/category/",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://haradaseiki.co.jp/",
+    "https://www.miyamaseiki.co.jp/lot/",
+    "https://yumoparts.com/resources/blog/high-mix-low-volume-machining",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://rockykasei.co.jp/lp2/index.html",
+    "https://mono.ipros.com/product/detail/2001484466/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "原田精機 会社概要 事業内容",
+   "results": [
+    "https://mono.ipros.com/company/detail/2080657/category/",
+    "https://haradaseiki.co.jp/profile/",
+    "https://www.r-agent.com/company/b8620/",
+    "https://compalyze.co.jp/company/7080401013066",
+    "https://doda.jp/DodaFront/View/Company/j_id__10128260258/",
+    "https://www.openwork.jp/company.php?m_id=a0C1000001HZI6i",
+    "https://mono.ipros.com/company/detail/2080657/",
+    "https://www.buffett-code.com/company/8xxgp7ugkh/",
+    "https://haradaseiki.co.jp/%E5%8E%9F%E7%94%B0%E7%B2%BE%E6%A9%9F%E3%81%AE%E5%8E%9F%E7%82%B9%EF%BD%9E%E5%89%B5%E6%A5%AD%E8%80%85-%E5%8E%9F%E7%94%B0%E9%9A%86%E5%8F%B8%E3%81%AE%E3%82%A8%E3%83%94%E3%82%BD%E3%83%BC%E3%83%89%EF%BD%9E/",
+    "https://haradaseiki.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "原田精機 お問い合わせ メール",
+   "results": [
+    "https://haradaseiki.co.jp/thanks/",
+    "https://haradaseiki.co.jp/inquiry1/",
+    "https://suwa.monozukuri.or.jp/detail/01096/",
+    "https://www.koyou.pref.shizuoka.jp/employment/detail/8577",
+    "https://www.shizuoka-shinseicho.jp/companies_article/%E5%8E%9F%E7%94%B0%E7%B2%BE%E6%A9%9F%E6%A0%AA/",
+    "https://haradaseiki.co.jp/2023/11/30/e%E3%83%A1%E3%83%BC%E3%83%AB%E9%80%81%E5%8F%97%E4%BF%A1-%E5%BE%A9%E6%97%A7%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/",
+    "http://www.haradaseiko.co.jp/mail.html",
+    "https://www.haradaseikou.com/contact/",
+    "https://next.rikunabi.com/viewjob/jka2e2ba6cd0891b3b/",
+    "https://haradaseiki.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com 原田精機",
+   "results": [
+    "https://note.com/from_fareast/n/n408502670d21",
+    "https://note.com/hashtag/%E6%97%AD%E5%8C%96%E6%88%90%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE",
+    "https://note.com/diggle/n/n2f95a766395b",
+    "https://note.com/tag/%E8%87%AA%E7%A4%BE%E8%A3%BD%E5%93%81",
+    "https://note.com/ripla_business/n/nfc2ea827ac43",
+    "https://note.com/playlife/n/n0f476e4b16e4",
+    "https://note.com/clipcorporation/n/n1c9bfdb464b5",
+    "https://note.com/kagawatomo/n/n3fd85875b2d4",
+    "https://note.com/biz_leaders/n/nd907019e8db3",
+    "https://note.com/tag/%E4%B8%89%E4%BB%A3%E7%9B%AE%E7%A4%BE%E9%95%B7"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com 原田精機",
+   "results": [
+    "https://x.com/LibecJapan",
+    "https://x.com/sendo0115/status/2061821646089179333",
+    "https://x.com/insul_gunma/all",
+    "https://x.com/quality_forum_",
+    "https://x.com/carlife_saiyo/with_replies",
+    "https://x.com/nikkeinewsnext",
+    "https://x.com/HARIMA_AKASHI1",
+    "https://x.com/chiikizukan",
+    "https://x.com/tsubasa0717",
+    "https://x.com/yama_izutsuya"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com 原田精機",
+   "results": [
+    "https://jp.linkedin.com/in/%E7%BE%A9%E4%B9%9F-%E7%A6%8F%E7%94%B0-710669198",
+    "https://www.linkedin.com/pub/dir/Yoshiya/Fukuda",
+    "https://jp.linkedin.com/in/%E5%A5%88%E5%A4%AE%E5%AD%90-%E5%8E%9F%E7%94%B0-904a37348",
+    "https://www.linkedin.com/pub/dir/Naoko/Harada",
+    "https://jp.linkedin.com/in/yoshiya-fukuda-44976055",
+    "https://www.linkedin.com/pub/dir/%E5%A5%88%E5%A4%AE%E5%AD%90/%E5%8E%9F%E7%94%B0",
+    "https://jp.linkedin.com/in/%E6%B5%A9%E4%B8%80%E9%83%8E-%E5%8E%9F%E7%94%B0-a43b7783",
+    "https://www.linkedin.com/pub/dir/Naoko/Harada/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://jp.linkedin.com/pub/dir/Naoko/Harada/jp-0-%E6%97%A5%E6%9C%AC"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com 原田精機",
+   "results": [
+    "https://www.facebook.com/okabekikai/posts/%E6%A9%9F%E6%A2%B0%E5%90%8D%E3%82%B7%E3%83%8A%E3%82%A4%E7%9B%A4-%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC%E5%8E%9F%E7%94%B0%E5%B7%A5%E6%A5%AD%E6%89%80-%E5%9E%8B%E5%BC%8Fhfo-2-%E5%B9%B4%E5%BC%8F2014-%E4%BB%95%E6%A7%98-%E5%9B%BA%E5%AE%9A%E5%BC%8F%E6%8D%BB%E5%AD%90%E5%88%87%E6%A9%9F%E6%89%8B%E5%8B%95%E5%BC%8F-%E3%83%81%E3%83%A3%E3%83%83%E3%82%AF%CF%86360-%E4%B8%BB%E8%BB%B830-158rpm10%E9%80%9F-%E5%88%87%E5%89%8A%E7%AF%84%E5%9B%B2m24-m/4552506531445842/",
+    "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E5%BA%83%E5%B3%B6%E7%B2%BE%E6%A9%9F-100035366126735/",
+    "https://www.facebook.com/61576326209676/posts/oxyhtech-nova%E3%82%B9%E3%83%9A%E3%82%A4%E3%83%B3%E3%81%8B%E3%82%89%E6%97%A5%E6%9C%AC%E3%81%B8%E4%BB%8A%E5%9B%9E10%E5%8F%B0%E3%81%8C%E6%97%A5%E6%9C%AC%E3%81%AB%E5%85%A5%E8%8D%B7%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%B3%E5%86%85%E9%83%A8%E3%81%AE%E3%82%AB%E3%83%BC%E3%83%9C%E3%83%B3%E9%99%A4%E5%8E%BB%E3%82%92%E3%82%82%E3%81%A3%E3%81%A8%E5%A4%9A%E3%81%8F%E3%81%AE%E8%BB%8A%E5%B1%8B%E3%81%95%E3%82%93%E3%81%A7%E6%89%B1%E3%81%88%E3%82%8B%E3%82%88%E3%81%86%E3%81%AB%E3%83%87%E3%82%A3%E3%83%BC%E3%82%BC%E3%83%AB%E3%81%A0%E3%81%91%E3%81%A7%E3%81%AA%E3%81%8F%E3%82%AC%E3%82%BD/122177582756877540/",
+    "https://www.facebook.com/public/Keisuke-Harada/?locale=ja_JP",
+    "https://www.facebook.com/61576326209676/posts/%E3%81%84%E3%81%99%E3%82%9E-%E3%82%A8%E3%83%AB%E3%83%9507%E3%83%A2%E3%83%87%E3%83%ABoxyhtech%E3%81%AB%E3%82%88%E3%82%8B%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0%E3%82%92%E6%96%BD%E5%B7%A5intake-cleaner-nova-dpf-cleaner%E3%81%84%E3%81%9A%E3%82%8C%E3%82%82oxyhtech%E3%81%AE%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0/122170741622877540/",
+    "https://www.facebook.com/61576326209676/posts/%E6%9C%80%E8%BF%91oxyhtech%E3%83%87%E3%82%A3%E3%83%BC%E3%83%A9%E3%83%BC%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%A6%E3%81%84%E3%81%9F%E3%81%A0%E3%81%84%E3%81%9F%E9%95%B7%E9%87%8E%E7%9C%8C%E8%AB%8F%E8%A8%AA%E5%B8%82%E3%81%AElt-campers%E6%A7%98%E6%97%A9%E9%80%9F10%E4%B8%87%E3%82%AD%E3%83%AD%E3%81%AEfiatducato%E3%81%AE%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%94%E3%83%B3%E3%82%B0%E3%82%AB%E3%83%BC%E3%81%ABoxyhtech%E3%82%92%E6%96%BD/122176923410877540/",
+    "https://www.facebook.com/teclockjapan/posts/%E3%81%AF%E3%81%B0%E3%81%9F%E3%81%8F%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%AD%E5%B0%8F%E8%A6%8F%E6%A8%A1%E4%BA%8B%E6%A5%AD%E8%80%85300%E7%A4%BE%E3%81%AB%E5%BC%8A%E7%A4%BE%E3%81%8C%E9%81%B8%E5%AE%9A%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F%E3%81%93%E3%81%AE%E3%81%93%E3%81%A8%E3%81%8C%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%AD%E5%BA%81%E5%85%AC%E5%BC%8F%E3%82%B5%E3%82%A4%E3%83%88%E3%81%AB%E6%8E%B2%E8%BC%89%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F%E3%81%AE%E3%81%A7%E3%81%94%E8%A6%A7%E3%81%84%E3%81%9F%E3%81%A0%E3%81%91%E3%81%BE%E3%81%99%E3%81%A8%E5%B9%B8%E3%81%84%E3%81%A7%E3%81%99%E3%81%93%E3%81%AE%E5%8F%97%E8%B3%9E%E3%82%92%E5%8A%B1%E3%81%BF%E3%81%AB%E3%82%82%E3%81%A3%E3%81%A8%E3%82%82%E3%81%A3/2109682449047614/",
+    "https://www.facebook.com/public/%E5%8E%9F-%E8%BE%B0%E9%9B%84/",
+    "https://www.facebook.com/jinponkeiei/",
+    "https://www.facebook.com/packagenavigation/posts/%E7%AC%AC61%E5%9B%9E%E5%AE%9A%E6%99%82%E7%B7%8F%E4%BC%9A-%E6%97%A5%E6%9C%AC%E9%A3%9F%E5%93%81%E6%A9%9F%E6%A2%B0%E5%B7%A5%E6%A5%AD%E4%BC%9A-%E6%97%A5%E6%9C%AC%E9%A3%9F%E5%93%81%E6%A9%9F%E6%A2%B0%E5%B7%A5%E6%A5%AD%E4%BC%9A%E3%81%AF2026%E5%B9%B45%E6%9C%8826%E6%97%A5%E6%9D%B1%E4%BA%AC%E3%83%97%E3%83%AA%E3%83%B3%E3%82%B9%E3%83%9B%E3%83%86%E3%83%AB%E3%81%A7%E7%AC%AC61%E5%9B%9E%E5%AE%9A%E6%99%82%E7%B7%8F%E4%BC%9A%E3%81%8C%E9%96%8B%E5%82%AC%E3%81%95%E3%82%8C%E5%A4%A7%E5%B7%9D%E5%8E%9F%E8%A1%8C%E9%9B%84%E6%B0%8F%E5%A4%A7%E5%B7%9D%E5%8E%9F%E8%A3%BD%E4%BD%9C%E6%89%80%E4%BB%A3%E8%A1%A8%E5%8F%96%E7%B7%A0%E5%BD%B9%E7%A4%BE/1602209495240980/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "原田精機 note 社長",
+   "results": [
+    "https://note.com/nifty_ibis6947",
+    "https://flag.jissui.jp/n/n2cd186e18baa",
+    "https://note.com/betterplace/n/n22a9c642c016",
+    "https://haradaseiki.co.jp/%E5%8E%9F%E7%94%B0%E7%B2%BE%E6%A9%9F%E3%81%AE%E5%8E%9F%E7%82%B9%EF%BD%9E%E5%89%B5%E6%A5%AD%E8%80%85-%E5%8E%9F%E7%94%B0%E9%9A%86%E5%8F%B8%E3%81%AE%E3%82%A8%E3%83%94%E3%82%BD%E3%83%BC%E3%83%89%EF%BD%9E/",
+    "https://doda.jp/DodaFront/View/CompanyJobs/j_id__10128260258/",
+    "https://note.com/inakaworks",
+    "https://note.com/trip1978_0719",
+    "https://www.nikkan.co.jp/articles/view/398657",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://haradaseiki.co.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "原田精機 X 投稿",
+   "results": [
+    "https://haradaseiki.co.jp/",
+    "https://aerospace.mitsui.co.jp/topics/20230106/",
+    "https://www.openwork.jp/company.php?m_id=a0C1000001HZI6i",
+    "https://www.shizuoka-shinseicho.jp/companies_article/%E5%8E%9F%E7%94%B0%E7%B2%BE%E6%A9%9F%E5%B7%A5%E6%A5%AD%E6%A0%AA/",
+    "https://x.com/haradamaha",
+    "https://www.chunichi.co.jp/article/580324",
+    "https://www.asahi.com/articles/ASQ3T75DGQ3JUTPB016.html",
+    "https://www.r-agent.com/company/b8620/",
+    "https://www.youtube.com/@原田精機公式",
+    "https://x.com/harada3_"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式16頁／PDF・画像0件／外部7頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式16頁／PDF・画像0件／外部7頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式16頁／PDF・画像0件／外部7頁・検索9回）"
+ }
+}

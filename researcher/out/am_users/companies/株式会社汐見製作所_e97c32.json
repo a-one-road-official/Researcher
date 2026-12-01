@@ -1,0 +1,809 @@
+{
+ "name": "株式会社汐見製作所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T14:37:32.755538+00:00",
+ "official_url": "https://siomi.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "見山 圭二",
+    "url": "https://siomi.jp/company/about.html",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "代表取締役　見山 圭二",
+    "url": "https://tenshoku.mynavi.jp/company/388918/",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "住 所",
+    "value": "本社工場／ 静岡県湖西市新居町新居2800 Google Maps 港町工場／ 静岡県湖西市新居町新居528 Google Maps",
+    "url": "https://siomi.jp/company/about.html",
+    "pass": 1
+   },
+   {
+    "label": "本社所在地",
+    "value": "静岡県湖西市新居町新居2800",
+    "url": "https://tenshoku.mynavi.jp/company/388918/",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "180名 2026年4月1日時点",
+    "url": "https://siomi.jp/company/about.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "輸送用機器部品製造・販売 試作部品開発・製造販売 プレス金型設計・製造販売 自動化設備設計・製作 精密板金部品製造・販売 住宅用壁パネル製造・販売",
+    "url": "https://siomi.jp/company/about.html",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "◇自動二輪・四輪車及び船外機の部品製造 ◇輸送機器部品試作 ◇プレス金型設計及び製作 ◇板金部品製作 ◇住宅用壁パネル製作",
+    "url": "https://tenshoku.mynavi.jp/company/388918/",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "売上高",
+    "value": "2024年3月期　39.1億円（グループ全体100.7億円） 2025年3月期　40.5億円 （グループ全体106.8億円） 2026年3月期　39.5億円 （グループ全体121.8億円）",
+    "url": "https://siomi.jp/company/about.html",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "関連会社",
+    "value": "株式会社SIOMIホールディングス （ こちらをクリックするとHPにジャンプします ） HATTORI株式会社 （ こちらをクリックするとHPにジャンプします ） 三和ファインパーツ株式会社 （ こちらをクリックするとHPにジャンプします ） 大同産業株式会社 （ こちらをクリックするとHPにジャンプします ）",
+    "url": "https://siomi.jp/company/about.html",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "グループ主要取引先 （敬称略・順不同）",
+    "value": "【自動車部品】 スズキ株式会社　Astemo株式会社　三菱重工業株式会社　株式会社ソミック石川　国本工業株式会社 【熱交換器、家電部品】 日立グローバルライフソリューションズ株式会社　マーレベーア株式会社　サンデン株式会社　マレリ株式会社 【コネクター・バスバー】 矢崎総業株式会社 【試作関連】 アディエント合同会社　日本発条株式会社　株式会社タチエス　日産自動車株式会社(大丸興業㈱）　WHILL株式会社　株式会社hakobot　株式会社346 【住宅用壁パネル製品】 株式会社スズキビジネス　株式会社システムハウスR&C 【精密板金部品】 アマノ株式会社　株式会社日本設計工業",
+    "url": "https://siomi.jp/company/about.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "私たちは常に技術を磨き、次々に素晴らしい製品を世に送り出していくことによって、より豊かな社会への発展に貢献します",
+    "url": "https://siomi.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "3台の2次元レーザー加工機を中心に、タレットパンチを併用してブランクを行い、50t～100tまでのプレスブレーキで曲げ加工、溶接、仕上げまでを行い、高品質の製品を短納期で機械メーカー様にお届けしています",
+    "url": "https://siomi.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様からいただいた製品モデルをもとに、3次元CADを使用して設計します",
+    "url": "https://siomi.jp/business/mold.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品の品質、生産性を大きく左右する重要な仕事を行っています",
+    "url": "https://siomi.jp/business/mold.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品1個を1回だけつくって欲しいというご注文に対応するのはもちろん、年間100個の注文を長期にわたって納入し続けて欲しいというご要望にも対応しています",
+    "url": "https://siomi.jp/business/sheet_metal.html",
+    "pass": 1
+   },
+   {
+    "quote": "少量産、小ロット製品、",
+    "url": "https://siomi.jp/business/house.html",
+    "pass": 1
+   },
+   {
+    "quote": "一貫体制で開発リードタイムを短くしながらも、高品質、低コストの製品形状にしたいというのがお客様の要望です",
+    "url": "https://siomi.jp/business/trial.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、製品3Dモデルの製作、CAE解析を行い、技術提案させていただきます",
+    "url": "https://siomi.jp/business/trial.html",
+    "pass": 1
+   },
+   {
+    "quote": "量産性のある形状を造り込みたいけれど、短納期で製品をつくりたい",
+    "url": "https://siomi.jp/business/trial.html",
+    "pass": 1
+   },
+   {
+    "quote": "安くて、より良い品質の製品形状にできないだろうか....",
+    "url": "https://siomi.jp/business/trial.html",
+    "pass": 1
+   },
+   {
+    "quote": "納期やコストの対応から、製造技術の変更や製品形状の検討まで、お客様のご要望に合わせてトータルでサポートします",
+    "url": "https://siomi.jp/business/trial.html",
+    "pass": 1
+   },
+   {
+    "quote": "しかし、決して現状に満足することなく、更なる飛躍を目指し、お客様の開発パートナーに選んでいただけるよう、高品質、短納期、コスト競争力はもちろん、技術力の高い製品を安定して供給できる会社を目指していきます",
+    "url": "https://siomi.jp/company/message.html",
+    "pass": 1
+   },
+   {
+    "quote": "加えて、試作から金型、量産までの一貫生産体制の強みを、これから新たに製品開発に挑もうとするベンチャー企業の皆様などにも提供していきたい",
+    "url": "https://siomi.jp/company/message.html",
+    "pass": 1
+   },
+   {
+    "quote": "ここでは、当社が誇る短納期で高品質な製品がどのようにして生まれているのか、その現場をご紹介します",
+    "url": "https://siomi.jp/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちの製品は様々な部品をつなぎ、サプライチェーンをつなぎ、そして、未来をつなぐ",
+    "url": "https://siomi.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2094598/",
+    "pass": 3
+   },
+   {
+    "quote": "高品質、短納期、コスト競争力はもちろん、技術力の高い製品を安定して",
+    "url": "https://mono.ipros.com/company/detail/2094598/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/2094598/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "プレスグループでは、内製した金型・冶具をもとに生産性と品質を追求した量産体制を構築しています",
+    "url": "https://siomi.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "一つの金型で複数個製造できるのが自動プレスの強み",
+    "url": "https://siomi.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "アディエント合同会社 日本発条株式会社 株式会社タチエス 日産自動車株式会社(大丸興業㈱） WHILL株式会社 株式会社hakobot 株式会社346",
+    "url": "https://siomi.jp/company/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "新居町浜名に現会長見山行雄が、スズキ自動車を退社し創業",
+    "url": "https://siomi.jp/company/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "プレスグループでは、内製した金型・冶具をもとに生産性と品質を追求した量産体制を構築しています",
+    "url": "https://siomi.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "一つの金型で複数個製造できるのが自動プレスの強み",
+    "url": "https://siomi.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "試作でのデータを活かして金型・冶具設計製作を実施し、無駄なくスムーズに量産立上げすることが可能です",
+    "url": "https://siomi.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス・溶接グループでは、内製した金型・冶具をもとに生産性と品質を追求した量産体制を構築しています",
+    "url": "https://siomi.jp/business/press_weld.html",
+    "pass": 1
+   },
+   {
+    "quote": "また、200tプレス5台連結、80tプレス4台連結させたロボットラインなど、トータル70台以上のプレスを揃えております",
+    "url": "https://siomi.jp/business/press_weld.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作から金型製作、量産までを社内で連動させているため、試作時の問題点や量産時での改善点を金型製作に反映することができます",
+    "url": "https://siomi.jp/business/mold.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作から金型・治具、設備製作、量産まで一貫して行っているため、試作でのデータを活かして金型・冶具設計製作を実施し、無駄なくスムーズに量産体制を立上げることが可能です",
+    "url": "https://siomi.jp/business/mold.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社では自動車部品などの量産部品とは別に、産業用機械向けの精密板金加工も行っています",
+    "url": "https://siomi.jp/business/sheet_metal.html",
+    "pass": 1
+   },
+   {
+    "quote": "汐見製作所は、1965年に自動車向けのクランプ（線を束ねたり、固定する部品）を製作するプレス加工メーカーとして、社員3名からスタートした会社です",
+    "url": "https://siomi.jp/company/message.html",
+    "pass": 1
+   },
+   {
+    "quote": "以来、時代の変化とともに自分たちにできることを一つずつ増やしていきながら、現在は試作から金型、治具、生産設備、プレス、溶接、組立まで一貫して対応できる体制までになりました",
+    "url": "https://siomi.jp/company/message.html",
+    "pass": 1
+   },
+   {
+    "quote": "その結果、大手自動車メーカー様をはじめ、多くの開発メーカー様とお取引をさせていただけるまでになりました",
+    "url": "https://siomi.jp/company/message.html",
+    "pass": 1
+   },
+   {
+    "quote": "ちなみに、私たちの得意とするブラケットやリンフォースといったコネクトパーツは、その一つひとつは小さな部品ですが、ものづくりにおける様々な部品と部品をつなぐ際には大きな役割を担っていると自負しております",
+    "url": "https://siomi.jp/company/message.html",
+    "pass": 1
+   },
+   {
+    "quote": "また、今後は自動車業界のものづくりで鍛えあげられた技術力や培ってきた経験、ノウハウを生かし、次世代自動車部品、ロボット産業、医療機器といった他業界でもお役に立ちたいと考えております",
+    "url": "https://siomi.jp/company/message.html",
+    "pass": 1
+   },
+   {
+    "quote": "加えて、試作から金型、量産までの一貫生産体制の強みを、これから新たに製品開発に挑もうとするベンチャー企業の皆様などにも提供していきたい",
+    "url": "https://siomi.jp/company/message.html",
+    "pass": 1
+   },
+   {
+    "quote": "汐見製作所は、自動車部品のなかでもブラケットやリンフォース、コネクタと呼ばれる締結部品を得意としています",
+    "url": "https://siomi.jp/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "200tロボット搬送プレス",
+    "url": "https://siomi.jp/facility/list.html",
+    "pass": 1
+   },
+   {
+    "quote": "アマダ5連ロボットライン",
+    "url": "https://siomi.jp/facility/list.html",
+    "pass": 1
+   },
+   {
+    "quote": "80tロボット搬送プレス",
+    "url": "https://siomi.jp/facility/list.html",
+    "pass": 1
+   },
+   {
+    "quote": "FUNAC 3Dビジョンセンサー付き4連ロボットライン",
+    "url": "https://siomi.jp/facility/list.html",
+    "pass": 1
+   },
+   {
+    "quote": "軽自動車のコネクトパーツ分野において、日本一を目指す汐見製作所",
+    "url": "https://siomi.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車・二輪車向けの金属プレス部品の【内勤営業】",
+    "url": "https://tenshoku.mynavi.jp/company/388918/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車・二輪車向けの金属プレス部品の【品質保証】",
+    "url": "https://tenshoku.mynavi.jp/company/388918/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、自動車向けのクランプ（線を束ねたり、固定する部品）を製作する",
+    "url": "https://mono.ipros.com/company/detail/2094598/",
+    "pass": 3
+   },
+   {
+    "quote": "現在は試作から金型、治具、生産設備、プレス、溶接、組立まで一貫して",
+    "url": "https://mono.ipros.com/company/detail/2094598/",
+    "pass": 3
+   },
+   {
+    "quote": "対応できる体制をととのえており、大手自動車メーカー様をはじめ、",
+    "url": "https://mono.ipros.com/company/detail/2094598/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "事業拡張に伴い、試作板金工場を開設",
+    "url": "https://siomi.jp/company/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "四輪シートフレームの試作メーカーであるハットリ(株)と資本提携",
+    "url": "https://siomi.jp/company/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社の強みは、量産部品メーカーだからこそ、量産でどうすればコストが下がるのか、作りやすくなるのかを考えて、試作の段階で形状の提案ができることです",
+    "url": "https://siomi.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "試作でのデータを活かして金型・冶具設計製作を実施し、無駄なくスムーズに量産立上げすることが可能です",
+    "url": "https://siomi.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロットだけど、",
+    "url": "https://siomi.jp/business/press_weld.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作から金型製作、量産までを社内で連動させているため、試作時の問題点や量産時での改善点を金型製作に反映することができます",
+    "url": "https://siomi.jp/business/mold.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作から金型・治具、設備製作、量産まで一貫して行っているため、試作でのデータを活かして金型・冶具設計製作を実施し、無駄なくスムーズに量産体制を立上げることが可能です",
+    "url": "https://siomi.jp/business/mold.html",
+    "pass": 1
+   },
+   {
+    "quote": "ファイバーレーザー加工機を中心に、「切る」「曲げる」「接合する」技術を磨き、一品物の加工にも力を入れています",
+    "url": "https://siomi.jp/business/sheet_metal.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社では量産部門とは別に、レーザー加工機での加工を中心とした試作、精密板金の部門があります",
+    "url": "https://siomi.jp/business/sheet_metal.html",
+    "pass": 1
+   },
+   {
+    "quote": "少量産、小ロット製品、",
+    "url": "https://siomi.jp/business/house.html",
+    "pass": 1
+   },
+   {
+    "quote": "量産メーカーでありながら、試作も内製していることが当社の強みの一つ",
+    "url": "https://siomi.jp/business/trial.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作部品は、汐見製作所にお任せください",
+    "url": "https://siomi.jp/business/trial.html",
+    "pass": 1
+   },
+   {
+    "quote": "量産部品を得意としているメーカーだからこそ、量産でどうすればコストが下がるのか、量産しやすくなるのかを考えて、試作の段階で形状の提案ができます",
+    "url": "https://siomi.jp/business/trial.html",
+    "pass": 1
+   },
+   {
+    "quote": "以来、時代の変化とともに自分たちにできることを一つずつ増やしていきながら、現在は試作から金型、治具、生産設備、プレス、溶接、組立まで一貫して対応できる体制までになりました",
+    "url": "https://siomi.jp/company/message.html",
+    "pass": 1
+   },
+   {
+    "quote": "加えて、試作から金型、量産までの一貫生産体制の強みを、これから新たに製品開発に挑もうとするベンチャー企業の皆様などにも提供していきたい",
+    "url": "https://siomi.jp/company/message.html",
+    "pass": 1
+   },
+   {
+    "quote": "現在は試作から金型、治具、生産設備、プレス、溶接、組立まで一貫して",
+    "url": "https://mono.ipros.com/company/detail/2094598/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "3次元CAD/CAM",
+    "url": "https://siomi.jp/facility/list.html",
+    "pass": 1
+   },
+   {
+    "quote": "2次元CAD/CAM",
+    "url": "https://siomi.jp/facility/list.html",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ものづくりのこだわり - 株式会社 汐見製作所 — ものづくりのこだわり - 株式会社 汐見製作所 株式会社 汐見製作所 https://siomi.jp > strengths",
+    "url": "https://siomi.jp/strengths/",
+    "pass": 3
+   },
+   {
+    "quote": "グループ 概要 ・沿革 - 企業情報 | 株式会社 汐見製作所 — グループ 概要 ・沿革 - 企業情報 | 株式会社 汐見製作所 株式会社 汐見製作所 https://siomi.jp > company > about",
+    "url": "https://siomi.jp/company/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 汐見製作所 の 会社概要 - マイナビ転職 — 株式会社 汐見製作所 の 会社概要 - マイナビ転職 マイナビ転職 https://tenshoku.mynavi.jp > company",
+    "url": "https://tenshoku.mynavi.jp/company/388918/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社汐見製作所 | 加工 会社 ナビ - 営業製作所 — 株式 会社汐見製作所 | 加工 会社 ナビ - 営業製作所 営業製作所株式会社 https://eigyo-mfg.com > TOP > 静岡県の加工会社",
+    "url": "https://eigyo-mfg.com/service/navi/company/zXwENl5L2lbB",
+    "pass": 3
+   },
+   {
+    "quote": "汐見製作所 | 企業 情報 | イプロスものづくり — 汐見製作所 | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 機械要素・部品",
+    "url": "https://mono.ipros.com/company/detail/2094598/",
+    "pass": 3
+   },
+   {
+    "quote": "量産プレス・溶接加工 - 事業内容 | 株式会社 汐見製作所 — 量産プレス・溶接加工 - 事業内容 | 株式会社 汐見製作所 株式会社 汐見製作所 https://siomi.jp > business > press_weld",
+    "url": "https://siomi.jp/business/press_weld.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問合せ | 株式会社 汐見製作所 — お問合せ | 株式会社 汐見製作所 株式会社 汐見製作所 https://siomi.jp > contact",
+    "url": "https://siomi.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "汐見製作所 | 企業情報 | イプロスものづくり — 汐見製作所 | 企業情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 機械要素・部品",
+    "url": "https://mono.ipros.com/company/detail/2094598/",
+    "pass": 3
+   },
+   {
+    "quote": "個人情報保護方針 | 株式会社 汐見製作所 — 個人情報保護方針 | 株式会社 汐見製作所 株式会社 汐見製作所 https://siomi.jp > policy",
+    "url": "https://siomi.jp/policy/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 汐見製作所 様 - アマダプレスシステム — 株式会社 汐見製作所 様 - アマダプレスシステム 株式会社アマダプレスシステム https://www.amp.amada.co.jp > whoweare > cases > siomi",
+    "url": "https://www.amp.amada.co.jp/ja/whoweare/cases/siomi/",
+    "pass": 3
+   },
+   {
+    "quote": "工機（（株） 汐見製作所 ） - 求人情報 — 工機（（株） 汐見製作所 ） - 求人情報 スズキ協力協同組合 https://recruit.suzukikyo.jp > search > detail",
+    "url": "https://recruit.suzukikyo.jp/search/detail/?job=31",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "「掲載お知らせ」に登録しておくと、この企業が求人を再開した際にメールでお知らせします",
+    "url": "https://tenshoku.mynavi.jp/company/388918/",
+    "pass": 3
+   },
+   {
+    "quote": "この企業の「掲載お知らせ」メールを受けとる",
+    "url": "https://tenshoku.mynavi.jp/company/388918/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Lisa McDowall - （株） 汐見製作所 - 営業 - LinkedIn Lisa McDowall - （株） 汐見製作所 - 営業 - LinkedIn LinkedIn https://jp.linkedin.com > ...",
+    "url": "https://jp.linkedin.com/in/lisa-mcdowall-5ba546299",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 汐見製作所 | Kosai-shi Shizuoka - Facebook 株式会社 汐見製作所 | Kosai-shi Shizuoka - Facebook Facebook https://www.facebook.com > 株式会社汐見製作所-10006...",
+    "url": "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E6%B1%90%E8%A6%8B%E8%A3%BD%E4%BD%9C%E6%89%80-100067863106963/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://siomi.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://siomi.jp/company/about.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://siomi.jp/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://siomi.jp/business/press_weld.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://siomi.jp/business/mold.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://siomi.jp/business/sheet_metal.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://siomi.jp/business/house.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://siomi.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://siomi.jp/business/trial.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://siomi.jp/company/philosophy.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://siomi.jp/company/message.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://siomi.jp/facility/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://siomi.jp/facility/list.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://siomi.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://siomi.jp/recruit/news/detail.html?id=404",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://siomi.jp/recruit/news/detail.html?id=388",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://siomi.jp/recruit/entry/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/download/1955-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/10134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tenshoku.mynavi.jp/company/388918/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eigyo-mfg.com/service/navi/company/zXwENl5L2lbB",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2094598/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/in/lisa-mcdowall-5ba546299",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E6%B1%90%E8%A6%8B%E8%A3%BD%E4%BD%9C%E6%89%80-100067863106963/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "汐見製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/download/1955-2.html",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://siomi.jp/strengths/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://san-ss.co.jp/service/plastickanagata/plasticseikeihin-ryousan",
+    "https://www.watanabe-mfg.co.jp/business/mold/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "http://www.agata-ss.co.jp/small/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "汐見製作所 会社概要 事業内容",
+   "results": [
+    "https://siomi.jp/company/about.html",
+    "https://tenshoku.mynavi.jp/company/388918/",
+    "https://eigyo-mfg.com/service/navi/company/zXwENl5L2lbB",
+    "https://mono.ipros.com/company/detail/2094598/",
+    "https://siomi.jp/business/press_weld.html",
+    "https://www.buffett-code.com/company/ez0oc72u55/",
+    "https://recruit.suzukikyo.jp/search/detail/?job=37",
+    "https://www.mitsunavi.com/companies/188",
+    "https://siomi.jp/",
+    "https://siomi.jp/company/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "汐見製作所 お問い合わせ メール",
+   "results": [
+    "https://siomi.jp/contact/",
+    "https://mono.ipros.com/company/detail/2094598/",
+    "https://siomi.jp/policy/",
+    "https://www.amp.amada.co.jp/ja/whoweare/cases/siomi/",
+    "https://recruit.suzukikyo.jp/search/detail/?job=31",
+    "https://www.shinkumi.jp/ssl/2560s/yushi/mailform.php",
+    "https://eigyo-mfg.com/service/navi/company/zXwENl5L2lbB",
+    "https://www.sankyo-s-s.co.jp/contact/",
+    "https://siomi.jp/",
+    "http://www.fukami-s.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:note.com 汐見製作所",
+   "results": [
+    "https://note.com/eimmy/n/n0e4b2fc5e92b",
+    "https://note.com/tsurezure_cat/n/n0d4f3daf74b1?hl=ko",
+    "https://note.com/tag/%E7%89%A7%E9%87%8E",
+    "https://note.com/kuramae_jazz/n/n56896d896e86",
+    "https://note.com/tag/%E5%8A%A0%E5%A5%88",
+    "https://note.com/daireki/n/n1132bfa4ae44",
+    "https://note.com/info/n/n246f935e80f2",
+    "https://note.com/tag/%E6%88%A6%E5%BE%8C70%E5%B9%B4",
+    "https://note.com/tarofukushima/n/n02ae5348c2f5",
+    "https://note.com/giallo_kobunsha/n/n3a40a6091605"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com 汐見製作所",
+   "results": [
+    "https://x.com/chiba_minato201/status/972713512110768135",
+    "https://x.com/teeniepingjp/all",
+    "https://x.com/toike_shimamura/status/2087053245713899777",
+    "https://x.com/uguigawa132/reposts",
+    "https://x.com/toike_shimamura/status/2058511739638178105",
+    "https://x.com/beatvita3310",
+    "https://x.com/key_shieleeho",
+    "https://x.com/KITAMUKIJIZO",
+    "https://x.com/naruse20102010",
+    "https://x.com/shi59signal212/reposts?lang=bn"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com 汐見製作所",
+   "results": [
+    "https://jp.linkedin.com/in/lisa-mcdowall-5ba546299",
+    "https://jp.linkedin.com/in/takahiro-murata-3092961a5",
+    "https://in.linkedin.com/in/ajaysingh29"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 3
+  },
+  {
+   "query": "site:facebook.com 汐見製作所",
+   "results": [
+    "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E6%B1%90%E8%A6%8B%E8%A3%BD%E4%BD%9C%E6%89%80-100067863106963/",
+    "https://www.facebook.com/groups/363301227190025/posts/3148468605339926/",
+    "https://www.facebook.com/soba.shiomi/posts/%E6%9D%BE%E8%8C%B8%E6%96%99%E7%90%86%E3%81%AF%E4%BB%8A%E6%9C%88%E4%B8%AD%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E6%89%8B%E6%89%93%E3%81%A1%E8%95%8E%E9%BA%A6%E6%B1%90%E8%A6%8B%E3%81%AE%E9%B6%B4%E5%B2%A1%E3%81%A7%E3%81%99%E6%B6%BC%E3%81%97%E3%81%84%E6%97%A5%E3%81%A8%E5%A4%8F%E3%81%A8%E3%81%84%E3%81%A3%E3%81%9F%E6%B0%97%E6%B8%A9%E3%81%8C%E4%BA%A4%E4%BA%92%E3%81%AB%E6%9D%A5%E3%82%8B%E3%82%88%E3%81%86%E3%81%AA%E6%97%A5%E3%80%85%E3%81%A7%E3%81%99%E3%81%8C%E7%9A%86%E6%A7%98%E5%81%A5%E3%82%84%E3%81%8B%E3%81%AB%E3%81%8A%E9%81%8E%E3%81%94%E3%81%97%E3%81%A7%E3%81%97%E3%82%87%E3%81%86%E3%81%8B%E4%BB%8A%E5%B9%B4%E3%82%82%E3%81%94%E5%A5%BD%E8%A9%95%E3%81%84%E3%81%9F%E3%81%A0%E3%81%84%E3%81%A6%E3%81%8A%E3%82%8A%E3%81%BE/1403596278441601/",
+    "https://www.facebook.com/100063901455620/posts/azhomejp-%E6%96%B0%E7%AF%89%E4%B8%80%E6%88%B8%E5%BB%BA%E3%81%A6%E8%A6%8B%E5%AD%A6%E4%BC%9A-%E5%8D%97%E6%B5%B7%E6%B1%90%E8%A6%8B%E6%A9%8B%E7%B7%9A-%E6%B4%A5%E5%AE%88%E9%A7%85%E3%81%8B%E3%82%89%E5%BE%92%E6%AD%A9%EF%BC%99%E5%88%86-osakametro%E5%9B%9B%E3%81%A4%E6%A9%8B%E7%B7%9A-%E8%8A%B1%E5%9C%92%E7%94%BA%E9%A7%85%E3%81%8B%E3%82%89%E5%BE%92%E6%AD%A913%E5%88%86-%E3%83%9A%E3%83%83%E3%83%88%E3%81%A8%E6%9A%AE%E3%82%89%E3%81%99%E3%81%8A%E5%AE%B6%E3%81%8C%E3%81%A7%E3%81%8D%E3%81%82%E3%81%8C%E3%82%8A%E3%81%BE%E3%81%97/1033387688801270/",
+    "https://www.facebook.com/NISHITO.SPRING.MFG/videos/%E4%BB%8A%E5%B9%B43%E6%9C%88%E3%81%AB%E9%96%8B%E6%A0%A1%E3%81%97%E3%81%9F%E4%B8%AD%E9%AB%98%E7%94%9F%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E5%AD%A6%E3%81%B3%E8%88%8E-tobira%E3%81%93%E3%81%93%E3%81%AF%E7%A4%BE%E4%BC%9A%E3%81%AE%E6%9C%AC%E7%89%A9%E3%81%AB%E5%87%BA%E4%BC%9A%E3%81%84%E5%AD%A6%E3%81%B3%E6%AC%A1%E3%81%AE%E8%87%AA%E5%88%86%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E5%A0%B4%E6%89%80%E3%81%9D%E3%81%97%E3%81%A6%E7%AC%AC12%E5%9B%9E-%E7%94%9F%E9%87%8E%E5%8C%BA%E6%8C%81%E7%B6%9A%E5%8F%AF%E8%83%BD%E3%81%AA%E3%81%BE%E3%81%A1%E3%81%A5%E3%81%8F%E3%82%8A%E6%B4%BB%E5%8B%95%E6%94%AF%E6%8F%B4%E4%BA%8B%E6%A5%AD%E3%81%AB%E3%82%82%E7%99%BB/1305299488227803/",
+    "https://www.facebook.com/shogo.minote/posts/3786701714797053/",
+    "https://www.facebook.com/KiyoharaKeikoMitaka/posts/%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E3%82%AC%E3%83%90%E3%83%A1%E3%83%B3%E3%83%88%E3%81%AE%E6%9C%80%E5%89%8D%E7%B7%9A-%E8%A1%8C%E6%94%BF%E6%83%85%E5%A0%B1%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E7%A0%94%E7%A9%B6%E6%89%80%E7%90%86%E4%BA%8B%E4%BC%9A%E3%81%AB%E5%87%BA%E5%B8%AD-3%E6%9C%88%E6%9C%AB%E7%A7%81%E3%81%8C%E9%95%B7%E5%B9%B4%E7%90%86%E4%BA%8B%E3%82%92%E5%8B%99%E3%82%81%E3%81%A6%E3%81%84%E3%82%8B%E4%B8%80%E8%88%AC%E7%A4%BE%E5%9B%A3%E6%B3%95%E4%BA%BA-%E8%A1%8C%E6%94%BF%E6%83%85%E5%A0%B1%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E7%A0%94%E7%A9%B6%E6%89%80aisinstitute-of/1411676700973220/",
+    "https://www.facebook.com/moescurry/posts/%E6%9C%AC%E6%97%A52026%E5%B9%B45%E6%9C%8829%E6%97%A5-%E9%87%91%E6%9B%9C%E6%97%A5-spicecurrylunch%E3%83%A2%E3%83%BC%E3%82%AB%E3%83%AA%E3%83%BC%E3%81%AF1100%E3%82%88%E3%82%8A%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%99-%E3%82%BD%E3%83%8B%E3%83%BC%E3%83%AD%E3%83%AA%E3%83%B3%E3%82%BA%E3%81%8C%E4%BA%A1%E3%81%8F%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F%E3%81%AD95%E6%AD%B3%E3%81%A0%E3%81%A3%E3%81%9F%E3%81%A8%E3%81%8B%E6%9D%91%E4%B8%8A/1689254706216061/",
+    "https://www.facebook.com/chihiro.tada.79/",
+    "https://www.facebook.com/汐見製作所-105681509468537/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "汐見製作所 note 社長",
+   "results": [
+    "https://siomi.jp/company/about.html",
+    "https://ja.wikipedia.org/wiki/%E6%B1%90%E8%A6%8B%E8%A3%BD%E4%BD%9C%E6%89%80",
+    "https://cir.nii.ac.jp/crid/1522262180958027904",
+    "https://www.amp.amada.co.jp/ja/whoweare/cases/siomi/",
+    "https://www.nikkei.com/article/DGKKZO69343540S1A220C2L61000/",
+    "https://eigyo-mfg.com/service/navi/company/zXwENl5L2lbB",
+    "https://www.youtube.com/watch?v=0Z7RhQjkI1Q",
+    "https://tenshoku.mynavi.jp/company/388918/",
+    "https://siomi.jp/company/message.html",
+    "https://compalyze.co.jp/company/2080401006140"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "汐見製作所 X 投稿",
+   "results": [
+    "https://siomi.jp/",
+    "https://www.amp.amada.co.jp/ja/whoweare/cases/siomi/",
+    "https://en-hyouban.com/company/10105630092/kuchikomi/",
+    "https://www.instagram.com/siomin_ss/",
+    "https://www.youtube.com/channel/UC05GzpXgbixcYprm4zd1Y_A",
+    "https://x.com/SiomiBankin",
+    "https://recruit.suzukikyo.jp/search/detail/?job=31",
+    "https://jp.indeed.com/cmp/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E6%B1%90%E8%A6%8B%E8%A3%BD%E4%BD%9C%E6%89%80/reviews",
+    "https://ja.wikipedia.org/wiki/%E6%B1%90%E8%A6%8B%E8%A3%BD%E4%BD%9C%E6%89%80",
+    "https://siomi.jp/news/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "取扱材料": "記載なし（3回確認済み：公式17頁／PDF・画像0件／外部8頁・検索9回）"
+ }
+}

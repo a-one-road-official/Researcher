@@ -1,0 +1,664 @@
+{
+ "name": "Hansung Industry",
+ "aliases": [],
+ "context": "旧営業リスト｜Carbon/CNT/Composite｜未接触",
+ "researched_at": "2026-12-01T15:12:53.996606+00:00",
+ "official_url": "http://eng.hansunghi.com/",
+ "identified_by": "search:ddgs:bing:Hansung Industry",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "plant industries, and precision machinery.",
+    "url": "https://eng.hansunghi.com/",
+    "pass": 1
+   },
+   {
+    "quote": "HANSUNG Industry was established in 1998, specializing in key products such as",
+    "url": "https://eng.hansunghi.com/sub01/sub01_01.php",
+    "pass": 1
+   },
+   {
+    "quote": "We will continue to strive to deliver first-class products through thorough quality control from the customer's point of view.",
+    "url": "https://eng.hansunghi.com/sub01/sub01_01.php",
+    "pass": 1
+   },
+   {
+    "quote": "of pumps, we have obtained numerous certifications and patents, including Disaster Safety Technology Certification, Performance Certification, Excellent Product Procurement Certification, as well as KS and ISO certifications.",
+    "url": "https://eng.hansunghi.com/sub01/sub01_01.php",
+    "pass": 1
+   },
+   {
+    "quote": "we provide preemptive pump maintenance (\"Before Service\") before the rainy season to prevent any accidents, ensuring the safe operation of pumps.",
+    "url": "https://eng.hansunghi.com/sub01/sub01_01.php",
+    "pass": 1
+   },
+   {
+    "quote": "We will continue striving to deliver top-tier products in a timely manner through meticulous quality management from the customer's perspective.",
+    "url": "https://eng.hansunghi.com/sub01/sub01_01.php",
+    "pass": 1
+   },
+   {
+    "quote": "HANSUNG Industy mainly products",
+    "url": "https://eng.hansunghi.com/sub01/sub01_01.php",
+    "pass": 1
+   },
+   {
+    "quote": "Hansung Industry Co., Ltd. (Daejeon) Company Profile - South Korea | Financials & Key Executives | EMIS",
+    "url": "https://www.emis.com/php/company-profile/KR/Hansung_Industry_Co_Ltd__Daejeon__en_13833069.html",
+    "pass": 3
+   },
+   {
+    "quote": "Computer and Electronic Product Manufacturing",
+    "url": "https://www.emis.com/php/company-profile/KR/Hansung_Industry_Co_Ltd__Daejeon__en_13833069.html",
+    "pass": 3
+   },
+   {
+    "quote": "EMIS company profiles are part of a larger information service which combines company, industry and country data and analysis for over 145 emerging markets.",
+    "url": "https://www.emis.com/php/company-profile/KR/Hansung_Industry_Co_Ltd__Daejeon__en_13833069.html",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial products such as semiconductors and medical devices using PEEK, PPS, PES, and PC",
+    "url": "https://hansung.best/en",
+    "pass": 3
+   },
+   {
+    "quote": "Design design for prototyping",
+    "url": "https://hansung.best/en",
+    "pass": 3
+   },
+   {
+    "quote": "Mass production design to reduce manufacturing cost and increase productivity",
+    "url": "https://hansung.best/en",
+    "pass": 3
+   },
+   {
+    "quote": "Design by deriving various risks that may occur in the development process",
+    "url": "https://hansung.best/en",
+    "pass": 3
+   },
+   {
+    "quote": "Mold production from small to large",
+    "url": "https://hansung.best/en",
+    "pass": 3
+   },
+   {
+    "quote": "Precision machining of parts such as aluminum and SUS",
+    "url": "https://hansung.best/en",
+    "pass": 3
+   },
+   {
+    "quote": "Most of the equipment required for processing",
+    "url": "https://hansung.best/en",
+    "pass": 3
+   },
+   {
+    "quote": "Systematic machining process through long experience",
+    "url": "https://hansung.best/en",
+    "pass": 3
+   },
+   {
+    "quote": "Hansung Industry Inc. Company Profile - South Korea | Financials & Key Executives | EMIS",
+    "url": "https://www.emis.com/php/company-profile/KR/Hansung_Industry_Inc_en_13786991.html",
+    "pass": 3
+   },
+   {
+    "quote": "EMIS company profiles are part of a larger information service which combines company, industry and country data and analysis for over 145 emerging markets.",
+    "url": "https://www.emis.com/php/company-profile/KR/Hansung_Industry_Inc_en_13786991.html",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "fields of industrial machinery (PUMP, MOTOR, REDUCER, TRANSFORMER),",
+    "url": "https://eng.hansunghi.com/",
+    "pass": 1
+   },
+   {
+    "quote": "plant industries, and precision machinery.",
+    "url": "https://eng.hansunghi.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Hanseong Industrial Company is a company that generates the best performance based on excellent talent and technology.",
+    "url": "https://eng.hansunghi.com/sub01/sub01_01.php",
+    "pass": 1
+   },
+   {
+    "quote": "Computer and Electronic Product Manufacturing",
+    "url": "https://www.emis.com/php/company-profile/KR/Hansung_Industry_Co_Ltd__Daejeon__en_13833069.html",
+    "pass": 3
+   },
+   {
+    "quote": "Totalizing Fluid Meter and Counting Device Manufacturing",
+    "url": "https://www.emis.com/php/company-profile/KR/Hansung_Industry_Co_Ltd__Daejeon__en_13833069.html",
+    "pass": 3
+   },
+   {
+    "quote": "Hansung Industry Co., Ltd. (Daejeon) is based in South Korea, with the head office in Daejeon. It operates in the Totalizing Fluid Meter and Counting Device Manufacturing industry. Hansung Industry Co., Ltd. (Daejeon) was incorporated on 2017. Hansung Industry Co., Ltd. (Daejeon) currently employs 29 (2021) people.",
+    "url": "https://www.emis.com/php/company-profile/KR/Hansung_Industry_Co_Ltd__Daejeon__en_13833069.html",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial products such as semiconductors and medical devices using PEEK, PPS, PES, and PC",
+    "url": "https://hansung.best/en",
+    "pass": 3
+   },
+   {
+    "quote": "Mass production design to reduce manufacturing cost and increase productivity",
+    "url": "https://hansung.best/en",
+    "pass": 3
+   },
+   {
+    "quote": "Electrical Equipment, Appliance, and Component Manufacturing",
+    "url": "https://www.emis.com/php/company-profile/KR/Hansung_Industry_Inc_en_13786991.html",
+    "pass": 3
+   },
+   {
+    "quote": "Motor and Generator Manufacturing",
+    "url": "https://www.emis.com/php/company-profile/KR/Hansung_Industry_Inc_en_13786991.html",
+    "pass": 3
+   },
+   {
+    "quote": "Hansung Industry Inc. is a company based in South Korea, with its head office in Gunsan. It operates in the Motor and Generator Manufacturing sector. It was first established on 2008. 45 (2024) employees currently work for Hansung Industry Inc..",
+    "url": "https://www.emis.com/php/company-profile/KR/Hansung_Industry_Inc_en_13786991.html",
+    "pass": 3
+   },
+   {
+    "quote": "Hansung Heavy Industrial Co., Ltd",
+    "url": "https://www.emis.com/php/company-profile/KR/Hansung_Industry_Inc_en_13786991.html",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "A Happy Life for Employees",
+    "url": "https://eng.hansunghi.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We strive to pursue safety for our customers and happiness for our employees, ensuring the entire organization moves in a healthy and positive direction.",
+    "url": "https://eng.hansunghi.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"A Safe Life for Customers, A Happy Life for Employees,\"",
+    "url": "https://eng.hansunghi.com/sub01/sub01_01.php",
+    "pass": 1
+   },
+   {
+    "quote": "EMIS company profiles are part of a larger information service which combines company, industry and country data and analysis for over 145 emerging markets.",
+    "url": "https://www.emis.com/php/company-profile/KR/Hansung_Industry_Co_Ltd__Daejeon__en_13833069.html",
+    "pass": 3
+   },
+   {
+    "quote": "Total Operating Revenue",
+    "url": "https://www.emis.com/php/company-profile/KR/Hansung_Industry_Co_Ltd__Daejeon__en_13833069.html",
+    "pass": 3
+   },
+   {
+    "quote": "Hansung Industry Inc. is a company based in South Korea, with its head office in Gunsan. It operates in the Motor and Generator Manufacturing sector. It was first established on 2008. 45 (2024) employees currently work for Hansung Industry Inc..",
+    "url": "https://www.emis.com/php/company-profile/KR/Hansung_Industry_Inc_en_13786991.html",
+    "pass": 3
+   },
+   {
+    "quote": "EMIS company profiles are part of a larger information service which combines company, industry and country data and analysis for over 145 emerging markets.",
+    "url": "https://www.emis.com/php/company-profile/KR/Hansung_Industry_Inc_en_13786991.html",
+    "pass": 3
+   },
+   {
+    "quote": "Total Operating Revenue",
+    "url": "https://www.emis.com/php/company-profile/KR/Hansung_Industry_Inc_en_13786991.html",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Contact us | HANSUNG INDUSTRY",
+    "url": "https://eng.hansunghi.com/sub06/sub06_02.php",
+    "pass": 1
+   },
+   {
+    "quote": "If you have any inquiries, please contact us at the phone number below. We will be happy to assist you.",
+    "url": "https://eng.hansunghi.com/sub06/sub06_02.php",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Hansung Industry Co., Ltd. (Daejeon) (South Korea) — Oct 19, 2026 · Report with financial data, key executives contacts, ownership details & and more for Hansung Industry Co., Ltd. (Daejeon) in South Korea. Report is available for immediate purchase & download from EMIS.",
+    "url": "https://www.emis.com/php/company-profile/KR/Hansung_Industry_Co_Ltd__Daejeon__en_13833069.html",
+    "pass": 3
+   },
+   {
+    "quote": "HANSUNG INDUSTRY — HANSUNG INDUSTRY HANSUNG Industry has continually grown alongside our customers by leveraging outstanding talent and technological expertise in the fields of industrial machinery (PUMP, MOTOR, REDUCER, TRANSFORMER), plant industries, and precision machinery.",
+    "url": "http://eng.hansunghi.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Company Introduction | HANSUNG INDUSTRY — HANSUNG Industry was established in 1998, specializing in key products such as submersible pumps, vertical axial/mixed flow pump, and gate pumps. We will continue to strive to deliver first-class products through thorough quality control from the customer's point of view.",
+    "url": "https://eng.hansunghi.com/sub01/sub01_01.php",
+    "pass": 3
+   },
+   {
+    "quote": "Hansung Industry 한성산업㈜ — COPYRIGHTⓒ2011 HANSUNG ALL RIGHT RESERVED.",
+    "url": "http://hansungind.com/eng/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Hansung Industry Co., Ltd. Company Profile | Daejeon, Daejeon ... — Find company research, competitor information, contact details & financial data for Hansung Industry Co., Ltd. of Daejeon, Daejeon. Get the latest business insights from Dun & Bradstreet.",
+    "url": "https://www.dnb.com/business-directory/company-profiles.hansung_industry_co_ltd.3bc4ed92de04173b871000d03bf4273b.html",
+    "pass": 3
+   },
+   {
+    "quote": "Home | HANSUNG INDUSTRY — We provide an all-in-one service from A to Z for product manufacturing such as design, mold making, injection, and processing.",
+    "url": "https://hansung.best/en",
+    "pass": 3
+   },
+   {
+    "quote": "Hansung Industry Inc. Company Profile - South Korea ... - EMIS — Oct 19, 2026 · Report with financial data, key executives contacts, ownership details & and more for Hansung Industry Inc. in South Korea. Report is available for immediate purchase & download from EMIS.",
+    "url": "https://www.emis.com/php/company-profile/KR/Hansung_Industry_Inc_en_13786991.html",
+    "pass": 3
+   },
+   {
+    "quote": "HANSUNG Revenue, Funding & Valuation - prospeo.ioHansung Industry - Overview, News & Similar companies ...Hansung Industrial Company Profile - South Korea | Financials ...Hansung Usa Revenue, Funding & ValuationHANSUNG INDUSTRY Co.,Ltd. 2026 Company Profile ...Hansung Industry Co., Ltd. Company Profile - South Korea ... — What are the revenues of HANSUNG? HANSUNG generates an estimated annual reve",
+    "url": "https://prospeo.io/c/hansung-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Hansung Industry - Overview, News & Similar companies ... — Check if Hansung Industry has recently received funding, and reach out quickly before it becomes old news!",
+    "url": "https://www.zoominfo.com/c/hansung-industry/433270531",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Vince Hansung on X: \"The whole tech industry is back! But AI ... The whole tech industry is back! But AI was definitely crushed. Whatever stocks that went down the most, $NVDA $IREN $NBIS $CRWV $CRDO $NVTS $AAOI $CBRS $IONQ $ASTS, they'll bounce back the hardest Here's something interesting if you didn't know already. The GOAT is back! @grok",
+    "url": "https://x.com/Vince_imnida/status/2124885005063344407",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "HANSUNG - LinkedIn Fully realizing the responsibility as a leading manufacture of high frequency facilities, and with a view of keeping up with the development of high frequency industry, the technology team at ...",
+    "url": "https://www.linkedin.com/company/hansung",
+    "pass": 3
+   },
+   {
+    "quote": "Hansung Industry Hansung Industry님 - 대한민국 | 프로페셔널 프로... 지역: 대한민국 · LinkedIn의 7 1촌. LinkedIn에서 Hansung Industry Hansung Industry 프로필 조회, 10억 명의 회원이 있는 전문가 커뮤니티.",
+    "url": "https://kr.linkedin.com/in/hansung-industry-hansung-industry-6baa243b2",
+    "pass": 3
+   },
+   {
+    "quote": "Hansung Industry Hansung Industry’s Post - LinkedIn Hansung Industry Expands Global Partnerships in Indonesia & Thailand 🌏 Hansung Industry successfully participated in the 2026 5th Trade Mission to Indonesia & Thailand , strengthening our...",
+    "url": "https://www.linkedin.com/posts/hansung-industry-hansung-industry-6baa243b2_hansungindustry-waterinfrastructure-trademission2026-activity-7477210661995859969-zQNK",
+    "pass": 3
+   },
+   {
+    "quote": "Dexter Alviz - Hansung Industry | LinkedIn This company specialized in coating panels, fences, cabinets, frames, body frames and glove boxes and many more. Our clients includes Korea Kiyon, Dongnam Precision, Rock Metal Laser, Metal Plus,...",
+    "url": "https://ph.linkedin.com/in/dexter-alviz-4951a9419",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "hansung industry - Facebook hansung industry",
+    "url": "https://www.facebook.com/hansung-industry-571567212915642/",
+    "pass": 3
+   },
+   {
+    "quote": "Hansung T&I - FacebookHansung Telecommunications Services Inc | Pasay City - FacebookHansung Sysco - FacebookFacebookHansung Accounting & Taxation Services - FacebookHANSUNG TELECOMMUNICATIONS SERVICES,... - Mbclassifiedjobs ... Hansung T&I advertises in \"Revista Rural\", a famous Brazilian agricultural magazine. If you are interested, please search \"Revista Rural\" on the App Store or Play Store. S",
+    "url": "https://www.facebook.com/HSTNI/",
+    "pass": 3
+   },
+   {
+    "quote": "Hansung Sysco - FacebookFacebookHansung Accounting & Taxation Services - FacebookHANSUNG TELECOMMUNICATIONS SERVICES,... - Mbclassifiedjobs ... Jan 18, 2018 · What is the latest industry trend? Jongil Kim, Hansung Sysco CEO, talks to Tire Technology International about it, which is one of the famous magazines in tire industry http://www.tiretechnologyinternational.com/ When this happens, it's usua",
+    "url": "https://www.facebook.com/hansungsysco/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://eng.hansunghi.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eng.hansunghi.com/sub01/sub01_01.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eng.hansunghi.com/sub06/sub06_02.php",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/KR/Hansung_Industry_Co_Ltd__Daejeon__en_13833069.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hanstar.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://info.hands.net/company/gaiyo.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.hansungmc.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://hansungind.com/eng/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hansung.best/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.samsung.com/us/business/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.microsoft.com/en-US/partnership/partner-benefits-guide",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://upcloud.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/KR/Hansung_Industry_Inc_en_13786991.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/hansung-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/hansung-industry/433270531",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/KR/Hansung_Industrial__Seoul__en_23362949.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Vince_imnida/status/2124885005063344407",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/hansung",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://kr.linkedin.com/in/hansung-industry-hansung-industry-6baa243b2",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/hansung-industry-hansung-industry-6baa243b2_hansungindustry-waterinfrastructure-trademission2026-activity-7477210661995859969-zQNK",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ph.linkedin.com/in/dexter-alviz-4951a9419",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/hansung-industry-571567212915642/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/HSTNI/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/hansungsysco/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Hansung Industry",
+   "results": [
+    "http://eng.hansunghi.com/",
+    "http://hansungind.com/",
+    "http://hansunghi.com/",
+    "http://hansungind.com/eng/index.html",
+    "https://eng.hansunghi.com/sub01/sub01_01.php",
+    "https://hansung.best/en",
+    "http://www.hansungmc.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Hansung Industry 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Hansung Industry 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://www.emis.com/php/company-profile/KR/Hansung_Industry_Co_Ltd__Daejeon__en_13833069.html",
+    "https://hanstar.com/",
+    "https://info.hands.net/company/gaiyo.html",
+    "https://hantech.com/distribution/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Hansung Industry Japan",
+   "results": [
+    "http://eng.hansunghi.com/",
+    "https://eng.hansunghi.com/sub01/sub01_01.php",
+    "http://www.hansungmc.com/",
+    "http://hansungind.com/eng/index.html",
+    "https://www.dnb.com/business-directory/company-profiles.hansung_industry_co_ltd.3bc4ed92de04173b871000d03bf4273b.html",
+    "https://hansunghi.com/",
+    "https://hansung.best/en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Hansung Industry manufacturing customer case study",
+   "results": [
+    "http://eng.hansunghi.com/",
+    "https://hansung.best/en",
+    "https://eng.hansunghi.com/sub01/sub01_01.php",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.casestudies.com/customer/hansung-university",
+    "https://hansung.company/en/manufacturing",
+    "http://www.hansungmc.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Hansung Industry white label OR reseller OR partner program",
+   "results": [
+    "https://www.samsung.com/us/business/partners/",
+    "https://partner.vw.com/partner",
+    "https://partner.microsoft.com/en-US/partnership/partner-benefits-guide",
+    "https://upcloud.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.microsoft.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Hansung Industry founded funding employees revenue",
+   "results": [
+    "https://www.emis.com/php/company-profile/KR/Hansung_Industry_Inc_en_13786991.html",
+    "https://prospeo.io/c/hansung-revenue",
+    "https://www.zoominfo.com/c/hansung-industry/433270531",
+    "https://www.emis.com/php/company-profile/KR/Hansung_Industrial_en_23362949.html",
+    "https://prospeo.io/c/hansung-usa-revenue",
+    "https://cookiedeal.io/en/company-search/3588700778/HANSUNG-INDUSTRY-Co.,Ltd.",
+    "https://www.emis.cn/php/company-profile/KR/Hansung_Industry_Co_Ltd_en_13833069.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Hansung Industry",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/tsukune64__/n/ncd50947830b8",
+    "https://note.com/nikkyo/n/n72fbc5c51f5e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Hansung Industry",
+   "results": [
+    "https://x.com/Vince_imnida/status/2124885005063344407",
+    "https://x.com/Vince_imnida",
+    "https://x.com/honghansung",
+    "https://x.com/hashtag/hansung",
+    "https://x.com/a2osouljpg/status/2117410855964815436",
+    "https://x.com/HansungCharity",
+    "https://x.com/kedglobal/status/2018249423055397241"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Hansung Industry",
+   "results": [
+    "https://www.linkedin.com/company/hansung",
+    "https://kr.linkedin.com/in/hansung-industry-hansung-industry-6baa243b2",
+    "https://www.linkedin.com/posts/hansung-industry-hansung-industry-6baa243b2_hansungindustry-waterinfrastructure-trademission2026-activity-7477210661995859969-zQNK",
+    "https://ph.linkedin.com/in/dexter-alviz-4951a9419",
+    "https://kr.linkedin.com/in/hansung-lee-73aa1975",
+    "https://ca.linkedin.com/in/hansung-kim-8a0a0382",
+    "https://au.linkedin.com/in/hansung-k-8170a2192"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Hansung Industry",
+   "results": [
+    "https://www.facebook.com/hansung-industry-571567212915642/",
+    "https://www.facebook.com/HSTNI/",
+    "https://www.facebook.com/p/Hansung-Telecommunications-Services-Inc-61575240212486/",
+    "https://www.facebook.com/hansungsysco/",
+    "https://www.facebook.com/hansunge.com.vn/",
+    "https://www.facebook.com/hansungtax/",
+    "https://www.facebook.com/MbclassifiedjobsOnline/posts/hansung-telecommunications-services-inc-is-a-specialized-mobile-wireless-infrast/2337416332964163/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Hansung Industry note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Hansung Industry X 投稿",
+   "results": [
+    "https://eng.hansunghi.com/",
+    "https://hansunghi.com/",
+    "http://hansungind.com/",
+    "https://hansung.best/en",
+    "http://hansungind.com/eng/index.html",
+    "http://hansungind.com/main.html",
+    "http://hansungind.com/m_greeting.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索13回）",
+  "日本の担い手": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索13回）"
+ }
+}

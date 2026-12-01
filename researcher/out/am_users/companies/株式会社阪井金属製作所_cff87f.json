@@ -1,0 +1,1729 @@
+{
+ "name": "株式会社阪井金属製作所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T14:52:12.272787+00:00",
+ "official_url": "http://www.kinzoku-kakou.net",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役 阪井 博史",
+    "url": "https://www.kinzoku-kakou.net/14581908724514",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "代表取締役 阪井 博史",
+    "url": "https://www.kinzoku-kakou.net/s-lot",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒543-0044 大阪府大阪市天王寺区国分町13−3",
+    "url": "https://www.kinzoku-kakou.net/14581908724514",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "大阪府大阪市天王寺区国分町13−3",
+    "url": "https://www.kinzoku-kakou.net/14581908724514",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒543-0044 大阪府大阪市天王寺区国分町13-3",
+    "url": "https://www.kinzoku-kakou.net/s-lot",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "30名",
+    "url": "https://www.kinzoku-kakou.net/14581908724514",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "30名",
+    "url": "https://www.kinzoku-kakou.net/s-lot",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "金属加工製品の製造販売業／ 鋲螺製品の製造販売業／ 輸入代行業",
+    "url": "https://www.kinzoku-kakou.net/14581908724514",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "金属加工製品の製造販売業／鋲螺製品の製造販売業／輸入代行業",
+    "url": "https://www.kinzoku-kakou.net/s-lot",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主な取引先",
+    "value": "パナソニック株式会社／ コニカミノルタ株式会社／ サムスン電子ジャパン株式会社／ 株式会社YUASA ／ 東京大学／ 早稲田大学など",
+    "url": "https://www.kinzoku-kakou.net/14581908724514",
+    "pass": 1
+   },
+   {
+    "label": "主な取引先",
+    "value": "パナソニック株式会社／コニカミノルタ株式会社／サムスン電子ジャパン株式会社／ユアサ商事株式会社／東京大学／早稲田大学など",
+    "url": "https://www.kinzoku-kakou.net/s-lot",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "ベトナム 工場",
+    "value": "Road D3, Lot G2, Hoa Mac Industrial park, Duy Tien ward, Ninh Binh Province, Vietnam",
+    "url": "https://www.kinzoku-kakou.net/14581908724514",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "デザインや設計開発といった上流工程から、試作品の製作、そして量産、最終的な組み立てまで、製品づくりの全工程をサポートします",
+    "url": "https://www.kinzoku-kakou.net/",
+    "pass": 1
+   },
+   {
+    "quote": "ベトナム、中国等から高品質・安価な製品をお届け",
+    "url": "https://www.kinzoku-kakou.net/",
+    "pass": 1
+   },
+   {
+    "quote": "中国、台湾、ベトナム等から高品質で安価な製品をお届け致します",
+    "url": "https://www.kinzoku-kakou.net/",
+    "pass": 1
+   },
+   {
+    "quote": "金属加工.netは町工場ネットワークを生かし様々な製品をお届けしておりますが下記の製品は一部対応不可または見積、製作に時間が掛かる場合がございます",
+    "url": "https://www.kinzoku-kakou.net/",
+    "pass": 1
+   },
+   {
+    "quote": "自分たちが扱う製品がどんな現場で、どんなプロセスで、誰の手で作られているのかを、その目で見てもらうためです",
+    "url": "https://www.kinzoku-kakou.net/column/business-trip/china-01-difficult-materials",
+    "pass": 1
+   },
+   {
+    "quote": "半導体とは? 関連の部品や製品の加工・製造について",
+    "url": "https://www.kinzoku-kakou.net/column/business-trip/china-01-difficult-materials",
+    "pass": 1
+   },
+   {
+    "quote": "表面粗度、表面処理の厳し過ぎる製品",
+    "url": "https://www.kinzoku-kakou.net/category/1896544.html",
+    "pass": 1
+   },
+   {
+    "quote": "登録範囲：金属および樹脂加工品とその他関連製品の販売",
+    "url": "https://www.kinzoku-kakou.net/14581908724514",
+    "pass": 1
+   },
+   {
+    "quote": "従来のネジ製品は競合大手との価格競争となり、売り上げをさらに低下させることとなった",
+    "url": "https://www.kinzoku-kakou.net/14581908724514",
+    "pass": 1
+   },
+   {
+    "quote": "ある時お客様に納入した製品に材質の間違いがあり、市場クレームになってしまった",
+    "url": "https://www.kinzoku-kakou.net/14581908724514",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、製品品質の向上を継続的に行い、顧客第一を志向することを基本理念とします",
+    "url": "https://www.kinzoku-kakou.net/14581908724514",
+    "pass": 1
+   },
+   {
+    "quote": "継続的な改善活動と人材育成により、すべてのお客様に安定した高品質な製品を供給し続ける事を最大の目的とします",
+    "url": "https://www.kinzoku-kakou.net/14581908724514",
+    "pass": 1
+   },
+   {
+    "quote": "環境保護など循環型社会に貢献する企業活動のサポートを行ない、未来と地球を守る製品づくりのお手伝いをします",
+    "url": "https://www.kinzoku-kakou.net/14581908724514",
+    "pass": 1
+   },
+   {
+    "quote": "製品クオリティは上がってきておりますが、",
+    "url": "https://www.kinzoku-kakou.net/category/1448428.html",
+    "pass": 1
+   },
+   {
+    "quote": "超高精度、超高難度の製品は日本製に及ばない場合がございます",
+    "url": "https://www.kinzoku-kakou.net/category/1448428.html",
+    "pass": 1
+   },
+   {
+    "quote": "精度要求が0.01以上の製品に関しては、２、３次加工も含めて満足できる製品を提供いたします",
+    "url": "https://www.kinzoku-kakou.net/category/1448428.html",
+    "pass": 1
+   },
+   {
+    "quote": "従来はコンテナ、パレットでの輸入が一般的でしたが、小ロットの製品も対応可能",
+    "url": "https://www.kinzoku-kakou.net/category/1448428.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社にお任せ頂ければ現地スタッフ、国内スタッフが製品化まで連携して、",
+    "url": "https://www.kinzoku-kakou.net/category/1448428.html",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工、冷間圧造、プレス加工、板金加工、樹脂成型、ダイカスト、ロストワックス、ネジ製品、LED製品、ガラス製品、その他",
+    "url": "https://www.kinzoku-kakou.net/category/1448428.html",
+    "pass": 1
+   },
+   {
+    "quote": "量産製品は、量産前に必ず試作を製作",
+    "url": "https://www.kinzoku-kakou.net/category/1448428.html",
+    "pass": 1
+   },
+   {
+    "quote": "良い製品をお届けするためにもご了承ください",
+    "url": "https://www.kinzoku-kakou.net/category/1448428.html",
+    "pass": 1
+   },
+   {
+    "quote": "※小ロット製品でサンプル不要な場合は納期２週間から",
+    "url": "https://www.kinzoku-kakou.net/category/1448428.html",
+    "pass": 1
+   },
+   {
+    "quote": "、ガラス、表面鏡等、ものづくりに関わる製品の調達もお任せ下さい",
+    "url": "https://www.kinzoku-kakou.net/category/1448428.html",
+    "pass": 1
+   },
+   {
+    "quote": "お探しの製品がございましたら中国国内でお探しします",
+    "url": "https://www.kinzoku-kakou.net/category/1448428.html",
+    "pass": 1
+   },
+   {
+    "quote": "▲表面鏡の様な割れやすい製品はこの様に厳重に梱包致します",
+    "url": "https://www.kinzoku-kakou.net/category/1448428.html",
+    "pass": 1
+   },
+   {
+    "quote": "金属加工製品はもちろん、その他の輸入品の取り扱いもお任せ下さい！",
+    "url": "https://www.kinzoku-kakou.net/category/1448428.html",
+    "pass": 1
+   },
+   {
+    "quote": "自社製品より約３割のコストダウンを達成",
+    "url": "https://www.kinzoku-kakou.net/category/1448428.html",
+    "pass": 1
+   },
+   {
+    "quote": "量産前に製品サンプルを確認後、量産製作",
+    "url": "https://www.kinzoku-kakou.net/category/1448428.html",
+    "pass": 1
+   },
+   {
+    "quote": "国内生産と海外製品（海外調達品）の品質の違いはありませんか？",
+    "url": "https://www.kinzoku-kakou.net/category/1448428.html",
+    "pass": 1
+   },
+   {
+    "quote": "プレス加工品、樹脂成型品など金型が必要な製品の場合、従来の依頼先から移管する場合にトラブルになる可能性がある",
+    "url": "https://www.kinzoku-kakou.net/category/1448428.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品そのもののを見直すために長期に渡る場合がある",
+    "url": "https://www.kinzoku-kakou.net/category/1448428.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品形状や要求精度に応じた最適な工法選定に役立つポイントをお届けします",
+    "url": "https://www.kinzoku-kakou.net/15695466812044",
+    "pass": 1
+   },
+   {
+    "quote": "阪井金属製作所でも、半導体に関わる部品や製品を加工したり製造したりすることが増えています",
+    "url": "https://www.kinzoku-kakou.net/15695466812044",
+    "pass": 1
+   },
+   {
+    "quote": "そもそも、半導体とはどういったものなのか、また弊社でどういった関連製品を製造しているかをご紹介したいと思います",
+    "url": "https://www.kinzoku-kakou.net/15695466812044",
+    "pass": 1
+   },
+   {
+    "quote": "設計者や技術者など、部品や製品づくりに関わる人たちの情報伝達ツールであり、思い通りのものを作るためにも図面は必須です",
+    "url": "https://www.kinzoku-kakou.net/15695466812044",
+    "pass": 1
+   },
+   {
+    "quote": "具体的にどんな製品が作られているかについてまとめました",
+    "url": "https://www.kinzoku-kakou.net/15695466812044",
+    "pass": 1
+   },
+   {
+    "quote": "その高い精度のおかげで、精密さを必要とする多くの製品に活用されています",
+    "url": "https://www.kinzoku-kakou.net/15695466812044",
+    "pass": 1
+   },
+   {
+    "quote": "半導体とは? 関連の部品や製品の加工・製造について",
+    "url": "https://www.kinzoku-kakou.net/15695466812044",
+    "pass": 1
+   },
+   {
+    "quote": "被災時でも製品供給を継続、あるいは早期に再開し、お客様のビジネスへの影響を最小限に抑えます",
+    "url": "https://www.kinzoku-kakou.net/bcp-certification",
+    "pass": 1
+   },
+   {
+    "quote": "成約率から見ても、その後の顧客アンケートからも私たちの製品は",
+    "url": "https://www.kinzoku-kakou.net/price-list",
+    "pass": 1
+   },
+   {
+    "quote": "そこで弊社の実績のある製品を基に、自社で設計を行った製品を図面化、試作製作を行い、量産価格を算出しました",
+    "url": "https://www.kinzoku-kakou.net/price-list",
+    "pass": 1
+   },
+   {
+    "quote": "まずは、我々の図面と製品画像をご覧いただき、価格帯を知っていただくことで、あなたの会社の希望価格と合うのかを知りたいのです",
+    "url": "https://www.kinzoku-kakou.net/price-list",
+    "pass": 1
+   },
+   {
+    "quote": "精密機器・自動車部品は日本製、建築・建材関係の製品は中国製、精度が高くコストの事も考えたいのであれば台湾製というチョイスも可能です",
+    "url": "https://www.kinzoku-kakou.net/category/1176047.html",
+    "pass": 1
+   },
+   {
+    "quote": "溶接後の機械加工が必要な製品も手がけております",
+    "url": "https://www.kinzoku-kakou.net/plate-work-fabrication",
+    "pass": 1
+   },
+   {
+    "quote": "複数の定盤の高さレベルをそろえているため、ご注文通りの製品レベルを出すことができます",
+    "url": "https://www.kinzoku-kakou.net/plate-work-fabrication",
+    "pass": 1
+   },
+   {
+    "quote": "ねじれやガタが起きやすい製品も、定盤検査でしっかりひずみを矯正します",
+    "url": "https://www.kinzoku-kakou.net/plate-work-fabrication",
+    "pass": 1
+   },
+   {
+    "quote": "鉄・ステンレスの異材溶接や、漏れ検査（カラーチェック・浸透探傷試験など）を徹底し、気密性の高い製品を提供します",
+    "url": "https://www.kinzoku-kakou.net/plate-work-fabrication",
+    "pass": 1
+   },
+   {
+    "quote": "さまざまな付属部品がある製品や、鉄とステンレスが混合した製品なども作製できます",
+    "url": "https://www.kinzoku-kakou.net/plate-work-fabrication",
+    "pass": 1
+   },
+   {
+    "quote": "円筒形で絞り要素のあるカバーなど、寸法や穴ピッチがわずかな製品も丁寧・正確に作製します",
+    "url": "https://www.kinzoku-kakou.net/plate-work-fabrication",
+    "pass": 1
+   },
+   {
+    "quote": "一般的な製缶加工では、溶接の熱によって製品に「歪み（ひずみ）」が生じます",
+    "url": "https://www.kinzoku-kakou.net/plate-work-fabrication",
+    "pass": 1
+   },
+   {
+    "quote": "従来の仕入れ先の製品は、",
+    "url": "https://www.kinzoku-kakou.net/15691280961118",
+    "pass": 1
+   },
+   {
+    "quote": "金型自社製作のプレス工場で既存金型を改良し、板金製品をプレス製品に置き換えました",
+    "url": "https://www.kinzoku-kakou.net/15691280961118",
+    "pass": 1
+   },
+   {
+    "quote": "若干のイニシャルコストが掛かりましたが、逆に製品コストを下げる事ができました",
+    "url": "https://www.kinzoku-kakou.net/15691280961118",
+    "pass": 1
+   },
+   {
+    "quote": "中国で製品を製作していたが、",
+    "url": "https://www.kinzoku-kakou.net/15691280961118",
+    "pass": 1
+   },
+   {
+    "quote": "細かい打合せが可能となり、レベルの高い製品が完成した",
+    "url": "https://www.kinzoku-kakou.net/15691280961118",
+    "pass": 1
+   },
+   {
+    "quote": "中国メーカー、商社から製品を",
+    "url": "https://www.kinzoku-kakou.net/15691280961118",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は、量産から1点ものまで多岐に渡る幅広い製品を取り扱っているメーカーです",
+    "url": "https://www.kinzoku-kakou.net/s-lot",
+    "pass": 1
+   },
+   {
+    "quote": "過去に中国生産に何度かトライしましたが、製品の傷や梱包の不具合、指定した材料と違っていたり、塗装がされていなかったり… とあまり良い印象が無いので基本はいつも国内の工場で生産をしていました",
+    "url": "https://www.kinzoku-kakou.net/s-lot",
+    "pass": 1
+   },
+   {
+    "quote": "次回はもっと複雑な製品の依頼をお願いしようと思っています",
+    "url": "https://www.kinzoku-kakou.net/s-lot",
+    "pass": 1
+   },
+   {
+    "quote": "金属加工製品の製造販売業／鋲螺製品の製造販売業／輸入代行業",
+    "url": "https://www.kinzoku-kakou.net/s-lot",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "アルミ、ステンレスを中心に様々な材質で対応",
+    "url": "https://www.kinzoku-kakou.net/",
+    "pass": 1
+   },
+   {
+    "quote": "チタン、ハステロイ等の難削材もご相談下さい",
+    "url": "https://www.kinzoku-kakou.net/",
+    "pass": 1
+   },
+   {
+    "quote": "金属加工、樹脂加工、アッセンブリまで幅広く対応",
+    "url": "https://www.kinzoku-kakou.net/",
+    "pass": 1
+   },
+   {
+    "quote": "材質（鉄快削鋼、SUS303、真鍮、アルミA2011等）",
+    "url": "https://www.kinzoku-kakou.net/",
+    "pass": 1
+   },
+   {
+    "quote": "価格表（機械加工品・樹脂成形品）を無料配布中",
+    "url": "https://www.kinzoku-kakou.net/",
+    "pass": 1
+   },
+   {
+    "quote": "熱硬化性樹脂（ベークライト）／熱可塑性樹脂／切削／曲げ加工／樹脂成型（熱硬化性樹脂、熱可塑性樹脂）直圧／インジェクション／アクリル／塩ビ／ポリカ／POM／MCナイロン／PEEK／ベーク／ガラエポ",
+    "url": "https://www.kinzoku-kakou.net/",
+    "pass": 1
+   },
+   {
+    "quote": "真鍮／SUM／SS／SUS304／SUS316／SUS303／SUS430／アルミ／インコネル／チタン／ハステロイ／銅／りん青銅／鉛／フェライト 他",
+    "url": "https://www.kinzoku-kakou.net/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂加工（機械加工、成型）",
+    "url": "https://www.kinzoku-kakou.net/14525874563419",
+    "pass": 1
+   },
+   {
+    "quote": "国内で難易度が高いチタンやマグネシウムなどの難削材加工は、中国（深圳・東莞）の協力工場で対応可能です",
+    "url": "https://www.kinzoku-kakou.net/column/business-trip/china-01-difficult-materials",
+    "pass": 1
+   },
+   {
+    "quote": "マグネシウムやチタン、貿易上の制約はあるものの超硬合金",
+    "url": "https://www.kinzoku-kakou.net/column/business-trip/china-01-difficult-materials",
+    "pass": 1
+   },
+   {
+    "quote": "マグネシウムを例にすると、切削時に発火するリスクがあるからです",
+    "url": "https://www.kinzoku-kakou.net/column/business-trip/china-01-difficult-materials",
+    "pass": 1
+   },
+   {
+    "quote": "炭素繊維（CFRP）についても「実績は少ないが意欲的に挑戦したい」という話がありました",
+    "url": "https://www.kinzoku-kakou.net/column/business-trip/china-01-difficult-materials",
+    "pass": 1
+   },
+   {
+    "quote": "当社では中国（深圳・東莞）の協力工場ネットワークを活用し、マグネシウムやチタン、貿易上の制約はあるものの超硬合金、PEEK材への0.2mm微細穴あけ加工など、国内で敬遠されやすい難削材・特殊材の加工に対応しています",
+    "url": "https://www.kinzoku-kakou.net/column/business-trip/china-01-difficult-materials",
+    "pass": 1
+   },
+   {
+    "quote": "マグネシウム切削時などの発火リスクにはどう対処していますか？",
+    "url": "https://www.kinzoku-kakou.net/column/business-trip/china-01-difficult-materials",
+    "pass": 1
+   },
+   {
+    "quote": "タングステン／モリブデン／フェライト／チタン／金／銀／(プラチナ)",
+    "url": "https://www.kinzoku-kakou.net/6785272",
+    "pass": 1
+   },
+   {
+    "quote": "登録範囲：金属および樹脂加工品とその他関連製品の販売",
+    "url": "https://www.kinzoku-kakou.net/14581908724514",
+    "pass": 1
+   },
+   {
+    "quote": "ある時お客様に納入した製品に材質の間違いがあり、市場クレームになってしまった",
+    "url": "https://www.kinzoku-kakou.net/14581908724514",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂加工（機械加工、成型）",
+    "url": "https://www.kinzoku-kakou.net/category/1517741.html",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工、冷間圧造、プレス加工、板金加工、樹脂成型、ダイカスト、ロストワックス、ネジ製品、LED製品、ガラス製品、その他",
+    "url": "https://www.kinzoku-kakou.net/category/1448428.html",
+    "pass": 1
+   },
+   {
+    "quote": "プレス加工品、樹脂成型品など金型が必要な製品の場合、従来の依頼先から移管する場合にトラブルになる可能性がある",
+    "url": "https://www.kinzoku-kakou.net/category/1448428.html",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂加工（機械加工、成型）",
+    "url": "https://www.kinzoku-kakou.net/6639220",
+    "pass": 1
+   },
+   {
+    "quote": "国内で「対応不可」と断られやすいマグネシウムやチタン等の難削材加工は、中国の協力工場で対応可能です",
+    "url": "https://www.kinzoku-kakou.net/15695466812044",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂、プラスチック加工",
+    "url": "https://www.kinzoku-kakou.net/category/1174584.html",
+    "pass": 1
+   },
+   {
+    "quote": "熱硬化性樹脂（ベークライト）、熱可塑性樹脂、切削、曲げ",
+    "url": "https://www.kinzoku-kakou.net/category/1174584.html",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂加工（機械加工、成型）",
+    "url": "https://www.kinzoku-kakou.net/category/1258209.html",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂加工（機械加工、成型）｜金属加工.net",
+    "url": "https://www.kinzoku-kakou.net/category/1910781.html",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂加工(機械加工、成型）",
+    "url": "https://www.kinzoku-kakou.net/category/1910781.html",
+    "pass": 1
+   },
+   {
+    "quote": "熱硬化性樹脂 直圧成型、インジェクション成型（ベークライト、フェノール樹脂）、熱可塑性樹脂（アクリル、塩ビ、ポリカ、POM、MCナイロン、PEEK、ベスペル、ガラエポ）",
+    "url": "https://www.kinzoku-kakou.net/category/1910781.html",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂加工（機械加工、成型）",
+    "url": "https://www.kinzoku-kakou.net/category/1910781.html",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂加工（機械加工、成型）",
+    "url": "https://www.kinzoku-kakou.net/15695520115194",
+    "pass": 1
+   },
+   {
+    "quote": "半導体に関連したものは通常の部品加工と違い、精度や材質が異なる場合がほとんど",
+    "url": "https://www.kinzoku-kakou.net/column/semiconductor/process",
+    "pass": 1
+   },
+   {
+    "quote": "高い耐久性を求めて、材質もメッキも特殊なものを使用するケースがあります",
+    "url": "https://www.kinzoku-kakou.net/column/semiconductor/process",
+    "pass": 1
+   },
+   {
+    "quote": "弊社ではあらゆる材質に対応し、精密加工に関するノウハウで対応しております",
+    "url": "https://www.kinzoku-kakou.net/column/semiconductor/process",
+    "pass": 1
+   },
+   {
+    "quote": "■材質：SUS420J2",
+    "url": "https://pr.mono.ipros.com/sakaikinzoku/product/detail/2001671183/",
+    "pass": 3
+   },
+   {
+    "quote": "産業機器・光学機器・医療機器・FA機器などの製造メーカー様を中心に、製品組み込み用の金属・樹脂加工部品（切削・プレス・板金・特殊ネジ等）を設計から試作、多品種少量、量産リピート、組立（アセンブリ）まで一貫対応",
+    "url": "https://pr.mono.ipros.com/sakaikinzoku/product/detail/2001671183/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "金属加工.net｜切削・プレスなど試作から量産まで一貫対応",
+    "url": "https://www.kinzoku-kakou.net/",
+    "pass": 1
+   },
+   {
+    "quote": "デザインや設計開発といった上流工程から、試作品の製作、そして量産、最終的な組み立てまで、製品づくりの全工程をサポートします",
+    "url": "https://www.kinzoku-kakou.net/",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工・プレス加工・NC旋盤加工・板金加工等の金属加工、試作から量産まで！",
+    "url": "https://www.kinzoku-kakou.net/14525874563419",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工、プレス加工、板金加工等の金属加工を大阪・東大阪の町工場ネットワークからお届け！ NC旋盤、マシニング加工等を含むアルミ加工、ステンレス加工に強み！ 小ロット、短納期、特急品もご相談下さい",
+    "url": "https://www.kinzoku-kakou.net/14525874563419",
+    "pass": 1
+   },
+   {
+    "quote": "（少額試作からのスタートなどは相談に応じます）",
+    "url": "https://www.kinzoku-kakou.net/category/1174591.html",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工・機械加工、試作・小ロット１個から製作｜金属加工.net",
+    "url": "https://www.kinzoku-kakou.net/6785272",
+    "pass": 1
+   },
+   {
+    "quote": "旋盤、フライス等の切削加工、板金、プレス加工等からデザイン、設計、加工 (量産、試作) 、製作 (組立て) まで可能です",
+    "url": "https://www.kinzoku-kakou.net/14581908724514",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工・プレス加工・NC旋盤加工・板金加工等の金属加工、試作から量産まで！",
+    "url": "https://www.kinzoku-kakou.net/category/1517741.html",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工、プレス加工、板金加工等の金属加工を大阪・東大阪の町工場ネットワークからお届け！ NC旋盤、マシニング加工等を含むアルミ加工、ステンレス加工に強み！ 小ロット、短納期、特急品もご相談下さい",
+    "url": "https://www.kinzoku-kakou.net/category/1517741.html",
+    "pass": 1
+   },
+   {
+    "quote": "小ロット、短納期に対応！",
+    "url": "https://www.kinzoku-kakou.net/category/1448428.html",
+    "pass": 1
+   },
+   {
+    "quote": "従来はコンテナ、パレットでの輸入が一般的でしたが、小ロットの製品も対応可能",
+    "url": "https://www.kinzoku-kakou.net/category/1448428.html",
+    "pass": 1
+   },
+   {
+    "quote": "量産製品は、量産前に必ず試作を製作",
+    "url": "https://www.kinzoku-kakou.net/category/1448428.html",
+    "pass": 1
+   },
+   {
+    "quote": "※小ロット製品でサンプル不要な場合は納期２週間から",
+    "url": "https://www.kinzoku-kakou.net/category/1448428.html",
+    "pass": 1
+   },
+   {
+    "quote": "国内・海外ともに同一基準で品質管理し、量産前には必ず試作・検証を実施",
+    "url": "https://www.kinzoku-kakou.net/category/1448428.html",
+    "pass": 1
+   },
+   {
+    "quote": "至急品、小ロット",
+    "url": "https://www.kinzoku-kakou.net/category/1174587.html",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工・プレス加工・NC旋盤加工・板金加工等の金属加工、試作から量産まで！",
+    "url": "https://www.kinzoku-kakou.net/6639220",
+    "pass": 1
+   },
+   {
+    "quote": "鉄、ステンレス、ユニクロ、ドブメッキ、オーダー品（特注品）に対応致します",
+    "url": "https://www.kinzoku-kakou.net/6639220",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工、プレス加工、板金加工等の金属加工を大阪・東大阪の町工場ネットワークからお届け！ NC旋盤、マシニング加工等を含むアルミ加工、ステンレス加工に強み！ 小ロット、短納期、特急品もご相談下さい",
+    "url": "https://www.kinzoku-kakou.net/6639220",
+    "pass": 1
+   },
+   {
+    "quote": "（少額試作からのスタートなどは相談に応じます）",
+    "url": "https://www.kinzoku-kakou.net/category/1843625.html",
+    "pass": 1
+   },
+   {
+    "quote": "旋盤やフライス加工などの主な工法や高精度・小ロット対応といった特徴をはじめ、熱変形や機械剛性などの精度低下を防ぐ注意点まで網羅",
+    "url": "https://www.kinzoku-kakou.net/15695466812044",
+    "pass": 1
+   },
+   {
+    "quote": "そこで弊社の実績のある製品を基に、自社で設計を行った製品を図面化、試作製作を行い、量産価格を算出しました",
+    "url": "https://www.kinzoku-kakou.net/price-list",
+    "pass": 1
+   },
+   {
+    "quote": "数量は10数個から1,000個までが得意ですが、単品、小ロットなど数量に関わらずにご相談ください",
+    "url": "https://www.kinzoku-kakou.net/category/1176052.html",
+    "pass": 1
+   },
+   {
+    "quote": "※切削加工とは違って、小ロットで生産できませんのでご注意下さい",
+    "url": "https://www.kinzoku-kakou.net/category/1176047.html",
+    "pass": 1
+   },
+   {
+    "quote": "金属加工から試作、デザイン、設計、製作（組み立て）まで幅広く対応",
+    "url": "https://www.kinzoku-kakou.net/plate-work-fabrication",
+    "pass": 1
+   },
+   {
+    "quote": "コスト面はやや割高になったが、小ロットで間接経費が減り、納期の心配がなくなった",
+    "url": "https://www.kinzoku-kakou.net/15691280961118",
+    "pass": 1
+   },
+   {
+    "quote": "しかし、設計、試作、製作と",
+    "url": "https://www.kinzoku-kakou.net/15691280961118",
+    "pass": 1
+   },
+   {
+    "quote": "採寸から開発、設計、試作製作、調整、表面処理も含めて完成品までお手伝い",
+    "url": "https://www.kinzoku-kakou.net/15691280961118",
+    "pass": 1
+   },
+   {
+    "quote": "小ロット、短納期等お困りの事がございましたらお気軽にご相談下さい",
+    "url": "https://www.kinzoku-kakou.net/category/1174584.html",
+    "pass": 1
+   },
+   {
+    "quote": "普段は量産をお願いしていましたが、今回少量の多品種生産の⾒積りを出したところ、価格と納期がこちらの要望と合致したので依頼しました",
+    "url": "https://www.kinzoku-kakou.net/s-lot",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は特に超多品種と言うニッチな分野を扱っていて依頼しても快く引き受けてくれる会社が多くない中、とても心強いです",
+    "url": "https://www.kinzoku-kakou.net/s-lot",
+    "pass": 1
+   },
+   {
+    "quote": "御社は多品種少量生産を得意とされていて尚且つ中国の工場と言っても日系の会社としか取引をしていない、更に全数検査もしていてメーカーとしての信頼度も高いです",
+    "url": "https://www.kinzoku-kakou.net/s-lot",
+    "pass": 1
+   },
+   {
+    "quote": "国内では工数が多く手間のかかる多品種小ロット生産に対応できる工場がなく困っていました",
+    "url": "https://www.kinzoku-kakou.net/s-lot",
+    "pass": 1
+   },
+   {
+    "quote": "そこで御社が中国で安値で短納期で小ロット生産が可能だと言うことで、⾒積もりをお願いしたらこちらの要望に合致しましたので依頼しました",
+    "url": "https://www.kinzoku-kakou.net/s-lot",
+    "pass": 1
+   },
+   {
+    "quote": "精密試作板金、",
+    "url": "https://www.kinzoku-kakou.net/category/1258207.html",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工・プレス加工・NC旋盤加工・板金加工等の金属加工、試作から量産まで！",
+    "url": "https://www.kinzoku-kakou.net/category/1258209.html",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工、プレス加工、板金加工等の金属加工を大阪・東大阪の町工場ネットワークからお届け！ NC旋盤、マシニング加工等を含むアルミ加工、ステンレス加工に強み！ 小ロット、短納期、特急品もご相談下さい",
+    "url": "https://www.kinzoku-kakou.net/category/1258209.html",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工・プレス加工・NC旋盤加工・板金加工等の金属加工、試作から量産まで！",
+    "url": "https://www.kinzoku-kakou.net/category/1910781.html",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工、プレス加工、板金加工等の金属加工を大阪・東大阪の町工場ネットワークからお届け！ NC旋盤、マシニング加工等を含むアルミ加工、ステンレス加工に強み！ 小ロット、短納期、特急品もご相談下さい",
+    "url": "https://www.kinzoku-kakou.net/category/1910781.html",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工・プレス加工・NC旋盤加工・板金加工等の金属加工、試作から量産まで！",
+    "url": "https://www.kinzoku-kakou.net/15695520115194",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工、プレス加工、板金加工等の金属加工を大阪・東大阪の町工場ネットワークからお届け！ NC旋盤、マシニング加工等を含むアルミ加工、ステンレス加工に強み！ 小ロット、短納期、特急品もご相談下さい",
+    "url": "https://www.kinzoku-kakou.net/15695520115194",
+    "pass": 1
+   },
+   {
+    "quote": "金属加工から試作、デザイン、設計、製作（組み立て）まで幅広く対応",
+    "url": "https://www.kinzoku-kakou.net/column/semiconductor/process",
+    "pass": 1
+   },
+   {
+    "quote": "形状が変化する可能性がある場合、小ロットでの製作に適しています",
+    "url": "https://sakaikinzoku.com/",
+    "pass": 3
+   },
+   {
+    "quote": "他の加工と比べて金型等のイニシャルコストが掛からないため小ロットから中ロットの製作に向いています",
+    "url": "https://sakaikinzoku.com/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットの製作は海外調達には不向きと思われがちですが、加工工数が多い製品であれば小ロット（100～）の",
+    "url": "https://sakaikinzoku.com/",
+    "pass": 3
+   },
+   {
+    "quote": "超精密加工×超小ロット事例：歯科器具 | 阪井金属製作所 - Powered by イプロスものづくり",
+    "url": "https://pr.mono.ipros.com/sakaikinzoku/product/detail/2001671183/",
+    "pass": 3
+   },
+   {
+    "quote": "低価格かつ短納期で対応！小ロット生産や完全オーダーメイドに対応した加工事例",
+    "url": "https://pr.mono.ipros.com/sakaikinzoku/product/detail/2001671183/",
+    "pass": 3
+   },
+   {
+    "quote": "他社では対応が難しかった小ロット生産・完全オーダーメイドの歯科器具部品の加工事例をご紹介します",
+    "url": "https://pr.mono.ipros.com/sakaikinzoku/product/detail/2001671183/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロット生産かつ完全オーダーメイドであり、加工が難しい仕様のため、対応可能な工場が見つからないことが課題でした",
+    "url": "https://pr.mono.ipros.com/sakaikinzoku/product/detail/2001671183/",
+    "pass": 3
+   },
+   {
+    "quote": "■小ロット生産、完全オーダーメイドのため対応可能な工場がなかった",
+    "url": "https://pr.mono.ipros.com/sakaikinzoku/product/detail/2001671183/",
+    "pass": 3
+   },
+   {
+    "quote": "産業機器・光学機器・医療機器・FA機器などの製造メーカー様を中心に、製品組み込み用の金属・樹脂加工部品（切削・プレス・板金・特殊ネジ等）を設計から試作、多品種少量、量産リピート、組立（アセンブリ）まで一貫対応",
+    "url": "https://pr.mono.ipros.com/sakaikinzoku/product/detail/2001671183/",
+    "pass": 3
+   },
+   {
+    "quote": "超多品種・小ロットの製作課題を解決！電気・電子部品メーカーN社様の導入事例",
+    "url": "https://pr.mono.ipros.com/sakaikinzoku/product/category/",
+    "pass": 3
+   },
+   {
+    "quote": "低価格かつ短納期で対応！小ロット生産や完全オーダーメイドに対応した加工事例",
+    "url": "https://pr.mono.ipros.com/sakaikinzoku/product/category/",
+    "pass": 3
+   },
+   {
+    "quote": "機械加工を主とした多品種・小ロット製品の対応を致します！",
+    "url": "https://pr.mono.ipros.com/sakaikinzoku/product/category/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "株式会社旭商工社／大阪府立大学／オージー株式会社／神奈川歯科大学／キューズベリー／神戸大学／コクヨS＆T株式会社／株式会社コベルコ科研／島根大学／東京都立大学／株式会社ジーエス・ユアサフィールディングス／住金物産マテリアル株式会社／星和電機株式会社／積水化学工業株式会社／綜合警備保障株式会社／ソニーマーケティング株式会社／太平洋プレコン工業株式会社／株式会社ダイヤコーポレーション／タキロン株式会社／中央大学／株式会社椿本チエイン／株式会社東急パーキングシステムズ／奈良先端科学技術大学院大学／財団法人日本紡績検査協会／株式会社初田製作所／パナソニック株式会社／不二ライトメタル株式会社／独立行政法人物質・材料研究機構（NIMS）／ホーチキ株式会社／三菱電機株式会社／ユアサ商事株式会社／whole grain MUSTARD／その他 メーカー、商社多数（敬称略）",
+    "url": "https://www.kinzoku-kakou.net/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体とは? 関連の部品や製品の加工・製造について",
+    "url": "https://www.kinzoku-kakou.net/column/business-trip/china-01-difficult-materials",
+    "pass": 1
+   },
+   {
+    "quote": "※船便、航空便、EMS他",
+    "url": "https://www.kinzoku-kakou.net/category/1448428.html",
+    "pass": 1
+   },
+   {
+    "quote": "船便、航空便、DHL、佐川等",
+    "url": "https://www.kinzoku-kakou.net/category/1448428.html",
+    "pass": 1
+   },
+   {
+    "quote": "アングル加工品、金型も安価に製作可能です",
+    "url": "https://www.kinzoku-kakou.net/category/1448428.html",
+    "pass": 1
+   },
+   {
+    "quote": "プレス加工品、樹脂成型品など金型が必要な製品の場合、従来の依頼先から移管する場合にトラブルになる可能性がある",
+    "url": "https://www.kinzoku-kakou.net/category/1448428.html",
+    "pass": 1
+   },
+   {
+    "quote": "プレス加工は金型の凹面、凸面を使用し板状の材料を強い圧力をかけ、せん断、曲げ、絞りなどを行う加工です",
+    "url": "https://www.kinzoku-kakou.net/6639220",
+    "pass": 1
+   },
+   {
+    "quote": "現代のあらゆる電子機器にとって必要とされる「半導体」",
+    "url": "https://www.kinzoku-kakou.net/15695466812044",
+    "pass": 1
+   },
+   {
+    "quote": "阪井金属製作所でも、半導体に関わる部品や製品を加工したり製造したりすることが増えています",
+    "url": "https://www.kinzoku-kakou.net/15695466812044",
+    "pass": 1
+   },
+   {
+    "quote": "そもそも、半導体とはどういったものなのか、また弊社でどういった関連製品を製造しているかをご紹介したいと思います",
+    "url": "https://www.kinzoku-kakou.net/15695466812044",
+    "pass": 1
+   },
+   {
+    "quote": "半導体とは? 関連の部品や製品の加工・製造について",
+    "url": "https://www.kinzoku-kakou.net/15695466812044",
+    "pass": 1
+   },
+   {
+    "quote": "精密機器・自動車部品は日本製、建築・建材関係の製品は中国製、精度が高くコストの事も考えたいのであれば台湾製というチョイスも可能です",
+    "url": "https://www.kinzoku-kakou.net/category/1176047.html",
+    "pass": 1
+   },
+   {
+    "quote": "主に制御盤のボックスや、機械のカバー、ブラケットなどの製作に適しています",
+    "url": "https://www.kinzoku-kakou.net/plate-work-fabrication",
+    "pass": 1
+   },
+   {
+    "quote": "金型自社製作のプレス工場で既存金型を改良し、板金製品をプレス製品に置き換えました",
+    "url": "https://www.kinzoku-kakou.net/15691280961118",
+    "pass": 1
+   },
+   {
+    "quote": "精密機器・半導体・電子機器メーカー Ｙ社 T 様",
+    "url": "https://www.kinzoku-kakou.net/s-lot",
+    "pass": 1
+   },
+   {
+    "quote": "ただし、単発の金型に比べて高価なものになるので、",
+    "url": "https://www.kinzoku-kakou.net/category/1258207.html",
+    "pass": 1
+   },
+   {
+    "quote": "海外製作の場合、輸送時に税関の抜き打ちで検査が入る場合や航空状況により大幅に納入が遅れることが多々発生致します事をご了承下さい",
+    "url": "https://www.kinzoku-kakou.net/15330195875402",
+    "pass": 1
+   },
+   {
+    "quote": "半導体とは? 関連の部品や製品の加工・製造について｜金属加工、海外調達コラム",
+    "url": "https://www.kinzoku-kakou.net/column/semiconductor/process",
+    "pass": 1
+   },
+   {
+    "quote": "半導体とは? 関連の部品や製品の加工・製造について",
+    "url": "https://www.kinzoku-kakou.net/column/semiconductor/process",
+    "pass": 1
+   },
+   {
+    "quote": "現代のあらゆる電子機器にとって必要とされる「半導体」",
+    "url": "https://www.kinzoku-kakou.net/column/semiconductor/process",
+    "pass": 1
+   },
+   {
+    "quote": "阪井金属製作所でも、半導体に関わる部品や製品を加工したり製造したりすることが増えています",
+    "url": "https://www.kinzoku-kakou.net/column/semiconductor/process",
+    "pass": 1
+   },
+   {
+    "quote": "そもそも、半導体とはどういったものなのか、また弊社でどういった関連のものを製造しているかをご紹介したいと思います",
+    "url": "https://www.kinzoku-kakou.net/column/semiconductor/process",
+    "pass": 1
+   },
+   {
+    "quote": "現在のデジタル社会において、電子回路に欠かせない「半導体」",
+    "url": "https://www.kinzoku-kakou.net/column/semiconductor/process",
+    "pass": 1
+   },
+   {
+    "quote": "その呼び方が定着していますが、実は「半導体集積回路」の略称になります",
+    "url": "https://www.kinzoku-kakou.net/column/semiconductor/process",
+    "pass": 1
+   },
+   {
+    "quote": "半導体とは電子部品の一種で、見た目としては上の写真にあるような小さくて薄い四角いチップに細かい回線が張り巡らされているものです",
+    "url": "https://www.kinzoku-kakou.net/column/semiconductor/process",
+    "pass": 1
+   },
+   {
+    "quote": "スマートフォンやPCをはじめ、液晶テレビやカメラなどのデジタル家電から冷蔵庫、エアコン、洗濯機、自動車まで私たちの身の回りにあるありとあらゆる製品に半導体が搭載されています",
+    "url": "https://www.kinzoku-kakou.net/column/semiconductor/process",
+    "pass": 1
+   },
+   {
+    "quote": "では半導体は一体どういった役割をしているのでしょうか",
+    "url": "https://www.kinzoku-kakou.net/column/semiconductor/process",
+    "pass": 1
+   },
+   {
+    "quote": "物質には電気を通す「導体」と、電気を通さない「絶縁体」とがあり、「半導体」はその中間の性質を持つ物質とされています",
+    "url": "https://www.kinzoku-kakou.net/column/semiconductor/process",
+    "pass": 1
+   },
+   {
+    "quote": "そのなかに半導体も含まれ、あらゆる条件に合わせて電流を通したり通さなかったりしながらカメラを立ち上げたり、LEDライトを点灯したりしていわばスイッチのような役割に",
+    "url": "https://www.kinzoku-kakou.net/column/semiconductor/process",
+    "pass": 1
+   },
+   {
+    "quote": "陰ながら、半導体が私たちの日々の生活やデジタル社会を支えているといっても過言ではないでしょう",
+    "url": "https://www.kinzoku-kakou.net/column/semiconductor/process",
+    "pass": 1
+   },
+   {
+    "quote": "近頃、「半導体不足」といった言葉を耳にする機会が増えてきました",
+    "url": "https://www.kinzoku-kakou.net/column/semiconductor/process",
+    "pass": 1
+   },
+   {
+    "quote": "世界的に急速に需要が高まり、半導体が足りないがために家電メーカーや電子機器メーカーも製品の生産が追い付いていない状況に",
+    "url": "https://www.kinzoku-kakou.net/column/semiconductor/process",
+    "pass": 1
+   },
+   {
+    "quote": "デジタル社会が進んでいることはもちろん、コロナウイルス感染症の影響で、リモートワークが増え、パソコンやタブレットなどの需要が高まったことも半導体不足の原因の一つとされています",
+    "url": "https://www.kinzoku-kakou.net/column/semiconductor/process",
+    "pass": 1
+   },
+   {
+    "quote": "そんな半導体を製造するためには、専用の機械と材料が必要になります",
+    "url": "https://www.kinzoku-kakou.net/column/semiconductor/process",
+    "pass": 1
+   },
+   {
+    "quote": "半導体は「半導体製造装置」という装置で製造され、日本国内にもさまざまな半導体メーカーがたくさん存在します",
+    "url": "https://www.kinzoku-kakou.net/column/semiconductor/process",
+    "pass": 1
+   },
+   {
+    "quote": "最先端のテクノロジーを駆使した半導体の製造工程は、多くの製造装置や技術が集結しています",
+    "url": "https://www.kinzoku-kakou.net/column/semiconductor/process",
+    "pass": 1
+   },
+   {
+    "quote": "実は近年の半導体ブームによって、半導体製造装置自体の需要も高まっているのです",
+    "url": "https://www.kinzoku-kakou.net/column/semiconductor/process",
+    "pass": 1
+   },
+   {
+    "quote": "前述のとおり、半導体を製造する「半導体製造装置」自体の需要も高まっていることから、阪井金属製作所でも半導体関連の部品や製品の加工の注文が増えています",
+    "url": "https://www.kinzoku-kakou.net/column/semiconductor/process",
+    "pass": 1
+   },
+   {
+    "quote": "半導体に関連したものは通常の部品加工と違い、精度や材質が異なる場合がほとんど",
+    "url": "https://www.kinzoku-kakou.net/column/semiconductor/process",
+    "pass": 1
+   },
+   {
+    "quote": "今後も社会にとってますます需要が高まっていく半導体",
+    "url": "https://www.kinzoku-kakou.net/column/semiconductor/process",
+    "pass": 1
+   },
+   {
+    "quote": "金型費用は５０％のコストダウンも可能です",
+    "url": "https://sakaikinzoku.com/",
+    "pass": 3
+   },
+   {
+    "quote": "国内生産に比べて製品価格は３０％、金型費用は５０％のコストダウンも可能です",
+    "url": "https://sakaikinzoku.com/",
+    "pass": 3
+   },
+   {
+    "quote": "金型工場とプレス工場を併設しているので無駄な中間マージンが発生しません",
+    "url": "https://sakaikinzoku.com/",
+    "pass": 3
+   },
+   {
+    "quote": "プレス金型での加工は単価が非常に安価である事が一番のメリットですが、金型の初期費用が高価であることがデメリットです",
+    "url": "https://sakaikinzoku.com/",
+    "pass": 3
+   },
+   {
+    "quote": "金型費用が高価となりますが海外調達を行うと初期費用が抑えられ、よりコストメリットが出ます",
+    "url": "https://sakaikinzoku.com/",
+    "pass": 3
+   },
+   {
+    "quote": "非常に固く摩耗性を要求される金型部品や切削工具等に使用されます",
+    "url": "https://sakaikinzoku.com/",
+    "pass": 3
+   },
+   {
+    "quote": "ダイカストは金型鋳造方法の一つで、精密金型に主に溶かしたアルミや亜鉛を流し込む製造方法である",
+    "url": "https://sakaikinzoku.com/",
+    "pass": 3
+   },
+   {
+    "quote": "他の鋳造方法に比べて複雑な形状の製造が可能で金型も長寿命ですが、",
+    "url": "https://sakaikinzoku.com/",
+    "pass": 3
+   },
+   {
+    "quote": "海外調達を行う事で金型費用が約30％ダウンも可能",
+    "url": "https://sakaikinzoku.com/",
+    "pass": 3
+   },
+   {
+    "quote": "ロストワックスは他の鋳造方法に比べて金型が安価であることが特徴です",
+    "url": "https://sakaikinzoku.com/",
+    "pass": 3
+   },
+   {
+    "quote": "金型は安価ですが海外調達を行うことで加工費もグッと押えられてコストパフォーマンスの良い製品が可能です",
+    "url": "https://sakaikinzoku.com/",
+    "pass": 3
+   },
+   {
+    "quote": "他の加工と比べて金型等のイニシャルコストが掛からないため小ロットから中ロットの製作に向いています",
+    "url": "https://sakaikinzoku.com/",
+    "pass": 3
+   },
+   {
+    "quote": "超精密加工×超小ロット事例：歯科器具 | 阪井金属製作所 - Powered by イプロスものづくり",
+    "url": "https://pr.mono.ipros.com/sakaikinzoku/product/detail/2001671183/",
+    "pass": 3
+   },
+   {
+    "quote": "他社では対応が難しかった小ロット生産・完全オーダーメイドの歯科器具部品の加工事例をご紹介します",
+    "url": "https://pr.mono.ipros.com/sakaikinzoku/product/detail/2001671183/",
+    "pass": 3
+   },
+   {
+    "quote": "産業機器・光学機器・医療機器・FA機器などの製造メーカー様を中心に、製品組み込み用の金属・樹脂加工部品（切削・プレス・板金・特殊ネジ等）を設計から試作、多品種少量、量産リピート、組立（アセンブリ）まで一貫対応",
+    "url": "https://pr.mono.ipros.com/sakaikinzoku/product/detail/2001671183/",
+    "pass": 3
+   },
+   {
+    "quote": "「食品機械メーカーに断られた」を解決する設備改修＆金型製作ガイド",
+    "url": "https://pr.mono.ipros.com/sakaikinzoku/product/category/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "Ha Nam Province, Vietnam",
+    "url": "https://www.kinzoku-kakou.net/14525874563419",
+    "pass": 1
+   },
+   {
+    "quote": "Road D3, Lot G2, Hoa Mac Industrial park, Duy Tien ward, Ninh Binh Province, Vietnam",
+    "url": "https://www.kinzoku-kakou.net/14581908724514",
+    "pass": 1
+   },
+   {
+    "quote": "Ha Nam Province, Vietnam",
+    "url": "https://www.kinzoku-kakou.net/category/1517741.html",
+    "pass": 1
+   },
+   {
+    "quote": "Ha Nam Province, Vietnam",
+    "url": "https://www.kinzoku-kakou.net/6639220",
+    "pass": 1
+   },
+   {
+    "quote": "Ha Nam Province, Vietnam",
+    "url": "https://www.kinzoku-kakou.net/category/1258209.html",
+    "pass": 1
+   },
+   {
+    "quote": "Ha Nam Province, Vietnam",
+    "url": "https://www.kinzoku-kakou.net/category/1910781.html",
+    "pass": 1
+   },
+   {
+    "quote": "Ha Nam Province, Vietnam",
+    "url": "https://www.kinzoku-kakou.net/15695520115194",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "本ページの問い合わせフォームもしくはお電話、FAX、メールにてご連絡ください",
+    "url": "https://www.kinzoku-kakou.net/category/1174591.html",
+    "pass": 1
+   },
+   {
+    "quote": "エンドユーザー様以外（商社、機械加工同業者）のお問い合わせは",
+    "url": "https://www.kinzoku-kakou.net/category/1174591.html",
+    "pass": 1
+   },
+   {
+    "quote": "ハガキやチラシを見てお問い合わせの場合、番号（S-90等）をお書き添え下さい",
+    "url": "https://www.kinzoku-kakou.net/category/1174591.html",
+    "pass": 1
+   },
+   {
+    "quote": "メールまたはお問い合わせフォーム送信後、",
+    "url": "https://www.kinzoku-kakou.net/category/1174591.html",
+    "pass": 1
+   },
+   {
+    "quote": "（よくある質問）リターンメールが届かない場合",
+    "url": "https://www.kinzoku-kakou.net/category/1174591.html",
+    "pass": 1
+   },
+   {
+    "quote": "メールまたはお問い合わせフォームからご連絡いただけますと、より確実にご返答できます",
+    "url": "https://www.kinzoku-kakou.net/category/1174591.html",
+    "pass": 1
+   },
+   {
+    "quote": "WEBフォーム・お電話・FAX・メールにて受付中",
+    "url": "https://www.kinzoku-kakou.net/column/business-trip/china-01-difficult-materials",
+    "pass": 1
+   },
+   {
+    "quote": "激安見積のお申し込み・お問い合わせは、",
+    "url": "https://www.kinzoku-kakou.net/category/1896544.html",
+    "pass": 1
+   },
+   {
+    "quote": "エンドユーザー様以外（商社、機械加工同業者）のお問い合わせは",
+    "url": "https://www.kinzoku-kakou.net/category/1896544.html",
+    "pass": 1
+   },
+   {
+    "quote": "ハガキやチラシを見てお問い合わせの場合、番号（S-90等）をお書き添え下さい",
+    "url": "https://www.kinzoku-kakou.net/category/1896544.html",
+    "pass": 1
+   },
+   {
+    "quote": "メールまたはお問い合わせフォーム送信後、",
+    "url": "https://www.kinzoku-kakou.net/category/1896544.html",
+    "pass": 1
+   },
+   {
+    "quote": "電話、FAX、メールにて",
+    "url": "https://www.kinzoku-kakou.net/category/1896544.html",
+    "pass": 1
+   },
+   {
+    "quote": "特急加工の見積のお申し込み・お問い合わせは、",
+    "url": "https://www.kinzoku-kakou.net/category/1843625.html",
+    "pass": 1
+   },
+   {
+    "quote": "エンドユーザー様以外（商社、機械加工同業者）のお問い合わせは",
+    "url": "https://www.kinzoku-kakou.net/category/1843625.html",
+    "pass": 1
+   },
+   {
+    "quote": "ハガキやチラシを見てお問い合わせの場合、番号（S-90等）をお書き添え下さい",
+    "url": "https://www.kinzoku-kakou.net/category/1843625.html",
+    "pass": 1
+   },
+   {
+    "quote": "メールまたはお問い合わせフォーム送信後、",
+    "url": "https://www.kinzoku-kakou.net/category/1843625.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社の製造体制や防災への取り組みについて詳しくお聞きになりたい場合も、お気軽にお問い合わせいただければ幸いです",
+    "url": "https://www.kinzoku-kakou.net/bcp-certification",
+    "pass": 1
+   },
+   {
+    "quote": "ダウンロード情報を、ご登録のメールアドレス宛にお送りします",
+    "url": "https://www.kinzoku-kakou.net/price-list",
+    "pass": 1
+   },
+   {
+    "quote": "また、ご入力いただいたメールアドレスには、",
+    "url": "https://www.kinzoku-kakou.net/price-list",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせの後、お見積書を発行いたします",
+    "url": "https://www.kinzoku-kakou.net/plate-work-fabrication",
+    "pass": 1
+   },
+   {
+    "quote": "お客様よりお預かりしました住所を使い、弊社よりダイレクトメールを送付することを承認するものとします",
+    "url": "https://www.kinzoku-kakou.net/15330195875402",
+    "pass": 1
+   },
+   {
+    "quote": "ダイレクトメールを希望されない場合は弊社までメールまたはFAXにてお申し出下さい",
+    "url": "https://www.kinzoku-kakou.net/15330195875402",
+    "pass": 1
+   },
+   {
+    "quote": "HP内にある問い合わせフォームもしくはお電話、FAX、メールにて承っています",
+    "url": "https://www.kinzoku-kakou.net/column/semiconductor/process",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせフォームまたはお電話・FAX・メールにて承ります",
+    "url": "https://sakaikinzoku.com/",
+    "pass": 3
+   },
+   {
+    "quote": "問い合わせフォームまたはお電話・FAX・メールにて承ります",
+    "url": "https://sakaikinzoku.com/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "金属加工 海外調達の阪井金属製作所 中国、ベトナム プレス加工、ダイ... — 他の加工と比べて金型等のイニシャルコストが掛からないため小ロットから中ロットの製作に向いています。 小ロットの製作は海外調達には不向きと思われがちですが、加工工数が多い製品であれば小ロット（100～）の場合でもコストメリットが出ます。",
+    "url": "https://sakaikinzoku.com/",
+    "pass": 3
+   },
+   {
+    "quote": "超精密加工×超小ロット事例：歯科器具 | 阪井金属製作所 - Powered by... — 小ロット生産かつ完全オーダーメイドであり、加工が難しい仕様のため、対応可能な工場が見つからないことが課題でした。 当社では、加工が難しい仕様にもかかわらず、低価格かつ短納期で対応しました。",
+    "url": "https://pr.mono.ipros.com/sakaikinzoku/product/detail/2001671183/",
+    "pass": 3
+   },
+   {
+    "quote": "すべての製品・サービス 一覧 | 阪井金属製作所 本社 - Powered by イ... — Oct 22, 2026 · 【スポーツ用器具加工事例】株式会社阪井金属製作所 ハイスペックな要求もベトナムで安価に調達！ 製品価格として成り立たせた調達事例をご紹介 最終更新日 2026年10月23日",
+    "url": "https://pr.mono.ipros.com/sakaikinzoku/product/category/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 阪井金属製作所 大阪府 大阪市天王寺区 — Jun 11, 2026 · 手間の掛かる小ロット多品種の製品を一括で承ります。 2次加工、3次加工と手間の掛かる追加工も一括で承ります。 現地メーカー、現地検査会社、弊社でのトリプルチェックで不良0を目指します。 見積り価格が合えば試作製作は基本無料です。",
+    "url": "https://ja.nc-net.or.jp/company/74667/",
+    "pass": 3
+   },
+   {
+    "quote": "加工一覧 | 金属加工 海外調達の阪井金属製作所 中国、ベトナム プレ... — 製品価格30％コストダウン。 金型費用は50％のコストダウンも可能です。 高品質な日本レベルの海外調達を提供致します。 見積もり最短翌日回答、製作は最短20日からのスピード対応 コストダウンを追及するが故に品質に目をつぶるのは止めましょう。",
+    "url": "https://sakaikinzoku.com/kakou/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "金属加工の阪井金属製作所 | Osaka Osaka - Facebook阪井金属製作所金属加工の阪井金属製作所 - 阪井金属製作所です。 いつもご覧いただ...金属加工の阪井金属製作所 - 阪井金属製作所です。 いつもご覧いただ...金属加工の阪井金属製作所 - 阪井金属製作所です。いつもご覧いただき...金属加工の阪井金属製作所 - 阪井金属製作所です。 平素は格別のご高...金属加工の阪井金属製作所 - 阪井金属製作所です。 いつもご覧いただ... Oct 22, 2026 · 金属加工の阪井金属製作所, Osaka. 1,241 followers · 24 talking about this · 4 were here. 金属加工の海外ネットワーク、阪井金属製作所のFacebookページです。 営業時間：9:00〜18:00（※土日祝は休業） 阪井金属製作所 Jun 16, 2",
+    "url": "https://www.facebook.com/kinzokukakou/",
+    "pass": 3
+   },
+   {
+    "quote": "阪井金属製作所 阪井金属製作所",
+    "url": "https://www.facebook.com/阪井金属製作所-200855256606526/",
+    "pass": 3
+   },
+   {
+    "quote": "金属加工の阪井金属製作所 - 阪井金属製作所です。 いつもご覧いただ... Jun 16, 2024 · 阪井金属製作所です。 いつもご覧いただきありがとうございます。 私たちは、日本の大手製造業と取引のある中国・ベトナムの工場をパートナーとしています。 そのため、対応範囲も広く、設計から製造、アッセンブリまで一貫して対応可能です。 ...",
+    "url": "https://www.facebook.com/kinzokukakou/posts/阪井金属製作所ですいつもご覧いただきありがとうございます私たちは日本の大手製造業と取引のある中国ベトナムの工場をパートナーとしていますそのため対応範囲も広く設計/1062953832082287/",
+    "pass": 3
+   },
+   {
+    "quote": "金属加工の阪井金属製作所 - 阪井金属製作所です。 いつもご覧いただ... Jul 11, 2024 · 阪井金属製作所です。 いつもご覧いただきありがとうございます。 弊社は、2024年7月16日（火）より、創業以来50数年の地を離れ、新しいスタートを切ることになりました。 ...",
+    "url": "https://www.facebook.com/kinzokukakou/posts/阪井金属製作所ですいつもご覧いただきありがとうございます弊社は2024年7月16日火より創業以来50数年の地を離れ新しいスタートを切ることになりました移転作業に/1080202617024075/",
+    "pass": 3
+   },
+   {
+    "quote": "金属加工の阪井金属製作所 - 阪井金属製作所です。 社長ブログ【金属... 阪井金属製作所です。 社長ブログ【金属加工navigator】より 『東莞の機械加工工場に訪問してきました』 です。 工場の社長自ら、1時間半かけて ホテルまで迎えに来てくださったそうです。 有り難い限りです😊 金属加工navigator...",
+    "url": "https://www.facebook.com/kinzokukakou/posts/1981982818531389/",
+    "pass": 3
+   },
+   {
+    "quote": "金属加工の阪井金属製作所 | Osaka Osaka - Facebook株式会社阪井金属製作所｜金属加工・製造販売(大阪) (@kinzokukakoune...事務所移転のお知らせ | 金属加工 海外調達の阪井金属製作所 中国、ベ...株式会社阪井金属製作所｜金属加工・製造販売(大阪) | 【経営計画発表...Hasegawa Hikozo on X: \"@MetalYoshi 出品終了後でよろしければ...\" /...阪井金属製作所 Oct 22, 2026 · 「他社で断られ続けて困っている図面」があれば、ぜ ひ一度阪井金属製作所にご相談ください。 工場の体制 や品質管理プロセスまでしっかり確認した上で、最適 な解決策をご提案いたします！ 497 Followers, 236 Following, 144 Posts - 株式会社阪井金属製作所｜金属加工・製造販売 (大阪) (@k",
+    "url": "https://www.facebook.com/kinzokukakou/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.kinzoku-kakou.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kinzoku-kakou.net/14525874563419",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kinzoku-kakou.net/category/1174591.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kinzoku-kakou.net/column/business-trip/china-01-difficult-materials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kinzoku-kakou.net/6785272",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kinzoku-kakou.net/category/1896544.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kinzoku-kakou.net/14581908724514",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kinzoku-kakou.net/category/1517741.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kinzoku-kakou.net/category/1448428.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kinzoku-kakou.net/category/1174587.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kinzoku-kakou.net/6639220",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kinzoku-kakou.net/category/1843625.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kinzoku-kakou.net/15695466812044",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kinzoku-kakou.net/bcp-certification",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kinzoku-kakou.net/price-list",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kinzoku-kakou.net/category/1176052.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kinzoku-kakou.net/category/1176047.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kinzoku-kakou.net/category/1176048.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kinzoku-kakou.net/plate-work-fabrication",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kinzoku-kakou.net/15691280961118",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kinzoku-kakou.net/15681878502468",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kinzoku-kakou.net/category/1174584.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kinzoku-kakou.net/s-lot",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kinzoku-kakou.net/category/1258207.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kinzoku-kakou.net/category/1258209.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kinzoku-kakou.net/category/1910781.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kinzoku-kakou.net/15695512453461",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kinzoku-kakou.net/15695520115194",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kinzoku-kakou.net/15330195875402",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kinzoku-kakou.net/column/semiconductor/process",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.kinzoku-kakou.net/_p/acre/15808/images/pc/0b23190b.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kinzoku-kakou.net/_p/acre/15808/images/pc/342898c4.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kinzoku-kakou.net/_p/acre/15808/images/pc/46adc49a.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kinzoku-kakou.net/_p/acre/15808/images/pc/aac802e1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kinzoku-kakou.net/_p/acre/15808/images/pc/12333d5d.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kinzoku-kakou.net/_p/acre/15808/images/pc/c7298f1b.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kinzoku-kakou.net/_p/acre/15808/images/pc/c38e18a1.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kinzoku-kakou.net/_p/acre/15808/images/pc/3deacd9a.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kinzoku-kakou.net/_p/acre/15808/images/pc/dffec155.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kinzoku-kakou.net/_p/acre/15808/images/pc/b8592751.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kinzoku-kakou.net/_p/acre/15808/images/pc/0e42bddb.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kinzoku-kakou.net/_p/acre/15808/images/pc/02d0bca1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://sakaikinzoku.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pr.mono.ipros.com/sakaikinzoku/product/detail/2001671183/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pr.mono.ipros.com/sakaikinzoku/product/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/kinzokukakou/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/阪井金属製作所-200855256606526/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kinzokukakou/posts/阪井金属製作所ですいつもご覧いただきありがとうございます私たちは日本の大手製造業と取引のある中国ベトナムの工場をパートナーとしていますそのため対応範囲も広く設計/1062953832082287/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kinzokukakou/posts/阪井金属製作所ですいつもご覧いただきありがとうございます弊社は2024年7月16日火より創業以来50数年の地を離れ新しいスタートを切ることになりました移転作業に/1080202617024075/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kinzokukakou/posts/1981982818531389/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kinzokukakou/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "阪井金属製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://sakaikinzoku.com/",
+    "https://pr.mono.ipros.com/sakaikinzoku/product/detail/2001671183/",
+    "https://pr.mono.ipros.com/sakaikinzoku/product/category/",
+    "https://ja.nc-net.or.jp/company/74667/",
+    "https://sakaikinzoku.com/kakou/",
+    "https://mono.ipros.com/company/detail/105405/category/78361/",
+    "https://www.kinzoku-kakou.net/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "阪井金属製作所 会社概要 事業内容",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "阪井金属製作所 お問い合わせ メール",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com 阪井金属製作所",
+   "results": [
+    "https://note.com/yusakai/",
+    "https://note.com/yusakai/all",
+    "https://note.com/kinzokukakou",
+    "https://note.com/kinzokukakou/n/ncf99bf92567c",
+    "https://tales.note.com/",
+    "https://note.com/monodukuritown/n/nb6c752a23a5a",
+    "https://note.com/azconnect/n/n1e6244865db8"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 阪井金属製作所",
+   "results": [
+    "https://x.com/",
+    "https://x.com/Qho_MetalWorks",
+    "https://x.com/YamamotoLtd",
+    "https://x.com/aki_from_azliv",
+    "https://x.com/SakaiAkane/status/2061135074989580638",
+    "https://x.com/TKS_Corporate",
+    "https://x.com/tanakakinzoku_s"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 阪井金属製作所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 阪井金属製作所",
+   "results": [
+    "https://www.facebook.com/kinzokukakou/",
+    "https://www.facebook.com/阪井金属製作所-200855256606526/",
+    "https://www.facebook.com/kinzokukakou/posts/阪井金属製作所ですいつもご覧いただきありがとうございます私たちは日本の大手製造業と取引のある中国ベトナムの工場をパートナーとしていますそのため対応範囲も広く設計/1062953832082287/",
+    "https://www.facebook.com/kinzokukakou/posts/阪井金属製作所ですいつもご覧いただきありがとうございます弊社は2024年7月16日火より創業以来50数年の地を離れ新しいスタートを切ることになりました移転作業に/1080202617024075/",
+    "https://www.facebook.com/kinzokukakou/posts/阪井金属製作所ですいつもご覧いただきありがとうございます弊社は愛と誠実のモノづくりサポーターという理念のもとお客様に信頼される品質とサービスの提供に努めています/1220532846324384/",
+    "https://www.facebook.com/kinzokukakou/posts/1074788957565441/",
+    "https://www.facebook.com/kinzokukakou/posts/阪井金属製作所です-いつもご覧いただきありがとうございます海外調達におけるコスト上昇や品質管理の問題でお悩みではありませんか-私たち阪井金属製作所がネクストチャ/1125467859164217/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "阪井金属製作所 note 社長",
+   "results": [
+    "https://sakaikinzoku.com/about/",
+    "https://sakaikinzoku.com/",
+    "https://compalyze.co.jp/company/5120001005329",
+    "https://www.facebook.com/kinzokukakou/posts/1981982818531389/",
+    "https://note.com/kinzokukakou",
+    "https://www.kinzoku-kakou.net/category/1268593.html",
+    "https://note.com/kinzokukakou/n/ncf99bf92567c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "阪井金属製作所 X 投稿",
+   "results": [
+    "https://sakaikinzoku.com/",
+    "https://www.facebook.com/kinzokukakou/",
+    "https://www.instagram.com/kinzokukakounet/",
+    "https://www.instagram.com/p/DMhWA1XOYPr/",
+    "https://www.facebook.com/阪井金属製作所-200855256606526/",
+    "https://sakaikinzoku.com/info240704/",
+    "https://x.com/HHikozou/status/2127603183782670764"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式30頁／PDF・画像12件／外部9頁・検索9回）"
+ }
+}

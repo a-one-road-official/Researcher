@@ -1,0 +1,489 @@
+{
+ "name": "株式会社TS測定 本社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T14:35:14.746910+00:00",
+ "official_url": "https://www.ts-sokutei.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "住所",
+    "value": "509-7205 岐阜県恵那市長島町中野1251番地23",
+    "url": "https://www.ts-sokutei.com/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "509-7205 岐阜県恵那市長島町中野1251番地23",
+    "url": "https://www.ts-sokutei.com/%E8%A3%BD%E5%93%81%E5%9B%BA%E5%AE%9A%E6%B2%BB%E5%85%B7%E8%A8%AD%E8%A8%88-%E8%A3%BD%E4%BD%9C",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "509-7205 岐阜県恵那市長島町中野1251番地23",
+    "url": "https://www.ts-sokutei.com/post/jimtof2026%E8%A6%8B%E5%AD%A6%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "ものづくりにおいて図面通りに製品が出来上がっているか、管理範囲内にあるのかの確認は必要不可欠と考えております",
+    "url": "https://www.ts-sokutei.com/",
+    "pass": 1
+   },
+   {
+    "quote": "試作から量産にいたる金型・製品評価や加工ラインの品質保証体制構築、品質管理・保証と工数削減を目的とした自動測定プログラム作製と運用の実績を活かし、受託測定企業として様々な測定業務のサポートをいたします",
+    "url": "https://www.ts-sokutei.com/",
+    "pass": 1
+   },
+   {
+    "quote": "製品と図面をお預かりし、精密測定器機を用いて寸法測定を行います",
+    "url": "https://www.ts-sokutei.com/",
+    "pass": 1
+   },
+   {
+    "quote": "​製品の現物しか存在しないところからモデル化し活用することが出来ます",
+    "url": "https://www.ts-sokutei.com/",
+    "pass": 1
+   },
+   {
+    "quote": "三次元測定機に設置してある一定間隔でM6ネジ穴加工がされたサブレッドボードクランピングツールにて様々な形状の製品を固定可能です",
+    "url": "https://www.ts-sokutei.com/services-1",
+    "pass": 1
+   },
+   {
+    "quote": "また、全項目検査や日常管理の自動測定プログラム作製と運用と実績を300点以上、加工生産ライン立上げなどAT搭載・外装部品・産業・工業車両などの様々な製品に触れてきました",
+    "url": "https://www.ts-sokutei.com/%E8%A4%87%E8%A3%BD-%E7%B2%BE%E5%AF%86%E5%AF%B8%E6%B3%95%E6%B8%AC%E5%AE%9A",
+    "pass": 1
+   },
+   {
+    "quote": "製品固定治具設計・製作 | 株式会社TS測定",
+    "url": "https://www.ts-sokutei.com/%E8%A3%BD%E5%93%81%E5%9B%BA%E5%AE%9A%E6%B2%BB%E5%85%B7%E8%A8%AD%E8%A8%88-%E8%A3%BD%E4%BD%9C",
+    "pass": 1
+   },
+   {
+    "quote": "複雑な形状を持つ金属部品の量産にも使われ、自動車や電気機器など、さまざまな分野の製品を支えています",
+    "url": "https://www.ts-sokutei.com/profile/takeharu-sasaki0320/profile",
+    "pass": 1
+   },
+   {
+    "quote": "展示会に加え、研究・開発の成果や製造現場の改善事例を共有する会議、出展者による製品・技術セミナーも開かれました",
+    "url": "https://www.ts-sokutei.com/profile/takeharu-sasaki0320/profile",
+    "pass": 1
+   },
+   {
+    "quote": "出展分野は、金属・機械、繊維・木材・木製品、電気・電子などの製造業に加え、建設、エネルギー・環境、情報・ICT・DX、医療・福祉、食品、物流、サービスなど多岐にわたります",
+    "url": "https://www.ts-sokutei.com/profile/takeharu-sasaki0320/profile",
+    "pass": 1
+   },
+   {
+    "quote": "加工する側の工夫を知ることは、図面の要求や製品の使われ方を理解し、適切な測定方法を検討するための学びにつながります",
+    "url": "https://www.ts-sokutei.com/post/jimtof2026%E8%A6%8B%E5%AD%A6%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88",
+    "pass": 1
+   },
+   {
+    "quote": "素材や加工方法への理解を深めることは、測定を依頼される製品をよりよく理解することにもつながると感じました",
+    "url": "https://www.ts-sokutei.com/post/jimtof2026%E8%A6%8B%E5%AD%A6%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88",
+    "pass": 1
+   },
+   {
+    "quote": "ワークの大きさや重さを踏まえた搬送、設置、支持・固定、加工へのアクセスなど、大型製品の測定の準備についても考えさせられました",
+    "url": "https://www.ts-sokutei.com/post/jimtof2026%E8%A6%8B%E5%AD%A6%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、測定業務に25年以上携わってきた経験をもとに、お客様の製品やご依頼の目的に合わせて測定方法やお客様の測定方法をヒヤリングし誤差のない測定を検討しています",
+    "url": "https://www.ts-sokutei.com/post/jimtof2026%E8%A6%8B%E5%AD%A6%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社TS測定では、製品開発、品質管理・保証におけるサポートを",
+    "url": "https://mono.ipros.com/product/detail/2001506354/",
+    "pass": 3
+   },
+   {
+    "quote": "試作から量産にいたる金型・製品評価や加工ラインの品質保証体制構築、",
+    "url": "https://mono.ipros.com/product/detail/2001506354/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス一覧 (1)",
+    "url": "https://mono.ipros.com/product/detail/2001506354/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2116198/",
+    "pass": 3
+   },
+   {
+    "quote": "試作から量産にいたる金型・製品評価や加工ラインの品質保証体制構築、",
+    "url": "https://mono.ipros.com/company/detail/2116198/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/2116198/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "試作から量産にいたる金型・製品評価や加工ラインの品質保証体制構築、品質管理・保証と工数削減を目的とした自動測定プログラム作製と運用の実績を活かし、受託測定企業として様々な測定業務のサポートをいたします",
+    "url": "https://www.ts-sokutei.com/",
+    "pass": 1
+   },
+   {
+    "quote": "私は長年にわたり、自動車部品を中心とした製造業の生産技術、品質管理と測定・計測業務に携わり、試作から量産立上げ・更新金型・設計変更全般を行ってきました",
+    "url": "https://www.ts-sokutei.com/%E8%A4%87%E8%A3%BD-%E7%B2%BE%E5%AF%86%E5%AF%B8%E6%B3%95%E6%B8%AC%E5%AE%9A",
+    "pass": 1
+   },
+   {
+    "quote": "試作から量産にいたる金型・製品評価や加工ラインの品質保証体制構築、",
+    "url": "https://mono.ipros.com/product/detail/2001506354/",
+    "pass": 3
+   },
+   {
+    "quote": "試作から量産にいたる金型・製品評価や加工ラインの品質保証体制構築、",
+    "url": "https://mono.ipros.com/company/detail/2116198/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "機械検査技能士��（国家資格）による精密寸法測定をはじめとし、長年の自動車部品メーカーでの品質管理経験と実績",
+    "url": "https://www.ts-sokutei.com/",
+    "pass": 1
+   },
+   {
+    "quote": "試作から量産にいたる金型・製品評価や加工ラインの品質保証体制構築、品質管理・保証と工数削減を目的とした自動測定プログラム作製と運用の実績を活かし、受託測定企業として様々な測定業務のサポートをいたします",
+    "url": "https://www.ts-sokutei.com/",
+    "pass": 1
+   },
+   {
+    "quote": "私は長年にわたり、自動車部品を中心とした製造業の生産技術、品質管理と測定・計測業務に携わり、試作から量産立上げ・更新金型・設計変更全般を行ってきました",
+    "url": "https://www.ts-sokutei.com/%E8%A4%87%E8%A3%BD-%E7%B2%BE%E5%AF%86%E5%AF%B8%E6%B3%95%E6%B8%AC%E5%AE%9A",
+    "pass": 1
+   },
+   {
+    "quote": "製品固定治具設計・製作 | 株式会社TS測定",
+    "url": "https://www.ts-sokutei.com/%E8%A3%BD%E5%93%81%E5%9B%BA%E5%AE%9A%E6%B2%BB%E5%85%B7%E8%A8%AD%E8%A8%88-%E8%A3%BD%E4%BD%9C",
+    "pass": 1
+   },
+   {
+    "quote": "ダイカストは、溶かした金属を金型に高い圧力で注入し、冷やし固めて部品をつくる鋳造方法です",
+    "url": "https://www.ts-sokutei.com/profile/takeharu-sasaki0320/profile",
+    "pass": 1
+   },
+   {
+    "quote": "複雑な形状を持つ金属部品の量産にも使われ、自動車や電気機器など、さまざまな分野の製品を支えています",
+    "url": "https://www.ts-sokutei.com/profile/takeharu-sasaki0320/profile",
+    "pass": 1
+   },
+   {
+    "quote": "出展分野は、金属・機械、繊維・木材・木製品、電気・電子などの製造業に加え、建設、エネルギー・環境、情報・ICT・DX、医療・福祉、食品、物流、サービスなど多岐にわたります",
+    "url": "https://www.ts-sokutei.com/profile/takeharu-sasaki0320/profile",
+    "pass": 1
+   },
+   {
+    "quote": "試作から量産にいたる金型・製品評価や加工ラインの品質保証体制構築、",
+    "url": "https://mono.ipros.com/product/detail/2001506354/",
+    "pass": 3
+   },
+   {
+    "quote": "機械検査技能士(国家資格)による精密寸法測定をはじめとし、長年の自動車",
+    "url": "https://mono.ipros.com/product/detail/2001506354/",
+    "pass": 3
+   },
+   {
+    "quote": "試作から量産にいたる金型・製品評価や加工ラインの品質保証体制構築、",
+    "url": "https://mono.ipros.com/company/detail/2116198/",
+    "pass": 3
+   },
+   {
+    "quote": "機械検査技能士(国家資格)による精密寸法測定をはじめとし、長年の自動車",
+    "url": "https://mono.ipros.com/company/detail/2116198/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.ts-sokutei.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ts-sokutei.com/services-1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ts-sokutei.com/%E8%A4%87%E8%A3%BD-%E7%B2%BE%E5%AF%86%E5%AF%B8%E6%B3%95%E6%B8%AC%E5%AE%9A",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ts-sokutei.com/%E8%A3%BD%E5%93%81%E5%9B%BA%E5%AE%9A%E6%B2%BB%E5%85%B7%E8%A8%AD%E8%A8%88-%E8%A3%BD%E4%BD%9C",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ts-sokutei.com/profile/takeharu-sasaki0320/profile",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ts-sokutei.com/post/jimtof2026%E8%A6%8B%E5%AD%A6%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://static.wixstatic.com/media/11062b_0f59950e65264c1bbaa121315c14e14c~mv2.jpeg/v1/fill/w_97,h_65,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/11062b_0f59950e65264c1bbaa121315c14e14c~mv2.jpeg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://static.wixstatic.com/media/11062b_a3a153508a224b289cc7a3bdf01da4d4~mv2.jpg/v1/fill/w_115,h_65,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/11062b_a3a153508a224b289cc7a3bdf01da4d4~mv2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/product/detail/2001506354/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DhUn4tT9VgWU&q=EgQUq0fgGLa2u9gGIjDA2vg5baJEr5OI9bFUlZGzoGfPXfCiZjtRnVVut4I56tivioxtmEFw3XhoSl8eDusyAnJSWgFDYLzolaqi6eOgxwE",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2116198/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.big-advance.site/c/137/2365/profile",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2116198/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.ts-engi.co.jp/contact.html",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "TS測定 本社 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://mono.ipros.com/product/detail/2001506354/",
+    "https://www.youtube.com/watch?v=hUn4tT9VgWU",
+    "https://www.zen.co.jp/",
+    "https://yumoparts.com/resources/blog/high-mix-low-volume-machining",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://www.big-advance.site/c/137/2365",
+    "https://www.hotty.co.jp/product/shasyutsuseikei/",
+    "https://mono.ipros.com/company/detail/2116198/category/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "TS測定 本社 会社概要 事業内容",
+   "results": [
+    "https://mono.ipros.com/company/detail/2116198/",
+    "https://www.ts-sokutei.com/%E8%A4%87%E8%A3%BD-%E7%B2%BE%E5%AF%86%E5%AF%B8%E6%B3%95%E6%B8%AC%E5%AE%9A",
+    "https://www.big-advance.site/c/137/2365/profile",
+    "https://www.toyotasystems.com/company/outline/",
+    "https://www.keisokunet.com/information/",
+    "https://mono.ipros.com/product/detail/2001506354/",
+    "https://www.sokkisha.co.jp/company.php",
+    "https://www.onosokki.com/ja-jp/corporate/company?lang=ja-jp",
+    "https://www.nippon-sokki.co.jp/company/",
+    "https://www.tstech.co.jp/company/profile/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "TS測定 本社 お問い合わせ メール",
+   "results": [
+    "https://www.ts-sokutei.com/blank",
+    "https://mono.ipros.com/company/detail/2116198/",
+    "http://www.ts-engi.co.jp/contact.html",
+    "https://www.ts-sokutei.com/",
+    "https://www.ts-sokutei.com/%E3%83%97%E3%83%A9%E3%82%A4%E3%83%90%E3%82%B7%E3%83%BC%E3%83%9D%E3%83%AA%E3%82%B7%E3%83%BC",
+    "https://www.sts-inc.co.jp/form_sol_so-da.html",
+    "https://www.toadkk.co.jp/product/details/lab/f6idue0000001vt5-att/ttt710_w.pdf",
+    "https://www.topconpositioning.asia/content/dam/topcon-pa/jp/ja/products/product/094_3d-data-service/3d-data-service/3D_DATA_Service_J.pdf",
+    "https://www.tstech.co.jp/contact/",
+    "https://www.testo.com/ja-JP/contact/jp-contactoverview"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com TS測定 本社",
+   "results": [
+    "https://note.com/takorou21/n/n5f1b238d68b7",
+    "https://note.com/firm_eider415/n/n0af50b9ce3e8",
+    "https://note.com/okiyamatatsuya/n/n126d0d4db11d",
+    "https://note.com/shownet/n/n9dc4e4f63000",
+    "https://note.com/shownet/n/nb334000c636c",
+    "https://note.com/polipoli_info/n/n5c2d5dfc04f7",
+    "https://note.com/kagawatomo/n/n269be5c2d9fa",
+    "https://note.com/keitaro_aigc/n/nc41db842b6f9",
+    "https://note.com/joyous_swift3677/n/n72083403ede2",
+    "https://note.com/fpny/n/n134d00a86bbf"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com TS測定 本社",
+   "results": [
+    "https://x.com/sanyou_sokki",
+    "https://x.com/tml_web",
+    "https://x.com/leicageo_japan",
+    "https://x.com/ts_alfresa_2015",
+    "https://x.com/anzenkun_nishio",
+    "https://x.com/gale_japan",
+    "https://x.com/Kirindo_JP/with_replies",
+    "https://x.com/shimadzu_rika",
+    "https://x.com/NTTe_Sports",
+    "https://x.com/IIJ_doumae/all"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com TS測定 本社",
+   "results": [
+    "https://jp.linkedin.com/pulse/part-1-3-non-negotiables-global-site-strategy-intent-shift-ts-rbufe?tl=ja",
+    "https://cn.linkedin.com/in/huishun-zheng-412b5a132",
+    "https://jp.linkedin.com/in/kenta-tanabe-3bab4155",
+    "https://jp.linkedin.com/in/taizo-inada-8b4255181",
+    "https://jp.linkedin.com/company/t-s-lines-ltd-",
+    "https://business.linkedin.com/br/pt/advertise/ads",
+    "https://jp.linkedin.com/company/custom-control-sensors",
+    "https://www.linkedin.com/company/ts-conductor",
+    "https://www.linkedin.com/in/andres-gonzalez-technology",
+    "https://br.linkedin.com/in/marcelotheophilo/pt"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "site:facebook.com TS測定 本社",
+   "results": [
+    "https://www.facebook.com/JMSDF.PAO.fp/posts/%EF%BC%93%E6%9C%88%EF%BC%96%E6%97%A5%E4%B8%89%E8%8F%B1%E9%87%8D%E5%B7%A5%E6%A5%AD%E6%A0%AA-%E7%8E%89%E9%87%8E%E6%9C%AC%E7%A4%BE%E5%B7%A5%E5%A0%B4%E3%81%AB%E3%81%8A%E3%81%84%E3%81%A6%E9%9F%B3%E9%9F%BF%E6%B8%AC%E5%AE%9A%E8%89%A6%E3%81%B3%E3%82%93%E3%81%94%E3%81%AE%E5%BC%95%E6%B8%A1%E5%BC%8F%E8%87%AA%E8%A1%9B%E8%89%A6%E6%97%97%E6%8E%88%E4%B8%8E%E5%BC%8F%E3%81%8C%E5%9F%B7%E3%82%8A%E8%A1%8C%E3%82%8F%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F%E6%B5%B7%E4%B8%8A%E8%87%AA%E8%A1%9B%E9%9A%8A%E3%81%A7%E3%81%B3%E3%82%93%E3%81%94%E3%81%A8%E5%91%BD%E5%90%8D%E3%81%97%E3%81%9F%E3%81%AE%E3%81%AF%E6%9C%AC%E8%89%A6%E3%81%8C%E5%88%9D%E3%82%81%E3%81%A6%E3%81%A7%E3%81%82%E3%82%8A%E7%AC%AC1%E9%9F%B3%E9%9F%BF%E6%B8%AC%E5%AE%9A/1346559514174034/",
+    "https://www.facebook.com/NIDEK.JP/posts/%E7%95%AA%E7%B5%84%E5%85%AC%E9%96%8B%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E5%85%88%E6%97%A5%E6%94%BE%E9%80%81%E3%81%95%E3%82%8C%E3%81%9F%E3%83%86%E3%83%AC%E3%83%93%E6%84%9B%E7%9F%A5%E9%96%8B%E7%99%BA%E7%8F%BE%E5%A0%B4%E3%81%B8%E8%A1%8C%E3%81%93%E3%81%86%E3%81%8C%E3%81%95%E3%81%A3%E3%81%9D%E3%81%8Fyoutube%E3%81%AB%E3%82%A2%E3%83%83%E3%83%97%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F%E8%A6%8B%E9%80%83%E3%81%97%E3%81%9F%E6%96%B9%E3%82%82%E3%82%82%E3%81%86%E4%B8%80%E5%BA%A6%E8%A6%8B%E3%81%9F%E3%81%84%E6%96%B9%E3%82%82%E3%81%9C%E3%81%B2%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%81%97%E3%81%A6%E3%81%BF%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84-/1283359777131097/",
+    "https://www.facebook.com/hioki.co.jp/posts/nhk%E9%AD%94%E6%94%B9%E9%80%A0%E3%81%AE%E5%A4%9C%E3%81%ABhioki%E3%81%8C%E5%87%BA%E5%A0%B4%E3%81%97%E3%81%BE%E3%81%99-nhk-%E7%B7%8F%E5%90%88%E3%83%86%E3%83%AC%E3%83%93%E3%81%A7%E6%94%BE%E9%80%81%E3%81%95%E3%82%8C%E3%81%A6%E3%81%84%E3%82%8B%E9%AD%94%E6%94%B9%E9%80%A0%E3%81%AE%E5%A4%9C%E3%81%ABhioki%E3%81%8C%E5%87%BA%E5%A0%B4%E3%81%97%E3%81%BE%E3%81%99-%E3%81%9C%E3%81%B2%E3%81%94%E8%A6%A7%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84-%E6%97%A5%E6%99%82-831%E6%9C%A81930-204/854107142970957/",
+    "https://www.facebook.com/p/%E6%97%AD%E9%89%84%E5%B7%A5%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-100071653911568/",
+    "https://www.facebook.com/kurumanogarasuyasan.hachinohe/videos/%E8%B2%BC%E3%82%8C%E3%82%8B%E3%81%8B%E3%81%AA-%E3%82%AC%E3%83%A9%E3%82%B9%E3%81%AE%E5%88%BB%E5%8D%B0%E3%81%A8%E3%82%AC%E3%83%A9%E3%82%B9%E5%B1%8B%E3%81%95%E3%82%93%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB%E3%82%92%E8%A6%8B%E3%82%8C%E3%81%B0%E7%AD%94%E3%81%88%E3%81%8C%E5%88%86%E3%81%8B%E3%82%8B-%E6%B8%AC%E5%AE%9A%E5%99%A8pt-500%E3%82%92%E3%81%8A%E6%8C%81%E3%81%A1%E3%81%AE%E6%96%BD%E5%B7%A5%E5%BA%97%E6%A7%98%E3%81%B8-%E3%82%AC%E3%83%A9%E3%82%B9%E3%81%AE%E5%8F%AF%E8%A6%96%E5%85%89%E7%B7%9A%E9%80%8F%E9%81%8E%E7%8E%87%E3%82%92%E5%85%B1%E6%9C%89%E3%81%97%E3%81%BE%E3%81%97%E3%82%87%E3%81%86-%E3%83%8F%E3%83%83%E3%82%B7%E3%83%A5%E3%82%BF/2247007689176441/",
+    "https://www.facebook.com/nacinc.emr/videos/%E4%BD%9C%E6%A5%AD%E5%88%86%E6%9E%90%E3%81%A8%E8%A6%96%E7%B7%9A%E8%A8%88%E6%B8%AC%E3%81%AE%E3%82%B3%E3%83%A9%E3%83%9Ctime-prismemr-9/776644739682540/",
+    "https://www.facebook.com/photo.php?fbid=4961216937453768&set=gm.1029281030202417&type=3",
+    "https://www.facebook.com/mizugoto.official/",
+    "https://www.facebook.com/p/I-Smart-Technologies-100063554861392/",
+    "https://www.facebook.com/iwmt.kg/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "TS測定 本社 note 社長",
+   "results": [
+    "https://mono.ipros.com/product/detail/2001506354/",
+    "https://www.big-advance.site/c/137/2365/profile",
+    "https://www.ts-sokutei.com/post/iso-9001%E8%AA%8D%E8%A8%BC%E5%8F%96%E5%BE%97%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B",
+    "https://note.com/mobio_osaka/n/n4bd4b2b558fd",
+    "https://www.facebook.com/tssokutei/videos/%E3%81%94%E5%A0%B1%E5%91%8A-iso-9001%E7%99%BB%E9%8C%B2%E8%A8%BC%E3%81%8C%E5%B1%8A%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F-10%E6%9C%881%E6%97%A5%E3%81%AB%E8%AA%8D%E8%A8%BC%E6%8E%88%E4%B8%8E%E3%81%AE%E6%B1%BA%E5%AE%9A%E9%80%9A%E7%9F%A5%E3%82%92%E5%8F%97%E3%81%91%E3%81%93%E3%81%AE%E3%81%9F%E3%81%B3%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BEts%E6%B8%AC%E5%AE%9A%E3%81%ABiso-9001%E3%81%AE%E7%99%BB%E9%8C%B2%E8%A8%BC%E3%81%8C%E5%B1%8A%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F-%E7%A4%BE%E5%86%85%E3%81%AB%E6%8E%B2%E3%81%92%E3%81%9F%E7%99%BB%E9%8C%B2/1393092602587710/",
+    "https://skillnote.jp/news/20240919-2/",
+    "https://prtimes.jp/main/html/rd/p/000000014.000088452.html",
+    "https://www.topcon.co.jp/news/5633",
+    "https://note.com/kozlab/n/ne73a852df97c",
+    "https://compalyze.co.jp/company/5200001040697"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "TS測定 本社 X 投稿",
+   "results": [
+    "https://www.ts-sokutei.com/%E8%A4%87%E8%A3%BD-%E7%B2%BE%E5%AF%86%E5%AF%B8%E6%B3%95%E6%B8%AC%E5%AE%9A",
+    "https://www.big-advance.site/c/137/2365/profile",
+    "https://www.instagram.com/tssokutei/",
+    "https://x.com/tml_web",
+    "https://www.qsr.mlit.go.jp/ict/technology/jitsugen_2.html",
+    "https://www.topconpositioning.asia/jp/ja/products/brand/sokkia/tstrackinguas/",
+    "https://storage.e.jimdo.com/file/download/71110a17-e319-449c-a820-73accfd91b87/TS%E6%B8%AC%E9%87%8F_%E7%8F%BE%E5%A0%B4%E6%8A%80%E8%A1%93%E8%80%85%E3%81%AE%E6%AD%A6%E5%99%A8.pdf",
+    "https://www.facebook.com/tssokutei/videos/%E3%81%94%E5%A0%B1%E5%91%8A-iso-9001%E7%99%BB%E9%8C%B2%E8%A8%BC%E3%81%8C%E5%B1%8A%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F-10%E6%9C%881%E6%97%A5%E3%81%AB%E8%AA%8D%E8%A8%BC%E6%8E%88%E4%B8%8E%E3%81%AE%E6%B1%BA%E5%AE%9A%E9%80%9A%E7%9F%A5%E3%82%92%E5%8F%97%E3%81%91%E3%81%93%E3%81%AE%E3%81%9F%E3%81%B3%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BEts%E6%B8%AC%E5%AE%9A%E3%81%ABiso-9001%E3%81%AE%E7%99%BB%E9%8C%B2%E8%A8%BC%E3%81%8C%E5%B1%8A%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F-%E7%A4%BE%E5%86%85%E3%81%AB%E6%8E%B2%E3%81%92%E3%81%9F%E7%99%BB%E9%8C%B2/1393092602587710/",
+    "https://sokuryo-koho.com/our-works/accurate-measurement-of-land-area_02.html",
+    "https://www.ipros.com/en/company/detail/2116198/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式6頁／PDF・画像2件／外部7頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式6頁／PDF・画像2件／外部7頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式6頁／PDF・画像2件／外部7頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像2件／外部7頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式6頁／PDF・画像2件／外部7頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式6頁／PDF・画像2件／外部7頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式6頁／PDF・画像2件／外部7頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式6頁／PDF・画像2件／外部7頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式6頁／PDF・画像2件／外部7頁・検索9回）"
+ }
+}

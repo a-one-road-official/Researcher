@@ -1,0 +1,405 @@
+{
+ "name": "大和エンジニヤリング株式会社",
+ "aliases": [],
+ "context": "ipros_all:単品",
+ "researched_at": "2026-12-01T14:44:05.556226+00:00",
+ "official_url": "http://www.dywa.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地　：",
+    "value": "〒430-0806　静岡県浜松市中央区木戸町３番１号",
+    "url": "https://www.dywa.co.jp/corporate/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者　：",
+    "value": "代表取締役社長　加藤隆一郎",
+    "url": "https://www.dywa.co.jp/corporate/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容　：",
+    "value": "テキスタイル事業／太陽光発電事業／不動産賃貸事業",
+    "url": "https://www.dywa.co.jp/corporate/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "自社はもちろん他社製品、設備でも修繕対応可能",
+    "url": "https://www.daiwae.com/",
+    "pass": 3
+   },
+   {
+    "quote": "製作設計部門と製造部門が連携し、高品質な製品を短納期で届けられる体制を整えています",
+    "url": "https://www.daiwae.com/business/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "水門、防潮ゲートなら大和エンジニヤリング — 自然と調和を考え、 尊い生命と財産を守る。 大和エンジニヤリングについて 私たちは「住民の皆様の尊い生命と財産を守るため、地域づくりの根幹である”防災・利水”に力を尽くし、日々の仕事に取り組んでまいりました。",
+    "url": "https://www.daiwae.com/",
+    "pass": 3
+   },
+   {
+    "quote": "大和エンジニヤリング - DYWA — 産業用設備機械のエキスパート集団として、お客様のニーズに応え、信頼される製品とサービスを提供しています。",
+    "url": "https://www.dywa.co.jp/engineering/",
+    "pass": 3
+   },
+   {
+    "quote": "製品一覧｜水門、防潮ゲートなら大和エンジニヤリング — 当社は水門、堰、樋門、ダム、排水機場などの機械設備の保守点検整備からスタートし、 お客様の要望に応えるため自社独自の製品を開発してきました。 小さな製品から地道に技術力を蓄え、大きな防潮ゲートの製作据付など手掛ける製品を増やしています。",
+    "url": "https://www.daiwae.com/products/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜水門、防潮ゲートなら大和エンジニヤリング会社概要 - 大和エンジニアリング株式会社会社概要｜会社案内｜大和エンジニアリング株式会社事業内容｜水門、防潮ゲートなら大和エンジニヤリング事業内容 - 大和エンジニアリング株式会社会社案内｜大和エンジニアリング株式会社会社案内 大和エンジニアリング株式会社 — 大和エンジニヤリングの会社概要、各本社の地図、沿革、地域活動の取り組みをご覧いただけます。 〒321-4367 栃木県真岡市鬼怒ヶ丘15番地2号 資本金 1,000万円 事業内容 ⬛︎各種包装機械の設計 ・段ボール製函機（ケースフォーマー） ・段ボール封函機（ケースシーラー） ・セットアップケーサー ・ラップラウンドケーサー（ラップアラウンドケーサー） ・インケーサー（段ボールケーサー） 大和エンジニヤリングは50年蓄積された専門的な技術力を活かし、水門・防潮ゲートの設備に関する作",
+    "url": "https://www.daiwae.com/company/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容｜水門、防潮ゲートなら大和エンジニヤリング — 大和エンジニヤリングは50年蓄積された専門的な技術力を活かし、水門・防潮ゲートの設備に関する作業を自社で一貫して行っています。 災害から社会のインフラを守ります。",
+    "url": "https://www.daiwae.com/business/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜水門、防潮ゲートなら大和エンジニヤリング — ユーザーからのお問い合わせに対応するために、お問い合わせ内容など当社がユーザーに対してサービスを提供するにあたって必要となる情報や、ユーザーのサービス利用状況、連絡先情報などを利用する目的 上記の利用目的に付随する目的",
+    "url": "https://www.daiwae.com/contact/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "お客様のニーズに応えるため、ステンレス、アルミ、鋼製と幅広い材質に対応しています",
+    "url": "https://www.daiwae.com/business/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ｜水門、防潮ゲートなら大和エンジニヤリング",
+    "url": "https://www.daiwae.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "携帯電話メールの方は迷惑メール設定をご確認ください",
+    "url": "https://www.daiwae.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、ユーザーが利用登録をする際に氏名、生年月日、住所、電話番号、メールアドレスなどの個人情報をお尋ねすることがあります",
+    "url": "https://www.daiwae.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "ユーザーにお知らせや連絡をするためにメールアドレスを利用する場合や必要に応じて連絡したりするため、氏名や住所などの連絡先情報を利用する目的",
+    "url": "https://www.daiwae.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "ユーザーからのお問い合わせに対応するために、お問い合わせ内容など当社がユーザーに対してサービスを提供するにあたって必要となる情報や、ユーザーのサービス利用状況、連絡先情報などを利用する目的",
+    "url": "https://www.daiwae.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "第9条（お問い合わせ窓口）",
+    "url": "https://www.daiwae.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "本ポリシーに関するお問い合わせは、お問い合わせフォームからお願いいたします",
+    "url": "https://www.daiwae.com/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "中矢 真吾 - 大和エンジニアリング株式会社 - 取締役 | LinkedInHoang Anh - 大和エンジニヤリング株式会社 | LinkedInLinkedIn: Log In or Sign UpClassmethod, Inc. | LinkedInセムリング 大和 - 為せば成る、為さねば成らぬ、何事も。成らぬは人...Abu Bakr Aman - Qasimabad, Sindh, Pakistan | Professional ...陳播暉 Brian Po-Hui Chen - GoldON Investment / GFD Capital ... 大和エンジニアリング株式会社 - 取締役 · 職歴: 大和エンジニアリング株式会社 · 場所: 日本 · LinkedInのつながり1人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで中",
+    "url": "https://jp.linkedin.com/in/真吾-中矢-974124121",
+    "pass": 3
+   },
+   {
+    "quote": "Hoang Anh - 大和エンジニヤリング株式会社 | LinkedInLinkedIn: Log In or Sign UpClassmethod, Inc. | LinkedInセムリング 大和 - 為せば成る、為さねば成らぬ、何事も。成らぬは人...Abu Bakr Aman - Qasimabad, Sindh, Pakistan | Professional ...陳播暉 Brian Po-Hui Chen - GoldON Investment / GFD Capital ... 大和エンジニヤリング株式会社 · 職歴: 東山協同組合 · 学歴: 浜松情報専門学校 · 場所: 静岡県 · LinkedInのつながり4人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInでHoang Anhさんのプロフィールを閲覧しましょう。 Engineerin",
+    "url": "https://jp.linkedin.com/in/hoang-anh-9444b8220",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "大和エンジニヤリング - Facebook 大和エンジニヤリング",
+    "url": "https://www.facebook.com/大和エンジニヤリング-169927283169645/",
+    "pass": 3
+   },
+   {
+    "quote": "Facebook株式会社大和エンジニヤリング - Facebook謎の大和エンジニヤリング - Facebook大和エンジニアリング株式会社 - Facebook大和エンジニアリング株式会社 - 大和エンジニアリングは、お客さまに...大和エンジニアリング株式会社 - Facebook When this happens, it's usually because the owner only shared it with a small group of people, changed who can see it or it's been deleted. 株式会社大和エンジニヤリング 謎の大和エンジニヤリング 大和エンジニアリング株式会社 Jan 31, 2017 · 大和エンジニアリングは、お客さまに安定したアフターメンテナンスをご提供するため、全国の協力企業とパートナー関係を結び",
+    "url": "https://www.facebook.com/daiwaeng/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社大和エンジニヤリング - Facebook 株式会社大和エンジニヤリング",
+    "url": "https://www.facebook.com/株式会社大和エンジニヤリング-360073394047536/",
+    "pass": 3
+   },
+   {
+    "quote": "謎の大和エンジニヤリング - Facebook 謎の大和エンジニヤリング",
+    "url": "https://www.facebook.com/謎の大和エンジニヤリング-490008241058699/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.dywa.co.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.dywa.co.jp/corporate/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.dne.co.jp/technology/odm/trial/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daiwae.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yamatoseiki.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daiwae.com/company/outline/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daiwa-eng.com/company/profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daiwae.com/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daiwa-eng.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daiwae.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daiwa-engineer.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/in/真吾-中矢-974124121",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/hoang-anh-9444b8220",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/大和エンジニヤリング-169927283169645/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/daiwaeng/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/株式会社大和エンジニヤリング-360073394047536/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/謎の大和エンジニヤリング-490008241058699/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "大和エンジニヤリング 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.dne.co.jp/technology/odm/trial/",
+    "https://www.daiwae.com/",
+    "https://yamatoseiki.net/",
+    "https://www.dywa.co.jp/engineering/",
+    "https://www.daiwae.com/products/",
+    "https://www.daiwa-eng.com/product/",
+    "https://www.daiwa-eng.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "大和エンジニヤリング 会社概要 事業内容",
+   "results": [
+    "https://www.daiwae.com/company/outline/",
+    "https://www.daiwa-eng.com/company/profile/",
+    "https://www.daiwae.com/business/",
+    "https://daiwa-engi.co.jp/service/",
+    "https://daiwa-engi.co.jp/profile/",
+    "http://www.daiwa-engineer.com/company.html",
+    "https://www.daiwa-eng.com/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "大和エンジニヤリング お問い合わせ メール",
+   "results": [
+    "https://www.daiwa-eng.com/contact/",
+    "https://www.daiwae.com/contact/",
+    "https://www.daiwa-engineer.co.jp/contact/",
+    "https://yamato-eng-service.com/contact/",
+    "https://daiwa-engineering.jp/contact/contact.html",
+    "https://daiwa-engi.co.jp/inquiry/",
+    "https://www.daiwa-eng.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 大和エンジニヤリング",
+   "results": [
+    "https://note.com/toyo_engineering",
+    "https://note.com/yachiyo_note",
+    "https://note.com/toyo_engineering/n/nce18b9af6ede",
+    "https://note.com/toyo_engineering/n/n83074f2a8163",
+    "https://note.com/great_bear1694/n/n1cc9d332bf91",
+    "https://note.com/magic_swift2546/n/na19d925f4c2d",
+    "https://note.com/yachiyo_note/n/n717970d8d06f"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 大和エンジニヤリング",
+   "results": [
+    "https://x.com/kessan_db/status/2073416743331225971",
+    "https://x.com/towaeng_jpn",
+    "https://x.com/towaeng_jpn/status/2104415512839270474",
+    "https://x.com/yamato_B02",
+    "https://x.com/humilliatedTina",
+    "https://x.com/matsudayamato/status/2047936652061163588",
+    "https://x.com/suparrowsyamato"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 大和エンジニヤリング",
+   "results": [
+    "https://jp.linkedin.com/in/真吾-中矢-974124121",
+    "https://jp.linkedin.com/in/hoang-anh-9444b8220",
+    "https://www.linkedin.com/company/classmethod/",
+    "https://www.linkedin.com/",
+    "https://ch.linkedin.com/in/yamato-semling/ja",
+    "https://pk.linkedin.com/in/abu-bakr-aman-46818b38a",
+    "https://tw.linkedin.com/in/播暉-brian-po-hui-chen-陳-a703b932"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 大和エンジニヤリング",
+   "results": [
+    "https://www.facebook.com/大和エンジニヤリング-169927283169645/",
+    "https://www.facebook.com/daiwaeng/",
+    "https://www.facebook.com/株式会社大和エンジニヤリング-360073394047536/",
+    "https://www.facebook.com/謎の大和エンジニヤリング-490008241058699/",
+    "https://www.facebook.com/daiwaeng/videos/1416776751711275/",
+    "https://www.facebook.com/大和エンジニアリング株式会社-1472638446283336/",
+    "https://www.facebook.com/daiwaeng/posts/大和エンジニアリングはお客さまに安定したアフターメンテナンスをご提供するため全国の協力企業とパートナー関係を結び大和エンジニアリングの本社営業所と連携して広範囲/1524320307623585/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "大和エンジニヤリング note 社長",
+   "results": [
+    "https://www.daiwae.com/company/outline/",
+    "https://www.daiwae.com/company/message/",
+    "https://www.daiwa-eng.com/company/message/",
+    "https://daiwa-engi.co.jp/profile/",
+    "https://www.daiwa-eng.com/",
+    "https://www.taiyoengineering.co.jp/about/message/",
+    "https://daiwa-engineering.jp/message.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "大和エンジニヤリング X 投稿",
+   "results": [
+    "https://www.daiwae.com/",
+    "https://www.daiwae.com/company/outline/",
+    "https://www.dywa.co.jp/engineering/",
+    "https://x.com/takaphotoslog/status/2127613724504756712",
+    "https://www.daiwa-eng.com/",
+    "https://x.com/financeto2019/status/2127751560205635833",
+    "https://yamato-engineer.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部15頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部15頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部15頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部15頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部15頁・検索9回）",
+  "製品分野": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部15頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部15頁・検索9回）"
+ }
+}

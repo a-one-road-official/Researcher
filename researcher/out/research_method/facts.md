@@ -334,7 +334,7 @@
   - 「Real‑World Example: Turning a Vague Posting into a Winning Application」（https://www.resumly.ai/blog/how-to-read-between-the-lines-of-job-postings）
   - 「Insert concrete examples—e.g., “Led a cross‑functional team of 5 to deliver project X two weeks ahead of schedule.”」（https://www.resumly.ai/blog/how-to-read-between-the-lines-of-job-postings）
   - 「Add at least one quantified soft‑skill example.」（https://www.resumly.ai/blog/how-to-read-between-the-lines-of-job-postings）
-- 突き合わせ・推定：記載なし（読んだ27頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
 
 ## 統計（e-Stat・工業統計・経済センサス）の読み方と時系列の作り方（how to use Japanese government statistics time series）
 - 文脈：統計
@@ -2948,21 +2948,21 @@
 ## 出どころと取り方を分ける証拠の記録（Altss OSINT 検証基準・ICD 203）（OSINT evidence provenance origin vs collection method ICD 203 likelihood language）
 - 文脈：突き合わせ
 - 手順・やり方：
+  - 「How an OSINT Investigation Actually Works: Method, Limits, and What a Firm Adds Beyond the Tools」（https://www.fortariscapital.com/insights/how-an-osint-investigation-actually-works-method-limits-and-what-a-firm-adds）
+  - 「Open-source work is mostly discipline rather than access. The tools return results; the method is what turns a result into something a board can act on, and what it can never turn into anything at all.」（https://www.fortariscapital.com/insights/how-an-osint-investigation-actually-works-method-limits-and-what-a-firm-adds）
+  - 「how to verify a U.S. company before you sign」（https://www.fortariscapital.com/insights/how-an-osint-investigation-actually-works-method-limits-and-what-a-firm-adds）
+  - 「The constraints that matter in practice are rarely about capability. They are about authority, and they are the reason a firm's method is worth more scrutiny than its toolset.」（https://www.fortariscapital.com/insights/how-an-osint-investigation-actually-works-method-limits-and-what-a-firm-adds）
+  - 「The method is easier to see applied. The three examples below are illustrations of the kind of question open sources can and cannot answer. They are not client matters.」（https://www.fortariscapital.com/insights/how-an-osint-investigation-actually-works-method-limits-and-what-a-firm-adds）
+  - 「What the records cannot show is whether the people named actually run it. That is where the file says so, and where the next step is decided. The worked version is in」（https://www.fortariscapital.com/insights/how-an-osint-investigation-actually-works-method-limits-and-what-a-firm-adds）
+  - 「How to Read an OSINT Report」（https://www.fortariscapital.com/insights/how-an-osint-investigation-actually-works-method-limits-and-what-a-firm-adds）
+  - 「OSINT is defined by two constraints rather than by technique: the material must be publicly available without circumventing a control, and the method of obtaining it must itself be lawful.」（https://www.fortariscapital.com/insights/how-an-osint-investigation-actually-works-method-limits-and-what-a-firm-adds）
+  - 「The international reference standard for open-source methodology: collection, preservation, verification, and the professional and ethical obligations attaching to publicly available digital material.」（https://www.fortariscapital.com/insights/how-an-osint-investigation-actually-works-method-limits-and-what-a-firm-adds）
+  - 「Inspect the methodology」（https://altss.com/how-we-collect）
+  - 「Comparing methodologies? See how Altss's OSINT-first approach differs from」（https://altss.com/how-we-collect）
+  - 「Explore Data Methodology」（https://altss.com/how-we-collect）
   - 「Data provenance is the record of where a piece of data came from and how it was produced: the source artefacts, the activities that generated or changed it, the people or systems responsible, and when each step happened.」（https://altss.com/taxonomy/data-and-evidence）
   - 「Triangulation is the practice of checking a claim against two or more sources, methods or kinds of evidence that are independent of one another, so that their agreement cannot be explained by a shared origin or a shared error.」（https://altss.com/taxonomy/data-and-evidence）
   - 「A confidence score is a stated measure, numeric or ordinal, of how strongly the available evidence supports a claim, a match or a judgment; its meaning is set by the method that produces it.」（https://altss.com/taxonomy/data-and-evidence）
-  - 「Methodologies and frameworks」（https://altss.com/taxonomy/data-and-evidence）
-  - 「Methodology · Version 1.2」（https://altss.com/taxonomy/data-and-evidence）
-  - 「Altss Source Reliability & Confidence Methodology」（https://altss.com/taxonomy/data-and-evidence）
-  - 「The Altss methodology for grading sources and assigning confidence labels to private-markets claims: source authority classes, reliability and credibility grades adapted from the NATO Admiralty system, independence, use of validation status, conflict handling, label meaning and limits, calibration and decay.」（https://altss.com/taxonomy/data-and-evidence）
-  - 「Altss Entity Resolution Methodology」（https://altss.com/taxonomy/data-and-evidence）
-  - 「The Altss methodology for deciding whether two records describe the same entity: identity, relation and role kept separate; organisations merged only on registry identifiers or a filing naming both as one; similarity creates relation candidates, never merges; no metrics summed across entity families.」（https://altss.com/taxonomy/data-and-evidence）
-  - 「Altss Temporal Data & Freshness Methodology」（https://altss.com/taxonomy/data-and-evidence）
-  - 「The Altss methodology for time in private-markets data: valid time vs transaction time, point-in-time reconstruction, as-of reporting, freshness as an attribute of each claim rather than a page, decay, and why a content edit never implies that a fact was verified.」（https://altss.com/taxonomy/data-and-evidence）
-  - 「The Altss standard for verifying publicly accessible private-markets information: Berkeley Protocol-aligned source, item and content verification, the three evidence dimensions with origin kept separate from collection method, source grading, ICD 203 language for judgments, and source-rights recording.」（https://altss.com/taxonomy/data-and-evidence）
-  - 「methodologies: Analytic products should identify underlying sources and methodologies upon」（https://www.bmbs.org/salamanca/readings/ODNI_ICDs_203-206-208.pdf）
-  - 「promote awareness of the role, responsibilities, and practices, and how to engage ombuds;」（https://www.bmbs.org/salamanca/readings/ODNI_ICDs_203-206-208.pdf）
-  - 「options or to show broader context or background. AR Cs are an appropriate method for」（https://www.bmbs.org/salamanca/readings/ODNI_ICDs_203-206-208.pdf）
 - 突き合わせ・推定：
   - 「Triangulation (Source Triangulation)」（https://altss.com/taxonomy/data-and-evidence）
   - 「Triangulation is the practice of checking a claim against two or more sources, methods or kinds of evidence that are independent of one another, so that their agreement cannot be explained by a shared origin or a shared error.」（https://altss.com/taxonomy/data-and-evidence）
@@ -2980,21 +2980,21 @@
   - 「分析成果物は、もっともらしい代替仮説を特定し、評価しなければならない」（https://maruyama-mitsuhiko.cocolog-nifty.com/security/2023/08/post-632005.html）
   - 「describes the analyst's actual probability estimate for the event or claim in question. These are independent: an analyst can be highly confident in a low-likelihood judgment (strong evidence supporting an assessment that something is unlikely to happen) just as easily as low-confidence in a high-likelihood judgment (weak, contested evidence pointing toward something probably being true).」（https://verdice.news/article/confidence-grading-the-icd-203-methodology-explained）
 - 一次情報の探し方：
+  - 「Business filings, court dockets and property records are public sources, and an OSINT investigation starts with what they show.」（https://www.fortariscapital.com/insights/how-an-osint-investigation-actually-works-method-limits-and-what-a-firm-adds）
+  - 「An OSINT investigation is a structured inquiry built from lawfully and publicly available material — registries, court and regulatory records, filings, archives, imagery and published content. It runs in a fixed order: scope the question, collect from primary sources, reconcile identity, corroborate independently, preserve provenance, and state plainly what could not be established.」（https://www.fortariscapital.com/insights/how-an-osint-investigation-actually-works-method-limits-and-what-a-firm-adds）
+  - 「The second is primacy and currency. An aggregator's summary of a filing is not the filing. Read the original where it was filed, note its date, and establish whether it has since been superseded — a dissolved entity, a vacated judgment, a lapsed registration and a settled matter all look identical in a cached summary and mean entirely different things.」（https://www.fortariscapital.com/insights/how-an-osint-investigation-actually-works-method-limits-and-what-a-firm-adds）
+  - 「A company is about to sign with a supplier it has not dealt with before, and the question is whether the supplier is what it claims to be. Business registry filings, court dockets and property records can show who formed it, when, at what address, and whether it has been sued. They can also show that a confident website sits on a very recently formed entity.」（https://www.fortariscapital.com/insights/how-an-osint-investigation-actually-works-method-limits-and-what-a-firm-adds）
+  - 「A board is considering a senior appointment and wants the public record checked. Published interviews, filings and litigation can show whether the career described matches the record. Here the purpose sets the rules.」（https://www.fortariscapital.com/insights/how-an-osint-investigation-actually-works-method-limits-and-what-a-firm-adds）
+  - 「Most of the answer comes from record systems — registries, dockets, regulators, filings, permits — not from the open web, and rarely from English-language results by default.」（https://www.fortariscapital.com/insights/how-an-osint-investigation-actually-works-method-limits-and-what-a-firm-adds）
+  - 「A result becomes a finding by surviving three tests in order: identity reconciled on identifiers, the primary source read at its own date, and a second source that could not have been copied from the first.」（https://www.fortariscapital.com/insights/how-an-osint-investigation-actually-works-method-limits-and-what-a-firm-adds）
+  - 「Securities filings and federal dockets — the two primary-source systems that carry more primary-source detail on companies and principals than any aggregated summary of them, including exhibits placing contracts and relationships on the public record.」（https://www.fortariscapital.com/insights/how-an-osint-investigation-actually-works-method-limits-and-what-a-firm-adds）
+  - 「We gather allocator and institutional data from verified public sources — filings, events, firm disclosures, and professional registries.」（https://altss.com/how-we-collect）
+  - 「Refresh cycle is triggered automatically by OSINT updates, filing changes, or manual corrections」（https://altss.com/how-we-collect）
+  - 「Refresh cycle is triggered automatically by OSINT updates, filing changes, or manual corrections.」（https://altss.com/how-we-collect）
   - 「A primary source is a record produced by a person or body with direct knowledge of the fact it records, at or near the time, as opposed to a later account that reports, interprets or repeats it.」（https://altss.com/taxonomy/data-and-evidence）
   - 「The Altss methodology for deciding whether two records describe the same entity: identity, relation and role kept separate; organisations merged only on registry identifiers or a filing naming both as one; similarity creates relation candidates, never merges; no metrics summed across entity families.」（https://altss.com/taxonomy/data-and-evidence）
   - 「checked against the cited primary sources on」（https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence）
   - 「In the Protocol's terms, gaining possession of online information through a screenshot, a conversion to PDF, a download or another form of capture.」（https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence）
-  - 「Filings to, and records kept by, a regulator, statutory registry or court, retrieved from that body's own system」（https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence）
-  - 「Anything beyond the third party's own access; the content of a filing it describes, until the filing itself is retrieved」（https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence）
-  - 「4.2 What common US filings do and do not show.」（https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence）
-  - 「Establish that the item is what it appears to be. A filing retrieved from the registry's own system is a different item from a copy of it hosted elsewhere. Check metadata, and compare dates inside the document with the page's dates.」（https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence）
-  - 「A news report of a filing is evidence of what the reporter wrote. Its origin is OSINT_SOURCED. When the filing itself is retrieved from the regulator's own system, it becomes a second evidence item with origin REGULATORY_PUBLIC_RECORD. An evidence item names only what the researcher actually read.」（https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence）
-  - 「A filing to, or a record kept by, a regulator, statutory registry or court, retrieved from that body's own system」（https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence）
-  - 「An official publication of a public body or public-sector institution, issued in its official capacity and not as a filing to a regulator」（https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence）
-  - 「A filing is still the filer's own account. REGULATORY_PUBLIC_RECORD says where it was filed, not that it is true.」（https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence）
-  - 「A subject's filing and the same subject's press release are one originating source for facts only the subject can supply. Together they do not make a claim CORROBORATED (see」（https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence）
-  - 「Filings are the filers' own accounts. A body's acceptance of a filing does not by itself establish that its content is true; for Form ADV the SEC states that accepting the form is not a finding that it was completed correctly.」（https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence）
-  - 「Every evidence item records its capture date and time, the artefact's own publication or filing date, and the as-of date of the value, using the date vocabulary of the Evidence & Provenance Standard. These dates are never substituted for one another.」（https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence）
 - 失敗・落とし穴：
   - 「objectivity, bias, politicization, or other issues in Standards application in analytic producti;.」（https://www.bmbs.org/salamanca/readings/ODNI_ICDs_203-206-208.pdf）
   - 「practical mechanisms that reveal and mitigate bias. Analysts should be alert to influence by」（https://www.bmbs.org/salamanca/readings/ODNI_ICDs_203-206-208.pdf）
@@ -3012,6 +3012,9 @@
   - 「分析者は、バイアスを明らかにし、軽減する推論技術や実践的なメカニズムを用いなければならない」（https://maruyama-mitsuhiko.cocolog-nifty.com/security/2023/08/post-632005.html）
   - 「4. The Standards also promote a common ethic for achieving analytic rigor and excellence, and for personal integrity in analytic practice. Adherence to IC Analytic Standards is safeguarded by the ODNI Analytic Ombuds, who addresses concerns regarding lack of objectivity, bias, politicization, or other issues in Standards application in analytic products.」（https://maruyama-mitsuhiko.cocolog-nifty.com/security/2023/08/post-632005.html）
 - 実例：
+  - 「Three Examples of an OSINT Investigation」（https://www.fortariscapital.com/insights/how-an-osint-investigation-actually-works-method-limits-and-what-a-firm-adds）
+  - 「The method is easier to see applied. The three examples below are illustrations of the kind of question open sources can and cannot answer. They are not client matters.」（https://www.fortariscapital.com/insights/how-an-osint-investigation-actually-works-method-limits-and-what-a-firm-adds）
+  - 「Which companies, investors and people matter to your work? Check the scope, fields and depth for your use case.」（https://altss.com/how-we-collect）
   - 「Which companies, investors and people matter to your work? Check the scope, fields and depth for your use case.」（https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence）
   - 「10. Edge cases」（https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence）
   - 「11. Worked examples」（https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence）
@@ -3024,9 +3027,6 @@
   - 「Example 5: separating information from judgment.」（https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence）
   - 「Information: "The June 2026 minutes of Example University Endowment's investment committee record approval of a revised policy portfolio with a 5% private credit target." (OFFICIAL_INSTITUTIONAL, OBSERVED.)」（https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence）
   - 「Example 6: one press release, two origins.」（https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence）
-  - 「Changes to the origin values, the validation statuses, the source-rights rule in 6.6 or the personal-data rules in 6.7 are major changes. New examples and clarifications are minor changes.」（https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence）
-  - 「— a sanitized, public worked example of a tiered open-source collection framework.」（https://fortunefavorstheprepared.com/analytical-tradecraft/）
-  - 「米国連邦政府の場合、国防に関連する組織、インテリジェンス組織という国家安全保障に関連するために秘密が多いような部門であっても、国民のための政府であるから、当然に法律に基づき内部監査が実施され、その結果は秘密に該当しなければ公開されます」（https://maruyama-mitsuhiko.cocolog-nifty.com/security/2023/08/post-632005.html）
 
 ## 公的記録で会社を裏取りする（商業登記・判決・官報）（public records corporate verification Japan registry court kanpo）
 - 文脈：一次の探し方
@@ -6403,7 +6403,7 @@
   - 「In a fun case from 2021, National Public Radio」（https://gijn.org/stories/data-reporting-donts-tips-avoid-misleading-numbers/）
 - 検索結果の抜粋：
   - 「Lessons Learned: 10 Common Mistakes in Data Journalism — Lessons Learned: 10 Common Mistakes in Data Journalism Global Investigative Journalism Network (GIJN) https://gijn.org > stories > 10-commo...」（https://gijn.org/stories/10-common-mistakes-data-journalism/）
-- 一次情報の探し方：記載なし（読んだ28頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
 
 ## 統計の改訂分析の実務（平均改訂・平均絶対改訂・符号・検定）（revision analysis official statistics mean revision mean absolute revision）
 - 文脈：統計
@@ -14661,11 +14661,11 @@
 
 ## データ報道の記者団体・財団の検証の手引き（ICFJ・Reynolds Center・GIJN：原典を示せない統計・自社の客だけの調査・メタデータの点検）（journalism foundation guide verifying statistics sources ICFJ Reynolds Center GIJN data quality）
 - 文脈：裏取り
-- 手順・やり方：記載なし（読んだ30頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
-- 実例：記載なし（読んだ30頁・検索12回）
+- 手順・やり方：記載なし（読んだ23頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ23頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ23頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ23頁・検索12回）
+- 実例：記載なし（読んだ23頁・検索12回）
 
 ## 中小製造業の生産性を統計から読む実務家の連載（小川真由 MONOist「ファクトから考える中小製造業の生きる道」：資本金区分・時間あたり・為替）（SME manufacturing productivity statistics practitioner column Japan per hour capital size）
 - 文脈：統計の読み方
@@ -16387,6 +16387,13 @@
 ## 二国間の貿易統計の食い違いの分析手順（UN Comtrade・ミラー統計・CIF/FOB・再輸出・数量と単価の点検）（bilateral trade asymmetry analysis guidelines UN Comtrade mirror statistics）
 - 文脈：突き合わせ
 - 手順・やり方：
+  - 「3. Methods for measuring discrepancies in trade reporting」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
+  - 「comparison between trade values recorded under different valuation methods. That is, bilateral」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
+  - 「discussed, because of differences in valuation methods the average 𝐷𝐼𝑎 should ideally be」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
+  - 「discrepancy that occurs in the valuation method. We empirically demonstrate this point by」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
+  - 「the study. Finding these countries is a crucial step in empirical investigations, as analysis that」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
+  - 「Next, we explore how to apply the trade reporting indicators to decide when the use of mirror」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
+  - 「guidelines or valuation methods are guaranteed to induce certain types of discrepancies, such」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
   - 「How to Access UN Comtrade data?」（https://uncomtrade.org/docs/bilateral-asymmetries/）
   - 「How to create an account」（https://uncomtrade.org/docs/bilateral-asymmetries/）
   - 「How to Delete Your Account」（https://uncomtrade.org/docs/bilateral-asymmetries/）
@@ -16395,13 +16402,6 @@
   - 「Methodology and Manuals」（https://uncomtrade.org/docs/bilateral-asymmetries/）
   - 「Compilation Methodology」（https://uncomtrade.org/docs/bilateral-asymmetries/）
   - 「Reflecting Methodological Causes of Bilateral Asymmetry for the Forthcoming Revision of IMTS Concepts and Definition (2021):」（https://uncomtrade.org/docs/bilateral-asymmetries/）
-  - 「IMTS Bilateral asymmetries – how to measure, analyze, reduce and way forward」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「publications on bilateral asymmetries and to offer step-by-step guidance, with templates and examples,」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「• variations in data compilation and estimation methods, and confidentiality among other reasons.」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「Step I. Check existence of bilateral asymmetries」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「Step II. Examine sources of differences」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「Methods for estimating freight and insurance on imports」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「application of partner attribution may impact adjustment methodology.」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
 - 突き合わせ・推定：
   - 「Seaborne Trade Estimates – Archive」（https://uncomtrade.org/docs/bilateral-asymmetries/）
   - 「differences, including undetected under and over -declaration of values, different value estimates for」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）

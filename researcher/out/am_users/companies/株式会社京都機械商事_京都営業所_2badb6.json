@@ -1,0 +1,1743 @@
+{
+ "name": "株式会社京都機械商事 京都営業所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T14:46:05.699161+00:00",
+ "official_url": "https://kyoto-kikai-shoji.com",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表 取締役",
+    "value": "QIAO　PAN",
+    "url": "https://kyoto-kikai-shoji.com/company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "住所",
+    "value": "〒612-0017 京都府京都市伏見区 深草今在家町1-18番地 藤企画マンション203号室",
+    "url": "https://kyoto-kikai-shoji.com/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "中国本社連携40人",
+    "url": "https://kyoto-kikai-shoji.com/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "金属加工・製作 治工具製作 高精度試作品製作 産業機械部品製作 貨物の輸出入 金型の設計、製造 対応分野： 自動車／医療／家電／電設／電子／建築／文具／家具／事務機器／照明／各種機械装置／各種研究開発",
+    "url": "https://kyoto-kikai-shoji.com/company/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要 取引先",
+    "value": "主な業種： ― 大手装置メーカー ― 精密医療機器会社 ― 精密機器会社 ― 建設会社 など",
+    "url": "https://kyoto-kikai-shoji.com/company/",
+    "pass": 1
+   },
+   {
+    "label": "納入先",
+    "value": "一括納入か、複数拠点への納入か",
+    "url": "https://kyoto-kikai-shoji.com/column/%E5%9B%B3%E9%9D%A2%E3%81%8B%E3%82%89%E4%BE%9D%E9%A0%BC%E3%81%99%E3%82%8B%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%EF%BD%9C%E5%A4%9A%E5%93%81%E7%A8%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E3%83%BB%E8%A4%87/",
+    "pass": 1
+   },
+   {
+    "label": "納入先",
+    "value": "輸送条件を確認できる情報",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E8%A6%8B%E7%A9%8D%E4%BE%9D%E9%A0%BC%E3%81%AE%E5%AE%8C%E5%85%A8%E3%82%AC%E3%82%A4%E3%83%89%EF%BD%9C%E8%B2%BB%E7%94%A8%E7%9B%B8%E5%A0%B4%E3%83%BB%E5%86%85%E8%A8%B3/",
+    "pass": 1
+   },
+   {
+    "label": "主要取引先",
+    "value": "主な業種：\n― 大手装置メーカー\n― 精密医療機器会社\n― 精密機器会社\n― 建設会社\nなど (順不同・敬称略)",
+    "url": "https://mono.ipros.com/company/detail/2114356/",
+    "pass": 3
+   }
+  ],
+  "拠点": [
+   {
+    "label": "製造拠点",
+    "value": "製作する工場と担当範囲",
+    "url": "https://kyoto-kikai-shoji.com/column/%E4%B8%AD%E5%9B%BD%E5%8A%A0%E5%B7%A5%E3%81%A7%E3%82%82%E5%93%81%E8%B3%AA%E3%81%A8%E7%B4%8D%E6%9C%9F%E3%81%AF%E5%AE%88%E3%82%8C%E3%82%8B%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80/",
+    "pass": 1
+   },
+   {
+    "label": "工場選定",
+    "value": "中国本社による厳選工場のみ",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%80%90%E5%AE%8C%E5%85%A8%E4%BF%9D%E5%AD%98%E7%89%88%E3%80%91%E4%B8%AD%E5%9B%BD%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E3%81%AE%E3%80%8C%E5%AE%89%E3%81%84%E3%80%8D%E3%81%AB%E3%81%AF%E7%90%86%E7%94%B1/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "独立して会社を立ち上げた理由は、「日本のお客様に、もっと安心して中国製品を活用していただきたい」という想いからでした",
+    "url": "https://kyoto-kikai-shoji.com/",
+    "pass": 1
+   },
+   {
+    "quote": "本社或いは弊社にて、製品の検査・測定を行います",
+    "url": "https://kyoto-kikai-shoji.com/",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介 | 株式会社京都機械商事｜鉄・アルミ・ステンレスなどの金属全般を扱っており、NC旋盤、汎用旋盤、NCフライス、マシニング加工のことなら、精密金属加工、切削加工のことなら京都機械商事へ",
+    "url": "https://kyoto-kikai-shoji.com/product/",
+    "pass": 1
+   },
+   {
+    "quote": "製品検査は弊社内規程により検査員が全て100個以内で全数の検査を実施していただいております",
+    "url": "https://kyoto-kikai-shoji.com/product/",
+    "pass": 1
+   },
+   {
+    "quote": "お急ぎの商品で安定した品質の製品をお届けすることができます",
+    "url": "https://kyoto-kikai-shoji.com/product/",
+    "pass": 1
+   },
+   {
+    "quote": "当日により出荷出来る製品もあります（表面処理ない製品のみ）",
+    "url": "https://kyoto-kikai-shoji.com/product/",
+    "pass": 1
+   },
+   {
+    "quote": "機械加工部品では、製品によって50個以上でコストメリットが出る場合があります",
+    "url": "https://kyoto-kikai-shoji.com/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "少量試作と検査結果をご確認いただき、納品後には「中国製品に対する印象が大きく変わった」とのお言葉をいただいています",
+    "url": "https://kyoto-kikai-shoji.com/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "本社或いは弊社にて、製品の検査・測定を行います",
+    "url": "https://kyoto-kikai-shoji.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の形状や必要な設計内容に応じて、日本国内または中国側で図面を作成します",
+    "url": "https://kyoto-kikai-shoji.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "少量試作と検査結果をご確認いただき、納品後には「中国製品に対する印象が大きく変わった」とのお言葉をいただいています",
+    "url": "https://kyoto-kikai-shoji.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "金属加工における最終工程の一つである「表面処理」は、製品の耐久性や外観、機能性を大きく左右します",
+    "url": "https://kyoto-kikai-shoji.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "中でもアルミニウム製品に特化した処理法「アルマイト処理（陽極酸化処理）」は、軽量・…",
+    "url": "https://kyoto-kikai-shoji.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "測定機器は、製品の形状や検査項目に応じて選定します",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E5%AF%BE%E5%BF%9C%E3%81%AA%E3%82%89%E4%BA%AC%E9%83%BD%E6%A9%9F%E6%A2%B0%E5%95%86%E4%BA%8B%EF%BD%9C1%E5%80%8B%E3%81%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "膜厚測定の写真や検査資料の提供可否も、製品の仕様に応じて確認します",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E5%AF%BE%E5%BF%9C%E3%81%AA%E3%82%89%E4%BA%AC%E9%83%BD%E6%A9%9F%E6%A2%B0%E5%95%86%E4%BA%8B%EF%BD%9C1%E5%80%8B%E3%81%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の検査に加え、測定値の記録や指定様式の提出が必要な場合は、見積段階でお知らせください",
+    "url": "https://kyoto-kikai-shoji.com/column/%E5%9B%B3%E9%9D%A2%E3%81%8B%E3%82%89%E4%BE%9D%E9%A0%BC%E3%81%99%E3%82%8B%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%EF%BD%9C%E5%A4%9A%E5%93%81%E7%A8%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E3%83%BB%E8%A4%87/",
+    "pass": 1
+   },
+   {
+    "quote": "全数を検査することと、全数分の測定値を書類に記録することは異なるため、すべての製品について測定記録が必要な場合は、事前にお知らせください",
+    "url": "https://kyoto-kikai-shoji.com/column/%E4%B8%AD%E5%9B%BD%E5%8A%A0%E5%B7%A5%E3%81%A7%E3%82%82%E5%93%81%E8%B3%AA%E3%81%A8%E7%B4%8D%E6%9C%9F%E3%81%AF%E5%AE%88%E3%82%8C%E3%82%8B%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80/",
+    "pass": 1
+   },
+   {
+    "quote": "図面要求と合意した条件に基づき、製品の確認を行います",
+    "url": "https://kyoto-kikai-shoji.com/column/%E4%B8%AD%E5%9B%BD%E5%8A%A0%E5%B7%A5%E3%81%A7%E3%82%82%E5%93%81%E8%B3%AA%E3%81%A8%E7%B4%8D%E6%9C%9F%E3%81%AF%E5%AE%88%E3%82%8C%E3%82%8B%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80/",
+    "pass": 1
+   },
+   {
+    "quote": "検査成績書をご希望の場合は、重要寸法、検査数量、記録する製品数、提出様式を見積段階でお知らせください",
+    "url": "https://kyoto-kikai-shoji.com/column/%E4%B8%AD%E5%9B%BD%E5%8A%A0%E5%B7%A5%E3%81%A7%E3%82%82%E5%93%81%E8%B3%AA%E3%81%A8%E7%B4%8D%E6%9C%9F%E3%81%AF%E5%AE%88%E3%82%8C%E3%82%8B%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80/",
+    "pass": 1
+   },
+   {
+    "quote": "硬度測定では、要求する硬度範囲に加えて、試験方法、測定位置、製品の厚さ、表面状態、支持方法などを確認します",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%80%90%E4%BF%9D%E5%AD%98%E7%89%88%E3%80%91sus440c%E6%97%8B%E7%9B%A4%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%AE%8C%E5%85%A8%E3%82%AC%E3%82%A4%E3%83%89%EF%BD%9C%E7%A1%AC%E5%BA%A6%E6%A4%9C%E6%9F%BB%E8%A1%A8/",
+    "pass": 1
+   },
+   {
+    "quote": "同時処理した試験片の結果を、合意なく製品そのものの測定結果へ置き換えることはできません",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%80%90%E4%BF%9D%E5%AD%98%E7%89%88%E3%80%91sus440c%E6%97%8B%E7%9B%A4%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%AE%8C%E5%85%A8%E3%82%AC%E3%82%A4%E3%83%89%EF%BD%9C%E7%A1%AC%E5%BA%A6%E6%A4%9C%E6%9F%BB%E8%A1%A8/",
+    "pass": 1
+   },
+   {
+    "quote": "必要な項目と製品・ロットとの対応を明確にし、指定様式がある場合は見積時に共有してください",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%80%90%E4%BF%9D%E5%AD%98%E7%89%88%E3%80%91sus440c%E6%97%8B%E7%9B%A4%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%AE%8C%E5%85%A8%E3%82%AC%E3%82%A4%E3%83%89%EF%BD%9C%E7%A1%AC%E5%BA%A6%E6%A4%9C%E6%9F%BB%E8%A1%A8/",
+    "pass": 1
+   },
+   {
+    "quote": "項目、数量、様式、製品識別",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%80%90%E4%BF%9D%E5%AD%98%E7%89%88%E3%80%91sus440c%E6%97%8B%E7%9B%A4%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%AE%8C%E5%85%A8%E3%82%AC%E3%82%A4%E3%83%89%EF%BD%9C%E7%A1%AC%E5%BA%A6%E6%A4%9C%E6%9F%BB%E8%A1%A8/",
+    "pass": 1
+   },
+   {
+    "quote": "機械加工部品では、製品によって50個以上でコストメリットが出る場合があります",
+    "url": "https://kyoto-kikai-shoji.com/cases/page/4/",
+    "pass": 1
+   },
+   {
+    "quote": "少量試作と検査結果をご確認いただき、納品後には「中国製品に対する印象が大きく変わった」とのお言葉をいただいています",
+    "url": "https://kyoto-kikai-shoji.com/cases/page/4/",
+    "pass": 1
+   },
+   {
+    "quote": "最悪の場合、製品全体の機能停止、納品遅延、クレーム、ブランド信頼の失墜につながる可能性もあります",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E9%83%A8%E5%93%81%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%A8%E5%93%81%E8%B3%AA%E3%82%92%E7%A2%BA%E4%BF%9D%E3%81%99%E3%82%8B%E3%81%AB%E3%81%AF%EF%BC%9F%E5%9B%B3%E9%9D%A2/",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、製品ごとの検査成績書を納品時に添付し、トレーサビリティ確保を実施",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E9%83%A8%E5%93%81%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%A8%E5%93%81%E8%B3%AA%E3%82%92%E7%A2%BA%E4%BF%9D%E3%81%99%E3%82%8B%E3%81%AB%E3%81%AF%EF%BC%9F%E5%9B%B3%E9%9D%A2/",
+    "pass": 1
+   },
+   {
+    "quote": "•品質と納期の不安：弊社の製品が中国本社で製作されることから、品質や納期の遵守に対する不安を感じておられました",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%81%8A%E5%AE%A2%E6%A7%98%E3%81%AE%E5%A3%B0%EF%BC%9A%E5%93%81%E8%B3%AA%E3%81%A8%E7%B4%8D%E6%9C%9F%E3%81%A7%E4%BF%A1%E9%A0%BC%E3%82%92%E7%8D%B2%E5%BE%97%E3%81%97%E3%81%9F%E4%BA%8B%E4%BE%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "試作の提案：お客様の不安を解消するため、初回は試作として少量の注文を提案し、製品の品質や納期を実際に確認していただく機会を設けました",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%81%8A%E5%AE%A2%E6%A7%98%E3%81%AE%E5%A3%B0%EF%BC%9A%E5%93%81%E8%B3%AA%E3%81%A8%E7%B4%8D%E6%9C%9F%E3%81%A7%E4%BF%A1%E9%A0%BC%E3%82%92%E7%8D%B2%E5%BE%97%E3%81%97%E3%81%9F%E4%BA%8B%E4%BE%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "これにより、製品の品質を保証し、お客様に安心していただける体制を整えました",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%81%8A%E5%AE%A2%E6%A7%98%E3%81%AE%E5%A3%B0%EF%BC%9A%E5%93%81%E8%B3%AA%E3%81%A8%E7%B4%8D%E6%9C%9F%E3%81%A7%E4%BF%A1%E9%A0%BC%E3%82%92%E7%8D%B2%E5%BE%97%E3%81%97%E3%81%9F%E4%BA%8B%E4%BE%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "•納期の前倒し達成：お客様のご希望納期よりも早く製品を納品することができました",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%81%8A%E5%AE%A2%E6%A7%98%E3%81%AE%E5%A3%B0%EF%BC%9A%E5%93%81%E8%B3%AA%E3%81%A8%E7%B4%8D%E6%9C%9F%E3%81%A7%E4%BF%A1%E9%A0%BC%E3%82%92%E7%8D%B2%E5%BE%97%E3%81%97%E3%81%9F%E4%BA%8B%E4%BE%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "•高品質の実現：納品した製品は品質面でも問題がなく、お客様にご満足いただけました",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%81%8A%E5%AE%A2%E6%A7%98%E3%81%AE%E5%A3%B0%EF%BC%9A%E5%93%81%E8%B3%AA%E3%81%A8%E7%B4%8D%E6%9C%9F%E3%81%A7%E4%BF%A1%E9%A0%BC%E3%82%92%E7%8D%B2%E5%BE%97%E3%81%97%E3%81%9F%E4%BA%8B%E4%BE%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "•信頼の構築：お客様からは、「中国製品に対する印象が大きく変わった」とのお言葉をいただき、信頼関係を築くことができました",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%81%8A%E5%AE%A2%E6%A7%98%E3%81%AE%E5%A3%B0%EF%BC%9A%E5%93%81%E8%B3%AA%E3%81%A8%E7%B4%8D%E6%9C%9F%E3%81%A7%E4%BF%A1%E9%A0%BC%E3%82%92%E7%8D%B2%E5%BE%97%E3%81%97%E3%81%9F%E4%BA%8B%E4%BE%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "•社内での評価向上：お客様は弊社の製品とサービスに大変ご満足いただき、他の部署にも弊社を紹介してくださいました",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%81%8A%E5%AE%A2%E6%A7%98%E3%81%AE%E5%A3%B0%EF%BC%9A%E5%93%81%E8%B3%AA%E3%81%A8%E7%B4%8D%E6%9C%9F%E3%81%A7%E4%BF%A1%E9%A0%BC%E3%82%92%E7%8D%B2%E5%BE%97%E3%81%97%E3%81%9F%E4%BA%8B%E4%BE%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "実際の加工可能サイズや保証公差は、材質、製品形状、固定方法、使用工具、測定条件などによって異なります",
+    "url": "https://kyoto-kikai-shoji.com/column/%E4%BF%9D%E6%9C%89%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7%EF%BD%9C%E4%BA%AC%E9%83%BD%E6%A9%9F%E6%A2%B0%E5%95%86%E4%BA%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工と溶接加工を組み合わせることで、製品の形状や用途に応じた製作方法をご提案します",
+    "url": "https://kyoto-kikai-shoji.com/column/%E4%BF%9D%E6%9C%89%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7%EF%BD%9C%E4%BA%AC%E9%83%BD%E6%A9%9F%E6%A2%B0%E5%95%86%E4%BA%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、画像測定器、表面粗さ測定機、膜厚測定器、硬度計などを組み合わせ、図面や製品仕様に応じた品質検査を実施しています",
+    "url": "https://kyoto-kikai-shoji.com/column/%E4%BF%9D%E6%9C%89%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7%EF%BD%9C%E4%BA%AC%E9%83%BD%E6%A9%9F%E6%A2%B0%E5%95%86%E4%BA%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "金属加工における最終工程の一つである「表面処理」は、製品の耐久性や外観、機能性を大きく左右します",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E3%81%AE%E4%BB%95%E4%B8%8A%E3%81%92%E5%B7%A5%E7%A8%8B%E3%81%A8%E3%81%97%E3%81%A6%E3%81%AE%E3%80%8C%E8%A1%A8%E9%9D%A2%E5%87%A6%E7%90%86%E3%80%8D%EF%BD%9C%E3%82%A2/",
+    "pass": 1
+   },
+   {
+    "quote": "中でもアルミニウム製品に特化した処理法「アルマイト処理（陽極酸化処理）」は、軽量・耐食性・美観性を兼ね備えるため、製造業において欠かせない表面処理技術です",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E3%81%AE%E4%BB%95%E4%B8%8A%E3%81%92%E5%B7%A5%E7%A8%8B%E3%81%A8%E3%81%97%E3%81%A6%E3%81%AE%E3%80%8C%E8%A1%A8%E9%9D%A2%E5%87%A6%E7%90%86%E3%80%8D%EF%BD%9C%E3%82%A2/",
+    "pass": 1
+   },
+   {
+    "quote": "表面処理とは、素材の表面に機能性や耐久性、美観性を付加するために施される処理であり、製造業において製品の品質・寿命を左右する重要な工程です",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E3%81%AE%E4%BB%95%E4%B8%8A%E3%81%92%E5%B7%A5%E7%A8%8B%E3%81%A8%E3%81%97%E3%81%A6%E3%81%AE%E3%80%8C%E8%A1%A8%E9%9D%A2%E5%87%A6%E7%90%86%E3%80%8D%EF%BD%9C%E3%82%A2/",
+    "pass": 1
+   },
+   {
+    "quote": "製品を陽極（＋）に、対極を陰極（−）に接続",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E3%81%AE%E4%BB%95%E4%B8%8A%E3%81%92%E5%B7%A5%E7%A8%8B%E3%81%A8%E3%81%97%E3%81%A6%E3%81%AE%E3%80%8C%E8%A1%A8%E9%9D%A2%E5%87%A6%E7%90%86%E3%80%8D%EF%BD%9C%E3%82%A2/",
+    "pass": 1
+   },
+   {
+    "quote": "京都機械商事では、アルミニウム製品の材料調達から、切削加工、アルマイト処理、最終検査までを一貫対応いたします",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E3%81%AE%E4%BB%95%E4%B8%8A%E3%81%92%E5%B7%A5%E7%A8%8B%E3%81%A8%E3%81%97%E3%81%A6%E3%81%AE%E3%80%8C%E8%A1%A8%E9%9D%A2%E5%87%A6%E7%90%86%E3%80%8D%EF%BD%9C%E3%82%A2/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の検査と、測定値を指定様式に記録する作業は、別の条件として確認が必要な場合があります",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E8%A6%8B%E7%A9%8D%E4%BE%9D%E9%A0%BC%E3%81%AE%E5%AE%8C%E5%85%A8%E3%82%AC%E3%82%A4%E3%83%89%EF%BD%9C%E8%B2%BB%E7%94%A8%E7%9B%B8%E5%A0%B4%E3%83%BB%E5%86%85%E8%A8%B3/",
+    "pass": 1
+   },
+   {
+    "quote": "加工事例ページでは、製品写真とともに材質・サイズ・加工方法・表面処理・用途例をご紹介しています",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E8%A6%8B%E7%A9%8D%E4%BE%9D%E9%A0%BC%E3%81%AE%E5%AE%8C%E5%85%A8%E3%82%AC%E3%82%A4%E3%83%89%EF%BD%9C%E8%B2%BB%E7%94%A8%E7%9B%B8%E5%A0%B4%E3%83%BB%E5%86%85%E8%A8%B3/",
+    "pass": 1
+   },
+   {
+    "quote": "機械加工部品では、製品によって50個以上でコストメリットが出る場合があります",
+    "url": "https://kyoto-kikai-shoji.com/cases/?utm_source=chatgpt.com",
+    "pass": 1
+   },
+   {
+    "quote": "少量試作と検査結果をご確認いただき、納品後には「中国製品に対する印象が大きく変わった」とのお言葉をいただいています",
+    "url": "https://kyoto-kikai-shoji.com/cases/?utm_source=chatgpt.com",
+    "pass": 1
+   },
+   {
+    "quote": "製品開発や機械部品製作の現場で欠かせないのが「切削加工」です",
+    "url": "https://kyoto-kikai-shoji.com/column/%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%81%AE%E8%A6%8B%E7%A9%8D%E3%82%82%E3%82%8A%E5%AE%8C%E5%85%A8%E8%A7%A3%E8%AA%AC%EF%BD%9C%E5%86%85%E8%A8%B3%E3%83%BB%E4%BE%9D%E9%A0%BC%E6%96%B9%E6%B3%95%E3%83%BB/?utm_source=chatgpt.com",
+    "pass": 1
+   },
+   {
+    "quote": "製品の強度を上げたり、耐食性や耐摩耗性を持たせたりするためには、",
+    "url": "https://kyoto-kikai-shoji.com/column/%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%81%AE%E8%A6%8B%E7%A9%8D%E3%82%82%E3%82%8A%E5%AE%8C%E5%85%A8%E8%A7%A3%E8%AA%AC%EF%BD%9C%E5%86%85%E8%A8%B3%E3%83%BB%E4%BE%9D%E9%A0%BC%E6%96%B9%E6%B3%95%E3%83%BB/?utm_source=chatgpt.com",
+    "pass": 1
+   },
+   {
+    "quote": "加工事例ページでは、製品写真とともに材質・サイズ・加工方法・表面処理・用途例をご紹介しています",
+    "url": "https://kyoto-kikai-shoji.com/column/%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%81%AE%E8%A6%8B%E7%A9%8D%E3%82%82%E3%82%8A%E5%AE%8C%E5%85%A8%E8%A7%A3%E8%AA%AC%EF%BD%9C%E5%86%85%E8%A8%B3%E3%83%BB%E4%BE%9D%E9%A0%BC%E6%96%B9%E6%B3%95%E3%83%BB/?utm_source=chatgpt.com",
+    "pass": 1
+   },
+   {
+    "quote": "初回の見積りでも、「製品によって異なるが、一般的にお安い価格帯でご提案」しながらも、品質・納期・量産性まで考慮した見積もりをご提示しています",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%80%90%E5%AE%8C%E5%85%A8%E4%BF%9D%E5%AD%98%E7%89%88%E3%80%91%E4%B8%AD%E5%9B%BD%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E3%81%AE%E3%80%8C%E5%AE%89%E3%81%84%E3%80%8D%E3%81%AB%E3%81%AF%E7%90%86%E7%94%B1/",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工における“歪み”は、寸法精度や製品機能に深刻な影響を与える重要課題です",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%80%90%E5%BE%B9%E5%BA%95%E8%A7%A3%E8%AA%AC%E3%80%91%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%81%A7%E7%99%BA%E7%94%9F%E3%81%99%E3%82%8B%E9%87%91%E5%B1%9E%E3%81%AE%E6%AD%AA%E3%81%BF%E3%81%A8%E3%81%AF/",
+    "pass": 1
+   },
+   {
+    "quote": "▶ 京都機械商事では、お客様の製品用途や機能に応じた現実的な公差設定を支援し、過剰品質や不良発生を防止します",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%80%90%E5%BE%B9%E5%BA%95%E8%A7%A3%E8%AA%AC%E3%80%91%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%81%A7%E7%99%BA%E7%94%9F%E3%81%99%E3%82%8B%E9%87%91%E5%B1%9E%E3%81%AE%E6%AD%AA%E3%81%BF%E3%81%A8%E3%81%AF/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ加工は、自動車部品や航空機の機体部材、半導体製造装置の精密部品、建築資材、電気製品の筐体など、私たちの身の回りのあらゆる製品に使われています",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%82%A2%E3%83%AB%E3%83%9F%E5%8A%A0%E5%B7%A5%E3%81%AE%E8%A6%8B%E7%A9%8D%E3%82%82%E3%82%8A%E4%BE%A1%E6%A0%BC%E3%81%8C%E6%A5%AD%E8%80%85%E3%81%AB%E3%82%88%E3%81%A3%E3%81%A6%E7%95%B0%E3%81%AA%E3%82%8B-2/",
+    "pass": 1
+   },
+   {
+    "quote": "加工事例ページでは、製品写真とともに材質・サイズ・加工方法・表面処理・用途例をご紹介しています",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%82%A2%E3%83%AB%E3%83%9F%E5%8A%A0%E5%B7%A5%E3%81%AE%E8%A6%8B%E7%A9%8D%E3%82%82%E3%82%8A%E4%BE%A1%E6%A0%BC%E3%81%8C%E6%A5%AD%E8%80%85%E3%81%AB%E3%82%88%E3%81%A3%E3%81%A6%E7%95%B0%E3%81%AA%E3%82%8B-2/",
+    "pass": 1
+   },
+   {
+    "quote": "機械加工部品では、製品によって50個以上でコストメリットが出る場合があります",
+    "url": "https://kyoto-kikai-shoji.com/cases/page/3/",
+    "pass": 1
+   },
+   {
+    "quote": "少量試作と検査結果をご確認いただき、納品後には「中国製品に対する印象が大きく変わった」とのお言葉をいただいています",
+    "url": "https://kyoto-kikai-shoji.com/cases/page/3/",
+    "pass": 1
+   },
+   {
+    "quote": "シャフト、スリーブ、ブラケット、ケース、配管部品、装置用プレートなどに利用され、一つの製品を完成させるために複数の加工方法を組み合わせることもあります",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%80%90%E5%AE%8C%E5%85%A8%E7%89%88%E3%80%91%E3%82%B9%E3%83%86%E3%83%B3%E3%83%AC%E3%82%B9%E5%8A%A0%E5%B7%A5%E3%81%AE%E8%A6%8B%E7%A9%8D%E3%82%8A%E4%BE%9D%E9%A0%BC%E3%82%AC%E3%82%A4%E3%83%89%EF%BD%9C/?utm_source=chatgpt.com",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工だけでなく、製品全体の完成まで見据えた時に、A6061は非常にバランスの取れた材料です",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%AB%98%E5%BC%B7%E5%BA%A6%E3%82%A2%E3%83%AB%E3%83%9F%E3%83%8B%E3%82%A6%E3%83%A0a6061%E3%81%AE%E5%8A%A0%E5%B7%A5%E6%80%A7%EF%BC%81%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%81%A7%E3%81%AE%E6%B3%A8/",
+    "pass": 1
+   },
+   {
+    "quote": "部品の品質、納期、コストが製品全体の完成度と納期に直結するため、信頼できるサプライヤー選定が成功の鍵となります",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E9%83%A8%E5%93%81%E3%81%AE%E8%AA%BF%E9%81%94%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E6%B3%A8%E6%84%8F%E7%82%B9%E3%81%A8%E3%80%81%E4%BF%A1%E9%A0%BC%E3%81%A7%E3%81%8D/",
+    "pass": 1
+   },
+   {
+    "quote": "京都機械商事の製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2114356/category/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "中国本社工場との連携で試作や急ぎの案件にも迅速に対応します",
+    "url": "https://kyoto-kikai-shoji.com/",
+    "pass": 1
+   },
+   {
+    "quote": "金属加工の小ロット対応なら京都機械商事｜1個から試作・量産まで柔軟に対応",
+    "url": "https://kyoto-kikai-shoji.com/",
+    "pass": 1
+   },
+   {
+    "quote": "図面から依頼する金属加工｜多品種小ロット・複数部品の一括見積もりと外注先の選び方",
+    "url": "https://kyoto-kikai-shoji.com/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロット（1個～）部品から",
+    "url": "https://kyoto-kikai-shoji.com/product/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品や1個からの加工も依頼できますか？",
+    "url": "https://kyoto-kikai-shoji.com/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "1個からの試作加工、小ロット、多品種少量生産に対応しています",
+    "url": "https://kyoto-kikai-shoji.com/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "試作評価後の量産移行についてもご相談いただけます",
+    "url": "https://kyoto-kikai-shoji.com/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "海外製作では輸送費が加わるため、少量の場合は1個あたりの費用が高くなることがあります",
+    "url": "https://kyoto-kikai-shoji.com/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "材質や加工内容に応じて、NC旋盤加工・マシニング加工などの加工方法をご提案し、試作・小ロットから量産まで対応します",
+    "url": "https://kyoto-kikai-shoji.com/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "中国本社工場の設備と協力工場のネットワークを活用し、試作・小ロットから量産まで承ります",
+    "url": "https://kyoto-kikai-shoji.com/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "初めて中国工場での部品製作をご依頼いただく場合は、少量の試作品で寸法・組み付け・外観などをご確認いただいてから、量産や継続発注をご検討いただけます",
+    "url": "https://kyoto-kikai-shoji.com/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "試作の評価結果を踏まえ、必要に応じて仕様や検査条件を確認し、次回の製作につなげます",
+    "url": "https://kyoto-kikai-shoji.com/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "少量試作と検査結果をご確認いただき、納品後には「中国製品に対する印象が大きく変わった」とのお言葉をいただいています",
+    "url": "https://kyoto-kikai-shoji.com/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "試作か量産か、継続発注の予定があるか、部品をどのように使用・組み立てるかも共有いただくと、用途と数量に合った製作方法をご提案できます",
+    "url": "https://kyoto-kikai-shoji.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "初めて中国工場での部品製作をご依頼いただく場合は、少量の試作品で寸法・組み付け・外観などをご確認いただいてから、量産や継続発注をご検討いただけます",
+    "url": "https://kyoto-kikai-shoji.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "試作の評価結果を踏まえ、必要に応じて仕様や検査条件を確認し、次回の製作につなげます",
+    "url": "https://kyoto-kikai-shoji.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "少量試作と検査結果をご確認いただき、納品後には「中国製品に対する印象が大きく変わった」とのお言葉をいただいています",
+    "url": "https://kyoto-kikai-shoji.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロット試作から量産まで支える加工・検査体制 株式会社京都機械商事では、中国自社工場のCNCマシニングセンタ、5軸加工機、複合加工機、NC旋盤、ワイヤー放電加工機などを活用し、精密…",
+    "url": "https://kyoto-kikai-shoji.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "金属加工の小ロット対応なら京都機械商事｜1個から試作・量産まで柔軟に対応 | 株式会社京都機械商事｜鉄・アルミ・ステンレスなどの金属全般を扱っており、NC旋盤、汎用旋盤、NCフライス、マシニング加工のことなら、精密金属加工、切削加工のことなら京都機械商事へ",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E5%AF%BE%E5%BF%9C%E3%81%AA%E3%82%89%E4%BA%AC%E9%83%BD%E6%A9%9F%E6%A2%B0%E5%95%86%E4%BA%8B%EF%BD%9C1%E5%80%8B%E3%81%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "金属加工の小ロット対応なら京都機械商事｜1個から試作・量産まで柔軟に対応",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E5%AF%BE%E5%BF%9C%E3%81%AA%E3%82%89%E4%BA%AC%E9%83%BD%E6%A9%9F%E6%A2%B0%E5%95%86%E4%BA%8B%EF%BD%9C1%E5%80%8B%E3%81%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "金属加工の外注先を探していて、「1個だけ製作してほしい」「少量の依頼を受けてくれる会社が見つからない」「試作品から量産まで同じ会社に依頼したい」とお困りではありませんか？",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E5%AF%BE%E5%BF%9C%E3%81%AA%E3%82%89%E4%BA%AC%E9%83%BD%E6%A9%9F%E6%A2%B0%E5%95%86%E4%BA%8B%EF%BD%9C1%E5%80%8B%E3%81%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社京都機械商事では、試作品1個から、多品種小ロットの金属加工、継続発注・量産まで対応しています",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E5%AF%BE%E5%BF%9C%E3%81%AA%E3%82%89%E4%BA%AC%E9%83%BD%E6%A9%9F%E6%A2%B0%E5%95%86%E4%BA%8B%EF%BD%9C1%E5%80%8B%E3%81%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品、設備の交換・補修部品、治具、産業機械の特注部品など、図面と必要数量に合わせて製作方法を検討します",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E5%AF%BE%E5%BF%9C%E3%81%AA%E3%82%89%E4%BA%AC%E9%83%BD%E6%A9%9F%E6%A2%B0%E5%95%86%E4%BA%8B%EF%BD%9C1%E5%80%8B%E3%81%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "1. 金属加工の小ロット製作とは？",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E5%AF%BE%E5%BF%9C%E3%81%AA%E3%82%89%E4%BA%AC%E9%83%BD%E6%A9%9F%E6%A2%B0%E5%95%86%E4%BA%8B%EF%BD%9C1%E5%80%8B%E3%81%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロット製作とは、必要な数量に合わせて少量の部品を製作することです",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E5%AF%BE%E5%BF%9C%E3%81%AA%E3%82%89%E4%BA%AC%E9%83%BD%E6%A9%9F%E6%A2%B0%E5%95%86%E4%BA%8B%EF%BD%9C1%E5%80%8B%E3%81%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "開発段階の試作品や、必要なときに数個ずつ手配する補修部品などに利用されます",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E5%AF%BE%E5%BF%9C%E3%81%AA%E3%82%89%E4%BA%AC%E9%83%BD%E6%A9%9F%E6%A2%B0%E5%95%86%E4%BA%8B%EF%BD%9C1%E5%80%8B%E3%81%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "開発用の試作品を1個から製作したい",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E5%AF%BE%E5%BF%9C%E3%81%AA%E3%82%89%E4%BA%AC%E9%83%BD%E6%A9%9F%E6%A2%B0%E5%95%86%E4%BA%8B%EF%BD%9C1%E5%80%8B%E3%81%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "少量製作の見積りには、材料費や加工時間に加え、工具の準備、機械の段取り、検査なども関わります",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E5%AF%BE%E5%BF%9C%E3%81%AA%E3%82%89%E4%BA%AC%E9%83%BD%E6%A9%9F%E6%A2%B0%E5%95%86%E4%BA%8B%EF%BD%9C1%E5%80%8B%E3%81%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "2. 京都機械商事の金属加工｜試作1個から量産まで対応",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E5%AF%BE%E5%BF%9C%E3%81%AA%E3%82%89%E4%BA%AC%E9%83%BD%E6%A9%9F%E6%A2%B0%E5%95%86%E4%BA%8B%EF%BD%9C1%E5%80%8B%E3%81%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "試作後に形状や公差を変更した場合は、改訂図面をもとに追加製作や量産の条件を確認します",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E5%AF%BE%E5%BF%9C%E3%81%AA%E3%82%89%E4%BA%AC%E9%83%BD%E6%A9%9F%E6%A2%B0%E5%95%86%E4%BA%8B%EF%BD%9C1%E5%80%8B%E3%81%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "治具、特注部品、設備の交換・補修部品などを図面ごとの数量で製作",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E5%AF%BE%E5%BF%9C%E3%81%AA%E3%82%89%E4%BA%AC%E9%83%BD%E6%A9%9F%E6%A2%B0%E5%95%86%E4%BA%8B%EF%BD%9C1%E5%80%8B%E3%81%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "量産を予定している場合は、試作数量とあわせて、量産時の予定数量、発注頻度、希望納期をお知らせください",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E5%AF%BE%E5%BF%9C%E3%81%AA%E3%82%89%E4%BA%AC%E9%83%BD%E6%A9%9F%E6%A2%B0%E5%95%86%E4%BA%8B%EF%BD%9C1%E5%80%8B%E3%81%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "4. 小ロット金属加工に対応する主な加工技術",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E5%AF%BE%E5%BF%9C%E3%81%AA%E3%82%89%E4%BA%AC%E9%83%BD%E6%A9%9F%E6%A2%B0%E5%95%86%E4%BA%8B%EF%BD%9C1%E5%80%8B%E3%81%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "6. 小ロット加工でも重視する品質管理・検査体制",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E5%AF%BE%E5%BF%9C%E3%81%AA%E3%82%89%E4%BA%AC%E9%83%BD%E6%A9%9F%E6%A2%B0%E5%95%86%E4%BA%8B%EF%BD%9C1%E5%80%8B%E3%81%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "8. 金属加工の小ロット依頼から量産まで、京都機械商事にご相談ください",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E5%AF%BE%E5%BF%9C%E3%81%AA%E3%82%89%E4%BA%AC%E9%83%BD%E6%A9%9F%E6%A2%B0%E5%95%86%E4%BA%8B%EF%BD%9C1%E5%80%8B%E3%81%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "「まずは1個だけ製作したい」「補修部品を少量手配したい」「試作の評価後に量産を考えている」など、必要な数量や調達計画に合わせて対応を検討いたします",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E5%AF%BE%E5%BF%9C%E3%81%AA%E3%82%89%E4%BA%AC%E9%83%BD%E6%A9%9F%E6%A2%B0%E5%95%86%E4%BA%8B%EF%BD%9C1%E5%80%8B%E3%81%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロット加工・納期・検査に関するよくあるご質問を見る",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E5%AF%BE%E5%BF%9C%E3%81%AA%E3%82%89%E4%BA%AC%E9%83%BD%E6%A9%9F%E6%A2%B0%E5%95%86%E4%BA%8B%EF%BD%9C1%E5%80%8B%E3%81%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "図面から依頼する金属加工｜多品種小ロット・複数部品の一括見積もりと外注先の選び方",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E5%AF%BE%E5%BF%9C%E3%81%AA%E3%82%89%E4%BA%AC%E9%83%BD%E6%A9%9F%E6%A2%B0%E5%95%86%E4%BA%8B%EF%BD%9C1%E5%80%8B%E3%81%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "図面から依頼する金属加工｜多品種小ロット・複数部品の一括見積もりと外注先の選び方 | 株式会社京都機械商事｜鉄・アルミ・ステンレスなどの金属全般を扱っており、NC旋盤、汎用旋盤、NCフライス、マシニング加工のことなら、精密金属加工、切削加工のことなら京都機械商事へ",
+    "url": "https://kyoto-kikai-shoji.com/column/%E5%9B%B3%E9%9D%A2%E3%81%8B%E3%82%89%E4%BE%9D%E9%A0%BC%E3%81%99%E3%82%8B%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%EF%BD%9C%E5%A4%9A%E5%93%81%E7%A8%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E3%83%BB%E8%A4%87/",
+    "pass": 1
+   },
+   {
+    "quote": "図面から依頼する金属加工｜多品種小ロット・複数部品の一括見積もりと外注先の選び方",
+    "url": "https://kyoto-kikai-shoji.com/column/%E5%9B%B3%E9%9D%A2%E3%81%8B%E3%82%89%E4%BE%9D%E9%A0%BC%E3%81%99%E3%82%8B%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%EF%BD%9C%E5%A4%9A%E5%93%81%E7%A8%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E3%83%BB%E8%A4%87/",
+    "pass": 1
+   },
+   {
+    "quote": "「小ロットでも、表面処理や検査まで相談できる外注先を探している」",
+    "url": "https://kyoto-kikai-shoji.com/column/%E5%9B%B3%E9%9D%A2%E3%81%8B%E3%82%89%E4%BE%9D%E9%A0%BC%E3%81%99%E3%82%8B%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%EF%BD%9C%E5%A4%9A%E5%93%81%E7%A8%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E3%83%BB%E8%A4%87/",
+    "pass": 1
+   },
+   {
+    "quote": "この記事では、調達・購買・設計のご担当者様に向けて、多品種小ロットの機械加工部品を外注する方法、一括見積もりの進め方、加工業者の選び方を解説します",
+    "url": "https://kyoto-kikai-shoji.com/column/%E5%9B%B3%E9%9D%A2%E3%81%8B%E3%82%89%E4%BE%9D%E9%A0%BC%E3%81%99%E3%82%8B%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%EF%BD%9C%E5%A4%9A%E5%93%81%E7%A8%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E3%83%BB%E8%A4%87/",
+    "pass": 1
+   },
+   {
+    "quote": "旋盤加工やマシニング加工などを組み合わせ、装置部品、治具、試作品、量産部品などを製作します",
+    "url": "https://kyoto-kikai-shoji.com/column/%E5%9B%B3%E9%9D%A2%E3%81%8B%E3%82%89%E4%BE%9D%E9%A0%BC%E3%81%99%E3%82%8B%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%EF%BD%9C%E5%A4%9A%E5%93%81%E7%A8%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E3%83%BB%E8%A4%87/",
+    "pass": 1
+   },
+   {
+    "quote": "2．多品種小ロットの部品調達で発生しやすい課題",
+    "url": "https://kyoto-kikai-shoji.com/column/%E5%9B%B3%E9%9D%A2%E3%81%8B%E3%82%89%E4%BE%9D%E9%A0%BC%E3%81%99%E3%82%8B%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%EF%BD%9C%E5%A4%9A%E5%93%81%E7%A8%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E3%83%BB%E8%A4%87/",
+    "pass": 1
+   },
+   {
+    "quote": "多品種小ロットとは、種類の異なる部品を少量ずつ製作する生産形態です",
+    "url": "https://kyoto-kikai-shoji.com/column/%E5%9B%B3%E9%9D%A2%E3%81%8B%E3%82%89%E4%BE%9D%E9%A0%BC%E3%81%99%E3%82%8B%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%EF%BD%9C%E5%A4%9A%E5%93%81%E7%A8%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E3%83%BB%E8%A4%87/",
+    "pass": 1
+   },
+   {
+    "quote": "試作装置、研究開発設備、生産設備、専用治具などの部品調達で見られます",
+    "url": "https://kyoto-kikai-shoji.com/column/%E5%9B%B3%E9%9D%A2%E3%81%8B%E3%82%89%E4%BE%9D%E9%A0%BC%E3%81%99%E3%82%8B%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%EF%BD%9C%E5%A4%9A%E5%93%81%E7%A8%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E3%83%BB%E8%A4%87/",
+    "pass": 1
+   },
+   {
+    "quote": "単品では納期を満たしていても、組立に必要な部品が一部不足すると、装置全体の予定に影響します",
+    "url": "https://kyoto-kikai-shoji.com/column/%E5%9B%B3%E9%9D%A2%E3%81%8B%E3%82%89%E4%BE%9D%E9%A0%BC%E3%81%99%E3%82%8B%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%EF%BD%9C%E5%A4%9A%E5%93%81%E7%A8%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E3%83%BB%E8%A4%87/",
+    "pass": 1
+   },
+   {
+    "quote": "多品種小ロットの機械部品を発注する際は、加工仕様だけでなく、図面と納入品を正しく対応させる管理が重要です",
+    "url": "https://kyoto-kikai-shoji.com/column/%E5%9B%B3%E9%9D%A2%E3%81%8B%E3%82%89%E4%BE%9D%E9%A0%BC%E3%81%99%E3%82%8B%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%EF%BD%9C%E5%A4%9A%E5%93%81%E7%A8%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E3%83%BB%E8%A4%87/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品1個、小ロットの機械部品、複数図面の一括見積もり、継続発注についてご相談いただけます",
+    "url": "https://kyoto-kikai-shoji.com/column/%E5%9B%B3%E9%9D%A2%E3%81%8B%E3%82%89%E4%BE%9D%E9%A0%BC%E3%81%99%E3%82%8B%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%EF%BD%9C%E5%A4%9A%E5%93%81%E7%A8%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E3%83%BB%E8%A4%87/",
+    "pass": 1
+   },
+   {
+    "quote": "Q．1種類につき1個など、少量でも依頼できますか？",
+    "url": "https://kyoto-kikai-shoji.com/column/%E5%9B%B3%E9%9D%A2%E3%81%8B%E3%82%89%E4%BE%9D%E9%A0%BC%E3%81%99%E3%82%8B%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%EF%BD%9C%E5%A4%9A%E5%93%81%E7%A8%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E3%83%BB%E8%A4%87/",
+    "pass": 1
+   },
+   {
+    "quote": "試作や多品種小ロットについてご相談いただけます",
+    "url": "https://kyoto-kikai-shoji.com/column/%E5%9B%B3%E9%9D%A2%E3%81%8B%E3%82%89%E4%BE%9D%E9%A0%BC%E3%81%99%E3%82%8B%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%EF%BD%9C%E5%A4%9A%E5%93%81%E7%A8%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E3%83%BB%E8%A4%87/",
+    "pass": 1
+   },
+   {
+    "quote": "少量でも必要な準備工程があるため、1個当たりの費用が高くなる場合があります",
+    "url": "https://kyoto-kikai-shoji.com/column/%E5%9B%B3%E9%9D%A2%E3%81%8B%E3%82%89%E4%BE%9D%E9%A0%BC%E3%81%99%E3%82%8B%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%EF%BD%9C%E5%A4%9A%E5%93%81%E7%A8%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E3%83%BB%E8%A4%87/",
+    "pass": 1
+   },
+   {
+    "quote": "10．多品種小ロット・複数図面の見積依頼はこちら",
+    "url": "https://kyoto-kikai-shoji.com/column/%E5%9B%B3%E9%9D%A2%E3%81%8B%E3%82%89%E4%BE%9D%E9%A0%BC%E3%81%99%E3%82%8B%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%EF%BD%9C%E5%A4%9A%E5%93%81%E7%A8%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E3%83%BB%E8%A4%87/",
+    "pass": 1
+   },
+   {
+    "quote": "試作1個・多品種小ロットで製作したい",
+    "url": "https://kyoto-kikai-shoji.com/column/%E5%9B%B3%E9%9D%A2%E3%81%8B%E3%82%89%E4%BE%9D%E9%A0%BC%E3%81%99%E3%82%8B%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%EF%BD%9C%E5%A4%9A%E5%93%81%E7%A8%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E3%83%BB%E8%A4%87/",
+    "pass": 1
+   },
+   {
+    "quote": "金属加工の小ロット対応なら京都機械商事｜1個から試作・量産まで柔軟に対応",
+    "url": "https://kyoto-kikai-shoji.com/column/%E5%9B%B3%E9%9D%A2%E3%81%8B%E3%82%89%E4%BE%9D%E9%A0%BC%E3%81%99%E3%82%8B%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%EF%BD%9C%E5%A4%9A%E5%93%81%E7%A8%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E3%83%BB%E8%A4%87/",
+    "pass": 1
+   },
+   {
+    "quote": "特に、設備に組み込む機械部品や継続発注を予定する精密部品では、単品の加工可否に加えて、図面改訂の管理、材料の変更手続き、品質上の問い合わせ窓口まで確認すると、発注後の認識違いを減らしやすくなります",
+    "url": "https://kyoto-kikai-shoji.com/column/%E4%B8%AD%E5%9B%BD%E5%8A%A0%E5%B7%A5%E3%81%A7%E3%82%82%E5%93%81%E8%B3%AA%E3%81%A8%E7%B4%8D%E6%9C%9F%E3%81%AF%E5%AE%88%E3%82%8C%E3%82%8B%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80/",
+    "pass": 1
+   },
+   {
+    "quote": "9．試作から継続発注へ進める際の確認事項",
+    "url": "https://kyoto-kikai-shoji.com/column/%E4%B8%AD%E5%9B%BD%E5%8A%A0%E5%B7%A5%E3%81%A7%E3%82%82%E5%93%81%E8%B3%AA%E3%81%A8%E7%B4%8D%E6%9C%9F%E3%81%AF%E5%AE%88%E3%82%8C%E3%82%8B%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80/",
+    "pass": 1
+   },
+   {
+    "quote": "中国での切削加工を初めて依頼する場合は、試作品や初回ロットで、寸法、組付け、外観、検査書類、梱包、連絡対応まで確認する方法があります",
+    "url": "https://kyoto-kikai-shoji.com/column/%E4%B8%AD%E5%9B%BD%E5%8A%A0%E5%B7%A5%E3%81%A7%E3%82%82%E5%93%81%E8%B3%AA%E3%81%A8%E7%B4%8D%E6%9C%9F%E3%81%AF%E5%AE%88%E3%82%8C%E3%82%8B%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80/",
+    "pass": 1
+   },
+   {
+    "quote": "量産を予定している場合は、試作段階から予定数量と発注頻度を共有すると、治具や工程、検査方法を検討しやすくなります",
+    "url": "https://kyoto-kikai-shoji.com/column/%E4%B8%AD%E5%9B%BD%E5%8A%A0%E5%B7%A5%E3%81%A7%E3%82%82%E5%93%81%E8%B3%AA%E3%81%A8%E7%B4%8D%E6%9C%9F%E3%81%AF%E5%AE%88%E3%82%8C%E3%82%8B%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80/",
+    "pass": 1
+   },
+   {
+    "quote": "試作を承認した後も、図面改訂、材質、処理条件、外観見本などを明確にし、何を継続発注時の基準とするか整理してください",
+    "url": "https://kyoto-kikai-shoji.com/column/%E4%B8%AD%E5%9B%BD%E5%8A%A0%E5%B7%A5%E3%81%A7%E3%82%82%E5%93%81%E8%B3%AA%E3%81%A8%E7%B4%8D%E6%9C%9F%E3%81%AF%E5%AE%88%E3%82%8C%E3%82%8B%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "自動車／医療／家電／電設／電子／建築／文具／家具／事務機器／照明／各種機械装置／各種研究開発",
+    "url": "https://kyoto-kikai-shoji.com/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車／医療／家電／電設／電子／建築／文具／家具／事務機器／照明／各種機械装置／各種研究開発",
+    "url": "https://kyoto-kikai-shoji.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "国内製作、航空輸送、先行納品など、案件に応じた方法を検討します",
+    "url": "https://kyoto-kikai-shoji.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "金型の設計、製造",
+    "url": "https://kyoto-kikai-shoji.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車／医療／家電／電設／電子／建築／文具／家具／事務機器／照明／各種機械装置／各種研究開発",
+    "url": "https://kyoto-kikai-shoji.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品、設備の交換・補修部品、治具、産業機械の特注部品など、図面と必要数量に合わせて製作方法を検討します",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E5%AF%BE%E5%BF%9C%E3%81%AA%E3%82%89%E4%BA%AC%E9%83%BD%E6%A9%9F%E6%A2%B0%E5%95%86%E4%BA%8B%EF%BD%9C1%E5%80%8B%E3%81%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "治具、特注部品、設備の交換・補修部品などを図面ごとの数量で製作",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E5%AF%BE%E5%BF%9C%E3%81%AA%E3%82%89%E4%BA%AC%E9%83%BD%E6%A9%9F%E6%A2%B0%E5%95%86%E4%BA%8B%EF%BD%9C1%E5%80%8B%E3%81%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "プレート、ブラケット、治具ベース",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E5%AF%BE%E5%BF%9C%E3%81%AA%E3%82%89%E4%BA%AC%E9%83%BD%E6%A9%9F%E6%A2%B0%E5%95%86%E4%BA%8B%EF%BD%9C1%E5%80%8B%E3%81%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "旋盤加工やマシニング加工などを組み合わせ、装置部品、治具、試作品、量産部品などを製作します",
+    "url": "https://kyoto-kikai-shoji.com/column/%E5%9B%B3%E9%9D%A2%E3%81%8B%E3%82%89%E4%BE%9D%E9%A0%BC%E3%81%99%E3%82%8B%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%EF%BD%9C%E5%A4%9A%E5%93%81%E7%A8%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E3%83%BB%E8%A4%87/",
+    "pass": 1
+   },
+   {
+    "quote": "試作装置、研究開発設備、生産設備、専用治具などの部品調達で見られます",
+    "url": "https://kyoto-kikai-shoji.com/column/%E5%9B%B3%E9%9D%A2%E3%81%8B%E3%82%89%E4%BE%9D%E9%A0%BC%E3%81%99%E3%82%8B%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%EF%BD%9C%E5%A4%9A%E5%93%81%E7%A8%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E3%83%BB%E8%A4%87/",
+    "pass": 1
+   },
+   {
+    "quote": "鉄製ブラケット：各3個",
+    "url": "https://kyoto-kikai-shoji.com/column/%E5%9B%B3%E9%9D%A2%E3%81%8B%E3%82%89%E4%BE%9D%E9%A0%BC%E3%81%99%E3%82%8B%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%EF%BD%9C%E5%A4%9A%E5%93%81%E7%A8%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E3%83%BB%E8%A4%87/",
+    "pass": 1
+   },
+   {
+    "quote": "中国加工の納期は、機械の加工時間だけでなく、材料調達、治具・工具の準備、熱処理・表面処理、検査、梱包、国際輸送、通関、国内配送まで含めて検討します",
+    "url": "https://kyoto-kikai-shoji.com/column/%E4%B8%AD%E5%9B%BD%E5%8A%A0%E5%B7%A5%E3%81%A7%E3%82%82%E5%93%81%E8%B3%AA%E3%81%A8%E7%B4%8D%E6%9C%9F%E3%81%AF%E5%AE%88%E3%82%8C%E3%82%8B%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80/",
+    "pass": 1
+   },
+   {
+    "quote": "量産を予定している場合は、試作段階から予定数量と発注頻度を共有すると、治具や工程、検査方法を検討しやすくなります",
+    "url": "https://kyoto-kikai-shoji.com/column/%E4%B8%AD%E5%9B%BD%E5%8A%A0%E5%B7%A5%E3%81%A7%E3%82%82%E5%93%81%E8%B3%AA%E3%81%A8%E7%B4%8D%E6%9C%9F%E3%81%AF%E5%AE%88%E3%82%8C%E3%82%8B%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80/",
+    "pass": 1
+   },
+   {
+    "quote": "工作機械や加工治具などで、丸棒や小径部品を把持・固定する用途が考えられます",
+    "url": "https://kyoto-kikai-shoji.com/cases/page/4/",
+    "pass": 1
+   },
+   {
+    "quote": "ドローン（無人航空機）関連機器に使用されるインペラ（羽根車）です",
+    "url": "https://kyoto-kikai-shoji.com/cases/page/4/",
+    "pass": 1
+   },
+   {
+    "quote": "【量産段階】→ 工法標準化・専用治具投入・コスト最適化",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E9%83%A8%E5%93%81%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%A8%E5%93%81%E8%B3%AA%E3%82%92%E7%A2%BA%E4%BF%9D%E3%81%99%E3%82%8B%E3%81%AB%E3%81%AF%EF%BC%9F%E5%9B%B3%E9%9D%A2/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミニウム、ステンレス、鋼材、真鍮などを使用した治工具・ブラケット・産業機械部品の製作に活用しています",
+    "url": "https://kyoto-kikai-shoji.com/column/%E4%BF%9D%E6%9C%89%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7%EF%BD%9C%E4%BA%AC%E9%83%BD%E6%A9%9F%E6%A2%B0%E5%95%86%E4%BA%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "複雑な輪郭形状、精密な溝、キー溝、金型部品などの加工に活用しています",
+    "url": "https://kyoto-kikai-shoji.com/column/%E4%BF%9D%E6%9C%89%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7%EF%BD%9C%E4%BA%AC%E9%83%BD%E6%A9%9F%E6%A2%B0%E5%95%86%E4%BA%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "主な対応加工：精密輪郭加工、キー溝加工、スリット加工、金型部品加工、複雑形状部品加工",
+    "url": "https://kyoto-kikai-shoji.com/column/%E4%BF%9D%E6%9C%89%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7%EF%BD%9C%E4%BA%AC%E9%83%BD%E6%A9%9F%E6%A2%B0%E5%95%86%E4%BA%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "材料固定、原点設定、専用治具",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E8%A6%8B%E7%A9%8D%E4%BE%9D%E9%A0%BC%E3%81%AE%E5%AE%8C%E5%85%A8%E3%82%AC%E3%82%A4%E3%83%89%EF%BD%9C%E8%B2%BB%E7%94%A8%E7%9B%B8%E5%A0%B4%E3%83%BB%E5%86%85%E8%A8%B3/",
+    "pass": 1
+   },
+   {
+    "quote": "数量に応じて専用治具や加工方法を変更し、製作を効率化する場合があります",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E8%A6%8B%E7%A9%8D%E4%BE%9D%E9%A0%BC%E3%81%AE%E5%AE%8C%E5%85%A8%E3%82%AC%E3%82%A4%E3%83%89%EF%BD%9C%E8%B2%BB%E7%94%A8%E7%9B%B8%E5%A0%B4%E3%83%BB%E5%86%85%E8%A8%B3/",
+    "pass": 1
+   },
+   {
+    "quote": "再発注ではプログラムや治具を利用できる場合がありますが、材料価格、数量、仕様などにより費用が変わるため、都度確認が必要です",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E8%A6%8B%E7%A9%8D%E4%BE%9D%E9%A0%BC%E3%81%AE%E5%AE%8C%E5%85%A8%E3%82%AC%E3%82%A4%E3%83%89%EF%BD%9C%E8%B2%BB%E7%94%A8%E7%9B%B8%E5%A0%B4%E3%83%BB%E5%86%85%E8%A8%B3/",
+    "pass": 1
+   },
+   {
+    "quote": "数量、材料価格、仕様、治具の再利用条件などで変わります",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E8%A6%8B%E7%A9%8D%E4%BE%9D%E9%A0%BC%E3%81%AE%E5%AE%8C%E5%85%A8%E3%82%AC%E3%82%A4%E3%83%89%EF%BD%9C%E8%B2%BB%E7%94%A8%E7%9B%B8%E5%A0%B4%E3%83%BB%E5%86%85%E8%A8%B3/",
+    "pass": 1
+   },
+   {
+    "quote": "特に機械部品・金型部品・治具などでは、ミクロン単位の精度が求められるため、切削加工が最も一般的な手法として採用されています",
+    "url": "https://kyoto-kikai-shoji.com/column/%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%81%AE%E8%A6%8B%E7%A9%8D%E3%82%82%E3%82%8A%E5%AE%8C%E5%85%A8%E8%A7%A3%E8%AA%AC%EF%BD%9C%E5%86%85%E8%A8%B3%E3%83%BB%E4%BE%9D%E9%A0%BC%E6%96%B9%E6%B3%95%E3%83%BB/?utm_source=chatgpt.com",
+    "pass": 1
+   },
+   {
+    "quote": "わずか数μm（ミクロン）の歪みでも、精密機械や航空・医療分野では大きな不良に直結します",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%80%90%E5%BE%B9%E5%BA%95%E8%A7%A3%E8%AA%AC%E3%80%91%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%81%A7%E7%99%BA%E7%94%9F%E3%81%99%E3%82%8B%E9%87%91%E5%B1%9E%E3%81%AE%E6%AD%AA%E3%81%BF%E3%81%A8%E3%81%AF/",
+    "pass": 1
+   },
+   {
+    "quote": "2. クランプ方法（治具・チャック）による影響",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%80%90%E5%BE%B9%E5%BA%95%E8%A7%A3%E8%AA%AC%E3%80%91%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%81%A7%E7%99%BA%E7%94%9F%E3%81%99%E3%82%8B%E9%87%91%E5%B1%9E%E3%81%AE%E6%AD%AA%E3%81%BF%E3%81%A8%E3%81%AF/",
+    "pass": 1
+   },
+   {
+    "quote": "▶ 京都機械商事ではワーク形状に応じた専用治具設計で、固定による歪みを抑制しています",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%80%90%E5%BE%B9%E5%BA%95%E8%A7%A3%E8%AA%AC%E3%80%91%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%81%A7%E7%99%BA%E7%94%9F%E3%81%99%E3%82%8B%E9%87%91%E5%B1%9E%E3%81%AE%E6%AD%AA%E3%81%BF%E3%81%A8%E3%81%AF/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミニウムは軽量でありながら強度があり、耐食性も高いため、自動車、航空機、半導体装置、建築分野など幅広い分野で使用されています",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%82%A2%E3%83%AB%E3%83%9F%E5%8A%A0%E5%B7%A5%E3%81%AE%E8%A6%8B%E7%A9%8D%E3%82%82%E3%82%8A%E4%BE%A1%E6%A0%BC%E3%81%8C%E6%A5%AD%E8%80%85%E3%81%AB%E3%82%88%E3%81%A3%E3%81%A6%E7%95%B0%E3%81%AA%E3%82%8B-2/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ加工は、自動車部品や航空機の機体部材、半導体製造装置の精密部品、建築資材、電気製品の筐体など、私たちの身の回りのあらゆる製品に使われています",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%82%A2%E3%83%AB%E3%83%9F%E5%8A%A0%E5%B7%A5%E3%81%AE%E8%A6%8B%E7%A9%8D%E3%82%82%E3%82%8A%E4%BE%A1%E6%A0%BC%E3%81%8C%E6%A5%AD%E8%80%85%E3%81%AB%E3%82%88%E3%81%A3%E3%81%A6%E7%95%B0%E3%81%AA%E3%82%8B-2/",
+    "pass": 1
+   },
+   {
+    "quote": "特にマシニング加工では複雑形状も高精度で再現でき、航空機部品や精密金型に利用されます",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%82%A2%E3%83%AB%E3%83%9F%E5%8A%A0%E5%B7%A5%E3%81%AE%E8%A6%8B%E7%A9%8D%E3%82%82%E3%82%8A%E4%BE%A1%E6%A0%BC%E3%81%8C%E6%A5%AD%E8%80%85%E3%81%AB%E3%82%88%E3%81%A3%E3%81%A6%E7%95%B0%E3%81%AA%E3%82%8B-2/",
+    "pass": 1
+   },
+   {
+    "quote": "放電加工は導電性材料に適用でき、金型や難削材加工に強みがあります",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%82%A2%E3%83%AB%E3%83%9F%E5%8A%A0%E5%B7%A5%E3%81%AE%E8%A6%8B%E7%A9%8D%E3%82%82%E3%82%8A%E4%BE%A1%E6%A0%BC%E3%81%8C%E6%A5%AD%E8%80%85%E3%81%AB%E3%82%88%E3%81%A3%E3%81%A6%E7%95%B0%E3%81%AA%E3%82%8B-2/",
+    "pass": 1
+   },
+   {
+    "quote": "組立治具や自動化設備で、ワークの位置決め・挿入案内に使用する用途が考えられます",
+    "url": "https://kyoto-kikai-shoji.com/cases/page/3/",
+    "pass": 1
+   },
+   {
+    "quote": "左の段付きシャフトと手前のスリーブは旋盤加工、奥のポケット形状を持つケースはマシニング加工、右のブラケットは板材の切断・曲げ加工で製作する形状の例です",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%80%90%E5%AE%8C%E5%85%A8%E7%89%88%E3%80%91%E3%82%B9%E3%83%86%E3%83%B3%E3%83%AC%E3%82%B9%E5%8A%A0%E5%B7%A5%E3%81%AE%E8%A6%8B%E7%A9%8D%E3%82%8A%E4%BE%9D%E9%A0%BC%E3%82%AC%E3%82%A4%E3%83%89%EF%BD%9C/?utm_source=chatgpt.com",
+    "pass": 1
+   },
+   {
+    "quote": "シャフト、スリーブ、ブラケット、ケース、配管部品、装置用プレートなどに利用され、一つの製品を完成させるために複数の加工方法を組み合わせることもあります",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%80%90%E5%AE%8C%E5%85%A8%E7%89%88%E3%80%91%E3%82%B9%E3%83%86%E3%83%B3%E3%83%AC%E3%82%B9%E5%8A%A0%E5%B7%A5%E3%81%AE%E8%A6%8B%E7%A9%8D%E3%82%8A%E4%BE%9D%E9%A0%BC%E3%82%AC%E3%82%A4%E3%83%89%EF%BD%9C/?utm_source=chatgpt.com",
+    "pass": 1
+   },
+   {
+    "quote": "加工面数、形状、初回製作、専用治具",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%80%90%E5%AE%8C%E5%85%A8%E7%89%88%E3%80%91%E3%82%B9%E3%83%86%E3%83%B3%E3%83%AC%E3%82%B9%E5%8A%A0%E5%B7%A5%E3%81%AE%E8%A6%8B%E7%A9%8D%E3%82%8A%E4%BE%9D%E9%A0%BC%E3%82%AC%E3%82%A4%E3%83%89%EF%BD%9C/?utm_source=chatgpt.com",
+    "pass": 1
+   },
+   {
+    "quote": "専用工具、保持具、加工治具",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%80%90%E5%AE%8C%E5%85%A8%E7%89%88%E3%80%91%E3%82%B9%E3%83%86%E3%83%B3%E3%83%AC%E3%82%B9%E5%8A%A0%E5%B7%A5%E3%81%AE%E8%A6%8B%E7%A9%8D%E3%82%8A%E4%BE%9D%E9%A0%BC%E3%82%AC%E3%82%A4%E3%83%89%EF%BD%9C/?utm_source=chatgpt.com",
+    "pass": 1
+   },
+   {
+    "quote": "板金・曲げ加工｜展開形状と金型の条件を確認する",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%80%90%E5%AE%8C%E5%85%A8%E7%89%88%E3%80%91%E3%82%B9%E3%83%86%E3%83%B3%E3%83%AC%E3%82%B9%E5%8A%A0%E5%B7%A5%E3%81%AE%E8%A6%8B%E7%A9%8D%E3%82%8A%E4%BE%9D%E9%A0%BC%E3%82%AC%E3%82%A4%E3%83%89%EF%BD%9C/?utm_source=chatgpt.com",
+    "pass": 1
+   },
+   {
+    "quote": "実際の見積りでは、専用工具・治具や表面処理の最低料金などが別途設定される場合もあるため、単価と併せて確認してください",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%80%90%E5%AE%8C%E5%85%A8%E7%89%88%E3%80%91%E3%82%B9%E3%83%86%E3%83%B3%E3%83%AC%E3%82%B9%E5%8A%A0%E5%B7%A5%E3%81%AE%E8%A6%8B%E7%A9%8D%E3%82%8A%E4%BE%9D%E9%A0%BC%E3%82%AC%E3%82%A4%E3%83%89%EF%BD%9C/?utm_source=chatgpt.com",
+    "pass": 1
+   },
+   {
+    "quote": "試作評価後に図面や仕様を変更する場合は、工程や治具の見直しによって追加費用が発生するかも確認しておくと安心です",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%80%90%E5%AE%8C%E5%85%A8%E7%89%88%E3%80%91%E3%82%B9%E3%83%86%E3%83%B3%E3%83%AC%E3%82%B9%E5%8A%A0%E5%B7%A5%E3%81%AE%E8%A6%8B%E7%A9%8D%E3%82%8A%E4%BE%9D%E9%A0%BC%E3%82%AC%E3%82%A4%E3%83%89%EF%BD%9C/?utm_source=chatgpt.com",
+    "pass": 1
+   },
+   {
+    "quote": "専用治具、材料手配、加工方法などを検討する判断材料になりますが、在庫負担や設計変更リスクも含めて比較する必要があります",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%80%90%E5%AE%8C%E5%85%A8%E7%89%88%E3%80%91%E3%82%B9%E3%83%86%E3%83%B3%E3%83%AC%E3%82%B9%E5%8A%A0%E5%B7%A5%E3%81%AE%E8%A6%8B%E7%A9%8D%E3%82%8A%E4%BE%9D%E9%A0%BC%E3%82%AC%E3%82%A4%E3%83%89%EF%BD%9C/?utm_source=chatgpt.com",
+    "pass": 1
+   },
+   {
+    "quote": "税、梱包、送料、専用工具・治具の扱い",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%80%90%E5%AE%8C%E5%85%A8%E7%89%88%E3%80%91%E3%82%B9%E3%83%86%E3%83%B3%E3%83%AC%E3%82%B9%E5%8A%A0%E5%B7%A5%E3%81%AE%E8%A6%8B%E7%A9%8D%E3%82%8A%E4%BE%9D%E9%A0%BC%E3%82%AC%E3%82%A4%E3%83%89%EF%BD%9C/?utm_source=chatgpt.com",
+    "pass": 1
+   },
+   {
+    "quote": "治具の保管、改訂管理、価格条件",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%80%90%E5%AE%8C%E5%85%A8%E7%89%88%E3%80%91%E3%82%B9%E3%83%86%E3%83%B3%E3%83%AC%E3%82%B9%E5%8A%A0%E5%B7%A5%E3%81%AE%E8%A6%8B%E7%A9%8D%E3%82%8A%E4%BE%9D%E9%A0%BC%E3%82%AC%E3%82%A4%E3%83%89%EF%BD%9C/?utm_source=chatgpt.com",
+    "pass": 1
+   },
+   {
+    "quote": "「食品機械用」「医療機器用」と伝えれば十分ですか？",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%80%90%E5%AE%8C%E5%85%A8%E7%89%88%E3%80%91%E3%82%B9%E3%83%86%E3%83%B3%E3%83%AC%E3%82%B9%E5%8A%A0%E5%B7%A5%E3%81%AE%E8%A6%8B%E7%A9%8D%E3%82%8A%E4%BE%9D%E9%A0%BC%E3%82%AC%E3%82%A4%E3%83%89%EF%BD%9C/?utm_source=chatgpt.com",
+    "pass": 1
+   },
+   {
+    "quote": "」は、航空機・自動車・精密機械などの分野で幅広く採用される重要な金属材料です",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%80%90%E4%BF%9D%E5%AD%98%E7%89%88%E3%80%91a2017%EF%BC%88%E3%82%B8%E3%83%A5%E3%83%A9%E3%83%AB%E3%83%9F%E3%83%B3%EF%BC%89%E3%81%AE%E5%8A%A0%E5%B7%A5%E6%80%A7%E3%82%92%E7%9F%A5%E3%82%8A%E5%B0%BD/",
+    "pass": 1
+   },
+   {
+    "quote": "航空機部品、自動車部品、精密機械部品、金型、建築金具など",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%80%90%E4%BF%9D%E5%AD%98%E7%89%88%E3%80%91a2017%EF%BC%88%E3%82%B8%E3%83%A5%E3%83%A9%E3%83%AB%E3%83%9F%E3%83%B3%EF%BC%89%E3%81%AE%E5%8A%A0%E5%B7%A5%E6%80%A7%E3%82%92%E7%9F%A5%E3%82%8A%E5%B0%BD/",
+    "pass": 1
+   },
+   {
+    "quote": "軽量でありながら高い剛性を持つため、航空宇宙分野、自動車の軽量化部品、産業機械の構造材などで多用されます",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%80%90%E4%BF%9D%E5%AD%98%E7%89%88%E3%80%91a2017%EF%BC%88%E3%82%B8%E3%83%A5%E3%83%A9%E3%83%AB%E3%83%9F%E3%83%B3%EF%BC%89%E3%81%AE%E5%8A%A0%E5%B7%A5%E6%80%A7%E3%82%92%E7%9F%A5%E3%82%8A%E5%B0%BD/",
+    "pass": 1
+   },
+   {
+    "quote": "航空部品、構造材",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%80%90%E4%BF%9D%E5%AD%98%E7%89%88%E3%80%91a2017%EF%BC%88%E3%82%B8%E3%83%A5%E3%83%A9%E3%83%AB%E3%83%9F%E3%83%B3%EF%BC%89%E3%81%AE%E5%8A%A0%E5%B7%A5%E6%80%A7%E3%82%92%E7%9F%A5%E3%82%8A%E5%B0%BD/",
+    "pass": 1
+   },
+   {
+    "quote": "航空、自動車、精密部品",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%80%90%E4%BF%9D%E5%AD%98%E7%89%88%E3%80%91a2017%EF%BC%88%E3%82%B8%E3%83%A5%E3%83%A9%E3%83%AB%E3%83%9F%E3%83%B3%EF%BC%89%E3%81%AE%E5%8A%A0%E5%B7%A5%E6%80%A7%E3%82%92%E7%9F%A5%E3%82%8A%E5%B0%BD/",
+    "pass": 1
+   },
+   {
+    "quote": "A6061は、アルミニウム合金の中でもバランスの良い材料として広く知られており、航空機、自動車、産業機械、半導体関連装置、各種治具、フレーム部品など、さまざまな分野で使用されています",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%AB%98%E5%BC%B7%E5%BA%A6%E3%82%A2%E3%83%AB%E3%83%9F%E3%83%8B%E3%82%A6%E3%83%A0a6061%E3%81%AE%E5%8A%A0%E5%B7%A5%E6%80%A7%EF%BC%81%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%81%A7%E3%81%AE%E6%B3%A8/",
+    "pass": 1
+   },
+   {
+    "quote": "強度、耐食性、加工性のバランスが良く、機械部品、フレーム部品、治具、ブラケット、装置部品などに幅広く使用されています",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%AB%98%E5%BC%B7%E5%BA%A6%E3%82%A2%E3%83%AB%E3%83%9F%E3%83%8B%E3%82%A6%E3%83%A0a6061%E3%81%AE%E5%8A%A0%E5%B7%A5%E6%80%A7%EF%BC%81%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%81%A7%E3%81%AE%E6%B3%A8/",
+    "pass": 1
+   },
+   {
+    "quote": "装置の可動部や搬送部品、フレーム部材、航空・輸送機器関連部品などでは、この軽さが大きなメリットになります",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%AB%98%E5%BC%B7%E5%BA%A6%E3%82%A2%E3%83%AB%E3%83%9F%E3%83%8B%E3%82%A6%E3%83%A0a6061%E3%81%AE%E5%8A%A0%E5%B7%A5%E6%80%A7%EF%BC%81%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%81%A7%E3%81%AE%E6%B3%A8/",
+    "pass": 1
+   },
+   {
+    "quote": "もちろん極めて高精度な公差では温度管理や固定方法、加工工程の設計が重要になりますが、一般的な装置部品や治具部品では安定した加工がしやすい材料といえます",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%AB%98%E5%BC%B7%E5%BA%A6%E3%82%A2%E3%83%AB%E3%83%9F%E3%83%8B%E3%82%A6%E3%83%A0a6061%E3%81%AE%E5%8A%A0%E5%B7%A5%E6%80%A7%EF%BC%81%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%81%A7%E3%81%AE%E6%B3%A8/",
+    "pass": 1
+   },
+   {
+    "quote": "A6061はマシニングセンタによる加工にも適しており、プレート部品、ブラケット、フレーム、ベース、複雑形状の装置部品などに広く使用されます",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%AB%98%E5%BC%B7%E5%BA%A6%E3%82%A2%E3%83%AB%E3%83%9F%E3%83%8B%E3%82%A6%E3%83%A0a6061%E3%81%AE%E5%8A%A0%E5%B7%A5%E6%80%A7%EF%BC%81%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%81%A7%E3%81%AE%E6%B3%A8/",
+    "pass": 1
+   },
+   {
+    "quote": "京都機械商事が製作した、アルミ製取付ブラケットをご紹介します",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%AB%98%E5%BC%B7%E5%BA%A6%E3%82%A2%E3%83%AB%E3%83%9F%E3%83%8B%E3%82%A6%E3%83%A0a6061%E3%81%AE%E5%8A%A0%E5%B7%A5%E6%80%A7%EF%BC%81%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%81%A7%E3%81%AE%E6%B3%A8/",
+    "pass": 1
+   },
+   {
+    "quote": "加工事例｜アルミ製取付ブラケットのマシニング加工",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%AB%98%E5%BC%B7%E5%BA%A6%E3%82%A2%E3%83%AB%E3%83%9F%E3%83%8B%E3%82%A6%E3%83%A0a6061%E3%81%AE%E5%8A%A0%E5%B7%A5%E6%80%A7%EF%BC%81%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%81%A7%E3%81%AE%E6%B3%A8/",
+    "pass": 1
+   },
+   {
+    "quote": "加工方法だけでなく、治具設計やクランプ方法も品質確保の重要な要素です",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%AB%98%E5%BC%B7%E5%BA%A6%E3%82%A2%E3%83%AB%E3%83%9F%E3%83%8B%E3%82%A6%E3%83%A0a6061%E3%81%AE%E5%8A%A0%E5%B7%A5%E6%80%A7%EF%BC%81%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%81%A7%E3%81%AE%E6%B3%A8/",
+    "pass": 1
+   },
+   {
+    "quote": "薄板部品やカバー、ブラケット、外装部品などでよく使用されます",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%AB%98%E5%BC%B7%E5%BA%A6%E3%82%A2%E3%83%AB%E3%83%9F%E3%83%8B%E3%82%A6%E3%83%A0a6061%E3%81%AE%E5%8A%A0%E5%B7%A5%E6%80%A7%EF%BC%81%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%81%A7%E3%81%AE%E6%B3%A8/",
+    "pass": 1
+   },
+   {
+    "quote": "A7075はアルミ合金の中でも非常に高い強度を持つ材料で、航空機部品や高負荷部品などに使用されます",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%AB%98%E5%BC%B7%E5%BA%A6%E3%82%A2%E3%83%AB%E3%83%9F%E3%83%8B%E3%82%A6%E3%83%A0a6061%E3%81%AE%E5%8A%A0%E5%B7%A5%E6%80%A7%EF%BC%81%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%81%A7%E3%81%AE%E6%B3%A8/",
+    "pass": 1
+   },
+   {
+    "quote": "A6061はA7075ほどの強度はありませんが、加工性、耐食性、コスト、入手性のバランスに優れているため、一般的な機械部品や治具部品、装置部品ではA6061の方が採用しやすいケースが多いです",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%AB%98%E5%BC%B7%E5%BA%A6%E3%82%A2%E3%83%AB%E3%83%9F%E3%83%8B%E3%82%A6%E3%83%A0a6061%E3%81%AE%E5%8A%A0%E5%B7%A5%E6%80%A7%EF%BC%81%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%81%A7%E3%81%AE%E6%B3%A8/",
+    "pass": 1
+   },
+   {
+    "quote": "航空機、自動車、産業機械、装置部品、治具など幅広い分野で採用されているのも、そのバランスの良さが理由です",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%AB%98%E5%BC%B7%E5%BA%A6%E3%82%A2%E3%83%AB%E3%83%9F%E3%83%8B%E3%82%A6%E3%83%A0a6061%E3%81%AE%E5%8A%A0%E5%B7%A5%E6%80%A7%EF%BC%81%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%81%A7%E3%81%AE%E6%B3%A8/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "材質・加工方法・表面処理など、部品製作をご検討の際の参考にしてください",
+    "url": "https://kyoto-kikai-shoji.com/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "部品の形状・材質・仕様に応じて、10万個規模の量産にも対応しています",
+    "url": "https://kyoto-kikai-shoji.com/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "真鍮、銅、各種樹脂の加工についてもご相談いただけます",
+    "url": "https://kyoto-kikai-shoji.com/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "材質や加工内容に応じて、NC旋盤加工・マシニング加工などの加工方法をご提案し、試作・小ロットから量産まで対応します",
+    "url": "https://kyoto-kikai-shoji.com/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "材質、寸法、形状、加工方法、測定条件によって異なりますが、条件に応じて±0.005 mmの寸法公差にも対応します",
+    "url": "https://kyoto-kikai-shoji.com/cases/",
+    "pass": 1
+   },
+   {
+    "quote": "加工図面（PDF)、材質、数量、表面処理・熱処理の仕様、希望納期、納品先をお知らせください",
+    "url": "https://kyoto-kikai-shoji.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "正式なお見積もりと製作には、寸法・材質・公差などを確認できる図面が必要です",
+    "url": "https://kyoto-kikai-shoji.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "現物から確認できない材質、熱処理、必要精度などは、別途打ち合わせいたします",
+    "url": "https://kyoto-kikai-shoji.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "図面、材質、発注数量、年間使用数量、現在の調達価格または希望価格、納期、品質基準をご提示ください",
+    "url": "https://kyoto-kikai-shoji.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "材質、寸法、形状、加工方法、測定条件によって異なりますが、条件に応じて±0.005 mmの寸法公差にも対応します",
+    "url": "https://kyoto-kikai-shoji.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "納期は、形状、材質、数量、要求精度、表面処理・熱処理の有無によって異なります",
+    "url": "https://kyoto-kikai-shoji.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "対応可否は、形状、厚み、重量、材質、加工内容、要求精度によって異なります",
+    "url": "https://kyoto-kikai-shoji.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "部品の材質、形状、使用環境、必要な耐食性・耐摩耗性、外観などを確認し、仕様に応じた表面処理をご提案します",
+    "url": "https://kyoto-kikai-shoji.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "部品の使用目的、材質、使用環境、必要な耐食性・耐摩耗性、外観、希望納期などをお知らせください",
+    "url": "https://kyoto-kikai-shoji.com/service/",
+    "pass": 1
+   },
+   {
+    "quote": "図面、材質、公差、表面処理、希望納期を確認し、部品と数量に合う製作方法をご提案します",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E5%AF%BE%E5%BF%9C%E3%81%AA%E3%82%89%E4%BA%AC%E9%83%BD%E6%A9%9F%E6%A2%B0%E5%95%86%E4%BA%8B%EF%BD%9C1%E5%80%8B%E3%81%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "金属加工の納期は、材質の調達状況、形状、精度、仕上げ工程、検査内容によって変わります",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E5%AF%BE%E5%BF%9C%E3%81%AA%E3%82%89%E4%BA%AC%E9%83%BD%E6%A9%9F%E6%A2%B0%E5%95%86%E4%BA%8B%EF%BD%9C1%E5%80%8B%E3%81%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "製作前に、重要な公差、加工範囲、使用材質、表面処理の指示などを製造現場と確認します",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E5%AF%BE%E5%BF%9C%E3%81%AA%E3%82%89%E4%BA%AC%E9%83%BD%E6%A9%9F%E6%A2%B0%E5%95%86%E4%BA%8B%EF%BD%9C1%E5%80%8B%E3%81%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "材質証明書や指定の検査書式が必要な場合は、見積りの段階でお知らせください",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E5%AF%BE%E5%BF%9C%E3%81%AA%E3%82%89%E4%BA%AC%E9%83%BD%E6%A9%9F%E6%A2%B0%E5%95%86%E4%BA%8B%EF%BD%9C1%E5%80%8B%E3%81%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "部品の形状や材質、要求精度、使用環境に応じて、NC旋盤加工、マシニング加工、放電加工などを組み合わせて製作します",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E5%AF%BE%E5%BF%9C%E3%81%AA%E3%82%89%E4%BA%AC%E9%83%BD%E6%A9%9F%E6%A2%B0%E5%95%86%E4%BA%8B%EF%BD%9C1%E5%80%8B%E3%81%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "加工方法は、部品の形状、公差、材質、予定数量に応じて検討します",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E5%AF%BE%E5%BF%9C%E3%81%AA%E3%82%89%E4%BA%AC%E9%83%BD%E6%A9%9F%E6%A2%B0%E5%95%86%E4%BA%8B%EF%BD%9C1%E5%80%8B%E3%81%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "5. 対応可能な金属材料・樹脂材料",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E5%AF%BE%E5%BF%9C%E3%81%AA%E3%82%89%E4%BA%AC%E9%83%BD%E6%A9%9F%E6%A2%B0%E5%95%86%E4%BA%8B%EF%BD%9C1%E5%80%8B%E3%81%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "鉄・鋼材、ステンレス、アルミニウム、真鍮などの金属に加え、樹脂部品の切削加工にも対応しています",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E5%AF%BE%E5%BF%9C%E3%81%AA%E3%82%89%E4%BA%AC%E9%83%BD%E6%A9%9F%E6%A2%B0%E5%95%86%E4%BA%8B%EF%BD%9C1%E5%80%8B%E3%81%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "主な相談材質は、以下のとおりです",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E5%AF%BE%E5%BF%9C%E3%81%AA%E3%82%89%E4%BA%AC%E9%83%BD%E6%A9%9F%E6%A2%B0%E5%95%86%E4%BA%8B%EF%BD%9C1%E5%80%8B%E3%81%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "熱処理では、焼入れ、浸炭、窒化などについて、材質や仕様をもとに対応可否を確認します",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E5%AF%BE%E5%BF%9C%E3%81%AA%E3%82%89%E4%BA%AC%E9%83%BD%E6%A9%9F%E6%A2%B0%E5%95%86%E4%BA%8B%EF%BD%9C1%E5%80%8B%E3%81%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "図面に近い形状や材質の製作例をお探しの方は、加工事例をご覧ください",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E5%AF%BE%E5%BF%9C%E3%81%AA%E3%82%89%E4%BA%AC%E9%83%BD%E6%A9%9F%E6%A2%B0%E5%95%86%E4%BA%8B%EF%BD%9C1%E5%80%8B%E3%81%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "材質や加工方法の異なる部品を複数社に分けて発注する場合は、連絡や納入管理も複雑になりがちです",
+    "url": "https://kyoto-kikai-shoji.com/column/%E5%9B%B3%E9%9D%A2%E3%81%8B%E3%82%89%E4%BE%9D%E9%A0%BC%E3%81%99%E3%82%8B%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%EF%BD%9C%E5%A4%9A%E5%93%81%E7%A8%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E3%83%BB%E8%A4%87/",
+    "pass": 1
+   },
+   {
+    "quote": "図面から依頼する金属加工とは、図面に記載された形状、寸法、公差、材質、表面処理などに基づいて、部品を製作することです",
+    "url": "https://kyoto-kikai-shoji.com/column/%E5%9B%B3%E9%9D%A2%E3%81%8B%E3%82%89%E4%BE%9D%E9%A0%BC%E3%81%99%E3%82%8B%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%EF%BD%9C%E5%A4%9A%E5%93%81%E7%A8%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E3%83%BB%E8%A4%87/",
+    "pass": 1
+   },
+   {
+    "quote": "「アルミ」「鉄」といった大まかな指定だけでなく、A5052、A6061、SUS304、S45Cなどの材質記号を明記してください",
+    "url": "https://kyoto-kikai-shoji.com/column/%E5%9B%B3%E9%9D%A2%E3%81%8B%E3%82%89%E4%BE%9D%E9%A0%BC%E3%81%99%E3%82%8B%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%EF%BD%9C%E5%A4%9A%E5%93%81%E7%A8%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E3%83%BB%E8%A4%87/",
+    "pass": 1
+   },
+   {
+    "quote": "複数部品の相談窓口をまとめると、材質、表面処理、検査、納入条件などを整理しながら確認できます",
+    "url": "https://kyoto-kikai-shoji.com/column/%E5%9B%B3%E9%9D%A2%E3%81%8B%E3%82%89%E4%BE%9D%E9%A0%BC%E3%81%99%E3%82%8B%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%EF%BD%9C%E5%A4%9A%E5%93%81%E7%A8%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E3%83%BB%E8%A4%87/",
+    "pass": 1
+   },
+   {
+    "quote": "複数部品をご依頼の場合は、部品ごとのPDF図面と、図番・改訂記号・数量・材質・表面処理を記載した部品一覧をご用意ください",
+    "url": "https://kyoto-kikai-shoji.com/column/%E5%9B%B3%E9%9D%A2%E3%81%8B%E3%82%89%E4%BE%9D%E9%A0%BC%E3%81%99%E3%82%8B%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%EF%BD%9C%E5%A4%9A%E5%93%81%E7%A8%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E3%83%BB%E8%A4%87/",
+    "pass": 1
+   },
+   {
+    "quote": "図面の不明点、材質、表面処理、検査、納入条件などを日本語でご相談いただけます",
+    "url": "https://kyoto-kikai-shoji.com/column/%E5%9B%B3%E9%9D%A2%E3%81%8B%E3%82%89%E4%BE%9D%E9%A0%BC%E3%81%99%E3%82%8B%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%EF%BD%9C%E5%A4%9A%E5%93%81%E7%A8%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E3%83%BB%E8%A4%87/",
+    "pass": 1
+   },
+   {
+    "quote": "図面と、図番・数量・材質・処理などを記載した部品一覧をお送りください",
+    "url": "https://kyoto-kikai-shoji.com/column/%E5%9B%B3%E9%9D%A2%E3%81%8B%E3%82%89%E4%BE%9D%E9%A0%BC%E3%81%99%E3%82%8B%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%EF%BD%9C%E5%A4%9A%E5%93%81%E7%A8%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E3%83%BB%E8%A4%87/",
+    "pass": 1
+   },
+   {
+    "quote": "材質によって加工や調達条件が異なるため、図面ごとに材質と必要な処理を明記してください",
+    "url": "https://kyoto-kikai-shoji.com/column/%E5%9B%B3%E9%9D%A2%E3%81%8B%E3%82%89%E4%BE%9D%E9%A0%BC%E3%81%99%E3%82%8B%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%EF%BD%9C%E5%A4%9A%E5%93%81%E7%A8%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E3%83%BB%E8%A4%87/",
+    "pass": 1
+   },
+   {
+    "quote": "寸法・公差・材質・表面処理などの仕様を確認するため、PDF図面をご用意ください",
+    "url": "https://kyoto-kikai-shoji.com/column/%E5%9B%B3%E9%9D%A2%E3%81%8B%E3%82%89%E4%BE%9D%E9%A0%BC%E3%81%99%E3%82%8B%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%EF%BD%9C%E5%A4%9A%E5%93%81%E7%A8%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E3%83%BB%E8%A4%87/",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工の見積もりでは、部品の外形や材質だけでなく、寸法公差、幾何公差、表面粗さ、ねじ仕様、熱処理、表面処理などを確認し、それぞれの要求をどの工程で作り込むか検討します",
+    "url": "https://kyoto-kikai-shoji.com/column/%E4%B8%AD%E5%9B%BD%E5%8A%A0%E5%B7%A5%E3%81%A7%E3%82%82%E5%93%81%E8%B3%AA%E3%81%A8%E7%B4%8D%E6%9C%9F%E3%81%AF%E5%AE%88%E3%82%8C%E3%82%8B%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80/",
+    "pass": 1
+   },
+   {
+    "quote": "加工と検査を終えた部品も、輸送中の接触や振動、湿気などによって傷や腐食が生じるおそれがあるため、材質、重量、形状、表面処理に応じた保護方法を検討します",
+    "url": "https://kyoto-kikai-shoji.com/column/%E4%B8%AD%E5%9B%BD%E5%8A%A0%E5%B7%A5%E3%81%A7%E3%82%82%E5%93%81%E8%B3%AA%E3%81%A8%E7%B4%8D%E6%9C%9F%E3%81%AF%E5%AE%88%E3%82%8C%E3%82%8B%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80/",
+    "pass": 1
+   },
+   {
+    "quote": "試作を承認した後も、図面改訂、材質、処理条件、外観見本などを明確にし、何を継続発注時の基準とするか整理してください",
+    "url": "https://kyoto-kikai-shoji.com/column/%E4%B8%AD%E5%9B%BD%E5%8A%A0%E5%B7%A5%E3%81%A7%E3%82%82%E5%93%81%E8%B3%AA%E3%81%A8%E7%B4%8D%E6%9C%9F%E3%81%AF%E5%AE%88%E3%82%8C%E3%82%8B%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80/",
+    "pass": 1
+   },
+   {
+    "quote": "材料の入手性と必要条件を確認するため、材質・調質・規格・証明書の要否をお知らせください",
+    "url": "https://kyoto-kikai-shoji.com/column/%E4%B8%AD%E5%9B%BD%E5%8A%A0%E5%B7%A5%E3%81%A7%E3%82%82%E5%93%81%E8%B3%AA%E3%81%A8%E7%B4%8D%E6%9C%9F%E3%81%AF%E5%AE%88%E3%82%8C%E3%82%8B%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80/",
+    "pass": 1
+   },
+   {
+    "quote": "一方、加工前の材料状態と熱処理後では工具や工程の前提が変わるため、材質名だけで加工条件を決めず、完成硬度、寸法公差、形状、表面粗さ、検査条件まで合わせて検討する必要があります",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%80%90%E4%BF%9D%E5%AD%98%E7%89%88%E3%80%91sus440c%E6%97%8B%E7%9B%A4%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%AE%8C%E5%85%A8%E3%82%AC%E3%82%A4%E3%83%89%EF%BD%9C%E7%A1%AC%E5%BA%A6%E6%A4%9C%E6%9F%BB%E8%A1%A8/",
+    "pass": 1
+   },
+   {
+    "quote": "SUS440Cとは？材質・硬度・耐食性の基礎",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%80%90%E4%BF%9D%E5%AD%98%E7%89%88%E3%80%91sus440c%E6%97%8B%E7%9B%A4%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%AE%8C%E5%85%A8%E3%82%AC%E3%82%A4%E3%83%89%EF%BD%9C%E7%A1%AC%E5%BA%A6%E6%A4%9C%E6%9F%BB%E8%A1%A8/",
+    "pass": 1
+   },
+   {
+    "quote": "1．SUS440Cとは？材質・硬度・耐食性の基礎",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%80%90%E4%BF%9D%E5%AD%98%E7%89%88%E3%80%91sus440c%E6%97%8B%E7%9B%A4%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%AE%8C%E5%85%A8%E3%82%AC%E3%82%A4%E3%83%89%EF%BD%9C%E7%A1%AC%E5%BA%A6%E6%A4%9C%E6%9F%BB%E8%A1%A8/",
+    "pass": 1
+   },
+   {
+    "quote": "軸受部品、バルブ部品、刃物、耐摩耗部品などが代表例ですが、材質名だけで性能が決まるわけではなく、熱処理状態、表面状態、使用環境も合わせて確認します",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%80%90%E4%BF%9D%E5%AD%98%E7%89%88%E3%80%91sus440c%E6%97%8B%E7%9B%A4%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%AE%8C%E5%85%A8%E3%82%AC%E3%82%A4%E3%83%89%EF%BD%9C%E7%A1%AC%E5%BA%A6%E6%A4%9C%E6%9F%BB%E8%A1%A8/",
+    "pass": 1
+   },
+   {
+    "quote": "HRC55～60は材質だけで決まる数値ではない",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%80%90%E4%BF%9D%E5%AD%98%E7%89%88%E3%80%91sus440c%E6%97%8B%E7%9B%A4%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%AE%8C%E5%85%A8%E3%82%AC%E3%82%A4%E3%83%89%EF%BD%9C%E7%A1%AC%E5%BA%A6%E6%A4%9C%E6%9F%BB%E8%A1%A8/",
+    "pass": 1
+   },
+   {
+    "quote": "SUS304やSUS316と同じ耐食性を前提に選定せず、硬度・耐摩耗性と使用環境の両面から材質を確認してください",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%80%90%E4%BF%9D%E5%AD%98%E7%89%88%E3%80%91sus440c%E6%97%8B%E7%9B%A4%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%AE%8C%E5%85%A8%E3%82%AC%E3%82%A4%E3%83%89%EF%BD%9C%E7%A1%AC%E5%BA%A6%E6%A4%9C%E6%9F%BB%E8%A1%A8/",
+    "pass": 1
+   },
+   {
+    "quote": "切りくずの状態は工具、送り、切込みによって変わり、材質名だけで「必ず絡む」「必ず短くなる」と判断することはできません",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%80%90%E4%BF%9D%E5%AD%98%E7%89%88%E3%80%91sus440c%E6%97%8B%E7%9B%A4%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%AE%8C%E5%85%A8%E3%82%AC%E3%82%A4%E3%83%89%EF%BD%9C%E7%A1%AC%E5%BA%A6%E6%A4%9C%E6%9F%BB%E8%A1%A8/",
+    "pass": 1
+   },
+   {
+    "quote": "加工先を比較する際も、材質の経験だけでなく、熱処理後の形状と仕上げについて確認してください",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%80%90%E4%BF%9D%E5%AD%98%E7%89%88%E3%80%91sus440c%E6%97%8B%E7%9B%A4%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%AE%8C%E5%85%A8%E3%82%AC%E3%82%A4%E3%83%89%EF%BD%9C%E7%A1%AC%E5%BA%A6%E6%A4%9C%E6%9F%BB%E8%A1%A8/",
+    "pass": 1
+   },
+   {
+    "quote": "また、金属の色や光沢だけで材質、硬度、精度を判定することはできません",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%80%90%E4%BF%9D%E5%AD%98%E7%89%88%E3%80%91sus440c%E6%97%8B%E7%9B%A4%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%AE%8C%E5%85%A8%E3%82%AC%E3%82%A4%E3%83%89%EF%BD%9C%E7%A1%AC%E5%BA%A6%E6%A4%9C%E6%9F%BB%E8%A1%A8/",
+    "pass": 1
+   },
+   {
+    "quote": "焼なまし材と高硬度の焼入れ材では前提が異なるため、材質名だけを基準にした一律の推奨条件は適用できません",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%80%90%E4%BF%9D%E5%AD%98%E7%89%88%E3%80%91sus440c%E6%97%8B%E7%9B%A4%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%AE%8C%E5%85%A8%E3%82%AC%E3%82%A4%E3%83%89%EF%BD%9C%E7%A1%AC%E5%BA%A6%E6%A4%9C%E6%9F%BB%E8%A1%A8/",
+    "pass": 1
+   },
+   {
+    "quote": "超硬やセラミックにも適用条件があるため、材種名だけで判断せず、刃先仕様と加工方法の組み合わせを確認します",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%80%90%E4%BF%9D%E5%AD%98%E7%89%88%E3%80%91sus440c%E6%97%8B%E7%9B%A4%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%AE%8C%E5%85%A8%E3%82%AC%E3%82%A4%E3%83%89%EF%BD%9C%E7%A1%AC%E5%BA%A6%E6%A4%9C%E6%9F%BB%E8%A1%A8/",
+    "pass": 1
+   },
+   {
+    "quote": "同じ材質と外形寸法でも、処理後の公差や検査数量によって工程と費用は変わります",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%80%90%E4%BF%9D%E5%AD%98%E7%89%88%E3%80%91sus440c%E6%97%8B%E7%9B%A4%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%AE%8C%E5%85%A8%E3%82%AC%E3%82%A4%E3%83%89%EF%BD%9C%E7%A1%AC%E5%BA%A6%E6%A4%9C%E6%9F%BB%E8%A1%A8/",
+    "pass": 1
+   },
+   {
+    "quote": "材質規格、材料状態、代替材の可否",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%80%90%E4%BF%9D%E5%AD%98%E7%89%88%E3%80%91sus440c%E6%97%8B%E7%9B%A4%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%AE%8C%E5%85%A8%E3%82%AC%E3%82%A4%E3%83%89%EF%BD%9C%E7%A1%AC%E5%BA%A6%E6%A4%9C%E6%9F%BB%E8%A1%A8/",
+    "pass": 1
+   },
+   {
+    "quote": "類似実績を確認する際は材質だけでなく、形状、熱処理、完成精度、検査条件にも注目してください",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%80%90%E4%BF%9D%E5%AD%98%E7%89%88%E3%80%91sus440c%E6%97%8B%E7%9B%A4%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%AE%8C%E5%85%A8%E3%82%AC%E3%82%A4%E3%83%89%EF%BD%9C%E7%A1%AC%E5%BA%A6%E6%A4%9C%E6%9F%BB%E8%A1%A8/",
+    "pass": 1
+   },
+   {
+    "quote": "材質による価格の違いや見積もりの確認事項は、こちらで詳しく解説しています",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%80%90%E4%BF%9D%E5%AD%98%E7%89%88%E3%80%91sus440c%E6%97%8B%E7%9B%A4%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%AE%8C%E5%85%A8%E3%82%AC%E3%82%A4%E3%83%89%EF%BD%9C%E7%A1%AC%E5%BA%A6%E6%A4%9C%E6%9F%BB%E8%A1%A8/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ部品も調達される方は、材質別の加工性や注意点をご確認ください",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%80%90%E4%BF%9D%E5%AD%98%E7%89%88%E3%80%91sus440c%E6%97%8B%E7%9B%A4%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%AE%8C%E5%85%A8%E3%82%AC%E3%82%A4%E3%83%89%EF%BD%9C%E7%A1%AC%E5%BA%A6%E6%A4%9C%E6%9F%BB%E8%A1%A8/",
+    "pass": 1
+   },
+   {
+    "quote": "材質・加工方法・表面処理など、部品製作をご検討の際の参考にしてください",
+    "url": "https://kyoto-kikai-shoji.com/cases/page/4/",
+    "pass": 1
+   },
+   {
+    "quote": "部品の形状・材質・仕様に応じて、10万個規模の量産にも対応しています",
+    "url": "https://kyoto-kikai-shoji.com/cases/page/4/",
+    "pass": 1
+   },
+   {
+    "quote": "真鍮、銅、各種樹脂の加工についてもご相談いただけます",
+    "url": "https://kyoto-kikai-shoji.com/cases/page/4/",
+    "pass": 1
+   },
+   {
+    "quote": "材質や加工内容に応じて、NC旋盤加工・マシニング加工などの加工方法をご提案し、試作・小ロットから量産まで対応します",
+    "url": "https://kyoto-kikai-shoji.com/cases/page/4/",
+    "pass": 1
+   },
+   {
+    "quote": "材質、寸法、形状、加工方法、測定条件によって異なりますが、条件に応じて±0.005 mmの寸法公差にも対応します",
+    "url": "https://kyoto-kikai-shoji.com/cases/page/4/",
+    "pass": 1
+   },
+   {
+    "quote": "記載されている材質が特殊材で、納期が大幅にかかる",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E9%83%A8%E5%93%81%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%A8%E5%93%81%E8%B3%AA%E3%82%92%E7%A2%BA%E4%BF%9D%E3%81%99%E3%82%8B%E3%81%AB%E3%81%AF%EF%BC%9F%E5%9B%B3%E9%9D%A2/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "全図面に共通する事項は、依頼メールや一覧の上部などに記載してください",
+    "url": "https://kyoto-kikai-shoji.com/column/%E5%9B%B3%E9%9D%A2%E3%81%8B%E3%82%89%E4%BE%9D%E9%A0%BC%E3%81%99%E3%82%8B%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%EF%BD%9C%E5%A4%9A%E5%93%81%E7%A8%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E3%83%BB%E8%A4%87/",
+    "pass": 1
+   },
+   {
+    "quote": "中国加工・切削加工のお問い合わせ・見積依頼はこちら",
+    "url": "https://kyoto-kikai-shoji.com/column/%E4%B8%AD%E5%9B%BD%E5%8A%A0%E5%B7%A5%E3%81%A7%E3%82%82%E5%93%81%E8%B3%AA%E3%81%A8%E7%B4%8D%E6%9C%9F%E3%81%AF%E5%AE%88%E3%82%8C%E3%82%8B%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80/",
+    "pass": 1
+   },
+   {
+    "quote": "昨年、近隣のお客様より、弊社ウェブサイトのお問い合わせフォームを通じて、旋盤加工によるSUS材のシャフト製作のお見積もり依頼を頂きました",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%81%8A%E5%AE%A2%E6%A7%98%E3%81%AE%E5%A3%B0%EF%BC%9A%E5%93%81%E8%B3%AA%E3%81%A8%E7%B4%8D%E6%9C%9F%E3%81%A7%E4%BF%A1%E9%A0%BC%E3%82%92%E7%8D%B2%E5%BE%97%E3%81%97%E3%81%9F%E4%BA%8B%E4%BE%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "■ 精密金属加工・切削加工のお問い合わせ・お見積もり",
+    "url": "https://kyoto-kikai-shoji.com/column/%E4%BF%9D%E6%9C%89%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7%EF%BD%9C%E4%BA%AC%E9%83%BD%E6%A9%9F%E6%A2%B0%E5%95%86%E4%BA%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "図面によるお見積もり・お問い合わせはこちら",
+    "url": "https://kyoto-kikai-shoji.com/column/%E4%BF%9D%E6%9C%89%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7%EF%BD%9C%E4%BA%AC%E9%83%BD%E6%A9%9F%E6%A2%B0%E5%95%86%E4%BA%8B/",
+    "pass": 1
+   },
+   {
+    "quote": "9. お問い合わせ・見積りのご案内",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E3%81%AE%E4%BB%95%E4%B8%8A%E3%81%92%E5%B7%A5%E7%A8%8B%E3%81%A8%E3%81%97%E3%81%A6%E3%81%AE%E3%80%8C%E8%A1%A8%E9%9D%A2%E5%87%A6%E7%90%86%E3%80%8D%EF%BD%9C%E3%82%A2/",
+    "pass": 1
+   },
+   {
+    "quote": "図面をメールで送っていただくだけで、スピーディーにお見積りをご案内可能です",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E3%81%AE%E4%BB%95%E4%B8%8A%E3%81%92%E5%B7%A5%E7%A8%8B%E3%81%A8%E3%81%97%E3%81%A6%E3%81%AE%E3%80%8C%E8%A1%A8%E9%9D%A2%E5%87%A6%E7%90%86%E3%80%8D%EF%BD%9C%E3%82%A2/",
+    "pass": 1
+   },
+   {
+    "quote": "個人の場合は事前にメールや電話で確認することが大切です",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%82%A2%E3%83%AB%E3%83%9F%E5%8A%A0%E5%B7%A5%E3%81%AE%E8%A6%8B%E7%A9%8D%E3%82%82%E3%82%8A%E4%BE%A1%E6%A0%BC%E3%81%8C%E6%A5%AD%E8%80%85%E3%81%AB%E3%82%88%E3%81%A3%E3%81%A6%E7%95%B0%E3%81%AA%E3%82%8B-2/",
+    "pass": 1
+   },
+   {
+    "quote": "14．まとめ・お問い合わせ",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%80%90%E5%AE%8C%E5%85%A8%E7%89%88%E3%80%91%E3%82%B9%E3%83%86%E3%83%B3%E3%83%AC%E3%82%B9%E5%8A%A0%E5%B7%A5%E3%81%AE%E8%A6%8B%E7%A9%8D%E3%82%8A%E4%BE%9D%E9%A0%BC%E3%82%AC%E3%82%A4%E3%83%89%EF%BD%9C/?utm_source=chatgpt.com",
+    "pass": 1
+   },
+   {
+    "quote": "ステンレス加工のお問い合わせ・見積り依頼はこちら",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%80%90%E5%AE%8C%E5%85%A8%E7%89%88%E3%80%91%E3%82%B9%E3%83%86%E3%83%B3%E3%83%AC%E3%82%B9%E5%8A%A0%E5%B7%A5%E3%81%AE%E8%A6%8B%E7%A9%8D%E3%82%8A%E4%BE%9D%E9%A0%BC%E3%82%AC%E3%82%A4%E3%83%89%EF%BD%9C/?utm_source=chatgpt.com",
+    "pass": 1
+   },
+   {
+    "quote": "6. まとめ・お問い合わせ",
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%80%90%E4%BF%9D%E5%AD%98%E7%89%88%E3%80%91a2017%EF%BC%88%E3%82%B8%E3%83%A5%E3%83%A9%E3%83%AB%E3%83%9F%E3%83%B3%EF%BC%89%E3%81%AE%E5%8A%A0%E5%B7%A5%E6%80%A7%E3%82%92%E7%9F%A5%E3%82%8A%E5%B0%BD/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "最新のCAD/CAMによる5軸加工や同時多軸制御も可能",
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E9%83%A8%E5%93%81%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%A8%E5%93%81%E8%B3%AA%E3%82%92%E7%A2%BA%E4%BF%9D%E3%81%99%E3%82%8B%E3%81%AB%E3%81%AF%EF%BC%9F%E5%9B%B3%E9%9D%A2/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://kyoto-kikai-shoji.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyoto-kikai-shoji.com/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyoto-kikai-shoji.com/cases/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyoto-kikai-shoji.com/service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyoto-kikai-shoji.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E5%AF%BE%E5%BF%9C%E3%81%AA%E3%82%89%E4%BA%AC%E9%83%BD%E6%A9%9F%E6%A2%B0%E5%95%86%E4%BA%8B%EF%BD%9C1%E5%80%8B%E3%81%8B/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyoto-kikai-shoji.com/column/%E5%9B%B3%E9%9D%A2%E3%81%8B%E3%82%89%E4%BE%9D%E9%A0%BC%E3%81%99%E3%82%8B%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%EF%BD%9C%E5%A4%9A%E5%93%81%E7%A8%AE%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E3%83%BB%E8%A4%87/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyoto-kikai-shoji.com/column/%E4%B8%AD%E5%9B%BD%E5%8A%A0%E5%B7%A5%E3%81%A7%E3%82%82%E5%93%81%E8%B3%AA%E3%81%A8%E7%B4%8D%E6%9C%9F%E3%81%AF%E5%AE%88%E3%82%8C%E3%82%8B%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%80%90%E4%BF%9D%E5%AD%98%E7%89%88%E3%80%91sus440c%E6%97%8B%E7%9B%A4%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%AE%8C%E5%85%A8%E3%82%AC%E3%82%A4%E3%83%89%EF%BD%9C%E7%A1%AC%E5%BA%A6%E6%A4%9C%E6%9F%BB%E8%A1%A8/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyoto-kikai-shoji.com/cases/page/4/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E9%83%A8%E5%93%81%E3%81%AE%E7%B2%BE%E5%BA%A6%E3%81%A8%E5%93%81%E8%B3%AA%E3%82%92%E7%A2%BA%E4%BF%9D%E3%81%99%E3%82%8B%E3%81%AB%E3%81%AF%EF%BC%9F%E5%9B%B3%E9%9D%A2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%81%8A%E5%AE%A2%E6%A7%98%E3%81%AE%E5%A3%B0%EF%BC%9A%E5%93%81%E8%B3%AA%E3%81%A8%E7%B4%8D%E6%9C%9F%E3%81%A7%E4%BF%A1%E9%A0%BC%E3%82%92%E7%8D%B2%E5%BE%97%E3%81%97%E3%81%9F%E4%BA%8B%E4%BE%8B/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyoto-kikai-shoji.com/column/%E4%BF%9D%E6%9C%89%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7%EF%BD%9C%E4%BA%AC%E9%83%BD%E6%A9%9F%E6%A2%B0%E5%95%86%E4%BA%8B/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E3%81%AE%E4%BB%95%E4%B8%8A%E3%81%92%E5%B7%A5%E7%A8%8B%E3%81%A8%E3%81%97%E3%81%A6%E3%81%AE%E3%80%8C%E8%A1%A8%E9%9D%A2%E5%87%A6%E7%90%86%E3%80%8D%EF%BD%9C%E3%82%A2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E8%A6%8B%E7%A9%8D%E4%BE%9D%E9%A0%BC%E3%81%AE%E5%AE%8C%E5%85%A8%E3%82%AC%E3%82%A4%E3%83%89%EF%BD%9C%E8%B2%BB%E7%94%A8%E7%9B%B8%E5%A0%B4%E3%83%BB%E5%86%85%E8%A8%B3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyoto-kikai-shoji.com/cases/?utm_source=chatgpt.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E8%A6%8B%E7%A9%8D%E4%BE%9D%E9%A0%BC%E3%81%AE%E5%AE%8C%E5%85%A8%E3%82%AC%E3%82%A4%E3%83%89%EF%BD%9C%E8%B2%BB%E7%94%A8%E7%9B%B8%E5%A0%B4%E3%83%BB%E5%86%85%E8%A8%B3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyoto-kikai-shoji.com/column/%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%81%AE%E8%A6%8B%E7%A9%8D%E3%82%82%E3%82%8A%E5%AE%8C%E5%85%A8%E8%A7%A3%E8%AA%AC%EF%BD%9C%E5%86%85%E8%A8%B3%E3%83%BB%E4%BE%9D%E9%A0%BC%E6%96%B9%E6%B3%95%E3%83%BB/?utm_source=chatgpt.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%80%90%E5%AE%8C%E5%85%A8%E4%BF%9D%E5%AD%98%E7%89%88%E3%80%91%E4%B8%AD%E5%9B%BD%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E3%81%AE%E3%80%8C%E5%AE%89%E3%81%84%E3%80%8D%E3%81%AB%E3%81%AF%E7%90%86%E7%94%B1/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%80%90%E5%BE%B9%E5%BA%95%E8%A7%A3%E8%AA%AC%E3%80%91%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%81%A7%E7%99%BA%E7%94%9F%E3%81%99%E3%82%8B%E9%87%91%E5%B1%9E%E3%81%AE%E6%AD%AA%E3%81%BF%E3%81%A8%E3%81%AF/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyoto-kikai-shoji.com/column/%E4%B8%AD%E5%9B%BD%E5%8A%A0%E5%B7%A5%E3%81%A7%E3%82%82%E5%93%81%E8%B3%AA%E3%81%A8%E7%B4%8D%E6%9C%9F%E3%81%AF%E5%AE%88%E3%82%8C%E3%82%8B%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80%E3%80%80/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyoto-kikai-shoji.com/column/%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%81%AE%E8%A6%8B%E7%A9%8D%E3%82%82%E3%82%8A%E5%AE%8C%E5%85%A8%E8%A7%A3%E8%AA%AC%EF%BD%9C%E5%86%85%E8%A8%B3%E3%83%BB%E4%BE%9D%E9%A0%BC%E6%96%B9%E6%B3%95%E3%83%BB/?utm_source=chatgpt.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%82%A2%E3%83%AB%E3%83%9F%E5%8A%A0%E5%B7%A5%E3%81%AE%E8%A6%8B%E7%A9%8D%E3%82%82%E3%82%8A%E4%BE%A1%E6%A0%BC%E3%81%8C%E6%A5%AD%E8%80%85%E3%81%AB%E3%82%88%E3%81%A3%E3%81%A6%E7%95%B0%E3%81%AA%E3%82%8B-2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyoto-kikai-shoji.com/cases/page/3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%80%90%E4%BF%9D%E5%AD%98%E7%89%88%E3%80%91sus440c%E6%97%8B%E7%9B%A4%E5%8A%A0%E5%B7%A5%E3%81%AE%E5%AE%8C%E5%85%A8%E3%82%AC%E3%82%A4%E3%83%89%EF%BD%9C%E7%A1%AC%E5%BA%A6%E6%A4%9C%E6%9F%BB%E8%A1%A8/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%80%90%E5%AE%8C%E5%85%A8%E7%89%88%E3%80%91%E3%82%B9%E3%83%86%E3%83%B3%E3%83%AC%E3%82%B9%E5%8A%A0%E5%B7%A5%E3%81%AE%E8%A6%8B%E7%A9%8D%E3%82%8A%E4%BE%9D%E9%A0%BC%E3%82%AC%E3%82%A4%E3%83%89%EF%BD%9C/?utm_source=chatgpt.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%80%90%E4%BF%9D%E5%AD%98%E7%89%88%E3%80%91a2017%EF%BC%88%E3%82%B8%E3%83%A5%E3%83%A9%E3%83%AB%E3%83%9F%E3%83%B3%EF%BC%89%E3%81%AE%E5%8A%A0%E5%B7%A5%E6%80%A7%E3%82%92%E7%9F%A5%E3%82%8A%E5%B0%BD/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%AB%98%E5%BC%B7%E5%BA%A6%E3%82%A2%E3%83%AB%E3%83%9F%E3%83%8B%E3%82%A6%E3%83%A0a6061%E3%81%AE%E5%8A%A0%E5%B7%A5%E6%80%A7%EF%BC%81%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%81%A7%E3%81%AE%E6%B3%A8/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyoto-kikai-shoji.com/column/%E3%80%90%E5%BE%B9%E5%BA%95%E8%A7%A3%E8%AA%AC%E3%80%91%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%81%A7%E7%99%BA%E7%94%9F%E3%81%99%E3%82%8B%E9%87%91%E5%B1%9E%E3%81%AE%E6%AD%AA%E3%81%BF%E3%81%A8%E3%81%AF/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyoto-kikai-shoji.com/column/%E9%87%91%E5%B1%9E%E5%8A%A0%E5%B7%A5%E9%83%A8%E5%93%81%E3%81%AE%E8%AA%BF%E9%81%94%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E6%B3%A8%E6%84%8F%E7%82%B9%E3%81%A8%E3%80%81%E4%BF%A1%E9%A0%BC%E3%81%A7%E3%81%8D/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://kyoto-kikai-shoji.com/wp-content/themes/BCv20_company/images/product/p1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://kyoto-kikai-shoji.com/wp-content/themes/BCv20_company/images/product/p2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://kyoto-kikai-shoji.com/wp-content/themes/BCv20_company/images/product/p3.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://kyoto-kikai-shoji.com/wp-content/themes/BCv20_company/images/product/p4.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://kyoto-kikai-shoji.com/wp-content/themes/BCv20_company/images/product/p5.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://kyoto-kikai-shoji.com/wp-content/themes/BCv20_company/images/product/p6.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://kyoto-kikai-shoji.com/wp-content/themes/BCv20_company/images/product/p7.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://kyoto-kikai-shoji.com/wp-content/themes/BCv20_company/images/product/p8.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://kyoto-kikai-shoji.com/wp-content/themes/BCv20_company/images/product/p9.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://kyoto-kikai-shoji.com/wp-content/themes/BCv20_company/images/product/p10.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://kyoto-kikai-shoji.com/wp-content/themes/BCv20_company/images/product/p11.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://kyoto-kikai-shoji.com/wp-content/themes/BCv20_company/images/product/p12.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2114356/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2114356/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atengineer.com/pr/kyoto-kikai-shoji/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/2010748/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/104484/inquiry/input/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atengineer.com/pr/kyoto-kikai-shoji/inquiry",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "京都機械商事 京都営業所 取扱製品 試作 小ロット",
+   "results": [
+    "https://kyoto-kikai-shoji.com/",
+    "https://mono.ipros.com/company/detail/2114356/category/",
+    "https://mono.ipros.com/company/detail/2114356/",
+    "https://kyoto-kikai-shoji.com/column/金属加工の小ロット対応なら京都機械商事｜1個か/",
+    "https://metoree.com/companies/2010748/",
+    "https://ja.nc-net.or.jp/company/104484/",
+    "https://ja.nc-net.or.jp/company/104484/product/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "京都機械商事 京都営業所 会社概要 事業内容",
+   "results": [
+    "https://kyoto-kikai-shoji.com/company/",
+    "https://www.atengineer.com/pr/kyoto-kikai-shoji/company",
+    "https://metoree.com/companies/2010748/",
+    "https://kyobusi.kyoto/company/13618-1715944346/",
+    "https://compalyze.co.jp/company/2130001072817",
+    "https://kyoto-kikai-shoji.com/service/",
+    "https://www.kyogawara.com/company/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "京都機械商事 京都営業所 お問い合わせ メール",
+   "results": [
+    "https://kyoto-kikai-shoji.com/contact/",
+    "https://ja.nc-net.or.jp/company/104484/inquiry/",
+    "https://www.atengineer.com/pr/kyoto-kikai-shoji/inquiry",
+    "https://kyoto-kikai-shoji.com/",
+    "https://kym-kikai.co.jp/contact/",
+    "https://www.kyotoss.co.jp/contacts.html",
+    "https://www.kyogawara.com/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 京都機械商事 京都営業所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com 京都機械商事 京都営業所",
+   "results": [
+    "https://x.com/Taniguchi_kikai",
+    "https://x.com/KYMkikai",
+    "https://x.com/kyototool",
+    "https://x.com/KYMkikai/status/2064545717151227997",
+    "https://x.com/wata100_kyoto",
+    "https://x.com/kyototool/status/1892831629011542505",
+    "https://x.com/sato_kyoto1946"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 京都機械商事 京都営業所",
+   "results": [
+    "https://jp.linkedin.com/in/toshihiko-kakeshita-601361140",
+    "https://www.linkedin.com/in/gmacgilpin",
+    "https://www.linkedin.com/in/hillaryshepheard",
+    "https://id.linkedin.com/in/katsuya-sogo-1b5509100",
+    "https://pt.linkedin.com/in/joanauve",
+    "https://jp.linkedin.com/in/梁-霄-b96905221",
+    "https://au.linkedin.com/in/takero-izuhara-4a1a22105"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 京都機械商事 京都営業所",
+   "results": [
+    "https://www.facebook.com/p/Kikai-Kyoto-100092219175997/",
+    "https://www.facebook.com/kyototool/",
+    "https://www.facebook.com/p/SSP-Inc-Kyoto-株式会社エスエスピー京都営業所-100064792625787/",
+    "https://www.facebook.com/people/京都機械工具株式会社/100063908083959/",
+    "https://www.facebook.com/pages/マキタ京都営業所/179581505489186/",
+    "https://www.facebook.com/SUeNAGAshoji/",
+    "https://www.facebook.com/yoshikawapaper/posts/弊社大阪営業所移転のお知らせ本日107より弊社大阪営業所は下記の通り京都に事務所を移転させて頂きましたことをご報告させて頂きますまた名称も大阪営業所京都オフィス/1044762544007073/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "京都機械商事 京都営業所 note 社長",
+   "results": [
+    "https://kyoto-kikai-shoji.com/company/",
+    "https://kyoto-kikai-shoji.com/",
+    "https://mono.ipros.com/company/detail/2114356/",
+    "https://note.com/kyotokizaisyokai/n/nf01abae6fc3d",
+    "https://www.kyogawara.com/company/",
+    "https://ktc.co.jp/company/president/",
+    "http://ktc.co.jp/company/summary/index.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "京都機械商事 京都営業所 X 投稿",
+   "results": [
+    "https://kyoto-kikai-shoji.com/",
+    "https://kyoto-kikai-shoji.com/company/",
+    "https://ja.nc-net.or.jp/company/104484/",
+    "https://www.facebook.com/p/Kikai-Kyoto-100092219175997/",
+    "https://x.com/kyototool",
+    "https://www.kmcn.co.jp/",
+    "https://kym-kikai.co.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式30頁／PDF・画像12件／外部6頁・検索9回）"
+ }
+}

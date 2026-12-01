@@ -1,0 +1,294 @@
+{
+ "name": "株式会社エスイーエス研究所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T14:41:07.203698+00:00",
+ "official_url": "http://www.ses.ne.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "製品・サービス(3)",
+    "url": "https://mono.ipros.com/company/detail/124637/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (3)",
+    "url": "https://mono.ipros.com/company/detail/124637/",
+    "pass": 3
+   },
+   {
+    "quote": "平成21年度・中小企業等製品性能評価事業",
+    "url": "https://mono.ipros.com/company/detail/124637/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(3)",
+    "url": "https://mono.ipros.com/company/detail/124637/catalog/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "4)測定物が空気を通過しない個体であれば材質を問わない",
+    "url": "https://mono.ipros.com/company/detail/124637/",
+    "pass": 3
+   },
+   {
+    "quote": "セラミックス・軟質金属・ディスク・膜厚形成体・ペースト膜・粘着物",
+    "url": "https://mono.ipros.com/company/detail/124637/",
+    "pass": 3
+   },
+   {
+    "quote": "自動焦点用のセンサ(色・材質に影響されない)",
+    "url": "https://mono.ipros.com/company/detail/124637/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "液晶ガラス・金属箔・透明フィルム・半導体ウエハ",
+    "url": "https://mono.ipros.com/company/detail/124637/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "エスイーエス研究所 | 企業情報 | イプロスものづくり — Dec 13, 2009 · エスイーエス研究所の企業情報や製品・サービス、関連カタログをご紹介。 超精密・高精度な非接触エアサーボ機器と常に5年後を見越した 技術商品開発を目指す Super Engineering Serve Labo.",
+    "url": "https://mono.ipros.com/company/detail/124637/",
+    "pass": 3
+   },
+   {
+    "quote": "エスイーエス研究所のカタログ一覧 | イプロスものづくり — Dec 13, 2009 · エスイーエス研究所は、超精密・高精度な非接触エアサーボ機器と常に5年後を見越した 技術商品開発を目指す Super Engineering Serve Labo. 非接触エアサーボ測長器 (商品名：エアスキャナ)の特徴 1)エア膜を介しての非接触測定であり測定物に損傷を与えない2 ...",
+    "url": "https://mono.ipros.com/company/detail/124637/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社エスエスイー ｜ 会社情報会社案内 | 株式会社エスイー会社概要 | 株式会社イーエス総合研究所エスイーエス研究所 | 企業情報 | イプロスものづくり会社情報 - 株式会社エスイー — 会社情報 Company Information 会社データ（令和8年6月1日現在） エスイーは \"夢\" をエンジニアリングする企業です。グループ企業のコア技術を結集して、あなたの望む「アイディア」を形 ... 会社概要 商号 株式会社 イーエス総合研究所 本社所在地 〒007-0894 札幌市東区中… Dec 13, 2009 · エスイーエス研究所の企業情報や製品・サービス、関連カタログをご紹介。 超精密・高精度な非接触エアサーボ機器と常に5年後を見越した 技術商品開発を目指す Super Engineering Serve Labo. 商号を「株式会社エスイー」に変更 1994年 「SEEE",
+    "url": "https://www.kksse.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 株式会社イーエス総合研究所エスイーエス研究所 | 企業情報 | イプロスものづくり会社情報 - 株式会社エスイー — 会社概要 商号 株式会社 イーエス総合研究所 本社所在地 〒007-0894 札幌市東区中… Dec 13, 2009 · エスイーエス研究所の企業情報や製品・サービス、関連カタログをご紹介。 超精密・高精度な非接触エアサーボ機器と常に5年後を見越した 技術商品開発を目指す Super Engineering Serve Labo. 商号を「株式会社エスイー」に変更 1994年 「SEEEグラウンドアンカー工法・タイブルアンカーA型」が財団法人砂防・地すべり技術センターの技術審査証明を取得 山口県山口市に山口工場を新設し、西日本・九州市場への供給能力の強化と各種部材の内製化を ...",
+    "url": "https://es-souken.co.jp/company/profile/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.ses.ne.jp",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/124637/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/124637/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.se-corp.com/ja/business.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kksse.co.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://es-souken.co.jp/company/profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.si-soken.jp/contact-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.se-corp.com/ja/contact1.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://esslab.co.jp/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "エスイーエス研究所 取扱製品 試作 小ロット",
+   "results": [
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://mono.ipros.com/company/detail/124637/",
+    "https://mono.ipros.com/company/detail/124637/catalog/",
+    "https://injection-lab.com/technology/64-2.html",
+    "https://denken-ec.com/trial/",
+    "https://g-ers.com/coater-rd/",
+    "https://www.sisri.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エスイーエス研究所 会社概要 事業内容",
+   "results": [
+    "https://www.se-corp.com/ja/business.html",
+    "https://www.kksse.co.jp/company.html",
+    "https://es-souken.co.jp/company/profile/",
+    "https://mono.ipros.com/company/detail/124637/",
+    "https://www.se-corp.com/ja/company.html",
+    "https://esuii.com/company/",
+    "https://se-saiyo.com/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エスイーエス研究所 お問い合わせ メール",
+   "results": [
+    "https://www.si-soken.jp/contact-us/",
+    "https://www.se-corp.com/ja/contact1.html",
+    "https://esslab.co.jp/お問い合わせ",
+    "https://iseri.ise-group.jp/contact/",
+    "https://www.issinc.co.jp/contact",
+    "https://sie.co.jp/contact/",
+    "http://www.sis-g.co.jp/contact.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com エスイーエス研究所",
+   "results": [
+    "https://note.com/techlab_/n/nd22a0d5b38ba",
+    "https://note.com/life_branch/n/n2dbf18cf0ecd",
+    "https://note.com/toricon/n/ne32ed0098b56",
+    "https://note.com/msk_tc/n/n582e82151e04",
+    "https://note.com/yucky_39/n/n93507c1e3026",
+    "https://note.com/werty1tym/n/na2703621ce18",
+    "https://note.com/salto_saiyo/n/n6134404e9659"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com エスイーエス研究所",
+   "results": [
+    "https://x.com/topse_secretary",
+    "https://x.com/ai_slot_lab/status/2124120266725048679",
+    "https://x.com/5721_watch/status/2127620900614963460",
+    "https://x.com/ai_slot_lab/status/2123761962131796296",
+    "https://x.com/e30_sus",
+    "https://x.com/ai_slot_lab/status/2091888164340420936",
+    "https://x.com/ai_slot_lab/status/2101629689513279671"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com エスイーエス研究所",
+   "results": [
+    "https://jp.linkedin.com/company/株式会社エスアイイー",
+    "https://www.linkedin.com/pub/dir/淳/土屋/jp-0-日本",
+    "https://business.linkedin.com/fr/fr/advertise/linkedin-pages",
+    "https://business.linkedin.com/de/de/hire/recruiter",
+    "https://www.linkedin.com/jobs/（株）イーエス総合研究所-jobs-worldwide?f_C=64347266",
+    "https://jp.linkedin.com/in/貴弘-磯山-5299b53aa",
+    "https://uk.linkedin.com/in/charis-hickey-23808818"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com エスイーエス研究所",
+   "results": [
+    "https://www.facebook.com/sesbiz/",
+    "https://www.facebook.com/seiltd/",
+    "https://www.facebook.com/",
+    "https://www.facebook.com/SSIcorporation/",
+    "https://www.facebook.com/sea.consulting/",
+    "https://www.facebook.com/p/医薬情報研究所-株式会社-エスアイシー-100063902595512/",
+    "https://www.facebook.com/us1130/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エスイーエス研究所 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.se-corp.com/ja/company/message.html",
+    "https://kitaishihon.com/company/3423/board-of-director",
+    "https://www.ss-se.co.jp/about_us/message/",
+    "https://www.se-corp.com/ja/company/message_ceo.html",
+    "https://kigyo-scope.jp/company/3423/ceo/",
+    "https://the-shashi.com/tse/3423/executives/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エスイーエス研究所 X 投稿",
+   "results": [
+    "https://mono.ipros.com/company/detail/124637/",
+    "https://x.com/topse_secretary",
+    "https://x.com/KYSdane",
+    "https://www.esti.co.jp/",
+    "https://www.se-corp.com/ja/index.html",
+    "https://es-souken.co.jp/",
+    "https://www.si-soken.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）"
+ }
+}

@@ -1,0 +1,676 @@
+{
+ "name": "三和電子サーキット株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T14:43:12.594628+00:00",
+ "official_url": "http://www.se-circuit.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "ドライバーの安全・快適を実現する車載機器に当社の製品が使われています",
+    "url": "https://se-circuit.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "広範囲な通信分野に超高速通信を実現する当社の製品が使われています",
+    "url": "https://se-circuit.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "高い信頼性が求められる分野に当社の製品が使われています",
+    "url": "https://se-circuit.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "三和電子サーキットの技術力で、世の中のあらゆる製品を支えます",
+    "url": "https://se-circuit.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "三和電子サーキットが取り扱っている製品をご紹介いたします",
+    "url": "https://se-circuit.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "の製品一覧｜三和電子サーキット｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2046758/category/68203/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(40)",
+    "url": "https://mono.ipros.com/company/detail/2046758/category/68203/",
+    "pass": 3
+   },
+   {
+    "quote": "三和電子サーキットの製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2046758/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(40)",
+    "url": "https://mono.ipros.com/company/detail/2046758/category/",
+    "pass": 3
+   },
+   {
+    "quote": "一般基板はもちろん、実装や製品化に至る課題解決を目的とした特殊基板まで幅広く対応しています",
+    "url": "https://mono.ipros.com/company/detail/2046758/category/",
+    "pass": 3
+   },
+   {
+    "quote": "開発のお悩み、現場の作業改善、製品の高付加価値化への課題は当社のプリント基板で解決できるかもしれません",
+    "url": "https://mono.ipros.com/company/detail/2046758/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■キャビティ構造にして、製品の高さを抑えたい",
+    "url": "https://mono.ipros.com/company/detail/2046758/category/",
+    "pass": 3
+   },
+   {
+    "quote": "お客様の課題に対し一緒に考え、設計段階から試作、量産まで一貫した体制でお客様の製品開発をサポートします",
+    "url": "https://mono.ipros.com/company/detail/2046758/category/",
+    "pass": 3
+   },
+   {
+    "quote": "試作から量産までイニシャル費用を抑え、製品も安価に製造可能",
+    "url": "https://mono.ipros.com/company/detail/2046758/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■フレキシブル基板より製品・イニシャル費用を安価に対応可能（当社提供品と比較）",
+    "url": "https://mono.ipros.com/company/detail/2046758/category/",
+    "pass": 3
+   },
+   {
+    "quote": "IoT時代を支える新しい基板の放熱対策に銅インレイ基板、金属ベース基板、又製品の小型化薄型化へ極薄基板で設計自由度を提案します",
+    "url": "https://mono.ipros.com/company/detail/2046758/category/",
+    "pass": 3
+   },
+   {
+    "quote": "電源基板やLED基板など！高い放熱性が必要とされる製品に利用されます",
+    "url": "https://mono.ipros.com/company/detail/2046758/category/",
+    "pass": 3
+   },
+   {
+    "quote": "デバイスの小型化や放熱用途、さらには製品個別の実装に合わせたプリント基板！",
+    "url": "https://mono.ipros.com/company/detail/2046758/category/",
+    "pass": 3
+   },
+   {
+    "quote": "デバイス用プリント基板はデバイスの小型化や放熱用途、さらには製品個別の",
+    "url": "https://mono.ipros.com/company/detail/2046758/category/",
+    "pass": 3
+   },
+   {
+    "quote": "当社では、片面FPC、両面FPC、その他ご使用のニーズに対応した製品を",
+    "url": "https://mono.ipros.com/company/detail/2046758/category/",
+    "pass": 3
+   },
+   {
+    "quote": "当社では、薄板、小型などのニーズに合わせた製品をご提供いたします",
+    "url": "https://mono.ipros.com/company/detail/2046758/category/",
+    "pass": 3
+   },
+   {
+    "quote": "この統合により基板グループ各社の長年培ってきた開発技術力・生産技術力・営業力を一つに結集し、Ｑ・Ｃ・Ｄ要求にも総合力でお応えできる体制を確立する一方、各工場の特色を生かした生産体制の維持・発展により豊富な製品仕様と、大小あらゆるロットサイズ対応まで仕様・物量面においても柔軟な生産体制を築いて参りました",
+    "url": "https://mono.ipros.com/company/detail/2046758/category/",
+    "pass": 3
+   },
+   {
+    "quote": "「プリント配線板事業部門」「電子部品事業部門」「電子応用機器事業部門」「リモコン/ラジコン事業部門」の製造メーカーとして各社が固有の技術力やグローバル販売網を培って個性あふれる製品を提供し続けています",
+    "url": "https://se-circuit.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "グループ各社間での営業･技術交流を積極展開し、『総合力で挑め!!』を行動指針としてお客様のニーズにお応えすべく製品開発も積極的に展開しています",
+    "url": "https://se-circuit.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "当社が存在する第一義は、製品の生産・販売及びその他企業活動をとおして豊かな社会作りに貢献することにあります",
+    "url": "https://se-circuit.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "さらにより良い製品を社会に供給し続けるために人･設備などの企業の大切な資本を充実させ更なる発展によりさらに大きな社会貢献を目指します",
+    "url": "https://se-circuit.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "そして、より良い製品・サービス及び画期的な製品を供給するため、組織一体となって常に改革・改善に挑戦し続けます",
+    "url": "https://se-circuit.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、「地球環境の保全」が重要課題の一つであると捉え、『総合力で挑め！！』を行動指針として、プリント配線板の設計、生産活動、製品及びサービスが環境に与える影響を把握し、事業活動を通じて持続可能な社会の実現に貢献します",
+    "url": "https://se-circuit.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "3. 当社の設計、生産活動及び製品にかかわる環境影響のうち、ライフサイクルを通じて環境負荷低減に考慮した製品設計・工程設計・グリーン調達に取り組みます",
+    "url": "https://se-circuit.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "また、資源の有効活用を図るため、製品不良の削減等を積極的に推進し、省エネ・省資源・ＣＯ２削減を図ります",
+    "url": "https://se-circuit.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "2）安定した製品供給ができる体制を構築し、お客様に与える影響を最小限にします",
+    "url": "https://se-circuit.co.jp/company/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "あらゆる基板を少量から量販まで対応できます",
+    "url": "https://se-circuit.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "「多層基板」「デバイス基板」「CAD設計・試作実装」など、",
+    "url": "https://se-circuit.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の課題に対し一緒に考え、設計段階から試作、量産まで一貫した体制でお客様の製品開発をサポートします",
+    "url": "https://mono.ipros.com/company/detail/2046758/category/",
+    "pass": 3
+   },
+   {
+    "quote": "試作から量産までイニシャル費用を抑え、製品も安価に製造可能",
+    "url": "https://mono.ipros.com/company/detail/2046758/category/",
+    "pass": 3
+   },
+   {
+    "quote": "プリント配線板のCAD設計・各種解析から試作実装まで対応致します",
+    "url": "https://mono.ipros.com/company/detail/2046758/category/",
+    "pass": 3
+   },
+   {
+    "quote": "当社で行っている「パターン設計（CAD設計）・試作実装」についてご紹介いたします",
+    "url": "https://mono.ipros.com/company/detail/2046758/category/",
+    "pass": 3
+   },
+   {
+    "quote": "また、「試作実装」は、使用部品表をCADから直接出力し、基板設計・",
+    "url": "https://mono.ipros.com/company/detail/2046758/category/",
+    "pass": 3
+   },
+   {
+    "quote": "インピーダンス精度は標準±10％以内、高精度±5％以内！少量からご提供可能",
+    "url": "https://mono.ipros.com/company/detail/2046758/category/",
+    "pass": 3
+   },
+   {
+    "quote": "インピーダンスコントロールも対応可能で、少量からご提供いたします",
+    "url": "https://mono.ipros.com/company/detail/2046758/category/",
+    "pass": 3
+   },
+   {
+    "quote": "また、小ロット・ルーター加工品や短納期のご要望にも対応いたします",
+    "url": "https://mono.ipros.com/company/detail/2046758/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■小ロット・ルーター加工品や短納期のご要望にも対応",
+    "url": "https://mono.ipros.com/company/detail/2046758/category/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "三和電子サーキットは、身近にある、スマ−トフォン、カーナビゲ−ション、パソコンから無線、ETCや車載機器、医療用機器等の生活の様々な場面で使用される電子基板を制作しています",
+    "url": "https://se-circuit.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "先進運転支援システム（ADAS）・自動運転と進化する自動車",
+    "url": "https://se-circuit.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "人命を守る医療機器・又、今後の遠隔医療（診断・治療）に向けた",
+    "url": "https://se-circuit.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "生産工場の省人化・自動化に向けたロボット・様々なＦＡ制御機器に",
+    "url": "https://se-circuit.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ルーター加工により、カバーレイ加工金型や外形加工金型が不要",
+    "url": "https://mono.ipros.com/company/detail/2046758/category/",
+    "pass": 3
+   },
+   {
+    "quote": "モバイル機器、ウェアラブルデバイス、医療機器など",
+    "url": "https://mono.ipros.com/company/detail/2046758/category/",
+    "pass": 3
+   },
+   {
+    "quote": "特殊金型を使用した半田付けに優れた片面基板についても対応可能です",
+    "url": "https://mono.ipros.com/company/detail/2046758/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■特殊金型を使用した半田付けに優れた片面基板についても対応",
+    "url": "https://mono.ipros.com/company/detail/2046758/category/",
+    "pass": 3
+   },
+   {
+    "quote": "最近では、電子機器はもちろんのこと自動車、医療、ロボット、鉄道などあらゆる機械、装置にプリント配線板が多用され、要求性能もさらに多様化･複雑化しています",
+    "url": "https://se-circuit.co.jp/company/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "■基板端面から出るガラスクロスや樹脂のカスを無くしたい",
+    "url": "https://mono.ipros.com/company/detail/2046758/category/",
+    "pass": 3
+   },
+   {
+    "quote": "・柔軟性がある樹脂及びアルミを使用しすることで曲げた形状の維持が可能",
+    "url": "https://mono.ipros.com/company/detail/2046758/category/",
+    "pass": 3
+   },
+   {
+    "quote": "『フッ素樹脂基板』は、誘電率、誘電正接が小さく、",
+    "url": "https://mono.ipros.com/company/detail/2046758/category/",
+    "pass": 3
+   },
+   {
+    "quote": "部品実装後の封止樹脂等の樹脂の流れ込みや実装時のフラックス等を防止！",
+    "url": "https://mono.ipros.com/company/detail/2046758/category/",
+    "pass": 3
+   },
+   {
+    "quote": "部品実装後の封止樹脂等の樹脂の流れ込みや実装時のフラックスや半田の",
+    "url": "https://mono.ipros.com/company/detail/2046758/category/",
+    "pass": 3
+   },
+   {
+    "quote": "埋めることで、樹脂基板の劣化を抑制",
+    "url": "https://mono.ipros.com/company/detail/2046758/category/",
+    "pass": 3
+   },
+   {
+    "quote": "『フッ素樹脂基板』は、フッ素樹脂含浸ガラスクロスなどを基材とした",
+    "url": "https://mono.ipros.com/company/detail/2046758/category/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "詳しくはお問い合わせ、またはカタログをダウンロードしてください",
+    "url": "https://mono.ipros.com/company/detail/2046758/category/",
+    "pass": 3
+   },
+   {
+    "quote": "新規のお引き合いのお客様は、最寄りの営業所宛に、お電話もしくはメール・FAXにてご連絡ください",
+    "url": "https://se-circuit.co.jp/network/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "三和電子サーキット株式会社 — Strong 当社の強み あらゆる基板を少量から量販まで対応できます。 「多層基板」「デバイス基板」「CAD設計・試作実装」など、 先進的な技術を持っている当社は、次世代に向けた技術開発（5GやIOT）も進めています。 三和電子サーキットの技術力で、世の中のあらゆる製品を支えます。",
+    "url": "https://se-circuit.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "CAD設計・試作実装 の製品一覧｜三和電子サーキット｜イプロスものづ... — Dec 3, 2024 · 三和電子サーキット の CAD設計・試作実装 の一覧情報。 あらゆる特殊基板にチャレンジし、対応していきます。 三和電子サーキットは、身近にある、スマ−トフォン、カーナビゲ−ション、パソコンから無線、 ETCや車載機器、医療用機器等の生活の様々な場面で使用されるプリント配線板を ...",
+    "url": "https://mono.ipros.com/company/detail/2046758/category/68203/",
+    "pass": 3
+   },
+   {
+    "quote": "三和電子サーキットの製品・サービス一覧｜イプロスものづくり — Dec 3, 2024 · 三和電子サーキット の製品・サービス一覧です。 あらゆる特殊基板にチャレンジし、対応していきます。 三和電子サーキットは、身近にある、スマ−トフォン、カーナビゲ−ション、パソコンから無線、 ETCや車載機器、医療用機器等の生活の様々な場面で使用されるプリント配線板を制作し ...",
+    "url": "https://mono.ipros.com/company/detail/2046758/category/",
+    "pass": 3
+   },
+   {
+    "quote": "三和電子サーキットの製品・サービス一覧｜イプロス — 三和電子サーキット の製品・サービス一覧です。 あらゆる特殊基板にチャレンジし、対応していきます。 三和電子サーキットは、身近にある、スマ−トフォン、カーナビゲ−ション、パソコンから無線、 ETCや車載機器、医療用機器等の生活の様々な場面で使用されるプリント配線板を制作し ...",
+    "url": "https://www.ipros.com/company/detail/2046758/category/",
+    "pass": 3
+   },
+   {
+    "quote": "CAD設計・試作実装 三和電子サーキット | イプロス — 三和電子サーキットのCAD設計・試作実装の技術や価格情報などをご紹介。プリント配線板のCAD設計・各種解析から試作実装まで対応致します。イプロスでは製図・トレース・CADなどBtoB向けの情報を多数掲載。応相談応相談",
+    "url": "https://www.ipros.com/product/detail/2001206125/",
+    "pass": 3
+   },
+   {
+    "quote": "三和電子サーキット株式会社 — Company 企業情報 当社は1955年に株式会社三和電器製作所として創業を開始し、 基板グループ会社4社で生産・販売を展開後、2004年に基板グループ各社を統合し 三和電子サーキット株式会社として新たに事業部制で出発をいたしました。",
+    "url": "https://se-circuit.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "企業情報 | 三和電子サーキット株式会社 — Greeting ご挨拶 当社は1955年に株式会社三和電器製作所として創業を開始し、基板グループ会社5社で生産・販売を展開後、2004年に基板グループ各社を統合し三和電子サーキット株式会社として新たに事業部制で出発をいたしました。",
+    "url": "https://se-circuit.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "三和電子サーキット株式会社の会社概要・製品情報 | Metoree事業内容 | sanwa-electronics会社案内 - 三和電子株式会社三和電子サーキットの企業概要・売上・業績など｜Yahoo!しごとカタロ... — 三和電子サーキット株式会社は1955年に設立された大阪府大阪市東住吉区桑津3丁目28番1号に本社が所在する会社です。ビルドアップ基板、フレキシブル基板（FPC）、フレキ、リジッド基板、高周波基板等を取り扱っています。三和電子サーキット株式会社の基本情報・取り扱い製品などの情報を ... Use tab to navigate through the menu items. 事業内容 電力会社およびグループ会社 株式会社ゼネラル 株式会社VOLLMONTホールディングス 株式会社荏原電産 成田空港株式会社 丸文株式会社 株式会社アイティシステム 富士ソフト株式会社 官公",
+    "url": "https://metoree.com/companies/3168/",
+    "pass": 3
+   },
+   {
+    "quote": "三和電子サーキットの企業概要・売上・業績など｜Yahoo!しごとカタロ... — 三和電子サーキット株式会社の 業績 業績については公式サイト等でご確認ください。 企業URL https://se-circuit.co.jp/ Yahoo!しごとカタログ 企業情報TOP 半導体・電気・電子 三和電子サーキット株式会社の評判・クチコミ 三和電子サーキット株式会社の企業概要",
+    "url": "https://jobcatalog.yahoo.co.jp/company/2000240012/information/",
+    "pass": 3
+   },
+   {
+    "quote": "三和電子サーキット株式会社 — プリント基板なら三和電子サーキット株式会社にお任せください。次世代に向けた5G やIOT の技術開発も進めています。",
+    "url": "https://se-circuit.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "拠点体制 | 三和電子サーキット株式会社 — Sales network セールスネットワーク 新規のお引き合いのお客様は、最寄りの営業所宛に、お電話もしくはメール・FAXにてご連絡ください。",
+    "url": "https://se-circuit.co.jp/network/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "三和電子サーキットってなんか聞いたことある会社だな sabidenshi (錆電子). 1 likes 0 replies. 三和電子サーキットってなんか聞いたことある会社だな",
+    "url": "https://x.com/sabidenshi/status/2037782236100190224",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "三和電子サーキット（株） - LinkedIn 三和電子サーキット（株） Appliances, Electrical, and Electronics Manufacturing 大阪市 東住吉区, 大阪府 2 followers",
+    "url": "https://www.linkedin.com/company/三和電子サーキット（株）",
+    "pass": 3
+   },
+   {
+    "quote": "福岡 伸吾 - 三和電子サーキット（株） - リーダー | LinkedInSanwa Electric Instrument Co., Ltd. | LinkedInHiroshi Onji - 三和電子サーキット - 会社員 | LinkedIn岡部 健一 - 三和電子株式会社 | LinkedIn鈴木 寿 - 三和電子（株） - 経営企画 | LinkedIn 三和電子サーキット（株） - リーダー · 職歴: 三和電子サーキット（株） · 場所: 大阪 · LinkedInのつながり1人。10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで福岡 伸吾さんのプロフィールを閲覧しましょう。 Sanwa Electric Instrument Co., Ltd. | LinkedInのフォロワー数206人。電子計測器の製造・供給で知られる日本の企業 | 三和電",
+    "url": "https://jp.linkedin.com/in/伸吾-福岡-6aa97b212",
+    "pass": 3
+   },
+   {
+    "quote": "Hiroshi Onji - 三和電子サーキット - 会社員 | LinkedIn 三和電子サーキット - 会社員 · 職歴: 三和電子サーキット · 場所: 和歌山都市部。10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInでHiroshi Onjiさんのプロフィールを閲覧しましょう。",
+    "url": "https://jp.linkedin.com/in/hiroshi-onji-8b9364194",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://se-circuit.co.jp/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://se-circuit.co.jp/wp-content/uploads/2020/06/product_01.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://se-circuit.co.jp/wp-content/uploads/2020/06/product_02.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://se-circuit.co.jp/wp-content/uploads/2020/06/product_03.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://se-circuit.co.jp/wp-content/uploads/2020/06/product_04.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://se-circuit.co.jp/wp-content/uploads/2020/06/product_05.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://se-circuit.co.jp/wp-content/uploads/2020/06/product_06.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://se-circuit.co.jp/wp-content/uploads/2020/06/product_07.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://se-circuit.co.jp/wp-content/uploads/2020/06/product_08.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://se-circuit.co.jp/wp-content/uploads/2020/06/product_09.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://se-circuit.co.jp/wp-content/uploads/2020/06/product_10.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://se-circuit.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2046758/category/68203/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2046758/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://se-circuit.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://se-circuit.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/3168/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://sanwadenshi.com/contactus/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://se-circuit.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://se-circuit.co.jp/network/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/sabidenshi/status/2037782236100190224",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/三和電子サーキット（株）",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/伸吾-福岡-6aa97b212",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/hiroshi-onji-8b9364194",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "三和電子サーキット 取扱製品 試作 小ロット",
+   "results": [
+    "https://se-circuit.co.jp/",
+    "https://mono.ipros.com/company/detail/2046758/category/68203/",
+    "https://mono.ipros.com/company/detail/2046758/category/",
+    "https://www.ipros.com/company/detail/2046758/category/",
+    "https://www.ipros.com/product/detail/2001206125/",
+    "https://se-circuit.co.jp/products/",
+    "https://lp.se-circuit.co.jp/pcbdesign/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三和電子サーキット 会社概要 事業内容",
+   "results": [
+    "https://se-circuit.co.jp/",
+    "https://se-circuit.co.jp/company/",
+    "https://metoree.com/companies/3168/",
+    "https://www.sanwa-electronics.com/事業内容",
+    "https://jobcatalog.yahoo.co.jp/company/2000240012/information/",
+    "https://sanwadenshi.com/company/",
+    "https://sanwadenshi.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三和電子サーキット お問い合わせ メール",
+   "results": [
+    "https://sanwadenshi.com/contactus/",
+    "https://se-circuit.co.jp/",
+    "https://se-circuit.co.jp/network/",
+    "https://sanwadenshi.com/contact/",
+    "https://www.sanwa-d.co.jp/wp/contace/",
+    "https://www.sanwa-denshi.co.jp/contact.html",
+    "https://www.sanwaelectro.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 三和電子サーキット",
+   "results": [
+    "https://note.com/tag/三和電子",
+    "https://note.com/fast_murre7302/n/nb0e41c88b1a8",
+    "https://note.com/ohg_umai_man/n/n0c6bf1bfe51e",
+    "https://note.com/clear_gecko3242/n/n51c1676bcc7c",
+    "https://note.com/haraiso777/n/n47d8c1cdd340",
+    "https://note.com/noname_774akecon/n/n9bc37aafbed2",
+    "https://note.com/noname_774akecon/n/naaaec0022bf0"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 三和電子サーキット",
+   "results": [
+    "https://x.com/sabidenshi/status/2037782236100190224",
+    "https://x.com/sanwadenshi",
+    "https://x.com/sanwadenshi_ceo",
+    "https://x.com/sanwadenshi/status/2118505924260397308",
+    "https://x.com/sanwadenshi/status/2100423153684275464",
+    "https://x.com/sanwadenshi/status/2069704766335430747",
+    "https://x.com/sanwadenshi/status/1917776002765517309"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 三和電子サーキット",
+   "results": [
+    "https://www.linkedin.com/company/三和電子サーキット（株）",
+    "https://jp.linkedin.com/in/伸吾-福岡-6aa97b212",
+    "https://jp.linkedin.com/company/sanwajapan",
+    "https://jp.linkedin.com/in/hiroshi-onji-8b9364194",
+    "https://jp.linkedin.com/in/健一-岡部-a6a971166",
+    "https://jp.linkedin.com/in/寿-鈴木-459415310",
+    "https://jp.linkedin.com/company/三和電子（株）"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 三和電子サーキット",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "三和電子サーキット note 社長",
+   "results": [
+    "https://se-circuit.co.jp/",
+    "https://se-circuit.co.jp/company/",
+    "https://www.kankeiren.or.jp/geppou/202411date.pdf",
+    "https://sanwadenshi.com/position/president/",
+    "https://sanwadenshi.com/member-inauguration-2023/",
+    "https://x.com/sanwadenshi_ceo",
+    "https://www.sanwaelectro.co.jp/comp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三和電子サーキット X 投稿",
+   "results": [
+    "https://se-circuit.co.jp/",
+    "https://jobcatalog.yahoo.co.jp/company/2000240012/review/",
+    "https://se-circuit.co.jp/news/information/",
+    "https://x.com/sanwadenshi",
+    "https://x.com/sanwadenshi/status/2069704766335430747",
+    "https://sanwadenshi.com/",
+    "https://www.sanwa-d.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像10件／外部13頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像10件／外部13頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像10件／外部13頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像10件／外部13頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像10件／外部13頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像10件／外部13頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像10件／外部13頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式1頁／PDF・画像10件／外部13頁・検索9回）"
+ }
+}

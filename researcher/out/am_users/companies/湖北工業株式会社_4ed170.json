@@ -1,0 +1,1524 @@
+{
+ "name": "湖北工業株式会社",
+ "aliases": [],
+ "context": "ipros_all:オーダーメイド",
+ "researched_at": "2026-12-01T14:52:20.105506+00:00",
+ "official_url": "http://www.kohokukogyo.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表",
+    "value": "代表取締役社長CEO 石井　太",
+    "url": "https://www.kohokukogyo.co.jp/company/information-and-history/",
+    "pass": 1
+   },
+   {
+    "label": "代表取締役社長　CEO",
+    "value": "石井　太 CEO",
+    "url": "https://www.kohokukogyo.co.jp/company/information-and-history/",
+    "pass": 1
+   }
+  ],
+  "売上高": [
+   {
+    "label": "2025年度売上高",
+    "value": "174億5,400万円",
+    "url": "https://www.kohokukogyo.co.jp/company/information-and-history/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "単体: 160名 連結: 1,710名 (2025年12月末現在)",
+    "url": "https://www.kohokukogyo.co.jp/company/information-and-history/",
+    "pass": 1
+   },
+   {
+    "label": "社員数 2025年12月末現在",
+    "value": "単体 160 名",
+    "url": "https://www.kohokukogyo.co.jp/about-us/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "〒529-0241 滋賀県長浜市高月町高月1623番地 Google マップ",
+    "url": "https://www.kohokukogyo.co.jp/company/information-and-history/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "アルミ電解コンデンサ用リード端子の製造・販売 光通信用部品の製造・販売 石英ガラスを材料とした精密部品の製造・販売",
+    "url": "https://www.kohokukogyo.co.jp/company/information-and-history/",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "グループ会社",
+    "value": "KOHOKU ELECTRONICS (S) PTE.LTD. KOHOKU ELECTRONICS (M) SDN.BHD. 東莞瑚北電子有限公司 蘇州瑚北光電子有限公司 KOHOKU LANKA (PVT) LTD. エピフォトニクス株式会社 EpiPhotonics USA, Inc.",
+    "url": "https://www.kohokukogyo.co.jp/company/information-and-history/",
+    "pass": 1
+   },
+   {
+    "label": "所在国・拠点数",
+    "value": "6 ヵ国",
+    "url": "https://www.kohokukogyo.co.jp/about-us/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "日刊工業新聞社主催「第25回 中小企業優秀新技術・新製品賞」中小企業庁長官賞を受賞",
+    "url": "https://www.kohokukogyo.co.jp/company/information-and-history/",
+    "pass": 1
+   },
+   {
+    "quote": "光部品・デバイス事業部 副部長（次世代製品開発管掌）",
+    "url": "https://www.kohokukogyo.co.jp/company/information-and-history/",
+    "pass": 1
+   },
+   {
+    "quote": "当社ファイバーアセンブリ製品のお問い合わせは、以下の電話番号またはお問い合わせフォームからお問い合わせいただけます",
+    "url": "https://www.kohokukogyo.co.jp/company/access/",
+    "pass": 1
+   },
+   {
+    "quote": "エレクトロニクス製品の高度化や技術革新に貢献しています",
+    "url": "https://www.kohokukogyo.co.jp/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "光を一方向からのみ通し、逆方向からの光を遮断する機能を持った製品です",
+    "url": "https://www.kohokukogyo.co.jp/product/optical-communication-part-and-device/",
+    "pass": 1
+   },
+   {
+    "quote": "アイソレータと合波機能を複合させた製品です",
+    "url": "https://www.kohokukogyo.co.jp/product/optical-communication-part-and-device/",
+    "pass": 1
+   },
+   {
+    "quote": "任意の波長の光だけを通す機能を持った製品です",
+    "url": "https://www.kohokukogyo.co.jp/product/optical-communication-part-and-device/",
+    "pass": 1
+   },
+   {
+    "quote": "光のパワーレベルを調整できる機能を持った製品です",
+    "url": "https://www.kohokukogyo.co.jp/product/optical-communication-part-and-device/",
+    "pass": 1
+   },
+   {
+    "quote": "高品質・高性能な製品において、長年の出荷実績があります",
+    "url": "https://www.kohokukogyo.co.jp/product/optical-communication-part-and-device/",
+    "pass": 1
+   },
+   {
+    "quote": "高品質・高性能な製品において、長年の出荷実績があります",
+    "url": "https://www.kohokukogyo.co.jp/product/device-for-space-photonics-electronics-convergence/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、1959年の創業以来、あらゆるエレクトロニクス製品に欠かせないアルミ電解コンデンサ用リード端子の製造・販売を進めてまいりました",
+    "url": "https://www.kohokukogyo.co.jp/company/message-and-vision/",
+    "pass": 1
+   },
+   {
+    "quote": "2000年には主力事業で培った精密加工技術を活かし光通信分野へ事業を展開、更なる高付加価値製品の開発に取り組んでいます",
+    "url": "https://www.kohokukogyo.co.jp/company/message-and-vision/",
+    "pass": 1
+   },
+   {
+    "quote": "社会の変化を先取りし、スピーディーな研究開発を行い、常に独創的な製品を提供します",
+    "url": "https://www.kohokukogyo.co.jp/company/message-and-vision/",
+    "pass": 1
+   },
+   {
+    "quote": "主要製品についてはユーザー様から世界市場で高いシェアをいただいております",
+    "url": "https://www.kohokukogyo.co.jp/employment/",
+    "pass": 1
+   },
+   {
+    "quote": "また、既存商品の強化・拡大に加えて、オンリーワン性を訴求した新製品の開発を推進し、",
+    "url": "https://www.kohokukogyo.co.jp/employment/",
+    "pass": 1
+   },
+   {
+    "quote": "材料ロットから弊社向け製品の製造ロットのトレーサビリティーを管理してください",
+    "url": "https://www.kohokukogyo.co.jp/company/csr/supplier/",
+    "pass": 1
+   },
+   {
+    "quote": "紛争を助長している、あるいは強制労働や人権侵害と関連しているリスクの高い鉱物を、製品や部品、",
+    "url": "https://www.kohokukogyo.co.jp/company/csr/supplier/",
+    "pass": 1
+   },
+   {
+    "quote": "本製品は小型を実現し、良好な特性と高い信頼性を有しています",
+    "url": "https://www.kohokukogyo.co.jp/product/optical-communication-part-and-device/inline-optical-isolator/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様のご要望に応じた製品開発を行っております",
+    "url": "https://www.kohokukogyo.co.jp/product/device-for-space-photonics-electronics-convergence/optical-device-for-space-communication/",
+    "pass": 1
+   },
+   {
+    "quote": "た技術力を強みに業界をリー ドする高機能・高信頼な製品を実現、",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/company/kohoku_company_information_jp_20260610.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製造工程内で使用する部材、一部の消耗品等、当社製品（材料、半製品を含む）",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/lt-supplier/M-12-1-003_v.1%28J%29_KOHOKUKOGYO_Specified%20Chemical%20Substances%20List_LT.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "194 その他のひ素化合物 - 木工製品、塗料 500",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/lt-supplier/M-12-1-003_v.1%28J%29_KOHOKUKOGYO_Specified%20Chemical%20Substances%20List_LT.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "236 2-ナフチルアミンおよびその塩 - ゴム製品、インク、染料 1000",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/lt-supplier/M-12-1-003_v.1%28J%29_KOHOKUKOGYO_Specified%20Chemical%20Substances%20List_LT.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "※製品を配送・保護、識別するための材料",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/lt-supplier/M-12-1-003_v.1%28J%29_KOHOKUKOGYO_Specified%20Chemical%20Substances%20List_LT.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "1 電池製品へ意図的に添加、又は水銀の重量⽐として",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/lt-supplier/M-12-1-003_v.1%28J%29_KOHOKUKOGYO_Specified%20Chemical%20Substances%20List_LT.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "含有 ： 化学物質が意図的であるか否かを問わず、当社の調達品と製品及びそれらの梱包材に、",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/opt-supplier/24G-Q-000046y%28J%29_KOHOKU%20KOGYO%20Specified%20Chemical%20Substances%20List.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "（製造プロセスにおいて意図せずに製品に混入または付着する場合を含む",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/opt-supplier/24G-Q-000046y%28J%29_KOHOKU%20KOGYO%20Specified%20Chemical%20Substances%20List.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "納入品 ： 湖北工業の製品を構成する全ての部品（原材料を含む）、副資材及び生産補助材",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/opt-supplier/24G-Q-000046y%28J%29_KOHOKU%20KOGYO%20Specified%20Chemical%20Substances%20List.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "・繊維製品、履物",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/opt-supplier/24G-Q-000046y%28J%29_KOHOKU%20KOGYO%20Specified%20Chemical%20Substances%20List.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "注釈 4) 製品を納品する時、製品を梱包する材料には、規制されたフタル酸エステルを含まない事",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/opt-supplier/24G-Q-000046y%28J%29_KOHOKU%20KOGYO%20Specified%20Chemical%20Substances%20List.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "湖北工業は、滋賀県長浜市に本社を置く光部品・デバイスメーカーであり、世界トップクラスのシェアを誇る2つの圧倒的なニッチトップ製品を展開しています",
+    "url": "https://note.com/hsho488/n/n7ff62a120902",
+    "pass": 3
+   },
+   {
+    "quote": "独自の石英ガラス技術やファラデー回転子技術を強みに「グローバルニッチトップ企業100選」にも選定されており、現在はデータセンター向けの陸上光通信製品をはじめ、宇宙通信分野向けの開発や、KDDI総合研究所とのマルチコアファイバ向け次世代部品の共同開発なども推し進めています",
+    "url": "https://note.com/hsho488/n/n7ff62a120902",
+    "pass": 3
+   },
+   {
+    "quote": "同社は約8,000品種におよぶ製品ラインナップと、独自の溶接・化成処理・加工技術を有し、アルミ電解コンデンサ用リード端子において高い市場シェアを持っています",
+    "url": "https://note.com/ajidai_sidefire/n/n972fe24862b8",
+    "pass": 3
+   },
+   {
+    "quote": "」であり、同社の主力製品となっています",
+    "url": "https://note.com/ajidai_sidefire/n/n972fe24862b8",
+    "pass": 3
+   },
+   {
+    "quote": "また、光アイソレータや光フィルタ等の周辺部品を組み合わせた「複合光デバイス」や「光モジュール製品」を、日本、スリランカ（KOHOKU LANKA）、中国（蘇州）の拠点で生産・供給しています",
+    "url": "https://note.com/ajidai_sidefire/n/n972fe24862b8",
+    "pass": 3
+   },
+   {
+    "quote": "そのため、主要顧客におけるプロジェクトの進捗時期や、新製品への切り替えに伴う一時的な在庫調整（2026年中間期の前半にも一部顧客で発生）によって、期間業績が変動するリスクがあります",
+    "url": "https://note.com/ajidai_sidefire/n/n972fe24862b8",
+    "pass": 3
+   },
+   {
+    "quote": "：海底という過酷な環境で「無故障」を求められる製品の信頼性基準",
+    "url": "https://note.com/super_ixia591/n/nbbdd32a53977",
+    "pass": 3
+   },
+   {
+    "quote": "電化製品や自動車の電子基板についている筒状の部品「アルミ電解コンデンサ」",
+    "url": "https://note.com/super_ixia591/n/nbbdd32a53977",
+    "pass": 3
+   },
+   {
+    "quote": "地味だけど世界シェアNo.1の製品を持っている",
+    "url": "https://note.com/super_ixia591/n/nbbdd32a53977",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "PLZT(チタン酸ジルコン酸ランタン鉛)薄膜形成技術を応用した光スイッチ、",
+    "url": "https://www.kohokukogyo.co.jp/company/information-and-history/",
+    "pass": 1
+   },
+   {
+    "quote": "溶接部を樹脂でコーティングし、 溶接部からのウィスカ発生をゼロにします",
+    "url": "https://www.kohokukogyo.co.jp/product/lead-terminal/",
+    "pass": 1
+   },
+   {
+    "quote": "丸棒部を樹脂でコーティングし、丸棒部から発生する漏れ電流を抑制します",
+    "url": "https://www.kohokukogyo.co.jp/product/lead-terminal/",
+    "pass": 1
+   },
+   {
+    "quote": "当社の事業や技術の紹介ののち、リード端子事業の樹脂コーティング加工技術と、光部品・デバイス事業のファラデー回転子の製造プロセスなどについて、それぞれの製造現場を見学されました",
+    "url": "https://www.kohokukogyo.co.jp/news/information/2025-06-16-mida-company-inspection/",
+    "pass": 1
+   },
+   {
+    "quote": "溶接部樹脂コーティング加工 - 湖北工業株式会社",
+    "url": "https://www.kohokukogyo.co.jp/product/lead-terminal/welded-part-resin-coating/",
+    "pass": 1
+   },
+   {
+    "quote": "リード端子の溶接部にUV樹脂コーティングを施し、",
+    "url": "https://www.kohokukogyo.co.jp/product/lead-terminal/welded-part-resin-coating/",
+    "pass": 1
+   },
+   {
+    "quote": "湖北工業では、リード端子の溶接部にUV樹脂コーティング処理を施す独自の手法を確立し、",
+    "url": "https://www.kohokukogyo.co.jp/product/lead-terminal/welded-part-resin-coating/",
+    "pass": 1
+   },
+   {
+    "quote": "それぞれ未処理(左)、アルカリ洗浄(中央)、溶接部樹脂コーティング(右)の溶接部",
+    "url": "https://www.kohokukogyo.co.jp/product/lead-terminal/welded-part-resin-coating/",
+    "pass": 1
+   },
+   {
+    "quote": "溶接部樹脂コーティングのものはウィスカが発生していないのがわかります",
+    "url": "https://www.kohokukogyo.co.jp/product/lead-terminal/welded-part-resin-coating/",
+    "pass": 1
+   },
+   {
+    "quote": "丸棒部樹脂コーティング加工 - 湖北工業株式会社",
+    "url": "https://www.kohokukogyo.co.jp/product/lead-terminal/round-bar-part-resin-coating/",
+    "pass": 1
+   },
+   {
+    "quote": "リード端子の丸棒部に樹脂コーティングを施すことで、",
+    "url": "https://www.kohokukogyo.co.jp/product/lead-terminal/round-bar-part-resin-coating/",
+    "pass": 1
+   },
+   {
+    "quote": "202 ハロゲン系高分子材料 ハロゲン系ゴム・樹脂 - 全用途",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/lt-supplier/M-12-1-003_v.1%28J%29_KOHOKUKOGYO_Specified%20Chemical%20Substances%20List_LT.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "アルミノシリケート、耐火セラミック繊維",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/lt-supplier/M-12-1-003_v.1%28J%29_KOHOKUKOGYO_Specified%20Chemical%20Substances%20List_LT.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ジルコニアアルミノシリケート、耐火セラミック繊維 含む",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/lt-supplier/M-12-1-003_v.1%28J%29_KOHOKUKOGYO_Specified%20Chemical%20Substances%20List_LT.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "138 リフラクトリーセラミックファイバー 142844-00-6 全用途",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/lt-supplier/M-12-1-003_v.1%28J%29_KOHOKUKOGYO_Specified%20Chemical%20Substances%20List_LT.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "(液状のものに限る)(ビスフェノールA型エポキシ樹脂)",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/lt-supplier/M-12-1-003_v.1%28J%29_KOHOKUKOGYO_Specified%20Chemical%20Substances%20List_LT.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "270 チタン酸カリウム - 全用途",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/lt-supplier/M-12-1-003_v.1%28J%29_KOHOKUKOGYO_Specified%20Chemical%20Substances%20List_LT.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "284 マグネシウムおよびマグネシウム合金 - 全用途 1000",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/lt-supplier/M-12-1-003_v.1%28J%29_KOHOKUKOGYO_Specified%20Chemical%20Substances%20List_LT.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "52 アルミノシリケート、耐火物セラミック繊維 - 全用途",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/lt-supplier/M-12-1-003_v.1%28J%29_KOHOKUKOGYO_Specified%20Chemical%20Substances%20List_LT.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "53 ジルコニアアルミノシリケート、耐火物セラミック繊維 - 全用途",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/lt-supplier/M-12-1-003_v.1%28J%29_KOHOKUKOGYO_Specified%20Chemical%20Substances%20List_LT.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "樹脂系材料へ「可塑性・柔軟性」を高め、「脆性の低減」を目的として意図的に",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/lt-supplier/M-12-1-003_v.1%28J%29_KOHOKUKOGYO_Specified%20Chemical%20Substances%20List_LT.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "れ以上分割できない納入品を構成する各々の均一材料、または均一と見なせる複合材料",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/opt-supplier/24G-Q-000046y%28J%29_KOHOKU%20KOGYO%20Specified%20Chemical%20Substances%20List.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "② 素材質量における含有量が1000ppm以下",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/opt-supplier/24G-Q-000046y%28J%29_KOHOKU%20KOGYO%20Specified%20Chemical%20Substances%20List.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "樹脂材に使用されている無機リンの赤リンを使用禁止とする",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/opt-supplier/24G-Q-000046y%28J%29_KOHOKU%20KOGYO%20Specified%20Chemical%20Substances%20List.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "• 本項目において、含有率算出の分母は素材質量もしくは最小成形品の質量であり、個々の物質においていずれを",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/opt-supplier/24G-Q-000046y%28J%29_KOHOKU%20KOGYO%20Specified%20Chemical%20Substances%20List.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "➢ 塗料、接着剤、インク、ペースト、樹脂ポリマー、ガラスパウダー、セラミックパウダーなどの原材料については、",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/opt-supplier/24G-Q-000046y%28J%29_KOHOKU%20KOGYO%20Specified%20Chemical%20Substances%20List.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "樹脂ポリマーは、成形後の状態",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/opt-supplier/24G-Q-000046y%28J%29_KOHOKU%20KOGYO%20Specified%20Chemical%20Substances%20List.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "チタン酸鉛 lead titanate;O3PbTi 12060-00-3",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/opt-supplier/24G-Q-000046y%28J%29_KOHOKU%20KOGYO%20Specified%20Chemical%20Substances%20List.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ジルコン酸チタン酸鉛 Lead titanium zirconium oxide (Pb(Ti,Zr)O3) 12626-81-2",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/opt-supplier/24G-Q-000046y%28J%29_KOHOKU%20KOGYO%20Specified%20Chemical%20Substances%20List.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "樹脂酸鉛塩 Resin acids and Rosin acids, lead salts 9008-26-8",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/opt-supplier/24G-Q-000046y%28J%29_KOHOKU%20KOGYO%20Specified%20Chemical%20Substances%20List.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "クロム酸マグネシウム Chromic acid (H2CrO4), magnesium salt (1:1) 13423-61-5",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/opt-supplier/24G-Q-000046y%28J%29_KOHOKU%20KOGYO%20Specified%20Chemical%20Substances%20List.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "重クロム酸マグネシウム Magnesium dichromate 14104-85-9",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/opt-supplier/24G-Q-000046y%28J%29_KOHOKU%20KOGYO%20Specified%20Chemical%20Substances%20List.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "砒酸マグネシウム Arsenic acid (H3AsO4), magnesium salt 10103-50-1",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/opt-supplier/24G-Q-000046y%28J%29_KOHOKU%20KOGYO%20Specified%20Chemical%20Substances%20List.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "砒化マグネシウム Magnesium arsenide (Mg3As2) 12044-49-4",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/opt-supplier/24G-Q-000046y%28J%29_KOHOKU%20KOGYO%20Specified%20Chemical%20Substances%20List.pdf",
+    "pass": 2
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "これは、かの巨匠フェルメールの不朽の名作",
+    "url": "https://www.kohokukogyo.co.jp/company/information-and-history/",
+    "pass": 1
+   },
+   {
+    "quote": "「真珠の耳飾りの少女」にも使用されフェルメール・ブルー等とも呼ばれていますが、",
+    "url": "https://www.kohokukogyo.co.jp/company/information-and-history/",
+    "pass": 1
+   },
+   {
+    "quote": "当社ファイバーアセンブリ製品のお問い合わせは、以下の電話番号またはお問い合わせフォームからお問い合わせいただけます",
+    "url": "https://www.kohokukogyo.co.jp/company/access/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ電解コンデンサ用リード端子に関するお問い合わせ",
+    "url": "https://www.kohokukogyo.co.jp/product/lead-terminal/",
+    "pass": 1
+   },
+   {
+    "quote": "高純度石英ガラス「SSG®」に関するお問い合わせ",
+    "url": "https://www.kohokukogyo.co.jp/product/ssg/",
+    "pass": 1
+   },
+   {
+    "quote": "宇宙・光電融合等次世代デバイスに関するお問い合わせ",
+    "url": "https://www.kohokukogyo.co.jp/product/device-for-space-photonics-electronics-convergence/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ電解コンデンサ用リード端子に関するお問い合わせ",
+    "url": "https://www.kohokukogyo.co.jp/product/lead-terminal/welded-part-resin-coating/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ電解コンデンサ用リード端子に関するお問い合わせ",
+    "url": "https://www.kohokukogyo.co.jp/product/lead-terminal/round-bar-part-resin-coating/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ電解コンデンサ用リード端子に関するお問い合わせ",
+    "url": "https://www.kohokukogyo.co.jp/product/lead-terminal/rounding/",
+    "pass": 1
+   },
+   {
+    "quote": "contact, or repeated in",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/opt-supplier/24G-Q-000046y%28J%29_KOHOKU%20KOGYO%20Specified%20Chemical%20Substances%20List.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "short-term contact with",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/opt-supplier/24G-Q-000046y%28J%29_KOHOKU%20KOGYO%20Specified%20Chemical%20Substances%20List.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "into contact with the skin",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/opt-supplier/24G-Q-000046y%28J%29_KOHOKU%20KOGYO%20Specified%20Chemical%20Substances%20List.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "contact with the skin",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/opt-supplier/24G-Q-000046y%28J%29_KOHOKU%20KOGYO%20Specified%20Chemical%20Substances%20List.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "staying in contact with",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/opt-supplier/24G-Q-000046y%28J%29_KOHOKU%20KOGYO%20Specified%20Chemical%20Substances%20List.pdf",
+    "pass": 2
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "当社は、米国フロリダ州に本店を有するKohoku America Inc.とは、一切の資本関係がありません",
+    "url": "https://www.kohokukogyo.co.jp/company/access/",
+    "pass": 1
+   },
+   {
+    "quote": "JAMPが運用するchemSHERPAにて回答をお願いします",
+    "url": "https://www.kohokukogyo.co.jp/company/csr/supplier/",
+    "pass": 1
+   },
+   {
+    "quote": "エルビウムドープ光ファイバ増幅器 (EDFA: Erbium Doped optical Fiber Amplifier) の合波に使用されます",
+    "url": "https://www.kohokukogyo.co.jp/product/optical-communication-part-and-device/hybrid-optical-isolator/",
+    "pass": 1
+   },
+   {
+    "quote": "Nagahama-shi, Shiga, 529-0241, Japan",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/company/kohoku_company_information_en_20260708.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Create a free and open discussions, work as a team and cooperate with one another to strive to achieve the goal.",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/company/kohoku_company_information_en_20260708.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "The “SSG®” High-Purity Quartz Glass Business Examples of Research and Development",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/company/kohoku_company_information_en_20260708.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "transparency among synthetic quartz varieties",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/company/kohoku_company_information_en_20260708.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Examples of Kohoku Kogyo high-purity quartz glass \"SSG®\" products",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/company/kohoku_company_information_en_20260708.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "extreme temperatures, and supply samples to research",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/company/kohoku_company_information_en_20260708.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "The diamond shape succeeds the “parallel crosses” which came from the old",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/company/kohoku_company_information_en_20260708.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Founded at 8 Takatsuki-cho, Nagahama-City.",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/company/kohoku_company_information_en_20260708.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Examples of Activities",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/company/kohoku_company_information_en_20260708.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "at the Yamakado water source",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/company/kohoku_company_information_en_20260708.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "elementary school soccer teams",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/company/kohoku_company_information_en_20260708.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "246 N-Isopropyl-Nʼ-phenyl-p-phenylenediamine (IPPD) 101-72-4 全用途",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/lt-supplier/M-12-1-003_v.1%28J%29_KOHOKUKOGYO_Specified%20Chemical%20Substances%20List_LT.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "amines in Table 1i are",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/opt-supplier/24G-Q-000046y%28J%29_KOHOKU%20KOGYO%20Specified%20Chemical%20Substances%20List.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "[3] Concentration or amount must not",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/opt-supplier/24G-Q-000046y%28J%29_KOHOKU%20KOGYO%20Specified%20Chemical%20Substances%20List.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "the Article quality amount shall be",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/opt-supplier/24G-Q-000046y%28J%29_KOHOKU%20KOGYO%20Specified%20Chemical%20Substances%20List.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "N,N’-ditolyl-p-phenylenediamine,",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/opt-supplier/24G-Q-000046y%28J%29_KOHOKU%20KOGYO%20Specified%20Chemical%20Substances%20List.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "phenylenediamine and N,N’-",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/opt-supplier/24G-Q-000046y%28J%29_KOHOKU%20KOGYO%20Specified%20Chemical%20Substances%20List.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "dixylyl-p-phenylenediamine",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/opt-supplier/24G-Q-000046y%28J%29_KOHOKU%20KOGYO%20Specified%20Chemical%20Substances%20List.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "(including polymer foam and rubber",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/opt-supplier/24G-Q-000046y%28J%29_KOHOKU%20KOGYO%20Specified%20Chemical%20Substances%20List.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Benzenamine,N-phenyl-, reaction",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/opt-supplier/24G-Q-000046y%28J%29_KOHOKU%20KOGYO%20Specified%20Chemical%20Substances%20List.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "1,4,5,8-Tetraaminoanthraquinone;",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/opt-supplier/24G-Q-000046y%28J%29_KOHOKU%20KOGYO%20Specified%20Chemical%20Substances%20List.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Benzamine, 4,4'-(4-",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/opt-supplier/24G-Q-000046y%28J%29_KOHOKU%20KOGYO%20Specified%20Chemical%20Substances%20List.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "[4- [4,4'-bis (dimethylamino)",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/opt-supplier/24G-Q-000046y%28J%29_KOHOKU%20KOGYO%20Specified%20Chemical%20Substances%20List.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "diene-1-iriden] dimethylammonium",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/opt-supplier/24G-Q-000046y%28J%29_KOHOKU%20KOGYO%20Specified%20Chemical%20Substances%20List.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "101 2-ナフタレンアミン酢酸塩 2-Naphthalene amine acetate",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/opt-supplier/24G-Q-000046y%28J%29_KOHOKU%20KOGYO%20Specified%20Chemical%20Substances%20List.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "4-Methoxy-m-phenylenediamine",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/opt-supplier/24G-Q-000046y%28J%29_KOHOKU%20KOGYO%20Specified%20Chemical%20Substances%20List.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "sulfate; 2.4-diaminoanisole sulfate",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/opt-supplier/24G-Q-000046y%28J%29_KOHOKU%20KOGYO%20Specified%20Chemical%20Substances%20List.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "122 アメリシウム-241 Americium-241",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/opt-supplier/24G-Q-000046y%28J%29_KOHOKU%20KOGYO%20Specified%20Chemical%20Substances%20List.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "149 モノフルオール酢酸アミド 2-fluoroacetamide",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/opt-supplier/24G-Q-000046y%28J%29_KOHOKU%20KOGYO%20Specified%20Chemical%20Substances%20List.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "154 Ｎ－ニトロソジメチルアミン Dimethylnitrosoamine",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/opt-supplier/24G-Q-000046y%28J%29_KOHOKU%20KOGYO%20Specified%20Chemical%20Substances%20List.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "hydroxyethylmethacrylate, .gamma",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/opt-supplier/24G-Q-000046y%28J%29_KOHOKU%20KOGYO%20Specified%20Chemical%20Substances%20List.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "diazaoctane-1,8-diyldiamine and",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/opt-supplier/24G-Q-000046y%28J%29_KOHOKU%20KOGYO%20Specified%20Chemical%20Substances%20List.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "166 硝酸アンモニウム Ammonium nitrate",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/opt-supplier/24G-Q-000046y%28J%29_KOHOKU%20KOGYO%20Specified%20Chemical%20Substances%20List.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "167 硫化アンモニウム Ammonium sulfide ((NH4)2(Sx))",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/opt-supplier/24G-Q-000046y%28J%29_KOHOKU%20KOGYO%20Specified%20Chemical%20Substances%20List.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "168 硫化アンモニウム（溶液，無色） Ammonium sulfide ((NH4)2S)",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/opt-supplier/24G-Q-000046y%28J%29_KOHOKU%20KOGYO%20Specified%20Chemical%20Substances%20List.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "169 硫化水素アンモニウム Ammonium hydrosulfide",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/opt-supplier/24G-Q-000046y%28J%29_KOHOKU%20KOGYO%20Specified%20Chemical%20Substances%20List.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "173 ハロゲン系難燃剤 Halogenated Flame Retardants",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/opt-supplier/24G-Q-000046y%28J%29_KOHOKU%20KOGYO%20Specified%20Chemical%20Substances%20List.pdf",
+    "pass": 2
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "アルミ電解コンデンサは急速に電装化の進む自動車 (CASE)、生成AIサーバー、",
+    "url": "https://www.kohokukogyo.co.jp/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "通信分野、産業機器(ロボット化)など、活躍の場が広がっています",
+    "url": "https://www.kohokukogyo.co.jp/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "また、この高信頼性実現の技術を生かし、宇宙衛星光通信分野参入に向けた活動を推進しています",
+    "url": "https://www.kohokukogyo.co.jp/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "金型形状の工夫により、打ち抜き時のバリを抑制します",
+    "url": "https://www.kohokukogyo.co.jp/product/lead-terminal/",
+    "pass": 1
+   },
+   {
+    "quote": "宇宙・光電融合等次世代デバイス - 湖北工業株式会社",
+    "url": "https://www.kohokukogyo.co.jp/product/device-for-space-photonics-electronics-convergence/",
+    "pass": 1
+   },
+   {
+    "quote": "宇宙・光電融合等次世代デバイスに関するお問い合わせ",
+    "url": "https://www.kohokukogyo.co.jp/product/device-for-space-photonics-electronics-convergence/",
+    "pass": 1
+   },
+   {
+    "quote": "電子機器、通信ネットワーク分野に加え、産業機器、医療・バイオ分野にも事業を展開していきます",
+    "url": "https://www.kohokukogyo.co.jp/employment/",
+    "pass": 1
+   },
+   {
+    "quote": "宇宙衛星光通信用光部品（開発中） - 湖北工業株式会社",
+    "url": "https://www.kohokukogyo.co.jp/product/device-for-space-photonics-electronics-convergence/optical-device-for-space-communication/",
+    "pass": 1
+   },
+   {
+    "quote": "海底ケーブルで長年培った技術をベースに宇宙環境に対応させた高信頼性光デバイスを開発中です",
+    "url": "https://www.kohokukogyo.co.jp/product/device-for-space-photonics-electronics-convergence/optical-device-for-space-communication/",
+    "pass": 1
+   },
+   {
+    "quote": "に電装化が進む自動車分野や、 AIサーバー・データセン タ分野を中",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/company/kohoku_company_information_jp_20260610.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "独自の金型製法 「ス ラ リーキャ ス ト法」 の開発によ り成型の自由度を大き く改善、 新たな",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/company/kohoku_company_information_jp_20260610.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "※半導体、銅箔",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/lt-supplier/M-12-1-003_v.1%28J%29_KOHOKUKOGYO_Specified%20Chemical%20Substances%20List_LT.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "195 その他のひ素化合物 - 上記を除く全用途半導体を除く 50",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/lt-supplier/M-12-1-003_v.1%28J%29_KOHOKUKOGYO_Specified%20Chemical%20Substances%20List_LT.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "18 ひ素 7440-38-2 半導体、銅箔はんだ用途",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/lt-supplier/M-12-1-003_v.1%28J%29_KOHOKUKOGYO_Specified%20Chemical%20Substances%20List_LT.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "独自の石英ガラス技術やファラデー回転子技術を強みに「グローバルニッチトップ企業100選」にも選定されており、現在はデータセンター向けの陸上光通信製品をはじめ、宇宙通信分野向けの開発や、KDDI総合研究所とのマルチコアファイバ向け次世代部品の共同開発なども推し進めています",
+    "url": "https://note.com/hsho488/n/n7ff62a120902",
+    "pass": 3
+   },
+   {
+    "quote": "世界シェア95％の維持を目指すEV向けリード端子事業や、生成AI・データセンター需要を取り込む海底ケーブル向け光部品事業といった既存の強みをさらに盤石にしつつ、今後は宇宙・衛星通信分野などの「第3の事業」を成長軌道に乗せる方針です",
+    "url": "https://note.com/hsho488/n/n7ff62a120902",
+    "pass": 3
+   },
+   {
+    "quote": "圧倒的な高収益性を維持しながら、時代の最先端を走るメガトレンド（EV・生成AI・宇宙）の波を確実に捉える同社のニッチトップ戦略には、今後も投資家として目が離せません",
+    "url": "https://note.com/hsho488/n/n7ff62a120902",
+    "pass": 3
+   },
+   {
+    "quote": "スマホ、自動車、産業機器、通信基地局など、ありとあらゆる電子機器に電解コンデンサは使われている",
+    "url": "https://note.com/stockwarrior_ts/n/n90953686ef01",
+    "pass": 3
+   },
+   {
+    "quote": "- 自動車、産業機器、情報通信機器向けが中心",
+    "url": "https://note.com/stockwarrior_ts/n/n90953686ef01",
+    "pass": 3
+   },
+   {
+    "quote": "EVを含む自動車のデジタル化・電動化に伴い、車載向けアルミ電解コンデンサの需要も中長期的に拡大傾向にある",
+    "url": "https://note.com/stockwarrior_ts/n/n90953686ef01",
+    "pass": 3
+   },
+   {
+    "quote": "「半導体製造装置、衛星通信、AI」の3分野を次の成長先として挙げ（2025年1月・日経インタビューより）、2027年完成を目標に米原市に54億円のR&D施設を建設中",
+    "url": "https://note.com/stockwarrior_ts/n/n90953686ef01",
+    "pass": 3
+   },
+   {
+    "quote": "しかしその実態は、世界中のインターネット通信と自動車の安全を足元で支え、世界シェアNo.1を連発する「最強のグローバルニッチトップ企業」です",
+    "url": "https://note.com/super_ixia591/n/nbbdd32a53977",
+    "pass": 3
+   },
+   {
+    "quote": "電化製品や自動車の電子基板についている筒状の部品「アルミ電解コンデンサ」",
+    "url": "https://note.com/super_ixia591/n/nbbdd32a53977",
+    "pass": 3
+   },
+   {
+    "quote": "自動車（車載）向けでは世界シェア90%以上",
+    "url": "https://note.com/super_ixia591/n/nbbdd32a53977",
+    "pass": 3
+   },
+   {
+    "quote": "海底ケーブルだけでなく、医療用レーザーや次世代半導体向けパーツへの応用が進んでいます",
+    "url": "https://note.com/super_ixia591/n/nbbdd32a53977",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "無機リンの赤リンは、少量の添加で高難燃化できるために、電子部品・プラスチック・ゴム・繊維等の難燃剤と",
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/opt-supplier/24G-Q-000046y%28J%29_KOHOKU%20KOGYO%20Specified%20Chemical%20Substances%20List.pdf",
+    "pass": 2
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "お問い合わせ - 湖北工業株式会社お問い合わせ｜湖北工業 (株)北海工業 お問い合わせお問い合わせ | 湖北精工株式会社 - KOHOKU SEIKOお問い合わせ|ホルベイン オフィシャルウェブサイト湖北工業株式会社お問い合わせ｜北海工業株式会社 — 可能な限り迅速な返信を心がけておりますが、お問い合わせの内容によっては、数日程度のお時間をいただく場合や、ご回答できない場合もございますので、あらかじめご了承ください。 こちらのフォームよりお気軽にお問い合わせください！ ！ お問い合わせ TEL...0266-27-5333 FAX...0266-27-5337 mail@kohoku-ind.co.jp お気軽にお問合せください。 まずは、メール・お電話・ファックスでお気軽にご連絡ください。 ステンレス製品関連 本社営業部 メール：k-nakae@hokkai-inc.co.jp TEL：",
+    "url": "https://www.kohokukogyo.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜湖北工業 (株) — こちらのフォームよりお気軽にお問い合わせください！ ！ お問い合わせ TEL...0266-27-5333 FAX...0266-27-5337 mail@kohoku-ind.co.jp",
+    "url": "https://www.kohoku-ind.co.jp/contact.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "【銘柄分析】 湖北工業（6524）｜きぶんの企業分析 Jun 26, 2026 · 今回は、湖北工業（証券コード：6524）について解説します。 湖北工業は、東証スタンダード市場に上場する光部品・デバイスメーカーで、現在の時価総額は1,500億円を超えています。",
+    "url": "https://note.com/hsho488/n/n7ff62a120902",
+    "pass": 3
+   },
+   {
+    "quote": "湖北工業（6524）って何の会社？ 海底ケーブルの\"縁の下\"で稼ぐ、知ら... May 22, 2026 · 上記はIRbank掲載情報および業界報道ベース。 海底ケーブル向けでは、グーグル、メタ、マイクロソフト、アマゾンなど大手IT企業が自前の海底ケーブル投資を拡大している。 その建設を請け負うシステムメーカーが湖北工業の顧客だ。",
+    "url": "https://note.com/stockwarrior_ts/n/n90953686ef01",
+    "pass": 3
+   },
+   {
+    "quote": "【湖北工業（6524）】銘柄分析｜2026年10月4日アップデート｜アジ大｜... Oct 4, 2026 · 国内の株式市場においても光ファイバや通信ケーブルを手掛ける電線メーカー各社への関心が高まっていますが、そうした光通信インフラや電子部品のサプライチェーンにおいて、独自の部材・デバイスを供給しているのが滋賀県長浜市に本社を置く 湖北工業株式会社（証券コード：6524） です。",
+    "url": "https://note.com/ajidai_sidefire/n/n972fe24862b8",
+    "pass": 3
+   },
+   {
+    "quote": "【企業研究】何の会社か分からない「湖北工業」が、世界シェアNo.1を... Oct 15, 2026 · 「この会社、何を作っているか知っていますか？ 」 そう聞かれて、即答できる人はかなりの業界通です。 滋賀県長浜市に本社を構える湖北工業株式会社（6524・東証スタンダード）。 一見すると、どこにでもある地方の製造業に見えるかもしれません。",
+    "url": "https://note.com/super_ixia591/n/nbbdd32a53977",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【銘柄分析】 湖北工業（6524）｜きぶんの企業分析",
+    "url": "https://note.com/hsho488/n/n7ff62a120902",
+    "pass": 3
+   },
+   {
+    "quote": "湖北工業は、東証スタンダード市場に上場する",
+    "url": "https://note.com/hsho488/n/n7ff62a120902",
+    "pass": 3
+   },
+   {
+    "quote": "で、現在の時価総額は1,500億円を超えています。",
+    "url": "https://note.com/hsho488/n/n7ff62a120902",
+    "pass": 3
+   },
+   {
+    "quote": "湖北工業は、滋賀県長浜市に本社を置く光部品・デバイスメーカーであり、世界トップクラスのシェアを誇る2つの圧倒的なニッチトップ製品を展開しています。",
+    "url": "https://note.com/hsho488/n/n7ff62a120902",
+    "pass": 3
+   },
+   {
+    "quote": "1つは年間500億個以上を生産し世界シェア約60％を占める「アルミ電解コンデンサ用リード端子」であり、もう1つはAlcatel社やSubCom社を主要取引先とし、海底光ケーブルの中継器に使用される世界シェア約50％の「光アイソレータ」です。",
+    "url": "https://note.com/hsho488/n/n7ff62a120902",
+    "pass": 3
+   },
+   {
+    "quote": "独自の石英ガラス技術やファラデー回転子技術を強みに「グローバルニッチトップ企業100選」にも選定されており、現在はデータセンター向けの陸上光通信製品をはじめ、宇宙通信分野向けの開発や、KDDI総合研究所とのマルチコアファイバ向け次世代部品の共同開発なども推し進めています。",
+    "url": "https://note.com/hsho488/n/n7ff62a120902",
+    "pass": 3
+   },
+   {
+    "quote": "（マネックス証券の銘柄スカウターより引用）",
+    "url": "https://note.com/hsho488/n/n7ff62a120902",
+    "pass": 3
+   },
+   {
+    "quote": "最新の有価証券報告書によると、湖北工業の筆頭株主は代表取締役社長の石井太氏であり、同氏の資産管理会社であるアイエフマネジメント社と合わせると保有比率は合計で62%を超えます。同社は典型的なオーナー経営色の強い企業と言えます。",
+    "url": "https://note.com/hsho488/n/n7ff62a120902",
+    "pass": 3
+   },
+   {
+    "quote": "湖北工業（6524）って何の会社？ 海底ケーブルの\"縁の下\"で稼ぐ、知られざる滋賀のニッチ製造業｜ねりねり∣個人投資家/事業してます",
+    "url": "https://note.com/stockwarrior_ts/n/n90953686ef01",
+    "pass": 3
+   },
+   {
+    "quote": "湖北工業（6524）って何の会社？ 海底ケーブルの\"縁の下\"で稼ぐ、知られざる滋賀のニッチ製造業",
+    "url": "https://note.com/stockwarrior_ts/n/n90953686ef01",
+    "pass": 3
+   },
+   {
+    "quote": "滋賀県長浜市に本社を置く、電子部品メーカーだ。",
+    "url": "https://note.com/stockwarrior_ts/n/n90953686ef01",
+    "pass": 3
+   },
+   {
+    "quote": "創業は1959年。もともとはアルミ電解コンデンサという電子部品の内部に使われる「リード端子」を製造することから始まった。",
+    "url": "https://note.com/stockwarrior_ts/n/n90953686ef01",
+    "pass": 3
+   },
+   {
+    "quote": "。アルミ電解コンデンサの電極部品を作る、約65年続く祖業だ。",
+    "url": "https://note.com/stockwarrior_ts/n/n90953686ef01",
+    "pass": 3
+   },
+   {
+    "quote": "。こちらが近年、市場から注目を集めている分野だ。海底ケーブルに組み込まれる光部品を製造・販売している。",
+    "url": "https://note.com/stockwarrior_ts/n/n90953686ef01",
+    "pass": 3
+   },
+   {
+    "quote": "アルミ電解コンデンサという電子部品の中に使われる、電極の接続部品だ。",
+    "url": "https://note.com/stockwarrior_ts/n/n90953686ef01",
+    "pass": 3
+   },
+   {
+    "quote": "スマホ、自動車、産業機器、通信基地局など、ありとあらゆる電子機器に電解コンデンサは使われている。その内部に必ずあるのが、このリード端子だ。",
+    "url": "https://note.com/stockwarrior_ts/n/n90953686ef01",
+    "pass": 3
+   },
+   {
+    "quote": "【湖北工業（6524）】銘柄分析｜2026年10月4日アップデート｜アジ大｜深掘り企業分析で探す成長高配当株",
+    "url": "https://note.com/ajidai_sidefire/n/n972fe24862b8",
+    "pass": 3
+   },
+   {
+    "quote": "【湖北工業（6524）】銘柄分析｜2026年10月4日アップデート",
+    "url": "https://note.com/ajidai_sidefire/n/n972fe24862b8",
+    "pass": 3
+   },
+   {
+    "quote": "本記事は、特定銘柄の売買を推奨・勧誘するものではありません。記載された企業情報、業績予測、財務データ等は公開情報に基づき作成していますが、その正確性や将来の成果を保証するものではありません。投資判断および最終決定は、必ずご自身の責任において行われますようお願いいたします。",
+    "url": "https://note.com/ajidai_sidefire/n/n972fe24862b8",
+    "pass": 3
+   },
+   {
+    "quote": "生成AIの普及やクラウドサービスの拡大に伴い、データセンター投資および国際間通信を担う海底ケーブル網の増強が進んでいます。国内の株式市場においても光ファイバや通信ケーブルを手掛ける電線メーカー各社への関心が高まっていますが、そうした光通信インフラや電子部品のサプライチェーンにおいて、独自の部材・デバイスを供給しているのが滋賀県長浜市に本社を置く",
+    "url": "https://note.com/ajidai_sidefire/n/n972fe24862b8",
+    "pass": 3
+   },
+   {
+    "quote": "第67期有価証券報告書（2025年12月期）",
+    "url": "https://note.com/ajidai_sidefire/n/n972fe24862b8",
+    "pass": 3
+   },
+   {
+    "quote": "2026年12月期第2四半期（中間期）決算短信",
+    "url": "https://note.com/ajidai_sidefire/n/n972fe24862b8",
+    "pass": 3
+   },
+   {
+    "quote": "の開示データに基づき、同社の事業内容、強みと課題、業界内での立ち位置、AI関連市場との関わり、さらに新規事業である",
+    "url": "https://note.com/ajidai_sidefire/n/n972fe24862b8",
+    "pass": 3
+   },
+   {
+    "quote": "1. 事業内容：2つの主力セグメントと新規領域",
+    "url": "https://note.com/ajidai_sidefire/n/n972fe24862b8",
+    "pass": 3
+   },
+   {
+    "quote": "【企業研究】何の会社か分からない「湖北工業」が、世界シェアNo.1を連発できる理由｜クールポップ",
+    "url": "https://note.com/super_ixia591/n/nbbdd32a53977",
+    "pass": 3
+   },
+   {
+    "quote": "【企業研究】何の会社か分からない「湖北工業」が、世界シェアNo.1を連発できる理由",
+    "url": "https://note.com/super_ixia591/n/nbbdd32a53977",
+    "pass": 3
+   },
+   {
+    "quote": "「この会社、何を作っているか知っていますか？」",
+    "url": "https://note.com/super_ixia591/n/nbbdd32a53977",
+    "pass": 3
+   },
+   {
+    "quote": "そう聞かれて、即答できる人はかなりの業界通です。",
+    "url": "https://note.com/super_ixia591/n/nbbdd32a53977",
+    "pass": 3
+   },
+   {
+    "quote": "湖北工業株式会社（6524・東証スタンダード）",
+    "url": "https://note.com/super_ixia591/n/nbbdd32a53977",
+    "pass": 3
+   },
+   {
+    "quote": "。 一見すると、どこにでもある地方の製造業に見えるかもしれません。しかしその実態は、世界中のインターネット通信と自動車の安全を足元で支え、世界シェアNo.1を連発する「最強のグローバルニッチトップ企業」です。",
+    "url": "https://note.com/super_ixia591/n/nbbdd32a53977",
+    "pass": 3
+   },
+   {
+    "quote": "新NISAのスタートやAIブーストの中で「長期的で手堅い優良銘柄を探したい」という投資家に向けて、湖北工業のすごさと投資対象としての魅力をわかりやすく解剖します。",
+    "url": "https://note.com/super_ixia591/n/nbbdd32a53977",
+    "pass": 3
+   },
+   {
+    "quote": "まずは、湖北工業が誇る脅威的な実績をご覧ください。",
+    "url": "https://note.com/super_ixia591/n/nbbdd32a53977",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "日経関西 on X: \"湖北工業､滋賀県米原市に本社機能移転 12月にオフィ... 湖北工業､滋賀県米原市に本社機能移転 12月にオフィスビル着工 nikkei.com/article/DGXZQO… JR米原駅近くで2028年に完成の予定です。 隣接地には研究開発拠点も新設し、海底ケーブルや自動車関連の部品に加え、宇宙やAIでのビジネス創出を急ぎます。",
+    "url": "https://x.com/nikkeikansai/status/2036209260283982018",
+    "pass": 3
+   },
+   {
+    "quote": "\"#湖北工業\" - Results on X | Live Posts & Updates Results for \"#湖北工業\" on X (Twitter). Find the latest posts, discussions, and updates about #湖北工業. 19 results found.",
+    "url": "https://x.com/hashtag/湖北工業",
+    "pass": 3
+   },
+   {
+    "quote": "くいたん@クイック決算短信 on X: \"6524 湖北工業 [決算] 海底ケーブ... 6524 湖北工業 [決算] 📢 海底ケーブル・AIデータセンター需要で利益大幅増 📝 売上高 161億円 (+29.6%) 営業利益 51億円 (+60.9%) 純利益 35億円 (+100.9%) 概況 情報通信容量拡大に伴う海底ケーブル案件の増加やAIサーバー・データセンタ向け需要、複合光デバイスの ...",
+    "url": "https://x.com/quickdisclosure/status/2120766651432129005",
+    "pass": 3
+   },
+   {
+    "quote": "日経電子版 ビジネス on X: \"湖北工業、滋賀県米原市に本社機能移転 1... 日経電子版 ビジネス @nikkei_business Show translation 湖北工業、滋賀県米原市に本社機能移転 12月にオフィスビル着工 湖北工業、滋賀県米原市に本社機能移転 12月にオフィスビル着工 From nikkei.com 8:05 PM · Mar 23, 2026 ·",
+    "url": "https://x.com/nikkei_business/status/2036172523587645543",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "湖北工業、米原駅東口で本社・R&D拠点の建設が始動。 3月25日（水）の... 湖北工業、米原駅東口で本社・R&D拠点の建設が始動。 3月25日（水）の日経新聞にも掲載されていましたが、米原駅東口に光通信部品メーカー・湖北工業の本社機能およびR&D拠点を新設する計画が、今年12月の着工で正式に動き出すようです。",
+    "url": "https://jp.linkedin.com/posts/崇啓-国友-646a21293_湖北工業米原駅東口で本社rd拠点の建設が始動-3月25日水の日経新聞-activity-7444163964273438720-btk8",
+    "pass": 3
+   },
+   {
+    "quote": "鳥谷智晶 - -- | LinkedIn -- · Experience: 湖北工業（株） · Location: 91408. View 鳥谷智晶’s profile on LinkedIn, a professional community of 1 billion members.",
+    "url": "https://www.linkedin.com/in/智晶-鳥谷-18b4b337a",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "湖北工業 - Facebook 湖北工業. 220 likes. 滋賀県長浜市高月町高月1623番地 Takatsuki 1623, Takatsuki-cho, Nagahama-shi, Shiga 529-0241, Japan",
+    "url": "https://www.facebook.com/p/湖北工業-100070910440217/",
+    "pass": 3
+   },
+   {
+    "quote": "京都新聞社 - 湖北工業（3月28日）取締役 執行役員総務部特命担当部長... Feb 19, 2025 · 京都新聞社 Feb 19, 2025 湖北工業（3月28日）取締役 執行役員総務部特 命担当部長中村聖二、荒井昌幸、ディーター・ソンマ ーハルダー、高津靖史 退任 常務取締役執… KYOTO-NP.CO.JP 湖北工業 人事｜経済｜経済のニュース｜京都新聞 ON BUSINESS",
+    "url": "https://www.facebook.com/kyotoshimbun/posts/湖北工業３月２８日取締役-執行役員総務部特命担当部長中村聖二荒井昌幸ディーターソンマーハルダー高津靖史-退任-常務取締役執/1202588765202932/",
+    "pass": 3
+   },
+   {
+    "quote": "滋賀県立大学 - 【湖北工業株式会社 ... - Facebook 【湖北工業株式会社様へ感謝状を贈呈しました】 令和5年2月24日（金曜日）、本学理事長から湖北工業株式会社 石井 太 代表取締役社長に、本学未来人財基金への多額のご寄附に謝意を表し、感謝状を贈呈しました。 ...",
+    "url": "https://www.facebook.com/UnivShigaPref/photos/湖北工業株式会社様へ感謝状を贈呈しました令和5年2月24日金曜日本学理事長から湖北工業株式会社-石井-太-代表取締役社長に本学未来人財基金への多額のご寄附に謝意/657157699548091/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.kohokukogyo.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kohokukogyo.co.jp/company/information-and-history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kohokukogyo.co.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kohokukogyo.co.jp/company/access/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kohokukogyo.co.jp/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kohokukogyo.co.jp/product/lead-terminal/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kohokukogyo.co.jp/product/optical-communication-part-and-device/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kohokukogyo.co.jp/product/ssg/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kohokukogyo.co.jp/product/device-for-space-photonics-electronics-convergence/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kohokukogyo.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kohokukogyo.co.jp/company/message-and-vision/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kohokukogyo.co.jp/company/csr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kohokukogyo.co.jp/employment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kohokukogyo.co.jp/news/information/2025-06-16-mida-company-inspection/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kohokukogyo.co.jp/news/information/2025-06-09-company-featured-on-tv-tokyo-gulliver/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kohokukogyo.co.jp/news/employment/2025-02-13-mynavi/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kohokukogyo.co.jp/news/employment/2023-02-13-mynavi/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kohokukogyo.co.jp/company/csr/supplier/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kohokukogyo.co.jp/product/lead-terminal/welded-part-resin-coating/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kohokukogyo.co.jp/product/lead-terminal/round-bar-part-resin-coating/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kohokukogyo.co.jp/product/optical-communication-part-and-device/inline-optical-isolator/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kohokukogyo.co.jp/product/optical-communication-part-and-device/hybrid-optical-isolator/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kohokukogyo.co.jp/product/device-for-space-photonics-electronics-convergence/optical-device-for-space-communication/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/opt-supplier/20260512_Certification_That_Product_Does_Not_Contain_Banned_Substances.docx",
+    "status": "ok",
+    "method": "table"
+   },
+   {
+    "url": "https://www.kohokukogyo.co.jp/product/lead-terminal/rounding/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/company/kohoku_company_information_jp_20260610.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/company/kohoku_company_information_en_20260708.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/lt-supplier/M-12-1-003_v.1%28J%29_KOHOKUKOGYO_Specified%20Chemical%20Substances%20List_LT.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.kohokukogyo.co.jp/assets/doc/opt-supplier/24G-Q-000046y%28J%29_KOHOKU%20KOGYO%20Specified%20Chemical%20Substances%20List.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.kohokukogyo.co.jp/assets/img/product/lead-terminal/standard/standard.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kohokukogyo.co.jp/assets/img/product/optical-communication-part-and-device/inline-optical-isolator/yd-4600.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kohokukogyo.co.jp/assets/img/product/lead-terminal/standard/standard.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kohokukogyo.co.jp/assets/img/product/lead-terminal/no-burr/no-burr.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kohokukogyo.co.jp/assets/img/product/lead-terminal/no-edge/no-edge.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kohokukogyo.co.jp/assets/img/product/lead-terminal/one-side-rib/one-side-rib.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kohokukogyo.co.jp/assets/img/product/lead-terminal/four-corner-round/four-corner-round.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kohokukogyo.co.jp/assets/img/product/lead-terminal/vibration-resistant/vibration-resistant.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kohokukogyo.co.jp/assets/img/product/lead-terminal/front-and-back-discriminative/front-and-back-discriminative.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kohokukogyo.co.jp/assets/img/product/lead-terminal/welded-part-resin-coating/welded-part-resin-coating.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kohokukogyo.co.jp/assets/img/product/lead-terminal/round-bar-part-resin-coating/round-bar-part-resin-coating.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kohokukogyo.co.jp/assets/img/product/lead-terminal/rounding/rounding.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.kohoku-ind.co.jp/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://hokkai-inc.co.jp/otoiawase.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/hsho488/n/n7ff62a120902",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/stockwarrior_ts/n/n90953686ef01",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ajidai_sidefire/n/n972fe24862b8",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/super_ixia591/n/nbbdd32a53977",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/nikkeikansai/status/2036209260283982018",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/湖北工業",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/quickdisclosure/status/2120766651432129005",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/nikkei_business/status/2036172523587645543",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/posts/崇啓-国友-646a21293_湖北工業米原駅東口で本社rd拠点の建設が始動-3月25日水の日経新聞-activity-7444163964273438720-btk8",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/智晶-鳥谷-18b4b337a",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/湖北工業-100070910440217/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kyotoshimbun/posts/湖北工業３月２８日取締役-執行役員総務部特命担当部長中村聖二荒井昌幸ディーターソンマーハルダー高津靖史-退任-常務取締役執/1202588765202932/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/UnivShigaPref/photos/湖北工業株式会社様へ感謝状を贈呈しました令和5年2月24日金曜日本学理事長から湖北工業株式会社-石井-太-代表取締役社長に本学未来人財基金への多額のご寄附に謝意/657157699548091/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/湖北工業",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "湖北工業 取扱製品 試作 小ロット",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "湖北工業 会社概要 事業内容",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "湖北工業 お問い合わせ メール",
+   "results": [
+    "https://www.kohokukogyo.co.jp/contact/",
+    "https://www.kohoku-ind.co.jp/contact.html",
+    "http://hokkai-inc.co.jp/otoiawase.html",
+    "https://www.kohokuseiko.co.jp/contact/",
+    "https://www.holbein.co.jp/contact.html",
+    "https://www.kohokukogyo.co.jp/",
+    "https://www.k-hokkai.co.jp/inquiry/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 湖北工業",
+   "results": [
+    "https://note.com/hsho488/n/n7ff62a120902",
+    "https://note.com/stockwarrior_ts/n/n90953686ef01",
+    "https://note.com/ajidai_sidefire/n/n972fe24862b8",
+    "https://note.com/super_ixia591/n/nbbdd32a53977",
+    "https://note.com/fund_iguana8331/n/n7d295d59adf5",
+    "https://note.com/open_azalea2045/n/n206869ba1e0e",
+    "https://note.com/aiswingtrade/n/nc7e7bd01c53d"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 湖北工業",
+   "results": [
+    "https://x.com/nikkeikansai/status/2036209260283982018",
+    "https://x.com/hashtag/湖北工業",
+    "https://x.com/quickdisclosure/status/2120766651432129005",
+    "https://x.com/nikkei_business/status/2036172523587645543",
+    "https://x.com/naonao19920225/status/2044088183059820755",
+    "https://x.com/dye_lt/status/2105090564828082591",
+    "https://x.com/muratamika2021/status/2048565861842366832"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 湖北工業",
+   "results": [
+    "https://jp.linkedin.com/posts/崇啓-国友-646a21293_湖北工業米原駅東口で本社rd拠点の建設が始動-3月25日水の日経新聞-activity-7444163964273438720-btk8",
+    "https://jp.linkedin.com/school/湖北工业大学/",
+    "https://www.linkedin.com/in/智晶-鳥谷-18b4b337a",
+    "https://www.linkedin.com/pub/dir/郁夫/水戸",
+    "https://business.linkedin.com/br/pt/hire/recruiter",
+    "https://cn.linkedin.com/school/湖北汽车工业学院/",
+    "https://hu.linkedin.com/in/judit-csenge-vizi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 湖北工業",
+   "results": [
+    "https://www.facebook.com/p/湖北工業-100070910440217/",
+    "https://www.facebook.com/kyotoshimbun/posts/湖北工業３月２８日取締役-執行役員総務部特命担当部長中村聖二荒井昌幸ディーターソンマーハルダー高津靖史-退任-常務取締役執/1202588765202932/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/UnivShigaPref/photos/湖北工業株式会社様へ感謝状を贈呈しました令和5年2月24日金曜日本学理事長から湖北工業株式会社-石井-太-代表取締役社長に本学未来人財基金への多額のご寄附に謝意/657157699548091/",
+    "https://www.facebook.com/kyotoshimbun/posts/湖北工業は１２日米原市のｊｒ米原駅東口周辺で計画している新たなビルの整備概要を発表した１２月にオフィス建設の第１期工事に着手し２０２/1527310976064041/",
+    "https://www.facebook.com/kyotoshimbun/posts/虎姫高滋賀県長浜市の生徒への奨学金給付に役立てたいと卒業生で電子部品メーカー湖北工業同市の元取締役の石井かおるさんが同高/1572450024883469/",
+    "https://www.facebook.com/kyotoshimbun/posts/虎姫高滋賀県長浜市の生徒への奨学金給付に役立てたいと卒業生で電子部品メーカー湖北工業同市の元取締役の石井かおるさんが同高/1571506344977837/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "湖北工業 note 社長",
+   "results": [
+    "https://the-shashi.com/tse/6524/executives/ceo/ishii-futoshi/",
+    "https://the-shashi.com/tse/6524/ceo/",
+    "https://weekly-economist.mainichi.jp/articles/20231128/se1/00m/020/003000c",
+    "https://shachojp.com/p/kohoku-kogyo",
+    "https://kigyo-scope.jp/company/6524/ceo/",
+    "https://www.kohokukogyo.co.jp/company/message-and-vision/",
+    "https://kitaishihon.com/company/6524/board-of-director"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "湖北工業 X 投稿",
+   "results": [
+    "https://x.com/hashtag/湖北工業",
+    "https://search.yahoo.co.jp/realtime/search/湖北工業/",
+    "https://www.kohokukogyo.co.jp/",
+    "https://www.kohokukogyo.co.jp/news/",
+    "https://x.com/jjshuaikjpi/status/2127619354145784025",
+    "https://cjournal.hep.com.cn/1003-4684/CN/home",
+    "https://xbzzs.hfut.edu.cn/xbzk/author/default/index.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "取引先": "記載なし（3回確認済み：公式25頁／PDF・画像16件／外部16頁・検索9回）"
+ }
+}

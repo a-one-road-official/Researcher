@@ -1,0 +1,450 @@
+{
+ "name": "Stenova Technologies",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜AI送信済み",
+ "researched_at": "2026-12-01T14:36:24.829696+00:00",
+ "official_url": "https://www.stenova-group.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Ein System. Ein Ansprechpartner. Vollständige Prozesskompetenz – vom Engineering bis zum globalen Service.",
+    "url": "https://stenova-group.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Eigene Produktion vor Ort mit EvolutionFILL®",
+    "url": "https://stenova-group.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Sie brauchen pro Tag mehr als 1.000 L Füllmaterial?",
+    "url": "https://stenova-group.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Mit EvolutionFILL® entwickeln wir nicht nur die Technologie zur dezentralen Füllstoffproduktion – wir bauen auch die komplette Abfülltechnik und Maschinenperipherie. Wir adressieren komplette Verpackungslinien und Prozesssysteme aus einer Hand.",
+    "url": "https://stenova-group.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Intelligente, dezentrale Füllstoffproduktion direkt am Packplatz – effizient und nachhaltig.",
+    "url": "https://stenova-group.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Maßgeschneiderte Maschinen und Anlagen für die Verpackungstechnik – modular und prozessoptimiert.",
+    "url": "https://stenova-group.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Prototypen, Ersatzteile und Kleinserien – additiv gefertigt mit FDM, SLA und SLS.",
+    "url": "https://stenova-group.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Präzise Fräs- und Drehteile aus Metall und Kunststoff – vom Einzelteil bis zur Kleinserie.",
+    "url": "https://stenova-group.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Über sechs Monate haben wir nach dem idealen Rohmaterial gesucht. Das Ergebnis: höchste Qualität, dezentral produziert, dort wo es gebraucht wird.",
+    "url": "https://stenova-group.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Sprechen wir über Ihre Verpackungslinie.",
+    "url": "https://stenova-group.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Marlon Stein verantwortet die strategische Ausrichtung des Unternehmens sowie die Entwicklung innovativer Maschinen- und Technologielösungen für industrielle Anwendungen. Als Gründer prägt er die Vision einer dezentralen, nachhaltigen Verpackungstechnik – vom ersten Konzept bis zur weltweiten Skalierung.",
+    "url": "https://stenova-group.com/team",
+    "pass": 1
+   },
+   {
+    "quote": "Thomas Paul verfügt über langjährige Erfahrung in der Verpackungsindustrie und eine fundierte Laufbahn in leitenden Vertriebsfunktionen. Bei der STENOVA Technologies GmbH leitet er den Vertrieb für die DACH-Region und ist zentraler Ansprechpartner für Kunden und Partner.",
+    "url": "https://stenova-group.com/team",
+    "pass": 1
+   },
+   {
+    "quote": "Internationale Präsenz mit Maschinen in Europa und darüber hinaus.",
+    "url": "https://stenova-group.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Sie möchten mit STENOVA Technologies zusammenarbeiten? Sprechen Sie uns an – wir freuen uns auf den Austausch.",
+    "url": "https://stenova-group.com/partner",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "STENOVA Technologies GmbH - LinkedIn — STENOVA Technologies GmbH - LinkedIn LinkedIn https://de.linkedin.com > stenova-group",
+    "url": "https://de.linkedin.com/company/stenova-group",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "STENOVA Technologies GmbH - LinkedIn STENOVA Technologies GmbH - LinkedIn LinkedIn https://de.linkedin.com > stenova-group",
+    "url": "https://de.linkedin.com/company/stenova-group",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://stenova-group.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stenova-group.com/team",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stenova-group.com/partner",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.takara-bio.co.jp/ja/news/newsr_23m1109stdpcr.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.integra-biosciences.com/japan/ja/node/2236",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=s4U_D4GlPqQ",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.syneoshealth.com/insights-hub/adoption-decentralized-and-patient-centric-clinical-trial-approaches-global-stage",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=5842",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tm-co.co.jp/news/t-m-corporation-has-signed-an-exclusive-distribution-agreemen/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.engeniustech.com/jp/where-to-buy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sensata.com/sites/default/files/a/sensata-japan-distributor-list-2025.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.japan.go.jp/kizuna/2020/covid-19_testing_robots.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://de.linkedin.com/company/stenova-group",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.storzmedical.com/en/company/storz-medical-worldwide/japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://app.dealroom.co/news/feed/cresta-opens-tokyo-office-signs-shop-japan-bellsystem24-and-kotoba-technologies",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E961DD82Eft5UEo5LbvAL0Cq8KJD1HobAojjsaHzFKOaApvZLoXiG",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.flexwareinnovation.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prototypingsolutions.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://help.salesplay.com/help/introducing-the-salesplay-partner-white-label-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/marketwatch/posts/this-ai-startup-has-only-14-employees-and-a-fresh-10-billion-valuation/1459544309379219/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://investinestonia.com/estonian-startups-hit-e3-9b-revenue-mark-as-deeptech-takes-centre-stage/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reveliolabs.com/news/tech/startups-are-hiring-less-and-raising-more",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stockanalysis.com/stocks/st/revenue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://de.linkedin.com/company/stenova-group",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Stenova Technologies 日本 導入",
+   "results": [
+    "https://www.takara-bio.co.jp/ja/news/newsr_23m1109stdpcr.html",
+    "https://www.integra-biosciences.com/japan/ja/node/2236",
+    "https://www.youtube.com/watch?v=s4U_D4GlPqQ",
+    "https://www.syneoshealth.com/insights-hub/adoption-decentralized-and-patient-centric-clinical-trial-approaches-global-stage",
+    "https://www.nikkei.com/article/DGXZRSP664297_Z01C23A1000000/",
+    "https://portal.brexa-tech.jp/node/5838",
+    "https://www.veeva.com/jp/events/rd-summit/agenda/",
+    "https://www.suvoda.com/ja/products/clinical-trial-technology-platform",
+    "https://bio.nikkeibp.co.jp/atcl/release/23/11/10/18427/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Stenova Technologies 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=5842",
+    "https://tm-co.co.jp/news/t-m-corporation-has-signed-an-exclusive-distribution-agreemen/",
+    "https://www.engeniustech.com/jp/where-to-buy/",
+    "https://www.sensata.com/sites/default/files/a/sensata-japan-distributor-list-2025.pdf",
+    "https://product.torexsemi.com/ja/sample-and-purchase/distributor?_pid=686893289984_1793318400165",
+    "https://www.cytivalifesciences.com/ja/jp/support/find-a-distributor",
+    "https://osstell.com/ja/find-distributors/",
+    "https://www.stjapan.co.jp/company/history",
+    "https://www.jtc-i.co.jp/company/partner.html"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Stenova Technologies Japan",
+   "results": [
+    "https://www.japan.go.jp/kizuna/2020/covid-19_testing_robots.html",
+    "https://de.linkedin.com/company/stenova-group",
+    "https://www.storzmedical.com/en/company/storz-medical-worldwide/japan/",
+    "https://app.dealroom.co/news/feed/cresta-opens-tokyo-office-signs-shop-japan-bellsystem24-and-kotoba-technologies",
+    "https://www.jetro.go.jp/usa/topics/jetro_selects_five_startups_for_j-starx_us_evidence_program.html",
+    "https://investors.belitebio.com/news-releases/news-release-details/belite-bio-initiates-stargardt-disease-clinical-trial-japan/",
+    "https://cresta.com/press/cresta-launches-in-japan-as-momentum-in-asia-accelerates",
+    "https://www.bioprocessintl.com/facilities-capacity/astellas-invests-256m-in-japanese-and-us-antibody-and-cell-therapy-sites"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "Stenova Technologies manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E961DD82Eft5UEo5LbvAL0Cq8KJD1HobAojjsaHzFKOaApvZLoXiG",
+    "https://www.flexwareinnovation.com/case-studies/",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://prototypingsolutions.com/case-studies/",
+    "https://www.athenaswc.com/case-studies/",
+    "https://www.tth.com/resources/case-studies",
+    "https://c3.ai/customers",
+    "https://www.3ds.com/insights/customer-stories",
+    "https://www.creat3d.solutions/case-studies"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Stenova Technologies white label OR reseller OR partner program",
+   "results": [
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://help.salesplay.com/help/introducing-the-salesplay-partner-white-label-program/",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://www.skynettechnologies.com/white-label-partnership",
+    "https://wishpond.com/latest-press-release/wishpond-launches-new-white-label-reseller-program-for-salescloser-ai-empowering-businesses-with-ai-powered-sales-solutions/",
+    "https://intandem.vcita.com/partner-program",
+    "https://www.agentz.ai/partners",
+    "https://webinone.com/reseller-program"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Stenova Technologies founded funding employees revenue",
+   "results": [
+    "https://www.facebook.com/marketwatch/posts/this-ai-startup-has-only-14-employees-and-a-fresh-10-billion-valuation/1459544309379219/",
+    "https://investinestonia.com/estonian-startups-hit-e3-9b-revenue-mark-as-deeptech-takes-centre-stage/",
+    "https://www.reveliolabs.com/news/tech/startups-are-hiring-less-and-raising-more",
+    "https://stockanalysis.com/stocks/st/revenue/",
+    "https://growjo.com/company/Stansell_Electric_Company",
+    "https://tenstorrent.com/ja/newsroom/tenstorrent-announces-series-e",
+    "https://www.prnewswire.com/news-releases/sona-next-generation-workforce-management-for-frontline-raises-27-5m-series-a-led-by-felicis-302145146.html",
+    "https://getlatka.com/companies/tenovos.com",
+    "https://www.macrotrends.net/stocks/charts/ST/sensata-technologies-holding/revenue"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com Stenova Technologies",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com Stenova Technologies",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Stenova Technologies",
+   "results": [
+    "https://de.linkedin.com/company/stenova-group",
+    "https://in.linkedin.com/in/parth-abhangi",
+    "https://www.linkedin.com/posts/agomab_uegweek2026-uegweek2026-fibroinflammation-activity-7519125145983246336-7aVJ",
+    "https://www.linkedin.com/posts/stenova-medex-private-limited_medicaldevices-medicaldeviceregulations-activity-7501243854147473409-7abP",
+    "https://www.linkedin.com/company/fischer-papier-ag",
+    "https://www.linkedin.com/pub/dir/+/%C3%9Cbelhack",
+    "https://www.linkedin.com/in/alexander-mentink-46446727",
+    "https://de.linkedin.com/in/stefan-%C3%BCbelhack-70b65687",
+    "https://www.linkedin.com/posts/adbiopartners_portfolio-news-great-news-for-patients-activity-7397525472793952256-yJxG"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com Stenova Technologies",
+   "results": [
+    "https://www.facebook.com/CrohnsColitisAwareness/posts/good-news-new-research-is-helping-scientists-better-understand-why-gut-scarring/1257366983263942/",
+    "https://www.facebook.com/DiarioEstado15/posts/eas-systems-y-stenova-apuestan-por-una-verdadera-innovaci%C3%B3n-para-transformar-el-/1475268544597746/",
+    "https://www.facebook.com/helmsleytrust/posts/new-research-from-the-university-of-edinburgh-is-advancing-our-understanding-of/122256298310119426/",
+    "https://www.facebook.com/Building.Materiel/posts/nova-bet-contact-b%C3%A9ton-contact-fixateur-pour-pl%C3%A2tre/350684456356004/",
+    "https://www.facebook.com/groups/lemondedugeniecivil/posts/3213961585433335/",
+    "https://www.facebook.com/novabtpgroupe/posts/le-polymurpolytoit-cest-quoi-le-polymurpolytoit-est-un-syst%C3%A8me-de-construction-r/410067733678883/",
+    "https://www.facebook.com/polytechmada/posts/%F0%9D%90%8B%F0%9D%90%9E-%F0%9D%90%9C%F0%9D%90%A1%F0%9D%90%9A%F0%9D%90%A7%F0%9D%90%AD%F0%9D%90%A2%F0%9D%90%9E%F0%9D%90%AB-%F0%9D%90%9D%C3%A9%F0%9D%90%A6%F0%9D%90%9A%F0%9D%90%AB%F0%9D%90%AB%F0%9D%90%9E-%C3%A0-%F0%9D%90%80%F0%9D%90%A7%F0%9D%90%AD%F0%9D%90%AC%F0%9D%90%A2%F0%9D%90%AB%F0%9D%90%9A%F0%9D%90%9B%F0%9D%90%9E-%EF%B8%8Favec-polymur-les-premi%C3%A8res-%C3%A9tapes-avancent-rapi/1538411674958983/",
+    "https://www.facebook.com/100092525524428/videos/robot-neo-m%C3%AD%C5%99%C3%AD-do-na%C5%A1ich-domov%C5%AF-za%C4%8D%C3%A1tek-pohodl%C3%AD-nebo-z%C3%A1vislosti-na-ai-ai-umelain/723614093359155/",
+    "https://www.facebook.com/cupastone.fr/videos/la-pierre-autrement-des-projets-qui-prennent-du-caract%C3%A8re-des-mati%C3%A8res-qui-font-/1093990486313648/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Stenova Technologies note 社長",
+   "results": [
+    "https://note.com/newstechpr",
+    "https://note.ga-tech.co.jp/all",
+    "https://note.com/saisontechnology/m/md33f8ee43f8e",
+    "https://note.com/saisontechnology",
+    "https://www.youtube.com/watch?v=ukDOPFuGGAU",
+    "https://note.com/saisontechnology/m/md33f8ee43f8e/hashtag/%E3%83%87%E3%83%BC%E3%82%BF%E6%B4%BB%E7%94%A8",
+    "https://www.globenewswire.com/news-release/2026/10/01/3372696/0/en/agomab-reports-positive-topline-data-from-stenova-open-label-extension-study-of-ontunisertib-in-fibrostenosing-crohn-s-disease.html",
+    "https://x.com/saison_sns/status/1937047946736050326",
+    "https://group.kadokawa.co.jp/information/news_release/2026032401.html"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Stenova Technologies X 投稿",
+   "results": [
+    "https://www.trialx.com/clinical-trials/listings/282426/stenova-a-study/",
+    "https://clinicaltrials.gov/study/NCT05843578",
+    "https://www.centerwatch.com/clinical-trials/listings/NCT05843578/stenova-a-study-to-evaluate-safety-tolerability-pk-and-pd-of-agmb-129-in-patients-with-fibrostenotic-crohns-disease",
+    "https://www.ifcca-ibd.org/clinical-trials-article/stenova",
+    "https://agomab.com/wp-content/uploads/2026/10/20261008_UEGW_FINAL-1.pdf",
+    "https://ml-eu.globenewswire.com/Resource/Download/4e80558a-3d62-41b2-b505-c909602456c0",
+    "https://www.crohnscolitisfoundation.org/a-phase-2a-randomized-placebo-controlled-double-blind-study-to-assess-the-safety-pharmacokinetics",
+    "https://x.com/tenstorrent",
+    "https://euclinicaltrials.eu/ctis-public/view/2023-505794-32-04?lang=en"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部25頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部25頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部25頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部25頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部25頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部25頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部25頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部25頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部25頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部25頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部25頁・検索12回）"
+ }
+}

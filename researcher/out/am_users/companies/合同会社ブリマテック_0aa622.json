@@ -1,0 +1,745 @@
+{
+ "name": "合同会社ブリマテック",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T14:59:14.412811+00:00",
+ "official_url": "https://brimatec.net",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒533-0002 大阪府\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t大阪市東淀川区北江口4丁目3-33",
+    "url": "https://www.innovations-i.com/is/17692.html",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "2人",
+    "url": "https://www.innovations-i.com/is/17692.html",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "⋆簡便な工法のため、試作・テスト加工、短納期依頼にも柔軟に対応可能",
+    "url": "https://brimatec.net/",
+    "pass": 1
+   },
+   {
+    "quote": "試験片製作用の加工から、製品試作、量産加工などお客様のニーズにお応えします",
+    "url": "https://brimatec.net/service",
+    "pass": 1
+   },
+   {
+    "quote": "加工タクトが従来の10倍以上速いので、試作用の1枚から量産加工まで",
+    "url": "https://semi-net.com/product/61a46c506ac76",
+    "pass": 3
+   },
+   {
+    "quote": "段取り替えが容易であるため、多品種小ロットも",
+    "url": "https://semi-net.com/product/61a46c506ac76",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "試験片製作用の加工から、製品試作、量産加工などお客様のニーズにお応えします",
+    "url": "https://brimatec.net/service",
+    "pass": 1
+   },
+   {
+    "quote": "半導体（SiC、Si）やセラミックス基板の切断 | 合同会社ブリマテック | 半導体/MEMS/ディスプレイのWEBEXHIBITION（WEB展示会）による製品・サービスのマッチングサービス SEMI-NET（セミネット）",
+    "url": "https://semi-net.com/product/61a46c506ac76",
+    "pass": 3
+   },
+   {
+    "quote": "半導体/MEMS/ディスプレイのWEBEXHIBITION（WEB展示会）による製品・サービスのマッチングサービス SEMI-NET（セミネット）",
+    "url": "https://semi-net.com/product/61a46c506ac76",
+    "pass": 3
+   },
+   {
+    "quote": "この企業の製品・サービス一覧を見る（ 1 件）",
+    "url": "https://semi-net.com/product/61a46c506ac76",
+    "pass": 3
+   },
+   {
+    "quote": "合同会社ブリマテックの製品一覧 | 製品検索 | 半導体/MEMS/ディスプレイのWEBEXHIBITION（WEB展示会）による製品・サービスのマッチングサービス SEMI-NET（セミネット）",
+    "url": "https://semi-net.com/search/exhibitor/com_60e26d49515af",
+    "pass": 3
+   },
+   {
+    "quote": "半導体/MEMS/ディスプレイのWEBEXHIBITION（WEB展示会）による製品・サービスのマッチングサービス SEMI-NET（セミネット）",
+    "url": "https://semi-net.com/search/exhibitor/com_60e26d49515af",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "Manufacturers：KAMATA Industry Co.,Ltd.",
+    "url": "https://brimatec.net/cnservice",
+    "pass": 1
+   },
+   {
+    "quote": "Contracted cutting process of brittle materials such as ceramics, glass, and semiconductors",
+    "url": "https://brimatec.net/company",
+    "pass": 1
+   },
+   {
+    "quote": "https://jiep.or.jp/event/mes/mes2025/program/",
+    "url": "https://brimatec.net/news",
+    "pass": 1
+   },
+   {
+    "quote": "https://suwamesse.jp/",
+    "url": "https://brimatec.net/news",
+    "pass": 1
+   },
+   {
+    "quote": "<< Ceramics (Metalize) >>",
+    "url": "https://brimatec.net/system_panel/uploads/images/20231109144758806630.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "<< Ceramics (Metalize) >>",
+    "url": "https://brimatec.net/system_panel/uploads/images/20230905111124400745.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "<< Ceramics (Oxide) >>",
+    "url": "https://brimatec.net/system_panel/uploads/images/20220407142114669561.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "<< Ceramics (Metalize) >>",
+    "url": "https://brimatec.net/system_panel/uploads/images/20220407142114669561.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "<< Ceramics (Nitride) >>",
+    "url": "https://brimatec.net/system_panel/uploads/images/20220407142114669561.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "<< Ceramics (Oxide) >>",
+    "url": "https://brimatec.net/system_panel/uploads/images/20220406114154681935.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "<< Ceramics (Metalize) >>",
+    "url": "https://brimatec.net/system_panel/uploads/images/20220406114154681935.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "<< Ceramics (Nitride) >>",
+    "url": "https://brimatec.net/system_panel/uploads/images/20220406114154681935.pdf",
+    "pass": 2
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "We cut and process various materials, so please feel free to contact us.",
+    "url": "https://brimatec.net/cnservice",
+    "pass": 1
+   },
+   {
+    "quote": "Mail:info@brimatec.net",
+    "url": "https://brimatec.net/system_panel/uploads/images/20231109144507784310.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "半導体（SiC、Si）やセラミックス基板の切断 へのお問い合わせ",
+    "url": "https://semi-net.com/product/61a46c506ac76",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせいただくにはログインいただき、プロフィール情報を入力していただく必要があります",
+    "url": "https://semi-net.com/product/61a46c506ac76",
+    "pass": 3
+   },
+   {
+    "quote": "※お問い合わせの際、以下の出展者へご連絡先（所属名、部署名、業種、名前、電話番号、郵便番号、住所、メールアドレス）が通知されます",
+    "url": "https://semi-net.com/product/61a46c506ac76",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "セラミックス・ガラス・半導体などの脆性材料の​​​​​​​受託​​​​​​​切断加工",
+    "url": "https://brimatec.net/company",
+    "pass": 1
+   },
+   {
+    "quote": "セラミックス・ガラス・半導体などのチップ販売",
+    "url": "https://brimatec.net/company",
+    "pass": 1
+   },
+   {
+    "quote": "Liイオン伝導性固体電解質セラミックス t0.5mm",
+    "url": "https://brimatec.net/works?wg%5Bwgc-1634123133279_page%5D=2&wgsearch=property",
+    "pass": 1
+   },
+   {
+    "quote": "セラミックス・ガラス・半導体などの脆性材料の受託切断加工",
+    "url": "https://brimatec.net/system_panel/uploads/images/20231109145627469963.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "セラミックス・ガラス・半導体などのチップ販売",
+    "url": "https://brimatec.net/system_panel/uploads/images/20231109145627469963.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "“割断;スクライブ＆ブレーク（S＆B）”は、ガラス・セラミックス・半導体などの材料を",
+    "url": "https://brimatec.net/system_panel/uploads/images/20231109145627469963.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "半導体（SiC、Si）やセラミックス基板の切断 | 合同会社ブリマテック | 半導体/MEMS/ディスプレイのWEBEXHIBITION（WEB展示会）による製品・サービスのマッチングサービス SEMI-NET（セミネット）",
+    "url": "https://semi-net.com/product/61a46c506ac76",
+    "pass": 3
+   },
+   {
+    "quote": "半導体（SiC、Si）やセラミックス基板の切断",
+    "url": "https://semi-net.com/product/61a46c506ac76",
+    "pass": 3
+   },
+   {
+    "quote": "レジストおよび樹脂塗布・現像装置／印刷装置",
+    "url": "https://semi-net.com/product/61a46c506ac76",
+    "pass": 3
+   },
+   {
+    "quote": "配向膜材料（SiO2）：CVDガス材料、ポリイミド（樹脂）",
+    "url": "https://semi-net.com/product/61a46c506ac76",
+    "pass": 3
+   },
+   {
+    "quote": "セラミックスや半導体を割断（スクライブ＆ブレーク）します",
+    "url": "https://semi-net.com/product/61a46c506ac76",
+    "pass": 3
+   },
+   {
+    "quote": "半導体（SiC、Si）やセラミックス基板の切断 へのお問い合わせ",
+    "url": "https://semi-net.com/product/61a46c506ac76",
+    "pass": 3
+   },
+   {
+    "quote": "半導体（SiC、Si）やセラミックス基板の切断",
+    "url": "https://semi-net.com/search/exhibitor/com_60e26d49515af",
+    "pass": 3
+   },
+   {
+    "quote": "セラミックスや半導体基板を割断（スクライブ＆ブレーク）で受託切断します",
+    "url": "https://www.innovations-i.com/is/17692.html",
+    "pass": 3
+   },
+   {
+    "quote": "セラミックスや半導体基板を割断（スクライブ＆ブレーク）で切断します",
+    "url": "https://www.innovations-i.com/is/17692.html",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "セラミックス・ガラス・半導体などの脆性材料の​​​​​​​受託​​​​​​​切断加工",
+    "url": "https://brimatec.net/company",
+    "pass": 1
+   },
+   {
+    "quote": "セラミックス・ガラス・半導体などのチップ販売",
+    "url": "https://brimatec.net/company",
+    "pass": 1
+   },
+   {
+    "quote": "パワー半導体分科会第11回講演会への企業展示",
+    "url": "https://brimatec.net/news",
+    "pass": 1
+   },
+   {
+    "quote": "パワー半導体分科会第11回講演会の企業展示に出展いたします",
+    "url": "https://brimatec.net/news",
+    "pass": 1
+   },
+   {
+    "quote": "パワー半導体分科会第11回講演会",
+    "url": "https://brimatec.net/news",
+    "pass": 1
+   },
+   {
+    "quote": "セラミックス・ガラス・半導体などの脆性材料の受託切断加工",
+    "url": "https://brimatec.net/system_panel/uploads/images/20231109145627469963.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "セラミックス・ガラス・半導体などのチップ販売",
+    "url": "https://brimatec.net/system_panel/uploads/images/20231109145627469963.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "“割断;スクライブ＆ブレーク（S＆B）”は、ガラス・セラミックス・半導体などの材料を",
+    "url": "https://brimatec.net/system_panel/uploads/images/20231109145627469963.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "半導体（SiC、Si）やセラミックス基板の切断 | 合同会社ブリマテック | 半導体/MEMS/ディスプレイのWEBEXHIBITION（WEB展示会）による製品・サービスのマッチングサービス SEMI-NET（セミネット）",
+    "url": "https://semi-net.com/product/61a46c506ac76",
+    "pass": 3
+   },
+   {
+    "quote": "半導体/MEMS/ディスプレイのWEBEXHIBITION（WEB展示会）による製品・サービスのマッチングサービス SEMI-NET（セミネット）",
+    "url": "https://semi-net.com/product/61a46c506ac76",
+    "pass": 3
+   },
+   {
+    "quote": "半導体（SiC、Si）やセラミックス基板の切断",
+    "url": "https://semi-net.com/product/61a46c506ac76",
+    "pass": 3
+   },
+   {
+    "quote": "半導体製造(プロセス、装置、材料など）",
+    "url": "https://semi-net.com/product/61a46c506ac76",
+    "pass": 3
+   },
+   {
+    "quote": "セラミックスや半導体を割断（スクライブ＆ブレーク）します",
+    "url": "https://semi-net.com/product/61a46c506ac76",
+    "pass": 3
+   },
+   {
+    "quote": "半導体（SiC、Si）やセラミックス基板の切断 へのお問い合わせ",
+    "url": "https://semi-net.com/product/61a46c506ac76",
+    "pass": 3
+   },
+   {
+    "quote": "AIデータセンタを支える半導体と周辺技術の動向",
+    "url": "https://semi-net.com/product/61a46c506ac76",
+    "pass": 3
+   },
+   {
+    "quote": "AI時代の半導体市場 シリコンサイクル終焉の可能性を探る 執筆：Omdia Consulting Director 鈴木寿哉氏",
+    "url": "https://semi-net.com/product/61a46c506ac76",
+    "pass": 3
+   },
+   {
+    "quote": "「Semicon 2.0」半導体産業のクラスター化を目指す SEMICON India 2026",
+    "url": "https://semi-net.com/product/61a46c506ac76",
+    "pass": 3
+   },
+   {
+    "quote": "先端半導体の製造を支える台湾の半導体製造装置メーカ",
+    "url": "https://semi-net.com/product/61a46c506ac76",
+    "pass": 3
+   },
+   {
+    "quote": "【こちらは終了いたしました】SEMI-NET 半導体業界シンポジウム〜トップスピーカーがデバイス・装置・材料の観点から日本の半導体産業の現状と将来を考える〜のご案内",
+    "url": "https://semi-net.com/product/61a46c506ac76",
+    "pass": 3
+   },
+   {
+    "quote": "合同会社ブリマテックの製品一覧 | 製品検索 | 半導体/MEMS/ディスプレイのWEBEXHIBITION（WEB展示会）による製品・サービスのマッチングサービス SEMI-NET（セミネット）",
+    "url": "https://semi-net.com/search/exhibitor/com_60e26d49515af",
+    "pass": 3
+   },
+   {
+    "quote": "半導体/MEMS/ディスプレイのWEBEXHIBITION（WEB展示会）による製品・サービスのマッチングサービス SEMI-NET（セミネット）",
+    "url": "https://semi-net.com/search/exhibitor/com_60e26d49515af",
+    "pass": 3
+   },
+   {
+    "quote": "半導体（SiC、Si）やセラミックス基板の切断",
+    "url": "https://semi-net.com/search/exhibitor/com_60e26d49515af",
+    "pass": 3
+   },
+   {
+    "quote": "AIデータセンタを支える半導体と周辺技術の動向",
+    "url": "https://semi-net.com/search/exhibitor/com_60e26d49515af",
+    "pass": 3
+   },
+   {
+    "quote": "AI時代の半導体市場 シリコンサイクル終焉の可能性を探る 執筆：Omdia Consulting Director 鈴木寿哉氏",
+    "url": "https://semi-net.com/search/exhibitor/com_60e26d49515af",
+    "pass": 3
+   },
+   {
+    "quote": "「Semicon 2.0」半導体産業のクラスター化を目指す SEMICON India 2026",
+    "url": "https://semi-net.com/search/exhibitor/com_60e26d49515af",
+    "pass": 3
+   },
+   {
+    "quote": "先端半導体の製造を支える台湾の半導体製造装置メーカ",
+    "url": "https://semi-net.com/search/exhibitor/com_60e26d49515af",
+    "pass": 3
+   },
+   {
+    "quote": "【こちらは終了いたしました】SEMI-NET 半導体業界シンポジウム〜トップスピーカーがデバイス・装置・材料の観点から日本の半導体産業の現状と将来を考える〜のご案内",
+    "url": "https://semi-net.com/search/exhibitor/com_60e26d49515af",
+    "pass": 3
+   },
+   {
+    "quote": "セラミックスや半導体基板を割断（スクライブ＆ブレーク）で受託切断します",
+    "url": "https://www.innovations-i.com/is/17692.html",
+    "pass": 3
+   },
+   {
+    "quote": "セラミックスや半導体基板を割断（スクライブ＆ブレーク）で切断します",
+    "url": "https://www.innovations-i.com/is/17692.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "SERVICE - サービス｜合同会社ブリマテック — 合同会社ブリマテックのサービス紹介のページです。 合同会社ブリマテックは、新技術 “割断；スクライブ＆ブレーク（S＆B）”で脆性基板を受託切断する会社です。 試験片製作用の加工から、製品試作、量産加工などお客様のニーズにお応えします。",
+    "url": "https://brimatec.net/service",
+    "pass": 3
+   },
+   {
+    "quote": "半導体（SiC、Si）やセラミックス基板の切断 | 合同会社ブリマテック ... — 取扱企業 合同会社ブリマテック 業種：製造・加工受託 所在地：大阪府 大阪市東淀川区北江口 4丁目3-33 セラミックスや半導体を割断（スクライブ＆ブレーク）します ダイシングやレーザでの切断に比べて、チッピングやバリが低減でき熱影響も残りません。",
+    "url": "https://semi-net.com/product/61a46c506ac76",
+    "pass": 3
+   },
+   {
+    "quote": "合同会社ブリマテックの製品一覧 | 製品検索 | 半導体/MEMS/ディスプ... — 「合同会社ブリマテック」の関連企業一覧 合同会社 ブリマテック ダイシングやレーザでの切断に比べて、チッピングやバリが低減でき熱影響も残りません。 メタライズ基板にも対応できますので、まずは気軽にご相… 詳細を確認する 関連企業一覧",
+    "url": "https://semi-net.com/search/exhibitor/com_60e26d49515af",
+    "pass": 3
+   },
+   {
+    "quote": "合同会社ブリマテック — 脆性材料の『受託加工』と『チップ販売』を行っています 特徴 ⋆ドライ加工、カーフロス（切りシロ）なし、チッピング・バリ低減の切断を実現 ⋆簡便な工法のため、試作・テスト加工、短納期依頼にも柔軟に対応可能",
+    "url": "https://brimatec.net/",
+    "pass": 3
+   },
+   {
+    "quote": "ブリマテックの製品・サービス一覧｜イプロスものづくり — May 6, 2021 · 試験片製作用の加工から、製品試作、量産加工などお客様の ニーズにお応えしており、さまざまな材料を切断加工いたします。 ご要望の際はお気軽にお問い合わせください。 イプロスのイプロスものづくりのサイト説明",
+    "url": "https://mono.ipros.com/company/detail/2112885/category/",
+    "pass": 3
+   },
+   {
+    "quote": "会社紹介｜合同会社ブリマテック — 合同会社ブリマテックの会社紹介のページです。 合同会社ブリマテックは、新技術 “割断；スクライブ＆ブレーク（S＆B）”で脆性基板を受託切断する会社です。 スクライブ＆ブレークで最も効率的で美しい切断加工を提供します。",
+    "url": "https://brimatec.net/company",
+    "pass": 3
+   },
+   {
+    "quote": "合同会社ブリマテック — 合同会社ブリマテックの公式サイトです。 合同会社ブリマテックは、新技術 “割断；スクライブ＆ブレーク（S＆B）”で脆性基板を受託切断する会社です。 スクライブ＆ブレークで最も効率的で美しい切断加工を提供します。",
+    "url": "https://brimatec.net/",
+    "pass": 3
+   },
+   {
+    "quote": "合同会社ブリマテック（大阪府・製造業）の会社概要 | イノベーション...合同会社ブリマテック（大阪府）の会社概要・役員 | Compalyze合同会社ブリマテック（大阪府大阪市東淀川区） 概要 - 企業情報ブリマテック | 企業情報 | イプロスものづくり合同会社ブリマテック - その他製造業界の会社の企業情報 | Baseconne... — May 6, 2021 · 合同会社ブリマテック 事業概要 セラミックスや半導体基板を割断（スクライブ＆ブレーク）で受託切断します。 従来のダイシングやレーザ加工に比べて乾式加工で、チッピングやバリを低減でき、基板に熱影響が残らない加工です。 事業概要 合同会社ブリマテックは、同社独自の割断技術「スクライブ＆ブレーク（S＆B）」を用い、セラミックス、ガラス、半導体などの脆性材料を対象とした受託切断加工を主力とする。 会社法人等番号は、法務省（オン",
+    "url": "https://www.innovations-i.com/is/17692.html",
+    "pass": 3
+   },
+   {
+    "quote": "合同会社ブリマテック（大阪府）の会社概要・役員 | Compalyze — 事業概要 合同会社ブリマテックは、同社独自の割断技術「スクライブ＆ブレーク（S＆B）」を用い、セラミックス、ガラス、半導体などの脆性材料を対象とした受託切断加工を主力とする。",
+    "url": "https://compalyze.co.jp/company/9120003019372",
+    "pass": 3
+   },
+   {
+    "quote": "ブリマテック | 企業情報 | イプロスものづくり — May 6, 2021 · ブリマテックの会社概要 脆性材料の受託切断加工のことなら当社にお任せください ドライ加工・切りシロなし・チッピング激減の加工です！ 当社は、新しい切断技術\"スクライブ＆ブレーク\"を用いて 脆性材料の受託加工とチップ販売を行っております。",
+    "url": "https://mono.ipros.com/company/detail/2112885/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜合同会社ブリマテック — 合同会社ブリマテックのお問い合わせのページです。 合同会社ブリマテックは、新技術 “割断；スクライブ＆ブレーク（S＆B）”で脆性基板を受託切断する会社です。 ご依頼や、お問い合わせは当ページよりお気軽にご連絡ください。",
+    "url": "https://brimatec.net/contact",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "\"#ブリマテック\" - Results on X | Live Posts & Updates Results for \"#ブリマテック\" on X (Twitter). Find the latest posts, discussions, and updates about #ブリマテック. 0 results found.",
+    "url": "https://x.com/hashtag/ブリマテック",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://brimatec.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://brimatec.net/works?wgsearch=property",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://brimatec.net/service",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://brimatec.net/cnservice",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://brimatec.net/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://brimatec.net/news",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://brimatec.net/.company",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://brimatec.net/works?wg%5Bwgc-1634123133279_page%5D=1&wgsearch=property",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://brimatec.net/works?wg%5Bwgc-1634123133279_page%5D=2&wgsearch=property",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://brimatec.net/works?wg%5Bwgc-1634123133279_page%5D=3&wgsearch=property",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://brimatec.net/works?wg%5Bwgc-1634123133279_page%5D=4&wgsearch=property",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://brimatec.net/system_panel/uploads/images/20231109145627469963.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://brimatec.net/system_panel/uploads/images/20231109144758806630.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://brimatec.net/system_panel/uploads/images/20231109145131694317.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://brimatec.net/system_panel/uploads/images/20231109144507784310.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://brimatec.net/system_panel/uploads/images/20230905111124400745.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://brimatec.net/system_panel/uploads/images/20230731162440792811.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://brimatec.net/system_panel/uploads/images/20220407142114669561.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://brimatec.net/system_panel/uploads/images/20220406114154681935.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://semi-net.com/product/61a46c506ac76",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://semi-net.com/search/exhibitor/com_60e26d49515af",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.innovations-i.com/is/17692.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www3.burrtec.co.jp/co/contact",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://x.com/hashtag/ブリマテック",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/ブリマテック",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ブリマテック 取扱製品 試作 小ロット",
+   "results": [
+    "https://brimatec.net/service",
+    "https://semi-net.com/product/61a46c506ac76",
+    "https://semi-net.com/search/exhibitor/com_60e26d49515af",
+    "https://brimatec.net/",
+    "https://mono.ipros.com/company/detail/2112885/category/",
+    "https://mono.ipros.com/company/detail/2112885/catalog/",
+    "https://www.tritek.co.jp/service_category/small-lot/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ブリマテック 会社概要 事業内容",
+   "results": [
+    "https://brimatec.net/company",
+    "https://brimatec.net/",
+    "https://www.innovations-i.com/is/17692.html",
+    "https://compalyze.co.jp/company/9120003019372",
+    "https://mono.ipros.com/company/detail/2112885/",
+    "https://baseconnect.in/companies/81442cd8-da61-4117-a8df-94e5f99304e0",
+    "https://data-link-plus.com/jp/corporation/9120003019372"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ブリマテック お問い合わせ メール",
+   "results": [
+    "https://brimatec.net/contact",
+    "https://brimatec.net/",
+    "https://www3.burrtec.co.jp/co/contact",
+    "http://bm-tech.co.jp/contact/",
+    "https://www.rematec.co.jp/contact/",
+    "https://ec.beamtec.co.jp/pages/contact",
+    "https://www.convatec.com/ja-jp/contact-us/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ブリマテック",
+   "results": [
+    "https://money.note.com/rankings/自動車部品/market_cap_desc",
+    "https://money.note.com/rankings/ソフトウェア開発/market_cap_desc",
+    "https://note.com/spiderman886",
+    "https://note.com/mmww/n/nab680260c3c4",
+    "https://note.com/martialmetrics",
+    "https://note.com/hotday/n/nb79c844f15c5",
+    "https://note.com/tatsuya_sabato/n/n3b3ba90e2694"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ブリマテック",
+   "results": [
+    "https://x.com/hashtag/ブリマテック",
+    "https://x.com/hashtag/ブリマ",
+    "https://x.com/AntCommand/status/1975194898921107945",
+    "https://x.com/O2begC0wwCrZxwX/status/2080998191143788820",
+    "https://x.com/akmkdt/status/2126071924107456965",
+    "https://x.com/FantasistaToo/status/1852203003249619260",
+    "https://x.com/kubineko/status/2045315648038002990"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ブリマテック",
+   "results": [
+    "https://jp.linkedin.com/company/日本リマ（株）",
+    "https://ro.linkedin.com/in/madalina-feraru/en",
+    "https://www.linkedin.com/",
+    "https://jp.linkedin.com/company/積水ポリマテック（株）",
+    "https://www.linkedin.com/jobs/sports-2027-internships-jobs",
+    "https://uk.linkedin.com/in/charis-hickey-23808818",
+    "https://cl.linkedin.com/in/rafael-perrote-53b52023"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ブリマテック",
+   "results": [
+    "https://secure.facebook.com/login/",
+    "https://business.facebook.com/groups/ConcurseirosFortaleza/",
+    "https://www.facebook.com/BRIBOW.tech/",
+    "https://business.facebook.com/groups/207694082590200/",
+    "https://www.facebook.com/profile.php/?id=100027285373484",
+    "https://www.facebook.com/mobio.osaka/videos/387089243661473/",
+    "https://www.facebook.com/advanofficial.fb/posts/2023年タイル新商品plimatechプリマテックイタリア北部マルテル渓谷に流れるプリマ川の土手から採れた花崗岩をヒントにデザインされました荒々しいテクスチャ/651917246935074/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ブリマテック note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://brimatec.net/company",
+    "https://brimatec.net/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://compalyze.co.jp/company/9120003019372",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://suwa.monozukuri.or.jp/detail/02304/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ブリマテック X 投稿",
+   "results": [
+    "https://x.com/hashtag/ブリマテック",
+    "https://brimatec.net/",
+    "https://brimatec.net/news",
+    "https://www.instagram.com/p/DCqUo_yS6PE/",
+    "https://x.com/hashtag/ブリマ",
+    "https://www.watch.impress.co.jp/docs/news/2156511.html",
+    "https://photo-tools.tech/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式11頁／PDF・画像8件／外部6頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式11頁／PDF・画像8件／外部6頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式11頁／PDF・画像8件／外部6頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式11頁／PDF・画像8件／外部6頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式11頁／PDF・画像8件／外部6頁・検索9回）"
+ }
+}
