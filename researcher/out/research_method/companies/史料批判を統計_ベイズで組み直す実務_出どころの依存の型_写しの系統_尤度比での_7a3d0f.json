@@ -8,7 +8,7 @@
  ],
  "context": "突き合わせ",
  "kind": "market",
- "researched_at": "2026-11-10T18:09:00.273003+00:00",
+ "researched_at": "2026-12-01T15:53:40.498777+00:00",
  "evidence": {
   "手順・やり方": [
    {
@@ -187,6 +187,236 @@
    },
    {
     "quote": "outcomes framework is inherently a missing data problem [ 6,15]. The Bayesian paradigm offers",
+    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "\\text{史料批判} = \\text{データ来歴の確認} + \\text{誤差モデルの推定} + \\text{バイアスの評価} + \\text{独立データによる検証}",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "そのうえで実際の戦果を推定するには、少なくとも三つを分けて考える必要がある",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "「この史料は信用できるか」という問いは、ベイズ的には「この史料の記述は、仮説の真偽によってどれだけ生じやすさが変わるか」という尤度比の問いに置き換わる",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "「史料間の依存グラフを推定する」という問題は、実は歴史学・文献学が19世紀から取り組んできた古典的問題である",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "写本の系統関係を、共有される誤り（共通の書き間違い）を手がかりに樹形図（ステンマ）として復元するラハマン法は、系統推定のアルゴリズムそのものだった",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "そしてこの問題は、生物の系統推定と、誤りを伴う複製から系統を推定するという点でよく似ている",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "保存されなかった史料は観測できない以上、保存機構を現存史料だけから完全に推定することはできず、目録・引用記録・失われた文書への言及・考古学的状況といった外部情報が必要になる",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "正確を期せば、これはベイジアンネットワーク全体の同時事後分布を推定したものではなく、依存グラフの概念設計と、手作業で置いたベイズ因子による感度分析、すなわち将来のネットワーク化に向けた最小モデルである",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "本稿では、この事例の条件付き確率を経験的に推定できる校正データを用意していない",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "ただし断っておくと、これらの事後確率は、仮説を「19日」と「15日」の二つに限定し、事前オッズを1対1とした条件付きの値である",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "別の日付、複数の戦闘、文書同定の誤りといった可能性を含む仮説空間全体についての確率ではない",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "なお、ここで推定しているのはあくまで「内応があったか」という発生の有無であって、「内応が敗因だったか」という因果命題ではない",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "発生の推定と因果効果の推定は、混同されやすいが別の問題である",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "そこでモデルEでは、『甲陽軍鑑』の系統的位置について複数の構造仮説、すなわち独立した早い伝承、家伝群と共通する失われた伝承、家伝群からの派生・編集などを並べ、家伝群を見た後の追加ベイズ因子を、追加情報を与えないと置けば1、完全な独立史料と置けば4、中間的な位置づけなら1.9、という複数シナリオで動かした",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "なお、構造仮説に重みを置いて統合するなら、本来はモデル平均",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "), we use a third‐person paradigm where participants see dialogues between two characters, and it is the participant's task to estimate the priors and posteriors that",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Participants were shown six fictional dialogues between two characters—James and Anne—concerning the effectiveness of new policies their Government had implemented. In each dialogue, James told Anne what a source had said about the effectiveness of the policy, and then participants were asked to estimate what Anne's degree of belief that the policy had benefited the country should be.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": ", and asked to estimate their Leaning, Bias Intensity, and Expertise, in that order. These judgments were blocked by source, giving six blocks, and the blocks were presented in a random order, each on a separate page,",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Then came the final “Conditionals” section, where participants provided conditional probability estimates for the quantities in Table",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "We used the Bias‐and‐Expertise Model to predict the posterior degrees of belief each participant would assign to Anne in response to each piece of source testimony. We assumed their priors for the effectiveness of the policy would be 0.5, as Anne had said she had “no idea” about them. We then compared these predicted posteriors to the observed posteriors that participants estimated. Fig.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "For this reason, we model the nodes in our network as binary variables, that is, variables which have two possible states which they occupy probabilistically, and model the beliefs as point estimates, rather than modeling the nodes as continuous variables with (e.g.) beta distributions for beliefs.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": ") had analyzed. Analyses using these estimated probabilities for Study 1 are discussed in Supplementary Material",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "(2017). Adults with autism overestimate the volatility of the sensory environment. Nature Neuroscience, 20(9), 1293–1299. 10.1038/nn.4615",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "a model for the outcome function μz(x), and estimate the CATE by ˆτ(x) = ˆμ1(x) − ˆμ0(x), and the",
+    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "PATE byˆτreg = N−1 ∑Ni=1{ˆμ1(Xi) − ˆμ0(Xi)},w h e r eˆμz(x) is the estimated outcome model from the",
+    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "more balanced, the causal estimates become less sensitive to the estimate strategy and model",
+    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "even a misspeciﬁed linear outcome model leads to a consistent estimate ofτ S [17]. On the contrary,",
+    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "give biased estimates of the causal effects. Moreover, the ﬁt of an outcome model would rely",
+    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "estimates causal effects given the design stage [ 18]. A causal analysis of an observational study",
+    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "observational studies, e(Xi) is usually unknown and needs to be estimated, e.g. via a logistic",
+    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "balance and estimate causal effects. Speciﬁcally, matching methods use a certain algorithm to",
+    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "ˆe(Xi) denotes the estimated propensity score for unit i. One can further augment the IPW",
+    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "type of nonlinear models often lead to markedly different causal estimates.",
+    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Figure1. Example4.1:estimatesofmeansofthepotentialoutcomes( a)andtheCATE( b)andcorrespondinguncertaintyband",
+    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "estimates should increase as the degree of overlap decreases. Below, we reproduce a simple",
+    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "To estimate the CATE, we ﬁt an outcome model separately in each group: μ(z, x) = fz(x) + ϵi",
+    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "interval estimates of the CATE, but a marked difference emerges in the region of poor overlap.",
+    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "non-parametric estimates often have slow convergence rates in this regime, which translates into",
     "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
     "pass": 3,
     "first_seen": "2026-11-09"
@@ -502,236 +732,6 @@
     "first_seen": "2026-11-09"
    }
   ],
-  "突き合わせ・推定": [
-   {
-    "quote": "\\text{史料批判} = \\text{データ来歴の確認} + \\text{誤差モデルの推定} + \\text{バイアスの評価} + \\text{独立データによる検証}",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "そのうえで実際の戦果を推定するには、少なくとも三つを分けて考える必要がある",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "「この史料は信用できるか」という問いは、ベイズ的には「この史料の記述は、仮説の真偽によってどれだけ生じやすさが変わるか」という尤度比の問いに置き換わる",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "「史料間の依存グラフを推定する」という問題は、実は歴史学・文献学が19世紀から取り組んできた古典的問題である",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "写本の系統関係を、共有される誤り（共通の書き間違い）を手がかりに樹形図（ステンマ）として復元するラハマン法は、系統推定のアルゴリズムそのものだった",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "そしてこの問題は、生物の系統推定と、誤りを伴う複製から系統を推定するという点でよく似ている",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "保存されなかった史料は観測できない以上、保存機構を現存史料だけから完全に推定することはできず、目録・引用記録・失われた文書への言及・考古学的状況といった外部情報が必要になる",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "正確を期せば、これはベイジアンネットワーク全体の同時事後分布を推定したものではなく、依存グラフの概念設計と、手作業で置いたベイズ因子による感度分析、すなわち将来のネットワーク化に向けた最小モデルである",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "本稿では、この事例の条件付き確率を経験的に推定できる校正データを用意していない",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "ただし断っておくと、これらの事後確率は、仮説を「19日」と「15日」の二つに限定し、事前オッズを1対1とした条件付きの値である",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "別の日付、複数の戦闘、文書同定の誤りといった可能性を含む仮説空間全体についての確率ではない",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "なお、ここで推定しているのはあくまで「内応があったか」という発生の有無であって、「内応が敗因だったか」という因果命題ではない",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "発生の推定と因果効果の推定は、混同されやすいが別の問題である",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "そこでモデルEでは、『甲陽軍鑑』の系統的位置について複数の構造仮説、すなわち独立した早い伝承、家伝群と共通する失われた伝承、家伝群からの派生・編集などを並べ、家伝群を見た後の追加ベイズ因子を、追加情報を与えないと置けば1、完全な独立史料と置けば4、中間的な位置づけなら1.9、という複数シナリオで動かした",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "なお、構造仮説に重みを置いて統合するなら、本来はモデル平均",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "), we use a third‐person paradigm where participants see dialogues between two characters, and it is the participant's task to estimate the priors and posteriors that",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Participants were shown six fictional dialogues between two characters—James and Anne—concerning the effectiveness of new policies their Government had implemented. In each dialogue, James told Anne what a source had said about the effectiveness of the policy, and then participants were asked to estimate what Anne's degree of belief that the policy had benefited the country should be.",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": ", and asked to estimate their Leaning, Bias Intensity, and Expertise, in that order. These judgments were blocked by source, giving six blocks, and the blocks were presented in a random order, each on a separate page,",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Then came the final “Conditionals” section, where participants provided conditional probability estimates for the quantities in Table",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "We used the Bias‐and‐Expertise Model to predict the posterior degrees of belief each participant would assign to Anne in response to each piece of source testimony. We assumed their priors for the effectiveness of the policy would be 0.5, as Anne had said she had “no idea” about them. We then compared these predicted posteriors to the observed posteriors that participants estimated. Fig.",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "For this reason, we model the nodes in our network as binary variables, that is, variables which have two possible states which they occupy probabilistically, and model the beliefs as point estimates, rather than modeling the nodes as continuous variables with (e.g.) beta distributions for beliefs.",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": ") had analyzed. Analyses using these estimated probabilities for Study 1 are discussed in Supplementary Material",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "(2017). Adults with autism overestimate the volatility of the sensory environment. Nature Neuroscience, 20(9), 1293–1299. 10.1038/nn.4615",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "a model for the outcome function μz(x), and estimate the CATE by ˆτ(x) = ˆμ1(x) − ˆμ0(x), and the",
-    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "PATE byˆτreg = N−1 ∑Ni=1{ˆμ1(Xi) − ˆμ0(Xi)},w h e r eˆμz(x) is the estimated outcome model from the",
-    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "more balanced, the causal estimates become less sensitive to the estimate strategy and model",
-    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "even a misspeciﬁed linear outcome model leads to a consistent estimate ofτ S [17]. On the contrary,",
-    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "give biased estimates of the causal effects. Moreover, the ﬁt of an outcome model would rely",
-    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "estimates causal effects given the design stage [ 18]. A causal analysis of an observational study",
-    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "observational studies, e(Xi) is usually unknown and needs to be estimated, e.g. via a logistic",
-    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "balance and estimate causal effects. Speciﬁcally, matching methods use a certain algorithm to",
-    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "ˆe(Xi) denotes the estimated propensity score for unit i. One can further augment the IPW",
-    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "type of nonlinear models often lead to markedly different causal estimates.",
-    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Figure1. Example4.1:estimatesofmeansofthepotentialoutcomes( a)andtheCATE( b)andcorrespondinguncertaintyband",
-    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "estimates should increase as the degree of overlap decreases. Below, we reproduce a simple",
-    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "To estimate the CATE, we ﬁt an outcome model separately in each group: μ(z, x) = fz(x) + ϵi",
-    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "interval estimates of the CATE, but a marked difference emerges in the region of poor overlap.",
-    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "non-parametric estimates often have slow convergence rates in this regime, which translates into",
-    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   }
-  ],
   "実例": [
    {
     "quote": "後半では、今井登志喜『歴史学研究法』が方法的作業の実例として取り上げた天文17年（1548年）の塩尻峠の合戦を素材に、実際に数値を動かした感度分析の試行を紹介する[1]",
@@ -913,6 +913,11 @@
  "checked": {
   "pass3": [
    {
+    "url": "https://note.com/hip_duck2716/n/n43bccc8e0e5d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
     "status": "ok",
     "method": "http"
@@ -923,12 +928,12 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/yasu_maru/n/nf4ecf6f089b7",
+    "url": "https://note.com/paguinu/n/n5bc5398bedab",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/tak744/n/n1851639490a4",
+    "url": "https://note.com/fine_lotus381/n/nb8ed0c6e2d68",
     "status": "ok",
     "method": "http"
    },
@@ -938,99 +943,69 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/e_dao/n/n813546184aba",
+    "url": "https://researchmap.jp/nakashimay/misc/55432858",
     "status": "ok",
-    "method": "http"
+    "method": "browser"
    },
    {
-    "url": "https://note.com/bax36410/n/na599d69962ab",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/reading_monkey/m/m081c08fc12be/hashtag/%E5%9B%A0%E6%9E%9C%E6%8E%A8%E8%AB%96",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://eprints.lib.hokudai.ac.jp/dspace/handle/2115/76789",
+    "url": "https://library.shiga-u.ac.jp/drupal/ja/node/1406",
     "status": "robots_disallowed",
     "method": ""
    },
    {
-    "url": "https://researchmap.jp/read0197756/works/4699700?lang=ja",
+    "url": "https://rde.ac/journal/view.php?doi=10.5395/rde.2014.39.e45",
     "status": "ok",
     "method": "browser"
    },
    {
-    "url": "https://note.com/reading_monkey/n/nd296c3a4db64",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/lushiluna/n/na2eb600389c5",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://tsukuba.repo.nii.ac.jp/records/2019212",
+    "url": "https://scidbase.nipr.ac.jp/modules/metadata/index.php?content_id=205",
     "status": "ok",
     "method": "browser"
    },
    {
-    "url": "https://eprints.lib.hokudai.ac.jp/dspace/handle/2115/28626",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://www.tsuji.ac.jp/about/publication/?2009%2C09%2C09=",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://researchmap.jp/tnishihara/published_papers/16747454?lang=ja",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://www.zentsuken.net/journal/file/166_2.html",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://imis.igaku-shoin.co.jp/journal/contents/_internal/32e743a1-a22f-4cc5-893a-0b01f91f623c/",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://tsukuba.repo.nii.ac.jp/records/2021236",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://opac.hokusei.ac.jp/opac/volume/552994",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://researchmap.jp/t-koike0226/published_papers/30206068?lang=ja",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://imis.igaku-shoin.co.jp/journal/contents/_internal/8a6f6c69-e60b-4d3d-87b4-d1be734131ef/",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://www.tsukuba.ac.jp/journal/pdf/p20261014141500.pdf",
-    "status": "ok",
+    "url": "https://researchmap.jp/nonomiyaa/published_papers/30170512/attachment_file.pdf",
+    "status": "http_403",
     "method": "pdf"
    },
    {
-    "url": "https://kansai-u.repo.nii.ac.jp/records/10132",
+    "url": "https://catalog.lib.kyushu-u.ac.jp/opac_download_md/1913913/p141.pdf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://chuo-u.repo.nii.ac.jp/records/17835",
     "status": "ok",
     "method": "browser"
+   },
+   {
+    "url": "https://researchmap.jp/nakashimay/misc/55432848",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://chuo-u.repo.nii.ac.jp/records/2000651",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://repository.kulib.kyoto-u.ac.jp/handle/2433/174067",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://catalog.lib.kyushu-u.ac.jp/opac_download_md/7401875/1378403.url",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://imis.igaku-shoin.co.jp/journal/contents/_internal/32b3bb30-5fd4-4a5d-9a72-23ecfa7de2a2/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://research-er.jp/articles/search?category_id=7484",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
    },
    {
     "url": "https://escholarship.org/content/qt19x670dt/qt19x670dt_noSplash_69a7927d68743c53ce02458fed128ce3.pdf",
@@ -1038,29 +1013,29 @@
     "method": "pdf"
    },
    {
-    "url": "https://www.tandfonline.com/doi/full/10.1080/08982112.2016.1211889",
-    "status": "http_403",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/",
+    "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://research.testscience.org/post/2015-improving-reliability-estimates-with-bayesian-statistics/paper.pdf",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0123511",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://schoeppl.me/MA-thesis.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12663919/",
+    "url": "https://libguides.lub.lu.se/c.php?g=731097&p=5331363",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.researchgate.net/publication/227552308_Bayesian_Reliability_Analysis",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
+    "url": "https://en.wikipedia.org/wiki/Source_criticism",
     "status": "ok",
-    "method": "pdf"
+    "method": "http"
    }
   ]
  },
@@ -1068,16 +1043,16 @@
   {
    "query": "史料批判を統計・ベイズで組み直す実務（出どころの依存の型・写しの系統・尤度比での重み付け） site:note.com",
    "results": [
+    "https://note.com/hip_duck2716/n/n43bccc8e0e5d",
     "https://note.com/reading_monkey/n/nb4523f84f3df",
     "https://note.com/platypus2000jp/n/n7b306ee8cfb6",
-    "https://note.com/yasu_maru/n/nf4ecf6f089b7",
-    "https://note.com/tak744/n/n1851639490a4",
+    "https://note.com/paguinu/n/n5bc5398bedab",
+    "https://note.com/fine_lotus381/n/nb8ed0c6e2d68",
     "https://note.com/tasuto11/n/n42eb4fb307e6",
-    "https://note.com/e_dao/n/n813546184aba",
-    "https://note.com/fine_lotus381/n/nb8ed0c6e2d68"
+    "https://note.com/yasu_maru/n/nf4ecf6f089b7"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:bing"
    ],
    "n_hits": 7
   },
@@ -1085,31 +1060,25 @@
    "query": "史料批判を統計・ベイズで組み直す実務（出どころの依存の型・写しの系統・尤度比での重み付け） note",
    "results": [
     "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "https://note.com/bax36410/n/na599d69962ab",
-    "https://note.com/reading_monkey/m/m081c08fc12be/hashtag/%E5%9B%A0%E6%9E%9C%E6%8E%A8%E8%AB%96",
-    "https://eprints.lib.hokudai.ac.jp/dspace/handle/2115/76789",
-    "https://researchmap.jp/read0197756/works/4699700?lang=ja",
-    "https://note.com/reading_monkey/n/nd296c3a4db64",
-    "https://note.com/lushiluna/n/na2eb600389c5",
-    "https://imis.igaku-shoin.co.jp/journal/contents/_internal/9522a4c8-24ff-42f1-af0d-168f57557a98/"
+    "https://researchmap.jp/nakashimay/misc/55432858"
    ],
    "engines": [
     "yahoo_jp"
    ],
-   "n_hits": 8
+   "n_hits": 2
   },
   {
    "query": "史料批判を統計・ベイズで組み直す実務（出どころの依存の型・写しの系統・尤度比での重み付け） やり方",
    "results": [
     "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "https://tsukuba.repo.nii.ac.jp/records/2019212",
-    "https://eprints.lib.hokudai.ac.jp/dspace/handle/2115/28626",
-    "https://www.tsuji.ac.jp/about/publication/?2009%2C09%2C09=",
-    "https://researchmap.jp/tnishihara/published_papers/16747454?lang=ja",
-    "https://www.zentsuken.net/journal/file/166_2.html",
-    "https://imis.igaku-shoin.co.jp/journal/contents/_internal/32e743a1-a22f-4cc5-893a-0b01f91f623c/",
-    "https://www.tsukuba.ac.jp/journal/pdf/p20261014141500.pdf",
-    "https://note.com/reading_monkey/n/nd296c3a4db64"
+    "https://library.shiga-u.ac.jp/drupal/ja/node/1406",
+    "http://www.rde.ac/DOIx.php?id=10.5395/rde.2014.39.e45",
+    "https://scidbase.nipr.ac.jp/modules/metadata/index.php?content_id=205",
+    "https://researchmap.jp/nonomiyaa/published_papers/30170512/attachment_file.pdf",
+    "https://catalog.lib.kyushu-u.ac.jp/opac_download_md/1913913/p141.pdf",
+    "https://chuo-u.repo.nii.ac.jp/records/17835",
+    "https://webview.isho.jp/journal/detail/pdf/10.15105/CE.0000002623",
+    "https://dc.hj.sanno.ac.jp/oc/text_sample/B9L0/"
    ],
    "engines": [
     "yahoo_jp"
@@ -1120,14 +1089,14 @@
    "query": "史料批判を統計・ベイズで組み直す実務（出どころの依存の型・写しの系統・尤度比での重み付け） 事例",
    "results": [
     "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "https://tsukuba.repo.nii.ac.jp/records/2021236",
-    "https://eprints.lib.hokudai.ac.jp/dspace/handle/2115/28626",
-    "https://opac.hokusei.ac.jp/opac/volume/552994",
-    "https://researchmap.jp/t-koike0226/published_papers/30206068?lang=ja",
-    "https://imis.igaku-shoin.co.jp/journal/contents/_internal/8a6f6c69-e60b-4d3d-87b4-d1be734131ef/",
-    "https://www.tsukuba.ac.jp/journal/pdf/p20261014141500.pdf",
-    "https://note.com/reading_monkey/n/nd296c3a4db64",
-    "https://kansai-u.repo.nii.ac.jp/records/10132"
+    "https://researchmap.jp/nakashimay/misc/55432848",
+    "https://chuo-u.repo.nii.ac.jp/records/2000651",
+    "https://repository.kulib.kyoto-u.ac.jp/dspace/handle/2433/174067",
+    "https://catalog.lib.kyushu-u.ac.jp/opac_download_md/7401875/1378403.url",
+    "https://imis.igaku-shoin.co.jp/journal/contents/_internal/32b3bb30-5fd4-4a5d-9a72-23ecfa7de2a2/",
+    "https://research-er.jp/articles/search?category_id=7484",
+    "https://kansai-u.repo.nii.ac.jp/records/10132",
+    "https://catalog.lib.kyushu-u.ac.jp/opac_download_md/7401944/1378472.url"
    ],
    "engines": [
     "yahoo_jp"
@@ -1138,18 +1107,18 @@
    "query": "source criticism Bayesian dependence between sources stemmatics reliability weighting",
    "results": [
     "https://escholarship.org/content/qt19x670dt/qt19x670dt_noSplash_69a7927d68743c53ce02458fed128ce3.pdf",
-    "https://www.tandfonline.com/doi/full/10.1080/08982112.2016.1211889",
-    "https://research.testscience.org/post/2015-improving-reliability-estimates-with-bayesian-statistics/paper.pdf",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12663919/",
-    "https://www.researchgate.net/publication/227552308_Bayesian_Reliability_Analysis",
-    "https://stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/",
+    "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0123511",
+    "https://schoeppl.me/MA-thesis.pdf",
     "https://libguides.lub.lu.se/c.php?g=731097&p=5331363",
-    "https://psycnet.apa.org/record/1984-12186-001",
     "https://en.wikipedia.org/wiki/Source_criticism",
-    "https://arxiv.org/abs/2611.12352"
+    "https://psycnet.apa.org/record/1984-12186-001",
+    "https://rs.ieee.org/images/files/techact/LiR/comparative%20analysis%20of%20bayesian%20and%20classical%20approaches%20for%20software%20reliability%20measurement.pdf",
+    "https://journalofdigitalhumanities.org/3-2/provenance-meets-source-criticism/",
+    "https://journals.sagepub.com/doi/pdf/10.1177/15586898211037412"
    ],
    "engines": [
-    "ddgs:yahoo",
+    "ddgs:bing",
     "yahoo_jp"
    ],
    "n_hits": 16
@@ -1157,13 +1126,13 @@
   {
    "query": "site:note.com 史料批判を統計・ベイズで組み直す実務（出どころの依存の型・写しの系統・尤度比での重み付け）",
    "results": [
+    "https://note.com/hip_duck2716/n/n43bccc8e0e5d",
     "https://note.com/reading_monkey/n/nb4523f84f3df",
     "https://note.com/platypus2000jp/n/n7b306ee8cfb6",
     "https://note.com/yasu_maru/n/nf4ecf6f089b7",
-    "https://note.com/tak744/n/n1851639490a4",
-    "https://note.com/fine_lotus381/n/nb8ed0c6e2d68",
     "https://note.com/e_dao/n/n813546184aba",
-    "https://note.com/e_dao/n/ne3e7eb4e380f"
+    "https://note.com/fine_lotus381/n/nb8ed0c6e2d68",
+    "https://note.com/paguinu/n/n5bc5398bedab"
    ],
    "engines": [
     "ddgs:google"
@@ -1173,29 +1142,13 @@
   {
    "query": "site:x.com 史料批判を統計・ベイズで組み直す実務（出どころの依存の型・写しの系統・尤度比での重み付け）",
    "results": [
-    "https://x.com/circleback/status/2119207727528645056",
-    "https://x.com/oshiho_dreaming/status/2110051394216669259",
+    "https://x.com/genkuroki/status/2108455028642210077",
     "https://x.com/urakkun26/status/2100125874540720214",
+    "https://x.com/kurubushi_rm/status/2111670402095477031",
     "https://x.com/ykamit/status/2108195666883436988",
-    "https://x.com/genkuroki/status/2107830742789373992",
     "https://x.com/ykamit/status/2108186365603234081",
-    "https://x.com/kurubushi_rm/status/2111670402095477031"
-   ],
-   "engines": [
-    "ddgs:bing"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "site:linkedin.com 史料批判を統計・ベイズで組み直す実務（出どころの依存の型・写しの系統・尤度比での重み付け）",
-   "results": [
-    "https://jp.linkedin.com/pulse/frequentist-bayesian-statistics-what-where-heading-chandramouli-r-vynsc?tl=ja",
-    "https://jp.linkedin.com/pulse/applications-bayes-theorem-statistical-inference-modern-mohanty-hokic?tl=ja",
-    "https://www.linkedin.com/posts/junya-masuda-a720a1149_東京理科大学-創域理工学部の大学院向け授業でベイズ統計の実務応用として講義を4回-activity-7151067328548368384-p_fq",
-    "https://www.linkedin.com/posts/ssakai0403_datasciencelg-activity-7309019649772265472-iOdf",
-    "https://jp.linkedin.com/pulse/bayesian-statistics-learners-comprehensive-vaidyanathan-ravichandran-f8rtc?tl=ja",
-    "https://jp.linkedin.com/pulse/bayesian-vs-frequentist-approach-understanding-bayes-theorem-yadav-abghc?tl=ja",
-    "https://jp.linkedin.com/pulse/bayesian-statistics-key-tool-modern-data-ozcsf?tl=ja"
+    "https://x.com/LEBS_official/status/2075063895707066877",
+    "https://x.com/oshiho_dreaming/status/2110051394216669259"
    ],
    "engines": [
     "ddgs:google"
@@ -1203,41 +1156,66 @@
    "n_hits": 7
   },
   {
+   "query": "site:linkedin.com 史料批判を統計・ベイズで組み直す実務（出どころの依存の型・写しの系統・尤度比での重み付け）",
+   "results": [
+    "https://www.linkedin.com/in/diogomda",
+    "https://uk.linkedin.com/in/fadi-chadli-5437221b",
+    "https://sn.linkedin.com/in/ndarinfo-pointcom-46289a265",
+    "https://jp.linkedin.com/pulse/case-bayesian-reasoning-matt-gunter-wj3me?tl=ja",
+    "https://uk.linkedin.com/in/simon-hipkiss-66aa8894",
+    "https://jp.linkedin.com/pulse/frequentist-bayesian-statistics-what-where-heading-chandramouli-r-vynsc?tl=ja",
+    "https://www.linkedin.com/posts/junya-masuda-a720a1149_東京理科大学-創域理工学部の大学院向け授業でベイズ統計の実務応用として講義を4回-activity-7151067328548368384-p_fq"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
    "query": "site:facebook.com 史料批判を統計・ベイズで組み直す実務（出どころの依存の型・写しの系統・尤度比での重み付け）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.facebook.com/RisshoShigaku/posts/学部大学院の古文書学実習で博物館史料を調査8月21日金本学科教員石山秀和先生日本近世史ご指導のもと古文書学実習の一環として横須賀市自然人文博物館を訪問し館蔵史料/1570558531533560/",
+    "https://www.facebook.com/yukusu42/posts/ケインズ-x-生産性-統計データ-経済指標-yusukekusuyama-48-楠山祐輔-ｈｐ-official-newspicks/2701249710027153/",
+    "https://www.facebook.com/RandDsc/posts/4909892322390624/",
+    "https://www.facebook.com/physicaltherapydiagnosis/posts/第3回ベイズ推定の考え方を用いた仮説検定-ベイズファクターとは第1回第2回の記事はお読みになられましたでしょうかいよいよ今回は実践的なベイズ統計を用いた仮説検定/929881922260287/",
+    "https://www.facebook.com/sou.nobukawa/videos/ベイズ推定データで不確実性を減らす方法未知の値を推定するベイズ推定正解を一つに決めず知識の不確かさそのものを確率分布として扱うのが特徴です例えば表が出る確率が全/1058052177369083/",
+    "https://www.facebook.com/tpsearlychina/posts/孫正軍-什麼是史料批判研究近年來歷史學研究中文本text是一個極為醒目的名詞出現頻率之高絕對可以躋身熱門詞彙之列文本一詞最初是由結構主義和後結構主義語言學者提出/1244598124372872/",
+    "https://www.facebook.com/UTokyo.foundation/photos/東京大学史料編纂所基金部局基金️2025年活動報告史料編纂所では国宝島津家文書をはじめ20万点以上の貴重な史料を所蔵皆様のご支援により修復保全が進み次世代への継/1480894767376824/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
   },
   {
    "query": "史料批判を統計・ベイズで組み直す実務（出どころの依存の型・写しの系統・尤度比での重み付け） note 社長",
    "results": [
     "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "https://ja.wikipedia.org/wiki/%E5%8F%B2%E6%96%99%E6%89%B9%E5%88%A4",
-    "https://note.com/reading_monkey/m/m081c08fc12be/hashtag/%E5%9B%A0%E6%9E%9C%E6%8E%A8%E8%AB%96",
-    "https://tsukuba.repo.nii.ac.jp/records/2019212",
-    "https://note.com/bax36410/n/na599d69962ab",
-    "https://eprints.lib.hokudai.ac.jp/dspace/handle/2115/76789",
-    "https://researchmap.jp/read0197756/works/4699700?lang=ja",
-    "https://note.com/reading_monkey/m/m081c08fc12be/hashtag/%E3%83%99%E3%82%A4%E3%82%BA%E3%81%AE%E5%AE%9A%E7%90%86",
-    "https://kakuyomu.jp/users/hepoan/news/11054822665752292694"
+    "https://note.com/hokkaido_up/n/nde4f5e03ff00",
+    "https://library.shiga-u.ac.jp/drupal/ja/node/1406",
+    "https://note.com/reading_monkey/m/m081c08fc12be",
+    "https://researchmap.jp/researchmap01010905/misc/40208248",
+    "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/95447/1/Sango_Nishio_abstract.pdf",
+    "https://zendy.io/title/10.5005/jp-journals-10082-02248",
+    "https://chuo-u.repo.nii.ac.jp/records/17835"
    ],
    "engines": [
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 8
   },
   {
    "query": "史料批判を統計・ベイズで組み直す実務（出どころの依存の型・写しの系統・尤度比での重み付け） X 投稿",
    "results": [
-    "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "https://ja.wikipedia.org/wiki/%E5%8F%B2%E6%96%99%E6%89%B9%E5%88%A4",
-    "https://researchmap.jp/t-koike0226/published_papers/30206068?lang=ja",
-    "https://agora.ex.nii.ac.jp/cgi-bin/dt/article.pl?id=20181001-00000053-impress-sci&lang=ja",
-    "https://imis.igaku-shoin.co.jp/journal/contents/_internal/8a6f6c69-e60b-4d3d-87b4-d1be734131ef/",
-    "https://note.com/reading_monkey/n/nd296c3a4db64",
-    "https://note.com/lushiluna/n/na2eb600389c5",
-    "https://cir.nii.ac.jp/crid/1390291158033674496",
-    "https://cir.nii.ac.jp/crid/1050001202892225024"
+    "https://zendy.io/title/10.5005/jp-journals-10082-02248",
+    "https://doi.org/10.18884/00000609",
+    "https://dbsj.org/journal/dbsj_journal/dbsj_journal_vol8_no1/",
+    "https://catalog.lib.kyushu-u.ac.jp/opac_download_md/7401261/1377789.url",
+    "https://webview.isho.jp/journal/detail/pdf/10.11477/mf.038523770850080644",
+    "https://chuo-u.repo.nii.ac.jp/records/17835",
+    "https://srad.jp/~akiraani/journal/609736",
+    "https://tsukuba.repo.nii.ac.jp/records/47829",
+    "https://kio.repo.nii.ac.jp/records/84"
    ],
    "engines": [
     "yahoo_jp"
@@ -1251,18 +1229,18 @@
     "https://www.linkedin.com/pulse/bayesian-inference-reliability-engineers-from-failure-chen-ph-d--mxs5e",
     "https://pe.linkedin.com/posts/joey-mccollum-a79569155_using-bayesian-phylogenetics-to-infer-manuscript-activity-7143600466252247040-0e7w",
     "https://pe.linkedin.com/advice/1/how-can-you-assess-information-sources-reliability",
-    "https://www.linkedin.com/pulse/source-criticism-what-healthcare-sector-can-learn-from-breisach-z4cgf",
-    "https://www.linkedin.com/advice/1/how-do-you-use-bayesian-methods-combine-multiple-sources",
+    "https://business.linkedin.com/hire/hiring-integrations/ats-integrations",
+    "https://pt.linkedin.com/advice/3/how-do-you-choose-between-swing-weighting-direct?lang=pt",
     "https://my.linkedin.com/posts/interacoustics-as_the-solution-to-noise-in-your-abr-measurements-activity-6990932850896207872-A_Xm"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:google"
    ],
    "n_hits": 7
   }
  ],
  "missing": {},
  "new_this_run": {},
- "runs": 2,
+ "runs": 3,
  "first_researched_at": "2026-11-09T07:55:40.584811+00:00"
 }

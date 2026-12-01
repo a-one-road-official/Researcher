@@ -1,0 +1,728 @@
+{
+ "name": "株式会社テラダ 本社",
+ "aliases": [],
+ "context": "ipros_all:単品",
+ "researched_at": "2026-12-01T16:11:10.549646+00:00",
+ "official_url": "https://terada-lathing.jp",
+ "identified_by": "given",
+ "profile": {
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "精密金属部品加工・クライオスタット製造販売",
+    "url": "https://terada-lathing.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役社長  寺田 幸政",
+    "url": "https://terada-lathing.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "本社 大阪府八尾市神武町1-82 太田新町工場 大阪府八尾市太田新町9-157",
+    "url": "https://terada-lathing.jp/company.html",
+    "pass": 1
+   },
+   {
+    "label": "本社",
+    "value": "大阪府八尾市神武町1-82",
+    "url": "https://terada-lathing.jp/company.html",
+    "pass": 1
+   },
+   {
+    "label": "本社",
+    "value": "072-943-2070",
+    "url": "https://terada-lathing.jp/company.html",
+    "pass": 1
+   },
+   {
+    "label": "本社",
+    "value": "072-943-2071",
+    "url": "https://terada-lathing.jp/company.html",
+    "pass": 1
+   },
+   {
+    "label": "本社",
+    "value": "所在地 〒581-0067 大阪府八尾市神武町1-82 TEL： 072-943-2070 電車でお越しの方 JR久宝寺駅より北へ徒歩5分 お車でお越しの方 近畿自動車道八尾インター下車10分",
+    "url": "https://terada-lathing.jp/company.html",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒581-0067 大阪府八尾市神武町1-82 TEL： 072-943-2070",
+    "url": "https://terada-lathing.jp/company.html",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒581-0039 大阪府八尾市太田新町9-157 TEL： 072-951-8402",
+    "url": "https://terada-lathing.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "太田新町工場",
+    "value": "大阪府八尾市太田新町9-157",
+    "url": "https://terada-lathing.jp/company.html",
+    "pass": 1
+   },
+   {
+    "label": "太田新町工場",
+    "value": "072-951-8402",
+    "url": "https://terada-lathing.jp/company.html",
+    "pass": 1
+   },
+   {
+    "label": "太田新町工場",
+    "value": "072-943-2071 ※本社と共通",
+    "url": "https://terada-lathing.jp/company.html",
+    "pass": 1
+   },
+   {
+    "label": "太田新町工場",
+    "value": "所在地 〒581-0039 大阪府八尾市太田新町9-157 TEL： 072-951-8402 電車でお越しの方 JR志紀駅徒歩25分 お車でお越しの方 近畿自動車道八尾インター下車20分",
+    "url": "https://terada-lathing.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "18名 ( パート4名含む )",
+    "url": "https://terada-lathing.jp/company.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "独自のノウハウで高精度の製品加工が可能です",
+    "url": "https://terada-lathing.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "全ての製品に関して検査データを記録・管理しております",
+    "url": "https://terada-lathing.jp/precisionmachining/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "お互いの強みを活かし連携することにより業務の革新を実現し、お客様へより良い製品をお届けいたします",
+    "url": "https://terada-lathing.jp/precisionmachining/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "お互いの強みを活かし連携することにより業務の革新を実現し、お客様へより良い製品をお届けいたします",
+    "url": "https://terada-lathing.jp/businesspartner/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "この薄物のフランジを市販チップで加工すると製品は歪んでしまい、0.03程度の幾何公差からは大きく離れてしまいます",
+    "url": "https://terada-lathing.jp/technique/technique_material_01.html",
+    "pass": 1
+   },
+   {
+    "quote": "そのほんのわずかのネガの為に、切削しているのではありますが、押し切っている現象が発生し、製品の歪みを発生させる原因になってしまいます",
+    "url": "https://terada-lathing.jp/technique/technique_material_01.html",
+    "pass": 1
+   },
+   {
+    "quote": "テラダでは、銅で高精度の薄物加工を行う場合は手研ぎの刃物で荒加工～仕上げ加工まで対応し、製品への加工時のストレスを減らすことで、高精度・高品質の製品を作り上げています",
+    "url": "https://terada-lathing.jp/technique/technique_material_01.html",
+    "pass": 1
+   },
+   {
+    "quote": "銅製品は先述通り粘り強く柔らかい為に、ワーク ( 被削材 ) をクランプする際にも刃物と同様に、加工時のストレスを減らす技術を必要とします",
+    "url": "https://terada-lathing.jp/technique/technique_material_01.html",
+    "pass": 1
+   },
+   {
+    "quote": "得意としている薄物加工の技術を利用し、製品全体を優しく掴むことで、加工時の傷を極端に減らすことが実現しています",
+    "url": "https://terada-lathing.jp/technique/technique_material_01.html",
+    "pass": 1
+   },
+   {
+    "quote": "職人がその技術を習得しているが故に、幾何公差まで対応できる高精度の薄物フランジといった製品まで問題なく対応することができます",
+    "url": "https://terada-lathing.jp/technique/technique_material_01.html",
+    "pass": 1
+   },
+   {
+    "quote": "真空装置内では製品表面の錆やキズに空気が入りこみ装置の能力の低下させる原因となる為に極端に嫌われます",
+    "url": "https://terada-lathing.jp/technique/technique_material_01.html",
+    "pass": 1
+   },
+   {
+    "quote": "加工時は切削油を使用したり、製品に油がなじんでいる為に錆がでることはありません",
+    "url": "https://terada-lathing.jp/technique/technique_material_01.html",
+    "pass": 1
+   },
+   {
+    "quote": "それらの対策により、銅の加工時・加工終了時・仕上げ時の全てのタイミングで錆止め液の塗布の徹底をまず行い、脱脂（アセトン・シンナー・超音波洗浄）には十分の時間を費やし、検査・発送での指紋の付着厳禁を守る為に安全な取り扱いの徹底し、簡易的ではありますが真空パックで発送、と一連の流れ全てを徹底することで顧客に良好な製品を届けることを可能とします",
+    "url": "https://terada-lathing.jp/technique/technique_material_01.html",
+    "pass": 1
+   },
+   {
+    "quote": "また、治具においても多くの技が存在し、製品ごとに数多く複合的な対応が必要となります",
+    "url": "https://terada-lathing.jp/technique/technique_machining.html",
+    "pass": 1
+   },
+   {
+    "quote": "テラダは、ありがたいことに日々数多くの単品加工の問い合わせを頂戴しており、それらの多くが1製品1個という最小構成の御注文です",
+    "url": "https://terada-lathing.jp/technique/technique_challenge_01.html",
+    "pass": 1
+   },
+   {
+    "quote": "日常的に「この段取りの途中に、ついでに次の製品のこの工程をしよう」といったフレキシビリティ溢れる対応を行っておりますので、コスト面でも優れた御協力ができると確信しております",
+    "url": "https://terada-lathing.jp/technique/technique_challenge_01.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作品は1つめの製品となり、引き続き次はワイヤー加工と磨きの工程を行います",
+    "url": "https://terada-lathing.jp/technique/technique_case02.html",
+    "pass": 1
+   },
+   {
+    "quote": "「トロフィーらしく鏡のような美しい光沢がある」製品に仕上げるべく、美しさと高級感アップのため、ワイヤーカット後はバフ研磨で鏡面仕上げする必要がありました",
+    "url": "https://terada-lathing.jp/technique/technique_case02.html",
+    "pass": 1
+   },
+   {
+    "quote": "完成した1つ目の製品をお客様にご確認いただくと同時に、残り9つの製品加工を開始しました",
+    "url": "https://terada-lathing.jp/technique/technique_case02.html",
+    "pass": 1
+   },
+   {
+    "quote": "日頃、弊社で加工を行う製品は、主に大学・研究機関様向けの装置部品となっています",
+    "url": "https://terada-lathing.jp/technique/technique_case02.html",
+    "pass": 1
+   },
+   {
+    "quote": "テラダの製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2055828/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2055828/category/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "試作や単品・小ロットの部品加工に対応した設備を整え、蓄積したノウハウ・技術を土台に、",
+    "url": "https://terada-lathing.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "会社情報 | 株式会社テラダは大阪府八尾市にある試作・単品物を得意とする旋盤・マシニング加工の技術集団です",
+    "url": "https://terada-lathing.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "大阪府八尾市にある試作・単品物を得意とする旋盤・マシニング加工の技術集団「株式会社テラダ」の会社情報をご覧いただけます",
+    "url": "https://terada-lathing.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "オークマ製を1台、ブラザー製1台、山崎技研製１台を所持し、単品～500ロット程度まで幅広く対応します",
+    "url": "https://terada-lathing.jp/precisionmachining/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "単品・試作など小ロットの加工が得意 | 株式会社テラダの加工技術 | 80年の実績を持つ薄物・超薄物加工が得意な精密金属部品加工の会社 | 株式会社テラダ",
+    "url": "https://terada-lathing.jp/technique/technique_challenge_01.html",
+    "pass": 1
+   },
+   {
+    "quote": "テラダでは、いかに単品の加工を早く作るかを重視した工作機の選定・独自の生産管理システムを導入をしています",
+    "url": "https://terada-lathing.jp/technique/technique_challenge_01.html",
+    "pass": 1
+   },
+   {
+    "quote": "テラダは、ありがたいことに日々数多くの単品加工の問い合わせを頂戴しており、それらの多くが1製品1個という最小構成の御注文です",
+    "url": "https://terada-lathing.jp/technique/technique_challenge_01.html",
+    "pass": 1
+   },
+   {
+    "quote": "単品加工のご依頼に対し、安定的な生産を実現する為に、テラダでは独自の生産管理システムを導入しております",
+    "url": "https://terada-lathing.jp/technique/technique_challenge_01.html",
+    "pass": 1
+   },
+   {
+    "quote": "量産品が得意な加工事業者様の場合、一つの段取り変えまでの時間が膨大になってしまうので、簡単に単品を挟みかえることは極端に厳しくなります",
+    "url": "https://terada-lathing.jp/technique/technique_challenge_01.html",
+    "pass": 1
+   },
+   {
+    "quote": "テラダでは単品物のご依頼をメインに対応しておりますので、手離れがいいワークも数多く存在します",
+    "url": "https://terada-lathing.jp/technique/technique_challenge_01.html",
+    "pass": 1
+   },
+   {
+    "quote": "要所々々で段取りよく回し、積極的に次の注文へと繋げるスタイルが、テラダの単品加工への取り組みです",
+    "url": "https://terada-lathing.jp/technique/technique_challenge_01.html",
+    "pass": 1
+   },
+   {
+    "quote": "テラダでは、いかに単品加工を早く作るかを重視して工作機導入の選定を行っております",
+    "url": "https://terada-lathing.jp/technique/technique_challenge_01.html",
+    "pass": 1
+   },
+   {
+    "quote": "更に、オープンタイプでは次の単品加工を回す際、クローズタイプとは比較にならない早さで挑むことが可能です",
+    "url": "https://terada-lathing.jp/technique/technique_challenge_01.html",
+    "pass": 1
+   },
+   {
+    "quote": "テラダは単品をより早く加工できることで顧客の回転を上げ、コストダウンもでき、短納期でも対応できる優れたシステムで運営しております",
+    "url": "https://terada-lathing.jp/technique/technique_challenge_01.html",
+    "pass": 1
+   },
+   {
+    "quote": "比重が異なる材質の組み合わせの検討・形状の工夫など、設計には試作を重ねる必要があることをお伝えしました",
+    "url": "https://terada-lathing.jp/technique/technique_case02.html",
+    "pass": 1
+   },
+   {
+    "quote": "手描きイラストや設計図がなくても、現物見本がある場合や、試作時間がある場合は弊社で設計・製作は可能です",
+    "url": "https://terada-lathing.jp/technique/technique_case02.html",
+    "pass": 1
+   },
+   {
+    "quote": "理論上の計算を基に割り出した重心位置やバランスで実際に現物が自立するどうかを、まずは試作を製作し確認します",
+    "url": "https://terada-lathing.jp/technique/technique_case02.html",
+    "pass": 1
+   },
+   {
+    "quote": "最終お打ち合わせの翌日、旋盤での加工で出来上がった試作品は問題なく「自立する」ことが確認できました",
+    "url": "https://terada-lathing.jp/technique/technique_case02.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作品は1つめの製品となり、引き続き次はワイヤー加工と磨きの工程を行います",
+    "url": "https://terada-lathing.jp/technique/technique_case02.html",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "弊社代表取締役および従業員を装った「なりすましメール」にご注意ください",
+    "url": "https://terada-lathing.jp/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "簡単な加工なのでCAMを使用せず、一般的な3軸マシニングセンタにプログラムを手打ちして加工しました",
+    "url": "https://terada-lathing.jp/products/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "2Dの図面から3Dモデリング、CAMでプログラム作成し、マシニングのプログラムで加工しました",
+    "url": "https://terada-lathing.jp/products/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "最新の工作機械に3次元CAD/CAMを合わせた",
+    "url": "https://terada-lathing.jp/technique/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "ベッドサイズも1050mm×500mmととても広く、大きなワークを自由度高く取り回し可能となり、また50番ホルダーを利用した重切削加工やCAD/CAMを駆使した2.5次元加工といった最先端の加工にも力を入れ、機械の能力を十分発揮していると自負しております",
+    "url": "https://terada-lathing.jp/technique/technique_machining.html",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "極低温冷凍機、超高真空装置および医療用機器、電磁石・超電導関連、超高圧ガス関連など真空技術を用いた装置類の精密部品加工",
+    "url": "https://terada-lathing.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "原子力や宇宙開発等で使用される精密部品加工",
+    "url": "https://terada-lathing.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "近畿自動車道八尾インター下車10分",
+    "url": "https://terada-lathing.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "近畿自動車道八尾インター下車20分",
+    "url": "https://terada-lathing.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "薄物旋盤加工の技術は機械よりも刃物や治具が重要とされています",
+    "url": "https://terada-lathing.jp/precisionmachining/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "一番スタンダードな加工は治具に「張り付ける」ことですが、張り付ける場所・トルクが重要なファクターとなります",
+    "url": "https://terada-lathing.jp/technique/technique_machining.html",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では薄物の加工専用の治具を有し、歪みにくい場所を固定することで安心した高品質な加工品を製作いたします",
+    "url": "https://terada-lathing.jp/technique/technique_machining.html",
+    "pass": 1
+   },
+   {
+    "quote": "また、治具においても多くの技が存在し、製品ごとに数多く複合的な対応が必要となります",
+    "url": "https://terada-lathing.jp/technique/technique_machining.html",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "比重が異なる材質の組み合わせの検討・形状の工夫など、設計には試作を重ねる必要があることをお伝えしました",
+    "url": "https://terada-lathing.jp/technique/technique_case02.html",
+    "pass": 1
+   },
+   {
+    "quote": "引き続き、加工に向けてより詳細な打ち合わせを行った結果、材質はステンレスの1種類に絞ることに決まりました",
+    "url": "https://terada-lathing.jp/technique/technique_case02.html",
+    "pass": 1
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社寺田製作所 | Shimada-shi Shizuoka - Facebook株式会社テラダ | Yao-shi Osaka - Facebook寺田倉庫 TERRADA | Shinagawa-ku Tokyo - Facebookテラダ・トレーディング株式会社 - Facebook寺田本家 | Kozaki-machi Katori-gun Chiba - FacebookFacebook株式会社テラダ建装 - Facebook Sep 10, 2026 · 多数のご参加ありがとうございます。 ここ数年静岡でも過去なかったような線状降水帯によ る集中豪雨などが発生し、一昨年には本社の製造部、 技術部が入っていた建物が被害を受けました。 Dec 17, 2025 · 株式会社テラダ, Yao-shi. 16 likes. 大阪府八尾市にて、超高真空装置や極低温冷凍機などに使用する",
+    "url": "https://www.facebook.com/webterada.jp/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://terada-lathing.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://terada-lathing.jp/products/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://terada-lathing.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://terada-lathing.jp/precisionmachining/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://terada-lathing.jp/technique/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://terada-lathing.jp/facility.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://terada-lathing.jp/businesspartner/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://terada-lathing.jp/technique/technique_lathe.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://terada-lathing.jp/technique/technique_material_01.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://terada-lathing.jp/technique/technique_machining.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://terada-lathing.jp/technique/technique_challenge_01.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://terada-lathing.jp/technique/technique_case02.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://terada-lathing.jp/img/products/case/lathing_01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://terada-lathing.jp/img/products/case/lathing_02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://terada-lathing.jp/img/products/case/lathing_03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://terada-lathing.jp/img/products/case/lathing_04.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://terada-lathing.jp/img/products/case/lathing_05.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://terada-lathing.jp/img/products/case/ultrathin_01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://terada-lathing.jp/img/products/case/ultrathin_01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://terada-lathing.jp/img/products/case/ultrathin_02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://terada-lathing.jp/img/products/case/ultrathin_02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://terada-lathing.jp/img/products/case/ultrathin_03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://terada-lathing.jp/img/products/case/ultrathin_04.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://terada-lathing.jp/img/products/case/machining_01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2055828/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://k-terada.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://terada-sangyo.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.trd.co.jp/pages/19/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://k-terada.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.terada-ele.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://k-terada.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://e-terada.co.jp/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/webterada.jp/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "テラダ 本社 取扱製品 試作 小ロット",
+   "results": [
+    "https://terada-lathing.jp/technique/technique_challenge_01.html",
+    "https://mono.ipros.com/company/detail/2055828/category/",
+    "https://k-terada.co.jp/",
+    "https://mono.ipros.com/company/detail/2055828/catalog/",
+    "https://k-terada.co.jp/company/",
+    "https://terada-lathing.jp/company.html",
+    "https://www.terada-ele.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "テラダ 本社 会社概要 事業内容",
+   "results": [
+    "https://terada-sangyo.co.jp/company/",
+    "https://www.trd.co.jp/pages/19/",
+    "https://k-terada.co.jp/company/",
+    "https://terada-sangyo.co.jp/",
+    "https://www.teradyne.com/ja/company/about-us/",
+    "https://teradai.co.jp/company/",
+    "https://www.terada-ele.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "テラダ 本社 お問い合わせ メール",
+   "results": [
+    "https://www.terada-ele.co.jp/contact/",
+    "https://k-terada.co.jp/contact/",
+    "https://e-terada.co.jp/contact.html",
+    "https://web-terada.jp/toiawase/index.php",
+    "https://www.trd.co.jp/pages/5/",
+    "https://www.terracom.co.jp/contact/",
+    "https://www.terrada.co.jp/ja/contact/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com テラダ 本社",
+   "results": [
+    "https://note.com/loyal_quince192/n/na68202ca6a9b",
+    "https://note.com/yuterada_schwan/n/n1c2a04eb8a71",
+    "https://note.com/",
+    "https://note.com/terradrone/n/n79a1b0c7c59f",
+    "https://note.com/r38/n/n5b1fa76a7c70",
+    "https://note.com/toktok_hudosan/n/n8816ebb44df4",
+    "https://note.com/hi_abe_acacia47/n/n55919856ac74"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com テラダ 本社",
+   "results": [
+    "https://x.com/pr_2021_terada",
+    "https://x.com/tarada_1111",
+    "https://x.com/atsushi_terada",
+    "https://x.com/seiji_terada",
+    "https://x.com/KazuoTerada_JP",
+    "https://x.com/teradakeikaku",
+    "https://x.com/teradasyacho"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com テラダ 本社",
+   "results": [
+    "https://jp.linkedin.com/in/tomohiko-terada-50ba9328/ja",
+    "https://www.linkedin.com/company/takeda-pharmaceuticals",
+    "https://www.linkedin.com/company/テラダ・トレーディング（株）",
+    "https://ch.linkedin.com/in/melissa-mulholland",
+    "https://jp.linkedin.com/company/テラル（株）",
+    "https://au.linkedin.com/company/login-nl",
+    "https://ca.linkedin.com/in/tayloralana"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com テラダ 本社",
+   "results": [
+    "https://www.facebook.com/webterada.jp/",
+    "https://www.facebook.com/fb.teradalathing/",
+    "https://www.facebook.com/terrada.official/",
+    "https://www.facebook.com/p/テラダトレーディング株式会社-61580297321680/",
+    "https://www.facebook.com/teradahonke/",
+    "https://www.facebook.com/p/株式会社テラダ建装-100068498492950/",
+    "https://www.facebook.com/thebikini/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "テラダ 本社 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/寺田和正",
+    "https://k-terada.co.jp/company/",
+    "http://www.terada-gr.co.jp/company.html",
+    "https://note.com/matsunnn",
+    "https://the-shashi.com/tse/2811/executives/ceo/terada-naoyuki/",
+    "https://www.trd.co.jp/pages/40/",
+    "https://terata.jp/about-us/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "テラダ 本社 X 投稿",
+   "results": [
+    "https://terada-lathing.jp/socialmedia.html",
+    "https://k-terada.co.jp/",
+    "http://www.terada-gr.co.jp/",
+    "https://x.com/seiji_terada/status/2127708750102536330",
+    "https://x.com/seiji_terada",
+    "https://tera-naisho.github.io/x.html",
+    "https://www.terada-ele.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式12頁／PDF・画像12件／外部9頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式12頁／PDF・画像12件／外部9頁・検索9回）"
+ }
+}

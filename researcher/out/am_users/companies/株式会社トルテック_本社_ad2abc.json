@@ -1,0 +1,759 @@
+{
+ "name": "株式会社トルテック 本社",
+ "aliases": [],
+ "context": "ipros_all:特注",
+ "researched_at": "2026-12-01T16:06:44.102001+00:00",
+ "official_url": "https://www.tortech.co.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "ご要望に合わせた多彩な製品ラインナップを取り揃えております",
+    "url": "https://tortech.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "修理、整備・精度検査は他社製品の場合もお任せください",
+    "url": "https://tortech.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "トルテックでは最短4日から製品のレンタルも可能です",
+    "url": "https://tortech.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の品質や安全のためにも、トルク値を管理し精密な締め付け作業が大切なのです",
+    "url": "https://tortech.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "そして、トルクレンチなどの工具を活用し、精度が高い作業を安定させることにより、良い製品を世に生み出すことが出来るのです",
+    "url": "https://tortech.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "トルクは、ナットやボルトを締め付ける作業ですので、的確に行われていなければ、機器や製品、建物などに不具合・故障が生じます",
+    "url": "https://tortech.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "油圧トルクレンチ製品一覧【特徴】 - トルテック",
+    "url": "https://tortech.co.jp/products-cat/hydraulic-torque-wrench/",
+    "pass": 1
+   },
+   {
+    "quote": "電動トルクレンチ（ナットランナー） 製品一覧【特徴】",
+    "url": "https://tortech.co.jp/products-cat/hydraulic-torque-wrench/",
+    "pass": 1
+   },
+   {
+    "quote": "ボルトテンショナー（＆軸力管理）製品一覧【特徴】",
+    "url": "https://tortech.co.jp/products-cat/hydraulic-torque-wrench/",
+    "pass": 1
+   },
+   {
+    "quote": "また、メンテナンス作業に掛る膨大な時間を短縮しつつも、業務の安全性や生産性を上げる環境を生み出してくれる重要な製品でもあるのです",
+    "url": "https://tortech.co.jp/products-cat/hydraulic-torque-wrench/",
+    "pass": 1
+   },
+   {
+    "quote": "トルテックで取扱うTorcupの油圧レンチの構造は、業界で最も強度があるとされるVASCOMAX材から主要部品を構成することで、精密性の高い製品となっており、作業者の安全性・作業効率アップを実現しています",
+    "url": "https://tortech.co.jp/products-cat/hydraulic-torque-wrench/",
+    "pass": 1
+   },
+   {
+    "quote": "TorcupのTUシリーズ/SQシリーズ/TXシリーズ/TXUシリーズといった製品も、豊富なアクセサリーを使用する事により、多目的な広範囲での作業が可能となり、作業効率を上げる事ができます",
+    "url": "https://tortech.co.jp/products-cat/hydraulic-torque-wrench/",
+    "pass": 1
+   },
+   {
+    "quote": "業界で最も速い取付けが可能となる油圧レンチは、品質・安全性の高い製品となっております",
+    "url": "https://tortech.co.jp/products-cat/hydraulic-torque-wrench/",
+    "pass": 1
+   },
+   {
+    "quote": "電動トルクレンチ（ナットランナー） 製品一覧【特徴】 - トルテック",
+    "url": "https://tortech.co.jp/products-cat/electric-torque-wrench-nut-runner/",
+    "pass": 1
+   },
+   {
+    "quote": "電動トルクレンチ（ナットランナー） 製品一覧【特徴】",
+    "url": "https://tortech.co.jp/products-cat/electric-torque-wrench-nut-runner/",
+    "pass": 1
+   },
+   {
+    "quote": "ボルトテンショナー（＆軸力管理）製品一覧【特徴】",
+    "url": "https://tortech.co.jp/products-cat/electric-torque-wrench-nut-runner/",
+    "pass": 1
+   },
+   {
+    "quote": "そのため、作業スピードを上げるだけでなく、作業者が安全に作業に打ち込むことが出来る扱いやすい便利な製品です",
+    "url": "https://tortech.co.jp/products-cat/electric-torque-wrench-nut-runner/",
+    "pass": 1
+   },
+   {
+    "quote": "そして、AcraDyne社製のバリエーション豊かな製品ラインナップもご用意しております",
+    "url": "https://tortech.co.jp/products-cat/electric-torque-wrench-nut-runner/",
+    "pass": 1
+   },
+   {
+    "quote": "目的に合った製品を選んでいただくことで、快適な作業を行えます",
+    "url": "https://tortech.co.jp/products-cat/electric-torque-wrench-nut-runner/",
+    "pass": 1
+   },
+   {
+    "quote": "また、製品選びが難しいというケースにおいても、作業環境にあったおすすめの商品をご提案させていただきますので、是非ご相談ください",
+    "url": "https://tortech.co.jp/products-cat/electric-torque-wrench-nut-runner/",
+    "pass": 1
+   },
+   {
+    "quote": "エアートルクレンチ製品一覧【特徴】 - トルテック",
+    "url": "https://tortech.co.jp/products-cat/air-torque-wrench/",
+    "pass": 1
+   },
+   {
+    "quote": "電動トルクレンチ（ナットランナー） 製品一覧【特徴】",
+    "url": "https://tortech.co.jp/products-cat/air-torque-wrench/",
+    "pass": 1
+   },
+   {
+    "quote": "ボルトテンショナー（＆軸力管理）製品一覧【特徴】",
+    "url": "https://tortech.co.jp/products-cat/air-torque-wrench/",
+    "pass": 1
+   },
+   {
+    "quote": "Alkitronic社製のPC-Sシリーズ/PV-Fシリーズ/PC-F2シリーズ/PC-SDシリーズ（MDSトランスデューサー組込式）、Torcup社製のRPシリーズといったラインナップも豊富なアクセサリーを使用する事により、多目的で広範囲な作業ができ、作業効率を上げることが可能です",
+    "url": "https://tortech.co.jp/products-cat/air-torque-wrench/",
+    "pass": 1
+   },
+   {
+    "quote": "業界でも速い取付けが可能となるエアートルクレンチは、品質・性能・安全性の高い製品となっております",
+    "url": "https://tortech.co.jp/products-cat/air-torque-wrench/",
+    "pass": 1
+   },
+   {
+    "quote": "また、製品選びが難しいというケースにおいても、作業環境にあったおすすめの商品をご提案させていただきますので、是非ご相談ください",
+    "url": "https://tortech.co.jp/products-cat/air-torque-wrench/",
+    "pass": 1
+   },
+   {
+    "quote": "バッテリートルクレンチ製品一覧【特徴】 - トルテック",
+    "url": "https://tortech.co.jp/products-cat/battery-torque-wrench/",
+    "pass": 1
+   },
+   {
+    "quote": "電動トルクレンチ（ナットランナー） 製品一覧【特徴】",
+    "url": "https://tortech.co.jp/products-cat/battery-torque-wrench/",
+    "pass": 1
+   },
+   {
+    "quote": "ボルトテンショナー（＆軸力管理）製品一覧【特徴】",
+    "url": "https://tortech.co.jp/products-cat/battery-torque-wrench/",
+    "pass": 1
+   },
+   {
+    "quote": "当社取扱商品のVOLTA VTシリーズ/EAFシリーズ/ABP-CTAシリーズなど、業界内でもトップクラスの豊富なラインナップ数を誇り、業務形態にあった製品をお選びいただけます",
+    "url": "https://tortech.co.jp/products-cat/battery-torque-wrench/",
+    "pass": 1
+   },
+   {
+    "quote": "多目的で広範囲の作業が可能となり、作業時間を確実に短縮する事ができ、持ち運びが容易でコンパクトな設計・簡単操作となるバッテリートルクレンチは品質・安全性・利便性の高い製品としてご利用いただけます",
+    "url": "https://tortech.co.jp/products-cat/battery-torque-wrench/",
+    "pass": 1
+   },
+   {
+    "quote": "倍力トルクレンチ -製品一覧【特徴】 - トルテック",
+    "url": "https://tortech.co.jp/products-cat/bairiki-rench/",
+    "pass": 1
+   },
+   {
+    "quote": "電動トルクレンチ（ナットランナー） 製品一覧【特徴】",
+    "url": "https://tortech.co.jp/products-cat/bairiki-rench/",
+    "pass": 1
+   },
+   {
+    "quote": "ボルトテンショナー（＆軸力管理）製品一覧【特徴】",
+    "url": "https://tortech.co.jp/products-cat/bairiki-rench/",
+    "pass": 1
+   },
+   {
+    "quote": "Alkitronic社製のM-SDシリーズやM-HGシリーズといったバリエーション豊かな製品ラインナップをご用意しております",
+    "url": "https://tortech.co.jp/products-cat/bairiki-rench/",
+    "pass": 1
+   },
+   {
+    "quote": "目的に合った製品を選んでいただくことで、快適な作業を行えます",
+    "url": "https://tortech.co.jp/products-cat/bairiki-rench/",
+    "pass": 1
+   },
+   {
+    "quote": "また、製品選びが難しいというケースにおいても、作業環境にあったおすすめの商品をご提案させていただきますので、是非ご相談ください",
+    "url": "https://tortech.co.jp/products-cat/bairiki-rench/",
+    "pass": 1
+   },
+   {
+    "quote": "ボルトテンショナー（＆軸力管理）製品一覧【特徴】 - トルテック",
+    "url": "https://tortech.co.jp/products-cat/tensioner/",
+    "pass": 1
+   },
+   {
+    "quote": "電動トルクレンチ（ナットランナー） 製品一覧【特徴】",
+    "url": "https://tortech.co.jp/products-cat/tensioner/",
+    "pass": 1
+   },
+   {
+    "quote": "ボルトテンショナー（＆軸力管理）製品一覧【特徴】",
+    "url": "https://tortech.co.jp/products-cat/tensioner/",
+    "pass": 1
+   },
+   {
+    "quote": "作業者の作業効率を上げ、安全性の高い製品をご用意しております",
+    "url": "https://tortech.co.jp/products-cat/tensioner/",
+    "pass": 1
+   },
+   {
+    "quote": "当社取扱商品のGR-LDシリーズ/TSRテンショナー/PD・BRテンショナー/サブシーテンショナーなど、他メーカーよりも豊富なラインナップを取り揃えています",
+    "url": "https://tortech.co.jp/products-cat/tensioner/",
+    "pass": 1
+   },
+   {
+    "quote": "バリエーション豊かな製品は、使用者の利用目的に合った多目的で広範囲な作業を可能とし、ハイレベルな作業精度を齎し、安全性や生産性を上げるツールとして活躍します",
+    "url": "https://tortech.co.jp/products-cat/tensioner/",
+    "pass": 1
+   },
+   {
+    "quote": "レーザー芯出し計測器 -製品一覧【特徴】 - トルテック",
+    "url": "https://tortech.co.jp/products-cat/%E3%83%AC%E3%83%BC%E3%82%B6%E3%83%BC%E8%8A%AF%E5%87%BA%E3%81%97%E8%A8%88%E6%B8%AC%E5%99%A8/",
+    "pass": 1
+   },
+   {
+    "quote": "電動トルクレンチ（ナットランナー） 製品一覧【特徴】",
+    "url": "https://tortech.co.jp/products-cat/%E3%83%AC%E3%83%BC%E3%82%B6%E3%83%BC%E8%8A%AF%E5%87%BA%E3%81%97%E8%A8%88%E6%B8%AC%E5%99%A8/",
+    "pass": 1
+   },
+   {
+    "quote": "ボルトテンショナー（＆軸力管理）製品一覧【特徴】",
+    "url": "https://tortech.co.jp/products-cat/%E3%83%AC%E3%83%BC%E3%82%B6%E3%83%BC%E8%8A%AF%E5%87%BA%E3%81%97%E8%A8%88%E6%B8%AC%E5%99%A8/",
+    "pass": 1
+   },
+   {
+    "quote": "目的に合った製品を選んでいただくことで、快適な作業を行えます",
+    "url": "https://tortech.co.jp/products-cat/%E3%83%AC%E3%83%BC%E3%82%B6%E3%83%BC%E8%8A%AF%E5%87%BA%E3%81%97%E8%A8%88%E6%B8%AC%E5%99%A8/",
+    "pass": 1
+   },
+   {
+    "quote": "また、製品選びが難しいというケースにおいても、作業環境にあったおすすめの商品をご提案させていただきますので、是非ご相談ください",
+    "url": "https://tortech.co.jp/products-cat/%E3%83%AC%E3%83%BC%E3%82%B6%E3%83%BC%E8%8A%AF%E5%87%BA%E3%81%97%E8%A8%88%E6%B8%AC%E5%99%A8/",
+    "pass": 1
+   },
+   {
+    "quote": "ナットスプリッター -製品一覧【特徴】- - トルテック",
+    "url": "https://tortech.co.jp/products-cat/nut-splitter/",
+    "pass": 1
+   },
+   {
+    "quote": "電動トルクレンチ（ナットランナー） 製品一覧【特徴】",
+    "url": "https://tortech.co.jp/products-cat/nut-splitter/",
+    "pass": 1
+   },
+   {
+    "quote": "ボルトテンショナー（＆軸力管理）製品一覧【特徴】",
+    "url": "https://tortech.co.jp/products-cat/nut-splitter/",
+    "pass": 1
+   },
+   {
+    "quote": "そして、目的に合った製品を選んでいただくことで、快適な作業を行えます",
+    "url": "https://tortech.co.jp/products-cat/nut-splitter/",
+    "pass": 1
+   },
+   {
+    "quote": "また、製品選びが難しいというケースにおいても、作業環境にあったおすすめの商品をご提案させていただきますので、是非ご相談ください",
+    "url": "https://tortech.co.jp/products-cat/nut-splitter/",
+    "pass": 1
+   },
+   {
+    "quote": "オフセットリンク 製品一覧【特徴】 - トルテック",
+    "url": "https://tortech.co.jp/products-cat/offset-link/",
+    "pass": 1
+   },
+   {
+    "quote": "電動トルクレンチ（ナットランナー） 製品一覧【特徴】",
+    "url": "https://tortech.co.jp/products-cat/offset-link/",
+    "pass": 1
+   },
+   {
+    "quote": "ボルトテンショナー（＆軸力管理）製品一覧【特徴】",
+    "url": "https://tortech.co.jp/products-cat/offset-link/",
+    "pass": 1
+   },
+   {
+    "quote": "トルテックで取扱うオフセットリンクのラインナップは、Torcup社製のオフセットリンクになります",
+    "url": "https://tortech.co.jp/products-cat/offset-link/",
+    "pass": 1
+   },
+   {
+    "quote": "Torcup社製のオフセットリンクなどバリエーション豊かな製品ラインナップをご用意しております",
+    "url": "https://tortech.co.jp/products-cat/offset-link/",
+    "pass": 1
+   },
+   {
+    "quote": "目的に合った製品を選んでいただくことで、快適な作業を行えます",
+    "url": "https://tortech.co.jp/products-cat/offset-link/",
+    "pass": 1
+   },
+   {
+    "quote": "また、製品選びが難しいというケースにおいても、作業環境にあったおすすめの商品をご提案させていただきますので、是非ご相談ください",
+    "url": "https://tortech.co.jp/products-cat/offset-link/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "そして、扱う部品や素材（鉄・アルミ・樹脂など）、環境によっても状況は変化する中で、ボルトの回転角度や軸力のばらつきを小さく抑え、正確な締め付けを行わなければなりません",
+    "url": "https://tortech.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "使用する際には、ナットスプリッターの種類・メーカーの特徴やナットの大きさや材質なども考慮して利用しなければいけません",
+    "url": "https://tortech.co.jp/products-cat/nut-splitter/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "精密なトルク管理が必要とされる理由は、プラント建設、発電所、造船所、製鉄所、自動車及び建設機器などで使用するナットやボルトといったパーツを締め付ける作業一つ一つに高い精度が求められるからです",
+    "url": "https://tortech.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "プラント建設や発電所、造船所、製鉄所、自動車及び建設機器などで活用される油圧工具であり、主に、タービン、ブレード、ギアボックス、タワーフランジ、アンカーボルト、ジェネレーター、ドライブシャフトの組み立てなど、さまざまな現場でボルトを締める・緩める工具として活用されるのが油圧レンチになります",
+    "url": "https://tortech.co.jp/products-cat/hydraulic-torque-wrench/",
+    "pass": 1
+   },
+   {
+    "quote": "プラント建設、発電所、造船所、製鉄所などの大規模な現場だけでなく、小さな工場や街の自動車工場でも重宝されています",
+    "url": "https://tortech.co.jp/products-cat/bairiki-rench/",
+    "pass": 1
+   },
+   {
+    "quote": "建機用＆自動車用ピン抜きハンマー(1)",
+    "url": "https://pr.mono.ipros.com/tortech/product/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "エアー油圧ポンプ AMAX/AMINIシリーズ",
+    "url": "https://tortech.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "エアー油圧ポンプ AMAX/AMINIシリーズ",
+    "url": "https://tortech.co.jp/products-cat/air-hydraulic-torque-wrench-pump/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "製品・サービス | トルテック 本社 - Powered by イプロスものづくり — 注目の製品 油圧トルクレンチ ボルトテンショナー 製品・サービス ボルティングツール (51) 効率的なトルク管理、テンショニング管理の為に、トルテックは油圧トルクレンチをはじめ、お客様のご要望に合わせた多彩な製品ラインナップを取り揃えており ...",
+    "url": "https://pr.mono.ipros.com/tortech/product/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社トルテック 本社 - Powered by イプロスものづくり — トルテックはボルト締結に関する専門の会社です。 油圧トルクレンチ、ボルトテンショナー、電動トルクレンチなどの ボルト締結はトルテックにお任せ下さい。 この度、弊社HPをリニューアルいたしました。",
+    "url": "https://pr.mono.ipros.com/tortech/",
+    "pass": 3
+   },
+   {
+    "quote": "企業情報 | トルテック 本社 - Powered by イプロスものづくり — トルテック 本社の企業情報や製品・サービス、関連カタログをご紹介。 油圧トルクレンチ等の販売、レンタル及びトルク管理、軸力管理のボルト締結に関する専門の会社です。",
+    "url": "https://pr.mono.ipros.com/tortech/information/",
+    "pass": 3
+   },
+   {
+    "quote": "トルテック | 企業情報 | イプロスものづくり株式会社トルテック 本社 - Powered by イプロスものづくり会社概要 | 株式会社トヨテック株式会社トルテックのカタログ無料ダウンロード・会社概要 | Metoree — Apr 21, 2003 · トルテックの企業情報や製品・サービス、関連カタログをご紹介。 油圧トルクレンチ等の販売、レンタル及びトルク管理、軸力管理のボルト締結に関する専門の会社です。 イプロスものづくりでは、産業用機械など製造業向けの情報を多数掲載。 お客様の繁栄に貢献する為に、果敢に社会の変化に挑戦し続け、その時々に創意工夫して最高の品質を提供することにより、会社の繁栄と、社員の豊かな生活を実現し、ひいては社会の発展に貢献できる企業を目指します。 トヨテックは、オプト(光学）、メカ(精密機械）、エレクトロニクス(電子技術)の 3つの専門技術でお客様のニーズを",
+    "url": "https://mono.ipros.com/company/detail/76925/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "ご要望に沿った特注機械の設計、製作も可能です",
+    "url": "https://pr.mono.ipros.com/tortech/information/",
+    "pass": 3
+   },
+   {
+    "quote": "ご要望に沿った特注機械の設計、製作も可能です",
+    "url": "https://mono.ipros.com/company/detail/76925/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Akio Yamada - ㈱トルテック - 代表取締役 | LinkedIn株式会社トルテック（大阪府）の会社概要・役員 | Compalyze会社案内 - トルテック加藤貞顕 - Wikipedia株式会社トルテック (yamadaakio) | メーカー 商社 卸売・小売 | クラ...note：役員一覧 | 社長・取締役の合計7名加藤貞顕氏の経歴｜note社長（2011年〜現任） ㈱トルテック - 代表取締役 · 職歴: ㈱トルテック · 場所: 大阪 · LinkedInのつながり46人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInでAkio Yamadaさんのプロフィールを閲覧しましょう。 Jul 27, 2026 · 事業概要 株式会社トルテックは、中大口径ボルトの精密な締結作業に特化した専門企業として、各種トルク管理ツールおよび関連機器の",
+    "url": "https://jp.linkedin.com/in/akio-yamada-84178b117",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://tortech.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tortech.co.jp/products-cat/hydraulic-torque-wrench/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tortech.co.jp/products-cat/electric-torque-wrench-nut-runner/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tortech.co.jp/products-cat/air-torque-wrench/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tortech.co.jp/products-cat/battery-torque-wrench/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tortech.co.jp/products-cat/bairiki-rench/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tortech.co.jp/products-cat/tensioner/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tortech.co.jp/products-cat/%E3%83%AC%E3%83%BC%E3%82%B6%E3%83%BC%E8%8A%AF%E5%87%BA%E3%81%97%E8%A8%88%E6%B8%AC%E5%99%A8/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tortech.co.jp/products-cat/nut-splitter/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tortech.co.jp/products-cat/offset-link/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tortech.co.jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tortech.co.jp/products-cat/h-torque-wrench-gedore/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tortech.co.jp/products-cat/data-management-system/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tortech.co.jp/products-cat/hydraulic-nut/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tortech.co.jp/products-cat/tensioner-pump/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tortech.co.jp/products-cat/hydraulic-torque-wrench-pump/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tortech.co.jp/products-cat/air-hydraulic-torque-wrench-pump/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tortech.co.jp/products-cat/%E8%B6%85%E9%9F%B3%E6%B3%A2%E8%BB%B8%E5%8A%9B%E8%A8%88/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tortech.co.jp/products-cat/slide-sledge/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tortech.co.jp/products-cat/%E9%AB%98%E5%91%A8%E6%B3%A2%E3%83%9C%E3%83%AB%E3%83%88%E3%83%92%E3%83%BC%E3%82%BF%E3%83%BC/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tortech.co.jp/products-cat/laser-cleaner/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tortech.co.jp/products-cat/%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88%E5%BC%8F%E7%86%B1%E4%BA%A4%E6%8F%9B%E5%99%A8%E7%B7%A0%E4%BB%98%E3%83%84%E3%83%BC%E3%83%AB/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tortech.co.jp/products-cat/%E3%82%A4%E3%83%B3%E3%83%91%E3%82%AF%E3%83%88%E3%83%BB%E3%82%BF%E3%83%BC%E3%83%93%E3%83%B3%E3%83%84%E3%83%BC%E3%83%AB/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tortech.co.jp/products-cat/backup-wrench/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tortech.co.jp/products-cat/flange-spreader/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tortech.co.jp/products-cat/flange-buddy/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://tortech.co.jp/wordpress/wp-content/themes/tortech/img/icon-product.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://tortech.co.jp/wordpress/wp-content/uploads/2023/07/boltight_product_tsr_tensioner_tile-.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://tortech.co.jp/wordpress/wp-content/uploads/2021/12/products-tns1-960x527-1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://tortech.co.jp/wordpress/wp-content/uploads/2024/05/%E3%82%AA%E3%83%95%E3%82%BB%E3%83%83%E3%83%88%E3%83%AA%E3%83%B3%E3%82%AF%E8%A3%BD%E5%93%81%E7%94%BB%E5%83%8F.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://tortech.co.jp/wordpress/wp-content/uploads/2023/05/%E3%83%AC%E3%83%BC%E3%82%B6%E3%83%BC%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%8A%E3%83%BC%E8%A3%BD%E5%93%81.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://t-tec.mystrikingly.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tortech.co.jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pr.mono.ipros.com/tortech/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pr.mono.ipros.com/tortech/information/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tortech.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/76925/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tortech.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tortech.co.jp/sales-contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.totec-e.co.jp/pages/5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/in/akio-yamada-84178b117",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "トルテック 本社 取扱製品 試作 小ロット",
+   "results": [
+    "https://t-tec.mystrikingly.com/",
+    "https://tortech.co.jp/products/",
+    "https://pr.mono.ipros.com/tortech/product/",
+    "https://pr.mono.ipros.com/tortech/",
+    "https://mono.ipros.com/company/detail/76925/category/",
+    "https://www.tritek.co.jp/service_category/small-lot/",
+    "https://tortech.co.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "トルテック 本社 会社概要 事業内容",
+   "results": [
+    "https://pr.mono.ipros.com/tortech/information/",
+    "https://tortech.co.jp/",
+    "https://mono.ipros.com/company/detail/76925/",
+    "https://metoree.com/companies/4334/",
+    "https://tortech.co.jp/company/",
+    "https://pr.mono.ipros.com/tortech/",
+    "https://www.toyotec.com/ja/company/about-us/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "トルテック 本社 お問い合わせ メール",
+   "results": [
+    "https://tortech.co.jp/contact/",
+    "https://tortech.co.jp/sales-contact/",
+    "https://totec-e.co.jp/pages/5/",
+    "https://totec.gr.jp/contact/",
+    "https://to-tec.co.jp/contact/",
+    "https://www.toteku.co.jp/pages/5/",
+    "https://www.turck.jp/ja/contact-turck-114.php"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com トルテック 本社",
+   "results": [
+    "https://note.com/fouragreements/n/nc652f4cc8b7e",
+    "https://note.com/fab_kanano",
+    "https://note.com/",
+    "https://note.com/dashboard",
+    "https://note.com/yffcyeshead/n/n5b388e5caa9f",
+    "https://note.com/fouragreements/n/nbeb53632edce",
+    "https://note.com/flaretech_it/n/na8028cc8ea1d"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com トルテック 本社",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com トルテック 本社",
+   "results": [
+    "https://jp.linkedin.com/in/akio-yamada-84178b117",
+    "https://www.linkedin.com/in/david-hermance-98b6a0a1",
+    "https://za.linkedin.com/in/charlotte-tibana-32626527a",
+    "https://uk.linkedin.com/in/michael-cole-6b6965369",
+    "https://jp.linkedin.com/company/parkertrutec",
+    "https://www.linkedin.com/",
+    "https://sg.linkedin.com/jobs/view/senior-marketing-manager-apac-at-fireblocks-4492291499"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com トルテック 本社",
+   "results": [
+    "https://www.facebook.com/",
+    "https://www.facebook.com/thornvilleumc/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/p/Toltec-Macrame-Jewelry-100075907752354/",
+    "https://www.facebook.com/クンブレスアンドトルテックシーニック鉄道-967005240071372/",
+    "https://www.facebook.com/ShirleyTendick/",
+    "https://www.facebook.com/bgolay/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "トルテック 本社 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://jp.linkedin.com/in/akio-yamada-84178b117",
+    "https://compalyze.co.jp/company/3120001135648",
+    "https://tortech.co.jp/company/",
+    "https://www.lancers.jp/client/yamadaakio",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "トルテック 本社 X 投稿",
+   "results": [
+    "https://tortech.co.jp/",
+    "https://tortech.co.jp/company/",
+    "https://pr.mono.ipros.com/tortech/",
+    "https://pr.mono.ipros.com/en/tortech/",
+    "https://www.toutec.com/",
+    "https://x.com/awashimadoehime/status/1730421466758308109",
+    "https://www.teletech.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式26頁／PDF・画像5件／外部10頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式26頁／PDF・画像5件／外部10頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式26頁／PDF・画像5件／外部10頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式26頁／PDF・画像5件／外部10頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式26頁／PDF・画像5件／外部10頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式26頁／PDF・画像5件／外部10頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式26頁／PDF・画像5件／外部10頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式26頁／PDF・画像5件／外部10頁・検索9回）"
+ }
+}

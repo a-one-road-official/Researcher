@@ -1,0 +1,1101 @@
+{
+ "name": "OrangeQS",
+ "aliases": [],
+ "context": "旧営業リスト｜Inspection / Quality / Metrology｜未接触",
+ "researched_at": "2026-12-01T15:47:51.250369+00:00",
+ "official_url": "https://orangeqs.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "OrangeQS™ automates your quantum chip testing process, making it easy, affordable and fast.",
+    "url": "https://orangeqs.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Integrated circuit-based quantum chips, composed of superconducting or semiconductor-based qubits, are delicate and susceptible to various sources of errors. These errors arise from factors such as thermal noise, electromagnetic interference, and imperfections in their fabrication process.",
+    "url": "https://orangeqs.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Without effective metrology, inspection and testing methodologies, these errors will therefore propagate and compromise the accuracy of quantum computations. Only a fast feedback loop between scalable design, fabrication and testing will enable the large-scale fabrication and control of quantum chips. This development cycle is essential to pave the way to commercial quantum advantage.",
+    "url": "https://orangeqs.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Equipment for quantum chip testing therefore needs to consist of a control framework, room temperature control electronics, cryogenic input and output lines ensuring DC and low-loss microwave signal propagation and a shielded cryogenic environment at milli-Kelvin temperatures.",
+    "url": "https://orangeqs.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Mounted in the rack is the Juice Box, which comes pre installed with the open-source",
+    "url": "https://orangeqs.com/",
+    "pass": 1
+   },
+   {
+    "quote": ", our collection of licensable and open-source software tools. Together, they provide a stable and optimised platform for running experiments, automating setup control, streamlining experiment execution and accelerating device characterisation. The Rack, Juice and Suite create a cohesive control environment designed for reliability, scalability and ease of use.",
+    "url": "https://orangeqs.com/",
+    "pass": 1
+   },
+   {
+    "quote": "OrangeQS joins EIC Global Business Expansion Program in Silicon Valley",
+    "url": "https://orangeqs.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user.",
+    "url": "https://orangeqs.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://orangeqs.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is required to create user profiles to send advertising, or to track the user on a website or across several websites for similar marketing purposes.",
+    "url": "https://orangeqs.com/",
+    "pass": 1
+   },
+   {
+    "quote": "MAX Partnership program - OrangeQS",
+    "url": "https://orangeqs.com/partnership-program/",
+    "pass": 1
+   },
+   {
+    "quote": "OrangeQS MAX Partnership Program",
+    "url": "https://orangeqs.com/partnership-program/",
+    "pass": 1
+   },
+   {
+    "quote": "aligns the company’s exponential development roadmap with key quantum chip manufacturers. The first companies to join the program are",
+    "url": "https://orangeqs.com/partnership-program/",
+    "pass": 1
+   },
+   {
+    "quote": "Why partners join the program:",
+    "url": "https://orangeqs.com/partnership-program/",
+    "pass": 1
+   },
+   {
+    "quote": "Within the program, each partner works independently with OrangeQS to influence specific parts of the OrangeQS MAX technology and product roadmaps, depending on their needs and level of commitment. This approach enables partners to keep their intellectual property protected, while ensuring the next generation of test solutions supports their quantum chip architectures and production processes.",
+    "url": "https://orangeqs.com/partnership-program/",
+    "pass": 1
+   },
+   {
+    "quote": "The program is designed to keep the",
+    "url": "https://orangeqs.com/partnership-program/",
+    "pass": 1
+   },
+   {
+    "quote": "quantum chip testing system future-proof and fit-for-purpose. Future upgrades will allow for faster cryogenic quantum chip testing, aligned with the roadmaps of major quantum chip manufacturers.",
+    "url": "https://orangeqs.com/partnership-program/",
+    "pass": 1
+   },
+   {
+    "quote": ", on the OrangeQS MAX Partnership Program:",
+    "url": "https://orangeqs.com/partnership-program/",
+    "pass": 1
+   },
+   {
+    "quote": "volume, automated quantum chip testing. With our new Partnership Program and support of EIC Fund, we are set to consolidate our leading position in one of the most challenging parts of the quantum computing sector as it scales towards commercial production.”",
+    "url": "https://orangeqs.com/partnership-program/",
+    "pass": 1
+   },
+   {
+    "quote": "The future of quantum chip production",
+    "url": "https://orangeqs.com/partnership-program/",
+    "pass": 1
+   },
+   {
+    "quote": "Creating quantum chips efficiently will require approaches that go beyond what is being developed in the OrangeQS MAX partnership program.",
+    "url": "https://orangeqs.com/partnership-program/",
+    "pass": 1
+   },
+   {
+    "quote": "We have published a new white paper where we propose a framework on",
+    "url": "https://orangeqs.com/partnership-program/",
+    "pass": 1
+   },
+   {
+    "quote": "“Scaling quantum chip fabrication from lab to production means testing thousands of devices, not dozens. That requires purpose-built infrastructure, and OrangeQS is tackling that challenge head-on. We’re excited to inform and support the development through the Partnership Program”",
+    "url": "https://orangeqs.com/partnership-program/",
+    "pass": 1
+   },
+   {
+    "quote": "focused on providing quantum computing infrastructure",
+    "url": "https://orangeqs.com/partnership-program/",
+    "pass": 1
+   },
+   {
+    "quote": "enterprises, research institutions, universities, high-performance computing centers, and national laboratories worldwide.",
+    "url": "https://orangeqs.com/partnership-program/",
+    "pass": 1
+   },
+   {
+    "quote": "Contributing to the MAX Partnership Program lets OrangeQS advance testing methods that will",
+    "url": "https://orangeqs.com/partnership-program/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user.",
+    "url": "https://orangeqs.com/partnership-program/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://orangeqs.com/partnership-program/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is required to create user profiles to send advertising, or to track the user on a website or across several websites for similar marketing purposes.",
+    "url": "https://orangeqs.com/partnership-program/",
+    "pass": 1
+   },
+   {
+    "quote": "Orange Quantum Systems (OrangeQS™) is a leading provider of solutions for testing quantum chip performance. Headquartered in Delft, OrangeQS specializes in developing reliable, scalable, and efficient test equipment and protocols that provide clear and transparent insights into quantum chip performance.",
+    "url": "https://orangeqs.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "The quantum chip testing process requires significant developer time and expertise, creating a bottleneck across the industry. Our mission is to remove that barrier by building test solutions that help our customers develop better quantum chips.",
+    "url": "https://orangeqs.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Our easy‑to‑use solutions combine proprietary testing protocols, a carefully designed control stack and cryogenic sample environment, enabling fast and reliable testing throughout the quantum chip development process.",
+    "url": "https://orangeqs.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "As development processes evolve, test requirements change at each stage. Many organizations therefore experience a slowdown in innovation as qubit counts increase. Others recognize that testing around 100 qubits per week or more requires fit‑for‑purpose equipment with automated and optimized protocols.",
+    "url": "https://orangeqs.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "This approach enables innovation speed to be maintained or accelerated, while significantly reducing test cost per qubit. For over five years, OrangeQS has been committed to developing the test solutions needed to make this possible.",
+    "url": "https://orangeqs.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "New OrangeQS production facility opens in Delft.",
+    "url": "https://orangeqs.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "OrangeQS obtains EIC Accelerator grant to provide diagnostic equipment for the quantum industry.",
+    "url": "https://orangeqs.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "EU-wide launch of OrangeQS Rack: DPG Spring Meeting.",
+    "url": "https://orangeqs.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Quantify project with Qblox as a partner.",
+    "url": "https://orangeqs.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user.",
+    "url": "https://orangeqs.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://orangeqs.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is required to create user profiles to send advertising, or to track the user on a website or across several websites for similar marketing purposes.",
+    "url": "https://orangeqs.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "From left to right: Dr. René Penning de Vries, Ir. Freeke Heijman, Dr. Jan van Schoot, Prof. David P. DiVincenzo",
+    "url": "https://orangeqs.com/about-us/advisory-board/",
+    "pass": 1
+   },
+   {
+    "quote": "Dr. René Penning de Vries is an experienced and accomplished director in the semicon industry. We are proud to have his advice on strategy, partnerships and development roadmap so that we can establish a leadership position in the emerging quantum industry.",
+    "url": "https://orangeqs.com/about-us/advisory-board/",
+    "pass": 1
+   },
+   {
+    "quote": "Freeke has been a driving force in the area of quantum technology development for over 10 years. She founded Quantum Delta NL in 2020 along with Ronald Hanson and Jesse Robbers and played a key role in convincing the Dutch Growth Fund to award their largest grant to the quantum ecosystem, €615 million euros in April 2021.",
+    "url": "https://orangeqs.com/about-us/advisory-board/",
+    "pass": 1
+   },
+   {
+    "quote": "After leaving her position as director of Quantum Delta NL in 2024, Freeke could draw on the extensive network built up over the years with leading national quantum initiatives, to support OrangeQS in growing its global presence. As an independent consultant, she now offers advice to among others NATO, TNO and Qblox.",
+    "url": "https://orangeqs.com/about-us/advisory-board/",
+    "pass": 1
+   },
+   {
+    "quote": "Dr. Jan van Schoot brings his experience with the design and production of complex systems to Orange QS. We’re excited to have his advice on best practices and the stringent technical and operational requirements of the semiconductor industry.",
+    "url": "https://orangeqs.com/about-us/advisory-board/",
+    "pass": 1
+   },
+   {
+    "quote": "Professor at RWTH Aachen",
+    "url": "https://orangeqs.com/about-us/advisory-board/",
+    "pass": 1
+   },
+   {
+    "quote": "Professor David DiVincenzo is one of the most distinguished scientists in the quantum computing field and helps Orange QS with his insights on the state-of-the-art academic research on quantum information science.",
+    "url": "https://orangeqs.com/about-us/advisory-board/",
+    "pass": 1
+   },
+   {
+    "quote": "Professor at RWTH Aachen, Professor of Electrical Engineering at the TU Delft, Director of the Institute of Theoretical Nanoelectronics at Forschungszentrum Jülich and Co-director of the JARA Institute for Quantum Information.",
+    "url": "https://orangeqs.com/about-us/advisory-board/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user.",
+    "url": "https://orangeqs.com/about-us/advisory-board/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://orangeqs.com/about-us/advisory-board/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is required to create user profiles to send advertising, or to track the user on a website or across several websites for similar marketing purposes.",
+    "url": "https://orangeqs.com/about-us/advisory-board/",
+    "pass": 1
+   },
+   {
+    "quote": "Thorsten Last, Sibasish Mishra, Timo van Abswoude, Anna Shchygol, Gerben Erens, Kelvin Loh, Garrelt Alberts, Adriaan Rol, Daniel Szombati, Michele Dallari, Alessio Pirastu “Novel approaches in high throughput testing and overhead reduction such as global control to narrow the gap to quantum advantage” Proc. SPIE 13687, Photomask Technology 2025, 136870S, 6 November 2025:",
+    "url": "https://orangeqs.com/about-us/publications/",
+    "pass": 1
+   },
+   {
+    "quote": "Novel approaches in high throughput testing and overhead reduction such as global control to narrow the gap to quantum advantage",
+    "url": "https://orangeqs.com/about-us/publications/",
+    "pass": 1
+   },
+   {
+    "quote": "2025 presentation and paper",
+    "url": "https://orangeqs.com/about-us/publications/",
+    "pass": 1
+   },
+   {
+    "quote": "Santiago Vallés-Sanclemente, Tim H. F. Vroomans, Timo R. van Abswoude, Floris Brulleman, Thijs Stavenga, Sean L. M. van der Meer, Yuejie Xin, Adam Lawrence, Vishwanath Singh, M. Adriaan Rol, Leonardo DiCarlo “Optimizing the frequency positioning of tunable couplers in a circuit QED processor to mitigate spectator effects on quantum operations” arXiv:2503.13225v1, 17 march 2025;",
+    "url": "https://orangeqs.com/about-us/publications/",
+    "pass": 1
+   },
+   {
+    "quote": "Optimizing the frequency positioning of tunable couplers in a circuit QED processor to mitigate spectator effects on quantum operations",
+    "url": "https://orangeqs.com/about-us/publications/",
+    "pass": 1
+   },
+   {
+    "quote": ": Thorsten Last, Yevheniia Cheipesh, Konstantin Lehman, Vraj Patel, Sebastian Hähnle, Timo van Abswoude, Adam Lawrence, Anna Shchygol, Kelvin Loh, Garrelt Alberts, and Adriaan Rol “Single-qubit randomized benchmarking of flux-tuneable transmons: a test time analysis”, Proc. SPIE 12955, Metrology, Inspection, and Process Control XXXVIII, 129551W, 9 april 2024;",
+    "url": "https://orangeqs.com/about-us/publications/",
+    "pass": 1
+   },
+   {
+    "quote": "2024 presentation and paper",
+    "url": "https://orangeqs.com/about-us/publications/",
+    "pass": 1
+   },
+   {
+    "quote": "Key ingredients for manufacturing superconducting quantum processors at scale.",
+    "url": "https://orangeqs.com/about-us/publications/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "All solutions undergo extensive factory test and qualification. This ensures high quantum system engineering standards for the signal quality, connectivity and tight integration between hardware and software for every solution we deliver.",
+    "url": "https://orangeqs.com/",
+    "pass": 1
+   },
+   {
+    "quote": "aligns the company’s exponential development roadmap with key quantum chip manufacturers. The first companies to join the program are",
+    "url": "https://orangeqs.com/partnership-program/",
+    "pass": 1
+   },
+   {
+    "quote": "quantum chip testing system future-proof and fit-for-purpose. Future upgrades will allow for faster cryogenic quantum chip testing, aligned with the roadmaps of major quantum chip manufacturers.",
+    "url": "https://orangeqs.com/partnership-program/",
+    "pass": 1
+   },
+   {
+    "quote": "Key ingredients for manufacturing superconducting quantum processors at scale.",
+    "url": "https://orangeqs.com/about-us/publications/",
+    "pass": 1
+   },
+   {
+    "quote": "Key ingredients for manufacturing superconducting quantum processors at scale",
+    "url": "https://orangeqs.com/about-us/publications/",
+    "pass": 1
+   },
+   {
+    "quote": "offered tools to quantum chip R&D teams to accurately test a variety of chip designs. Today, OrangeQS is supplying industry-ready test equipment to quantum computer and chip manufacturers.",
+    "url": "https://ventures.tno.nl/portfolio/orange-quantum-systems/",
+    "pass": 3
+   },
+   {
+    "quote": "to align its hardware development with industrial chip manufacturers. Initial participants include",
+    "url": "https://quantumcomputingreport.com/orangeqs-extends-seed-round-to-e15m-17-6m-usd-and-launches-partnership-program/",
+    "pass": 3
+   },
+   {
+    "quote": "outlining the requirements for “dark quantum foundries”—highly automated fabrication environments that utilize AI-driven virtual sensors to monitor production. The framework addresses the “observability gap” in quantum manufacturing, where performance metrics are typically only accessible via expensive milli-Kelvin testing. The company’s product portfolio, which includes the",
+    "url": "https://quantumcomputingreport.com/orangeqs-extends-seed-round-to-e15m-17-6m-usd-and-launches-partnership-program/",
+    "pass": 3
+   },
+   {
+    "quote": "The team that writes QCR tracks every company, deal and technology in the GQI Factory, GQI's verified database of the quantum industry. Next up: every story linked to its players, coming to QCR's paid plans.",
+    "url": "https://quantumcomputingreport.com/orangeqs-extends-seed-round-to-e15m-17-6m-usd-and-launches-partnership-program/",
+    "pass": 3
+   },
+   {
+    "quote": "“Testing quantum chips is an expensive, slow, and difficult process, because it relies on a high-tech lab environment, manual workflows, and PhD-level operators. If the quantum computing value chain wants to increase the number of high-quality qubits per quantum chip, it will need industry-level foundry processes combined with fast test equipment,”",
+    "url": "https://www.cottonwood.vc/cottonwood-technology-fund-invests-in-orange-quantum-systems/",
+    "pass": 3
+   },
+   {
+    "quote": "Dutch quantum chip testing equipment manufacturer",
+    "url": "https://note.com/glad_auklet4142/n/n940e335fb99f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "as when the structure in the semiconductor industry was formed where 'every chip manufacturer has no choice but to buy EUV lithography equipment from ASML'.",
+    "url": "https://note.com/glad_auklet4142/n/n940e335fb99f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "three quantum chip manufacturers, who are normally rivals, have simultaneously",
+    "url": "https://note.com/glad_auklet4142/n/n940e335fb99f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "). A veteran in the industry that has been manufacturing superconducting quantum chips since 2017.",
+    "url": "https://note.com/glad_auklet4142/n/n940e335fb99f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Like OrangeQS, it is a spin-off from Delft University of Technology (a company independent from a university laboratory). They have separately raised $178M (approx. 26.5 billion yen) and are currently building a mass-production factory for quantum chips called 'KiloFab' in Delft.",
+    "url": "https://note.com/glad_auklet4142/n/n940e335fb99f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "'factory that mass-produces 1,000-qubit chips.'",
+    "url": "https://note.com/glad_auklet4142/n/n940e335fb99f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "ASML, the world leader in semiconductor manufacturing equipment, has its headquarters in Veldhoven, about an hour's drive from Delft.",
+    "url": "https://note.com/glad_auklet4142/n/n940e335fb99f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Semiconductor manufacturers around the world—TSMC (Taiwan), Samsung (South Korea), and Intel (USA)—all bow to ASML to purchase EUV equipment.",
+    "url": "https://note.com/glad_auklet4142/n/n940e335fb99f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "However, the soil of Delft is nurturing not only the champion of semiconductor manufacturing equipment (ASML) but also a candidate for the champion of quantum chip manufacturing equipment (OrangeQS).",
+    "url": "https://note.com/glad_auklet4142/n/n940e335fb99f?hl=en",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://orangeqs.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://orangeqs.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Garrelt Alberts, Executive Director at",
+    "url": "https://orangeqs.com/partnership-program/",
+    "pass": 1
+   },
+   {
+    "quote": "Would you like more information or are you interested in becoming part of the partnership? Contact us to discuss the possibilities.",
+    "url": "https://orangeqs.com/partnership-program/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://orangeqs.com/partnership-program/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://orangeqs.com/partnership-program/",
+    "pass": 1
+   },
+   {
+    "quote": "The quantum chip testing process requires significant developer time and expertise, creating a bottleneck across the industry. Our mission is to remove that barrier by building test solutions that help our customers develop better quantum chips.",
+    "url": "https://orangeqs.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://orangeqs.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://orangeqs.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://orangeqs.com/about-us/advisory-board/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://orangeqs.com/about-us/advisory-board/",
+    "pass": 1
+   },
+   {
+    "quote": "Garrelt Alberts, Thorsten Last, Adriaan Rol, Kelvin Loh, Rolph Segers, Amber Van Hauwermeiren, Marlo Kürner",
+    "url": "https://orangeqs.com/about-us/publications/",
+    "pass": 1
+   },
+   {
+    "quote": "Thorsten Last, Sibasish Mishra, Timo van Abswoude, Anna Shchygol, Gerben Erens, Kelvin Loh, Garrelt Alberts, Adriaan Rol, Daniel Szombati, Michele Dallari, Alessio Pirastu “Novel approaches in high throughput testing and overhead reduction such as global control to narrow the gap to quantum advantage” Proc. SPIE 13687, Photomask Technology 2025, 136870S, 6 November 2025:",
+    "url": "https://orangeqs.com/about-us/publications/",
+    "pass": 1
+   },
+   {
+    "quote": "Novel approaches in high throughput testing and overhead reduction such as global control to narrow the gap to quantum advantage",
+    "url": "https://orangeqs.com/about-us/publications/",
+    "pass": 1
+   },
+   {
+    "quote": ": Thorsten Last, Yevheniia Cheipesh, Konstantin Lehman, Vraj Patel, Sebastian Hähnle, Timo van Abswoude, Adam Lawrence, Anna Shchygol, Kelvin Loh, Garrelt Alberts, and Adriaan Rol “Single-qubit randomized benchmarking of flux-tuneable transmons: a test time analysis”, Proc. SPIE 12955, Metrology, Inspection, and Process Control XXXVIII, 129551W, 9 april 2024;",
+    "url": "https://orangeqs.com/about-us/publications/",
+    "pass": 1
+   },
+   {
+    "quote": ": Thorsten Last, Massimo Mongillo, Ivanov Tsvetan, Adriaan Rol, Adam Lawrence, Garrelt J. N. Alberts, Danny Wan, Anton Potočnik, and Kristiaan de Greve.",
+    "url": "https://orangeqs.com/about-us/publications/",
+    "pass": 1
+   },
+   {
+    "quote": ": Garrelt J. N. Alberts, M. Adriaan Rol, Thorsten Last, Benno W. Broer, Cornelis C. Bultink, Matthijs S. C. Rijlaarsdam, and Amber E. Van Hauwermeiren. Accelerating quantum computer developments. EPJ Quantum Technology, 8(1):18, July 2021.",
+    "url": "https://orangeqs.com/about-us/publications/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://orangeqs.com/about-us/publications/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://orangeqs.com/about-us/publications/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://orangeqs.com/about-us/downloads/",
+    "pass": 1
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://orangeqs.com/about-us/downloads/",
+    "pass": 1
+   },
+   {
+    "quote": "product line, an automated system designed to characterize quantum chips with 100 or more qubits. As part of the investment,",
+    "url": "https://quantumcomputingreport.com/orangeqs-extends-seed-round-to-e15m-17-6m-usd-and-launches-partnership-program/",
+    "pass": 3
+   },
+   {
+    "quote": "says Garrelt Alberts, Managing Director at Orange QS.",
+    "url": "https://www.cottonwood.vc/cottonwood-technology-fund-invests-in-orange-quantum-systems/",
+    "pass": 3
+   },
+   {
+    "quote": "Current and prior investments include Skorpios Technologies, Sarcos Robotics (NASDAQ: STRC), Exagen (NASDAQ: XGN), BayoTech, Sencure, Infinitum Electric, Flexiramics, FibeRio (acquired by Clarcor), xF Technologies, TriLumina (acquired by Lumentum), SoundEnergy, OPNT, BioFlyte, Circular Genomics, SmartNanotubes Technologies and Reyedar. Visit",
+    "url": "https://www.cottonwood.vc/cottonwood-technology-fund-invests-in-orange-quantum-systems/",
+    "pass": 3
+   },
+   {
+    "quote": "Sarcos Robotics announced merger with Rotor Acquisition Corp. – transaction value $1.3 Billion",
+    "url": "https://www.cottonwood.vc/cottonwood-technology-fund-invests-in-orange-quantum-systems/",
+    "pass": 3
+   },
+   {
+    "quote": "Listed on NASDAQ (ticker symbol =",
+    "url": "https://note.com/glad_auklet4142/n/n940e335fb99f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "such as by combining four small 9-qubit chips in a tiled arrangement to build a 36-qubit computer.",
+    "url": "https://note.com/glad_auklet4142/n/n940e335fb99f?hl=en",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Would you like more information or are you interested in becoming part of the partnership? Contact us to discuss the possibilities.",
+    "url": "https://orangeqs.com/partnership-program/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "OrangeQS : home — OrangeQS : home OrangeQS https://orangeqs.com",
+    "url": "https://orangeqs.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Netherlands and Japan Strengthen Collaboration in Quantum ... — Netherlands and Japan Strengthen Collaboration in Quantum ... OrangeQS https://orangeqs.com > News",
+    "url": "https://orangeqs.com/news/netherlands-and-japan-strengthen-collaboration-in-quantum-technology/",
+    "pass": 3
+   },
+   {
+    "quote": "Orange Quantum Systems | LinkedIn — Orange Quantum Systems | LinkedIn LinkedIn https://nl.linkedin.com > orangeqs",
+    "url": "https://nl.linkedin.com/company/orangeqs",
+    "pass": 3
+   },
+   {
+    "quote": "OrangeQS | Qbeat Ventures — OrangeQS | Qbeat Ventures Qbeat Ventures https://www.qbeat.vc > orangeqs",
+    "url": "https://www.qbeat.vc/portfolio-companies/orangeqs",
+    "pass": 3
+   },
+   {
+    "quote": "Estimating the Sustainability Impact of High-throughput ... — Estimating the Sustainability Impact of High-throughput ... OrangeQS https://orangeqs.com > News",
+    "url": "https://orangeqs.com/news/sustainability-impact-quantum-chip-testing/",
+    "pass": 3
+   },
+   {
+    "quote": "OrangeQS MAX Partnership Program — OrangeQS MAX Partnership Program OrangeQS https://orangeqs.com > partnership-pr...",
+    "url": "https://orangeqs.com/partnership-program/",
+    "pass": 3
+   },
+   {
+    "quote": "OrangeQS extends seed round to €15 Million and partners ... — OrangeQS extends seed round to €15 Million and partners ... OrangeQS https://orangeqs.com > News",
+    "url": "https://orangeqs.com/news/eic-fund-investment-and-max-partnership-program-rigetti-quantware-peak-quantum/",
+    "pass": 3
+   },
+   {
+    "quote": "OrangeQS Extends Seed Round to €15M ($17.6M USD) and ... — OrangeQS Extends Seed Round to €15M ($17.6M USD) and ... Quantum Computing Report https://quantumcomputingreport.com > ...",
+    "url": "https://quantumcomputingreport.com/orangeqs-extends-seed-round-to-e15m-17-6m-usd-and-launches-partnership-program/",
+    "pass": 3
+   },
+   {
+    "quote": "Announcing OrangeQS as UF's Newest Supporting Member! — Announcing OrangeQS as UF's Newest Supporting Member! Unitary Foundation https://unitary.foundation > posts > 2...",
+    "url": "https://unitary.foundation/posts/2025_orangeqs_membership_announcement/",
+    "pass": 3
+   },
+   {
+    "quote": "Orange Quantum Systems raises €12 Million seed round to ... — Orange Quantum Systems raises €12 Million seed round to ... OrangeQS https://orangeqs.com > News",
+    "url": "https://orangeqs.com/news/orangeqs-raises-12m-seed-investment/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "[The moment three competitors bowed to the same supplier, a ... Apr 21, 2026 · In that same Netherlands, a company is now emerging that aims to become the 'ASML of quantum chips'. That company is OrangeQS, headquartered in Delft. OrangeQS is a company that spun off in 2020 from QuTech, a quantum research institute at Delft University of Technology (TU Delft).",
+    "url": "https://note.com/glad_auklet4142/n/n940e335fb99f?hl=en",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "[The moment three competitors bowed to the same supplier, a chill ran down my spine] The Netherlands secured a quantum chip 'testing device' for 2.8 billion yen. What does it entail? #QuantumComputer #ASML #Semiconductor #Netherlands #DeepTech #Investment #JapaneseEconomy #PosuTori #QuantumChip #Foundry｜ポス鳥（ビジネス＆投資NEWS解説）おそらく日本で１番「事業の失敗例を載せているnoteアカウント」",
+    "url": "https://note.com/glad_auklet4142/n/n940e335fb99f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[The moment three competitors bowed to the same supplier, a chill ran down my spine] The Netherlands secured a quantum chip 'testing device' for 2.8 billion yen. What does it entail? #QuantumComputer #ASML #Semiconductor #Netherlands #DeepTech #Investment #JapaneseEconomy #PosuTori #QuantumChip #Foundry",
+    "url": "https://note.com/glad_auklet4142/n/n940e335fb99f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "ポス鳥（ビジネス＆投資NEWS解説）おそらく日本で１番「事業の失敗例を載せているnoteアカウント」",
+    "url": "https://note.com/glad_auklet4142/n/n940e335fb99f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "And Japan missed out on it then, too.",
+    "url": "https://note.com/glad_auklet4142/n/n940e335fb99f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In this article, I will break down over six chapters why this single piece of news is being buzzed about in the industry as 'the second coming of ASML,' and why it is becoming a 'second missed opportunity' for Japan.",
+    "url": "https://note.com/glad_auklet4142/n/n940e335fb99f?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "[The moment three competitors bowed to the same supplier, a chill ran down my spine] The Netherlands secured a quantum chip 'testing device' for 2.8 billion yen. What does it entail? #QuantumComputer #ASML #Semiconductor #Netherlands #DeepTech #Investment #JapaneseEconomy #PosuTori #QuantumChip #Foundry｜ポス鳥（ビジネス＆投資NEWS解説）おそらく日本で１番「事業の失敗例を載せているnoteアカウント」",
+    "url": "https://note.com/glad_auklet4142/n/n940e335fb99f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[The moment three competitors bowed to the same supplier, a chill ran down my spine] The Netherlands secured a quantum chip 'testing device' for 2.8 billion yen. What does it entail? #QuantumComputer #ASML #Semiconductor #Netherlands #DeepTech #Investment #JapaneseEconomy #PosuTori #QuantumChip #Foundry",
+    "url": "https://note.com/glad_auklet4142/n/n940e335fb99f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "ポス鳥（ビジネス＆投資NEWS解説）おそらく日本で１番「事業の失敗例を載せているnoteアカウント」",
+    "url": "https://note.com/glad_auklet4142/n/n940e335fb99f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Hello, this is PosuTori.",
+    "url": "https://note.com/glad_auklet4142/n/n940e335fb99f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Dutch quantum chip testing equipment manufacturer",
+    "url": "https://note.com/glad_auklet4142/n/n940e335fb99f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "has announced an additional funding round of €15M (approximately 2.8 billion yen).",
+    "url": "https://note.com/glad_auklet4142/n/n940e335fb99f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "OrangeQS Official Announcement:",
+    "url": "https://note.com/glad_auklet4142/n/n940e335fb99f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "https://orangeqs.com/news/eic-fund-investment-and-max-partnership-program-rigetti-quantware-peak-quantum/",
+    "url": "https://note.com/glad_auklet4142/n/n940e335fb99f?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Orange Quantum Systems - X Orange Quantum Systems - X X https://x.com > @orangeqs",
+    "url": "https://x.com/orangeqs/status/2061728665465942044",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Orange Quantum Systems | LinkedIn Orange Quantum Systems | LinkedIn LinkedIn https://nl.linkedin.com > orangeqs",
+    "url": "https://nl.linkedin.com/company/orangeqs",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://orangeqs.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://orangeqs.com/partnership-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://orangeqs.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://orangeqs.com/about-us/advisory-board/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://orangeqs.com/about-us/publications/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://orangeqs.com/about-us/downloads/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://orangeqs.com/wp-content/uploads/2026/04/250619-OrangeQS-team-picture-1-medium.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://quantumbusinessmagazine.com/2024/11/23/orange-quantum-systems%E3%80%81100%E9%87%8F%E5%AD%90%E3%83%93%E3%83%83%E3%83%88%E8%B6%85%E3%81%AE%E9%87%8F%E5%AD%90%E3%83%81%E3%83%83%E3%83%97%E3%82%92%E3%83%86%E3%82%B9%E3%83%88%E3%81%99%E3%82%8B/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.toyo.co.jp/news/detail/id=47226",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=SNFzo0ItZe8&vl=ja",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://dwavejapan.com/qubits-japan%E9%96%8B%E5%82%AC%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.monolithicpower.com/jp/sales-distributors?srsltid=AY6E9602INQnyJpMAIXgp3OJM32zOJEe-oS-mSKV2h4WdgcacwSlxRk2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kds.info/company/distributors/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tolfa.io/ja/aboutus/reseller/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://and-pro.jp/company-info-40605/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ventures.tno.nl/portfolio/orange-quantum-systems/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nl.linkedin.com/company/orangeqs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962Mikm-5xpOhyMJoJTBTRTZZ5WLCj66VHZiHD20T0ciDaBgx4d_",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dwavequantum.com/learn/customer-success-stories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://quantumcomputingreport.com/orangeqs-extends-seed-round-to-e15m-17-6m-usd-and-launches-partnership-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ventures.tno.nl/portfolio/orange-quantum-systems/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cottonwood.vc/cottonwood-technology-fund-invests-in-orange-quantum-systems/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/orange-quantum-systems",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/472256-56",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/glad_auklet4142/n/n940e335fb99f?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/orangeqs/status/2061728665465942044",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://nl.linkedin.com/company/orangeqs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://nl.linkedin.com/company/orangeqs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://nl.linkedin.com/company/orangeqs",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "OrangeQS 日本 導入",
+   "results": [
+    "https://quantumbusinessmagazine.com/2024/11/23/orange-quantum-systems%E3%80%81100%E9%87%8F%E5%AD%90%E3%83%93%E3%83%83%E3%83%88%E8%B6%85%E3%81%AE%E9%87%8F%E5%AD%90%E3%83%81%E3%83%83%E3%83%97%E3%82%92%E3%83%86%E3%82%B9%E3%83%88%E3%81%99%E3%82%8B/",
+    "https://www.toyo.co.jp/news/detail/id=47226",
+    "https://www.youtube.com/watch?v=SNFzo0ItZe8&vl=ja",
+    "https://dwavejapan.com/qubits-japan%E9%96%8B%E5%82%AC%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/",
+    "https://www.rvo.nl/sites/default/files/2025-07/JapanQuantumLeaps.pdf",
+    "https://portal.brexa-tech.jp/node/855",
+    "https://www.integra-biosciences.com/japan/ja/node/2236",
+    "https://www.qcrjp.com/post/orange-quantum-systems%E3%81%8C150%E4%B8%87%E3%83%A6%E3%83%BC%E3%83%AD-%E7%B4%842-4%E5%84%84%E5%86%86-%E3%81%AE%E3%82%B7%E3%83%BC%E3%83%89%E6%8A%95%E8%B3%87%E3%82%92%E5%8F%97%E3%81%91%E3%82%8B",
+    "https://www.hcltech.com/ja-jp/node/808641",
+    "https://orangeqs.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "OrangeQS 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.monolithicpower.com/jp/sales-distributors?srsltid=AY6E9602INQnyJpMAIXgp3OJM32zOJEe-oS-mSKV2h4WdgcacwSlxRk2",
+    "https://www.kds.info/company/distributors/",
+    "https://tolfa.io/ja/aboutus/reseller//",
+    "https://and-pro.jp/company-info-40605/",
+    "https://www.zebra.com/jp/ja/partners/partner-application-locator/partner-details.html?id=001i000000zMYWiAAO&viewType=nav",
+    "https://engq.co.jp/default.aspx",
+    "https://1cs.jp/hcs/csc/company/group/displayGroupSalon.do",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=5863",
+    "https://compalyze.co.jp/api/company/3240002013097/export",
+    "https://orangeqs.com/about-us/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "OrangeQS Japan",
+   "results": [
+    "https://orangeqs.com/",
+    "https://ventures.tno.nl/portfolio/orange-quantum-systems/",
+    "https://orangeqs.com/news/netherlands-and-japan-strengthen-collaboration-in-quantum-technology/",
+    "https://nl.linkedin.com/company/orangeqs",
+    "https://www.qbeat.vc/portfolio-companies/orangeqs",
+    "https://quantumcomputingreport.com/orangeqs-extends-seed-round-to-e15m-17-6m-usd-and-launches-partnership-program/",
+    "https://www.youtube.com/watch?v=f_ZMq8BWIMo",
+    "https://www.innovationquarter.nl/en/updates/orange-quantum-systems-raises-12m-to-scale-quantum-chip-testing/",
+    "https://qbn.world/qbn-member/orange-quantum-systems/",
+    "https://en.wikipedia.org/wiki/Japanese_citrus"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "OrangeQS manufacturing customer case study",
+   "results": [
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962Mikm-5xpOhyMJoJTBTRTZZ5WLCj66VHZiHD20T0ciDaBgx4d_",
+    "https://orangeqs.com/news/sustainability-impact-quantum-chip-testing/",
+    "https://www.dwavequantum.com/learn/customer-success-stories/",
+    "https://www.flexwareinnovation.com/case-studies/",
+    "https://tensoft.com/semiconductor-high-tech-case-studies/",
+    "https://www.orange-business.com/en/about-us/customer-stories",
+    "https://www.42-q.com/resources/case-studies/",
+    "https://www.globalshopsolutions.com/manufacturing-case-studies",
+    "https://orangeqs.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "OrangeQS white label OR reseller OR partner program",
+   "results": [
+    "https://orangeqs.com/partnership-program/",
+    "https://orangeqs.com/news/eic-fund-investment-and-max-partnership-program-rigetti-quantware-peak-quantum/",
+    "https://quantumcomputingreport.com/orangeqs-extends-seed-round-to-e15m-17-6m-usd-and-launches-partnership-program/",
+    "https://ventures.tno.nl/portfolio/orange-quantum-systems/",
+    "https://unitary.foundation/posts/2025_orangeqs_membership_announcement/",
+    "https://www.intermedia.com/resellers",
+    "https://www.wirediq.com/partners/white-label-program/",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "OrangeQS founded funding employees revenue",
+   "results": [
+    "https://orangeqs.com/news/orangeqs-raises-12m-seed-investment/",
+    "https://www.cottonwood.vc/cottonwood-technology-fund-invests-in-orange-quantum-systems/",
+    "https://www.crunchbase.com/organization/orange-quantum-systems",
+    "https://pitchbook.com/profiles/company/472256-56",
+    "https://quantumcomputingreport.com/orangeqs-extends-seed-round-to-e15m-17-6m-usd-and-launches-partnership-program/",
+    "https://www.datacenterdynamics.com/en/news/quantum-chip-testing-startup-orangeqs-closes-12-million-oversubscribed-seed-round/",
+    "https://thequantuminsider.com/2025/06/18/orange-quantum-systems-raises-e12-million-seed-round/",
+    "https://ventures.tno.nl/portfolio/orange-quantum-systems/",
+    "https://www.eu-startups.com/2025/06/dutch-deeptech-startup-orangeqs-raises-e12-million-for-its-quantum-chip-testing/",
+    "https://tracxn.com/d/companies/orange-quantum-systems/__POP4tEeBRix-XZLKuSDuMUf4QE6IKPn0gWIM0kJHwe4"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com OrangeQS",
+   "results": [
+    "https://note.com/glad_auklet4142/n/n940e335fb99f",
+    "https://note.com/glad_auklet4142/n/n940e335fb99f?hl=en",
+    "https://note.com/isolement/n/nb121c9f9d776?hl=en",
+    "https://note.com/torahikom/n/n4e959aba3e56?hl=en",
+    "https://note.com/currysamurai/n/n9e89dc66521a?hl=en",
+    "https://note.com/kokoro_to_food/n/n5b025a86e59b?hl=en",
+    "https://note.com/____kunnn/n/n022361343c96"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com OrangeQS",
+   "results": [
+    "https://x.com/orangeqs/status/2061728665465942044",
+    "https://x.com/delft_circuits",
+    "https://x.com/unitaryfdn",
+    "https://x.com/eetimes",
+    "https://x.com/QuTech_news",
+    "https://x.com/SEALSQcorp",
+    "https://x.com/worldquantums",
+    "https://x.com/SQAConference",
+    "https://x.com/worlduniranking/status/2123016146106360143",
+    "https://x.com/orangeqs"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com OrangeQS",
+   "results": [
+    "https://nl.linkedin.com/company/orangeqs",
+    "https://www.linkedin.com/posts/orangeqs_sweden-quantum-quantumchips-activity-7528034983102414848-Znq3",
+    "https://www.linkedin.com/posts/ground-state-ventures_congratulations-to-our-portfolio-company-activity-7528059118809403393-sxCJ",
+    "https://www.linkedin.com/posts/orangeqs_quantum-quantumchips-testing-activity-7477650621500940288-heXF",
+    "https://www.linkedin.com/posts/orangeqs_quantum-quantumchips-testing-activity-7526594412072779776-AHGP",
+    "https://www.linkedin.com/posts/orangeqs_quantum-quantumchips-testing-activity-7500927467449315328-mhBA",
+    "https://www.linkedin.com/posts/orangeqs_quper-testing-juice-activity-7434640028062019586-kbd3",
+    "https://www.linkedin.com/posts/orangeqs_quantum-quantumchips-testing-activity-7500466750354800640-A-RF",
+    "https://www.linkedin.com/posts/orangeqs_quantum-quantumchips-testing-activity-7452266605788614656-CipI",
+    "https://in.linkedin.com/company/orangeqs"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com OrangeQS",
+   "results": [
+    "https://www.facebook.com/NetherlandsOffice/posts/%E8%AA%8D%E8%AD%98%E8%8D%B7%E8%98%AD%E6%96%B0%E5%89%B5%E4%B9%8B%E5%85%AD%E5%8A%A0%E9%80%9F%E9%87%8F%E5%AD%90%E9%81%8B%E7%AE%97%E8%83%BD%E5%8A%9B-%E8%8D%B7%E8%98%AD%E6%96%B0%E5%89%B5%E5%85%AC%E5%8F%B8-orange-quantum-systems-%E7%82%BA%E7%A0%94%E7%99%BC%E5%96%AE%E4%BD%8D%E5%AE%A2%E8%A3%BD%E5%8C%96%E8%BB%9F%E7%A1%AC%E9%AB%94%E6%8F%90%E4%BE%9B%E6%95%B4%E5%A5%97%E7%B3%BB%E7%B5%B1%E5%8A%A0%E9%80%9F%E9%87%8F%E5%AD%90%E7%89%A9%E7%90%86%E7%9A%84%E7%A0%94%E7%A9%B6%E9%87%8F%E5%AD%90%E9%81%8B%E7%AE%97%E8%83%BD%E5%8A%9B%E4%BB%A5/3760608060711164/",
+    "https://www.facebook.com/jdsportsmalaysia/posts/nike-air-jordan-4-white-oreo-is-now-available-online-strictly-1-pair-per-person/1700082210190383/",
+    "https://www.facebook.com/thechosen.store/posts/its-a-womens-shoe-but-that-doesnt-mean-men-are-unable-to-rock-em-preorderreadyst/324638665821918/",
+    "https://www.facebook.com/hoopsstation/posts/air-jordan-1-gs-drop-available-now-at-gurney-paragon-penang-the-air-jordan-1-gs/3307924932602999/",
+    "https://www.facebook.com/groups/524063810597424/posts/1149439208059878/",
+    "https://www.facebook.com/QSPlusNZ/",
+    "https://m.facebook.com/urbanjungle.malta/photos/making-your-fridays-legendary-air-jordan-4rm-light-bone-%EF%B8%8Fvisit-us-in-store-now-t/1015398373948623/",
+    "https://www.facebook.com/jdsportsmalaysia/posts/soar-high-for-the-blue-sky-air-jordan-1-grab-em-for-the-lil-ones-at-jd-today-lit/1469810169884256/",
+    "https://www.facebook.com/Corvinus.Official/posts/for-the-first-time-corvinus-university-of-budapest-is-represented-in-all-five-qs/1541409744690536/",
+    "https://www.facebook.com/universitycollegedublin/videos/university-college-dublin-climbs-to-38th-place-in-qs-european-university-ranking/2360134924408952/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "OrangeQS note 社長",
+   "results": [
+    "https://orangeqs.com/",
+    "https://www.youtube.com/watch?v=f_ZMq8BWIMo",
+    "https://nl.linkedin.com/company/orangeqs",
+    "https://ventures.tno.nl/portfolio/orange-quantum-systems/",
+    "https://quantumcomputingreport.com/orangeqs-extends-seed-round-to-e15m-17-6m-usd-and-launches-partnership-program/",
+    "https://orangeqs.com/news/eic-fund-investment-and-max-partnership-program-rigetti-quantware-peak-quantum/",
+    "https://www.qbeat.vc/portfolio-companies/orangeqs",
+    "https://ioplus.nl/en/posts/dutch-record-quantum-computing-startup-orange-qs-raises-12-mln",
+    "https://www.crunchbase.com/organization/orange-quantum-systems",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "OrangeQS X 投稿",
+   "results": [
+    "https://orangeqs.com/news/eic-fund-investment-and-max-partnership-program-rigetti-quantware-peak-quantum/",
+    "https://unitary.foundation/posts/2025_orangeqs_membership_announcement/",
+    "https://www.youtube.com/watch?v=f_ZMq8BWIMo",
+    "https://nl.linkedin.com/company/orangeqs",
+    "https://orangeqs.com/",
+    "https://quantumcomputingreport.com/orangeqs-extends-seed-round-to-e15m-17-6m-usd-and-launches-partnership-program/",
+    "https://www.datacenterdynamics.com/en/news/quantum-chip-testing-startup-orangeqs-closes-12-million-oversubscribed-seed-round/",
+    "https://www.qbeat.vc/portfolio-companies/orangeqs",
+    "https://x.com/orangeqs",
+    "https://x.com/hashtag/OrangeQS?f=live"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部23頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部23頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部23頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部23頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部23頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部23頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部23頁・検索12回）"
+ }
+}

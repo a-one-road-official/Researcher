@@ -1,0 +1,834 @@
+{
+ "name": "株式会社ニッシンテクノ",
+ "aliases": [],
+ "context": "ipros_all:小ロット",
+ "researched_at": "2026-12-01T15:50:57.136788+00:00",
+ "official_url": "https://nissin-techno.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "東大阪市吉田1-10-30",
+    "url": "https://www.techplaza.city.higashiosaka.osaka.jp/search/company/732",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者名",
+    "value": "森　快行 (モリ　ヨシユキ)",
+    "url": "https://www.techplaza.city.higashiosaka.osaka.jp/search/company/732",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "20人",
+    "url": "https://www.techplaza.city.higashiosaka.osaka.jp/search/company/732",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "製品分野": [
+   {
+    "quote": "株式会社ニッシンテクノ | 株式会社ニッシンテクノは、冷間圧造用金型工具・関連部品・治具の製造販売をする会社です",
+    "url": "https://nissin-techno.com/",
+    "pass": 1
+   },
+   {
+    "quote": "やわらかい素材を”金型いらず”でカタチにする加工メーカー",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "3Dデータをもとに金型不要でゴム部品を製作",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "【コラム】金型を作らずにゴム部品を作る方法",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "コスト削減！金型不要のゴム部品を作る方法をご紹介!",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "ゴムが削れる？金型いらずのゴム切削加工で試作から量産までサポート",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "カナックパーツ（ダイカスト金型向け）_Ver.2",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "【課題解決事例】電子部品用金型（インサート成形用）",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "Φ6mm×10mmの部品を使用！インサート部品の整列および金型の水平出...",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "試作・治具・機械部品から量産まで対応します",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "金型作成から射出成型、...",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "良い製品を量産するためには必ず、良い金型が必要となります",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "【加工実績進呈】プラスチックブロー成型金型の製作・修理",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "医薬品・化粧品・食品容器・日用雑貨・建築関連などの金型製作に！古い金型...",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "金型不要！だからコスト削減と短納期が可能に！【ルータ加工】",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "低粘度・速硬化性や可とう性などの特性！パワーデバイス・半導体などに好適",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "【開発・技術資料進呈中！】ブラジャパット金型",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "これが一貫生産！ 精密インサート成形用金型の設計～試作、量産まで",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "モータースポーツ、電気自動車から旧車まで！理想の車のためのパーツ開発を...",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ニッシンテクノは、主に冷間圧造向け金型工具、関連部品、治具の製造・販売を行っている会社です",
+    "url": "https://mono.ipros.com/company/detail/2052335/",
+    "pass": 3
+   },
+   {
+    "quote": "冷間圧造向け金型工具のことならぜひ当社にご相談下さい",
+    "url": "https://mono.ipros.com/company/detail/2052335/",
+    "pass": 3
+   },
+   {
+    "quote": "■冷間圧造向け金型工具、関連部品、治具の製造・販売",
+    "url": "https://mono.ipros.com/company/detail/2052335/",
+    "pass": 3
+   },
+   {
+    "quote": "冷間圧造向け金型工具（パンチ、ピン,ケース類）、部品（ロール、爪、スピンドル類）",
+    "url": "https://www.techplaza.city.higashiosaka.osaka.jp/search/company/732",
+    "pass": 3
+   },
+   {
+    "quote": "自動車、自転車、電機、機械、建設資材",
+    "url": "https://www.techplaza.city.higashiosaka.osaka.jp/search/company/732",
+    "pass": 3
+   },
+   {
+    "quote": "冷間圧造向け工具・治具および各種機械部品の製造販売",
+    "url": "https://www.techplaza.city.higashiosaka.osaka.jp/search/company/732",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "現在、当社代表者を装い、LINE グループの作成やグループへの招待を要求する不審なメールが確認されています",
+    "url": "https://nissin-techno.com/",
+    "pass": 1
+   },
+   {
+    "quote": "これらのメールは当社および当社代表者とは一切関係がなく、代表者含め当社からこのような依頼を行うことはございません",
+    "url": "https://nissin-techno.com/",
+    "pass": 1
+   },
+   {
+    "quote": "万が一、同様の不審なメールを受信された場合は、メールの開封やリンククリックを行わず、速やかに削除してください",
+    "url": "https://nissin-techno.com/",
+    "pass": 1
+   },
+   {
+    "quote": "メールを受け取った後、",
+    "url": "https://nissin-techno.com/",
+    "pass": 1
+   },
+   {
+    "quote": "グループ作成時の注意事項： •他の方を招待しないでください •グループは「作成のみ」で結構です グループの作成が完了しましたら、 LINE グループの QR コード を 本メール宛にご送付ください",
+    "url": "https://nissin-techno.com/",
+    "pass": 1
+   },
+   {
+    "quote": "mail: info@nissin-techno.com",
+    "url": "https://nissin-techno.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Mail info@nissin-techno.com",
+    "url": "https://nissin-techno.com/wp/wp-content/uploads/2024/12/2025calender.pdf",
+    "pass": 2
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "すべての製品を見る (6)",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "新製品開発・展示会用モデル製作｜切削・造形・塗装・印刷一括対応",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "新製品開発・展示会・デザイン検証用モデルを一括製作",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "すべての製品を見る (26)",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "すべての製品を見る (337)",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "すべての製品を見る (36)",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "すべての製品を見る (22)",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "すべての製品を見る (51)",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "すべての製品を見る (4)",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "すべての製品を見る (7)",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "線材を利用した金属ハンガー・その他製品陳列用小物のことなら当社にお任せ...",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "すべての製品を見る (8)",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "【制作事例vol.4プレゼント】製品写真集",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "アルゴン溶接と酸洗処理を施した製品等、キャビテックの製作事例を掲載した...",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "【制作事例vol.3プレゼント】製品写真集",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "板金製品や製缶関連製品など、キャビテックの製作事例を掲載した写真集",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "すべての製品を見る (9)",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "作業員はアースされた状態で作業！クリーンな環境で電気製品を組み立て",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "保管方法などに留意して安全に加工！当社のマグネシウム製品をご紹介",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "すべての製品を見る (14)",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "チタン製品をステンレス同様の美しい光沢を光沢を放つことが出来ます",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "すべての製品を見る (23)",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "エンボス加工の立体的な模様やデザインにより製品の外観を向上させることが...",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "すべての製品を見る (99)",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "良い製品を量産するためには必ず、良い金型が必要となります",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(8)",
+    "url": "https://mono.ipros.com/company/detail/2052335/",
+    "pass": 3
+   },
+   {
+    "quote": "東大阪市を拠点に、自社設備と技術に加え、信頼できるネットワークによって、さまざまな製品を小ロットから製作・販売しております",
+    "url": "https://mono.ipros.com/company/detail/2052335/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (8)",
+    "url": "https://mono.ipros.com/company/detail/2052335/",
+    "pass": 3
+   },
+   {
+    "quote": "私たちは創業以来、自ら培ってきた技術力と、多くのパートナー企業の技術力をネットワークすることで、より高い精度の製品をより短期間で製造していきます",
+    "url": "https://www.techplaza.city.higashiosaka.osaka.jp/search/company/732",
+    "pass": 3
+   },
+   {
+    "quote": "また昨今は冷間圧造だけではなく、様々な機械部品、金属製品のご要望もお受けしております",
+    "url": "https://www.techplaza.city.higashiosaka.osaka.jp/search/company/732",
+    "pass": 3
+   },
+   {
+    "quote": "切削、研削、放電加工などの自社一貫生産に加え、優れたパートナー企業のご協力をいただき、様々な高精度製品を最短納期で製作しております",
+    "url": "https://www.techplaza.city.higashiosaka.osaka.jp/search/company/732",
+    "pass": 3
+   },
+   {
+    "quote": "製品カタログ、会社案内等",
+    "url": "https://www.techplaza.city.higashiosaka.osaka.jp/search/company/732",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "試作・小ロット製作をワンストップ対応！樹脂・金属加工から調色・塗装・各...",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "金属・樹脂部品の多品種少量生産から量産まで対応",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "インサート成形、スーパーエンプラなどの高機能樹脂に対応した設備にて24...",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "保管方法などに留意して安全に加工！当社のマグネシウム製品をご紹介",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "チタン製品をステンレス同様の美しい光沢を光沢を放つことが出来ます",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "樹脂材料をはじめ、アルミ材料や真鍮、マグネシウムなど各種金属も対応！",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "試作・小ロット製作をワンストップ対応！樹脂・金属加工から調色・塗装・各...",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "多品種少量生産・部品一括調達｜切削・鋳造・板金・塗装・印刷",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "金属・樹脂部品の多品種少量生産から量産まで対応",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "自社設計・製作のロッカー・オフィス家具・スチール家具をオーダーメイドで...",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "短納期や1個からの小ロット...",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "ゴムが削れる？金型いらずのゴム切削加工で試作から量産までサポート",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "試作・治具・機械部品から量産まで対応します",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "試作から生産設備部品まで1個から...",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "高精度・小ロット発注 日本とタイで完全サポート！技術と精度で私達が解決...",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "【モノづくりの街・東大阪からメッキ、塗装で全国展開へ】少量多品種に対応...",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "【真空めっき加工】試作品、多品種小ロットから、意匠性ならお任せ！",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "回路基板の簡易的試作！ 試作の試作、確認項目が限定的等の条件であればこ...",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "ヨリ速く、ヨリ正確に、ヨリ麗しく【試作・モノづくりの総合モデル屋】",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "匠の技が生み出すハンドワーク！様々なニーズに対応したハイレベルな試作品...",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "オーダーメイドの特殊ネジを材料からワンストップで生産します！",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "【防水工事】安達製ライスターでおなじみ転圧ローラー！特注ノズル！",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "広範囲な用途、素材に対応な転圧ローラー、特注ノズルをご紹介！",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "試作から量産まで幅広い加工方法と技術で 東大阪のオンリーワン企業を目...",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "金属加工の試作全般がお受けできます！±0.01mmの精度も可能",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "NC旋盤、プレス、アッセンブリー、１個の試作から量産まで対応できる金属...",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "完全受注生産体制！ 金属加工総合メーカーにお任せ下さい！",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "オーダーメイドに自信あり！機械装置設計・機械部品加工はお任せ下さい",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "これが一貫生産！ 精密インサート成形用金型の設計～試作、量産まで",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "プレスで抜け止め 他1,000種類以上の特注品製作実績！",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "90％が特注品",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "東大阪市を拠点に、自社設備と技術に加え、信頼できるネットワークによって、さまざまな製品を小ロットから製作・販売しております",
+    "url": "https://mono.ipros.com/company/detail/2052335/",
+    "pass": 3
+   },
+   {
+    "quote": "多品種小ロットで、手で持てるサイズが得意です",
+    "url": "https://www.techplaza.city.higashiosaka.osaka.jp/search/company/732",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "新製品開発・展示会用モデル製作｜切削・造形・塗装・印刷一括対応",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "産業機器の保守・廃番部品の代替製作｜切削・造形・塗装一括対応",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   },
+   {
+    "quote": "超急速冷凍機『AMT SUPER FREEZER』は5kg/H～1t/...",
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "私たちが作り出すもの | 製品 情報 - 株式会社ニッシンテクノ — 私たちが作り出すもの | 製品 情報 - 株式会社ニッシンテクノ 株式会社ニッシンテクノ https://nissin-techno.com > produce",
+    "url": "https://nissin-techno.com/produce",
+    "pass": 3
+   },
+   {
+    "quote": "ニッシンテクノ | 企業 情報 | イプロスものづくり — ニッシンテクノ | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2052335/",
+    "pass": 3
+   },
+   {
+    "quote": "会社情報 - 株式会社ニッシンテクノ — 会社情報 - 株式会社ニッシンテクノ 株式会社ニッシンテクノ https://nissin-techno.com > company",
+    "url": "https://nissin-techno.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社ニッシンテクノ - 東大阪市技術交流プラザ — 株式 会社ニッシンテクノ - 東大阪市技術交流プラザ 東大阪市技術交流プラザ https://www.techplaza.city.higashiosaka.osaka.jp > company",
+    "url": "https://www.techplaza.city.higashiosaka.osaka.jp/search/company/732",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社ニッシンテクノ | 加工 会社 ナビ - 営業製作所 — 株式 会社ニッシンテクノ | 加工 会社 ナビ - 営業製作所 営業製作所株式会社 https://eigyo-mfg.com > TOP > 大阪府の加工会社",
+    "url": "https://eigyo-mfg.com/service/navi/company/QTXkSGjQkDhw",
+    "pass": 3
+   },
+   {
+    "quote": "有限 会社ニッシンテクノ の転職・企業 概要 - doda — 有限 会社ニッシンテクノ の転職・企業 概要 - doda doda https://doda.jp > View > Company > j_id__10128111253",
+    "url": "https://doda.jp/DodaFront/View/Company/j_id__10128111253/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社ニッシンテクノ — お問い合わせ - 株式会社ニッシンテクノ 株式会社ニッシンテクノ https://nissin-techno.com > contact",
+    "url": "https://nissin-techno.com/contact",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 ニッシンテクノ システム | Utsunomiya-shi Tochigi 株式会社 ニッシンテクノ システム | Utsunomiya-shi Tochigi Facebook https://www.facebook.com > nisshintechno",
+    "url": "https://www.facebook.com/nisshintechno/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://nissin-techno.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://nissin-techno.com/wp/wp-content/uploads/2024/12/2025calender.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://nissin-techno.com/wp/wp-content/uploads/2023/12/2024calender.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://nissin-corp.com/quick_delivery/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2052335/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.techplaza.city.higashiosaka.osaka.jp/search/company/732",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nissin-g.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nissinel.co.jp/nissin/form/input",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/nisshintechno/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ニッシンテクノ 取扱製品 試作 小ロット",
+   "results": [
+    "https://nissin-techno.com/produce",
+    "https://nissin-corp.com/quick_delivery/",
+    "https://mono.ipros.com/search/company/?business_class=33&city=27227",
+    "https://www.nissinsangyo.jp/technical/technical_cat/powder_molding/",
+    "https://www.nissintechno.co.jp/",
+    "https://nissin-inc.co.jp/solution/development/",
+    "https://nissin-techno.com/qa",
+    "https://mono.ipros.com/cg1/%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/?p=10",
+    "https://nicerapidtooling.com/ja/services/low-volume-manufacturing",
+    "https://nissin-techno.com/product"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ニッシンテクノ 会社概要 事業内容",
+   "results": [
+    "https://mono.ipros.com/company/detail/2052335/",
+    "https://nissin-techno.com/company",
+    "https://www.techplaza.city.higashiosaka.osaka.jp/search/company/732",
+    "https://eigyo-mfg.com/service/navi/company/QTXkSGjQkDhw",
+    "https://doda.jp/DodaFront/View/Company/j_id__10128111253/",
+    "https://ja.nc-net.or.jp/company/93547/",
+    "https://job.mynavi.jp/28/pc/search/corp23199/outline.html",
+    "https://www.nissintechno.co.jp/",
+    "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=6122001005778",
+    "https://nissin-techno.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ニッシンテクノ お問い合わせ メール",
+   "results": [
+    "https://nissin-techno.com/contact",
+    "https://www.nissin-g.com/contact/",
+    "https://www.nissinel.co.jp/nissin/form/input",
+    "https://www.n-s-group.co.jp/contact/",
+    "https://nissincorp.com/contactform/",
+    "https://nissin-tecnos.jp/contact/",
+    "https://nisshin-premix.com/premix/index/contact/",
+    "https://www.n-techno.co.jp/contact/",
+    "https://www.nissin-japan.com/pages/contact",
+    "https://www.nissintechno.co.jp/contact"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com ニッシンテクノ",
+   "results": [
+    "https://note.com/sld_corporation/n/ne184364b27bf",
+    "https://note.com/riowarai/n/n8ca8b3b7cff3",
+    "https://note.com/good_dill292/n/n7b77afbb05b8",
+    "https://note.com/tech_nomad/n/n5eefb5eda986",
+    "https://note.com/su_careerbuddy",
+    "https://note.com/tofu116/n/nd2d7368c49d3",
+    "https://note.com/serendip_hd7318/n/ne2cb67c843bf",
+    "https://note.com/usagineko55/n/n6436403df7f0",
+    "https://note.com/shinsekai_tech",
+    "https://note.com/cos_cameraman1/n/nb666e4e37902"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:x.com ニッシンテクノ",
+   "results": [
+    "https://x.com/ns_tool/status/1986313479603822632",
+    "https://x.com/tanabe4486/status/2116071015352869334",
+    "https://x.com/quickdisclosure/status/2119399702429110359",
+    "https://x.com/CareerSelect2/status/2077365562863210995",
+    "https://x.com/sorave55/status/2093516490918207522",
+    "https://x.com/f_Tatsu_ya/status/1773847311493595301",
+    "https://x.com/CHIWEENIECAREE/status/2115941757909356973",
+    "https://x.com/GSOPnanjo/status/1939867198044188920",
+    "https://x.com/study_just2020/status/2119982205799972973"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:linkedin.com ニッシンテクノ",
+   "results": [
+    "https://jp.linkedin.com/company/technoproducer",
+    "https://www.linkedin.com/pub/dir/Takashi/Shirai",
+    "https://www.linkedin.com/pub/dir/Seiichi/Arai",
+    "https://jp.linkedin.com/in/masaaki-aoki-6198941b",
+    "https://www.linkedin.com/pub/dir/Haruka/Takagi",
+    "https://jp.linkedin.com/in/yasushi-nobukuni-21854186",
+    "https://www.linkedin.com/pub/dir/Takeshi/Nakada/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://jp.linkedin.com/company/%E3%83%86%E3%82%AF%E3%83%8E%E3%83%97%E3%83%AD%E3%83%BB%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9%EF%BC%88%E6%A0%AA%EF%BC%89",
+    "https://www.linkedin.com/pub/dir/%E6%95%8F%E5%B9%B8/+"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com ニッシンテクノ",
+   "results": [
+    "https://www.facebook.com/nisshintechno/",
+    "https://www.facebook.com/NSTOOL.PR/posts/%E5%8D%94%E8%B3%9B%E5%87%BA%E5%B1%95%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%BD%E3%83%87%E3%82%A3%E3%83%83%E3%82%AF%E6%A7%98-sodickcoltd-%E3%81%8C%E4%B8%BB%E5%82%AC%E3%81%99%E3%82%8B%E8%A5%BF%E6%97%A5%E6%9C%AC%E6%94%AF%E5%BA%97%E3%83%97%E3%83%A9%E3%82%A4%E3%83%99%E3%83%BC%E3%83%88%E3%82%B7%E3%83%A7%E3%83%BC2026%E3%81%8C%E9%96%8B%E5%82%AC%E3%81%95%E3%82%8C%E3%81%BE%E3%81%99%E6%9C%AC%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%AB%E3%81%82%E3%81%9F%E3%82%8A%E5%BC%8A%E7%A4%BE%E3%82%82%E5%8D%94%E8%B3%9B%E5%87%BA%E5%B1%95%E3%81%99%E3%82%8B/1389708582948711/",
+    "https://www.facebook.com/pertechtual1973/videos/1473525548069045/",
+    "https://www.facebook.com/aktio.jp/posts/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9-%E6%97%A5%E6%B8%85%E9%A3%9F%E5%93%81-presents-%E7%AC%AC17%E5%9B%9E%E3%83%A9%E3%82%AF%E3%83%AD%E3%82%B9%E5%85%A8%E6%97%A5%E6%9C%AC%E5%A4%A7%E5%AD%A6%E9%81%B8%E6%89%8B%E6%A8%A9%E5%A4%A7%E4%BC%9A%E3%82%92%E5%BF%9C%E6%8F%B4%E3%81%97%E3%81%BE%E3%81%99-%E3%82%A2%E3%82%AF%E3%83%86%E3%82%A3%E3%82%AA%E3%81%AF2026%E5%B9%B411%E6%9C%8814%E6%97%A5%E5%9C%9F-12%E6%9C%8820%E6%97%A5%E6%97%A5%E3%81%AB%E9%96%8B%E5%82%AC%E3%81%95%E3%82%8C%E3%82%8B/1547016194124447/",
+    "https://www.facebook.com/DataScopeInc/posts/%E6%8E%B2%E8%BC%89%E6%83%85%E5%A0%B1%E9%80%B1%E5%88%8A-%E9%AB%98%E9%BD%A2%E8%80%85%E4%BD%8F%E5%AE%85%E6%96%B0%E8%81%9E10%E6%9C%8827%E6%97%A5%E5%8F%B7-%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E9%AB%98%E9%BD%A2%E8%80%85%E4%BD%8F%E5%AE%85%E6%96%B0%E8%81%9E%E7%A4%BE%E6%9C%AC%E7%A4%BE%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA%E4%BB%A3%E8%A1%A8%E5%8F%96%E7%B7%A0%E5%BD%B9-%E7%B6%B2%E8%B0%B7%E6%95%8F%E6%95%B0%E7%99%BA%E5%88%8A%E3%81%AE%E9%80%B1%E5%88%8A-%E9%AB%98%E9%BD%A2%E8%80%85%E4%BD%8F%E5%AE%85%E6%96%B0%E8%81%9E10%E6%9C%8827%E6%97%A5%E5%8F%B7%E3%81%AB%E3%83%8B%E3%83%83%E3%82%B7%E3%83%B3%E3%83%88%E3%83%BC%E3%82%A2/427887258880877/",
+    "https://www.facebook.com/techno.trontier/",
+    "https://www.facebook.com/100057483098903/posts/%E7%89%9B%E3%82%84%E3%82%8F%E3%82%89%E3%81%8B%E3%83%95%E3%82%A3%E3%83%B3%E3%82%AC%E3%83%BC%E3%82%B9%E3%83%86%E3%83%BC%E3%82%AD%E3%81%AA%E3%81%A9%E3%81%A7%E3%81%8A%E3%81%AA%E3%81%98%E3%81%BF%E3%81%AE%E3%83%8B%E3%83%83%E3%82%B7%E3%83%B3%E3%82%B0%E3%83%AB%E3%83%A1%E3%83%93%E3%83%BC%E3%83%95%E6%A0%AA%E3%81%95%E3%82%93%E3%81%AE%E5%B7%A5%E5%A0%B4%E3%82%92%E8%A6%8B%E5%AD%A6%E3%81%95%E3%81%9B%E3%81%A6%E9%A0%82%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%E6%84%9B%E5%AA%9B%E5%B7%A5%E5%A0%B4%E9%96%8B%E6%A5%AD%EF%BC%93%EF%BC%90%E5%91%A8%E5%B9%B4%E3%81%AE%E8%A8%98%E5%BF%B5%E5%BC%8F%E5%85%B8%E3%81%A8%E4%BD%B5%E3%81%9B%E3%81%A6%E3%81%AE%E8%A8%AA%E5%95%8F%E3%81%A7%E3%81%97%E3%81%9F%E5%8E%9F%E6%96%99%E3%81%82%E3%82%8A%E3%81%8D%E3%81%A7/999672066747606/",
+    "https://www.facebook.com/Nachikatsuura/posts/%E7%94%A3%E5%AE%98%E5%AD%A6%E9%80%A3%E6%90%BA%E3%83%87%E3%83%BC%E3%82%BF%E3%81%A8%E3%83%86%E3%82%AF%E3%83%8E%E3%83%AD%E3%82%B8%E3%83%BC%E3%81%A7%E6%9C%AA%E6%9D%A5%E3%81%AE%E6%B5%B7%E3%81%A8%E3%81%BE%E3%81%A1%E3%82%92%E3%81%A4%E3%81%AA%E3%81%90%E6%B5%B7%E6%B4%8Bdx%E3%82%92%E5%A7%8B%E5%8B%95%E3%81%97%E3%81%BE%E3%81%99-%E9%82%A3%E6%99%BA%E5%8B%9D%E6%B5%A6%E7%94%BA%E3%81%AF%E6%85%B6%E6%87%89%E7%BE%A9%E5%A1%BE%E5%A4%A7%E5%AD%A6sfc%E7%A0%94%E7%A9%B6%E6%89%80%E3%82%A2%E3%83%89%E3%82%BD%E3%83%AB%E6%97%A5%E9%80%B2%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%81%A8%E3%81%AE%E4%B8%89%E8%80%85%E3%81%A7%E7%94%A3%E5%AE%98%E5%AD%A6%E9%80%A3%E6%90%BA%E5%8D%94%E5%AE%9A%E3%82%92%E7%B7%A0/1146707804532503/",
+    "https://www.facebook.com/bizreach/posts/%E4%BC%8A%E8%97%A4%E5%BF%A0%E3%83%86%E3%82%AF%E3%83%8E%E3%82%BD%E3%83%AA%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%BA%E3%81%8C%E4%BA%BA%E6%9D%90%E3%82%92%E5%8B%9F%E9%9B%86ctc%E3%82%BD%E3%83%AA%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E5%96%B6%E6%A5%AD%E3%81%AE%E7%9F%A5%E3%82%89%E3%82%8C%E3%81%96%E3%82%8B%E9%AD%85%E5%8A%9B%E9%80%A3%E8%BC%8902-%E5%8B%9F%E9%9B%86%E6%9C%9F%E9%96%932021%E5%B9%B48%E6%9C%8819%E6%97%A5%E6%9C%A8-2021%E5%B9%B49%E6%9C%8815%E6%97%A5%E6%B0%B4/6216335628408738/",
+    "https://www.facebook.com/people/株式会社ニッシンテクノ/100068895517237/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ニッシンテクノ note 社長",
+   "results": [
+    "https://nissin-techno.com/company",
+    "https://note.com/fcctechno/m/md03bf6f5ec7b",
+    "https://doda.jp/DodaFront/View/Company/j_id__10128111253/",
+    "https://www.techplaza.city.higashiosaka.osaka.jp/search/company/732",
+    "https://cnavi.g-search.or.jp/detail/6122001005778.html",
+    "https://x.com/sadaaki",
+    "https://note.com/t_base",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://nissin-techno.com/",
+    "https://nissin-inc.co.jp/company/greetings/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "ニッシンテクノ X 投稿",
+   "results": [
+    "https://nissin-techno.com/",
+    "https://x.com/nissin_plasma",
+    "https://nissin-inc.co.jp/company/sns-policy/",
+    "https://www.techplaza.city.higashiosaka.osaka.jp/search/company/732",
+    "https://www.ns-tool.com/ja/products/product_information/x_coating/",
+    "https://nissin-techno.com/topics/blog",
+    "https://x.com/nissinjapan",
+    "https://www.nissin-technis.jp/",
+    "https://x.com/nissintechno",
+    "https://nissin-techno.com/author/nissintechno"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部7頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部7頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部7頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部7頁・検索9回）"
+ }
+}

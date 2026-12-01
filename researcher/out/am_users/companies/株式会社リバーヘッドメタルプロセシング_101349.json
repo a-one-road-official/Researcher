@@ -1,0 +1,1241 @@
+{
+ "name": "株式会社リバーヘッドメタルプロセシング",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T15:47:47.484726+00:00",
+ "official_url": "https://rhmp.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "長年にわたり、治工具製品や自動車のサスペンション部品など、大型部品の機械加工を担ってきました",
+    "url": "https://rhmp.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品一点ごとに状態を確認し、品質を保ったままお客様のもとへお届けします",
+    "url": "https://rhmp.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "治具のように構成部品が多く、精度が求められる製品では、",
+    "url": "https://rhmp.jp/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "安定した品質の製品をお届けできる体制を整えています",
+    "url": "https://rhmp.jp/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "治具のような複雑な製品で、構成部品の多い製品を製造する際、設計する会社・製造する会社が分かれると、品質の不安定化、コストの増加、リードタイムの増大といった問題につながります",
+    "url": "https://rhmp.jp/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "しかし、リバーヘッドメタルプロセシングでは、お客様の試作開発に携わる関係上、自社製品に対する要求精度も高く、品質の担保が必要となっていました",
+    "url": "https://rhmp.jp/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "長年にわたり治工具製品や自動車のサスペンション部品などの700mmを超える大型機械加工を担ってきました",
+    "url": "https://rhmp.jp/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "汎用設備を用いた機械加工も行ってはいますが、複雑形状・異形状の製品の場合にはデータを用いた効率的な加工を行うことがポイントとなります",
+    "url": "https://rhmp.jp/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "当社の製品の多くは自社で設計しているものであり、お客様の構想を見えるか・データ化を行い、提案し、コスト面で最適な形の提供を行っています",
+    "url": "https://rhmp.jp/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "自動車などでは、意匠性の面から様々なデザイン性を含んだ部品が増えてきており、当社で製造をする製品も複雑な形状を持つ部品や自由曲面と呼ばれる複雑な形状を持つ部品など様々な製品が増えていきます",
+    "url": "https://rhmp.jp/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "その中で、マシニングセンタだけでは加工が難しいと考え、当社では先述の５軸加工機の導入や、こちらで紹介をしているワイヤーカット放電加工機の導入を行うことで、高精度化が進む製品に対して最適な加工方法の提案ができ、さらに外注を使うことなく内製化を進めることで開発リードタイム短縮の一翼を担っています",
+    "url": "https://rhmp.jp/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "【特徴2】自由曲面・複雑曲面などのデザイン性を考慮した難易度の高い製品も対応",
+    "url": "https://rhmp.jp/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "本ページでは、工程別・目的別・製品カテゴリ別に、これまでの設計・製作事例をご紹介しています",
+    "url": "https://rhmp.jp/tag",
+    "pass": 1
+   },
+   {
+    "quote": "新製品立ち上げに伴う組立治具の新規設計、作業効率改善を目的とした改修、ポカヨケ構造の追加など、構想段階からご相談いただけます",
+    "url": "https://rhmp.jp/tag/assembly-process",
+    "pass": 1
+   },
+   {
+    "quote": "本製品は、自動車製造現場で使用されるシムプレート製作用の打ち抜き金型です",
+    "url": "https://rhmp.jp/jig/shim-plate-punching-die",
+    "pass": 1
+   },
+   {
+    "quote": "小ロット製品に対応した成形・仕上げ工程を構築しました",
+    "url": "https://rhmp.jp/jig/automotive-cover-inspection-hand-finishing-jig",
+    "pass": 1
+   },
+   {
+    "quote": "対象製品は生産数量が少なく、ロットは数個程度でした",
+    "url": "https://rhmp.jp/jig/automotive-cover-inspection-hand-finishing-jig",
+    "pass": 1
+   },
+   {
+    "quote": "本製品は、自動車用エンジンの主要部品であるシリンダーヘッドの試作追加工事例です",
+    "url": "https://rhmp.jp/jig/cylinder-head-prototype-sensor-grooving",
+    "pass": 1
+   },
+   {
+    "quote": "本製品は、自動車エンジン部品であるオルタネーター周辺のブラケット（支持具）です",
+    "url": "https://rhmp.jp/jig/alternator-bracket-prototype-machining",
+    "pass": 1
+   },
+   {
+    "quote": "支柱はワンタッチで交換可能とし、加工品目ごとに対応できる構成としました",
+    "url": "https://rhmp.jp/jig/automotive-laser-fixture-cost-optimized",
+    "pass": 1
+   },
+   {
+    "quote": "量産用の順送プレス金型を製作する前に、成形方法および最終製品の寸法・形状を確認する必要がありました",
+    "url": "https://rhmp.jp/jig/progressive-press-prototype-die",
+    "pass": 1
+   },
+   {
+    "quote": "成形方法および製品寸法の検証が可能となりました",
+    "url": "https://rhmp.jp/jig/progressive-press-prototype-die",
+    "pass": 1
+   },
+   {
+    "quote": "量産用順送プレス金型は高額となるため、成形条件や製品寸法を事前に確認する工程が必要でした",
+    "url": "https://rhmp.jp/jig/progressive-press-prototype-die",
+    "pass": 1
+   },
+   {
+    "quote": "こちらでは当社で設計・製作した試作開発治具を中心に製品事例を掲載しています",
+    "url": "https://jig-order.com/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車の足回り部品の溶接治具や、リチウムイオン電池の製造を行う際の治具を\"製品分類\"、\"製作対象\"、\"業界\"、\"サイズ\"などを切り口に簡単な解説付きで紹介しております",
+    "url": "https://jig-order.com/",
+    "pass": 3
+   },
+   {
+    "quote": "「試作開発治具設計・製作.com」を運営しているリバーヘッドメタルプロセシングは、国内の自動車メーカーを中心にリチウムイオン電池の評価治具・寸法測定治具などを中心に数多くの製品を納めてきました",
+    "url": "https://jig-order.com/",
+    "pass": 3
+   },
+   {
+    "quote": "試作開発段階というのは、試作品が正しくできることはもちろんですが、その製造プロセスや測定プロセスを構築し、量産に向けて段階的に製品の品質を向上させていくこともポイントと言えます",
+    "url": "https://jig-order.com/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(41)",
+    "url": "https://mono.ipros.com/company/detail/2070475/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (41)",
+    "url": "https://mono.ipros.com/company/detail/2070475/",
+    "pass": 3
+   },
+   {
+    "quote": "製品受け用の治具の開発で最適な材料はどのようなものがありますか？",
+    "url": "https://jig-order.com/qa/",
+    "pass": 3
+   },
+   {
+    "quote": "製品（ワーク）図のない製品も最適な治具の製造が可能でしょうか？",
+    "url": "https://jig-order.com/qa/",
+    "pass": 3
+   },
+   {
+    "quote": "恒温室と各種検査装置と取り揃え、図面仕様に合った治具・製品提供",
+    "url": "https://jig-order.com/qa/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "5軸CNC加工を含む金属加工機能と連携し、加工性、材質、精度、検査条件を踏まえた部品製作・再製作につなげます",
+    "url": "https://rhmp.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dデータから形状・材質・加工方法を判断し、概算レンジを早期にご提示します",
+    "url": "https://rhmp.jp/3d_data",
+    "pass": 1
+   },
+   {
+    "quote": "「この形状、この材質で削れるか？」に、3Dデータを見た段階でお答えします",
+    "url": "https://rhmp.jp/3d_data",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂歯車 破壊試験治具｜材料変更評価用トルク負荷試験構造",
+    "url": "https://rhmp.jp/tag/inspection-process",
+    "pass": 1
+   },
+   {
+    "quote": "セラミック製触媒用マーキング治具｜ベンチテスト後の追加工識別対応",
+    "url": "https://rhmp.jp/tag/machining-process",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂ロープ用熱プレス治具｜最大400℃・800Kgf対応の成形装置",
+    "url": "https://rhmp.jp/tag/forming-process",
+    "pass": 1
+   },
+   {
+    "quote": "セルをセットする部分にはジュラコン（樹脂）を採用し、傷防止と滑らかな接触面を確保しました",
+    "url": "https://rhmp.jp/jig/battery-terminal-forming-jig",
+    "pass": 1
+   },
+   {
+    "quote": "量産工程において使用される試作開発治具設計・製作は、使用環境や測定対象となるワークの材質などによって設計変更や使用変更がなされます",
+    "url": "https://jig-order.com/",
+    "pass": 3
+   },
+   {
+    "quote": "溶接治具、評価治具、ダイカストなどの製作における生産能力や生産体制に関することや、複雑加工や金属・樹脂などの材料選定、設計など試作開発治具に関する技術相談など、ご相談の際の参考になれば幸いです",
+    "url": "https://jig-order.com/qa/",
+    "pass": 3
+   },
+   {
+    "quote": "社内での機械加工品はもちろん、樹脂・製缶品も一貫調達が可能！",
+    "url": "https://jig-order.com/qa/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "試作後、量産時の価格が不安",
+    "url": "https://rhmp.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作・開発・少量生産ものづくり企業のベストパートナー",
+    "url": "https://rhmp.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作・開発・少量生産ものづくり企業のベストパートナー",
+    "url": "https://rhmp.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "試作・開発段階からの構想相談にも対応し、製作実績数千点",
+    "url": "https://rhmp.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "【特徴3】多品種少量の機械加工・組み立てラインによる短納期・特注対応を実現",
+    "url": "https://rhmp.jp/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "しかし、リバーヘッドメタルプロセシングでは、お客様の試作開発に携わる関係上、自社製品に対する要求精度も高く、品質の担保が必要となっていました",
+    "url": "https://rhmp.jp/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "試作開発治具の組み立て・動作チェックまでを一貫対応",
+    "url": "https://rhmp.jp/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "自動車メーカーを中心に試作開発の治具製作を行ってきました",
+    "url": "https://rhmp.jp/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "試作開発治具は、メーカーの開発担当者の方から依頼があり、ポンチ絵をもとに機能の確認・仕様の確認を行います",
+    "url": "https://rhmp.jp/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "試作開発治具についてはリバーヘッドメタルプロセシングへ",
+    "url": "https://rhmp.jp/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "試作開発治具の組み立てから動作チェックまでの一貫対応の特徴",
+    "url": "https://rhmp.jp/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "【特徴3】特注少ロット生産ならびに必要に応じて細かいメンテナンスに対応",
+    "url": "https://rhmp.jp/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "複雑曲面加工などの特注金型・加工具もお任せ",
+    "url": "https://rhmp.jp/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "【特徴3】ワイヤーカット放電加工機×3次元測定機で試作開発をサポート",
+    "url": "https://rhmp.jp/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "また、試作段階、多品種対応、量産前検証、工程改善、品質安定化など、目的に応じた構造設計にも対応可能です",
+    "url": "https://rhmp.jp/tag",
+    "pass": 1
+   },
+   {
+    "quote": "試作開発段階であり、図面が存在しない状態から設計を行う必要がありました",
+    "url": "https://rhmp.jp/tag",
+    "pass": 1
+   },
+   {
+    "quote": "2D図面化を待たずに、試作と治具の初動を前へ",
+    "url": "https://rhmp.jp/3d_data",
+    "pass": 1
+   },
+   {
+    "quote": "でも試作の初動が遅れるたびに、後工程が全部ずれていく",
+    "url": "https://rhmp.jp/3d_data",
+    "pass": 1
+   },
+   {
+    "quote": "初動が前倒しになるぶん、試作品や治具の納品が早くなります",
+    "url": "https://rhmp.jp/3d_data",
+    "pass": 1
+   },
+   {
+    "quote": "量産前の試作品、評価用部品",
+    "url": "https://rhmp.jp/3d_data",
+    "pass": 1
+   },
+   {
+    "quote": "試作開発から量産前評価まで、工程条件に合わせた最適な構造をご提案いたします",
+    "url": "https://rhmp.jp/tag/welding-process",
+    "pass": 1
+   },
+   {
+    "quote": "新規車種向けの溶接治具設計、ロボット設備更新に伴う治具改修、既存治具の精度改善、試作段階での構想設計など、図面未確定の段階からでもご相談可能です",
+    "url": "https://rhmp.jp/tag/welding-process",
+    "pass": 1
+   },
+   {
+    "quote": "・試作段階で将来の量産を見据えた構造設計をしたい",
+    "url": "https://rhmp.jp/tag/welding-process",
+    "pass": 1
+   },
+   {
+    "quote": "試作評価から量産工程内検査まで、目的に応じた構造をご提案いたします",
+    "url": "https://rhmp.jp/tag/inspection-process",
+    "pass": 1
+   },
+   {
+    "quote": "材料強度測定用治具｜90度曲げ引張対応の特注試験構造",
+    "url": "https://rhmp.jp/tag/inspection-process",
+    "pass": 1
+   },
+   {
+    "quote": "電池パック用電流・電圧導通検査治具｜試作～量産前対応の絶縁構造",
+    "url": "https://rhmp.jp/tag/inspection-process",
+    "pass": 1
+   },
+   {
+    "quote": "自動車カバー部品用検査・手板金加工治具｜小ロット対応の簡易成形後仕上げ",
+    "url": "https://rhmp.jp/tag/inspection-process",
+    "pass": 1
+   },
+   {
+    "quote": "オルタネーターブラケット試作（ジュラルミン）｜専用加工治具による削り出し対応",
+    "url": "https://rhmp.jp/tag/machining-process",
+    "pass": 1
+   },
+   {
+    "quote": "試作シリンダーヘッド追加工事例｜温度センサー溝加工対応",
+    "url": "https://rhmp.jp/tag/machining-process",
+    "pass": 1
+   },
+   {
+    "quote": "プレス部品追加工治具（丸突起）｜既存設備対応の特注加工ユニット",
+    "url": "https://rhmp.jp/tag/machining-process",
+    "pass": 1
+   },
+   {
+    "quote": "エンジン部品ブラケット試作（A7075）｜短納期対応の5軸切削加工",
+    "url": "https://rhmp.jp/tag/machining-process",
+    "pass": 1
+   },
+   {
+    "quote": "順送プレス試作金型｜量産前の成形方法・寸法確認用金型",
+    "url": "https://rhmp.jp/tag/machining-process",
+    "pass": 1
+   },
+   {
+    "quote": "自動車カバー部品用検査・手板金加工治具｜小ロット対応の簡易成形後仕上げ",
+    "url": "https://rhmp.jp/tag/machining-process",
+    "pass": 1
+   },
+   {
+    "quote": "リチウムイオン電池部品切断治具｜開発段階の少量加工に対応",
+    "url": "https://rhmp.jp/tag/machining-process",
+    "pass": 1
+   },
+   {
+    "quote": "多品種対応治具の設計、段取り時間短縮のための構造改善、既存治具の精度向上など、加工内容に応じた最適構造をご提案いたします",
+    "url": "https://rhmp.jp/tag/machining-process",
+    "pass": 1
+   },
+   {
+    "quote": "順送プレス試作金型｜量産前の成形方法・寸法確認用金型",
+    "url": "https://rhmp.jp/tag/forming-process",
+    "pass": 1
+   },
+   {
+    "quote": "新規形状への対応、成形後の寸法安定化対策、試作段階での条件検証用治具など、目的に応じた構造をご提案いたします",
+    "url": "https://rhmp.jp/tag/forming-process",
+    "pass": 1
+   },
+   {
+    "quote": "オルタネーターブラケット試作（ジュラルミン）｜専用加工治具による削り出し対応",
+    "url": "https://rhmp.jp/tag/pre-production-validation",
+    "pass": 1
+   },
+   {
+    "quote": "試作シリンダーヘッド追加工事例｜温度センサー溝加工対応",
+    "url": "https://rhmp.jp/tag/pre-production-validation",
+    "pass": 1
+   },
+   {
+    "quote": "電池パック用電流・電圧導通検査治具｜試作～量産前対応の絶縁構造",
+    "url": "https://rhmp.jp/tag/pre-production-validation",
+    "pass": 1
+   },
+   {
+    "quote": "順送プレス試作金型｜量産前の成形方法・寸法確認用金型",
+    "url": "https://rhmp.jp/tag/pre-production-validation",
+    "pass": 1
+   },
+   {
+    "quote": "自動車カバー部品用検査・手板金加工治具｜小ロット対応の簡易成形後仕上げ",
+    "url": "https://rhmp.jp/tag/pre-production-validation",
+    "pass": 1
+   },
+   {
+    "quote": "自動車カバー部品用検査・手板金加工治具｜小ロット対応の簡易成形後仕上げ ｜簡易プレス成形後の検査および手板金修正に対応する専用治具を設計しました ｜豊田市リバーヘッドメタルプロセシング",
+    "url": "https://rhmp.jp/jig/automotive-cover-inspection-hand-finishing-jig",
+    "pass": 1
+   },
+   {
+    "quote": "自動車カバー部品用検査・手板金加工治具｜小ロット対応の簡易成形後仕上げ ｜簡易プレス成形後の検査および手板金修正に対応する専用治具を設計しました ｜豊田市リバーヘッドメタルプロセシング 読み込まれました",
+    "url": "https://rhmp.jp/jig/automotive-cover-inspection-hand-finishing-jig",
+    "pass": 1
+   },
+   {
+    "quote": "自動車カバー部品用検査・手板金加工治具｜小ロット対応の簡易成形後仕上げ",
+    "url": "https://rhmp.jp/jig/automotive-cover-inspection-hand-finishing-jig",
+    "pass": 1
+   },
+   {
+    "quote": "小ロット製品に対応した成形・仕上げ工程を構築しました",
+    "url": "https://rhmp.jp/jig/automotive-cover-inspection-hand-finishing-jig",
+    "pass": 1
+   },
+   {
+    "quote": "試作や小ロット製作において、柔軟に対応できる治具事例です",
+    "url": "https://rhmp.jp/jig/automotive-cover-inspection-hand-finishing-jig",
+    "pass": 1
+   },
+   {
+    "quote": "少量生産では、量産設備ではなく柔軟な対応が求められます",
+    "url": "https://rhmp.jp/jig/automotive-cover-inspection-hand-finishing-jig",
+    "pass": 1
+   },
+   {
+    "quote": "試作シリンダーヘッド追加工事例｜温度センサー溝加工対応 ｜ベンチ試験用に0.5mm幅溝を20箇所加工しました ｜豊田市リバーヘッドメタルプロセシング",
+    "url": "https://rhmp.jp/jig/cylinder-head-prototype-sensor-grooving",
+    "pass": 1
+   },
+   {
+    "quote": "試作シリンダーヘッド追加工事例｜温度センサー溝加工対応 ｜ベンチ試験用に0.5mm幅溝を20箇所加工しました ｜豊田市リバーヘッドメタルプロセシング 読み込まれました",
+    "url": "https://rhmp.jp/jig/cylinder-head-prototype-sensor-grooving",
+    "pass": 1
+   },
+   {
+    "quote": "試作シリンダーヘッド追加工事例｜温度センサー溝加工対応",
+    "url": "https://rhmp.jp/jig/cylinder-head-prototype-sensor-grooving",
+    "pass": 1
+   },
+   {
+    "quote": "本製品は、自動車用エンジンの主要部品であるシリンダーヘッドの試作追加工事例です",
+    "url": "https://rhmp.jp/jig/cylinder-head-prototype-sensor-grooving",
+    "pass": 1
+   },
+   {
+    "quote": "支給図面をもとに加工プログラムを作成し、試作開発用途に対応しました",
+    "url": "https://rhmp.jp/jig/cylinder-head-prototype-sensor-grooving",
+    "pass": 1
+   },
+   {
+    "quote": "プレス部品追加工治具（丸突起）｜既存設備対応の特注加工ユニット ｜コの字型フレームへ丸突起を追加する専用プレス加工治具を設計しました ｜豊田市リバーヘッドメタルプロセシング",
+    "url": "https://rhmp.jp/jig/press-part-additional-forming-jig-round-protrusion",
+    "pass": 1
+   },
+   {
+    "quote": "プレス部品追加工治具（丸突起）｜既存設備対応の特注加工ユニット ｜コの字型フレームへ丸突起を追加する専用プレス加工治具を設計しました ｜豊田市リバーヘッドメタルプロセシング 読み込まれました",
+    "url": "https://rhmp.jp/jig/press-part-additional-forming-jig-round-protrusion",
+    "pass": 1
+   },
+   {
+    "quote": "プレス部品追加工治具（丸突起）｜既存設備対応の特注加工ユニット",
+    "url": "https://rhmp.jp/jig/press-part-additional-forming-jig-round-protrusion",
+    "pass": 1
+   },
+   {
+    "quote": "試作開発工程における特殊形状対応を実現しました",
+    "url": "https://rhmp.jp/jig/press-part-additional-forming-jig-round-protrusion",
+    "pass": 1
+   },
+   {
+    "quote": "特別仕様や試作品では、量産型とは異なる追加形状が求められる場合があります",
+    "url": "https://rhmp.jp/jig/press-part-additional-forming-jig-round-protrusion",
+    "pass": 1
+   },
+   {
+    "quote": "試作段階で最適な曲げ条件を把握し、量産仕様へ反映するための評価用治具です",
+    "url": "https://rhmp.jp/jig/battery-terminal-forming-jig",
+    "pass": 1
+   },
+   {
+    "quote": "オルタネーターブラケット試作（ジュラルミン）｜専用加工治具による削り出し対応 ｜複雑形状に対応する専用切削治具を設計しました ｜豊田市リバーヘッドメタルプロセシング",
+    "url": "https://rhmp.jp/jig/alternator-bracket-prototype-machining",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "株式会社リバーヘッドメタルプロセシング | 治具設計・製作なら愛知県豊田市｜開発伴走型エンジニアリング",
+    "url": "https://rhmp.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社リバーヘッドメタルプロセシング | 治具設計・製作なら愛知県豊田市｜開発伴走型エンジニアリング 読み込まれました",
+    "url": "https://rhmp.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "長年にわたり、治工具製品や自動車のサスペンション部品など、大型部品の機械加工を担ってきました",
+    "url": "https://rhmp.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "5軸加工機によるワンチャック加工により、複雑形状の治具部品も高精度かつ効率的に一体加工できます",
+    "url": "https://rhmp.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "治具の設計・製作から、5軸ワンチャックによる多面加工まで",
+    "url": "https://rhmp.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "治具向け公差 ±0.01mm",
+    "url": "https://rhmp.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "治具部品の複雑形状を5軸ワンチャックで一体加工し、",
+    "url": "https://rhmp.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要｜メタルプロセシング（愛知県豊田市）治具設計・製作",
+    "url": "https://rhmp.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要｜メタルプロセシング（愛知県豊田市）治具設計・製作 読み込まれました",
+    "url": "https://rhmp.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "愛知県豊田市を拠点とする金属加工・治具設計製作会社（創業1981年）",
+    "url": "https://rhmp.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "自動車メーカー向けを中心に、5軸・3軸マシニングセンタによる精密切削加工、",
+    "url": "https://rhmp.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "専用治具（機械加工用・ロボット溶接用・作業合理化用）の設計・製作・組立・検査まで社内一貫対応",
+    "url": "https://rhmp.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "専用治具の設計から製造まで一貫生産を支える",
+    "url": "https://rhmp.jp/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "治具のように構成部品が多く、精度が求められる製品では、",
+    "url": "https://rhmp.jp/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "専用CADルームを保有 加工プログラム・開発治具の設計に対応",
+    "url": "https://rhmp.jp/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "治具のような複雑な製品で、構成部品の多い製品を製造する際、設計する会社・製造する会社が分かれると、品質の不安定化、コストの増加、リードタイムの増大といった問題につながります",
+    "url": "https://rhmp.jp/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "横型マシニング・大型マシニングを取揃え、治具のベース等の大型機械加工に対応",
+    "url": "https://rhmp.jp/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "長年にわたり治工具製品や自動車のサスペンション部品などの700mmを超える大型機械加工を担ってきました",
+    "url": "https://rhmp.jp/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "治具ベース等の大型機械加工に対応するための横型マシニング・大型マシニングの特徴",
+    "url": "https://rhmp.jp/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "【特徴3】自動車のサスペンション部品などの焼結体・ダイカストなどの加工も可",
+    "url": "https://rhmp.jp/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "試作開発治具の組み立て・動作チェックまでを一貫対応",
+    "url": "https://rhmp.jp/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "自動車メーカーを中心に試作開発の治具製作を行ってきました",
+    "url": "https://rhmp.jp/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "試作開発治具は、メーカーの開発担当者の方から依頼があり、ポンチ絵をもとに機能の確認・仕様の確認を行います",
+    "url": "https://rhmp.jp/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "治具開発を行う企業は当社以外にも多く存在していますが自社で設計を行い、製造・組み立て・動作確認まで一貫対応を行う企業は少ないと言えます",
+    "url": "https://rhmp.jp/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "試作開発治具についてはリバーヘッドメタルプロセシングへ",
+    "url": "https://rhmp.jp/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "3次元アームロボット",
+    "url": "https://rhmp.jp/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "試作開発治具の組み立てから動作チェックまでの一貫対応の特徴",
+    "url": "https://rhmp.jp/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "【特徴2】恒温室内には多関節アーム型側的で製作した治具の検査・品質保証",
+    "url": "https://rhmp.jp/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "複雑曲面加工などの特注金型・加工具もお任せ",
+    "url": "https://rhmp.jp/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "リバーヘッドメタルプロセシングは自動車業界をはじめとする大手ユーザーの開発に関わる治具の設計・製作を行っています",
+    "url": "https://rhmp.jp/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "自動車などでは、意匠性の面から様々なデザイン性を含んだ部品が増えてきており、当社で製造をする製品も複雑な形状を持つ部品や自由曲面と呼ばれる複雑な形状を持つ部品など様々な製品が増えていきます",
+    "url": "https://rhmp.jp/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "目的・工程から選ぶ治具事例｜豊田市リバーヘッドメタルプロセシング",
+    "url": "https://rhmp.jp/tag",
+    "pass": 1
+   },
+   {
+    "quote": "目的・工程から選ぶ治具事例｜豊田市リバーヘッドメタルプロセシング 読み込まれました",
+    "url": "https://rhmp.jp/tag",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、溶接・組立・加工・検査・成形・加熱・圧着など各工程に対応した治具の設計・製作を行っております",
+    "url": "https://rhmp.jp/tag",
+    "pass": 1
+   },
+   {
+    "quote": "治具は単なる固定具ではなく、工程を成立させるための構造です",
+    "url": "https://rhmp.jp/tag",
+    "pass": 1
+   },
+   {
+    "quote": "自動車用フレーム溶接治具（前工程）｜大型3m対応・±0.3mm精度設計",
+    "url": "https://rhmp.jp/tag",
+    "pass": 1
+   },
+   {
+    "quote": "自動車用フレーム溶接治具（後工程）｜±0.3mm高精度位置決め設計",
+    "url": "https://rhmp.jp/tag",
+    "pass": 1
+   },
+   {
+    "quote": "大型自動車フレームの溶接後工程において、高精度な位置決めが求められていました",
+    "url": "https://rhmp.jp/tag",
+    "pass": 1
+   },
+   {
+    "quote": "フロントロアアーム溶接治具（前工程）｜±0.3mm精度＋シム調整構造",
+    "url": "https://rhmp.jp/tag",
+    "pass": 1
+   },
+   {
+    "quote": "フロントロアアームのロボット溶接前工程において、高精度な位置決めが求められていました",
+    "url": "https://rhmp.jp/tag",
+    "pass": 1
+   },
+   {
+    "quote": "自動車用2次電池セル 寸法測定用治具｜4面同時測定対応構造",
+    "url": "https://rhmp.jp/tag",
+    "pass": 1
+   },
+   {
+    "quote": "リチウムイオン電池セル 充放電用治具｜アルミ×ベークライト絶縁構造",
+    "url": "https://rhmp.jp/tag",
+    "pass": 1
+   },
+   {
+    "quote": "他の寸法測定治具と組み合わせて使用できる構造が求められていました",
+    "url": "https://rhmp.jp/tag",
+    "pass": 1
+   },
+   {
+    "quote": "リチウムイオン電池セル 充放電用治具｜MCナイロン絶縁固定構造",
+    "url": "https://rhmp.jp/tag",
+    "pass": 1
+   },
+   {
+    "quote": "リチウムイオン電池セル カット用治具｜市販ハンドプレス活用設計",
+    "url": "https://rhmp.jp/tag",
+    "pass": 1
+   },
+   {
+    "quote": "リチウムイオン電池 端子成型用治具｜セル保護対応の曲げ評価構造",
+    "url": "https://rhmp.jp/tag",
+    "pass": 1
+   },
+   {
+    "quote": "シムプレート製作用 打ち抜き金型｜±0.03mm精度対応パンチ交換式",
+    "url": "https://rhmp.jp/tag",
+    "pass": 1
+   },
+   {
+    "quote": "自動車製造現場で使用される金型調整用シムプレートの製作において、高精度な穴あけ加工が求められていました",
+    "url": "https://rhmp.jp/tag",
+    "pass": 1
+   },
+   {
+    "quote": "モーターコア用3次元測定治具｜ワンタッチ取付による段取り時間低減",
+    "url": "https://rhmp.jp/tag",
+    "pass": 1
+   },
+   {
+    "quote": "プレス外形抜き材用3次元測定治具｜4形状共用対応の固定構造",
+    "url": "https://rhmp.jp/tag",
+    "pass": 1
+   },
+   {
+    "quote": "2D図面化を待たずに、試作と治具の初動を前へ",
+    "url": "https://rhmp.jp/3d_data",
+    "pass": 1
+   },
+   {
+    "quote": "初動が前倒しになるぶん、試作品や治具の納品が早くなります",
+    "url": "https://rhmp.jp/3d_data",
+    "pass": 1
+   },
+   {
+    "quote": "工程に対する治具の設計・製作事例一覧 | 豊田市メタルプロセシング",
+    "url": "https://rhmp.jp/tag/welding-process",
+    "pass": 1
+   },
+   {
+    "quote": "工程に対する治具の設計・製作事例一覧 | 豊田市メタルプロセシング 読み込まれました",
+    "url": "https://rhmp.jp/tag/welding-process",
+    "pass": 1
+   },
+   {
+    "quote": "溶接工程に対応する治具の設計・製作事例一覧",
+    "url": "https://rhmp.jp/tag/welding-process",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、自動車部品をはじめとする各種ワークに対応した溶接治具の設計・製作を行っております",
+    "url": "https://rhmp.jp/tag/welding-process",
+    "pass": 1
+   },
+   {
+    "quote": "溶接工程では、ワークの高精度な位置決め、熱変形対策、ロボット軌道との整合、再現性のある固定構造が求められます",
+    "url": "https://rhmp.jp/tag/welding-process",
+    "pass": 1
+   },
+   {
+    "quote": "特に自動車部品やフレーム部品では±0.3mmレベルの位置精度が要求されるケースもあり、治具構造の設計精度が最終品質を左右します",
+    "url": "https://rhmp.jp/tag/welding-process",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、溶接対象ワークの変形特性、溶接順序、ロボット軌道干渉を踏まえた構造設計を行っています",
+    "url": "https://rhmp.jp/tag/welding-process",
+    "pass": 1
+   },
+   {
+    "quote": "単なる位置決め治具ではなく、「工程全体の成立」を前提とした治具設計を行います",
+    "url": "https://rhmp.jp/tag/welding-process",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "【お知らせ】お問い合わせフォームの不備によるご返信遅延のお詫び",
+    "url": "https://rhmp.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "旧サイトのお問い合わせフォームをご利用いただいたお客様へ、重要なご案内がございます",
+    "url": "https://rhmp.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "以下の旧サイトお問い合わせフォームにつきまして、送信先メールアドレスの設定に不備があり、長期にわたりお客様からのお問い合わせを受信できない状態となっております",
+    "url": "https://rhmp.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ゴールデンウィーク休暇期間2026年4月29日（水）～2026年5月5日（火）※休業期間中にお問い合わせいただきました件に関しては、2026年5月6日より順次ご対応させていただきます",
+    "url": "https://rhmp.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "また、下記一覧の中に記載がないご質問内容に関しては、大変お手数ですが電話・メール等にてご質問ください",
+    "url": "https://jig-order.com/qa/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "（旧名：山鉄株式会社 YAMATETSU CO,LTD.）",
+    "url": "https://rhmp.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "5軸加工機に必要なCAMプログラムを製作",
+    "url": "https://rhmp.jp/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "また、加工方法についてもCAD・CAMを用いることで自動化を進めてきました",
+    "url": "https://rhmp.jp/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "NCマシニング・CAMエンジニア（工程設計）募集",
+    "url": "https://rhmp.jp/recruit",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "設備案内 | 株式会社 リバーヘッドメタルプロセシング — 設備案内 | 株式会社 リバーヘッドメタルプロセシング 株式会社リバーヘッドメタルプロセシング https://rhmp.jp > equipment",
+    "url": "https://rhmp.jp/equipment",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 リバーヘッドメタルプロセシング - Instagram — 株式会社 リバーヘッドメタルプロセシング - Instagram Instagram https://www.instagram.com > rh_metalprocessing",
+    "url": "https://www.instagram.com/rh_metalprocessing/",
+    "pass": 3
+   },
+   {
+    "quote": "リバーヘッドメタルプロセシング の治具製作事例 — リバーヘッドメタルプロセシング の治具製作事例 jig-universe.com https://www.jig-universe.com > list > rhmp",
+    "url": "https://www.jig-universe.com/list/rhmp.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 ｜ メタルプロセシング （愛知県豊田市）治具設計・製作 — 会社概要 ｜ メタルプロセシング （愛知県豊田市）治具設計・製作 株式会社リバーヘッドメタルプロセシング https://rhmp.jp > company",
+    "url": "https://rhmp.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社リバーヘッドメタルプロセシング - イプロス ものづくり — 株式 会社リバーヘッドメタルプロセシング - イプロス ものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2070475/",
+    "pass": 3
+   },
+   {
+    "quote": "設備案内 | 株式 会社リバーヘッドメタルプロセシング — 設備案内 | 株式 会社リバーヘッドメタルプロセシング 株式会社リバーヘッドメタルプロセシング https://rhmp.jp > equipment",
+    "url": "https://rhmp.jp/equipment",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社リバーヘッドメタルプロセシング - Compalyze — 株式 会社リバーヘッドメタルプロセシング - Compalyze Compalyze https://compalyze.co.jp > 企業検索 > 鉄鋼・金属",
+    "url": "https://compalyze.co.jp/company/5180301020781",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社リバーヘッドメタルプロセシング - Instagram — 株式 会社リバーヘッドメタルプロセシング - Instagram Instagram https://www.instagram.com > rh_metalprocessing",
+    "url": "https://www.instagram.com/rh_metalprocessing/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜ メタルプロセシング （愛知県豊田市）治具設計・製作 — 会社概要｜ メタルプロセシング （愛知県豊田市）治具設計・製作 株式会社リバーヘッドメタルプロセシング https://rhmp.jp > company",
+    "url": "https://rhmp.jp/company",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社リバーヘッドメタルプロセシング旧山鉄 株式会社リバーヘッドメタルプロセシング旧山鉄",
+    "url": "https://www.facebook.com/株式会社リバーヘッドメタルプロセシング旧山鉄-157948054079605/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://rhmp.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://rhmp.jp/company",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://rhmp.jp/posts/azKo-ngU",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://rhmp.jp/equipment",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://rhmp.jp/recruit",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://rhmp.jp/tag",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://rhmp.jp/3d_data",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://rhmp.jp/tag/welding-process",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://rhmp.jp/tag/inspection-process",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://rhmp.jp/tag/assembly-process",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://rhmp.jp/tag/machining-process",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://rhmp.jp/tag/forming-process",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://rhmp.jp/tag/pre-production-validation",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://rhmp.jp/jig/shim-plate-punching-die",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://rhmp.jp/jig/automotive-cover-inspection-hand-finishing-jig",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://rhmp.jp/jig/cylinder-head-prototype-sensor-grooving",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://rhmp.jp/jig/press-part-additional-forming-jig-round-protrusion",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://rhmp.jp/jig/battery-cell-cutting-jig-handpress",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://rhmp.jp/jig/battery-terminal-forming-jig",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://rhmp.jp/jig/alternator-bracket-prototype-machining",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://rhmp.jp/jig/automotive-laser-fixture-cost-optimized",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://rhmp.jp/jig/progressive-press-prototype-die",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://jig-order.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/rh_metalprocessing/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2070475/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jig-order.com/qa/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/株式会社リバーヘッドメタルプロセシング旧山鉄-157948054079605/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "リバーヘッドメタルプロセシング 取扱製品 試作 小ロット",
+   "results": [
+    "https://rhmp.jp/equipment",
+    "https://jig-order.com/",
+    "https://www.instagram.com/rh_metalprocessing/",
+    "https://mono.ipros.com/product/detail/2001528789/",
+    "https://www.jig-universe.com/list/rhmp.html",
+    "https://rhmp.jp/company",
+    "https://jig-order.com/facilities/",
+    "https://www.zen.co.jp/",
+    "https://www.youtube.com/watch?v=hUn4tT9VgWU",
+    "https://rhmp.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "リバーヘッドメタルプロセシング 会社概要 事業内容",
+   "results": [
+    "https://rhmp.jp/company",
+    "https://mono.ipros.com/company/detail/2070475/",
+    "https://rhmp.jp/equipment",
+    "https://compalyze.co.jp/company/5180301020781",
+    "https://www.instagram.com/rh_metalprocessing/",
+    "https://jig-order.com/facilities/",
+    "https://www.jig-universe.com/list/rhmp.html",
+    "https://sangyounavi.toyota.aichi.jp/kokosugo/%E5%B1%B1%E9%89%84%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/",
+    "https://g-rhs.jp/",
+    "https://rhmp.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "リバーヘッドメタルプロセシング お問い合わせ メール",
+   "results": [
+    "https://rhmp.jp/company",
+    "https://rhmp.jp/equipment",
+    "https://jig-order.com/qa/",
+    "https://www.rhdjapan.com/contacts/",
+    "https://g-rhs.jp/contact/",
+    "https://rhmp.jp/terms",
+    "https://jig-order.com/privacypolicy/",
+    "https://pr.mono.ipros.com/rhmp/information/",
+    "https://biz-maps.com/item/bkZRdRAe1B",
+    "https://ja.nc-net.or.jp/company/112231/inquiry/input/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com リバーヘッドメタルプロセシング",
+   "results": [
+    "https://note.com/clipcorporation/n/n1c9bfdb464b5",
+    "https://note.com/fab_kanano",
+    "https://note.com/isokawasan/n/n7cdf66653b8f",
+    "https://note.com/sangyo_web/n/nc217b8e2734a",
+    "https://note.com/nothan_killer/n/n19bc407d8340",
+    "https://note.com/kinzoku2/n/n104cb966ace9",
+    "https://note.com/souaoao/n/n4f197e1312cc",
+    "https://note.com/cozy_ram9690/n/n31153b6ab7ab"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:x.com リバーヘッドメタルプロセシング",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com リバーヘッドメタルプロセシング",
+   "results": [
+    "https://www.linkedin.com/company/rocky-river-processing",
+    "https://in.linkedin.com/in/kamal-gupta-60b83425",
+    "https://www.linkedin.com/company/riverbend-meats-llc",
+    "https://jp.linkedin.com/company/linkprocessing",
+    "https://jp.linkedin.com/in/将史-山口-3718a015a",
+    "https://kz.linkedin.com/in/aruzhan-nurmanova",
+    "https://au.linkedin.com/in/darling-tran"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com リバーヘッドメタルプロセシング",
+   "results": [
+    "https://www.facebook.com/株式会社リバーヘッドメタルプロセシング旧山鉄-157948054079605/",
+    "https://www.facebook.com/riverhead.motorcycle/about/",
+    "https://www.facebook.com/株式会社リバーヘッド-168474863344996/",
+    "https://www.facebook.com/riverhead.motorcycle/posts/お知らせブログ開設しましたとは言っても基本ここと同じ内容をアップしてますちょっと写真が多かったりすることもあるかも知れませんがhttpriver-headhat/463038890401428/",
+    "https://www.facebook.com/riverhead.motorcycle/posts/gw中はたくさんのお客様に来ていただきました初めて来店下さる方も多く中には気になっていたけれどきっかけがなくパンクしたのでやっと来られましたという方もメンテナン/686823911356257/",
+    "https://www.facebook.com/riverhead.motorcycle/posts/お知らせ2022年5月現在-整備車両が大変多くなっており長期間お預かりしている車両予約を頂いているのに受け入れが出来ない車両が増えてしまっています少しでもお客様/5144603695578234/",
+    "https://www.facebook.com/riverhead.motorcycle/posts/夏が来ました今日は洗車も気持ちが良さそうです朝からたくさんのお客様に来店いただき店長開店からずっとてんてこ舞いですありがとうございますこの車両が納車完了したら少/720140058024642/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "リバーヘッドメタルプロセシング note 社長",
+   "results": [
+    "https://mono.ipros.com/en/product/detail/2001528789/",
+    "https://jig-order.com/conv2/",
+    "https://note.com/factory_lab_jp/archives",
+    "https://note.jp/n/nce0a239e3c40",
+    "https://note.com/ripla_business",
+    "https://note.com/ippractice/n/nfdcc0da3acb0",
+    "https://note.com/revcomm_miitel/n/n06612ecef1ba",
+    "https://note.com/ryze_consulting/n/na537e86fe962",
+    "https://note.com/r_kusakabe",
+    "https://rhmp.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "リバーヘッドメタルプロセシング X 投稿",
+   "results": [
+    "https://www.instagram.com/rh_metalprocessing/",
+    "https://g-rhs.jp/group/",
+    "https://metoree.com/categories/8629/",
+    "https://x.com/ar_tama/reposts",
+    "https://www.youtube.com/watch?v=NfVUW4lwOLE",
+    "https://www.youtube.com/watch?v=k91oJHFZyUU",
+    "https://www.jmsltd.co.jp/youtube.html",
+    "https://www.facebook.com/100054662220678/posts/%E6%96%B0%E6%8F%90%E6%A1%88-r254-%E3%82%BF%E3%83%9A%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%90%E3%83%BC-%E3%82%A2%E3%83%BC%E3%83%A0%E3%81%AB-r254-%E6%8C%BF%E5%85%A5-r254-%E3%82%92%E3%82%B9%E3%83%A9%E3%82%A4%E3%83%89%E3%81%97%E3%81%BE%E3%81%99-youtube/1485366283295432/",
+    "https://rhmp.jp/",
+    "https://rhmp.jp/equipment"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式22頁／PDF・画像0件／外部5頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式22頁／PDF・画像0件／外部5頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式22頁／PDF・画像0件／外部5頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式22頁／PDF・画像0件／外部5頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式22頁／PDF・画像0件／外部5頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式22頁／PDF・画像0件／外部5頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式22頁／PDF・画像0件／外部5頁・検索9回）"
+ }
+}

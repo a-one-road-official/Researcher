@@ -1,0 +1,288 @@
+{
+ "name": "丸長金属株式会社",
+ "aliases": [],
+ "context": "ipros_all:小ロット",
+ "researched_at": "2026-12-01T16:20:51.312340+00:00",
+ "official_url": "http://www.maruchoukinzoku.co.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "丸長金属株式会社 — 私たち丸長金属は皆様の温かいご指導により今日まで操業を維持、拡大することが出来ました。 私たちはお客様の要求品質を満足するため、技術の向上と設備の導入を積極的に計って参りました。",
+    "url": "http://www.maruchoukinzoku.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "丸長金属株式会社 - 会社概要 — 企業プロフィール 企業名 丸長金属株式会社 企業名かな まるちょうきんぞく 住所 〒577-0827 大阪府東大阪市衣摺5丁目7番16号 ホームページ 丸長金属株式会社のホームページ",
+    "url": "https://www.atengineer.com/pr/maruchou/company",
+    "pass": 3
+   },
+   {
+    "quote": "丸長金属株式会社 - maruchoukinzoku.co.jp — 金属加工を専門とする丸長金属株式会社の企業情報や業務内容について紹介しています。",
+    "url": "http://www.maruchoukinzoku.co.jp/about.htm",
+    "pass": 3
+   },
+   {
+    "quote": "丸長金属株式会社 事業内容のご紹介 | イプロスものづくり — 丸長金属には本社工場、第二工場、試作・研究棟があります。 本社工場では、スピニング加工（ヘラ絞り）をメインに配置いたして居ります。 スピニング加工機3台・手絞り用ロクロ8台を設備し各種製品に対応して、加工していきます。",
+    "url": "https://mono.ipros.com/product/detail/2000145474/",
+    "pass": 3
+   },
+   {
+    "quote": "丸長金属 | 企業情報 | イプロスものづくり — Jul 18, 2013 · 私たち丸長金属は金属加工業のエキスパートとして長年培ってきた経験と実績をおしみなく発揮します。 ステンレス、鉄、アルミにとどまらず、あらゆる素材を用いて、新しい商品の企画開発、地球環境開発に挑戦しています。",
+    "url": "https://mono.ipros.com/company/detail/2034775/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 丸長金属 株式会社 大阪府 東大阪市 — 丸長金属 株式会社へのお問い合わせ 会員の方はこちら ログイン後、お問い合わせ頂けます。 電話でお問合せ メールでのお問い合わせ お問い合わせ内容 区分 (必須) 資料請求 お見積り依頼 お問い合わせ その他 件名 (必須) 本文 (必須) 添付ファイル",
+    "url": "https://ja.nc-net.or.jp/company/70040/inquiry/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "、製品・技術・サービス",
+    "url": "https://www.atengineer.com/pr/maruchou/company",
+    "pass": 3
+   },
+   {
+    "quote": "スピニング（ヘラ絞り）加工を主体とし、各製品のプレス加工から表面処理まで一貫して、時代の生産ニーズにお応えします",
+    "url": "https://www.atengineer.com/pr/maruchou/company",
+    "pass": 3
+   },
+   {
+    "quote": "製品・研究開発（建築・土木・プラント・設備）",
+    "url": "https://ja.nc-net.or.jp/company/70040/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "各種照明器具・空調器具・医療器具・産業用機械部品・装飾器具・灰皿・送風機部品・椅子のベース・自動車関連部品などの加工",
+    "url": "https://www.atengineer.com/pr/maruchou/company",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ - 丸長金属 株式会社 大阪府 東大阪市",
+    "url": "https://ja.nc-net.or.jp/company/70040/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社からの連絡に必要な電子メールアドレスを用意してそのアドレスを当社に対して登録すること",
+    "url": "https://ja.nc-net.or.jp/company/70040/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、会員に対し、会員が登録情報として提供した電子メールアドレス宛に電子メールにより随時必要な事項の通知または連絡を行うものとします",
+    "url": "https://ja.nc-net.or.jp/company/70040/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "かかる連絡は、通常電子メールが到達する期間が経過した時に会員に到達したものとします",
+    "url": "https://ja.nc-net.or.jp/company/70040/inquiry/input/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.maruchoukinzoku.co.jp/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://san-kk.co.jp/technical/item/test/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maru-kinzoku.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atengineer.com/pr/maruchou/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/70040/inquiry/input/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.marukoukinzoku.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://marucho-kk.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "丸長金属 取扱製品 試作 小ロット",
+   "results": [
+    "https://san-kk.co.jp/technical/item/test/",
+    "https://www.maru-kinzoku.com/",
+    "http://www.maruchoukinzoku.co.jp/",
+    "https://morpha.co.jp/work/precision/",
+    "https://www.bane-shisaku.com/products/",
+    "https://www.marcho-g.co.jp/",
+    "https://daichokinzoku.com/product/index.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "丸長金属 会社概要 事業内容",
+   "results": [
+    "http://www.maruchoukinzoku.co.jp/",
+    "https://www.atengineer.com/pr/maruchou/company",
+    "http://www.maruchoukinzoku.co.jp/about.htm",
+    "https://mono.ipros.com/product/detail/2000145474/",
+    "https://mono.ipros.com/company/detail/2034775/",
+    "https://www.marukoukinzoku.co.jp/",
+    "https://www.marcho-g.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "丸長金属 お問い合わせ メール",
+   "results": [
+    "https://ja.nc-net.or.jp/company/70040/inquiry/",
+    "https://www.marukoukinzoku.co.jp/contact/",
+    "https://marucho-kk.jp/contact/",
+    "https://www.marcho-g.co.jp/contact/",
+    "https://marucho-clay.co.jp/contact/",
+    "http://www.maruchoukinzoku.co.jp/mail.htm",
+    "https://www.techplaza.city.higashiosaka.osaka.jp/contact/company/919"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 丸長金属",
+   "results": [
+    "https://note.com/kyon_monokaki/n/nf196d354556a",
+    "https://note.com/12173580/n/n66d0402a2b15",
+    "https://tales.note.com/nikkin4691/wslre0zb5unsv",
+    "https://tales.note.com/nikkin4691/wslre0zb5unsv/episodes/ea1b8xphi0ksl",
+    "https://note.com/recycle_hokkaido/n/n604170f99b7e",
+    "https://note.com/12173580/n/n58dc65c6718d",
+    "https://note.com/number_p628/n/n99a66b4b2334"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 丸長金属",
+   "results": [
+    "https://x.com/maruchou_",
+    "https://x.com/marucho7ho",
+    "https://x.com/hashtag/丸長",
+    "https://x.com/tukemenmarutyou",
+    "https://x.com/marucyo1215",
+    "https://x.com/tegitallabokaz",
+    "https://x.com/maruchou_ise"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 丸長金属",
+   "results": [
+    "https://jp.linkedin.com/in/masahiko-shibata-46401275",
+    "https://jp.linkedin.com/in/直太郎-久慈-4004b473",
+    "https://www.linkedin.com/login/ja",
+    "https://www.linkedin.com/\"",
+    "https://in.linkedin.com/company/linkedin",
+    "https://ar.linkedin.com/in/danielsasia",
+    "https://in.linkedin.com/in/parul-rani-sagar"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 丸長金属",
+   "results": [
+    "https://www.facebook.com/Marucho.Co.Ltd/",
+    "https://www.facebook.com/marutyomakinohara/",
+    "https://www.facebook.com/pages/まる長/476090552544437/",
+    "https://www.facebook.com/pages/丸長/219373921411630/",
+    "https://www.facebook.com/p/丸長鍍金株式会社-100057584914049/",
+    "https://www.facebook.com/100057584914049/videos/2868264480220007/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 6
+  },
+  {
+   "query": "丸長金属 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/杉山忠国",
+    "http://www.maruchoukinzoku.co.jp/",
+    "https://www.ccnet21.ne.jp/company/2654",
+    "https://houjin.jp/c/8122001006989",
+    "http://www.maruchoukinzoku.co.jp/about.htm",
+    "https://www.maruichikokan.co.jp/company/officer/",
+    "https://jp.linkedin.com/in/直太郎-久慈-4004b473"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "丸長金属 X 投稿",
+   "results": [
+    "http://www.maruchoukinzoku.co.jp/",
+    "http://www.maruchoukinzoku.co.jp/about.htm",
+    "https://x.com/hashtag/丸長",
+    "https://x.com/daichokinzoku_",
+    "https://www.marukoukinzoku.co.jp/",
+    "https://www.marcho-g.co.jp/",
+    "https://www.instagram.com/p/DVX4go1kYMJ/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部6頁・検索9回）"
+ }
+}

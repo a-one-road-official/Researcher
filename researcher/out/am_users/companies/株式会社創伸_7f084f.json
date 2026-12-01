@@ -1,0 +1,796 @@
+{
+ "name": "株式会社創伸",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T15:52:51.482715+00:00",
+ "official_url": "http://www.soshin-seiki.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "江川 大樹",
+    "url": "http://www.soshin-seiki.jp/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "16名",
+    "url": "http://www.soshin-seiki.jp/company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社",
+    "value": "〒649-6248 和歌山県 岩出市中黒481番地 TEL：0736-61-3062 FAX：0736-61-3063",
+    "url": "http://www.soshin-seiki.jp/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "営業品目",
+    "value": "半導体製造装置部品 液晶製造装置部品 医療機器検査装置部品 IT関連製造装置部品 産業機器部品 モーターサイクル部品　他",
+    "url": "http://www.soshin-seiki.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "多品種少量から少量量産まで、絶対的な納期遵守率と高品質製品が私たちのつよみです",
+    "url": "http://www.soshin-seiki.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "「製品が営業してくれるものづくり」を意識し日々加工技術の研鑽に取り組んでいます",
+    "url": "http://www.soshin-seiki.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製造装置部品を中心に、要求精度や品質の厳しい製品を日々加工しています",
+    "url": "http://www.soshin-seiki.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体を中心とした様々な業界に製品を納入し続けた実績、そしてそこで培った品質をつくり込む技術には自信を持っています",
+    "url": "http://www.soshin-seiki.jp/professional/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の要求に技術で応え、確かな製品をお届けします",
+    "url": "http://www.soshin-seiki.jp/professional/",
+    "pass": 1
+   },
+   {
+    "quote": "バリ無し、キズ無しはもちろんの事、製品の美観性、仕上がりの美しさには定評があります",
+    "url": "http://www.soshin-seiki.jp/professional/",
+    "pass": 1
+   },
+   {
+    "quote": "手のひらサイズからの製品を得意としています",
+    "url": "http://www.soshin-seiki.jp/professional/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "多品種少量から少量量産まで、絶対的な納期遵守率と高品質製品が私たちのつよみです",
+    "url": "http://www.soshin-seiki.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "創伸は、アルミに特化した高精度加工技術で少量品から量産品までワンストップ対応します",
+    "url": "http://www.soshin-seiki.jp/products/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "半導体製造装置部品を中心に、要求精度や品質の厳しい製品を日々加工しています",
+    "url": "http://www.soshin-seiki.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体関連のウェハープレート搬送装置部品やカバーなど",
+    "url": "http://www.soshin-seiki.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "近年、デジタル化の加速により、半導体製造分野の需要はさらに高まっています",
+    "url": "http://www.soshin-seiki.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体を中心とした様々な業界に製品を納入し続けた実績、そしてそこで培った品質をつくり込む技術には自信を持っています",
+    "url": "http://www.soshin-seiki.jp/professional/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体、医療など様々な分野に適合した品質保証体制を構築しています",
+    "url": "http://www.soshin-seiki.jp/professional/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "3D/2.5D-CAD/CAM",
+    "url": "http://www.soshin-seiki.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "Master cam X6MU1",
+    "url": "http://www.soshin-seiki.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "使用しているCAD/CAMソフト：NASCAシリーズ 、 Master Cam",
+    "url": "https://soshin-seiki-jp.secure-web.jp/secure/contact/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "創伸 株式 会社 | 事業 者 概要 | アマポータル（AmaPortal） — 創伸 株式 会社 | 事業 者 概要 | アマポータル（AmaPortal） アマポータル https://amaportal.jp > detail01",
+    "url": "https://amaportal.jp/detail01.php?n=5433",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 北海道・札幌の建設工事会社 創伸 建設 — 会社概要 | 北海道・札幌の建設工事会社 創伸 建設 創伸建設 https://k-soushin.co.jp > company",
+    "url": "https://k-soushin.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 株式会社創伸プランニング — 会社概要 - 株式会社創伸プランニング 株式会社創伸プランニング https://www.soushin-p.com > about",
+    "url": "https://www.soushin-p.com/about",
+    "pass": 3
+   },
+   {
+    "quote": "(株) 創伸 建設の新卒採用・ 会社概要 | マイナビ2027 — (株) 創伸 建設の新卒採用・ 会社概要 | マイナビ2027 マイナビ https://job.mynavi.jp > search > corp281312 > outline",
+    "url": "https://job.mynavi.jp/27/pc/search/corp281312/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社 創伸 — 株式 会社 創伸 公益財団法人わかやま産業振興財団 https://yarukiouendan.or.jp > digitalguide > 株式会社-創伸",
+    "url": "https://yarukiouendan.or.jp/digitalguide/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E5%89%B5%E4%BC%B8/",
+    "pass": 3
+   },
+   {
+    "quote": "入塾の お問い合わせ | 入塾案内 - 創伸塾 — 入塾の お問い合わせ | 入塾案内 - 創伸塾 soshinjuku.com https://soshinjuku.com > 入塾案内 > 入塾のお問い合わせ",
+    "url": "https://soshinjuku.com/%E5%85%A5%E5%A1%BE%E6%A1%88%E5%86%85/%E5%85%A5%E5%A1%BE%E3%81%AE%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社創伸ビル管理 — お問い合わせ - 株式会社創伸ビル管理 sa-soushin.com https://www.sa-soushin.com > contact",
+    "url": "https://www.sa-soushin.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社 創伸 — お問い合わせ | 株式会社 創伸 soshin-seiki-jp.secure-web.jp https://soshin-seiki-jp.secure-web.jp > secure > contact",
+    "url": "https://soshin-seiki-jp.secure-web.jp/secure/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 北海道・札幌の建設工事会社 創伸 建設 — お問い合わせ | 北海道・札幌の建設工事会社 創伸 建設 創伸建設 https://k-soushin.co.jp > contact",
+    "url": "https://k-soushin.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "CONTACT | 株式会社 創伸 — CONTACT | 株式会社 創伸 soushin-recruit.com https://soushin-recruit.com > contact",
+    "url": "https://soushin-recruit.com/contact/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "入塾のお問い合わせ | 入塾案内 | 創伸塾",
+    "url": "https://soshinjuku.com/%E5%85%A5%E5%A1%BE%E6%A1%88%E5%86%85/%E5%85%A5%E5%A1%BE%E3%81%AE%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "pass": 3
+   },
+   {
+    "quote": "当塾は小さな塾のため、授業時間中に保護者様からの緊急でないお電話のお問い合わせがございますと授業を止めなければならず、他のお子様に影響が出てしまいます",
+    "url": "https://soshinjuku.com/%E5%85%A5%E5%A1%BE%E6%A1%88%E5%86%85/%E5%85%A5%E5%A1%BE%E3%81%AE%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "pass": 3
+   },
+   {
+    "quote": "そのため緊急でないご連絡につきましてはメールでのお問い合わせを原則といたしております",
+    "url": "https://soshinjuku.com/%E5%85%A5%E5%A1%BE%E6%A1%88%E5%86%85/%E5%85%A5%E5%A1%BE%E3%81%AE%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "pass": 3
+   },
+   {
+    "quote": "誠に勝手ではございますが、他のお子様にご配慮いただくためにも、メールでのご連絡が取れない保護者様からのご入塾は原則としてご遠慮いただいております",
+    "url": "https://soshinjuku.com/%E5%85%A5%E5%A1%BE%E6%A1%88%E5%86%85/%E5%85%A5%E5%A1%BE%E3%81%AE%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "pass": 3
+   },
+   {
+    "quote": "ご入塾をご検討・ご希望いただいている場合、恐れ入りますが、下記のフォームよりメールの受信ができるかどうかお試しください",
+    "url": "https://soshinjuku.com/%E5%85%A5%E5%A1%BE%E6%A1%88%E5%86%85/%E5%85%A5%E5%A1%BE%E3%81%AE%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "pass": 3
+   },
+   {
+    "quote": "自動返信にて数分のうちにお送りするメールに、必要な情報を記載させていただいておりますので、ご参考の上、お問い合わせ・お申し込みくださいますようお願いいたします",
+    "url": "https://soshinjuku.com/%E5%85%A5%E5%A1%BE%E6%A1%88%E5%86%85/%E5%85%A5%E5%A1%BE%E3%81%AE%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "pass": 3
+   },
+   {
+    "quote": "ご入塾までの流れ（お問い合わせのみの場合も含みます)",
+    "url": "https://soshinjuku.com/%E5%85%A5%E5%A1%BE%E6%A1%88%E5%86%85/%E5%85%A5%E5%A1%BE%E3%81%AE%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "pass": 3
+   },
+   {
+    "quote": "＜１＞まずは、下記のフォームよりメールの送受信が可能かご確認ください",
+    "url": "https://soshinjuku.com/%E5%85%A5%E5%A1%BE%E6%A1%88%E5%86%85/%E5%85%A5%E5%A1%BE%E3%81%AE%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "pass": 3
+   },
+   {
+    "quote": "メールの受信が可能な場合、１～３分程で当塾よりお申し込み・お問い合わせのページを記載しましたメールが届きます",
+    "url": "https://soshinjuku.com/%E5%85%A5%E5%A1%BE%E6%A1%88%E5%86%85/%E5%85%A5%E5%A1%BE%E3%81%AE%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "pass": 3
+   },
+   {
+    "quote": "メールが届かない場合、スマホの場合は迷惑メール・パソコンからのメール・スパムメールの設定確認をしてください",
+    "url": "https://soshinjuku.com/%E5%85%A5%E5%A1%BE%E6%A1%88%E5%86%85/%E5%85%A5%E5%A1%BE%E3%81%AE%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "pass": 3
+   },
+   {
+    "quote": "パソコンの場合は、迷惑メールの設定等をご確認ください",
+    "url": "https://soshinjuku.com/%E5%85%A5%E5%A1%BE%E6%A1%88%E5%86%85/%E5%85%A5%E5%A1%BE%E3%81%AE%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "pass": 3
+   },
+   {
+    "quote": "＜２＞届いたメールの案内に従い、お申し込み・お問い合わせのページにアクセスします",
+    "url": "https://soshinjuku.com/%E5%85%A5%E5%A1%BE%E6%A1%88%E5%86%85/%E5%85%A5%E5%A1%BE%E3%81%AE%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "pass": 3
+   },
+   {
+    "quote": "＜１＞のメールが届きましたら、案内に従ってお申し込み・お問い合わせのページにアクセスし、必要事項にご記入の上、送信してください",
+    "url": "https://soshinjuku.com/%E5%85%A5%E5%A1%BE%E6%A1%88%E5%86%85/%E5%85%A5%E5%A1%BE%E3%81%AE%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "pass": 3
+   },
+   {
+    "quote": "＜２＞の後、当塾よりお送りいたしますメールに、ご面談等について記載させていただいておりますので、ご都合の良い日をメールにてご相談させていただきます",
+    "url": "https://soshinjuku.com/%E5%85%A5%E5%A1%BE%E6%A1%88%E5%86%85/%E5%85%A5%E5%A1%BE%E3%81%AE%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "pass": 3
+   },
+   {
+    "quote": "＜３＞でのメールでの打ち合わせの後、ご面談を実施させていただき、通塾開始日等につきましてご相談させていただきます",
+    "url": "https://soshinjuku.com/%E5%85%A5%E5%A1%BE%E6%A1%88%E5%86%85/%E5%85%A5%E5%A1%BE%E3%81%AE%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "pass": 3
+   },
+   {
+    "quote": "当塾からのメールがどのようにしても受信できない場合、お電話でのお申し込みもお受けいたしますが、お電話をいただく場合は、下記のお時間にお願いいたします",
+    "url": "https://soshinjuku.com/%E5%85%A5%E5%A1%BE%E6%A1%88%E5%86%85/%E5%85%A5%E5%A1%BE%E3%81%AE%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "pass": 3
+   },
+   {
+    "quote": "メール受信確認・お問い合わせ先請求フォーム",
+    "url": "https://soshinjuku.com/%E5%85%A5%E5%A1%BE%E6%A1%88%E5%86%85/%E5%85%A5%E5%A1%BE%E3%81%AE%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "pass": 3
+   },
+   {
+    "quote": "で自動返信メールが届きますので、",
+    "url": "https://soshinjuku.com/%E5%85%A5%E5%A1%BE%E6%A1%88%E5%86%85/%E5%85%A5%E5%A1%BE%E3%81%AE%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "pass": 3
+   },
+   {
+    "quote": "１～２分のうちにご案内のメールが届きます",
+    "url": "https://soshinjuku.com/%E5%85%A5%E5%A1%BE%E6%A1%88%E5%86%85/%E5%85%A5%E5%A1%BE%E3%81%AE%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "pass": 3
+   },
+   {
+    "quote": "soshinjuku.comのメールが届くように設定の変更",
+    "url": "https://soshinjuku.com/%E5%85%A5%E5%A1%BE%E6%A1%88%E5%86%85/%E5%85%A5%E5%A1%BE%E3%81%AE%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "pass": 3
+   },
+   {
+    "quote": "塾からのメールが届かない場合・連絡がない場合",
+    "url": "https://soshinjuku.com/%E5%85%A5%E5%A1%BE%E6%A1%88%E5%86%85/%E5%85%A5%E5%A1%BE%E3%81%AE%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社創伸ビル管理では、メールやLINEでの求人ご応募・お問い合わせを承っております",
+    "url": "https://www.sa-soushin.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "メールでのご応募・お問い合わせはご返信までお時間がかかる場合もございます",
+    "url": "https://www.sa-soushin.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせの際は下記の「個人情報保護方針」をご確認ください",
+    "url": "https://www.sa-soushin.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "個人情報の利用目的：お問い合わせへの回答にご利用させていただく場合があります",
+    "url": "https://www.sa-soushin.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "データによる送付の際、メールで一度に送っていただくデータの容量は5MB以内でお願いします",
+    "url": "https://soshin-seiki-jp.secure-web.jp/secure/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "※図面をお持ちの方は、メールにて送付をお願いいたします",
+    "url": "https://soshin-seiki-jp.secure-web.jp/secure/contact/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "チタン、真鍮、銅、銅合金、他",
+    "url": "https://soshin-seiki-jp.secure-web.jp/secure/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "※ここに記載のない材質・加工をご要望の際はご相談ください",
+    "url": "https://soshin-seiki-jp.secure-web.jp/secure/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 創伸 建設 岡田吉伸さん #BOSSTALK（廣岡俊光） 株式会社 創伸 建設 岡田吉伸さん #BOSSTALK（廣岡俊光） note https://note.com > インタビュー・対談 > インタビュー・対談",
+    "url": "https://note.com/uhb_note/n/na2bd55487036",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "#49 ボールパーク＆\"ちくわパン\"買える自販機 工事現場に…／株式会社 創伸建設 岡田吉伸さん #BOSSTALK（廣岡俊光）｜#つながる北海道 【北海道文化放送】",
+    "url": "https://note.com/uhb_note/n/na2bd55487036",
+    "pass": 3
+   },
+   {
+    "quote": "#49 ボールパーク＆\"ちくわパン\"買える自販機 工事現場に…／株式会社 創伸建設 岡田吉伸さん #BOSSTALK（廣岡俊光）",
+    "url": "https://note.com/uhb_note/n/na2bd55487036",
+    "pass": 3
+   },
+   {
+    "quote": "北海道を愛し、北海道の活性化を目指すボス達と北海道の未来と経営を楽しく真剣に語り合う",
+    "url": "https://note.com/uhb_note/n/na2bd55487036",
+    "pass": 3
+   },
+   {
+    "quote": "1990年に創業。本社は札幌市豊平区で、民間工事を中心に、ホテル、商業施設、病院、工場などを設計・施工管理し、協力会社とともに大規模建築物の新築から改修までを手掛けています。 2022年夏から、「ちくわパン」でも知られるパン製造販売の「どんぐり」とコラボ。どんぐり閉店時、店頭にあるパンを工事現場に設置した自動販売機で販売し、フードロス削減や建設業をより身近に感じてもらう取り組みにも力を入れています。",
+    "url": "https://note.com/uhb_note/n/na2bd55487036",
+    "pass": 3
+   },
+   {
+    "quote": "のレストラン建設で注目されるだけなく、人気パン店",
+    "url": "https://note.com/uhb_note/n/na2bd55487036",
+    "pass": 3
+   },
+   {
+    "quote": "とコラボでも話題に。あのちくわパンが買える冷凍パンの自動販売機を",
+    "url": "https://note.com/uhb_note/n/na2bd55487036",
+    "pass": 3
+   },
+   {
+    "quote": "に置き、フードロス削減も進めています。発想の源泉は？岡田さんにうかがいました。",
+    "url": "https://note.com/uhb_note/n/na2bd55487036",
+    "pass": 3
+   },
+   {
+    "quote": "■ボールパークのレストラン棟建設「うれしい仕事」",
+    "url": "https://note.com/uhb_note/n/na2bd55487036",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "岡田吉伸| ㍿ 創伸 建設 (@soushinokada) / X 岡田吉伸| ㍿ 創伸 建設 (@soushinokada) / X X https://x.com > soushinokada",
+    "url": "https://x.com/soushinokada",
+    "pass": 3
+   },
+   {
+    "quote": "創伸 学塾 (吹田校) (@susngkgk) / X 創伸 学塾 (吹田校) (@susngkgk) / X X https://x.com > susngkgk",
+    "url": "https://x.com/susngkgk",
+    "pass": 3
+   },
+   {
+    "quote": "創伸 - Search / X 創伸 - Search / X X https://x.com > search > q=創伸",
+    "url": "https://x.com/search?f=live&vertical=default&q=%E5%89%B5%E4%BC%B8",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 創伸 | Hiezu-son Saihaku-gun Tottori - Facebook 株式会社 創伸 | Hiezu-son Saihaku-gun Tottori - Facebook Facebook https://www.facebook.com > ... > Construction Company",
+    "url": "https://www.facebook.com/daiku.soushin/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 創伸 added a new photo. - Facebook 株式会社 創伸 added a new photo. - Facebook Facebook https://www.facebook.com > daiku.soushin > photos",
+    "url": "https://www.facebook.com/daiku.soushin/photos/1486774339916221/",
+    "pass": 3
+   },
+   {
+    "quote": "創伸 の木の家 見学会 「風かおる ゆらぎの平屋」 田畑が広がる ... 創伸 の木の家 見学会 「風かおる ゆらぎの平屋」 田畑が広がる ... Facebook https://www.facebook.com > daiku.soushin > photos > 創...",
+    "url": "https://www.facebook.com/daiku.soushin/photos/%E5%89%B5%E4%BC%B8%E3%81%AE%E6%9C%A8%E3%81%AE%E5%AE%B6-%E8%A6%8B%E5%AD%A6%E4%BC%9A-%E9%A2%A8%E3%81%8B%E3%81%8A%E3%82%8B-%E3%82%86%E3%82%89%E3%81%8E%E3%81%AE%E5%B9%B3%E5%B1%8B%E7%94%B0%E7%95%91%E3%81%8C%E5%BA%83%E3%81%8C%E3%82%8B%E9%96%8B%E3%81%91%E3%81%9F%E5%9C%9F%E5%9C%B0%E3%81%AB%E5%BB%BA%E3%81%A427%E5%9D%AA%E3%81%AE%E5%B9%B3%E5%B1%8B-%E9%81%A0%E3%81%8F%E3%81%AB%E3%81%AF%E6%97%A5%E6%9C%AC%E6%B5%B7%E3%81%AE%E6%B0%B4%E5%B9%B3%E7%B7%9A%E6%97%A5%E5%B8%B8%E3%81%AE%E4%B8%AD%E3%81%AB%E5%B0%91%E3%81%97%E3%81%A0%E3%81%91%E7%89%B9%E5%88%A5%E3%81%AA%E6%99%AF%E8%89%B2%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E5%AD%90%E8%82%B2%E3%81%A6%E4%B8%96%E5%B8%AF%E3%81%8C%E6%9A%AE/1518943336699321/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.soshin-seiki.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.soshin-seiki.jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.soshin-seiki.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.soshin-seiki.jp/professional/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.soshin-seiki.jp/equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.soshin-seiki.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.soshin-seiki.jp/access/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://www.soshin-seiki.jp/wp/wp-content/themes/soshin/assist/images/products/pro1.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.soshin-seiki.jp/wp/wp-content/themes/soshin/assist/images/products/pro2.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.soshin-seiki.jp/wp/wp-content/themes/soshin/assist/images/products/pro3.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.soshin-seiki.jp/wp/wp-content/themes/soshin/assist/images/products/pro4.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.soshin-seiki.jp/wp/wp-content/themes/soshin/assist/images/products/pro5.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.soshin-seiki.jp/wp/wp-content/themes/soshin/assist/images/products/pro6.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.soshin-seiki.jp/wp/wp-content/themes/soshin/assist/images/products/pro7.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.soshin-seiki.jp/wp/wp-content/themes/soshin/assist/images/products/pro8.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.soshin-seiki.jp/wp/wp-content/themes/soshin/assist/images/products/pro9.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.soshin-seiki.jp/wp/wp-content/themes/soshin/assist/images/products/pro10.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.soshin-seiki.jp/wp/wp-content/themes/soshin/assist/images/products/pro12.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.soshin-seiki.jp/wp/wp-content/themes/soshin/assist/images/products/pro13.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/download/1955-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/10134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://amaportal.jp/detail01.php?n=5433",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://k-soushin.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.soushin-p.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://soshinjuku.com/%E5%85%A5%E5%A1%BE%E6%A1%88%E5%86%85/%E5%85%A5%E5%A1%BE%E3%81%AE%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sa-soushin.com/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://soshin-seiki-jp.secure-web.jp/secure/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/uhb_note/n/na2bd55487036",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/soushinokada",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/susngkgk",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/search?f=live&vertical=default&q=%E5%89%B5%E4%BC%B8",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/daiku.soushin/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/daiku.soushin/photos/1486774339916221/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/daiku.soushin/photos/%E5%89%B5%E4%BC%B8%E3%81%AE%E6%9C%A8%E3%81%AE%E5%AE%B6-%E8%A6%8B%E5%AD%A6%E4%BC%9A-%E9%A2%A8%E3%81%8B%E3%81%8A%E3%82%8B-%E3%82%86%E3%82%89%E3%81%8E%E3%81%AE%E5%B9%B3%E5%B1%8B%E7%94%B0%E7%95%91%E3%81%8C%E5%BA%83%E3%81%8C%E3%82%8B%E9%96%8B%E3%81%91%E3%81%9F%E5%9C%9F%E5%9C%B0%E3%81%AB%E5%BB%BA%E3%81%A427%E5%9D%AA%E3%81%AE%E5%B9%B3%E5%B1%8B-%E9%81%A0%E3%81%8F%E3%81%AB%E3%81%AF%E6%97%A5%E6%9C%AC%E6%B5%B7%E3%81%AE%E6%B0%B4%E5%B9%B3%E7%B7%9A%E6%97%A5%E5%B8%B8%E3%81%AE%E4%B8%AD%E3%81%AB%E5%B0%91%E3%81%97%E3%81%A0%E3%81%91%E7%89%B9%E5%88%A5%E3%81%AA%E6%99%AF%E8%89%B2%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E5%AD%90%E8%82%B2%E3%81%A6%E4%B8%96%E5%B8%AF%E3%81%8C%E6%9A%AE/1518943336699321/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/uhb_note/n/na2bd55487036",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "創伸 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/download/1955-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://yumoparts.com/resources/blog/high-mix-low-volume-machining",
+    "https://www.zen.co.jp/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://www.daytech.co.jp/reason/prototype-mold",
+    "https://partners.solize.com/manufacturing/technology/rapid-mold",
+    "https://ja.nc-net.or.jp/company/68969/product/detail/57804/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "創伸 会社概要 事業内容",
+   "results": [
+    "https://amaportal.jp/detail01.php?n=5433",
+    "https://k-soushin.co.jp/company/",
+    "https://www.soushin-p.com/about",
+    "https://job.mynavi.jp/27/pc/search/corp281312/outline.html",
+    "https://yarukiouendan.or.jp/digitalguide/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E5%89%B5%E4%BC%B8/",
+    "https://k-soushinhd.co.jp/group",
+    "https://www.soshin-keiso.com/",
+    "https://soushin-k.jp/company/",
+    "https://www.sou-sin.net/recruitment/",
+    "http://soosin.co.jp/outline/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "創伸 お問い合わせ メール",
+   "results": [
+    "https://soshinjuku.com/%E5%85%A5%E5%A1%BE%E6%A1%88%E5%86%85/%E5%85%A5%E5%A1%BE%E3%81%AE%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "https://www.sa-soushin.com/contact",
+    "https://soshin-seiki-jp.secure-web.jp/secure/contact/",
+    "https://k-soushin.co.jp/contact/",
+    "https://soushin-recruit.com/contact/",
+    "https://www.soushin-k.jp/html/contact.html",
+    "http://soosin.co.jp/contact/",
+    "https://www.sosin.co.jp/contact/",
+    "https://www.sou-sin.net/contact/",
+    "https://soushin-k.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:note.com 創伸",
+   "results": [
+    "https://note.com/soushin_holdings/n/n1af34c6d9e2e",
+    "https://note.com/soushin_holdings/n/n32bc65189d88",
+    "https://note.com/soushin_holdings/n/n93fbc84f6dc7",
+    "https://note.com/uhb_note/n/na2bd55487036",
+    "https://note.com/commonsfun/n/n2a9f4f2600a8",
+    "https://note.com/sumika12c/n/n710b9c142df8",
+    "https://note.com/sumika12c/n/nd9075d8669f8",
+    "https://note.com/to_ke_ru/n/na97bae4aa9b3",
+    "https://note.com/soushin_holdings",
+    "https://note.com/soushin_holdings/n/naca540fc94f0"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "site:x.com 創伸",
+   "results": [
+    "https://x.com/senoo_soushin",
+    "https://x.com/soushinokada",
+    "https://x.com/susngkgk",
+    "https://x.com/search?f=live&vertical=default&q=%E5%89%B5%E4%BC%B8",
+    "https://x.com/search?q=%E5%89%B5%E4%BC%B8&f=live",
+    "https://x.com/drng511",
+    "https://x.com/shupeiman",
+    "https://x.com/_soushinkan_",
+    "https://x.com/nhk_toyotomi/status/2104168051596001379",
+    "https://x.com/soushinsecurity"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com 創伸",
+   "results": [
+    "https://www.linkedin.com/pub/dir/Shiori/Takeuchi",
+    "https://jp.linkedin.com/company/liu-chong-hing-investment-ltd.",
+    "https://jp.linkedin.com/in/tomohito-yabe-913a4170",
+    "https://jp.linkedin.com/in/shunta-chimura-104aba120",
+    "https://jp.linkedin.com/in/shototerui",
+    "https://www.linkedin.com/pub/dir/Tsung/Hsieh",
+    "https://de.linkedin.com/in/atsuko-ueda-b336735a",
+    "https://jp.linkedin.com/in/masahisa-jinushi-2099a811a",
+    "https://tw.linkedin.com/in/hungyu-chen",
+    "https://jp.linkedin.com/in/shiori-takeuchi-b826b3256"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com 創伸",
+   "results": [
+    "https://www.facebook.com/daiku.soushin/",
+    "https://www.facebook.com/hirotoshi.kitamura.9/",
+    "https://www.facebook.com/daiku.soushin/photos/1486774339916221/",
+    "https://www.facebook.com/daiku.soushin/photos/%E5%89%B5%E4%BC%B8%E3%81%AE%E6%9C%A8%E3%81%AE%E5%AE%B6-%E8%A6%8B%E5%AD%A6%E4%BC%9A-%E9%A2%A8%E3%81%8B%E3%81%8A%E3%82%8B-%E3%82%86%E3%82%89%E3%81%8E%E3%81%AE%E5%B9%B3%E5%B1%8B%E7%94%B0%E7%95%91%E3%81%8C%E5%BA%83%E3%81%8C%E3%82%8B%E9%96%8B%E3%81%91%E3%81%9F%E5%9C%9F%E5%9C%B0%E3%81%AB%E5%BB%BA%E3%81%A427%E5%9D%AA%E3%81%AE%E5%B9%B3%E5%B1%8B-%E9%81%A0%E3%81%8F%E3%81%AB%E3%81%AF%E6%97%A5%E6%9C%AC%E6%B5%B7%E3%81%AE%E6%B0%B4%E5%B9%B3%E7%B7%9A%E6%97%A5%E5%B8%B8%E3%81%AE%E4%B8%AD%E3%81%AB%E5%B0%91%E3%81%97%E3%81%A0%E3%81%91%E7%89%B9%E5%88%A5%E3%81%AA%E6%99%AF%E8%89%B2%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E5%AD%90%E8%82%B2%E3%81%A6%E4%B8%96%E5%B8%AF%E3%81%8C%E6%9A%AE/1518943336699321/",
+    "https://www.facebook.com/soushin.technical.service/",
+    "https://www.facebook.com/soushinkensetsu.sapporo/posts/%E5%BB%BA%E3%81%A6%E3%82%8B%E3%81%A0%E3%81%91%E3%81%AE%E6%99%82%E4%BB%A3%E3%81%AF%E7%B5%82%E3%82%8F%E3%82%8A%E7%BE%8E%E5%9C%92%E3%81%AE%E5%86%8D%E5%89%B5%E4%BA%8B%E6%A5%AD%E3%81%A8%E3%81%AF%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E5%89%B5%E4%BC%B8%E5%BB%BA%E8%A8%AD%E3%81%A7%E3%81%99%E4%BB%8A%E5%9B%9E%E3%81%AF%E7%8F%BE%E5%9C%A8%E6%96%BD%E5%B7%A5%E4%B8%AD%E3%81%AE%E7%BE%8E%E5%9C%92%E3%81%AE%E5%86%8D%E5%89%B5%E4%BA%8B%E6%A5%AD%E3%82%92%E3%81%94%E7%B4%B9%E4%BB%8B%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%99%E5%86%8D%E5%89%B5%E4%BA%8B%E6%A5%AD%E3%81%A8%E3%81%AF%E5%BB%BA%E7%89%A9%E3%82%92%E5%89%B5%E3%82%89%E3%81%9B%E3%81%A6%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8F%E7%A7%81%E3%81%9F%E3%81%A1%E3%81%AF%E5%8D%98%E3%81%AB/656604006757115/",
+    "https://www.facebook.com/daiku.soushin/posts/%E3%81%94%E4%BA%88%E7%B4%84%E5%8F%97%E4%BB%98%E4%B8%AD%E7%AF%89137%E5%B9%B4%E3%81%AE%E5%8F%A4%E6%B0%91%E5%AE%B6%E3%82%92%E4%B8%80%E9%83%A8%E7%A7%BB%E7%AF%89%E3%81%97%E3%81%9F%E3%81%8A%E3%81%86%E3%81%A1%E3%81%A7%E3%81%99%E5%A4%A7%E5%B1%B1%E7%94%BA%E3%81%AE%E9%9B%84%E5%A4%A7%E3%81%AA%E6%99%AF%E8%89%B2%E3%82%92%E4%B8%80%E6%9C%9B%E3%81%A7%E3%81%8D%E3%82%8B%E5%A4%A7%E3%81%8D%E3%81%AA%E7%AA%93%E5%AE%8C%E5%85%A8%E4%BA%88%E7%B4%84%E5%88%B6%E3%81%A7%E3%81%99%E3%81%AE%E3%81%A7%E3%81%94%E8%A6%8B%E5%AD%A6%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%95%E3%82%8C%E3%82%8B%E6%96%B9%E3%81%AF%E3%81%8A%E6%97%A9%E3%82%81%E3%81%AB%E3%81%94%E9%80%A3%E7%B5%A1%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84-%E5%89%B5%E4%BC%B8/1471582331435422/",
+    "https://www.facebook.com/soushinjuku/",
+    "https://www.facebook.com/daiku.soushin/videos/578130111609400/",
+    "https://www.facebook.com/sousinkokurain/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "創伸 note 社長",
+   "results": [
+    "https://note.com/soushin_holdings/n/n93fbc84f6dc7",
+    "https://note.com/soushin_holdings/n/n1af34c6d9e2e",
+    "https://note.com/commonsfun/n/n40fb56513cfe",
+    "https://note.com/uhb_note/n/na2bd55487036",
+    "https://note.com/soushin_holdings",
+    "https://k-soushinhd.co.jp/about",
+    "https://note.com/sumika12c/n/n710b9c142df8",
+    "https://fmnorthwave.podcast.sonicbowl.cloud/podcast/d3ce4578-ac65-4b16-bb5b-e2f9bf214e48/episode/a063d451-81a4-4926-b1cd-1f6e8547f465/",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://shachojp.com/p/note/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "創伸 X 投稿",
+   "results": [
+    "https://syukatsu-kaigi.jp/companies/104192/word_mouths",
+    "https://tottorimagazine.com/event/2026sousin/",
+    "https://www.instagram.com/p/DNCwPfHTuqb/",
+    "https://x.com/yokomiyaji/status/1790183488072872441",
+    "https://juku.ameba.jp/b00006978/s10009022/",
+    "https://bestjuku.com/juku/1317/class/71402/",
+    "https://soushin-kokuraten.com/blog2/?author=2&paged=50",
+    "https://www.ekiten.jp/shop_15348060/",
+    "https://www.instagram.com/reel/CVVZqjGliNd/",
+    "https://x.com/sousinsekyurit"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式7頁／PDF・画像12件／外部17頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式7頁／PDF・画像12件／外部17頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式7頁／PDF・画像12件／外部17頁・検索9回）"
+ }
+}

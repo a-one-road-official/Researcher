@@ -1,0 +1,1416 @@
+{
+ "name": "Dains",
+ "aliases": [],
+ "context": "旧営業リスト｜Carbon/CNT/Composite｜未接触",
+ "researched_at": "2026-12-01T16:00:46.845079+00:00",
+ "official_url": "https://www.dains.com/",
+ "identified_by": "search:ddgs:yahoo:Dains",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$69,000",
+    "url": "https://prospeo.io/c/dains-accountants-advisers-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/dains-accountants-advisers-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "2 Chamberlain Square, Birmingham, England B3 3AX, GB",
+    "url": "https://prospeo.io/c/dains-accountants-advisers-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：1926",
+    "url": "https://prospeo.io/c/dains-accountants-advisers-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Your business is about more than numbers. Our accountants and advisors work alongside organisations and individuals to bring clarity, minimise risk, and help you move forward with confidence. Whether you are an owner-managed business, a small to medium-sized enterprise (SME) or an individual, our advisors and chartered accountants are here to help.",
+    "url": "https://www.dains.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Accountants, auditors and tax advisors for private companies",
+    "url": "https://www.dains.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Accounting services for not-for-profit organisations",
+    "url": "https://www.dains.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Discover solutions for your not-for-profit organisation and maximise your funds to achieve longer term results.",
+    "url": "https://www.dains.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Your business is about more than numbers. At Dains, we work alongside ambitious organisations and individuals to bring clarity, minimise risk and help you move forward with confidence. Every organisation faces different challenges at different points in time. That’s why our advice is shaped around your goals, your pressures and your ambitions — not a one-size-fits-all approach.",
+    "url": "https://www.dains.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Unlock growth through strategic advisory, corporate finance and specialist tax services. We provide the insight and agility to help you expand, innovate and seize new opportunities.",
+    "url": "https://www.dains.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Safeguard what matters most. With audit assurance, risk management, and forensic expertise, we help you stay compliant, resilient, and prepared for whatever comes next.",
+    "url": "https://www.dains.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The Dains Way is our trusted approach to delivering advice that stays close to your business. We listen first, challenge constructively, deliver practical solutions and continue to refine our support as your needs evolve.",
+    "url": "https://www.dains.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Reflecting, improving and moving forwards.",
+    "url": "https://www.dains.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Delivering with precision and care.",
+    "url": "https://www.dains.com/",
+    "pass": 1
+   },
+   {
+    "quote": "It has been a pleasure working with you, Roy. From a seller’s perspective, I have felt in safe hands throughout the process. Your calm, methodical, and sensible approach, coupled with measured responses backed by solid insights, has made all the difference.",
+    "url": "https://www.dains.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Dains advises Tandem Property Asset Management on investment from Audria Group",
+    "url": "https://www.dains.com/",
+    "pass": 1
+   },
+   {
+    "quote": "1 Apr 2026",
+    "url": "https://www.dains.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Corporate Finance advice on Martin Precision sale to Evity Invest AB",
+    "url": "https://www.dains.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Corporate Finance advice on the sale of Axiom Project Services to Bellrock Group",
+    "url": "https://www.dains.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We care about the protection of your data. Read our",
+    "url": "https://www.dains.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Sales and Finance are often seen as opposing forces, but they share the same goal: profitable, sustainable growth. They simply view it through different lenses. Join experts from Isosceles Finance and Mooneen (Fractional Sales Leadership) to explore how stronger collaboration can improve forecasting, pricing decisions, profitability and growth planning.",
+    "url": "https://www.dains.com/insights/events/webinar-finance-and-sales-the-partnership-for-growth-2026-12-04",
+    "pass": 1
+   },
+   {
+    "quote": "Your future matters. That’s why we embed ethical principles, environmental responsibility and social impact into everything we do. From client care to community impact, every action reflects our commitment to doing what’s right.",
+    "url": "https://www.dains.com/about/esg-and-sustainability",
+    "pass": 1
+   },
+   {
+    "quote": "We believe that true progress is only possible when we prioritise our people, protect and create a better path for our planet and future generations.",
+    "url": "https://www.dains.com/about/esg-and-sustainability",
+    "pass": 1
+   },
+   {
+    "quote": "Understanding the issues that matter most to our stakeholders and our business has enabled us to establish a clear set of ESG priorities. These insights have shaped the focus areas across our three ESG pillars and informed targeted initiatives designed to deliver meaningful and lasting change.",
+    "url": "https://www.dains.com/about/esg-and-sustainability",
+    "pass": 1
+   },
+   {
+    "quote": "Reflecting our identity as a people-first professional services business, our ESG priorities are focused on the areas where we can create the greatest value for our people, clients, communities and wider stakeholders. Our key focus areas include:",
+    "url": "https://www.dains.com/about/esg-and-sustainability",
+    "pass": 1
+   },
+   {
+    "quote": "Sustainable Practices",
+    "url": "https://www.dains.com/about/esg-and-sustainability",
+    "pass": 1
+   },
+   {
+    "quote": "that promotes responsible leadership and oversight",
+    "url": "https://www.dains.com/about/esg-and-sustainability",
+    "pass": 1
+   },
+   {
+    "quote": "Together, these priorities guide our approach to environmental responsibility, social impact and governance, helping us create long-term value and drive meaningful change.",
+    "url": "https://www.dains.com/about/esg-and-sustainability",
+    "pass": 1
+   },
+   {
+    "quote": "Read more about our ESG strategy, priorities and progress in our",
+    "url": "https://www.dains.com/about/esg-and-sustainability",
+    "pass": 1
+   },
+   {
+    "quote": "We are progressing towards net zero through a data-led approach that helps us better understand our environmental impact and identify opportunities to reduce emissions across our operations and value chain. Sustainability is increasingly embedded within decision-making across the business, helping us build resilience for the future.",
+    "url": "https://www.dains.com/about/esg-and-sustainability",
+    "pass": 1
+   },
+   {
+    "quote": "Alongside reducing our footprint, we support initiatives that contribute to nature restoration and positive environmental outcomes. Our people play an important role in this journey, helping to drive meaningful change through shared responsibility and continuous improvement.",
+    "url": "https://www.dains.com/about/esg-and-sustainability",
+    "pass": 1
+   },
+   {
+    "quote": "Read more about our environmental commitments, net zero journey and approach to sustainable growth in our Annual Report.",
+    "url": "https://www.dains.com/about/esg-and-sustainability",
+    "pass": 1
+   },
+   {
+    "quote": "We are committed to embedding sustainability into the way we operate and taking practical, measurable steps to strengthen our environmental performance over time. As part of that commitment, we are delighted to be one of the launch partners for Ecologi's new 3Rs Certification Standard, a science-aligned framework designed to help businesses take credible, structured action on climate change.",
+    "url": "https://www.dains.com/about/esg-and-sustainability",
+    "pass": 1
+   },
+   {
+    "quote": "Our people are at the heart of our business, and creating an inclusive, supportive culture remains a key priority as Dains continues to grow across the UK and Ireland.",
+    "url": "https://www.dains.com/about/esg-and-sustainability",
+    "pass": 1
+   },
+   {
+    "quote": "We want everyone to feel valued, respected and able to build a rewarding career. Through our Inclusive Impact approach and Employee Resource Groups, we work to create a workplace where people feel a strong sense of belonging and can be themselves at work.",
+    "url": "https://www.dains.com/about/esg-and-sustainability",
+    "pass": 1
+   },
+   {
+    "quote": "and local schools, helping to prepare the next generation for the world of work through interactive workshops, career guidance and skills development opportunities.",
+    "url": "https://www.dains.com/about/esg-and-sustainability",
+    "pass": 1
+   },
+   {
+    "quote": "Our Action with Impact ESG strategy focuses on the issues that matter most to our business and stakeholders. It provides a framework for delivering meaningful impact across our environmental, social and governance priorities.",
+    "url": "https://www.dains.com/about/esg-and-sustainability",
+    "pass": 1
+   },
+   {
+    "quote": "ESG strategy focuses on the issues that matter most to our business and stakeholders. It provides a framework for delivering meaningful impact across our environmental, social and governance priorities.",
+    "url": "https://www.dains.com/about/esg-and-sustainability",
+    "pass": 1
+   },
+   {
+    "quote": "How is Dains progressing towards net zero?",
+    "url": "https://www.dains.com/about/esg-and-sustainability",
+    "pass": 1
+   },
+   {
+    "quote": "We are taking a data-led approach to understanding and reducing our environmental impact. This includes identifying opportunities to reduce emissions across our operations and value chain whilst embedding sustainability into business decision-making.",
+    "url": "https://www.dains.com/about/esg-and-sustainability",
+    "pass": 1
+   },
+   {
+    "quote": "We support our people and communities through initiatives including Your Future Matters, Dains in the Community and Inclusive Impact. These programmes help us invest in future talent, strengthen communities and foster a culture of belonging.",
+    "url": "https://www.dains.com/about/esg-and-sustainability",
+    "pass": 1
+   },
+   {
+    "quote": ". These programmes help us invest in future talent, strengthen communities and foster a culture of belonging.",
+    "url": "https://www.dains.com/about/esg-and-sustainability",
+    "pass": 1
+   },
+   {
+    "quote": "Our latest ESG Report provides further detail on our strategy, priorities, governance approach and progress across environmental, social and governance topics.",
+    "url": "https://www.dains.com/about/esg-and-sustainability",
+    "pass": 1
+   },
+   {
+    "quote": "If you want to find out more about our Environmental, Social and Governance policies, or to learn more about the Dains business and the solutions we provide, please feel free to contact us today.",
+    "url": "https://www.dains.com/about/esg-and-sustainability",
+    "pass": 1
+   },
+   {
+    "quote": "We care about the protection of your data. Read our",
+    "url": "https://www.dains.com/about/esg-and-sustainability",
+    "pass": 1
+   },
+   {
+    "quote": "A comprehensive suite of services tailored for the manufacturing sector.",
+    "url": "https://www.dains.com/services/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Dains offers a comprehensive suite of services tailored specifically for the manufacturing sector. Not only do we provide our full compliance offering and specialist advisory services, but we can also help plan the next stage of your company’s expansion by seeking out the best ways to fund growth.",
+    "url": "https://www.dains.com/services/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Cost accounting and analysis are vital components, involving the implementation of effective cost accounting systems and conducting in-depth analyses of production costs and overheads.",
+    "url": "https://www.dains.com/services/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Stock management is optimised through strategies aimed at efficient stock control to enhance cash flow, while supply chain financial integration streamlines financial processes within the supply chain to boost overall efficiency.",
+    "url": "https://www.dains.com/services/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Additionally, business advisory services provide strategic guidance for growth and operational efficiency, offering industry-specific insights to navigate challenges and find opportunities. Internal controls and risk management are also prioritised, with a focus on establishing robust internal controls and effectively managing financial risks.",
+    "url": "https://www.dains.com/services/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Tax planning and compliance services are provided to ensure adherence to tax regulations while offering strategic tax planning advice. Additionally, capital expenditure planning offers guidance on allocating resources for facility expansion or upgrades, facilitating comprehensive financial planning.",
+    "url": "https://www.dains.com/services/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Using our exclusive data gathered from across the UKs manufacturing sector, we can tell you exactly how your business is performing in comparison to your competitors – and the areas in which it can improve. Using this invaluable data, together we can drill down into your business and optimise its performance. Find out more today.",
+    "url": "https://www.dains.com/services/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "We care about the protection of your data. Read our",
+    "url": "https://www.dains.com/services/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "You’ll be part of a collaborative, down-to-earth team that works together to solve problems, support clients and deliver high-quality work.",
+    "url": "https://www.dains.com/why-dains",
+    "pass": 1
+   },
+   {
+    "quote": "We take what we do seriously, but not ourselves. People build strong relationships here, both professionally and personally.",
+    "url": "https://www.dains.com/why-dains",
+    "pass": 1
+   },
+   {
+    "quote": "Clear opportunities to develop and progress",
+    "url": "https://www.dains.com/why-dains",
+    "pass": 1
+   },
+   {
+    "quote": "We listen, learn and evolve—because creating a great place to work is something we’re always improving.",
+    "url": "https://www.dains.com/why-dains",
+    "pass": 1
+   },
+   {
+    "quote": "We’re continuously improving how we attract, support and develop people from all background, and we’re committed to making Dains a place where everyone can succeed.",
+    "url": "https://www.dains.com/why-dains",
+    "pass": 1
+   },
+   {
+    "quote": "Access to an Employee Assistance Programme",
+    "url": "https://www.dains.com/why-dains",
+    "pass": 1
+   },
+   {
+    "quote": "Through Dains in the Community, we support initiatives that make a positive difference locally and nationally. It’s an important part of who we are—and something our people are proud to be involved in.",
+    "url": "https://www.dains.com/why-dains",
+    "pass": 1
+   },
+   {
+    "quote": "Supportive, especially with training and exams.",
+    "url": "https://www.dains.com/why-dains",
+    "pass": 1
+   },
+   {
+    "quote": "We care about the protection of your data. Read our",
+    "url": "https://www.dains.com/why-dains",
+    "pass": 1
+   },
+   {
+    "quote": "As an independent firm of chartered accountants and business advisors, Dains has been helping to deliver success for our clients for over 100 years. We are proud to serve over 20,000 clients across a diverse range of ambitious SMEs and owner-managed businesses",
+    "url": "https://www.dains.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "At Dains, we help our clients navigate complexity, minimise risk and unlock opportunity. We combine technical expertise with a genuinely human approach - staying close, being proactive and caring about outcomes.",
+    "url": "https://www.dains.com/about",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by clients across the UK and Ireland",
+    "url": "https://www.dains.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Accountants for UK Manufacturers",
+    "url": "https://www.dains.com/services/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "A comprehensive suite of services tailored for the manufacturing sector.",
+    "url": "https://www.dains.com/services/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Accounting and advisory services for the manufacturing sector",
+    "url": "https://www.dains.com/services/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "We understand the unique challenges faced by manufacturers, which enables us to be trusted partners and advisors to your business.",
+    "url": "https://www.dains.com/services/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Dains offers a comprehensive suite of services tailored specifically for the manufacturing sector. Not only do we provide our full compliance offering and specialist advisory services, but we can also help plan the next stage of your company’s expansion by seeking out the best ways to fund growth.",
+    "url": "https://www.dains.com/services/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Financial management and reporting include a range of functions that are essential for a manufacturing business’ financial health and decision-making.",
+    "url": "https://www.dains.com/services/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "This includes ensuring accurate and timely financial reporting along with customised financial statements tailored specifically for manufacturing businesses.",
+    "url": "https://www.dains.com/services/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Business support for the manufacturing sector",
+    "url": "https://www.dains.com/services/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Using our exclusive data gathered from across the UKs manufacturing sector, we can tell you exactly how your business is performing in comparison to your competitors – and the areas in which it can improve. Using this invaluable data, together we can drill down into your business and optimise its performance. Find out more today.",
+    "url": "https://www.dains.com/services/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how Dains can assist your manufacturing business. Complete our form to arrange a call.",
+    "url": "https://www.dains.com/services/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Each firm within the Dains Group is a specialist in its field — trusted by clients for deep expertise, personal service, and commercial insight. This enables the Dains Group to deliver a truly comprehensive service to clients across the UK, Ireland, and internationally.",
+    "url": "https://www.dains.com/about/the-dains-group",
+    "pass": 1
+   },
+   {
+    "quote": "engineering, manufacturing, software, technology, AI, and life sciences.",
+    "url": "https://www.dains.com/about/the-dains-group",
+    "pass": 1
+   },
+   {
+    "quote": "Dains understand our business and what we want to achieve...…they make a great part of the team for any ambitious manufacturing business in the Midlands.",
+    "url": "https://www.dains.com/about/testimonials",
+    "pass": 1
+   },
+   {
+    "quote": "Dains understand our business and what we want to achieve...…they make a great part of the team for any ambitious manufacturing business in the Midlands.",
+    "url": "https://www.dains.com/about/testimonials/",
+    "pass": 1
+   },
+   {
+    "quote": "Since 2016, DAIN Studios has partnered with leading organizations across industries — from media and manufacturing to finance and telecom — to turn data into measurable business value.",
+    "url": "https://dainstudios.com/clients/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Consilium has adopted the Dains brand and is now Dains. You'll continue to find the same team, services and expertise, now as part of the wider Dains Group.",
+    "url": "https://www.dains.com/",
+    "pass": 1
+   },
+   {
+    "quote": ", part of the",
+    "url": "https://www.dains.com/insights/events/webinar-finance-and-sales-the-partnership-for-growth-2026-12-04",
+    "pass": 1
+   },
+   {
+    "quote": "Consilium has adopted the Dains brand and is now Dains. You'll continue to find the same team, services and expertise, now as part of the wider Dains Group.",
+    "url": "https://www.dains.com/insights/events/webinar-finance-and-sales-the-partnership-for-growth-2026-12-04",
+    "pass": 1
+   },
+   {
+    "quote": "Reducing our environmental impact is an important part of building a sustainable future.",
+    "url": "https://www.dains.com/about/esg-and-sustainability",
+    "pass": 1
+   },
+   {
+    "quote": "We are committed to embedding sustainability into the way we operate and taking practical, measurable steps to strengthen our environmental performance over time. As part of that commitment, we are delighted to be one of the launch partners for Ecologi's new 3Rs Certification Standard, a science-aligned framework designed to help businesses take credible, structured action on climate change.",
+    "url": "https://www.dains.com/about/esg-and-sustainability",
+    "pass": 1
+   },
+   {
+    "quote": "Consilium has adopted the Dains brand and is now Dains. You'll continue to find the same team, services and expertise, now as part of the wider Dains Group.",
+    "url": "https://www.dains.com/about/esg-and-sustainability",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how Dains can assist your manufacturing business. Complete our form to arrange a call.",
+    "url": "https://www.dains.com/services/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Consilium has adopted the Dains brand and is now Dains. You'll continue to find the same team, services and expertise, now as part of the wider Dains Group.",
+    "url": "https://www.dains.com/services/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "If you’re looking for a place where you can make an impact, develop quickly and be part of a team that genuinely supports you, you’ll feel at home here.",
+    "url": "https://www.dains.com/why-dains",
+    "pass": 1
+   },
+   {
+    "quote": "You’ll be part of a collaborative, down-to-earth team that works together to solve problems, support clients and deliver high-quality work.",
+    "url": "https://www.dains.com/why-dains",
+    "pass": 1
+   },
+   {
+    "quote": "We care about the impact we have—on our people, our clients and the communities we’re part of.",
+    "url": "https://www.dains.com/why-dains",
+    "pass": 1
+   },
+   {
+    "quote": "Through Dains in the Community, we support initiatives that make a positive difference locally and nationally. It’s an important part of who we are—and something our people are proud to be involved in.",
+    "url": "https://www.dains.com/why-dains",
+    "pass": 1
+   },
+   {
+    "quote": "Consilium has adopted the Dains brand and is now Dains. You'll continue to find the same team, services and expertise, now as part of the wider Dains Group.",
+    "url": "https://www.dains.com/why-dains",
+    "pass": 1
+   },
+   {
+    "quote": "Through organic growth and carefully chosen acquisitions, Dains have expanded our capabilities, providing more ways to enable client success at every stage of your journey. All whilst preserving the partner-led relationships our clients value.",
+    "url": "https://www.dains.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Consilium has adopted the Dains brand and is now Dains. You'll continue to find the same team, services and expertise, now as part of the wider Dains Group.",
+    "url": "https://www.dains.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Consilium has adopted the Dains brand and is now Dains. You'll continue to find the same team, services and expertise, now as part of the wider Dains Group.",
+    "url": "https://www.dains.com/about/our-dna",
+    "pass": 1
+   },
+   {
+    "quote": "Dains Expands Innovation Advisory Capabilities with Acquisition of GHE",
+    "url": "https://www.dains.com/about/our-history",
+    "pass": 1
+   },
+   {
+    "quote": "Dains Group has acquired GHE, leading experts in supporting clients to access grant funding for research and innovation projects. GHE strengthens the Group’s position as a trusted partner for businesses seeking funding to drive innovation and growth across the UK and Europe.",
+    "url": "https://www.dains.com/about/our-history",
+    "pass": 1
+   },
+   {
+    "quote": "Dains Group bolsters services with acquisition of Curo",
+    "url": "https://www.dains.com/about/our-history",
+    "pass": 1
+   },
+   {
+    "quote": "Dains, a leading provider of accountancy and advisory services, has announced its fourth acquisition since securing private equity backing from IK Partners. The addition of Curo enhances the firm’s audit, tax, accounting and advisory capabilities and strengthens its commitment to both UK and international clients.",
+    "url": "https://www.dains.com/about/our-history",
+    "pass": 1
+   },
+   {
+    "quote": "Leading accountancy and advisory services provider to the SME market, the Dains Group (Dains), announces that it has made its third acquisition since securing private equity backing from IK Partners (IK), in a move that demonstrates its intention to build the leading SME advisory business in the UK and Ireland.",
+    "url": "https://www.dains.com/about/our-history",
+    "pass": 1
+   },
+   {
+    "quote": "Dains Group Grows National Presence with Acquisition of Barnes Roffe",
+    "url": "https://www.dains.com/about/our-history",
+    "pass": 1
+   },
+   {
+    "quote": "The Dains Group (“Dains”), announces that it has made its second acquisition since securing private equity backing from IK Partners (“IK”) in a move that demonstrates its intention to build the leading SME advisory business in the UK and Ireland.",
+    "url": "https://www.dains.com/about/our-history",
+    "pass": 1
+   },
+   {
+    "quote": "Leading accountancy and advisory services provider to the SME market, Dains Group (“Dains”), announces that it has made its first acquisition since securing private equity backing from IK Partners (“IK”) in a move that reinforces a growing intention to build the leading SME advisory business in Scotland.",
+    "url": "https://www.dains.com/about/our-history",
+    "pass": 1
+   },
+   {
+    "quote": "The Dains Group announces the acquisition of Condies Chartered Accountants in a move that underscores their commitment to the Scottish market.",
+    "url": "https://www.dains.com/about/our-history",
+    "pass": 1
+   },
+   {
+    "quote": "Dains Group Enters 2024 - Major Acquisitions in UK & Ireland",
+    "url": "https://www.dains.com/about/our-history",
+    "pass": 1
+   },
+   {
+    "quote": "Fast growing accountancy firm Dains has announced the successful completion of two further strategic acquisitions. Dublin based McInerney Saunders Chartered Accountants and Midlands based Magma Chartered Accountants have joined the Dains Group of businesses in a move which solidifies its position as a key player in the UK professional services marketplace.",
+    "url": "https://www.dains.com/about/our-history",
+    "pass": 1
+   },
+   {
+    "quote": "Dains Accountants has announced the acquisition of HSKSG in a move that propels them towards becoming one of the Top 30 firms in the UK.",
+    "url": "https://www.dains.com/about/our-history",
+    "pass": 1
+   },
+   {
+    "quote": "Dains Accountants has announced the acquisition of PSTAX and S3TAX, the public sector and not-for-profit VAT and Employment tax specialists.",
+    "url": "https://www.dains.com/about/our-history",
+    "pass": 1
+   },
+   {
+    "quote": "Consilium has adopted the Dains brand and is now Dains. You'll continue to find the same team, services and expertise, now as part of the wider Dains Group.",
+    "url": "https://www.dains.com/about/our-history",
+    "pass": 1
+   },
+   {
+    "quote": "Some businesses transition fully to the Dains brand, while others retain their specialist identity as part of the Group - ensuring depth of expertise with a consistent client experience.",
+    "url": "https://www.dains.com/about/the-dains-group",
+    "pass": 1
+   },
+   {
+    "quote": "Consilium has adopted the Dains brand and is now Dains. You'll continue to find the same team, services and expertise, now as part of the wider Dains Group.",
+    "url": "https://www.dains.com/about/the-dains-group",
+    "pass": 1
+   },
+   {
+    "quote": "Consilium has adopted the Dains brand and is now Dains. You'll continue to find the same team, services and expertise, now as part of the wider Dains Group.",
+    "url": "https://www.dains.com/about/where-we-operate",
+    "pass": 1
+   },
+   {
+    "quote": "Our latest diversity statistics highlight our ongoing efforts to foster an inclusive environment where every individual is respected and valued. We are proud to share these insights as part of our dedication to continuous improvement and transparency as part of our Inclusive Impact strategy.",
+    "url": "https://www.dains.com/about/group-diversity-stats",
+    "pass": 1
+   },
+   {
+    "quote": "Although measurable improvements in diverse representation are important to our people and help us meet our targets, what matters most are the everyday experiences of those who identify with these communities. Gaining insight into their experiences and addressing barriers to personal and professional growth remain central to shaping our Inclusive Impact plan.",
+    "url": "https://www.dains.com/about/group-diversity-stats",
+    "pass": 1
+   },
+   {
+    "quote": "Consilium has adopted the Dains brand and is now Dains. You'll continue to find the same team, services and expertise, now as part of the wider Dains Group.",
+    "url": "https://www.dains.com/about/group-diversity-stats",
+    "pass": 1
+   },
+   {
+    "quote": "At Dains Accountants, we care about our former employees and like to keep in touch with them to learn about their career paths and share their success stories. We have established an alumni group so we can maintain relationships with our colleagues long after they leave us.",
+    "url": "https://www.dains.com/about/dains-alumni",
+    "pass": 1
+   },
+   {
+    "quote": "As part of our alumni, we host an annual reunion where staff who have previously worked in our different offices have an opportunity to meet up in a relaxing setting",
+    "url": "https://www.dains.com/about/dains-alumni",
+    "pass": 1
+   },
+   {
+    "quote": "Consilium has adopted the Dains brand and is now Dains. You'll continue to find the same team, services and expertise, now as part of the wider Dains Group.",
+    "url": "https://www.dains.com/about/dains-alumni",
+    "pass": 1
+   },
+   {
+    "quote": "Dains understand our business and what we want to achieve...…they make a great part of the team for any ambitious manufacturing business in the Midlands.",
+    "url": "https://www.dains.com/about/testimonials",
+    "pass": 1
+   },
+   {
+    "quote": "Nothing is ever too much trouble for Dains and someone is always at the end of the phone to offer advice and guidance as and when we need it. Dains has a family feel to the business which we feel very much a part of.",
+    "url": "https://www.dains.com/about/testimonials",
+    "pass": 1
+   },
+   {
+    "quote": "Consilium has adopted the Dains brand and is now Dains. You'll continue to find the same team, services and expertise, now as part of the wider Dains Group.",
+    "url": "https://www.dains.com/about/testimonials",
+    "pass": 1
+   },
+   {
+    "quote": "Carrying out credit checks in relation to you and to detect and cut fraud.];",
+    "url": "https://www.dains.com/about/gdpr-policies-and-terms",
+    "pass": 1
+   },
+   {
+    "quote": "“Third parties” includes third-party service providers. The following activities are carried out by third-party service providers: IT and cloud services, professional advisory services, sub-contracted finance personnel, statutory compliance services, administration and processing services and marketing services.",
+    "url": "https://www.dains.com/about/gdpr-policies-and-terms",
+    "pass": 1
+   },
+   {
+    "quote": "As part of the services offered to you through this website, the information which you give to us may be transferred to countries outside the UK. Where we transfer your data to organisations inside the European Economic Area (\"EEA\") they are subject to similar protections as in the UK.",
+    "url": "https://www.dains.com/about/gdpr-policies-and-terms",
+    "pass": 1
+   },
+   {
+    "quote": "In addition, we limit access to your personal data to those employees, agents, contractors and other third parties who have a business need to know. They will only process your personal data on our instructions and they are subject to a duty of confidentiality.",
+    "url": "https://www.dains.com/about/gdpr-policies-and-terms",
+    "pass": 1
+   },
+   {
+    "quote": "(b) The processing is carried out by automated means.",
+    "url": "https://www.dains.com/about/gdpr-policies-and-terms",
+    "pass": 1
+   },
+   {
+    "quote": "Consilium has adopted the Dains brand and is now Dains. You'll continue to find the same team, services and expertise, now as part of the wider Dains Group.",
+    "url": "https://www.dains.com/about/gdpr-policies-and-terms",
+    "pass": 1
+   },
+   {
+    "quote": "We provide training and awareness programmes to our employees to educate them about the risks of modern slavery and human trafficking and how to identify and report any concerns.",
+    "url": "https://www.dains.com/about/modern-slavery-statement",
+    "pass": 1
+   },
+   {
+    "quote": "We encourage our employees, suppliers, and stakeholders to report any suspicions or concerns related to modern slavery and human trafficking.",
+    "url": "https://www.dains.com/about/modern-slavery-statement",
+    "pass": 1
+   },
+   {
+    "quote": "Consilium has adopted the Dains brand and is now Dains. You'll continue to find the same team, services and expertise, now as part of the wider Dains Group.",
+    "url": "https://www.dains.com/about/modern-slavery-statement",
+    "pass": 1
+   },
+   {
+    "quote": "Dains understand our business and what we want to achieve...…they make a great part of the team for any ambitious manufacturing business in the Midlands.",
+    "url": "https://www.dains.com/about/testimonials/",
+    "pass": 1
+   },
+   {
+    "quote": "Nothing is ever too much trouble for Dains and someone is always at the end of the phone to offer advice and guidance as and when we need it. Dains has a family feel to the business which we feel very much a part of.",
+    "url": "https://www.dains.com/about/testimonials/",
+    "pass": 1
+   },
+   {
+    "quote": "Consilium has adopted the Dains brand and is now Dains. You'll continue to find the same team, services and expertise, now as part of the wider Dains Group.",
+    "url": "https://www.dains.com/about/testimonials/",
+    "pass": 1
+   },
+   {
+    "quote": "As part of our ongoing ESG strategy, we wanted a framework that would provide both credibility and practicality. Rachael Dagger, ESG Director at Dains, said:",
+    "url": "https://www.dains.com/insights/dains-achieves-ecologi-3rs-committed-certification-as-a-launch-partner-for-the-new-standard-2026-09-28",
+    "pass": 1
+   },
+   {
+    "quote": "Consilium has adopted the Dains brand and is now Dains. You'll continue to find the same team, services and expertise, now as part of the wider Dains Group.",
+    "url": "https://www.dains.com/insights/dains-achieves-ecologi-3rs-committed-certification-as-a-launch-partner-for-the-new-standard-2026-09-28",
+    "pass": 1
+   },
+   {
+    "quote": "Following investment from Horizon Capital in 2021, Dains has grown rapidly as a result of 10 strategic acquisitions and impressive organic growth. At present, the Company has 765 employees who serve a large and diversified customer base of over 17,000 clients.",
+    "url": "https://www.dains.com/insights/ik-partners-to-acquire-majority-stake-in-dains-alongside-management-2024-12-16",
+    "pass": 1
+   },
+   {
+    "quote": "Consilium has adopted the Dains brand and is now Dains. You'll continue to find the same team, services and expertise, now as part of the wider Dains Group.",
+    "url": "https://www.dains.com/insights/ik-partners-to-acquire-majority-stake-in-dains-alongside-management-2024-12-16",
+    "pass": 1
+   },
+   {
+    "quote": "With the two firms operating in different verticals, it might have sounded like an odd pairing when Dains announced its acquisition of Isosceles in September 2022. Yet according to Isosceles founder and CEO Mike O’Connell, it was the respective firms' varying strengths that validated the partnership from day one.",
+    "url": "https://www.dains.com/insights/dains-and-isosceles-a-new-type-of-partnership-2023-05-04",
+    "pass": 1
+   },
+   {
+    "quote": "Upstart fintech’s have disrupted the traditional accounting model — in turn softening barriers to entry and leading to a far more saturated field of competition. According to Isosceles’ Mike O’Connell, that is why it’s so critical firms adapt and develop their relationships accordingly.",
+    "url": "https://www.dains.com/insights/dains-and-isosceles-a-new-type-of-partnership-2023-05-04",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "If you want to find out more about our Environmental, Social and Governance policies, or to learn more about the Dains business and the solutions we provide, please feel free to contact us today.",
+    "url": "https://www.dains.com/about/esg-and-sustainability",
+    "pass": 1
+   },
+   {
+    "quote": "For all GDPR related matters please contact us by any of the means below:",
+    "url": "https://www.dains.com/about/gdpr-policies-and-terms",
+    "pass": 1
+   },
+   {
+    "quote": "By Mail: Richard McNeilly, Chief Executive Officer, Dains Accountants Limited, 2 Chamberlain Square, Birmingham, B3 3AX. By Email:",
+    "url": "https://www.dains.com/about/gdpr-policies-and-terms",
+    "pass": 1
+   },
+   {
+    "quote": "Names and contact information eg addresses, emails and telephone numbers",
+    "url": "https://www.dains.com/about/gdpr-policies-and-terms",
+    "pass": 1
+   },
+   {
+    "quote": "includes billing address, delivery address, email address and telephone numbers.",
+    "url": "https://www.dains.com/about/gdpr-policies-and-terms",
+    "pass": 1
+   },
+   {
+    "quote": "You may give us your Identity, Contact and Financial Data by filling in forms or by corresponding with us by post, phone, email or otherwise. This includes personal data you provide when you:",
+    "url": "https://www.dains.com/about/gdpr-policies-and-terms",
+    "pass": 1
+   },
+   {
+    "quote": "give us feedback or contact us.",
+    "url": "https://www.dains.com/about/gdpr-policies-and-terms",
+    "pass": 1
+   },
+   {
+    "quote": "We may monitor, record, store and use any telephone, email or other communication with you in order to check any instructions given to us, for training purposes, for crime prevention and to improve the quality of our customer service.",
+    "url": "https://www.dains.com/about/gdpr-policies-and-terms",
+    "pass": 1
+   },
+   {
+    "quote": "Generally, we do not rely on consent as a legal basis for processing your personal data although we will get your consent before sending third party direct marketing communications to you via email or text message. You have the right to withdraw consent to marketing at any time by contacting us.",
+    "url": "https://www.dains.com/about/gdpr-policies-and-terms",
+    "pass": 1
+   },
+   {
+    "quote": "Note that we may process your personal data for more than one lawful ground depending on the specific purpose for which we are using your data. Please contact us if you need details about the specific legal ground we are relying on to process your personal data.",
+    "url": "https://www.dains.com/about/gdpr-policies-and-terms",
+    "pass": 1
+   },
+   {
+    "quote": "Name, company, tel, email, answers to form questions",
+    "url": "https://www.dains.com/about/gdpr-policies-and-terms",
+    "pass": 1
+   },
+   {
+    "quote": "Name, Bank card number, bank account info, email, billing address",
+    "url": "https://www.dains.com/about/gdpr-policies-and-terms",
+    "pass": 1
+   },
+   {
+    "quote": "You have a right at any time to stop us from contacting you for marketing purposes. To opt out please email:",
+    "url": "https://www.dains.com/about/gdpr-policies-and-terms",
+    "pass": 1
+   },
+   {
+    "quote": "or simply click the unsubscribe link at the bottom of the email.",
+    "url": "https://www.dains.com/about/gdpr-policies-and-terms",
+    "pass": 1
+   },
+   {
+    "quote": "If you would like a copy of some or all your personal information, please email or write to us using the details at the top of this document. We will respond to your request within one month of receipt of the request.",
+    "url": "https://www.dains.com/about/gdpr-policies-and-terms",
+    "pass": 1
+   },
+   {
+    "quote": "We want to make sure your personal information is accurate and up to date. You may ask us to correct or remove information you think is inaccurate by emailing or writing to the address at the top of this document.",
+    "url": "https://www.dains.com/about/gdpr-policies-and-terms",
+    "pass": 1
+   },
+   {
+    "quote": "Where we hold data based on consent, individuals have a right to withdraw consent at any time. To withdraw consent to our processing of your personal data please contact us using the details at the top of this document.",
+    "url": "https://www.dains.com/about/gdpr-policies-and-terms",
+    "pass": 1
+   },
+   {
+    "quote": "Please contact us if you have any questions about our privacy policy or information, we hold about you using the details at the top of the page",
+    "url": "https://www.dains.com/about/gdpr-policies-and-terms",
+    "pass": 1
+   },
+   {
+    "quote": "Dsi-123-email-1",
+    "url": "https://dainstudios.com/clients/",
+    "pass": 3
+   },
+   {
+    "quote": "Your email to receive the answer",
+    "url": "https://dainstudios.com/clients/",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/dains-accountants-advisers-revenue",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Firms including Magma, HSKSG, William Duncan, Condies and Consilium have each played an important role in shaping the Dains Group we are today. These businesses have now been fully integrated and rebranded as Dains. Their people, expertise, and client relationships continue to enrich our collective strength and service offering.",
+    "url": "https://www.dains.com/about/the-dains-group",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Dains as Last Name in Japanese: デインズ — Dains as a last name in Japanese: デインズ (katakana), でいんず (hiragana). Explore kanji spellings, meanings, and pronunciation for the family name Dains.",
+    "url": "https://japanese-names.info/my-name-in-japanese/last-name/dains/",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies Featuring Dains Accountants as the Customer — Explore case studies featuring Dains Accountants as the customer — learn how vendors and partners helped Dains Accountants solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/dains-accountants",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies - DAIN Studios — Our case studies show how organizations move from analytics to agentic AI — automating decisions, improving efficiency, and creating new business value across industries.",
+    "url": "https://dainstudios.com/clients/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies & Done Deals » Dains Accountants — Our advisors aren’t just there to do the paperwork; we take time to get to know your business, and become part of your team. Enquire about our case studies today - our experienced team provides a professional service based on your business requirements and we can find the right ones for you!",
+    "url": "https://www.dains.com/services/done-deals",
+    "pass": 3
+   },
+   {
+    "quote": "Audit for Manufacturing Businesses: Turning Challenges into ... — Aug 14, 2026 · From evolving regulation to shifting supply chains and rapid digitalisation, manufacturing businesses are navigating more change than ever. Dains looks at the pressures facing the sector today and how audit services, done well, can deliver the insight needed for tomorrow’s growth and resilience.",
+    "url": "https://www.dains.com/insights/how-audit-can-help-manufacturing-businesses-turn-todays-challenges-into-tomorrows-success-2026-08-14",
+    "pass": 3
+   },
+   {
+    "quote": "Dains Accountants – Strategic Position & Company Metrics – 2026 — Dains Accountants continues to expand with estimated revenue of $41.1M, team of around 200+ employees, currently in Derby, staying relevant in changing times.",
+    "url": "https://compworth.com/company/dains-accountants",
+    "pass": 3
+   },
+   {
+    "quote": "Dains - 2026 Company Profile, Team, Funding, Competitors ... — Explore Dains' in-depth company profile, including funding details, key investors, leadership, competitors, and acquisitions.",
+    "url": "https://tracxn.com/d/companies/dains/__qoKLPdlrIy3myK9esax6oOtIpBx9NzcqAXZEuxWX-Pw",
+    "pass": 3
+   },
+   {
+    "quote": "Dains Accountants & Advisers Revenue, Funding & Valuation — Dains Accountants & Advisers was founded in 1926, making it 100 years old. The company has established itself as a significant player in its industry over this time.",
+    "url": "https://prospeo.io/c/dains-accountants-advisers-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Dains Accountants: Revenue, Competitors, Alternatives — Dains Accountants top competitors are Your Right Hand Finance Team, HSKS Greenhalgh and MIAA and they have annual revenue of $41.1M and 229 employees.",
+    "url": "https://growjo.com/company/Dains_Accountants",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Dains Accountants & Advisers - LinkedIn That’s the promise behind everything we do at Dains, and it’s what guides how we work with you.",
+    "url": "https://www.linkedin.com/company/dainsacc",
+    "pass": 3
+   },
+   {
+    "quote": "Dains (Scotland) - LinkedIn Dains (Scotland) | 2,959 followers on LinkedIn. Supporting Scottish businesses with expert accountancy, audit & advisory, local teams, and national strength. | Helping Scottish businesses grow ...",
+    "url": "https://www.linkedin.com/company/dains-scotland",
+    "pass": 3
+   },
+   {
+    "quote": "Dains Ireland - Chartered Accountants and Business Advisers Dains Ireland (formerly McInerney Saunders) has been a cornerstone of the North Dublin business community for over 40 years. Today, we are a powerhouse team of 55+ chartered accountants, tax...",
+    "url": "https://ie.linkedin.com/company/dainsireland",
+    "pass": 3
+   },
+   {
+    "quote": "Richard McNeilly - Part of a great team at Dains that can ...Sarah White - Tax Partner at Dains Accountants Limited | LinkedInAccounting & Business Advisory Outsourcing Manager at Dains ...Robert Dains - Owner - Dains Land Surveying | LinkedIn As Managing Partner of Dains Accountants, I work with a talented team of people to deliver timely and proactive advice to SME's, private individuals, Not fo",
+    "url": "https://uk.linkedin.com/in/richardmcneilly",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Dains Accountants | Birmingham - FacebookDain's Place | Durham NC - FacebookDains - Formerly HSKSG - FacebookDain's Lumber | Peekskill NY - FacebookDains Scotland - FacebookDains Fish Farm | Schell City MO - FacebookDains Trucking | McClellandtown PA - Facebook Oct 28, 2026 · Join Dains' panel of tax specialists as they explore the key Budget announcements, highlighting what they mean in practice ",
+    "url": "https://www.facebook.com/DainsAcc/",
+    "pass": 3
+   },
+   {
+    "quote": "Dain's Place | Durham NC - FacebookDains - Formerly HSKSG - FacebookDain's Lumber | Peekskill NY - FacebookDains Scotland - FacebookDains Fish Farm | Schell City MO - FacebookDains Trucking | McClellandtown PA - Facebook Oct 22, 2026 · Jose Watson Jr. Come watch the Hurricanes destroy the Golden Knights at Dains Place! Game on all TVs with volume, drink specials and great food! Game 2 starts at 8.",
+    "url": "https://www.facebook.com/dainsplacedurham/",
+    "pass": 3
+   },
+   {
+    "quote": "Dains - Formerly HSKSG - FacebookDain's Lumber | Peekskill NY - FacebookDains Scotland - FacebookDains Fish Farm | Schell City MO - FacebookDains Trucking | McClellandtown PA - Facebook Nov 6, 2024 · “Dains is an independent provider of expert business advisory and accounting services, providing end-to-end business support, with bespoke advice tailored to your unique business and personal needs.” ",
+    "url": "https://www.facebook.com/HSKSGAccountant/",
+    "pass": 3
+   },
+   {
+    "quote": "Dain's Lumber | Peekskill NY - FacebookDains Scotland - FacebookDains Fish Farm | Schell City MO - FacebookDains Trucking | McClellandtown PA - Facebook Dain's Lumber has been in business in Peekskill for over 170 years, making it one of the oldest in the city. We wanted to commemorate our 250th Anniversary as a nation by honoring one of the oldest trades in our region, & what better way than stop",
+    "url": "https://www.facebook.com/DainsLumber/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.dains.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dains.com/insights/events/webinar-finance-and-sales-the-partnership-for-growth-2026-12-04",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dains.com/about/esg-and-sustainability",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dains.com/services/manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dains.com/why-dains",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dains.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dains.com/about/our-dna",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dains.com/about/our-history",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dains.com/about/the-dains-group",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dains.com/about/where-we-operate",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dains.com/about/group-diversity-stats",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dains.com/about/dains-alumni",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dains.com/about/testimonials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dains.com/about/gdpr-policies-and-terms",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dains.com/about/modern-slavery-statement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dains.com/about/testimonials/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dains.com/insights/dains-achieves-ecologi-3rs-committed-certification-as-a-launch-partner-for-the-new-standard-2026-09-28",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dains.com/insights/ik-partners-to-acquire-majority-stake-in-dains-alongside-management-2024-12-16",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dains.com/insights/dains-and-isosceles-a-new-type-of-partnership-2023-05-04",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.dains.com/assets/logos/dains_logo_full_colour_rgb.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.dains.com/assets/logos/dains_logo_inverted.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.dains.com/img/containers/assets/media/international-business.jpg/79fbe65eb6ca8980cfa773d0896f2422/international-business.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000003.000163503.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://new.dain.com.tw/ja/home-日本語/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://canon.jp/biz/trend/nvs-dbs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=UFOynAqBpc4",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ejje.weblio.jp/content/%E6%97%A5%E6%9C%AC%E6%B3%95%E4%BA%BA",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.weblio.jp/content/%E7%B7%8F%E4%BB%A3%E7%90%86%E5%BA%97",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ifinance.ne.jp/glossary/management/man280.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Daian-ji",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://japanese-names.info/my-name-in-japanese/last-name/dains/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://dainesejapan.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daisous.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/dains-accountants",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://dainstudios.com/clients/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/dain-leaders",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://upcloud.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/dains-accountants",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/dain-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/dains/__qoKLPdlrIy3myK9esax6oOtIpBx9NzcqAXZEuxWX-Pw",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://prospeo.io/c/dains-accountants-advisers-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/dainsacc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/dains-scotland",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ie.linkedin.com/company/dainsireland",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/in/richardmcneilly",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/DainsAcc/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/dainsplacedurham/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/HSKSGAccountant/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/DainsLumber/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Dains",
+   "results": [
+    "https://ja.wikipedia.org/wiki/Daisy×Daisy",
+    "https://grokipedia.com/page/Dainsleif_Genshin_Impact",
+    "https://www.dains.com/",
+    "https://www.dains.com/about/the-dains-group",
+    "https://www.dainsdelivery.com/",
+    "https://dainsplace.bar/",
+    "https://www.dainslumber.com/",
+    "https://www.oed.com/dictionary/dain_n",
+    "https://dainsplace.bar/menu/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Dains 日本 導入",
+   "results": [
+    "https://prtimes.jp/main/html/rd/p/000000003.000163503.html",
+    "https://new.dain.com.tw/ja/home-日本語/",
+    "https://canon.jp/biz/trend/nvs-dbs",
+    "https://www.youtube.com/watch?v=UFOynAqBpc4",
+    "https://www.e-daisen.co.jp/ja",
+    "https://www.daisendenshi.com/",
+    "https://note.com/tasty_mimosa163/n/nb5794abffb91"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dains 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://ejje.weblio.jp/content/日本法人",
+    "https://www.weblio.jp/content/総代理店",
+    "https://www.ifinance.ne.jp/glossary/management/man280.html",
+    "https://biz.moneyforward.com/contract/basic/8378/",
+    "https://www.jetro.go.jp/invest/setting_up/section1/page1.html",
+    "https://www.smith-nephew.com/contact-us/companyinfo"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dains Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Daian-ji",
+    "https://japanese-names.info/my-name-in-japanese/last-name/dains/",
+    "https://www.dainesejapan.com/",
+    "https://daisous.com/",
+    "https://jp.daisonet.com/",
+    "https://www.dainen.co.jp/en/",
+    "https://www.dainese.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dains manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/customer/dains-accountants",
+    "https://dainstudios.com/clients/",
+    "https://www.dains.com/services/done-deals",
+    "https://www.casestudies.com/customer/dain-leaders",
+    "https://www.dains.com/insights/how-audit-can-help-manufacturing-businesses-turn-todays-challenges-into-tomorrows-success-2026-08-14",
+    "https://dainstudios.com/insights/case/improving-customer-experience-with-data/",
+    "https://www.workbooks.com/resources/customer-stories-new-categories/dains-accountants-the-capability-for-agility/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dains white label OR reseller OR partner program",
+   "results": [
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://upcloud.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://www.vizrt.com/partner-program/",
+    "https://partners.adobe.com/s/directory/channel?lang=en"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dains founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/dains-accountants",
+    "https://prospeo.io/c/dain-revenue",
+    "https://tracxn.com/d/companies/dains/__qoKLPdlrIy3myK9esax6oOtIpBx9NzcqAXZEuxWX-Pw",
+    "https://prospeo.io/c/dains-accountants-advisers-revenue",
+    "https://growjo.com/company/Dains_Accountants",
+    "https://rocketreach.co/dains-accountants-profile_b5cee98af42e099d",
+    "https://www.crunchbase.com/organization/dains"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Dains",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/hayakawagomi/n/n682bacc31330",
+    "https://note.com/ipusiro/n/nc92ad555b463"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Dains",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Dains",
+   "results": [
+    "https://www.linkedin.com/company/dainsacc",
+    "https://www.linkedin.com/company/dains-scotland",
+    "https://ie.linkedin.com/company/dainsireland",
+    "https://uk.linkedin.com/in/richardmcneilly",
+    "https://uk.linkedin.com/in/sarah-white-72a20179",
+    "https://ie.linkedin.com/jobs/view/accounting-business-advisory-outsourcing-manager-at-dains-accountants-advisers-4486894810",
+    "https://www.linkedin.com/in/robert-dains-6256b1a9"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Dains",
+   "results": [
+    "https://www.facebook.com/DainsAcc/",
+    "https://www.facebook.com/dainsplacedurham/",
+    "https://www.facebook.com/HSKSGAccountant/",
+    "https://www.facebook.com/DainsLumber/",
+    "https://www.facebook.com/dainsscotland/",
+    "https://www.facebook.com/dainsfishfarm/",
+    "https://www.facebook.com/people/Dains-Trucking/100057458739476/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dains note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://www.wantedly.com/companies/noteinc/members",
+    "https://note.com/maochil",
+    "https://note.com/danielchannel/all"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dains X 投稿",
+   "results": [
+    "https://x.com/dain_ddd/status/2126474447909716306",
+    "https://x.com/deinwes",
+    "https://x.com/dain096/status/1837506430112616923",
+    "https://x.com/_hifukukin_/status/2125471654193385780",
+    "https://x.com/dain_fujioka/status/2127207231775269186",
+    "https://x.com/dain1777227/status/2107397428781695069",
+    "https://x.com/dain_fujioka/status/2105252567248666854"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式19頁／PDF・画像3件／外部31頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式19頁／PDF・画像3件／外部31頁・検索13回）",
+  "日本の担い手": "記載なし（3回確認済み：公式19頁／PDF・画像3件／外部31頁・検索13回）"
+ }
+}

@@ -1,0 +1,501 @@
+{
+ "name": "BSM Materials",
+ "aliases": [],
+ "context": "旧営業リスト｜Carbon/CNT/Composite｜未接触",
+ "researched_at": "2026-12-01T16:13:06.993614+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Plexconcil on X: \"From raw materials to packaging items, the ... Plexconcil on X: \"From raw materials to packaging items, the India-Malawi Virtual Business Meet/BSM is a golden opportunity to explore profitable options in Malawi.",
+    "url": "https://x.com/Plexconcil/status/1744684648918388842",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Maureen Teichmann - BSM Materials Manager at LyondellBasell ...BSM Baker - BSM Baker (Pty) Ltd | LinkedInBSM PACKAGING SUPPLIES LIMITED - LinkedInBSM Offshore Services | LinkedInBSM - LinkedIn BSM Materials Manager at LyondellBasell · Experience: LyondellBasell · Location: Greater Manchester · 23 connections on LinkedIn. View Maureen Teichmann’s profile on LinkedIn, a... Experience: BSM Baker (Pty",
+    "url": "https://uk.linkedin.com/in/maureen-teichmann-b199a039",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "PT. BSM Benshang Advanced Materials - Facebook May 24, 2022 · Facebook is showing information to help you better understand the purpose of a Page. See actions taken by the people who manage and post content.",
+    "url": "https://www.facebook.com/PT-BSM-Benshang-Advanced-Materials-100683192668425/",
+    "pass": 3
+   },
+   {
+    "quote": "BSM Residential | Lenexa KS - FacebookBSM Wall Systems | Lenexa KS - FacebookBernhard Schulte Shipmanagement - FacebookBesmile Dental America Inc | Walnut CA - Facebook Nov 3, 2026 · You can't tell us this curb appeal doesn't draw you in. 😍 We're loving the mix of textures, colors, and materials that give this exterior so much character. Huron Old Country Ledge stone is the perfect finishing touch",
+    "url": "https://www.facebook.com/BSMResidential/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www2.biznet.co.jp/column/1529/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bsmjp.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jmd.co.jp/article.php?no=318827",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bsm.co.jp/corporate",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bomaterials.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/search-distributor",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.sanwa-material.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smith-nephew.com/en-us/contact-us/companyinfo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bsmjp.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jpn.bizdirlib.com/node/304419",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://service.bsm.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bsmaterial.tradekorea.com/company.do",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/agencyuk/case-study/bsm-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.bsmlean.com/case-studies",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/lab-group-services/case-study/bsm-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://bsmpartners.net/insights/case-study-bsm-partners-increases-clients-production-capability-and-delivers-better-product-with-no-finished-product-cost-increase/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://prospeo.io/c/bsm-north-america-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/bsm-technologies",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/bsm-associates-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/234565-03",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://x.com/Plexconcil/status/1744684648918388842",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/in/maureen-teichmann-b199a039",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/PT-BSM-Benshang-Advanced-Materials-100683192668425/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/BSMResidential/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "BSM Materials",
+   "results": [
+    "https://www.bsmresidential.com/",
+    "https://bsmconst.com/",
+    "https://www.bsmdental.com/",
+    "https://www.tandfonline.com/doi/full/10.1080/14680629.2024.2436957",
+    "https://finance.yahoo.com/quote/BSM/?fr=sycsrp_catchall",
+    "https://www.linkedin.com/pulse/understanding-bitumen-stabilised-material-bsm-mohamed-salah-bouhadjar-pv15e",
+    "https://www.blackstoneminerals.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社BSM Materials",
+   "results": [
+    "https://www.b-s-m.co.jp/",
+    "https://msrmaterials.com/",
+    "https://bsm-8.com/",
+    "https://bsm.jp/",
+    "https://bsmaterial.tradekorea.com/company.do",
+    "http://bsmjp.com/",
+    "https://bsm.jp/aboutus/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BSM Materials 株式会社",
+   "results": [
+    "https://bsm.jp/",
+    "https://bsmjp.com/",
+    "https://bsmaterial.tradekorea.com/company.do",
+    "https://service.bsm.co.jp/",
+    "https://msrmaterials.com/",
+    "https://www.b-s-m.co.jp/",
+    "https://bsm.jp/aboutus/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＢＳＭ　Ｍａｔｅｒｉａｌｓ",
+   "results": [
+    "https://ja.wikipedia.org/wiki/BEST_MATERIALS",
+    "https://www.blackstoneminerals.com/",
+    "https://www.wirtgen-group.com/en-us/products/wirtgen/technologies/recycling-and-soil-stabilization/foamed-bitumen/",
+    "https://www.bsmdental.com/",
+    "https://www.buildingmaterialspecialties.com/",
+    "https://finance.yahoo.com/quote/BSM/?fr=sycsrp_catchall",
+    "https://bituminousconference.ict.illinois.edu/files/2016/12/1.-Kim-Jenkins.pdf",
+    "https://globalroadtechnology.com/bitumen-stabilized-materials/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "BSMMaterials",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "BSM Materials Japan",
+   "results": [
+    "https://bsmjp.com/",
+    "https://jpn.bizdirlib.com/node/304419",
+    "https://service.bsm.co.jp/",
+    "https://bsmaterial.tradekorea.com/company.do",
+    "https://www.linkedin.com/pulse/synthetic-bone-substitute-material-bsm-market-global-value-5vsyc",
+    "https://bsm.jp/",
+    "https://bsm.jp/aboutus/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BSM Materials 日本",
+   "results": [
+    "https://bsmjp.com/",
+    "https://bsm.co.jp/corporate",
+    "https://beyond-materials.jp/ja/",
+    "http://www.electroharmonix.co.jp/bsm/index.html",
+    "https://msrmaterials.com/",
+    "https://bsm.jp/",
+    "https://bsm.jp/aboutus/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BSM Materials K.K.",
+   "results": [
+    "https://bsmaterial.tradekorea.com/company.do",
+    "https://www.dnb.com/business-directory/company-profiles.bsm_kk.f38c01b81b95f7d8ac8eb2d9979b3394.html",
+    "https://www.dnb.com/business-directory/company-profiles.bsm_kk.9d4606448c09893f51145aae9cae954a.html",
+    "https://www.bsmresidential.com/",
+    "https://www.bsmresidential.com/our-products/",
+    "https://bsmconst.com/",
+    "https://www.bsm.co.kr/en/about/bsm.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BSM Materials 日本 導入",
+   "results": [
+    "https://www2.biznet.co.jp/column/1529/",
+    "https://bsmjp.com/",
+    "https://www.jmd.co.jp/article.php?no=318827",
+    "https://bsm.co.jp/corporate",
+    "http://www.electroharmonix.co.jp/bsm/index.html",
+    "https://bsm.jp/",
+    "https://bsm.jp/aboutus/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BSM Materials 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.bomaterials.com/",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://www.sanwa-material.co.jp/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://bsglobals.com/",
+    "https://www.jll.com/ja-jp/about-jll/japan-information",
+    "https://www.kisco-net.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BSM Materials Japan",
+   "results": [
+    "https://bsmjp.com/",
+    "https://jpn.bizdirlib.com/node/304419",
+    "https://service.bsm.co.jp/",
+    "https://bsmaterial.tradekorea.com/company.do",
+    "https://www.linkedin.com/pulse/synthetic-bone-substitute-material-bsm-market-global-value-5vsyc",
+    "https://bsm.jp/",
+    "https://bsm.jp/aboutus/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BSM Materials manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/agencyuk/case-study/bsm-customer-case-study",
+    "https://www.bsmlean.com/case-studies",
+    "https://www.casestudies.com/company/lab-group-services/case-study/bsm-customer-case-study",
+    "https://bsmpartners.net/insights/case-study-bsm-partners-increases-clients-production-capability-and-delivers-better-product-with-no-finished-product-cost-increase/",
+    "https://bsmsolutions.in/about-us/case-studies",
+    "https://bsmpartners.net/insights/case-study-bsm-partners-successfully-launches-and-optimizes-clients-human-grade-baked-kibble-facility-from-a-repurposed-ingredient-warehouse/",
+    "https://www.bsmmedia.com/work/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BSM Materials white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://www.seoreseller.com/",
+    "https://upcloud.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BSM Materials founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/bsm-north-america-revenue",
+    "https://compworth.com/company/bsm-technologies",
+    "https://prospeo.io/c/bsm-associates-revenue",
+    "https://pitchbook.com/profiles/company/234565-03",
+    "https://stockanalysis.com/stocks/bsm/revenue/",
+    "https://stockanalysis.com/stocks/bsm/financials/",
+    "https://www.zoominfo.com/c/bsm-inc/1145699326"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com BSM Materials",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/tbola/n/nfb0cb0948651",
+    "https://note.com/shinsuke510/n/n383a2d993990",
+    "https://note.com/taida_reizi/n/nce434b91bd49"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com BSM Materials",
+   "results": [
+    "https://x.com/BSM_shipping",
+    "https://x.com/bsmmachinery/status/1172753247842422785",
+    "https://x.com/bsm_upf",
+    "https://x.com/Plexconcil/status/1744684648918388842",
+    "https://x.com/BSMFootball",
+    "https://x.com/BSM_1976/status/1294166433291624450",
+    "https://x.com/ByRobertMurray/status/2126423613406691718"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com BSM Materials",
+   "results": [
+    "https://www.linkedin.com/pulse/understanding-bitumen-stabilised-material-bsm-mohamed-salah-bouhadjar-pv15e",
+    "https://www.linkedin.com/pulse/comparing-bitumen-stabilised-material-bsm-cement-csm-bouhadjar-ylh6e",
+    "https://uk.linkedin.com/in/maureen-teichmann-b199a039",
+    "https://za.linkedin.com/in/bsm-baker-b00bb5205",
+    "https://uk.linkedin.com/company/bsm-packaging-supplies-limited",
+    "https://in.linkedin.com/company/bsm-offshore",
+    "https://es.linkedin.com/company/barcelona-serveis-municipals"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com BSM Materials",
+   "results": [
+    "https://www.facebook.com/pages/Ptbsm-New-Material/2272336699659278/",
+    "https://www.facebook.com/pt-bsm-new-material-2139152609448841/",
+    "https://www.facebook.com/PT-BSM-Benshang-Advanced-Materials-100683192668425/",
+    "https://www.facebook.com/BSMResidential/",
+    "https://www.facebook.com/bsmwallsystems/",
+    "https://www.facebook.com/bsmshipping/",
+    "https://www.facebook.com/BesmileDentalAmericaInc/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BSM Materials note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "BSM Materials X 投稿",
+   "results": [
+    "https://x.com/bsm_magazine/status/2102049200922075451",
+    "https://iopscience.iop.org/journal/1748-605X/page/submission-options",
+    "https://www.sciencedirect.com/journal/materials-letters-x/publish/guide-for-authors",
+    "https://www.sciencedirect.com/journal/materials-letters-x",
+    "https://www.bsm.org.cn/",
+    "https://materialx.org/",
+    "https://jsms.jp/kaishi/kiteinew.htm"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）"
+ }
+}

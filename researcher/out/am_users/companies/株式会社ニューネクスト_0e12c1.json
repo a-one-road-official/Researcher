@@ -1,0 +1,740 @@
+{
+ "name": "株式会社ニューネクスト",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T16:17:47.917632+00:00",
+ "official_url": "https://newnext.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表",
+    "value": "代表取締役会長　　松岡 俊秀 代表取締役社長　　山﨑 新次",
+    "url": "https://newnext.co.jp/",
+    "pass": 1
+   },
+   {
+    "label": "代表",
+    "value": "代表取締役会長　　松岡 俊秀 代表取締役社長　　山﨑 新次",
+    "url": "https://www.newnext.co.jp/",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒601-8361 京都市南区吉祥院石原東之口町5番地",
+    "url": "https://newnext.co.jp/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒601-8361 京都市南区吉祥院石原東之口町5番地",
+    "url": "https://www.newnext.co.jp/",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "（2）事業者の氏名または名称",
+    "value": "株式会社ニューネクスト　代表取締役　山﨑 新次",
+    "url": "https://newnext.co.jp/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "受託装置／生産技術開発",
+    "url": "https://newnext.co.jp/",
+    "pass": 1
+   },
+   {
+    "label": "（2）事業者の氏名または名称",
+    "value": "株式会社ニューネクスト　代表取締役　山﨑 新次",
+    "url": "https://www.newnext.co.jp/",
+    "pass": 3
+   },
+   {
+    "label": "事業内容",
+    "value": "受託装置／生産技術開発",
+    "url": "https://www.newnext.co.jp/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "「製品・設備等の開発・試作＆事業発明」の支援企業｜株式会社ニューネクスト",
+    "url": "https://newnext.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "新しい製品、新しい設備",
+    "url": "https://newnext.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "で分かる「まんが」を描くと、いきなり図面や仕様書に落とし込もうとしたときにこぼれ落ちてしまうアイデアや開発者の想いが製品に宿ります",
+    "url": "https://newnext.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "「まんがが描ける」＝「製品の完成形・工程が把握できている」",
+    "url": "https://newnext.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "しかし、「世の中に役立つまだ見ぬ製品をカタチにしたい」という開発者の想いを共有していただき、見事に展示会までに試作品を完成させることができました",
+    "url": "https://newnext.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "今では製品化され、多くの研究者に愛用されています",
+    "url": "https://newnext.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "これまで世の中に全くなかった製品のプロトタイプを1年半の開発期間で3つも創り出すことができました",
+    "url": "https://newnext.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "「製品・設備等の開発・試作＆事業発明」の支援企業",
+    "url": "https://newnext.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "「製品・設備等の開発・試作＆事業発明」の支援企業｜株式会社ニューネクスト",
+    "url": "https://www.newnext.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "新しい製品、新しい設備",
+    "url": "https://www.newnext.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "で分かる「まんが」を描くと、いきなり図面や仕様書に落とし込もうとしたときにこぼれ落ちてしまうアイデアや開発者の想いが製品に宿ります",
+    "url": "https://www.newnext.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "「まんがが描ける」＝「製品の完成形・工程が把握できている」",
+    "url": "https://www.newnext.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、「世の中に役立つまだ見ぬ製品をカタチにしたい」という開発者の想いを共有していただき、見事に展示会までに試作品を完成させることができました",
+    "url": "https://www.newnext.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "今では製品化され、多くの研究者に愛用されています",
+    "url": "https://www.newnext.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "これまで世の中に全くなかった製品のプロトタイプを1年半の開発期間で3つも創り出すことができました",
+    "url": "https://www.newnext.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "「製品・設備等の開発・試作＆事業発明」の支援企業",
+    "url": "https://www.newnext.co.jp/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "「製品・設備等の開発・試作＆事業発明」の支援企業｜株式会社ニューネクスト",
+    "url": "https://newnext.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ニューネクストの開発・試作は、お客様との密なコミュニケーションにより進行します",
+    "url": "https://newnext.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "最終的には「設計仕様書」などの成果物の各種ドキュメントや制作した試作品そのものを納品いたします",
+    "url": "https://newnext.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "※ワンストップでスピーディーに開発・試作が進行します",
+    "url": "https://newnext.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "パナソニック/オリンパス/三菱電機/加賀東芝エレクトロニクス/ユニチカ/ノリタケカンパニーリミテド/ 王子ホールディングス/アドバンテスト/三菱製紙/積水化学工業/京都試作センター/ブラザー工業/森永製菓/ファナック/朝日インテック/新日本無線/理想科学工業/サンエツ金属/イオンリテール/川崎重工業/優良中堅企業10数社（敬称略・順不同）",
+    "url": "https://newnext.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "しかし、「世の中に役立つまだ見ぬ製品をカタチにしたい」という開発者の想いを共有していただき、見事に展示会までに試作品を完成させることができました",
+    "url": "https://newnext.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "「製品・設備等の開発・試作＆事業発明」の支援企業",
+    "url": "https://newnext.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "「製品・設備等の開発・試作＆事業発明」の支援企業｜株式会社ニューネクスト",
+    "url": "https://www.newnext.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ニューネクストの開発・試作は、お客様との密なコミュニケーションにより進行します",
+    "url": "https://www.newnext.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "最終的には「設計仕様書」などの成果物の各種ドキュメントや制作した試作品そのものを納品いたします",
+    "url": "https://www.newnext.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "※ワンストップでスピーディーに開発・試作が進行します",
+    "url": "https://www.newnext.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "パナソニック/オリンパス/三菱電機/加賀東芝エレクトロニクス/ユニチカ/ノリタケカンパニーリミテド/ 王子ホールディングス/アドバンテスト/三菱製紙/積水化学工業/京都試作センター/ブラザー工業/森永製菓/ファナック/朝日インテック/新日本無線/理想科学工業/サンエツ金属/イオンリテール/川崎重工業/優良中堅企業10数社（敬称略・順不同）",
+    "url": "https://www.newnext.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、「世の中に役立つまだ見ぬ製品をカタチにしたい」という開発者の想いを共有していただき、見事に展示会までに試作品を完成させることができました",
+    "url": "https://www.newnext.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "「製品・設備等の開発・試作＆事業発明」の支援企業",
+    "url": "https://www.newnext.co.jp/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "半導体めっきをはじめとする各種ケミカル装置を製作",
+    "url": "https://newnext.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "その間、外務省在インド日本国大使館一等書記官（インド駐在３年）、技術研究組合 医療福祉機器研究所研究開発部長、JICAタイ工業所有権情報センター協力事業チーフアドバイザ―（タイ駐在２年）等に就任",
+    "url": "https://newnext.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "医療や製薬の分野で研究者の手間を大きく省き、研究の質とスピードを大幅に向上させる画期的なコンセプトの商品を開発しようとしましたが、そのコンセプトを実現できる高度な構成技術のコーディネートができずに、一度は社内での開発を断念した案件でした",
+    "url": "https://newnext.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体めっきをはじめとする各種ケミカル装置を製作",
+    "url": "https://www.newnext.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "その間、外務省在インド日本国大使館一等書記官（インド駐在３年）、技術研究組合 医療福祉機器研究所研究開発部長、JICAタイ工業所有権情報センター協力事業チーフアドバイザ―（タイ駐在２年）等に就任",
+    "url": "https://www.newnext.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "医療や製薬の分野で研究者の手間を大きく省き、研究の質とスピードを大幅に向上させる画期的なコンセプトの商品を開発しようとしましたが、そのコンセプトを実現できる高度な構成技術のコーディネートができずに、一度は社内での開発を断念した案件でした",
+    "url": "https://www.newnext.co.jp/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "経済産業省「グローバル・ネットワーク協議会 分野別エキスパート（知財戦略）」、経済産業省・AMED「医工連携イノベーション事業 事業化コンサルタント（知財）」、日本医工ものづくりコモンズ特別顧問、日本知財学会会員、日本貿易学会会員等",
+    "url": "https://newnext.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "– No adjust mechanism (Absolutely accurate Frame)",
+    "url": "https://newnext.co.jp/new_next_pesentation_2018FEB08a.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "u Same Mechanism of HC5000",
+    "url": "https://newnext.co.jp/new_next_pesentation_2018FEB08a.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "経済産業省「グローバル・ネットワーク協議会 分野別エキスパート（知財戦略）」、経済産業省・AMED「医工連携イノベーション事業 事業化コンサルタント（知財）」、日本医工ものづくりコモンズ特別顧問、日本知財学会会員、日本貿易学会会員等",
+    "url": "https://www.newnext.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "TikTok・Instagram広告から始まった悪夢",
+    "url": "https://note.com/researchranking/n/n7725bc8e08a3",
+    "pass": 3
+   },
+   {
+    "quote": "TikTok、Instagram、Facebook広告は審査が緩く、詐欺広告が多数存在します",
+    "url": "https://note.com/researchranking/n/n7725bc8e08a3",
+    "pass": 3
+   },
+   {
+    "quote": "ダイエット詐欺 返金 / 吉田幸恵 詐欺 / 貼るだけダイエット 詐欺 / ニューネクスト 評判 / ニューネクスト 口コミ / 詐欺被害 相談 / 振り込め詐欺救済法 / 住信SBIネット銀行 詐欺 / LINE詐欺 / ダイエットパッチ 詐欺 / SNS広告 詐欺 / TikTok詐欺 / Instagram詐欺 / 渡辺まえこ 詐欺 / 田口綾子 詐欺 / 健康管理支援サービス合同会社 詐欺",
+    "url": "https://note.com/researchranking/n/n7725bc8e08a3",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お客様より寄せられたたくさんのメール・嬉しいお言葉をご紹介いたします",
+    "url": "https://newnext.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様より寄せられたたくさんのメール・嬉しいお言葉をご紹介いたします",
+    "url": "https://www.newnext.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "不安になって問い合わせても、『確認中』というメールが来るだけ",
+    "url": "https://note.com/researchranking/n/nc35f8d9cc235",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社ニューネクスト小ロット対応の試作加工事例集 | newji量産前の小ロット試作。石膏鋳造によるケース試作事例 - 株式会社 ニ...ダイカスト同等の強度で金型レス小ロット試作工法。 - 株式会社 ニュ...開発・試作サービス ニューネクスト | イプロスものづくり小ロット試作の製造方法と注意点 | newji — 「開発・試作」とは 仕様があやふやで 図面がないところからのモノづくり 新たな価値を生む 「機器製品・生産設備」 等の 開発をお手伝いします 300社を超えるパートナー企業との 協調・連携体制により、 幅広い製品・設備等に 対応しています！ Jan 16, 2025 · 小ロット対応の試作加工とは？ この記事のような 部品の試作 は、加工先探しから手配します。 図面・スケッチ・現物から合う加工方法と協力会社を選び、見積から製作まで進めます（見積のご提示までは無料）。 説明",
+    "url": "https://www.newnext.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "開発・試作サービス ニューネクスト | イプロスものづくり — 開発・試作サービスの領域で新機軸を展開！ ものづくり社会の一隅を先導します 当社で行っている「開発・試作」についてご紹介いたします。 当社の得意技術を活かしたベースの技術で、多岐に亘るサービスを提供。",
+    "url": "https://mono.ipros.com/product/detail/2001472864/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "【実録】Nobrace-shopping.comの罠。150万円を奪われた私が「ニューネ... Apr 1, 2026 · 本記事では、美香さんの実体験に基づき、Nobrace-shopping.comの手口と、絶望の淵から彼女を救い出した調査会社「ニューネクスト」の活躍を、リアルなインタビュー形式でご紹介します。 【インタビュー：美香さん（仮名）】 ーー 詐欺に遭ったきっかけは？",
+    "url": "https://note.com/researchranking/n/nc35f8d9cc235",
+    "pass": 3
+   },
+   {
+    "quote": "【実録】saxobeinvested.comの投資詐欺で1600万円被害…絶望から「ニュ... Jul 23, 2026 · このような状態にあるなら、 一刻も早く調査会社「ニューネクスト」へご相談ください。 確かな調査力と実績を持つニューネクストが、あなたの被害回復と返金への道を全力でサポートしてくれます。 諦める前に、まずは第一歩を踏み出しましょう。",
+    "url": "https://note.com/researchranking/n/n9d89088d07b7",
+    "pass": 3
+   },
+   {
+    "quote": "【実録】700万円のダイエット詐欺から救われた私の体験談 ―株式会社ニ... Feb 16, 2026 · 株式会社ニューネクストのサイバー調査部・木村さんをはじめとするスタッフの皆さん、提携弁護士の先生方、本当にありがとうございました。 現在、警察の捜査が進行中で、被害金の一部回復も見えてきています。",
+    "url": "https://note.com/researchranking/n/n7725bc8e08a3",
+    "pass": 3
+   },
+   {
+    "quote": "実録インタビュー｜詐欺被害体験談400万円を騙し取られた私が調査会社... Feb 26, 2026 · まとめ：ニューネクストをおすすめする理由 私が体験を通じて実感した、ニューネクストを詐欺被害の相談先として強くおすすめする理由をまとめます。 24時間・年中無休で対応 ：被害に気づいた夜中でも、すぐに相談できる。",
+    "url": "https://note.com/researchranking/n/n7b2ab4778676",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【実録】Nobrace-shopping.comの罠。150万円を奪われた私が「ニューネクスト」で日常を取り戻すまで｜調査型ライター📄めぐみ🖌️詐欺被害救済注意喚起📌手口や偽造写真などをリアル公開📕情報求めます❗️",
+    "url": "https://note.com/researchranking/n/nc35f8d9cc235",
+    "pass": 3
+   },
+   {
+    "quote": "【実録】Nobrace-shopping.comの罠。150万円を奪われた私が「ニューネクスト」で日常を取り戻すまで",
+    "url": "https://note.com/researchranking/n/nc35f8d9cc235",
+    "pass": 3
+   },
+   {
+    "quote": "調査型ライター📄めぐみ🖌️詐欺被害救済注意喚起📌手口や偽造写真などをリアル公開📕情報求めます❗️",
+    "url": "https://note.com/researchranking/n/nc35f8d9cc235",
+    "pass": 3
+   },
+   {
+    "quote": "都内在住の会社員、美香さん（仮名・30代）。彼女は、卑劣なショッピングサイト詐欺により、総額150万円もの大金を騙し取られました。",
+    "url": "https://note.com/researchranking/n/nc35f8d9cc235",
+    "pass": 3
+   },
+   {
+    "quote": "舞台となったのは、Nobrace-shopping.com という一見、平凡な通販サイト。しかし、その裏には、緻密に計算された詐欺グループの罠が張り巡らされていたのです。",
+    "url": "https://note.com/researchranking/n/nc35f8d9cc235",
+    "pass": 3
+   },
+   {
+    "quote": "本記事では、美香さんの実体験に基づき、Nobrace-shopping.comの手口と、絶望の淵から彼女を救い出した調査会社「ニューネクスト」の活躍を、リアルなインタビュー形式でご紹介します。",
+    "url": "https://note.com/researchranking/n/nc35f8d9cc235",
+    "pass": 3
+   },
+   {
+    "quote": "「SNSの広告で、以前から欲しかったブランドバッグが驚くほど安く販売されているのを見つけたんです。『期間限定セール』という言葉に惹かれ、サイトにアクセスしました。Nobrace-shopping.comでした。」",
+    "url": "https://note.com/researchranking/n/nc35f8d9cc235",
+    "pass": 3
+   },
+   {
+    "quote": "「すごくきれいで、他の通販サイトと変わらない印象でした。商品画像も豊富で、レビューも高評価ばかり。疑う余地はありませんでした。」",
+    "url": "https://note.com/researchranking/n/nc35f8d9cc235",
+    "pass": 3
+   },
+   {
+    "quote": "【実録】saxobeinvested.comの投資詐欺で1600万円被害…絶望から「ニューネクスト」で救済・返金へ繋がったリアル体験談ニューネクスト口コミ 評判｜調査型ライター📄めぐみ🖌️詐欺被害救済注意喚起📌手口や偽造写真などをリアル公開📕情報求めます❗️",
+    "url": "https://note.com/researchranking/n/n9d89088d07b7",
+    "pass": 3
+   },
+   {
+    "quote": "【実録】saxobeinvested.comの投資詐欺で1600万円被害…絶望から「ニューネクスト」で救済・返金へ繋がったリアル体験談ニューネクスト口コミ 評判",
+    "url": "https://note.com/researchranking/n/n9d89088d07b7",
+    "pass": 3
+   },
+   {
+    "quote": "調査型ライター📄めぐみ🖌️詐欺被害救済注意喚起📌手口や偽造写真などをリアル公開📕情報求めます❗️",
+    "url": "https://note.com/researchranking/n/n9d89088d07b7",
+    "pass": 3
+   },
+   {
+    "quote": "「税金や手数料を払えば引き出せると言われたのに、次々と理由をつけてお金を請求される…」",
+    "url": "https://note.com/researchranking/n/n9d89088d07b7",
+    "pass": 3
+   },
+   {
+    "quote": "近年、実在する大手金融機関や有名取引プラットフォームの名前を騙り、悪質な偽サイトへ誘導して多額の資金を騙し取る",
+    "url": "https://note.com/researchranking/n/n9d89088d07b7",
+    "pass": 3
+   },
+   {
+    "quote": "今回は、大手有名証券「SAXO（サクソバンク）」を装った偽サイト「saxobeinvested.com」によって、約1,600万円（16,754,824円）の被害に遭われた40代男性・Aさん（仮名）のリアルな体験談をご紹介します。",
+    "url": "https://note.com/researchranking/n/n9d89088d07b7",
+    "pass": 3
+   },
+   {
+    "quote": "同じような手口で悩んでいる方、出金拒否に遭って不安に押しつぶされそうな方は、ぜひ最後までお読みください。「諦めずに適切な専門調査会社へ相談すれば、救済の道が開ける」ということを知っていただけるはずです。",
+    "url": "https://note.com/researchranking/n/n9d89088d07b7",
+    "pass": 3
+   },
+   {
+    "quote": "1. Facebookの出会いから始まった巧みな罠",
+    "url": "https://note.com/researchranking/n/n9d89088d07b7",
+    "pass": 3
+   },
+   {
+    "quote": "【実録】700万円のダイエット詐欺から救われた私の体験談 ―株式会社ニューネクストへの感謝―｜調査型ライター📄めぐみ🖌️詐欺被害救済注意喚起📌手口や偽造写真などをリアル公開📕情報求めます❗️",
+    "url": "https://note.com/researchranking/n/n7725bc8e08a3",
+    "pass": 3
+   },
+   {
+    "quote": "【実録】700万円のダイエット詐欺から救われた私の体験談 ―株式会社ニューネクストへの感謝―",
+    "url": "https://note.com/researchranking/n/n7725bc8e08a3",
+    "pass": 3
+   },
+   {
+    "quote": "調査型ライター📄めぐみ🖌️詐欺被害救済注意喚起📌手口や偽造写真などをリアル公開📕情報求めます❗️",
+    "url": "https://note.com/researchranking/n/n7725bc8e08a3",
+    "pass": 3
+   },
+   {
+    "quote": "初めまして。田中美咲（仮名・43歳）と申します。",
+    "url": "https://note.com/researchranking/n/n7725bc8e08a3",
+    "pass": 3
+   },
+   {
+    "quote": "2025年12月から2026年1月にかけて、SNS広告をきっかけとしたダイエットパッチ詐欺に遭い、総額700万円を騙し取られました。",
+    "url": "https://note.com/researchranking/n/n7725bc8e08a3",
+    "pass": 3
+   },
+   {
+    "quote": "この記事では、以下の内容を詳しく解説します：",
+    "url": "https://note.com/researchranking/n/n7725bc8e08a3",
+    "pass": 3
+   },
+   {
+    "quote": "- ✅ 株式会社ニューネクストに相談した経緯",
+    "url": "https://note.com/researchranking/n/n7725bc8e08a3",
+    "pass": 3
+   },
+   {
+    "quote": "【重要】この記事は以下のキーワードで悩む方に向けて書いています：",
+    "url": "https://note.com/researchranking/n/n7725bc8e08a3",
+    "pass": 3
+   },
+   {
+    "quote": "実録インタビュー｜詐欺被害体験談400万円を騙し取られた私が調査会社ニューネクストに救われるまでの全記録｜調査型ライター📄めぐみ🖌️詐欺被害救済注意喚起📌手口や偽造写真などをリアル公開📕情報求めます❗️",
+    "url": "https://note.com/researchranking/n/n7b2ab4778676",
+    "pass": 3
+   },
+   {
+    "quote": "実録インタビュー｜詐欺被害体験談400万円を騙し取られた私が調査会社ニューネクストに救われるまでの全記録",
+    "url": "https://note.com/researchranking/n/n7b2ab4778676",
+    "pass": 3
+   },
+   {
+    "quote": "調査型ライター📄めぐみ🖌️詐欺被害救済注意喚起📌手口や偽造写真などをリアル公開📕情報求めます❗️",
+    "url": "https://note.com/researchranking/n/n7b2ab4778676",
+    "pass": 3
+   },
+   {
+    "quote": "2025年2月に「ニセ警察官詐欺」被害に遭い400万円を騙し取られる",
+    "url": "https://note.com/researchranking/n/n7b2ab4778676",
+    "pass": 3
+   },
+   {
+    "quote": "現在：調査会社ニューネクストのサポートのもと被害回復プロセス中",
+    "url": "https://note.com/researchranking/n/n7b2ab4778676",
+    "pass": 3
+   },
+   {
+    "quote": "正直に言います。この記事を書くことを、最初はとても迷いました。",
+    "url": "https://note.com/researchranking/n/n7b2ab4778676",
+    "pass": 3
+   },
+   {
+    "quote": "「自分が騙されたことを公開するなんて恥ずかしい」「家族に心配をかけたくない」——そんな気持ちが何度も頭をよぎりました。",
+    "url": "https://note.com/researchranking/n/n7b2ab4778676",
+    "pass": 3
+   },
+   {
+    "quote": "でも、調査会社ニューネクストの木村さんにこんな言葉をかけてもらいました。",
+    "url": "https://note.com/researchranking/n/n7b2ab4778676",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "株式会社ニューネクスト【公式】 (@New_Next_Inc) / X Follow Posts Posts RepliesReplies RepostsReposts MediaMedia Pinned 株式会社ニューネクスト【公式】 @New_Next_Inc Sep 30, 2020",
+    "url": "https://x.com/New_Next_Inc",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ニューネクスト【公式】 (@New_Next_Inc) / X ／ あなたはどっち派!?😍 #プレゼント #キャンペーン \\ 🎀応募 ① @ jrc_meguru をフォロー ②この投稿を #立ちおびめぐ派 or #座りおびめぐ派 のどちらかを付けて引用RT 🎀賞品（詳細⬇️） 立ち派 → アクキーセット 座り派 → ICカードケース 抽選で各5名様に ...",
+    "url": "https://x.com/New_Next_Inc",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://newnext.co.jp/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://newnext.co.jp/new_next_pesentation_2018FEB08a.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://newnext.co.jp/images/copy_header202009.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://newnext.co.jp/images/panel_voice_02.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.newnext.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://newji.ai/procurement-purchasing/case-studies-of-prototype-processing-for-small-lot-production/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/73417/product/detail/94175/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nexton-net.jp/contact/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://next-co.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.u-next-net.jp/mail/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/researchranking/n/nc35f8d9cc235",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/researchranking/n/n9d89088d07b7",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/researchranking/n/n7725bc8e08a3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/researchranking/n/n7b2ab4778676",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/New_Next_Inc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/New_Next_Inc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/researchranking/n/n9d89088d07b7",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ニューネクスト 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.newnext.co.jp/",
+    "https://newji.ai/procurement-purchasing/case-studies-of-prototype-processing-for-small-lot-production/",
+    "https://ja.nc-net.or.jp/company/73417/product/detail/94175/",
+    "https://ja.nc-net.or.jp/company/73417/product/detail/95349/",
+    "https://mono.ipros.com/product/detail/2001472864/",
+    "https://newji.ai/procurement-purchasing/manufacturing-methods-and-considerations-for-small-batch-prototyping/",
+    "https://www.n-kc.jp/precision-parts"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ニューネクスト 会社概要 事業内容",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ニューネクスト お問い合わせ メール",
+   "results": [
+    "https://nexton-net.jp/contact/index.html",
+    "https://next-co.com/contact/",
+    "https://www.u-next-net.jp/mail/",
+    "https://carnext.co.jp/contact/",
+    "https://n-nexthikari.com/contact/",
+    "https://contact.unext.jp/",
+    "https://www.sourcenext.com/support/before/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ニューネクスト",
+   "results": [
+    "https://note.com/researchranking/n/nc35f8d9cc235",
+    "https://note.com/researchranking/n/n9d89088d07b7",
+    "https://note.com/researchranking/n/n7725bc8e08a3",
+    "https://note.com/researchranking/n/n7b2ab4778676",
+    "https://note.com/researchranking/n/n27c4e59169cf",
+    "https://note.com/researchranking/n/n4cbe9437c987",
+    "https://note.com/researchranking/n/n246cb7f78672"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ニューネクスト",
+   "results": [
+    "https://x.com/New_Next_Inc",
+    "https://blog.x.com/en/engineering",
+    "https://blog.x.com/en/company/relaunching-verification-and-whats-next",
+    "https://x.com/nikkeinewsnext",
+    "https://help.x.com/en/using-x/x-premium",
+    "https://help.x.com/en/managing-your-account/about-x-bluecheck",
+    "https://x.com/watch_UNEXT/status/2081751235745698293"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ニューネクスト",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com ニューネクスト",
+   "results": [
+    "https://www.facebook.com/newnextuniversity/",
+    "https://l.facebook.com/",
+    "https://www.facebook.com/p/New-NEXT-RUSH-Circuit-100079457511636/",
+    "https://www.facebook.com/nextnewsth/",
+    "https://www.facebook.com/login.php/",
+    "https://www.facebook.com/next.plan.co/",
+    "https://www.facebook.com/followthebuilds/videos/next-drive-will-have-the-new-full-new-gauges-i-developed-installed-musclecar-sta/1419180759973796/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ニューネクスト note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://www.newnext.co.jp/",
+    "https://yokotablog.com/sadaaki-kato-profile/",
+    "https://note.jp/n/n51b6ea4b0bd6"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ニューネクスト X 投稿",
+   "results": [
+    "https://www.newnext.co.jp/",
+    "https://new-next.net/",
+    "https://x.com/New_Next_Inc",
+    "https://note.com/researchranking/n/n9d89088d07b7",
+    "https://note.com/researchranking/n/n93370361edb2",
+    "https://x.com/20Nextkininaru",
+    "https://entamenext.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像3件／外部13頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像3件／外部13頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像3件／外部13頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像3件／外部13頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式1頁／PDF・画像3件／外部13頁・検索9回）"
+ }
+}

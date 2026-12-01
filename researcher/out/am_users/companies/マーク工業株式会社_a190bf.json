@@ -1,0 +1,1239 @@
+{
+ "name": "マーク工業株式会社",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T15:55:31.855220+00:00",
+ "official_url": "https://acry-kakou.com",
+ "identified_by": "given",
+ "profile": {
+  "事業内容": [
+   {
+    "label": "主な事業内容",
+    "value": "スピーカー製造 スピーカー販売 スピーカー検査/梱包 スピーカー関連部品の製造(BAFFLE関連/CABLE関連) スピーカー関連部品の販売 スピーカーBOX製造 スピーカーBOX販売 篠山工場で実際に対応しているのは、スピーカーの検査/梱包\nがメインになりますので、スピーカーの製造はマーク工業主幹での外注依頼になります",
+    "url": "https://acry-kakou.com/processing/239/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱材料": [
+   {
+    "quote": "樹脂部品の高精度・多ロット追加切削加工のことなら",
+    "url": "https://acry-kakou.com/",
+    "pass": 1
+   },
+   {
+    "quote": "材質 ： アクリル(PMMA) 塩化ビニール(PVC) ベルト",
+    "url": "https://acry-kakou.com/",
+    "pass": 1
+   },
+   {
+    "quote": "材質 ： アクリル(PMMA) 塩化ビニール(PVC) ベルト",
+    "url": "https://acry-kakou.com/case/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂は温度湿度で伸縮する為、",
+    "url": "https://acry-kakou.com/processing/141/",
+    "pass": 1
+   },
+   {
+    "quote": "試作や少量の樹脂切削加工品については、マシニングセンタと呼ばれている単軸加工の20種類工具交換可能な設備にて機械加工します",
+    "url": "https://acry-kakou.com/processing/166/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂製品の加工の種類で、樹脂ペレットを溶かして、金型にて成型する（射出成型、押出成型、ブロー成型）方法がございます",
+    "url": "https://acry-kakou.com/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "長年、樹脂製品を携わってきた弊社では、信頼のおける各種成型の協力業者を抱えており、",
+    "url": "https://acry-kakou.com/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂が冷却する過程で生じた内部のゆがみを加熱する事によって取り除く熱処理です",
+    "url": "https://acry-kakou.com/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "加工した樹脂加工品に対して、スプレーなどの塗料で塗装します",
+    "url": "https://acry-kakou.com/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "主に樹脂の曲げたい部分をヒーター棒に一定時間置き、熱をかけて樹脂を軟化させ、これを冷却するとそのままの形状で固化します",
+    "url": "https://acry-kakou.com/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "試作や少量の樹脂切削加工品については、マシニングセンタと呼ばれている単軸加工の20種類工具交換可能な設備にて機械加工します",
+    "url": "https://acry-kakou.com/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "主に樹脂の曲げたい部分をヒーター棒に一定時間置き、熱をかけて樹脂を軟化させ、これを冷却するとそのままの形状で固化します",
+    "url": "https://acry-kakou.com/processing/177/",
+    "pass": 1
+   },
+   {
+    "quote": "NC加工の多頭軸加工をし、材質はアクリル クリアを使用しています",
+    "url": "https://acry-kakou.com/case/672/",
+    "pass": 1
+   },
+   {
+    "quote": "NC加工の多頭軸加工をし、材質はポリカーボネイト クリアを使用しています",
+    "url": "https://acry-kakou.com/case/660/",
+    "pass": 1
+   },
+   {
+    "quote": "NC加工の多頭軸加工(単結晶工具にて鏡面加工)し、材質はアクリル透明を使用しています",
+    "url": "https://acry-kakou.com/case/652/",
+    "pass": 1
+   },
+   {
+    "quote": "材質はアクリル(PMMA)の透明で、材料カット・NC鏡面加工をしています",
+    "url": "https://acry-kakou.com/case/614/",
+    "pass": 1
+   },
+   {
+    "quote": "NC加工の多頭軸加工をし、材質はアクリル パープルクリアを使用しています",
+    "url": "https://acry-kakou.com/case/653/",
+    "pass": 1
+   },
+   {
+    "quote": "アクリル(PMMA)加工において、NC加工(樹脂切削加工)を行った際に削った工具によって加工面の仕上がりは異なります",
+    "url": "https://acry-kakou.com/information/1477/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂加工の中でもアクリル(PMMA)加工は、納品先で意匠品として使用される事が多く、加工面に対して磨き加工が必要な商品があります",
+    "url": "https://acry-kakou.com/information/72/",
+    "pass": 1
+   },
+   {
+    "quote": "材質 ： アクリル(PMMA) 塩化ビニール(PVC) ベルト",
+    "url": "https://acry-kakou.com/case/category/product-other/",
+    "pass": 1
+   },
+   {
+    "quote": "NC加工の多頭軸加工をし、材質は紙ベークライト(茶)を使用しています",
+    "url": "https://acry-kakou.com/case/673/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂製品の加工の種類で、樹脂ペレットを溶かして、金型にて成型する（射出成型、押出成型、ブロー成型）方法がございます",
+    "url": "https://acry-kakou.com/processing/253/",
+    "pass": 1
+   },
+   {
+    "quote": "長年、樹脂製品を携わってきた弊社では、信頼のおける各種成型の協力業者を抱えており、",
+    "url": "https://acry-kakou.com/processing/253/",
+    "pass": 1
+   },
+   {
+    "quote": "・材質も可塑性樹脂のみならず、熱硬化性樹脂でも、成型が可能です",
+    "url": "https://acry-kakou.com/processing/253/",
+    "pass": 1
+   },
+   {
+    "quote": "使用実績材質：PMMA PC ABS PC/ABS フェノール樹脂",
+    "url": "https://acry-kakou.com/processing/253/",
+    "pass": 1
+   },
+   {
+    "quote": "使用実績材質：塩ビ、PMMA PC ABS",
+    "url": "https://acry-kakou.com/processing/253/",
+    "pass": 1
+   },
+   {
+    "quote": "使用実績材質：アクリル、ポリカ、カイダック（アクリル変性塩ビ）",
+    "url": "https://acry-kakou.com/processing/253/",
+    "pass": 1
+   },
+   {
+    "quote": "アクリル樹脂の美しさを提供するには、厳しい外観検査が欠かせません",
+    "url": "https://www.mrkjp.com/",
+    "pass": 3
+   },
+   {
+    "quote": "当社にて加工している樹脂製のパネルには印刷が施される事が",
+    "url": "https://www.ipros.com/product/detail/2000518159/",
+    "pass": 3
+   },
+   {
+    "quote": "ＮＣマシニングセンターを主とした、各種合成樹脂の機械加工を社業と",
+    "url": "https://www.ipros.com/product/detail/2000518159/",
+    "pass": 3
+   },
+   {
+    "quote": "また、合成樹脂の接着、溶接加工及び曲げ加工、彫刻、スクリーン印刷、",
+    "url": "https://www.ipros.com/product/detail/2000518159/",
+    "pass": 3
+   },
+   {
+    "quote": "マーク工業で樹脂加工を行っている、電気製品の樹脂製の",
+    "url": "https://mono.ipros.com/product/detail/2000466811/",
+    "pass": 3
+   },
+   {
+    "quote": "ＮＣマシニングセンターを主とした、各種合成樹脂の機械加工を社業と",
+    "url": "https://mono.ipros.com/product/detail/2000466811/",
+    "pass": 3
+   },
+   {
+    "quote": "また、合成樹脂の接着、溶接加工及び曲げ加工、彫刻、スクリーン印刷、",
+    "url": "https://mono.ipros.com/product/detail/2000466811/",
+    "pass": 3
+   },
+   {
+    "quote": "ＮＣマシニングセンターを主とした、各種合成樹脂の機械加工を社業とし、多品種・少量・短納期システムを構築しております",
+    "url": "https://www.mrkjp.com/gaiyou/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "また、合成樹脂の接着、溶接加工及び曲げ加工、彫刻、スクリーン印刷、金属加工品との組立治具の制作も行っており、エレベーター、エスカレーター等の意匠パーツ、設備機械、車両関係等の試作品から量産品の加工に対応し、お客様のご要望にお応えしております",
+    "url": "https://www.mrkjp.com/gaiyou/index.html",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "試作から生産まで国内対応、",
+    "url": "https://acry-kakou.com/",
+    "pass": 1
+   },
+   {
+    "quote": "試作や少量の樹脂切削加工品については、マシニングセンタと呼ばれている単軸加工の20種類工具交換可能な設備にて機械加工します",
+    "url": "https://acry-kakou.com/processing/166/",
+    "pass": 1
+   },
+   {
+    "quote": "受注生産での対応をモットーとし、顧客ニーズに合わせたスピーカー、スピーカー関連部品をご提供いたします",
+    "url": "https://acry-kakou.com/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "試作や少量の樹脂切削加工品については、マシニングセンタと呼ばれている単軸加工の20種類工具交換可能な設備にて機械加工します",
+    "url": "https://acry-kakou.com/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "受注生産での対応をモットーとし、顧客ニーズに合わせたスピーカー、スピーカー関連部品をご提供いたします",
+    "url": "https://acry-kakou.com/processing/239/",
+    "pass": 1
+   },
+   {
+    "quote": "デメリットは単結晶工具が非常に高価であり、専用の単結晶工具が必要な場合、小ロットではコストが合わない場合が御座います",
+    "url": "https://acry-kakou.com/information/72/",
+    "pass": 1
+   },
+   {
+    "quote": "兵庫県篠山市に所在する自社工場にて特注品から量産多量品まで幅広いラインナップの生産力を確保しています",
+    "url": "https://www.mrkjp.com/",
+    "pass": 3
+   },
+   {
+    "quote": "UVインクジェット印刷の活用による小ロット印刷のコストダウン マーク工業 | イプロス",
+    "url": "https://www.ipros.com/product/detail/2000518159/",
+    "pass": 3
+   },
+   {
+    "quote": "UVインクジェット印刷の活用による小ロット印刷のコストダウン",
+    "url": "https://www.ipros.com/product/detail/2000518159/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットからの印刷対応・シルク印刷対応可能！試作から量産まで幅広くご相談ください",
+    "url": "https://www.ipros.com/product/detail/2000518159/",
+    "pass": 3
+   },
+   {
+    "quote": "デメリットがあり、小ロットで印刷文字が少しずつ変わるような製品の場合、",
+    "url": "https://www.ipros.com/product/detail/2000518159/",
+    "pass": 3
+   },
+   {
+    "quote": "マーク工業では、新しいインクジェット印刷機を保有しており、小ロット",
+    "url": "https://www.ipros.com/product/detail/2000518159/",
+    "pass": 3
+   },
+   {
+    "quote": "多品種・少量・短納期システムを構築しております",
+    "url": "https://www.ipros.com/product/detail/2000518159/",
+    "pass": 3
+   },
+   {
+    "quote": "試作品から量産品の加工に対応し、お客様のご要望にお応えしております",
+    "url": "https://www.ipros.com/product/detail/2000518159/",
+    "pass": 3
+   },
+   {
+    "quote": "【印刷事例】ドリンクカップへの小ロット印刷",
+    "url": "https://www.ipros.com/product/detail/2000518159/",
+    "pass": 3
+   },
+   {
+    "quote": "【プラスチック加工事例】小ロット印刷のコストダウン マーク工業 | イプロスものづくり",
+    "url": "https://mono.ipros.com/product/detail/2000466811/",
+    "pass": 3
+   },
+   {
+    "quote": "【プラスチック加工事例】小ロット印刷のコストダウン",
+    "url": "https://mono.ipros.com/product/detail/2000466811/",
+    "pass": 3
+   },
+   {
+    "quote": "高生産性を実現できるインクジェット印刷機を保有！小ロットから印刷対応が可能",
+    "url": "https://mono.ipros.com/product/detail/2000466811/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットで印刷文字が少しずつ変わるような製品の場合は、都度の版作成が",
+    "url": "https://mono.ipros.com/product/detail/2000466811/",
+    "pass": 3
+   },
+   {
+    "quote": "多品種・少量・短納期システムを構築しております",
+    "url": "https://mono.ipros.com/product/detail/2000466811/",
+    "pass": 3
+   },
+   {
+    "quote": "試作品から量産品の加工に対応し、お客様のご要望にお応えしております",
+    "url": "https://mono.ipros.com/product/detail/2000466811/",
+    "pass": 3
+   },
+   {
+    "quote": "限定品の多品種・小ロット・短納期生産｜量産品にインクジェット印刷",
+    "url": "https://mono.ipros.com/product/detail/2000466811/",
+    "pass": 3
+   },
+   {
+    "quote": "木型費で断られた試作鋳物を1個から｜オイルフィルター事例",
+    "url": "https://mono.ipros.com/product/detail/2000466811/",
+    "pass": 3
+   },
+   {
+    "quote": "ＮＣマシニングセンターを主とした、各種合成樹脂の機械加工を社業とし、多品種・少量・短納期システムを構築しております",
+    "url": "https://www.mrkjp.com/gaiyou/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "また、合成樹脂の接着、溶接加工及び曲げ加工、彫刻、スクリーン印刷、金属加工品との組立治具の制作も行っており、エレベーター、エスカレーター等の意匠パーツ、設備機械、車両関係等の試作品から量産品の加工に対応し、お客様のご要望にお応えしております",
+    "url": "https://www.mrkjp.com/gaiyou/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "当社も、多品種少量、短納期システムを目標にかかげ、社員一人一人が自己の能力の限界に挑戦し、やりがいの持てる職場づくりに全力を注いでいます",
+    "url": "https://www.mrkjp.com/gaiyou/index.html",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "医療機器に使用されるアクリル加工品 厚み3mm",
+    "url": "https://acry-kakou.com/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂製品の加工の種類で、樹脂ペレットを溶かして、金型にて成型する（射出成型、押出成型、ブロー成型）方法がございます",
+    "url": "https://acry-kakou.com/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "また、規格のシート材を熱で軟化させ、金型にて、吸着成型する（真空成型）があります",
+    "url": "https://acry-kakou.com/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器に使用されるアクリル加工品 厚み3mm｜製品事例｜アクリル加工.com",
+    "url": "https://acry-kakou.com/case/652/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器に使用されるアクリル加工品 厚み3mm",
+    "url": "https://acry-kakou.com/case/652/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器の画面周りに取り付けられるアクリルのパネルです",
+    "url": "https://acry-kakou.com/case/652/",
+    "pass": 1
+   },
+   {
+    "quote": "3D形状の治具製作による成形品の二次加工実現",
+    "url": "https://acry-kakou.com/improvement/",
+    "pass": 1
+   },
+   {
+    "quote": "※うねった成形品をフラットにする為の治具です",
+    "url": "https://acry-kakou.com/case/673/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂製品の加工の種類で、樹脂ペレットを溶かして、金型にて成型する（射出成型、押出成型、ブロー成型）方法がございます",
+    "url": "https://acry-kakou.com/processing/253/",
+    "pass": 1
+   },
+   {
+    "quote": "また、規格のシート材を熱で軟化させ、金型にて、吸着成型する（真空成型）があります",
+    "url": "https://acry-kakou.com/processing/253/",
+    "pass": 1
+   },
+   {
+    "quote": "・読んで字の如く、金型（口金）より、金太郎あめの要領で押出す成型方法です",
+    "url": "https://acry-kakou.com/processing/253/",
+    "pass": 1
+   },
+   {
+    "quote": "・シート材を熱で軟化させ、金型に真空で吸着させる成型方法です",
+    "url": "https://acry-kakou.com/processing/253/",
+    "pass": 1
+   },
+   {
+    "quote": "金属加工品との組立治具の制作も行っており、",
+    "url": "https://www.ipros.com/product/detail/2000518159/",
+    "pass": 3
+   },
+   {
+    "quote": "【自動車部品向け】技術伝承を動画マニュアルで｜熟練工の技を残す",
+    "url": "https://www.ipros.com/product/detail/2000518159/",
+    "pass": 3
+   },
+   {
+    "quote": "【自動車部品向け】安全教育・作業手順を動画に｜新人・外国人にも",
+    "url": "https://www.ipros.com/product/detail/2000518159/",
+    "pass": 3
+   },
+   {
+    "quote": "金属加工品との組立治具の制作も行っており、",
+    "url": "https://mono.ipros.com/product/detail/2000466811/",
+    "pass": 3
+   },
+   {
+    "quote": "砂型アルミ鋳物 ブラケット｜1個から月産30個まで 木型から一貫",
+    "url": "https://mono.ipros.com/product/detail/2000466811/",
+    "pass": 3
+   },
+   {
+    "quote": "また、合成樹脂の接着、溶接加工及び曲げ加工、彫刻、スクリーン印刷、金属加工品との組立治具の制作も行っており、エレベーター、エスカレーター等の意匠パーツ、設備機械、車両関係等の試作品から量産品の加工に対応し、お客様のご要望にお応えしております",
+    "url": "https://www.mrkjp.com/gaiyou/index.html",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "製品サイズに応じて、多頭軸加工機にて一度に最大8枚の材料を同時切削加工します",
+    "url": "https://acry-kakou.com/processing/141/",
+    "pass": 1
+   },
+   {
+    "quote": "量産や大きなサイズの製品加工はぜひマーク工業までご相談ください",
+    "url": "https://acry-kakou.com/processing/141/",
+    "pass": 1
+   },
+   {
+    "quote": "月産 10万個 （※ 一般的な製品で加工機1台の場合）",
+    "url": "https://acry-kakou.com/processing/141/",
+    "pass": 1
+   },
+   {
+    "quote": "（※ 一般的な製品で加工機1台の場合）",
+    "url": "https://acry-kakou.com/processing/166/",
+    "pass": 1
+   },
+   {
+    "quote": "製品サイズに応じて、多頭軸加工機にて一度に最大8枚の材料を同時切削加工します",
+    "url": "https://acry-kakou.com/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "量産や大きなサイズの製品加工はぜひマーク工業までご相談ください",
+    "url": "https://acry-kakou.com/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂製品の加工の種類で、樹脂ペレットを溶かして、金型にて成型する（射出成型、押出成型、ブロー成型）方法がございます",
+    "url": "https://acry-kakou.com/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "長年、樹脂製品を携わってきた弊社では、信頼のおける各種成型の協力業者を抱えており、",
+    "url": "https://acry-kakou.com/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "タキロン製のポリカーボネイト拡散板 1mm・2mmの材料販売及び、切り板販売、加工製品販売を致します",
+    "url": "https://acry-kakou.com/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "製品サイズによって2台の画像測定器にて検査を行います",
+    "url": "https://acry-kakou.com/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "100mm×1500mm程度の細長い製品でも",
+    "url": "https://acry-kakou.com/processing/202/",
+    "pass": 1
+   },
+   {
+    "quote": "アクリル(PMMA)の厚み 15mmの量産切削加工｜製品事例｜アクリル加工.com",
+    "url": "https://acry-kakou.com/case/672/",
+    "pass": 1
+   },
+   {
+    "quote": "1枚の材料から2個取りの加工をし、製品はバラ梱包にて出荷対応しております",
+    "url": "https://acry-kakou.com/case/672/",
+    "pass": 1
+   },
+   {
+    "quote": "※バラ梱包・・・表裏両面共に保護フィルムが貼られた製品を重ねてエアキャップ(プチプチ)にて梱包した後に、ダンボール箱にて梱包致します",
+    "url": "https://acry-kakou.com/case/672/",
+    "pass": 1
+   },
+   {
+    "quote": "ポリカーボネートの厚み2mm 量産切削加工｜製品事例｜アクリル加工.com",
+    "url": "https://acry-kakou.com/case/660/",
+    "pass": 1
+   },
+   {
+    "quote": "1枚の材料から2個取りの加工をし、シートに製品がくっついた状態で清掃・出荷対応しております",
+    "url": "https://acry-kakou.com/case/660/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器に使用されるアクリル加工品 厚み3mm｜製品事例｜アクリル加工.com",
+    "url": "https://acry-kakou.com/case/652/",
+    "pass": 1
+   },
+   {
+    "quote": "アミューズパネル 曲げ加工品｜製品事例｜アクリル加工.com",
+    "url": "https://acry-kakou.com/case/624/",
+    "pass": 1
+   },
+   {
+    "quote": "アクリル加工品｜製品事例｜アクリル加工.com",
+    "url": "https://acry-kakou.com/case/614/",
+    "pass": 1
+   },
+   {
+    "quote": "透明アクリル4mmの加工品｜製品事例｜アクリル加工.com",
+    "url": "https://acry-kakou.com/case/728/",
+    "pass": 1
+   },
+   {
+    "quote": "厚み4mmの透明アクリルを製品が16個取れるだけのサイズにカットし、多頭軸 6軸加工により",
+    "url": "https://acry-kakou.com/case/728/",
+    "pass": 1
+   },
+   {
+    "quote": "300個 量産加工し、NC加工後に切り粉を掃除機で吸い取り、シートに製品が16個並んだ状態で",
+    "url": "https://acry-kakou.com/case/728/",
+    "pass": 1
+   },
+   {
+    "quote": "白アクリル3mmの加工品 名前札(ネームプレート)｜製品事例｜アクリル加工.com",
+    "url": "https://acry-kakou.com/case/727/",
+    "pass": 1
+   },
+   {
+    "quote": "厚み3mmの白アクリルを製品が30個取れるだけのサイズにカットし、多頭軸 6軸加工により",
+    "url": "https://acry-kakou.com/case/727/",
+    "pass": 1
+   },
+   {
+    "quote": "産業機器に使用されるアクリル加工品 厚み5mm｜製品事例｜アクリル加工.com",
+    "url": "https://acry-kakou.com/case/653/",
+    "pass": 1
+   },
+   {
+    "quote": "1枚の材料から20個取りの加工をし、シートに製品がくっついた状態で清掃・出荷対応しております",
+    "url": "https://acry-kakou.com/case/653/",
+    "pass": 1
+   },
+   {
+    "quote": "ポリカ拡散板 加工品サンプル｜製品事例｜アクリル加工.com",
+    "url": "https://acry-kakou.com/case/718/",
+    "pass": 1
+   },
+   {
+    "quote": "アクリル加工品+アルミ複合板 加工品サンプル｜製品事例｜アクリル加工.com",
+    "url": "https://acry-kakou.com/case/703/",
+    "pass": 1
+   },
+   {
+    "quote": "また、製品の穴や抜き窓がある商品では内側の鏡面加工に不向きで加工が出来ないケースが御座います",
+    "url": "https://acry-kakou.com/information/72/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック製品におけるコストダウンや品質改善、",
+    "url": "https://acry-kakou.com/improvement/",
+    "pass": 1
+   },
+   {
+    "quote": "紙ベークの厚み 10mmの量産切削加工｜製品事例｜アクリル加工.com",
+    "url": "https://acry-kakou.com/case/673/",
+    "pass": 1
+   },
+   {
+    "quote": "1枚の材料から2個取りの加工をし、製品は棒積みにてパレット出荷対応しております",
+    "url": "https://acry-kakou.com/case/673/",
+    "pass": 1
+   },
+   {
+    "quote": "※棒積みパレット出荷・・・製品をダンボールパットが敷かれたパレットの上に積み重ね、一定数量積んだ後、ストレッチフィルムを巻いて固定し",
+    "url": "https://acry-kakou.com/case/673/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂製品の加工の種類で、樹脂ペレットを溶かして、金型にて成型する（射出成型、押出成型、ブロー成型）方法がございます",
+    "url": "https://acry-kakou.com/processing/253/",
+    "pass": 1
+   },
+   {
+    "quote": "長年、樹脂製品を携わってきた弊社では、信頼のおける各種成型の協力業者を抱えており、",
+    "url": "https://acry-kakou.com/processing/253/",
+    "pass": 1
+   },
+   {
+    "quote": "・規格に無い、丸棒の製造やレール形状の製品を成型します",
+    "url": "https://acry-kakou.com/processing/253/",
+    "pass": 1
+   },
+   {
+    "quote": "・製品が小さい物で肉厚も薄く、製品の凹み部が浅い物に適し、真空までしなくても成型出来る為、型費・成型費が安価で出来ます",
+    "url": "https://acry-kakou.com/processing/253/",
+    "pass": 1
+   },
+   {
+    "quote": "製品サイズ：100角～８００φ",
+    "url": "https://acry-kakou.com/processing/253/",
+    "pass": 1
+   },
+   {
+    "quote": "製品サイズ：７０角程度",
+    "url": "https://acry-kakou.com/processing/253/",
+    "pass": 1
+   },
+   {
+    "quote": "タキロン製のポリカーボネイト拡散板 1mm・2mmの材料販売及び、切り板販売、加工製品販売を致します",
+    "url": "https://acry-kakou.com/processing/232/",
+    "pass": 1
+   },
+   {
+    "quote": "アクリル(PMMA)の厚み 2mmの量産切削加工｜製品事例｜アクリル加工.com",
+    "url": "https://acry-kakou.com/case/702/",
+    "pass": 1
+   },
+   {
+    "quote": "社内にてNC多頭軸加工する事でコストを抑え、1枚の材料から100個の製品を",
+    "url": "https://acry-kakou.com/case/702/",
+    "pass": 1
+   },
+   {
+    "quote": "加工し、厚み0.2mmのマスキングが製品裏面に直接粘着しており",
+    "url": "https://acry-kakou.com/case/702/",
+    "pass": 1
+   },
+   {
+    "quote": "塩化ビニール(PVC)の厚み 4mmの量産切削加工｜製品事例｜アクリル加工.com",
+    "url": "https://acry-kakou.com/case/704/",
+    "pass": 1
+   },
+   {
+    "quote": "社内にてNC多頭軸加工する事でコストを抑え、1枚の材料から6個の製品を",
+    "url": "https://acry-kakou.com/case/704/",
+    "pass": 1
+   },
+   {
+    "quote": "加工し、厚み0.2mmのマスキングが製品裏面に直接粘着しており",
+    "url": "https://acry-kakou.com/case/704/",
+    "pass": 1
+   },
+   {
+    "quote": "兵庫県篠山市に所在する自社工場にて特注品から量産多量品まで幅広いラインナップの生産力を確保しています",
+    "url": "https://www.mrkjp.com/",
+    "pass": 3
+   },
+   {
+    "quote": "デメリットがあり、小ロットで印刷文字が少しずつ変わるような製品の場合、",
+    "url": "https://www.ipros.com/product/detail/2000518159/",
+    "pass": 3
+   },
+   {
+    "quote": "■印刷内容が製品ごとに異なっても問題なく対応可能",
+    "url": "https://www.ipros.com/product/detail/2000518159/",
+    "pass": 3
+   },
+   {
+    "quote": "この製品に関するニュース（1）",
+    "url": "https://www.ipros.com/product/detail/2000518159/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス一覧 (72)",
+    "url": "https://www.ipros.com/product/detail/2000518159/",
+    "pass": 3
+   },
+   {
+    "quote": "マーク工業で樹脂加工を行っている、電気製品の樹脂製の",
+    "url": "https://mono.ipros.com/product/detail/2000466811/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットで印刷文字が少しずつ変わるような製品の場合は、都度の版作成が",
+    "url": "https://mono.ipros.com/product/detail/2000466811/",
+    "pass": 3
+   },
+   {
+    "quote": "■印刷内容が製品ごとに異なっても問題なく対応できる",
+    "url": "https://mono.ipros.com/product/detail/2000466811/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス一覧 (72)",
+    "url": "https://mono.ipros.com/product/detail/2000466811/",
+    "pass": 3
+   },
+   {
+    "quote": "マーク工業株式会社は、プラスチックの切削加工メーカーとして、産業機器・プラント機器・理化学機器等にいたる分野を幅広く手がけ多用な製品を納入しています",
+    "url": "https://www.mrkjp.com/gaiyou/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "製品・研究開発（建築・土木・プラント・設備）",
+    "url": "https://ja.nc-net.or.jp/company/78434/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "Examples of Improvements",
+    "url": "https://acry-kakou.com/information/2159/",
+    "pass": 1
+   },
+   {
+    "quote": "Examples of Improvements",
+    "url": "https://acry-kakou.com/information/1477/",
+    "pass": 1
+   },
+   {
+    "quote": "次に、②のPCD仕上げはダイヤモンド仕上げではありますが、単結晶仕上げとは違い 多結晶ダイヤと呼ばれている工具を使用しており、ダイヤモンドの粉末を焼結させて製造された",
+    "url": "https://acry-kakou.com/information/1477/",
+    "pass": 1
+   },
+   {
+    "quote": "Examples of Improvements",
+    "url": "https://acry-kakou.com/information/72/",
+    "pass": 1
+   },
+   {
+    "quote": "Examples of Improvements",
+    "url": "https://acry-kakou.com/improvement/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "マーク工業株式会社 アクリル加工のスペシャリスト｜トップページ — マーク工業株式会社は自他ともに“WIN・WIN”を構築し “3つのHAPPINES＝喜び”を実現する為に全力を注ぎ ます。 3つの喜び… 創造する喜び！ 挑戦する喜び！ 成長する喜び！",
+    "url": "https://www.mrkjp.com/",
+    "pass": 3
+   },
+   {
+    "quote": "UVインクジェット印刷の活用による小ロット印刷のコストダウン マーク... — マーク工業では、新しいインクジェット印刷機を保有しており、小ロット からの印刷対応も可能です。 シルク印刷対応も、もちろん対応可能ですので 試作から量産まで幅広くご相談ください。",
+    "url": "https://www.ipros.com/product/detail/2000518159/",
+    "pass": 3
+   },
+   {
+    "quote": "【プラスチック加工事例】小ロット印刷のコストダウン マーク工業 | ... — マーク工業の【プラスチック加工事例】小ロット印刷のコストダウンの技術や価格情報などをご紹介。 高生産性を実現できるインクジェット印刷機を保有！ 小ロットから印刷対応が可能イプロスものづくりでは 加工受託など製造業向けの情報を多数掲載。",
+    "url": "https://mono.ipros.com/product/detail/2000466811/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 マーク工業株式会社｜アクリル加工のスペシャリスト マーク...【プラスチック加工事例】小ロット印刷のコストダウン マーク工業 | ...金属3Dプリントで試作・治具・小ロット部品を製作します | MK Japan株...UVインクジェット印刷の活用による小ロット印刷のコストダウン マーク... — また、合成樹脂の接着、溶接加工及び曲げ加工、彫刻、スクリーン印刷、金属加工品との組立治具の制作も行っており、エレベーター、エスカレーター等の意匠パーツ、設備機械、車両関係等の試作品から量産品の加工に対応し、お客様のご要望にお応えし ... 小ロットから印刷対応が可能 マーク工業で樹脂加工を行っている、電気製品の樹脂製の フロントパネル等には印刷等が施されることがよくあります。 このような印刷は、一般的にシルク印刷にて行われます。 金属3Dプリントで試作・治具・小ロット部品を製作します ",
+    "url": "https://www.mrkjp.com/gaiyou/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "【プラスチック加工事例】小ロット印刷のコストダウン マーク工業 | ... — 小ロットから印刷対応が可能 マーク工業で樹脂加工を行っている、電気製品の樹脂製の フロントパネル等には印刷等が施されることがよくあります。 このような印刷は、一般的にシルク印刷にて行われます。",
+    "url": "https://www.ipros.com/product/detail/2000466811/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 マーク工業株式会社｜アクリル加工のスペシャリスト マーク...事業内容 マーク工業株式会社｜アクリル加工のスペシャリスト マーク...会社概要 - 株式会社マークマーク工業株式会社 | 加工会社ナビマーク工業株式会社 - 化学業界の会社の企業情報 | Baseconnectマーク工業株式会社（大阪府）の会社概要・役員 | Compalyze会社概要 | 山本マーク株式会社 — ～2W3Hの精神～ マーク工業株式会社は、プラスチックの切削加工メーカーとして、産業機器・プラント機器・理化学機器等にいたる分野を幅広く手がけ多用な製品を納入しています。 2026.4.10 第一回猛暑テック大阪に出展します (インテックス大阪2026年5月13日～15日) 2024.7.19 「メトリー」 で紹介されました 弊社の「烈風-ファン付き作業着用コードレス空調ファン」「アクリル加工車載カーナビパ",
+    "url": "https://www.mrkjp.com/gaiyou/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 株式会社マークマーク工業株式会社 | 加工会社ナビマーク工業株式会社 - 化学業界の会社の企業情報 | Baseconnectマーク工業株式会社（大阪府）の会社概要・役員 | Compalyze会社概要 | 山本マーク株式会社 — 会社概要 ... 取り扱い製品 官公庁向け商品 一般向け商品 会社案内 会社概要 沿革 グループ企業 健康企業宣言 SDGs宣言 パラリンアート スポーツ推進 給与アップ努力宣言 自治体・官公庁のお客様へ 最新情報 採用情報 お問い合わせ サイトマップ ... マーク工業株式会社の 概要 同社はNCマシニングセンターを主軸に、各種合成樹脂の機械加工を手がけています。 合成樹脂の接着、溶接、曲げ加工、彫刻、スクリーン印刷、組立治具の制作にも対応しています。 プラスチックフィルム加工による電子部品や自動車部品の加工・開発を行う会社 ポリエチレン手袋やス",
+    "url": "https://kk-mark.com/corporate/about",
+    "pass": 3
+   },
+   {
+    "quote": "マーク工業株式会社 | 加工会社ナビ — マーク工業株式会社の 概要 同社はNCマシニングセンターを主軸に、各種合成樹脂の機械加工を手がけています。 合成樹脂の接着、溶接、曲げ加工、彫刻、スクリーン印刷、組立治具の制作にも対応しています。",
+    "url": "https://eigyo-mfg.com/service/navi/company/NXexTACvIHS4",
+    "pass": 3
+   },
+   {
+    "quote": "マーク工業株式会社（大阪府）の会社概要・役員 | Compalyze — 事業概要 マーク工業株式会社は、同社が蓄積してきた樹脂加工技術を基盤に、NCマシニングセンターを用いたアクリル、ポリカーボネート、熱可塑性樹脂、熱硬化性樹脂、エンジニアリングプラスチックの切削加工と素材販売を行う。",
+    "url": "https://compalyze.co.jp/company/9120001156655",
+    "pass": 3
+   },
+   {
+    "quote": "お問合せ マーク工業株式会社｜アクリル加工のスペシャリスト マーク... — 必須 お問い合わせ項目 量産品に関するお問合せ 特注品に関するお問合せ 新規（共同）開発について お見積・ご費用面についてのお問合せ その他・資料請求 ※1個以上必ずチェックしてください。",
+    "url": "https://www.mrkjp.com/form/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問合せ マーク工業株式会社｜アクリル加工のスペシャリスト マーク... — この度は、お問い合わせをいただきまして誠にありがとうございました。",
+    "url": "https://www.mrkjp.com/form/mail.php",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - マーク工業株式会社 大阪府 守口市 — マーク工業株式会社へのお問い合わせ 会員の方はこちら ログイン後、お問い合わせ頂けます。 電話でお問合せ メールでのお問い合わせ お問い合わせ内容 区分 (必須) 資料請求 お見積り依頼 お問い合わせ その他 件名 (必須) 本文 (必須) 添付ファイル",
+    "url": "https://ja.nc-net.or.jp/company/78434/inquiry/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "この度は、お問い合わせをいただきまして誠にありがとうございました",
+    "url": "https://mrkjp.com/form/thanks.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - マーク工業株式会社 大阪府 守口市",
+    "url": "https://ja.nc-net.or.jp/company/78434/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社からの連絡に必要な電子メールアドレスを用意してそのアドレスを当社に対して登録すること",
+    "url": "https://ja.nc-net.or.jp/company/78434/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、会員に対し、会員が登録情報として提供した電子メールアドレス宛に電子メールにより随時必要な事項の通知または連絡を行うものとします",
+    "url": "https://ja.nc-net.or.jp/company/78434/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "かかる連絡は、通常電子メールが到達する期間が経過した時に会員に到達したものとします",
+    "url": "https://ja.nc-net.or.jp/company/78434/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "buck TATSUSHI - gipcompany as self-employed - マーク工業 | Linked... gipcompany as self-employed - マーク工業 · 職歴: gipcompany as self-employed · 場所: 日本。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInでbuck TATSUSHIさんのプロフィールを閲覧しましょう。",
+    "url": "https://jp.linkedin.com/in/buck-tatsushi-935485b9",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "マーク工業株式会社-アクリル加工.com- | Moriguchi-shi Osaka以前にも投稿させて頂きましたが 大切なことなので もう一度！！！ .....マーク工業株式会社-アクリル加工.com- - 以前にも投稿させて頂きまし...いままであまり お伝えしていなかったのですが、、、... - マーク工業...烈風IIの良さを 伝えたいのですが先にみなさまに... - マーク工業株式...レーンマーク工業株式会社 - Facebookマーク工業株式会社-アクリル加工.com- - 空調服って現場仕事の方が来... Aug 31, 2026 · マーク工業株式会社-アクリル加工.com-, Moriguchi-shi. 38 followers. アクリル加工のスペシャリストのマーク工業です。 他にも樹脂全般取り扱いしております！ May 28, 2024 · 以前にも投稿させて頂き",
+    "url": "https://www.facebook.com/markindustry2021/",
+    "pass": 3
+   },
+   {
+    "quote": "マーク工業株式会社-アクリル加工.com- - 以前にも投稿させて頂きまし... May 28, 2024 · なにもかも優しい設計です😗 ご購入＆お問い合わせは https://reppu.jp ＃プラスチック ＃プラスチック加工 #ものづくり ＃製造業 ＃加工屋さん ＃ファン付き作業服 マーク工業株式会社-アクリル加工.com- Jun 26, 2024",
+    "url": "https://www.facebook.com/markindustry2021/photos/以前にも投稿させて頂きましたが大切なことなのでもう一度烈風Ⅱはバッテーリーが着脱できるのです従来品はいろいろなところから配線がされているのでごちゃごちゃしがちで/479006324628269/",
+    "pass": 3
+   },
+   {
+    "quote": "烈風IIの良さを 伝えたいのですが先にみなさまに... - マーク工業株式... Sep 11, 2023 · でも投稿はするよ！ 🤣 ＃プラスチック ＃プラスチック加工 #ものづくり ＃製造業 ＃加工屋さん ＃ファン付き作業服 #暑さに負けるな #外仕事の皆様に感謝 #烈風II #コードレス空調ファン #プラスチック加工 #樹脂加工 #マーク工業",
+    "url": "https://www.facebook.com/markindustry2021/posts/烈風iiの良さを伝えたいのですが先にみなさまに購入方法をお伝えします-こちらから購入可能ですこの投稿をしている中の人が対応させていただきます️みなさまお待ちして/333213309207572/",
+    "pass": 3
+   },
+   {
+    "quote": "レーンマーク工業株式会社 - Facebook レーンマーク工業株式会社. 2 followers. 工事業：区画線工事、標識工事、防護柵工事、舗装工事、他 製造業：路面",
+    "url": "https://www.facebook.com/lanemarkindustry/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://acry-kakou.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://acry-kakou.com/case/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://acry-kakou.com/processing/141/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://acry-kakou.com/processing/166/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://acry-kakou.com/processing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://acry-kakou.com/processing/211/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://acry-kakou.com/processing/177/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://acry-kakou.com/processing/202/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://acry-kakou.com/processing/239/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://acry-kakou.com/case/category/business-equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://acry-kakou.com/case/672/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://acry-kakou.com/case/660/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://acry-kakou.com/case/652/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://acry-kakou.com/case/624/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://acry-kakou.com/case/614/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://acry-kakou.com/case/728/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://acry-kakou.com/case/727/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://acry-kakou.com/case/653/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://acry-kakou.com/case/718/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://acry-kakou.com/case/703/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://acry-kakou.com/information/2159/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://acry-kakou.com/information/1477/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://acry-kakou.com/information/72/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://acry-kakou.com/improvement/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://acry-kakou.com/case/category/product-other/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://acry-kakou.com/case/673/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://acry-kakou.com/processing/253/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://acry-kakou.com/processing/232/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://acry-kakou.com/case/702/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://acry-kakou.com/case/704/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.mrkjp.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipros.com/product/detail/2000518159/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/product/detail/2000466811/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mrkjp.com/gaiyou/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kk-mark.com/corporate/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eigyo-mfg.com/service/navi/company/NXexTACvIHS4",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.mrkjp.com/form/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mrkjp.com/form/thanks.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/78434/inquiry/input/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/in/buck-tatsushi-935485b9",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/markindustry2021/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/markindustry2021/photos/以前にも投稿させて頂きましたが大切なことなのでもう一度烈風Ⅱはバッテーリーが着脱できるのです従来品はいろいろなところから配線がされているのでごちゃごちゃしがちで/479006324628269/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/markindustry2021/posts/烈風iiの良さを伝えたいのですが先にみなさまに購入方法をお伝えします-こちらから購入可能ですこの投稿をしている中の人が対応させていただきます️みなさまお待ちして/333213309207572/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/lanemarkindustry/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "マーク工業 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.mrkjp.com/",
+    "https://www.ipros.com/product/detail/2000518159/",
+    "https://mono.ipros.com/product/detail/2000466811/",
+    "https://www.mrkjp.com/gaiyou/index.html",
+    "https://www.ipros.com/product/detail/2000466811/",
+    "https://www.mk-jpn.com/3d_print/",
+    "https://mono.ipros.com/product/detail/2000518159/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "マーク工業 会社概要 事業内容",
+   "results": [
+    "https://www.mrkjp.com/gaiyou/index.html",
+    "https://kk-mark.com/corporate/about",
+    "https://eigyo-mfg.com/service/navi/company/NXexTACvIHS4",
+    "https://compalyze.co.jp/company/9120001156655",
+    "https://y-mark.co.jp/company/",
+    "https://www.mrkjp.com/jigyou/index.html",
+    "https://baseconnect.in/companies/75b45936-8d00-4ee2-a82c-a001fb032d5c"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "マーク工業 お問い合わせ メール",
+   "results": [
+    "https://www.mrkjp.com/form/index.html",
+    "https://www.mrkjp.com/form/mail.php",
+    "https://ja.nc-net.or.jp/company/78434/inquiry/",
+    "https://www.mkgr.jp/contact/",
+    "https://www.marks-inc.net/contact-3",
+    "https://www.daito-team.com/contact/",
+    "https://marcomfg.co.jp/marco_contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com マーク工業",
+   "results": [
+    "https://note.com/crosslinkpacific/n/n6884c22ddaae",
+    "https://note.com/kabubake/n/n2b169649030a",
+    "https://tales.note.com/prime_salvia9183/wbp28flq5xigf",
+    "https://note.com/dakudhigura/n/ndb8f3b636f61",
+    "https://note.com/mul_connect/n/n8d94d2f8dca9",
+    "https://note.com/connectite/n/naca4d0576ae1",
+    "https://note.com/kurita_water/n/nd45ab1c94862"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com マーク工業",
+   "results": [
+    "https://x.com/Mark_inc_JP/status/1853740307038515615",
+    "https://x.com/ishiimark_sign",
+    "https://x.com/ishiimark_sign/status/2091518939201511703",
+    "https://x.com/yohkomaya/status/2037568836946571438",
+    "https://x.com/fujitackle_jp/status/2122993629459611727",
+    "https://x.com/magicinkJP",
+    "https://x.com/KuritaGroup"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com マーク工業",
+   "results": [
+    "https://jp.linkedin.com/in/buck-tatsushi-935485b9",
+    "https://tw.linkedin.com/in/mark-lin-b6202a13b",
+    "https://tw.linkedin.com/in/mark-吳-30104a323",
+    "https://www.linkedin.com/login/",
+    "https://www.linkedin.com/",
+    "https://hk.linkedin.com/company/pacific-medical-systems-limited",
+    "https://jp.linkedin.com/in/mark-guawats-158254375"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com マーク工業",
+   "results": [
+    "https://www.facebook.com/markindustry2021/",
+    "https://www.facebook.com/markindustry2021/photos/以前にも投稿させて頂きましたが大切なことなのでもう一度烈風Ⅱはバッテーリーが着脱できるのです従来品はいろいろなところから配線がされているのでごちゃごちゃしがちで/479006324628269/",
+    "https://www.facebook.com/markindustry2021/posts/烈風iiの良さを伝えたいのですが先にみなさまに購入方法をお伝えします-こちらから購入可能ですこの投稿をしている中の人が対応させていただきます️みなさまお待ちして/333213309207572/",
+    "https://www.facebook.com/lanemarkindustry/",
+    "https://www.facebook.com/markindustry2021/photos/空調服って現場仕事の方が来ているイメージありませんか弊社が開発した空調デバイスは女性の方でもお子様でももちろん男性も着用ができる軽さとなっています現場野外作業の/353950147133888/",
+    "https://www.facebook.com/markindustry2021/posts/いままであまりお伝えしていなかったのですがフレグランスコットンケースもつけちゃいましたそしてそして烈風専用のフレグランスも作っちゃいましたまた紹介させていただき/499416672587234/",
+    "https://www.facebook.com/markindustry2021/posts/以前にも投稿させて頂きましたが大切なことなのでもう一度烈風Ⅱはバッテーリーが着脱できるのです従来品はいろいろなところから配線がされているのでごちゃごちゃしがちで/479006394628262/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "マーク工業 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.mrkjp.com/group/index.html",
+    "https://compalyze.co.jp/company/9120001156655",
+    "https://note.com/mark_tiger",
+    "https://www.mrkjp.com/gaiyou/index.html",
+    "https://jobtalk.jp/companies/90390/answers?question_codes=president",
+    "https://note.com/sanyo_industry"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "マーク工業 X 投稿",
+   "results": [
+    "https://www.mrkjp.com/",
+    "https://www.mrkjp.com/gaiyou/index.html",
+    "https://x.com/ai_march39/status/2127598576905658698",
+    "https://x.com/MARK__dubz/status/2125858854420594797",
+    "https://contents.digitallab.jp/twitter-for-beginner.html",
+    "https://help.x.com/ja/using-x/how-to-post",
+    "https://help.x.com/ja/using-x/mentions-and-replies"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式30頁／PDF・画像0件／外部14頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式30頁／PDF・画像0件／外部14頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式30頁／PDF・画像0件／外部14頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式30頁／PDF・画像0件／外部14頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式30頁／PDF・画像0件／外部14頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式30頁／PDF・画像0件／外部14頁・検索9回）"
+ }
+}

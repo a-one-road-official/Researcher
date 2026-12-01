@@ -1,0 +1,1551 @@
+{
+ "name": "有限会社サンエス",
+ "aliases": [],
+ "context": "ipros_all:特注",
+ "researched_at": "2026-12-01T15:49:43.791895+00:00",
+ "official_url": "http://www.3-esu.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "吉川　源太郎",
+    "url": "https://3-esu.co.jp/company/outline",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本　社",
+    "value": "〒489-0975 愛知県瀬戸市山の田町180番地 TEL:0561-89-5115　FAX:0561-89-5119",
+    "url": "https://3-esu.co.jp/company/outline",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "主な事業内容",
+    "value": "●射出成形精密金型特注部品の受注製作 ●精密プレス金型特注部品の受注製作 ●射出成形金型及びプレス金型の設計製作 ●各種専用機械部品及び消耗工具の受注製作 ●周辺機器及び治具・ゲージの受注製作 ●ＮＣ旋盤・高速ＮＣ自動旋盤等による施削加工 ●ＮＣフライス・高速ＭＣ等による切削加工 ●ＣＮＣ平面研削加工・ＣＮＣ成形研削加工 ●細穴放電・ワイヤーカット・型彫放電加工 ●ＹＡＧレーザー肉盛・溶接受託加工 ●金型部品及び金型周辺機器の企画・開発・販売 ●精密金型彫刻加工・超鏡面ラップ加工等 ●プレス試作品・樹脂・アルミ・ＳＵＳ部品製作",
+    "url": "https://3-esu.co.jp/company/outline",
+    "pass": 1
+   },
+   {
+    "label": "◆事業内容",
+    "value": "金型部品／機械部品の肉盛・溶接の受託加工",
+    "url": "https://3-esu.co.jp/service/jobshop",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "また、弊社独自の加工ネットワークを持ち、機械部品・金型部品の受注製作のみならず、各種冶具の設計製作及び各種ゲージや試作品製作も行っております",
+    "url": "https://3-esu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体装置、各種試作品、金型のキャビ・コア切削、3次元データを基に加工が可能です",
+    "url": "https://3-esu.co.jp/service/product",
+    "pass": 1
+   },
+   {
+    "quote": "●プレス試作品・樹脂・アルミ・ＳＵＳ部品製作",
+    "url": "https://3-esu.co.jp/company/outline",
+    "pass": 1
+   },
+   {
+    "quote": ":【特注部品専業の立場から独創技術を提供し、モノづくり現場を支援】",
+    "url": "https://3-esu.co.jp/service",
+    "pass": 1
+   },
+   {
+    "quote": "製品部：２Ｄ・３Ｄパンチ＆ダイ入駒、丸型特注パンチ、異形状パンチ＆ダイ、超硬パンチ＆ダイ、ファインブランキング用高精度パンチ＆ダイ、冷間鍛造用パンチ＆ダイ・ケースプレート類：パンチ＆ダイプレート、ガイドプレート、集合リテーナストリッパプレート、バッキングプレート等",
+    "url": "https://3-esu.co.jp/service",
+    "pass": 1
+   },
+   {
+    "quote": "プレス試作品製作／樹脂試作品製作／精密型彫放電加工／YAGレーザー肉盛・溶接加工／NC旋盤加工／NCフライス加工／高速マシニング加工／平面研削加工／ワイヤーカット加工／レーザー溶接加工／精密金型彫刻加工／超鏡面ラップ加工／各種表面処理加工",
+    "url": "https://3-esu.co.jp/service",
+    "pass": 1
+   },
+   {
+    "quote": "サンエスは、特注金型パーツの専門商社として長年にわたり蓄積したノウハウをもとに、時代とともに変化する多種多様のニーズに的確に応え、供給すべく努力してまいりました",
+    "url": "https://3-esu.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "１．各種金型構成部品/専用機部品/治具・消耗工具/試作品等の加工で納期対応力・コスト対応力・独創技術などをお持ちの業者様",
+    "url": "https://3-esu.co.jp/service/partner",
+    "pass": 1
+   },
+   {
+    "quote": "試作や小ロットにも対応しておりますので、",
+    "url": "https://3s-dc.co.jp/service/",
+    "pass": 3
+   },
+   {
+    "quote": "当社では、自動車部品、電子・通信部品、照明機器、事務機器、農機具・産業機器部品、建築金物部品、その他日用品等を中心に多品種・多品目に対応してまいりました",
+    "url": "https://3s-dc.co.jp/service/",
+    "pass": 3
+   },
+   {
+    "quote": "試作や小ロットにも対応しておりますので、お気軽にご相談ください",
+    "url": "https://3s-dc.co.jp/service/",
+    "pass": 3
+   },
+   {
+    "quote": "斬新なアイデアや構想を持つ企業の試作開発を支え、世界に誇るMADE IN JAPANの製品を送り出します",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社サンエスは1988年に金型特注パーツ専門の商社として設立し、現在は工作機械も保有し、商社機能とメーカー機能を併せ持ち時代と共に複雑化・多様化するニーズに応えております",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "プロジェクトに取り組む背景としまして、売上の多くを占める精密金型特注部品は自動車向けが殆どであり、今後の「部品共有化」や「電気自動車の普及」による国内市場縮小に備え自動車分野以外の新規取引先の増加が急務となっております",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "自社では、研磨・フライス／マシニング・旋盤・ワイヤー放電加工・型彫放電加工に対応する工作機械を計14台保有しており、主な受注製作品は、精密金型特注部品、産業用機械部品、治工具、専用ゲージ、試作品などの特注パーツです",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "現状、新商品開発における試作品の製作については、躯体の加工のみの対応にとどまっているため、顧客の幅広い開発ニーズに応えるには、対応領域の拡充が必要と考えています",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "具体的には、加工技術に加え、設計・デザイン・組立（ASSY）・電気・塗装などの技術やノウハウを持つ企業との連携を通じて、試作品製作を一貫して支援できる体制の構築を目指しています",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "新商品についての斬新なアイデアや構想を持つ企業が抱える「自社ノウハウが無い」「知識のある人材がおらず手が付けられない」といった問題の解決のため、当社の技術力と、国内外の特定分野に強みを持つメーカーが集結したワンストップサービス【WORKS（ワークス）】で試作開発を支え、国内外の技術力を活かした新商品の創出を実現し、世界に誇るMADE IN JAPANの製品を送り出します",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "②試作～小ロット、小ロットから大量生産など、製造ボリュームへの対応力がある企業",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "ベンチャー企業様より新商品の製作相談依頼があり、デバイスの開発･設計までは顧客で行なっていたが、筐体の製作方法（金型or3Dプリンタ）の相談があったため、形状や素材についてのアドバイスを行い、その結果3Dプリンタでの試作を行った",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "●射出成形精密金型特注部品の受注製作 ●精密プレス金型特注部品の受注製作 ●射出成形金型及びプレス金型の設計製作 ●各種専用機械部品及び消耗工具の受注製作 ●周辺機器及び治具・ゲージの受注製作 ●ＮＣ旋盤・高速ＮＣ自動旋盤等による施削加工 ●ＮＣフライス・高速ＭＣ等による切削加工 ●ＣＮＣ平面研削加工・ＣＮＣ成形研削加工 ●細穴放電・ワイヤーカット・型彫放電加工 ●ＹＡＧレーザー肉盛・溶接受託加工 ●金型部品及び金型周辺機器の企画・開発・販売 ●精密金型彫刻加工・超鏡面ラップ加工等 ●プレス試作品・樹脂・アルミ・ＳＵＳ部品製作",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "・商用車メーカーとの長年の取引で、自動車の量産部品を少量多品種を長期供給することができるネットワーク",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "特に小ロットから量産まで柔軟に対応できる生産体制と、長年培ったノウハウを基盤とした安定した品質供給が特徴です",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "多品種少量や個別仕様に対応し、製図、加工、組立、検査までを現場でつなぐことを強みとしています",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "量産を見据えた試作品の開発・製造、",
+    "url": "https://suns-emp.com/",
+    "pass": 3
+   },
+   {
+    "quote": "試作開発と量産をつなぐ、",
+    "url": "https://suns-emp.com/",
+    "pass": 3
+   },
+   {
+    "quote": "光学機器・電子機器の試作開発・量産で、皆様の課題を解決する専門情報サイトを公開！",
+    "url": "https://suns-emp.com/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "弊社は比較的小物の精密金型部品及び精密機械部品の加工を得意としております",
+    "url": "https://3-esu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "また、弊社独自の加工ネットワークを持ち、機械部品・金型部品の受注製作のみならず、各種冶具の設計製作及び各種ゲージや試作品製作も行っております",
+    "url": "https://3-esu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体装置、各種試作品、金型のキャビ・コア切削、3次元データを基に加工が可能です",
+    "url": "https://3-esu.co.jp/service/product",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器、文房具など、あらゆる分野で使用されている丸コアピン",
+    "url": "https://3-esu.co.jp/service/product",
+    "pass": 1
+   },
+   {
+    "quote": "●金型部品及び金型周辺機器の企画・開発・販売",
+    "url": "https://3-esu.co.jp/company/outline",
+    "pass": 1
+   },
+   {
+    "quote": "金型の高付加価値化、モノづくりの革新に、自社工場を核にして技術者集団のネットワークでお応えしております",
+    "url": "https://3-esu.co.jp/service",
+    "pass": 1
+   },
+   {
+    "quote": "専用機部品及び消耗工具／治具／ゲージ／周辺機器の設計製作",
+    "url": "https://3-esu.co.jp/service",
+    "pass": 1
+   },
+   {
+    "quote": "プレス試作品製作／樹脂試作品製作／精密型彫放電加工／YAGレーザー肉盛・溶接加工／NC旋盤加工／NCフライス加工／高速マシニング加工／平面研削加工／ワイヤーカット加工／レーザー溶接加工／精密金型彫刻加工／超鏡面ラップ加工／各種表面処理加工",
+    "url": "https://3-esu.co.jp/service",
+    "pass": 1
+   },
+   {
+    "quote": "待ったなしの金型補修、部品リメイクのお手伝いをさせていただきます",
+    "url": "https://3-esu.co.jp/service",
+    "pass": 1
+   },
+   {
+    "quote": "サンエスでは金型部品の専門商社として、一芸に秀でた技術者集団（ワークス）のネットワークを構築し、多様多種な顧客ニーズに対応してまいりましたが、より高度化す...",
+    "url": "https://3-esu.co.jp/service",
+    "pass": 1
+   },
+   {
+    "quote": "形あるものを支える金型業界において、加工技術の進歩には目を見張るものがあります",
+    "url": "https://3-esu.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "サンエスは、特注金型パーツの専門商社として長年にわたり蓄積したノウハウをもとに、時代とともに変化する多種多様のニーズに的確に応え、供給すべく努力してまいりました",
+    "url": "https://3-esu.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "待ったなしの金型補修、部品リメイクのお手伝いをさせていただきます",
+    "url": "https://3-esu.co.jp/service/jobshop",
+    "pass": 1
+   },
+   {
+    "quote": "◆事業内容：金型部品／機械部品の肉盛・溶接の受託加工",
+    "url": "https://3-esu.co.jp/service/jobshop",
+    "pass": 1
+   },
+   {
+    "quote": "サンエスでは金型部品の専門商社として、一芸に秀でた技術者集団（ワークス）のネットワークを構築し、多様多種な顧客ニーズに対応してまいりましたが、より高度化するニーズに的確にお応えするために、創造的企業による提携・ネットワーク化の拡充をはかっております",
+    "url": "https://3-esu.co.jp/service/partner",
+    "pass": 1
+   },
+   {
+    "quote": "１．各種金型構成部品/専用機部品/治具・消耗工具/試作品等の加工で納期対応力・コスト対応力・独創技術などをお持ちの業者様",
+    "url": "https://3-esu.co.jp/service/partner",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品、電子・通信部品、照明機器、",
+    "url": "https://3s-dc.co.jp/service/",
+    "pass": 3
+   },
+   {
+    "quote": "金型にアルミなどの金属やプラスチックを流し込み、凝固させる鋳造方法であるダイカスト",
+    "url": "https://3s-dc.co.jp/service/",
+    "pass": 3
+   },
+   {
+    "quote": "﻿金型の寿命（ショット数）が長くなることも特徴のひとつです",
+    "url": "https://3s-dc.co.jp/service/",
+    "pass": 3
+   },
+   {
+    "quote": "設計者・金型技術者・鋳造技術者が一体となり、",
+    "url": "https://3s-dc.co.jp/service/",
+    "pass": 3
+   },
+   {
+    "quote": "金型を検討した後、設計が行われます",
+    "url": "https://3s-dc.co.jp/service/",
+    "pass": 3
+   },
+   {
+    "quote": "金型の設計図面にもとづき、",
+    "url": "https://3s-dc.co.jp/service/",
+    "pass": 3
+   },
+   {
+    "quote": "最新鋭の工作機械で高精度の金型が作成されます",
+    "url": "https://3s-dc.co.jp/service/",
+    "pass": 3
+   },
+   {
+    "quote": "鋳造機に取り付けられた金型に、",
+    "url": "https://3s-dc.co.jp/service/",
+    "pass": 3
+   },
+   {
+    "quote": "3DCADを用いた金型設計から、金型製作、鋳造、バリ取りや切削など精密加工、検査まで自社一貫製造を行っております",
+    "url": "https://3s-dc.co.jp/service/",
+    "pass": 3
+   },
+   {
+    "quote": "当社では、自動車部品、電子・通信部品、照明機器、事務機器、農機具・産業機器部品、建築金物部品、その他日用品等を中心に多品種・多品目に対応してまいりました",
+    "url": "https://3s-dc.co.jp/service/",
+    "pass": 3
+   },
+   {
+    "quote": "お客様のご要望により、ダイカストの金型、鋳物、ロストワックス、樹脂、組み立て品等の取り扱いを行っております",
+    "url": "https://3s-dc.co.jp/service/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社サンエスは1988年に金型特注パーツ専門の商社として設立し、現在は工作機械も保有し、商社機能とメーカー機能を併せ持ち時代と共に複雑化・多様化するニーズに応えております",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "プロジェクトに取り組む背景としまして、売上の多くを占める精密金型特注部品は自動車向けが殆どであり、今後の「部品共有化」や「電気自動車の普及」による国内市場縮小に備え自動車分野以外の新規取引先の増加が急務となっております",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "そんな中で、40年近くに渡りお客様が抱える【困りごと＝ニーズ】に向き合い応え続けてきたことで培った「ものづくりのノウハウ」と「独自のネットワーク」で、自動車分野に留まらずより多くの分野でものづくりの困りごとを解決して、社会に必要とされる企業であり続けたいと考えております",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "自社では、研磨・フライス／マシニング・旋盤・ワイヤー放電加工・型彫放電加工に対応する工作機械を計14台保有しており、主な受注製作品は、精密金型特注部品、産業用機械部品、治工具、専用ゲージ、試作品などの特注パーツです",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "ベンチャー企業様より新商品の製作相談依頼があり、デバイスの開発･設計までは顧客で行なっていたが、筐体の製作方法（金型or3Dプリンタ）の相談があったため、形状や素材についてのアドバイスを行い、その結果3Dプリンタでの試作を行った",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "●射出成形精密金型特注部品の受注製作 ●精密プレス金型特注部品の受注製作 ●射出成形金型及びプレス金型の設計製作 ●各種専用機械部品及び消耗工具の受注製作 ●周辺機器及び治具・ゲージの受注製作 ●ＮＣ旋盤・高速ＮＣ自動旋盤等による施削加工 ●ＮＣフライス・高速ＭＣ等による切削加工 ●ＣＮＣ平面研削加工・ＣＮＣ成形研削加工 ●細穴放電・ワイヤーカット・型彫放電加工 ●ＹＡＧレーザー肉盛・溶接受託加工 ●金型部品及び金型周辺機器の企画・開発・販売 ●精密金型彫刻加工・超鏡面ラップ加工等 ●プレス試作品・樹脂・アルミ・ＳＵＳ部品製作",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、世界第2位(当社推計)の車輌配管メーカーとして、 国内・世界の主要自動車メーカーのニーズに応え、日々製品とサービスをお届けしています",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "主製品としては、自動車の\"走る・曲がる・止まる”の根幹を担う重要保安部品を、鉄、樹脂、ステンレス、アルミなど多様な材料を用いて製造しています",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "独立系自動車部品メーカーとしての顧客志向に基づく商品提案力、お客様の命を預かる重要保安部品の要求性能に応え続けてきたQCDが弊社の強みです",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "主に金型作製、樹脂成形品をメインにモデリング/機構設計、塗装/印刷と組立までニーズのお応えし生産へのご支援をさせて頂いております",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "生産実績は自動車部品から家電、医療機器へ多岐に渡る分野となります",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "各拠点で自社工場で金型加工から成形までの対応が可能で御座います",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "・９０年の歴史と多くの自動車メーカーや建設機械メーカーなどのお大手企業との取引実績",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "・社内に樹脂成形と自動車分野の品質管理技術者が在籍",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "・商用車メーカーとの長年の取引で、自動車の量産部品を少量多品種を長期供給することができるネットワーク",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "日本の大手企業様とのお取引量も多く、製造現場に特化した商社事業と、自動車部品アルミ切削加工の量産工場をかまえた製造事業を2本柱とした「ものづくり商社」を強みとしています",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "【会社概要】創業１１７年、自動車用塗料を始め金属表面処理剤、シール材等の副資材などを手掛ける総合化成品商社です",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "【本取組の背景】自動車塗料以外の新たな事業領域への進出を検討しています",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "自動車塗料で培った技術・ノウハウを活かし、センシング関連分野などの他業種に対して加飾材料や塗装が不要な材着材料の活用提案を進めたいと考えています",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "弊社は、自動車部品をはじめとする精密加工部品の製造を中心に事業を展開しているメーカーです",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "取引先は大手上場企業、自動車・工作機関連企業にて、油圧構想設計から製作、設置、アフターフォローまで一貫対応、設備自動化においては25年以上の実績がございます",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "中央交易株式会社は、自動車製造やメンテナンスに欠かせない商品を取り扱う専門商社として、各自動車メーカー、石油元売会社、自動車部品・用品会社など、多岐にわたる自動車関連企業と取引実績を築いている企業です",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "&nbsp;「安心・安全・環境にかかわる情報を咀嚼し、信頼される商品・サービスの提供で、自動車業界の発展と人々の豊かなカーライフに貢献し続けます」という企業理念のもと、単なる商品の流通にとどまらず、自社の知見やネットワークを活かした新たな商品・サービスの創出にも注力しています",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "自動車用品市場の変化や、物流・建設・製造現場等における安全性・生産性向上のお客様のニーズを捉え、外部の技術・商品・サービスを組み合わせながら、新商品や新サービスの創出を目指しております",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ササキは、ワイヤーハーネスを中心に、半導体製造装置、航空宇宙・防衛、自動車の研究開発、理化学機器など、高い信頼性が求められる分野のものづくりを支えてきました",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "医療系組み込みシステム・圧力測定センサー用基板 開発",
+    "url": "https://suns-emp.com/",
+    "pass": 3
+   },
+   {
+    "quote": "電子機器・設備機器（半導体など）・制御機器の",
+    "url": "https://job.mynavi.jp/28/pc/search/corp98257/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "シャープ株式会社と技術提携、半導体の製造開始",
+    "url": "https://job.mynavi.jp/28/pc/search/corp98257/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "宇部工業高等専門学校、大阪文化服装学院、津山工業高等専門学校、新居浜工業高等専門学校、福山医療専門学校、弓削商船高等専門学校",
+    "url": "https://job.mynavi.jp/28/pc/search/corp98257/outline.html",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "「製造現場のこれは便利！のために町工場からの提案」を基本コンセプトに、治工具及び周辺機器などの新製品をリリースしてまいります",
+    "url": "https://3-esu.co.jp/service/product",
+    "pass": 1
+   },
+   {
+    "quote": "仕上げは、使用するCAMや、取り扱うオペレータによって全く異なった製品になるもの",
+    "url": "https://3-esu.co.jp/service/product",
+    "pass": 1
+   },
+   {
+    "quote": "一度、当社の提供する製品の切削面をご覧になってみてください",
+    "url": "https://3-esu.co.jp/service/product",
+    "pass": 1
+   },
+   {
+    "quote": "ここにご紹介しているコネクター用角コア、角入れ子、角ブレードのほか、スライド、ガイドレール、プレート関連製品まで、格安にご提供いたします",
+    "url": "https://3-esu.co.jp/service/product",
+    "pass": 1
+   },
+   {
+    "quote": "製品部：２Ｄ・３Ｄ入駒、丸角コア入れ子、丸角キャビ入れコアピン、スリーブ、センターピン、ゲート入れ子、ゲートブッシュ、角エジェクタービン",
+    "url": "https://3-esu.co.jp/service",
+    "pass": 1
+   },
+   {
+    "quote": "製品部：２Ｄ・３Ｄパンチ＆ダイ入駒、丸型特注パンチ、異形状パンチ＆ダイ、超硬パンチ＆ダイ、ファインブランキング用高精度パンチ＆ダイ、冷間鍛造用パンチ＆ダイ・ケースプレート類：パンチ＆ダイプレート、ガイドプレート、集合リテーナストリッパプレート、バッキングプレート等",
+    "url": "https://3-esu.co.jp/service",
+    "pass": 1
+   },
+   {
+    "quote": "「製造現場のこれは便利！のために町工場からの提案」を基本コンセプトに、治工具及び周辺機器などの新製品をリリースしてまいります",
+    "url": "https://3-esu.co.jp/service",
+    "pass": 1
+   },
+   {
+    "quote": "３．製造業をターゲットとする優れた製品/商品/ソフト/企画をお持ちの企業様",
+    "url": "https://3-esu.co.jp/service/partner",
+    "pass": 1
+   },
+   {
+    "quote": "現在製造している製品をダイカストへ移行できるケースも多くありますので、その際は弊社担当までご相談ください",
+    "url": "https://3s-dc.co.jp/service/",
+    "pass": 3
+   },
+   {
+    "quote": "アルミダイカストの大きな特徴は、製品の「軽さ」です",
+    "url": "https://3s-dc.co.jp/service/",
+    "pass": 3
+   },
+   {
+    "quote": "アルミ合金は鉄や銅と比べて約1/3の重さであり、あらゆる製品を軽量化できます",
+    "url": "https://3s-dc.co.jp/service/",
+    "pass": 3
+   },
+   {
+    "quote": "また、複雑な形状でも、正確かつ精密な製品を量産することができるため、コスト面にも優れています",
+    "url": "https://3s-dc.co.jp/service/",
+    "pass": 3
+   },
+   {
+    "quote": "アルミダイカストに比べ融点が低く、流動性があるため、複雑な形状や薄肉な製品でも寸法精度の高い製品を作ることができます",
+    "url": "https://3s-dc.co.jp/service/",
+    "pass": 3
+   },
+   {
+    "quote": "鋳造された製品は、お客様の要望により",
+    "url": "https://3s-dc.co.jp/service/",
+    "pass": 3
+   },
+   {
+    "quote": "製品寸法の測定、強度テストなど、",
+    "url": "https://3s-dc.co.jp/service/",
+    "pass": 3
+   },
+   {
+    "quote": "中国提携工場を用い、ダイカスト製品の輸入も行っております",
+    "url": "https://3s-dc.co.jp/service/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、ISO 9001:2015認証取得企業です（ISO 9001:2015:一貫した製品・サービスを提供し、顧客満足を向上させるための品質マネジメントシステムに関する国際規格）",
+    "url": "https://3s-dc.co.jp/service/",
+    "pass": 3
+   },
+   {
+    "quote": "斬新なアイデアや構想を持つ企業の試作開発を支え、世界に誇るMADE IN JAPANの製品を送り出します",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "そして、最終的に自社から暮らしを支える製品を開発・販売するメーカーとなり、サンエスが【期待に応え幸せを実現し続ける】企業となることを最終目標としています",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "新商品についての斬新なアイデアや構想を持つ企業が抱える「自社ノウハウが無い」「知識のある人材がおらず手が付けられない」といった問題の解決のため、当社の技術力と、国内外の特定分野に強みを持つメーカーが集結したワンストップサービス【WORKS（ワークス）】で試作開発を支え、国内外の技術力を活かした新商品の創出を実現し、世界に誇るMADE IN JAPANの製品を送り出します",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社玉川精螺は電子部品分野においてメーカー機能と卸機能を兼ね備え、電材商社やメーカーへ幅広い製品を展開する企業です",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "創業から65年以上、金属スペーサーを中心とした自社製品に加え、樹脂製品・基板用端子・ネジ端子など幅広い電子部品をワンストップで提供し、お客様のものづくりを支えています",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "カタログ製品の提供に加え、お客様のニーズに応じたカスタム製造にも対応できる開発体制と、協力会社との連携による調達ネットワークを強みとしています",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "30カ国以上との取引実績と長年培ってきた国内外のネットワークを活かし、お客様の多様なニーズに最適な製品・サービスを提案できることが強みです",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、世界第2位(当社推計)の車輌配管メーカーとして、 国内・世界の主要自動車メーカーのニーズに応え、日々製品とサービスをお届けしています",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "主製品としては、自動車の\"走る・曲がる・止まる”の根幹を担う重要保安部品を、鉄、樹脂、ステンレス、アルミなど多様な材料を用いて製造しています",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "通常の商社と異なり、塗料という半製品を販売し、お客様の現場で製品に仕上げる点が弊社の強みです",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "そのため、メーカー・協力会社と協働して解決策を提案するとともに、オリジナル製品の開発から部品選定・調達、セットアップ、さらにアフターフォローまで一貫したサービス提供を強みとしています",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "地域密着と広域展開の両立により、全国の市場へ迅速かつ的確に情報や製品を届ける体制が整っています",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "・ばね・ケーブル・リール製品を提供し、6mのベルトパーテーション「BELPA」は日本最長として日本記録に認定",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "この現場力に、社外の技術、素材、発想を掛け合わせることで、ものづくり企業が抱える新たな課題に応える製品・サービスを生み出したいと考えています",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "S・H・E Care 事業は、環境・健康・安全・介護をキーワードに多種多様な製品・技術・サービスを次々発信",
+    "url": "https://job.mynavi.jp/28/pc/search/corp98257/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "シャープ 丸紅 東レ クラレ 他 全国弊社製品取扱代理店",
+    "url": "https://job.mynavi.jp/28/pc/search/corp98257/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "※使用できるモバイルバッテリーについては、製品の仕様をご確認ください",
+    "url": "https://note.com/kuchofuku/n/n627fc746e33e",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "仕上げは、使用するCAMや、取り扱うオペレータによって全く異なった製品になるもの",
+    "url": "https://3-esu.co.jp/service/product",
+    "pass": 1
+   },
+   {
+    "quote": "ベンチャー企業様より新商品の製作相談依頼があり、デバイスの開発･設計までは顧客で行なっていたが、筐体の製作方法（金型or3Dプリンタ）の相談があったため、形状や素材についてのアドバイスを行い、その結果3Dプリンタでの試作を行った",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "【業界必見】「TANGRAM」× 「ÉDIFICE GOLF」 × 「FZN・空調風神服",
+    "url": "https://www.sun-s.jp/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "●プレス試作品・樹脂・アルミ・ＳＵＳ部品製作",
+    "url": "https://3-esu.co.jp/company/outline",
+    "pass": 1
+   },
+   {
+    "quote": "プレス試作品製作／樹脂試作品製作／精密型彫放電加工／YAGレーザー肉盛・溶接加工／NC旋盤加工／NCフライス加工／高速マシニング加工／平面研削加工／ワイヤーカット加工／レーザー溶接加工／精密金型彫刻加工／超鏡面ラップ加工／各種表面処理加工",
+    "url": "https://3-esu.co.jp/service",
+    "pass": 1
+   },
+   {
+    "quote": "お客様のご要望により、ダイカストの金型、鋳物、ロストワックス、樹脂、組み立て品等の取り扱いを行っております",
+    "url": "https://3s-dc.co.jp/service/",
+    "pass": 3
+   },
+   {
+    "quote": "これらの課題に対し、製造方法や材質の選定、最適な外注先の選定などを提案・支援することで、新商品の開発を実現したいと考えています",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "●射出成形精密金型特注部品の受注製作 ●精密プレス金型特注部品の受注製作 ●射出成形金型及びプレス金型の設計製作 ●各種専用機械部品及び消耗工具の受注製作 ●周辺機器及び治具・ゲージの受注製作 ●ＮＣ旋盤・高速ＮＣ自動旋盤等による施削加工 ●ＮＣフライス・高速ＭＣ等による切削加工 ●ＣＮＣ平面研削加工・ＣＮＣ成形研削加工 ●細穴放電・ワイヤーカット・型彫放電加工 ●ＹＡＧレーザー肉盛・溶接受託加工 ●金型部品及び金型周辺機器の企画・開発・販売 ●精密金型彫刻加工・超鏡面ラップ加工等 ●プレス試作品・樹脂・アルミ・ＳＵＳ部品製作",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "創業から65年以上、金属スペーサーを中心とした自社製品に加え、樹脂製品・基板用端子・ネジ端子など幅広い電子部品をワンストップで提供し、お客様のものづくりを支えています",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "主製品としては、自動車の\"走る・曲がる・止まる”の根幹を担う重要保安部品を、鉄、樹脂、ステンレス、アルミなど多様な材料を用いて製造しています",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "主に金型作製、樹脂成形品をメインにモデリング/機構設計、塗装/印刷と組立までニーズのお応えし生産へのご支援をさせて頂いております",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "・社内に樹脂成形と自動車分野の品質管理技術者が在籍",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "業務案内 | アルミ・亜鉛ダイカストの事なら サンエス ... — 業務案内 | アルミ・亜鉛ダイカストの事なら サンエス ... 3s-dc.co.jp https://3s-dc.co.jp > service",
+    "url": "https://3s-dc.co.jp/service/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社 サンエス の共創プロフィール | AUBA（アウバ） — 有限会社 サンエス の共創プロフィール | AUBA（アウバ） AUBA https://auba.eiicon.net > projects",
+    "url": "https://auba.eiicon.net/projects/46853",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社 サンエス — 有限会社 サンエス ものづくり補助金総合サイト PDF https://portal.monodukuri-hojo.jp > pdf",
+    "url": "https://portal.monodukuri-hojo.jp/pdf/2523110042.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 ｜ 会社情報 - 株式会社サンエス — 会社概要 ｜ 会社情報 - 株式会社サンエス 株式会社サンエス https://www.sun-s.jp > corp > about",
+    "url": "https://www.sun-s.jp/corp/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "(株) サンエス の 会社概要 | マイナビ2028 — (株) サンエス の 会社概要 | マイナビ2028 マイナビ https://job.mynavi.jp > search > corp98257 > outline",
+    "url": "https://job.mynavi.jp/28/pc/search/corp98257/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社サンエス — 株式 会社サンエス 株式会社サンエス https://www.sun-s.jp",
+    "url": "https://www.sun-s.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社 案内｜株式 会社サンエス - san esu — 会社 案内｜株式 会社サンエス - san esu san-esu24.co.jp https://www.san-esu24.co.jp > company",
+    "url": "https://www.san-esu24.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 株式会社サンエス — 会社概要 - 株式会社サンエス sanesu-j.co.jp http://www.sanesu-j.co.jp > 会社案内",
+    "url": "http://www.sanesu-j.co.jp/about/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - サンエス公式オンラインショップ — お問い合わせ - サンエス公式オンラインショップ サンエス公式オンラインショップ https://sun-s.work > pages > inquiry",
+    "url": "https://sun-s.work/pages/inquiry?srsltid=AY6E9620hNgeHKEh_huiJY3cLAQZFwRJwgSOZBAx0EVieveAkBH03d3V",
+    "pass": 3
+   },
+   {
+    "quote": "お問合わせ - 株式会社サンエス — お問合わせ - 株式会社サンエス 株式会社サンエス https://www.sun-s.jp > contact > contact",
+    "url": "https://www.sun-s.jp/contact/contact.php",
+    "pass": 3
+   },
+   {
+    "quote": "お客様サポート - 株式会社サンエス — お客様サポート - 株式会社サンエス SUN-S https://www.suns.co.jp > textile > support",
+    "url": "https://www.suns.co.jp/textile/support/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社 サンエス — お問い合わせ | 株式会社 サンエス sss-musen.com https://sss-musen.com > contact",
+    "url": "https://sss-musen.com/contact/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせいただいた日から、2～3営業日以内に回答いたします",
+    "url": "https://sun-s.work/pages/inquiry?srsltid=AY6E9620hNgeHKEh_huiJY3cLAQZFwRJwgSOZBAx0EVieveAkBH03d3V",
+    "pass": 3
+   },
+   {
+    "quote": "休業日にいただいたお問い合わせは、翌営業日より順次対応いたします",
+    "url": "https://sun-s.work/pages/inquiry?srsltid=AY6E9620hNgeHKEh_huiJY3cLAQZFwRJwgSOZBAx0EVieveAkBH03d3V",
+    "pass": 3
+   },
+   {
+    "quote": "迷惑メールフォルダに振り分けられている可能性がございます",
+    "url": "https://sun-s.work/pages/inquiry?srsltid=AY6E9620hNgeHKEh_huiJY3cLAQZFwRJwgSOZBAx0EVieveAkBH03d3V",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせの必須事項は、漏れなくご入力ください",
+    "url": "https://fzn-suns.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "2026-2027AW新作おすすめ商品 - サンエス 編-｜空調服 ... - note 2026-2027AW新作おすすめ商品 - サンエス 編-｜空調服 ... - note note https://note.com > ライフスタイル > ファッション",
+    "url": "https://note.com/kuchofuku/n/nee2630573a0e",
+    "pass": 3
+   },
+   {
+    "quote": "それしかない」株式会社 サンエス 角野社長インタビュー - note それしかない」株式会社 サンエス 角野社長インタビュー - note note https://note.com > ... > ビジネスリーダーインタビュー",
+    "url": "https://note.com/saiyou_dekirukun/n/n58161d5a4e3d",
+    "pass": 3
+   },
+   {
+    "quote": "「雷神服」使ってみた。 サンエス のヒートベスト着用レビュー 「雷神服」使ってみた。 サンエス のヒートベスト着用レビュー note https://note.com > レビュー > 商品レビュー",
+    "url": "https://note.com/kuchofuku/n/n627fc746e33e",
+    "pass": 3
+   },
+   {
+    "quote": "奉仕の心と未来へのビジョン：株式会社 サンエス 角野社長 ... 奉仕の心と未来へのビジョン：株式会社 サンエス 角野社長 ... note https://note.com > ... > ビジネスリーダーインタビュー",
+    "url": "https://note.com/saiyou_dekirukun/n/n3799f540aa81",
+    "pass": 3
+   },
+   {
+    "quote": "それしかない」株式会社 サンエス 角野 社長 インタビュー - note それしかない」株式会社 サンエス 角野 社長 インタビュー - note note https://note.com > ... > ビジネスリーダーインタビュー",
+    "url": "https://note.com/saiyou_dekirukun/n/n58161d5a4e3d",
+    "pass": 3
+   },
+   {
+    "quote": "奉仕の心と未来へのビジョン：株式会社 サンエス 角野 社長 ... 奉仕の心と未来へのビジョン：株式会社 サンエス 角野 社長 ... note https://note.com > ... > ビジネスリーダーインタビュー",
+    "url": "https://note.com/saiyou_dekirukun/n/n3799f540aa81",
+    "pass": 3
+   },
+   {
+    "quote": "「これからはみんなのために」株式会社 サンエス 角野一樹様 ... 「これからはみんなのために」株式会社 サンエス 角野一樹様 ... note https://note.com > ... > ビジネスリーダーインタビュー",
+    "url": "https://note.com/ksan_s/n/n4db38f8dd24c",
+    "pass": 3
+   },
+   {
+    "quote": "角野一樹様インタビュー｜株式会社 サンエス - note 角野一樹様インタビュー｜株式会社 サンエス - note note https://note.com > ... > ビジネスリーダーインタビュー",
+    "url": "https://note.com/ksan_s/n/n8f0be2f26e10",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "2026-2027AW新作おすすめ商品 -サンエス編-｜空調服・EFウェア専門店",
+    "url": "https://note.com/kuchofuku/n/nee2630573a0e",
+    "pass": 3
+   },
+   {
+    "quote": "2026-2027AW新作おすすめ商品 -サンエス編-",
+    "url": "https://note.com/kuchofuku/n/nee2630573a0e",
+    "pass": 3
+   },
+   {
+    "quote": "こんにちは、空調服・EFウェア専門店ユニアカです。",
+    "url": "https://note.com/kuchofuku/n/nee2630573a0e",
+    "pass": 3
+   },
+   {
+    "quote": "当店は空調服®・ファン付きウェアなどの熱中症対策アイテム専門通販サイトですが、運営会社の企業ユニフォームアカデミーは作業着をはじめとした",
+    "url": "https://note.com/kuchofuku/n/nee2630573a0e",
+    "pass": 3
+   },
+   {
+    "quote": "企業ユニフォーム・しごと服を取り扱うユニフォーム屋",
+    "url": "https://note.com/kuchofuku/n/nee2630573a0e",
+    "pass": 3
+   },
+   {
+    "quote": "のご注文をたくさんいただき、社内は大変込み合っております。",
+    "url": "https://note.com/kuchofuku/n/nee2630573a0e",
+    "pass": 3
+   },
+   {
+    "quote": "刺繍工房には加工待ちの作業着の詰まった段ボールがうず高く積まれ、これぞ正に",
+    "url": "https://note.com/kuchofuku/n/nee2630573a0e",
+    "pass": 3
+   },
+   {
+    "quote": "また、今年は心苦しくも10月から価格改定となったメーカーも多くあり、制服に採用している作業着が値上げとなってしまった法人様も多いのではないでしょうか。",
+    "url": "https://note.com/kuchofuku/n/nee2630573a0e",
+    "pass": 3
+   },
+   {
+    "quote": "「人に恵まれた、それしかない」株式会社サンエス 角野社長インタビュー｜社長note！",
+    "url": "https://note.com/saiyou_dekirukun/n/n58161d5a4e3d",
+    "pass": 3
+   },
+   {
+    "quote": "「人に恵まれた、それしかない」株式会社サンエス 角野社長インタビュー",
+    "url": "https://note.com/saiyou_dekirukun/n/n58161d5a4e3d",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社サンエスの角野社長は、起業されて今年で30周年です。",
+    "url": "https://note.com/saiyou_dekirukun/n/n58161d5a4e3d",
+    "pass": 3
+   },
+   {
+    "quote": "現在息子の一樹さんが取締役として活躍され、東京に支店を増やすなど、安定した成長を遂げています。",
+    "url": "https://note.com/saiyou_dekirukun/n/n58161d5a4e3d",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、会社を立ち上げた頃は、家庭にお金を入れることができないほど、苦労した時期もあったといいます。",
+    "url": "https://note.com/saiyou_dekirukun/n/n58161d5a4e3d",
+    "pass": 3
+   },
+   {
+    "quote": "どのようにして、その苦難を乗り越えられたのでしょうか。",
+    "url": "https://note.com/saiyou_dekirukun/n/n58161d5a4e3d",
+    "pass": 3
+   },
+   {
+    "quote": "「人に恵まれた」という角野社長のインタビュー、ぜひ最後までご覧ください！",
+    "url": "https://note.com/saiyou_dekirukun/n/n58161d5a4e3d",
+    "pass": 3
+   },
+   {
+    "quote": "親族の会社に新卒で入社、次期社長として期待されていたが…",
+    "url": "https://note.com/saiyou_dekirukun/n/n58161d5a4e3d",
+    "pass": 3
+   },
+   {
+    "quote": "「雷神服」使ってみた。サンエスのヒートベスト着用レビュー｜空調服・EFウェア専門店",
+    "url": "https://note.com/kuchofuku/n/n627fc746e33e",
+    "pass": 3
+   },
+   {
+    "quote": "「雷神服」使ってみた。サンエスのヒートベスト着用レビュー",
+    "url": "https://note.com/kuchofuku/n/n627fc746e33e",
+    "pass": 3
+   },
+   {
+    "quote": "冬の屋外作業や通勤で、「とにかく寒い……」と感じることはありませんか？",
+    "url": "https://note.com/kuchofuku/n/n627fc746e33e",
+    "pass": 3
+   },
+   {
+    "quote": "厚手の防寒着を着込めば暖かくはなりますが、どうしても動きにくかったり、服がかさばったりするのが悩みどころです。",
+    "url": "https://note.com/kuchofuku/n/n627fc746e33e",
+    "pass": 3
+   },
+   {
+    "quote": "そんな冬の寒さ対策として登場したのが、株式会社サンエスの「",
+    "url": "https://note.com/kuchofuku/n/n627fc746e33e",
+    "pass": 3
+   },
+   {
+    "quote": "今回は、サンエスの雷神服を使って、実際の使用感や便利だと感じたポイントをまとめてみました。",
+    "url": "https://note.com/kuchofuku/n/n627fc746e33e",
+    "pass": 3
+   },
+   {
+    "quote": "インナーベストに「発熱ユニット」を装着して使用するヒーターウェア",
+    "url": "https://note.com/kuchofuku/n/n627fc746e33e",
+    "pass": 3
+   },
+   {
+    "quote": "インナーベストは、普段使っている作業服や防寒着の下に着用するのが基本のタイプ。発熱ユニットは背中側に装着する仕様になっており、背中を",
+    "url": "https://note.com/kuchofuku/n/n627fc746e33e",
+    "pass": 3
+   },
+   {
+    "quote": "奉仕の心と未来へのビジョン：株式会社サンエス 角野社長インタビュー ｜社長note！",
+    "url": "https://note.com/saiyou_dekirukun/n/n3799f540aa81",
+    "pass": 3
+   },
+   {
+    "quote": "奉仕の心と未来へのビジョン：株式会社サンエス 角野社長インタビュー",
+    "url": "https://note.com/saiyou_dekirukun/n/n3799f540aa81",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社サンエスの角野社長インタビュー、今回で2回目となります。",
+    "url": "https://note.com/saiyou_dekirukun/n/n3799f540aa81",
+    "pass": 3
+   },
+   {
+    "quote": "前回のインタビューでは、起業から30年間にわたる苦労と成功の軌跡をお聞きしました。今回はさらに深く掘り下げ、角野社長が働く上で大切にしている信念や、これからの会社のビジョンについてお伺いします。",
+    "url": "https://note.com/saiyou_dekirukun/n/n3799f540aa81",
+    "pass": 3
+   },
+   {
+    "quote": "角野社長のリーダーシップの裏にある「奉仕の心」とは一体何なのか、その核心に迫るインタビューです。是非、最後までご覧ください！",
+    "url": "https://note.com/saiyou_dekirukun/n/n3799f540aa81",
+    "pass": 3
+   },
+   {
+    "quote": "ー角野社長が働くうえで大切にしていることはなんでしょうか？",
+    "url": "https://note.com/saiyou_dekirukun/n/n3799f540aa81",
+    "pass": 3
+   },
+   {
+    "quote": "当社の経営理念には、「挑戦」「誠実」「奉仕」の3つを掲げていますが、特に大切にしているのが「奉仕」です。",
+    "url": "https://note.com/saiyou_dekirukun/n/n3799f540aa81",
+    "pass": 3
+   },
+   {
+    "quote": "奉仕の理念に徹し、職域を通じて社会に奉仕します",
+    "url": "https://note.com/saiyou_dekirukun/n/n3799f540aa81",
+    "pass": 3
+   },
+   {
+    "quote": "「これからはみんなのために」株式会社サンエス 角野一樹様インタビュー｜株式会社サンエス",
+    "url": "https://note.com/ksan_s/n/n4db38f8dd24c",
+    "pass": 3
+   },
+   {
+    "quote": "「これからはみんなのために」株式会社サンエス 角野一樹様インタビュー",
+    "url": "https://note.com/ksan_s/n/n4db38f8dd24c",
+    "pass": 3
+   },
+   {
+    "quote": "今回で2回目となった株式会社サンエスの東京支店を率いる角野一樹さんのインタビュー。前回のインタビューでは、入社後困難な状況に直面しながらも、前向きに突き進む一樹さんの熱いストーリーをお聞きしました。",
+    "url": "https://note.com/ksan_s/n/n4db38f8dd24c",
+    "pass": 3
+   },
+   {
+    "quote": "そんな一樹さんのこれからの目標や、株式会社サンエスの魅力、社長ってどんな人？などの質問にお答えいただきました。",
+    "url": "https://note.com/ksan_s/n/n4db38f8dd24c",
+    "pass": 3
+   },
+   {
+    "quote": "熱いハートに込められた、これからの未来への想いが伝わるインタビューです。ぜひ最後までご覧ください！",
+    "url": "https://note.com/ksan_s/n/n4db38f8dd24c",
+    "pass": 3
+   },
+   {
+    "quote": "これまでは、自分のために頑張ってきました。「見返してやる」とか「根性だ」といった気持ちで走り続けてきたんです。",
+    "url": "https://note.com/ksan_s/n/n4db38f8dd24c",
+    "pass": 3
+   },
+   {
+    "quote": "でも、東京に異動してからは、自分が採用に携わった人たちと一緒に働くようになり、少しずつ考え方が変わってきました。",
+    "url": "https://note.com/ksan_s/n/n4db38f8dd24c",
+    "pass": 3
+   },
+   {
+    "quote": "もちろん、自分のために働くのも大事ですが、最近では「一緒に頑張りたい」と言ってくれる仲間のためにも頑張らなければならないと強く感じています。",
+    "url": "https://note.com/ksan_s/n/n4db38f8dd24c",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社サンエスの東京支店を率いる“熱きリーダー”：角野一樹様インタビュー｜株式会社サンエス",
+    "url": "https://note.com/ksan_s/n/n8f0be2f26e10",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社サンエスの東京支店を率いる“熱きリーダー”：角野一樹様インタビュー",
+    "url": "https://note.com/ksan_s/n/n8f0be2f26e10",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社サンエスの角野一樹さんは、今年で入社13年目を迎えます。現在、東京支店の責任者として全力を尽くしています。",
+    "url": "https://note.com/ksan_s/n/n8f0be2f26e10",
+    "pass": 3
+   },
+   {
+    "quote": "学生時代はラグビーに打ち込み、就職氷河期や留年といった困難にも直面しました。",
+    "url": "https://note.com/ksan_s/n/n8f0be2f26e10",
+    "pass": 3
+   },
+   {
+    "quote": "自分に向いている仕事を模索しながら、父が経営する株式会社サンエスに入社を決意。",
+    "url": "https://note.com/ksan_s/n/n8f0be2f26e10",
+    "pass": 3
+   },
+   {
+    "quote": "さまざまな困難を乗り越え、今できることを一つ一つ積み上げてきました。",
+    "url": "https://note.com/ksan_s/n/n8f0be2f26e10",
+    "pass": 3
+   },
+   {
+    "quote": "一樹さんの熱いストーリーを、ぜひ最後までご覧ください！",
+    "url": "https://note.com/ksan_s/n/n8f0be2f26e10",
+    "pass": 3
+   },
+   {
+    "quote": "ラグビー一筋！大学留年中に悩んだ「向いている仕事」とは",
+    "url": "https://note.com/ksan_s/n/n8f0be2f26e10",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "東京 サンエス / TOKYO SAN-ESU (@Tokyosanesu) / X 東京 サンエス / TOKYO SAN-ESU (@Tokyosanesu) / X X https://x.com > Tokyosanesu",
+    "url": "https://x.com/Tokyosanesu",
+    "pass": 3
+   },
+   {
+    "quote": "【公式】株式会社 サンエス ／ユニフォーム事業部 - X 【公式】株式会社 サンエス ／ユニフォーム事業部 - X X https://x.com > suns_uniform",
+    "url": "https://x.com/suns_uniform",
+    "pass": 3
+   },
+   {
+    "quote": "PR TIMES on X: \" サンエス PR TIMES on X: \" サンエス X https://x.com > @PRTIMES_JP",
+    "url": "https://x.com/PRTIMES_JP/status/2097173079495778482",
+    "pass": 3
+   },
+   {
+    "quote": "東京 サンエス / TOKYO SAN-ESU - X 東京 サンエス / TOKYO SAN-ESU - X X https://x.com > @Tokyosanesu",
+    "url": "https://x.com/Tokyosanesu/status/2121176939390275935",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "サンエス 警備保障（株） - LinkedIn サンエス 警備保障（株） - LinkedIn LinkedIn https://jp.linkedin.com > サンエス警備保障（株）",
+    "url": "https://jp.linkedin.com/company/%E3%82%B5%E3%83%B3%E3%82%A8%E3%82%B9%E8%AD%A6%E5%82%99%E4%BF%9D%E9%9A%9C%EF%BC%88%E6%A0%AA%EF%BC%89",
+    "pass": 3
+   },
+   {
+    "quote": "藤野 英利 - 株式会社 サンエス Ph.D. of Engineering | LinkedIn 藤野 英利 - 株式会社 サンエス Ph.D. of Engineering | LinkedIn LinkedIn https://jp.linkedin.com > projectm721",
+    "url": "https://jp.linkedin.com/in/projectm721",
+    "pass": 3
+   },
+   {
+    "quote": "Masayuki Ohashi - サンエス 護謨工業株式会社 - 代表取締役 Masayuki Ohashi - サンエス 護謨工業株式会社 - 代表取締役 LinkedIn https://jp.linkedin.com > ...",
+    "url": "https://jp.linkedin.com/in/masayuki-ohashi-0b957b48",
+    "pass": 3
+   },
+   {
+    "quote": "石田 裕基 - 株式会社 サンエス - 企画部門 - LinkedIn 石田 裕基 - 株式会社 サンエス - 企画部門 - LinkedIn LinkedIn https://jp.linkedin.com > 裕基-石田-0251a225b",
+    "url": "https://jp.linkedin.com/in/%E8%A3%95%E5%9F%BA-%E7%9F%B3%E7%94%B0-0251a225b",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "サンエス スポーツ (@sanssports) - About | Facebook サンエス スポーツ (@sanssports) - About | Facebook Facebook https://www.facebook.com > ... > サンエススポーツ",
+    "url": "https://www.facebook.com/sanssports/about/",
+    "pass": 3
+   },
+   {
+    "quote": "サンエス 株式会社 | Komatsu-shi Ishikawa - Facebook サンエス 株式会社 | Komatsu-shi Ishikawa - Facebook Facebook https://www.facebook.com > ... > Commercial & Industrial",
+    "url": "https://www.facebook.com/SANESU.BOND/",
+    "pass": 3
+   },
+   {
+    "quote": "サンエス 電気通信株式会社 | Kushiro-shi Hokkaido - Facebook サンエス 電気通信株式会社 | Kushiro-shi Hokkaido - Facebook Facebook https://www.facebook.com > ... > ビジネスサービス",
+    "url": "https://www.facebook.com/sanesudenki/?locale=ja_JP",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 サンエス | Fukuyama-shi Hiroshima - Facebook 株式会社 サンエス | Fukuyama-shi Hiroshima - Facebook Facebook https://www.facebook.com > ... > Apparel & clothing",
+    "url": "https://www.facebook.com/sunsseni/",
+    "pass": 3
+   },
+   {
+    "quote": "東京 サンエス 株式会社-Tokyo San-Esu CO.,LTD. - Facebook 東京 サンエス 株式会社-Tokyo San-Esu CO.,LTD. - Facebook Facebook https://www.facebook.com > tokyosanesu",
+    "url": "https://www.facebook.com/tokyosanesu/?locale=ja_JP",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://3-esu.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3-esu.co.jp/service/product",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3-esu.co.jp/company/outline",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3-esu.co.jp/service",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3-esu.co.jp/service",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3-esu.co.jp/factory",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://3-esu.co.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3-esu.co.jp/company/factory",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3-esu.co.jp/service/jobshop",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3-esu.co.jp/service/partner",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3-esu.co.jp/archives/info/%E4%BB%8A%E5%B9%B4%E3%82%82%E3%80%8C%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%AD-%E6%96%B0%E3%82%82%E3%81%AE%E3%81%A5%E3%81%8F%E3%82%8A%E3%83%BB%E6%96%B0%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E5%B1%95%E3%80%8D",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3-esu.co.jp/archives/info/%E3%80%90%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%AD-%E6%96%B0%E3%82%82%E3%81%AE%E3%81%A5%E3%81%8F%E3%82%8A%E3%83%BB%E6%96%B0%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E5%B1%95%E3%80%91%E3%81%AB%E5%87%BA%E5%B1%95",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://3s-dc.co.jp/service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://auba.eiicon.net/projects/46853",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suns-emp.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sun-s.jp/corp/about.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://job.mynavi.jp/28/pc/search/corp98257/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sun-s.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sun-s.work/pages/inquiry?srsltid=AY6E9620hNgeHKEh_huiJY3cLAQZFwRJwgSOZBAx0EVieveAkBH03d3V",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fzn-suns.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sun-s.jp/contact/contact.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kuchofuku/n/nee2630573a0e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/saiyou_dekirukun/n/n58161d5a4e3d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kuchofuku/n/n627fc746e33e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/saiyou_dekirukun/n/n3799f540aa81",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Tokyosanesu",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/suns_uniform",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/PRTIMES_JP/status/2097173079495778482",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Tokyosanesu/status/2121176939390275935",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/%E3%82%B5%E3%83%B3%E3%82%A8%E3%82%B9%E8%AD%A6%E5%82%99%E4%BF%9D%E9%9A%9C%EF%BC%88%E6%A0%AA%EF%BC%89",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/projectm721",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/masayuki-ohashi-0b957b48",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/%E8%A3%95%E5%9F%BA-%E7%9F%B3%E7%94%B0-0251a225b",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/sanssports/about/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SANESU.BOND/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/sanesudenki/?locale=ja_JP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/sunsseni/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/saiyou_dekirukun/n/n58161d5a4e3d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/saiyou_dekirukun/n/n3799f540aa81",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ksan_s/n/n4db38f8dd24c",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ksan_s/n/n8f0be2f26e10",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Tokyosanesu",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/suns_uniform",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/tokyosanesu/?locale=ja_JP",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "サンエス 取扱製品 試作 小ロット",
+   "results": [
+    "https://3s-dc.co.jp/service/",
+    "https://auba.eiicon.net/projects/46853",
+    "https://suns-emp.com/",
+    "https://san-ss.co.jp/service/plastickanagata/plasticseikeihin-ryousan",
+    "https://portal.monodukuri-hojo.jp/pdf/2523110042.pdf",
+    "https://suns-seigyo.com/",
+    "https://3-esu.co.jp/service/product",
+    "https://www.soap-oem.com/list/sanesu-eng.html",
+    "https://san-ss.co.jp/service/plastickanagata/flow-injectionmolding-mold",
+    "https://hikaku-hub.com/light-metal-casting/list/sanes-diecast/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "サンエス 会社概要 事業内容",
+   "results": [
+    "https://www.sun-s.jp/corp/about.html",
+    "https://job.mynavi.jp/28/pc/search/corp98257/outline.html",
+    "https://www.sun-s.jp/",
+    "https://www.san-esu24.co.jp/company/",
+    "http://www.sanesu-j.co.jp/about/profile/",
+    "http://sanesu-k.jp/company/",
+    "https://sanesu.net/company/",
+    "https://doda.jp/DodaFront/View/Company/j_id__10008471850/",
+    "https://www.r-agent.com/company/a0766/",
+    "http://www.sanesu-k.jp/company/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "サンエス お問い合わせ メール",
+   "results": [
+    "https://sun-s.work/pages/inquiry?srsltid=AY6E9620hNgeHKEh_huiJY3cLAQZFwRJwgSOZBAx0EVieveAkBH03d3V",
+    "https://fzn-suns.co.jp/contact/",
+    "https://www.sun-s.jp/contact/contact.php",
+    "https://www.suns.co.jp/textile/support/",
+    "https://sss-musen.com/contact/",
+    "https://sanesu.net/contact/",
+    "https://san-s.biz/contact/contact.html",
+    "https://www.sss-k.co.jp/contact/",
+    "https://3s-inc.co.jp/contact/index.php",
+    "https://sun-s.work/pages/inquiry"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:note.com サンエス",
+   "results": [
+    "https://note.com/kuchofuku/n/nee2630573a0e",
+    "https://note.com/saiyou_dekirukun/n/n58161d5a4e3d",
+    "https://note.com/kuchofuku/n/n627fc746e33e",
+    "https://note.com/saiyou_dekirukun/n/n3799f540aa81",
+    "https://note.com/ksan_s/n/n4db38f8dd24c",
+    "https://note.com/kuchofuku/m/m6f1339702801/hashtag/%E3%82%B5%E3%83%B3%E3%82%A8%E3%82%B9",
+    "https://note.com/ksan_s/n/n8f0be2f26e10",
+    "https://note.com/vary_uniform/n/nda8c65069bfd",
+    "https://note.com/sanesu_fitting",
+    "https://note.com/vary_uniform/n/n98e77b02abd2"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com サンエス",
+   "results": [
+    "https://x.com/Tokyosanesu",
+    "https://x.com/suns_uniform",
+    "https://x.com/PRTIMES_JP/status/2097173079495778482",
+    "https://x.com/Tokyosanesu/status/2121176939390275935",
+    "https://x.com/sunsshecare",
+    "https://x.com/sanesu_group",
+    "https://x.com/barubaru24/status/2014650018746269853",
+    "https://x.com/sanesugypsum",
+    "https://x.com/elegelacom/status/2097172471610998909",
+    "https://x.com/134r_official/status/2031943265730379780"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:linkedin.com サンエス",
+   "results": [
+    "https://jp.linkedin.com/company/%E3%82%B5%E3%83%B3%E3%82%A8%E3%82%B9%E8%AD%A6%E5%82%99%E4%BF%9D%E9%9A%9C%EF%BC%88%E6%A0%AA%EF%BC%89",
+    "https://jp.linkedin.com/in/projectm721",
+    "https://jp.linkedin.com/in/masayuki-ohashi-0b957b48",
+    "https://jp.linkedin.com/in/%E8%A3%95%E5%9F%BA-%E7%9F%B3%E7%94%B0-0251a225b",
+    "https://jp.linkedin.com/in/%E5%AE%AE%E5%9C%B0-%E6%99%BA%E4%B9%9F-77a364340",
+    "https://jp.linkedin.com/in/%E5%85%89%E4%BF%A1-%E4%BD%90%E8%97%A4-a8a056397",
+    "https://jp.linkedin.com/in/%E5%BA%B7%E5%AE%8F-%E5%B0%8F%E7%94%B0-11529456",
+    "https://jp.linkedin.com/in/taka-taka-0743a7311",
+    "https://jp.linkedin.com/in/%E4%BB%81%E5%BF%97-%E6%9D%89-2400b4147",
+    "https://jp.linkedin.com/company/サンエス警備保障（株）"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com サンエス",
+   "results": [
+    "https://www.facebook.com/sanssports/about/",
+    "https://www.facebook.com/SANESU.BOND/",
+    "https://www.facebook.com/sanesudenki/?locale=ja_JP",
+    "https://www.facebook.com/sunsseni/",
+    "https://www.facebook.com/p/%E3%82%B5%E3%83%B3%E3%82%A8%E3%82%B9%E5%B7%A5%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-100031740922148/",
+    "https://www.facebook.com/motohirosuzuki212/",
+    "https://www.facebook.com/tokyosanesu/?locale=ja_JP",
+    "https://www.facebook.com/sanssports/",
+    "https://www.facebook.com/p/%E3%82%B5%E3%83%B3%E3%82%A8%E3%82%B9%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%83%AA%E3%83%B3%E3%82%B0%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-100064168562479/",
+    "https://www.facebook.com/p/%E5%B1%A5%E7%89%A9%E8%A3%BD%E9%80%A0%E8%B2%A9%E5%A3%B2%E3%82%B5%E3%83%B3%E3%82%A8%E3%82%B9-61566870016464/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "サンエス note 社長",
+   "results": [
+    "https://note.com/saiyou_dekirukun/n/n58161d5a4e3d",
+    "https://note.com/saiyou_dekirukun/n/n3799f540aa81",
+    "https://note.com/ksan_s/n/n4db38f8dd24c",
+    "https://note.com/ksan_s/n/n8f0be2f26e10",
+    "https://www.sun-s.jp/corp/about.html",
+    "https://cocosugo.ktv.jp/search/67/report/103",
+    "https://www.instagram.com/reel/DfTYhWQPE1Q/",
+    "https://x.com/sadaaki",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.com/ksan_s/n/n491477ed12dd"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "サンエス X 投稿",
+   "results": [
+    "https://x.com/Tokyosanesu",
+    "https://www.instagram.com/tokyosanesu/",
+    "https://x.com/suns_uniform",
+    "https://www.facebook.com/tokyosanesu/?locale=ja_JP",
+    "https://lit.link/tokyosanesu",
+    "https://www.cyclowired.jp/news/node/387094",
+    "https://sanesu-bond.co.jp/info/",
+    "https://x.com/sanesu_pad/status/2103416174520504332",
+    "https://x.com/sanesu_pad/status/2120270700229632381",
+    "https://search.yahoo.co.jp/realtime/search/＃東京サンエス/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部32頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部32頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部32頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部32頁・検索9回）"
+ }
+}

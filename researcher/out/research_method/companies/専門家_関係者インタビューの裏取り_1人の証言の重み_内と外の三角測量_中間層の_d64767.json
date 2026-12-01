@@ -8,9 +8,15 @@
  ],
  "context": "裏取り",
  "kind": "market",
- "researched_at": "2026-11-10T18:16:30.531462+00:00",
+ "researched_at": "2026-12-01T15:50:27.368834+00:00",
  "evidence": {
   "実例": [
+   {
+    "quote": "Exploring the relationship between IT development, poverty and cybercrime: an Armenia case study",
+    "url": "https://www.cambridge.org/core/journals/perspectives-on-politics/article/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method/45E710F27CEC6E739B015E10A161E140",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
    {
     "quote": "For example, one data source may suggest a particular theme while another reveals contradictory evidence. That discrepancy is worth investigating. Researchers should explore the reasons behind the differences and consider how they might shape the overall interpretation of the findings.",
     "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
@@ -151,134 +157,6 @@
    },
    {
     "quote": "Process Tracing and Elite Interviewing: A Case for Non-Probability Sampling",
-    "url": "https://www.cambridge.org/core/journals/perspectives-on-politics/article/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method/45E710F27CEC6E739B015E10A161E140",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "of research findings. It involves using multiple data sources, methods, theories, or investigators to validate findings and to minimize potential biases.",
-    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "This helps to reduce the risk of relying on a single source that may be biased or incomplete.",
-    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": ". A team with diverse backgrounds and perspectives can reduce that bias and add depth to the analysis.",
-    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "(an ongoing awareness of how the researcher’s own assumptions and choices shape the data and analysis) and critical thinking. Researchers must also recognize how their own biases might influence their interpretations of the data.",
-    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Explain the specific goals of triangulation, such as enhancing credibility, minimizing bias, or achieving a more comprehensive understanding of the phenomenon.",
-    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "What are Bias in Qualitative Research?",
-    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Addressing how researcher bias was managed through triangulation.",
-    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "a shared bias can make agreement look like independent confirmation.",
-    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Researchers themselves decide how and where to triangulate. A systematic bias, such as the researcher’s own expectations about what the data should show, can shape every judgement in the same direction.",
-    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "By addressing these criticisms and applying triangulation critically and reflexively, researchers can harness its strengths while mitigating its potential pitfalls. The result is a more robust and nuanced body of qualitative research.",
-    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Combining embedded and outside-observer perspectives reduces the bias either group carries alone.",
-    "url": "https://veridatainsights.com/expert-interviews-research/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "How Do You Select and Sample Experts Without Building in Bias?",
-    "url": "https://veridatainsights.com/expert-interviews-research/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "reduces bias and captures decision-making mechanisms more completely",
-    "url": "https://veridatainsights.com/expert-interviews-research/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Dealing with Personal Biases",
-    "url": "https://www.cambridge.org/core/journals/perspectives-on-politics/article/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method/45E710F27CEC6E739B015E10A161E140",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": ", 207–9). Interviewing inside and outside experts holds promises but also pitfalls (see the summary in",
-    "url": "https://www.cambridge.org/core/journals/perspectives-on-politics/article/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method/45E710F27CEC6E739B015E10A161E140",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "In addition to the selection of both inside and outside experts, it is of crucial importance to limit the possibility that respondents’ personal biases compromise the results and thereby limit expert interviews’ analytical value.",
-    "url": "https://www.cambridge.org/core/journals/perspectives-on-politics/article/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method/45E710F27CEC6E739B015E10A161E140",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "for different potential biases).",
-    "url": "https://www.cambridge.org/core/journals/perspectives-on-politics/article/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method/45E710F27CEC6E739B015E10A161E140",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": ", 154). Yet external experts also have their ideological and personal predispositions that affect the answers they give. Analyzing highly contentious issues such as the support for violence or working in post-conflict and authoritarian environments makes social-desirability bias particularly salient (Lyall",
-    "url": "https://www.cambridge.org/core/journals/perspectives-on-politics/article/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method/45E710F27CEC6E739B015E10A161E140",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "). Social-desirability bias regularly renders responses invalid. To counter this, scholars have designed so-called list experiments to help examine “true biases and preferences that would be otherwise difficult to reveal” (Dietrich, Hardt, and Swedlund",
-    "url": "https://www.cambridge.org/core/journals/perspectives-on-politics/article/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method/45E710F27CEC6E739B015E10A161E140",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "To overcome the power of the good quote and avoid biases in using references, scholars should clearly catalogue the procedures guiding the aggregation and interpretation of information (Tripp",
-    "url": "https://www.cambridge.org/core/journals/perspectives-on-politics/article/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method/45E710F27CEC6E739B015E10A161E140",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "(Dis)Courtesy Bias: ‘Methodological Cognates,’ Data Validity, and Ethics in Violence-Adjacent Research",
     "url": "https://www.cambridge.org/core/journals/perspectives-on-politics/article/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method/45E710F27CEC6E739B015E10A161E140",
     "pass": 3,
     "first_seen": "2026-11-05"
@@ -556,6 +434,146 @@
     "first_seen": "2026-11-05"
    }
   ],
+  "失敗・落とし穴": [
+   {
+    "quote": "Zumbraegel, Tobias",
+    "url": "https://www.cambridge.org/core/journals/perspectives-on-politics/article/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method/45E710F27CEC6E739B015E10A161E140",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Hassmann, Tobias",
+    "url": "https://www.cambridge.org/core/journals/perspectives-on-politics/article/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method/45E710F27CEC6E739B015E10A161E140",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "of research findings. It involves using multiple data sources, methods, theories, or investigators to validate findings and to minimize potential biases.",
+    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "This helps to reduce the risk of relying on a single source that may be biased or incomplete.",
+    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": ". A team with diverse backgrounds and perspectives can reduce that bias and add depth to the analysis.",
+    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "(an ongoing awareness of how the researcher’s own assumptions and choices shape the data and analysis) and critical thinking. Researchers must also recognize how their own biases might influence their interpretations of the data.",
+    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Explain the specific goals of triangulation, such as enhancing credibility, minimizing bias, or achieving a more comprehensive understanding of the phenomenon.",
+    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "What are Bias in Qualitative Research?",
+    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Addressing how researcher bias was managed through triangulation.",
+    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "a shared bias can make agreement look like independent confirmation.",
+    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Researchers themselves decide how and where to triangulate. A systematic bias, such as the researcher’s own expectations about what the data should show, can shape every judgement in the same direction.",
+    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "By addressing these criticisms and applying triangulation critically and reflexively, researchers can harness its strengths while mitigating its potential pitfalls. The result is a more robust and nuanced body of qualitative research.",
+    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Combining embedded and outside-observer perspectives reduces the bias either group carries alone.",
+    "url": "https://veridatainsights.com/expert-interviews-research/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "How Do You Select and Sample Experts Without Building in Bias?",
+    "url": "https://veridatainsights.com/expert-interviews-research/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "reduces bias and captures decision-making mechanisms more completely",
+    "url": "https://veridatainsights.com/expert-interviews-research/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Dealing with Personal Biases",
+    "url": "https://www.cambridge.org/core/journals/perspectives-on-politics/article/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method/45E710F27CEC6E739B015E10A161E140",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": ", 207–9). Interviewing inside and outside experts holds promises but also pitfalls (see the summary in",
+    "url": "https://www.cambridge.org/core/journals/perspectives-on-politics/article/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method/45E710F27CEC6E739B015E10A161E140",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "In addition to the selection of both inside and outside experts, it is of crucial importance to limit the possibility that respondents’ personal biases compromise the results and thereby limit expert interviews’ analytical value.",
+    "url": "https://www.cambridge.org/core/journals/perspectives-on-politics/article/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method/45E710F27CEC6E739B015E10A161E140",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "for different potential biases).",
+    "url": "https://www.cambridge.org/core/journals/perspectives-on-politics/article/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method/45E710F27CEC6E739B015E10A161E140",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": ", 154). Yet external experts also have their ideological and personal predispositions that affect the answers they give. Analyzing highly contentious issues such as the support for violence or working in post-conflict and authoritarian environments makes social-desirability bias particularly salient (Lyall",
+    "url": "https://www.cambridge.org/core/journals/perspectives-on-politics/article/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method/45E710F27CEC6E739B015E10A161E140",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "). Social-desirability bias regularly renders responses invalid. To counter this, scholars have designed so-called list experiments to help examine “true biases and preferences that would be otherwise difficult to reveal” (Dietrich, Hardt, and Swedlund",
+    "url": "https://www.cambridge.org/core/journals/perspectives-on-politics/article/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method/45E710F27CEC6E739B015E10A161E140",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "To overcome the power of the good quote and avoid biases in using references, scholars should clearly catalogue the procedures guiding the aggregation and interpretation of information (Tripp",
+    "url": "https://www.cambridge.org/core/journals/perspectives-on-politics/article/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method/45E710F27CEC6E739B015E10A161E140",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "(Dis)Courtesy Bias: ‘Methodological Cognates,’ Data Validity, and Ethics in Violence-Adjacent Research",
+    "url": "https://www.cambridge.org/core/journals/perspectives-on-politics/article/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method/45E710F27CEC6E739B015E10A161E140",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
   "突き合わせ・推定": [
    {
     "quote": "Triangulation in Qualitative Research",
@@ -719,32 +737,82 @@
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/brimmingwithx/n/n87c1e61795ab",
+    "url": "https://www.waseda.jp/fpse/gspm/assets/uploads/2015/07/744964354a761a543a885f98d464bdd9.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.asmarq.co.jp/column/column-cat/glossary/qualitative3/semi-structured_interview/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/squidmania/n/n23a05b612f22",
+    "url": "https://www.hosei.ac.jp/application/files/4817/2039/8025/2023__0611.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://diamond.jp/articles/-/287814",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/onlineschoollabo/n/nc68e68db0836",
+    "url": "https://quizlet.com/638952090/spi-%E4%B8%89%E8%8F%B1%E5%95%86%E4%BA%8B%E7%94%A8-flash-cards/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kibou.ac.jp/hokurei/p-data/2016_pamph-v/FLASH/data/9.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://news.web.nhk/senkyo-data/database/touitsu/2023/survey/k/14/19467/53373.html",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://smbckustudio.iac.kyoto-u.ac.jp/contents-2025111201/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/medialiteracyim/n/ncb115098c50e",
+    "url": "https://note.com/taka_souvenir/n/n7ae45850cee4",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/idealab/n/n7b4370edf5c4",
+    "url": "https://www.tsuji.ac.jp/report/cat669/post-61.html?training=&2011%2C02%2C02=&2011%2C01%2C26=",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/blueinsight_inc/n/n7db26485361d",
+    "url": "https://www.fukiya.net/img/taikai/202106/7m_doshiro_interview.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://doshisha.repo.nii.ac.jp/records/29696",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.aesj.or.jp/~snw/gakusei_taiwa/document/taiwa_hokkaidou080725/houkkokusho_top_r1.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.murc.jp/wp-json/wp/v2/column_reports/94232/",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jasendai.or.jp/about/magazine/pdf/kawara/150_r5_07.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://constep.jp/column/2835",
     "status": "ok",
     "method": "http"
    },
@@ -754,7 +822,22 @@
     "method": "http"
    },
    {
-    "url": "https://crexgroup.com/ja/data/column/research-methods/expert-interview-tips/",
+    "url": "https://note.com/squidmania/n/n23a05b612f22",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/meistermasaki/n/nff83e8b32b96",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://makio-0559.jugem.jp/?eid=11931",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://iaudit.jp/column/audit-interview-techniques/",
     "status": "ok",
     "method": "http"
    },
@@ -764,47 +847,7 @@
     "method": "pdf"
    },
    {
-    "url": "https://makio-0559.jugem.jp/?eid=11931",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://mmdlabo.jp/column/detail_2210.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://ajcp.media/archives/2534",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://x.com/risaku/status/2118506440742875218",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "http://totalnewsjp.com/2026/06/21/jiken-1002/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.news-postseven.com/archives/20260806_2125237.html?DETAIL",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://niben.jp/niben/books/frontier/backnumber/201907/post-26.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://veridatainsights.com/expert-interviews-research/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.cambridge.org/core/journals/perspectives-on-politics/article/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method/45E710F27CEC6E739B015E10A161E140",
     "status": "ok",
     "method": "http"
    },
@@ -814,17 +857,27 @@
     "method": "http"
    },
    {
-    "url": "https://home.uchicago.edu/bursztyn/SDA.pdf",
+    "url": "https://idl-bnc-idrc.dspacedirect.org/bitstreams/4c3bd013-4307-458d-9521-4411cd59e818/download",
     "status": "ok",
-    "method": "pdf"
+    "method": "browser"
    },
    {
-    "url": "https://link.springer.com/article/10.1007/s11135-026-02664-7",
-    "status": "robots_disallowed",
-    "method": ""
+    "url": "https://www.cambridge.org/core/journals/perspectives-on-politics/article/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method/45E710F27CEC6E739B015E10A161E140",
+    "status": "ok",
+    "method": "http"
    },
    {
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13230293/",
+    "url": "https://www.scielosp.org/scielo.php?script=sci_arttext&pid=S0034-89102022000100282",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://researchdesignreview.com/2012/10/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blogs.worldbank.org/en/impactevaluations/when-to-use-insiders-or-outsiders-as-survey-interviewers",
     "status": "ok",
     "method": "http"
    }
@@ -834,180 +887,257 @@
   {
    "query": "専門家・関係者インタビューの裏取り（1人の証言の重み・内と外の三角測量・中間層の当事者を選ぶ・社会的に望ましい答えの偏り） site:note.com",
    "results": [
-    "https://note.com/brimmingwithx/n/n87c1e61795ab",
-    "https://note.com/squidmania/n/n23a05b612f22",
-    "https://note.com/onlineschoollabo/n/nc68e68db0836",
-    "https://note.com/medialiteracyim/n/ncb115098c50e",
-    "https://note.com/idealab/n/n7b4370edf5c4",
-    "https://note.com/blueinsight_inc/n/n7db26485361d",
-    "https://note.com/a_hosokawa/n/nadc0e56a479a"
+    "https://www.waseda.jp/fpse/gspm/assets/uploads/2015/07/744964354a761a543a885f98d464bdd9.pdf",
+    "https://www.asmarq.co.jp/column/column-cat/glossary/qualitative3/semi-structured_interview/",
+    "https://www.hosei.ac.jp/application/files/4817/2039/8025/2023__0611.pdf",
+    "https://diamond.jp/articles/-/287814",
+    "https://quizlet.com/638952090/spi-%E4%B8%89%E8%8F%B1%E5%95%86%E4%BA%8B%E7%94%A8-flash-cards/",
+    "https://www.kibou.ac.jp/hokurei/p-data/2016_pamph-v/FLASH/data/9.html",
+    "https://researchmap.jp/nakashimay/presentations/55368050",
+    "https://www.aeha.or.jp/assessment/kz/htm/rei/rei03.htm",
+    "https://www.e-riss.co.jp/oic/_src/sc525/91E590EC8FAC8Aw8DZ8E968CCC8C9F8FD895F18D908F91.pdf",
+    "https://note.com/brimmingwithx/n/n87c1e61795ab"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "専門家・関係者インタビューの裏取り（1人の証言の重み・内と外の三角測量・中間層の当事者を選ぶ・社会的に望ましい答えの偏り） note",
    "results": [
-    "https://glginsights.com/ja/articles/how-to-effectively-interview-a-subject-matter-expert/",
-    "https://crexgroup.com/ja/data/column/research-methods/expert-interview-tips/",
-    "https://note.com/squidmania/n/n23a05b612f22",
-    "https://www.ritsumeihuman.com/uploads/publications/74/115-120.pdf",
-    "https://makio-0559.jugem.jp/?eid=11931",
-    "https://mmdlabo.jp/column/detail_2210.html",
-    "https://note.com/onlineschoollabo/n/nc68e68db0836"
+    "https://www.nhk.or.jp/senkyo-data/database/touitsu/2023/survey/k/14/19467/53373.html",
+    "https://smbckustudio.iac.kyoto-u.ac.jp/contents-2025111201/",
+    "https://note.com/taka_souvenir/n/n7ae45850cee4",
+    "https://www.tsuji.ac.jp/report/cat669/post-61.html?training=&2011%2C02%2C02=&2011%2C01%2C26=",
+    "https://www.fukiya.net/img/taikai/202106/7m_doshiro_interview.pdf",
+    "https://doshisha.repo.nii.ac.jp/records/29696",
+    "https://www.aesj.or.jp/~snw/gakusei_taiwa/document/taiwa_hokkaidou080725/houkkokusho_top_r1.pdf",
+    "https://www.murc.jp/wp-json/wp/v2/column_reports/94232",
+    "https://www.jasendai.or.jp/about/magazine/pdf/kawara/150_r5_07.pdf",
+    "https://note.com/meistermasaki/n/nff83e8b32b96"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "専門家・関係者インタビューの裏取り（1人の証言の重み・内と外の三角測量・中間層の当事者を選ぶ・社会的に望ましい答えの偏り） やり方",
    "results": [
-    "https://ajcp.media/archives/2534",
-    "https://note.com/squidmania/n/n23a05b612f22",
-    "https://x.com/risaku/status/2118506440742875218",
-    "https://makio-0559.jugem.jp/?eid=11931",
-    "http://totalnewsjp.com/2026/06/21/jiken-1002/",
-    "https://www.news-postseven.com/archives/20260806_2125237.html?DETAIL",
-    "https://niben.jp/niben/books/frontier/backnumber/201907/post-26.html"
+    "https://www.nhk.or.jp/senkyo-data/database/touitsu/2023/survey/k/14/19467/53373.html",
+    "https://smbckustudio.iac.kyoto-u.ac.jp/contents-2025111201/",
+    "https://note.com/taka_souvenir/n/n7ae45850cee4",
+    "https://www.tsuji.ac.jp/report/cat669/post-61.html?training=&2011%2C02%2C02=&2011%2C01%2C26=",
+    "https://www.fukiya.net/img/taikai/202106/7m_doshiro_interview.pdf",
+    "https://doshisha.repo.nii.ac.jp/records/29696",
+    "https://www.aesj.or.jp/~snw/gakusei_taiwa/document/taiwa_hokkaidou080725/houkkokusho_top_r1.pdf",
+    "https://www.murc.jp/wp-json/wp/v2/column_reports/94232",
+    "https://www.jasendai.or.jp/about/magazine/pdf/kawara/150_r5_07.pdf",
+    "https://constep.jp/column/2835"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "専門家・関係者インタビューの裏取り（1人の証言の重み・内と外の三角測量・中間層の当事者を選ぶ・社会的に望ましい答えの偏り） 事例",
    "results": [
-    "https://ajcp.media/archives/2534",
-    "https://note.com/squidmania/n/n23a05b612f22",
-    "https://makio-0559.jugem.jp/?eid=11931",
-    "https://x.com/risaku/status/2118506440742875218",
-    "https://mmdlabo.jp/column/detail_2210.html",
-    "https://www.ritsumeihuman.com/uploads/publications/74/115-120.pdf",
-    "http://totalnewsjp.com/2026/06/21/jiken-1002/"
+    "https://www.nhk.or.jp/senkyo-data/database/touitsu/2023/survey/k/14/19467/53373.html",
+    "https://smbckustudio.iac.kyoto-u.ac.jp/contents-2025111201/",
+    "https://note.com/taka_souvenir/n/n7ae45850cee4",
+    "https://www.tsuji.ac.jp/report/cat669/post-61.html?training=&2011%2C02%2C02=&2011%2C01%2C26=",
+    "https://www.fukiya.net/img/taikai/202106/7m_doshiro_interview.pdf",
+    "https://doshisha.repo.nii.ac.jp/records/29696",
+    "https://www.aesj.or.jp/~snw/gakusei_taiwa/document/taiwa_hokkaidou080725/houkkokusho_top_r1.pdf",
+    "https://www.murc.jp/wp-json/wp/v2/column_reports/94232",
+    "https://www.jasendai.or.jp/about/magazine/pdf/kawara/150_r5_07.pdf",
+    "https://note.com/meistermasaki/n/nff83e8b32b96"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "expert interview triangulation evidence weight insiders social desirability bias",
    "results": [
-    "https://veridatainsights.com/expert-interviews-research/",
-    "https://www.cambridge.org/core/journals/perspectives-on-politics/article/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method/45E710F27CEC6E739B015E10A161E140",
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC9749714/",
-    "https://home.uchicago.edu/bursztyn/SDA.pdf",
-    "https://link.springer.com/article/10.1007/s11135-026-02664-7",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC13230293/",
-    "https://ndic.ncaer.org/wp-content/uploads/2025/03/Saurabh-Singh.pdf"
+    "https://idl-bnc-idrc.dspacedirect.org/bitstreams/4c3bd013-4307-458d-9521-4411cd59e818/download",
+    "https://www.cambridge.org/core/journals/perspectives-on-politics/article/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method/45E710F27CEC6E739B015E10A161E140",
+    "https://www.scielosp.org/scielo.php?script=sci_arttext&pid=S0034-89102022000100282",
+    "https://researchdesignreview.com/2012/10/",
+    "https://blogs.worldbank.org/en/impactevaluations/when-to-use-insiders-or-outsiders-as-survey-interviewers",
+    "https://quizlet.com/study-guides/qualitative-methods-key-terms-and-research-techniques-124d5607-ddc2-413c-b313-b76aa8c8e6c5",
+    "https://www.koji.so/docs/social-desirability-bias",
+    "https://www.researchgate.net/publication/394279802_Methods_of_Data_Collection_in_Qualitative_Research_Interviews_Focus_Groups_Observations_and_Document_Analysis",
+    "https://www.researchgate.net/publication/333794057_Triangulation_in_research_with_examples"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 14
   },
   {
    "query": "site:note.com 専門家・関係者インタビューの裏取り（1人の証言の重み・内と外の三角測量・中間層の当事者を選ぶ・社会的に望ましい答えの偏り）",
    "results": [
+    "https://note.com/hiyer7629/n/n09b5f9e03a17",
+    "https://note.com/ocaml/n/n4cf5dfef3072",
     "https://note.com/brimmingwithx/n/n87c1e61795ab",
+    "https://note.com/meistermasaki/n/nff83e8b32b96",
     "https://note.com/squidmania/n/n23a05b612f22",
     "https://note.com/hashtag/インタビュー",
     "https://note.com/onlineschoollabo/n/nc68e68db0836",
-    "https://note.com/blueinsight_inc/n/n7db26485361d",
-    "https://note.com/light_tucan9072/n/n05e33c60b012",
-    "https://note.com/frogniten/n/n8f7a31f6e9d5"
+    "https://note.com/frogniten/n/n8f7a31f6e9d5",
+    "https://note.com/blueinsight_inc/n/n7db26485361d"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:x.com 専門家・関係者インタビューの裏取り（1人の証言の重み・内と外の三角測量・中間層の当事者を選ぶ・社会的に望ましい答えの偏り）",
+   "results": [
+    "https://x.com/kharaguchi/status/2038298552670240984",
+    "https://x.com/i/trending/2043536456216629758",
+    "https://x.com/WarszawaExpress/status/2063891327969087499",
+    "https://x.com/satoruishido/status/2054147119397904873",
+    "https://x.com/Os01cs/status/2068447544938795483",
+    "https://x.com/noborder_info/status/1943990169272823879",
+    "https://x.com/KanKeishyD/status/2103713110737756281"
+   ],
+   "engines": [
+    "ddgs:google"
    ],
    "n_hits": 7
   },
   {
-   "query": "site:x.com 専門家・関係者インタビューの裏取り（1人の証言の重み・内と外の三角測量・中間層の当事者を選ぶ・社会的に望ましい答えの偏り）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
-  },
-  {
    "query": "site:linkedin.com 専門家・関係者インタビューの裏取り（1人の証言の重み・内と外の三角測量・中間層の当事者を選ぶ・社会的に望ましい答えの偏り）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://jp.linkedin.com/pulse/interview-hr-expert-transformation-rishi-a-battja--tj86e?tl=ja",
+    "https://jp.linkedin.com/posts/makiko-miy_インタビュー調査とは種類や手順とコツを事例を交えて専門家が解説-ツギノジダイ-activity-7042144850590261248-QxMq",
+    "https://jp.linkedin.com/posts/visasq-inc_ビザスクaiが専門家インタビューの要件整理と実施後のインサイト抽出をサポートする-activity-7432606170953101312-LfPj",
+    "https://jp.linkedin.com/posts/yuji-taki-10b781241_連載内部監査スキル解説③内部監査のインタビュースキル-意外と知られていない-activity-7132300527656189952-wrnw",
+    "https://www.linkedin.com/posts/bijapan_これがゴールドマンサックスの360度評価だ評価依頼で駆け引き明け方まで記入-activity-7106919448502046721-15mh",
+    "https://www.linkedin.com/posts/masamichihonma_言葉の重み-あの人の言葉には重みがあるなぁと感じるとき実際に体験した気づきを-activity-7106055174946766848-HuLX",
+    "https://pe.linkedin.com/posts/masamichihonma_言葉の重みあの人の言葉には重みがあるなぁと感じるとき-実際に体験した気づきを-activity-7169099135575425024-cpgY"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
   },
   {
    "query": "site:facebook.com 専門家・関係者インタビューの裏取り（1人の証言の重み・内と外の三角測量・中間層の当事者を選ぶ・社会的に望ましい答えの偏り）",
    "results": [
-    "https://www.facebook.com/je3000/videos/人-に出来ること-事実-の重みhttpswwwyoutubecomshortsbbf4hsppeco/1106553328659428/",
     "https://www.facebook.com/Mofa.student/posts/チャレンジ外国語-外務省の外国語専門家インタビュー-フランス語研修の職員が外交官を目指した理由やフランスでの在外研修在ベナン日本国大使館での在外勤務経験通訳での/2987669364811619/",
-    "https://www.facebook.com/tokyofoundation/posts/掲載情報特集東日本大震災から15年災害情報は届いて初めて意味を持つ100人の証言命をつなぐ津波避難が示す避難行動の連鎖江野夏平-東京財団シニア政策オフィサー東日/960967632944381/",
-    "https://www.facebook.com/100086765855274/videos/2154484081801758/",
-    "https://www.facebook.com/hasumitosikonopjdch/videos/気まぐれ雑談完全版からの切り取りショートです麒麟牙来るさらばカレー事件関係者証言を元に完全論破します/1746634973234356/",
+    "https://www.facebook.com/newspostseven/posts/12年スルーしていたと知人証言ド真面目な福原遥の心を動かした久保建英の猛アタック左手薬指の指輪をにっこりアピール-detailド真面目な福原さんはサッカー選手は/2275346166608468/",
+    "https://www.facebook.com/SankeiShimbun/posts/旧統一教会系が野田佳彦氏支援関係者証言中道改革連合の野田佳彦共同代表に対し民主党時代の平成1221年に世界平和統一家庭連合旧統一教会の政治団体国際勝共連合が選挙/1348132977352043/",
     "https://www.facebook.com/h.kaneko.gyousei/posts/情報の裏取りや情報源ニュースソースの出所を自分で調べることが大切ですね生成aiの精度が上がっているからこそaiの回答を鵜呑みにしないことです僕が取り組んでいるの/4153247491665077/",
-    "https://www.facebook.com/SankeiShimbun/posts/旧統一教会系が野田佳彦氏支援関係者証言中道改革連合の野田佳彦共同代表に対し民主党時代の平成1221年に世界平和統一家庭連合旧統一教会の政治団体国際勝共連合が選挙/1348132977352043/"
+    "https://www.facebook.com/ntvnews24/videos/生存者の証言からあきらかになる強制労働収容所の実態とは知られざる沖縄戦の裏側every特集沖縄の地上戦の際に作られた大規模な民間人収容所実は収容所の中にさらに特/27785085127797308/",
+    "https://www.facebook.com/jiam.tokyo/posts/kpmgウェブサイト内インサイトにてjiam理事-有友圭一へのインタビューが掲載されましたサプライチェーンファイナンスが資産運用を変革させる目次ブロックチェーン/583542822199874/",
+    "https://www.facebook.com/litalico.h.navi/videos/自分の人生の責任は自分で取りたいし子どものせいにしたくない-精神科医の母が自分のやりたいことを我慢しない理由今回は精神科医のさわ先生cocoro_drsawaへ/1399524952128247/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing"
    ],
    "n_hits": 7
   },
   {
    "query": "専門家・関係者インタビューの裏取り（1人の証言の重み・内と外の三角測量・中間層の当事者を選ぶ・社会的に望ましい答えの偏り） note 社長",
    "results": [
-    "https://glginsights.com/ja/articles/how-to-effectively-interview-a-subject-matter-expert/",
-    "https://crexgroup.com/ja/data/column/research-methods/expert-interview-tips/",
-    "https://note.com/squidmania/n/n23a05b612f22",
-    "https://www.ritsumeihuman.com/uploads/publications/74/115-120.pdf",
-    "https://makio-0559.jugem.jp/?eid=11931",
-    "https://mmdlabo.jp/column/detail_2210.html",
-    "https://beefed.ai/ja/witness-interviews-techniques"
+    "https://www.waseda.jp/fpse/gspm/assets/uploads/2015/07/744964354a761a543a885f98d464bdd9.pdf",
+    "https://www.asmarq.co.jp/column/column-cat/glossary/qualitative3/semi-structured_interview/",
+    "https://www.hosei.ac.jp/application/files/4817/2039/8025/2023__0611.pdf",
+    "https://diamond.jp/articles/-/287814",
+    "https://quizlet.com/638952090/spi-%E4%B8%89%E8%8F%B1%E5%95%86%E4%BA%8B%E7%94%A8-flash-cards/",
+    "https://www.kibou.ac.jp/hokurei/p-data/2016_pamph-v/FLASH/data/9.html",
+    "https://researchmap.jp/nakashimay/presentations/55368050",
+    "https://www.aeha.or.jp/assessment/kz/htm/rei/rei03.htm",
+    "https://www.e-riss.co.jp/oic/_src/sc525/91E590EC8FAC8Aw8DZ8E968CCC8C9F8FD895F18D908F91.pdf",
+    "https://note.com/meistermasaki/n/nff83e8b32b96"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "専門家・関係者インタビューの裏取り（1人の証言の重み・内と外の三角測量・中間層の当事者を選ぶ・社会的に望ましい答えの偏り） X 投稿",
    "results": [
-    "https://ajcp.media/archives/2534",
-    "https://note.com/squidmania/n/n23a05b612f22",
-    "https://x.com/risaku/status/2118506440742875218",
-    "https://makio-0559.jugem.jp/?eid=11931",
-    "http://totalnewsjp.com/2026/06/21/jiken-1002/",
-    "https://www.news-postseven.com/archives/20260806_2125237.html?DETAIL",
-    "https://j-forum.org/resource11-interview-techniques/"
+    "https://www.murc.jp/wp-json/wp/v2/column_reports/94147",
+    "https://www.waseda.jp/fpse/gspm/assets/uploads/2015/07/744964354a761a543a885f98d464bdd9.pdf",
+    "https://www.asmarq.co.jp/column/column-cat/glossary/qualitative3/semi-structured_interview/",
+    "https://www.hosei.ac.jp/application/files/4817/2039/8025/2023__0611.pdf",
+    "https://diamond.jp/articles/-/287814",
+    "https://www.kibou.ac.jp/hokurei/p-data/2016_pamph-v/FLASH/data/9.html",
+    "https://quizlet.com/638952090/spi-%E4%B8%89%E8%8F%B1%E5%95%86%E4%BA%8B%E7%94%A8-flash-cards/",
+    "https://researchmap.jp/nakashimay/presentations/55368050",
+    "https://www.aeha.or.jp/assessment/kz/htm/rei/rei03.htm",
+    "https://note.com/meistermasaki/n/nff83e8b32b96"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "expert interview triangulation evidence weight insiders social desirability bias site:linkedin.com",
    "results": [
+    "https://www.linkedin.com/top-content/business-strategy/value-proposition-development/competitor-analysis-in-value-proposition-development/",
+    "https://www.linkedin.com/posts/fred-thompson-a5211b16a_courseras-anti-ai-text-injection-found-activity-7396654268826673152-8yUO",
     "https://www.linkedin.com/advice/0/how-can-you-avoid-social-desirability-bias-qualitative-fi59e",
-    "https://www.linkedin.com/posts/skills-economics_how-can-you-avoid-social-desirability-bias-activity-7164670817765691392-YNfo",
     "https://www.linkedin.com/pulse/triangulation-migration-deception-detection-from-art-uddin-msc--gpmsc",
-    "https://www.linkedin.com/posts/voiceinmind_workshopsuccess-voiceinmind-meal-activity-7516078385253580800-NkoJ",
+    "https://uk.linkedin.com/posts/leopold-ried-190ba7b9_explore-scientific-technical-and-medical-activity-6873678357079310336-lKU5",
+    "https://www.linkedin.com/posts/skills-economics_how-can-you-avoid-social-desirability-bias-activity-7164670817765691392-YNfo",
     "https://www.linkedin.com/posts/thedecisionlab_social-desirability-bias-the-decision-lab-activity-7348313960166617090-borU",
-    "https://www.linkedin.com/posts/ronanki-ravi_triangulation-socialaudits-cross-activity-7165350697306144769-x32F",
+    "https://www.linkedin.com/top-content/science/research-methods/triangulation-methods-in-research/",
     "https://www.linkedin.com/posts/eldimpact_field-note-3-data-quality-triangulation-activity-7425479903933911040-CsZZ"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 9
   }
  ],
  "missing": {
-  "一次情報の探し方": "記載なし（読んだ22頁・検索12回）"
+  "一次情報の探し方": "記載なし（読んだ29頁・検索12回）"
  },
- "new_this_run": {},
- "runs": 16,
+ "new_this_run": {
+  "実例": [
+   {
+    "quote": "Exploring the relationship between IT development, poverty and cybercrime: an Armenia case study",
+    "url": "https://www.cambridge.org/core/journals/perspectives-on-politics/article/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method/45E710F27CEC6E739B015E10A161E140",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "Zumbraegel, Tobias",
+    "url": "https://www.cambridge.org/core/journals/perspectives-on-politics/article/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method/45E710F27CEC6E739B015E10A161E140",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Hassmann, Tobias",
+    "url": "https://www.cambridge.org/core/journals/perspectives-on-politics/article/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method/45E710F27CEC6E739B015E10A161E140",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ]
+ },
+ "runs": 17,
  "first_researched_at": "2026-11-05T22:56:49.621013+00:00"
 }

@@ -1,0 +1,352 @@
+{
+ "name": "株式会社坪田測器",
+ "aliases": [],
+ "context": "ipros_all:少量",
+ "researched_at": "2026-12-01T15:58:34.603473+00:00",
+ "official_url": "http://www.tsubota-sokki.com",
+ "identified_by": "given",
+ "profile": {
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "70名（うちパート従業員30名）",
+    "url": "http://www.tsubota-sokki.com/company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "本社工場： 〒651-2114　兵庫県神戸市西区今寺5番地-1 TEL：078-975-4400　FAX：078-975-4405 明石工場： 〒673-0860　兵庫県明石市朝霧東町2丁目1番29号 TEL：078-912-0912　FAX：078-912-0919 ME特機事業部： 〒673-0866　兵庫県明石市朝霧町1丁目16番6号",
+    "url": "http://www.tsubota-sokki.com/company/",
+    "pass": 1
+   },
+   {
+    "label": "本社工場：",
+    "value": "〒651-2114　兵庫県神戸市西区今寺5番地-1 TEL：078-975-4400　FAX：078-975-4405",
+    "url": "http://www.tsubota-sokki.com/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "プリント基板実装、プリント基板設計、電子機器組立配線、LED照明販売",
+    "url": "http://www.tsubota-sokki.com/company/",
+    "pass": 1
+   },
+   {
+    "label": "ME特機事業部：",
+    "value": "〒673-0866　兵庫県明石市朝霧町1丁目16番6号",
+    "url": "http://www.tsubota-sokki.com/company/",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "明石工場：",
+    "value": "〒673-0860　兵庫県明石市朝霧東町2丁目1番29号 TEL：078-912-0912　FAX：078-912-0919",
+    "url": "http://www.tsubota-sokki.com/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "プリント基板の少ロット実装多品種生産なら坪田測器",
+    "url": "http://www.tsubota-sokki.com/",
+    "pass": 1
+   },
+   {
+    "quote": "少ロットの基板実装・多品種生産のエキスパート 即日納品についてもご相談ください",
+    "url": "http://www.tsubota-sokki.com/",
+    "pass": 1
+   },
+   {
+    "quote": "プリント基板の少ロット実装多品種生産なら坪田測器",
+    "url": "http://www.tsubota-sokki.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "少ロットの基板実装・多品種生産のエキスパート 即日納品についてもご相談ください",
+    "url": "http://www.tsubota-sokki.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "プリント基板の少ロット実装多品種生産なら坪田測器",
+    "url": "http://www.tsubota-sokki.com/job/",
+    "pass": 1
+   },
+   {
+    "quote": "少ロットの基板実装・多品種生産のエキスパート 即日納品についてもご相談ください",
+    "url": "http://www.tsubota-sokki.com/job/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "大量の迷惑メールの送付により問い合わせページを一時的に閉鎖しています",
+    "url": "http://www.tsubota-sokki.com/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ - 株式会社 坪田測器 兵庫県 神戸市西区",
+    "url": "https://ja.nc-net.or.jp/company/88199/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社からの連絡に必要な電子メールアドレスを用意してそのアドレスを当社に対して登録すること",
+    "url": "https://ja.nc-net.or.jp/company/88199/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、会員に対し、会員が登録情報として提供した電子メールアドレス宛に電子メールにより随時必要な事項の通知または連絡を行うものとします",
+    "url": "https://ja.nc-net.or.jp/company/88199/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "かかる連絡は、通常電子メールが到達する期間が経過した時に会員に到達したものとします",
+    "url": "https://ja.nc-net.or.jp/company/88199/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "「製造のプロになる！」昭和48年の創業以来、このような目標を掲げて「どうすれば良い製品をより安く、より早く、作れるのか・・・」を模索し、挑戦を続けているのが坪田測器です",
+    "url": "http://www.tsubota-sokki.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "これからも「モノづくり」の「オンリー・ワン」企業を目指して、一歩先のニーズにお応えできる「最先端技術」と、開発・設計段階からお客様とともに製品を作り上げていく「パートナーシップ」で、お客様にご満足いただける高付加価値な製品とサービスを提供してまいります",
+    "url": "http://www.tsubota-sokki.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(0)",
+    "url": "https://mono.ipros.com/company/detail/1342145/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・研究開発（建築・土木・プラント・設備）",
+    "url": "https://ja.nc-net.or.jp/company/88199/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "少ロットのプリント基板実装｜神戸市の株式会社坪田測器 — プリント基板設計 FR-4,CEM-3をはじめ、アルミ基板、フレキ基板など多様なニーズにお応えする坪田測器の プリント基板 設計事業の詳しいご案内はこちらから。 プリント基板設計の詳細",
+    "url": "http://www.tsubota-sokki.com/",
+    "pass": 3
+   },
+   {
+    "quote": "試作品・開発品製作 坪田測器 | イプロスものづくり — Apr 13, 2023 · 坪田測器の試作品・開発品製作の技術や価格情報などをご紹介。 産業機器を中心に多種にわたる分野の機器を製作！ 多品種少量・1台生産、喜んで承ります。 イプロスものづくりでは基板設計・製造などもの技術情報を多数掲載。",
+    "url": "https://www.ipros.jp/product/detail/2000832215",
+    "pass": 3
+   },
+   {
+    "quote": "坪田測器のカタログ一覧 | イプロスものづくり — Mar 9, 2026 · 坪田測器のカタログ一覧です。 無料でダウンロードできます。 坪田測器は、製造方法・生産技術・少ロット対応でお困りの方はご一報下さい！ 特に【共晶】対応でお困りであれば、ご一報ください。",
+    "url": "https://mono.ipros.com/company/detail/1342145/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "坪田測器の製品・サービス一覧｜イプロスものづくり — Mar 9, 2026 · 坪田測器 の製品・サービス一覧です。 製造方法・生産技術・少ロット対応でお困りの方はご一報下さい！ 特に【共晶】対応でお困りであれば、ご一報ください。 最大500機種/月の少量生産に対応できる柔軟な生産体制を整えています。",
+    "url": "https://mono.ipros.com/company/detail/1342145/category/",
+    "pass": 3
+   },
+   {
+    "quote": "少ロットのプリント基板実装/部品手配/調整検査｜坪田測器 — 弊社では取り扱いの難しいLサイズの大型基板の実装・組立を実施しております。また、CSP実装や0603狭ピッチ実装などの超高密度実装、FPC実装、QFN実装など、最新実装技術に対応をいたしております。",
+    "url": "http://www.tsubota-sokki.com/mounting/",
+    "pass": 3
+   },
+   {
+    "quote": "少ロットのプリント基板実装｜神戸市の株式会社坪田測器 — トピックス 問い合わせページ閉鎖によるお願い 大量の迷惑メールの送付により問い合わせページを一時的に閉鎖しています。 問い合わせは info@tsubota-sokki.com までお願いいたします。",
+    "url": "http://www.tsubota-sokki.com/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜少ロットの基板実装なら神戸市の坪田測器 — ホーム ページの先頭へ プリント基板実装 電子機器組立 プリント基板設計 LED照明販売 会社案内 お問い合わせ 〒651-2114 兵庫県神戸市西区今寺5-1 Copyright©2012 TsubotaSokki co.,ltd. All Rights Reserved.",
+    "url": "http://www.tsubota-sokki.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社 坪田測器 兵庫県 神戸市西区 — Jun 5, 2024 · 当社は、会員に対し、会員が登録情報として提供した電子メールアドレス宛に電子メールにより随時必要な事項の通知または連絡を行うものとします。 かかる連絡は、通常電子メールが到達する期間が経過した時に会員に到達したものとします。",
+    "url": "https://ja.nc-net.or.jp/company/88199/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "坪田測器 - Facebook 坪田測器 - Facebook ... 坪田測器",
+    "url": "https://www.facebook.com/坪田測器-105358545074335/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.tsubota-sokki.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.tsubota-sokki.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.tsubota-sokki.com/job/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/product/detail/2000832215/",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/1342145/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/88199/inquiry/input/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/坪田測器-105358545074335/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "坪田測器 取扱製品 試作 小ロット",
+   "results": [
+    "http://www.tsubota-sokki.com/",
+    "https://www.ipros.jp/product/detail/2000832215",
+    "https://mono.ipros.com/company/detail/1342145/catalog/",
+    "https://mono.ipros.com/company/detail/1342145/category/",
+    "http://www.tsubota-sokki.com/mounting/",
+    "https://jpcb.jp/factory/?shid=424",
+    "https://kobe-sugureta.jp/company/株式会社坪田測器/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "坪田測器 会社概要 事業内容",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "坪田測器 お問い合わせ メール",
+   "results": [
+    "http://www.tsubota-sokki.com/",
+    "http://www.tsubota-sokki.com/contact/",
+    "https://ja.nc-net.or.jp/company/88199/inquiry/input/",
+    "https://tsubotasangyo.com/contact",
+    "https://tsubotakiko.com/contact/",
+    "https://tsubotamariko.com/html/contact01.htm",
+    "https://tsubotapearl.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 坪田測器",
+   "results": [
+    "https://note.com/tag/vm/investment_money/company-4890",
+    "https://note.com/spot_tsubota",
+    "https://note.com/nobutakatsubota/all",
+    "https://note.com/tsubotalab",
+    "https://note.com/nobutakatsubota/n/nb183a69f10cc",
+    "https://note.com/cordial_message/n/nb2562cf87de3",
+    "https://note.com/t_tsubota"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 坪田測器",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com 坪田測器",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 坪田測器",
+   "results": [
+    "https://www.facebook.com/坪田測器-105358545074335/",
+    "https://www.facebook.com/",
+    "https://www.facebook.com/takuya.tsubota.16/",
+    "https://www.facebook.com/p/株式会社-坪田電工-100083129300710/",
+    "https://www.facebook.com/Busicompost/photos/大型パッドに発生するボイドに関する実験と考察株坪田測器-坪田-浩明-氏-httpwwwbusicompostcomreporthtmlrno2015062609/873060479431209/",
+    "https://www.facebook.com/monodukuri21/posts/先日のものづくり展示商談会にて坪田測器様の新しい試みを拝見いたしましたクラウドファンディングはじめます-神戸大学発-高齢者向け三角柱マルチリモコン学習型老人ホー/2186866541330270/",
+    "https://www.facebook.com/hiroaki.tubota.5/videos/高速マウンターの動画です毎月数百機種を実装する働き者です多品種微量生産なので事前段取りが生産性のキモになります/1271867747401155/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "坪田測器 note 社長",
+   "results": [
+    "http://www.tsubota-sokki.com/",
+    "http://www.tsubota-sokki.com/company/",
+    "https://compalyze.co.jp/company/9140001035163",
+    "https://houjin.jp/c/9140001035163",
+    "https://note.com/nobutakatsubota",
+    "https://www.kobekk.or.jp/member/tsubota.html",
+    "https://note.com/tsubotalab"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "坪田測器 X 投稿",
+   "results": [
+    "http://www.tsubota-sokki.com/",
+    "https://www.instagram.com/reel/DQa1x6ZE9QE/",
+    "https://www.instagram.com/tsubota_sokki/",
+    "http://www.tsubota-sokki.com/mounting/",
+    "https://x.com/jamping_catcher/status/2125790914501374349",
+    "https://search.yahoo.co.jp/realtime/search/坪田/",
+    "https://x.com/sepataku7/status/2111266752067985918"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "代表者": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部4頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部4頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部4頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部4頁・検索9回）",
+  "製品分野": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部4頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部4頁・検索9回）"
+ }
+}

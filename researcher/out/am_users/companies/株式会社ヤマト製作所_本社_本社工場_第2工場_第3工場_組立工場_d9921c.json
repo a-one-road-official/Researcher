@@ -1,0 +1,969 @@
+{
+ "name": "株式会社ヤマト製作所 本社、本社工場、第2工場、第3工場、組立工場",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T16:00:43.540512+00:00",
+ "official_url": "https://yamatoseisakusyo.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社工場",
+    "value": "静岡県浜松市浜名区尾野2285-1",
+    "url": "https://yamatoseisakusyo.jp/",
+    "pass": 1
+   },
+   {
+    "label": "本社工場",
+    "value": "静岡県浜松市浜名区尾野2285-1",
+    "url": "https://yamatoseisakusyo.jp/company",
+    "pass": 1
+   },
+   {
+    "label": "本社工場",
+    "value": "静岡県浜松市浜名区尾野2285-1",
+    "url": "https://yamatoseisakusyo.jp/service",
+    "pass": 1
+   },
+   {
+    "label": "本社工場",
+    "value": "静岡県浜松市浜名区尾野2285-1",
+    "url": "https://yamatoseisakusyo.jp/service/equip",
+    "pass": 1
+   },
+   {
+    "label": "本社工場",
+    "value": "静岡県浜松市浜名区尾野2285-1",
+    "url": "https://yamatoseisakusyo.jp/service/plate",
+    "pass": 1
+   },
+   {
+    "label": "本社工場",
+    "value": "静岡県浜松市浜名区尾野2285-1",
+    "url": "https://yamatoseisakusyo.jp/products",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "150/63 M.9 Pinthong Industrial Estate(Laemchabang)T.Nongkham A.Sriracha Chonburi 20110",
+    "url": "https://yamatoseisakusyo.jp/company/base",
+    "pass": 1
+   },
+   {
+    "label": "本社工場",
+    "value": "静岡県浜松市浜名区尾野2285-1",
+    "url": "https://yamatoseisakusyo.jp/company/base",
+    "pass": 1
+   },
+   {
+    "label": "本社工場",
+    "value": "静岡県浜松市浜名区尾野2285-1",
+    "url": "https://yamatoseisakusyo.jp/service/developmentsystem",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "150/63 M.9 Pinthong Industrial Estate(Laemchabang)T.Nongkham A.Sriracha Chonburi 20110",
+    "url": "https://yamatoseisakusyo.jp/recruit/about",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "第2工場",
+    "value": "静岡県浜松市浜名区尾野2112-3",
+    "url": "https://yamatoseisakusyo.jp/",
+    "pass": 1
+   },
+   {
+    "label": "第3工場",
+    "value": "静岡県浜松市浜名区於呂2645",
+    "url": "https://yamatoseisakusyo.jp/",
+    "pass": 1
+   },
+   {
+    "label": "第2工場",
+    "value": "静岡県浜松市浜名区尾野2112-3",
+    "url": "https://yamatoseisakusyo.jp/company",
+    "pass": 1
+   },
+   {
+    "label": "第3工場",
+    "value": "静岡県浜松市浜名区於呂2645",
+    "url": "https://yamatoseisakusyo.jp/company",
+    "pass": 1
+   },
+   {
+    "label": "第2工場",
+    "value": "静岡県浜松市浜名区尾野2112-3",
+    "url": "https://yamatoseisakusyo.jp/service",
+    "pass": 1
+   },
+   {
+    "label": "第3工場",
+    "value": "静岡県浜松市浜名区於呂2645",
+    "url": "https://yamatoseisakusyo.jp/service",
+    "pass": 1
+   },
+   {
+    "label": "第2工場",
+    "value": "静岡県浜松市浜名区尾野2112-3",
+    "url": "https://yamatoseisakusyo.jp/service/equip",
+    "pass": 1
+   },
+   {
+    "label": "第3工場",
+    "value": "静岡県浜松市浜名区於呂2645",
+    "url": "https://yamatoseisakusyo.jp/service/equip",
+    "pass": 1
+   },
+   {
+    "label": "第2工場",
+    "value": "静岡県浜松市浜名区尾野2112-3",
+    "url": "https://yamatoseisakusyo.jp/service/plate",
+    "pass": 1
+   },
+   {
+    "label": "第3工場",
+    "value": "静岡県浜松市浜名区於呂2645",
+    "url": "https://yamatoseisakusyo.jp/service/plate",
+    "pass": 1
+   },
+   {
+    "label": "第2工場",
+    "value": "静岡県浜松市浜名区尾野2112-3",
+    "url": "https://yamatoseisakusyo.jp/products",
+    "pass": 1
+   },
+   {
+    "label": "第3工場",
+    "value": "静岡県浜松市浜名区於呂2645",
+    "url": "https://yamatoseisakusyo.jp/products",
+    "pass": 1
+   },
+   {
+    "label": "第2工場",
+    "value": "静岡県浜松市浜名区尾野2112-3",
+    "url": "https://yamatoseisakusyo.jp/company/base",
+    "pass": 1
+   },
+   {
+    "label": "第3工場",
+    "value": "静岡県浜松市浜名区於呂2645",
+    "url": "https://yamatoseisakusyo.jp/company/base",
+    "pass": 1
+   },
+   {
+    "label": "第2工場",
+    "value": "静岡県浜松市浜名区尾野2112-3",
+    "url": "https://yamatoseisakusyo.jp/service/developmentsystem",
+    "pass": 1
+   },
+   {
+    "label": "第3工場",
+    "value": "静岡県浜松市浜名区於呂2645",
+    "url": "https://yamatoseisakusyo.jp/service/developmentsystem",
+    "pass": 1
+   }
+  ],
+  "売上高": [
+   {
+    "label": "売上高",
+    "value": "20億5,700万円（2022年10月時点）",
+    "url": "https://yamatoseisakusyo.jp/company",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　小木丈生",
+    "url": "https://yamatoseisakusyo.jp/company",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "Managing Director Masami Okabe Director Takeo Ogi Director Yukihiko Tanomoki",
+    "url": "https://yamatoseisakusyo.jp/company/base",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "代表取締役　小木丈生",
+    "url": "https://yamatoseisakusyo.jp/recruit/about",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "79名（2023年10月時点）",
+    "url": "https://yamatoseisakusyo.jp/company",
+    "pass": 1
+   },
+   {
+    "label": "従業員",
+    "value": "59名（2023年10月現在）",
+    "url": "https://yamatoseisakusyo.jp/company/base",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "79名（2023年10月時点）",
+    "url": "https://yamatoseisakusyo.jp/recruit/about",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要納入先",
+    "value": "ヤマハ発動機株式会社 カワサキモータース株式会社 本田技研工業株式会社 株式会社Willbe ヤマハモーターパワープロダクツ株式会社 パナソニック株式会社 日立建機株式会社 HOYA Technosurgical株式会社",
+    "url": "https://yamatoseisakusyo.jp/company",
+    "pass": 1
+   },
+   {
+    "label": "主要納入先",
+    "value": "KAWASAKI MOTORS ENTERPRISE (THAILAND) CO.,LTD. SANKYO KASEI (THAILAND) CO.,LTD. THAI SANKYO CO.,LTD.",
+    "url": "https://yamatoseisakusyo.jp/company/base",
+    "pass": 1
+   },
+   {
+    "label": "主な納入先",
+    "value": "ヤマハ発動機株式会社 カワサキモータース株式会社 本田技研工業株式会社 株式会社Willbe ヤマハモーターパワープロダクツ株式会社",
+    "url": "https://yamatoseisakusyo.jp/recruit/about",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "ズバリ、今後の事業展開は？",
+    "value": "これまでに培った技術やノウハウを生かして、医療など新たな製造分野にも進出します！既に特許申請中の製品もあり、今後は更に開発の幅やスピードを上げて取り組んでいきます。 地に足を着けて頑張りたい人も、新しいことにチャレンジしたい人も、それぞれに活躍できる舞台があります。 新規事業 / 骨接合疑似プレートについて ＞",
+    "url": "https://yamatoseisakusyo.jp/recruit/about",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "顧客満足を得る製品を作ることを最重要方針とし、一丸となって取り組んでいます",
+    "url": "https://yamatoseisakusyo.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ただご依頼を受けて製品を作るだけでなく、構想段階の新技術を具体化したり、現在ゲストエンジニアが出向してお客様と共に設計・開発を行っています",
+    "url": "https://yamatoseisakusyo.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品情報等に記載の無い分野の開発も承っています",
+    "url": "https://yamatoseisakusyo.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品情報等に記載の無い分野の開発も承っています",
+    "url": "https://yamatoseisakusyo.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "エアクリーナーやエアフィルター以外にも、製造メーカーとして様々な製品の受注生産を承っています",
+    "url": "https://yamatoseisakusyo.jp/service",
+    "pass": 1
+   },
+   {
+    "quote": "製品情報等に記載の無い分野の開発も承っています",
+    "url": "https://yamatoseisakusyo.jp/service",
+    "pass": 1
+   },
+   {
+    "quote": "製品情報等に記載の無い分野の開発も承っています",
+    "url": "https://yamatoseisakusyo.jp/service/equip",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチックに最適な造影剤を配合することで写り具合（X線の透過具合）を調整し半透明とすることで骨とプレートを同時に観察できる製品を開発いたしました",
+    "url": "https://yamatoseisakusyo.jp/service/plate",
+    "pass": 1
+   },
+   {
+    "quote": "対応部位：手首用 計12種類のラインナップ 2形状 × 3サイズ × 左右",
+    "url": "https://yamatoseisakusyo.jp/service/plate",
+    "pass": 1
+   },
+   {
+    "quote": "この製品の詳細・導入についてのお問合せは、「骨接合疑似プレートについて」と明記の上、以下よりご連絡ください",
+    "url": "https://yamatoseisakusyo.jp/service/plate",
+    "pass": 1
+   },
+   {
+    "quote": "製品情報等に記載の無い分野の開発も承っています",
+    "url": "https://yamatoseisakusyo.jp/service/plate",
+    "pass": 1
+   },
+   {
+    "quote": "製品情報等に記載の無い分野の開発も承っています",
+    "url": "https://yamatoseisakusyo.jp/products",
+    "pass": 1
+   },
+   {
+    "quote": "製品情報等に記載の無い分野の開発も承っています",
+    "url": "https://yamatoseisakusyo.jp/company/base",
+    "pass": 1
+   },
+   {
+    "quote": "製品のクオリティはもちろん、納期の厳守・徹底した検品体制など、あらゆるお客様に誠実に対応させていただきます",
+    "url": "https://yamatoseisakusyo.jp/service/developmentsystem",
+    "pass": 1
+   },
+   {
+    "quote": "製品情報等に記載の無い分野の開発も承っています",
+    "url": "https://yamatoseisakusyo.jp/service/developmentsystem",
+    "pass": 1
+   },
+   {
+    "quote": "ヤマト製作所は静岡県浜松市に拠点を構える製造メーカーで、バイクのエアクリーナーを中心に、様々な製品の設計から製造まで一貫して行っています",
+    "url": "https://yamatoseisakusyo.jp/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "バイクのエアクリーナー（エンジンが空気を取り込む時に埃などの不純物を除去する装置）を中心に、様々な製品の設計・開発・製作を行っている製造メーカーです",
+    "url": "https://yamatoseisakusyo.jp/recruit/about",
+    "pass": 1
+   },
+   {
+    "quote": "社内のエンジニアが得意先に出向し、新製品の開発プロジェクトに携わっています",
+    "url": "https://yamatoseisakusyo.jp/recruit/about",
+    "pass": 1
+   },
+   {
+    "quote": "これまでに培った技術やノウハウを生かして、医療など新たな製造分野にも進出します！既に特許申請中の製品もあり、今後は更に開発の幅やスピードを上げて取り組んでいきます",
+    "url": "https://yamatoseisakusyo.jp/recruit/about",
+    "pass": 1
+   },
+   {
+    "quote": "金型設計、工作機械オペレータ、CADオペレーター、製品の組み立て、検品・品質保証、経営企画など、製品の企画・設計～納品までの全工程を自社で行っており、それぞれプロフェッショナルな人材が活躍しています",
+    "url": "https://yamatoseisakusyo.jp/recruit/about",
+    "pass": 1
+   },
+   {
+    "quote": "適正な管理・使用－－環境に配慮した製品づくり5",
+    "url": "https://yamatoseisakusyo.jp/wp/wp-content/themes/yamatoseisaku/assets/file/2025-1.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "５．環境に配慮した製品づくり",
+    "url": "https://yamatoseisakusyo.jp/wp/wp-content/themes/yamatoseisaku/assets/file/2025-1.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "－自らが生産・販売・提供する製品の環境性能の向上およびサービスの改善－",
+    "url": "https://yamatoseisakusyo.jp/wp/wp-content/themes/yamatoseisaku/assets/file/2025-1.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "当然に当社自らも生産・販売・提供する製品の環境",
+    "url": "https://yamatoseisakusyo.jp/wp/wp-content/themes/yamatoseisaku/assets/file/2025-1.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "1・4・7・10月製造部長第一種特定製品の３カ月点検",
+    "url": "https://yamatoseisakusyo.jp/wp/wp-content/themes/yamatoseisaku/assets/file/2025-1.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "環境に配慮した製品づくり 毎月 技術開発部長新規製品で環境に配慮した材料及び構造の検討（新機種連絡会）",
+    "url": "https://yamatoseisakusyo.jp/wp/wp-content/themes/yamatoseisaku/assets/file/2025-1.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "毎月製造部長適正在庫達成のための納期短縮と製品ＬＴ短縮",
+    "url": "https://yamatoseisakusyo.jp/wp/wp-content/themes/yamatoseisaku/assets/file/2025-1.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "環境に配慮した製品づくりに努めた環境に配慮した製品づくり5",
+    "url": "https://yamatoseisakusyo.jp/wp/wp-content/themes/yamatoseisaku/assets/file/2025-1.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "2026年1月に実施予定○1・4・7・10月製造部長第一種特定製品の３カ月点検",
+    "url": "https://yamatoseisakusyo.jp/wp/wp-content/themes/yamatoseisaku/assets/file/2025-1.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "続している○毎月技術開発部長新規製品で環境に配慮した材料及び構造の検討（新機種連絡会）",
+    "url": "https://yamatoseisakusyo.jp/wp/wp-content/themes/yamatoseisaku/assets/file/2025-1.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "確認のうえ必要数を注文し、適正在庫量を管理した○毎月製造部長適正在庫達成のための納期短縮と製品ＬＴ短縮",
+    "url": "https://yamatoseisakusyo.jp/wp/wp-content/themes/yamatoseisaku/assets/file/2025-1.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "結果適用を受ける製品、設備等遵守事項条文環境関連法規等名称№",
+    "url": "https://yamatoseisakusyo.jp/wp/wp-content/themes/yamatoseisaku/assets/file/2025-1.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "〇第一種特定製品(業務用エアコンの室内・室外機)ｴｱｺﾝ等の点検の義務化フロン排出抑制法9",
+    "url": "https://yamatoseisakusyo.jp/wp/wp-content/themes/yamatoseisaku/assets/file/2025-1.pdf",
+    "pass": 2
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "多品種少量の生産は我々を成長させてくれると共に、他社との差別化を図るチャンスと捉え、お客様のニーズに応じたご提案をさせていただきます",
+    "url": "https://yamatoseisakusyo.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "設計から試作、量産（成形、加工、組立）、品質管理まで一貫した生産活動を行っております",
+    "url": "https://yamatoseisakusyo.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "また、多品種少量にも対応し、お客様のご要望に沿った提案もさせていただいております",
+    "url": "https://yamatoseisakusyo.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "エアクリーナーやエアフィルター以外にも、製造メーカーとして様々な製品の受注生産を承っています",
+    "url": "https://yamatoseisakusyo.jp/service",
+    "pass": 1
+   },
+   {
+    "quote": "技術者・設備等の開発環境、エアクリーナーを例に設計から試作品完成までの基本的な開発フローをご紹介します",
+    "url": "https://yamatoseisakusyo.jp/service/developmentsystem",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "インドの自動車部品メーカー「Belrise Industries社」との技術ライセンス契約...",
+    "url": "https://yamatoseisakusyo.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "（成形工場 / 金型工場 / 濾紙加工工場）",
+    "url": "https://yamatoseisakusyo.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では特にプラスチック加工に高い専門性を持っており、その技術を生かして医療の分野で新規事業をスタートしています",
+    "url": "https://yamatoseisakusyo.jp/service/plate",
+    "pass": 1
+   },
+   {
+    "quote": "加えて、時代の大きな変化の中でも常に成長していけるよう、既存の事業の質を高めるとともに、医療機器やロボット等、新しい分野にも挑戦しております",
+    "url": "https://yamatoseisakusyo.jp/recruit/about",
+    "pass": 1
+   },
+   {
+    "quote": "これまでに培った技術やノウハウを生かして、医療など新たな製造分野にも進出します！既に特許申請中の製品もあり、今後は更に開発の幅やスピードを上げて取り組んでいきます",
+    "url": "https://yamatoseisakusyo.jp/recruit/about",
+    "pass": 1
+   },
+   {
+    "quote": "金型設計、工作機械オペレータ、CADオペレーター、製品の組み立て、検品・品質保証、経営企画など、製品の企画・設計～納品までの全工程を自社で行っており、それぞれプロフェッショナルな人材が活躍しています",
+    "url": "https://yamatoseisakusyo.jp/recruit/about",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック金型加工に携わった経験のある方、大歓迎！",
+    "url": "https://yamatoseisakusyo.jp/recruit/about",
+    "pass": 1
+   },
+   {
+    "quote": "（成形工場 / 金型工場 / 濾紙加工工場）",
+    "url": "https://yamatoseisakusyo.jp/recruit/about",
+    "pass": 1
+   },
+   {
+    "quote": "近距離移動には、軽自動車・二輪車を使用○毎月総務部長車の効率運転",
+    "url": "https://yamatoseisakusyo.jp/wp/wp-content/themes/yamatoseisaku/assets/file/2025-1.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ネジ締めロボットのエラー回数削減等○毎月製造部長製造工程の見直し（6部署が各1件実施）",
+    "url": "https://yamatoseisakusyo.jp/wp/wp-content/themes/yamatoseisaku/assets/file/2025-1.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ねじ締めロボットを1台導入",
+    "url": "https://yamatoseisakusyo.jp/wp/wp-content/themes/yamatoseisaku/assets/file/2025-1.pdf",
+    "pass": 2
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "自動二輪車、汎用機用エアクリーナー、オイルクリーナ、その他エンジン部品、合成樹脂成形品",
+    "url": "https://yamatoseisakusyo.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "手首骨折手術における形状選定の為の高価なチタンプレートをプラスチックで安価に生産できないか",
+    "url": "https://yamatoseisakusyo.jp/service/plate",
+    "pass": 1
+   },
+   {
+    "quote": "また、従来のチタンプレートから大幅なコストダウンを実現しました",
+    "url": "https://yamatoseisakusyo.jp/service/plate",
+    "pass": 1
+   },
+   {
+    "quote": "選定したものと同じ形状の骨接合プレート（チタン製）を患者の骨に固定する",
+    "url": "https://yamatoseisakusyo.jp/service/plate",
+    "pass": 1
+   },
+   {
+    "quote": "2. チタンプレート準備：同形状のチタン製を用意",
+    "url": "https://yamatoseisakusyo.jp/service/plate",
+    "pass": 1
+   },
+   {
+    "quote": "3. 手術完了：チタンプレートで固定",
+    "url": "https://yamatoseisakusyo.jp/service/plate",
+    "pass": 1
+   },
+   {
+    "quote": "自動二輪車・汎用機用エアクリーナー / オイルクリーナー、その他エンジン部品、合成樹脂成形品",
+    "url": "https://yamatoseisakusyo.jp/recruit/about",
+    "pass": 1
+   },
+   {
+    "quote": "⑴ 歩留りの改善、不良品の削減、樹脂の再利用等を通じ削減します",
+    "url": "https://yamatoseisakusyo.jp/wp/wp-content/themes/yamatoseisaku/assets/file/2025-1.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "毎月製造部長射出成形時に発生する不要樹脂の再利用",
+    "url": "https://yamatoseisakusyo.jp/wp/wp-content/themes/yamatoseisaku/assets/file/2025-1.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "・2022年度から2024年度にかけて、射出成型時に発生する樹脂の不要物（スプルー・ランナー・ゲー",
+    "url": "https://yamatoseisakusyo.jp/wp/wp-content/themes/yamatoseisaku/assets/file/2025-1.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "・廃棄物排出量については、歩留り改善、不良品削減、樹脂材の再利用推進などの取組みを継続して",
+    "url": "https://yamatoseisakusyo.jp/wp/wp-content/themes/yamatoseisaku/assets/file/2025-1.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "して再利用した〇毎月製造部長射出成形時に発生する不要樹脂の再利用",
+    "url": "https://yamatoseisakusyo.jp/wp/wp-content/themes/yamatoseisaku/assets/file/2025-1.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "〇合成樹脂類等3ｔ以上指定可燃物の消防署への届出及び取扱い場所に数量の表示を掲示第33条浜松市火災予防条例",
+    "url": "https://yamatoseisakusyo.jp/wp/wp-content/themes/yamatoseisaku/assets/file/2025-1.pdf",
+    "pass": 2
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "YAMATOのロゴはヤマト製作所の『Y』、未知への挑戦を表す『X』をモチーフに、創業来一貫して世の中へ提供してきたエアクリーナの特徴を『青』と『緑』の色により表現しています",
+    "url": "https://yamatoseisakusyo.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "Xは未知への挑戦を意味し、新しいことへ常に挑み続けるYAMATOの姿勢を表しています",
+    "url": "https://yamatoseisakusyo.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "YAMATOのコーポレートカラーは、地球の青色、自然や植物の緑色となっています",
+    "url": "https://yamatoseisakusyo.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "Yamato Filter (Thailand) Co.,Ltd.設立 資本金7,000万バーツ",
+    "url": "https://yamatoseisakusyo.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "Yamato Filter (Thailand) Co.,Ltd.「増資資本金9,700万バーツ」 へ",
+    "url": "https://yamatoseisakusyo.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "Yamato Filter (Thailand) Co.,Ltd.「増資資本金24,700万バーツ」 へ",
+    "url": "https://yamatoseisakusyo.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "Yamato Filter (Thailand) Co.,Ltd.工場取得",
+    "url": "https://yamatoseisakusyo.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンター",
+    "url": "https://yamatoseisakusyo.jp/service/equip",
+    "pass": 1
+   },
+   {
+    "quote": "タイ：Yamato Filter (Thailand) Co.,Ltd.",
+    "url": "https://yamatoseisakusyo.jp/company/base",
+    "pass": 1
+   },
+   {
+    "quote": "Yamato Filter (Thailand) Co.,Ltd.",
+    "url": "https://yamatoseisakusyo.jp/company/base",
+    "pass": 1
+   },
+   {
+    "quote": "Managing Director Masami Okabe",
+    "url": "https://yamatoseisakusyo.jp/company/base",
+    "pass": 1
+   },
+   {
+    "quote": "150/63 M.9 Pinthong Industrial Estate(Laemchabang)T.Nongkham A.Sriracha Chonburi 20110",
+    "url": "https://yamatoseisakusyo.jp/company/base",
+    "pass": 1
+   },
+   {
+    "quote": "Yamato Filter (Thailand) Co., Ltd. 設立 資本金7,000万バーツ",
+    "url": "https://yamatoseisakusyo.jp/company/base",
+    "pass": 1
+   },
+   {
+    "quote": "https://yamatoseisakusyo.jp",
+    "url": "https://yamatoseisakusyo.jp/recruit/about",
+    "pass": 1
+   },
+   {
+    "quote": "タイ：Yamato Filter (Thailand) Co.,Ltd.",
+    "url": "https://yamatoseisakusyo.jp/recruit/about",
+    "pass": 1
+   },
+   {
+    "quote": "150/63 M.9 Pinthong Industrial Estate(Laemchabang)T.Nongkham A.Sriracha Chonburi 20110",
+    "url": "https://yamatoseisakusyo.jp/recruit/about",
+    "pass": 1
+   },
+   {
+    "quote": "E-Mail yamato-somu@yamatoseisakusyo.co.jp",
+    "url": "https://yamatoseisakusyo.jp/wp/wp-content/themes/yamatoseisaku/assets/file/2025-1.pdf",
+    "pass": 2
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "E-Mail yamato-somu@yamatoseisakusyo.co.jp",
+    "url": "https://yamatoseisakusyo.jp/wp/wp-content/themes/yamatoseisaku/assets/file/2025-1.pdf",
+    "pass": 2
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://yamatoseisakusyo.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yamatoseisakusyo.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yamatoseisakusyo.jp/service",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yamatoseisakusyo.jp/service/equip",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yamatoseisakusyo.jp/service/plate",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yamatoseisakusyo.jp/products",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yamatoseisakusyo.jp/company/base",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yamatoseisakusyo.jp/service/developmentsystem",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yamatoseisakusyo.jp/recruit",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yamatoseisakusyo.jp/wp/wp-content/themes/yamatoseisaku/assets/img/product/img_product1-1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://yamatoseisakusyo.jp/wp/wp-content/themes/yamatoseisaku/assets/img/product/img_product1-2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://yamatoseisakusyo.jp/wp/wp-content/themes/yamatoseisaku/assets/img/product/img_product1-3.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://yamatoseisakusyo.jp/wp/wp-content/themes/yamatoseisaku/assets/img/product/img_product1-4.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://yamatoseisakusyo.jp/wp/wp-content/themes/yamatoseisaku/assets/img/product/img_product1-5.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://yamatoseisakusyo.jp/wp/wp-content/themes/yamatoseisaku/assets/img/product/img_product1-6.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://yamatoseisakusyo.jp/wp/wp-content/themes/yamatoseisaku/assets/img/product/img_product2-1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://yamatoseisakusyo.jp/wp/wp-content/themes/yamatoseisaku/assets/img/product/img_product2-2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://yamatoseisakusyo.jp/wp/wp-content/themes/yamatoseisaku/assets/img/product/img_product2-3.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://yamatoseisakusyo.jp/wp/wp-content/themes/yamatoseisaku/assets/img/product/img_product2-4.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://yamatoseisakusyo.jp/wp/wp-content/themes/yamatoseisaku/assets/img/product/img_product2-5.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://yamatoseisakusyo.jp/wp/wp-content/themes/yamatoseisaku/assets/img/product/img_product3-1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://yamatoseisakusyo.jp/wp/wp-content/themes/yamatoseisaku/assets/img/product/img_product5-1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://yamatoseisakusyo.jp/wp/wp-content/themes/yamatoseisaku/assets/img/product/img_product5-2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://yamatoseisakusyo.jp/wp/wp-content/themes/yamatoseisaku/assets/img/product/img_product5-3.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://yamatoseisakusyo.jp/wp/wp-content/themes/yamatoseisaku/assets/img/product/img_product5-4.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://yamatoseisakusyo.jp/wp/wp-content/themes/yamatoseisaku/assets/img/product/img_product5-5.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://yamatoseisakusyo.jp/service/equip",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yamatoseisakusyo.jp/recruit/about",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://yamatoseisakusyo.jp/wp/wp-content/themes/yamatoseisaku/assets/file/2025-1.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://yamatoseisakusyo.jp/wp/wp-content/themes/yamatoseisaku/assets/img/product/img_product1-1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://yamatoseisakusyo.jp/wp/wp-content/themes/yamatoseisaku/assets/img/product/img_product1-2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://yamatoseisakusyo.jp/wp/wp-content/themes/yamatoseisaku/assets/img/product/img_product1-3.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://yamatoseisakusyo.jp/wp/wp-content/themes/yamatoseisaku/assets/img/product/img_product1-4.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://yamatoseisakusyo.jp/wp/wp-content/themes/yamatoseisaku/assets/img/product/img_product1-5.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://yamatoseisakusyo.jp/wp/wp-content/themes/yamatoseisaku/assets/img/product/img_product1-6.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://yamatoseisakusyo.jp/wp/wp-content/themes/yamatoseisaku/assets/img/product/img_product2-1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://yamatoseisakusyo.jp/wp/wp-content/themes/yamatoseisaku/assets/img/product/img_product2-2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://yamatoseisakusyo.jp/wp/wp-content/themes/yamatoseisaku/assets/img/product/img_product2-3.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://yamatoseisakusyo.jp/wp/wp-content/themes/yamatoseisaku/assets/img/product/img_product2-4.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://yamatoseisakusyo.jp/wp/wp-content/themes/yamatoseisaku/assets/img/product/img_product2-5.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://yamatoseisakusyo.jp/wp/wp-content/themes/yamatoseisaku/assets/img/product/img_product3-1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": []
+ },
+ "search_log": [
+  {
+   "query": "ヤマト製作所 本社、本社工場、第2工場、第3工場、組立工場 取扱製品 試作 小ロット",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ヤマト製作所 本社、本社工場、第2工場、第3工場、組立工場 会社概要 事業内容",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ヤマト製作所 本社、本社工場、第2工場、第3工場、組立工場 お問い合わせ メール",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com ヤマト製作所 本社、本社工場、第2工場、第3工場、組立工場",
+   "results": [
+    "https://note.com/yamatoseisakusyo/n/n6aa10e1b09fa",
+    "https://note.com/yamatoseisakusyo/all",
+    "https://note.com/yamatoseisakusyo",
+    "https://note.com/yamatoseisakusyo/n/n86c1cb472c7a",
+    "https://tales.note.com/",
+    "https://note.com/sankituushin/n/n616f13ee2bca",
+    "https://note.com/holy_viper7334/n/ne38090ace20c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ヤマト製作所 本社、本社工場、第2工場、第3工場、組立工場",
+   "results": [
+    "https://x.com/shizushin_hama/status/2079783063756955771",
+    "https://jf.x.com/images/media-preview/2123613028721766587",
+    "https://x.com/kansai_kenchiku/status/2041444699286937617",
+    "https://x.com/yamatomfg",
+    "https://x.com/TEKKOSHIMBUN/status/2056868275905257601",
+    "https://x.com/ibarakishimbun/status/2034783791156490565",
+    "https://x.com/yamaha_bike/status/2008353180330193105"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ヤマト製作所 本社、本社工場、第2工場、第3工場、組立工場",
+   "results": [
+    "https://jp.linkedin.com/in/啓太-浅田-b928b4267",
+    "https://www.linkedin.com/in/federico-lascano-8943764",
+    "https://pk.linkedin.com/in/babumod420",
+    "https://uk.linkedin.com/in/robertocastangia",
+    "https://ca.linkedin.com/in/stephanie-fadous-06739522",
+    "https://jp.linkedin.com/company/yamato-scientific",
+    "https://www.linkedin.com/in/nathalia-g-filgueiras-74201a393"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ヤマト製作所 本社、本社工場、第2工場、第3工場、組立工場",
+   "results": [
+    "https://www.facebook.com/YAMATOSEISAKUSYO/",
+    "https://www.facebook.com/pages/ヤマト製作所/137569096403667/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/yamatomfg/",
+    "https://www.facebook.com/pages/株式会社+ヤマト機型製作所/110623095288792/",
+    "https://www.facebook.com/tomoaki.saruhashi/",
+    "https://www.facebook.com/Shinkenchikusha/posts/ヤマト本社ビル日建設計-kajima-design撮影-新建築社写真部創業100周年を期に本社を移転新築したふたつの敷地右a棟左b棟の中央に幅員4000mmの区/1261631705969711/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ヤマト製作所 本社、本社工場、第2工場、第3工場、組立工場 note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ヤマト製作所 本社、本社工場、第2工場、第3工場、組立工場 X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {}
+}

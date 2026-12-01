@@ -1,0 +1,337 @@
+{
+ "name": "株式会社中央機械製作所 本社工場、神戸工場",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T15:55:28.476329+00:00",
+ "official_url": "https://www.chuoukikai.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒532-0033 大阪市淀川区新高4丁目1番17号",
+    "url": "https://www.chuoukikai.co.jp/company",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　浦野 勉",
+    "url": "https://www.chuoukikai.co.jp/company",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "65名（令和5年1月現在）",
+    "url": "https://www.chuoukikai.co.jp/company",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "溶接機部品の加工および組立 変圧器部品の加工および組立 高機能メカトロ部品の加工および組立 半導体製造用ユニット部品の加工 ロボット部品の加工および組立 大型特殊精密部品加工 その他ステンレスおよび非鉄金属を含むあらゆる金属の精密加工",
+    "url": "https://www.chuoukikai.co.jp/company",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "株式会社ダイヘン ダイヘン産業機器株式会社 ダイヘンテック株式会社 ダイヘンスタッド株式会社 四変テック株式会社 川崎重工業株式会社 川重商事株式会社 株式会社岩崎電機製作所 奥村金属株式会社 総研電気株式会社 その他",
+    "url": "https://www.chuoukikai.co.jp/company",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "新規製品のお問い合わせには1個から量産までスピーディな見積り対応を行い、約16社の協力会社を含めた総合力で、あらゆる加工・処理にお応えします",
+    "url": "https://www.chuoukikai.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは産業機械部品の加工、産業機械製品の組立に取り組み、日本のモノづくりの進歩を足元から支えるべく前進を続けています",
+    "url": "https://www.chuoukikai.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "お客様のご要望に最大限お応えすべく、安全かつ確実な工程管理によって高品質の製品を納品します",
+    "url": "https://www.chuoukikai.co.jp/quality",
+    "pass": 1
+   },
+   {
+    "quote": "削り出された製品は、最新の三次元測定機によって図面指示通りであるか厳しく検査されます",
+    "url": "https://www.chuoukikai.co.jp/quality",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2082986/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、1954年（昭和29年）の創業以来、産業機械部品加工、産業機械製品組立に携わり、",
+    "url": "https://mono.ipros.com/company/detail/2082986/",
+    "pass": 3
+   },
+   {
+    "quote": "本社工場では、NC旋盤、マシニング加工機での切削加工部門と多品種小ロット製品の組立を行う組立部門を有しております",
+    "url": "https://mono.ipros.com/company/detail/2082986/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/2082986/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "当社の多品種少量生産を支えているのは、小回りの効く生産システムです",
+    "url": "https://www.chuoukikai.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "多品種少量生産における品質の向上、納期の遵守、リードタイムの短縮を追求しています",
+    "url": "https://www.chuoukikai.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "温度管理された最新工場内で高い精度を維持しながら、多品種少量の24時間連続生産を可能にしています",
+    "url": "https://www.chuoukikai.co.jp/quality",
+    "pass": 1
+   },
+   {
+    "quote": "本社工場では、NC旋盤、マシニング加工機での切削加工部門と多品種小ロット製品の組立を行う組立部門を有しております",
+    "url": "https://mono.ipros.com/company/detail/2082986/",
+    "pass": 3
+   },
+   {
+    "quote": "神戸工場では、FMS(フレキシブルマニュファクチャリングシステム)を導入し、鋳物品の切削加工を中心に多品種小ロットでの24時間自動化生産を行っております",
+    "url": "https://mono.ipros.com/company/detail/2082986/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "新規製品のお問い合わせには1個から量産までスピーディな見積り対応を行い、約16社の協力会社を含めた総合力で、あらゆる加工・処理にお応えします",
+    "url": "https://www.chuoukikai.co.jp/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "溶接ロボットはもちろん、半導体や医療用ロボットの需要が増す中で、より高精度な独自技術と、より高効率な生産システムを確立",
+    "url": "https://www.chuoukikai.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "「CAD/CAMによる治具設計」から、FMS（フレキシブル生産システム）による「自動加工」や0.001mm単位の精緻な「表面処理」、電子化された「組立」支援、三次元測定機による「検査」に至るまで",
+    "url": "https://www.chuoukikai.co.jp/quality",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "「CAD/CAMによる治具設計」から、FMS（フレキシブル生産システム）による「自動加工」や0.001mm単位の精緻な「表面処理」、電子化された「組立」支援、三次元測定機による「検査」に至るまで",
+    "url": "https://www.chuoukikai.co.jp/quality",
+    "pass": 1
+   },
+   {
+    "quote": "CAD/CAM を利用することにより品質向上はもちろん、納期短縮やコストダウンにもつながります",
+    "url": "https://www.chuoukikai.co.jp/quality",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "企業情報 | 株式会社中央機械製作所株式会社中央機械製作所中央機械製作所 | 企業情報 | イプロスものづくり株式会社中央機械製作所 神戸工場（神戸市/精密機械器具）の電話番号...株式会社中央機械製作所 本社工場、神戸工場中央機械製作所 | 企業情報 | イプロス株式会社中央機械製作所神戸工場｜Baseconnect — 1954年（昭和29年）、戦後の高度成長期のスタートラインに創業して以来約70年。 私たちは産業機械部品の加工、産業機械製品の組立に取り組み、日本のモノづくりの進歩を足元から支えるべく前進を続けています。 株式会社中央機械製作所は、1954年（昭和29年）の創業以来、産業機械部品加工・産業機械製品組立に取り組み、日本のモノづくりの進歩を足元から支えるべく前進を続けています。 中央機械製作所の企業情報や製品・サービス、関連カタログをご紹介。 先進の加工技術、品質管理体制で",
+    "url": "https://www.chuoukikai.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "中央機械製作所 | 企業情報 | イプロスものづくり株式会社中央機械製作所 神戸工場（神戸市/精密機械器具）の電話番号...株式会社中央機械製作所 本社工場、神戸工場中央機械製作所 | 企業情報 | イプロス株式会社中央機械製作所神戸工場｜Baseconnect — 中央機械製作所の企業情報や製品・サービス、関連カタログをご紹介。 先進の加工技術、品質管理体制で新しい時代のニーズにお応えします。 イプロスものづくりでは、製造・加工受託など製造業向けの情報を多数掲載。 株式会社中央機械製作所 神戸工場（精密機械器具）の電話番号は078-939-3026、住所は兵庫県神戸市西区見津が丘5丁目5−1、最寄り駅は木津駅です。 わかりやすい地図、アクセス情報、最寄り駅や現在地からのルート案内、周辺の精密機械器具情報も掲載。 先進の加工技術、品質管理体制で新しい時代のニーズにお応えします。 当社は、1",
+    "url": "https://mono.ipros.com/company/detail/2082986/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社中央機械製作所 神戸工場（神戸市/精密機械器具）の電話番号...株式会社中央機械製作所 本社工場、神戸工場中央機械製作所 | 企業情報 | イプロス株式会社中央機械製作所神戸工場｜Baseconnect — 株式会社中央機械製作所 神戸工場（精密機械器具）の電話番号は078-939-3026、住所は兵庫県神戸市西区見津が丘5丁目5−1、最寄り駅は木津駅です。 わかりやすい地図、アクセス情報、最寄り駅や現在地からのルート案内、周辺の精密機械器具情報も掲載。 先進の加工技術、品質管理体制で新しい時代のニーズにお応えします。 当社は、1954年（昭和29年）の創業以来、産業機械部品加工、産業機械製品組立に携わり、 お客様のより高いニーズに応えるため、独自の技術の確立、品質の向上に努めて参りました。 Jun 5, 2025 · 中央機械製作所の企業情報 先進の加工技術、品質管理体制で新しい",
+    "url": "https://www.mapion.co.jp/phonebook/M26042/28111/22830833669/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.chuoukikai.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chuoukikai.co.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chuoukikai.co.jp/quality",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chuoukikai.co.jp/recruit0",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2082986/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.chuo-seisakusho.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "中央機械製作所 本社工場、神戸工場 取扱製品 試作 小ロット",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "中央機械製作所 本社工場、神戸工場 会社概要 事業内容",
+   "results": [
+    "https://www.chuoukikai.co.jp/company",
+    "https://www.chuoukikai.co.jp/",
+    "https://mono.ipros.com/company/detail/2082986/",
+    "https://www.mapion.co.jp/phonebook/M26042/28111/22830833669/",
+    "https://www.ipros.com/company/detail/2082986/",
+    "https://baseconnect.in/branch_offices/b9500989-1af0-4088-be27-8792b8ef590e",
+    "https://mono.ipros.com/company/detail/2082986/category/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "中央機械製作所 本社工場、神戸工場 お問い合わせ メール",
+   "results": [
+    "https://www.chuoukikai.co.jp/contact",
+    "https://www.chuoukikai.co.jp/",
+    "http://www.chuo-seisakusho.co.jp/contact/",
+    "https://www.toakikai.co.jp/contact/",
+    "http://www.chuokeiki.co.jp/contact.html",
+    "https://www.central-mc.co.jp/contact/",
+    "https://mono.ipros.com/company/detail/2082986/category/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 中央機械製作所 本社工場、神戸工場",
+   "results": [
+    "https://note.com/sankituushin/n/n212d3e25feb5",
+    "https://note.com/dashboard",
+    "https://note.com/hirokimiyano/n/n58c7dcca097b",
+    "https://note.com/sankituushin/n/n0ad16b87852e",
+    "https://note.com/semicontimes/n/n0ec8962447d2",
+    "https://note.com/note_spica/n/nd4f859863d85",
+    "https://note.com/narikoma_food/n/na0cb51f7716f"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 中央機械製作所 本社工場、神戸工場",
+   "results": [
+    "https://jf.x.com/images/media-preview/2105230500763939005",
+    "https://x.com/fujielectric_jp/status/1865909227610357761",
+    "https://x.com/kobeshinbun/status/2107415609818640671",
+    "https://x.com/i/trending/2116435844219523425",
+    "https://x.com/Chuoden_CEW",
+    "https://x.com/nara_machinery",
+    "https://x.com/nhk_KOBE_/status/2021057098679976006"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 中央機械製作所 本社工場、神戸工場",
+   "results": [
+    "https://jp.linkedin.com/company/中央機械（株）",
+    "https://jp.linkedin.com/in/康毅-橋本-62aa671a4/en",
+    "https://ch.linkedin.com/in/melissa-mulholland",
+    "https://www.linkedin.com/jobs",
+    "https://tw.linkedin.com/company/capital-machinery-ltd",
+    "https://www.linkedin.com/jobs/sports-2027-internships-jobs",
+    "https://hu.linkedin.com/in/judit-csenge-vizi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 中央機械製作所 本社工場、神戸工場",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "中央機械製作所 本社工場、神戸工場 note 社長",
+   "results": [
+    "https://www.chuoukikai.co.jp/company",
+    "https://www.chuoukikai.co.jp/",
+    "https://www.chuo-seisakusho.co.jp/company/profile/",
+    "https://works.aqsh.co.jp/companies/6120001056858",
+    "https://mono.ipros.com/company/detail/2082986/category/",
+    "https://mono.ipros.com/company/detail/2082986/",
+    "https://www.chuo-seisakusho.co.jp/company/greeting/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "中央機械製作所 本社工場、神戸工場 X 投稿",
+   "results": [
+    "https://www.chuoukikai.co.jp/",
+    "https://www.chuoukikai.co.jp/news",
+    "https://jp.indeed.com/cmp/中央機械製作所-神戸工場/reviews",
+    "https://arwrk.net/recruit/chuoukikai",
+    "https://www.yokogawa-yess.co.jp/archives/production/4232",
+    "https://x.com/Shiromaru6912/status/2126899671046226139",
+    "https://www.chuo-seisakusho.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部2頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部2頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部2頁・検索9回）"
+ }
+}

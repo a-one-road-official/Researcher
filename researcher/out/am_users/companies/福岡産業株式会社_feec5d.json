@@ -1,0 +1,460 @@
+{
+ "name": "福岡産業株式会社",
+ "aliases": [],
+ "context": "ipros_all:一品物",
+ "researched_at": "2026-12-01T16:23:31.141229+00:00",
+ "official_url": "http://www.fukuoka-sangyo.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社",
+    "value": "東京事業所 長浜第2工場",
+    "url": "https://www.fukuoka-sangyo.co.jp/company.php",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "滋賀県長浜市神照町888-6",
+    "url": "https://www.fukuoka-sangyo.co.jp/company.php",
+    "pass": 1
+   },
+   {
+    "label": "本社従業員数",
+    "value": "45名 管理・業務・営業　10名 技術・製造　35名",
+    "url": "https://www.fukuoka-sangyo.co.jp/company.php",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "東京都町田市鶴間8-3-1",
+    "url": "https://www.fukuoka-sangyo.co.jp/company.php",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "滋賀県長浜市八幡中山町803",
+    "url": "https://www.fukuoka-sangyo.co.jp/company.php",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "営業品目",
+    "value": "会社沿革 取引銀行 納入先 仕入先",
+    "url": "https://www.fukuoka-sangyo.co.jp/company.php",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "20名 営業・技術　4名 製造・業務　16名",
+    "url": "https://www.fukuoka-sangyo.co.jp/company.php",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "13名",
+    "url": "https://www.fukuoka-sangyo.co.jp/company.php",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "顧客ニーズを先取りし顧客の満足する製品を提供致します",
+    "url": "https://www.fukuoka-sangyo.co.jp/company.php",
+    "pass": 1
+   },
+   {
+    "quote": "設備は最先端の全自動両端圧着機や各種測定器を完備し、高品質で信頼性の高い製品を生産致します",
+    "url": "https://www.fukuoka-sangyo.co.jp/company.php",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "「一品物から量産品」まで、少数生産品や特注・特急品へも素早く対応し、お客様に積極的に提案の出来るプロ集団です",
+    "url": "https://www.fukuoka-sangyo.co.jp/company.php",
+    "pass": 1
+   },
+   {
+    "quote": "従来からの多品種少量・短納期対応の更なる充実と、量産品との両面に対応可能な工場として全自動圧着機等の設備増強を行う",
+    "url": "https://www.fukuoka-sangyo.co.jp/company.php",
+    "pass": 1
+   },
+   {
+    "quote": "多品種対応の業務スピード化を目指し、図面管理 光ファイリングシステムを導入",
+    "url": "https://www.fukuoka-sangyo.co.jp/company.php",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "SXAM-001T-P0.6",
+    "url": "https://www.fukuoka-sangyo.co.jp/tanshi_list.php",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "福岡産業株式会社｜UL登録工場｜ワイヤーハーネスケーブル加工｜ — 福岡産業株式会社 本社 〒 526-0015 滋賀県長浜市神照町888-6 TEL: 0749-63-2494 FAX: 0749-62-2827 東京事業所 〒 194-0004 東京都町田市鶴間8-3-1 TEL: 042-795-5870 FAX: 042-795-5879 長浜第2工場 〒 526-0021 滋賀県長浜市八幡中山町803 TEL: 0749-65-5780 FAX: 0749-65-5790",
+    "url": "http://fukuoka-sangyo.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "福岡産業株式会社 - 会社概要 — 福岡産業株式会社の事業概要 各種電線、切断、端末処理加工 コンピューターケーブル 、ワイヤーハーネス 端子圧着、圧接、融着加工電線、 特殊電線、端子、コネクタ、チューブ 販売 電子機器設計組立、電子部品販売",
+    "url": "https://www.atengineer.com/pr/fukuoka-sangyo/company",
+    "pass": 3
+   },
+   {
+    "quote": "福岡産業株式会社 | 加工会社ナビ — 福岡産業株式会社の 概要 同社は、家庭用電化製品から金融・防災・医療機器、インフラ設備まで、幅広い産業機器向けのワイヤーハーネスを製造しています。 電気配線ケーブルの加工やケーブルアッセンブリー品の生産も手がけています。",
+    "url": "https://eigyo-mfg.com/service/navi/company/QF0lRHxR5ASP",
+    "pass": 3
+   },
+   {
+    "quote": "福岡産業株式会社｜UL登録工場｜ワイヤーハーネスケーブル加工｜ — 主要取引業種は 防災・エレベータ・金融機器・産業用電源・衛星放送機器 等 幅広い分野に組み込まれています。 「一品物から量産品」まで、少数生産品や特注・特急品へも素早く対応し、お客様に積極的に提案の出来るプロ集団です。",
+    "url": "https://www.fukuoka-sangyo.co.jp/company.php",
+    "pass": 3
+   },
+   {
+    "quote": "福岡産業株式会社｜UL登録工場｜ワイヤーハーネスケーブル加工｜お問い合わせ - 福岡産業開発株式会社お問い合わせフォームお問い合わせ - 九州産業株式会社お問い合わせ - 福岡産業 株式会社 東京都 町田市メールでのお問い合わせ – フタバ産業株式会社お問い合わせ - 流通産業株式会社 — お問い合わせ Inquiry 電話、FAXによるお問い合わせ 本社 TEL 0749-63-2494 FAX 0749-62-2827 IP 050-3400-6701 担当者 中川： s-nakagawa@fukuoka-sangyo.co.jp 辻 ： y-tsuji@fukuoka-sangyo.co.jp 東京事業所 TEL 042-795-5870 FAX 042-795-5879 IP 050-3400-5685 担当者 柳瀬： m-yanase@fukuoka-sangyo.co.jp こ",
+    "url": "https://www.fukuoka-sangyo.co.jp/inquiry.php",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 福岡産業開発株式会社 — この度は、福岡産業開発株式会社のホームページをご覧いただき、誠にありがとうございます。 産業廃棄物の処理などに関するご質問・ご相談は、お電話または、下記お問い合わせフォームよりお気軽にお問い合わせください。",
+    "url": "https://fsk-sanpai.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせフォーム — 自動送信メールが届かない場合はメールアドレスの不備が考えられます。 本フォームで取得した個人情報はお問い合わせ対応のためにのみ使用します。 ご不明な点がありましたら福岡産業保健総合支援センターまでお問合せください。",
+    "url": "https://www.fukuokas.johas.go.jp/mailforms/mailform01.html",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お急ぎの方は、お電話でのお問い合わせをご利用ください",
+    "url": "https://fsk-sanpai.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "また、当初情報が収集された時点で述べた内容と異なった方法で個人情報を使用する場合も、本ウェブサイトに掲載または電子メールにてご連絡させていただきます",
+    "url": "https://fsk-sanpai.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お申し込み後に自動送信メールをお送りしております",
+    "url": "https://www.fukuokas.johas.go.jp/mailforms/mailform01.html",
+    "pass": 3
+   },
+   {
+    "quote": "自動送信メールが届かない場合はメールアドレスの不備が考えられます",
+    "url": "https://www.fukuokas.johas.go.jp/mailforms/mailform01.html",
+    "pass": 3
+   },
+   {
+    "quote": "本フォームで取得した個人情報はお問い合わせ対応のためにのみ使用します",
+    "url": "https://www.fukuokas.johas.go.jp/mailforms/mailform01.html",
+    "pass": 3
+   },
+   {
+    "quote": "受付確認メールをお送りしましたのでご確認ください",
+    "url": "https://www.fukuokas.johas.go.jp/mailforms/mailform01.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "福岡産業株式会社 - Facebook 福岡産業株式会社. Industrial Company information@fukuoka-sangyo.co.jp",
+    "url": "https://www.facebook.com/fukuokasangyo/",
+    "pass": 3
+   },
+   {
+    "quote": "産業教育センター | Chikushino-shi Fukuoka - Facebook福岡県産業デザイン協議会 | Fukuoka-shi Fukuoka一般社団法人 福岡県情報サービス産業協会（FISA） | Fukuoka-shi Fuk...ふくおか6次産業化・農商工連携サポートセンター | Fukuoka-shi Fukuo...福吉産業まつり - Facebook福岡産業振興協議会 産業教育センター, Chikushino. 4 followers · 1 was here. 「技術者に資格と誇りを！ 」～福岡労働局長登録教習機関の産業教育セン Sep 7, 2026 · 今年で28回目となる福岡デザインアワードは、1999 年に創設された、中小企業者が製造・販売する商品や サービス等の優れたデザインを評価、発信するコンペ ティションです。 福岡から全国へ、優れたデザインを発信",
+    "url": "https://www.facebook.com/fvec.or.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "福岡県産業デザイン協議会 | Fukuoka-shi Fukuoka一般社団法人 福岡県情報サービス産業協会（FISA） | Fukuoka-shi Fuk...ふくおか6次産業化・農商工連携サポートセンター | Fukuoka-shi Fukuo...福吉産業まつり - Facebook福岡産業振興協議会 Sep 7, 2026 · 今年で28回目となる福岡デザインアワードは、1999 年に創設された、中小企業者が製造・販売する商品や サービス等の優れたデザインを評価、発信するコンペ ティションです。 福岡から全国へ、優れたデザインを発信します。 一般社団法人 福岡県情報サービス産業協会（FISA）, Fukuoka. 133 followers · 5 talking about this. 一般社団法人 福岡県情報サービス産業協会（fisa）の「情報提供サイト」です。 ふくおか6次産",
+    "url": "https://www.facebook.com/fida.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "一般社団法人 福岡県情報サービス産業協会（FISA） | Fukuoka-shi Fuk...ふくおか6次産業化・農商工連携サポートセンター | Fukuoka-shi Fukuo...福吉産業まつり - Facebook福岡産業振興協議会 一般社団法人 福岡県情報サービス産業協会（FISA）, Fukuoka. 133 followers · 5 talking about this. 一般社団法人 福岡県情報サービス産業協会（fisa）の「情報提供サイト」です。 ふくおか6次産業化・農商工連携サポートセンター, Fukuoka. 634 followers · 8 were here. ふくおか6次産業化・農商工連携サポートセンターの公式facebookページです ここでしか手に入らない景品もりだくさん‼️ 物販ではオール300円コーナーや、 韓国子ども向け雑貨コーナーもご用意します‼",
+    "url": "https://www.facebook.com/FISAFukuoka/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.fukuoka-sangyo.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fukuoka-sangyo.co.jp/company.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fukuoka-sangyo.co.jp/disp.php?kubun=seihin",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fukuoka-sangyo.co.jp/disp.php?kubun=setsubi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.fukuoka-sangyo.co.jp/img/product/tray.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.fukuoka-sangyo.co.jp/tanshi_list.php",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://www.fukuoka-sangyo.co.jp/img/product/product01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.fukuoka-sangyo.co.jp/img/product/product02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.fukuoka-sangyo.co.jp/img/product/product03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://gok-den.com/small-lot",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fukuda-kk.com/service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://katachi.shiokonbu.com/factory/cosmetics-oem/fukuoka/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://fukuoka-sangyo.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atengineer.com/pr/fukuoka-sangyo/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fuji-i.com/company/profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fsk-sanpai.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fukuokas.johas.go.jp/mailforms/mailform01.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/fukuokasangyo/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/fvec.or.jp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/fida.jp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/FISAFukuoka/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "福岡産業 取扱製品 試作 小ロット",
+   "results": [
+    "https://gok-den.com/small-lot",
+    "https://fukuda-kk.com/service/",
+    "https://katachi.shiokonbu.com/factory/cosmetics-oem/fukuoka/",
+    "http://www.zen.co.jp/",
+    "https://www.zen.co.jp/area/kyusyu/",
+    "https://www.chikushi-k.co.jp/",
+    "http://techno-q.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "福岡産業 会社概要 事業内容",
+   "results": [
+    "http://fukuoka-sangyo.co.jp/",
+    "https://www.atengineer.com/pr/fukuoka-sangyo/company",
+    "https://fuji-i.com/company/profile/",
+    "https://eigyo-mfg.com/service/navi/company/QF0lRHxR5ASP",
+    "https://www.fukuoka-sangyo.co.jp/company.php",
+    "https://fsk-sanpai.com/outline/",
+    "https://www.ujifuku.co.jp/company.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "福岡産業 お問い合わせ メール",
+   "results": [
+    "https://www.fukuoka-sangyo.co.jp/inquiry.php",
+    "https://fsk-sanpai.com/contact/",
+    "https://www.fukuokas.johas.go.jp/mailforms/mailform01.html",
+    "https://kyushu-sangyo.jp/contact",
+    "https://futabasangyo.com/contact/",
+    "https://ryutsu.net/contact/",
+    "https://ja.nc-net.or.jp/company/70074/inquiry/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 福岡産業",
+   "results": [
+    "https://note.com/shin_tigerjet/n/n56eab322fbf5",
+    "https://note.com/shin_tigerjet/n/n5314773f537d",
+    "https://note.com/komayuya4612/n/n0b25a05e6e9c",
+    "https://note.com/kyushu_biztaro/n/n1b90e45a298b",
+    "https://note.com/areaia/n/ndb22464de029",
+    "https://note.com/nifty_agapan1691/n/nfd0928848599",
+    "https://note.com/cyocan/n/n4d94b9b93756"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 福岡産業",
+   "results": [
+    "https://x.com/kyusan_kouhou",
+    "https://x.com/meti_kyushu",
+    "https://x.com/fvecorjp",
+    "https://x.com/fukunaman/status/2100927522762625521",
+    "https://x.com/hoan_kyushu",
+    "https://x.com/GFF_PR",
+    "https://x.com/Nikkan_Events/status/2109813341267059198"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 福岡産業",
+   "results": [
+    "https://jp.linkedin.com/in/紀子-福岡-729b4011b",
+    "https://vd.linkedin.com/company/classmethod",
+    "https://sg.linkedin.com/in/sylvain-cazard",
+    "https://jp.linkedin.com/in/masamasashiyatgmailcom",
+    "https://www.linkedin.com/company/kyulux",
+    "https://mo.linkedin.com/company/bizreach-pr",
+    "https://www.linkedin.com/posts/rami-tadashi-miyahara-18371526_福岡県バイオ分野に官民で716億円投資促す地域産業クラスター-日本経済新聞-activity-7532015868499701760-q7oc"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 福岡産業",
+   "results": [
+    "https://www.facebook.com/fukuokasangyo/",
+    "https://www.facebook.com/fvec.or.jp/",
+    "https://www.facebook.com/fida.jp/",
+    "https://www.facebook.com/FISAFukuoka/",
+    "https://www.facebook.com/fukuoka6jika/",
+    "https://www.facebook.com/people/福岡産業振興協議会/100070345754168/",
+    "https://www.facebook.com/fukuyoshi.sangyo.matsuri/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "福岡産業 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "http://fukuoka-sangyo.co.jp/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://www.fukuoka-sangyo.co.jp/company.php",
+    "https://note.com/kyushu_catalyst/n/n3beede22a2af",
+    "http://www.showa-note.co.jp/company/overview.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "福岡産業 X 投稿",
+   "results": [
+    "http://fukuoka-sangyo.co.jp/",
+    "https://www.fukuoka-sangyo.co.jp/disp.php?kubun=setsubi",
+    "https://x.com/kyusan_kouhou",
+    "https://x.com/twitfukuoka",
+    "https://search.yahoo.co.jp/realtime/search/福岡/",
+    "https://www.pref.fukuoka.lg.jp/contents/pref-fukuoka-twitter.html",
+    "https://www.fbs.co.jp/post-media/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "代表者": "記載なし（3回確認済み：公式6頁／PDF・画像3件／外部12頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像3件／外部12頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式6頁／PDF・画像3件／外部12頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式6頁／PDF・画像3件／外部12頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式6頁／PDF・画像3件／外部12頁・検索9回）",
+  "製品分野": "記載なし（3回確認済み：公式6頁／PDF・画像3件／外部12頁・検索9回）"
+ }
+}

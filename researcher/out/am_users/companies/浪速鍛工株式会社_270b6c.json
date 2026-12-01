@@ -1,0 +1,575 @@
+{
+ "name": "浪速鍛工株式会社",
+ "aliases": [],
+ "context": "ipros_all:小ロット",
+ "researched_at": "2026-12-01T15:54:07.111874+00:00",
+ "official_url": "http://www.namitan.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "拠点": [
+   {
+    "label": "鍛造工場",
+    "value": "得意分野は、 小型 / 軽量 / 薄長形状 の鍛造品製造 多種 / 少量生産 への対応が可能 誘導加熱を全面採用 し、 品質の向上と作業環境の改善を実現",
+    "url": "https://namitan.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "label": "金型工場",
+    "value": "自社で使用する鍛造金型の ほぼ100% を製造 3次元CAD / CAMシステム を構築 試作品用金型製造 のご依頼に対応",
+    "url": "https://namitan.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "label": "成品工場",
+    "value": "D / Cアームの冷間加工 ラインが 稼動 マシニングセンター による 鍛造品の加工 ブローチ加工設備 を保有",
+    "url": "https://namitan.co.jp/about/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒537-0001 大阪市東成区深江北２丁目12番20号 Google\n                            Map",
+    "url": "https://namitan.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "ご住所",
+    "value": "〒 -",
+    "url": "https://namitan.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役社長 筒井 健夫",
+    "url": "https://namitan.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "32名　管理6名　鍛造12名　金型6名　機械加工3名　検品他5名",
+    "url": "https://namitan.co.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "だからこそ、常に高品質な製品づくりを行い、お客様に信頼される企業であることが、当社の使命だと考えています",
+    "url": "https://namitan.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "製品情報 | 浪速鍛工｜鍛造加工｜大阪市東成区",
+    "url": "https://namitan.co.jp/item/",
+    "pass": 1
+   },
+   {
+    "quote": "平成21年度「ものづくり中小企業製品開発等支援補助金（試作開発等支援事業）の交付を受ける",
+    "url": "https://namitan.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "設計から完成品まで、製品開発とVAをサポートしますので",
+    "url": "https://mono.ipros.com/product/detail/2000421528/",
+    "pass": 3
+   },
+   {
+    "quote": "お客様と共に歩む企業として優れた品質の製品をお届けするとともに",
+    "url": "https://mono.ipros.com/product/detail/2000421528/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス一覧 (1)",
+    "url": "https://mono.ipros.com/product/detail/2000421528/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "また、従来からの鉄加工にこだわることなく、チタンなどの新素材にチャレンジする探究心を持ち、技術を蓄積することにより、お客様からの要望にお応えし続けることで、さらなる信頼を築いていく所存です",
+    "url": "https://namitan.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "チタン製人工骨、レジャー用品",
+    "url": "https://namitan.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社神戸製鋼所殿の技術指導を得てチタン合金製医療用鍛造品の製造を開始",
+    "url": "https://namitan.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "高速マシニングセンターと三次元CAD/CAMシステムによる放電電極とチタン合金の精密加工を開始",
+    "url": "https://namitan.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "チタン材の保管、切断、外観検査のためにチタン管理室を新設",
+    "url": "https://namitan.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社神戸製鋼所チタン本部殿の認定外注先となる",
+    "url": "https://namitan.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "・その他：チタン製人工骨、レジャー用品",
+    "url": "https://mono.ipros.com/product/detail/2000421528/",
+    "pass": 3
+   },
+   {
+    "quote": "VA，VE提案に力を注ぎ、冷間加工ラインの構築やチタン、",
+    "url": "https://mono.ipros.com/product/detail/2000421528/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "1点物の試作品や小ロットの製造にも対応出来ることが当社の大きな特長です",
+    "url": "https://namitan.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "平成21年度「ものづくり中小企業製品開発等支援補助金（試作開発等支援事業）の交付を受ける",
+    "url": "https://namitan.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "短納期、小ロット生産を得意とした小型鍛造品メーカーです",
+    "url": "https://mono.ipros.com/product/detail/2000421528/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロット生産を得意とした小型鍛造品メーカーとして",
+    "url": "https://mono.ipros.com/product/detail/2000421528/",
+    "pass": 3
+   },
+   {
+    "quote": "木型費で断られた試作鋳物を1個から｜オイルフィルター事例",
+    "url": "https://mono.ipros.com/product/detail/2000421528/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "鍛造とは、高温に熱した金属を金型に入れハンマーで強く叩いて成形する加工法のこと",
+    "url": "https://namitan.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "鍛造加工に必要な金型のほぼ100%を自社内で製造しています",
+    "url": "https://namitan.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "金型の製作には、図面の情報を読み取り、正しく鍛造出来る形状かを想定し、トラブル発生の可能性がある場合は形状の変更提案を行うところまでの技術が必要で、経験値に基づく高度なノウハウが求められます",
+    "url": "https://namitan.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "金型を自社製作することで、金型製造を迅速に行えることはもちろん、設計変更や不具合発生時の対応時間を短くすることで製造全体のレスポンス向上を実現",
+    "url": "https://namitan.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "鍛造金型、加工治具製作",
+    "url": "https://namitan.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "32名 管理6名 鍛造12名 金型6名 機械加工3名 検品他5名",
+    "url": "https://namitan.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "金型製作、機械加工部門拡充のため隣接地に第二工場建設",
+    "url": "https://namitan.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社神戸製鋼所殿の技術指導を得てチタン合金製医療用鍛造品の製造を開始",
+    "url": "https://namitan.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "・金型製作：鍛造金型、加工治具製作",
+    "url": "https://mono.ipros.com/product/detail/2000421528/",
+    "pass": 3
+   },
+   {
+    "quote": "高度成長の波に乗り金型、機械加工設備を加え高品質、短納期、",
+    "url": "https://mono.ipros.com/product/detail/2000421528/",
+    "pass": 3
+   },
+   {
+    "quote": "発泡成形品による自動車部材 車の軽量化開発部品",
+    "url": "https://mono.ipros.com/product/detail/2000421528/",
+    "pass": 3
+   },
+   {
+    "quote": "砂型アルミ鋳物 ブラケット｜1個から月産30個まで 木型から一貫",
+    "url": "https://mono.ipros.com/product/detail/2000421528/",
+    "pass": 3
+   },
+   {
+    "quote": "アルミ金型鋳物｜砂型では多くダイカストでは少ない数量に",
+    "url": "https://mono.ipros.com/product/detail/2000421528/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "3次元CAD / CAMシステム",
+    "url": "https://namitan.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "高速マシニングセンターと三次元CAD/CAMシステムによる放電電極とチタン合金の精密加工を開始",
+    "url": "https://namitan.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "関連リンク - http://www.namitan.co.jp/",
+    "url": "https://mono.ipros.com/product/detail/2000421528/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "浪速鍛工｜鍛造加工｜大阪市東成区 — 浪速鍛工株式会社は、大阪市東成区に拠点を構え鍛造品を製造するものづくり企業です。 建築金物、産業機械や飛行機の部品、作業工具など、小型部品を中心に製造しています。 長年培った高度な技術でお客様のニーズにお応えします。",
+    "url": "https://namitan.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "浪速鍛工について | 浪速鍛工｜鍛造加工｜大阪市東成区 — 浪速鍛工の高度な鍛造技術、金型を自社製作、環境対策などの特長や、工場についての情報をご覧いただけます。 1928年の創業以来、鍛造品加工ひとすじに取り組み、強度と精度が求められる小型の重要部品を中心に製造しています。",
+    "url": "https://namitan.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "鍛造品製造サービス 浪速鍛工 | イプロスものづくり — 短納期、小ロット生産を得意とした小型鍛造品メーカーです 浪速鍛工株式会社は、型鍛造品の製造や・機械加工を行っております。 設計から完成品まで、製品開発とVAをサポートしますので ご要望の際はお気軽にお問い合わせください。",
+    "url": "https://mono.ipros.com/product/detail/2000421528/",
+    "pass": 3
+   },
+   {
+    "quote": "浪速鍛工の製品・サービス一覧｜イプロスものづくり — Jan 9, 2019 · お客様と共に歩む企業として優れた品質の製品をお届けするとともに VA，VE提案に力を注ぎ、冷間加工ラインの構築やチタン、 コバルトクローム合金のネット鍛造等、新分野に挑戦しております。 ご要望の際はお気軽にお問い合わせください。",
+    "url": "https://mono.ipros.com/company/detail/2076546/category/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 浪速鍛工｜鍛造加工｜大阪市東成区浪速鍛工｜鍛造加工｜大阪市東成区浪速鍛工株式会社の会社概要・従業員31名【2026年最新】| SalesNow DB会社案内 | 株式会社浪速工業会社案内 | アイボルトやロットボルト鍛造のことなら浪速鉄工 (アイア...浪速鍛工株式会社（大阪府）の会社概要・役員 | Compalyze浪速鍛工株式会社 | 加工会社ナビ — 大阪市東成区の浪速鍛工の代表あいさつ、会社概要、沿革などの会社情報をご覧いただけます。 浪速鍛工では、建築金物用鍛造品、産業車両用鍛造品、産業機械用鍛造品、作業工具鍛造品、アルミ・チタン・銅合金鍛造品を製造しています。 浪速鍛工株式会社は、大阪市東成区に拠点を構え鍛造品を製造するものづくり企業です。 建築金物、産業機械や飛行機の部品、作業工具など、小型部品を中心に製造しています。 長年培った高度な技術でお客様のニーズにお応",
+    "url": "https://namitan.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 | アイボルトやロットボルト鍛造のことなら浪速鉄工 (アイア...浪速鍛工株式会社（大阪府）の会社概要・役員 | Compalyze浪速鍛工株式会社 | 加工会社ナビ — 会社案内のページです。 アイボルト、アイナット、ロットボルトなど鍛造製品をお探しなら「アイボルト国内販売シェアNO．1」の浪速鉃工へ。 吊るす、引っ張る、留めるなど用途に合った鍛造製品が必ず見つかります。 〒537-0001 大阪府大阪市東成区に本社を置く浪速鍛工株式会社の企業情報。 浪速鍛工株式会社は、型鍛造品の製造と機械加工を主力事業とする金属部品メーカーである。 製造業 (鉄鋼・金属)、1949年設立、社会保険被保険者数29名。 代表者 筒井健夫。 浪速鍛工株式会社の 設備情報 ... 浪速鍛工株式会社の 詳細情報 創業 1928年 設立 1948年8月 従業員数 31名 郵便番号 〒537-0001 住",
+    "url": "https://naniwa-iron.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "浪速鍛工株式会社（大阪府）の会社概要・役員 | Compalyze — 〒537-0001 大阪府大阪市東成区に本社を置く浪速鍛工株式会社の企業情報。 浪速鍛工株式会社は、型鍛造品の製造と機械加工を主力事業とする金属部品メーカーである。 製造業 (鉄鋼・金属)、1949年設立、社会保険被保険者数29名。 代表者 筒井健夫。",
+    "url": "https://compalyze.co.jp/company/5120001013232",
+    "pass": 3
+   },
+   {
+    "quote": "浪速鍛工株式会社 | 加工会社ナビ — 浪速鍛工株式会社の 設備情報 ... 浪速鍛工株式会社の 詳細情報 創業 1928年 設立 1948年8月 従業員数 31名 郵便番号 〒537-0001 住所 大阪府大阪市東成区深江北二丁目12-20 電話番号 06-6981-7285 FAX 06-6974-7122 公式サイト https://namitan.co.jp",
+    "url": "https://eigyo-mfg.com/service/navi/company/jxCx0jAA3Yom",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 浪速鍛工｜鍛造加工｜大阪市東成区 — 当社へのお問い合わせは、お気軽にお電話でお願いします。 TEL. 06-6981-7285 受付時間 月〜金 8:00〜17:00 メールでのお問い合わせをご希望の場合は、下記フォームからお願いします。 後ほど担当者よりご連絡させていただきます。",
+    "url": "https://namitan.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ | 浪速鍛工｜鍛造加工｜大阪市東成区",
+    "url": "https://namitan.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "当社へのお問い合わせは、お気軽にお電話でお願いします",
+    "url": "https://namitan.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "メールでのお問い合わせをご希望の場合は、下記フォームからお願いします",
+    "url": "https://namitan.co.jp/contact/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://namitan.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://namitan.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://namitan.co.jp/item/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://namitan.co.jp/facility/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://namitan.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://namitan.co.jp/news/info/saiyou/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://namitan.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://namitan.co.jp/facility/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://namitan.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://namitan.co.jp/system/wp-content/themes/namitan2023/img/top/product01_1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://namitan.co.jp/system/wp-content/themes/namitan2023/img/top/product01_2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://namitan.co.jp/system/wp-content/themes/namitan2023/img/top/product01_3.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://namitan.co.jp/system/wp-content/themes/namitan2023/img/top/product02_1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://namitan.co.jp/system/wp-content/themes/namitan2023/img/top/product02_2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://namitan.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://namitan.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/product/detail/2000421528/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://namitan.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://namitan.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://naniwa-iron.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://namitan.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://naniwa-iron.com/inquiry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://naniwa-iron.com/inquiry2/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "浪速鍛工 取扱製品 試作 小ロット",
+   "results": [
+    "https://namitan.co.jp/",
+    "https://namitan.co.jp/about/",
+    "https://mono.ipros.com/product/detail/2000421528/",
+    "http://www.sakaguchi-tanko.co.jp/service/lot.php",
+    "https://mono.ipros.com/company/detail/2076546/category/",
+    "https://naniwa-iron.com/aiboruto-ainato/",
+    "https://naniwa-iron.com/five_minuites/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "浪速鍛工 会社概要 事業内容",
+   "results": [
+    "https://namitan.co.jp/company/",
+    "https://namitan.co.jp/",
+    "https://naniwa-iron.com/company/",
+    "https://compalyze.co.jp/company/5120001013232",
+    "https://eigyo-mfg.com/service/navi/company/jxCx0jAA3Yom",
+    "https://salesnow.jp/db/companies/jcbhakes883g0edf",
+    "https://www.nnw-k.com/company/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "浪速鍛工 お問い合わせ メール",
+   "results": [
+    "https://namitan.co.jp/contact/",
+    "https://naniwa-iron.com/inquiry/",
+    "https://naniwa-iron.com/inquiry2/",
+    "https://allyforwork1.wixsite.com/mysite-1/お問い合わせ",
+    "https://namitan.co.jp/",
+    "https://form1.fc2.com/form/?id=331407",
+    "https://www.naniwakogio.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 浪速鍛工",
+   "results": [
+    "https://note.com/takuzona",
+    "https://note.com/mobio_osaka/n/nd7f6ac35c394",
+    "https://note.com/neobri_8080/n/n6418a41718e0",
+    "https://note.com/mobio_osaka/n/n67adcbaaa679",
+    "https://note.com/sakai_innovation/n/n22bc23a64e3f",
+    "https://note.com/wirerope_naniwa/n/n479af6f7b1ed",
+    "https://note.com/wirerope_naniwa/n/nf7ab6f32d3e9"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 浪速鍛工",
+   "results": [
+    "https://jf.x.com/images/media-preview/2107074572944372088",
+    "https://help.x.com/en",
+    "https://x.com/exceed193",
+    "https://x.com/namishocojp",
+    "https://x.com/Naniwamono1",
+    "https://help.x.com/zh-cn/using-x",
+    "https://x.com/NK_takoyakiman"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 浪速鍛工",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 浪速鍛工",
+   "results": [
+    "https://www.facebook.com/pages/浪速鉄工株式会社/512039072245541/",
+    "https://www.facebook.com/naniwakousaku/",
+    "https://www.facebook.com/p/浪速瓦斯鉄工椿下-100069662012118/",
+    "https://www.facebook.com/p/浪速鉄工株式会社-100063747842434/",
+    "https://www.facebook.com/login.php/",
+    "https://www.facebook.com/pages/浪速商工株式会社/509934372374788/",
+    "https://www.facebook.com/100063747842434/posts/実は浪速鉄工株式会社はねじだけじゃないんですパート2弊社ではマッサージクリームも取り扱っております年齢と共に増える悩みつらいと感じる違和感にぜひアッシュミエクリ/564444502357140/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "浪速鍛工 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://namitan.co.jp/company/",
+    "https://compalyze.co.jp/company/5120001013232",
+    "https://namitan.co.jp/about/",
+    "https://smepprd-kansai-meti-gov.note.jp/n/nd9e9e7582682",
+    "https://www.nnw-k.com/company/",
+    "https://naniwa-iron.com/company/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "浪速鍛工 X 投稿",
+   "results": [
+    "https://namitan.co.jp/",
+    "https://namitan.co.jp/news/",
+    "https://namitan.co.jp/about/",
+    "https://x.com/Naniwamono1",
+    "https://x.com/kz_engeki/status/2127605221207712027",
+    "https://search.yahoo.co.jp/realtime/search/浪速/",
+    "https://x.com/yoshimitropp/status/2110585837180338399"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式9頁／PDF・画像5件／外部9頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式9頁／PDF・画像5件／外部9頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式9頁／PDF・画像5件／外部9頁・検索9回）"
+ }
+}

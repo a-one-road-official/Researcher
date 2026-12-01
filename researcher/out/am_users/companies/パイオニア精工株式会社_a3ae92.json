@@ -1,0 +1,788 @@
+{
+ "name": "パイオニア精工株式会社",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T16:14:52.139063+00:00",
+ "official_url": "http://www.pioneer-seiko.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "事業内容": [
+   {
+    "label": "01.事業紹介",
+    "value": "事業紹介TOP 自社製品のご紹介 企画開発 金型設計・製作 部品加工 組立・検査受託製造 設備紹介",
+    "url": "https://pioneer-seiko.co.jp/",
+    "pass": 1
+   },
+   {
+    "label": "営業品目",
+    "value": "プレス加工全般／プレス用金型設計製作／精密板金加工全般／各種治具・部品加工／電子部品組立",
+    "url": "https://pioneer-seiko.co.jp/about/company/",
+    "pass": 1
+   },
+   {
+    "label": "01.事業紹介",
+    "value": "事業紹介TOP 自社製品のご紹介 企画開発 金型設計・製作 部品加工 組立・検査受託製造 設備紹介",
+    "url": "https://pioneer-seiko.co.jp/about/company/",
+    "pass": 1
+   },
+   {
+    "label": "01.事業紹介",
+    "value": "事業紹介TOP 自社製品のご紹介 企画開発 金型設計・製作 部品加工 組立・検査受託製造 設備紹介",
+    "url": "https://pioneer-seiko.co.jp/category/newproducts/",
+    "pass": 1
+   },
+   {
+    "label": "01.事業紹介",
+    "value": "事業紹介TOP 自社製品のご紹介 企画開発 金型設計・製作 部品加工 組立・検査受託製造 設備紹介",
+    "url": "https://pioneer-seiko.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "label": "01.事業紹介",
+    "value": "事業紹介TOP 自社製品のご紹介 企画開発 金型設計・製作 部品加工 組立・検査受託製造 設備紹介",
+    "url": "https://pioneer-seiko.co.jp/works-2/",
+    "pass": 1
+   },
+   {
+    "label": "01.事業紹介",
+    "value": "事業紹介TOP 自社製品のご紹介 企画開発 金型設計・製作 部品加工 組立・検査受託製造 設備紹介",
+    "url": "https://pioneer-seiko.co.jp/works-2/parts/",
+    "pass": 1
+   },
+   {
+    "label": "01.事業紹介",
+    "value": "事業紹介TOP 自社製品のご紹介 企画開発 金型設計・製作 部品加工 組立・検査受託製造 設備紹介",
+    "url": "https://pioneer-seiko.co.jp/works-2/machinery/",
+    "pass": 1
+   },
+   {
+    "label": "01.事業紹介",
+    "value": "事業紹介TOP 自社製品のご紹介 企画開発 金型設計・製作 部品加工 組立・検査受託製造 設備紹介",
+    "url": "https://pioneer-seiko.co.jp/about/philosophy/",
+    "pass": 1
+   },
+   {
+    "label": "01.事業紹介",
+    "value": "事業紹介TOP 自社製品のご紹介 企画開発 金型設計・製作 部品加工 組立・検査受託製造 設備紹介",
+    "url": "https://pioneer-seiko.co.jp/about/factory/",
+    "pass": 1
+   },
+   {
+    "label": "01.事業紹介",
+    "value": "事業紹介TOP 自社製品のご紹介 企画開発 金型設計・製作 部品加工 組立・検査受託製造 設備紹介",
+    "url": "https://pioneer-seiko.co.jp/about/organization/",
+    "pass": 1
+   },
+   {
+    "label": "01.事業紹介",
+    "value": "事業紹介TOP 自社製品のご紹介 企画開発 金型設計・製作 部品加工 組立・検査受託製造 設備紹介",
+    "url": "https://pioneer-seiko.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "label": "01.事業紹介",
+    "value": "事業紹介TOP 自社製品のご紹介 企画開発 金型設計・製作 部品加工 組立・検査受託製造 設備紹介",
+    "url": "https://pioneer-seiko.co.jp/category/recruitblog/",
+    "pass": 1
+   },
+   {
+    "label": "01.事業紹介",
+    "value": "事業紹介TOP 自社製品のご紹介 企画開発 金型設計・製作 部品加工 組立・検査受託製造 設備紹介",
+    "url": "https://pioneer-seiko.co.jp/quality/iso13485/",
+    "pass": 1
+   },
+   {
+    "label": "01.事業紹介",
+    "value": "事業紹介TOP 自社製品のご紹介 企画開発 金型設計・製作 部品加工 組立・検査受託製造 設備紹介",
+    "url": "https://pioneer-seiko.co.jp/about/history/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所 在 地",
+    "value": "パイオニア ミック精工株式会社 本社 本社工場面積　2,352.04㎡(3F) 第１工場面積　3,024.41㎡(3F) 敷地総面積　9,631.02㎡ 〒671-0252 兵庫県姫路市花田町加納原田906 TEL:079-253-4105（代） FAX:079-253-4106 Mail: info@pioneer-seiko.co.jp URL: https://www.pioneer-seiko.co.jp 鳥取事業所 敷地総面積　17,079.14㎡ 工場面積　5,278.50㎡(2F) 〒680-1171 鳥取県鳥取市本高290番地-1 TEL:0857-36-4105（代） FAX:0857-36-4106 Mail: info@pioneer-seiko.co.jp",
+    "url": "https://pioneer-seiko.co.jp/about/company/",
+    "pass": 1
+   },
+   {
+    "label": "本社工場面積",
+    "value": "2,352.04㎡(3F)",
+    "url": "https://pioneer-seiko.co.jp/about/factory/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代 表 者",
+    "value": "代表取締役 正木 心平",
+    "url": "https://pioneer-seiko.co.jp/about/company/",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "関連会社",
+    "value": "パイオニアメタルパーツ株式会社 〒680-1152 鳥取県鳥取市玉津48 TEL：0857-37-4010　TEL：0857-53-7708 URL: http://www.pioneer-mp.co.jp",
+    "url": "https://pioneer-seiko.co.jp/about/company/",
+    "pass": 1
+   },
+   {
+    "label": "第１工場面積",
+    "value": "3,024.41㎡(3F)",
+    "url": "https://pioneer-seiko.co.jp/about/factory/",
+    "pass": 1
+   },
+   {
+    "label": "工場面積",
+    "value": "5,278.50㎡(2F)",
+    "url": "https://pioneer-seiko.co.jp/about/factory/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "取引先銀行",
+    "value": "日本政策金融公庫　神戸支店／商工組合中央金庫　姫路支店／中国銀行　姫路支店／兵庫信用金庫　本店／ＪＡ兵庫信連　姫路支店／伊予銀行　姫路支店／姫路信用金庫　飾東支店／山陰合同銀行　姫路支店",
+    "url": "https://pioneer-seiko.co.jp/about/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "企画開発、設計、金型製作、プレス加工、精密板金加工、各種溶接、各種表面処理、電子部品組立、製品組立、検査",
+    "url": "https://pioneer-seiko.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品ができるまでには、様々な工程があります",
+    "url": "https://pioneer-seiko.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "より精密に高品質な製品を、パイオニア ミック精工の品質への取組",
+    "url": "https://pioneer-seiko.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "高品質な製品を提供するために、検査官がひとつひとつの製品を目で、或いは手で厳しくチェック・検品するのをはじめとして、二次元・三次元測定器でミクロの誤差までシャットアウト",
+    "url": "https://pioneer-seiko.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "自社製品のご案内 アーカイブ - パイオニア ミック精工株式会社",
+    "url": "https://pioneer-seiko.co.jp/category/newproducts/",
+    "pass": 1
+   },
+   {
+    "quote": "企画開発,設計,金型製作,プレス加工,板金加工,各種溶接,製品組立,検査",
+    "url": "https://pioneer-seiko.co.jp/category/newproducts/",
+    "pass": 1
+   },
+   {
+    "quote": "ペンスタンド’earth’は、シーンに応じて選べる２カラーをラインナップ!!",
+    "url": "https://pioneer-seiko.co.jp/category/newproducts/",
+    "pass": 1
+   },
+   {
+    "quote": "しかし、製品や情報が大量に出入りするこの世界では、安全性と有効性は非常に重要なタスクです",
+    "url": "https://pioneer-seiko.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "これらの言葉を強く意識し、ハイレベルな製品と革新的な哲学で、お客様のために働くグローバル企業を目指します",
+    "url": "https://pioneer-seiko.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "企画開発、設計、金型製作、プレス加工、精密板金加工、各種溶接、各種表面処理、電子部品組立、製品組立、検査",
+    "url": "https://pioneer-seiko.co.jp/works-2/",
+    "pass": 1
+   },
+   {
+    "quote": "製品ができるまでには、様々な工程があります",
+    "url": "https://pioneer-seiko.co.jp/works-2/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様からの引合情報を受け、最適な製品にすべく技術提案を行う「企画力」は、モノづくりの姿勢の一端を示しています",
+    "url": "https://pioneer-seiko.co.jp/works-2/",
+    "pass": 1
+   },
+   {
+    "quote": "製品品質の90％を決めると言われている「金型」の製作を初め、加工、組立やライン改善においても多種多様な企画・設計に携わって参りました",
+    "url": "https://pioneer-seiko.co.jp/works-2/",
+    "pass": 1
+   },
+   {
+    "quote": "「品質方針」に基づき、安全で安心してご使用いただける製品・サービスをお客様に提供することを最大の使命と考え、お客様視点の品質向上に努めています",
+    "url": "https://pioneer-seiko.co.jp/works-2/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の完成品や工程毎での請負生産は勿論、多品種、少ロットや急な増産など、いかなる条件や場面でもお客様の要望にフレキシブルに応える体制を整えています",
+    "url": "https://pioneer-seiko.co.jp/works-2/",
+    "pass": 1
+   },
+   {
+    "quote": "■ 製造部（受託組立ライン／OEM製品組立ライン）",
+    "url": "https://pioneer-seiko.co.jp/about/factory/",
+    "pass": 1
+   },
+   {
+    "quote": "企画開発,設計,金型製作,プレス加工,板金加工,各種溶接,製品組立,検査",
+    "url": "https://pioneer-seiko.co.jp/category/recruitblog/",
+    "pass": 1
+   },
+   {
+    "quote": "安全で信用・信頼ある部品・製品を顧客に供給する",
+    "url": "https://pioneer-seiko.co.jp/quality/iso13485/",
+    "pass": 1
+   },
+   {
+    "quote": "当社で製造する対象製品が医療機器である重要性を深く認識し、顧客満足を最優先にニーズに応えた製品づくりを継続的レビューと改善をもって実践していく",
+    "url": "https://pioneer-seiko.co.jp/quality/iso13485/",
+    "pass": 1
+   },
+   {
+    "quote": "企画開発,設計,金型製作,プレス加工,板金加工,各種溶接,製品組立,検査",
+    "url": "https://pioneer-seiko.co.jp/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "金型開発、設計、金型製作、プレス加工、精密板金加工、各種溶接、各種表面処理、電子部品組立、製品組立、検査",
+    "url": "https://mono.ipros.com/product/detail/2000119497/",
+    "pass": 3
+   },
+   {
+    "quote": "製品が出来るまでには、さまざまな工程が有ります",
+    "url": "https://mono.ipros.com/product/detail/2000119497/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス一覧 (10)",
+    "url": "https://mono.ipros.com/product/detail/2000119497/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "企画開発、設計、金型製作、プレス加工、精密板金加工、各種溶接、各種表面処理、電子部品組立、製品組立、検査",
+    "url": "https://pioneer-seiko.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス加工全般／プレス用金型設計製作／精密板金加工全般／各種治具・部品加工／電子部品組立",
+    "url": "https://pioneer-seiko.co.jp/about/company/",
+    "pass": 1
+   },
+   {
+    "quote": "企画開発,設計,金型製作,プレス加工,板金加工,各種溶接,製品組立,検査",
+    "url": "https://pioneer-seiko.co.jp/category/newproducts/",
+    "pass": 1
+   },
+   {
+    "quote": "スペースをとらない図面折り治具となっております",
+    "url": "https://pioneer-seiko.co.jp/category/newproducts/",
+    "pass": 1
+   },
+   {
+    "quote": "パイオニア ミック精工(旧パイオニア精工)は1990年からプレス成形、金型設計、製造から量産プレス生産体制へと移行し、「コスプレイヤーの視点からの生産」に挑戦してきました",
+    "url": "https://pioneer-seiko.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "企画開発、設計、金型製作、プレス加工、精密板金加工、各種溶接、各種表面処理、電子部品組立、製品組立、検査",
+    "url": "https://pioneer-seiko.co.jp/works-2/",
+    "pass": 1
+   },
+   {
+    "quote": "製品品質の90％を決めると言われている「金型」の製作を初め、加工、組立やライン改善においても多種多様な企画・設計に携わって参りました",
+    "url": "https://pioneer-seiko.co.jp/works-2/",
+    "pass": 1
+   },
+   {
+    "quote": "自社で設計・製作したプレス金型を使用し、各種設備で様々な加工に対応できるプレス工程をメインに、板金加工では最新のパンチ・レーザー複合機を導入",
+    "url": "https://pioneer-seiko.co.jp/works-2/parts/",
+    "pass": 1
+   },
+   {
+    "quote": "ID金型による金型セットミス防止等、様々な最新技術を搭載した設備によって正確できれいなブランク加工を実現しています",
+    "url": "https://pioneer-seiko.co.jp/works-2/parts/",
+    "pass": 1
+   },
+   {
+    "quote": "半自動溶接、TIG溶接、YAGレーザー溶接の各種溶接の汎用機、ロボット機を用いて、YAG溶接ではクリーンで歪みによる変形の少ない部品を生産する事が可能です",
+    "url": "https://pioneer-seiko.co.jp/works-2/parts/",
+    "pass": 1
+   },
+   {
+    "quote": "■ 品質保証部（受け入れ検査）■ 製造部（金型制作ライン）",
+    "url": "https://pioneer-seiko.co.jp/about/factory/",
+    "pass": 1
+   },
+   {
+    "quote": "企画開発,設計,金型製作,プレス加工,板金加工,各種溶接,製品組立,検査",
+    "url": "https://pioneer-seiko.co.jp/category/recruitblog/",
+    "pass": 1
+   },
+   {
+    "quote": "BS EN ISO13485:2016医療機器品質マネジメントシステム",
+    "url": "https://pioneer-seiko.co.jp/quality/iso13485/",
+    "pass": 1
+   },
+   {
+    "quote": "ISO 13485は、安全で有用な医療機器の継続的な製造・供給を目的とした、医療分野における品質マネジメントシステムの世界標準規格です",
+    "url": "https://pioneer-seiko.co.jp/quality/iso13485/",
+    "pass": 1
+   },
+   {
+    "quote": "ISO 13485を導入することで、医療機器の製造・供給における安全性を証明することができ品質管理の仕組み作りに役立てています",
+    "url": "https://pioneer-seiko.co.jp/quality/iso13485/",
+    "pass": 1
+   },
+   {
+    "quote": "当社で製造する対象製品が医療機器である重要性を深く認識し、顧客満足を最優先にニーズに応えた製品づくりを継続的レビューと改善をもって実践していく",
+    "url": "https://pioneer-seiko.co.jp/quality/iso13485/",
+    "pass": 1
+   },
+   {
+    "quote": "企画開発,設計,金型製作,プレス加工,板金加工,各種溶接,製品組立,検査",
+    "url": "https://pioneer-seiko.co.jp/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "金型開発、設計、金型製作、プレス加工、精密板金加工、各種溶接、各種表面処理、電子部品組立、製品組立、検査",
+    "url": "https://mono.ipros.com/product/detail/2000119497/",
+    "pass": 3
+   },
+   {
+    "quote": "砂型アルミ鋳物 ブラケット｜1個から月産30個まで 木型から一貫",
+    "url": "https://mono.ipros.com/product/detail/2000119497/",
+    "pass": 3
+   },
+   {
+    "quote": "アルミ金型鋳物｜砂型では多くダイカストでは少ない数量に",
+    "url": "https://mono.ipros.com/product/detail/2000119497/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "【Color】 PSE-001/シルバー PSE-002/トロピカル（特注色）",
+    "url": "https://pioneer-seiko.co.jp/category/newproducts/",
+    "pass": 1
+   },
+   {
+    "quote": "※特注色/トロピカル仕様 12.800円",
+    "url": "https://pioneer-seiko.co.jp/category/newproducts/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の完成品や工程毎での請負生産は勿論、多品種、少ロットや急な増産など、いかなる条件や場面でもお客様の要望にフレキシブルに応える体制を整えています",
+    "url": "https://pioneer-seiko.co.jp/works-2/",
+    "pass": 1
+   },
+   {
+    "quote": "また、多品種少量から量産、試作まで対応できる設備を整えており立案・設計時より高品質・低コスト・短納期に関してご提案をさせていただいております",
+    "url": "https://mono.ipros.com/product/detail/2000119497/",
+    "pass": 3
+   },
+   {
+    "quote": "【機械加工】最新設備を活用して、少量多品種、短納期に対応",
+    "url": "https://mono.ipros.com/product/detail/2000119497/",
+    "pass": 3
+   },
+   {
+    "quote": "木型費で断られた試作鋳物を1個から｜オイルフィルター事例",
+    "url": "https://mono.ipros.com/product/detail/2000119497/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "https://www.skmeijin.jp/nc/user/EmailInquiry.do?pageId=8&customerId=4544",
+    "url": "https://pioneer-seiko.co.jp/category/newproducts/",
+    "pass": 1
+   },
+   {
+    "quote": "■商品についてのお問い合わせ・ご質問について・・弊社サイトに関するお問い合わせ・ご質問は、メールのみお伺いしております",
+    "url": "https://pioneer-seiko.co.jp/category/newproducts/",
+    "pass": 1
+   },
+   {
+    "quote": "詳しくはお問い合わせ、もしくはカタログをご覧ください",
+    "url": "https://mono.ipros.com/product/detail/2000119497/",
+    "pass": 3
+   },
+   {
+    "quote": "●詳しくはお問い合わせ、もしくはカタログをご覧ください",
+    "url": "https://mono.ipros.com/product/detail/2000119497/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "AMADA製パンチ・レーザー複合加工機『ACIES』を導入し、フルフラットテーブルにより極限まで裏傷レスを実現",
+    "url": "https://pioneer-seiko.co.jp/works-2/parts/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "熟練された加工技術により短納期を実現！『金型設計製作』 パイオニア... — パイオニア精工の熟練された加工技術により短納期を実現！ 『金型設計製作』の技術や価格情報などをご紹介。 小ロットから大量生産まで幅広くご要望に対応！ 順送型から単発型まで幅広く対応が可能です。",
+    "url": "https://mono.ipros.com/product/detail/2001163546/",
+    "pass": 3
+   },
+   {
+    "quote": "パイオニア精工株式会社（兵庫県）の会社概要・役員 | Compalyze — 〒671-0252 兵庫県姫路市に本社を置くパイオニア精工株式会社の企業情報。 パイオニア精工株式会社は、企画・開発、金型設計・製作、部品設計加工。 製造業 (精密機器・光学)。 純利益-1.6億円。 代表者 黒田順市。 役員1名・登記2件・決算1期。",
+    "url": "https://compalyze.co.jp/company/7140001060634",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 会社情報 | 企業情報 - Pioneer会社情報 | 企業情報 | Pioneerパイオニア精工株式会社 事業紹介 | イプロスものづくりパイオニア精工 | 企業情報 | イプロスものづくり — 【パイオニア公式】資本金や従業員数、連結業績など、パイオニアの会社概要をご確認いただけます。 商号:パイオニア株式会社（PIONEER CORPORATION） 創業:1938年1月1日 設立:1947年5月8日 トップメッセージ、企業ミッション、企業ビジョン、社員の価値基準となるバリュー、会社概要、組織・役員紹介、主な事業、本社や事業所へのアクセス方法、沿革、IR情報、行動指針（ビジネス・エシックス）、会社案内などをご確認いただけます。 パイオニア精工はお客様のご要望を形にするトータルエンジニアリング企業です。 金型開発、設計、金型製作、プレス加工、精密板金加工、各種溶接、各種表",
+    "url": "https://jpn.pioneer/ja/corp/info/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "パイオニア精工株式会社 事業紹介 | イプロスものづくり — パイオニア精工はお客様のご要望を形にするトータルエンジニアリング企業です。 金型開発、設計、金型製作、プレス加工、精密板金加工、各種溶接、各種表面処理、電子部品組立、製品組立、検査。 製品が出来るまでには、さまざまな工程が有ります。",
+    "url": "https://mono.ipros.com/product/detail/2000119497/",
+    "pass": 3
+   },
+   {
+    "quote": "パイオニア精工 | 企業情報 | イプロスものづくり — Aug 21, 2025 · パイオニア精工の会社概要 金型設計製作、プレス加工、機械組立まで、金属加工の事ならパイオニア精工におまかせください！ パイオニア精工はお客様のご要望を形にするトータルエンジニアリング企業です。",
+    "url": "https://mono.ipros.com/company/detail/2030695/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 - パイオニア ミック精工株式会社 — Aiming High－Level Products パイオニア ミック精工 (旧パイオニア精工)は1990年からプレス成形、金型設計、製造から量産プレス生産体制へと移行し、「コスプレイヤーの視点からの生産」に挑戦してきました。 これにより、私たちは新しい道を開きました。",
+    "url": "https://pioneer-seiko.co.jp/about/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "河越 正 - ADO-DENKI - DIRECTOR | LinkedIn ADO-DENKI - DIRECTOR · 職歴: パイオニア精工株式会社 · 場所: 鳥取 · LinkedInのつながり2人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで河越 正さんのプロフィールを閲覧しましょう。",
+    "url": "https://jp.linkedin.com/in/正-河越-7a58971a7",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "パイオニア精工株式会社 | Himeji-shi Hyogo - Facebookパイオニア精工 - Facebookパイオニア精工株式会社 - もっと詳しく見たい！知りたい！という方、...パイオニア精工株式会社 - 平素は格別のお引き立てを賜り、厚く御礼申...パイオニア精工株式会社 - パイオニア精工で働きたい方をお待ちしてお...パイオニア精工株式会社 - 本年も変わらずご愛顧を賜りますよう宜しく...パイオニア精工株式会社東京営業所 - Facebook 第34期MBU活動報告会プレゼン＆懇親会 - パイオニア精工 株式会社|兵庫県姫路市|鳥取県鳥取市 https://pioneer-seiko.co. jp/%e9%b3%a5%e5%8f%96%e3%83%8f%e3%83%ad%e 3%83%bc%e3%83%af%e3%83%bc%e3%82%af%e3%80 %80%e4",
+    "url": "https://www.facebook.com/pioneerseiko/",
+    "pass": 3
+   },
+   {
+    "quote": "パイオニア精工 - Facebook パイオニア精工 is on Facebook. Join Facebook to connect with パイオニア精工 and others you may know. Facebook gives people the power to share and makes the world more...",
+    "url": "https://www.facebook.com/k.tamehiro/about/",
+    "pass": 3
+   },
+   {
+    "quote": "パイオニア精工株式会社 - もっと詳しく見たい！知りたい！という方、... Nov 25, 2021 · もっと詳しく見たい！ 知りたい！ という方、興味や質 問等がある方は、是非、ご連絡下さい！ PIONEER-SEIKO.CO.JP 工場見学 - パイオニア精工 株式会社|兵庫県姫路市|鳥取県鳥取市",
+    "url": "https://www.facebook.com/pioneerseiko/posts/もっと詳しく見たい知りたいという方興味や質問等がある方は是非ご連絡下さいhttpspioneer-seikocojpe5b7a5e5a0b4e8a68be5ad/4896498687047573/",
+    "pass": 3
+   },
+   {
+    "quote": "パイオニア精工株式会社 - 平素は格別のお引き立てを賜り、厚く御礼申... Apr 27, 2022 · 5月6日 (金)より通常営業となります。 お取引先様へご不便をおかけしますが、何卒ご了承賜 りますようお願い申し上げます。 PIONEER-SEIKO.CO.JP GW休業のお知らせ - パイオニア精工 株式会社|兵庫県姫路市|鳥取県鳥取市",
+    "url": "https://www.facebook.com/pioneerseiko/posts/平素は格別のお引き立てを賜り厚く御礼申し上げます4月29日金-5月5日木はゴールデンウィーク休みとさせていただきます5月6日金より通常営業となりますお取引先様へ/5395120423852061/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://pioneer-seiko.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pioneer-seiko.co.jp/about/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pioneer-seiko.co.jp/category/newproducts/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pioneer-seiko.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pioneer-seiko.co.jp/works-2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pioneer-seiko.co.jp/works-2/parts/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pioneer-seiko.co.jp/works-2/machinery/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pioneer-seiko.co.jp/about/philosophy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pioneer-seiko.co.jp/about/factory/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pioneer-seiko.co.jp/about/organization/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pioneer-seiko.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pioneer-seiko.co.jp/category/recruitblog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pioneer-seiko.co.jp/quality/iso13485/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pioneer-seiko.co.jp/works-2/parts/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pioneer-seiko.co.jp/works-2/machinery/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pioneer-seiko.co.jp/about/philosophy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pioneer-seiko.co.jp/about/history/",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://pioneer-seiko.co.jp/about/organization/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://3d-moroto.com/prototype/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://morpha.co.jp/work/precision/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compalyze.co.jp/company/7140001060634",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://jpn.pioneer/ja/corp/info/outline/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/product/detail/2000119497/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/in/正-河越-7a58971a7",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pioneerseiko/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/k.tamehiro/about/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pioneerseiko/posts/もっと詳しく見たい知りたいという方興味や質問等がある方は是非ご連絡下さいhttpspioneer-seikocojpe5b7a5e5a0b4e8a68be5ad/4896498687047573/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pioneerseiko/posts/平素は格別のお引き立てを賜り厚く御礼申し上げます4月29日金-5月5日木はゴールデンウィーク休みとさせていただきます5月6日金より通常営業となりますお取引先様へ/5395120423852061/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "パイオニア精工 取扱製品 試作 小ロット",
+   "results": [
+    "https://3d-moroto.com/prototype/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://morpha.co.jp/work/precision/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://mono.ipros.com/product/detail/2001163546/",
+    "https://pioneer-seiko.co.jp/works-2/metal/",
+    "https://pioneer-seiko.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "パイオニア精工 会社概要 事業内容",
+   "results": [
+    "https://compalyze.co.jp/company/7140001060634",
+    "https://jpn.pioneer/ja/corp/info/outline/",
+    "https://mono.ipros.com/product/detail/2000119497/",
+    "https://mono.ipros.com/company/detail/2030695/",
+    "https://pioneer-seiko.co.jp/about/",
+    "https://jpn.pioneer/ja/corp/info/",
+    "https://pioneer-seiko.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "パイオニア精工 お問い合わせ メール",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com パイオニア精工",
+   "results": [
+    "https://note.com/pioneer_gaming",
+    "https://note.com/biz_com/n/n3e7f5879df24",
+    "https://note.com/cute_plover378/n/n14fc931410b6",
+    "https://note.com/innoecho/n/n2f2e0ae9245e",
+    "https://note.com/asialink/n/n201292fd902f",
+    "https://note.com/r38/n/n70a173f25f40",
+    "https://note.com/dear_deer7661/n/n0bc06f8ef088"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com パイオニア精工",
+   "results": [
+    "https://x.com/pioneer_ptc",
+    "https://x.com/ApolloSeiko",
+    "https://x.com/pioneer_system",
+    "https://x.com/Pioneer_PR",
+    "https://x.com/carrozzeria_jpn",
+    "https://x.com/slot_pioneerpr",
+    "https://x.com/slot_pioneer"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com パイオニア精工",
+   "results": [
+    "https://jp.linkedin.com/in/正-河越-7a58971a7",
+    "https://jp.linkedin.com/company/pioneer-corporation",
+    "https://ar.linkedin.com/in/delfina-lanusse-5a225b237",
+    "https://uk.linkedin.com/company/roylopartners",
+    "https://za.linkedin.com/in/charlotte-tibana-32626527a",
+    "https://www.linkedin.com/company/pioneer-electronics",
+    "https://www.linkedin.com/company/pioneer-industrial-corporation"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com パイオニア精工",
+   "results": [
+    "https://www.facebook.com/pioneerseiko/",
+    "https://www.facebook.com/k.tamehiro/about/",
+    "https://www.facebook.com/pioneerseiko/posts/もっと詳しく見たい知りたいという方興味や質問等がある方は是非ご連絡下さいhttpspioneer-seikocojpe5b7a5e5a0b4e8a68be5ad/4896498687047573/",
+    "https://www.facebook.com/pioneerseiko/posts/平素は格別のお引き立てを賜り厚く御礼申し上げます4月29日金-5月5日木はゴールデンウィーク休みとさせていただきます5月6日金より通常営業となりますお取引先様へ/5395120423852061/",
+    "https://www.facebook.com/pioneerseiko/posts/パイオニア精工で働きたい方をお待ちしております/5261631083867663/",
+    "https://www.facebook.com/pioneerseiko/posts/本年も変わらずご愛顧を賜りますよう宜しくお願い申し上げますhttpspioneer-seikocojpe4bb95e4ba8be5a78be38281-6/5045339805496793/",
+    "https://www.facebook.com/パイオニア精工株式会社東京営業所-198491523868986/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "パイオニア精工 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/sadaaki",
+    "https://pioneer-seiko.co.jp/パイオニア精工株式会社　役員就任のお知らせ/",
+    "https://pioneer-seiko.co.jp/recruit/message/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "パイオニア精工 X 投稿",
+   "results": [
+    "https://bakusai.com/sch_all/acode=12/word=パイオニア精工/",
+    "https://jobcatalog.yahoo.co.jp/company/1100015436/review/",
+    "https://pioneer-seiko.co.jp/",
+    "https://x.com/Pioneer_PR",
+    "https://x.com/pengin_yasan/status/2127625717412508066",
+    "https://pioneer-seiko.co.jp/category/news/",
+    "https://search.yahoo.co.jp/realtime/search/日本精工/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式18頁／PDF・画像0件／外部11頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式18頁／PDF・画像0件／外部11頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式18頁／PDF・画像0件／外部11頁・検索9回）"
+ }
+}

@@ -1,0 +1,665 @@
+{
+ "name": "株式会社ユニテクノ",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T15:48:01.004308+00:00",
+ "official_url": "http://www.uni-techno.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "売上高",
+    "value": "93億円（2023年実績）",
+    "url": "https://www.uni-techno.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "〇現在の売上高",
+    "value": "75億円（2024年12月期）",
+    "url": "https://www.uni-techno.co.jp/wp/wp-content/uploads/pdf/10billion.pdf",
+    "pass": 2
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "社員数",
+    "value": "220名",
+    "url": "https://www.uni-techno.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "〇常時使用する従業員",
+    "value": "207名（2024年12月期）",
+    "url": "https://www.uni-techno.co.jp/wp/wp-content/uploads/pdf/10billion.pdf",
+    "pass": 2
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "プレス、溶接、組立、金型・治工具の製作",
+    "url": "https://www.uni-techno.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "〇事業概要",
+    "value": "自動車用プレス板金部品製造",
+    "url": "https://www.uni-techno.co.jp/wp/wp-content/uploads/pdf/10billion.pdf",
+    "pass": 2
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "ダイハツ工業株式会社、ダイハツ九州株式会社、株式会社ディーアクト、トヨテツ福岡株式会社、トヨタ自動車九州株式会社、株式会社アステア",
+    "url": "https://www.uni-techno.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "仕入先 (五十音順)",
+    "value": "株式会社藏商会、住友商事グローバルメタルズ株式会社、富安株式会社、株式会社ニチワ、萩原鋼業株式会社、日鉄物産株式会社",
+    "url": "https://www.uni-techno.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "〇本社所在地",
+    "value": "東大阪市東石切町4-10-39",
+    "url": "https://www.uni-techno.co.jp/wp/wp-content/uploads/pdf/10billion.pdf",
+    "pass": 2
+   }
+  ],
+  "拠点": [
+   {
+    "label": "九州工場生産体制",
+    "value": "一部の生産ラインを無理なく二直生産化",
+    "url": "https://www.uni-techno.co.jp/wp/wp-content/uploads/pdf/10billion.pdf",
+    "pass": 2
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "自動車部品をつくるコトは、素敵な製品を生み出す喜びだ",
+    "url": "https://www.uni-techno.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "多様化するユーザーニーズにお応えできる製品を、ユニテクノの技術で提供します",
+    "url": "https://www.uni-techno.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2074431/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/2074431/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "株式会社ユニテクノ | 自動車関係の小物部品を一貫製造しています",
+    "url": "https://www.uni-techno.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品をつくるコトは、素敵な製品を生み出す喜びだ",
+    "url": "https://www.uni-techno.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ダイハツ・トヨタの車種を中心に、様々な自動車のパーツを私たちが作っています",
+    "url": "https://www.uni-techno.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "戦時中の創業当時は軍需産業としての航空機用の部品を、戦後の復旧期は２輪車や、農機具の部品を、そして日本のモータリゼーションの幕開けからは自動車用プレス板金部品の生産を、Tier１（一次請け）企業として手掛けるなど、その時代、時代の日本が世界に誇る産業を支え続けてきました",
+    "url": "https://www.uni-techno.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "今、その自動車産業はCASE（コネクテッド、自動運転、シェアリング、電動化）と呼ばれる１００年に一度の大変革時代に突入し、過去のやり方が通用しない時代にあります",
+    "url": "https://www.uni-techno.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス、溶接、組立、金型・治工具の製作",
+    "url": "https://www.uni-techno.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "ダイハツ工業株式会社、ダイハツ九州株式会社、株式会社ディーアクト、トヨテツ福岡株式会社、トヨタ自動車九州株式会社、株式会社アステア",
+    "url": "https://www.uni-techno.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "初代社長の岩田輝招が、大阪市生野区に航空機部品製造を目的とした「日光電機製作所」を創業し、川西航空機と取引開始",
+    "url": "https://www.uni-techno.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "明和自動車工業（川西航空機から改称）に二輪車（ポインター号）、三輪車（アキツ号）の部品を納入",
+    "url": "https://www.uni-techno.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "旭工業（明和自動車工業にダイハツ工業が出資し改名）にダイハツミゼットの部品を納入開始し、ダイハツ工業と間接的に取引を開始",
+    "url": "https://www.uni-techno.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "設計・試作・型治具製作から、プレス加工、溶接組立まで一貫体制を確立し、主に自動車用の小・中物プレス板金部品を製造しています",
+    "url": "https://www.uni-techno.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "金型製作の部門を持ち、取引先と共に設計開発を行っています",
+    "url": "https://www.uni-techno.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "また、高速ロボットプレスラインでの大量生産に優れています",
+    "url": "https://www.uni-techno.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "身近な軽自動車から憧れの高級車まで 、ダイハツ工業、ダイハツ九州、トヨタ自動車九州の車種を中心に、様々な自動車のパーツを私たちが作っています",
+    "url": "https://www.uni-techno.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットを積極的に活用し、自働化や省人化を行う事で、高品質と生産性の両立を実現しています",
+    "url": "https://www.uni-techno.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品の可能性は新技術・新素材・新用途がまだまだ存在！ものづくりに携わる喜びを是非ご一緒に！",
+    "url": "https://www.uni-techno.co.jp/career/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車の安全性・快適性を支える部品メーカーととして成長と技術力強化のため積極的に中途採用を進めております！",
+    "url": "https://www.uni-techno.co.jp/career/",
+    "pass": 1
+   },
+   {
+    "quote": "工場ではハード・ソフトともに自社でカスタマイズしたロボットラインにより、高速かつ高品質な生産を実現し、主にダイハツ車の部品を製造し、関西圏の関連企業様に多種多様な部品を提供しています",
+    "url": "https://www.uni-techno.co.jp/about/head-office/",
+    "pass": 1
+   },
+   {
+    "quote": "１５０t×３ロボットライン",
+    "url": "https://www.uni-techno.co.jp/about/head-office/",
+    "pass": 1
+   },
+   {
+    "quote": "１５０t×４ロボットライン",
+    "url": "https://www.uni-techno.co.jp/about/head-office/",
+    "pass": 1
+   },
+   {
+    "quote": "１５０t＋１１０t×３ロボットライン",
+    "url": "https://www.uni-techno.co.jp/about/head-office/",
+    "pass": 1
+   },
+   {
+    "quote": "２００t×４ロボットライン",
+    "url": "https://www.uni-techno.co.jp/about/head-office/",
+    "pass": 1
+   },
+   {
+    "quote": "２５０t×４ロボットライン",
+    "url": "https://www.uni-techno.co.jp/about/head-office/",
+    "pass": 1
+   },
+   {
+    "quote": "九州工場では、３Dビジョンを使用した自社製ロボットラインや、自動溶接機など、蓄積されたノウハウや技術力により自動化・効率化を実現し、安全で高品質な生産を可能にしています",
+    "url": "https://www.uni-techno.co.jp/about/kyushu-office/",
+    "pass": 1
+   },
+   {
+    "quote": "110t×4ロボットライン",
+    "url": "https://www.uni-techno.co.jp/about/kyushu-office/",
+    "pass": 1
+   },
+   {
+    "quote": "150t×3ロボットライン",
+    "url": "https://www.uni-techno.co.jp/about/kyushu-office/",
+    "pass": 1
+   },
+   {
+    "quote": "150t×4ロボットライン",
+    "url": "https://www.uni-techno.co.jp/about/kyushu-office/",
+    "pass": 1
+   },
+   {
+    "quote": "200t×4ロボットライン",
+    "url": "https://www.uni-techno.co.jp/about/kyushu-office/",
+    "pass": 1
+   },
+   {
+    "quote": "250t×4ロボットライン（3Dビジョンシステム）",
+    "url": "https://www.uni-techno.co.jp/about/kyushu-office/",
+    "pass": 1
+   },
+   {
+    "quote": "ユニテクノは日本のGDPを支える自動車産業に主軸を置き、Tier1（一次請）部品メーカーとして永年の取引の末、下記グラフにあるように50年前に5億円であっ",
+    "url": "https://www.uni-techno.co.jp/wp/wp-content/uploads/pdf/10billion.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "プレス、溶接、組立、金型・治工具の製作なら当社におまかせ",
+    "url": "https://mono.ipros.com/company/detail/2074431/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ユニテクノは、設計・試作・型治具製作から、プレス加工、",
+    "url": "https://mono.ipros.com/company/detail/2074431/",
+    "pass": 3
+   },
+   {
+    "quote": "溶接組立まで一貫体制を確立し、自動車関係の小物部品を製造しています",
+    "url": "https://mono.ipros.com/company/detail/2074431/",
+    "pass": 3
+   },
+   {
+    "quote": "■プレス、溶接、組立、金型・治工具の製作",
+    "url": "https://mono.ipros.com/company/detail/2074431/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "設計・試作・型治具製作から、プレス加工、溶接組立まで一貫体制を確立し、主に自動車用の小・中物プレス板金部品を製造しています",
+    "url": "https://www.uni-techno.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社ユニテクノは、設計・試作・型治具製作から、プレス加工、",
+    "url": "https://mono.ipros.com/company/detail/2074431/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社 案内 | 株式 会社ユニテクノ — 会社 案内 | 株式 会社ユニテクノ 株式会社ユニテクノ https://www.uni-techno.co.jp > company",
+    "url": "https://www.uni-techno.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "ユニテクノ | 企業情報 | イプロスものづくり — ユニテクノ | 企業情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 機械要素・部品",
+    "url": "https://mono.ipros.com/company/detail/2074431/",
+    "pass": 3
+   },
+   {
+    "quote": "ユニテクノ 株式会社の 会社概要 ・製品情報 | Metoree — ユニテクノ 株式会社の 会社概要 ・製品情報 | Metoree Metoree https://metoree.com > 会社一覧",
+    "url": "https://metoree.com/companies/42822/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社ユニテクノ （製造業） - 100億企業成長ポータル — 株式 会社ユニテクノ （製造業） - 100億企業成長ポータル １００億企業成長ポータル PDF https://growth-100-oku.smrj.go.jp > companies > pdf",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/00395-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 ユニテクノ （大阪府）の 会社概要 ・役員 | Compalyze — 株式会社 ユニテクノ （大阪府）の 会社概要 ・役員 | Compalyze Compalyze https://compalyze.co.jp > 企業検索 > 自動車・輸送機器",
+    "url": "https://compalyze.co.jp/company/6122001007881",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社 ユニテクノ — お問い合わせ | 株式会社 ユニテクノ 株式会社ユニテクノ https://www.uni-techno.co.jp > contact",
+    "url": "https://www.uni-techno.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "ユニ・テクノロジー@新卒採用 (@utc_saiyou) / Posts / X ユニ・テクノロジー@新卒採用 (@utc_saiyou) - Posts - ユニテクノロジー公式採用アカウント 山梨と東京に社を構えるソフトウェア開発企業です。 会社情報や採用情報を発信していきます！ 公式LINE: lin.ee/M4SXtAd yout... | X (formerly Twitter)",
+    "url": "https://x.com/utc_saiyou",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Unitechno Inc. - LinkedIn Unitechno Inc. - LinkedIn LinkedIn https://jp.linkedin.com > company > ユニテクノ（株）",
+    "url": "https://jp.linkedin.com/company/%E3%83%A6%E3%83%8B%E3%83%86%E3%82%AF%E3%83%8E%EF%BC%88%E6%A0%AA%EF%BC%89",
+    "pass": 3
+   },
+   {
+    "quote": "tomoaki adachi - ユニテクノ 株式会社 - 次長 - LinkedIn tomoaki adachi - ユニテクノ 株式会社 - 次長 - LinkedIn LinkedIn https://jp.linkedin.com > ...",
+    "url": "https://jp.linkedin.com/in/tomoaki-adachi-79967aa9",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 ユニテックス - Facebook株式会社ユニテック - Facebookユニテック・ジャパン株式会社 - Facebookユニテクノ - Facebook株式会社ユニテクノ - Facebookユニテクノ株式会社 - Facebook 株式会社 ユニテックス. 32 followers. 株式会社 ユニテックス の 公式アカウント です。 Sep 4, 2024 · 株式会社ユニテック, Minato. 11 likes. 日本製鐵の商事部門日鉄物産出資会社 アルミ材の販売 外装ルーバーフレクサラムの販売 ステンレス内装パネル「パネラマ」製造販売 各種建材の販売 在庫バンク マンション大規模修繕「窓のドクター」 Jun 4, 2025 · ユニテック・ジャパン株式会社. 12 likes. コストパフォーマンスの高いバーコードスキャナ、ハンディターミナル、RFIDリーダー・ライ",
+    "url": "https://www.facebook.com/unitex.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ユニテック - Facebookユニテック・ジャパン株式会社 - Facebookユニテクノ - Facebook株式会社ユニテクノ - Facebookユニテクノ株式会社 - Facebook Sep 4, 2024 · 株式会社ユニテック, Minato. 11 likes. 日本製鐵の商事部門日鉄物産出資会社 アルミ材の販売 外装ルーバーフレクサラムの販売 ステンレス内装パネル「パネラマ」製造販売 各種建材の販売 在庫バンク マンション大規模修繕「窓のドクター」 Jun 4, 2025 · ユニテック・ジャパン株式会社. 12 likes. コストパフォーマンスの高いバーコードスキャナ、ハンディターミナル、RFIDリーダー・ライターの製造・販売をしているメーカーです。 ユニテクノ - Facebook ... ユニテクノ 株式会社ユニテクノ ユニテクノ株式会社",
+    "url": "https://www.facebook.com/unitekshibadaimon/",
+    "pass": 3
+   },
+   {
+    "quote": "ユニテック・ジャパン株式会社 - Facebookユニテクノ - Facebook株式会社ユニテクノ - Facebookユニテクノ株式会社 - Facebook Jun 4, 2025 · ユニテック・ジャパン株式会社. 12 likes. コストパフォーマンスの高いバーコードスキャナ、ハンディターミナル、RFIDリーダー・ライターの製造・販売をしているメーカーです。 ユニテクノ - Facebook ... ユニテクノ 株式会社ユニテクノ ユニテクノ株式会社",
+    "url": "https://www.facebook.com/UnitechJapan/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.uni-techno.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.uni-techno.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.uni-techno.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.uni-techno.co.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.uni-techno.co.jp/career/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.uni-techno.co.jp/news/uni-news/post103/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.uni-techno.co.jp/plan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.uni-techno.co.jp/about/head-office/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.uni-techno.co.jp/about/kyushu-office/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.uni-techno.co.jp/wp/wp-content/uploads/pdf/10billion.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.uni-techno.co.jp/wp/wp-content/uploads/product/pic1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/10134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2074431/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/42822/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "http://www.shonan-unitec.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://untcad.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/utc_saiyou",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/%E3%83%A6%E3%83%8B%E3%83%86%E3%82%AF%E3%83%8E%EF%BC%88%E6%A0%AA%EF%BC%89",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/tomoaki-adachi-79967aa9",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/unitex.co.jp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/unitekshibadaimon/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/UnitechJapan/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ユニテクノ 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://yumoparts.com/resources/blog/high-mix-low-volume-machining",
+    "https://shinko56.com/plastic.html",
+    "https://www.xeffect.com/small/",
+    "https://a-giken.co.jp/casting",
+    "https://www.minamidesign.co.jp/review/984/",
+    "https://orangedesign.co.jp/business_content/production/",
+    "https://www.uni-techno.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ユニテクノ 会社概要 事業内容",
+   "results": [
+    "https://www.uni-techno.co.jp/company/",
+    "https://mono.ipros.com/company/detail/2074431/",
+    "https://metoree.com/companies/42822/",
+    "https://growth-100-oku.smrj.go.jp/companies/pdf/00395-00.pdf",
+    "https://compalyze.co.jp/company/6122001007881",
+    "https://doda.jp/DodaFront/View/Company/j_id__10006544664/",
+    "https://woman-type.jp/job-company/48657/",
+    "https://clip-corporation.com/company-matching/company-details/?corporate_number=5010401030417",
+    "https://mynavi-agent.jp/corpdetail/20270/",
+    "https://www.uni-techno.co.jp/about/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ユニテクノ お問い合わせ メール",
+   "results": [
+    "https://www.uni-techno.co.jp/contact/",
+    "http://www.shonan-unitec.co.jp/contact/",
+    "http://untcad.co.jp/contact/",
+    "https://www.e-unitech.net/contact",
+    "https://www.unitec-mt.com/contact/",
+    "https://unitech.tokyo/c-contact",
+    "https://unicraft-jp.com/inquiry/",
+    "https://www.unicharm.co.jp/ja/contact-us.html",
+    "https://www.unisol-corp.com/contact_list/",
+    "https://s-unitechno.com/contact/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com ユニテクノ",
+   "results": [
+    "https://note.com/tgw_horumonclub/n/n84198571748c",
+    "https://note.com/",
+    "https://note.com/bako_unityforest/n/n9cf753b97b2b",
+    "https://note.com/korean_idol/n/ne6e4a6e41400",
+    "https://tales.note.com/",
+    "https://note.com/knowth/n/n310196867183",
+    "https://note.com/thomasnano/n/nf976333576bb",
+    "https://note.com/astrobutsurist/n/nd5561cfa077e"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:x.com ユニテクノ",
+   "results": [
+    "https://x.com/xDMcbOWz7yNyrne/status/2122675342725075286",
+    "https://x.com/xDMcbOWz7yNyrne",
+    "https://x.com/utc_saiyou",
+    "https://x.com/UNITEXofficial",
+    "https://x.com/UnitekJ",
+    "https://x.com/unitec_lca",
+    "https://x.com/unity_japan",
+    "https://x.com/nihontechno",
+    "https://x.com/technoroid_game/status/1669238308176818176"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:linkedin.com ユニテクノ",
+   "results": [
+    "https://jp.linkedin.com/company/%E3%83%A6%E3%83%8B%E3%83%86%E3%82%AF%E3%83%8E%EF%BC%88%E6%A0%AA%EF%BC%89",
+    "https://www.linkedin.com/company/%E3%83%A6%E3%83%8B%E3%83%86%E3%82%AF%E3%83%8E%EF%BC%88%E6%A0%AA%EF%BC%89?trk=similar-pages_result-card_full-click",
+    "https://jp.linkedin.com/in/tomoaki-adachi-79967aa9",
+    "https://www.linkedin.com/pub/dir/Tetsuaki/Satou",
+    "https://www.linkedin.com/pub/dir/Tomoaki/Adachi",
+    "https://www.linkedin.com/pub/dir/%E3%81%A8%E3%82%82/%E3%81%82%E3%81%A0",
+    "https://jp.linkedin.com/in/sang-nguyen-duc-bb855a358",
+    "https://jp.linkedin.com/in/%E8%BC%9D%E5%BD%A6-%E5%B2%A9%E7%94%B0-2b220544",
+    "https://jp.linkedin.com/pub/dir/%E3%81%A8%E3%82%82/%E3%81%82%E3%81%A0%E3%81%A1/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://jp.linkedin.com/pub/dir/Tomoaki/Adachi/jp-0-%E6%97%A5%E6%9C%AC"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com ユニテクノ",
+   "results": [
+    "https://www.facebook.com/jodhpursjp/videos/%E4%B8%96%E7%95%8C%E9%A6%AC%E8%A1%93%E9%81%B8%E6%89%8B%E6%A8%A9%E5%A4%A7%E4%BC%9A-2018-vol2%E9%A6%AC%E8%A1%93%E9%81%B8%E6%89%8B-%E9%AB%98%E7%94%B0%E8%8C%89%E8%8E%89%E4%BA%9C%E3%81%AE%E3%81%86%E3%81%BEblog%E5%89%8D%E5%9B%9E%E3%81%AB%E5%BC%95%E3%81%8D%E7%B6%9A%E3%81%8D%E4%B8%96%E7%95%8C%E9%81%B8%E6%89%8B%E6%A8%A9%E3%81%AE%E3%81%8A%E8%A9%B1%E3%82%92%E3%81%84%E3%82%88%E3%81%84%E3%82%88%E9%A6%AC%E5%A0%B4%E9%A6%AC%E8%A1%93%E7%AB%B6%E6%8A%80%E3%81%AE%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88%E3%81%A8%E3%81%9D%E3%81%AE%E5%89%8D%E3%81%AB%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8A%E3%82%B7%E3%83%A7%E3%83%8A/277104152807734/",
+    "https://www.facebook.com/unitex.co.jp/",
+    "https://www.facebook.com/unitekshibadaimon/",
+    "https://www.facebook.com/UnitechJapan/",
+    "https://www.facebook.com/ユニテクノ-566816999998997/",
+    "https://www.facebook.com/株式会社ユニテクノ-233947530004277/",
+    "https://www.facebook.com/ユニテクノ株式会社-110834244960749/",
+    "https://www.facebook.com/株式会社ユニテク-531155597419251/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "ユニテクノ note 社長",
+   "results": [
+    "https://note.com/sumisys/n/nc1d8c12a51e4",
+    "https://www.uni-techno.co.jp/company/",
+    "https://note.com/uniqs/n/n3cc99403be47",
+    "https://10billion.funaisoken.co.jp/blogs/column/uni-techno",
+    "https://note.com/sumisys/n/n2def3817db85",
+    "https://note.com/monovate/m/ma3a154c406f5",
+    "https://note.com/legit_pipit4683/n/n819d44e2b66e",
+    "https://www.businessinsider.jp/article/215818/",
+    "https://note.com/sumisys/n/n0243c462a2a1",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ユニテクノ X 投稿",
+   "results": [
+    "https://syukatsu-kaigi.jp/companies/92286/word_mouths/employee/job_small_categories/181",
+    "https://metoree.com/categories/8473/",
+    "https://adamfeldmanlaw.com/?goods/detail/I25706642322.html",
+    "https://optikmed.ro/?good/detail/Z4430053362401/",
+    "https://kofitravelsafaris.de/?shopdetails/Y452048801.html",
+    "https://www.fontarboleas.es/?products/detail/S05613071953",
+    "https://magnumexteriors.ca/?items/289136576705604726.sthml",
+    "https://abonydairies.co.ke/?goods/details/C312055672"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  }
+ ],
+ "missing": {
+  "代表者": "記載なし（3回確認済み：公式9頁／PDF・画像2件／外部13頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式9頁／PDF・画像2件／外部13頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式9頁／PDF・画像2件／外部13頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式9頁／PDF・画像2件／外部13頁・検索9回）"
+ }
+}

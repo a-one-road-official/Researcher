@@ -1,0 +1,262 @@
+{
+ "name": "曙機械株式会社 本社・工場",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T15:49:28.372572+00:00",
+ "official_url": "http://www.akebono-kikai.co.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {},
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.akebono-kikai.co.jp",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://akebono-kikai.co.jp/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://kanagawa-model.com/industry/akebono.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://akebonomc.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://akebonomc.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://akebono-kikai.co.jp/company/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://job.mynavi.jp/27/pc/search/corp277582/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://akebonomc.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://akebono-kikai.co.jp/contact/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://job.mynavi.jp/27/pc/search/corp277582/outline.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "曙機械 本社・工場 取扱製品 試作 小ロット",
+   "results": [
+    "https://akebono-kikai.co.jp/",
+    "https://kanagawa-model.com/industry/akebono.php",
+    "https://akebonomc.co.jp/",
+    "https://www.robot-digest.com/contents/?id=1755479203-761932",
+    "https://sakaegom.com/equipmentlist",
+    "https://www.akevono.co.jp/",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://www.zen.co.jp/",
+    "https://mono.ipros.com/company/detail/408412/",
+    "https://akebono-kikai.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "曙機械 本社・工場 会社概要 事業内容",
+   "results": [
+    "https://akebonomc.co.jp/company/",
+    "https://akebono-kikai.co.jp/company/",
+    "https://job.mynavi.jp/27/pc/search/corp277582/outline.html",
+    "https://growth-100-oku.smrj.go.jp/companies/pdf/00156-00.pdf",
+    "https://kanagawa-model.com/industry/akebono.php",
+    "https://seizogyo-channel.com/seizogyo/akebonomc-co-jp/",
+    "https://compalyze.co.jp/company/9030001062144",
+    "https://www.pref.saitama.lg.jp/jimotosyukatsu/kigyokensaku/24602.html",
+    "https://www.youtube.com/watch?v=Xi95dolRt7g",
+    "https://akebonomc.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "曙機械 本社・工場 お問い合わせ メール",
+   "results": [
+    "https://akebonomc.co.jp/company/",
+    "https://akebono-kikai.co.jp/contact/",
+    "https://job.mynavi.jp/27/pc/search/corp277582/outline.html",
+    "https://www.akebono-c.co.jp/pages/5/",
+    "https://mono.ipros.com/company/detail/408412/",
+    "https://www.kairosmarketing.net/kairos3/showcase/akebonomc",
+    "https://akebonomc.co.jp/contact/",
+    "https://www.akebono-brake.com/contact/index.html",
+    "https://www.akebono-s.co.jp/ask.html",
+    "https://www.akebonomc.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:note.com 曙機械 本社・工場",
+   "results": [
+    "https://note.com/fudemasa/n/n430fff62883e",
+    "https://note.com/kabutabi2000/n/n2e54531376af",
+    "https://note.com/satsuma_logic/n/n0c3950e65473",
+    "https://note.com/jigyosyokei_/n/nddb86ff0100e",
+    "https://note.com/toyohashi_tech/n/n79bba2d32bef",
+    "https://note.com/kagawatomo/n/nf65a446ed216",
+    "https://note.com/kabutabi2000/n/nd34e98363e18",
+    "https://note.com/daiyamiyazato/n/n6d5fc6ce854c",
+    "https://note.com/raghousetv/n/nb8945b843ab3",
+    "https://note.com/masahiro_imaeda/n/na88529c8fa5f"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com 曙機械 本社・工場",
+   "results": [
+    "https://x.com/akebonoindustry",
+    "https://x.com/toyohashicci/status/2056676238375498188",
+    "https://x.com/tachikawa_tokyo/all",
+    "https://x.com/KagawaTomo/status/2065355815238963291",
+    "https://x.com/yuyamada_method",
+    "https://x.com/shark_ishi/status/1236153442185302018",
+    "https://x.com/dezizirou",
+    "https://x.com/TvNibc",
+    "https://x.com/hoshirokuman",
+    "https://x.com/myfoot_ehime"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com 曙機械 本社・工場",
+   "results": [
+    "https://jp.linkedin.com/in/katsuhiko-hirayama-324b479a",
+    "https://jp.linkedin.com/in/takashi-ueta-3470a3127",
+    "https://jp.linkedin.com/in/satoshi-jimbo-38a351b1",
+    "https://jp.linkedin.com/company/koteiinformatics",
+    "https://id.linkedin.com/jobs/view/%E5%85%88%E8%BC%A9%E3%81%AE1%E6%97%A5-at-%E5%A4%A7%E5%86%B7%E5%B7%A5%E6%A5%AD%EF%BC%88%E6%A0%AA%EF%BC%89-4448944876",
+    "https://jp.linkedin.com/pulse/%E9%87%91%E5%B1%9E%E3%83%91%E3%82%A6%E3%83%80%E3%83%BC%E3%83%99%E3%83%83%E3%83%89%E8%9E%8D%E5%90%88pbf3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E5%B8%82%E5%A0%B4%E4%BA%88%E6%B8%AC%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB%E5%B8%82%E5%A0%B4%E3%81%AE%E5%8B%95%E5%90%91%E3%81%A8%E5%88%86%E6%9E%902026%E5%B9%B4203-7528972006382391297-jcnse",
+    "https://jp.linkedin.com/in/%E5%81%A5%E5%BF%97-%E9%99%A3%E5%86%85-b2b474302",
+    "https://jp.linkedin.com/in/kentaro-ikeda-983224180",
+    "https://jp.linkedin.com/in/%E6%B5%A9%E7%BE%8E-%E5%A0%80%E5%86%85-7bbaab289",
+    "https://jp.linkedin.com/in/mitsutaka-nishimura"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:facebook.com 曙機械 本社・工場",
+   "results": [
+    "https://www.facebook.com/p/%E5%8C%97%E5%A4%A7%E6%9D%B1%E8%A3%BD%E7%B3%96%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-100061615395973/",
+    "https://www.facebook.com/曙機械工業株式会社-135761293166854/",
+    "https://www.facebook.com/pages/曙機械工業/1343894492356039/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/p/曙光機械有限公司-100057626881800/",
+    "https://www.facebook.com/曙ブレーキ-岩槻工場-451369848266991/",
+    "https://www.facebook.com/オリオン機械-本社-185848474918536/",
+    "https://www.facebook.com/okuma.corporation.japan/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "曙機械 本社・工場 note 社長",
+   "results": [
+    "https://akebonomc.co.jp/company/",
+    "https://www.nikkan.co.jp/articles/view/528493",
+    "https://www.smrj.go.jp/research_case/overseas/fbrion0000002pzr-att/cy_h14jittaiin3-2.pdf",
+    "https://www.pref.niigata.lg.jp/uploaded/attachment/485122.pdf",
+    "https://www.akebono-brake.com/docs/pdf/85th_spr.pdf",
+    "https://www.nikkei.com/article/DGXZTSJH90201_Y5A820C2000000/",
+    "https://www.meira.co.jp/company/company-profile/",
+    "https://www.pref.fukushima.lg.jp/uploaded/attachment/548244.pdf",
+    "https://akebono-kikai.co.jp/company/",
+    "https://www.akebonomc.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "曙機械 本社・工場 X 投稿",
+   "results": [
+    "https://akebono-kikai.co.jp/",
+    "https://akebonomc.co.jp/",
+    "https://growth-100-oku.smrj.go.jp/companies/pdf/00156-00.pdf",
+    "https://expio.xsrv.jp/akebonomc/page/3",
+    "https://www.youtube.com/watch?v=6ooxsY1xqd4",
+    "https://www.kairosmarketing.net/kairos3/showcase/akebonomc",
+    "https://akebono-kikai.co.jp/privacy/",
+    "https://akebonomc.co.jp/company/",
+    "https://expio.xsrv.jp/akebonomc/1693",
+    "https://akebono-kikai.co.jp/topics/47/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "取扱製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "製品分野": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）"
+ }
+}

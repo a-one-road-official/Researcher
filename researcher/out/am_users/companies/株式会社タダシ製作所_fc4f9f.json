@@ -1,0 +1,703 @@
+{
+ "name": "株式会社タダシ製作所",
+ "aliases": [],
+ "context": "ipros_all:単品",
+ "researched_at": "2026-12-01T16:21:50.269448+00:00",
+ "official_url": "http://www.tadashi-s.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　下浦 臣夫",
+    "url": "https://www.tadashi-s.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "〒552-0013 大阪市港区福崎3丁目1番100号 [ Google Map で見る ]",
+    "url": "https://www.tadashi-s.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "第二工場",
+    "value": "〒552-0007 大阪市港区弁天3丁目23番2号 [ Google Map で見る ]",
+    "url": "https://www.tadashi-s.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "label": "第三工場",
+    "value": "〒552-0013 大阪市港区福崎1-3-8 [ Google Map で見る ]",
+    "url": "https://www.tadashi-s.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "80名",
+    "url": "https://www.tadashi-s.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "業務内容",
+    "value": "● 機械・装置の設計組立 ● 精密機械部品の製作 ● OEM製作 ● 食品加工機器の製作 ● 医療品関連装置の製作",
+    "url": "https://www.tadashi-s.co.jp/company.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "新事業、新規ラインナップの増加を検討しているが、外注先をどう選べばいいかわからない",
+    "url": "https://www.tadashi-s.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "タダシは製品・部品への美しさにもこだわり、外観への配慮も怠りません",
+    "url": "https://www.tadashi-s.co.jp/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社タダシ製作所｜製作事例｜機械部品・機械製品",
+    "url": "https://www.tadashi-s.co.jp/results.html",
+    "pass": 1
+   },
+   {
+    "quote": "タダシ製作所では製品・部品への美しさにもこだわり、外観への配慮も怠りません",
+    "url": "https://www.tadashi-s.co.jp/results.html",
+    "pass": 1
+   },
+   {
+    "quote": "医療・食品などサニタリー製品もきれいに仕上げます",
+    "url": "https://www.tadashi-s.co.jp/results.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品完成後の外観および漏れ検査（カラーチェック・空圧・水没して空圧・水圧・ヘリウム）はお任せください",
+    "url": "https://www.tadashi-s.co.jp/results.html",
+    "pass": 1
+   },
+   {
+    "quote": "環境に配慮して行動するとともに、環境保全に貢献できる製品とサービスをお客様に提供します",
+    "url": "https://www.tadashi-s.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "お客様満足度の高い製品づくりを進め、社会に信頼される企業を目指します",
+    "url": "https://www.tadashi-s.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "それにより、お客様に安心した製品とサービスをお届け出来るよう取り組んでいます",
+    "url": "https://www.tadashi-s.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "お客様のニーズに沿った、多彩なラインナップをご用意しました",
+    "url": "https://www.tadashi-s.co.jp/fish/products/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様のニーズに沿った、多彩なラインナップをご用意しました",
+    "url": "https://www.tadashi-s.co.jp/fish/products/tf-600.php",
+    "pass": 1
+   },
+   {
+    "quote": "お客様のニーズに沿った、多彩なラインナップをご用意しました",
+    "url": "https://www.tadashi-s.co.jp/fish/products/tf-701.php",
+    "pass": 1
+   },
+   {
+    "quote": "お客様のニーズに沿った、多彩なラインナップをご用意しました",
+    "url": "https://www.tadashi-s.co.jp/fish/products/tf-203.php",
+    "pass": 1
+   },
+   {
+    "quote": "お客様のニーズに沿った、多彩なラインナップをご用意しました",
+    "url": "https://www.tadashi-s.co.jp/fish/products/tf-301.php",
+    "pass": 1
+   },
+   {
+    "quote": "製品・研究開発（建築・土木・プラント・設備）",
+    "url": "https://ja.nc-net.or.jp/company/78650/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "また、機械加工・板金・製缶・鋳物・樹脂加工など装置に必要なあらゆる加工と熱処理・表面処理に至るまでタダシにお任せください",
+    "url": "https://www.tadashi-s.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "機械加工・板金・製缶・鋳物・樹脂加工など装置に必要なあらゆる加工と熱処理・表面処理に至るまでタダシにお任せください",
+    "url": "https://www.tadashi-s.co.jp/works.html",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂成型装置の部品、フォークリフト部品製造を開始",
+    "url": "https://www.tadashi-s.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "半導体製造装置に始まり、液晶、電子部品、自動車関連から食品加工、化粧品や医薬品装置製造に関わる資材調達や部品加工・装置組立・配線から調整・納品据付まで、お客様のご要望に応えたい一心で半世紀、“事業を動かす機械づくり” に専念して参りました",
+    "url": "https://www.tadashi-s.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "高度な部品加工精度や組立精度が要求される半導体装置",
+    "url": "https://www.tadashi-s.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "その半導体装置の部品加工や組立に、私たちタダシ製作所は長年に渡り、従事して参りました",
+    "url": "https://www.tadashi-s.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "精密組立技術を有しているタダシの組み立て事業は、治具や試作品から一品一様の装置やユニットのほか量産機までフレキシブルに対応可能です",
+    "url": "https://www.tadashi-s.co.jp/works.html",
+    "pass": 1
+   },
+   {
+    "quote": "高度な部品加工精度や組立精度が要求される半導体装置",
+    "url": "https://www.tadashi-s.co.jp/works.html",
+    "pass": 1
+   },
+   {
+    "quote": "その半導体装置の部品加工や組立に、私たちタダシ製作所は長年に渡り、従事して参りました",
+    "url": "https://www.tadashi-s.co.jp/works.html",
+    "pass": 1
+   },
+   {
+    "quote": "食品・水産加工機械・半導体製造装置・パネル製造装置事業",
+    "url": "https://www.tadashi-s.co.jp/fish/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製造装置に始まり、液晶、電子部品、自動車関連から食品加工、化粧品や医薬品装置製造に関わる資材調達や部品加工・装置組立・配線から調整・納品据付まで、お客様のご要望に応えたい一心で半世紀、“事業を動かす機械づくり” に専念して参りました",
+    "url": "https://www.tadashi-s.co.jp/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "清浄度や恒温・恒湿環境が求められる医療関連機械・半導体や電子部品関連装置・食品加工機械などの製造にも対応しており、安心してお任せいただけます",
+    "url": "https://www.tadashi-s.co.jp/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "スプロケット+ネジ S35C/ユニクロメッキ",
+    "url": "https://www.tadashi-s.co.jp/results.html",
+    "pass": 1
+   },
+   {
+    "quote": "医療・食品などサニタリー製品もきれいに仕上げます",
+    "url": "https://www.tadashi-s.co.jp/results.html",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ/A5052/黒アルマイト処理/ブラケット",
+    "url": "https://www.tadashi-s.co.jp/results.html",
+    "pass": 1
+   },
+   {
+    "quote": "省力化/作業の標準化/安全対策などお客様のニーズに合わせた治具や半自動装置の設計/製作はタダシ製作所にご用命ください",
+    "url": "https://www.tadashi-s.co.jp/results.html",
+    "pass": 1
+   },
+   {
+    "quote": "ブラケット/プレート類など大物/小物厚板/薄板に関わらず製作致します",
+    "url": "https://www.tadashi-s.co.jp/results.html",
+    "pass": 1
+   },
+   {
+    "quote": "高度な部品加工精度や組立精度が要求される半導体装置",
+    "url": "https://www.tadashi-s.co.jp/fish/point.php",
+    "pass": 1
+   },
+   {
+    "quote": "その半導体装置の部品加工や組立に、",
+    "url": "https://www.tadashi-s.co.jp/fish/point.php",
+    "pass": 1
+   },
+   {
+    "quote": "半導体装置組立で培われた精度の高い部品加工技術・組立技術・調整技術でキレイな切り口を実現し、商品価値アップに貢献します",
+    "url": "https://www.tadashi-s.co.jp/fish/point.php",
+    "pass": 1
+   },
+   {
+    "quote": "食品・水産加工機械・半導体製造装置・パネル製造装置事業",
+    "url": "https://www.tadashi-s.co.jp/fish/point.php",
+    "pass": 1
+   },
+   {
+    "quote": "食品・水産加工機械・半導体製造装置・パネル製造装置事業",
+    "url": "https://www.tadashi-s.co.jp/fish/products/",
+    "pass": 1
+   },
+   {
+    "quote": "食品・水産加工機械・半導体製造装置・パネル製造装置事業",
+    "url": "https://www.tadashi-s.co.jp/fish/products/tf-600.php",
+    "pass": 1
+   },
+   {
+    "quote": "食品・水産加工機械・半導体製造装置・パネル製造装置事業",
+    "url": "https://www.tadashi-s.co.jp/fish/products/tf-701.php",
+    "pass": 1
+   },
+   {
+    "quote": "食品・水産加工機械・半導体製造装置・パネル製造装置事業",
+    "url": "https://www.tadashi-s.co.jp/fish/products/tf-203.php",
+    "pass": 1
+   },
+   {
+    "quote": "食品・水産加工機械・半導体製造装置・パネル製造装置事業",
+    "url": "https://www.tadashi-s.co.jp/fish/products/tf-301.php",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "精密組立技術を有しているタダシの組み立て事業は、治具や試作品から一品一様の装置やユニットのほか量産機までフレキシブルに対応可能です",
+    "url": "https://www.tadashi-s.co.jp/works.html",
+    "pass": 1
+   },
+   {
+    "quote": "1個から小ロット/中ロット/大ロット（量産）まで対応致します",
+    "url": "https://www.tadashi-s.co.jp/results.html",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社タダシ製作所｜製作事例｜機械部品・機械製品 — 精度の高い平面度や並行度を要求される加工物もタダシ製作所の平面研磨やラッピングにお任せください。 離型性の良い表面処理（テフロンメッキ、テフロンコーティング、プラズマ処理）もワンストップサービスで対応致します。",
+    "url": "https://www.tadashi-s.co.jp/results.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社タダシ製作所｜機械装置製作｜設計・資材調達・部品加工 — 多様な業種に対応できる経験豊富な設計/製作スタッフがお手伝い致します。 また、機械加工・板金・製缶・鋳物・樹脂加工など装置に必要なあらゆる加工と熱処理・表面処理に至るまでタダシにお任せください。",
+    "url": "https://www.tadashi-s.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "タダシ製作所の製品・サービス一覧｜イプロスものづくり — Dec 13, 2022 · 当製品は、サバをはじめとし、ホッケ、赤魚、スケソーダラ、ドーバアジなどの解凍魚を三枚下ろしにするのに適した三枚下ろし機です。 350gから600gまで、この一台で加工することができ、また内蔵も とることができます。",
+    "url": "https://mono.ipros.com/company/detail/2047586/category/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社タダシ製作所｜会社情報｜代表挨拶・経営理念・会社概要 — 大阪市港区にあるタダシ製作所の会社情報を掲載しています。 代表あいさつ、経営理念、行動指針、会社概要、沿革、環境保全活動、を掲載しています。 これからも株式会社タダシ製作所は、未来に向かって新しいことにチャレンジして参ります。",
+    "url": "https://www.tadashi-s.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社タダシ製作所｜機械装置製作｜設計・資材調達・部品加工 — 高度な部品加工精度や組立精度が要求される半導体装置。 その半導体装置の部品加工や組立に、私たちタダシ製作所は長年に渡り、従事して参りました。 その技術と経験を礎に、お客様に喜ばれる高性能な食品加工機械をこれからも製作して参ります。",
+    "url": "https://www.tadashi-s.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "概要／沿革：会社案内 - 株式会社タチ製作所株式会社タダシ製作所 - 大阪府・工作機械製造業界の企業情報 | Basec...株式会社タダシ製作所 | 加工会社ナビ — 当社は、自動車・産業機械部品・ビルシステムなどのフィールドで単品部品から量産部品まで幅広く生産しております。 昨今、各業界のモノづくりの技術革新激化にともない、製造技術に対するニーズはますます高度化、多様化されています。 当社でも、自動化が困難とされる機械部品、精密 ... 特に食品加工機械では、魚を無駄なくカットする高性能な機械の設計・製作を行う。 社内加工を含む多様な協力会社ネットワークによるスピーディーな納期対応と、クラス1000のクリーンブースを有する設備を強みとする。 株式会社タダシ製作所の 概要 半世紀にわたり、半導体製造装置、液晶、電子部品、自動車関連、食品加工、化粧品・医薬品装置製造に関わる機械・装置の設計",
+    "url": "https://www.tachi-net.co.jp/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社タダシ製作所 | 加工会社ナビ — 株式会社タダシ製作所の 概要 半世紀にわたり、半導体製造装置、液晶、電子部品、自動車関連、食品加工、化粧品・医薬品装置製造に関わる機械・装置の設計、資材調達、部品加工、装置組立、配線、調整、納品据付までを一貫して手掛けている。",
+    "url": "https://eigyo-mfg.com/service/navi/company/qddbHMg7v7gW",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社タダシ製作所｜お問い合わせ — タダシ製作所のサービスに関するご相談やご質問など、こちらからお問い合わせください。 「こんな機械を作りたいのだけど…」「具体的にどんな機械加工をお願いしていいのかわからない？ 」などお気軽にお問い合わせください。",
+    "url": "https://www.tadashi-s.co.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 設計製作・部品加工のワンストップサービスと装置組立... — 株式会社 タダシ製作所へのお問い合わせ 会員の方はこちら ログイン後、お問い合わせ頂けます。 電話でお問合せ メールでのお問い合わせ お問い合わせ内容 区分 (必須) 資料請求 お見積り依頼 お問い合わせ その他 件名 (必須) 本文 (必須) 添付ファイル",
+    "url": "https://ja.nc-net.or.jp/company/78650/inquiry/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ - 設計製作・部品加工のワンストップサービスと装置組立の大阪府にある株式会社タダシ製作所",
+    "url": "https://ja.nc-net.or.jp/company/78650/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社からの連絡に必要な電子メールアドレスを用意してそのアドレスを当社に対して登録すること",
+    "url": "https://ja.nc-net.or.jp/company/78650/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、会員に対し、会員が登録情報として提供した電子メールアドレス宛に電子メールにより随時必要な事項の通知または連絡を行うものとします",
+    "url": "https://ja.nc-net.or.jp/company/78650/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "かかる連絡は、通常電子メールが到達する期間が経過した時に会員に到達したものとします",
+    "url": "https://ja.nc-net.or.jp/company/78650/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "タダシ製作所 - Facebook タダシ製作所 - Facebook ... タダシ製作所",
+    "url": "https://www.facebook.com/タダシ製作所-110699825010380/",
+    "pass": 3
+   },
+   {
+    "quote": "(株)タダシ製作所 - Facebook (株)タダシ製作所",
+    "url": "https://www.facebook.com/株タダシ製作所-175531822544941/",
+    "pass": 3
+   },
+   {
+    "quote": "正（タダシ・TADASHI） | Sanuki-shi Kagawa - Facebook根間タダシ - Facebook福島眞生 - FacebookTadashi Fujii - Facebook 正（タダシ・TADASHI） is at 正（タダシ・TADASHI）. 懐かしさを感じさせるこのカタチ、両履きとして外で も中でも履ける大人の上履きです。 国産のデニム生地を使っている為、洗濯したり履き続 けるごとに色落ちして様々な表情を見せてくれます。 Jan 25, 2019 · 根間タダシが、スマホゲームアプリ「東京カジノプロ ジェクト」でカジノ王を目指すキャンペーンに参加中 ！ 参加者6組の中で一番チップ数が多い勝者には、なな なんと！ マカオペア旅行がもらえるんだって！ ぜひ応 援よろしくー！ タダシ製作所 · 京都コンピュータ学院京都駅前校 Lives in Osaka Wor",
+    "url": "https://www.facebook.com/tadashi1962/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "下浦 臣夫 - 株式会社タダシ製作所 - 代表取締役社長 | LinkedIn株式会社タダシ製作所｜機械装置製作｜設計・資材調達・部品加工株式会社タダシ製作所 (大阪府大阪市港区)の企業詳細 - 全国法人リス...note：役員一覧 | 社長・取締役の合計7名タダシ｜note加藤貞顕氏の経歴｜note社長（2011年〜現任） 株式会社タダシ製作所 - 代表取締役社長 · 職歴: 株式会社タダシ製作所 · 場所: 大阪 · LinkedInのつながり2人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで下浦 臣夫さんのプロフィールを閲覧しましょう。 その技術と経験を礎に、お客様に喜ばれる高性能な食品加工機械をこれからも製作して参ります。 タダシの高度な組立・調整技術により、魚を極限まで無駄なくカット。 お客様より高い評価を頂いています。 法人概要 株式会社タ",
+    "url": "https://jp.linkedin.com/in/臣夫-下浦-b1280548",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.tadashi-s.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tadashi-s.co.jp/works.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tadashi-s.co.jp/fish/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tadashi-s.co.jp/about.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tadashi-s.co.jp/results.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tadashi-s.co.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tadashi-s.co.jp/fish/point.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tadashi-s.co.jp/fish/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tadashi-s.co.jp/fish/products/tf-600.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tadashi-s.co.jp/fish/products/tf-701.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tadashi-s.co.jp/fish/products/tf-203.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tadashi-s.co.jp/fish/products/tf-301.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tadashi-s.co.jp/wp/wp-content/uploads/2021/07/P1000099-1-1200x900.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tadashi-s.co.jp/wp/wp-content/uploads/2021/03/P1000885-3.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tadashi-s.co.jp/wp/wp-content/uploads/2021/07/DSCN2429.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tadashi-s.co.jp/wp/wp-content/uploads/2021/07/PS1000114-2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tadashi-s.co.jp/wp/wp-content/uploads/2021/03/home-results-010.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.tadashi-s.co.jp/fish/img/products/pagetitle.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tadashi-s.co.jp/fish/img/products/TF-403.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tadashi-s.co.jp/fish/img/products/tf-403/tokuchou-point1.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tadashi-s.co.jp/fish/img/products/tf-403/tokuchou-point2.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tadashi-s.co.jp/fish/img/products/tf-403/tokuchou-point3.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tadashi-s.co.jp/fish/img/products/tf-403/tokuchou-img1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tadashi-s.co.jp/fish/img/products/kakou01_01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tadashi-s.co.jp/fish/img/products/kakou01_02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tadashi-s.co.jp/fish/img/products/kakou01_03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tadashi-s.co.jp/fish/img/products/kakou02_01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tadashi-s.co.jp/fish/img/products/kakou02_02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tadashi-s.co.jp/fish/img/products/kakou02_03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tamuracorp.com/corporate/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/78650/inquiry/input/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tsudass.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/タダシ製作所-110699825010380/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/株タダシ製作所-175531822544941/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/tadashi1962/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/臣夫-下浦-b1280548",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "タダシ製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.tadashi-s.co.jp/results.html",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://www.watanabe-mfg.co.jp/business/mold/",
+    "https://www.tadashi-s.co.jp/",
+    "https://mono.ipros.com/company/detail/2047586/category/",
+    "https://ja.nc-net.or.jp/company/78650/product/detail/26843/",
+    "https://www.tudass.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "タダシ製作所 会社概要 事業内容",
+   "results": [
+    "https://www.tadashi-s.co.jp/company.html",
+    "https://www.tadashi-s.co.jp/",
+    "https://www.tamuracorp.com/corporate/outline.html",
+    "https://www.tachi-net.co.jp/profile/",
+    "https://eigyo-mfg.com/service/navi/company/qddbHMg7v7gW",
+    "https://baseconnect.in/companies/77336f16-08f6-450a-b63e-3ef68973b0ea",
+    "https://tada-seisakusyo.co.jp/info/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "タダシ製作所 お問い合わせ メール",
+   "results": [
+    "https://www.tadashi-s.co.jp/contact.html",
+    "https://ja.nc-net.or.jp/company/78650/inquiry/",
+    "https://tsudass.com/contact/",
+    "https://www.tachi-net.co.jp/contact/index.html",
+    "https://www.tudass.co.jp/contact",
+    "https://web-terada.jp/toiawase/index.php",
+    "https://www.tadashi-s.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com タダシ製作所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com タダシ製作所",
+   "results": [
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/chance_Tadashi",
+    "https://x.com/tadashi_cheng",
+    "https://x.com/TadashiDress",
+    "https://x.com/0306tadashi",
+    "https://x.com/tadashi198609",
+    "https://x.com/kitaina_"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com タダシ製作所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com タダシ製作所",
+   "results": [
+    "https://www.facebook.com/タダシ製作所-110699825010380/",
+    "https://www.facebook.com/株タダシ製作所-175531822544941/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/tadashi1962/",
+    "https://www.facebook.com/nematadashi/",
+    "https://www.facebook.com/p/福島眞生-100055498578972/",
+    "https://www.facebook.com/tadashimc1/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "タダシ製作所 note 社長",
+   "results": [
+    "https://www.tadashi-s.co.jp/company.html",
+    "https://jp.linkedin.com/in/臣夫-下浦-b1280548",
+    "https://houjin.jp/c/5120001029344",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://www.tadashi-s.co.jp/",
+    "https://note.com/kozakatadashi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "タダシ製作所 X 投稿",
+   "results": [
+    "https://www.tadashi-s.co.jp/",
+    "https://www.tadashi-s.co.jp/topics/",
+    "https://x.com/TADASHIillust/status/2099094877233676709",
+    "https://x.com/TADASHIillust/status/2103662187348971765",
+    "https://search.yahoo.co.jp/realtime/search/タダシ/",
+    "https://illustsinzan.fanbox.cc/posts?page=5&sort=newest",
+    "https://search.yahoo.co.jp/realtime/search/吉田製作所/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式17頁／PDF・画像12件／外部9頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式17頁／PDF・画像12件／外部9頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式17頁／PDF・画像12件／外部9頁・検索9回）"
+ }
+}

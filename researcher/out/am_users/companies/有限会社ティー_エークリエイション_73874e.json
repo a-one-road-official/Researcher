@@ -1,0 +1,630 @@
+{
+ "name": "有限会社ティー・エークリエイション",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T15:52:25.232480+00:00",
+ "official_url": "http://e-shisaku.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者名",
+    "value": "國武　伸也",
+    "url": "http://e-shisaku.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒572-0074　大阪府寝屋川市池田中町2-39",
+    "url": "http://e-shisaku.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "各種工業試作モデル製造　デザイン　ワーキングモデル ３Dモデリング　簡易金型　真空注型　光造形試作 等に絡むすべて",
+    "url": "http://e-shisaku.co.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "ＯＡ機器、カメラ機器、測定機器、通信機器、ＡＶ機器、医療機器、自動車部品の製作・試作、デザイン製品の製作・試作、各種製品の設計・量産支援、中国生産品（おもちゃ/量産部品）の支援 などなど・・・",
+    "url": "http://e-shisaku.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "２、製品作りに情熱をもって、お客様に満足頂く",
+    "url": "http://e-shisaku.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "真空注型とは、マスターモデルからシリコンゴムの極めて高精度なゴム型を作り、2次液性の無発泡ウレタン樹脂、エポキシ樹脂を真空化にて流し込み複製品を製作する技術です",
+    "url": "http://e-shisaku.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "新製品の開発は、機能テストやデザインの検討で多数の試作品が必要です",
+    "url": "http://e-shisaku.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2081439/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/2081439/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "プラスチック試作、樹脂の切削加工、真空注型、光造形のティー・エークリエイション",
+    "url": "http://e-shisaku.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "３次元ＣＡＤ/ＣＡＭシステムによるマシニング加工により小ロットの樹脂切削加工に威力を発揮します",
+    "url": "http://e-shisaku.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工や光造形でマスターを作成し、シリコン型を用いて小ロットから中ロットの樹脂成形の対応を迅速に行います",
+    "url": "http://e-shisaku.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック試作、樹脂の切削加工、真空注型、光造形のティー・エークリエイション",
+    "url": "http://e-shisaku.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック試作、樹脂の切削加工、真空注型、光造形のティー・エークリエイション",
+    "url": "http://e-shisaku.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "真空注型とは、マスターモデルからシリコンゴムの極めて高精度なゴム型を作り、2次液性の無発泡ウレタン樹脂、エポキシ樹脂を真空化にて流し込み複製品を製作する技術です",
+    "url": "http://e-shisaku.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "真空状態で樹脂を流し込むので気泡ができにくいというメリットがあります",
+    "url": "http://e-shisaku.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "光造形はレーザー光線で硬化する光硬化性樹脂の特性を利用し、3次元CADデータを使い約0.1mm程度のピッチで積層硬化する技術です",
+    "url": "http://e-shisaku.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック試作・樹脂の切削加工・真空注型・光造形は当社へお任せください",
+    "url": "https://mono.ipros.com/company/detail/2081439/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "プラスチック試作、樹脂の切削加工、真空注型、光造形のティー・エークリエイション",
+    "url": "http://e-shisaku.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ティー・エークリエイションでは「お客様に満足戴ける試作品を、より早くお届けすること」がモットーです",
+    "url": "http://e-shisaku.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "私達は「試作のプロ」として商品開発をお手伝いし、試作に限らず、治具や装置、技術をもご提供させていただきます",
+    "url": "http://e-shisaku.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "「高品質・高精度・低価格・短納期」への努力を惜しみなく続け、試作業界でＣＳナンバーワンを目指します",
+    "url": "http://e-shisaku.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "３次元ＣＡＤ/ＣＡＭシステムによるマシニング加工により小ロットの樹脂切削加工に威力を発揮します",
+    "url": "http://e-shisaku.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工や光造形でマスターを作成し、シリコン型を用いて小ロットから中ロットの樹脂成形の対応を迅速に行います",
+    "url": "http://e-shisaku.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ＯＡ機器、カメラ機器、測定機器、通信機器、ＡＶ機器、医療機器、自動車部品の製作・試作、デザイン製品の製作・試作、各種製品の設計・量産支援、中国生産品（おもちゃ/量産部品）の支援 などなど・・・",
+    "url": "http://e-shisaku.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック試作、樹脂の切削加工、真空注型、光造形のティー・エークリエイション",
+    "url": "http://e-shisaku.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "各種工業試作モデル製造 デザイン ワーキングモデル",
+    "url": "http://e-shisaku.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "３Dモデリング 簡易金型 真空注型 光造形試作",
+    "url": "http://e-shisaku.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "技術力でお客様のニーズにお応えし、切削加工・真空注型など精密試作品をご提供できる環境を常に心がけております",
+    "url": "http://e-shisaku.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック試作、樹脂の切削加工、真空注型、光造形のティー・エークリエイション",
+    "url": "http://e-shisaku.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "ティー・エークリエイションでは、OA機器や、自動車部品を中心とした精密試作品をご提供しています",
+    "url": "http://e-shisaku.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工は金型を使った塑性加工よりコストが安く、少量の生産は 切削加工のほうが適しています",
+    "url": "http://e-shisaku.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "新製品の開発は、機能テストやデザインの検討で多数の試作品が必要です",
+    "url": "http://e-shisaku.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "真空注型はプラスチックの試作品を安価で、すばやく複製します",
+    "url": "http://e-shisaku.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "従来の量産を前提とした金型ではなく、小規模の試作品の生産を目的として供給される金型",
+    "url": "http://e-shisaku.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック試作・樹脂の切削加工・真空注型・光造形は当社へお任せください",
+    "url": "https://mono.ipros.com/company/detail/2081439/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、各種工業試作モデルの製造を行っております",
+    "url": "https://mono.ipros.com/company/detail/2081439/",
+    "pass": 3
+   },
+   {
+    "quote": "「試作のプロ」として商品開発をお手伝いし、試作に限らず、治具や装置、",
+    "url": "https://mono.ipros.com/company/detail/2081439/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "私達は「試作のプロ」として商品開発をお手伝いし、試作に限らず、治具や装置、技術をもご提供させていただきます",
+    "url": "http://e-shisaku.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ＯＡ機器、カメラ機器、測定機器、通信機器、ＡＶ機器、医療機器、自動車部品の製作・試作、デザイン製品の製作・試作、各種製品の設計・量産支援、中国生産品（おもちゃ/量産部品）の支援 などなど・・・",
+    "url": "http://e-shisaku.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "３Dモデリング 簡易金型 真空注型 光造形試作",
+    "url": "http://e-shisaku.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "ティー・エークリエイションでは、OA機器や、自動車部品を中心とした精密試作品をご提供しています",
+    "url": "http://e-shisaku.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "市場のニーズの多様化・高度化が進む現在、弊社では3D/NC機械加工、 真空注型、光造形、板金加工から簡易金型にいたるまで幅広い技術力とネットワークでお客様のご要望にお応えしています",
+    "url": "http://e-shisaku.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工は金型を使った塑性加工よりコストが安く、少量の生産は 切削加工のほうが適しています",
+    "url": "http://e-shisaku.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "従来の量産を前提とした金型ではなく、小規模の試作品の生産を目的として供給される金型",
+    "url": "http://e-shisaku.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "「試作のプロ」として商品開発をお手伝いし、試作に限らず、治具や装置、",
+    "url": "https://mono.ipros.com/company/detail/2081439/",
+    "pass": 3
+   },
+   {
+    "quote": "・デザイン、ワーキングモデル、3Dモデリング、簡易金型、真空注型、",
+    "url": "https://mono.ipros.com/company/detail/2081439/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "プラスチック試作、樹脂の切削加工、真空注型、光造形のティー・エークリエイション",
+    "url": "http://e-shisaku.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工や光造形でマスターを作成し、シリコン型を用いて小ロットから中ロットの樹脂成形の対応を迅速に行います",
+    "url": "http://e-shisaku.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック試作、樹脂の切削加工、真空注型、光造形のティー・エークリエイション",
+    "url": "http://e-shisaku.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "３Dモデリング 簡易金型 真空注型 光造形試作",
+    "url": "http://e-shisaku.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Mastercam、Visi、φステーション、3D タスカル",
+    "url": "http://e-shisaku.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック試作、樹脂の切削加工、真空注型、光造形のティー・エークリエイション",
+    "url": "http://e-shisaku.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "市場のニーズの多様化・高度化が進む現在、弊社では3D/NC機械加工、 真空注型、光造形、板金加工から簡易金型にいたるまで幅広い技術力とネットワークでお客様のご要望にお応えしています",
+    "url": "http://e-shisaku.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "光造形はレーザー光線で硬化する光硬化性樹脂の特性を利用し、3次元CADデータを使い約0.1mm程度のピッチで積層硬化する技術です",
+    "url": "http://e-shisaku.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "粉末造形（粉末焼結積層造形）は３次元データでＰＡ・ＰＰ・ゴム・スチレン・砂・金属等の粉末をレーザーを当て焼結させて造形する技術です",
+    "url": "http://e-shisaku.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック試作・樹脂の切削加工・真空注型・光造形は当社へお任せください",
+    "url": "https://mono.ipros.com/company/detail/2081439/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ティー ・ エークリエイション | 企業情報 - イプロス ものづくり — ティー ・ エークリエイション | 企業情報 - イプロス ものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2081439/",
+    "pass": 3
+   },
+   {
+    "quote": "有限 会社 ティー ・ エークリエイション 大阪府 寝屋川市 — 有限 会社 ティー ・ エークリエイション 大阪府 寝屋川市 エミダス https://ja.nc-net.or.jp > company",
+    "url": "https://ja.nc-net.or.jp/company/5483/",
+    "pass": 3
+   },
+   {
+    "quote": "有限 会社ティー ・ エークリエイション | 加工 会社 ナビ — 有限 会社ティー ・ エークリエイション | 加工 会社 ナビ 営業製作所株式会社 https://eigyo-mfg.com > TOP > 大阪府の加工会社",
+    "url": "https://eigyo-mfg.com/service/navi/company/UbVdQ1WcHjV3",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://e-shisaku.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://e-shisaku.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://e-shisaku.co.jp/product/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://e-shisaku.co.jp/img/gnavi_product_off.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://e-shisaku.co.jp/company/img/title_company.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://e-shisaku.co.jp/img/ftr_btn_company.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://e-shisaku.co.jp/img/ftr_btn_product.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://e-shisaku.co.jp/product/img/img_main.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://e-shisaku.co.jp/product/img/title_cutting.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://e-shisaku.co.jp/product/img/03-1.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://e-shisaku.co.jp/product/img/title_vacuum.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://e-shisaku.co.jp/product/img/03-2.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://e-shisaku.co.jp/product/img/title_network.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://e-shisaku.co.jp/product/img/03-3.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://e-shisaku.co.jp/img/title_produce.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/download/1955-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ta-creation.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2081439/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ta-creation.com/contact/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ティー・エークリエイション 取扱製品 試作 小ロット",
+   "results": [
+    "http://e-shisaku.co.jp/",
+    "https://injection-lab.com/download/1955-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://shinko56.com/plastic.html",
+    "https://kishimotokogyo.co.jp/archives/prototype/",
+    "https://kakounosusume.com/product/epomold/",
+    "https://www.xeffect.com/small/",
+    "https://www.zen.co.jp/",
+    "http://e-shisaku.co.jp/product/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ティー・エークリエイション 会社概要 事業内容",
+   "results": [
+    "https://ta-creation.com/",
+    "http://e-shisaku.co.jp/company/",
+    "https://mono.ipros.com/company/detail/2081439/",
+    "https://ja.nc-net.or.jp/company/5483/",
+    "https://eigyo-mfg.com/service/navi/company/UbVdQ1WcHjV3",
+    "https://ta-creation.com/company/",
+    "http://e-shisaku.co.jp/",
+    "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=5120001238829",
+    "https://www.acreation.co.jp/about/",
+    "https://t-creation.co/about-us/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "ティー・エークリエイション お問い合わせ メール",
+   "results": [
+    "http://e-shisaku.co.jp/contact/contact.html",
+    "https://ta-creation.com/contact/",
+    "http://e-shisaku.co.jp/",
+    "https://t-crear.com/contact/",
+    "https://t-creation.co/contact/",
+    "https://www.creation.gr.jp/contact/",
+    "https://www.marketing-tafrontier-grp.com/contact/",
+    "https://www.tform.ne.jp/contact/list.php",
+    "http://ta-support.co.jp/company-tel.html",
+    "http://www.ta-uc.com/お問い合わせ/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com ティー・エークリエイション",
+   "results": [
+    "https://note.com/pipeline_ojisan/n/n44f2dbc893a9",
+    "https://note.com/ichigaya_mau/n/na00e71c30c70",
+    "https://note.com/sachiko_kobe/n/naff06007b8bf",
+    "https://note.com/fujiiman/n/n3ba5de86d49d?hl=en",
+    "https://note.com/tata1201/n/n5d4cf411c523?hl=en",
+    "https://note.com/yoshi6054/n/n6bb415c80fe8",
+    "https://note.com/ma_strategynews/n/n78aca7f48b87?hl=en",
+    "https://note.com/precog/n/ne3e2104480ef",
+    "https://note.com/mobio_osaka/n/n37dae47de609",
+    "https://note.com/kumaya77/n/n023f6ab89f11?hl=en"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com ティー・エークリエイション",
+   "results": [
+    "https://x.com/acreation_japan",
+    "https://x.com/MfIsmailMoosa/status/2116940359137677584",
+    "https://x.com/FARPostZA/status/2086445952651387220",
+    "https://x.com/GenshinImpact/status/1731161679617261727",
+    "https://x.com/TazizOfficial",
+    "https://x.com/taleef",
+    "https://x.com/PlayHearthstone/status/1633179500040302592",
+    "https://x.com/Luxin_Xeno/status/2112252491593343160?lang=ar-x-fm",
+    "https://x.com/creationaimee",
+    "https://x.com/TaVrc_04"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com ティー・エークリエイション",
+   "results": [
+    "https://www.linkedin.com/company/ta-associates",
+    "https://www.linkedin.com/in/michael-donahue-924a8154",
+    "https://in.linkedin.com/in/ritejbachhawat",
+    "https://www.linkedin.com/posts/r-n-hariharan-49910910b_roleclarification-talentacquisition-recruitment-activity-7307728449807269888-6vw2",
+    "https://www.linkedin.com/in/kevin-masse-68a3375",
+    "https://www.linkedin.com/in/zach-goodman-973baa92",
+    "https://www.linkedin.com/in/ashuagrawal1",
+    "https://www.linkedin.com/in/damonkhouri",
+    "https://www.linkedin.com/in/tamccann",
+    "https://www.linkedin.com/pub/dir/TA_/Creation"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com ティー・エークリエイション",
+   "results": [
+    "https://www.facebook.com/p/TACreation-saudi-61550584592018/",
+    "https://www.facebook.com/artisanvillagesmalta/posts/at-the-artisan-village-in-ta-qali-each-creation-reflects-a-legacy-of-dedication-/1502645964887251/",
+    "https://www.facebook.com/eijc.nc/posts/-concours-de-cr%C3%A9ation-daffiche-%C3%A0-toi-de-faire-passer-un-message-qui-compte-l%C3%A9col/1825130448448622/",
+    "https://www.facebook.com/bishopabetuy/videos/kalibotan-ampingan-ta-let-us-care-for-our-world-is-a-song-composed-by-architect-/1065132562969772/",
+    "https://www.facebook.com/TelevisionMalta/posts/the-project-for-the-creation-of-a-new-concert-zone-at-ta-qali-has-been-fined-100/2433734400097537/",
+    "https://www.facebook.com/24ora/videos/dots-my-creation-ta-crea-e-momento-special-den-forma-di-picnik/3543085745917426/",
+    "https://www.facebook.com/T.A.JBalloonsCreation/",
+    "https://www.facebook.com/vzperfection/videos/a-couture-creation-reimagined-with-love-from-our-opulence-aurore-2025-collection/1706324251153027/",
+    "https://www.facebook.com/astaantv/videos/hada-camerada-kama-baqo-akhila-mohamed-oo-kamid-ah-23-ka-creators-ee-si-guul-leh/2078923199376407/",
+    "https://www.facebook.com/TCREATIONinc/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ティー・エークリエイション note 社長",
+   "results": [
+    "http://e-shisaku.co.jp/",
+    "https://ta-creation.com/",
+    "https://note.com/keitaro_takada",
+    "https://note.com/kikkakecr_hr/n/ne32afe075a2d",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://www.imf.org/-/media/files/publications/sdn/2026/english/sdnea2026001.pdf",
+    "https://note.com/asiba_studio/m/m74e0ed618c03",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://www.ga-tech.co.jp/news/t5sp95e9nmw0wj9/",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ティー・エークリエイション X 投稿",
+   "results": [
+    "https://x.com/acreation_japan",
+    "http://e-shisaku.co.jp/",
+    "https://ta-creation.com/",
+    "http://e-shisaku.co.jp/company/",
+    "https://www.facebook.com/creationsta/",
+    "https://x.com/",
+    "https://tcre.jp/",
+    "https://games.dmm.com/detail/girlscreation",
+    "https://www.youtube.com/watch?v=gvbCoPOjdwA",
+    "https://x.com/acreation_japan/status/2122211674849689837"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像12件／外部5頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像12件／外部5頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式3頁／PDF・画像12件／外部5頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式3頁／PDF・画像12件／外部5頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式3頁／PDF・画像12件／外部5頁・検索9回）"
+ }
+}

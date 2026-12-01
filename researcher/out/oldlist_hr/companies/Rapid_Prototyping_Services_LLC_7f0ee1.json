@@ -1,0 +1,427 @@
+{
+ "name": "Rapid Prototyping Services, LLC",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜AI送信済み",
+ "researched_at": "2026-12-01T15:47:46.010785+00:00",
+ "official_url": "https://rapidps.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Rapid Prototyping Services - Rapid Prototyping Rapid Prototyping Services | Rapid Prototyping",
+    "url": "https://rapidps.com/",
+    "pass": 1
+   },
+   {
+    "quote": "NASA's Artemis Program Success Story",
+    "url": "https://rapidps.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We build 3D printed tooling from your CAD drawing to effectively eliminate errors. Where impossible or too costly to print complex surfaces with machining, we make 3D printed jigs, fixtures, and tooling a reality.",
+    "url": "https://rapidps.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Low Volume Production",
+    "url": "https://rapidps.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Rapid Prototyping Services has the capacity to do low volume production. Many of its customers order 100 to 900pc before going to conventional production methods, allowing them to get to market faster.",
+    "url": "https://rapidps.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Mechanical Prototype and Tube",
+    "url": "https://rapidps.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Rapid prototyping is a group of 3D printing techniques that work by quickly crafting 3D models to scale from Computer Assisted Design (CAD) files through fast fabrication or assembly technologies.",
+    "url": "https://rapidps.com/",
+    "pass": 1
+   },
+   {
+    "quote": "At Rapid Prototyping Services, we bring your CAD files and design ideas to life using Fused Deposition Modeling (FDM) and other rapid prototyping techniques on large industrial 3D printers. We specialize in prototypes, low volume production parts, tooling, fixturing, and more using our state-of-the-art rapid prototyping technology that keeps costs low and quality output high.",
+    "url": "https://rapidps.com/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "At Rapid Prototyping Services, we bring your CAD files and design ideas to life using Fused Deposition Modeling (FDM) and other rapid prototyping techniques on large industrial 3D printers. We specialize in prototypes, low volume production parts, tooling, fixturing, and more using our state-of-the-art rapid prototyping technology that keeps costs low and quality output high.",
+    "url": "https://rapidps.com/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://rapidps.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rapidps.com/about-us/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%200%200'%3E%3C/svg%3E",
+    "status": "error",
+    "method": ""
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.thermofisher.com/us/en/home/bioprocessing/services/media-manufacturing/gibco-rapid-prototyping.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jp-engineers.com/rapid-prototyping-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ti.com/ja-jp/design-development/educational-resources/video/6089072607001",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hbpllc.com/our-services/rapid-prototype/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vvdntech.com/manufacturing/rapid-prototyping",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jp-engineers.com/rapid-prototyping-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stratasys.com/en/stratasysdirect/services/rapid-prototyping-service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/in/ken-brace-b5a2678",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.protolabs.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stratasys.com/en/resources/blog/real-world-innovations-with-rapid-prototyping/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://proto3000.com/resources/case_studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/in/ken-brace-b5a2678",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.protolabs.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stratasys.com/en/stratasysdirect/services/rapid-prototyping-service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3ds.com/make/service/rapid-prototyping-service",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.privco.com/company/rapid-prototyping-services-2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ibisworld.com/united-states/industry/3d-printing-rapid-prototyping-services/4581/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/rapidmade/355718791",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Rapid Prototyping Services, LLC 日本 導入",
+   "results": [
+    "https://rapidps.com/about-us/",
+    "https://www.thermofisher.com/jp/ja/home/life-science/bioproduction/gibco-bioprocessing/media-manufacturing-services/rapid-prototyping-services.html",
+    "https://www.jp-engineers.com/rapid-prototyping-services",
+    "https://www.ti.com/ja-jp/design-development/educational-resources/video/6089072607001",
+    "https://rapidps.com/",
+    "https://www.privco.com/company/rapid-prototyping-services-2",
+    "https://rapidpro.com/services/prototyping/",
+    "https://www.ltcproto.com/rapid-prototyping-services/",
+    "https://www.ashlandfoundrymachineworks.com/3d-rapid-prototyping/",
+    "https://www.rapid-protos.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Rapid Prototyping Services, LLC 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://rapidps.com/",
+    "https://hbpllc.com/our-services/rapid-prototype/",
+    "https://www.vvdntech.com/manufacturing/rapid-prototyping",
+    "https://www.jp-engineers.com/rapid-prototyping-services",
+    "https://rapidpro.com/",
+    "https://www.thermofisher.com/jp/ja/home/life-science/bioproduction/gibco-bioprocessing/media-manufacturing-services/rapid-prototyping-services.html",
+    "https://additivengineeringsourceguide.com/Listing/Index/Design__Production/Rapid_Prototyping_Services/25564/168817",
+    "http://5.imimg.com/data5/SELLER/Doc/2024/2/389302605/BP/UK/LX/257994/rapid-prototyping-services.pdf",
+    "https://formlabs.com/jp/blog/ultimate-guide-to-rapid-prototyping/",
+    "https://rapidps.com/about-us/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Rapid Prototyping Services, LLC Japan",
+   "results": [
+    "https://rapidps.com/",
+    "https://www.stratasys.com/en/stratasysdirect/services/rapid-prototyping-service/",
+    "https://www.linkedin.com/in/ken-brace-b5a2678",
+    "https://www.protolabs.com/",
+    "https://www.simulationinformation.com/members/rapid-prototyping-services/",
+    "https://asia.arrk.com/rapid-prototyping-model/",
+    "https://mhi-innovations.com/mhi-introduces-3d-printed-tool-prototyping-service/",
+    "https://www.voxelmatters.directory/company-category/rapid-prototyping-service/",
+    "https://www.vvdntech.com/manufacturing/rapid-prototyping",
+    "https://ensun.io/search/rapid-prototyping/japan"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Rapid Prototyping Services, LLC manufacturing customer case study",
+   "results": [
+    "https://www.stratasys.com/en/resources/blog/real-world-innovations-with-rapid-prototyping/",
+    "https://rapidps.com/",
+    "https://proto3000.com/resources/case_studies/",
+    "https://www.linkedin.com/in/ken-brace-b5a2678",
+    "https://www.3dsystems.com/rapid-prototyping-with-3d-printing",
+    "https://www.raise3d.com/blog/3d-printing-for-rapid-prototyping/",
+    "https://www.uniontech3d.com/speed-and-iteration-the-impact-of-fast-prototyping-via-3d-printing-on-product-development-timelines.html",
+    "https://bigrep.com/posts/rapid-prototyping-3d-printing/",
+    "https://rapidmade.com/from-prototype-to-reality-how-3d-printing-is-transforming-product-development/",
+    "https://www.startprototyping.com/case-studies/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Rapid Prototyping Services, LLC white label OR reseller OR partner program",
+   "results": [
+    "https://rapidps.com/",
+    "https://www.protolabs.com/",
+    "https://www.stratasys.com/en/stratasysdirect/services/rapid-prototyping-service/",
+    "https://www.3ds.com/make/service/rapid-prototyping-service",
+    "https://proto3000.com/service/additive-manufacturing-canada-united-states/rapid-prototyping-services-on-demand/",
+    "https://www.linkedin.com/in/ken-brace-b5a2678",
+    "https://revpart.com/services/",
+    "https://www.conquestgraphics.com/about-us/resellers-brokers?srsltid=AY6E963iwMKpq6tNGfgjmzcP27BR_fN9rAmwIiwtNndC2mrDjrARHmjZ",
+    "https://www.mycompanyworks.com/reseller",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Rapid Prototyping Services, LLC founded funding employees revenue",
+   "results": [
+    "https://www.privco.com/company/rapid-prototyping-services-2",
+    "https://www.ibisworld.com/united-states/industry/3d-printing-rapid-prototyping-services/4581/",
+    "https://rapidps.com/about-us/",
+    "https://www.zoominfo.com/c/rapidmade/355718791",
+    "https://yijinsolution.com/news-blog/rapid-prototyping-statistics/",
+    "https://pitchbook.com/profiles/company/223006-15",
+    "https://protolabs.gcs-web.com/news-releases/news-release-details/protolabs-completes-acquisition-rapid-rebrands-it-rapid-proto/",
+    "https://revenuebase.ai/companies/rapid-prototyping-companies/united-states",
+    "https://growjo.com/company/Prototek_-_Rapid_prototyping_and_low-volume_production_parts_for_engineering_design_and_manufacturing",
+    "https://prospeo.io/c/rapidpro-manufacturing-rapid-prototyping-corporation-revenue"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com Rapid Prototyping Services, LLC",
+   "results": [
+    "https://note.com/medielite/n/nf4ef9734bce9?hl=en",
+    "https://note.com/yoichi1985/n/n7b8a0026603b?hl=en",
+    "https://note.com/basyaumaofficial/n/n4e35a4049794?hl=en",
+    "https://note.com/threeplussix/n/ne6f9bee7d8a1?hl=en",
+    "https://note.com/tech_management/n/n9c1e02a5f8bd?hl=en",
+    "https://note.com/medielite/n/n75e39d0371f1",
+    "https://note.com/zenschool/n/n70c187cbe611",
+    "https://note.com/medielite/n/n6ee33a6b9be9",
+    "https://note.com/american_stock/n/n66390da84f46",
+    "https://note.com/aicu/n/ndad31fb7f908"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com Rapid Prototyping Services, LLC",
+   "results": [
+    "https://x.com/ArmstrongMold?lang=ar",
+    "https://x.com/live_munro",
+    "https://x.com/Google",
+    "https://x.com/HughesConnects",
+    "https://x.com/DominionDynamic",
+    "https://x.com/ASN_RDA",
+    "https://x.com/WillHennessy_",
+    "https://x.com/GivEnergy",
+    "https://x.com/GOINGRAPID",
+    "https://about.x.com/en"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com Rapid Prototyping Services, LLC",
+   "results": [
+    "https://www.linkedin.com/in/ken-brace-b5a2678",
+    "https://www.linkedin.com/company/prototyping-solutions-llc",
+    "https://www.linkedin.com/company/rapid-prototypes-llc",
+    "https://ca.linkedin.com/company/3d-prototype-design-inc-",
+    "https://ca.linkedin.com/company/ember-prototypes",
+    "https://www.linkedin.com/company/rpmtech",
+    "https://www.linkedin.com/company/3d-parts-mfg-llc",
+    "https://www.linkedin.com/company/r&d-prototype-company",
+    "https://www.linkedin.com/company/protolis/",
+    "https://www.linkedin.com/in/austin-abt-aaa733105"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com Rapid Prototyping Services, LLC",
+   "results": [
+    "https://www.facebook.com/goengineer/posts/need-commercial-grade-3d-printing-for-demanding-applications-in-industries-like/1814876040640681/",
+    "https://www.facebook.com/3Dnatives/videos/3dnews-all-you-need-to-know-about-copper-3d-printing/1374970090769959/",
+    "https://www.facebook.com/NorthwestRapidMfg/posts/complexity-doesnt-stand-a-chance-engineers-whats-your-design-challenge-today-at/1511991190971207/",
+    "https://www.facebook.com/groups/hollymichigan/posts/27067923559495589/",
+    "https://www.facebook.com/RankinUSA/posts/custom-3d-printingdesigned-for-your-application-not-every-project-fits-a-standar/1534203931744625/",
+    "https://www.facebook.com/p/Veloce-Engineering-LLC-100063706954328/",
+    "https://www.facebook.com/The3dprintspot/videos/repairs-and-bulks3dprinting-3dprinted-filament-3dprinter/1135492149130380/",
+    "https://www.facebook.com/groups/3dprintcommunity/posts/1411695970695036/",
+    "https://www.facebook.com/fb-answers/prototyping-services-greensboro-nc/",
+    "https://www.facebook.com/SaaszSolutions/videos/tractus-3d/378831703553029/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "Rapid Prototyping Services, LLC note 社長",
+   "results": [
+    "https://rapidps.com/",
+    "https://www.linkedin.com/in/ken-brace-b5a2678",
+    "https://fathommfg.com/rapid-prototyping",
+    "https://www.treetowntech.com/expertise/rapid-prototyping-services/",
+    "https://versadyne.net/rapid-prototyping-services/",
+    "https://www.privco.com/company/rapid-prototyping-services-2",
+    "https://lanpdt.com/rapid-prototyping-company/",
+    "https://rialtomfg.com/services/prototype-development/",
+    "https://revenuebase.ai/companies/browse/rapid-prototyping-service-providers",
+    "https://www.bloomberg.com/profile/company/0939818D:US"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Rapid Prototyping Services, LLC X 投稿",
+   "results": [
+    "https://rapidps.com/",
+    "https://www.stratasys.com/en/stratasysdirect/services/rapid-prototyping-service/",
+    "https://www.linkedin.com/in/ken-brace-b5a2678",
+    "https://www.hubs.com/rapid-prototyping-service/",
+    "https://formlabs.com/blog/ultimate-guide-to-rapid-prototyping/",
+    "https://www.3ds.com/make/service/rapid-prototyping-service",
+    "https://www.3dsystems.com/rapid-prototyping-with-3d-printing",
+    "https://www.youtube.com/watch?v=USUsvN_U40k",
+    "https://elrexmfg.com/news/3d-printing-turns-your-ideas-into-products/",
+    "https://www.rapid-protos.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部18頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部18頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部18頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部18頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部18頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部18頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部18頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部18頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部18頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部18頁・検索12回）"
+ }
+}

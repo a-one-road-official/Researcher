@@ -1,0 +1,686 @@
+{
+ "name": "株式会社三和歯車",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T15:59:36.074518+00:00",
+ "official_url": "https://www.sanwa-gear.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "本社工場 〒534-0011 大阪府大阪市都島区高倉町3丁目9番1号 TEL:06-6925-1900 FAX:06-6925-2400 TEL: 06-6925-1900 FAX: 06-6925-2400 →MAPを見る 門真工場 〒571-0017 大阪府門真市四宮6丁目1番10号 TEL:072-882-1700 FAX:072-882-1717 TEL: 072-882-1700 FAX: 072-882-1717 →MAPを見る",
+    "url": "https://www.sanwa-gear.com/about/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "本社工場 〒534-0011 大阪府大阪市都島区高倉町3丁目9番1号 TEL:06-6925-1900 FAX:06-6925-2400 TEL: 06-6925-1900 FAX: 06-6925-2400 →MAPを見る 門真工場 〒571-0017 大阪府門真市四宮6丁目1番10号 TEL:072-882-1700 FAX:072-882-1717 TEL: 072-882-1700 FAX: 072-882-1717 →MAPを見る",
+    "url": "https://sanwa-gear.com/about/",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役社長　仲 龍彦",
+    "url": "https://www.sanwa-gear.com/about/",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "代表取締役社長　仲 龍彦",
+    "url": "https://sanwa-gear.com/about/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "製品分野": [
+   {
+    "quote": "株式会社三和歯車 | ステンレス・スプロケット・ラック・ギア・オーダー加工",
+    "url": "https://www.sanwa-gear.com/",
+    "pass": 1
+   },
+   {
+    "quote": "標準歯車製品 | 株式会社三和歯車 | ステンレス・スプロケット・ラック・ギア・オーダー加工",
+    "url": "https://www.sanwa-gear.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "純国産のS U S 3 0 4 を使用したステンレススプロケット（ ステンレスチェーンホイル、ステンレスダブルピッチホイル）",
+    "url": "https://www.sanwa-gear.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "新B形(A形)ステンレススプロケット(チェーンホイル)",
+    "url": "https://www.sanwa-gear.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "新B形ステンレススプロケット(ダブルピッチホイル)",
+    "url": "https://www.sanwa-gear.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要 | 株式会社三和歯車 | ステンレス・スプロケット・ラック・ギア・オーダー加工",
+    "url": "https://www.sanwa-gear.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "各種鉄製・ＳＵＳ製歯車/ラックギア/ヘリカルギア/スパイラルギア/ベベル/インターナルギア/スプロケット(チェーンホイル・コンベアホイル)/ピンギア/タイミングプーリー/ブイプーリー/シャフト/工業用各種樹脂(ナイロン、ジュラコン等)機械加工/射出成型品製造/チェーン/特殊チェーン販売/NC旋盤/汎用旋盤/NCターニング加工 /マシニング精密機械加工/治具設計製作/軸穴加工/キー加工/タップ加工/熱処理・表面処理",
+    "url": "https://www.sanwa-gear.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "本社工場拡大に合わせて、ロボット溶接、大型ターニング旋盤導入",
+    "url": "https://www.sanwa-gear.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "オーダー／加工 | 株式会社三和歯車 | ステンレス・スプロケット・ラック・ギア・オーダー加工",
+    "url": "https://www.sanwa-gear.com/order/",
+    "pass": 1
+   },
+   {
+    "quote": "三和歯車では、安心安全はもちろんのこと、高い技術が求められる食品、自動車、鉄道、造船、航空機、半導体関連機械などの部品を手掛けています",
+    "url": "https://www.sanwa-gear.com/order/",
+    "pass": 1
+   },
+   {
+    "quote": "ステンレス歯車（スプロケット・ギア・プーリーなど）・ラックのオーダーを多数受託し、高い評価をいただいています",
+    "url": "https://www.sanwa-gear.com/order/",
+    "pass": 1
+   },
+   {
+    "quote": "軸付きギア、スプロケット",
+    "url": "https://www.sanwa-gear.com/order/",
+    "pass": 1
+   },
+   {
+    "quote": "プロケット・コンベアホイル・スパーギア・ベベルギア・プーリーなどの製作、ステンレス・鉄など様々な材料の丸棒や板から図面の形にする際や、焼き入れ工程がある製品の最終内径仕上げなどに用います",
+    "url": "https://www.sanwa-gear.com/order/",
+    "pass": 1
+   },
+   {
+    "quote": "特にサイズの大きいスプロケット・コンベアホイル・ギアなどを加工する際に適しています",
+    "url": "https://www.sanwa-gear.com/order/",
+    "pass": 1
+   },
+   {
+    "quote": "スプロケット・コンベアホイル・スパーギア・ベベルギア・プーリーなどのキー溝、歯切り、切断など様々な精密加工が可能、ステンレス歯車の加工にも対応しています",
+    "url": "https://www.sanwa-gear.com/order/",
+    "pass": 1
+   },
+   {
+    "quote": "スプロケット・コンベアホイル・スパーギア・ベベルギア・タイミングプーリー・ラックギアなど歯車・ラックの歯を削る加工です",
+    "url": "https://www.sanwa-gear.com/order/",
+    "pass": 1
+   },
+   {
+    "quote": "ブローチとよばれる専用の工具を用いて、各種工作物の表面加工やスプロケット・コンベアホイル・スパーギア・ベベルギア・プーリーなどのキー溝、スプライン穴など種々の形状をした穴の内面を加工します",
+    "url": "https://www.sanwa-gear.com/order/",
+    "pass": 1
+   },
+   {
+    "quote": "設備紹介 | 株式会社三和歯車 | ステンレス・スプロケット・ラック・ギア・オーダー加工",
+    "url": "https://www.sanwa-gear.com/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "様々なサイズの鉄・ステンレススプロケット／ギアなどを材料から製作することができます",
+    "url": "https://www.sanwa-gear.com/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "様々なサイズの鉄・ステンレススプロケット／ギアなどのマシニング加工が可能です",
+    "url": "https://www.sanwa-gear.com/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "様々なサイズ・型の歯車（スプロケット、ギア、プーリーなど）のホブを取り揃えております",
+    "url": "https://www.sanwa-gear.com/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "溶接機（手動・半自動・ロボット）【4台】",
+    "url": "https://www.sanwa-gear.com/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "手動・ロボット溶接により様々な歯車の製作が可能となります",
+    "url": "https://www.sanwa-gear.com/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "会社情報 | 株式会社三和歯車 | ステンレス・スプロケット・ラック・ギア・オーダー加工",
+    "url": "https://www.sanwa-gear.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "現代では、歯車（スプロケット・ギア・プーリー他）・ラックなど、メーカーとして多くの製品を世に送り出しており、特にステンレス製歯車・ラックの製造・加工に高い技術力を誇っております",
+    "url": "https://www.sanwa-gear.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "採用情報 | 株式会社三和歯車 | ステンレス・スプロケット・ラック・ギア・オーダー加工",
+    "url": "https://www.sanwa-gear.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "経験者はもちろん、歯車（スプロケット、ギア、プーリーなど）・ラックの製作 にかかわる仕事が初めての方でも大丈夫です",
+    "url": "https://www.sanwa-gear.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "歯車（スプロケット・ギア・プーリーなど）・ラックなどの製作・加工",
+    "url": "https://www.sanwa-gear.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "歯数9～13のスプロケットはボス外形に溝があります",
+    "url": "https://www.sanwa-gear.com/pdf/001.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "歯数9～12のスプロケットはボス外形に溝があります",
+    "url": "https://www.sanwa-gear.com/pdf/001.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "歯数9～11のスプロケットはボス外形に溝があります",
+    "url": "https://www.sanwa-gear.com/pdf/001.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "スプロケット 形番 割出歯数 軸径ｄ作用歯数 形式",
+    "url": "https://www.sanwa-gear.com/pdf/002.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ローラ形式 スプロケット 形番 割出歯数 作用歯数 形式 軸径ｄ",
+    "url": "https://www.sanwa-gear.com/pdf/002.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "会社概要 | 株式会社三和歯車 | ステンレス・スプロケット・ラック・ギア・オーダー加工",
+    "url": "https://sanwa-gear.com/about/",
+    "pass": 3
+   },
+   {
+    "quote": "各種鉄製・ＳＵＳ製歯車/ラックギア/ヘリカルギア/スパイラルギア/ベベル/インターナルギア/スプロケット(チェーンホイル・コンベアホイル)/ピンギア/タイミングプーリー/ブイプーリー/シャフト/工業用各種樹脂(ナイロン、ジュラコン等)機械加工/射出成型品製造/チェーン/特殊チェーン販売/NC旋盤/汎用旋盤/NCターニング加工 /マシニング精密機械加工/治具設計製作/軸穴加工/キー加工/タップ加工/熱処理・表面処理",
+    "url": "https://sanwa-gear.com/about/",
+    "pass": 3
+   },
+   {
+    "quote": "本社工場拡大に合わせて、ロボット溶接、大型ターニング旋盤導入",
+    "url": "https://sanwa-gear.com/about/",
+    "pass": 3
+   },
+   {
+    "quote": "ＮＣ旋盤・汎用旋盤・マシニング精密機械加工、治具設計製作、軸穴、キー、タップ加工を行なっております",
+    "url": "https://www.atengineer.com/pr/sanwa-gear/company",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "標準歯車製品 | 株式会社三和歯車 | ステンレス・スプロケット・ラック・ギア・オーダー加工",
+    "url": "https://www.sanwa-gear.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "純国産で品質に絶対の自信をもつ三和歯車の標準歯車製品",
+    "url": "https://www.sanwa-gear.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "一般的なカタログ製品などには在庫少ない規格も多数取り扱っています",
+    "url": "https://www.sanwa-gear.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "プロケット・コンベアホイル・スパーギア・ベベルギア・プーリーなどの製作、ステンレス・鉄など様々な材料の丸棒や板から図面の形にする際や、焼き入れ工程がある製品の最終内径仕上げなどに用います",
+    "url": "https://www.sanwa-gear.com/order/",
+    "pass": 1
+   },
+   {
+    "quote": "コンピュータによりほぼ自動的に作業を行うため、大量加工を行った際の製品ごとのバラつきを抑えることができます",
+    "url": "https://www.sanwa-gear.com/order/",
+    "pass": 1
+   },
+   {
+    "quote": "縦旋盤のため、サイズの大きい製品を加工する際には取りつけしやすく、正面旋盤でバランスの取りづらい異形状の製品にも適しています",
+    "url": "https://www.sanwa-gear.com/order/",
+    "pass": 1
+   },
+   {
+    "quote": "製品がご注文通りに完成しているかを検査します",
+    "url": "https://www.sanwa-gear.com/order/",
+    "pass": 1
+   },
+   {
+    "quote": "高さ:250㎜、懐:495㎜までの製品の加工が可能です",
+    "url": "https://www.sanwa-gear.com/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "最大ワーク1000㎜×800㎜×400 mmまで製品の加工が可能です",
+    "url": "https://www.sanwa-gear.com/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "高さ:825㎜、奥行き:615㎜までの製品の加工が可能です",
+    "url": "https://www.sanwa-gear.com/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "溶接・歯切りなどで歪みが生じた場合に矯正し、正確な製品に仕上げます",
+    "url": "https://www.sanwa-gear.com/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "三和歯車は戦前に創業された仲製作所を前身として、染色整理機、製紙機械、海軍艦船用高圧バルブと時代に求められる製品をその技術力によって世に送り出してまいりました",
+    "url": "https://www.sanwa-gear.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "現代では、歯車（スプロケット・ギア・プーリー他）・ラックなど、メーカーとして多くの製品を世に送り出しており、特にステンレス製歯車・ラックの製造・加工に高い技術力を誇っております",
+    "url": "https://www.sanwa-gear.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "、製品・技術・サービス",
+    "url": "https://www.atengineer.com/pr/sanwa-gear/company",
+    "pass": 3
+   },
+   {
+    "quote": "エンプラ製各種製品製作・軸穴加工・ 精密機械加工",
+    "url": "https://www.atengineer.com/pr/sanwa-gear/company",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "材質: SUS304",
+    "url": "https://www.sanwa-gear.com/products/",
+    "pass": 1
+   },
+   {
+    "quote": "各種鉄製・ＳＵＳ製歯車/ラックギア/ヘリカルギア/スパイラルギア/ベベル/インターナルギア/スプロケット(チェーンホイル・コンベアホイル)/ピンギア/タイミングプーリー/ブイプーリー/シャフト/工業用各種樹脂(ナイロン、ジュラコン等)機械加工/射出成型品製造/チェーン/特殊チェーン販売/NC旋盤/汎用旋盤/NCターニング加工 /マシニング精密機械加工/治具設計製作/軸穴加工/キー加工/タップ加工/熱処理・表面処理",
+    "url": "https://www.sanwa-gear.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "鉄、鋳鋼、ＳＵＳ、チタン、樹脂を主な材料として製造・加工しています",
+    "url": "https://www.sanwa-gear.com/order/",
+    "pass": 1
+   },
+   {
+    "quote": "SUS35B 材質：SUS304",
+    "url": "https://www.sanwa-gear.com/pdf/001.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "SUS40B 材質：SUS304",
+    "url": "https://www.sanwa-gear.com/pdf/001.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "SUS50B 材質：SUS304",
+    "url": "https://www.sanwa-gear.com/pdf/001.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "SUS60B 材質：SUS304",
+    "url": "https://www.sanwa-gear.com/pdf/001.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "SUS80B 材質：SUS304",
+    "url": "https://www.sanwa-gear.com/pdf/001.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "SUS100B 材質：SUS304",
+    "url": "https://www.sanwa-gear.com/pdf/001.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "＜Sローラー形＞ 材質：SUS304",
+    "url": "https://www.sanwa-gear.com/pdf/002.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "＜Rローラー形＞ 材質：SUS304",
+    "url": "https://www.sanwa-gear.com/pdf/002.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "各種鉄製・ＳＵＳ製歯車/ラックギア/ヘリカルギア/スパイラルギア/ベベル/インターナルギア/スプロケット(チェーンホイル・コンベアホイル)/ピンギア/タイミングプーリー/ブイプーリー/シャフト/工業用各種樹脂(ナイロン、ジュラコン等)機械加工/射出成型品製造/チェーン/特殊チェーン販売/NC旋盤/汎用旋盤/NCターニング加工 /マシニング精密機械加工/治具設計製作/軸穴加工/キー加工/タップ加工/熱処理・表面処理",
+    "url": "https://sanwa-gear.com/about/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "小ロットでの製作やチェーンなどの関連商品の販売についても、お気軽にお問合せください",
+    "url": "https://www.sanwa-gear.com/order/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "中部工機㈱ CLL-1000 ㈱池貝 AM－20 他",
+    "url": "https://www.sanwa-gear.com/facility/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社三和歯車 | ステンレス・スプロケット・ラック・ギア・オーダ... — また、ニーズに合わせた歯車・ラック・加工に対応しております。 弊社は純国産材料使用ステンレス歯車における国内最大級の製作実績があり、多品種・小ロットにも社内一貫生産体制で、短納期での製作に対応しています。",
+    "url": "https://www.sanwa-gear.com/",
+    "pass": 3
+   },
+   {
+    "quote": "オーダー／加工 | 株式会社三和歯車 | ステンレス・スプロケット・ラ... — また、ニーズに合わせた歯車・ラック・加工に対応しております。 弊社は純国産材料使用ステンレス歯車における国内最大級の製作実績があり、多品種・小ロットにも社内一貫生産体制で、短納期での製作に対応しています。",
+    "url": "https://www.sanwa-gear.com/order/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社三和歯車 - 三和歯車 | 大正創業 純 ... — 鉄・ステンレス・樹脂など様々な材料の製品を製作しています。 多品種・小ロットにも社内一貫生産体制で対応しているため日々様々なご相談をお受けしております。 あらゆる歯車製作をワンストップで対応いたします。",
+    "url": "https://pr.sanwa-gear.com/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 株式会社三和歯車 | ステンレス・スプロケット・ラック・...株式会社三和歯車 | ステンレス・スプロケット・ラック・ギア・オーダ...株式会社三和歯車 - 会社概要会社情報 - sanwa-kk.jpHOME - 株式会社三和株式会社三和歯車（大阪府大阪市都島区） 概要 - 企業情報会社概要｜企業情報｜三和ホールディングス株式会社 — また、ニーズに合わせた歯車・ラック・加工に対応しております。 弊社は純国産材料使用ステンレス歯車における国内最大級の製作実績があり、多品種・小ロットにも社内一貫生産体制で、短納期での製作に対応しています。 また、ニーズに合わせた歯車・ラック・加工に対応しております。 弊社は純国産材料使用ステンレス歯車における国内最大級の製作実績があり、多品種・小ロットにも社内一貫生産体制で、短納期での製作に対応しています。 株式会社三和歯車の事業概要 各種鉄",
+    "url": "https://sanwa-gear.com/about/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社三和歯車 - 会社概要 — 株式会社三和歯車の事業概要 各種鉄製・SUS製歯車、ラックギヤー、チェーンホイル、 コンベヤーホイル、ピンギヤー、タイミングベルトプーリー製造。 チェーン、特殊チェーン販売。",
+    "url": "https://www.atengineer.com/pr/sanwa-gear/company",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社三和歯車（大阪府大阪市都島区） 概要 - 企業情報 — この法人データが国税庁で更新されたのは2019年（令和元年）7月9日です。 事業内容、組織沿革、役員名簿、売上高等につきましては、当該法人の公式ウェブサイト等をご確認下さい。",
+    "url": "https://data-link-plus.com/jp/corporation/1120001007642",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "FactorISM（ファクトリズム）〜アトツギたちの文化祭〜 on X: \"昭和56... 昭和56年より歯車を製造し、昭和58年株式会社三和歯車として会社を設立。 現在は大阪市都島区の本社工場と門真市四宮の門真工場の2拠点でオーダー歯車を製造しています。 様々な材料で製作していますが、特にステンレス加工を得意としてます。",
+    "url": "https://x.com/FactorISM2020/status/1839787349624140231",
+    "pass": 3
+   },
+   {
+    "quote": "自転車のチェーンは見たことあるでしょ？ FactorISMでご一緒している ... FactorISMでご一緒している 三和歯車さんに教えてもらって、作りたくなりました。 これはスプロケットというそうです。 構造や動きを理解するには これはわかりやすい教材みたい。 これもグルグル回してられるヤツです。",
+    "url": "https://x.com/MsJP_OFFICIAL/status/2073900983063585260",
+    "pass": 3
+   },
+   {
+    "quote": "FactorISM（ファクトリズム）〜アトツギたちの文化祭〜 on X: \"昭和56... Sep 27, 2024 · 昭和56年より歯車を製造し、昭和58年株式会社三和歯車として会社を設立。 現在は大阪市都島区の本社工場と門真市四宮の門真工場の2拠点でオーダー歯車を製造しています。 様々な材料で製作していますが、特にステンレス加工を得意としてます。",
+    "url": "https://x.com/FactorISM2020/status/1839787349624140231",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.sanwa-gear.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sanwa-gear.com/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sanwa-gear.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sanwa-gear.com/order/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sanwa-gear.com/facility/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sanwa-gear.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sanwa-gear.com/recruit/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.sanwa-gear.com/pdf/001.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.sanwa-gear.com/pdf/002.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.sanwa-gear.com/pdf/003.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.sanwa-gear.com/pdf/004.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.sanwa-gear.com/pdf/005.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.sanwa-gear.com/pdf/006.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.sanwa-gear.com/pdf/007.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.sanwa-gear.com/pdf/008.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.sanwa-gear.com/_nuxt/img/products.075c310.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sanwa-gear.com/_nuxt/img/about1.9102c4a.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sanwa-gear.com/_nuxt/img/products.075c310.svg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.mitsuhashi-gear.co.jp/technical-info/spur-gear-prototype-small-lot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sanwa-gear.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atengineer.com/pr/sanwa-gear/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://data-link-plus.com/jp/corporation/1120001007642",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/FactorISM2020/status/1839787349624140231",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/MsJP_OFFICIAL/status/2073900983063585260",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/FactorISM2020/status/1839787349624140231",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "三和歯車 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.sanwa-gear.com/",
+    "https://www.sanwa-gear.com/order/",
+    "https://www.mitsuhashi-gear.co.jp/technical-info-spur-gear-prototype-small-lot/",
+    "https://pr.sanwa-gear.com/",
+    "https://www.mitsuhashi-gear.co.jp/technical-info/spur-gear-prototype-small-lot/",
+    "https://www.shigehara.co.jp/tech-column/149/",
+    "https://www.sanwa-q.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三和歯車 会社概要 事業内容",
+   "results": [
+    "https://sanwa-gear.com/about/",
+    "https://www.atengineer.com/pr/sanwa-gear/company",
+    "https://data-link-plus.com/jp/corporation/1120001007642",
+    "https://www.sanwa-gear.com/",
+    "https://www.sanwa-hldgs.co.jp/corporate/profile/about.html",
+    "http://sanwa-kk.jp/corporate.html",
+    "https://kk-sanwa.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三和歯車 お問い合わせ メール",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com 三和歯車",
+   "results": [
+    "https://note.com/mikazu5838/n/n0a6eed88f229",
+    "https://note.com/easterngear/n/n2a09056c5969",
+    "https://note.com/mikazu5838/n/na91db16901d2",
+    "https://note.com/sanwa_seimitsu/n/n6fb9043fd6fe",
+    "https://note.com/shun_paul_osawa/n/n08fe151c2dc7",
+    "https://note.com/kawashigi_/n/nfe038a9d754a",
+    "https://note.com/orlha2002/n/nd5462bcf1113"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 三和歯車",
+   "results": [
+    "https://x.com/FactorISM2020/status/1839787349624140231",
+    "https://x.com/MsJP_OFFICIAL/status/2073900983063585260",
+    "https://x.com/Sanwaseiki/status/2110259262270448090",
+    "https://x.com/samuches",
+    "https://x.com/MitsuhashiGear",
+    "https://x.com/sanwa1182",
+    "https://x.com/sanwabyora"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 三和歯車",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 三和歯車",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "三和歯車 note 社長",
+   "results": [
+    "https://www.nikkan.co.jp/articles/view/00784432",
+    "https://compalyze.co.jp/company/1120001007642",
+    "https://www.sanwa-gear.com/",
+    "https://www.sanwa-gear.com/message/",
+    "https://note.com/richbrain/n/n8c83736ab403",
+    "https://note.com/mikazu5838/n/na91db16901d2",
+    "https://www.sanwajp-group.com/company/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三和歯車 X 投稿",
+   "results": [
+    "https://www.instagram.com/sanwahaguruma/",
+    "https://www.sanwa-gear.com/",
+    "https://www.instagram.com/p/BxTRxX8AYMq/",
+    "https://x.com/FactorISM2020/status/1839787349624140231",
+    "https://x.com/samuches/status/2127434431187358049",
+    "https://x.com/sanwa_pr",
+    "https://x.com/JZ1300/status/2127589826203676878"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式7頁／PDF・画像11件／外部7頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式7頁／PDF・画像11件／外部7頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式7頁／PDF・画像11件／外部7頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式7頁／PDF・画像11件／外部7頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式7頁／PDF・画像11件／外部7頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式7頁／PDF・画像11件／外部7頁・検索9回）"
+ }
+}

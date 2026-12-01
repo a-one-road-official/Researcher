@@ -1,0 +1,883 @@
+{
+ "name": "株式会社ナカリキッドコントロール",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T15:47:47.068164+00:00",
+ "official_url": "https://www.nlc-dis.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "液体ディスペンサの開発･製造･販売",
+    "url": "https://www.nlc-dis.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "液体定量吐出装置(ディスペンサ)及び関連部品の製造､営業活動並びにアフターメンテナンス",
+    "url": "https://www.nlc-dis.co.jp/company/iso.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "78名(2026年9月末現在)",
+    "url": "https://www.nlc-dis.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役社長",
+    "value": "仲　　　徹",
+    "url": "https://www.nlc-dis.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社･第二社屋(CIC",
+    "value": "Customer Innovation Center)を開設",
+    "url": "https://www.nlc-dis.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "ご住所",
+    "value": "〒 - 都道府県 北海道 青森県 岩手県 宮城県 秋田県 山形県 福島県 茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県 新潟県 富山県 石川県 福井県 山梨県 長野県 岐阜県 静岡県 愛知県 三重県 滋賀県 京都府 大阪府 兵庫県 奈良県 和歌山県 鳥取県 島根県 岡山県 広島県 山口県 徳島県 香川県 愛媛県 高知県 福岡県 佐賀県 長崎県 熊本県 大分県 宮崎県 鹿児島県 沖縄県 市区町村 所･番地 ビル名他",
+    "url": "https://www.nlc-dis.co.jp/products/catalog/form1.html",
+    "pass": 1
+   },
+   {
+    "label": "ご住所 [必須]",
+    "value": "〒 - 都道府県 北海道 青森県 岩手県 宮城県 秋田県 山形県 福島県 茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県 新潟県 富山県 石川県 福井県 山梨県 長野県 岐阜県 静岡県 愛知県 三重県 滋賀県 京都府 大阪府 兵庫県 奈良県 和歌山県 鳥取県 島根県 岡山県 広島県 山口県 徳島県 香川県 愛媛県 高知県 福岡県 佐賀県 長崎県 熊本県 大分県 宮崎県 鹿児島県 沖縄県 市区町村 所･番地 ビル名他",
+    "url": "https://www.nlc-dis.co.jp/products/dxf/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "570-0003 大阪府守口市大日町2丁目18番1号",
+    "url": "https://evort.jp/presenters/nlc-dis/dispensing-system",
+    "pass": 3
+   },
+   {
+    "label": "所在地",
+    "value": "570-0003 大阪府守口市大日町2丁目18番1号",
+    "url": "https://evort.jp/presenters/nlc-dis",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "ナカリキッドコントロールのディスペンサは､精密な電子部品をはじめ､自動車部品､家電製品､住宅建材品､航空機部品など､さまざまな分野の生産工程に幅広く応用され､それぞれの分野の発展に大きく貢献しています",
+    "url": "https://www.nlc-dis.co.jp/company/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "近年ではさまざまな製品の接着･コーティング作業､さらには医･理化学分野の分析機器など､私たちの生活を取り巻くあらゆる製品に活用されています",
+    "url": "https://www.nlc-dis.co.jp/company/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "このような時代のニーズに適切にお応えすべく､1液型ディスペンサ､2液型ディスペンサをはじめ､幅広い用途と多種類の液材料に対応できる製品を豊富に揃えています",
+    "url": "https://www.nlc-dis.co.jp/company/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品情報｜定量吐出ディスペンサのナカリキッドコントロール",
+    "url": "https://www.nlc-dis.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "環境対応製品｜製品情報｜定量吐出ディスペンサのナカリキッドコントロール",
+    "url": "https://www.nlc-dis.co.jp/products/eco/",
+    "pass": 1
+   },
+   {
+    "quote": "動画一覧｜製品情報｜定量吐出ディスペンサのナカリキッドコントロール",
+    "url": "https://www.nlc-dis.co.jp/products/movie/",
+    "pass": 1
+   },
+   {
+    "quote": "｢関西ものづくり新撰2015｣に弊社製品が選定",
+    "url": "https://www.nlc-dis.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "｢関西ものづくり新撰2021｣に弊社製品が選定",
+    "url": "https://www.nlc-dis.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "1液型ディスペンサ（塗布装置）｜製品情報｜定量吐出ディスペンサのナカリキッドコントロール",
+    "url": "https://www.nlc-dis.co.jp/products/single/",
+    "pass": 1
+   },
+   {
+    "quote": "2液型ディスペンサ（塗布装置）｜製品情報｜定量吐出ディスペンサのナカリキッドコントロール",
+    "url": "https://www.nlc-dis.co.jp/products/double/",
+    "pass": 1
+   },
+   {
+    "quote": "特注機｜製品情報｜定量吐出ディスペンサのナカリキッドコントロール",
+    "url": "https://www.nlc-dis.co.jp/products/order/",
+    "pass": 1
+   },
+   {
+    "quote": "周辺機器｜製品情報｜定量吐出ディスペンサのナカリキッドコントロール",
+    "url": "https://www.nlc-dis.co.jp/products/accessory/",
+    "pass": 1
+   },
+   {
+    "quote": "このために､適切な段階における正確な情報を収集･分析して､品質マネジメントシステムの継続的な改善に努め､製品品質の向上を図る",
+    "url": "https://www.nlc-dis.co.jp/company/iso.html",
+    "pass": 1
+   },
+   {
+    "quote": "顧客の要求にかなう製品を提供しているかどうかに関し､製品に対する顧客満足度の評価を行う",
+    "url": "https://www.nlc-dis.co.jp/company/iso.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社は､1液･2液両タイプの液体を吐出できる化粧品分野から航空宇宙分野に至るディスペンサの総合メーカーであることを自覚し､環境方針を以下のとおり定め､株式会社ナカリキッドコントロールの事業活動､製品及びサービスの全てに適用した環境マネジメントシステムに全員参加で取組みます",
+    "url": "https://www.nlc-dis.co.jp/company/iso.html",
+    "pass": 1
+   },
+   {
+    "quote": "事業活動､製品及びサービスに係わる環境側面を認識し､環境汚染の予防及び環境保護に努めシステムと環境パフォーマンスの継続的改善を図ります",
+    "url": "https://www.nlc-dis.co.jp/company/iso.html",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社ナカリキッドコントロールの事業活動､製品及びサービスに係わる環境側面の内､次の項目を重点管理項目として取組みます",
+    "url": "https://www.nlc-dis.co.jp/company/iso.html",
+    "pass": 1
+   },
+   {
+    "quote": "① 製品アセスメント実施による環境配慮型製品の開発",
+    "url": "https://www.nlc-dis.co.jp/company/iso.html",
+    "pass": 1
+   },
+   {
+    "quote": "カタログダウンロード アカウント確認｜製品情報｜定量吐出ディスペンサのナカリキッドコントロール",
+    "url": "https://www.nlc-dis.co.jp/products/catalog/form1.html",
+    "pass": 1
+   },
+   {
+    "quote": "カタログダウンロード･製品紹介動画などで登録したE-mailも使用可能です",
+    "url": "https://www.nlc-dis.co.jp/products/catalog/form1.html",
+    "pass": 1
+   },
+   {
+    "quote": "CAD図面ダウンロード アカウント確認｜製品情報｜定量吐出ディスペンサのナカリキッドコントロール",
+    "url": "https://www.nlc-dis.co.jp/products/dxf/",
+    "pass": 1
+   },
+   {
+    "quote": "40年以上にわたり定量吐出ディスペンサを開発してきたノウハウを活かし、お客様に最適な製品を提供いたします",
+    "url": "https://evort.jp/presenters/nlc-dis/dispensing-system",
+    "pass": 3
+   },
+   {
+    "quote": "ナカリキッドコントロールでは、1液型ディスペンサ､2液型ディスペンサをはじめ､幅広い用途と多種類の液材料に対応できる製品を豊富に揃えています",
+    "url": "https://evort.jp/presenters/nlc-dis/dispensing-system",
+    "pass": 3
+   },
+   {
+    "quote": "当社のディスペンサは、精密な電子部品をはじめ､自動車部品､家電製品､住宅建材品､航空機部品など､さまざまな分野の生産工程に幅広く応用され､それぞれの分野の発展に大きく貢献しています",
+    "url": "https://evort.jp/presenters/nlc-dis/dispensing-system",
+    "pass": 3
+   },
+   {
+    "quote": "開発から製造、販売、アフターフォローまで一貫対応し、お客様に最適な製品を提供いたします",
+    "url": "https://evort.jp/presenters/nlc-dis/dispensing-system",
+    "pass": 3
+   },
+   {
+    "quote": "液体の経路設計の工夫や、耐摩耗性の高い製品の提供も可能です",
+    "url": "https://evort.jp/presenters/nlc-dis/dispensing-system",
+    "pass": 3
+   },
+   {
+    "quote": "各種材料を線状に塗布することで、製品の封止を目的としたシール処理が可能",
+    "url": "https://evort.jp/presenters/nlc-dis/dispensing-system",
+    "pass": 3
+   },
+   {
+    "quote": "製品バリエーションの多さもナカリキッドコントロールの強みです",
+    "url": "https://evort.jp/presenters/nlc-dis/dispensing-system",
+    "pass": 3
+   },
+   {
+    "quote": "お客様のニーズをお伺いし、最適な製品を組み合わせてご提案いたします",
+    "url": "https://evort.jp/presenters/nlc-dis/dispensing-system",
+    "pass": 3
+   },
+   {
+    "quote": "卓上に置けるコンパクトな製品から、大量の吐出に対応できる製品、産業用ロボットとの組み合わせが可能な製品もラインアップしています",
+    "url": "https://evort.jp/presenters/nlc-dis/dispensing-system",
+    "pass": 3
+   },
+   {
+    "quote": "また、高品質な製品製造に最適な",
+    "url": "https://evort.jp/presenters/nlc-dis/dispensing-system",
+    "pass": 3
+   },
+   {
+    "quote": "ナカリキッドコントロールの充実したアフターサービスは、これまで当社製品を導入いただいたお客様からも高く評価されています",
+    "url": "https://evort.jp/presenters/nlc-dis/dispensing-system",
+    "pass": 3
+   },
+   {
+    "quote": "当社では、1液型ディスペンサ、2液型ディスペンサをはじめ、幅広い用途と多種類の液材料に対応できる製品を豊富に揃えています",
+    "url": "https://evort.jp/presenters/nlc-dis",
+    "pass": 3
+   },
+   {
+    "quote": "これらの製品は精密な電子部品、自動車部品、家電製品、住宅建材品、航空機部品など、さまざまな分野の生産工程に幅広く応用され、それぞれの分野の発展に大きく貢献しています",
+    "url": "https://evort.jp/presenters/nlc-dis",
+    "pass": 3
+   },
+   {
+    "quote": "近年ではさまざまな製品の接着・コーティング作業、さらには医・理化学分野の分析機器など、私たちの生活を取り巻くあらゆる製品に活用されています",
+    "url": "https://evort.jp/presenters/nlc-dis",
+    "pass": 3
+   },
+   {
+    "quote": "ナカリキッドコントロールでは、1液型ディスペンサ､2液型ディスペンサをはじめ､幅広い用途と多種類の液材料に対応できる製品を豊富に揃えています",
+    "url": "https://evort.jp/presenters/nlc-dis",
+    "pass": 3
+   },
+   {
+    "quote": "当社のディスペンサは、精密な電子部品をはじめ､自動車部品､家電製品､住宅建材品､航空機部品など､さまざまな分野の生産工程に幅広く応用され､それぞれの分野の発展に大きく貢献しています",
+    "url": "https://evort.jp/presenters/nlc-dis",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "同時に､生産工程における省力化やコストダウン化､多品種･少量化など､ユーザーニーズもますます多様化し､ディスペンサに求められる機能と精度は高まるばかりです",
+    "url": "https://www.nlc-dis.co.jp/company/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "微少量用2液型ディスペンサ",
+    "url": "https://www.nlc-dis.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "微少量用２液型ディスペンサ",
+    "url": "https://www.nlc-dis.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "極微少量2液型ディスペンサ",
+    "url": "https://www.nlc-dis.co.jp/products/movie/",
+    "pass": 1
+   },
+   {
+    "quote": "少量用2液型ディスペンサ KAPPA 5を販売開始",
+    "url": "https://www.nlc-dis.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "微少量用2液型ディスペンサ ν(ニュー)シリーズを販売開始",
+    "url": "https://www.nlc-dis.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "微少量用2液型ディスペンサ",
+    "url": "https://www.nlc-dis.co.jp/products/double/",
+    "pass": 1
+   },
+   {
+    "quote": "微少量用２液型ディスペンサ",
+    "url": "https://www.nlc-dis.co.jp/products/double/",
+    "pass": 1
+   },
+   {
+    "quote": "特注機｜製品情報｜定量吐出ディスペンサのナカリキッドコントロール",
+    "url": "https://www.nlc-dis.co.jp/products/order/",
+    "pass": 1
+   },
+   {
+    "quote": "微少量吐出や温度の変化によって粘度が変わる材料液なども正確に吐出でき、低粘度から高粘度まで幅広い粘度に対応します",
+    "url": "https://evort.jp/presenters/nlc-dis/dispensing-system",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "ナカリキッドコントロールのディスペンサは､精密な電子部品をはじめ､自動車部品､家電製品､住宅建材品､航空機部品など､さまざまな分野の生産工程に幅広く応用され､それぞれの分野の発展に大きく貢献しています",
+    "url": "https://www.nlc-dis.co.jp/company/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "1液ロボットディスペンサ",
+    "url": "https://www.nlc-dis.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "2液ロボットディスペンサ",
+    "url": "https://www.nlc-dis.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "1液ロボットディスペンサ",
+    "url": "https://www.nlc-dis.co.jp/products/single/",
+    "pass": 1
+   },
+   {
+    "quote": "2液ロボットディスペンサ",
+    "url": "https://www.nlc-dis.co.jp/products/double/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は､1液･2液両タイプの液体を吐出できる化粧品分野から航空宇宙分野に至るディスペンサの総合メーカーであることを自覚し､環境方針を以下のとおり定め､株式会社ナカリキッドコントロールの事業活動､製品及びサービスの全てに適用した環境マネジメントシステムに全員参加で取組みます",
+    "url": "https://www.nlc-dis.co.jp/company/iso.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社のディスペンサは、精密な電子部品をはじめ､自動車部品､家電製品､住宅建材品､航空機部品など､さまざまな分野の生産工程に幅広く応用され､それぞれの分野の発展に大きく貢献しています",
+    "url": "https://evort.jp/presenters/nlc-dis/dispensing-system",
+    "pass": 3
+   },
+   {
+    "quote": "特に、高精度な液体制御が求められる自動車部品製造の分野で、当社の技術が高く評価され広く採用されています",
+    "url": "https://evort.jp/presenters/nlc-dis/dispensing-system",
+    "pass": 3
+   },
+   {
+    "quote": "卓上に置けるコンパクトな製品から、大量の吐出に対応できる製品、産業用ロボットとの組み合わせが可能な製品もラインアップしています",
+    "url": "https://evort.jp/presenters/nlc-dis/dispensing-system",
+    "pass": 3
+   },
+   {
+    "quote": "自動車業界、電子部品業界をはじめ、幅広い分野での開発実績があり、大手メーカーでの採用実績も多数ございます",
+    "url": "https://evort.jp/presenters/nlc-dis/dispensing-system",
+    "pass": 3
+   },
+   {
+    "quote": "バッテリ基板への充填や、オイルフィルタのOリングのずれ防止、その他ECU・イグナイタ・スティックコイルなどあらゆる自動車部品の製造に適用",
+    "url": "https://evort.jp/presenters/nlc-dis/dispensing-system",
+    "pass": 3
+   },
+   {
+    "quote": "これらの製品は精密な電子部品、自動車部品、家電製品、住宅建材品、航空機部品など、さまざまな分野の生産工程に幅広く応用され、それぞれの分野の発展に大きく貢献しています",
+    "url": "https://evort.jp/presenters/nlc-dis",
+    "pass": 3
+   },
+   {
+    "quote": "当社のディスペンサは、精密な電子部品をはじめ､自動車部品､家電製品､住宅建材品､航空機部品など､さまざまな分野の生産工程に幅広く応用され､それぞれの分野の発展に大きく貢献しています",
+    "url": "https://evort.jp/presenters/nlc-dis",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "カタログダウンロード･製品紹介動画などで登録したE-mailも使用可能です",
+    "url": "https://www.nlc-dis.co.jp/products/catalog/form1.html",
+    "pass": 1
+   },
+   {
+    "quote": "一度登録いただくと､次回よりE-mailアドレスのみでログインできます",
+    "url": "https://www.nlc-dis.co.jp/products/catalog/form1.html",
+    "pass": 1
+   },
+   {
+    "quote": "定量吐出ディスペンサについてのお問い合わせ",
+    "url": "https://evort.jp/presenters/nlc-dis/dispensing-system",
+    "pass": 3
+   },
+   {
+    "quote": "定量吐出ディスペンサについてのお問い合わせ",
+    "url": "https://evort.jp/presenters/nlc-dis",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "樹脂をはじめとした様々な液体を高精度に制御可能です",
+    "url": "https://evort.jp/presenters/nlc-dis/dispensing-system",
+    "pass": 3
+   },
+   {
+    "quote": "正確な計量・均一な混合・定量吐出を実現する独自の技術を活かし、樹脂をはじめとする多様な液体を高精度に制御可能",
+    "url": "https://evort.jp/presenters/nlc-dis/dispensing-system",
+    "pass": 3
+   },
+   {
+    "quote": "「樹脂の粘度が高く、扱いにくい」",
+    "url": "https://evort.jp/presenters/nlc-dis/dispensing-system",
+    "pass": 3
+   },
+   {
+    "quote": "ICやIGBTなどの電子部品に樹脂を充填し封止することで、水分や空気による劣化を防ぎ、絶縁性や放熱性を向上",
+    "url": "https://evort.jp/presenters/nlc-dis/dispensing-system",
+    "pass": 3
+   },
+   {
+    "quote": "パワーモジュール製造における樹脂封止・絶縁のための真空注入装置",
+    "url": "https://evort.jp/presenters/nlc-dis/dispensing-system",
+    "pass": 3
+   },
+   {
+    "quote": "放熱ギャップフィラー塗布用定量吐出ディスペンサ｜高粘度で扱いにくい樹脂への対応",
+    "url": "https://evort.jp/presenters/nlc-dis/dispensing-system",
+    "pass": 3
+   },
+   {
+    "quote": "ポッティング用定量吐出ディスペンサ｜配合比の管理が求められる2液性樹脂への対応",
+    "url": "https://evort.jp/presenters/nlc-dis/dispensing-system",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "商品 選定申し込み（入力）｜定量吐出ディスペンサの ナカ ... — 商品 選定申し込み（入力）｜定量吐出ディスペンサの ナカ ... ナカリキッドコントロール https://www.nlc-dis.co.jp > selection",
+    "url": "https://www.nlc-dis.co.jp/selection/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 ナカリキッドコントロール | 取扱 メーカー紹介 — 株式会社 ナカリキッドコントロール | 取扱 メーカー紹介 ミタチ産業株式会社 https://www.mitachi.co.jp > manufacturer > post-105",
+    "url": "https://www.mitachi.co.jp/manufacturer/post-105.html",
+    "pass": 3
+   },
+   {
+    "quote": "ナカリキッドコントロール の定量吐出ディスペンサ — ナカリキッドコントロール の定量吐出ディスペンサ evort https://evort.jp > 株式会社ナカリキッドコントロール",
+    "url": "https://evort.jp/presenters/nlc-dis/dispensing-system",
+    "pass": 3
+   },
+   {
+    "quote": "(株) ナカリキッドコントロール - 製品ナビ — (株) ナカリキッドコントロール - 製品ナビ 製品ナビ https://www.incom.co.jp > 企業情報",
+    "url": "https://www.incom.co.jp/corporation/top.php?company_id=735",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 ｜定量吐出ディスペンサの ナカリキッドコントロール — 会社概要 ｜定量吐出ディスペンサの ナカリキッドコントロール ナカリキッドコントロール https://www.nlc-dis.co.jp > company",
+    "url": "https://www.nlc-dis.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容 ｜ 会社概要 ｜定量吐出ディスペンサの ナカリキッド ... — 事業内容 ｜ 会社概要 ｜定量吐出ディスペンサの ナカリキッド ... ナカリキッドコントロール https://www.nlc-dis.co.jp > 会社概要",
+    "url": "https://www.nlc-dis.co.jp/company/business.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社ナカリキッドコントロール - メトリー — 株式 会社ナカリキッドコントロール - メトリー Metoree https://metoree.com > 会社一覧",
+    "url": "https://metoree.com/companies/41701/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社ナカリキッドコントロール | 取扱メーカー紹介 — 株式 会社ナカリキッドコントロール | 取扱メーカー紹介 ミタチ産業株式会社 https://www.mitachi.co.jp > manufacturer > post-105",
+    "url": "https://www.mitachi.co.jp/manufacturer/post-105.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社ナカリキッドコントロール | evort — 株式 会社ナカリキッドコントロール | evort evort https://evort.jp > 掲載企業・団体",
+    "url": "https://evort.jp/presenters/nlc-dis",
+    "pass": 3
+   },
+   {
+    "quote": "資料請求 - ナカリキッドコントロール NLC ディスペンサ — 資料請求 - ナカリキッドコントロール NLC ディスペンサ ナカリキッドコントロール https://www.nlc-dis.co.jp > contact",
+    "url": "https://www.nlc-dis.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 ナカリキッドコントロール | evort — 株式会社 ナカリキッドコントロール | evort evort https://evort.jp > 掲載企業・団体",
+    "url": "https://evort.jp/presenters/nlc-dis",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 ナカリキッドコントロール | 取扱メーカー紹介 — 株式会社 ナカリキッドコントロール | 取扱メーカー紹介 ミタチ産業株式会社 https://www.mitachi.co.jp > manufacturer > post-105",
+    "url": "https://www.mitachi.co.jp/manufacturer/post-105.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 ナカリキッドコントロール - メトリー — 株式会社 ナカリキッドコントロール - メトリー Metoree https://metoree.com > 会社一覧",
+    "url": "https://metoree.com/companies/41701/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "赤池 昌彦 - （株）ナカリキッドコントロールの営業部長 | LinkedIn （株）ナカリキッドコントロールの営業部長 · 職歴: （株）ナカリキッドコントロール · 場所: 大阪府 · LinkedInのつながり2人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで赤池 昌彦さんのプロフィールを閲覧しましょう。",
+    "url": "https://jp.linkedin.com/in/昌彦-赤池-62761642b",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.nlc-dis.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nlc-dis.co.jp/company/business.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nlc-dis.co.jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nlc-dis.co.jp/products/eco/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nlc-dis.co.jp/products/movie/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nlc-dis.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nlc-dis.co.jp/company/office.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nlc-dis.co.jp/products/single/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nlc-dis.co.jp/products/double/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nlc-dis.co.jp/products/order/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nlc-dis.co.jp/products/accessory/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nlc-dis.co.jp/company/movie.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nlc-dis.co.jp/company/global.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nlc-dis.co.jp/company/iso.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nlc-dis.co.jp/products/catalog/form1.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nlc-dis.co.jp/products/dxf/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nlc-dis.co.jp/company/terms.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.nlc-dis.co.jp/img/index_img02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.nlc-dis.co.jp/products/single/img/prod_jetdispenser.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.nlc-dis.co.jp/products/single/img/prod_hpp1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.nlc-dis.co.jp/products/single/img/prod_pflow-h.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.nlc-dis.co.jp/products/single/img/prod_pflow-v.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.nlc-dis.co.jp/products/single/img/prod_pflow-b.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.nlc-dis.co.jp/products/single/img/prod_micro.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.nlc-dis.co.jp/products/single/img/prod_screw.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.nlc-dis.co.jp/products/single/img/prod_dcop-d.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.nlc-dis.co.jp/products/single/img/prod_dcop-sc.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.nlc-dis.co.jp/products/single/img/prod_dcop-tube.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.nlc-dis.co.jp/products/single/img/prod_shuttleflow.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.mitachi.co.jp/manufacturer/post-105.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://evort.jp/presenters/nlc-dis/dispensing-system",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/41701/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://evort.jp/presenters/nlc-dis",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.incom.co.jp/corporation/top.php?company_id=735",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/in/昌彦-赤池-62761642b",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ナカリキッドコントロール 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.nlc-dis.co.jp/selection/",
+    "https://www.mitachi.co.jp/manufacturer/post-105.html",
+    "https://evort.jp/presenters/nlc-dis/dispensing-system",
+    "https://www.kansai.meti.go.jp/3-5sangyo/shinseihin/emotional/26.html",
+    "https://www.incom.co.jp/corporation/top.php?company_id=735",
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.youtube.com/watch?v=hUn4tT9VgWU",
+    "https://www.rd-stuff.com/injectionmolding-lp/",
+    "https://jp.arrk.com/service/lvp/",
+    "https://www.nlc-dis.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ナカリキッドコントロール 会社概要 事業内容",
+   "results": [
+    "https://www.nlc-dis.co.jp/company/",
+    "https://www.nlc-dis.co.jp/company/business.html",
+    "https://metoree.com/companies/41701/",
+    "https://www.mitachi.co.jp/manufacturer/post-105.html",
+    "https://evort.jp/presenters/nlc-dis",
+    "https://www.nlc-dis.co.jp/company/office-head.html",
+    "https://www.city.moriguchi.osaka.jp/material/files/group/22/nakarikiddokonntorouru.pdf",
+    "https://mono.ipros.com/company/detail/2045427/",
+    "https://www.nlc-dis.co.jp/products/movie/plungerpump.html",
+    "https://compalyze.co.jp/company/3120001156347"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "ナカリキッドコントロール お問い合わせ メール",
+   "results": [
+    "https://www.nlc-dis.co.jp/contact/",
+    "https://evort.jp/presenters/nlc-dis",
+    "https://www.incom.co.jp/corporation/top.php?company_id=735",
+    "https://www.mitachi.co.jp/manufacturer/post-105.html",
+    "https://metoree.com/companies/41701/",
+    "https://mailform.naka-kogyo.co.jp/support/script/mailform/inquiry/",
+    "https://www.jaia.gr.jp/cgi-bin/sanjyokaiin.cgi?mode=dit&num=200401132154203",
+    "https://www.nlc-dis.co.jp/company/map-tokyo.html",
+    "https://doda.jp/DodaFront/View/CompanyJobs/j_id__10009761860/",
+    "https://www.nlc-dis.co.jp/showroom/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com ナカリキッドコントロール",
+   "results": [
+    "https://note.com/amore_and_more/n/nfd21d5831368?hl=en",
+    "https://note.com/yamaken_vet/n/ne8dd1f08fb84",
+    "https://note.com/ocaml/n/nf8a34932b7e7",
+    "https://note.com/chidori_gokuraku/n/nc14310398e26",
+    "https://note.com/nakaido",
+    "https://note.com/bestgoods/n/nb3a07a61aed7",
+    "https://note.com/grmiyamae/n/nc8eb13645e45",
+    "https://note.com/mocchan/n/nf3debec3b04f",
+    "https://note.com/biyou_kumi/n/n7fbcf9bdda39",
+    "https://note.com/amalkaloid/n/n9d0f6c9740ee"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "site:x.com ナカリキッドコントロール",
+   "results": [
+    "https://x.com/t4k1k0/status/1862468805366358484",
+    "https://x.com/gekiyasuoufukui",
+    "https://x.com/nakara_zuki/status/2115483806778167530",
+    "https://x.com/hanapeach3/status/2125920746048557145",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://x.com/marishimamura/status/2127715768309797291",
+    "https://x.com/nakatsukipw0/status/2123910573247418802",
+    "https://x.com/naka_ctrl",
+    "https://x.com/marishimamura/status/2127710701921951849"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:linkedin.com ナカリキッドコントロール",
+   "results": [
+    "https://jp.linkedin.com/pub/dir/%E5%8B%9D%E5%BB%A3/%E5%AE%88%E5%B1%8B/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://jp.linkedin.com/in/satoru-naoshima-748a461b6",
+    "https://jp.linkedin.com/directory/companies/more-4",
+    "https://jp.linkedin.com/in/昌彦-赤池-62761642b",
+    "https://jp.linkedin.com/in/勝廣-守屋-775865198",
+    "https://www.linkedin.com/pub/dir/勝廣/守屋",
+    "https://www.linkedin.com/pub/dir/。/ナオ/jp-0-Japan",
+    "https://ro.linkedin.com/company/musat-&-asociatii",
+    "https://ro.linkedin.com/in/madalina-feraru/en",
+    "https://pk.linkedin.com/in/abu-bakr-aman-46818b38a"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com ナカリキッドコントロール",
+   "results": [
+    "https://www.facebook.com/groups/779220482206901/posts/6192433097552252/",
+    "https://www.facebook.com/groups/1388972527813508/",
+    "https://www.facebook.com/groups/2128993317427680/posts/4743898075937178/",
+    "https://www.facebook.com/aquadesignevent/?locale=ja_JP",
+    "https://www.facebook.com/groups/239357036590052/posts/2537601593432240/",
+    "https://www.facebook.com/ナカリキッドコントロール-101149196374959/",
+    "https://www.facebook.com/kirishitank5ane/",
+    "https://secure.facebook.com/login/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/HigdonInsuranceAgency/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "ナカリキッドコントロール note 社長",
+   "results": [
+    "https://www.nlc-dis.co.jp/company/",
+    "https://evort.jp/presenters/nlc-dis",
+    "https://www.kansai.meti.go.jp/3-5sangyo/shinseihin/emotional/26.html",
+    "https://www.daiwahouse.co.jp/business/office/casestudy/casestudy07.html",
+    "https://www.youtube.com/channel/UC_DlUv9kSrzz6dxZHUQsQTQ",
+    "https://www.mitachi.co.jp/manufacturer/post-105.html",
+    "https://www.city.moriguchi.osaka.jp/material/files/group/22/nakarikiddokonntorouru.pdf",
+    "https://syukatsu-kaigi.jp/companies/45652/post_items/6/word_mouths",
+    "https://www.nlc-dis.co.jp/",
+    "https://review-dark.com/theme_detail?theme_id=977327"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "ナカリキッドコントロール X 投稿",
+   "results": [
+    "https://www.nlc-dis.co.jp/present/",
+    "https://www.nlc-dis.co.jp/products/movie/shinku_souchi_demo.html",
+    "https://www.youtube.com/channel/UC_DlUv9kSrzz6dxZHUQsQTQ",
+    "https://evort.jp/presenters/nlc-dis",
+    "https://www.nlc-dis.co.jp/products/movie/kappa5dualservo.html",
+    "https://www.kansai.meti.go.jp/3-5sangyo/shinseihin/emotional/26.html",
+    "https://www.incom.co.jp/corporation/top.php?company_id=735",
+    "https://www.mitachi.co.jp/manufacturer/post-105.html",
+    "https://www.nlc-dis.co.jp/",
+    "https://www.youtube.com/@NakaLiquidControl"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式17頁／PDF・画像12件／外部6頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式17頁／PDF・画像12件／外部6頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式17頁／PDF・画像12件／外部6頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式17頁／PDF・画像12件／外部6頁・検索9回）"
+ }
+}

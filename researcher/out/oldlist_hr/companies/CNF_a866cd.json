@@ -1,0 +1,1524 @@
+{
+ "name": "CNF",
+ "aliases": [],
+ "context": "旧営業リスト｜Carbon/CNT/Composite｜未接触",
+ "researched_at": "2026-12-01T16:43:48.947646+00:00",
+ "official_url": "https://www.cnftech.com/",
+ "identified_by": "search:ddgs:google:CNF",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "CNF Technologies is dedicated to securing the nation’s defense and critical assets through customized research, integration, and full-spectrum cyber operations. Every engagement is approached with analytical rigor and guided by integrity and excellence, delivering innovative, ethical, and sustainable solutions.",
+    "url": "https://www.cnftech.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Projecting asymmetric power. We build the tools that defend the homeland and counter adversary threats, from rapid-prototyping mission-critical exploits to delivering Programs of Record aligned with the National Defense Strategy.",
+    "url": "https://www.cnftech.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Critical Infrastructure Protection",
+    "url": "https://www.cnftech.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Protecting the heart of the homeland and the lifeblood of our economy. From power grids to oil and gas, we secure the Critical Infrastructure and Key Resources (CIKR) assets that enable decisive combat operations.",
+    "url": "https://www.cnftech.com/",
+    "pass": 1
+   },
+   {
+    "quote": "At CNF, we know our greatest strength is our team members. We recruit and hire the best and brightest professionals who are highly motivated and capable of demonstrating their technical skills and talents.",
+    "url": "https://www.cnftech.com/",
+    "pass": 1
+   },
+   {
+    "quote": "April 30, 2026",
+    "url": "https://www.cnftech.com/",
+    "pass": 1
+   },
+   {
+    "quote": "CNF Technologies partnered with St. Mary's University to mentor a senior design team through a 10-month cybersecurity engineering project that provided students with hands-on experience in software, hardware, communications, and cyber operations.",
+    "url": "https://www.cnftech.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The San Antonio Business Journal proudly unveiled its illustrious Class of 2025 40 Under 40...",
+    "url": "https://www.cnftech.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our Founder and Principals did not enter the Cyber Fight; they were plank owners in building it.",
+    "url": "https://www.cnftech.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "CNF Technologies fosters a community built on collaboration, respect, and shared purpose. Diverse perspectives are valued, ideas are encouraged, and team members support one another in achieving mission success. The environment promotes innovation and impact across every project.",
+    "url": "https://www.cnftech.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Bespoke implants and payloads engineered for zero-day efficacy, persistent access, and non-attributable mission effects.",
+    "url": "https://www.cnftech.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Integrated Intrusion Analysis and Cyber Hunt. Precision defense at the speed of the threat.",
+    "url": "https://www.cnftech.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "We build environments where victory is proven before it's fielded.",
+    "url": "https://www.cnftech.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Rapid, scalable virtual test ranges that model the modern power grid for training and experimentation.",
+    "url": "https://www.cnftech.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Training and Mission Rehearsal:",
+    "url": "https://www.cnftech.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "From introductory through mastery, delivering comprehensive OT cybersecurity in military applications.",
+    "url": "https://www.cnftech.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Bridging the gap to air-gapped targets. We deliver precision effects through maneuver in the RF spectrum.",
+    "url": "https://www.cnftech.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Exploiting the tactical edge. We detect and classify signals of interest to provide real-time survivability and offensive options.",
+    "url": "https://www.cnftech.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Hardening the ultimate high ground. We develop the Detect and Respond capabilities required to defend and ensure the resilience of the Space Enterprise.",
+    "url": "https://www.cnftech.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Prototypes Over Promises",
+    "url": "https://www.cnftech.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Automated vulnerability pipelines delivering proof-of-concept exploits in real-time across multiple architectures.",
+    "url": "https://www.cnftech.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Technology that autonomously detects and manipulates the attributes underpinning adversary security products.",
+    "url": "https://www.cnftech.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Designing, integrating, and evolving OCO/DCO capabilities for Cyber Mission Forces – expanding reach, accelerating effects, and prosecuting emerging target sets.",
+    "url": "https://www.cnftech.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Engineering across FPGA, GPP, and GPU architectures to deliver scalable, reusable software across RF, signal processing, and hardware accelerated applications.",
+    "url": "https://www.cnftech.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Prototyping DCO capabilities for space-based and adjacent systems, and critical infrastructure – defending where doctrine lags and threats move first.",
+    "url": "https://www.cnftech.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "CNF Technologies invests in the professional development and well-being of its employees, ensuring they become integral members of the team. The company offers a competitive benefits package, including comprehensive health coverage and financial planning options, as well as reimbursement for education, training, and professional certifications.",
+    "url": "https://www.cnftech.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Full-time employees receive comprehensive Medical, Dental, and Vision coverage, with CNF Technologies covering 100% of monthly premiums. Tiered options for coverage and deductibles are available, and dependents are eligible for coverage with a substantial portion of premiums paid by the company.",
+    "url": "https://www.cnftech.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Voluntary short and long-term disability plans help protect employees in the event they are unable to work.",
+    "url": "https://www.cnftech.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We are committed to recruiting top talent within our industry and offer a generous bonus for referrals that join our team.",
+    "url": "https://www.cnftech.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "President's Day: Third Monday in February",
+    "url": "https://www.cnftech.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Professional Development",
+    "url": "https://www.cnftech.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We provide reimbursement for educational expenses, certifications, and upgrade training. We encourage professional growth through industry seminars, conferences, and other learning opportunities.",
+    "url": "https://www.cnftech.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Take pride in accuracy and consistency",
+    "url": "https://www.cnftech.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "This role is not well suited for candidates who require daily task lists, close supervision, or highly structured workdays.",
+    "url": "https://www.cnftech.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Demonstrated experience in preparing, conducting, and documenting various systems tests and results to verify system operability and compliance with project standards and requirements.",
+    "url": "https://www.cnftech.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "3 years of experience participating in software development programs or projects.",
+    "url": "https://www.cnftech.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Practical experience developing in a cloud environment.",
+    "url": "https://www.cnftech.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Must be able to work under pressure and prioritize competing assignments with tight deadlines in environments with frequent interruptions.",
+    "url": "https://www.cnftech.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Be self-motivated, organized, and capable of proactively identifying, sourcing, and handling multiple initiatives at one given time to successful completion.",
+    "url": "https://www.cnftech.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Preferred/Desired Qualifications:",
+    "url": "https://www.cnftech.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Design, document, and deliver proof-of-concept code, prototypes, and technical demonstrations.",
+    "url": "https://www.cnftech.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Develop and present technical reports and briefings on assigned projects.",
+    "url": "https://www.cnftech.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Program in Assembly, C, C#, C++, Java, Perl, or Python.",
+    "url": "https://www.cnftech.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Apply computer forensic methods and kernel-level programming expertise.",
+    "url": "https://www.cnftech.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Proficiency with reverse engineering tools and source control systems.",
+    "url": "https://www.cnftech.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "This is not a traditional enterprise cloud application engineering role. Instead, the engineer will focus on building test automation environments, ephemeral compute stacks, reusable CI/CD components, and custom workflows to accelerate mission software development and validation.",
+    "url": "https://www.cnftech.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Candidate must be capable of working in a fast-paced. The successful candidate must have four years of recent system/software engineering experience with a strong understanding of software architectures. The candidate will possess and maintain required skills to include, but not limited to:",
+    "url": "https://www.cnftech.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Scripting: Python, Bash, PowerShell• Strong ability to prototype solutions quickly and evolve them into modular, reusable systems.",
+    "url": "https://www.cnftech.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Familiarity with Agile/Scrum methodologies and secure coding practices.",
+    "url": "https://www.cnftech.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Additional Preferable Skills and Experience",
+    "url": "https://www.cnftech.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "ジェクトを実施している Elastopoli 社、社会実装に近い実証を実施している ProNanoCell",
+    "url": "https://www.env.go.jp/content/900444052.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "（Nanotechnologies, Advanced Materials and Production,",
+    "url": "https://www.env.go.jp/content/900444052.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "RISE）による ProNanoCell プロジェクトの２件を、表 5-2 に示す選定基準 B に基づくヒア",
+    "url": "https://www.env.go.jp/content/900444052.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "INCOM (Industrial Production",
+    "url": "https://www.env.go.jp/content/900444052.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Processes for Nanoreinforced",
+    "url": "https://www.env.go.jp/content/900444052.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "the unique properties of new",
+    "url": "https://www.env.go.jp/content/900444052.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Processes for nanocellulose",
+    "url": "https://www.env.go.jp/content/900444052.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "自動車へのProNanoCellプロジェクトの取りまとめを",
+    "url": "https://www.env.go.jp/content/900444052.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "図 5-15 BioforeConceptCarProject の利用効果",
+    "url": "https://www.env.go.jp/content/900444052.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Wet Web Comingling processとDEVO processの詳細 ●",
+    "url": "https://www.env.go.jp/content/900444052.pdf",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "CNF Technologies celebrated its 20th anniversary by honoring two decades of cyber innovation, national security contributions, company growth, and the employees and leadership who helped shape its legacy.",
+    "url": "https://www.cnftech.com/",
+    "pass": 1
+   },
+   {
+    "quote": "CNF Technologies invests in the professional development and well-being of its employees, ensuring they become integral members of the team. The company offers a competitive benefits package, including comprehensive health coverage and financial planning options, as well as reimbursement for education, training, and professional certifications.",
+    "url": "https://www.cnftech.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Full-time employees receive comprehensive Medical, Dental, and Vision coverage, with CNF Technologies covering 100% of monthly premiums. Tiered options for coverage and deductibles are available, and dependents are eligible for coverage with a substantial portion of premiums paid by the company.",
+    "url": "https://www.cnftech.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Allows employees to make tax-free contributions, up to the allowable limit, toward eligible health care expenses.",
+    "url": "https://www.cnftech.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Voluntary short and long-term disability plans help protect employees in the event they are unable to work.",
+    "url": "https://www.cnftech.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "All employees receive $50,000 in basic life insurance at no cost. Additional coverage of up to five times an employee’s salary is available.",
+    "url": "https://www.cnftech.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We offer a 401(k) plan with a matching contribution. Employees may begin contributing at 6 months of employment with immediate 100% vesting.",
+    "url": "https://www.cnftech.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Arranging travel and processing expense reports in a timely manner",
+    "url": "https://www.cnftech.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Supporting the site by handling routine administrative duties, greeting and escorting guests, and creating a friendly and professional atmosphere for all employees to work in",
+    "url": "https://www.cnftech.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Provides initial program indoctrination of employees after access approval; and debrief as required.",
+    "url": "https://www.cnftech.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Familiarity with DoD acquisition processes, software development methodologies (e.g., Agile, DevSecOps), and testing in secure/classified settings.",
+    "url": "https://www.cnftech.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Packaging films: oxygen barrier, sustainable and biodegradable.",
+    "url": "https://www.nanotechmag.com/nanocellulose-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "seconds, and shopfloor staff are able to carry",
+    "url": "https://vicivision-uk.com/wp-content/uploads/2026/03/VICI-CNF-Precision-Case-Study-PDF.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "CNF Technologies. has 122 total employees.",
+    "url": "https://pitchbook.com/profiles/company/59491-00",
+    "pass": 3
+   },
+   {
+    "quote": "What is CNF Technologies.’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/59491-00",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for CNF Technologies. is",
+    "url": "https://pitchbook.com/profiles/company/59491-00",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Cutting-Edge Cyber Solutions for Defense Operators",
+    "url": "https://www.cnftech.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Engineered for Operators",
+    "url": "https://www.cnftech.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Executed by developers and operators who have held the line and lived the mission.",
+    "url": "https://www.cnftech.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Bespoke implants and payloads engineered for zero-day efficacy, persistent access, and non-attributable mission effects.",
+    "url": "https://www.cnftech.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Operational experience with OT/ICS/SCADA in electrical power, water, energy, transportation, manufacturing, or other critical infrastructures",
+    "url": "https://www.cnftech.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Education: Bachelor of Science Degree in one of the following majors: Electrical or Computer Engineering, Computer Science, or Industrial Engineering with ICS/SCADA or robotics specialization. Other STEM degrees with relevant experience will be considered. Master of Science Degree preferred",
+    "url": "https://www.cnftech.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Have a wide range of experience to expand across multiple security disciplines (Personnel, Information, Physical, Industrial Security) and environments (Operational, Research and Development, Test and Evaluation, Command and Control).",
+    "url": "https://www.cnftech.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "INCOM (Industrial Production",
+    "url": "https://www.env.go.jp/content/900444052.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "assembly of plant-based",
+    "url": "https://www.env.go.jp/content/900444052.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "automotive applications)",
+    "url": "https://www.env.go.jp/content/900444052.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "composite manufacturing",
+    "url": "https://www.env.go.jp/content/900444052.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "出典：ProNanoCellProcessesfornanocellulosecompositemanufacturing”(WoodWisdom-NetSeminar–Edinburgh4-5",
+    "url": "https://www.env.go.jp/content/900444052.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "出典： “ProNanoCellProcessesfornanocellulosecompositemanufacturing”(WoodWisdom-NetSeminar–Edinburgh4-",
+    "url": "https://www.env.go.jp/content/900444052.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "出典： “ProNanoCellProcessesfornanocellulosecompositemanufacturing”",
+    "url": "https://www.env.go.jp/content/900444052.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "USDA/FS,ForestProductsLaboratory,”NanocellulosePilotPlant” 、",
+    "url": "https://www.env.go.jp/content/900444052.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "出典：CelluForce,“NanoCrystallineCellulosemanufacturingexpert” 、",
+    "url": "https://www.env.go.jp/content/900444052.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "These companies produce NFC on a pre-commercial and commercial scale. Several nanocellulose-based products have come onto the market in Japan over the past 18 months and producers are increasing production capabilities. They collaborate with various end users in industries ranging from automotive and packaging composites to printed electronics.",
+    "url": "https://www.nanotechmag.com/nanocellulose-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "In June 2017, Fuji Pigment Co., Ltd. announced they has established a manufacturing process for CNF composite material (masterbatch) consisting of resins of acryl, polyethylene (PE), polyester, polypropylene(PP), poly vinyl chloride(PVC), and so forth.",
+    "url": "https://www.nanotechmag.com/nanocellulose-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "To address the above problems, Fuji Pigment Co., Ltd. has established a manufacturing process for mixing and dispersing CNF in various types of resins.",
+    "url": "https://www.nanotechmag.com/nanocellulose-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Nippon Paper has been participating in the development of CNFRP as a member of the Kyoto University-led project funded by the New Energy and Industrial Technology Development Organization (NEDO), a national research and development corporation.",
+    "url": "https://www.nanotechmag.com/nanocellulose-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "In December 2016, the company announced a demonstration plant at Fuji Mill (Fuji, Shizuoka) to promote practical applications of CNF-reinforced resin.",
+    "url": "https://www.nanotechmag.com/nanocellulose-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "In July 2017, the company announced the completion of the construction of a demonstration plant for cellulose nanofiber (CNF)-reinforced plastic (CNFRP) at the Fuji Mill (Fuji, Shizuoka). The facility produces CNFRPs by mixing CNF and plastics.",
+    "url": "https://www.nanotechmag.com/nanocellulose-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "“We’re going to grow CNF into a new pillar of our business. This year is going to be an extremely important one for us,” Nippon President Fumio Manoshiro said at an opening ceremony at the Ishinomaki plant",
+    "url": "https://www.nanotechmag.com/nanocellulose-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "The CNF from the Ishinomaki mill is used in a range of industrial applications such as functional additives and nanocomposite materials, as well as functional sheets. The Company will operate a production plant for CM-CNF for additive applications such as foods and cosmetics at the Gotsu Mill from September 2017.",
+    "url": "https://www.nanotechmag.com/nanocellulose-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "The company has a 40 tons per annum demonstration plant for new phosphate esterification process. In collaboration with Mitsubishi Chemical Corporation the company have developed a continuous process for producing CNF transparent sheets. Oji provides the papermaking technology and Mitsubishi provides the chemical treatment technology.",
+    "url": "https://www.nanotechmag.com/nanocellulose-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "and manufacturing across industries including aerospace,",
+    "url": "https://vicivision-uk.com/wp-content/uploads/2026/03/VICI-CNF-Precision-Case-Study-PDF.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Read about our case study process and kick off your story.",
+    "url": "https://www.cncf.io/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive (8)",
+    "url": "https://www.cncf.io/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Designer and manufacturer of portable computer accessories.",
+    "url": "https://pitchbook.com/profiles/company/59491-00",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Complete the questions below, attach your resume, and click submit to apply for numerous careers within CNF and government contracts. Please feel free to contact us with any questions you may have.",
+    "url": "https://www.cnftech.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "info@vicivision-uk.com",
+    "url": "https://vicivision-uk.com/wp-content/uploads/2026/03/VICI-CNF-Precision-Case-Study-PDF.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "By submitting this form, I consent to receive marketing emails from the LF and its projects regarding their events, training, research, developments, and related announcements. I understand that I can unsubscribe at any time using the links in the footers of the emails I receive.",
+    "url": "https://www.cncf.io/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/59491-00",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "UMP 社の他には 10 数社が参加していた（OEM は森林伐採用のトラクター企業のみ）",
+    "url": "https://www.env.go.jp/content/900444052.pdf",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "を実施することで、日本（環境省）が今後の実証事業を",
+    "url": "https://www.env.go.jp/content/900444052.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ングを実施することで、日本（環境省）が今後の実証事",
+    "url": "https://www.env.go.jp/content/900444052.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "日本においても、特許に関して明確に取り決める",
+    "url": "https://www.env.go.jp/content/900444052.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "日本においても、参考とすべき管理体制があるの",
+    "url": "https://www.env.go.jp/content/900444052.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "日本においても、遅延があった場合の取り決めを",
+    "url": "https://www.env.go.jp/content/900444052.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "との有効性は何か 日本においても、年一回以上の進捗報告を実施す",
+    "url": "https://www.env.go.jp/content/900444052.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "日本においても、参考とすべき進捗報告頻度があ",
+    "url": "https://www.env.go.jp/content/900444052.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "日本においても、オンラインで進捗報告させるのが",
+    "url": "https://www.env.go.jp/content/900444052.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "公開の意義は何か 日本においても、公開するのが良いのではないか 公開している国、機関不明（ヒアリング時に確認）",
+    "url": "https://www.env.go.jp/content/900444052.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "日本においても、ワークショップ等を開催し、PJ間",
+    "url": "https://www.env.go.jp/content/900444052.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "日本においても、参考とすべき進捗報告方法があ",
+    "url": "https://www.env.go.jp/content/900444052.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "日本においても、複数の主体が絡むPJを効率よく",
+    "url": "https://www.env.go.jp/content/900444052.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "日本においても、NEDO等を活用したPJを実施で",
+    "url": "https://www.env.go.jp/content/900444052.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "日本においても、継続の評価基準に生かすことが",
+    "url": "https://www.env.go.jp/content/900444052.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "との関わり 以前日本の自動車業界の投資活動について調査した経験があり、現在DENSO、TOYOTA motor Europeと仕事をしている",
+    "url": "https://www.env.go.jp/content/900444052.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "日本のセラミック業界も先進的であるため、販売先として可能性がある",
+    "url": "https://www.env.go.jp/content/900444052.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "日本のＣＮＦ政策について諸外国と比較した場合、ナノセルロースロードマップを持ち、",
+    "url": "https://www.env.go.jp/content/900444052.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "日本 米国 カナダ フィンランド ノルウェー スウェーデン 欧州連合",
+    "url": "https://www.env.go.jp/content/900444052.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "• ナノセルロースに特化した政策目標を掲げている国は日本、米国、カナダ",
+    "url": "https://www.env.go.jp/content/900444052.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "日本は、技術力向上・国際標準化等が課題である",
+    "url": "https://www.env.go.jp/content/900444052.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "政策動向についてＣＮＦに特化した政策方針を掲げている国は日本とスウェーデンの２",
+    "url": "https://www.env.go.jp/content/900444052.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "国は日本のみであり、 その他はナノテクノロジー、 または技術開発に対する予算の中でＣＮ",
+    "url": "https://www.env.go.jp/content/900444052.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "その他の観点について、 日本は安全性、",
+    "url": "https://www.env.go.jp/content/900444052.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "以上を総合すると、 日本はＣＮＦに特化した",
+    "url": "https://www.env.go.jp/content/900444052.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "後段にて、日本、米国、カナダ、フィンランド、ノルウェー、スウェーデン、欧州連合、",
+    "url": "https://www.env.go.jp/content/900444052.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "NCV(Nano Cellulose Vehicle)プロジェクトコンセプトカーPV (2min08sec)：東京モーターショー2019会場で上映",
+    "url": "https://www.env.go.jp/earth/ondanka/cnf.html",
+    "pass": 3
+   },
+   {
+    "quote": "また、東京モーターショー2019 に出展したコンセプトカーについて、100 km/h での試験走行を行いましたので、併せてご報告します",
+    "url": "https://www.env.go.jp/earth/ondanka/cnf.html",
+    "pass": 3
+   },
+   {
+    "quote": "低炭素型ナノセルロース複合ゴム製造工程の開発 （大王製紙株式会社）",
+    "url": "https://www.env.go.jp/earth/ondanka/cnf.html",
+    "pass": 3
+   },
+   {
+    "quote": "セルロースナノファイバー製品製造工程におけるCO2排出削減に関する技術開発 （パナソニック株式会社）",
+    "url": "https://www.env.go.jp/earth/ondanka/cnf.html",
+    "pass": 3
+   },
+   {
+    "quote": "CNFを適用したアイドリングストップ車用リチウムイオン電池の実用化に向けた課題抽出 （第一工業製薬株式会社）",
+    "url": "https://www.env.go.jp/earth/ondanka/cnf.html",
+    "pass": 3
+   },
+   {
+    "quote": "セルロースナノファイバー添加ウッドプラスチックによる自動車内装部品の軽量化 （トクラス株式会社）",
+    "url": "https://www.env.go.jp/earth/ondanka/cnf.html",
+    "pass": 3
+   },
+   {
+    "quote": "セルロースナノファイバーを用いた機能部品の軽量化検討 （トヨタ車体株式会社）",
+    "url": "https://www.env.go.jp/earth/ondanka/cnf.html",
+    "pass": 3
+   },
+   {
+    "quote": "ＣＮＦの家電製品搭載に向けた性能評価および導入実証 （パナソニック株式会社）",
+    "url": "https://www.env.go.jp/earth/ondanka/cnf.html",
+    "pass": 3
+   },
+   {
+    "quote": "竹CNFを活用した建材の開発と、既築集合住宅への実装によるCO2削減効果の実証 （株式会社日建ハウジングシステム）",
+    "url": "https://www.env.go.jp/earth/ondanka/cnf.html",
+    "pass": 3
+   },
+   {
+    "quote": "セルロースナノファイバーを用いた自動車部品のリサイクル性に関する検討 （トヨタ車体株式会社）",
+    "url": "https://www.env.go.jp/earth/ondanka/cnf.html",
+    "pass": 3
+   },
+   {
+    "quote": "セルロースナノファイバー複合樹脂の高速選別および高強度加工法の開発 （パナソニック株式会社）",
+    "url": "https://www.env.go.jp/earth/ondanka/cnf.html",
+    "pass": 3
+   },
+   {
+    "quote": "巻末資料2（ガイドライン日本語要約版",
+    "url": "https://www.env.go.jp/earth/ondanka/cnf.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本環境衛生センター：令和３年度 二酸化炭素排出抑制対策事業費等補助金",
+    "url": "https://www.env.go.jp/earth/ondanka/cnf.html",
+    "pass": 3
+   },
+   {
+    "quote": "セルロースナノファイバー（CNF）とは？｜鋼鉄の5倍の強度を生む製法の比較とコストの壁 #44 ｜株式会社IBLC",
+    "url": "https://iblc.co.jp/post/topix-044",
+    "pass": 3
+   },
+   {
+    "quote": "東京大学の磯貝明教授らは、化学処理でCNFを効率よく取り出す手法を確立し、2015年に森林・木材科学分野で権威あるマルクス・ヴァレンベリ賞をアジアで初めて受賞した",
+    "url": "https://iblc.co.jp/post/topix-044",
+    "pass": 3
+   },
+   {
+    "quote": "カルボキシメチル化・カルバメート化：日本製紙、大王製紙が展開",
+    "url": "https://iblc.co.jp/post/topix-044",
+    "pass": 3
+   },
+   {
+    "quote": "日本製紙がTEMPO酸化CNFの粉体品のサンプル提供を始めるなど、乾燥・粉体化は業界全体の技術課題として取り組まれている",
+    "url": "https://iblc.co.jp/post/topix-044",
+    "pass": 3
+   },
+   {
+    "quote": "日本は国土の約3分の2を森林が占めるが、木材資源の多くは十分に使われていない",
+    "url": "https://iblc.co.jp/post/topix-044",
+    "pass": 3
+   },
+   {
+    "quote": "Nanocellulose in Japan",
+    "url": "https://www.nanotechmag.com/nanocellulose-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "The main nancellulose producers in Japan are",
+    "url": "https://www.nanotechmag.com/nanocellulose-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "These companies produce NFC on a pre-commercial and commercial scale. Several nanocellulose-based products have come onto the market in Japan over the past 18 months and producers are increasing production capabilities. They collaborate with various end users in industries ranging from automotive and packaging composites to printed electronics.",
+    "url": "https://www.nanotechmag.com/nanocellulose-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "DKS is developing rheology modifiers using cellulose nanofibers. They produce a 2% cellulose nanofibril suspension under the brand name RHEOCRYSTA, developed with Professor Akira Isogai (University of Tokyo).",
+    "url": "https://www.nanotechmag.com/nanocellulose-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "The product is only available for Japanese domestic market and not for any other oversea market at this moment. RHEOCRYSTA has highly thickening ability and a high thixotropy index. This unique property allows the formulation of a ‘sprayable gel’.",
+    "url": "https://www.nanotechmag.com/nanocellulose-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Oji is currently trying to accelerate commercialization of the product in a wider range of business fields and create new markets by commencing distribution of these development samples. In January 2017, the company started a pilot faciliity for CNF production with a 40 tpa production capacity at Oji Paper’s Tomioka Mill, located in Anan city, Tokushima prefecture of Japan.",
+    "url": "https://www.nanotechmag.com/nanocellulose-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "The Market for Nanocellulose in Japan,",
+    "url": "https://www.nanotechmag.com/nanocellulose-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "http://www.futuremarketsinc.com/the-market-for-nanocellulose-in-japan/",
+    "url": "https://www.nanotechmag.com/nanocellulose-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "In 2022, the IRTE program was conducted with a mixed IRTE/iREU cohort in conjunction with NIMS-Japan as described above. For summer 2023, ITRE will have a cohort in Japan at NIMS and a similar cohort in Germany at RWTH-Aachen University. Additional information on IRTE 2023 can be found on the",
+    "url": "https://www.cnf.cornell.edu/education/international",
+    "pass": 3
+   },
+   {
+    "quote": "Cilium Project Journey Report – Japanese translation",
+    "url": "https://www.cncf.io/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan (12)",
+    "url": "https://www.cncf.io/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "2026年5月16日、大阪大学産業科学研究所の石岡瞬助教や東京大学大学院農学生命科学研究科の齋藤継之教授、第一工業製薬株式会社らの共同研究グループは、木材由来のナノ繊維であるセルロースナノファイバー（CNF）を用いて、成形自由度の高いプラスチック様材料を作る新手法の開発に成功したと発表した",
+    "url": "https://note.com/natty_toucan386/n/n44aba7aea156",
+    "pass": 3
+   },
+   {
+    "quote": "研究チームは、大阪大学や東京大学、第一工業製薬に加え、国立研究開発法人海洋研究開発機構などの専門機関が連携する強力な体制で構成されている",
+    "url": "https://note.com/natty_toucan386/n/n44aba7aea156",
+    "pass": 3
+   },
+   {
+    "quote": "開発の詳細は、2026年5月16日（日本時間）付で、米国の権威ある科学誌「Science Advances」のオンライン版に掲載され、国際的にも高い注目を集めている",
+    "url": "https://note.com/natty_toucan386/n/n44aba7aea156",
+    "pass": 3
+   },
+   {
+    "quote": "CNFの製造技術において日本は世界をリードする立場にあり、これまでも2015年には大人用紙おむつやゲルインクボールペンといった製品が世界に先駆けて上市されてきた経緯がある",
+    "url": "https://note.com/natty_toucan386/n/n44aba7aea156",
+    "pass": 3
+   },
+   {
+    "quote": "今回の発見は、素材そのものの開発から一歩進み、実際に製品化するための「加工技術」にブレークスルーをもたらした点において、日本の素材産業の競争力をさらに高める重要な成果と位置づけられている",
+    "url": "https://note.com/natty_toucan386/n/n44aba7aea156",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "第5章 CNF最新動向調査 - 環境省 — 過年度調査以降の国内外の動向には大きな進展がみられる中、国内外の最新動向を調査することで、CNFの社会実装への課題を抽出し、環境省としての対応策を提示することを目的とし、調査を実施した。",
+    "url": "https://www.env.go.jp/content/900444052.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "セルロースナノファイバー（CNF：Cellulose Nano Fiber） | 地球環境... — Apr 26, 2021 · セルロースナノファイバー（CNF)等の次世代素材活用推進事業（経済産業省・農林水産省連携事業） 前年度までの成果を生かし、業界横断型のマッチング事業、各技術の適用対象拡大ポテンシャル調査、CNF利活用ガイドラインの作成を行います。",
+    "url": "https://www.env.go.jp/earth/ondanka/cnf.html",
+    "pass": 3
+   },
+   {
+    "quote": "セルロースナノファイバー（CNF）の具体的な活用事例は？現在の用途や... — Dec 24, 2025 · 本記事は、前編・後編の2部構成でCNFについて解説します。 前編では、CNFの特徴や製造方法について解説しました。 後編では、環境省が公表したCNF利活用ガイドライン 1 を基に、具体的な活用事例や将来の展望に焦点を当て、詳しく解説していきます。",
+    "url": "https://n3.ntn.co.jp/cnf-2/",
+    "pass": 3
+   },
+   {
+    "quote": "セルロースナノファイバー（CNF）とは？｜鋼鉄の5倍の強度を生む製法... — CNFとは、パルプを処理してこの繊維を1本ずつ近い状態までほぐした素材の総称だ。 国際規格（ISO/TS 20477）では、幅3〜100nm、長さが幅の10倍以上のセルロース繊維と定義されている。 環境省は「鋼鉄の5分の1の軽さで5倍以上の強度」と紹介している。",
+    "url": "https://iblc.co.jp/post/topix-044",
+    "pass": 3
+   },
+   {
+    "quote": "木から生まれる高機能素材「CNF」とは？自動車・樹脂分野で広がる可能... — セルロースナノファイバー（以下、CNF）は、植物由来の軽くて強い次世代素材です。 脱炭素への貢献と製品性能の向上を同時に目指せる素材として注目されています。 さらに、CNFの活用は、部材に使用する化石資源由来樹脂の削減にもつながります。",
+    "url": "https://division.nagase.co.jp/plaplat/sustainable_solution/sustainable-management/sumpo-001/",
+    "pass": 3
+   },
+   {
+    "quote": "Cellulose Nanofiber (CNF) and Cellulose-related Products — Learn about Oji Holdings' Cellulose Nanofiber (CNF) and Cellulose-related Products.",
+    "url": "https://www.ojiholdings.co.jp/en/product/detail/cnf.html",
+    "pass": 3
+   },
+   {
+    "quote": "Nanocellulose in Japan - Nanotech Magazine — The CNF from the Ishinomaki mill is used in a range of industrial applications such as functional additives and nanocomposite materials, as well as functional sheets.",
+    "url": "https://www.nanotechmag.com/nanocellulose-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "International Programs | CNF — To date, eighty-six students have participated in the Japan program. These students spend 10 weeks in Japan, conducting research at one of the most advanced research facilities in the world. Projects span the range of nanotechnology, from traditional electronic materials to nanobiotechnology.",
+    "url": "https://www.cnf.cornell.edu/education/international",
+    "pass": 3
+   },
+   {
+    "quote": "Cellulose nanofiber(CNF) Development - R&D | Nippon Paper Group — This is the development of Cellulose nanofiber (CNF) by NIPPON PAPER GROUP. This section introduces basic information on R&D and research results by each research laboratory.",
+    "url": "https://www.nipponpapergroup.com/english/research/innovative/cnf/",
+    "pass": 3
+   },
+   {
+    "quote": "CNF Contractors - Customer Case Study — CNF Contractors partnered with N49 (Internet) to solve key challenges. \"CNF Contractors - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/n49/case-study/cnf-contractors-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "VICI - CNF Precision Case Study PDF — Discover how CNF Precision Engineering sped up their inspection results and removed quality bottlenecks thanks to optical measurement from VICIVISION UK. CNF Precision Engineering is a leader in precision engineering and manufacturing across industries including aerospace, defence and motorsport.",
+    "url": "https://vicivision-uk.com/wp-content/uploads/2026/03/VICI-CNF-Precision-Case-Study-PDF.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies Featuring CNF Contractors as the Customer — Explore case studies featuring CNF Contractors as the customer — learn how vendors and partners helped CNF Contractors solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/cnf-contractors",
+    "pass": 3
+   },
+   {
+    "quote": "Copy of Template - Case Study PDF - vicivision-uk.com — Every single part that goes through CNF, is sent out with a AS9102 first cycle inspection report. So, whether its aerospace or not, we still treat it as aerospace.”",
+    "url": "https://vicivision-uk.com/wp-content/uploads/2023/10/VICIVISION-UK_CNF-Precision-Engineering_Customer-Story.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "CNF Technologies. 2026 Company Profile: Valuation, Funding ... — Information on valuation, funding, cap tables, investors, and executives for CNF Technologies.. Use the PitchBook Platform to explore the full profile.",
+    "url": "https://pitchbook.com/profiles/company/59491-00",
+    "pass": 3
+   },
+   {
+    "quote": "CNF Technologies - Overview, News & Similar companies ... — Gather financial insights about CNF Technologies, including details on funding rounds, investors, total funding, and acquisitions, to gain a comprehensive understanding of their financial strategy.",
+    "url": "https://www.zoominfo.com/c/cnf-technologies-corp/354050498",
+    "pass": 3
+   },
+   {
+    "quote": "CNF Services 2026 Company Profile: Valuation, Funding ...CNF Technologies – Market Position & Workforce Comparison – 2026CNF - Crunchbase Company Profile & FundingAnnual Revenue, Growth & Competitor Analysis Report for CNF ...CNF Technologies - 2026 Company Profile, Team | The Company Check — Information on valuation, funding, cap tables, investors, and executives for CNF Services. Use the PitchBo",
+    "url": "https://pitchbook.com/profiles/company/387712-99",
+    "pass": 3
+   },
+   {
+    "quote": "CNF Technologies – Market Position & Workforce Comparison – 2026 — Revenue, valuation, and funding figures for CNF Technologies are estimates based on publicly available information, industry analysis, regulatory filings, company-provided profile updates, and proprietary data aggregation methods.",
+    "url": "https://compworth.com/company/cnf-technologies",
+    "pass": 3
+   },
+   {
+    "quote": "CNF - Crunchbase Company Profile & Funding — CNF is a consulting firm that serves various sectors with energy, mechanical, electrical, civil, and structural engineering services.",
+    "url": "https://www.crunchbase.com/organization/cnf-bae5",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "【解説】植物由来の「CNF」からプラスチックを作る手法開発 Jun 13, 2026 · CNFは植物の細胞壁をナノレベルまでほぐした直径2〜3ナノメートルの微細な繊維であり、鋼鉄の約5分の1の軽さで5倍以上の強度、さらにガラスの50分の1という極めて低い熱膨張率といった優れた特性を併せ持つ次世代の高性能素材である。",
+    "url": "https://note.com/natty_toucan386/n/n44aba7aea156",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【解説】植物由来の「CNF」からプラスチックを作る手法開発｜Yoshi_it",
+    "url": "https://note.com/natty_toucan386/n/n44aba7aea156",
+    "pass": 3
+   },
+   {
+    "quote": "【解説】植物由来の「CNF」からプラスチックを作る手法開発",
+    "url": "https://note.com/natty_toucan386/n/n44aba7aea156",
+    "pass": 3
+   },
+   {
+    "quote": "1. 植物由来の新素材「CNF」による革新的な加熱成形技術の開発",
+    "url": "https://note.com/natty_toucan386/n/n44aba7aea156",
+    "pass": 3
+   },
+   {
+    "quote": "木材由来のナノ繊維からプラスチック様材料の形成に成功",
+    "url": "https://note.com/natty_toucan386/n/n44aba7aea156",
+    "pass": 3
+   },
+   {
+    "quote": "2026年5月16日、大阪大学産業科学研究所の石岡瞬助教や東京大学大学院農学生命科学研究科の齋藤継之教授、第一工業製薬株式会社らの共同研究グループは、木材由来のナノ繊維であるセルロースナノファイバー（CNF）を用いて、成形自由度の高いプラスチック様材料を作る新手法の開発に成功したと発表した。CNFは植物の細胞壁をナノレベルまでほぐした直径2〜3ナノメートルの微細な繊維であり、鋼鉄の約5分の1の軽さで5倍以上の強度、さらにガラスの50分の1という極めて低い熱膨張率といった優れた特性を併せ持つ次世代の高性能素材である。しかし、これまでCNFの集合体は熱を加えても軟化しない「熱可塑性」を持たなかったため、プラスチックや金属のように加熱して自在な形に成形加工することが極めて困難であった。この成形性の低さが、高付加価値な部材開発や社会実装を阻む大きな技術的課題となっていたが、今回の研究成果により、C",
+    "url": "https://note.com/natty_toucan386/n/n44aba7aea156",
+    "pass": 3
+   },
+   {
+    "quote": "本研究は、国立研究開発法人科学技術振興機構（JST）の戦略的創造研究推進事業「CREST」などの一環として実施された。研究チームは、大阪大学や東京大学、第一工業製薬に加え、国立研究開発法人海洋研究開発機構などの専門機関が連携する強力な体制で構成されている。開発の詳細は、2026年5月16日（日本時間）付で、米国の権威ある科学誌「Science Advances」のオンライン版に掲載され、国際的にも高い注目を集めている。CNFの製造技術において日本は世界をリードする立場にあり、これまでも2015年には大人用紙おむつやゲルインクボールペンといった製品が世界に先駆けて上市されてきた経緯がある。しかし、大量の素材を使用する構造部材への展開には成形技術の向上が不可欠であった。今回の発見は、素材そのものの開発から一歩進み、実際に製品化するための「加工技術」にブレークスルーをもたらした点において、日本の",
+    "url": "https://note.com/natty_toucan386/n/n44aba7aea156",
+    "pass": 3
+   },
+   {
+    "quote": "2. 加熱成形を実現した「界面イオン自己拡散」のメカニズム",
+    "url": "https://note.com/natty_toucan386/n/n44aba7aea156",
+    "pass": 3
+   },
+   {
+    "quote": "研究グループが開発した手法の核心は、CNFの表面を負電荷に改質し、そこに特定の「イオン液体」の正電荷イオン（カチオン）をペアとして導入したことにある。イオン液体とは広義には融点が100度以下の塩を指し、高い解離性を持つことが特徴である。この改質を施したCNFの集合体を昇温すると、CNF同士の界面においてイオンの位置交換を伴う「自己拡散」という運動が誘起される。この界面でのイオン運動が潤滑剤のような役割を果たすことで、CNF同士の滑りが良くなり、集合体全体が熱可塑化して自在に形を変えられるようになる仕組みである。従来の樹脂複合材料では、石油由来のプラスチックにCNFを混ぜる手法が一般的であったが、今回の手法はCNFそのものを主成分とした材料で加熱成形を実現している。この「界面のみを選択的に熱可塑化する」という戦略により、個々のCNFが持つ強固なナノ構造を維持したまま、材料全体を軟化させること",
+    "url": "https://note.com/natty_toucan386/n/n44aba7aea156",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Community Natural Foods (@mycnf) / Posts / X When the CNF wellness experts choose Natural Factors for immune support – you know it’s good! We use various Natural Factors products for pre, during, and post-immune support for the cold and flu season.",
+    "url": "https://x.com/mycnf",
+    "pass": 3
+   },
+   {
+    "quote": "CNF Sports (@CNFconcacaf) / X Mention Follow PostsPosts RepliesReplies RepostsReposts MediaMedia CNF Sports @CNFconcacaf 6h",
+    "url": "https://x.com/CNFconcacaf",
+    "pass": 3
+   },
+   {
+    "quote": "CNF Technologies (@CnfTechnologies) / Posts / X CNF is a full spectrum cyber operations, research and development, and multi-domain firm founded in 2005 and headquartered in San Antonio, Texas.",
+    "url": "https://x.com/cnftechnologies",
+    "pass": 3
+   },
+   {
+    "quote": "Creative Nonfiction (@cnfonline) / X Share your micro-essay about how you found (or are finding!) your voice—as a writer or in any other area of your life. We'll republish some of our favorites in an upcoming issue of CNF! #tinytruth #voice",
+    "url": "https://x.com/cnfonline",
+    "pass": 3
+   },
+   {
+    "quote": "@cNF | X The latest posts from @cNF",
+    "url": "https://x.com/cNF",
+    "pass": 3
+   },
+   {
+    "quote": "CNF_TT (@cnf_tt) / X ถ้าไม่เกิดขึ้นกับตัวเองอย่ามาบอกว่าเรื่องแค่นี้ 1 721 CNF_TT @cnf_tt Aug 25 เปลี่ยนจากฟอลในนี้ไปออจอแทนจะฟินมากก",
+    "url": "https://x.com/cnf_tt",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "CNF Technologies - LinkedIn CNF Technologies | 3,593 followers on LinkedIn. CNF is a top cybersecurity provider in San Antonio Texas.",
+    "url": "https://www.linkedin.com/company/cnftechnologies",
+    "pass": 3
+   },
+   {
+    "quote": "CNF - an RSGx Company | LinkedIn CNF is a vertically integrated electrical engineering and control system business, providing advisory, design engineering and project management for electrical, mechanical and controls to...",
+    "url": "https://au.linkedin.com/company/cnf-an-rsgx-company",
+    "pass": 3
+   },
+   {
+    "quote": "CNF, CIF & FOB Explained! - LinkedIn Aug 30, 2022 · CNF, CIF & FOB Explained! When dealing with suppliers from China, you’ll often be offered 3 types of pricing: FOB – Free on Board (or Freight on Board).",
+    "url": "https://www.linkedin.com/pulse/cnf-cif-fob-explained-黎仙烊cindy-li",
+    "pass": 3
+   },
+   {
+    "quote": "CNF Solar | LinkedIn CNF Solar | 385 seguidores no LinkedIn. Somos especialistas em projetos fotovoltaicos para industria, comércio e consumo remoto! | Nossa empresa foi criada com o propósito de gerar energia limpa...",
+    "url": "https://br.linkedin.com/company/cnfsolar",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Country and Family - FacebookCNF Technologies | San Antonio TX - FacebookFacebook - log in or sign upConsiglio Nazionale Forense | Rome - FacebookChild Neurology Foundation | Cincinnati OH - FacebookCNF Inc. | Pascagoula MS - FacebookCNF Concacaf - Facebook Feb 13, 2026 · Cnf Takes Over The Rodeo Dance Floor! @ranchroad210 killed the first night! @sanantoniorodeo 2026 Let’s Make It A Good One! Cnf",
+    "url": "https://www.facebook.com/CNFSATX/",
+    "pass": 3
+   },
+   {
+    "quote": "CNF Technologies | San Antonio TX - FacebookFacebook - log in or sign upConsiglio Nazionale Forense | Rome - FacebookChild Neurology Foundation | Cincinnati OH - FacebookCNF Inc. | Pascagoula MS - FacebookCNF Concacaf - Facebook CNF Technologies, San Antonio. 16 likes. CNF is a top cybersecurity provider in San Antonio Texas. Connect with friends and the world around you on Facebook. Consiglio Naz",
+    "url": "https://www.facebook.com/CNFTechnologies/",
+    "pass": 3
+   },
+   {
+    "quote": "Consiglio Nazionale Forense | Rome - FacebookChild Neurology Foundation | Cincinnati OH - FacebookCNF Inc. | Pascagoula MS - FacebookCNF Concacaf - Facebook Consiglio Nazionale Forense Il Consiglio Nazionale Forense (CNF) è l'organismo di rappresentanza istituzionale dell'avvocatura italiana. Oct 22, 2026 · All proceeds raised supported CNF’s Connected Care Network, our free program connecting fam",
+    "url": "https://www.facebook.com/CNForense/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.cnftech.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cnftech.com/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cnftech.com/solutions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cnftech.com/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cnftech.com/company/tom-arthur",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.env.go.jp/content/900444052.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.env.go.jp/earth/ondanka/cnf.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://n3.ntn.co.jp/cnf-2/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://iblc.co.jp/post/topix-044",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ejje.weblio.jp/content/%E6%97%A5%E6%9C%AC%E6%B3%95%E4%BA%BA",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ojiholdings.co.jp/en/product/detail/cnf.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nanotechmag.com/nanocellulose-japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://careerforum.net/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cnf.cornell.edu/education/international",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/n49/case-study/cnf-contractors-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://vicivision-uk.com/wp-content/uploads/2026/03/VICI-CNF-Precision-Case-Study-PDF.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/cnf-contractors",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.cncf.io/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.canva.com/partners/reseller/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/59491-00",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/cnf-technologies-corp/354050498",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/387712-99",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/cnf-technologies",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/natty_toucan386/n/n44aba7aea156",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/mycnf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/CNFconcacaf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/cnftechnologies",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/cnfonline",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/cnftechnologies",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://au.linkedin.com/company/cnf-an-rsgx-company",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/pulse/cnf-cif-fob-explained-黎仙烊cindy-li",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://br.linkedin.com/company/cnfsolar",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/CNFSATX/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/CNFTechnologies/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/CNForense/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/cNF",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/cnf_tt",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "CNF",
+   "results": [
+    "https://ja.wikipedia.org/wiki/CNF",
+    "https://en.wikipedia.org/wiki/Conjunctive_normal_form",
+    "https://www.cnftech.com/",
+    "https://cnf.cornell.edu/",
+    "https://www.tonlexing.com/what-does-cnf-mean-differences-from-fob-and-cif/",
+    "https://www.cnfmedical.com/",
+    "https://www.cnftech.com/company",
+    "https://www.cnfsports.com/",
+    "https://grokipedia.com/page/Carbon_nanofiber"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "CNF 日本 導入",
+   "results": [
+    "https://www.env.go.jp/content/900444052.pdf",
+    "https://www.env.go.jp/earth/ondanka/cnf.html",
+    "https://n3.ntn.co.jp/cnf-2/",
+    "https://iblc.co.jp/post/topix-044",
+    "https://division.nagase.co.jp/plaplat/sustainable_solution/sustainable-management/sumpo-001/",
+    "https://www.meti.go.jp/shingikai/enecho/shigen_nenryo/nenryo_seisaku/pdf/021_10_00.pdf",
+    "https://www.cnf-ncp.net/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CNF 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ejje.weblio.jp/content/日本法人",
+    "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.nokia.com/ja_jp/about-us/data/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CNF Japan",
+   "results": [
+    "https://www.ojiholdings.co.jp/en/product/detail/cnf.html",
+    "https://www.nanotechmag.com/nanocellulose-japan/",
+    "https://careerforum.net/en/",
+    "https://www.cnf.cornell.edu/education/international",
+    "https://www.nipponpapergroup.com/english/research/innovative/cnf/",
+    "https://cnrj.cnic.navy.mil/",
+    "https://careerforum.net/en/event/bos/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CNF manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/n49/case-study/cnf-contractors-customer-case-study",
+    "https://vicivision-uk.com/wp-content/uploads/2026/03/VICI-CNF-Precision-Case-Study-PDF.pdf",
+    "https://www.casestudies.com/customer/cnf-contractors",
+    "https://www.cncf.io/case-studies/",
+    "https://vicivision-uk.com/wp-content/uploads/2023/10/VICIVISION-UK_CNF-Precision-Engineering_Customer-Story.pdf",
+    "https://gsma.my.site.com/mwcoem/servlet/servlet.FileDownload?file=00PQt00001amJ3GMAU",
+    "https://www.challenge-zero.jp/en/casestudy/430"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CNF white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://www.canva.com/partners/reseller/",
+    "https://upcloud.com/partner-program/",
+    "https://www.vizrt.com/partner-program/",
+    "https://partners.target.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CNF founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/59491-00",
+    "https://www.zoominfo.com/c/cnf-technologies-corp/354050498",
+    "https://pitchbook.com/profiles/company/387712-99",
+    "https://compworth.com/company/cnf-technologies",
+    "https://www.crunchbase.com/organization/cnf-bae5",
+    "https://incfact.com/company/cnftechnologies-sanantonio-tx/",
+    "https://www.thecompanycheck.com/company/b/cnf-technologies/5c42eb4936c1441fb"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com CNF",
+   "results": [
+    "https://note.com/natty_toucan386/n/n44aba7aea156",
+    "https://note.com/fab_kanano",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/seigo77",
+    "https://note.com/george9999/n/nc40e5601512c",
+    "https://note.com/sekai_monosashi/n/nbb453ade42c5",
+    "https://note.com/crisp_moraea843/n/neac6c7cbe83c?hl=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com CNF",
+   "results": [
+    "https://x.com/mycnf",
+    "https://x.com/CNFconcacaf",
+    "https://x.com/cnftechnologies",
+    "https://x.com/cnfonline",
+    "https://x.com/cnf_media",
+    "https://x.com/cnf_store",
+    "https://x.com/Child_Neurology"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com CNF",
+   "results": [
+    "https://www.linkedin.com/company/cnftechnologies",
+    "https://au.linkedin.com/company/cnf-an-rsgx-company",
+    "https://www.linkedin.com/pulse/cnf-cif-fob-explained-黎仙烊cindy-li",
+    "https://br.linkedin.com/company/cnfsolar",
+    "https://ke.linkedin.com/company/cnf-global-ngo",
+    "https://it.linkedin.com/company/c-&f--srl",
+    "https://cn.linkedin.com/in/clara-jiang-5448a8406"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com CNF",
+   "results": [
+    "https://www.facebook.com/CNFSATX/",
+    "https://www.facebook.com/CNFTechnologies/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/CNForense/",
+    "https://www.facebook.com/CNFoundation/",
+    "https://www.facebook.com/people/CNF-Inc/100091333203750/",
+    "https://www.facebook.com/CNFconcacaf/",
+    "https://www.facebook.com/TeamCNFSL/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "CNF note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/sadaaki",
+    "https://note.jp/n/n51b6ea4b0bd6",
+    "https://x.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CNF X 投稿",
+   "results": [
+    "https://x.com/cNF",
+    "https://x.com/cnf_tt",
+    "https://www.sciencedirect.com/journal/combustion-and-flame",
+    "https://www.sciencedirect.com/journal/combustion-and-flame/publish/guide-for-authors",
+    "https://www.editorialmanager.com/cnf/",
+    "https://www.medsci.cn/sci/submit.do?id=82cd1630",
+    "https://www.medsci.cn/sci/submit.do?page=2&id=82cd1630&sort_type=1"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部38頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部38頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部38頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部38頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部38頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部38頁・検索13回）"
+ }
+}

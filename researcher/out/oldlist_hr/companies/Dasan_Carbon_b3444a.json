@@ -1,0 +1,477 @@
+{
+ "name": "Dasan Carbon",
+ "aliases": [],
+ "context": "旧営業リスト｜Carbon/CNT/Composite｜未接触",
+ "researched_at": "2026-12-01T15:56:02.296092+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Dasan USA | Duluth GADASAN Heavy Industries - FacebookFacebook - log in or sign upCarbon Copy - The Dasan & Vijayan Style Of Getting Stuff...DASAN - FacebookCarbon Copy - Thank you for giving us Dasan and Vijayan...DASAN - Facebook May 8, 2018 · Dasan USA, Duluth. 128 followers · 17 were here. Dasan USA is a manufacturer of precision made steel products. We service the automotive, outdoor, fi DS-3",
+    "url": "https://www.facebook.com/dasanusa/",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon Copy - The Dasan & Vijayan Style Of Getting Stuff... The Dasan & Vijayan Style Of Getting Stuff Done. For more exciting designs log onto www.carbon-copy.in (link in bio) #carboncopy #premiumtshirt...",
+    "url": "https://www.facebook.com/carboncopy.in/posts/the-dasan-vijayan-style-of-getting-stuff-donefor-more-exciting-designs-log-onto-/568968801677046/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://salesnow.jp/db/companies/jcbhmjk5hmat1tf88",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.dasancntech.com/default/company/sub2.php?tm=1&sm=2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.carbon.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000726.000058538.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dasanusa.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "http://toho-carbon.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daesang.com/jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.duskin.co.jp/english/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ditchcarbon.com/organizations/dasan-network-solutions-japan-co-ltd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://data-link-plus.com/jp/corporation/6010001088210",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dasannetworks.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://houjin.jp/c/6010001088210",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://viraitc.com/wp-content/uploads/2021/09/dasan-case-study.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.3ds.com/insights/customer-stories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.dasanworld.com/eng/index.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/portavoce-public-relations/case-study/customer-storytelling-that-generates-sales-leads",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://prospeo.io/c/dasan-group-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/dasan-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/dasan",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://incfact.com/company/dasan-newyork-ny/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/dasanusa/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/carboncopy.in/posts/the-dasan-vijayan-style-of-getting-stuff-donefor-more-exciting-designs-log-onto-/568968801677046/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Dasan Carbon",
+   "results": [
+    "https://en.wikipedia.org/wiki/Dasan_Machineries_DSAR-15",
+    "http://www.da-san.co.kr/main.php",
+    "https://www.dasannetworks.com/en/",
+    "https://dasangroup.co.kr/en/index.php",
+    "https://www.da-san.co.kr/eng/intro001.asp",
+    "https://www.dasants.com/en",
+    "http://www.dasanworld.com/eng/index.php"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社Dasan Carbon",
+   "results": [
+    "https://www.asahicarbon.co.jp/global_site/index.html",
+    "https://dasanns.com/ja/company/outline.php",
+    "https://www.dasannetworks.com/en/",
+    "https://www.dasants.com/en",
+    "https://dasangroup.co.kr/en/index.php",
+    "https://dasangroup.co.kr/en/sub/sub01_01_02.php",
+    "https://danson51.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dasan Carbon 株式会社",
+   "results": [
+    "https://www.dasannetworks.com/en/",
+    "https://companydata.tsujigawa.com/company2/6010001088210/",
+    "https://dasangroup.co.kr/en/sub/sub01_01_02.php",
+    "https://dasangroup.co.kr/en/sub/sub01_01_04.php",
+    "https://www.dasannetworks.com/",
+    "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=6010001088210",
+    "https://dasanns.com/ja/company/outline.php"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ｄａｓａｎ　Ｃａｒｂｏｎ",
+   "results": [
+    "https://en.wikipedia.org/wiki/Dasani",
+    "https://en.wikipedia.org/wiki/DASAN_Networks",
+    "https://ieeexplore.ieee.org/abstract/document/9770383",
+    "https://www.youtube.com/watch?v=UOaMKe9PrXE",
+    "https://www.researchgate.net/profile/K-Bright",
+    "https://www.youtube.com/watch?v=r3PCzW_p6mw",
+    "https://www.sciencedirect.com/science/article/pii/S0960852423005205"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DasanCarbon",
+   "results": [
+    "https://en.wikipedia.org/wiki/Dasan_Machineries_DSAR-15",
+    "https://www.dancarbon.com/",
+    "http://www.da-san.co.kr/main.php",
+    "https://dcarbon.org/",
+    "https://panjiva.com/Dasan-S-A-De-C-V/1064506",
+    "https://www.dacc21.com/",
+    "http://dasanusa.com/file/guninfo.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dasan Carbon Japan",
+   "results": [
+    "https://ditchcarbon.com/organizations/dasan-network-solutions-japan-co-ltd",
+    "https://data-link-plus.com/jp/corporation/6010001088210",
+    "https://www.dasannetworks.com/en/",
+    "https://houjin.jp/c/6010001088210",
+    "https://companydata.tsujigawa.com/company2/6010001088210/",
+    "https://dasanns.com/ja/company/outline.php",
+    "https://www.daesang.co.jp/company/outline/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dasan Carbon 日本",
+   "results": [
+    "https://houjin.jp/c/6010001088210",
+    "https://jp.dasancntech.com/default/company/sub2.php?tm=1&sm=2",
+    "http://jp.dasancntech.com/default/",
+    "https://data-link-plus.com/jp/corporation/6010001088210",
+    "https://www.carbon.co.jp/",
+    "https://www.carbon.co.jp/products/fine_carbon/",
+    "https://dasanns.com/ja/company/outline.php"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dasan Carbon K.K.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Dasan Carbon 日本 導入",
+   "results": [
+    "https://salesnow.jp/db/companies/jcbhmjk5hmat1tf88",
+    "https://jp.dasancntech.com/default/company/sub2.php?tm=1&sm=2",
+    "https://www.carbon.co.jp/",
+    "https://prtimes.jp/main/html/rd/p/000000726.000058538.html",
+    "https://dasanns.com/ja/company/outline.php",
+    "https://www.utokyo-ipc.co.jp/story/planet-savers/",
+    "https://www.ey.com/ja_jp/insights/energy-resources/how-far-can-ccus-go-as-a-key-enabler-of-decarbonization"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dasan Carbon 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.dasanusa.com/",
+    "http://toho-carbon.com/",
+    "https://www.daesang.com/jp/",
+    "https://www.duskin.co.jp/english/",
+    "https://www.carbon.co.jp/products/",
+    "https://www.3ds.com/ja/about/company/office-locations/japan/tokyo-osaki",
+    "https://www.smith-nephew.com/contact-us/companyinfo"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dasan Carbon Japan",
+   "results": [
+    "https://ditchcarbon.com/organizations/dasan-network-solutions-japan-co-ltd",
+    "https://data-link-plus.com/jp/corporation/6010001088210",
+    "https://www.dasannetworks.com/en/",
+    "https://houjin.jp/c/6010001088210",
+    "https://companydata.tsujigawa.com/company2/6010001088210/",
+    "https://dasanns.com/ja/company/outline.php",
+    "https://www.daesang.co.jp/company/outline/",
+    "http://www.da-san.co.kr/main.php"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "Dasan Carbon manufacturing customer case study",
+   "results": [
+    "https://viraitc.com/wp-content/uploads/2021/09/dasan-case-study.pdf",
+    "https://www.3ds.com/insights/customer-stories/",
+    "http://www.dasanworld.com/eng/index.php",
+    "https://www.casestudies.com/company/portavoce-public-relations/case-study/customer-storytelling-that-generates-sales-leads",
+    "https://www.dasanusa.com/",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/portavoce-public-relations_dasan-zhone-solutions_None.pdf",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dasan Carbon white label OR reseller OR partner program",
+   "results": [
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/",
+    "https://www.servicenow.com/partners.html",
+    "https://partner.vw.com/partner",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.databricks.com/blog/introducing-new-databricks-partner-program-and-well-architected-framework-isvs-and-data",
+    "https://www.vizrt.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dasan Carbon founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/dasan-group-revenue",
+    "https://prospeo.io/c/dasan-revenue",
+    "https://compworth.com/company/dasan",
+    "https://incfact.com/company/dasan-newyork-ny/",
+    "https://pitchbook.com/profiles/company/465376-96",
+    "https://rocketreach.co/dasan-usa-profile_b7e63954c07e7c22",
+    "https://pitchbook.com/profiles/company/231362-83"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Dasan Carbon",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/tsukune64__/n/ncd50947830b8",
+    "https://note.com/nobhori/n/na5470d891196"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Dasan Carbon",
+   "results": [
+    "https://x.com/artbydasan",
+    "https://x.com/vdasan",
+    "https://x.com/dasanvisuals",
+    "https://x.com/Dasan242",
+    "https://x.com/Dae32",
+    "https://x.com/DasanSmith6606",
+    "https://x.com/Dasan242/status/2066959817533702487"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Dasan Carbon",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Dasan Carbon",
+   "results": [
+    "https://www.facebook.com/dasanusa/",
+    "https://www.facebook.com/p/DASAN-Heavy-Industries-61594869123713/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/carboncopy.in/posts/the-dasan-vijayan-style-of-getting-stuff-donefor-more-exciting-designs-log-onto-/568968801677046/",
+    "https://www.facebook.com/dasanofficial/",
+    "https://www.facebook.com/carboncopy.in/posts/thank-you-for-giving-us-dasan-and-vijayan-memories-madrasday/672641258220577/",
+    "https://www.facebook.com/p/DASAN-100067104344435/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dasan Carbon note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/sadaaki",
+    "https://yokotablog.com/sadaaki-kato-profile/",
+    "https://x.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dasan Carbon X 投稿",
+   "results": [
+    "https://www.letpub.com.cn/index.php?page=journalapp&view=detail&journalid=1525&xuanxiangk_id=2",
+    "https://wenku.baidu.com/view/24418a19bd64783e08122b16.html",
+    "https://dasan.co/register",
+    "https://www.zhihu.com/question/654570839?write",
+    "https://muchong.com/t-3916275-1",
+    "https://x.com/_mohansolo/status/2124971131312734707",
+    "https://x.com/Carbon_Lym/status/2127646227865158064"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）"
+ }
+}

@@ -1,0 +1,1102 @@
+{
+ "name": "株式会社木村製作所",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T16:12:44.242612+00:00",
+ "official_url": "http://kimurass.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役社長　木村　俊彦",
+    "url": "https://kimurass.jp/company",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社、工場",
+    "value": "〒617-0828 京都府長岡京市馬場人塚１番地２",
+    "url": "https://kimurass.jp/company",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒617-0828 京都府長岡京市馬場図所19-2",
+    "url": "https://kimurass.jp/access/nano",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒617-0828 京都府長岡京市馬場人塚１番地２",
+    "url": "https://kimurass.jp/access/main",
+    "pass": 1
+   },
+   {
+    "label": "本社",
+    "value": "〒617-0823 京都府長岡京市馬場人塚1-2",
+    "url": "https://kimurass.jp/magazine/2818",
+    "pass": 1
+   },
+   {
+    "label": "本社",
+    "value": "〒617-0823 京都府長岡京市長岡１丁目47-16",
+    "url": "https://kimurass.jp/magazine/2818",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "３0名",
+    "url": "https://kimurass.jp/company",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "工場",
+    "value": "〒617-0828 京都府長岡京市馬場人塚1-2",
+    "url": "https://kimurass.jp/magazine/2818",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "製品分野": [
+   {
+    "quote": "プローブカード測定治具（微細穴 1000箇所）",
+    "url": "https://kimurass.jp/products",
+    "pass": 1
+   },
+   {
+    "quote": "プローブカード測定治具（微細穴サンプル加工）",
+    "url": "https://kimurass.jp/products",
+    "pass": 1
+   },
+   {
+    "quote": "ドームレンズ成型用金型（STAVAX + 無電解NiP）",
+    "url": "https://kimurass.jp/products",
+    "pass": 1
+   },
+   {
+    "quote": "金型が古くなって同じ金型を作りたいが、元の図面が存在しない…",
+    "url": "https://kimurass.jp/magazine/2818",
+    "pass": 1
+   },
+   {
+    "quote": "金型そのものも摩耗しており、同じ金型を作るのがとても困難",
+    "url": "https://kimurass.jp/magazine/2818",
+    "pass": 1
+   },
+   {
+    "quote": "当社は非接触3次元測定器を始めとした測定器を完備しており、図面の存在しない部品や金型など、現品から図面を起こせます",
+    "url": "https://kimurass.jp/magazine/2818",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、金型の加工だけでなく、検査・品質保証体制も大学・研究開発機関と同等レベルで整えています",
+    "url": "https://kimurass.jp/magazine/2818",
+    "pass": 1
+   },
+   {
+    "quote": "当社が手掛ける、精密樹脂金型の多くは、形状精度・公差においてナノオーダーでの精度が必要となるものばかりのため、素材によっては、接触式測定では測定時に製品に傷をつける恐れがあり、材質や精度に合わせた、検査装置の選定が必須と言えます",
+    "url": "https://kimurass.jp/magazine/2818",
+    "pass": 1
+   },
+   {
+    "quote": "これまでメインの取引先である工作機械業界はもちろん、半導体や機械装置関連の業界にも進出し、大きく成長をしてきました",
+    "url": "https://kimurass.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "ナノ領域の面精度が要求される光学部品金型や難度の高い自由曲面形状加工など、数多くの加工領域に挑戦しております",
+    "url": "https://kimurass.jp/works/nano",
+    "pass": 1
+   },
+   {
+    "quote": "プローブカード測定治具（微細穴 1000箇所）",
+    "url": "https://kimurass.jp/works/nano",
+    "pass": 1
+   },
+   {
+    "quote": "プローブカード測定治具（微細穴サンプル加工）",
+    "url": "https://kimurass.jp/works/nano",
+    "pass": 1
+   },
+   {
+    "quote": "ドームレンズ成型用金型（STAVAX + 無電解NiP）",
+    "url": "https://kimurass.jp/works/nano",
+    "pass": 1
+   },
+   {
+    "quote": "プローブカード測定治具（微細穴 1000箇所）",
+    "url": "https://kimurass.jp/product/nano",
+    "pass": 1
+   },
+   {
+    "quote": "プローブカード測定治具（微細穴サンプル加工）",
+    "url": "https://kimurass.jp/product/nano",
+    "pass": 1
+   },
+   {
+    "quote": "ドームレンズ成型用金型（STAVAX + 無電解NiP）",
+    "url": "https://kimurass.jp/product/nano",
+    "pass": 1
+   },
+   {
+    "quote": "プローブカード測定治具（微細穴サンプル加工） « 株式会社 木村製作所",
+    "url": "https://kimurass.jp/products/2914",
+    "pass": 1
+   },
+   {
+    "quote": "例えば、自動車のエンジンや半導体関係の部品などを造る工作機械には、当社が製造したスピンドルと呼ばれる部品が１台に１つ、確実に使用されています",
+    "url": "https://kimurass.jp/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "例えば、自動車のエンジンや半導体関係の部品などを造る工作機械には、当社が製造したスピンドルと呼ばれる部品が１台に１つ、確実に使用されています",
+    "url": "http://kimurass.jp/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "主に、工作機械や半導体・液晶製造装置、産業機械業界などに向けて部品製造・納品を行っています",
+    "url": "http://kimurass.jp/recruit/arc_job/%e6%a9%9f%e6%a2%b0%e5%8a%a0%e5%b7%a5%e3%82%b9%e3%82%bf%e3%83%83%e3%83%95_201901/",
+    "pass": 1
+   },
+   {
+    "quote": "この機械加工スタッフでは、当社の本社１階で行っているこの複合加工機・5軸加工機などの複合機を活かした、自動化の生産を目指したCAD・CAMデータの製作ならびに加工治具の開発を行っていただきます",
+    "url": "http://kimurass.jp/recruit/arc_job/%e6%a9%9f%e6%a2%b0%e5%8a%a0%e5%b7%a5%e3%82%b9%e3%82%bf%e3%83%83%e3%83%95_201901/",
+    "pass": 1
+   },
+   {
+    "quote": "主に、工作機械や半導体・液晶製造装置、産業機械業界などに向けて部品製造・納品を行っています",
+    "url": "http://kimurass.jp/recruit/arc_job/%e9%83%a8%e5%93%81%e5%8a%a0%e5%b7%a5%e3%82%b9%e3%82%bf%e3%83%83%e3%83%95_201901/",
+    "pass": 1
+   },
+   {
+    "quote": "設備ばかりやっていて実際に金型の熟成にはあまり手を付けられておりません",
+    "url": "https://note.com/kimura_ss/n/n91ce5157eadd",
+    "pass": 3
+   },
+   {
+    "quote": "また、自動車業界はｻｰﾋﾞｽﾊﾟｰﾂ用等でも少量ではありますが長くて20年以上も生産を続けるような部品があり、これらを網羅するには汎用性が必要になります",
+    "url": "https://note.com/kimura_ss/n/nae2f128291ba",
+    "pass": 3
+   },
+   {
+    "quote": "これらを打開するために作りの観点から設計に意思入れをして治具の共通化や工程削減等の意思入れを設計に反映させなければなりません",
+    "url": "https://note.com/kimura_ss/n/nae2f128291ba",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "・技術とノウハウにより豊かな価値を創造し、お客様に共感頂ける質の高い製品・サービスを提供し、社会に貢献します",
+    "url": "https://kimurass.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "弊社が得意とする「厚膜硬質クロムメッキ製品への工法転換の事例」と「工法 […]",
+    "url": "https://kimurass.jp/magazine",
+    "pass": 1
+   },
+   {
+    "quote": "～加工だけではない！ナノオーダーの精度を測定する機器をラインナップ～",
+    "url": "https://kimurass.jp/magazine/2818",
+    "pass": 1
+   },
+   {
+    "quote": "ナノオーダーの精度を測定する機器をラインナップ～",
+    "url": "https://kimurass.jp/magazine/2818",
+    "pass": 1
+   },
+   {
+    "quote": "当社が手掛ける、精密樹脂金型の多くは、形状精度・公差においてナノオーダーでの精度が必要となるものばかりのため、素材によっては、接触式測定では測定時に製品に傷をつける恐れがあり、材質や精度に合わせた、検査装置の選定が必須と言えます",
+    "url": "https://kimurass.jp/magazine/2818",
+    "pass": 1
+   },
+   {
+    "quote": "超精密加工部品 « 製品カテゴリ « 株式会社 木村製作所",
+    "url": "https://kimurass.jp/product/nano",
+    "pass": 1
+   },
+   {
+    "quote": "精密加工部品 « 製品カテゴリ « 株式会社 木村製作所",
+    "url": "https://kimurass.jp/product/high_precision",
+    "pass": 1
+   },
+   {
+    "quote": "金属の塊を製品へと加工するモノづくりの企業",
+    "url": "https://kimurass.jp/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "しかし、実は私たちの生活の様々なところで、機械加工によって造られた製品が使われています",
+    "url": "https://kimurass.jp/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "機械加工とは、金属の塊を工作機械と呼ばれる特殊な機械を用いて、削ったり、磨いたりすることで必要となる製品形状へと仕上げていく加工を指します",
+    "url": "https://kimurass.jp/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "マザーマシンというのは、製品を作るための専用機械を指し、できるものが高品質・高精度であるほどそのマシン自体にも同等もしくはそれ以上の高精度・高品質が求められます",
+    "url": "https://kimurass.jp/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "マザーマシンを使って造られた工業製品は発展途上国で安く大量に造られますが、マザーマシン自体は日本で造られ、日本から全世界に輸出されています",
+    "url": "https://kimurass.jp/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "金属の塊を製品へと加工するモノづくりの企業",
+    "url": "http://kimurass.jp/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "しかし、実は私たちの生活の様々なところで、機械加工によって造られた製品が使われています",
+    "url": "http://kimurass.jp/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "機械加工とは、金属の塊を工作機械と呼ばれる特殊な機械を用いて、削ったり、磨いたりすることで必要となる製品形状へと仕上げていく加工を指します",
+    "url": "http://kimurass.jp/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "マザーマシンというのは、製品を作るための専用機械を指し、できるものが高品質・高精度であるほどそのマシン自体にも同等もしくはそれ以上の高精度・高品質が求められます",
+    "url": "http://kimurass.jp/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "マザーマシンを使って造られた工業製品は発展途上国で安く大量に造られますが、マザーマシン自体は日本で造られ、日本から全世界に輸出されています",
+    "url": "http://kimurass.jp/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "▼ワークの脱着を行い、基本的にはプログラムをもとに機械が加工を行い、製品が出来上がります",
+    "url": "http://kimurass.jp/recruit/arc_job/%e6%a9%9f%e6%a2%b0%e5%8a%a0%e5%b7%a5%e3%82%b9%e3%82%bf%e3%83%83%e3%83%95_201901/",
+    "pass": 1
+   },
+   {
+    "quote": "※基本的に一人のスタッフが、一つの部品の加工を最初から最後まで責任を持って行っており、複合機を使用することで材料を加工機に入れて、数時間後には製品が出来上がっているというのもざらにあります",
+    "url": "http://kimurass.jp/recruit/arc_job/%e6%a9%9f%e6%a2%b0%e5%8a%a0%e5%b7%a5%e3%82%b9%e3%82%bf%e3%83%83%e3%83%95_201901/",
+    "pass": 1
+   },
+   {
+    "quote": "用している感想としては、これまでは汎用機を用いて複数の工程で加工していた製品が、自動",
+    "url": "https://kimurass.jp/wp-content/uploads/2020/08/f12f3182e01770b29226f89473350142.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "まで以上にお客様に対して納期を短く、製品の提供が可能となりました",
+    "url": "https://kimurass.jp/wp-content/uploads/2020/08/f7e0a89bcfdaebd6b6fe90d08d209be8.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品を作り出すかが我々の課題であると考えています",
+    "url": "https://kimurass.jp/wp-content/uploads/2020/08/f7e0a89bcfdaebd6b6fe90d08d209be8.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "良い製品を作り出すかが我々の課題であると考えています",
+    "url": "https://kimurass.jp/wp-content/uploads/2018/11/74a76de04c8e9bcf1af72491ad98d234.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "様々な用途でご使用いただける高品質な製品をそろえております",
+    "url": "https://kimura-s.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "「東大阪ブランド」とは、特徴あるオリジナル製品のみ認められた「東大阪を代表する地域ブランド品」です",
+    "url": "https://kimura-s.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "お客さまに安心してご利用いただける製品を提供してまいります",
+    "url": "https://kimura-s.co.jp/company/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "各種ステンレス製品のプラズマ溶接および部品加工",
+    "url": "https://kimura-s.co.jp/company/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "ステンレス製品の溶接加工に進出し、現在の基礎となるプラズマ溶接技術に着手",
+    "url": "https://kimura-s.co.jp/company/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "東大阪で生まれた優れた製品が選ばれる「東大阪ブランド」のプラスアルファ製品に、当社の超小型フロートスイッチが認定されました",
+    "url": "https://kimura-s.co.jp/company/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "一番のﾈｯｸは、一日に2～3回の段取りを伴うような生産数なのでﾒｲﾝ製品に特化するというような方法がとれません",
+    "url": "https://note.com/kimura_ss/n/nae2f128291ba",
+    "pass": 3
+   },
+   {
+    "quote": "こちらもなかなか製品仕様の移り変わりのｻｲｸﾙもあり着手出来ておりません",
+    "url": "https://note.com/kimura_ss/n/nae2f128291ba",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "＞＞メールマガジンをご希望の方はこちらから！",
+    "url": "https://kimurass.jp/magazine",
+    "pass": 1
+   },
+   {
+    "quote": "今号から一つのメールとして配信をさせて頂きます",
+    "url": "https://kimurass.jp/magazine/2818",
+    "pass": 1
+   },
+   {
+    "quote": "↓↓↓当社へのお問い合わせはこちらからお気軽にどうぞ！↓↓↓",
+    "url": "https://kimurass.jp/magazine/2818",
+    "pass": 1
+   },
+   {
+    "quote": "※本メールは過去に名刺交換をさせていただいたお客様、弊社にお問い合わせ頂いた",
+    "url": "https://kimurass.jp/magazine/2818",
+    "pass": 1
+   },
+   {
+    "quote": "◆◇お問い合わせ先 ―――――――――――――――――――――――――――――",
+    "url": "https://kimurass.jp/magazine/2818",
+    "pass": 1
+   },
+   {
+    "quote": "Email：web@kimurass.jp",
+    "url": "https://kimurass.jp/magazine/2818",
+    "pass": 1
+   },
+   {
+    "quote": "＞＞メールマガジンをご希望の方はこちらから！",
+    "url": "https://kimurass.jp/magazine/2877",
+    "pass": 1
+   },
+   {
+    "quote": "↓ （営業日１日以内にメールにてエントリー受付を連絡いたします",
+    "url": "http://kimurass.jp/recruit/arc_job/%e6%a9%9f%e6%a2%b0%e5%8a%a0%e5%b7%a5%e3%82%b9%e3%82%bf%e3%83%83%e3%83%95_201901/",
+    "pass": 1
+   },
+   {
+    "quote": "↓ （営業日１日以内にメールにてエントリー受付を連絡いたします",
+    "url": "http://kimurass.jp/recruit/arc_job/%e9%83%a8%e5%93%81%e5%8a%a0%e5%b7%a5%e3%82%b9%e3%82%bf%e3%83%83%e3%83%95_201901/",
+    "pass": 1
+   },
+   {
+    "quote": "Mail: web@kimurass.jp",
+    "url": "https://kimurass.jp/wp-content/uploads/2020/08/f12f3182e01770b29226f89473350142.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Mail: web@kimurass.jp",
+    "url": "https://kimurass.jp/wp-content/uploads/2020/08/f7e0a89bcfdaebd6b6fe90d08d209be8.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Mail: web@kimurass.jp",
+    "url": "https://kimurass.jp/wp-content/uploads/2018/11/74a76de04c8e9bcf1af72491ad98d234.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "E-mail：info@kimura-s.co.jp",
+    "url": "https://kimura-s.co.jp/company/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社木村製作所では、メールやお電話での求人ご応募・お問い合わせを承っております",
+    "url": "https://www.kimuraseisakusyo.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせの際は下記の「個人情報保護方針」をご確認ください",
+    "url": "https://www.kimuraseisakusyo.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "個人情報の利用目的：お問い合わせへの回答にご利用させていただく場合があります",
+    "url": "https://www.kimuraseisakusyo.com/contact",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "当社が手掛ける、精密樹脂金型の多くは、形状精度・公差においてナノオーダーでの精度が必要となるものばかりのため、素材によっては、接触式測定では測定時に製品に傷をつける恐れがあり、材質や精度に合わせた、検査装置の選定が必須と言えます",
+    "url": "https://kimurass.jp/magazine/2818",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂用3Ｄプリンター",
+    "url": "https://kimurass.jp/machines",
+    "pass": 1
+   },
+   {
+    "quote": "チタン加工.com http://titanium-kakou.com/",
+    "url": "https://kimurass.jp/wp-content/uploads/2020/08/f12f3182e01770b29226f89473350142.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "チタン加工.com http://titanium-kakou.com/",
+    "url": "https://kimurass.jp/wp-content/uploads/2020/08/f7e0a89bcfdaebd6b6fe90d08d209be8.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "チタン加工.com http://titanium-kakou.com/",
+    "url": "https://kimurass.jp/wp-content/uploads/2018/11/74a76de04c8e9bcf1af72491ad98d234.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "（ステンレス、ふっ素樹脂、塩化ビニール、ポリプロピレン製）",
+    "url": "https://kimura-s.co.jp/company/outline/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "《CAD･CAM経験者OK！》製造スタッフ【JR長岡京駅より 徒歩7分】",
+    "url": "https://kimurass.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "MAM72-35V",
+    "url": "https://kimurass.jp/machines",
+    "pass": 1
+   },
+   {
+    "quote": "Visi Cam 3次元",
+    "url": "https://kimurass.jp/machines",
+    "pass": 1
+   },
+   {
+    "quote": "この機械加工スタッフでは、当社の本社１階で行っているこの複合加工機・5軸加工機などの複合機を活かした、自動化の生産を目指したCAD・CAMデータの製作ならびに加工治具の開発を行っていただきます",
+    "url": "http://kimurass.jp/recruit/arc_job/%e6%a9%9f%e6%a2%b0%e5%8a%a0%e5%b7%a5%e3%82%b9%e3%82%bf%e3%83%83%e3%83%95_201901/",
+    "pass": 1
+   },
+   {
+    "quote": "▼複合加工機でいかに加工を行い、生産性を上げるか検討し、CAD・CAMデータの製作を行います",
+    "url": "http://kimurass.jp/recruit/arc_job/%e6%a9%9f%e6%a2%b0%e5%8a%a0%e5%b7%a5%e3%82%b9%e3%82%bf%e3%83%83%e3%83%95_201901/",
+    "pass": 1
+   },
+   {
+    "quote": "受付時間 平日9:00AM～5:30PM",
+    "url": "https://kimura-s.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "営業時間 平日9:00AM～5:30PM",
+    "url": "https://kimura-s.co.jp/inquiry/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "小ロット生産の場合には、同加工方法は最適な加工法と言えますが、100個",
+    "url": "https://kimurass.jp/wp-content/uploads/2018/11/74a76de04c8e9bcf1af72491ad98d234.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "納期のご相談、カスタマイズや小ロット生産のご相談も承ります",
+    "url": "https://kimura-s.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "また、自動車業界はｻｰﾋﾞｽﾊﾟｰﾂ用等でも少量ではありますが長くて20年以上も生産を続けるような部品があり、これらを網羅するには汎用性が必要になります",
+    "url": "https://note.com/kimura_ss/n/nae2f128291ba",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "HOME | 木村製作所 — 様々な用途でご使用いただける高品質な製品をそろえております。 カスタマイズや小ロット生産も承ります。 ステンレスでは驚異の外径18mmを実現。 国内最小のステンレス製フロートスイッチです。",
+    "url": "https://kimura-s.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社キムラテック｜セラミックス製造・販売｜高精度・低コスト・...製品案内 - 株式会社木村製作所試作・小ロット・補給品 - kanto-seisakusyo.jp — アルミナとジルコニアを中心に、炭化ケイ素（SiC）、窒化ケイ素、窒化アルミ、ステアタイト、ジルコンコーディライトなどを取り扱っています。 試作1個から数千個まで対応できます。 当社製品のご紹介 鉄、ステンレス、真鍮などの溝付きナットを得意としています。 六角ナット、四角ナット、丸ナット、高ナット、袋ナット、フラットバーなどの穴開けやﾈｼﾞ加工もしており、最近では、曲げ加工も始めました。 金型を使用しない試作・小ロット成形では、3Dプリンター・切削加工・真空注型・FRPなど、ほぼすべての試作・小ロット工法を取り扱っています。 各工法に対しての標準的な材料は、ほぼ全て対応可能です。",
+    "url": "https://www.kimuratec.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 木村製作所 — NEWS 新着情報 2026/11/16 高精度・難加工技術展2026に出展をします。 ブログ 2025/11/20 高精度・難加工技術展2025に出展します 加工技術 2020/08/10 加工技術ニュースVol70 (リニューアルしました） 採用情報はこちら ＞ ※ 事務スタッフは現在募集を終了しております。",
+    "url": "https://kimurass.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "製品事例 « 株式会社 木村製作所 — A7075 (超々ジュラルミン) 放物面ミラー 花粉より小さな穴を開ける技術（微細穴加工） プローブカード測定治具（微細穴 1000箇所） プローブカード測定治具（微細穴サンプル加工） マイクロレンズアレイ成型用金型 非球面金型（ガラスモールド用） マイクロレンズアレイ成型型 フレネルレンズ ...",
+    "url": "https://kimurass.jp/products",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 « 株式会社 木村製作所 — 社名 株式会社 木村製作所 代表者 代表取締役社長 木村 俊彦 本社、工場 〒617-0828 京都府長岡京市馬場人塚1番地2 創業年月日 昭和44年4月1日 設立年月日 昭和55年5月17日 資本金 2000万円 従業員数 30名 営業内容 精密機械加工から超精密光学関連部品の製造",
+    "url": "https://kimurass.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 木村製作所 — 会社名 株式会社木村製作所 所在地 〒577-0065 大阪府東大阪市高井田中4丁目9番6号 TEL：06-6781-4018 FAX：06-6781-5223 E-mail：info@kimura-s.co.jp 創業日 1968年（昭和43年）6月 設立日 1979年（昭和54年）1月 代表者 代表取締役 宮坂 典央 資本金 2,000万円 取引銀行 みずほ銀行 ...",
+    "url": "https://kimura-s.co.jp/company/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容 « 株式会社 木村製作所 — 事業内容 HOME 事業内容 超精密加工技術 ITイメージング関連・安全/センシング用機器情報通信機器等のあらゆる超精密部品をナノレベルで加工対応いたします。 精密加工技術",
+    "url": "https://kimurass.jp/works",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜金属加工のトップメーカーとして常に新たな技術と創造に挑... — 常に信頼できるモノづくりを。 株式会社木村製作所 代表取締役社長の岡田義晶です。 平素は皆さまに大変お世話になり、誠に有難うございます。 おかげさまで、株式会社木村製作所は2020年4月、創業60周年を迎えることができました。",
+    "url": "https://www.kimura-seisaku.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 株式会社木村製作所 — ご挨拶 株式会社木村製作所のWEBサイトをご覧頂き、誠にありがとうございます。 代表の木村です。 当社は、金属ナットを専門に扱う製造工場として昭和48年に創業しました。 創業以来、幾多のお客様からご愛好頂き、平成26年に株式化。",
+    "url": "https://www.kimuraseisakusyo.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社木村製作所 — 株式会社木村製作所では、メールやお電話での求人ご応募・お問い合わせを承っております。 メールでのご応募・お問い合わせはご返信までお時間がかかる場合もございますので、お急ぎの方はお電話にて直接ご応募・お問い合わせ下さい。",
+    "url": "https://www.kimuraseisakusyo.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 木村製作所 — 技術情報 カタログ・取扱説明書ダウンロード 製作可能寸法について 製品特集 フロートスイッチとは プロモーションビデオ お知らせ 東大阪ブランド認定製品 お問い合わせ サイトマップ プライバシーポリシー COPYRIGHT@2012 KIMURA MFG Co.,Ltd. ALL RIGHTS RESERVED",
+    "url": "https://kimura-s.co.jp/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "お問合せ « ページカテゴリー « 株式会社 木村製作所 — 第12条（お問い合わせ窓口） 本ポリシーに関するお問い合わせは、下記の窓口までお願いいたします。 株式会社木村製作所 個人情報お問い合わせ窓口 住所：〒617-0828 京都府長岡京市馬場人塚1番地2 メールアドレス：kmtk@kimurass.jp 電話番号： 075-953-2721",
+    "url": "https://kimurass.jp/ja/categories/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問合せ « 株式会社 木村製作所 — 加工品の御見積りはもちろん、その他研究・開発など、こちらのページより何なりとお問い合わせください。 1週間たっても連絡がない場合は、何らかのトラブルでお客様の送信内容が届いていない場合があります。",
+    "url": "https://kimurass.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ – 真鍮加工一筋、給水栓の金具部品を製造販売なら株式会... — 業務案内 製品情報 会社案内 施設案内 沿革 アクセスマップ 工場内動画 リクルート 求人エントリー お問い合わせ プライバシーポリシー 株式会社 木村製作所 岐阜県山県市笹賀上野平1039番地 0581-54-2070",
+    "url": "https://kimura-mfg.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "木村製作所の記事一覧｜note（ノート） Mar 5, 2024 · 木村製作所 自動車部品関連の生産技術をしております。 入社10年、主に射出成形機等の設備導入・工程改善をしてきました。 ハマれる趣味もないので仕事のことをつらつらと書いていきます。 良い案があれば採用したいです。",
+    "url": "https://note.com/kimura_ss/all",
+    "pass": 3
+   },
+   {
+    "quote": "これまでの業務経験｜木村製作所 Mar 4, 2024 · 成形機撤去 350t~850tまで15台程度 成形機移設 工場内移動、他工場移動含め80t～1000tまで15台程度 成形機新設 280t～1600tまで20台以上 蒸着機新設 3台 手吹き塗装ﾌﾞｰｽ新設 1台 天井ｸﾚｰﾝ入替 4.8t→10.0t 新工場立ち上げ ﾌｨﾘﾋﾟﾝで倉庫流用にて2拠点(4,000㎡、8,000㎡) その他こまごま ｱﾆｰﾙ ...",
+    "url": "https://note.com/kimura_ss/n/n91ce5157eadd",
+    "pass": 3
+   },
+   {
+    "quote": "生産技術としての近々の課題｜木村製作所 Mar 6, 2024 · 弊社でﾀｰｹﾞｯﾄにしているのは工程間の移載、外観検査、箱詰め、運搬等の作業です。しかし、なかなか投資と人員削減効果が見合わなかったり、そもそも難易度が高かったりします。 一番のﾈｯｸは、一日に2～3回の ...",
+    "url": "https://note.com/kimura_ss/n/nae2f128291ba",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "入社10年、主に射出成形機等の設備導入・工程改善をしてきました。",
+    "url": "https://note.com/kimura_ss/all",
+    "pass": 3
+   },
+   {
+    "quote": "ハマれる趣味もないので仕事のことをつらつらと書いていきます。",
+    "url": "https://note.com/kimura_ss/all",
+    "pass": 3
+   },
+   {
+    "quote": "入社10年、主に射出成形機等の設備導入・工程改善…",
+    "url": "https://note.com/kimura_ss/all",
+    "pass": 3
+   },
+   {
+    "quote": "成形機撤去 350t~850tまで15台程度",
+    "url": "https://note.com/kimura_ss/n/n91ce5157eadd",
+    "pass": 3
+   },
+   {
+    "quote": "成形機移設 工場内移動、他工場移動含め80t～1000tまで15台程度",
+    "url": "https://note.com/kimura_ss/n/n91ce5157eadd",
+    "pass": 3
+   },
+   {
+    "quote": "成形機新設 280t～1600tまで20台以上",
+    "url": "https://note.com/kimura_ss/n/n91ce5157eadd",
+    "pass": 3
+   },
+   {
+    "quote": "新工場立ち上げ ﾌｨﾘﾋﾟﾝで倉庫流用にて2拠点(4,000㎡、8,000㎡)",
+    "url": "https://note.com/kimura_ss/n/n91ce5157eadd",
+    "pass": 3
+   },
+   {
+    "quote": "その他こまごま ｱﾆｰﾙ炉、自動ｹﾞｰﾄｶｯﾄ機、作業室構築、消防申請、簡易組立ﾗｲﾝ構築",
+    "url": "https://note.com/kimura_ss/n/n91ce5157eadd",
+    "pass": 3
+   },
+   {
+    "quote": "そこには省人化、工数改善の意思を入れを行い量産を抱える工場内での現場、業者との調整業務、稟請書類作成等々を行ってきました。",
+    "url": "https://note.com/kimura_ss/n/n91ce5157eadd",
+    "pass": 3
+   },
+   {
+    "quote": "設備ばかりやっていて実際に金型の熟成にはあまり手を付けられておりません。",
+    "url": "https://note.com/kimura_ss/n/n91ce5157eadd",
+    "pass": 3
+   },
+   {
+    "quote": "現在は係長となり、工場の将来構想検討等の業績改善業務を8人の部下と推進しております。",
+    "url": "https://note.com/kimura_ss/n/n91ce5157eadd",
+    "pass": 3
+   },
+   {
+    "quote": "弊社でﾀｰｹﾞｯﾄにしているのは工程間の移載、外観検査、箱詰め、運搬等の作業です。しかし、なかなか投資と人員削減効果が見合わなかったり、そもそも難易度が高かったりします。",
+    "url": "https://note.com/kimura_ss/n/nae2f128291ba",
+    "pass": 3
+   },
+   {
+    "quote": "一番のﾈｯｸは、一日に2～3回の段取りを伴うような生産数なのでﾒｲﾝ製品に特化するというような方法がとれません。",
+    "url": "https://note.com/kimura_ss/n/nae2f128291ba",
+    "pass": 3
+   },
+   {
+    "quote": "また、自動車業界はｻｰﾋﾞｽﾊﾟｰﾂ用等でも少量ではありますが長くて20年以上も生産を続けるような部品があり、これらを網羅するには汎用性が必要になります。",
+    "url": "https://note.com/kimura_ss/n/nae2f128291ba",
+    "pass": 3
+   },
+   {
+    "quote": "具体的にどのような情報を収集してどういうことに活かして作業効率を改善したいか？",
+    "url": "https://note.com/kimura_ss/n/nae2f128291ba",
+    "pass": 3
+   },
+   {
+    "quote": "各ｼｽﾃﾑを現場の人間でも使えるようにするには？",
+    "url": "https://note.com/kimura_ss/n/nae2f128291ba",
+    "pass": 3
+   },
+   {
+    "quote": "予知保全や歩留、工数、停止ﾛｽ改善に効かせて設備を最大限に稼働させるようにしたいところです。",
+    "url": "https://note.com/kimura_ss/n/nae2f128291ba",
+    "pass": 3
+   },
+   {
+    "quote": "最終的にはｸﾞﾛｰﾊﾞﾙ拠点の情報も見れるようにして日本から歩留改善の指示を的確にできるようになるとよいと考えています。",
+    "url": "https://note.com/kimura_ss/n/nae2f128291ba",
+    "pass": 3
+   },
+   {
+    "quote": "2030年までに○○年比50%低減目指します！",
+    "url": "https://note.com/kimura_ss/n/nae2f128291ba",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社木村製作所 (@kimuraseisakusho.1) • Facebook, Connect with... 株式会社木村製作所 is on Facebook. Join Facebook to connect with 株式会社木村製作所 and others you may know. Facebook gives people the power to share and makes the world...",
+    "url": "https://www.facebook.com/kimuraseisakusho.1/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社木村製作所Facebook - log in or sign up木村製作所有限会社木村製作所有限会社木村製作所株式会社木村製作所 多少時間は余分に費やしましたが、木村製作所10カ年 計画の完了まで、あと1ミッションです。 三軸による形状加工に対応できるようになりました。 （音声注意） 三軸による形状加工に対応できるようになりました。 （音声注意） Connect with friends and the world around you on Facebook. 木村製作所 is on Facebook. Join Facebook to connect with 木村製作所 and others you may know. Facebook gives people the power to share and makes the world more open... まさつぐ",
+    "url": "https://www.facebook.com/meisterkimura/",
+    "pass": 3
+   },
+   {
+    "quote": "木村製作所 木村製作所 is on Facebook. Join Facebook to connect with 木村製作所 and others you may know. Facebook gives people the power to share and makes the world more open...",
+    "url": "https://www.facebook.com/profile.php/?id=61579598462167",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://kimurass.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kimurass.jp/products",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kimurass.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kimurass.jp/access/nano",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kimurass.jp/works",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kimurass.jp/access/main",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kimurass.jp/news/3314",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kimurass.jp/staff/3301",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kimurass.jp/magazine",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kimurass.jp/magazine/2818",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kimurass.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kimurass.jp/works/nano",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kimurass.jp/works/high_precision",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kimurass.jp/works/spindle",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kimurass.jp/product/nano",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kimurass.jp/product/high_precision",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kimurass.jp/products/2922",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kimurass.jp/products/2914",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kimurass.jp/products/2169",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kimurass.jp/machines",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kimurass.jp/machines_high",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kimurass.jp/news/3304",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kimurass.jp/magazine/2817",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kimurass.jp/magazine/2816",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kimurass.jp/magazine/2877",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kimurass.jp/magazine/2621",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kimurass.jp/recruit/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://kimurass.jp/recruit/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://kimurass.jp/recruit/arc_job/%e6%a9%9f%e6%a2%b0%e5%8a%a0%e5%b7%a5%e3%82%b9%e3%82%bf%e3%83%83%e3%83%95_201901/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://kimurass.jp/recruit/arc_job/%e9%83%a8%e5%93%81%e5%8a%a0%e5%b7%a5%e3%82%b9%e3%82%bf%e3%83%83%e3%83%95_201901/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://kimurass.jp/wp-content/uploads/2020/08/f12f3182e01770b29226f89473350142.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://kimurass.jp/wp-content/uploads/2020/08/f7e0a89bcfdaebd6b6fe90d08d209be8.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://kimurass.jp/wp-content/uploads/2018/11/74a76de04c8e9bcf1af72491ad98d234.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://kimura-s.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kimuratec.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kimura-s.co.jp/company/outline/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kimuraseisakusyo.com/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kimura-s.co.jp/inquiry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kimura_ss/all",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kimura_ss/n/n91ce5157eadd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kimura_ss/n/nae2f128291ba",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/kimuraseisakusho.1/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/meisterkimura/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/profile.php/?id=61579598462167",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/kimura_ss/all",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "木村製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://kimura-s.co.jp/",
+    "https://www.kimuratec.co.jp/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://kimurass.jp/",
+    "https://kimurass.jp/products",
+    "https://kimura-s.co.jp/products/",
+    "https://www.kimuraseisakusyo.com/result"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "木村製作所 会社概要 事業内容",
+   "results": [
+    "https://kimurass.jp/company",
+    "https://kimura-s.co.jp/company/outline/",
+    "https://kimurass.jp/works",
+    "https://www.kimura-seisaku.com/company/",
+    "https://www.kimuraseisakusyo.com/company",
+    "https://kimura-s.co.jp/",
+    "https://www.kimuragrp.co.jp/company/profile.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "木村製作所 お問い合わせ メール",
+   "results": [
+    "https://www.kimuraseisakusyo.com/contact",
+    "https://kimura-s.co.jp/inquiry/",
+    "https://kimurass.jp/ja/categories/contact",
+    "https://kimurass.jp/contact",
+    "https://kimura-mfg.co.jp/contact/",
+    "https://en.kimuragrp.co.jp/contact/",
+    "https://www.kimura-seisaku.com/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 木村製作所",
+   "results": [
+    "https://note.com/kimura_ss/all",
+    "https://note.com/kimura_ss/n/n91ce5157eadd",
+    "https://note.com/kimura_ss/n/nae2f128291ba",
+    "https://note.com/kimura_corp",
+    "https://note.com/kimura_corp/all",
+    "https://note.com/ask2top/n/nbaac21ef9a5b",
+    "https://note.com/dentalp/n/n43e8f728215e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 木村製作所",
+   "results": [
+    "https://x.com/KimuraFoundry",
+    "https://x.com/nakamurans",
+    "https://x.com/makimura_mfg",
+    "https://x.com/kimuradesignlab",
+    "https://x.com/kimura_sangyo",
+    "https://x.com/kimura_hamono",
+    "https://x.com/nakamuraseisaku"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 木村製作所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 木村製作所",
+   "results": [
+    "https://www.facebook.com/kimuraseisakusho.1/",
+    "https://www.facebook.com/meisterkimura/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/profile.php/?id=61579598462167",
+    "https://www.facebook.com/profile.php/?id=100064025648937",
+    "https://www.facebook.com/株式会社木村製作所-123231931098615/",
+    "https://www.facebook.com/p/有限会社木村製作所-100064025648937/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "木村製作所 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/kimura_ss/all",
+    "https://kimurass.jp/company",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "http://kimurass.jp/recruit/message/",
+    "https://www.kimura-seisaku.com/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "木村製作所 X 投稿",
+   "results": [
+    "https://kimura-s.co.jp/",
+    "https://x.com/KimuraFoundry",
+    "https://x.com/Piko61316182/status/2127371964239298758",
+    "https://x.com/karihuraumamune/status/2114282771724280016",
+    "https://times.abema.tv/articles/-/10091616",
+    "https://search.yahoo.co.jp/realtime/search/＃木村徹二/",
+    "https://www.advertimes.com/20240711/article467201/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式30頁／PDF・画像3件／外部13頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式30頁／PDF・画像3件／外部13頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式30頁／PDF・画像3件／外部13頁・検索9回）"
+ }
+}

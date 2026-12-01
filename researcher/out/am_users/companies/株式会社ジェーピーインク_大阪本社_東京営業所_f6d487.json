@@ -1,0 +1,472 @@
+{
+ "name": "株式会社ジェーピーインク 大阪本社・東京営業所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T16:08:33.204586+00:00",
+ "official_url": "https://jpinc.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "事業内容": [
+   {
+    "label": "電気制御事業部",
+    "value": "制御機器設計施工",
+    "url": "https://jpinc.co.jp/companyprofile/",
+    "pass": 1
+   },
+   {
+    "label": "事業所",
+    "value": "大阪本社 東京営業所",
+    "url": "https://jpinc.co.jp/pages/55/",
+    "pass": 1
+   },
+   {
+    "label": "事業所",
+    "value": "水越営業所 福井工場",
+    "url": "https://jpinc.co.jp/pages/55/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "より良い製品をご提供するため、徹底したスタッフ教育と社内体制の管理を行っております",
+    "url": "https://jpinc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "以前は何枚か重ねて抜くことも多かったのですが、最近は抜き精度を求められることが多いので、１枚抜きの製品が多くなってきました",
+    "url": "https://jpinc.co.jp/blistercomplete/",
+    "pass": 1
+   },
+   {
+    "quote": "高品質な製品への取り組み｜株式会社ジェーピーインク（公式ホームページ）",
+    "url": "https://jpinc.co.jp/pages/55/",
+    "pass": 1
+   },
+   {
+    "quote": "今後も引き続き品質向上に努め、お客様に満足していただける製品提供を推進してまいります",
+    "url": "https://jpinc.co.jp/pages/55/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(31)",
+    "url": "https://mono.ipros.com/company/detail/252433/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (31)",
+    "url": "https://mono.ipros.com/company/detail/252433/",
+    "pass": 3
+   },
+   {
+    "quote": "ジェーピーインクの製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/252433/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(31)",
+    "url": "https://mono.ipros.com/company/detail/252433/category/",
+    "pass": 3
+   },
+   {
+    "quote": "オリジナル製品はもちろん、既存型も増やしていますので、まずはお気軽にご相談ください",
+    "url": "https://mono.ipros.com/company/detail/252433/category/",
+    "pass": 3
+   },
+   {
+    "quote": "面倒なスタンディングパウチの開封作業、底のマチを押し起こす作業、製品投入時の開封作業の一連を自動で行います",
+    "url": "https://mono.ipros.com/company/detail/252433/category/",
+    "pass": 3
+   },
+   {
+    "quote": "●一旦底と口を開いたパウチはコンベアで横移動され、製品投入部で再びパウチの口を開封します",
+    "url": "https://mono.ipros.com/company/detail/252433/category/",
+    "pass": 3
+   },
+   {
+    "quote": "●製品を手投入（または別途ご要望あれば自動投入装置も制作します）したら、投入完了ボタンを押すだけ！コンベアで自動排出します",
+    "url": "https://mono.ipros.com/company/detail/252433/category/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "弊社は、クリアケース、ブリスターパックなど、主に透明硬質樹脂パッケージの企画デザインを行っています",
+    "url": "https://jpinc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "クリアケース、ブリスターパックなど、主に透明硬質樹脂パッケージの企画デザインを行っています",
+    "url": "https://jpinc.co.jp/companyprofile/",
+    "pass": 1
+   },
+   {
+    "quote": "使用する糊は、材質に合わせて、ホットメルト・瞬間接着剤・溶剤を使用しております",
+    "url": "https://jpinc.co.jp/complete/",
+    "pass": 1
+   },
+   {
+    "quote": "長年、透明硬質樹脂（クリア素材）に携わってきた当社は、素材に対する知識、加工方法など、ノウハウを蓄積する事で、店頭で生えるデザインや、トラブルを未然に防げるような効果的な形状の提案が行えます",
+    "url": "https://jpinc.co.jp/pages/55/",
+    "pass": 1
+   },
+   {
+    "quote": "クリアケースやブリスター成形など透明硬質樹脂をつかったパッケージのほかにも",
+    "url": "https://mono.ipros.com/company/detail/252433/category/",
+    "pass": 3
+   },
+   {
+    "quote": "再生リサイクル樹脂やその他エコ素材を使用したパッケージ提案もさせていただきますし、",
+    "url": "https://mono.ipros.com/company/detail/252433/category/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "■お問い合わせ受付時間／平日9：00～17：00",
+    "url": "https://jpinc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "詳しくはお問い合わせ、またはカタログをダウンロードしてください",
+    "url": "https://mono.ipros.com/company/detail/252433/category/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "小ロットから大ロットまでお受け出来ますのでご相談ください",
+    "url": "https://jpinc.co.jp/complete/",
+    "pass": 1
+   },
+   {
+    "quote": "自社で設計や試作が出来る強みを生かし、商品開発からお客様のお手伝いに繋がれば幸いです",
+    "url": "https://jpinc.co.jp/pages/55/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロットのファンデーションリフィルケースなら既存金型をご検討下さい",
+    "url": "https://mono.ipros.com/company/detail/252433/category/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットのファンデーションリフィルケースならジェーピーインクの既存金型をご検討下さい",
+    "url": "https://mono.ipros.com/company/detail/252433/category/",
+    "pass": 3
+   },
+   {
+    "quote": "○多品種少量包装生産作業やサンプル品の生産等にご使用頂ける",
+    "url": "https://mono.ipros.com/company/detail/252433/category/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "フィルムと金型の間の空気を抜いて成形するので真空成形と呼ばれます",
+    "url": "https://jpinc.co.jp/blistercomplete/",
+    "pass": 1
+   },
+   {
+    "quote": "使用する成形機によって、フィルムの上からエアー圧力を加える圧空成形、上下の金型を使って圧力だけで成形する方法等があります",
+    "url": "https://jpinc.co.jp/blistercomplete/",
+    "pass": 1
+   },
+   {
+    "quote": "食品用成形では数も多くパンチャーを使用することが主流ですが、金型代が非常に高く一般的なブリスターではあまり使われません",
+    "url": "https://jpinc.co.jp/blistercomplete/",
+    "pass": 1
+   },
+   {
+    "quote": "成形品製造で一番重要な金型製造を自社で行うことにより、他社で金型を製造する場合によく起る、連携ミスが起らない体制を整えています",
+    "url": "https://jpinc.co.jp/pages/55/",
+    "pass": 1
+   },
+   {
+    "quote": "医療用品、医療機器の包装用の滅菌紙と成形トレイのヒートシール機",
+    "url": "https://mono.ipros.com/company/detail/252433/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットのファンデーションリフィルケースなら既存金型をご検討下さい",
+    "url": "https://mono.ipros.com/company/detail/252433/category/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットのファンデーションリフィルケースならジェーピーインクの既存金型をご検討下さい",
+    "url": "https://mono.ipros.com/company/detail/252433/category/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社案内 - 株式会社ジェーピーインククリアケース・真空成形・ブリスターパック・包装資材・受託包装のこ...ジェーピーインク | 企業情報 | イプロスものづくり株式会社ジェーピーインクの会社概要・製品情報 | Metoree株式会社ジェーピーインク（大阪府）の会社概要 | Compalyzeジェーピーインク | 企業情報 | イプロスジェーピーインク 大阪本社・東京営業所 — クリアケース、ブリスターパックなど、主に透明硬質樹脂パッケージの企画デザインを行っています。 製造は、親会社である「日本真空包装機械株式会社」の自社工場で行い、企画デザインから製造納品まで、一貫した全ての行程を内製化しています。 Mar 24, 2026 · はじめまして。 ジェーピーインクのホームページへようこそ！ クリアケース・真空成形・包装資材・ブリスターパックシール機・受託包装・放電くんペーパーを取り扱って",
+    "url": "https://jpinc.co.jp/companyprofile/",
+    "pass": 3
+   },
+   {
+    "quote": "ジェーピーインク | 企業情報 | イプロスものづくり株式会社ジェーピーインクの会社概要・製品情報 | Metoree株式会社ジェーピーインク（大阪府）の会社概要 | Compalyzeジェーピーインク | 企業情報 | イプロスジェーピーインク 大阪本社・東京営業所 — Apr 18, 2024 · ジェーピーインクの企業情報や製品・サービス、関連カタログをご紹介。 クリアケースや真空成形、袋など透明包装のことなら ジェーピーインク にお任せください！ イプロスものづくりでは、その他製造など製造業向けの情報を多数掲載。 株式会社ジェーピーインクは1991年に設立された大阪府八尾市西高安町1-61に本社が所在する会社です。 真空成形材料、ブリスター包装機、クリアケース等を取り扱っています。 株式会社ジェーピーインクの基本情報や取り扱い製品などの情報を掲載中です 事業概要 株式会社ジェーピー",
+    "url": "https://mono.ipros.com/company/detail/252433/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ジェーピーインクの会社概要・製品情報 | Metoree株式会社ジェーピーインク（大阪府）の会社概要 | Compalyzeジェーピーインク | 企業情報 | イプロスジェーピーインク 大阪本社・東京営業所 — 株式会社ジェーピーインクは1991年に設立された大阪府八尾市西高安町1-61に本社が所在する会社です。 真空成形材料、ブリスター包装機、クリアケース等を取り扱っています。 株式会社ジェーピーインクの基本情報や取り扱い製品などの情報を掲載中です 事業概要 株式会社ジェーピーインクは、主に透明硬質樹脂パッケージの企画デザイン、製造、販売、そして関連する包装資材の提供、受託包装、包装機械の販売を手掛ける企業です。 ジェーピーインクの企業情報や製品・サービス、関連カタログをご紹介。 クリアケースや真空成形、袋など透明包装のことなら ジェーピーインク にお任せください！ イプロスでは",
+    "url": "https://metoree.com/companies/15016/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜株式会社ジェーピーインク（公式ホームページ）株式会社ジェーピーインク - p-collaboオフィシャルサイト株式会社ジェーピーインク東京営業所｜Baseconnect東京営業所 - 株式会社ジェーピーインクの事業所情報 | Baseconnect株式会社ジェーピーインク 大阪本社・東京営業所ジェーピーインク | 企業情報 | イプロスものづくり — お問い合わせ 大阪・東京を始め、全国どこでもスムーズなサービスをご提供します。 サービスに関するご質問やお見積りは無料ですので、まずはお気軽にお問い合わせください。 企画・デザインから製造・納品まで一貫対応し、包装資材や包装機械、受託包装まで幅広くご提案。 豊富な経験とノウハウを活かし、お客様の「こんなパッケージを作りたい」をカタチにします。 株式会社ジェーピーインク東京営業所の住所、連絡先 (電話番号・FAX番号・メールアドレ",
+    "url": "https://jpinc.co.jp/pages/5/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ジェーピーインク 大阪本社・東京営業所 — ジェーピーインク の 画像検査装置 オリジナル機械 の一覧情報。 クリアケースや真空成形、袋など透明包装のことなら ジェーピーインク にお任せください！ いろいろな業種につかわれている包装資材に対応しています。",
+    "url": "https://www.ipros.com/company/detail/252433/category/28292/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://jpinc.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jpinc.co.jp/companyprofile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jpinc.co.jp/service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jpinc.co.jp/complete/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jpinc.co.jp/blistercomplete/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jpinc.co.jp/pages/50/detail=1/b_id=251/r_id=23",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jpinc.co.jp/companyprofile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jpinc.co.jp/pages/55/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://jpinc.co.jp/files/libs/591/202301251628485880.png?1674631728",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://jpinc.co.jp/files/libs/2225/202305221816398832.png?1684746999",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/252433/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/252433/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/252433/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/15016/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://baseconnect.in/branch_offices/48e577e7-d081-421f-a289-98e5b00fb522",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://baseconnect.in/branch_offices/df22dd19-be4e-4de6-972c-afe4823a53e8",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ジェーピーインク 大阪本社・東京営業所 取扱製品 試作 小ロット",
+   "results": [
+    "https://jpinc.co.jp/service/",
+    "https://mono.ipros.com/company/detail/252433/",
+    "https://mono.ipros.com/company/detail/252433/category/",
+    "https://www.ipros.com/company/detail/252433/",
+    "https://www.ipros.com/company/detail/252433/category/",
+    "https://metoree.com/companies/15016/",
+    "https://jpinc.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ジェーピーインク 大阪本社・東京営業所 会社概要 事業内容",
+   "results": [
+    "https://jpinc.co.jp/companyprofile/",
+    "https://mono.ipros.com/company/detail/252433/",
+    "https://metoree.com/companies/15016/",
+    "https://compalyze.co.jp/company/3122001018691",
+    "https://www.ipros.com/company/detail/252433/",
+    "https://mono.ipros.com/en/company/detail/252433/category/28292/",
+    "https://jpinc.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ジェーピーインク 大阪本社・東京営業所 お問い合わせ メール",
+   "results": [
+    "https://jpinc.co.jp/pages/5/",
+    "https://baseconnect.in/branch_offices/48e577e7-d081-421f-a289-98e5b00fb522",
+    "https://baseconnect.in/branch_offices/df22dd19-be4e-4de6-972c-afe4823a53e8",
+    "https://www.ipros.com/company/detail/252433/category/28292/",
+    "https://mono.ipros.com/company/detail/252433/",
+    "https://www.p-collabo.com/partners/6943/",
+    "https://jpinc.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ジェーピーインク 大阪本社・東京営業所",
+   "results": [
+    "https://note.com/juicy_takin205/n/nefaae4465a3f",
+    "https://note.com/gip_corp/n/n48dff22f6b9d",
+    "https://note.com/juicy_takin205/n/n7c27e58d3dea",
+    "https://note.com/juicy_takin205/n/n323d817bf04c",
+    "https://note.com/gip_corp/n/na11438cf2391",
+    "https://note.com/humanfriendly/n/n429f0c52fb64",
+    "https://note.com/jmixnet/n/na31a01fa0fad"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ジェーピーインク 大阪本社・東京営業所",
+   "results": [
+    "https://x.com/",
+    "https://help.x.com/en",
+    "https://business.x.com/en/advertising",
+    "https://x.com/JPS_pharm/status/2034462941538623840",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/_jpcreate",
+    "https://x.com/JPS_pharm"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ジェーピーインク 大阪本社・東京営業所",
+   "results": [
+    "https://jp.linkedin.com/in/jpr-kato",
+    "https://jp.linkedin.com/company/ジェー・ピー・シー",
+    "https://ar.linkedin.com/in/delfina-lanusse-5a225b237",
+    "https://www.linkedin.com/jobs/sports-2027-internships-jobs",
+    "https://www.linkedin.com/jobs/view/critical-environment-technician-at-microsoft-4477690039",
+    "https://sg.linkedin.com/jobs/view/director-business-development-capital-markets-at-equinix-4482284097",
+    "https://bm.linkedin.com/in/slottimore"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ジェーピーインク 大阪本社・東京営業所",
+   "results": [
+    "https://www.facebook.com/clear.jpinc/",
+    "https://www.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/clear.jpinc/posts/社長ブログが更新されました久しぶりなので読んでみてください/966993275438715/",
+    "https://www.facebook.com/clear.jpinc/posts/業務連絡です517水午前中-ジェーピーインク-日本真空包装機械-大阪八尾にあります-本社-水越営業所-水越倉庫-３箇所の電話回線工事があります１箇所20分ほど電/680395660765146/",
+    "https://www.facebook.com/clear.jpinc/posts/社長ブログ更新されてます今回は日本真空包装機械株式会社と株式会社ジェーピーインクといううちの成り立ち的なことが書いてあります社員の中でも社長と合ってこの辺の話を/2156831324558806/",
+    "https://www.facebook.com/clear.jpinc/posts/フィッシングショー大阪httpswwwfishingorjpindexhtml株式会社東具plus様がお好みの長さで切って使うワームという名前で出展されています/850533793751331/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ジェーピーインク 大阪本社・東京営業所 note 社長",
+   "results": [
+    "https://jpinc.co.jp/companyprofile/",
+    "https://www.facebook.com/clear.jpinc/posts/社長ブログが更新されました久しぶりなので読んでみてください/966993275438715/",
+    "https://mono.ipros.com/company/detail/252433/",
+    "https://www.facebook.com/clear.jpinc/posts/社長ブログが更新されました久しぶりなので読んでみてくださいhttpsameblojpjpinc1413/966993275438715/",
+    "https://www.ipros.com/company/detail/252433/category/28292/",
+    "https://www.p-collabo.com/partners/6943/",
+    "https://jpinc.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ジェーピーインク 大阪本社・東京営業所 X 投稿",
+   "results": [
+    "https://jpinc.co.jp/companyprofile/",
+    "https://www.ipros.com/company/detail/252433/category/28292/",
+    "https://mono.ipros.com/company/detail/252433/",
+    "https://baseconnect.in/branch_offices/df22dd19-be4e-4de6-972c-afe4823a53e8",
+    "https://www.ipros.com/company/detail/252433/category/28289/",
+    "https://jpinc.co.jp/",
+    "https://www.jepic.co.jp/aboutus/access.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式8頁／PDF・画像2件／外部6頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式8頁／PDF・画像2件／外部6頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式8頁／PDF・画像2件／外部6頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式8頁／PDF・画像2件／外部6頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式8頁／PDF・画像2件／外部6頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式8頁／PDF・画像2件／外部6頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式8頁／PDF・画像2件／外部6頁・検索9回）"
+ }
+}

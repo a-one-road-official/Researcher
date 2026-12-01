@@ -1,0 +1,847 @@
+{
+ "name": "由良産商株式会社　特販部　特販課",
+ "aliases": [],
+ "context": "ipros_all:小ロット",
+ "researched_at": "2026-12-01T16:17:29.089971+00:00",
+ "official_url": "http://www.yura-sansyo.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役社長  由良泰雅",
+    "url": "https://www.yura-sansyo.co.jp/company/outline.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "120名",
+    "url": "https://www.yura-sansyo.co.jp/company/outline.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "ボルト、ナット類などのファスナー部品の総合元卸販売",
+    "url": "https://www.yura-sansyo.co.jp/company/outline.html",
+    "pass": 1
+   },
+   {
+    "label": "事業所",
+    "value": "大正流通センター 〒551-0002 大阪市大正区三軒家東2丁目13番22号 [ MAP ] TEL：06-6553-0434 FAX：06-6553-0434 小林商品センター 〒551-0013 大阪市大正区小林西1丁目13番24号 [ MAP ] TEL：06-6555-7917 FAX：06-6555-7917 小林東物流センター 〒551-0011 大阪市大正区小林東1丁目2番25号 [ MAP ] TEL：06-6551-1088 FAX：06-6551-1088",
+    "url": "https://www.yura-sansyo.co.jp/company/outline.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "〒550-0012 大阪市西区立売堀4丁目8番17号 [ MAP ] TEL：06-6532-1331（代表） FAX：06-6532-1369",
+    "url": "https://www.yura-sansyo.co.jp/company/outline.html",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "関連会社",
+    "value": "嘉亀鋼業株式会社 〒547-0001 大阪市平野区加美北3丁目6番30号 [ MAP ] TEL：06-6791-7120・9434 FAX：06-6794-3531 日本産業規格表示認証工場 （認証番号JQ0507027） 製造アイテム 六角ボルト（呼び径）M5～M22、W1/4～Ｗ7/8、L寸150まで 丸・平リベット各種 M3～、 フランジボルト、皿ボルト、根角ボルト 皿キャップ、ボタンキャップ、座金組込みボルト、その他、特殊品対応可。 井上鋲螺工業株式会社 〒550-0012 大阪市西区立売堀4丁目8-5 [ MAP ] TEL：06-6533-5711 FAX：06-6533-5710 URL： https://www.inoue-byora.co.jp/ Japan Aero Network 株式会社 〒550-0012 大阪市大正区小林東1丁目2番25号 由良産商航空宇宙事業所内 TEL：06-4394-5333 FAX：06-4394-5334",
+    "url": "https://www.yura-sansyo.co.jp/company/outline.html",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要仕入先",
+    "value": "SPSアンブラコ・エノモト工業㈱・岸和田ステンレス㈱・㈱協栄製作所・ ㈱極東製作所・阪村産業㈱・月盛工業㈱・東亜合成㈱・東北ネヂ製造㈱・ 西精工㈱・日亜鋼業㈱・日産ネジ㈱・日本ファスナー工業㈱・㈱ノルトロックジャパン 濱中ナット販売㈱・光精工㈱・㈱冨士精密・平和発條㈱・三星産業貿易㈱・ 嘉亀鋼業㈱・他、約250社",
+    "url": "https://www.yura-sansyo.co.jp/company/outline.html",
+    "pass": 1
+   },
+   {
+    "label": "主要販売先",
+    "value": "大阪府下の鋲螺卸商社・工具販売店を中心に約1,000社",
+    "url": "https://www.yura-sansyo.co.jp/company/outline.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "弊社は古くから鉄鋼製品問屋の町として知られる大阪市西区の立売堀（いたちぼり）に本社を置く、ねじ・締結部品の総合元卸問屋です",
+    "url": "https://www.yura-sansyo.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "要求が高度化する現在、さらなるお客様への貢献を実現するために、製品をダムのように蓄えJUST-IN-TIMEに供給する「卸問屋」としての機能に加え、お客様の抱える問題を解決する「技術商社」を目指して高強度・高機能ファスナーの開発や販売も手掛けており、航空宇宙事業部においては航空機産業への参入を実現しております",
+    "url": "https://www.yura-sansyo.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "身の回りのありふれた物である「ねじ」を高品質保証・低環境負荷が要求される「重要保安部品」として捉える弊社は、高品質なねじ製品を通じてお客様や社会に貢献することをお約束します",
+    "url": "https://www.yura-sansyo.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "10.樹脂製品",
+    "url": "https://www.yura-sansyo.co.jp/products/index.php?prod=9",
+    "pass": 1
+   },
+   {
+    "quote": "12. 東亞合成 ( アロン製品 )",
+    "url": "https://www.yura-sansyo.co.jp/products/index.php?prod=11",
+    "pass": 1
+   },
+   {
+    "quote": "SDC 製品・・・・・・・・ステンレス焼付き防止・防食・電流絶縁ファスナー",
+    "url": "https://www.yura-sansyo.co.jp/stock/",
+    "pass": 1
+   },
+   {
+    "quote": "レアメタル製品・・・・・・・・高耐熱・高耐食ファスナー",
+    "url": "https://www.yura-sansyo.co.jp/stock/",
+    "pass": 1
+   },
+   {
+    "quote": "チタン製品・・・・・・・・軽量・非磁性・耐食ファスナー",
+    "url": "https://www.yura-sansyo.co.jp/stock/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミニウム製品・・・・・・・・軽量・非磁性・耐食ファスナー",
+    "url": "https://www.yura-sansyo.co.jp/stock/",
+    "pass": 1
+   },
+   {
+    "quote": "Unbrako(アンブラコ) 社製 六角穴付き製品 ・・・高精度・高強度ファスナー",
+    "url": "https://www.yura-sansyo.co.jp/stock/",
+    "pass": 1
+   },
+   {
+    "quote": "ヤマヒロ製品・・・・・・・・・・・・・・・・・・・・・・・・・・・ 建築ファスナー",
+    "url": "https://www.yura-sansyo.co.jp/stock/",
+    "pass": 1
+   },
+   {
+    "quote": "Unbrako(アンブラコ) 社製 六角穴付き製品・・・高精度・高強度ファスナー",
+    "url": "https://www.yura-sansyo.co.jp/stock/",
+    "pass": 1
+   },
+   {
+    "quote": "TORX（トルクス）製品 （ヘキサロビュラ穴）",
+    "url": "https://www.yura-sansyo.co.jp/stock/",
+    "pass": 1
+   },
+   {
+    "quote": "SDC 製品・・・ステンレス焼付き防止・防食・電流絶縁ファスナー",
+    "url": "https://www.yura-sansyo.co.jp/stock/",
+    "pass": 1
+   },
+   {
+    "quote": "SDC クリーン製品・・・SUS316L、クリーン環境・焼付き防止ファスナー",
+    "url": "https://www.yura-sansyo.co.jp/stock/",
+    "pass": 1
+   },
+   {
+    "quote": "レアメタル製品・・・高耐熱・高耐食ファスナー",
+    "url": "https://www.yura-sansyo.co.jp/stock/",
+    "pass": 1
+   },
+   {
+    "quote": "チタン製品・・・軽量・非磁性・耐食ファスナー",
+    "url": "https://www.yura-sansyo.co.jp/stock/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミニウム製品・・・軽量・非磁性・耐食ファスナー",
+    "url": "https://www.yura-sansyo.co.jp/stock/",
+    "pass": 1
+   },
+   {
+    "quote": "Unbrako の技術、製品紹介",
+    "url": "https://www.yura-sansyo.co.jp/products/index.php?prod=1",
+    "pass": 1
+   },
+   {
+    "quote": "六角ナット本体規格 製品仕様 JIS B1181-2014",
+    "url": "https://www.yura-sansyo.co.jp/products/index.php?prod=2",
+    "pass": 1
+   },
+   {
+    "quote": "主要製品リスト (1)",
+    "url": "https://www.yura-sansyo.co.jp/products/index.php?prod=10",
+    "pass": 1
+   },
+   {
+    "quote": "主要製品リスト (2)",
+    "url": "https://www.yura-sansyo.co.jp/products/index.php?prod=10",
+    "pass": 1
+   },
+   {
+    "quote": "主要製品リスト (3)",
+    "url": "https://www.yura-sansyo.co.jp/products/index.php?prod=10",
+    "pass": 1
+   },
+   {
+    "quote": "主要製品リスト (4)",
+    "url": "https://www.yura-sansyo.co.jp/products/index.php?prod=10",
+    "pass": 1
+   },
+   {
+    "quote": "クリンチングスタッド製品性能 型式 ： FH4 / FHL",
+    "url": "https://www.yura-sansyo.co.jp/products/index.php?prod=10",
+    "pass": 1
+   },
+   {
+    "quote": "パネルファスナー 製品性能 型式 ： PF11 / PFC2P",
+    "url": "https://www.yura-sansyo.co.jp/products/index.php?prod=10",
+    "pass": 1
+   },
+   {
+    "quote": "主な鉄鋼ねじ製品の材料 化学成分と元素の働き",
+    "url": "https://www.yura-sansyo.co.jp/products/index.php?prod=14",
+    "pass": 1
+   },
+   {
+    "quote": "当社では「製品の品質」「出荷の品質」「サービスの品質」向上に取り組む為に品質マネジメントシステム「lSO9001」の認証を取得しております",
+    "url": "https://www.yura-sansyo.co.jp/company/iso.html",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は古くから鉄鋼製品問屋の町として知られる大阪市西区の立売堀（いたちぼり）に本社を置く、ねじ・締結部品の総合元卸問屋です",
+    "url": "https://www.yura-sansyo.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "要求が高度化する現在、さらなるお客様への貢献を実現するために、製品をダムのように蓄えJUST-IN-TIMEに供給する「卸問屋」としての機能に加え、お客様の抱える問題を解決する「技術商社」を目指して高強度・高機能ファスナーの開発や販売も手掛けており、航空宇宙事業部においては航空機産業への参入を実現しております",
+    "url": "https://www.yura-sansyo.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "身の回りのありふれた物である「ねじ」を高品質保証・低環境負荷が要求される「重要保安部品」として捉える弊社は、高品質なねじ製品を通じてお客様や社会に貢献することをお約束します",
+    "url": "https://www.yura-sansyo.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス（90件）",
+    "url": "https://pr.mono.ipros.com/yura-sansyo/",
+    "pass": 3
+   },
+   {
+    "quote": "主な出展製品は製造業で使われる、IT、DX製品、部品、設備、装置、計測製品",
+    "url": "https://pr.mono.ipros.com/yura-sansyo/",
+    "pass": 3
+   },
+   {
+    "quote": "【新製品紹介】ローヘッド六角穴付ボルト A2-100",
+    "url": "https://pr.mono.ipros.com/yura-sansyo/",
+    "pass": 3
+   },
+   {
+    "quote": "一般に流通しているクロモリ鋼の製品（10.9）に相当するA2-100の強度で、",
+    "url": "https://pr.mono.ipros.com/yura-sansyo/",
+    "pass": 3
+   },
+   {
+    "quote": "【新製品】高強度極低頭六角穴付ボルト『NS-LOW HEAD Power8』",
+    "url": "https://pr.mono.ipros.com/yura-sansyo/",
+    "pass": 3
+   },
+   {
+    "quote": "製品のラインアップや事業内容は以下の通りです",
+    "url": "https://pr.mono.ipros.com/yura-sansyo/",
+    "pass": 3
+   },
+   {
+    "quote": "製品のラインアップや事業内容は以下の通りです",
+    "url": "https://pr.mono.ipros.com/yura-sansyo/information/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(91)",
+    "url": "https://mono.ipros.com/company/detail/227634/",
+    "pass": 3
+   },
+   {
+    "quote": "製品のラインアップや事業内容は以下の通りです",
+    "url": "https://mono.ipros.com/company/detail/227634/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (91)",
+    "url": "https://mono.ipros.com/company/detail/227634/",
+    "pass": 3
+   },
+   {
+    "quote": "主な出展製品は製造業で使われる、IT、DX製品、部品、設備、装置、計測製品",
+    "url": "https://mono.ipros.com/company/detail/227634/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "戦後の創業より一貫して「産業の米」といわれるねじを大量・多品種に取り扱い、また企業理念である“誠実本位”をモットーとして「元卸」に徹する事でお客様の信頼を得ながら産業の発展に貢献してまいりました",
+    "url": "https://www.yura-sansyo.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "当社の受注システムは、高い精度で管理された多品種の商品を素早く検索し、在庫数量を確認しながら受注業務が出来るよう設計されており、迅速な対応を可能にしております",
+    "url": "https://www.yura-sansyo.co.jp/company/iso.html",
+    "pass": 1
+   },
+   {
+    "quote": "戦後の創業より一貫して「産業の米」といわれるねじを大量・多品種に取り扱い、また企業理念である“誠実本位”をモットーとして「元卸」に徹する事でお客様の信頼を得ながら産業の発展に貢献してまいりました",
+    "url": "https://www.yura-sansyo.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "毎年、設計、開発、試作、製造、生産技術、購買部門をはじめとした",
+    "url": "https://pr.mono.ipros.com/yura-sansyo/",
+    "pass": 3
+   },
+   {
+    "quote": "３．充実した即納体制 小ロットから顧客ニーズに迅速に対応",
+    "url": "https://pr.mono.ipros.com/yura-sansyo/",
+    "pass": 3
+   },
+   {
+    "quote": "３．充実した即納体制 小ロットから顧客ニーズに迅速に対応",
+    "url": "https://pr.mono.ipros.com/yura-sansyo/information/",
+    "pass": 3
+   },
+   {
+    "quote": "３．充実した即納体制 小ロットから顧客ニーズに迅速に対応",
+    "url": "https://mono.ipros.com/company/detail/227634/",
+    "pass": 3
+   },
+   {
+    "quote": "毎年、設計、開発、試作、製造、生産技術、購買部門をはじめとした",
+    "url": "https://mono.ipros.com/company/detail/227634/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "要求が高度化する現在、さらなるお客様への貢献を実現するために、製品をダムのように蓄えJUST-IN-TIMEに供給する「卸問屋」としての機能に加え、お客様の抱える問題を解決する「技術商社」を目指して高強度・高機能ファスナーの開発や販売も手掛けており、航空宇宙事業部においては航空機産業への参入を実現しております",
+    "url": "https://www.yura-sansyo.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "要求が高度化する現在、さらなるお客様への貢献を実現するために、製品をダムのように蓄えJUST-IN-TIMEに供給する「卸問屋」としての機能に加え、お客様の抱える問題を解決する「技術商社」を目指して高強度・高機能ファスナーの開発や販売も手掛けており、航空宇宙事業部においては航空機産業への参入を実現しております",
+    "url": "https://www.yura-sansyo.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "航空機部品製作統括管理販売会社 ㈱オーワイコープ設立",
+    "url": "https://www.yura-sansyo.co.jp/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "航空宇宙事業部 航空宇宙品質マネジメントシス",
+    "url": "https://www.yura-sansyo.co.jp/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "航空宇宙産業における国際的認証制度「NadCap」認証取得",
+    "url": "https://www.yura-sansyo.co.jp/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "２．幅広い仕入先 宇宙航空機分野を得意とするSPS Unbrakoをはじめ国内外の仕入先２５０社と提携",
+    "url": "https://pr.mono.ipros.com/yura-sansyo/",
+    "pass": 3
+   },
+   {
+    "quote": "２．幅広い仕入先 宇宙航空機分野を得意とするSPS Unbrakoをはじめ国内外の仕入先２５０社と提携",
+    "url": "https://pr.mono.ipros.com/yura-sansyo/information/",
+    "pass": 3
+   },
+   {
+    "quote": "２．幅広い仕入先 宇宙航空機分野を得意とするSPS Unbrakoをはじめ国内外の仕入先２５０社と提携",
+    "url": "https://mono.ipros.com/company/detail/227634/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "10.樹脂製品",
+    "url": "https://www.yura-sansyo.co.jp/products/index.php?prod=9",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂シリーズ 材質別、 取扱商品掲載ページ一覧 ※2026年3月更新",
+    "url": "https://www.yura-sansyo.co.jp/products/index.php?prod=9",
+    "pass": 1
+   },
+   {
+    "quote": "材質別、 在庫商品",
+    "url": "https://www.yura-sansyo.co.jp/products/index.php?prod=9",
+    "pass": 1
+   },
+   {
+    "quote": "チタン製品・・・・・・・・軽量・非磁性・耐食ファスナー",
+    "url": "https://www.yura-sansyo.co.jp/stock/",
+    "pass": 1
+   },
+   {
+    "quote": "全ねじ (生地 ・ ユニクロ) / 細目 (生地 ・ ユニクロ) / アルミニウム / マグネシウム ※2026年3月更新",
+    "url": "https://www.yura-sansyo.co.jp/stock/",
+    "pass": 1
+   },
+   {
+    "quote": "チタン製品・・・軽量・非磁性・耐食ファスナー",
+    "url": "https://www.yura-sansyo.co.jp/stock/",
+    "pass": 1
+   },
+   {
+    "quote": "(2) メートル ： ステンレス （1種 ・ 2種 ・ 3種）/ チタン / アロイ / アルミニウム ※2026年3月更新",
+    "url": "https://www.yura-sansyo.co.jp/stock/",
+    "pass": 1
+   },
+   {
+    "quote": "スプリングワッシャ ・・・・ ステンレス / りん青銅 / チタン / アロイ ※2026年3月更新",
+    "url": "https://www.yura-sansyo.co.jp/stock/",
+    "pass": 1
+   },
+   {
+    "quote": "ステンレス / マグネシウム / 黄銅 (生地 ・ ニッケル) / 鉄（ニッケル）",
+    "url": "https://www.yura-sansyo.co.jp/stock/",
+    "pass": 1
+   },
+   {
+    "quote": "イーグルスターシリーズ ・・・ 樹脂製 （高デザイン）",
+    "url": "https://www.yura-sansyo.co.jp/stock/",
+    "pass": 1
+   },
+   {
+    "quote": "組立式ノブボルト・ノブナット ・・・ 樹脂製",
+    "url": "https://www.yura-sansyo.co.jp/stock/",
+    "pass": 1
+   },
+   {
+    "quote": "寸切りボルト (長ねじ / 全ねじ) ・・・ 各種材質 （寸法切り対応可能） ※2026年3月更新",
+    "url": "https://www.yura-sansyo.co.jp/stock/",
+    "pass": 1
+   },
+   {
+    "quote": "アロンセラミック （耐熱性無機接着剤） ・・・ E / D / C",
+    "url": "https://www.yura-sansyo.co.jp/stock/",
+    "pass": 1
+   },
+   {
+    "quote": "芯棒打込み式タイプ (ボディ ： 樹脂 / 芯棒 ： 鉄 ・ ステンレス)",
+    "url": "https://www.yura-sansyo.co.jp/stock/",
+    "pass": 1
+   },
+   {
+    "quote": "全ねじ (生地 / ユニクロ) ・ 細目 (生地 / ユニクロ) ・ アルミニウム・マグネシウム",
+    "url": "https://www.yura-sansyo.co.jp/products/index.php?prod=1",
+    "pass": 1
+   },
+   {
+    "quote": "(2) メートル ： ステンレス各種 ・ チタン ・ アロイ ・ アルミニウム ※2026年3月更新",
+    "url": "https://www.yura-sansyo.co.jp/products/index.php?prod=2",
+    "pass": 1
+   },
+   {
+    "quote": "六角袋ナット 在庫 (黄銅 / ポリ / チタン)",
+    "url": "https://www.yura-sansyo.co.jp/products/index.php?prod=2",
+    "pass": 1
+   },
+   {
+    "quote": "ばね座金 在庫一覧表 (2) ステンレス ・ りん青銅 ・ チタン ・ アロイ ※2026年3月更新",
+    "url": "https://www.yura-sansyo.co.jp/products/index.php?prod=4",
+    "pass": 1
+   },
+   {
+    "quote": "ステンレス ・ マグネシウム ・ 黄銅 (生地 / ニッケルめっき) ・ 鉄 (ニッケルめっき)",
+    "url": "https://www.yura-sansyo.co.jp/products/index.php?prod=5",
+    "pass": 1
+   },
+   {
+    "quote": "芯棒打込み式タイプ (ボディ ： 樹脂 / 芯棒 ： 鉄 ・ ステンレス)",
+    "url": "https://www.yura-sansyo.co.jp/products/index.php?prod=12",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "アメラスクリュー AMC タイプ (押出成形セメント板用 / ねじ固定式)",
+    "url": "https://www.yura-sansyo.co.jp/products/index.php?prod=12",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "由良産商株式会社 特販部 特販課 - Powered by イプロスものづくり — 由良産商 特販部特販課は、ねじ及びねじ関連商品の元卸業務を通じて、ねじ需要産業に「より良いねじ」を「より合理的な価格」で「ジャストインタイム」に納品できる様、各種業務活動に万全を期し貢献できることを目指しております。",
+    "url": "https://pr.mono.ipros.com/yura-sansyo/",
+    "pass": 3
+   },
+   {
+    "quote": "由良産商株式会社｜会社概要企業情報 | 由良産商株式会社 特販部 特販課 - Powered by イプロスも...由良産商株式会社 特販部 特販課 | 企業情報 | イプロスものづくり由良産商株式会社由良産商株式会社 会社案内 | 由良産商株式会社 特販部 特販課 - Powe...由良産商株式会社 特販部 特販課 | 企業情報 | イプロス由良産商株式会社 特販部 特販課の製品・サービス一覧｜イプロスもの... — 由良産商株式会社は大阪の立売堀に本社を置く、ボルト・ナット類などのファスナー部品の総合元卸販売業者です。 由良産商 特販部特販課は、ねじ及びねじ関連商品の元卸業務を通じて、ねじ需要産業に「より良いねじ」を「より合理的な価格」で「ジャストインタイム」に納品できる様、各種業務活動に万全を期し貢献できることを目指しております。 由良産商 特販部特販課は、ねじ及びねじ関連商品の元卸",
+    "url": "https://www.yura-sansyo.co.jp/company/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "企業情報 | 由良産商株式会社 特販部 特販課 - Powered by イプロスも... — 由良産商 特販部特販課は、ねじ及びねじ関連商品の元卸業務を通じて、ねじ需要産業に「より良いねじ」を「より合理的な価格」で「ジャストインタイム」に納品できる様、各種業務活動に万全を期し貢献できることを目指しております。",
+    "url": "https://pr.mono.ipros.com/yura-sansyo/information/",
+    "pass": 3
+   },
+   {
+    "quote": "由良産商株式会社 特販部 特販課 | 企業情報 | イプロスものづくり由良産商株式会社由良産商株式会社 会社案内 | 由良産商株式会社 特販部 特販課 - Powe...由良産商株式会社 特販部 特販課 | 企業情報 | イプロス由良産商株式会社 特販部 特販課の製品・サービス一覧｜イプロスもの... — 由良産商 特販部特販課は、ねじ及びねじ関連商品の元卸業務を通じて、ねじ需要産業に「より良いねじ」を「より合理的な価格」で「ジャストインタイム」に納品できる様、各種業務活動に万全を期し貢献できることを目指しております。 HOME 会社案内 ねじのハンドブック 品質と環境への取り組み サイトマップ プライバシーポリシー お問い合わせ COPYRIGHT © 2025 YURA SANSHO CO,.LTD ALL RIGHTS RESERVED. 高品質なねじ製品を通じてお客様や社会に貢献す",
+    "url": "https://mono.ipros.com/company/detail/227634/",
+    "pass": 3
+   },
+   {
+    "quote": "由良産商株式会社 特販部 特販課 | 企業情報 | イプロス — 由良産商 特販部特販課は、ねじ及びねじ関連商品の元卸業務を通じて、ねじ需要産業に「より良いねじ」を「より合理的な価格」で「ジャストインタイム」に納品できる様、各種業務活動に万全を期し貢献できることを目指しております。",
+    "url": "https://www.ipros.com/company/detail/227634/",
+    "pass": 3
+   },
+   {
+    "quote": "由良産商株式会社｜お問い合わせ – 由良産商株式会社 ホームページ – ... — Nov 14, 2025 · SDCクリーンボルト 製品案内 （PDFファイル0.9MB） メールでのお問合せ [email protected] e-mailでのご回答が不達の場合は、電話や郵送でのご回答をさせていただきますので、由良産商 特販部特販課は、ねじ及びねじ関連商品の元卸業務を通じて、ねじ需要産業に ...",
+    "url": "https://chbs.soughtout.org/由良産商株式会社お問い合わせ-由良産商株式会社/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.yura-sansyo.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yura-sansyo.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yura-sansyo.co.jp/products/index.php?prod=9",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yura-sansyo.co.jp/products/index.php?prod=11",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yura-sansyo.co.jp/products/pdfviewer.php?file=screwimage.pdf",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.yura-sansyo.co.jp/products/pdfviewer.php?file=ReferenceBook-32.pdf",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.yura-sansyo.co.jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yura-sansyo.co.jp/stock/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yura-sansyo.co.jp/products/index.php?prod=0",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yura-sansyo.co.jp/products/index.php?prod=1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yura-sansyo.co.jp/products/index.php?prod=2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yura-sansyo.co.jp/products/index.php?prod=3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yura-sansyo.co.jp/products/index.php?prod=4",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yura-sansyo.co.jp/products/index.php?prod=5",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yura-sansyo.co.jp/products/index.php?prod=6",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yura-sansyo.co.jp/products/index.php?prod=7",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yura-sansyo.co.jp/products/index.php?prod=8",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yura-sansyo.co.jp/products/index.php?prod=10",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yura-sansyo.co.jp/products/index.php?prod=12",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yura-sansyo.co.jp/products/index.php?prod=13",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yura-sansyo.co.jp/products/index.php?prod=14",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yura-sansyo.co.jp/company/iso.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yura-sansyo.co.jp/company/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yura-sansyo.co.jp/company/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yura-sansyo.co.jp/company/history.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yura-sansyo.co.jp/products/pdfviewer.php?file=handbookV8-10.pdf",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.yura-sansyo.co.jp/products/pdfviewer.php?file=handbookV8-10-02.pdf",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.yura-sansyo.co.jp/products/pdfviewer.php?file=handbookV8-10-01.pdf",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.yura-sansyo.co.jp/products/pdfviewer.php?file=handbookV8-10-03.pdf",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.yura-sansyo.co.jp/products/pdfviewer.php?file=handbookV8-12.pdf",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.yura-sansyo.co.jp/company/image/img_outline1.gif",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://pr.mono.ipros.com/yura-sansyo/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pr.mono.ipros.com/yura-sansyo/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pr.mono.ipros.com/yura-sansyo/information/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/227634/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pr.mono.ipros.com/yura-sansyo/information/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "由良産商 特販部 特販課 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.yura-sansyo.co.jp/tokuhan/",
+    "https://pr.mono.ipros.com/yura-sansyo/",
+    "https://pr.mono.ipros.com/yura-sansyo/catalog/",
+    "https://www.yura-sansyo.co.jp/",
+    "https://mono.ipros.com/company/detail/227634/catalog/",
+    "https://mono.ipros.com/company/detail/227634/category/",
+    "https://www.ipros.com/company/detail/227634/catalog/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "由良産商 特販部 特販課 会社概要 事業内容",
+   "results": [
+    "https://www.yura-sansyo.co.jp/company/outline.html",
+    "https://pr.mono.ipros.com/yura-sansyo/information/",
+    "https://mono.ipros.com/company/detail/227634/",
+    "https://pr.mono.ipros.com/yura-sansyo/product/detail/2000529587/",
+    "https://www.ipros.com/company/detail/227634/",
+    "https://mono.ipros.com/company/detail/227634/category/",
+    "https://www.yura-sansyo.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "由良産商 特販部 特販課 お問い合わせ メール",
+   "results": [
+    "https://www.yura-sansyo.co.jp/tokuhan/toiawase.html",
+    "https://www.yura-sansyo.co.jp/tokuhan/kikai.html",
+    "https://pr.mono.ipros.com/yura-sansyo/information/",
+    "https://chbs.soughtout.org/由良産商株式会社お問い合わせ-由良産商株式会社/",
+    "https://pr.mono.ipros.com/yura-sansyo/",
+    "https://mono.ipros.com/company/detail/227634/",
+    "https://www.atengineer.com/pr/yura/inquiry"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 由良産商 特販部 特販課",
+   "results": [
+    "https://note.com/yurarosa",
+    "https://note.com/yuratomoko325",
+    "https://note.com/yurarosa/n/nc977f7f4f895",
+    "https://note.com/alert_koala963/n/n47a601e4da5a",
+    "https://note.com/matsu_ec/n/n72f6b4839269",
+    "https://note.com/afterfinitude001/n/ndb0c47d82502",
+    "https://note.com/ukakamon/n/n456145b386f2"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 由良産商 特販部 特販課",
+   "results": [
+    "https://x.com/scp2saruco",
+    "https://x.com/ooimachiyura",
+    "https://x.com/rae_sasami/status/2108122607077958062",
+    "https://x.com/yura_kana_",
+    "https://x.com/yurakanae",
+    "https://x.com/rae_sasami/status/2126519451130683734",
+    "https://x.com/zan4736511/status/2107803926414479746"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 由良産商 特販部 特販課",
+   "results": [
+    "https://jp.linkedin.com/in/吉良様-ヤマサ醤油-769aa5134",
+    "https://jp.linkedin.com/in/朋子-関本-1b5b4010a",
+    "https://www.linkedin.com/pub/dir/+/由良",
+    "https://www.linkedin.com/in/nat-collins-dpt-ocs-a9310a4",
+    "https://ro.linkedin.com/in/ana-cristina-varga-0376257b",
+    "https://sg.linkedin.com/in/rag-udd-0a2b95145",
+    "https://it.linkedin.com/in/alida-guariso-46786710"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 由良産商 特販部 特販課",
+   "results": [
+    "https://www.facebook.com/pages/特販課-課長/167424986754702/",
+    "https://www.facebook.com/nnjsmsy/",
+    "https://www.facebook.com/179839628735783/posts/由良産商-新社長に由良泰雅氏httpwwwnejinewscojpnewsfastenerarchiveeid5801html/775354755850931/",
+    "https://www.facebook.com/MitsuokaLimousine/",
+    "https://www.facebook.com/pages/由良産婦人科/478189172267825/",
+    "https://www.facebook.com/nejibane.news/posts/日本でも最古の老舗商社の事業を継承しますhttpwwwneji-banejpnews20200713_07_03/3413933911991916/",
+    "https://www.facebook.com/yuragyokyou/posts/由良産特選一番摘み海苔公式サイトにて絶賛販売中こっちゃは淡路島由良では私の意味を持ちます海苔の収穫は1番回から多いところでは8番回まで収穫されているのですがこっ/1088807387833909/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "由良産商 特販部 特販課 note 社長",
+   "results": [
+    "https://pr.mono.ipros.com/yura-sansyo/information/",
+    "https://pr.mono.ipros.com/yura-sansyo/",
+    "https://mono.ipros.com/company/detail/227634/",
+    "https://www.ipros.com/company/detail/227634/",
+    "https://mono.ipros.com/company/detail/227634/news/",
+    "https://www.yura-sansyo.co.jp/tokuhan/aisatsu.html",
+    "https://www.yura-sansyo.co.jp/__testsite/company/index.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "由良産商 特販部 特販課 X 投稿",
+   "results": [
+    "https://www.yura-sansyo.co.jp/tokuhan/",
+    "https://www.yura-sansyo.co.jp/tokuhan/kikai.html",
+    "https://pr.mono.ipros.com/yura-sansyo/",
+    "https://www.yura-sansyo.co.jp/tokuhan/aisatsu.html",
+    "https://www.yura-sansyo.co.jp/",
+    "https://www.yura-sansyo.co.jp/tokuhan/toiawase.html",
+    "https://x.com/yura5unp/status/2127409276276920388"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式30頁／PDF・画像1件／外部5頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式30頁／PDF・画像1件／外部5頁・検索9回）"
+ }
+}

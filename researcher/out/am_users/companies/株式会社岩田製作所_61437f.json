@@ -1,0 +1,1651 @@
+{
+ "name": "株式会社岩田製作所",
+ "aliases": [],
+ "context": "ipros_all:特注",
+ "researched_at": "2026-12-01T15:52:48.811934+00:00",
+ "official_url": "https://www.iwata-fa.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒501-3264　岐阜県関市池尻923-1 TEL 0575-23-6161　FAX 0575-23-6160 info@iwata-fa.jp",
+    "url": "https://recruit.iwata-fa.jp/company",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "蜂須賀　慶",
+    "url": "https://recruit.iwata-fa.jp/company",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "年　商",
+    "value": "31億円（2025年）",
+    "url": "https://recruit.iwata-fa.jp/company",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "130名",
+    "url": "https://recruit.iwata-fa.jp/company",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "産業用ロボット、食品機械などの一般産業機械や航空宇宙関連の構成部品を\n              開発・製造・販売する。また、確かな技術力をもつ海外メーカーと提携し、安全対\n              策品や塗装治具の販売も行う。",
+    "url": "https://recruit.iwata-fa.jp/company",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "特注品・加工品・アッセンブリ加工品2025年発行",
+    "url": "https://www.iwata-fa.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "豊富な標準品と1個からの特注対応で、お客さまの課題を解決",
+    "url": "https://www.iwata-fa.jp/service-message",
+    "pass": 1
+   },
+   {
+    "quote": "今後もお客さまのニーズを商品化し、標準品の拡充と特注対応を通じて、現場の負担を軽減してまいります",
+    "url": "https://www.iwata-fa.jp/service-message",
+    "pass": 1
+   },
+   {
+    "quote": "特注対応／加工品（加工品でお困りではありませんか？）",
+    "url": "https://www.iwata-fa.jp/order/",
+    "pass": 1
+   },
+   {
+    "quote": "セットカラーのセミオーダー、追加工、オプション、特注品、配送について",
+    "url": "https://www.iwata-fa.jp/products/set-collar",
+    "pass": 1
+   },
+   {
+    "quote": "内径拡大や2穴、2ザクリ穴、キー溝、Dカット等の追加工、セミオーダーや特注品も1個から製作可能で、受注後3～5日後に出荷できます",
+    "url": "https://www.iwata-fa.jp/products/set-collar",
+    "pass": 1
+   },
+   {
+    "quote": "特注対応／加工品については、下記よりお問い合わせください",
+    "url": "https://www.iwata-fa.jp/products/set-collar",
+    "pass": 1
+   },
+   {
+    "quote": "特注対応／加工品については、下記よりお問い合わせください",
+    "url": "https://www.iwata-fa.jp/products/shaft-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "特注対応／加工品については、下記よりお問い合わせください",
+    "url": "https://www.iwata-fa.jp/products/bearing-roller",
+    "pass": 1
+   },
+   {
+    "quote": "特注対応／加工品については、下記よりお問い合わせください",
+    "url": "https://www.iwata-fa.jp/products/name-plate",
+    "pass": 1
+   },
+   {
+    "quote": "リニアストッパーの特注品、配送について",
+    "url": "https://www.iwata-fa.jp/products/linear-stopper",
+    "pass": 1
+   },
+   {
+    "quote": "リニアストッパーの特注品も、1個から短納期で製作いたします",
+    "url": "https://www.iwata-fa.jp/products/linear-stopper",
+    "pass": 1
+   },
+   {
+    "quote": "特注対応／加工品については、下記よりお問い合わせください",
+    "url": "https://www.iwata-fa.jp/products/linear-stopper",
+    "pass": 1
+   },
+   {
+    "quote": "特注対応／加工品については、下記よりお問い合わせください",
+    "url": "https://www.iwata-fa.jp/products/set-base",
+    "pass": 1
+   },
+   {
+    "quote": "シム・スペーサーのセミオーダー、追加工、オプション、特注品、配送について",
+    "url": "https://www.iwata-fa.jp/products/shim_spacer",
+    "pass": 1
+   },
+   {
+    "quote": "また特注品にも1個から短納期で対応しております",
+    "url": "https://www.iwata-fa.jp/products/shim_spacer",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の図面をもとに豊富な金型により安価なプレス加工での特注対応や、薄板専用レーザー加工機による板厚0.05mmなどのレーザー加工も可能です",
+    "url": "https://www.iwata-fa.jp/products/shim_spacer",
+    "pass": 1
+   },
+   {
+    "quote": "特注対応／加工品については、下記よりお問い合わせください",
+    "url": "https://www.iwata-fa.jp/products/shim_spacer",
+    "pass": 1
+   },
+   {
+    "quote": "特注対応をお願いする場合、どのようにすればよいですか？",
+    "url": "https://www.iwata-fa.jp/products/shim_spacer",
+    "pass": 1
+   },
+   {
+    "quote": "特注対応／加工品については、下記よりお問い合わせください",
+    "url": "https://www.iwata-fa.jp/products/washer",
+    "pass": 1
+   },
+   {
+    "quote": "特注対応／加工品については、下記よりお問い合わせください",
+    "url": "https://www.iwata-fa.jp/products/end-plate",
+    "pass": 1
+   },
+   {
+    "quote": "レベリングシステム（アジャスター、アジャストボルト）の特注品、証明書、配送について",
+    "url": "https://www.iwata-fa.jp/products/leveling-system",
+    "pass": 1
+   },
+   {
+    "quote": "レベリングフットの床側面にウレタンを付ける等の特注品も1個から製作いたします",
+    "url": "https://www.iwata-fa.jp/products/leveling-system",
+    "pass": 1
+   },
+   {
+    "quote": "特注対応／加工品については、下記よりお問い合わせください",
+    "url": "https://www.iwata-fa.jp/products/leveling-system",
+    "pass": 1
+   },
+   {
+    "quote": "特注対応／加工品については、下記よりお問い合わせください",
+    "url": "https://www.iwata-fa.jp/products/regulator-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "特注対応／加工品については、下記よりお問い合わせください",
+    "url": "https://www.iwata-fa.jp/products/pressure-gauge-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "特注対応／加工品については、下記よりお問い合わせください",
+    "url": "https://www.iwata-fa.jp/products/air-tube-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "規格外の特注品も1個から製作できます",
+    "url": "https://www.iwata-fa.jp/products/vacuum-pad-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "真空パッドブラケットの特注品、配送について",
+    "url": "https://www.iwata-fa.jp/products/vacuum-pad-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "真空パッドブラケットの特注品も、ニーズに合わせて1個から短納期でご提供します",
+    "url": "https://www.iwata-fa.jp/products/vacuum-pad-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "特注対応／加工品については、下記よりお問い合わせください",
+    "url": "https://www.iwata-fa.jp/products/vacuum-pad-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "エンコーダブラケットの特注品、配送について",
+    "url": "https://www.iwata-fa.jp/products/encoder-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "小ロット、大ロット問わず対応します",
+    "url": "https://www.iwata-fa.jp/products/encoder-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "特注対応／加工品については、下記よりお問い合わせください",
+    "url": "https://www.iwata-fa.jp/products/encoder-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "特注対応／加工品については、下記よりお問い合わせください",
+    "url": "https://www.iwata-fa.jp/products/camera_led-lighting-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "センサブラケットのセミオーダー、特注品、配送について",
+    "url": "https://www.iwata-fa.jp/products/sensor-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "ご要望に応じて、センサブラケットのセミオーダーや特注品も1個から承ります",
+    "url": "https://www.iwata-fa.jp/products/sensor-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "特注対応／加工品については、下記よりお問い合わせください",
+    "url": "https://www.iwata-fa.jp/products/sensor-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "ステップ（ケーブルプロテクター、スロープ）の特注品、配送について",
+    "url": "https://www.iwata-fa.jp/products/step",
+    "pass": 1
+   },
+   {
+    "quote": "小ロット、大ロット問わず対応いたします",
+    "url": "https://www.iwata-fa.jp/products/step",
+    "pass": 1
+   },
+   {
+    "quote": "特注対応／加工品については、下記よりお問い合わせください",
+    "url": "https://www.iwata-fa.jp/products/step",
+    "pass": 1
+   },
+   {
+    "quote": "特注対応／加工品については、下記よりお問い合わせください",
+    "url": "https://www.iwata-fa.jp/products/protection-cap",
+    "pass": 1
+   },
+   {
+    "quote": "特注品・加工品・アッセンブリ加工品2025年発行",
+    "url": "https://www.iwata-fa.jp/processing/products/new/",
+    "pass": 1
+   },
+   {
+    "quote": "特注品・加工品・アッセンブリ加工品2025年発行",
+    "url": "https://www.iwata-fa.jp/processing/products/discontinued/",
+    "pass": 1
+   },
+   {
+    "quote": "特注対応／加工品（加工品でお困りではありませんか？）",
+    "url": "https://www.iwata-fa.jp/order/case",
+    "pass": 1
+   },
+   {
+    "quote": "複数の製品を組み合わせた特注品にも対応します",
+    "url": "https://www.iwata-fa.jp/order/case",
+    "pass": 1
+   },
+   {
+    "quote": "特注品・加工品・アッセンブリ加工品2025年発行",
+    "url": "https://www.iwata-fa.jp/order/products/new/",
+    "pass": 1
+   },
+   {
+    "quote": "当社ではカタログ掲載品の他に、お客様から図面をいただき、一から部品を製作する特注加工品も承っております",
+    "url": "https://corporate.iwata-fa.jp/products",
+    "pass": 3
+   },
+   {
+    "quote": "また量産品だけでなく、試作など数量が少ない場合でも1個から対応いたします",
+    "url": "https://corporate.iwata-fa.jp/products",
+    "pass": 3
+   },
+   {
+    "quote": "全国のお客様からいただく特注加工品は1日400種以上",
+    "url": "https://corporate.iwata-fa.jp/products",
+    "pass": 3
+   },
+   {
+    "quote": "安心して特注加工品をお任せいただけるよう努めております",
+    "url": "https://corporate.iwata-fa.jp/products",
+    "pass": 3
+   },
+   {
+    "quote": "岩田製作所では標準機械部品の開発・製造から特注品まで幅広く対応しております",
+    "url": "https://pr.www.ipros.com/iwata/",
+    "pass": 3
+   },
+   {
+    "quote": "ありそうでなかった製品、型番製品から特注対応まで、お探しのものに素早く対応致します",
+    "url": "https://pr.www.ipros.com/iwata/",
+    "pass": 3
+   },
+   {
+    "quote": "効率的に組み合わせ、多品種・小ロットの要求に柔軟かつ的確に対応しています",
+    "url": "https://pr.www.ipros.com/iwata/",
+    "pass": 3
+   },
+   {
+    "quote": "技術者の知恵と経験を集約した工場にはプレス、平面研削盤、レーザー加工機、NC旋盤、マシニングセンター(MC)、フライス盤などの工作機械を効率的に組み合わせ、多品種・小ロットの要求に対して柔軟かつ的確に対応しています",
+    "url": "https://corporate.iwata-fa.jp/company",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "セットカラー・シム・スペーサー・センサブラケット等FA部品の通販｜岩田製作所",
+    "url": "https://www.iwata-fa.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "「バンパープロ」「トリム＆トリムシール」「塗装治具」の３つのカテゴリからサンプルをご提供致します",
+    "url": "https://www.iwata-fa.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "「バンパープロ」「トリム＆トリムシール」「塗装治具」の３つのカテゴリからサンプルをご提供致します",
+    "url": "https://www.iwata-fa.jp/service-message",
+    "pass": 1
+   },
+   {
+    "quote": "シム・スペーサーについては、航空宇宙産業における国際的な品質マネジメントシステム規格JIS Q 9100を認証取得しています",
+    "url": "https://www.iwata-fa.jp/service-message",
+    "pass": 1
+   },
+   {
+    "quote": "また、シム・スペーサーを手配するコツや、センサブラケットの標準品の利便性、CADデータを用いた取付手法などの知見も提供します",
+    "url": "https://www.iwata-fa.jp/service-message",
+    "pass": 1
+   },
+   {
+    "quote": "「バンパープロ」「トリム＆トリムシール」「塗装治具」の３つのカテゴリからサンプルをご提供致します",
+    "url": "https://www.iwata-fa.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "「バンパープロ」「トリム＆トリムシール」「塗装治具」の３つのカテゴリからサンプルをご提供致します",
+    "url": "https://www.iwata-fa.jp/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "「バンパープロ」「トリム＆トリムシール」「塗装治具」の３つのカテゴリからサンプルをご提供致します",
+    "url": "https://www.iwata-fa.jp/order/",
+    "pass": 1
+   },
+   {
+    "quote": "ベアリング固定用、シャフト固定用のほか、プレートやブラケットの取付、ドグや位置決めストッパー等、様々な使い方があります",
+    "url": "https://www.iwata-fa.jp/products/set-collar",
+    "pass": 1
+   },
+   {
+    "quote": "シャフトブラケット ｜ 機械部品・FA部品の通販【岩田製作所】",
+    "url": "https://www.iwata-fa.jp/products/shaft-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "「バンパープロ」「トリム＆トリムシール」「塗装治具」の３つのカテゴリからサンプルをご提供致します",
+    "url": "https://www.iwata-fa.jp/products/shaft-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "セパレート構造のブラケットにより、シャフトへの後付けが可能です",
+    "url": "https://www.iwata-fa.jp/products/shaft-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "シャフトブラケット （ZIPファイル 4,986KB)",
+    "url": "https://www.iwata-fa.jp/products/shaft-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "「バンパープロ」「トリム＆トリムシール」「塗装治具」の３つのカテゴリからサンプルをご提供致します",
+    "url": "https://www.iwata-fa.jp/products/bearing-roller",
+    "pass": 1
+   },
+   {
+    "quote": "「バンパープロ」「トリム＆トリムシール」「塗装治具」の３つのカテゴリからサンプルをご提供致します",
+    "url": "https://www.iwata-fa.jp/products/name-plate",
+    "pass": 1
+   },
+   {
+    "quote": "「バンパープロ」「トリム＆トリムシール」「塗装治具」の３つのカテゴリからサンプルをご提供致します",
+    "url": "https://www.iwata-fa.jp/products/set-base",
+    "pass": 1
+   },
+   {
+    "quote": "モーターベースや治具の位置決め、ベルトのテンション調整にお使いいただけます",
+    "url": "https://www.iwata-fa.jp/products/set-base",
+    "pass": 1
+   },
+   {
+    "quote": "主な種類としては、リング型スペーサーであるシムリング、簡単に板厚を変えられるラミネートシム（航空宇宙規格適合）、モーターベースやピローブロック等に使われるベース用シム等があります",
+    "url": "https://www.iwata-fa.jp/products/shim_spacer",
+    "pass": 1
+   },
+   {
+    "quote": "FA部品のトップメーカーである岩田製作所では、産業機械、光学機械、食品機械、医療機械等の機械製造業だけでなく、航空産業や宇宙産業等の機械製造分野においても納入実績があります",
+    "url": "https://www.iwata-fa.jp/products/shim_spacer",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の図面をもとに豊富な金型により安価なプレス加工での特注対応や、薄板専用レーザー加工機による板厚0.05mmなどのレーザー加工も可能です",
+    "url": "https://www.iwata-fa.jp/products/shim_spacer",
+    "pass": 1
+   },
+   {
+    "quote": "米国航空宇宙規格、ドイツ航空宇宙規格に適合した剥離式（ラミネートされた）シムです",
+    "url": "https://www.iwata-fa.jp/products/shim_spacer",
+    "pass": 1
+   },
+   {
+    "quote": "「バンパープロ」「トリム＆トリムシール」「塗装治具」の３つのカテゴリからサンプルをご提供致します",
+    "url": "https://www.iwata-fa.jp/products/washer",
+    "pass": 1
+   },
+   {
+    "quote": "「バンパープロ」「トリム＆トリムシール」「塗装治具」の３つのカテゴリからサンプルをご提供致します",
+    "url": "https://www.iwata-fa.jp/products/end-plate",
+    "pass": 1
+   },
+   {
+    "quote": "レギュレータブラケット ｜ 機械部品・FA部品の通販【岩田製作所】",
+    "url": "https://www.iwata-fa.jp/products/regulator-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "「バンパープロ」「トリム＆トリムシール」「塗装治具」の３つのカテゴリからサンプルをご提供致します",
+    "url": "https://www.iwata-fa.jp/products/regulator-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "CKD社、SMC社の小型レギュレータに対応した取付用ブラケット",
+    "url": "https://www.iwata-fa.jp/products/regulator-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "小型レギュレータブラケット （ZIPファイル 227KB)",
+    "url": "https://www.iwata-fa.jp/products/regulator-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "圧力ゲージブラケット ｜ 機械部品・FA部品の通販【岩田製作所】",
+    "url": "https://www.iwata-fa.jp/products/pressure-gauge-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "「バンパープロ」「トリム＆トリムシール」「塗装治具」の３つのカテゴリからサンプルをご提供致します",
+    "url": "https://www.iwata-fa.jp/products/pressure-gauge-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "SMC社の圧力ゲージに対応した取付用ブラケット",
+    "url": "https://www.iwata-fa.jp/products/pressure-gauge-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "圧力ゲージブラケット （ZIPファイル 281KB)",
+    "url": "https://www.iwata-fa.jp/products/pressure-gauge-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "エアチューブブラケット ｜ 機械部品・FA部品の通販【岩田製作所】",
+    "url": "https://www.iwata-fa.jp/products/air-tube-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "「バンパープロ」「トリム＆トリムシール」「塗装治具」の３つのカテゴリからサンプルをご提供致します",
+    "url": "https://www.iwata-fa.jp/products/air-tube-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "エアチューブブラケット （ZIPファイル 2,217KB)",
+    "url": "https://www.iwata-fa.jp/products/air-tube-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "真空パッドブラケット ｜ 機械部品・FA部品の通販【岩田製作所】",
+    "url": "https://www.iwata-fa.jp/products/vacuum-pad-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "産業用ロボット（多関節ロボット、スカラロボット、パラレルリンクロボット）、エアシリンダ用の真空パッドブラケットとは、ロボットやシリンダと真空パッド（バキュームパッド）をつなぐための取付金具です",
+    "url": "https://www.iwata-fa.jp/products/vacuum-pad-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "真空パッドホルダー、吸着パッドホルダー、吸着パッドブラケットとも呼ばれ、近年、導入が進む産業用ロボットに欠かせない部品の一つです",
+    "url": "https://www.iwata-fa.jp/products/vacuum-pad-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "真空パッドブラケットと取付ネジを使い、食品、半導体ウエハ、液晶、ガラス等の搬送ロボットに使われる真空パッドを最適な位置で固定します",
+    "url": "https://www.iwata-fa.jp/products/vacuum-pad-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "搬送スピードを重視する際には、薄い板厚で軽量の真空パッドブラケットが適しています",
+    "url": "https://www.iwata-fa.jp/products/vacuum-pad-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "搬送物（ワーク）の形状や重量等によって、最適な剛性のブラケットを選択する必要があります",
+    "url": "https://www.iwata-fa.jp/products/vacuum-pad-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "主要メーカーの産業用ロボットに適合する真空パッドブラケットを標準化",
+    "url": "https://www.iwata-fa.jp/products/vacuum-pad-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "岩田製作所では、様々なメーカーの産業用ロボットに対応できる真空パッドブラケットを規格品として製造、販売しています",
+    "url": "https://www.iwata-fa.jp/products/vacuum-pad-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "当社の真空パッドブラケットは、オムロン社、ヤマハ社、不二越社、エプソン社、川崎重工業社、ファナック社、三菱電機社、安川電機社等の多関節ロボット、パラレルリンクロボット、スカラロボットに対応しています",
+    "url": "https://www.iwata-fa.jp/products/vacuum-pad-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "スカラロボット用には、簡単に締め付けができるクサビ構造のブラケットもご用意しています",
+    "url": "https://www.iwata-fa.jp/products/vacuum-pad-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "材質には、耐食性に優れたステンレス（SUS304）や軽量なアルミ等を使用しており、お客様のニーズに合わせた真空パッドブラケットを豊富なバリエーションで提供できるのが当社の強みです",
+    "url": "https://www.iwata-fa.jp/products/vacuum-pad-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "真空パッドブラケットは、使用する産業用ロボットの型番を確認したうえで、搬送するワークの形状や重さ等を考慮して選定します",
+    "url": "https://www.iwata-fa.jp/products/vacuum-pad-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "ワークの形状や搬送距離等に合わせて、真空パッドブラケットで真空パッドを取り付けるネジ穴のレイアウトや固定方法を決めていきます",
+    "url": "https://www.iwata-fa.jp/products/vacuum-pad-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "産業用ロボットを生産ラインに導入するときには、どのような真空パッドブラケットが適しているかを判断するために、動作テストが必要になることがあります",
+    "url": "https://www.iwata-fa.jp/products/vacuum-pad-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "岩田製作所では、お手頃な価格で様々な形状、サイズの真空パッドブラケットをご用意していますので、産業用ロボットの動作テスト用ブラケットとしても最適です",
+    "url": "https://www.iwata-fa.jp/products/vacuum-pad-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "真空パッドブラケットの特注品、配送について",
+    "url": "https://www.iwata-fa.jp/products/vacuum-pad-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "標準品の真空ブラケットは、16時までの注文受付で当日出荷が可能です",
+    "url": "https://www.iwata-fa.jp/products/vacuum-pad-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "真空パッドブラケットの特注品も、ニーズに合わせて1個から短納期でご提供します",
+    "url": "https://www.iwata-fa.jp/products/vacuum-pad-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "CADデータが必要な場合、当社サイトから2D・3D CADデータをダウンロードできますので、真空パッドブラケットの選定や設計にご活用ください",
+    "url": "https://www.iwata-fa.jp/products/vacuum-pad-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "パラレルリンクロボット用 対応ロボット型式 一覧/エアシリンダ用 対応エアシリンダ型式 一覧",
+    "url": "https://www.iwata-fa.jp/products/vacuum-pad-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "真空パッドブラケット （ZIPファイル 402KB)",
+    "url": "https://www.iwata-fa.jp/products/vacuum-pad-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "エンコーダブラケット ｜ 機械部品・FA部品の通販【岩田製作所】",
+    "url": "https://www.iwata-fa.jp/products/encoder-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "エンコーダブラケットとは、軸タイプのロータリエンコーダを取り付けるための金具です",
+    "url": "https://www.iwata-fa.jp/products/encoder-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "エンコーダーブラケット、エンコーダー取付金具、エンコーダ用金具とも呼ばれます",
+    "url": "https://www.iwata-fa.jp/products/encoder-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "岩田製作所のエンコーダブラケットがあれば、お客様での設計や製作が不要で、すぐにご使用いただけます",
+    "url": "https://www.iwata-fa.jp/products/encoder-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "岩田製作所では、各社ロータリエンコーダの規格に合ったブラケットを取り揃えています",
+    "url": "https://www.iwata-fa.jp/products/encoder-bracket",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "商品・サービスのお問い合わせなどお気軽にご連絡ください",
+    "url": "https://www.iwata-fa.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "商品・サービスのお問い合わせなどお気軽にご連絡ください",
+    "url": "https://www.iwata-fa.jp/service-message",
+    "pass": 1
+   },
+   {
+    "quote": "商品・サービスのお問い合わせなどお気軽にご連絡ください",
+    "url": "https://www.iwata-fa.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "商品・サービスのお問い合わせなどお気軽にご連絡ください",
+    "url": "https://www.iwata-fa.jp/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "商品・サービスのお問い合わせなどお気軽にご連絡ください",
+    "url": "https://www.iwata-fa.jp/order/",
+    "pass": 1
+   },
+   {
+    "quote": "特注対応／加工品については、下記よりお問い合わせください",
+    "url": "https://www.iwata-fa.jp/products/set-collar",
+    "pass": 1
+   },
+   {
+    "quote": "特注対応／加工品については、下記よりお問い合わせください",
+    "url": "https://www.iwata-fa.jp/products/shaft-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "商品・サービスのお問い合わせなどお気軽にご連絡ください",
+    "url": "https://www.iwata-fa.jp/products/shaft-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "特注対応／加工品については、下記よりお問い合わせください",
+    "url": "https://www.iwata-fa.jp/products/bearing-roller",
+    "pass": 1
+   },
+   {
+    "quote": "商品・サービスのお問い合わせなどお気軽にご連絡ください",
+    "url": "https://www.iwata-fa.jp/products/bearing-roller",
+    "pass": 1
+   },
+   {
+    "quote": "特注対応／加工品については、下記よりお問い合わせください",
+    "url": "https://www.iwata-fa.jp/products/name-plate",
+    "pass": 1
+   },
+   {
+    "quote": "商品・サービスのお問い合わせなどお気軽にご連絡ください",
+    "url": "https://www.iwata-fa.jp/products/name-plate",
+    "pass": 1
+   },
+   {
+    "quote": "特注対応／加工品については、下記よりお問い合わせください",
+    "url": "https://www.iwata-fa.jp/products/linear-stopper",
+    "pass": 1
+   },
+   {
+    "quote": "特注対応／加工品については、下記よりお問い合わせください",
+    "url": "https://www.iwata-fa.jp/products/set-base",
+    "pass": 1
+   },
+   {
+    "quote": "商品・サービスのお問い合わせなどお気軽にご連絡ください",
+    "url": "https://www.iwata-fa.jp/products/set-base",
+    "pass": 1
+   },
+   {
+    "quote": "特注対応／加工品については、下記よりお問い合わせください",
+    "url": "https://www.iwata-fa.jp/products/shim_spacer",
+    "pass": 1
+   },
+   {
+    "quote": "特注対応／加工品については、下記よりお問い合わせください",
+    "url": "https://www.iwata-fa.jp/products/washer",
+    "pass": 1
+   },
+   {
+    "quote": "商品・サービスのお問い合わせなどお気軽にご連絡ください",
+    "url": "https://www.iwata-fa.jp/products/washer",
+    "pass": 1
+   },
+   {
+    "quote": "特注対応／加工品については、下記よりお問い合わせください",
+    "url": "https://www.iwata-fa.jp/products/end-plate",
+    "pass": 1
+   },
+   {
+    "quote": "商品・サービスのお問い合わせなどお気軽にご連絡ください",
+    "url": "https://www.iwata-fa.jp/products/end-plate",
+    "pass": 1
+   },
+   {
+    "quote": "特注対応／加工品については、下記よりお問い合わせください",
+    "url": "https://www.iwata-fa.jp/products/leveling-system",
+    "pass": 1
+   },
+   {
+    "quote": "特注対応／加工品については、下記よりお問い合わせください",
+    "url": "https://www.iwata-fa.jp/products/regulator-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "商品・サービスのお問い合わせなどお気軽にご連絡ください",
+    "url": "https://www.iwata-fa.jp/products/regulator-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "特注対応／加工品については、下記よりお問い合わせください",
+    "url": "https://www.iwata-fa.jp/products/pressure-gauge-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "商品・サービスのお問い合わせなどお気軽にご連絡ください",
+    "url": "https://www.iwata-fa.jp/products/pressure-gauge-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "特注対応／加工品については、下記よりお問い合わせください",
+    "url": "https://www.iwata-fa.jp/products/air-tube-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "商品・サービスのお問い合わせなどお気軽にご連絡ください",
+    "url": "https://www.iwata-fa.jp/products/air-tube-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "特注対応／加工品については、下記よりお問い合わせください",
+    "url": "https://www.iwata-fa.jp/products/vacuum-pad-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "特注対応／加工品については、下記よりお問い合わせください",
+    "url": "https://www.iwata-fa.jp/products/encoder-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "特注対応／加工品については、下記よりお問い合わせください",
+    "url": "https://www.iwata-fa.jp/products/camera_led-lighting-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "商品・サービスのお問い合わせなどお気軽にご連絡ください",
+    "url": "https://www.iwata-fa.jp/products/camera_led-lighting-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "特注対応／加工品については、下記よりお問い合わせください",
+    "url": "https://www.iwata-fa.jp/products/sensor-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "特注対応／加工品については、下記よりお問い合わせください",
+    "url": "https://www.iwata-fa.jp/products/step",
+    "pass": 1
+   },
+   {
+    "quote": "特注対応／加工品については、下記よりお問い合わせください",
+    "url": "https://www.iwata-fa.jp/products/protection-cap",
+    "pass": 1
+   },
+   {
+    "quote": "商品・サービスのお問い合わせなどお気軽にご連絡ください",
+    "url": "https://www.iwata-fa.jp/products/protection-cap",
+    "pass": 1
+   },
+   {
+    "quote": "商品・サービスのお問い合わせなどお気軽にご連絡ください",
+    "url": "https://www.iwata-fa.jp/processing/products/new/",
+    "pass": 1
+   },
+   {
+    "quote": "商品・サービスのお問い合わせなどお気軽にご連絡ください",
+    "url": "https://www.iwata-fa.jp/processing/products/discontinued/",
+    "pass": 1
+   },
+   {
+    "quote": "商品・サービスのお問い合わせなどお気軽にご連絡ください",
+    "url": "https://www.iwata-fa.jp/order/products/new/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせの内容をこちらにお書きください",
+    "url": "https://corporate.iwata-fa.jp/inquiry/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "岩田製作所の製品を選定することで、お客さまの設計～製作までの工数を省人化し、人手不足の課題を解決します",
+    "url": "https://www.iwata-fa.jp/service-message",
+    "pass": 1
+   },
+   {
+    "quote": "岩田製作所では、FA用機械要素部品を中心に幅広い製品を展開しています",
+    "url": "https://www.iwata-fa.jp/service-message",
+    "pass": 1
+   },
+   {
+    "quote": "日々の業務効率化や製品選びのヒントとして、コラム記事を掲載した「お役立ち情報」をぜひご覧ください",
+    "url": "https://www.iwata-fa.jp/service-message",
+    "pass": 1
+   },
+   {
+    "quote": "セットカラーのトップメーカーである岩田製作所では、常に約3,000点の製品ラインアップを在庫として取り揃えています",
+    "url": "https://www.iwata-fa.jp/products/set-collar",
+    "pass": 1
+   },
+   {
+    "quote": "一部製品については当サイトから2D・3D CADダウンロードしていただき、設計図を作成いただくことも可能です",
+    "url": "https://www.iwata-fa.jp/products/shim_spacer",
+    "pass": 1
+   },
+   {
+    "quote": "レベリングプレートとアジャストボルトが別になっている製品は、上からでも取り付けがしやすく便利です",
+    "url": "https://www.iwata-fa.jp/products/leveling-system",
+    "pass": 1
+   },
+   {
+    "quote": "カタログに、対応しているセンサ一覧表、及び各製品ページにも対応センサを記載しております",
+    "url": "https://www.iwata-fa.jp/products/sensor-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "ボルトやパイプなどに取り付け、人のけが、製品の傷や破損、異物の侵入などを防止するための塩ビ（PVC）製キャップです",
+    "url": "https://www.iwata-fa.jp/products/protection-cap",
+    "pass": 1
+   },
+   {
+    "quote": "複数の製品を組み合わせた特注品にも対応します",
+    "url": "https://www.iwata-fa.jp/order/case",
+    "pass": 1
+   },
+   {
+    "quote": "お客様のニーズに合わせて常に新製品が生まれています",
+    "url": "https://corporate.iwata-fa.jp/products",
+    "pass": 3
+   },
+   {
+    "quote": "工場内の安全対策に、さまざまな用途に対応した製品をラインアップ",
+    "url": "https://corporate.iwata-fa.jp/products",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス（60件）",
+    "url": "https://pr.www.ipros.com/iwata/",
+    "pass": 3
+   },
+   {
+    "quote": "ものづくりの原点を「お客様の声」とし、積極的にお客様のニーズを製品開発に活かしております",
+    "url": "https://pr.www.ipros.com/iwata/",
+    "pass": 3
+   },
+   {
+    "quote": "他ではなかなか真似できないニッチな製品群も、一つ一つの積み重ねで完成して参りました",
+    "url": "https://pr.www.ipros.com/iwata/",
+    "pass": 3
+   },
+   {
+    "quote": "ありそうでなかった製品、型番製品から特注対応まで、お探しのものに素早く対応致します",
+    "url": "https://pr.www.ipros.com/iwata/",
+    "pass": 3
+   },
+   {
+    "quote": "「こんな製品があったらいいな」というアイデアも随時募集しておりますので、お気軽にお問合せください",
+    "url": "https://pr.www.ipros.com/iwata/",
+    "pass": 3
+   },
+   {
+    "quote": "ものづくり中小企業製品開発等支援補助金を受ける",
+    "url": "https://corporate.iwata-fa.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "積極的にお客様のニーズを聞き取り、その情報を製品開発や生産技術に役立てています",
+    "url": "https://corporate.iwata-fa.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "他ではなかなか真似のできないニッチな製品群も、その集積のひとつ",
+    "url": "https://corporate.iwata-fa.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "アイデアがいっぱいつまった独創的な製品すべてに、お客様本位の開発姿勢が盛り込まれているのです",
+    "url": "https://corporate.iwata-fa.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "営業からフィードバックされるお客様の「あったらいいな」というニーズを分析して、製品化を検討します",
+    "url": "https://corporate.iwata-fa.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "展示会に出展したり、各産業のお客様を訪問して、オリジナル製品を広くアピール",
+    "url": "https://corporate.iwata-fa.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "また、確かな技術力をもつ海外メーカーと提携し、新製品を開発・製造する",
+    "url": "https://recruit.iwata-fa.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "例えば物流センターなどの搬送機の両端をとめるセットカラー（位置決めの部品）や、センサーの固定や取り付けに使うセンサブラケットなど、学生のみなさんには少しなじみの薄い製品かもしれません",
+    "url": "https://recruit.iwata-fa.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "当社の製品は設備機器メーカーやエンドユーザーである生産現場等に、主に商社経由で提供しています",
+    "url": "https://recruit.iwata-fa.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "そうした当社の製品開発力は、「社内の対話力」を通じて磨かれてきました",
+    "url": "https://recruit.iwata-fa.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "ものづくり中小企業製品開発等支援補助金を受ける",
+    "url": "https://recruit.iwata-fa.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "日本のものづくり産業を支える製品を創りつづけている当社で、",
+    "url": "https://corporate.iwata-fa.jp/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "そこで、セットカラーの内径や材質、シム・スペーサーのサイズや規格に基づく調整の考え方を深掘りします",
+    "url": "https://www.iwata-fa.jp/service-message",
+    "pass": 1
+   },
+   {
+    "quote": "セットカラー｜規格品・内径や材質から選べる ｜ 機械部品・FA部品の通販【岩田製作所】",
+    "url": "https://www.iwata-fa.jp/products/set-collar",
+    "pass": 1
+   },
+   {
+    "quote": "セットカラー｜規格品・内径や材質から選べる",
+    "url": "https://www.iwata-fa.jp/products/set-collar",
+    "pass": 1
+   },
+   {
+    "quote": "黒染め（鉄）や無電解ニッケルメッキ（鉄）、ステンレス、アルミ、樹脂等、様々な表面処理や材質のセットカラーを、きめ細かな内径、外径、形状で提供しています",
+    "url": "https://www.iwata-fa.jp/products/set-collar",
+    "pass": 1
+   },
+   {
+    "quote": "セットカラーの選定においては、φ３mm～φ120mmまでのラインアップがある内径の他に、幅や外径、材質（ステンレス、鉄、アルミ、樹脂）、形状（ネジや穴の数、スリット、セパレート等）、先付けか後付けかといった点がポイントになります",
+    "url": "https://www.iwata-fa.jp/products/set-collar",
+    "pass": 1
+   },
+   {
+    "quote": "リニアストッパーの材質には、鉄（黒染め）、ステンレス等が使われます",
+    "url": "https://www.iwata-fa.jp/products/linear-stopper",
+    "pass": 1
+   },
+   {
+    "quote": "リニアストッパーを設置するガイドレール、リニアウェイの型番や、リニアストッパーに求める条件をお知らせいただければ、最適な形状、材質をご提案します",
+    "url": "https://www.iwata-fa.jp/products/linear-stopper",
+    "pass": 1
+   },
+   {
+    "quote": "シム・スペーサー｜規格品・材質やサイズから選べる ｜ 機械部品・FA部品の通販【岩田製作所】",
+    "url": "https://www.iwata-fa.jp/products/shim_spacer",
+    "pass": 1
+   },
+   {
+    "quote": "シム・スペーサー｜規格品・材質やサイズから選べる",
+    "url": "https://www.iwata-fa.jp/products/shim_spacer",
+    "pass": 1
+   },
+   {
+    "quote": "材質は鉄、焼入鋼、ステンレス、真鍮（黄銅）、銅、アルミなど様々あります",
+    "url": "https://www.iwata-fa.jp/products/shim_spacer",
+    "pass": 1
+   },
+   {
+    "quote": "シム、スペーサーの材質としては金属が使われることが一般的です",
+    "url": "https://www.iwata-fa.jp/products/shim_spacer",
+    "pass": 1
+   },
+   {
+    "quote": "パッキンとしても使用できる真鍮（黄銅、C2680P等）のほか、安価な鉄（SPCC等）、食品関連のFA機械に適した耐酸性・耐食性が高いステンレス（SUS304）等があり、用途に合わせて材質を選定します",
+    "url": "https://www.iwata-fa.jp/products/shim_spacer",
+    "pass": 1
+   },
+   {
+    "quote": "ラミネートタイプの使用方法/ラミネート材質の特性",
+    "url": "https://www.iwata-fa.jp/products/shim_spacer",
+    "pass": 1
+   },
+   {
+    "quote": "材質、板厚、寸法、数量などをご確認のうえ、図面（マンガ図でも可）にて弊社まで",
+    "url": "https://www.iwata-fa.jp/products/shim_spacer",
+    "pass": 1
+   },
+   {
+    "quote": "レベリングシステムの材質には鉄やステンレス（SUS304）があり、食品機械等であれば耐食性に優れたステンレスが適しています",
+    "url": "https://www.iwata-fa.jp/products/leveling-system",
+    "pass": 1
+   },
+   {
+    "quote": "材質はSUS304製で、装置に見栄えよく設置が可能",
+    "url": "https://www.iwata-fa.jp/products/regulator-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "材質はSUS304製で、装置に見栄えよく設置が可能",
+    "url": "https://www.iwata-fa.jp/products/pressure-gauge-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "材質には、耐食性に優れたステンレス（SUS304）や軽量なアルミ等を使用しており、お客様のニーズに合わせた真空パッドブラケットを豊富なバリエーションで提供できるのが当社の強みです",
+    "url": "https://www.iwata-fa.jp/products/vacuum-pad-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "岩田製作所ではセンサを保護するガード付きブラケットや、クランプレバー付き、箱型のセンサボックス、センサスタンド（樹脂、SUS、アルミシリーズ）等、様々な種類のセンサブラケットをラインアップしています",
+    "url": "https://www.iwata-fa.jp/products/sensor-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "取付金具だけでなく、シャフトと樹脂やアルミ、ステンレスのジョイントを組み合わせたフレキシブルなセンサスタンド、高剛性のセンサブラケット等、様々なニーズに応える部品が揃っています",
+    "url": "https://www.iwata-fa.jp/products/sensor-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "材質、板厚、寸法、数量などをご確認のうえ、図面（マンガ図でも可）にて弊社まで",
+    "url": "https://www.iwata-fa.jp/products/sensor-bracket",
+    "pass": 1
+   },
+   {
+    "quote": "材質は、軽量で滑りにくいアルミ縞板製です",
+    "url": "https://www.iwata-fa.jp/products/step",
+    "pass": 1
+   },
+   {
+    "quote": "取付環境に合わせたサイズ・材質・表面処理のラインアップや高剛性タイプなど、専門メーカーならではの品揃えをご用意しております",
+    "url": "https://corporate.iwata-fa.jp/products",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "シム・スペーサーを通販で手配する際に確認したい出荷対応や — シム・スペーサーを通販で手配する際に確認したい出荷対応や 株式会社岩田製作所 https://www.iwata-fa.jp > useful > shim-spacer-online",
+    "url": "https://www.iwata-fa.jp/useful/shim-spacer-online",
+    "pass": 3
+   },
+   {
+    "quote": "取扱製品 - 株式会社岩田製作所 — 取扱製品 - 株式会社岩田製作所 株式会社岩田製作所 https://corporate.iwata-fa.jp > products",
+    "url": "https://corporate.iwata-fa.jp/products",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 岩田製作所 - Powered by イプロス — 株式会社 岩田製作所 - Powered by イプロス 製造業向け情報検索サイト イプロスものづくり https://pr.www.ipros.com > iwata",
+    "url": "https://pr.www.ipros.com/iwata/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 株式会社岩田製作所 — 会社概要 - 株式会社岩田製作所 株式会社岩田製作所 https://corporate.iwata-fa.jp > company",
+    "url": "https://corporate.iwata-fa.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 岩田製作所採用サイト — 会社概要 - 岩田製作所採用サイト 株式会社岩田製作所 https://recruit.iwata-fa.jp > company",
+    "url": "https://recruit.iwata-fa.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社岩田製作所 ｜いつも一歩前へ｜ 岩田製作所 公式サイト — 株式 会社岩田製作所 ｜いつも一歩前へ｜ 岩田製作所 公式サイト 株式会社岩田製作所 https://corporate.iwata-fa.jp",
+    "url": "https://corporate.iwata-fa.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "(株) 岩田製作所 の 会社概要 | マイナビ2028 — (株) 岩田製作所 の 会社概要 | マイナビ2028 マイナビ https://job.mynavi.jp > search > corp213531 > outline",
+    "url": "https://job.mynavi.jp/28/pc/search/corp213531/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社岩田製作所 — お問い合わせ - 株式会社岩田製作所 株式会社岩田製作所 https://corporate.iwata-fa.jp > inquiry",
+    "url": "https://corporate.iwata-fa.jp/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "ご利用ガイド ｜ 機械部品・FA部品の通販【 岩田製作所 】 — ご利用ガイド ｜ 機械部品・FA部品の通販【 岩田製作所 】 株式会社岩田製作所 https://www.iwata-fa.jp > guide",
+    "url": "https://www.iwata-fa.jp/guide/",
+    "pass": 3
+   },
+   {
+    "quote": "特定商取引法に基づく表示 - 株式会社岩田製作所 — 特定商取引法に基づく表示 - 株式会社岩田製作所 株式会社岩田製作所 https://www.iwata-fa.jp > shotorihiki",
+    "url": "https://www.iwata-fa.jp/shotorihiki",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ ｜ 機械部品・FA部品の通販【 岩田製作所 】 — お問い合わせ ｜ 機械部品・FA部品の通販【 岩田製作所 】 株式会社岩田製作所 https://www.iwata-fa.jp > contact",
+    "url": "https://www.iwata-fa.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "受注・出荷日について - 株式会社岩田製作所 — 受注・出荷日について - 株式会社岩田製作所 株式会社岩田製作所 https://www.iwata-fa.jp > guide > shipping",
+    "url": "https://www.iwata-fa.jp/guide/shipping",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "岩田製作所 (仮) (@iwata_music) / X 岩田製作所 (仮) (@iwata_music) / X X https://x.com > iwata_music",
+    "url": "https://x.com/iwata_music",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "岩田製作所 - Home | Facebook 岩田製作所 - Home | Facebook Facebook https://www.facebook.com > pages > 岩田製作所",
+    "url": "https://www.facebook.com/pages/%E5%B2%A9%E7%94%B0%E8%A3%BD%E4%BD%9C%E6%89%80/149193471815421",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.iwata-fa.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iwata-fa.jp/service-message",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iwata-fa.jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iwata-fa.jp/products/new/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iwata-fa.jp/products/discontinued/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iwata-fa.jp/processing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iwata-fa.jp/order/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iwata-fa.jp/products/set-collar",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iwata-fa.jp/products/shaft-bracket",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iwata-fa.jp/products/bearing-roller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iwata-fa.jp/products/name-plate",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iwata-fa.jp/products/linear-stopper",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iwata-fa.jp/products/set-base",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iwata-fa.jp/products/shim_spacer",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iwata-fa.jp/products/washer",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iwata-fa.jp/products/end-plate",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iwata-fa.jp/products/leveling-system",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iwata-fa.jp/products/regulator-bracket",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iwata-fa.jp/products/pressure-gauge-bracket",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iwata-fa.jp/products/air-tube-bracket",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iwata-fa.jp/products/vacuum-pad-bracket",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iwata-fa.jp/products/encoder-bracket",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iwata-fa.jp/products/camera_led-lighting-bracket",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iwata-fa.jp/products/sensor-bracket",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iwata-fa.jp/products/step",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iwata-fa.jp/products/protection-cap",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iwata-fa.jp/processing/products/new/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iwata-fa.jp/processing/products/discontinued/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iwata-fa.jp/order/case",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iwata-fa.jp/order/products/new/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.iwata-fa.jp/contents/assets/pdf/product-introduction-book.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.iwata-fa.jp/contents/assets/pdf/safety2026.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.iwata-fa.jp/contents/assets/pdf/iwatanews37.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.iwata-fa.jp/contents/assets/pdf/hanger-selection-guide.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.iwata-fa.jp/contents/assets/pdf/iwatanews36.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.iwata-fa.jp/contents/assets/pdf/assembly_flyer.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.iwata-fa.jp/contents/assets/pdf/iwatanews35.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.iwata-fa.jp/contents/assets/pdf/l_catalog/01_set-collar.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.iwata-fa.jp/contents/assets/img/products/pic_products_01.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.iwata-fa.jp/contents/assets/img/products/pic_products_02.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.iwata-fa.jp/contents/assets/img/products/pic_products_03.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.iwata-fa.jp/contents/assets/img/products/pic_products_04.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.iwata-fa.jp/contents/assets/img/products/pic_products_05.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.iwata-fa.jp/contents/assets/img/products/pic_products_06.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.iwata-fa.jp/contents/assets/img/products/pic_products_07.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.iwata-fa.jp/contents/assets/img/products/pic_products_10.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.iwata-fa.jp/contents/assets/img/products/pic_products_08.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.iwata-fa.jp/contents/assets/img/products/pic_products_09.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.iwata-fa.jp/contents/assets/img/products/cableveyor_supporter.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.iwata-fa.jp/contents/assets/img/products/pic_products_13.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://corporate.iwata-fa.jp/products",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pr.www.ipros.com/iwata/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corporate.iwata-fa.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://recruit.iwata-fa.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corporate.iwata-fa.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corporate.iwata-fa.jp/inquiry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/iwata_music",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/%E5%B2%A9%E7%94%B0%E8%A3%BD%E4%BD%9C%E6%89%80/149193471815421",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/iwata_music",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "岩田製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.iwata-fa.jp/useful/shim-spacer-online",
+    "https://corporate.iwata-fa.jp/products",
+    "https://pr.www.ipros.com/iwata/",
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://yumoparts.com/resources/blog/high-mix-low-volume-machining",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://mfg-hack.com/plastic/10134/",
+    "http://www.i-model.jp/tech/",
+    "https://www.iwata-fa.jp/useful/products"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "岩田製作所 会社概要 事業内容",
+   "results": [
+    "https://corporate.iwata-fa.jp/company",
+    "https://recruit.iwata-fa.jp/company",
+    "https://corporate.iwata-fa.jp/",
+    "https://job.mynavi.jp/28/pc/search/corp213531/outline.html",
+    "https://www.iwata-ss.jp/about/index.html",
+    "https://www.iwata-fa.jp/useful/14",
+    "https://compalyze.co.jp/company/7200001018956",
+    "https://recruit.iwata-fa.jp/job_introduction",
+    "https://mono.ipros.com/company/detail/145975/",
+    "https://corporate.iwata-fa.jp/company.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "岩田製作所 お問い合わせ メール",
+   "results": [
+    "https://corporate.iwata-fa.jp/inquiry/",
+    "https://www.iwata-fa.jp/guide/",
+    "https://www.iwata-fa.jp/shotorihiki",
+    "https://www.iwata-fa.jp/contact/",
+    "https://www.iwata-fa.jp/guide/shipping",
+    "https://www.iwata-fa.jp/guide/howto",
+    "https://www.ec-anest-iwata.com/html/email.html?srsltid=AY6E963csawopp4VCq0FR9_mvsvYY9TwTKZ2f5ITXiFzjo6EbGMHWFGM",
+    "https://www.iwata-fa.jp/guide/cancel",
+    "https://www.iwatafont.co.jp/contact/",
+    "https://www.iwata-seisakusyo.co.jp/contact"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com 岩田製作所",
+   "results": [
+    "https://note.com/deft_knot1002/n/n42cfe6e02b5e",
+    "https://note.com/masayoshi_iwata/n/nd926a00763b5",
+    "https://note.com/iwatatool_mgzn/n/n3c424a35ff7d",
+    "https://note.com/iwatatool_mgzn/n/n33a362805f70",
+    "https://note.com/iwatatool_mgzn/n/neb9fc4b18eae",
+    "https://note.com/holy_viper7334/n/n8ce2fd377b7c",
+    "https://note.com/npomijp/n/n4f81f45113f9",
+    "https://note.com/fasmcckd/n/na0303fa47892",
+    "https://note.com/web3chihousousei/n/n84f47458a080",
+    "https://note.com/iwatatool_mgzn/n/n0b71128e9cad"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:x.com 岩田製作所",
+   "results": [
+    "https://x.com/iwata_music",
+    "https://x.com/zeronoise/status/1728693703014039619",
+    "https://x.com/livingyell/status/2031535582585958807",
+    "https://x.com/Masayoshi_Iwata",
+    "https://x.com/yamanesanki1964/status/2062334562567655769",
+    "https://x.com/HexagonScrew/status/2122435353273594318",
+    "https://x.com/gpr_info/status/2030262877052121507",
+    "https://x.com/takubus_lab/status/1198212865313759234",
+    "https://x.com/bonn420",
+    "https://x.com/masaiwata"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com 岩田製作所",
+   "results": [
+    "https://jp.linkedin.com/in/kotaro-iwata-a6738831",
+    "https://jp.linkedin.com/in/%E7%A9%BA%E9%99%BD-%E5%A2%97%E7%94%B0-85170a218",
+    "https://www.linkedin.com/pub/dir/Hiroshi/Iwata/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://www.linkedin.com/pub/dir/Masahiro/Iwata",
+    "https://www.linkedin.com/pub/dir/%E8%AA%A0/+/jp-7654-Aichi,-Japan",
+    "https://www.linkedin.com/pub/dir/Kotaro/Iwata",
+    "https://jp.linkedin.com/in/%E7%BE%A9%E9%9B%84-%E5%B2%A9%E7%94%B0-b405aa56",
+    "https://jp.linkedin.com/in/%E6%AD%A3%E5%8D%9A-%E5%B2%A9%E7%94%B0-02ab11430",
+    "https://www.linkedin.com/pub/dir/%E3%81%9F%E3%81%8B/%E3%81%BE%E3%81%99%E3%81%A0"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com 岩田製作所",
+   "results": [
+    "https://www.facebook.com/pages/%E5%B2%A9%E7%94%B0%E8%A3%BD%E4%BD%9C%E6%89%80/149193471815421",
+    "https://www.facebook.com/osakadoyu.onlyone/posts/%E3%82%AA%E3%83%B3%E3%83%AA%E3%83%BC%E3%83%AF%E3%83%B3%E7%A0%94%E7%A9%B6%E4%BC%9A2018%E5%B9%B46%E6%9C%88%E4%BE%8B%E4%BC%9A%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85%E3%81%A7%E3%81%99%E7%A4%BE%E5%93%A1%E3%81%8C%E6%88%90%E9%95%B7%E3%81%A7%E3%81%8D%E3%82%8B%E9%A2%A8%E5%9C%9F%E3%82%92%E7%9B%AE%E6%8C%87%E3%81%97%E3%81%A6%E7%A4%BE%E5%93%A1%E3%81%AE%E7%9F%A5%E6%81%B5%E3%81%A8%E6%B1%97%E3%82%92%E9%87%8D%E8%A6%96%E3%81%99%E3%82%8B%E7%B5%8C%E5%96%B6%E8%AC%9B-%E5%B8%AB%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E5%B2%A9%E7%94%B0%E8%A3%BD%E4%BD%9C%E6%89%80%E4%BB%A3%E8%A1%A8%E5%8F%96%E7%B7%A0%E5%BD%B9%E7%A4%BE%E9%95%B7-%E5%B2%A9%E7%94%B0-%E4%BF%AE%E9%80%A0%E6%B0%8F/1725084284246599/",
+    "https://www.facebook.com/osamu.iwata.52/",
+    "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E5%B2%A9%E7%94%B0%E4%B8%89%E5%AE%9D%E8%A3%BD%E4%BD%9C%E6%89%80-100057263388215/",
+    "https://www.facebook.com/p/%E9%A6%AC%E5%A0%B4%E7%A7%80%E5%90%89-100004144933872/",
+    "https://www.facebook.com/masunaga.machinetools/",
+    "https://www.facebook.com/groups/1111181716678205/",
+    "https://www.facebook.com/100063546671862/posts/%E6%9C%AC%E6%97%A5%E3%81%AFg-%E7%84%BC%E3%81%8D%E8%8F%93%E5%AD%90%E8%A3%BD%E4%BD%9C%E6%89%80-iwata-coffee-%E3%81%BF%E3%81%A9%E3%82%8A%E3%81%95%E3%82%93%E5%B2%A9%E7%94%B0%E3%81%95%E3%82%93%E3%81%A8%E5%8D%8A%E5%B9%B4%E3%81%AB%E4%B8%80%E5%BA%A6%E3%81%AErigmarket%E9%96%8B%E5%82%AC%E3%81%AE%E6%97%A5%E3%83%AA%E3%83%BC%E3%82%B9%E3%82%84%E3%82%B9%E3%83%AF%E3%83%83%E3%82%B0%E3%81%9D%E3%81%97%E3%81%A6%E3%81%8B%E3%81%AA%E3%82%8A%E3%81%8A%E5%80%A4%E6%89%93%E3%81%A1%E3%81%AE%E5%AD%A3%E7%AF%80%E3%81%AE%E3%83%96%E3%83%BC%E3%82%B1/1820718163389722/",
+    "https://www.facebook.com/sekicity/posts/%E5%B7%A5%E5%A0%B4%E5%8F%82%E8%A6%B3%E6%97%A5-2%E6%97%A5%E7%9B%AE%E3%81%AE%E6%A7%98%E5%AD%90-13%E6%97%A5%E9%87%91%E3%81%AF%E3%83%90%E3%82%B9%E3%83%84%E3%82%A2%E3%83%BC%E3%81%AB%E7%94%B3%E3%81%97%E8%BE%BC%E3%81%BE%E3%82%8C%E3%81%9F8%E5%90%8D%E3%81%AE%E7%9A%86%E3%81%95%E3%82%93%E3%81%A8%E3%81%8B%E3%81%BF%E3%81%AE%E3%81%BB%E3%82%86%E3%81%9A%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%81%95%E3%82%93%E6%9C%89%E9%99%90%E4%BC%9A%E7%A4%BE%E3%82%B3%E3%83%90%E3%83%A4%E3%82%B7%E3%83%92%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%81%95%E3%82%93%E3%81%AE%E5%B7%A5%E5%A0%B4%E3%82%92%E8%A8%AA%E5%95%8F%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-%E5%B7%A5%E5%A0%B4%E3%81%AE/1584541920366020/",
+    "https://www.facebook.com/IWATATOOL/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "岩田製作所 note 社長",
+   "results": [
+    "https://note.com/iwatasusumu/all",
+    "https://note.com/noteshingo/m/ma760353a9802",
+    "https://note.com/noteshingo",
+    "https://note.com/shin_iwata",
+    "https://recruit.iwata-fa.jp/company",
+    "https://note.com/iwatasusumu/n/n331a4ee4737b",
+    "https://note.com/noteshingo/n/n492f92c1d2a7",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://recruit.iwata-fa.jp/job_introduction",
+    "https://ja.wikipedia.org/wiki/岩田聡"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "岩田製作所 X 投稿",
+   "results": [
+    "https://corporate.iwata-fa.jp/inquiry/",
+    "https://x.com/iwata_music",
+    "https://corporate.iwata-fa.jp/strengths",
+    "https://iwata.partcommunity.com/3d-cad-models/?info=iwata&languageIso=ja",
+    "https://pr.www.ipros.com/iwata/",
+    "https://syukatsu-kaigi.jp/companies/136526/jobhunt_prompt_reports",
+    "https://corporate.iwata-fa.jp/",
+    "https://iwataseisaku.com/bin/subwindows.cgi?cd=1&fid=pop",
+    "https://recruit.iwata-fa.jp/blog/",
+    "https://www.iwata-fa.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "取引先": "記載なし（3回確認済み：公式30頁／PDF・画像20件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式30頁／PDF・画像20件／外部9頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式30頁／PDF・画像20件／外部9頁・検索9回）"
+ }
+}

@@ -8,9 +8,107 @@
  ],
  "context": "統計",
  "kind": "market",
- "researched_at": "2026-11-10T18:12:07.946375+00:00",
+ "researched_at": "2026-12-01T15:57:50.929608+00:00",
  "evidence": {
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "総務省統計局経済センサス2026 - 【データで見るニッポンの産業図鑑】 日本の産業...経済センサス2026 - Facebook時系列データとは 時系列データとは、特定の対象を複数地点にわたって...経済統計チャンネル - Facebook Nov 9, 2026 · 総務省統計局. 9,480 followers · 8 talking about this. 総務省統計局は、我が国の社会・経済の変化に的確に対応しながら、国勢調査を始めとする国の重要な統計調査を企画・立案及び実施し、社会に役立つ正確な統計を作成・提供しています。 Mar 1, 2026 · 経済センサス2026 - 【データで見るニッポンの産業図鑑】 日本の産業のすがたをデータでひもとく「ニッポンの産業図鑑」を公開しました！ 「経済センサス‐活動調査」のデータをもとに、都道府県ごとの従業者数ランキングをご紹介します！",
+    "url": "https://www.facebook.com/stat.japan/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "経済センサス2026 - Facebook Jul 30, 2026 · 経済学者や民間実業家など4人の専門家によって「ビ ジネスとデータ利用」についての対談が行われ、経済 センサス- 活動調査をはじめとする統計データの活用方法につい て詳しく語られました。",
+    "url": "https://www.facebook.com/ecensus2026/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "総務省統計局 - Facebook総務省統計局 - 「キッズすたっと～探そう統計データ～」に使い方動画...経済センサス2026 - 【マンガでわかる「経済センサス‐活動調査」】......時系列データとは 時系列データとは、特定の対象を複数地点にわたって...経済センサス2026 - 【東洋経済オンライン タイアップ記事のご紹介】.... Oct 29, 2026 · 総務省統計局. 9,480 followers · 2 talking about this. 総務省統計局は、我が国の社会・経済の変化に的確に対応しながら、国勢調査を始めとする国の重要な統計調査を企画・立案及び実施し、社会に役立つ正確な統計を作成・提供しています。 Mar 31, 2019 · 「キッズすたっと～探そう統計データ～」に使い方動画を掲載！ 小・中学生向け統計データ検索サイト「キッズすたっと～探そう統計データ",
+    "url": "https://www.facebook.com/stat.japan/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   }
+  ],
   "手順・やり方": [
+   {
+    "quote": "e-Statの使い方: 統計表の探し方からCSV取得・Excel整形まで | Hakky Handbook",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "e-Statの使い方: 統計表の探し方からCSV取得・Excel整形まで",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "地域・時系列・過去年度は提供形式ごとの絞り込み方法と調査年月で確認する",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "目的の表が見つかっても、取得方法や出力設定が合わなければ、分析前にデータの確認や整形が必要です",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "統計名や必要な項目に合わせて検索し、用途に合う方法で取得して、ExcelやPythonなどの利用環境に合わせて整えます",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "検索結果で地域区分を絞る、データベースの軸を組み替える、地域別のCSVを選ぶなど、提供状況に合う方法を使います",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "過去表の取得方法は、ファイルとデータベースで異なります",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "e-Stat、jSTAT MAPの活用方法を紹介するwebサイトです",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "システムの操作方法を具体的なシナリオに沿ってご紹介する活用マニュアルなど、e-Statの利活用に役立つコンテンツを幅広く提供しています",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "（統計表の表示方法については、「表表示」を参照してください",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "統計を探す方法には、「すべて（政府統計の一覧から探す）」から公開している全ての…",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "「統計データを探す」では、統計を探す手順について解説します",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "統計を探す方法は、「すべて（政府統計一覧）から探す）」、「主要な統計（基幹統計）から探す」、「キーワードで探す（検索オプション）」などがあります",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
    {
     "quote": "ビッグデータを活用した商業動態統計調査（試験調査：家電大型専門店分野）",
     "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200553&result_page=1",
@@ -516,7 +614,281 @@
     "first_seen": "2026-11-04"
    }
   ],
+  "検索結果の抜粋": [
+   {
+    "quote": "e-Statの使い方: 統計表の探し方からCSV取得・Excel整形まで | Hakky ... — Nov 12, 2026 · e-Statで統計表を検索し、CSVやExcelでダウンロードして分析に使うまでの手順を説明します。 統計表検索とデータベース形式の違い、古い調査の取得方法、地域や時系列の絞り込み、取得後の文字コードや列指向形式の整形の注意点を実例を交えて紹介します。",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "家庭からの二酸化炭素排出量の推計に係る実態調査 試験調査",
+    "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200553&result_page=1",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "「データベースから探す」の最初は「人口推計」",
+    "url": "https://note.com/yukionoguchi/n/n72456a1984f8",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Major methods of statistics production include the method mainly based on statistical survey, method to tabulate materials held by government agencies, and method to estimate by processing and calculating other statistics and data. Statistical survey is produced in the SBJ basically following the flow as shown below.",
+    "url": "https://www.stat.go.jp/english/info/guide/2025pamphlet.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Excel の台帳を Notion へ移す進め方｜全件の照合までの手順",
+    "url": "https://gomumari.com/knowledge/keizai-census-katsuyo/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Excel の台帳を Notion へ移すには、表の形とキーを決め、型を決めてリレーションと一緒に取り込み、数式と集計を作り直してから、件数・キー・値・先頭のゼロ・空の値・リレーション・計算の結果の7つで照合します",
+    "url": "https://gomumari.com/knowledge/keizai-census-katsuyo/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Notion の公式ヘルプと API の文書の決まりと、弊社が管理表の約2千明細を移し、Notion で計算した残が移したすべてのロットで元の表と一致した照合の手順でまとめます",
+    "url": "https://gomumari.com/knowledge/keizai-census-katsuyo/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Notion AI で書類を作り、照合する進め方｜指示書とコードの分け方の実例",
+    "url": "https://gomumari.com/knowledge/keizai-census-katsuyo/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Notion AI に書類を作らせて照合するときは、手順を Notion AI への指示書、読めば決まる処理を添付のコード、1回ごとの結果を記録のデータベースに分けます",
+    "url": "https://gomumari.com/knowledge/keizai-census-katsuyo/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "分け方の問い、進める手順、誤りを仕込む照合の進め方を、弊社の記録でまとめます",
+    "url": "https://gomumari.com/knowledge/keizai-census-katsuyo/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "家庭からの二酸化炭素排出量の推計に係る実態調査 試験調査",
+    "url": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200553&result_page=1",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "e-Stat には膨大な統計表が登録されており、同じ「人口」でも「国勢調査」「人口推計」「住民基本台帳人口移動報告」など複数の調査に分かれています",
+    "url": "https://note.com/stats47/n/n7e4572d23a1b",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": ": 国勢調査 / 人口推計 / 経済センサス / 学校基本調査 / 賃金構造基本統計調査 など",
+    "url": "https://note.com/stats47/n/n7e4572d23a1b",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "市町村別農業産出額（推計）",
+    "url": "https://www.e-stat.go.jp/stat-search?toukei=00200553",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "家庭からの二酸化炭素排出量の推計に係る実態調査 試験調査",
+    "url": "https://www.e-stat.go.jp/stat-search?toukei=00200553",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "同ウェブサイトにて、四半期速報および年次推計などの各種データや解説が提供されている",
+    "url": "https://note.com/keisemi/n/naf14ab3c9062",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "各部門別に全要素生産性（TFP）を推計するために、資本サービス投入指数と資本コスト、労働投入指数と労働コスト、名目・実質の生産・中間投入、TFPの上昇率を計算した成長会計の結果等を網羅した年次データから構成される",
+    "url": "https://note.com/keisemi/n/naf14ab3c9062",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "オランダのフローニンゲン大学のチームが中心となってEU主要国、米国、韓国等について産業別に全要素生産性の推計を行ってきたデータベース",
+    "url": "https://note.com/keisemi/n/naf14ab3c9062",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "選択バイアス（特定の人だけ回答）・確証バイアス（自分の仮説に合うデータのみ見る）・生存バイアス（成功事例しか残らない）など、データが偏る構造を意識する",
+    "url": "https://isvd.or.jp/guides/data-literacy-estat-resas-guide",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "自分の仮説に合うデータだけを探す",
+    "url": "https://isvd.or.jp/guides/data-literacy-estat-resas-guide",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "人口・将来推計",
+    "url": "https://isvd.or.jp/guides/data-literacy-estat-resas-guide",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "（国立社会保障・人口問題研究所）の「日本の地域別将来推計人口（令和5年推計）」では、2020年から2050年にかけての市区町村別人口を男女・5歳階級別に公表している",
+    "url": "https://isvd.or.jp/guides/data-literacy-estat-resas-guide",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "日本の地域別将来推計人口（令和5年推計）",
+    "url": "https://isvd.or.jp/guides/data-literacy-estat-resas-guide",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "参加者を無作為に介入群と対照群に分けて効果を検証する実験デザイン",
+    "url": "https://isvd.or.jp/guides/data-literacy-estat-resas-guide",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "子どもの貧困率・地域別人口推計など社会課題に直結する統計は無料で入手できる",
+    "url": "https://isvd.or.jp/guides/data-literacy-estat-resas-guide",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "例えば「人口推計 (都道府県別 5 歳階級)」を開くと、関連として",
+    "url": "https://stats47.jp/blog/estat-7-techniques-from-unusable-to-usable",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "人口推計 (市区町村別)",
+    "url": "https://stats47.jp/blog/estat-7-techniques-from-unusable-to-usable",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "人口推計 (男女別)",
+    "url": "https://stats47.jp/blog/estat-7-techniques-from-unusable-to-usable",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "人口推計 (年次推移)",
+    "url": "https://stats47.jp/blog/estat-7-techniques-from-unusable-to-usable",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   },
+   {
+    "quote": "Chōki keizai tōkei = Estimates of Long-Term Economic Statistics of Japan Since 1868 長期経済統計",
+    "url": "https://guides.library.duke.edu/c.php?g=289736&p=1931006",
+    "pass": 3,
+    "first_seen": "2026-11-04"
+   }
+  ],
   "一次情報の探し方": [
+   {
+    "quote": "e-Statの使い方: 統計表の探し方からCSV取得・Excel整形まで | Hakky Handbook",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "e-Statの使い方: 統計表の探し方からCSV取得・Excel整形まで",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "e-Statでは統計名や項目名に応じて検索対象と入口を選び、目的の統計表を探す",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "政府統計の総合窓口（政府統計のポータルサイト）e-Statでは、統計データを統計表ファイルまたはデータベース形式で取得できます",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "統計名や必要な項目に合わせて検索し、用途に合う方法で取得して、ExcelやPythonなどの利用環境に合わせて整えます",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "統計名か項目名かで、検索先が変わります",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "e-Statは各府省が登録した統計データの検索窓口です",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "「政府統計」：政府統計名や統計の概要を探す",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "「データセット」：個別の統計表ファイルやデータベースの内容を探す",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "統計名が分からず、「医師数」「児童数」など項目名だけ分かる場合は「データセット」を選びます",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "統計名が不明：分野または統計を作成した府省から探す",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "統計名が分かる：キーワード検索で統計名を入力する",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "総務省統計局の操作マニュアルでは、総務省所管の基幹統計調査である国勢調査を、分野「人口・世帯」または組織「総務省」から探す例が示されています",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "検索結果の政府統計コード（例：00100502）を控えると、対象を識別しやすくなります",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ファイル | 統計データを探す | 政府統計の総合窓口",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
    {
     "quote": "経済センサス‐活動調査 | すべて | 統計データを探す | 政府統計の総合窓口",
     "url": "https://www.e-stat.go.jp/stat-search?toukei=00200553",
@@ -1626,96 +1998,6 @@
     "url": "https://stats47.jp/blog/estat-7-techniques-from-unusable-to-usable",
     "pass": 3,
     "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "たとえば総務省統計局の家計調査2026年7月分（9月4日公表）では、二人以上の世帯の消費支出は1世帯当たり301,245円で、前年同月比は実質3.6％の減少でした",
-    "url": "https://blog.kurashiq.com/estat-first-search-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "e-Stat の統計表 ID を最短で特定する — search-estat スキルで政府統計を 1 分で見つける｜統計で見る都道府県",
-    "url": "https://note.com/stats47/n/n7e4572d23a1b",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "e-Stat の統計表 ID を最短で特定する — search-estat スキルで政府統計を 1 分で見つける",
-    "url": "https://note.com/stats47/n/n7e4572d23a1b",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "統計で見る都道府県",
-    "url": "https://note.com/stats47/n/n7e4572d23a1b",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "「待機児童数の都道府県別データを e-Stat から取りたい」「県民所得の最新",
-    "url": "https://note.com/stats47/n/n7e4572d23a1b",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "値を 47 都道府県で比較したい」——統計担当・企画課でこの種の依頼を受",
-    "url": "https://note.com/stats47/n/n7e4572d23a1b",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "けた職員が、最初の 20-30 分を消費するのが「目的のデータがどの統計表に入っているか分からない」という状況です",
-    "url": "https://note.com/stats47/n/n7e4572d23a1b",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "e-Stat には膨大な統計表が登録されており、同じ「人口」でも「国勢調査」「人口推計」「住民基本台帳人口移動報告」など複数の調査に分かれています",
-    "url": "https://note.com/stats47/n/n7e4572d23a1b",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "e-Stat の統計表 ID (statsDataId) を 1 分で特定するワークフロー",
-    "url": "https://note.com/stats47/n/n7e4572d23a1b",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "「どの統計表に目的のデータが入っているか」を探すだけで 20-30 分かけている統計担当・企画課の職員",
-    "url": "https://note.com/stats47/n/n7e4572d23a1b",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "同じ「人口」でも調査が複数に分かれる e-Stat の構造に、毎回タブを開いて確認している方",
-    "url": "https://note.com/stats47/n/n7e4572d23a1b",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "データ取得依頼が月 5-10 件あり、探索時間を圧縮したい統計担当の方",
-    "url": "https://note.com/stats47/n/n7e4572d23a1b",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "現在は Claude Code で 47 都道府県の統計サイト",
-    "url": "https://note.com/stats47/n/n7e4572d23a1b",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "人口 10-30 万人規模の自治体では、企画課・統計担当が月 5-10 件の「データ取得依頼」を受けますが、その半分以上の時間が「該当する統計表 ID を探す」段階に消えるケースが少なくありません",
-    "url": "https://note.com/stats47/n/n7e4572d23a1b",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "e-Stat 利用規約上、商用・非商用を問わずデータ利用は自由です (出典: 政府統計の総合窓口 e-Stat 利用規約、出典明記必須)",
-    "url": "https://note.com/stats47/n/n7e4572d23a1b",
-    "pass": 3,
-    "first_seen": "2026-11-04"
    }
   ],
   "失敗・落とし穴": [
@@ -1876,183 +2158,61 @@
     "first_seen": "2026-11-04"
    }
   ],
-  "突き合わせ・推定": [
+  "実例": [
    {
-    "quote": "家庭からの二酸化炭素排出量の推計に係る実態調査 試験調査",
+    "quote": "Hakkyの案件事例や提供するソリューションを確認する",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "検索結果の政府統計コード（例：00100502）を控えると、対象を識別しやすくなります",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ただし、総務省所管の基幹統計調査である国勢調査の平成2年結果のように、データベースのみで提供される例もあります",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "検索結果で地域区分を絞る、データベースの軸を組み替える、地域別のCSVを選ぶなど、提供状況に合う方法を使います",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "検索結果画面では「集計地域区分で絞込み」から全国や都道府県などを選べます",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "総務省所管の基幹統計調査である国勢調査では、平成2年結果がデータベース形式だけで提供されています",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "検索結果の【DB】を押すと、レイアウト設定画面に進みます",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "主要な統計調査の結果表をデータベース化し、政府統計の総合窓口（ｅ－Ｓｔａｔ）を通じて、表の検索、データ抽出、表表示、グラフの作成、データのダウンロード等の機能を提供しています",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "消費者事故等に関する情報の集約及び分析の取りまとめ結果の報告",
     "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200553&result_page=1",
     "pass": 3,
-    "first_seen": "2026-11-07"
+    "first_seen": "2026-12-01"
    },
-   {
-    "quote": "「データベースから探す」の最初は「人口推計」",
-    "url": "https://note.com/yukionoguchi/n/n72456a1984f8",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Major methods of statistics production include the method mainly based on statistical survey, method to tabulate materials held by government agencies, and method to estimate by processing and calculating other statistics and data. Statistical survey is produced in the SBJ basically following the flow as shown below.",
-    "url": "https://www.stat.go.jp/english/info/guide/2025pamphlet.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Excel の台帳を Notion へ移す進め方｜全件の照合までの手順",
-    "url": "https://gomumari.com/knowledge/keizai-census-katsuyo/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Excel の台帳を Notion へ移すには、表の形とキーを決め、型を決めてリレーションと一緒に取り込み、数式と集計を作り直してから、件数・キー・値・先頭のゼロ・空の値・リレーション・計算の結果の7つで照合します",
-    "url": "https://gomumari.com/knowledge/keizai-census-katsuyo/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Notion の公式ヘルプと API の文書の決まりと、弊社が管理表の約2千明細を移し、Notion で計算した残が移したすべてのロットで元の表と一致した照合の手順でまとめます",
-    "url": "https://gomumari.com/knowledge/keizai-census-katsuyo/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Notion AI で書類を作り、照合する進め方｜指示書とコードの分け方の実例",
-    "url": "https://gomumari.com/knowledge/keizai-census-katsuyo/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Notion AI に書類を作らせて照合するときは、手順を Notion AI への指示書、読めば決まる処理を添付のコード、1回ごとの結果を記録のデータベースに分けます",
-    "url": "https://gomumari.com/knowledge/keizai-census-katsuyo/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "分け方の問い、進める手順、誤りを仕込む照合の進め方を、弊社の記録でまとめます",
-    "url": "https://gomumari.com/knowledge/keizai-census-katsuyo/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "家庭からの二酸化炭素排出量の推計に係る実態調査 試験調査",
-    "url": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200553&result_page=1",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "e-Stat には膨大な統計表が登録されており、同じ「人口」でも「国勢調査」「人口推計」「住民基本台帳人口移動報告」など複数の調査に分かれています",
-    "url": "https://note.com/stats47/n/n7e4572d23a1b",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": ": 国勢調査 / 人口推計 / 経済センサス / 学校基本調査 / 賃金構造基本統計調査 など",
-    "url": "https://note.com/stats47/n/n7e4572d23a1b",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "市町村別農業産出額（推計）",
-    "url": "https://www.e-stat.go.jp/stat-search?toukei=00200553",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "家庭からの二酸化炭素排出量の推計に係る実態調査 試験調査",
-    "url": "https://www.e-stat.go.jp/stat-search?toukei=00200553",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "同ウェブサイトにて、四半期速報および年次推計などの各種データや解説が提供されている",
-    "url": "https://note.com/keisemi/n/naf14ab3c9062",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "各部門別に全要素生産性（TFP）を推計するために、資本サービス投入指数と資本コスト、労働投入指数と労働コスト、名目・実質の生産・中間投入、TFPの上昇率を計算した成長会計の結果等を網羅した年次データから構成される",
-    "url": "https://note.com/keisemi/n/naf14ab3c9062",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "オランダのフローニンゲン大学のチームが中心となってEU主要国、米国、韓国等について産業別に全要素生産性の推計を行ってきたデータベース",
-    "url": "https://note.com/keisemi/n/naf14ab3c9062",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "選択バイアス（特定の人だけ回答）・確証バイアス（自分の仮説に合うデータのみ見る）・生存バイアス（成功事例しか残らない）など、データが偏る構造を意識する",
-    "url": "https://isvd.or.jp/guides/data-literacy-estat-resas-guide",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "自分の仮説に合うデータだけを探す",
-    "url": "https://isvd.or.jp/guides/data-literacy-estat-resas-guide",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "人口・将来推計",
-    "url": "https://isvd.or.jp/guides/data-literacy-estat-resas-guide",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "（国立社会保障・人口問題研究所）の「日本の地域別将来推計人口（令和5年推計）」では、2020年から2050年にかけての市区町村別人口を男女・5歳階級別に公表している",
-    "url": "https://isvd.or.jp/guides/data-literacy-estat-resas-guide",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "日本の地域別将来推計人口（令和5年推計）",
-    "url": "https://isvd.or.jp/guides/data-literacy-estat-resas-guide",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "参加者を無作為に介入群と対照群に分けて効果を検証する実験デザイン",
-    "url": "https://isvd.or.jp/guides/data-literacy-estat-resas-guide",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "子どもの貧困率・地域別人口推計など社会課題に直結する統計は無料で入手できる",
-    "url": "https://isvd.or.jp/guides/data-literacy-estat-resas-guide",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "例えば「人口推計 (都道府県別 5 歳階級)」を開くと、関連として",
-    "url": "https://stats47.jp/blog/estat-7-techniques-from-unusable-to-usable",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "人口推計 (市区町村別)",
-    "url": "https://stats47.jp/blog/estat-7-techniques-from-unusable-to-usable",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "人口推計 (男女別)",
-    "url": "https://stats47.jp/blog/estat-7-techniques-from-unusable-to-usable",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "人口推計 (年次推移)",
-    "url": "https://stats47.jp/blog/estat-7-techniques-from-unusable-to-usable",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   },
-   {
-    "quote": "Chōki keizai tōkei = Estimates of Long-Term Economic Statistics of Japan Since 1868 長期経済統計",
-    "url": "https://guides.library.duke.edu/c.php?g=289736&p=1931006",
-    "pass": 3,
-    "first_seen": "2026-11-04"
-   }
-  ],
-  "実例": [
    {
     "quote": "この調査では、事業所数、従業者数、売上（収入）金額等の産業横断的な事項や製造品出荷額等の産業に特化した事項などの結果を、産業分類別、地域別などの区分で提供しています",
     "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200553&result_page=1",
@@ -2581,14 +2741,6 @@
     "pass": 3,
     "first_seen": "2026-11-04"
    }
-  ],
-  "SNS・note（Facebook・検索結果の抜粋）": [
-   {
-    "quote": "総務省統計局 - Facebook総務省統計局 - 「キッズすたっと～探そう統計データ～」に使い方動画...経済センサス2026 - 【マンガでわかる「経済センサス‐活動調査」】......時系列データとは 時系列データとは、特定の対象を複数地点にわたって...経済センサス2026 - 【東洋経済オンライン タイアップ記事のご紹介】.... Oct 29, 2026 · 総務省統計局. 9,480 followers · 2 talking about this. 総務省統計局は、我が国の社会・経済の変化に的確に対応しながら、国勢調査を始めとする国の重要な統計調査を企画・立案及び実施し、社会に役立つ正確な統計を作成・提供しています。 Mar 31, 2019 · 「キッズすたっと～探そう統計データ～」に使い方動画を掲載！ 小・中学生向け統計データ検索サイト「キッズすたっと～探そう統計データ",
-    "url": "https://www.facebook.com/stat.japan/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   }
   ]
  },
  "figures": {},
@@ -2605,17 +2757,7 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/springside40/n/n108dc3f7b4a5",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://note.com/arima_planning/n/n851c719dc777",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/yyu_ki/n/nb2f4767463ae",
     "status": "ok",
     "method": "http"
    },
@@ -2625,52 +2767,12 @@
     "method": "http"
    },
    {
-    "url": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200553&result_page=1",
+    "url": "https://note.com/springside40/n/n108dc3f7b4a5",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.e-stat.go.jp/statistics/00550010",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.stat.go.jp/data/e-census/2021/kekka/index.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.e-stat.go.jp/stat-search?toukei=00200553",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/keisemi/n/naf14ab3c9062",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.lib.u-tokyo.ac.jp/sites/default/files/database/manual/text/estatnyumon.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.e-stat.go.jp/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200553&tstat=000001056219",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://gomumari.com/knowledge/keizai-census-katsuyo/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200553&result_page=1",
+    "url": "https://note.com/azasaz_a/n/nfcf8049b8ebd",
     "status": "ok",
     "method": "http"
    },
@@ -2680,27 +2782,17 @@
     "method": "http"
    },
    {
+    "url": "https://www.lib.u-tokyo.ac.jp/sites/default/files/database/manual/text/estatnyumon.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://stats47.jp/blog/estat-7-techniques-from-unusable-to-usable",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.e-stat.go.jp/stat-search/database?page=1&layout=datalist&toukei=00200553&tstat=000001095895&lid=000001176919&result_page=1&statdisp_id=0003389386",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.nihon-marketing.com/blank-1/e-stat-public-statistics-intro",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://isvd.or.jp/guides/data-literacy-estat-resas-guide",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://blog.kurashiq.com/estat-first-search-guide/",
     "status": "ok",
     "method": "http"
    },
@@ -2710,7 +2802,47 @@
     "method": "http"
    },
    {
+    "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200553&result_page=1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stat.go.jp/data/e-census/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.e-stat.go.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.e-stat.go.jp/help/operation",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stat.go.jp/data/e-census/2024/kekka.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://dashboard.e-stat.go.jp/en/timeSeries",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dashboard.e-stat.go.jp/en/?language=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.boj.or.jp/en/about/education/oshiete/statistics/h03.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stat-search.boj.or.jp/info/nme_aphelp_en.html",
     "status": "ok",
     "method": "http"
    },
@@ -2720,24 +2852,19 @@
     "method": "http"
    },
    {
-    "url": "https://guides.library.duke.edu/c.php?g=289736&p=1931006",
+    "url": "https://www.e-stat.go.jp/en/developer",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.stat.go.jp/english/",
-    "status": "ok",
-    "method": "http"
+    "url": "https://www.facebook.com/stat.japan/",
+    "status": "robots_disallowed",
+    "method": ""
    },
    {
-    "url": "https://www.researchgate.net/figure/Summary-Statistics-of-Japanese-Time-Series-Data_tbl3_228424204",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://guides.library.yale.edu/c.php?g=295893&p=1975547",
-    "status": "ok",
-    "method": "http"
+    "url": "https://www.facebook.com/ecensus2026/",
+    "status": "robots_disallowed",
+    "method": ""
    }
   ]
  },
@@ -2747,11 +2874,27 @@
    "results": [
     "https://note.com/tabino4ori/n/n196bd379345c",
     "https://note.com/s_v_s/n/n9d6328633b83",
-    "https://note.com/springside40/n/n108dc3f7b4a5",
     "https://note.com/arima_planning/n/n851c719dc777",
-    "https://note.com/yyu_ki/n/nb2f4767463ae",
     "https://note.com/mankintan/n/n65f0fa60e38d",
-    "https://note.com/azasaz_a/n/nfcf8049b8ebd"
+    "https://note.com/springside40/n/n108dc3f7b4a5",
+    "https://note.com/azasaz_a/n/nfcf8049b8ebd",
+    "https://note.com/varukyrie/n/nd0b2ed677638"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "統計（e-Stat・工業統計・経済センサス）の読み方と時系列の作り方 note",
+   "results": [
+    "https://www.stat.go.jp/info/guide/public/kouhou/index.html",
+    "https://www.lib.u-tokyo.ac.jp/sites/default/files/database/manual/text/estatnyumon.pdf",
+    "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "https://stats47.jp/blog/estat-7-techniques-from-unusable-to-usable",
+    "https://www.research-skills.com/articles/estat-howto/",
+    "https://www.e-stat.go.jp/stat-search/files?toukei=00200553&result_page=1",
+    "https://www.e-stat.go.jp/help/operation"
    ],
    "engines": [
     "ddgs:bing"
@@ -2759,98 +2902,66 @@
    "n_hits": 7
   },
   {
-   "query": "統計（e-Stat・工業統計・経済センサス）の読み方と時系列の作り方 note",
-   "results": [
-    "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200553&result_page=1",
-    "https://www.e-stat.go.jp/statistics/00550010",
-    "https://www.stat.go.jp/data/e-census/2021/kekka/index.html",
-    "https://www.e-stat.go.jp/stat-search?toukei=00200553",
-    "https://note.com/keisemi/n/naf14ab3c9062",
-    "https://www.lib.u-tokyo.ac.jp/sites/default/files/database/manual/text/estatnyumon.pdf",
-    "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200553&tstat=000001056219",
-    "https://gomumari.com/knowledge/keizai-census-katsuyo/",
-    "https://www.nihon-marketing.com/blank-1/e-stat-public-statistics-intro",
-    "https://stats47.jp/blog/estat-7-techniques-from-unusable-to-usable"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 15
-  },
-  {
    "query": "統計（e-Stat・工業統計・経済センサス）の読み方と時系列の作り方 やり方",
    "results": [
-    "https://www.e-stat.go.jp/",
-    "https://www.e-stat.go.jp/stat-search?toukei=00200553",
-    "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200553&tstat=000001056219",
-    "https://www.stat.go.jp/data/e-census/2021/kekka/index.html",
+    "https://www.stat.go.jp/info/guide/public/kouhou/index.html",
     "https://www.lib.u-tokyo.ac.jp/sites/default/files/database/manual/text/estatnyumon.pdf",
-    "https://www.youtube.com/watch?v=39NW-vGtA5k",
-    "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200553&result_page=1",
-    "https://gomumari.com/knowledge/keizai-census-katsuyo/",
-    "https://www.e-stat.go.jp/stat-search/files?toukei=00200553&result_page=1",
-    "https://www.stat.go.jp/info/guide/public/kouhou/index.html"
+    "https://www.stat.go.jp/data/e-census/index.html",
+    "https://stats47.jp/blog/estat-7-techniques-from-unusable-to-usable",
+    "https://www.research-skills.com/articles/estat-howto/",
+    "https://www.e-stat.go.jp/",
+    "https://www.e-stat.go.jp/help/operation"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 13
+   "n_hits": 7
   },
   {
    "query": "統計（e-Stat・工業統計・経済センサス）の読み方と時系列の作り方 事例",
    "results": [
-    "https://www.e-stat.go.jp/stat-search?toukei=00200553",
-    "https://www.e-stat.go.jp/",
-    "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200553&tstat=000001056219",
-    "https://www.stat.go.jp/data/e-census/2021/kekka/index.html",
+    "https://www.stat.go.jp/info/guide/public/kouhou/index.html",
     "https://www.lib.u-tokyo.ac.jp/sites/default/files/database/manual/text/estatnyumon.pdf",
-    "https://www.e-stat.go.jp/stat-search/database?page=1&layout=datalist&toukei=00200553&tstat=000001095895&lid=000001176919&result_page=1&statdisp_id=0003389386",
-    "https://www.nihon-marketing.com/blank-1/e-stat-public-statistics-intro",
-    "https://isvd.or.jp/guides/data-literacy-estat-resas-guide",
-    "https://www.e-stat.go.jp/stat-search/files?toukei=00200553&result_page=1",
-    "https://www.stat.go.jp/info/guide/public/kouhou/index.html"
+    "https://www.stat.go.jp/data/e-census/2024/kekka.html",
+    "https://www.research-skills.com/articles/estat-howto/",
+    "https://stats47.jp/blog/estat-7-techniques-from-unusable-to-usable",
+    "https://www.e-stat.go.jp/",
+    "https://www.e-stat.go.jp/help/operation"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 13
+   "n_hits": 7
   },
   {
    "query": "how to use Japanese government statistics time series",
    "results": [
     "https://dashboard.e-stat.go.jp/en/timeSeries",
+    "https://dashboard.e-stat.go.jp/en/?language=en",
+    "https://www.boj.or.jp/en/about/education/oshiete/statistics/h03.htm",
+    "https://www.stat-search.boj.or.jp/info/nme_aphelp_en.html",
     "https://www.stat-search.boj.or.jp/index_en.html",
-    "https://guides.library.duke.edu/c.php?g=289736&p=1931006",
-    "https://www.stat.go.jp/english/",
-    "https://www.researchgate.net/figure/Summary-Statistics-of-Japanese-Time-Series-Data_tbl3_228424204",
-    "https://www.youtube.com/watch?v=LOUdcHwoWP0",
-    "https://guides.library.yale.edu/c.php?g=295893&p=1975547",
-    "https://rnavi.ndl.go.jp/en/post-485394.html",
-    "https://sites.google.com/view/jpmpdata/home",
-    "https://financialliterature.com/data/boj/"
+    "https://www.e-stat.go.jp/en/developer",
+    "https://www.e-stat.go.jp/en"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 15
+   "n_hits": 7
   },
   {
    "query": "site:note.com 統計（e-Stat・工業統計・経済センサス）の読み方と時系列の作り方",
    "results": [
     "https://note.com/tabino4ori/n/n196bd379345c",
     "https://note.com/s_v_s/n/n9d6328633b83",
-    "https://note.com/springside40/n/n108dc3f7b4a5",
     "https://note.com/arima_planning/n/n851c719dc777",
-    "https://note.com/agile_kudu7242/n/n74b6b1f1a00c",
-    "https://note.com/stats47/n/n7e4572d23a1b",
+    "https://note.com/springside40/n/n108dc3f7b4a5",
+    "https://note.com/sk_code4noto/n/n95b523055fb9",
+    "https://note.com/varukyrie/n/nd0b2ed677638",
     "https://note.com/azasaz_a/n/nfcf8049b8ebd"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:bing"
    ],
    "n_hits": 7
   },
@@ -2863,13 +2974,13 @@
   {
    "query": "site:linkedin.com 統計（e-Stat・工業統計・経済センサス）の読み方と時系列の作り方",
    "results": [
-    "https://jp.linkedin.com/posts/典寿-有馬-b5b689352_japan-dashboard-e-stat日本の統計サービスはどう変-activity-7353940406360834049-JtKv",
+    "https://economicgraph.linkedin.com/",
     "https://jp.linkedin.com/pulse/introduction-time-series-predixdata-llc--1c?tl=ja",
-    "https://jp.linkedin.com/posts/oodateyoshimasa_頻度の低い定型業務は担当者の記憶に頼ると毎回思い出すコストから始まります-activity-7486540725765976064-cGiQ",
+    "https://jp.linkedin.com/pulse/intro-time-series-analysis-thu-m-pham-qx8rc?tl=ja",
     "https://jp.linkedin.com/pulse/statistical-characteristics-time-series-comprehensive-fatma-al-ajmi-beigf?tl=ja",
     "https://jp.linkedin.com/pulse/mastering-time-series-analysis-from-scratch-data-anello-marcucci-z8pbf?tl=ja",
     "https://jp.linkedin.com/pulse/copy-mastering-time-series-analysis-understanding-lag-aina-temiloluwa-igtqc?tl=ja",
-    "https://jp.linkedin.com/pulse/understanding-stationarity-differencing-transforming-ravichandran-ktwvc?tl=ja"
+    "https://jp.linkedin.com/posts/oodateyoshimasa_頻度の低い定型業務は担当者の記憶に頼ると毎回思い出すコストから始まります-activity-7486540725765976064-cGiQ"
    ],
    "engines": [
     "ddgs:google"
@@ -2879,13 +2990,13 @@
   {
    "query": "site:facebook.com 統計（e-Stat・工業統計・経済センサス）の読み方と時系列の作り方",
    "results": [
-    "https://www.facebook.com/ecensus2026/",
-    "https://www.facebook.com/ecensus2026/photos/データで見るニッポンの産業図鑑日本の産業のすがたをデータでひもとくニッポンの産業図鑑を公開しました経済センサス活動調査のデータをもとに都道府県ごとの従業者数ラン/122133293493121431/",
     "https://www.facebook.com/stat.japan/",
-    "https://www.facebook.com/ecensus2026/posts/東洋経済オンライン-タイアップ記事のご紹介東洋経済オンラインにて経済センサス-活動調査が取り上げられました地方創生の専門家によって経済センサス-活動調査の重要性/122137124313121431/",
-    "https://www.facebook.com/ecensus2026/posts/マンガでわかる経済センサス活動調査-snsで人気の漫画家4名による描き下ろし作品を先行公開しました経済センサス活動調査の仕組みや重要性を個性豊かなマンガでわかり/122130472659121431/",
+    "https://www.facebook.com/ecensus2026/photos/データで見るニッポンの産業図鑑日本の産業のすがたをデータでひもとくニッポンの産業図鑑を公開しました経済センサス活動調査のデータをもとに都道府県ごとの従業者数ラン/122133293493121431/",
+    "https://www.facebook.com/JapaneseEconomicReviewJPN/",
+    "https://www.facebook.com/ecensus2026/",
     "https://www.facebook.com/stat.japan/posts/キッズすたっと探そう統計データに使い方動画を掲載小中学生向け統計データ検索サイトキッズすたっと探そう統計データに使い方を分かりやすく説明した動画を掲載しました是/2078323622247124/",
-    "https://www.facebook.com/stat.japan/photos/キッズすたっと探そう統計データに使い方動画を掲載小中学生向け統計データ検索サイトキッズすたっと探そう統計データに使い方を分かりやすく説明した動画を掲載しました是/2078323222247164/"
+    "https://www.facebook.com/stat.japan/photos/キッズすたっと探そう統計データに使い方動画を掲載小中学生向け統計データ検索サイトキッズすたっと探そう統計データに使い方を分かりやすく説明した動画を掲載しました是/2078323222247164/",
+    "https://www.facebook.com/imakarasuugaku/videos/時系列データとは時系列データとは特定の対象を複数地点にわたって観察したデータです例えばある企業の売上を2010年から2020年まで並べたようなデータです時系列デ/693265602106958/"
    ],
    "engines": [
     "ddgs:google"
@@ -2895,66 +3006,295 @@
   {
    "query": "統計（e-Stat・工業統計・経済センサス）の読み方と時系列の作り方 note 社長",
    "results": [
-    "https://www.e-stat.go.jp/stat-search?toukei=00200553",
-    "https://www.e-stat.go.jp/",
-    "https://www.stat.go.jp/data/e-census/2021/kekka/index.html",
-    "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200553&result_page=1",
-    "https://note.com/keisemi/n/naf14ab3c9062",
+    "https://www.e-stat.go.jp/stat-search/files?toukei=00200553&result_page=1",
+    "https://www.stat.go.jp/info/guide/public/kouhou/index.html",
     "https://www.lib.u-tokyo.ac.jp/sites/default/files/database/manual/text/estatnyumon.pdf",
-    "https://www.youtube.com/watch?v=39NW-vGtA5k",
-    "https://gomumari.com/knowledge/keizai-census-katsuyo/",
-    "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200553&tstat=000001056219",
-    "https://www.stat.go.jp/info/guide/public/kouhou/index.html"
+    "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "https://www.research-skills.com/articles/estat-howto/",
+    "https://www.stat.go.jp/data/e-census/index.html",
+    "https://www.e-stat.go.jp/help/operation"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 15
+   "n_hits": 7
   },
   {
    "query": "統計（e-Stat・工業統計・経済センサス）の読み方と時系列の作り方 X 投稿",
-   "results": [
-    "https://www.e-stat.go.jp/",
-    "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200553&result_page=1",
-    "https://www.meti.go.jp/statistics/",
-    "https://data-seisaku.com/00550-meti-00550010/",
-    "https://www.e-stat.go.jp/classifications/terms/80?search_method=keyword&search_word=&komokuSearchFlg_dummy=1&komokuSearchFlg=1&info1SearchFlg_dummy=1&info1SearchFlg=1&info2SearchFlg_dummy=1&info2SearchFlg=1&revision=03&search_kind=80&base_code=0&form_build_id=form-Umt4klH1AkZsxYNaf6_Xn-KRpaRHUwZQbg3U6JKus-c&form_id=main_form&op=search&searchboxShow1=1&searchboxShow2=0&searchboxShow3=0&source=main&page=&srchcndId=",
-    "https://gomumari.com/knowledge/keizai-census-katsuyo/",
-    "https://www.lib.u-tokyo.ac.jp/sites/default/files/database/manual/text/estatnyumon.pdf",
-    "https://x.com/MIC_JAPAN/status/939010801771229184",
-    "https://www.stat.go.jp/data/e-census/2021/kekka/index.html",
-    "https://www.stat.go.jp/info/guide/public/kouhou/index.html"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 14
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "how to use Japanese government statistics time series site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/posts/krstnmllr_%F0%9D%97%AA%F0%9D%97%B5%F0%9D%98%86-%F0%9D%98%84%F0%9D%97%BC%F0%9D%97%BF%F0%9D%97%B8%F0%9D%97%B6%F0%9D%97%BB%F0%9D%97%B4-%F0%9D%98%84%F0%9D%97%B6%F0%9D%98%81%F0%9D%97%B5-%F0%9D%97%BA%F0%9D%97%AE%F0%9D%97%B0%F0%9D%97%BF%F0%9D%97%BC-activity-7513326676307529729-tPkU",
-    "https://uk.linkedin.com/company/office-for-national-statistics",
-    "https://es.linkedin.com/in/dai-taniguchi",
-    "https://jp.linkedin.com/in/takatoshi-sasaki-40488752/en",
-    "https://www.linkedin.com/posts/andrewyng_major-program-launch-data-analytics-professional-activity-7312898538789605376-sWy0",
-    "https://www.linkedin.com/company/bureau-of-labor-statistics",
-    "https://www.linkedin.com/pulse/non-traditional-data-sources-official-statistics-munthir-ndn7f",
-    "https://sg.linkedin.com/in/olivia-quek-mizumura-305254172",
-    "https://www.linkedin.com/posts/lazarus-ai_bringing-agentic-ai-to-japans-public-sector-activity-7505309498866024448-HFL3",
-    "https://ca.linkedin.com/in/snow-lin"
+    "https://www.linkedin.com/posts/intuition-publication_statistics-time-series-analysiscompilation-activity-7216273633097207808-RfUg",
+    "https://www.linkedin.com/advice/1/how-can-you-use-time-series-analysis-economics-skills-economics",
+    "https://ca.linkedin.com/in/katy-champagne-88412995",
+    "https://hk.linkedin.com/in/chenyangwang0818",
+    "https://uk.linkedin.com/in/marisa-rama-2b858831",
+    "https://ca.linkedin.com/in/melissaramkissoon",
+    "https://sg.linkedin.com/in/glenntoh"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 17
+   "n_hits": 7
   }
  ],
  "missing": {},
- "new_this_run": {},
- "runs": 26,
+ "new_this_run": {
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "総務省統計局経済センサス2026 - 【データで見るニッポンの産業図鑑】 日本の産業...経済センサス2026 - Facebook時系列データとは 時系列データとは、特定の対象を複数地点にわたって...経済統計チャンネル - Facebook Nov 9, 2026 · 総務省統計局. 9,480 followers · 8 talking about this. 総務省統計局は、我が国の社会・経済の変化に的確に対応しながら、国勢調査を始めとする国の重要な統計調査を企画・立案及び実施し、社会に役立つ正確な統計を作成・提供しています。 Mar 1, 2026 · 経済センサス2026 - 【データで見るニッポンの産業図鑑】 日本の産業のすがたをデータでひもとく「ニッポンの産業図鑑」を公開しました！ 「経済センサス‐活動調査」のデータをもとに、都道府県ごとの従業者数ランキングをご紹介します！",
+    "url": "https://www.facebook.com/stat.japan/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "経済センサス2026 - Facebook Jul 30, 2026 · 経済学者や民間実業家など4人の専門家によって「ビ ジネスとデータ利用」についての対談が行われ、経済 センサス- 活動調査をはじめとする統計データの活用方法につい て詳しく語られました。",
+    "url": "https://www.facebook.com/ecensus2026/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "e-Statの使い方: 統計表の探し方からCSV取得・Excel整形まで | Hakky Handbook",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "e-Statの使い方: 統計表の探し方からCSV取得・Excel整形まで",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "地域・時系列・過去年度は提供形式ごとの絞り込み方法と調査年月で確認する",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "目的の表が見つかっても、取得方法や出力設定が合わなければ、分析前にデータの確認や整形が必要です",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "統計名や必要な項目に合わせて検索し、用途に合う方法で取得して、ExcelやPythonなどの利用環境に合わせて整えます",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "検索結果で地域区分を絞る、データベースの軸を組み替える、地域別のCSVを選ぶなど、提供状況に合う方法を使います",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "過去表の取得方法は、ファイルとデータベースで異なります",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "e-Stat、jSTAT MAPの活用方法を紹介するwebサイトです",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "システムの操作方法を具体的なシナリオに沿ってご紹介する活用マニュアルなど、e-Statの利活用に役立つコンテンツを幅広く提供しています",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "（統計表の表示方法については、「表表示」を参照してください",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "統計を探す方法には、「すべて（政府統計の一覧から探す）」から公開している全ての…",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "「統計データを探す」では、統計を探す手順について解説します",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "統計を探す方法は、「すべて（政府統計一覧）から探す）」、「主要な統計（基幹統計）から探す」、「キーワードで探す（検索オプション）」などがあります",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "e-Statの使い方: 統計表の探し方からCSV取得・Excel整形まで | Hakky ... — Nov 12, 2026 · e-Statで統計表を検索し、CSVやExcelでダウンロードして分析に使うまでの手順を説明します。 統計表検索とデータベース形式の違い、古い調査の取得方法、地域や時系列の絞り込み、取得後の文字コードや列指向形式の整形の注意点を実例を交えて紹介します。",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "e-Statの使い方: 統計表の探し方からCSV取得・Excel整形まで | Hakky Handbook",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "e-Statの使い方: 統計表の探し方からCSV取得・Excel整形まで",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "e-Statでは統計名や項目名に応じて検索対象と入口を選び、目的の統計表を探す",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "政府統計の総合窓口（政府統計のポータルサイト）e-Statでは、統計データを統計表ファイルまたはデータベース形式で取得できます",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "統計名や必要な項目に合わせて検索し、用途に合う方法で取得して、ExcelやPythonなどの利用環境に合わせて整えます",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "統計名か項目名かで、検索先が変わります",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "e-Statは各府省が登録した統計データの検索窓口です",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "「政府統計」：政府統計名や統計の概要を探す",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "「データセット」：個別の統計表ファイルやデータベースの内容を探す",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "統計名が分からず、「医師数」「児童数」など項目名だけ分かる場合は「データセット」を選びます",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "統計名が不明：分野または統計を作成した府省から探す",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "統計名が分かる：キーワード検索で統計名を入力する",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "総務省統計局の操作マニュアルでは、総務省所管の基幹統計調査である国勢調査を、分野「人口・世帯」または組織「総務省」から探す例が示されています",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "検索結果の政府統計コード（例：00100502）を控えると、対象を識別しやすくなります",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ファイル | 統計データを探す | 政府統計の総合窓口",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "Hakkyの案件事例や提供するソリューションを確認する",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "検索結果の政府統計コード（例：00100502）を控えると、対象を識別しやすくなります",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ただし、総務省所管の基幹統計調査である国勢調査の平成2年結果のように、データベースのみで提供される例もあります",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "検索結果で地域区分を絞る、データベースの軸を組み替える、地域別のCSVを選ぶなど、提供状況に合う方法を使います",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "検索結果画面では「集計地域区分で絞込み」から全国や都道府県などを選べます",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "総務省所管の基幹統計調査である国勢調査では、平成2年結果がデータベース形式だけで提供されています",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "検索結果の【DB】を押すと、レイアウト設定画面に進みます",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "主要な統計調査の結果表をデータベース化し、政府統計の総合窓口（ｅ－Ｓｔａｔ）を通じて、表の検索、データ抽出、表表示、グラフの作成、データのダウンロード等の機能を提供しています",
+    "url": "https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "消費者事故等に関する情報の集約及び分析の取りまとめ結果の報告",
+    "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200553&result_page=1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ]
+ },
+ "runs": 27,
  "first_researched_at": "2026-11-04T23:57:45.491837+00:00"
 }

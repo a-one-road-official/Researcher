@@ -1,0 +1,1252 @@
+{
+ "name": "Toray Advanced Materials Korea Inc.",
+ "aliases": [],
+ "context": "旧営業リスト｜Carbon/CNT/Composite｜未接触",
+ "researched_at": "2026-12-01T15:50:30.755921+00:00",
+ "official_url": "https://www.torayamk.com/",
+ "identified_by": "search:yahoo_jp:Toray Advanced Materials Korea",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "設立日",
+    "value": "設立日：1999年12月01日",
+    "url": "https://www.torayamk.com/jp/company/about.asp",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "2,400名",
+    "url": "https://www.torayamk.com/jp/company/about.asp",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "連絡先": [
+   {
+    "quote": "우편 및 E-mail 접수는 받지 않습니다.",
+    "url": "https://www.torayamk.com/ko/careers/process.asp",
+    "pass": 1
+   },
+   {
+    "quote": "郵便及びE-mailでは受け付けておりません",
+    "url": "https://www.torayamk.com/jp/careers/process.asp",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "約90年の歴史を有するグローバルな先端材料企業の日本東レの先端 技術力とグローバルマーケティング競争力に、韓国科学産業の底力である最高の技術と品質競争力を融合し、世界に誇れる企業として成長してきました",
+    "url": "https://www.torayamk.com/jp/company/about.asp",
+    "pass": 1
+   },
+   {
+    "quote": "東レ尖端素材はグローバルな先端材料企業である日本東レグループの子会社として、企業運営において模範となっています",
+    "url": "https://www.torayamk.com/jp/company/about.asp",
+    "pass": 1
+   },
+   {
+    "quote": "韓国の優れた人的資源や価格競争力に、日本東レグループの先端技術力とグローバルマーケティング力を加え世界に誇る競争力を備え持つ素材企業として認められています",
+    "url": "https://www.torayamk.com/jp/company/about.asp",
+    "pass": 1
+   },
+   {
+    "quote": "Toray Advanced Materials Korea Inc. | 研究・技術開発 | 東レ株式会社",
+    "url": "https://www.toray.co.jp/technology/organization/global/glo_003.html",
+    "pass": 3
+   },
+   {
+    "quote": "TCM製品は、日本で開発、設計、試作され、タイの子会社であるCarbon Magic Thailandにおいて最適化された工程と最先端の機器を使用して量産されています",
+    "url": "https://www.cf-composites.toray/ja/aboutus/global/",
+    "pass": 3
+   },
+   {
+    "quote": "Nihonbashi Mitsui Tower, 1-1, Nihonbashi-Muromachi 2-chome, Chuo-ku, Tokyo 103-8666, Japan",
+    "url": "https://www.cf-composites.toray/aboutus/sales/asia.html",
+    "pass": 3
+   },
+   {
+    "quote": "Nakanoshima Mitsui Bldg., 3-3, Nakanoshima 3-chome, Kita-ku, Osaka 530-8222, Japan",
+    "url": "https://www.cf-composites.toray/aboutus/sales/asia.html",
+    "pass": 3
+   },
+   {
+    "quote": "215-1 Miyoshi, Maibara, Shiga 521-0023, Japan",
+    "url": "https://www.cf-composites.toray/aboutus/sales/asia.html",
+    "pass": 3
+   },
+   {
+    "quote": "Nihonbashi TI Bldg., 1-1, Nihonbashi-Honcho 3-chome, Chuo-ku, Tokyo 103-0023, Japan",
+    "url": "https://www.cf-composites.toray/aboutus/sales/asia.html",
+    "pass": 3
+   },
+   {
+    "quote": "TAK produces TORAYCA® carbon fiber in Korea for customers in Asia as well as customers worldwide. The fiber is used for various industrial applications, such as pressure vessels, automobiles, civil engineering works and sports and leisure products. It also closely communicates with Toray Japan and its Asian sales channels to develop new business.",
+    "url": "https://www.cf-composites.toray/aboutus/global/",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese automobile manufacturers and the stagnant European market. The",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese Subsidiaries 480.3 502.9 +22.7 (+4.7%)",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese Subsidiaries 15.7 15.2 -0.5 (-3.2%)",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese Subsidiaries 482.1 501.0 +19.0 (+3.9%)",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese Subsidiaries 22.0 24.3 +2.2 (+10.2%)",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "While the resins business was affected by the production decline in the Japanese",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese Subsidiaries 65.2 64.2 -1.0 (-1.5%)",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese Subsidiaries 1.2 1.6 +0.4 (+29.4%)",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "◼ Japanese Subsidiaries",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "The engineering business remained steady overall, though revenue of a Japanese",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese Subsidiaries 246.4 261.6 +15.2 (+6.2%)",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese Subsidiaries 11.1 14.2 +3.2 (+28.4%)",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "was steady in Japan and overseas, but the business was affected by the",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese Subsidiaries 42.6 43.1 +0.5 (+1.2%)",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese Subsidiaries 1.0 1.1 +0.2 (+16.4%)",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "reciprocal tariffs by the U.S. under the Trump administration. There are also concerns of an economic slowdown in the Japanes e economy, caused by a",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "▌ Japanese subsidiaries",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "• Expect to be impacted by the NHI drug price revision in Japan, but expect sales",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Also, enhance efforts to control costs and improve yields at affiliates outside Japan in particular",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "in Japan*5 *6 *7 2.45 million tons 25% reduction 28% reduction 20% reduction",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "*2. Toray calculates the CO2 emissions reduced throughout the value chain of products in accordance with the chemical sector guidelines of the Japan Chemical Industry Association and the International Council of Chemical Associations (ICCA).",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "*5. In Japan, Toray works to surpass the reduction target set for the industrial sector by the Japanese government (absolute emissions reduced by 38% by FY 2030) in its comprehensive plan (Cabinet decision on October 22, 2021) based on Japan’s Act on",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Parliament, the Japan Carbon Fiber Manufacturers Association (JCMA) under the Japan Chemical Fibers Association",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "東レ尖端素材はグローバルな先端材料企業である日本東レグループの子会社として、企業運営において模範となっています",
+    "url": "https://www.torayamk.com/jp/company/about.asp",
+    "pass": 1
+   },
+   {
+    "quote": "子会社の障害者の事業場「ハッピーウィズ」発足",
+    "url": "https://www.torayamk.com/jp/company/history01.asp",
+    "pass": 1
+   },
+   {
+    "quote": "「子会社型障がい者標準事業場」設立協約の締結",
+    "url": "https://www.torayamk.com/jp/company/history01.asp",
+    "pass": 1
+   },
+   {
+    "quote": "TCM製品は、日本で開発、設計、試作され、タイの子会社であるCarbon Magic Thailandにおいて最適化された工程と最先端の機器を使用して量産されています",
+    "url": "https://www.cf-composites.toray/ja/aboutus/global/",
+    "pass": 3
+   },
+   {
+    "quote": "TORAY PMCはToray Advanced Compositesの子会社で、熱可塑性複合材料部材を製造しています",
+    "url": "https://www.cf-composites.toray/ja/aboutus/global/",
+    "pass": 3
+   },
+   {
+    "quote": "当社の連結子会社であるToray Advanced Materials Korea Inc.（以下「TAK社」）は、同じく当社の連結子会社であるToray Chemical Korea Inc.（以下「TCK社」）の株式を公開買付けにより取得することを決定いたしましたので、お知らせいたします",
+    "url": "https://www.toray.co.jp/news/article.html?contentId=e88noyux",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、100％子会社であるTAK社を通じ、2014年2月にTCK社株式の過半を取得し連結子会社化しました",
+    "url": "https://www.toray.co.jp/news/article.html?contentId=e88noyux",
+    "pass": 3
+   },
+   {
+    "quote": "TAK社は、韓国国内の法令等に従い、TCK社の上場廃止を進める予定であり、その一環として、この度、二回目の公開買付けを実施することとしました",
+    "url": "https://www.toray.co.jp/news/article.html?contentId=e88noyux",
+    "pass": 3
+   },
+   {
+    "quote": "関連当事者への該当状況 TCK社はTAK社の子会社であるため、関連当事者に該当します",
+    "url": "https://www.toray.co.jp/news/article.html?contentId=e88noyux",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue 2,464.6 2,563.3 +98.7 (+4.0%)",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "*2: Estimated compensation to employees accompanying the production transfer from Toray Plastics (Shenzhen) Ltd., a resin compound manufacturing and sales",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Provision for Product Warranties*1 ▲ 1.8 - +1.8",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue and Core Operating Income by Segment and",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "attributed to part of a product in line with input proportions of raw materials with those characteristics.",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "The water treatment business posted an increase in both revenue and core",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "The engineering business remained steady overall, though revenue of a Japanese",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue Core Operating Income",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Toray expects increase in revenue and core operating income through capture of demand recovery in the Fibers & Textiles and Performance Chemicals segments and expansion of",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Expanding revenues from businesses related to Sustainability Innovation Business (*1) and",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue of growth business fields",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "<Impact from the U.S. tariff measures> Expect decrease in revenue and core",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue 2,464.6 2,563.3 2,670.0 2,800.0",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue from Sustainability Innovation",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "per unit of revenue in production",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Water usage per unit of revenue in",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Quarterly Revenue by Segment",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Quarterly Revenue of Performance Chemicals by Sub-segments",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Quarterly Revenue of Carbon Fiber Composite Materials by Sub-segments",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Quarterly Revenue of Major Subsidiaries and Regions",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "or promotion of Toray Industries, Inc. by MSCI. MSCI services and data are the property of MSCI or its information providers, and are provided ‘as-is’ and without warranty. MSCI names and logos are trademarks or service marks OF MSCI.",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "DELTA-TECH/DELTA-PREG（DELTA）",
+    "url": "https://www.cf-composites.toray/ja/aboutus/global/",
+    "pass": 3
+   },
+   {
+    "quote": "DELTA-PREGは、親会社のDELTA-TECHが開発・設計した独自製品を製造するプリプレグメーカーです",
+    "url": "https://www.cf-composites.toray/ja/aboutus/global/",
+    "pass": 3
+   },
+   {
+    "quote": "In November 2019, the Korea Toray R&D Center was established in the Magok district of Seoul to efficiently advance development of next-generation technology. The headquarters functions of TAK have also been relocated here, and their marketing and R&D functions have been consolidated to enable accurate understanding of customer needs in a timely manner, and proposal of attractive solutions.",
+    "url": "https://www.toray.com/technology/organization/global/glo_003.html",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing and marketing of PET film, PET film fabricated products, polyester filament yarns, polyester staple fibers, spunbond non-woven fabrics, carbon fibers, water treatment products and PPS resin and compound",
+    "url": "https://www.cf-composites.toray/aboutus/sales/asia.html",
+    "pass": 3
+   },
+   {
+    "quote": "Research, development, design, manufacturing and marketing of CFRP composite",
+    "url": "https://www.cf-composites.toray/aboutus/sales/asia.html",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacture and marketing of thermoplastic composites for the footwear and consumer electronics markets.",
+    "url": "https://www.cf-composites.toray/aboutus/sales/asia.html",
+    "pass": 3
+   },
+   {
+    "quote": "Lingang International Industrial Community, Foshan City, Gangdong Province",
+    "url": "https://www.cf-composites.toray/aboutus/sales/asia.html",
+    "pass": 3
+   },
+   {
+    "quote": "Toray International India Private Limited (TIID)",
+    "url": "https://www.cf-composites.toray/aboutus/sales/asia.html",
+    "pass": 3
+   },
+   {
+    "quote": "Export of Toray Group products; importation and direct trading of raw materials, materials and products for the Toray Group",
+    "url": "https://www.cf-composites.toray/aboutus/sales/asia.html",
+    "pass": 3
+   },
+   {
+    "quote": "Planning, import and export of various garment products",
+    "url": "https://www.cf-composites.toray/aboutus/sales/asia.html",
+    "pass": 3
+   },
+   {
+    "quote": "Marketing of end products, sunglasses, TORAYVINO™, TORAYSEE™, torelete®, guts and apparel for fishing",
+    "url": "https://www.cf-composites.toray/aboutus/sales/asia.html",
+    "pass": 3
+   },
+   {
+    "quote": "We began producing TORAYCA® PAN-based carbon fiber in 1971, and it has since become recognized as the de facto standard for technical excellence and quality for carbon fiber across aerospace, sporting goods, motorsport and industrial applications.",
+    "url": "https://www.cf-composites.toray/aboutus/global/",
+    "pass": 3
+   },
+   {
+    "quote": "TORAYCA® carbon fiber exhibits exceptional mechanical properties, excellent processability and is available across the globe from a secure and stable supply chain.",
+    "url": "https://www.cf-composites.toray/aboutus/global/",
+    "pass": 3
+   },
+   {
+    "quote": "TAK produces TORAYCA® carbon fiber in Korea for customers in Asia as well as customers worldwide. The fiber is used for various industrial applications, such as pressure vessels, automobiles, civil engineering works and sports and leisure products. It also closely communicates with Toray Japan and its Asian sales channels to develop new business.",
+    "url": "https://www.cf-composites.toray/aboutus/global/",
+    "pass": 3
+   },
+   {
+    "quote": "ZOLTEK is a global leader in the production of industrial-grade large-tow carbon fiber and carbon fiber intermediate products for use in wind turbine blades, automotive parts, thermoplastic compounding, offshore drilling, civil engineering, marine works and various other commercial products.",
+    "url": "https://www.cf-composites.toray/aboutus/global/",
+    "pass": 3
+   },
+   {
+    "quote": "Since 2014, ZOLTEK has been a member of the Toray group and has expanded its production capacity to meet the world's growing demand. It is expected that large-tow carbon fibers will be used more frequently in automobile structures in the future.",
+    "url": "https://www.cf-composites.toray/aboutus/global/",
+    "pass": 3
+   },
+   {
+    "quote": "DELTA-TECH / DELTA-PREG (DELTA)",
+    "url": "https://www.cf-composites.toray/aboutus/global/",
+    "pass": 3
+   },
+   {
+    "quote": "III. Progress of Medium-Term Management Program,",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Project AP-G 2025",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "share (an increase 2 yen compared with the previous fiscal year).",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "In line with the resolution at the Board of Directors meeting in November 2024 (total repurchase price of shares: up",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "to 100 billion yen), the total repurchase price of shares has reached 54.7 billion yen (56 million shares) by the end of",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "April 2025.",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "* Difference from the previous fiscal year",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Share of profit (loss) of investments",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Profit Before Tax 59.6 114.3 +54.7 (+91.9%)",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Profit Attributable to Owners of Parent 21.9 77.9 +56.0 (+255.8%)",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "decrease in profit mainly from stagnation of the U.S. and European EV markets.",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "*1: Costs required for the replacement or repair of products that may be defective among some products for the industrial applications that the Company has manufactured",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "*2: Estimated compensation to employees accompanying the production transfer from Toray Plastics (Shenzhen) Ltd., a resin compound manufacturing and sales",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Provision for Product Warranties*1 ▲ 1.8 - +1.8",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Property, Plant and Equipment 1,081.1 1,109.6 +28.5",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Specifically, in the Performance Chemicals segment, profit has",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "significantly improved, due mainly to demand recovery in Chinese",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "in the previous fiscal year.",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "overseas products. The industrial applications fell short of a full recovery especially",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "in the automobile applications, due to the impact of the production decrease in",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Toray has started mass production of ARTORAYTM series, nonwoven fabric",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "composed of olefin filament yarn, at its proprietary production facility of Shiga Plant.",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "The full-fledged launch of the products began in April 2025. The Company offers",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "three types of products according to different applications, with the focus on",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Toray started to adopt the mass balance approach*1 from April 2025, in",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "アメリカに拠点を置くボーイング社やその他のお客様に炭素繊維複合材料を効率的に供給するため、ボーイング社のComposite Manufacturing Center（コンポジット製造センター）に隣接するCMAタコマ工場で、1992年に炭素繊維プリプレグの生産が開始しました",
+    "url": "https://www.cf-composites.toray/ja/aboutus/global/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing and marketing of PET film, PET film fabricated products, polyester filament yarns, polyester staple fibers, spunbond non-woven fabrics, carbon fibers, water treatment products and PPS resin and compound",
+    "url": "https://www.cf-composites.toray/aboutus/sales/asia.html",
+    "pass": 3
+   },
+   {
+    "quote": "Research, development, design, manufacturing and marketing of CFRP composite",
+    "url": "https://www.cf-composites.toray/aboutus/sales/asia.html",
+    "pass": 3
+   },
+   {
+    "quote": "Lingang International Industrial Community, Foshan City, Gangdong Province",
+    "url": "https://www.cf-composites.toray/aboutus/sales/asia.html",
+    "pass": 3
+   },
+   {
+    "quote": "We began producing TORAYCA® PAN-based carbon fiber in 1971, and it has since become recognized as the de facto standard for technical excellence and quality for carbon fiber across aerospace, sporting goods, motorsport and industrial applications.",
+    "url": "https://www.cf-composites.toray/aboutus/global/",
+    "pass": 3
+   },
+   {
+    "quote": "TAK produces TORAYCA® carbon fiber in Korea for customers in Asia as well as customers worldwide. The fiber is used for various industrial applications, such as pressure vessels, automobiles, civil engineering works and sports and leisure products. It also closely communicates with Toray Japan and its Asian sales channels to develop new business.",
+    "url": "https://www.cf-composites.toray/aboutus/global/",
+    "pass": 3
+   },
+   {
+    "quote": "ZOLTEK is a global leader in the production of industrial-grade large-tow carbon fiber and carbon fiber intermediate products for use in wind turbine blades, automotive parts, thermoplastic compounding, offshore drilling, civil engineering, marine works and various other commercial products.",
+    "url": "https://www.cf-composites.toray/aboutus/global/",
+    "pass": 3
+   },
+   {
+    "quote": "of fixed assets of LG Toray Hungary Battery Separator Kft., a joint venture accounted for by the equity method, caused by the",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "*1: Costs required for the replacement or repair of products that may be defective among some products for the industrial applications that the Company has manufactured",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "*2: Estimated compensation to employees accompanying the production transfer from Toray Plastics (Shenzhen) Ltd., a resin compound manufacturing and sales",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Property, Plant and Equipment 1,081.1 1,109.6 +28.5",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "overseas products. The industrial applications fell short of a full recovery especially",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese automobile manufacturers and the stagnant European market. The",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "composed of olefin filament yarn, at its proprietary production facility of Shiga Plant.",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "manufacturing its TORAYLONTM acrylic staple fiber. This approach attributes",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Toray has decided to invest in a new production facility at Nasu Plant, which is a",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "xEV automotive capacitor film, a material for advanced electric components. The",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "The aerospace applications recovered steadily. Among general the industrial",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Aerospace 90.9 31% 104.9 35% +15%",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial 172.6 59% 165.6 55% -4%",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "reciprocal tariffs by the U.S. under the Trump administration. There are also concerns of an economic slowdown in the Japanes e economy, caused by a",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "▌ Industrial applications",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "• Expect increase of plant-related business at an engineering subsidiary",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "blade applications, and will aim for full operation of plant by expanding",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "capacity including shutdown of production lines",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "(compressed hydrogen gas) tank demand. The aerospace applications are",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "*5. In Japan, Toray works to surpass the reduction target set for the industrial sector by the Japanese government (absolute emissions reduced by 38% by FY 2030) in its comprehensive plan (Cabinet decision on October 22, 2021) based on Japan’s Act on",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Parliament, the Japan Carbon Fiber Manufacturers Association (JCMA) under the Japan Chemical Fibers Association",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Aerospace 17.8 21.7 23.2 28.2 90.9 27.5 25.9 24.0 27.4 104.9",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial 44.2 44.0 37.9 46.4 172.6 43.3 41.5 39.1 41.8 165.6",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "■ Selected for indices used by GPIF",
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Toray Advanced Materials Korea Inc. | 研究・技術開発 - 東レ — Toray Advanced Materials Korea Inc. | 研究・技術開発 - 東レ TORAY https://www.toray.co.jp > organization > global > glo_003",
+    "url": "https://www.toray.co.jp/technology/organization/global/glo_003.html",
+    "pass": 3
+   },
+   {
+    "quote": "Toray Advanced Materials Korea Inc.[TAK] — Toray Advanced Materials Korea Inc.[TAK] Toray https://www.toray.com > organization > global > glo_003",
+    "url": "https://www.toray.com/technology/organization/global/glo_003.html",
+    "pass": 3
+   },
+   {
+    "quote": "Toray Advanced Materials Korea - 도레이첨단소재 — Toray Advanced Materials Korea - 도레이첨단소재 도레이첨단소재 https://www.torayamk.com > jpmobile > company > about",
+    "url": "https://www.torayamk.com/jpmobile/company/about.asp",
+    "pass": 3
+   },
+   {
+    "quote": "Toray Advanced Materials Korea Inc.による Toray Chemical ... — Toray Advanced Materials Korea Inc.による Toray Chemical ... TORAY https://www.toray.co.jp > news > article",
+    "url": "https://www.toray.co.jp/news/article.html?contentId=e88noyux",
+    "pass": 3
+   },
+   {
+    "quote": "Toray Advanced Materials Korea - 도레이첨단소재 — Toray Advanced Materials Korea - 도레이첨단소재 도레이첨단소재 https://www.torayamk.com > news_vi...",
+    "url": "https://www.torayamk.com/en/pr/news_view.asp?id=10331",
+    "pass": 3
+   },
+   {
+    "quote": "Toray Advanced Materials Korea Inc - Bloomberg.com — Toray Advanced Materials Korea Inc - Bloomberg.com Bloomberg.com https://www.bloomberg.com > profile",
+    "url": "https://www.bloomberg.com/profile/company/TRSHNZ:KS",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Toray Advanced Materials Korea General manager - 이승섭 Toray Advanced Materials Korea General manager - 이승섭 LinkedIn India https://in.linkedin.com > 승섭-이-b86...",
+    "url": "https://in.linkedin.com/in/%EC%8A%B9%EC%84%AD-%EC%9D%B4-b8602a221",
+    "pass": 3
+   },
+   {
+    "quote": "Youngil Kim 님 - Toray Advanced Materials Korea - LinkedIn Youngil Kim 님 - Toray Advanced Materials Korea - LinkedIn LinkedIn https://kr.linkedin.com > ...",
+    "url": "https://kr.linkedin.com/in/youngil-kim-4b4050162",
+    "pass": 3
+   },
+   {
+    "quote": "정지근 Jeong Ji Keun 님 - Toray Advanced Materials Korea 정지근 Jeong Ji Keun 님 - Toray Advanced Materials Korea LinkedIn https://kr.linkedin.com > 정지근-jeon...",
+    "url": "https://kr.linkedin.com/in/%EC%A0%95%EC%A7%80%EA%B7%BC-jeong-ji-keun-b07b397a",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.torayamk.com/ko/main/main.asp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.torayamk.com/ko/company/about.asp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.torayamk.com/jp/main/main.asp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.torayamk.com/ko/company/ceo.asp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.torayamk.com/ko/company/history01.asp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.torayamk.com/ko/company/ideology.asp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.torayamk.com/ko/careers/notice.asp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.torayamk.com/ko/careers/process.asp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.torayamk.com/ko/careers/talent.asp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.torayamk.com/ko/careers/system.asp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.torayamk.com/jp/company/about.asp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.torayamk.com/jp/company/ceo.asp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.torayamk.com/jp/company/history01.asp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.torayamk.com/jp/company/ideology.asp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.torayamk.com/jp/careers/process.asp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.torayamk.com/jp/careers/talent.asp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.torayamk.com/jp/careers/system.asp",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.toray.co.jp/technology/organization/global/glo_003.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cf-composites.toray/ja/aboutus/global/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.toray.com/technology/organization/global/glo_003.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.toray.co.jp/technology/organization/global/glo_003.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.toray.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.toray.co.jp/news/article.html?contentId=e88noyux",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.toray.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.toray.co.jp/technology/organization/global/glo_003.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.toray.com/technology/organization/global/glo_003.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cf-composites.toray/aboutus/sales/asia.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.toraytac.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.toray.com/technology/organization/global/glo_003.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cf-composites.toray/aboutus/global/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.toraycma.com/toray-and-convergent-manufacturing-technologies-partner-to-advance-digital-engineering-for-aerospace-and-industrial-applications/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.toraytac.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.toray.com/technology/organization/global/glo_002.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cf-composites.toray/aboutus/sales/asia.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://growjo.com/company/Toray_Advanced_Composites",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/TRSHNZ:KS",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://lightsource.ai/m/suppliers/toray-composite-materials-america-inc",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://in.linkedin.com/in/%EC%8A%B9%EC%84%AD-%EC%9D%B4-b8602a221",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://kr.linkedin.com/in/youngil-kim-4b4050162",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://kr.linkedin.com/in/%EC%A0%95%EC%A7%80%EA%B7%BC-jeong-ji-keun-b07b397a",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Toray Advanced Materials Korea",
+   "results": [
+    "https://www.torayamk.com/en/main/main.asp",
+    "https://www.bloomberg.com/profile/company/TRSHNZ:KS",
+    "https://www.toray.com/technology/organization/global/glo_003.html",
+    "https://www.torayamk.com/jp/main/main.asp",
+    "https://www.toray.com/",
+    "https://sh33021.tradekorea.com/company.do",
+    "https://ne-np.facebook.com/pages/Toray-Advanced-Materials-Korea-Inc/113537433663477",
+    "https://panjiva.com/Toray-Advanced-Materials-Korea-Inc/4364007",
+    "https://www.torayamk.com/en/company/about.asp",
+    "https://www.toray.co.jp/technology/organization/global/glo_003.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Toray Advanced Materials Korea 日本 導入",
+   "results": [
+    "https://www.toray.co.jp/technology/organization/global/glo_003.html",
+    "https://www.torayamk.com/jp/pr/news_view.asp?id=10413",
+    "https://www.cf-composites.toray/ja/aboutus/global/",
+    "https://www.toray.com/technology/organization/global/glo_003.html",
+    "https://www.toray.co.jp/news/article.html?contentId=vrj0o1ew",
+    "https://www.jetro.go.jp/biznews/2024/05/7f262f09f59b7d5c.html",
+    "https://finance.biggo.jp/news/8f7e0771-3012-4b5f-ba7f-7b0800febee0",
+    "https://www.torayamk.com/jp/pr/news_view.asp?id=10426",
+    "https://prtimes.jp/main/html/rd/p/000000277.000095868.html",
+    "https://www.torayamk.com/jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Toray Advanced Materials Korea 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.toray.co.jp/technology/organization/global/glo_003.html",
+    "https://www.toray.com/",
+    "https://www.torayamk.com/jpmobile/company/about.asp",
+    "https://www.toray.co.jp/news/article.html?contentId=e88noyux",
+    "https://www.cf-composites.toray/ja/aboutus/sales/asia.html",
+    "https://www.water.toray/ja/about/presence/",
+    "https://www.toray.co.jp/technology/organization/global/glo_002.html",
+    "https://www.toray.co.jp/network/",
+    "https://www.uniform.toray/global/",
+    "https://www.torayamk.com/en/main/main.asp"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Toray Advanced Materials Korea Japan",
+   "results": [
+    "https://www.toray.com/",
+    "https://www.toray.co.jp/technology/organization/global/glo_003.html",
+    "https://www.toray.com/technology/organization/global/glo_003.html",
+    "https://www.cf-composites.toray/aboutus/sales/asia.html",
+    "https://www.toraytac.com/",
+    "https://en.wikipedia.org/wiki/Toray_Industries",
+    "https://www.kedglobal.com/chemical-industry/newsView/ked202405220016",
+    "https://www.bloomberg.com/profile/company/TRSHNZ:KS",
+    "https://www.toray.eu/",
+    "https://www.torayamk.com/en/company/about.asp"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Toray Advanced Materials Korea manufacturing customer case study",
+   "results": [
+    "https://www.toraytac.com/",
+    "https://www.toray.com/technology/organization/global/glo_003.html",
+    "https://www.cf-composites.toray/aboutus/global/",
+    "https://www.toraycma.com/toray-and-convergent-manufacturing-technologies-partner-to-advance-digital-engineering-for-aerospace-and-industrial-applications/",
+    "https://www.youtube.com/watch?v=MkCOYyewRsY",
+    "https://www.torayamk.com/en/sustainability/growth.asp",
+    "https://www.bloomberg.com/profile/company/TRSHNZ:KS",
+    "https://www.water.toray/knowledge/globaltechnicalsupport/",
+    "https://www.investkorea.org/ik-en/bbs/i-465/detail.do?ntt_sn=492715",
+    "https://www.casestudies.com/customer/toray-advanced-materials-korea-inc"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Toray Advanced Materials Korea white label OR reseller OR partner program",
+   "results": [
+    "https://www.toraytac.com/",
+    "https://www.toray.com/technology/organization/global/glo_002.html",
+    "https://www.cf-composites.toray/aboutus/sales/asia.html",
+    "https://www.torayamk.com/en/pr/news_view.asp?id=10331",
+    "https://www.toraycma.com/toray-and-convergent-manufacturing-technologies-partner-to-advance-digital-engineering-for-aerospace-and-industrial-applications/",
+    "https://sh33021.tradekorea.com/company.do",
+    "https://www.toray.com/technology/organization/global/glo_003.html",
+    "https://www.toray-intl.com/network/global3/",
+    "https://www.torayamk.com/en/sustainability/growth.asp",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Toray Advanced Materials Korea founded funding employees revenue",
+   "results": [
+    "https://www.toray.com/ir/pdf/lib/lib_a545.pdf",
+    "https://growjo.com/company/Toray_Advanced_Composites",
+    "https://www.bloomberg.com/profile/company/TRSHNZ:KS",
+    "https://lightsource.ai/m/suppliers/toray-composite-materials-america-inc",
+    "https://tracxn.com/d/companies/toray-advanced-composites/__TaIPP2jKyHpFx3P1MBqEZAG94p6Zdj6yJdVxQKD53Uc",
+    "https://www.torayamk.com/en/pr/news_list.asp",
+    "https://indiankanoon.org/doc/124035340/",
+    "https://www.nonwovens-industry.com/company-profile/toray-polytech-nantong/",
+    "https://en.wikipedia.org/wiki/Toray_Industries",
+    "https://www.emis.com/php/company-profile/KR/Toray_Advanced_Materials_Korea_Inc_en_3519776.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com Toray Advanced Materials Korea",
+   "results": [
+    "https://note.com/china_case/n/n47f0f9221457",
+    "https://note.com/aru343/n/n3b1d4367d925?hl=en",
+    "https://note.com/careercompass_c/n/n4520b5a03ed3?hl=en",
+    "https://note.com/hirokimiyano/n/n3fbbcda32e8f?hl=en",
+    "https://note.com/nazetuyoi/n/nd2539f58ff36?hl=en",
+    "https://note.com/umaki11/n/n362da38667e2?hl=en",
+    "https://note.com/scatty/n/n7c8cde0ae037?hl=en",
+    "https://note.com/angler_kazuoka/n/n9af9618a11a4?hl=en",
+    "https://note.com/ahooxo/n/nc951139f91ae?hl=en",
+    "https://note.com/boozerjp/n/n1f90f4a2dbc9?hl=en"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com Toray Advanced Materials Korea",
+   "results": [
+    "https://x.com/ramesh_vd/status/2126320243547242509/photo/1",
+    "https://x.com/AviationDefens",
+    "https://x.com/PAN_based_CFs",
+    "https://x.com/ogawa_tter/status/1886252033927458824",
+    "https://x.com/JapSoc4NeuSci"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 5
+  },
+  {
+   "query": "site:linkedin.com Toray Advanced Materials Korea",
+   "results": [
+    "https://in.linkedin.com/in/%EC%8A%B9%EC%84%AD-%EC%9D%B4-b8602a221",
+    "https://ee.linkedin.com/company/toray-industries-inc-",
+    "https://kr.linkedin.com/in/youngil-kim-4b4050162",
+    "https://kr.linkedin.com/in/%EC%A0%95%EC%A7%80%EA%B7%BC-jeong-ji-keun-b07b397a",
+    "https://kr.linkedin.com/in/in-cheol-jeong-36a4b511b",
+    "https://www.linkedin.com/company/torayadvancedcomposites",
+    "https://kr.linkedin.com/in/kyu-suk-lee-36a28244",
+    "https://kr.linkedin.com/in/junoh-lee-b3b340173",
+    "https://kr.linkedin.com/in/hyemin-park-b69506106",
+    "https://kr.linkedin.com/in/영섭-김-59824979"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com Toray Advanced Materials Korea",
+   "results": [
+    "https://www.facebook.com/toray.tck/",
+    "https://www.facebook.com/Shivalik.exim/",
+    "https://www.facebook.com/StartupSelfieOfficial/photos/china-has-reportedly-taken-a-major-step-forward-in-advanced-materials-by-mass-pr/1365111668980613/",
+    "https://www.facebook.com/seungman.choi/",
+    "https://m.facebook.com/motorvox.com.ec/photos/%F0%9D%97%9B%F0%9D%98%86%F0%9D%98%82%F0%9D%97%BB%F0%9D%97%B1%F0%9D%97%AE%F0%9D%97%B6-%F0%9D%97%A0%F0%9D%97%BC%F0%9D%98%81%F0%9D%97%BC%F0%9D%97%BF-%F0%9D%97%9A%F0%9D%97%BF%F0%9D%97%BC%F0%9D%98%82%F0%9D%97%BD-%F0%9D%98%86-%F0%9D%97%A7%F0%9D%97%BC%F0%9D%97%BF%F0%9D%97%AE%F0%9D%98%86-%F0%9D%97%9A%F0%9D%97%BF%F0%9D%97%BC%F0%9D%98%82%F0%9D%97%BD-%F0%9D%98%80%F0%9D%97%B2-%F0%9D%98%82%F0%9D%97%BB%F0%9D%97%B2%F0%9D%97%BB-%F0%9D%97%AE-%F0%9D%97%B9%F0%9D%97%AE-%F0%9D%97%BB%F0%9D%98%82%F0%9D%97%B2%F0%9D%98%83%F0%9D%97%AE-%F0%9D%97%B2%F0%9D%97%BF%F0%9D%97%AE-%F0%9D%97%B1%F0%9D%97%B2-%F0%9D%97%B9%F0%9D%97%AE-%F0%9D%97%BA%F0%9D%97%BC%F0%9D%98%83%F0%9D%97%B6%F0%9D%97%B9%F0%9D%97%B6%F0%9D%97%B1%F0%9D%97%AE%F0%9D%97%B1-%F0%9D%97%AE-%F0%9D%98%81%F0%9D%97%BF%F0%9D%97%AE%F0%9D%98%83%C3%A9/483051094099091/",
+    "https://www.facebook.com/EntegrisInc/posts/join-entegris-at-icpt-2026-october-1922-in-seoul-south-korea-to-explore-our-late/1730640665730703/",
+    "https://www.facebook.com/groups/1933252080246931/posts/4064573390448112/",
+    "https://www.facebook.com/monopo.tokyo/posts/-news-toray-100%E5%91%A8%E5%B9%B4%E4%BC%81%E6%A5%AD%E5%BA%83%E5%91%8A-monopo-tokyo%E3%81%AF%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB%E3%81%AB%E4%BA%8B%E6%A5%AD%E3%82%92%E5%B1%95%E9%96%8B%E3%81%99%E3%82%8B%E5%85%88%E7%AB%AF%E7%B4%A0%E6%9D%90%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BCtoray%E3%81%AE%E5%89%B5%E7%AB%8B100%E5%91%A8%E5%B9%B4%E3%82%92%E8%A8%98%E5%BF%B5%E3%81%97%E3%81%9F%E4%BC%81%E6%A5%AD%E5%BA%83%E5%91%8A%E3%81%8A%E3%82%88/1505583804800771/",
+    "https://www.facebook.com/Toray-Advanced-Materials-Korea-Inc-554386181295852/",
+    "https://www.facebook.com/TORAY-Advanced-Materials-Korea-131157590273895/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Toray Advanced Materials Korea note 社長",
+   "results": [
+    "https://www.toray.co.jp/technology/organization/global/glo_003.html",
+    "https://www.toray.co.jp/news/article.html?contentId=e88noyux",
+    "https://www.torayamk.com/jp/sustainability/environment01.asp",
+    "https://www.investkorea.org/ik-jp/bbs/i-835/detail.do?ntt_sn=467195",
+    "https://www.toray.co.jp/technology/organization/global/glo_004.html",
+    "https://www.toray.co.jp/news/article.html?contentId=fmrn8iua",
+    "https://www.openwork.jp/a0910000000Fqv6/compa/a0C1000001HqS3H/",
+    "https://www.torayamk.com/jp/company/ceo.asp",
+    "https://www.youtube.com/watch?v=Rzo6Uwi4vvs",
+    "https://www.torayamk.com/en/company/ceo.asp"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Toray Advanced Materials Korea X 投稿",
+   "results": [
+    "https://www.torayamk.com/jp/main/main.asp",
+    "https://www.toray.co.jp/technology/organization/global/glo_003.html",
+    "https://www.toray.co.jp/technology/news/",
+    "https://www.toray.com/technology/organization/global/glo_004.html",
+    "https://100th.toray/symposium/index-en.html",
+    "https://www.torayamk.com/jp/pr/news_list.asp",
+    "https://x.com/toray_i/status/1569702485023150084",
+    "https://www.atpress.ne.jp/news/5427449",
+    "https://www.investkorea.org/ik-jp/bbs/i-835/detail.do?ntt_sn=467195",
+    "https://www.torayamk.com/en/main/main.asp"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式17頁／PDF・画像0件／外部24頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式17頁／PDF・画像0件／外部24頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式17頁／PDF・画像0件／外部24頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式17頁／PDF・画像0件／外部24頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式17頁／PDF・画像0件／外部24頁・検索13回）"
+ }
+}

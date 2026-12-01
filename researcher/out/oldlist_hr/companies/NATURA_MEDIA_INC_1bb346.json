@@ -1,0 +1,416 @@
+{
+ "name": "NATURA MEDIA INC.",
+ "aliases": [],
+ "context": "旧営業リスト｜Carbon/CNT/Composite｜未接触",
+ "researched_at": "2026-12-01T15:49:49.555619+00:00",
+ "official_url": "http://naturamedia.us/",
+ "identified_by": "search:ddgs:bing:NATURA MEDIA INC.",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Download Series Program",
+    "url": "http://naturamedia.us/",
+    "pass": 1
+   },
+   {
+    "quote": "the best value to customers with advanced products and competitive prices. Our products have",
+    "url": "http://naturamedia.us/",
+    "pass": 1
+   },
+   {
+    "quote": "digital printing market Natura Media Inc. is a leading manufacturer of digital printing",
+    "url": "http://naturamedia.us/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "digital printing market Natura Media Inc. is a leading manufacturer of digital printing",
+    "url": "http://naturamedia.us/",
+    "pass": 1
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "NaturaMedia Inc . | Seoul - Facebook NaturaMedia Inc . | Seoul - Facebook Facebook https://www.facebook.com > ... > Chemical Company",
+    "url": "https://www.facebook.com/p/NaturaMedia-Inc-100069896094686/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://naturamedia.us/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "http://www.naturamedia.co.kr/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://dnpamerica.com/products_services_printing_media_solutions/?d1=for_japanese_customer",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.recyclingtoday.com/news/wm-to-close-natura-pcr-film-recycling/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.inktec-europe.com/natura-media/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fjtex.co.jp/hansoku/printer-supply/inkjet-media/natura-media/natura-media/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.naturamedia.co.kr/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://dpg.schillers.com/brands/shop/ALL-By-Natura-Media",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.inktec-europe.com/natura-media/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960Ub2XRzb_XLxhTYg41IcwlF_tWQpoa3g2c9wd_m4Br1tOQqWbE",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.esri.com/content/dam/esrisites/en-us/media/fliers/natura.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://capitalscoalition.org/wp-content/uploads/2026/10/Case-Study-Natura-1.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://whitesharkmedia.com/white-label-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.intermedia.com/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.suffdigital.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/natura-media-inc/426044419",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.startupfrequency.com/?industry=Media",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mdpi.com/2071-1050/13/20/11328",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/p/NaturaMedia-Inc-100069896094686/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "NATURA MEDIA INC.",
+   "results": [
+    "https://naturamedia.us/",
+    "http://www.naturamedia.co.kr/",
+    "https://www.zoominfo.com/c/natura-media-inc/426044419",
+    "https://smpcorps.com/smp-becomes-natura-media-us-office/",
+    "https://www.bloomberg.com/profile/company/0657463D:KS",
+    "https://app.indexbox.io/companies/profile/2848239/",
+    "http://naturamedia.us/",
+    "https://naturamedia.us/natura/",
+    "https://www.natura.io/",
+    "https://natura.inc/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "NATURA MEDIA INC. 日本 導入",
+   "results": [
+    "https://naturamedia.us/",
+    "http://www.naturamedia.co.kr/",
+    "https://dnpamerica.com/products_services_printing_media_solutions/?d1=for_japanese_customer",
+    "https://www.recyclingtoday.com/news/wm-to-close-natura-pcr-film-recycling/",
+    "https://www.prnewswire.com/news-releases/natura-announces-agreement-to-sell-avon-international-and-reinforces-focus-on-latin-america-302560527.html",
+    "https://www.natura-tec.com/",
+    "https://www.nature.com/",
+    "https://investors.nov.com/news-releases/news-release-details/nov-announces-sale-advanced-nuclear-development-company-shepherd/",
+    "https://www.linkedin.com/company/naturabrasil"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "NATURA MEDIA INC. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://naturamedia.us/",
+    "https://naturamedia.us/contact/global-network/",
+    "https://www.inktec-europe.com/natura-media/",
+    "https://www.fjtex.co.jp/hansoku/printer-supply/inkjet-media/natura-media/natura-media/",
+    "http://www.naturamedia.co.kr/",
+    "https://www.large-format-printer.jp/supply-category/natura/",
+    "https://www.natura-ad.com/",
+    "https://www.natera.com/",
+    "https://natura-japan.co.jp/company/",
+    "https://www.importinfo.com/natura-media-inc"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "NATURA MEDIA INC. Japan",
+   "results": [
+    "https://naturamedia.us/",
+    "http://www.naturamedia.co.kr/",
+    "https://dpg.schillers.com/brands/shop/ALL-By-Natura-Media",
+    "https://www.inktec-europe.com/natura-media/",
+    "https://naturamedia.us/introduction/",
+    "https://www.facebook.com/p/NaturaMedia-Inc-100069896094686/?locale=ja_JP",
+    "https://natura.inc/imprint",
+    "https://www.nature.com/",
+    "https://ntrl.co.jp/company/en/",
+    "http://naturamedia.us/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "NATURA MEDIA INC. manufacturing customer case study",
+   "results": [
+    "https://naturamedia.us/introduction/",
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960Ub2XRzb_XLxhTYg41IcwlF_tWQpoa3g2c9wd_m4Br1tOQqWbE",
+    "https://www.esri.com/content/dam/esrisites/en-us/media/fliers/natura.pdf",
+    "https://capitalscoalition.org/wp-content/uploads/2017/09/Case-Study-Natura-1.pdf",
+    "https://www.advancemediany.com/manufacturing-company-case-study/",
+    "https://vcmintegrity.org/case-study/natura-cosmetics/",
+    "https://markforged.com/resources/case-studies",
+    "https://www.athenaswc.com/case-studies/",
+    "https://www.stratasys.com/en/resources/case-studies/",
+    "https://www.casestudies.com/company/latinmedioscom/case-study/natura-customer-case-study"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "NATURA MEDIA INC. white label OR reseller OR partner program",
+   "results": [
+    "https://naturamedia.us/",
+    "https://whitesharkmedia.com/white-label-program/",
+    "https://www.intermedia.com/resellers",
+    "https://www.suffdigital.com/partners",
+    "https://propellant.media/programmatic-partner-academy/",
+    "https://www.mycompanyworks.com/reseller",
+    "https://www.conquestgraphics.com/about-us/resellers-brokers?srsltid=AY6E962qJlIdQh5LPNq56brr551ewConKoQmSC9AMYlym-JoevYWMv3i",
+    "https://rambunctiousrhino.com/compare/best-white-label-digital-marketing-fulfillment-providers",
+    "https://www.10comwebdevelopment.com/whitelabel-reseller-program",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "NATURA MEDIA INC. founded funding employees revenue",
+   "results": [
+    "https://www.zoominfo.com/c/natura-media-inc/426044419",
+    "https://naturamedia.us/introduction/",
+    "https://www.startupfrequency.com/?industry=Media",
+    "https://www.mdpi.com/2071-1050/13/20/11328",
+    "https://growjo.com/company/Luna_Media",
+    "https://bullfincher.io/",
+    "https://leadiq.com/c/natura-co/5acba4c7480000cd00f710d9",
+    "https://www.crunchbase.com/organization/natura-0414",
+    "https://ri.natura.com.br/en/noticias/natura-completes-corporate-streamlining-delivering-strong-profitability-growth-and-net-income-of-nearly-r-1-billion/",
+    "https://www.emis.com/php/company-profile/KR/Natura_Media_Inc_en_13798771.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com NATURA MEDIA INC.",
+   "results": [
+    "https://note.com/evolve_media/n/n6bcacadaa9ca?hl=en",
+    "https://note.com/vinc_note/n/nfe675612ccf3?hl=en",
+    "https://note.com/m_miyamoto_529/n/nd94c0b1b5587?hl=en",
+    "https://note.com/sp4note/n/n768adb3dad81?hl=en",
+    "https://note.com/yskmjp/n/n41e95450e6da",
+    "https://note.com/forestpub/n/nce073e1e2012?hl=en",
+    "https://note.com/forestpub/n/n5b212fd269d8?hl=en",
+    "https://note.com/kawajiring/n/n2bcfb43f5af6",
+    "https://note.com/nizi_to_mangetsu/n/n1fc272e75a03?hl=en",
+    "https://note.com/forestpub/n/naf7d66a8e3ba?hl=en"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com NATURA MEDIA INC.",
+   "results": [
+    "https://x.com/NaturaAI",
+    "https://x.com/NaturaResources",
+    "https://x.com/testingcatalog/status/2109963128242868302",
+    "https://x.com/carloAI",
+    "https://x.com/carloAI/status/2108226291107602580",
+    "https://x.com/edwardistheman",
+    "https://x.com/DataChaz/status/2120265429763371326",
+    "https://x.com/intentionally",
+    "https://x.com/masahirochaen/status/2108693030635278806",
+    "https://x.com/naturaai"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com NATURA MEDIA INC.",
+   "results": [
+    "https://www.linkedin.com/company/smpcorp",
+    "https://www.linkedin.com/company/natura-products-inc",
+    "https://www.linkedin.com/company/natura-inc",
+    "https://www.linkedin.com/in/michaelcgallant",
+    "https://www.linkedin.com/company/naturabrasil",
+    "https://www.linkedin.com/in/wendycchow",
+    "https://www.linkedin.com/posts/carloai_for-the-past-two-years-at-natura-inc-we-activity-7519428477586997249-lUQ3",
+    "https://www.linkedin.com/company/naturaresources",
+    "https://fi.linkedin.com/in/tero-jokela-006a5869",
+    "https://www.linkedin.com/company/natura-media"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com NATURA MEDIA INC.",
+   "results": [
+    "https://www.facebook.com/p/NaturaMedia-Inc-100069896094686/",
+    "https://www.facebook.com/WPP/posts/we-are-proud-to-share-that-wpp-has-been-selected-to-create-a-new-dedicated-commu/1863379078756723/",
+    "https://www.facebook.com/natura.aeropack/",
+    "https://www.facebook.com/naturaproductsinc/",
+    "https://www.facebook.com/PrimaNaturaOfficial/photos/",
+    "https://www.facebook.com/p/Natura-Senior-Community-100069957031389/",
+    "https://www.facebook.com/ktabtv/videos/regional-chief-meteorologist-randy-turner-encourages-us-all-to-stay-weather-awar/1128294110147862/",
+    "https://www.facebook.com/thewoodwhisperer/posts/hard-to-argue-with-those-results-natura-onecoat/1593030458848945/",
+    "https://www.facebook.com/naturawipe/",
+    "https://www.facebook.com/NaturaMedia-Inc-477383075954238/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "NATURA MEDIA INC. note 社長",
+   "results": [
+    "https://naturamedia.us/support_team/",
+    "https://naturamedia.us/",
+    "https://natura.inc/press",
+    "https://ir.note.jp/en/aboutus",
+    "https://x.com/note_corp",
+    "https://biz.note.com/n/n9f8bb0d53dac?hl=en",
+    "https://www.tribalmedia.co.jp/news/2021-05-13-18836/",
+    "https://www.youtube.com/watch?v=lZZmsijY6Bc",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "http://naturamedia.us/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "NATURA MEDIA INC. X 投稿",
+   "results": [
+    "https://naturamedia.us/",
+    "https://x.com/NaturaAI",
+    "https://natura.inc/press",
+    "https://naturamedia.us/pd/solvent-roll-up-banner-matte/",
+    "https://www.inktec-europe.com/natura-media/",
+    "https://www.youtube.com/watch?v=7gMN4XB4aCY",
+    "https://www.nature.com/",
+    "https://naturamedia.us/introduction/",
+    "https://x.com/naturaai",
+    "http://naturamedia.us/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索13回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索13回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索13回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索13回）"
+ }
+}

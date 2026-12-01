@@ -1,0 +1,376 @@
+{
+ "name": "Dong-kwang FRP INC.",
+ "aliases": [],
+ "context": "旧営業リスト｜Carbon/CNT/Composite｜未接触",
+ "researched_at": "2026-12-01T16:03:29.381736+00:00",
+ "official_url": "http://www.frp.co.kr/",
+ "identified_by": "search:ddgs:yahoo:Dong-kwang FRP INC.",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "당사는 복합소재 CFRP, PREPREG를 이용 LIGHT RTM, INFUSION 작업을 안정된 기술과 끊임없는 연구개발로 설계, 금형, 성형, 가공, 도장, 검사, 출하에 이르기까지 품질 및 경쟁력을 갖추었으며, One 소재를 이용한 제품의 완성도를 집중적으로 완료하여 특허 상품 취득과 양산에 적용 생산중입니다.",
+    "url": "http://www.frp.co.kr/Greeting",
+    "pass": 1
+   },
+   {
+    "quote": "With stable technology and continuous R&D, we design LIGHT RTM and INFUSION work using CFRP and PREPREG of composite materials, mold, molding, processing, painting, inspection, and shipping, and we are applying it to patent product acquisition and mass production.",
+    "url": "http://www.frp.co.kr/Greeting",
+    "pass": 1
+   },
+   {
+    "quote": "Future companies will survive only by constantly improving research and development, improving productivity, and acquiring a lot of well-organized and reliable information to read, accurately predict, and actively respond to rapidly changing trends.",
+    "url": "http://www.frp.co.kr/Greeting",
+    "pass": 1
+   },
+   {
+    "quote": "I and other company executives and employees will always try to build human trust, and I will focus on stabilizing quality and maximizing productivity to gain and maintain superiority in the same company, thereby building more trust from customers. Thank you.",
+    "url": "http://www.frp.co.kr/Greeting",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "With stable technology and continuous R&D, we design LIGHT RTM and INFUSION work using CFRP and PREPREG of composite materials, mold, molding, processing, painting, inspection, and shipping, and we are applying it to patent product acquisition and mass production.",
+    "url": "http://www.frp.co.kr/Greeting",
+    "pass": 1
+   },
+   {
+    "quote": "I and other company executives and employees will always try to build human trust, and I will focus on stabilizing quality and maximizing productivity to gain and maintain superiority in the same company, thereby building more trust from customers. Thank you.",
+    "url": "http://www.frp.co.kr/Greeting",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Dong-kwang FRP INC. — (주)동광은 업계의 오랜 노하우와 기술력, 위성 전파용 FRP (Satellite Antena FRP)를 전 세계 1위의 글로벌 기업에 납품하고 있습니다.",
+    "url": "http://www.frp.co.kr/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.frp.co.kr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.frp.co.kr/Greeting",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://nihonfrp.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://frpjapan.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nihonfrp.co.jp/products",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ieiworld.com/en/about/worldwide-offices.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/jp/company/contact/office-locations",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kosic.or.kr/exhi/view/corp/corpView.do?corpId=CORP_00043",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dongchengfrp.com/about-us.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.kompass.com/c/kwang-dong-frp-industrial-co/kr007189/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://frp.co.uk/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dongchengfrp.com/application/case-study-frp-desulfurization-tower---optimizing-efficiency-and-sustainability.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://frp.co.uk/category/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mycompanyworks.com/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.microsoft.com/en-us/surface",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cookiedeal.io/en/company-search/6014668311/KWANG-DONG-FRP-INDUSTRY-CO.",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cookiedeal.io/en/company-search/1231182198/DONG-KWANG-INDUSTRIAL-COMPANY",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/KR/Dong_Kwang_Industry_en_23270733.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/KR/Dong_Kwang_Pharmaceutical_Co_Ltd_en_2079266.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Dong-kwang FRP INC.",
+   "results": [
+    "http://www.frp.co.kr/",
+    "https://www.kosic.or.kr/exhi/view/corp/corpView.do?corpId=CORP_00043",
+    "https://kr.kompass.com/c/kwang-dong-frp-industrial-co/kr007189/",
+    "https://www.emis.com/php/company-profile/KR/Dong_Kwang_Industry_en_23270733.html",
+    "https://xk.kompass.com/c/kwang-dong-frp-industrial-co/kr007189/",
+    "https://www.dongkwangamerica.com/",
+    "http://www.dongkwangeng.co.kr/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dong-kwang FRP INC. 日本 導入",
+   "results": [
+    "http://www.frp.co.kr/",
+    "https://nihonfrp.co.jp/",
+    "http://frpjapan.com/",
+    "https://nihonfrp.co.jp/products",
+    "http://www.dongkangtech.com/jp/main/main.php",
+    "http://frp-japan.com/",
+    "https://www.frp.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dong-kwang FRP INC. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.ieiworld.com/en/about/worldwide-offices.php",
+    "https://www.databricks.com/jp/company/contact/office-locations",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.danfoss.com/ja-jp/about-danfoss/company-profile/",
+    "https://www.corning.com/jp/jp/about-us/company-profile/corning-in-japan.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dong-kwang FRP INC. Japan",
+   "results": [
+    "http://www.frp.co.kr/",
+    "https://www.kosic.or.kr/exhi/view/corp/corpView.do?corpId=CORP_00043",
+    "https://www.dongchengfrp.com/about-us.html",
+    "https://jp.kompass.com/c/kwang-dong-frp-industrial-co/kr007189/",
+    "https://www.dongkwang21.com/en/",
+    "https://www.dongkwangamerica.com/",
+    "http://www.dktec.co.kr/en/company/history.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dong-kwang FRP INC. manufacturing customer case study",
+   "results": [
+    "https://frp.co.uk/case-studies/",
+    "https://www.dongchengfrp.com/application/case-study-frp-desulfurization-tower---optimizing-efficiency-and-sustainability.html",
+    "https://frp.co.uk/category/case-studies/",
+    "http://www.frp.co.kr/",
+    "https://www.frpmfg.com/case-studies/",
+    "https://www.frpmfg.com/case-study-category/custom-product-case-studies/",
+    "https://oemfrp.us/case-studies/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dong-kwang FRP INC. white label OR reseller OR partner program",
+   "results": [
+    "https://www.mycompanyworks.com/reseller",
+    "https://partner.microsoft.com/en-us/surface",
+    "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://neo4j.com/partners/neo4j-partner-program/",
+    "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "https://partners.livechat.com/blog/best-reseller-programs/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dong-kwang FRP INC. founded funding employees revenue",
+   "results": [
+    "https://cookiedeal.io/en/company-search/6014668311/KWANG-DONG-FRP-INDUSTRY-CO.",
+    "https://cookiedeal.io/en/company-search/1231182198/DONG-KWANG-INDUSTRIAL-COMPANY",
+    "https://www.emis.com/php/company-profile/KR/Dong_Kwang_Industry_en_23270733.html",
+    "https://www.emis.com/php/company-profile/KR/Dong_Kwang_Pharmaceutical_Co_Ltd_en_2079266.html",
+    "http://www.frp.co.kr/",
+    "https://pitchbook.com/profiles/company/53420-68",
+    "https://www.thecompanycheck.com/company/b/kwangdong-pharmaceutical/r52rjcmpzc5a2u2ff"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Dong-kwang FRP INC.",
+   "results": [
+    "https://note.com/imobie_jp/n/n0c09e107748b?hl=ko",
+    "https://note.com/tag/わたしの知らない子どもたち",
+    "https://note.com/geoscience16",
+    "https://note.com/diparururun",
+    "https://note.com/gusaoyukkuri/n/na20719adee3f",
+    "https://note.com/hayakawagomi/n/n682bacc31330",
+    "https://note.com/g3geregere/n/ne6c7be82f721"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Dong-kwang FRP INC.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Dong-kwang FRP INC.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Dong-kwang FRP INC.",
+   "results": [
+    "https://www.facebook.com/pages/Dong+Kwang+Ramos/2001131536799517/",
+    "https://www.facebook.com/dongkwang.ramos/",
+    "https://www.facebook.com/p/Dong-Kwang-Ramos-61590203266449/",
+    "https://www.facebook.com/pages/Dong-Kwang-Ramos/618389781524185/",
+    "https://www.facebook.com/profile.php/?id=100071178006415",
+    "https://www.facebook.com/dongkwang.cabletray/",
+    "https://www.facebook.com/dongkwang.ryou/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dong-kwang FRP INC. note 社長",
+   "results": [
+    "http://www.frp.co.kr/",
+    "https://sur.ly/i/frp.co.kr",
+    "https://www.kosic.or.kr/exhi/view/corp/corpView.do?corpId=CORP_00043",
+    "https://bg.kompass.com/c/kwang-dong-frp-industrial-co/kr007189/",
+    "https://kor.bizdirlib.com/node/31998",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=039502",
+    "http://www.nbfoam.com/en/page/11"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dong-kwang FRP INC. X 投稿",
+   "results": [
+    "http://www.frp.co.kr/",
+    "https://x.com/frpinc",
+    "https://x.com/FRP_Donghae/status/250534514797981696",
+    "https://www.kosic.or.kr/exhi/view/corp/corpView.do?corpId=CORP_00043",
+    "https://www.dongkwang21.com/en/",
+    "https://kwang-dong.kr/",
+    "https://dong-xu.co.jp/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部21頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部21頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部21頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部21頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部21頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部21頁・検索13回）",
+  "連絡先": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部21頁・検索13回）",
+  "製造業の実績": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部21頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部21頁・検索13回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部21頁・検索13回）"
+ }
+}

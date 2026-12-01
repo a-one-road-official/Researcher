@@ -1,0 +1,647 @@
+{
+ "name": "株式会社富士製作所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T16:09:39.005378+00:00",
+ "official_url": "http://www.fuji-kyoto.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社",
+    "value": "京都府京田辺市大住杉ノ森1番1",
+    "url": "http://www.fuji-kyoto.com/",
+    "pass": 1
+   },
+   {
+    "label": "所 在 地",
+    "value": "本社",
+    "url": "http://www.fuji-kyoto.com/gaiyo.html",
+    "pass": 1
+   },
+   {
+    "label": "所 在 地",
+    "value": "〒610-0343　京都府京田辺市大住杉ノ森1番1",
+    "url": "http://www.fuji-kyoto.com/gaiyo.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "業務内容",
+    "value": "精密鈑金加工（鉄・アルミ・ステン各材）、表面処理（塗装・鍍金）、シルク印刷、 表面キーシート印刷、各製造。 プリント配線基板・パターン設計・両面基板〜多層基板製作。",
+    "url": "http://www.fuji-kyoto.com/gaiyo.html",
+    "pass": 1
+   },
+   {
+    "label": "業務内容",
+    "value": "産業用電子機器の開発設計から試作品・量産品まで製作。 プリント基板実装・調整。 各受注製品を生産します。",
+    "url": "http://www.fuji-kyoto.com/gaiyo.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "産業用電子機器の開発設計から試作品・量産品まで製作",
+    "url": "http://www.fuji-kyoto.com/gaiyo.html",
+    "pass": 1
+   },
+   {
+    "quote": "小物、薄板の精密鈑金加工、試作加工、金属加工ならお任せ下さい",
+    "url": "http://www.fuji-kyoto.com/kako.html",
+    "pass": 1
+   },
+   {
+    "quote": "加工部門では高度な技術を日々鍛え上げ、特に、手のひらサイズ程度の薄板精密鈑金加工から大型の架台まで、少量多品種のニーズに迅速に対応できる為の生産体制を整えております",
+    "url": "http://www.fuji-kyoto.com/kako.html",
+    "pass": 1
+   },
+   {
+    "quote": "特注ウインチをお求めの方是非ご相談ください",
+    "url": "https://www.fujiseisakusyo.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "特注ウインチをお求めの方是非ご相談ください",
+    "url": "https://www.fujiseisakusyo.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "最大ねじ径150mmまでのナットを、多品種少量・短納期・高品質で請け負える事業者は、国内でもそう多くない",
+    "url": "https://note.com/mobio_osaka/n/n7986bed26d1b",
+    "pass": 3
+   },
+   {
+    "quote": "「景気のいい時代は量産品中心でいけましたが、今は多品種少量の“広く浅い”需要が中心",
+    "url": "https://note.com/mobio_osaka/n/n7986bed26d1b",
+    "pass": 3
+   },
+   {
+    "quote": "特注の多品種ナットを素早く高品質に製造できるのは、ISO、5Sなどを介し伝承されるプロの技があるからこそ",
+    "url": "https://note.com/mobio_osaka/n/n7986bed26d1b",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "微弱電波使用チェーンゲート用送信器・受信器・コントローラ、赤外線データ送信機・受信機、半導体製造装置ユニット機器、プリント基板自動装着機ユニット機器、表示機器、マイコン搭載機器類開発",
+    "url": "http://www.fuji-kyoto.com/gaiyo.html",
+    "pass": 1
+   },
+   {
+    "quote": "半導体ウエハーチップ検査プローブ製作に参画する",
+    "url": "http://www.fuji-kyoto.com/gaiyo.html",
+    "pass": 1
+   },
+   {
+    "quote": "最近では空気清浄機などの家電製品に多く使われる放電針を主力事業に据え、医療関係などにも事業を拡大中です",
+    "url": "https://note.com/mobio_osaka/n/n84e43744a71c",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "より良い製品創りで、お客様の声を実現させます",
+    "url": "http://www.fuji-kyoto.com/kako.html",
+    "pass": 1
+   },
+   {
+    "quote": "経済環境をはじめ我々を取り巻くあらゆる事柄の変化が激しい現在において、私たち製造課のメンバーはお客様の御要望にお応えすべく、日々の業務において充実した教育訓練、徹底した検査体制を持って物作りに臨み、確実に安定した品質の製品を提供し続けるよう努力していく次第です",
+    "url": "http://www.fuji-kyoto.com/kako.html",
+    "pass": 1
+   },
+   {
+    "quote": "お客様へアドバイスをして、より良い製品が出来るように努めてまいります",
+    "url": "http://www.fuji-kyoto.com/kako.html",
+    "pass": 1
+   },
+   {
+    "quote": "全ての製品のクオリティに自信を持っています",
+    "url": "http://www.fuji-kyoto.com/intro.html",
+    "pass": 1
+   },
+   {
+    "quote": "私ども富士製作所は、地一随一のプレス機器所有台数をほこり、小さな金属部品から大きな加工品までお客様のニーズに合わせた製品を提供することが可能です",
+    "url": "http://fuji-ss.com/jigyou.html",
+    "pass": 3
+   },
+   {
+    "quote": "当社で加工された製品が世界中で使われております",
+    "url": "http://fuji-ss.com/jigyou.html",
+    "pass": 3
+   },
+   {
+    "quote": "私たちは、新しい価値の創造を通じて、顧客に安全で安心な製品を提供し、",
+    "url": "https://www.fujiseisakusyo.jp/company/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "同社では、大型切削ナットの製造技術力を磨くことと併行して、ナットの世界に進化をもたらす数々の新製品開発にも挑戦してきた",
+    "url": "https://note.com/mobio_osaka/n/n7986bed26d1b",
+    "pass": 3
+   },
+   {
+    "quote": "その他にも同社が開発した新製品はバリエーション豊富で、その多くは特許商品となっている",
+    "url": "https://note.com/mobio_osaka/n/n7986bed26d1b",
+    "pass": 3
+   },
+   {
+    "quote": "現在、特許出願中の製品では、分割された受ナットを自由に開閉して、長尺ボルトの任意の位置で取り付けることができる「フジクイックナット」といった独創的な商品もある",
+    "url": "https://note.com/mobio_osaka/n/n7986bed26d1b",
+    "pass": 3
+   },
+   {
+    "quote": "そういった独創的な新製品は、数が出る商品ではないが、ニッチな市場ニーズに対応するためには欠かせない取り組みの一貫",
+    "url": "https://note.com/mobio_osaka/n/n7986bed26d1b",
+    "pass": 3
+   },
+   {
+    "quote": "最近では空気清浄機などの家電製品に多く使われる放電針を主力事業に据え、医療関係などにも事業を拡大中です",
+    "url": "https://note.com/mobio_osaka/n/n84e43744a71c",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "アルマイトヘアー材・アクリル樹脂など各種シルク印刷",
+    "url": "http://www.fuji-kyoto.com/intro.html",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "精密機器部品マシニング加工専門会社富士製作所 | 製品納入事例 | 精... — 鉄系部品 真鍮系部品 工業用ミシン部品 お問合せは TEL/FAX: 048-579-5594 お問合せフォームでの問合せはこちらからどうぞ 多種類、小ロット、短納期得意です！ ぜひご相談を",
+    "url": "http://www.fuji5628.jp/products",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社富士製作所 - 事業内容 — 事業内容 技術紹介＜Technique＞ 多彩なる製作技術、豊富な知識全てを惜しみなく部品作りに注ぎます パレット成形 当社の加工技術を是非ご活用下さい。 製品紹介＜Product＞ 設備と技術が可能にする抜群の精度と生産効率",
+    "url": "http://fuji-ss.com/jigyou.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 富士グループ(富士製作所・富士MFG) — 安全・環境・自主制作｜私たち富士製作所グループは、1938年業界に先駆けてチェーンレバーホイストの国産化に成功して以来、常に独創的な製品開発に挑戦し続け、電動ウインチ・手動ウインチなど、さまざまな 荷役機器を開発し、安全と省力に寄与して ...",
+    "url": "https://www.fujiseisakusyo.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要/企業理念/経営理念/沿革 | 富士グループ(富士製作所・富士MF... — 安全・環境・自主制作｜私たち富士製作所グループは、1938年業界に先駆けてチェーンレバーホイストの国産化に成功して以来、常に独創的な製品開発に挑戦し続け、電動ウインチ・手動ウインチなど、さまざまな 荷役機器を開発し、安全と省力に寄与して ...",
+    "url": "https://www.fujiseisakusyo.jp/company/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜標識柱・各種鉄鋼製品製造 –【公式】株式会社富士製作所株式会社富士製作所｜会社概要会社概要 | 株式会社FUJI — 会社概要｜株式会社富士製作所では福岡県田川市を拠点に、標識柱・信号柱など公共の各種支柱を製造しております。 創業当初から変わらず、九州の街の安全を守り続け、安全安心な道路と美しい街づくりを目指しています。 COMPANY 会社概要 GREETING ごあいさつ 秒進分歩で進化を続ける技術開発の世界で、私たちは1918年の創業以来常に、その時代の最も優れた製品を、あるいは全く新しい発想の画期的な製品を開発し世に送り出してきました。 会社概要のページです。 株式会社FUJIは、電子部品実装ロボット（マウンター）・工作機械等の開発・製造・販売・サポートを行い、「世界初」「業界初」の技術で世界中の「ものづくり」に貢献しています。",
+    "url": "https://fuji-ap.com/about.php",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社富士製作所｜会社概要 — COMPANY 会社概要 GREETING ごあいさつ 秒進分歩で進化を続ける技術開発の世界で、私たちは1918年の創業以来常に、その時代の最も優れた製品を、あるいは全く新しい発想の画期的な製品を開発し世に送り出してきました。",
+    "url": "https://www.fujiseisakusholtd.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 富士グループ (富士製作所・富士MFG) — 安全・環境・自主制作｜私たち富士製作所グループは、1938年業界に先駆けてチェーンレバーホイストの国産化に成功して以来、常に独創的な製品開発に挑戦し続け、電動ウインチ・手動ウインチなど、さまざまな 荷役機器を開発し、安全と省力に寄与して ...",
+    "url": "https://www.fujiseisakusyo.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社富士製作所 — 株式会社富士製作所は「顧客に信頼される企業」をモットーとする、日々革新を目指す会社です。 株式会社富士製作所 TEL. 055-241-6001 〒400-0834 山梨県甲府市落合町817",
+    "url": "https://www.fujiss.co/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社富士製作所のお問い合わせページ — 弊社へのお問い合わせは、お電話もしくは下記のフォームから送信してください。 電話でのお問い合わせ 事務所： 045ｰ862ｰ2324 メールでのお問い合わせ 下記メールフォームに必要事項を入力し、送信してください。",
+    "url": "https://fujiseisakusho.net/contact",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社富士製作所｜お問い合わせ — メールフォームでのお問い合わせ ご相談、お見積もり等、 お気軽にお問い合わせください。 求人への応募もこちらのフォームから ご応募できます。 2～3営業日以内に、 担当よりご連絡させていただきます。 * が付いているものは必須です。",
+    "url": "https://www.fujiseisakusholtd.co.jp/contact.html",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ | 富士グループ(富士製作所・富士MFG)",
+    "url": "https://www.fujiseisakusyo.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせは下記フォーム、またはお電話でも承っております",
+    "url": "https://www.fujiseisakusyo.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "新規のご依頼や、見積検討依頼に関するお問い合わせは、こちらで受付しております",
+    "url": "https://www.fujiss.co/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "弊社へのお問い合わせは、お電話もしくは下記のフォームから送信してください",
+    "url": "https://fujiseisakusho.net/contact",
+    "pass": 3
+   },
+   {
+    "quote": "下記メールフォームに必要事項を入力し、送信してください",
+    "url": "https://fujiseisakusho.net/contact",
+    "pass": 3
+   },
+   {
+    "quote": "メールフォームの「お問い合わせ内容」の項目に、ご要望などをご入力ください",
+    "url": "https://fujiseisakusho.net/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ内容を確認後、担当者より折り返しご連絡いたします",
+    "url": "https://fujiseisakusho.net/contact",
+    "pass": 3
+   },
+   {
+    "quote": "数日経過しても折り返しがない場合、システムの不具合によりお問い合わせメールが正常に届いていない可能性がございます",
+    "url": "https://fujiseisakusho.net/contact",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "「大型切削ナットならフジ」と評される匠の技を伝承｜MOBIO（ものづく... Dec 16, 2024 · ※この記事は、2015年2月3日に取材した内容です。 今回インタビューした社長はこちら！ ナット1個からでも引き受ける六角磨ナットの専業メーカー 六角磨ナット専門メーカーの富士製作所は、「東大阪ブランド認定取得」をはじめ、「大阪ものづくり優良企業賞2008受賞」、経済産業省「元気な ...",
+    "url": "https://note.com/mobio_osaka/n/n7986bed26d1b",
+    "pass": 3
+   },
+   {
+    "quote": "【MOOV,seleciton：Change&Challenge】ここにヒントが！決して今に満... Oct 7, 2025 · 工場見学の受け入れで社会貢献、東大阪市CSR経営表彰を受賞 取締役社長 木村 文雄氏 株式会社富士製作所（東大阪市菱江6-4-28） 【事業内容】大型切削ナット・ゆるみ止めナット・超高ナットなどの製造 【従業員数】50名",
+    "url": "https://note.com/mobio_osaka/n/n84e43744a71c",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "「大型切削ナットならフジ」と評される匠の技を伝承｜MOBIO（ものづくりビジネスセンター大阪）公式note",
+    "url": "https://note.com/mobio_osaka/n/n7986bed26d1b",
+    "pass": 3
+   },
+   {
+    "quote": "「大型切削ナットならフジ」と評される匠の技を伝承",
+    "url": "https://note.com/mobio_osaka/n/n7986bed26d1b",
+    "pass": 3
+   },
+   {
+    "quote": "MOBIO（ものづくりビジネスセンター大阪）公式note",
+    "url": "https://note.com/mobio_osaka/n/n7986bed26d1b",
+    "pass": 3
+   },
+   {
+    "quote": "※この記事は、2015年2月3日に取材した内容です。",
+    "url": "https://note.com/mobio_osaka/n/n7986bed26d1b",
+    "pass": 3
+   },
+   {
+    "quote": "■ナット1個からでも引き受ける六角磨ナットの専業メーカー",
+    "url": "https://note.com/mobio_osaka/n/n7986bed26d1b",
+    "pass": 3
+   },
+   {
+    "quote": "六角磨ナット専門メーカーの富士製作所は、「東大阪ブランド認定取得」をはじめ、「大阪ものづくり優良企業賞2008受賞」、経済産業省「元気なモノ作り中小企業300社受賞」など、東大阪を代表するものづくり企業として知られている。",
+    "url": "https://note.com/mobio_osaka/n/n7986bed26d1b",
+    "pass": 3
+   },
+   {
+    "quote": "とりわけ業界でも有名なのが、「大きなナットはフジ」と評価される、大型切削ナットの生産能力である。",
+    "url": "https://note.com/mobio_osaka/n/n7986bed26d1b",
+    "pass": 3
+   },
+   {
+    "quote": "最大ねじ径150mmまでのナットを、多品種少量・短納期・高品質で請け負える事業者は、国内でもそう多くない。",
+    "url": "https://note.com/mobio_osaka/n/n7986bed26d1b",
+    "pass": 3
+   },
+   {
+    "quote": "【MOOV,seleciton：Change&Challenge】ここにヒントが！決して今に満足しない、ものづくり企業の飽くなき挑戦。｜MOBIO（ものづくりビジネスセンター大阪）公式note",
+    "url": "https://note.com/mobio_osaka/n/n84e43744a71c",
+    "pass": 3
+   },
+   {
+    "quote": "【MOOV,seleciton：Change&Challenge】ここにヒントが！決して今に満足しない、ものづくり企業の飽くなき挑戦。",
+    "url": "https://note.com/mobio_osaka/n/n84e43744a71c",
+    "pass": 3
+   },
+   {
+    "quote": "MOBIO（ものづくりビジネスセンター大阪）公式note",
+    "url": "https://note.com/mobio_osaka/n/n84e43744a71c",
+    "pass": 3
+   },
+   {
+    "quote": "※この記事は、2015年3月24日に発行された内容です。",
+    "url": "https://note.com/mobio_osaka/n/n84e43744a71c",
+    "pass": 3
+   },
+   {
+    "quote": "■工場見学の受け入れで社会貢献、東大阪市CSR経営表彰を受賞",
+    "url": "https://note.com/mobio_osaka/n/n84e43744a71c",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社富士製作所（東大阪市菱江6-4-28）",
+    "url": "https://note.com/mobio_osaka/n/n84e43744a71c",
+    "pass": 3
+   },
+   {
+    "quote": "【事業内容】大型切削ナット・ゆるみ止めナット・超高ナットなどの製造",
+    "url": "https://note.com/mobio_osaka/n/n84e43744a71c",
+    "pass": 3
+   },
+   {
+    "quote": "六角磨ナット專門メーカーとして、高度な職人技を駆使してつくる大型切削ナットで高い評価を得てきましたが、若い世代への技術伝承が課題でした。",
+    "url": "https://note.com/mobio_osaka/n/n84e43744a71c",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "でんかっち on X: \"クニャマップを作っていた富士製作所は廃業したら... クニャマップを作っていた富士製作所は廃業したらしい...まじか...日本地図コンプリートしたいと思ったらこれだよ... https ...",
+    "url": "https://x.com/denkatti/status/1387276278709899264",
+    "pass": 3
+   },
+   {
+    "quote": "法人.info on X: \"株式会社富士製作所 | 静岡県沼津市 | 法人番号:108... 株式会社富士製作所 | 静岡県沼津市 | 法人番号:1080101001698 の法人登録情報詳細 - 法人.info houjin.info/detail/1080101…",
+    "url": "https://x.com/houjininfo/status/1700494715903488252",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 富士製作所 - Facebook Jun 18, 2026 · 年に2回の「金ピカ」清掃活動 今回は小雨の中での作業でしたが、構内の隅から隅ま でしっかりピカピカになりました！ 🧹 きれいになった伊賀工場でお待ちしております。 ぜひ見に来てくださいね😊 #伊賀工場 #清掃活動 #金ピカ #株式会社富士製作所",
+    "url": "https://www.facebook.com/p/株式会社-富士製作所-100057301427796/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社富士製作所 | Kanazawa-shi Ishikawa - Facebook富士製作所 会社紹介 富士製作所の工場やオフィスで働いているスタッ...有限会社 富士製作所 | Shibukawa-shi Gunma - Facebook創業から 60 年以上。 「こうしたい」というお客様の要望に 一つひと...株式会社 富士製作所 - 伊賀市社会福祉協議会様から感謝状をいただき...株式会社 富士製作所 - このたび、独立行政法人中小企業基盤整備機構... Nov 13, 2026 · -——— 富士製作所 (株)富士製作所｜石川・金沢｜アクリル加工・サイン制 作 🔧｜プラスチック加工／創業60年以上 ・アクリル加工 ・サイン制作 ・UVプリント ・レーザー加工など 📍｜石川県金沢市八日市4丁目122 -——— Mar 23, 2026 · 富士製作所 会社紹介 富士製作所の工場",
+    "url": "https://www.facebook.com/fujiseisakusyo/",
+    "pass": 3
+   },
+   {
+    "quote": "富士製作所 会社紹介 富士製作所の工場やオフィスで働いているスタッ... Mar 23, 2026 · 富士製作所 会社紹介 富士製作所の工場やオフィスで働いているスタッフの様子をお届け💐 #富士製作所 #アクリル加工 #プラスチック加工 #アクリル #ものづくり",
+    "url": "https://www.facebook.com/fujiseisakusyo/videos/富士製作所-会社紹介富士製作所の工場やオフィスで働いているスタッフの様子をお届け富士製作所-アクリル加工-プラスチック加工-アクリル-ものづくり/2629394064107570/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社 富士製作所 | Shibukawa-shi Gunma - Facebook創業から 60 年以上。 「こうしたい」というお客様の要望に 一つひと...株式会社 富士製作所 - 伊賀市社会福祉協議会様から感謝状をいただき...株式会社 富士製作所 - このたび、独立行政法人中小企業基盤整備機構... Jan 23, 2024 · 有限会社 富士製作所 is feeling grateful at 有限会社 富士製作所. ここに越してきて25年以上 会社の井戸も老朽化で交換 サビがひどくて交換して良かった。 これ以上経つとボルトやパイプがサビで途中から落下 。 Apr 14, 2026 · -——— 富士製作所 @fuji.seisakusyo 🔧｜プラスチック加工／創業60年以上 ・アクリル加工 ・サイン制作 ・UVプリント ・レーザー加工など 📍｜石川県金沢市八日市4丁目122",
+    "url": "https://www.facebook.com/YouXianHuiSheFuShiZhiZuoSuo/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.fuji-kyoto.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.fuji-kyoto.com/gaiyo.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.fuji-kyoto.com/kako.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.fuji-kyoto.com/intro.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.fuji-kyoto.com/map.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.ftcj.co.jp/products/film-prototype/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.few.co.jp/small-lot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kubo-co.net/column/3572.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://fuji-ss.com/jigyou.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fujiseisakusyo.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fujiseisakusyo.jp/company/profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fujiseisakusyo.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fujiss.co/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fujiseisakusho.net/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/mobio_osaka/n/n7986bed26d1b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/mobio_osaka/n/n84e43744a71c",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/denkatti/status/1387276278709899264",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/houjininfo/status/1700494715903488252",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/株式会社-富士製作所-100057301427796/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/fujiseisakusyo/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/fujiseisakusyo/videos/富士製作所-会社紹介富士製作所の工場やオフィスで働いているスタッフの様子をお届け富士製作所-アクリル加工-プラスチック加工-アクリル-ものづくり/2629394064107570/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/YouXianHuiSheFuShiZhiZuoSuo/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "富士製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.ftcj.co.jp/products/film-prototype/",
+    "https://www.few.co.jp/small-lot/",
+    "https://www.kubo-co.net/column/3572.html",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "http://www.fuji5628.jp/products",
+    "https://fuji-kougyou.com/shisaku/",
+    "https://www.fujiprint.com/business/printed2/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "富士製作所 会社概要 事業内容",
+   "results": [
+    "http://fuji-ss.com/jigyou.html",
+    "https://www.fujiseisakusyo.jp/company/",
+    "https://www.fujiseisakusyo.jp/company/profile/",
+    "https://fuji-ap.com/about.php",
+    "https://www.fujiseisakusholtd.co.jp/company.html",
+    "https://www.fuji.co.jp/company/outline.html",
+    "https://www.fuji-bearing.com/company/business/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "富士製作所 お問い合わせ メール",
+   "results": [
+    "https://www.fujiseisakusyo.jp/contact/",
+    "https://www.fujiss.co/contact.html",
+    "https://fujiseisakusho.net/contact",
+    "https://www.fuji-mfg.jp/en/contact/",
+    "https://www.fujiseisakusholtd.co.jp/contact.html",
+    "http://fuji-ss.com/contact.html",
+    "https://www.fuji-bearing.com/company/contact/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 富士製作所",
+   "results": [
+    "https://note.com/mobio_osaka/n/n7986bed26d1b",
+    "https://note.com/mobio_osaka/n/n84e43744a71c",
+    "https://note.com/7136jo/n/n3f3d85abcbc3",
+    "https://tales.note.com/",
+    "https://note.com/omorona_244/n/n45e3b64b986c",
+    "https://note.com/muybonito84/n/n1f64d587f545",
+    "https://note.com/fujidenso2025/n/n1baec8737ed5"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 富士製作所",
+   "results": [
+    "https://x.com/denkatti/status/1387276278709899264",
+    "https://x.com/houjininfo/status/1700494715903488252",
+    "https://x.com/fujiseisaku2223",
+    "https://x.com/kofujiseisaku",
+    "https://x.com/FSI_official_X",
+    "https://x.com/fujiseimitsu",
+    "https://x.com/fujitackle_jp"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 富士製作所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 富士製作所",
+   "results": [
+    "https://www.facebook.com/p/株式会社-富士製作所-100057301427796/",
+    "https://www.facebook.com/fujiseisakusyo/",
+    "https://www.facebook.com/fujiseisakusyo/videos/富士製作所-会社紹介富士製作所の工場やオフィスで働いているスタッフの様子をお届け富士製作所-アクリル加工-プラスチック加工-アクリル-ものづくり/2629394064107570/",
+    "https://www.facebook.com/YouXianHuiSheFuShiZhiZuoSuo/",
+    "https://www.facebook.com/100057301427796/posts/伊賀市社会福祉協議会様から感謝状をいただきましたこれからも地域に貢献できるよう従業員一同頑張ります/2605972836303392/",
+    "https://www.facebook.com/100057301427796/posts/このたび独立行政法人中小企業基盤整備機構中小機構による海外ceo商談会-活用事例レポートに弊社の2025年度の活動を掲載いただきました中小機構の皆さまの伴奏支援/1500272138559486/",
+    "https://www.facebook.com/fujiseisakusyo/videos/創業から-60-年以上こうしたいというお客様の要望に一つひとつ応え工夫を重ねることで信頼を積み上げてきましたお客様が期待する以上のクオリティを届けることそれを常/3183570755158765/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "富士製作所 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://ja.wikipedia.org/wiki/藤原岳史",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://shachomeikan.jp/industry_article/5902",
+    "https://note.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "富士製作所 X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "代表者": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部17頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部17頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部17頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部17頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部17頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部17頁・検索9回）"
+ }
+}

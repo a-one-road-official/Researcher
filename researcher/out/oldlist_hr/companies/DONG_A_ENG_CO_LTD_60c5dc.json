@@ -1,0 +1,501 @@
+{
+ "name": "DONG-A ENG CO., LTD.",
+ "aliases": [],
+ "context": "旧営業リスト｜Carbon/CNT/Composite｜未接触",
+ "researched_at": "2026-12-01T16:06:45.250049+00:00",
+ "official_url": "https://www.dongaeng.co.kr/",
+ "identified_by": "search:ddgs:google:DONG-A ENG CO., LTD. Japan",
+ "profile": {},
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "東亜エンジニアリング株式会社のグローバルネットワークを",
+    "url": "https://www.dongaeng.co.kr/ja/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "[DONG-A ENG Co., Ltd.] (New Ver.) JAPAN",
+    "url": "https://www.dongaeng.co.kr/ja/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "[DONG-A ENG Co., Ltd.] (New Ver.) JAPAN",
+    "url": "https://www.dongaeng.co.kr/ja/support/brochure.php?boardid=brochure_ja&mode=view&idx=1",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "チェコにヨーロッパの子会社と現地工場を設立しました（DAE EU s.r.o.）",
+    "url": "https://www.dongaeng.co.kr/ja/company/history.php",
+    "pass": 1
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "귀하의 브라우저는 html5 video를 지원하지 않습니다.",
+    "url": "https://www.dongaeng.co.kr/ja/support/brochure.php?boardid=brochure_ja&mode=view&idx=1",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "DONG-A ENG CO., LTD — 東亜エンジニアリングは環境、社会、ガバナンスにおける持続可能な経営を実践しています。 最新の会社ニュースと重要な発表を迅速にお届けします。 本社、拠点、訪問方法の詳細情報をこちらでご提供しています。 [DONG-A ENG Co., Ltd.] (New Ver.) JAPAN.",
+    "url": "https://www.dongaeng.co.kr/ja/index.php",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "DONG YANG CORROSION ENGINEERING CO.,LTD. - kw.linkedin.comDong-A ST | LinkedInDong Yang Corrosion Engineering Co., Ltd. - LinkedInTON DONG A - LinkedIn We are a leading company in the field of Cathodic Protection systems, we are executing a scope of Engineering and Design, Supply, and Installation of CP all kinds of cathodic protection systems. Dong-A ST focuses on ethical drugs, such as domestica",
+    "url": "https://kw.linkedin.com/in/dong-yang-corrosion-engineering-co-ltd-5682bb224",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "동양엔지니어링 - Dong Yang Engineering Co., Ltd.2026 Business... - 동양엔지니어링 - Dong Yang Engineering Co., Lt...Dong-A Corporation - FacebookDong Yeong Arabia Engineering & Construction LTD. - FacebookDong-A USA - FacebookDong-A USA - FacebookDong-A Philippines - Facebook Sep 18, 2026 · All In One Place – The New DONG YANG ENGINEERING Catalog is Here! 🚀 Your partner in offshore, shipbuilding, petrochemical,",
+    "url": "https://www.facebook.com/dongyangeng/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.dongaeng.co.kr/ko/index.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dongaeng.co.kr/ko/company/greeting.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dongaeng.co.kr/ko/company/history.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dongaeng.co.kr/ko/company/vision.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dongaeng.co.kr/ko/company/network.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dongaeng.co.kr/ko/company/location.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dongaeng.co.kr/ja/index.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dongaeng.co.kr/ja/company/greeting.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dongaeng.co.kr/ja/company/history.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dongaeng.co.kr/ja/company/vision.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dongaeng.co.kr/ja/company/network.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dongaeng.co.kr/ja/company/location.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dongaeng.co.kr/ja/support/brochure.php?boardid=brochure_ja&mode=view&idx=1",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "http://jap.dongakor.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "http://dongahbolt.co.kr/jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dongsanengjp.imweb.me",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://jap.dongakor.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.linkedin.com/company/donga-eng-co--ltd",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.dong-a_engineering_coltd.676693d6c3e22b6e4abb5516069cd1be.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kedglobal.com/newsView/ked202306160005",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.batchmaster.co.in/wp-content/themes/engitech/download/Dong-a-customer-success-story-v2.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.linkedin.com/company/donga-eng-co--ltd",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.microsoft.com/en-us/surface",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.godaddy.com/reseller-program",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/KR/Dong-A_Eng_Co_Ltd_en_13830125.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/KR/Dong-A_Engineering_CoLtd_en_13792028.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/dong-a-eng-co-ltd/430474052",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/dong-a-eng-co",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://kw.linkedin.com/in/dong-yang-corrosion-engineering-co-ltd-5682bb224",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/dongyangeng/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "DONG-A ENG CO., LTD.",
+   "results": [
+    "https://www.dongaeng.co.kr/index.php",
+    "http://www.dongacorp.kr/",
+    "https://www.emis.com/php/company-profile/KR/Dong-A_Eng_Co_Ltd_en_13830125.html",
+    "https://www.emis.com/php/company-profile/KR/Dong-A_Engineering_Co_Ltd_en_23316635.html",
+    "http://eng.dnolab.com/",
+    "http://eng.dongakor.com/",
+    "https://www.engdonga.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社DONG-A ENG CO., LTD.",
+   "results": [
+    "https://www.dongaeng.co.kr/index.php",
+    "https://www.emis.com/php/company-profile/KR/Dong-A_Eng_Co_Ltd_en_13830125.html",
+    "http://dongaeng.koreasme.com/index_j.html",
+    "https://donaeng05.tradekorea.com/company.do",
+    "https://intermoldkorea.com/pavilion/booth/KP268/Company",
+    "http://www.dong-ah.co.kr/eng",
+    "http://www.dongacorp.kr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DONG-A ENG CO., LTD. 株式会社",
+   "results": [
+    "https://www.dongaeng.co.kr/ja/company/location.php",
+    "https://www.emis.com/php/company-profile/KR/Dong-A_Eng_Co_Ltd_en_13830125.html",
+    "http://dongaeng.koreasme.com/index_j.html",
+    "http://www.dongacorp.kr/",
+    "https://www.emis.com/php/company-profile/KR/Dong-A_Engineering_Co_Ltd_en_23316635.html",
+    "https://intermoldkorea.com/pavilion/booth/KP268/Company",
+    "http://www.dong-ah.co.kr/eng"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＤＯＮＧ－Ａ　ＥＮＧ　ＣＯ．，　ＬＴＤ．",
+   "results": [
+    "https://dongaeng.co.kr/",
+    "http://www.dongacorp.kr/",
+    "https://dongsaneng.com/",
+    "https://dongaeng1.gobizkorea.com/",
+    "http://eng.dongakor.com/",
+    "https://www.engdonga.com/",
+    "http://eng.dnolab.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DONG-AENGCO.,LTD.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "DONG-A ENG CO., LTD. Japan",
+   "results": [
+    "https://www.dongaeng.co.kr/ja/index.php",
+    "http://jap.dongakor.com/",
+    "https://www.linkedin.com/company/donga-eng-co--ltd",
+    "https://www.dnb.com/business-directory/company-profiles.dong-a_engineering_coltd.676693d6c3e22b6e4abb5516069cd1be.html",
+    "https://www.emis.com/php/company-profile/KR/Dong-A_Eng_Co_Ltd_en_13830125.html",
+    "https://www.dnb.com/business-directory/company-profiles.dong-a_engineering_co_ltd.8180d78e24ca62ba51c4a30ce0527f2c.html",
+    "http://jap.dongakor.com/?page_id=191"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DONG-A ENG CO., LTD. 日本 導入",
+   "results": [
+    "https://www.dongaeng.co.kr/index.php",
+    "http://jap.dongakor.com/",
+    "http://dongahbolt.co.kr/jp/",
+    "https://dongsaneng.com/",
+    "https://dongsanengjp.imweb.me/11",
+    "https://www.dongbo.com/jp/",
+    "http://jap.dongakor.com/?page_id=191"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DONG-A ENG CO., LTD. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "DONG-A ENG CO., LTD. Japan",
+   "results": [
+    "https://www.dongaeng.co.kr/ja/index.php",
+    "http://jap.dongakor.com/",
+    "https://www.linkedin.com/company/donga-eng-co--ltd",
+    "https://www.dnb.com/business-directory/company-profiles.dong-a_engineering_coltd.676693d6c3e22b6e4abb5516069cd1be.html",
+    "https://www.emis.com/php/company-profile/KR/Dong-A_Eng_Co_Ltd_en_13830125.html",
+    "https://www.dnb.com/business-directory/company-profiles.dong-a_engineering_co_ltd.8180d78e24ca62ba51c4a30ce0527f2c.html",
+    "http://jap.dongakor.com/?page_id=191"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DONG-A ENG CO., LTD. manufacturing customer case study",
+   "results": [
+    "https://www.dongaeng.co.kr/index.php",
+    "https://www.kedglobal.com/newsView/ked202306160005",
+    "https://www.batchmaster.co.in/wp-content/themes/engitech/download/Dong-a-customer-success-story-v2.pdf",
+    "https://www.linkedin.com/company/donga-eng-co--ltd",
+    "http://www.dong-aeng.co.kr/theme/basic/img/(주)동아기술공사-브로슈어-영문.pdf",
+    "http://eng.dnolab.com/",
+    "https://www.researchgate.net/publication/372656609_CONSULTANCY_PROJECT_DISTRIBUTION_NETWORK_DESIGN_USING_ROBUST_OPTIMIZATION_MODEL_CASE_STUDY_IN_DONG-A_CORPORATION"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DONG-A ENG CO., LTD. white label OR reseller OR partner program",
+   "results": [
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://partner.microsoft.com/en-us/surface",
+    "https://www.godaddy.com/reseller-program",
+    "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "https://www.ekahau.com/partners/",
+    "https://neo4j.com/partners/neo4j-partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DONG-A ENG CO., LTD. founded funding employees revenue",
+   "results": [
+    "https://www.emis.com/php/company-profile/KR/Dong-A_Eng_Co_Ltd_en_13830125.html",
+    "https://www.emis.com/php/company-profile/KR/Dong-A_Engineering_CoLtd_en_13792028.html",
+    "https://www.zoominfo.com/c/dong-a-eng-co-ltd/430474052",
+    "https://www.crunchbase.com/organization/dong-a-eng-co",
+    "https://www.dongaeng.co.kr/index.php",
+    "https://www.zoominfo.com/pic/dong--a-eng-co-ltd/430474052",
+    "https://www.dnb.com/business-directory/company-profiles.dong-a_engineering_co_ltd.8180d78e24ca62ba51c4a30ce0527f2c.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com DONG-A ENG CO., LTD.",
+   "results": [
+    "https://note.com/lablogue_shin/n/n11b1339151b4?hl=en",
+    "https://note.com/tag/わたしの知らない子どもたち",
+    "https://note.com/tag/フランスデモ",
+    "https://note.com/tag/クレイフェイス",
+    "https://note.com/drfunk/n/n87792c3caa38",
+    "https://note.com/dice_training/n/n3cc3ed6cc791",
+    "https://note.com/gusaoyukkuri/n/na20719adee3f"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com DONG-A ENG CO., LTD.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com DONG-A ENG CO., LTD.",
+   "results": [
+    "https://www.linkedin.com/company/donga-eng-co--ltd",
+    "https://www.linkedin.com/company/dong-a-st",
+    "https://cz.linkedin.com/company/donga-eng-co--ltd",
+    "https://kw.linkedin.com/in/dong-yang-corrosion-engineering-co-ltd-5682bb224",
+    "https://pe.linkedin.com/company/dong-a-st",
+    "https://kw.linkedin.com/company/dong-yang-corrosion-engineering-co-ltd",
+    "https://vn.linkedin.com/company/ton-dong-a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com DONG-A ENG CO., LTD.",
+   "results": [
+    "https://www.facebook.com/dongyangeng/",
+    "https://www.facebook.com/dongyangeng/posts/2026-business-presentation-meetingdong-yang-engineering-has-set-the-stage-for-pl/1284515527029082/",
+    "https://www.facebook.com/dongacorporation/",
+    "https://www.facebook.com/DongYeongArabiaEngineeringConstructionLtd/",
+    "https://www.facebook.com/p/Dong-A-USA-61560780294362/",
+    "https://www.facebook.com/profile.php/?id=61560780294362",
+    "https://www.facebook.com/dongaphilippines/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DONG-A ENG CO., LTD. note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.dongaeng.co.kr/index.php",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=213653",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=125485",
+    "https://www.emis.com/php/company-profile/KR/Dong-A_Eng_Co_Ltd_en_13830125.html",
+    "https://www.engdonga.com/대표-인사말-1",
+    "http://jap.dongakor.com/?page_id=169"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DONG-A ENG CO., LTD. X 投稿",
+   "results": [
+    "https://www.dongaeng.co.kr/index.php",
+    "http://dongaeng.koreasme.com/index_j.html",
+    "https://www.kedglobal.com/newsView/ked202306160005",
+    "http://www.dongyang-eng.com/",
+    "http://www.dongaeng.com/",
+    "http://www.dong-a-eng.co.kr/",
+    "https://www.engdonga.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部19頁・検索18回）",
+  "株主": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部19頁・検索18回）",
+  "従業員数": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部19頁・検索18回）",
+  "売上高": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部19頁・検索18回）",
+  "所在地": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部19頁・検索18回）",
+  "料金": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部19頁・検索18回）",
+  "連絡先": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部19頁・検索18回）",
+  "製造業の実績": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部19頁・検索18回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部19頁・検索18回）"
+ }
+}

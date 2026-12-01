@@ -1,0 +1,1361 @@
+{
+ "name": "Stratasys",
+ "aliases": [],
+ "context": "旧営業リスト｜AM/Composite AM/DfAM｜未接触",
+ "researched_at": "2026-12-01T16:07:33.257124+00:00",
+ "official_url": "https://www.stratasys.com/",
+ "identified_by": "search:ddgs:bing:Stratasys",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "・設立の系譜",
+    "value": "・設立の系譜：Stratasys 1989年、Objet 1988年、2012年統合",
+    "url": "https://note.com/jei_info/n/na1aae90e676f",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "・2025年度売上高",
+    "value": "5億5,110万米ドル（会社公式IR）",
+    "url": "https://note.com/jei_info/n/na1aae90e676f",
+    "pass": 3
+   },
+   {
+    "label": "Revenue per employee",
+    "value": "$299,000",
+    "url": "https://prospeo.io/c/stratasys-revenue",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "・従業員数",
+    "value": "約1,757人（2025年末時点の会社公式IR）",
+    "url": "https://note.com/jei_info/n/na1aae90e676f",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "$317,000,000",
+    "url": "https://prospeo.io/c/stratasys-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "1 Holtzman St. Science Park, Rehovot, 7612401, IL",
+    "url": "https://prospeo.io/c/stratasys-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Industrial 3D Printers & Additive Manufacturing Solutions | Stratasys",
+    "url": "https://www.stratasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Dental Priority Service & Support",
+    "url": "https://www.stratasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "See How GM Solves Production Challenges in Hours Instead of Weeks",
+    "url": "https://www.stratasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Go behind the scenes at General Motors to see how teams are using Stratasys industrial 3D printing to create safer, more ergonomic production tools - reducing costs, avoiding delays and sharing proven solutions across their manufacturing network.",
+    "url": "https://www.stratasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Reduce lead times and costs with 3D printed production tooling.",
+    "url": "https://www.stratasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore Production Tooling",
+    "url": "https://www.stratasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Faster, lower-cost production than conventional methods.",
+    "url": "https://www.stratasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Dental 3D Printing",
+    "url": "https://www.stratasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Patient-specific medical models that improve patient outcomes.",
+    "url": "https://www.stratasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our range of 3D printers, diverse selection of materials, and powerful software offer a formidable array of additive manufacturing tools to solve your complex challenges.",
+    "url": "https://www.stratasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "3D Printers",
+    "url": "https://www.stratasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our 3D printers operate using five different additive technologies and range from small printers suitable for office settings to large systems that support industrial operations.",
+    "url": "https://www.stratasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Find the Right 3D Printer",
+    "url": "https://www.stratasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A broad material portfolio offers polymers with diverse characteristics and properties suitable for many applications and design requirements.",
+    "url": "https://www.stratasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our software gives you powerful capabilities to make your 3D printing operations easy and efficient. An ecosystem of partner software providers also lets you expand your additive software solutions.",
+    "url": "https://www.stratasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "FDM technology is an extrusion-based additive process that is easy to use and accessible. It employs a broad range of thermoplastics suitable for durable applications ranging from functional prototyping to tooling to production parts.",
+    "url": "https://www.stratasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "is capable of producing",
+    "url": "https://www.stratasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "rigid. It is an effective technology for prototypes and concept models that need the look and feel of the final product.",
+    "url": "https://www.stratasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "is an advanced form of digital light processing",
+    "url": "https://www.stratasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "), offering fast print speed",
+    "url": "https://www.stratasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "small-batch production parts, it offers",
+    "url": "https://www.stratasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "SAF (Selective Absorption Fusion) technology is a powder bed fusion process",
+    "url": "https://www.stratasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "powdered thermoplastics. Its higher production volume and ability to recycle used nylon 12 powder offers desirable production efficiency and lower cost per part.",
+    "url": "https://www.stratasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "allow it to create prototypes, concept models, and low-volume production parts with in",
+    "url": "https://www.stratasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "3D Printing for Drone and UAV Manufacturing",
+    "url": "https://www.stratasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "J55 Prime",
+    "url": "https://www.stratasys.co.jp/resources/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "J35 Pro",
+    "url": "https://www.stratasys.co.jp/resources/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "JEI Company Profile｜Stratasys――製造現場へ3Dプリンティングを届ける企業とは｜Japan_Entry_Intelligence",
+    "url": "https://note.com/jei_info/n/na1aae90e676f",
+    "pass": 3
+   },
+   {
+    "quote": "JEI Company Profile｜Stratasys――製造現場へ3Dプリンティングを届ける企業とは",
+    "url": "https://note.com/jei_info/n/na1aae90e676f",
+    "pass": 3
+   },
+   {
+    "quote": "6．International Presence",
+    "url": "https://note.com/jei_info/n/na1aae90e676f",
+    "pass": 3
+   },
+   {
+    "quote": "装置企業の海外展開では、Direct SalesとChannelを組み合わせ、設置・Training・材料・保守を地域ごとに提供できるかが重要です",
+    "url": "https://note.com/jei_info/n/na1aae90e676f",
+    "pass": 3
+   },
+   {
+    "quote": "国内での保守・材料在庫・Training体制",
+    "url": "https://note.com/jei_info/n/na1aae90e676f",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.stratasys.co.jp/3d-printers/printer-catalog/fdm/f870/",
+    "url": "https://note.com/jei_info/n/na1aae90e676f",
+    "pass": 3
+   },
+   {
+    "quote": "https://prtimes.jp/main/html/rd/p/000000079.000145332.html",
+    "url": "https://note.com/jei_info/n/na1aae90e676f",
+    "pass": 3
+   },
+   {
+    "quote": "7665 Commerce Way Eden Prairie, MN 55344 United States",
+    "url": "https://support.stratasys.com/jp/contact-us",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printing Case Studies | Stratasys Support Center",
+    "url": "https://support.stratasys.com/en/resources/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "FDM Prodigy and Prodigy Plus",
+    "url": "https://support.stratasys.com/en/resources/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "J35™ Pro",
+    "url": "https://support.stratasys.com/en/resources/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "J5 Digital Anatomy™ Printer",
+    "url": "https://support.stratasys.com/en/resources/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "J55 Prime",
+    "url": "https://support.stratasys.com/en/resources/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "PolyJet Legacy Printers",
+    "url": "https://support.stratasys.com/en/resources/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Objet30 V5 Pro & Prime",
+    "url": "https://support.stratasys.com/en/resources/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "P3 Printers",
+    "url": "https://support.stratasys.com/en/resources/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Post Processing Partnership Program",
+    "url": "https://support.stratasys.com/en/resources/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Somos® ProtoGen™ 18420",
+    "url": "https://support.stratasys.com/en/resources/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Somos® ProtoTherm™ 12120",
+    "url": "https://support.stratasys.com/en/resources/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Materials Training 101",
+    "url": "https://support.stratasys.com/en/resources/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "GrabCAD Streamline Pro",
+    "url": "https://support.stratasys.com/en/resources/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Conceptual Rapid Prototyping",
+    "url": "https://support.stratasys.com/en/resources/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Functional Rapid Prototyping",
+    "url": "https://support.stratasys.com/en/resources/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Product Life Cycle Classification",
+    "url": "https://support.stratasys.com/en/resources/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printing Case Studies",
+    "url": "https://support.stratasys.com/en/resources/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies illustrates how 3D Printing provided an added value in optimization of the manufacturing process and/or cost reduction for a specific customer.",
+    "url": "https://support.stratasys.com/en/resources/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Read how GrabCAD Shop helped orchestrate the mass production of 100,000 face shields for hospitals & firstline responders at the height of the COVID-19 pandemic.",
+    "url": "https://support.stratasys.com/en/resources/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Thinkable Studio develops new products for international businesses in the consumer goods, industrial technology, and medical markets. The use of full CMF capabilities via J55 is enabling the agency to produce prototypes with unrivalled realism.",
+    "url": "https://support.stratasys.com/en/resources/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "See how General Motors used an F900 printer with FDM Nylon 12CF instead of aluminum to make an Overhead Conveyor Hanger, ultimately reducing downtime and a 32% reduction in weight and an 80% time savings.",
+    "url": "https://support.stratasys.com/en/resources/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printing, Additive Manufacturing, P3, 3D Printer, SAF, Rapid Prototyping, Carbon Fiber, Stereolithography, Polyjet, Fused Deposition Modeling (Fdm), Make Additive Work For You",
+    "url": "https://prospeo.io/c/stratasys-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Stratasys develops industrial grade additive solutions to help you solve critical design and manufacturing challenges, right along your production cycle. Working with you to push the boundaries of what’s possible. And thrive in a changing world. Make additive work for you™.",
+    "url": "https://prospeo.io/c/stratasys-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/stratasys-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Stratasys has approximately",
+    "url": "https://prospeo.io/c/stratasys-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Industrial 3D Printers & Additive Manufacturing Solutions | Stratasys",
+    "url": "https://www.stratasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Go inside GM factories to see how additive manufacturing is delivering faster, lower-cost tooling where it matters most.",
+    "url": "https://www.stratasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Go behind the scenes at General Motors to see how teams are using Stratasys industrial 3D printing to create safer, more ergonomic production tools - reducing costs, avoiding delays and sharing proven solutions across their manufacturing network.",
+    "url": "https://www.stratasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our range of 3D printers, diverse selection of materials, and powerful software offer a formidable array of additive manufacturing tools to solve your complex challenges.",
+    "url": "https://www.stratasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our 3D printers operate using five different additive technologies and range from small printers suitable for office settings to large systems that support industrial operations.",
+    "url": "https://www.stratasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Trends shaping the future of manufacturing",
+    "url": "https://www.stratasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "3D Printing for Drone and UAV Manufacturing",
+    "url": "https://www.stratasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how 3D printing accelerates drone and UAV production. Learn how additive manufacturing improves flight performance, customization, supply chains, and cost-efficiency.",
+    "url": "https://www.stratasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Silicone 3D printing can provide a useful alternative: the ability to produce functional, performance-grade silicone parts without molds – and with the freedom to test, tweak, and produce on demand. This blog breaks down how it works, what makes it challenging, and where it’s making the biggest impact across automotive, industrial, and other applications",
+    "url": "https://www.stratasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Complete Additive Manufacturing Services",
+    "url": "https://www.stratasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Let Stratasys print your parts. From prototypes to end-use parts, supported by unmatched expertise and one of the world's largest in-house industrial additive printing fleets.",
+    "url": "https://www.stratasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Go deeper into topics that cover a broad scope of additive manufacturing subjects, such as materials, industries, processes, and applications.",
+    "url": "https://www.stratasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Gain deeper insights into additive manufacturing with our comprehensive design resources, solution overviews, and educational content.",
+    "url": "https://www.stratasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Stratasys Unveils H550™ at Formnext 2026, Scaling Industrial Powder Bed Fusion for Production",
+    "url": "https://www.stratasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "For manufacturers scaling production 3D printing, the H550 is designed to deliver up to 30% lower total cost of ownership compared to any other comparable print-and-fuse system currently available, while providing faster time to part than comparable SLS systems.",
+    "url": "https://www.stratasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Stratasys Wins Funding to Scale Production- Ready Additive Manufacturing From America Makes & DoW",
+    "url": "https://www.stratasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Stratasys has been awarded $7.8 million through the America Makes and Department of War Organic Industrial Base Modernization Challenge to develop advanced real-time quality assurance capabilities for its industrial FDM platforms, helping manufacturers scale additive production with greater confidence, traceability, and efficiency.",
+    "url": "https://www.stratasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Stratasys Ltd.は、樹脂系3Dプリンター、材料、Software、受託造形を展開するAdditive Manufacturing企業です",
+    "url": "https://note.com/jei_info/n/na1aae90e676f",
+    "pass": 3
+   },
+   {
+    "quote": "Design for Additive Manufacturing",
+    "url": "https://support.stratasys.com/en/resources/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "FDM Certification for AM Operators",
+    "url": "https://support.stratasys.com/en/resources/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies illustrates how 3D Printing provided an added value in optimization of the manufacturing process and/or cost reduction for a specific customer.",
+    "url": "https://support.stratasys.com/en/resources/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "EN Mercury Marine FDM Case Study (2m 58s)",
+    "url": "https://support.stratasys.com/en/resources/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Ogle Models Case Study 2023 - Neo Stereolithography",
+    "url": "https://support.stratasys.com/en/resources/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "GrabCAD Shop COVID-19 - Case Study",
+    "url": "https://support.stratasys.com/en/resources/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Read the case study here.",
+    "url": "https://support.stratasys.com/en/resources/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Thinkable Studio - EN PolyJet Case Study",
+    "url": "https://support.stratasys.com/en/resources/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Thinkable Studio develops new products for international businesses in the consumer goods, industrial technology, and medical markets. The use of full CMF capabilities via J55 is enabling the agency to produce prototypes with unrivalled realism.",
+    "url": "https://support.stratasys.com/en/resources/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Machinery Manufacturing",
+    "url": "https://prospeo.io/c/stratasys-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printing, Additive Manufacturing, P3, 3D Printer, SAF, Rapid Prototyping, Carbon Fiber, Stereolithography, Polyjet, Fused Deposition Modeling (Fdm), Make Additive Work For You",
+    "url": "https://prospeo.io/c/stratasys-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Stratasys develops industrial grade additive solutions to help you solve critical design and manufacturing challenges, right along your production cycle. Working with you to push the boundaries of what’s possible. And thrive in a changing world. Make additive work for you™.",
+    "url": "https://prospeo.io/c/stratasys-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Stratasys Unveils H550™ at Formnext 2026, Scaling Industrial Powder Bed Fusion for Production",
+    "url": "https://stockanalysis.com/stocks/ssys/revenue/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Our range of 3D printers, diverse selection of materials, and powerful software offer a formidable array of additive manufacturing tools to solve your complex challenges.",
+    "url": "https://www.stratasys.com/",
+    "pass": 1
+   },
+   {
+    "quote": "会社はイスラエル法に基づく上場企業で、NasdaqにSSYSとして上場しています",
+    "url": "https://note.com/jei_info/n/na1aae90e676f",
+    "pass": 3
+   },
+   {
+    "quote": "StratasysはNasdaq上場企業で、財務調査状態はFOUNDです",
+    "url": "https://note.com/jei_info/n/na1aae90e676f",
+    "pass": 3
+   },
+   {
+    "quote": "上場企業で財務開示があることは取引先評価に有用ですが、日本でのF870販売規模や国内売上を直接示すものではありません",
+    "url": "https://note.com/jei_info/n/na1aae90e676f",
+    "pass": 3
+   },
+   {
+    "quote": "Stratasys Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/stratasys-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Stratasys",
+    "url": "https://prospeo.io/c/stratasys-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/stratasys-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/stratasys-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/stratasys-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Stratasys?",
+    "url": "https://prospeo.io/c/stratasys-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Stratasys generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/stratasys-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/stratasys-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/stratasys-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Stratasys have?",
+    "url": "https://prospeo.io/c/stratasys-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/stratasys-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Stratasys (SSYS) Revenue 2009-2026",
+    "url": "https://stockanalysis.com/stocks/ssys/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "NASDAQ: SSYS · Real-Time Price · USD",
+    "url": "https://stockanalysis.com/stocks/ssys/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Stratasys had revenue of $142.64M in the quarter ending September 30, 2026, with 4.14% growth. This brings the company's total for the last twelve months to $552.94M, down 1.52% year-over-year. In the year 2025, Stratasys had annual revenue of $551.10M, down 3.73%. That makes Stratasys the 10,712th largest company in the world by revenue and 2,223rd in the United States.",
+    "url": "https://stockanalysis.com/stocks/ssys/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue, also called sales, is the amount of money a company receives from its business activities, such as sales of",
+    "url": "https://stockanalysis.com/stocks/ssys/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Stratasys narrows FY26 EPS view to 10c-12c from 9c-14c, consensus 11c",
+    "url": "https://stockanalysis.com/stocks/ssys/revenue/",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "公式IRによると、2025年度売上高は5億5,110万米ドル、従業員数は約1,757人、世界に20超のOfficeと140超のReseller・Value-added Partnerを持ちます",
+    "url": "https://note.com/jei_info/n/na1aae90e676f",
+    "pass": 3
+   },
+   {
+    "quote": "公式IRは20超のGlobal Officeと140超のChannel Partnerを掲げています",
+    "url": "https://note.com/jei_info/n/na1aae90e676f",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "JEI Company Profile｜Stratasys――製造現場へ3Dプリンティングを届ける企業とは｜Japan_Entry_Intelligence",
+    "url": "https://note.com/jei_info/n/na1aae90e676f",
+    "pass": 3
+   },
+   {
+    "quote": "Japan_Entry_Intelligence",
+    "url": "https://note.com/jei_info/n/na1aae90e676f",
+    "pass": 3
+   },
+   {
+    "quote": "本稿では、Stratasysが何を提供し、日本でどのような体制と市場接点を持つのかを公開情報から整理します",
+    "url": "https://note.com/jei_info/n/na1aae90e676f",
+    "pass": 3
+   },
+   {
+    "quote": "2026年に日本で取り扱いが始まったF870は、大型治具、固定具、EOAT、機能試作等の生産用途を想定するFDM Platformです",
+    "url": "https://note.com/jei_info/n/na1aae90e676f",
+    "pass": 3
+   },
+   {
+    "quote": "日本公式製品ページは1,000×610×610mmの造形領域、カーボンファイバー強化Nylonへの対応、長時間無人運転等を示しています",
+    "url": "https://note.com/jei_info/n/na1aae90e676f",
+    "pass": 3
+   },
+   {
+    "quote": "上場企業で財務開示があることは取引先評価に有用ですが、日本でのF870販売規模や国内売上を直接示すものではありません",
+    "url": "https://note.com/jei_info/n/na1aae90e676f",
+    "pass": 3
+   },
+   {
+    "quote": "Globalの会社規模と日本での製品浸透は分けて見る必要があります",
+    "url": "https://note.com/jei_info/n/na1aae90e676f",
+    "pass": 3
+   },
+   {
+    "quote": "7．日本との接点",
+    "url": "https://note.com/jei_info/n/na1aae90e676f",
+    "pass": 3
+   },
+   {
+    "quote": "Stratasys Japan Co. Ltd.を含む日本での拠点・販売体制があり、丸紅情報システムズはStratasys製品の国内販売・Supportを担っています",
+    "url": "https://note.com/jei_info/n/na1aae90e676f",
+    "pass": 3
+   },
+   {
+    "quote": "主経路：JAPAN_PARTNER｜丸紅情報システムズ",
+    "url": "https://note.com/jei_info/n/na1aae90e676f",
+    "pass": 3
+   },
+   {
+    "quote": "今回の差分は日本への初参入ではなく、新機種と生産用途の追加です",
+    "url": "https://note.com/jei_info/n/na1aae90e676f",
+    "pass": 3
+   },
+   {
+    "quote": "8．日本企業にとっての意味",
+    "url": "https://note.com/jei_info/n/na1aae90e676f",
+    "pass": 3
+   },
+   {
+    "quote": "北米事例を日本の成果として扱わず、国内導入実績を追う必要があります",
+    "url": "https://note.com/jei_info/n/na1aae90e676f",
+    "pass": 3
+   },
+   {
+    "quote": "F870の国内導入企業と対象工程",
+    "url": "https://note.com/jei_info/n/na1aae90e676f",
+    "pass": 3
+   },
+   {
+    "quote": "・Stratasys Japan｜F870",
+    "url": "https://note.com/jei_info/n/na1aae90e676f",
+    "pass": 3
+   },
+   {
+    "quote": "JapanEntryIntelligence",
+    "url": "https://note.com/jei_info/n/na1aae90e676f",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンタ Stratasys | 日本販売代理店 - 3Dプリンターならアルテック",
+    "url": "https://www.3d-printer.jp/stratasys/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "当社は米国Stratasys社の日本正規代理店として",
+    "url": "https://www.3d-printer.jp/stratasys/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "アルテック株式会社では、ストラタシス製3Dプリンターのレンタルサービスを月3万円からの低価格にて提供しています",
+    "url": "https://www.3d-printer.jp/stratasys/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンター導入事例",
+    "url": "https://www.3d-printer.jp/stratasys/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "support.japan@stratasys.com",
+    "url": "https://support.stratasys.com/jp/contact-us",
+    "pass": 3
+   },
+   {
+    "quote": "〒104-0033 東京都中央区新川１丁目１６−3 住友不動産茅場町ビル 3階",
+    "url": "https://support.stratasys.com/jp/contact-us",
+    "pass": 3
+   },
+   {
+    "quote": "サグラダ・ファミリアで見つけた3Dプリンター（バルセロナの地下で見つけた、意外な最新技術）｜東京九段工作ラボ",
+    "url": "https://note.com/tokyomakers/n/n571763a76f67",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "導入事例 - Stratasys — Picodya社は、Stratasysのマルチテクノロジー・ワークフローを活用することで、開発期間を累計で約2年短縮し、複雑な部品のコストを数百ドルから一桁台に削減するとともに、生物学的開発と機械的開発を並行して進めることに成功しました。 続けて読む 事例 ...",
+    "url": "https://www.stratasys.co.jp/resources/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "JEI Company Profile｜Stratasys――製造現場へ3Dプリンティングを届け... — Oct 4, 2026 · 1．導入 Stratasys Ltd.は、樹脂系3Dプリンター、材料、Software、受託造形を展開するAdditive Manufacturing企業です。 2026年10月2日、国内販売Partnerの丸紅情報システムズが大型FDM機「F870」の取り扱い開始を発表しました。",
+    "url": "https://note.com/jei_info/n/na1aae90e676f",
+    "pass": 3
+   },
+   {
+    "quote": "産業用3Dプリンターおよび積層造形ソリューション | Stratasys — ゼネラルモーターズの舞台裏に迫り、各チームがストラタシスの産業用3Dプリンティングを活用して、より安全で人間工学に基づいた生産用工具をどのように作り出しているかをご覧ください。",
+    "url": "https://www.stratasys.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンタ Stratasys | 日本販売代理店 - 3Dプリンターならアルテッ... — Jul 2, 2026 · 3Dプリンター レンタルサービス アルテック株式会社では、ストラタシス製3Dプリンターのレンタルサービスを月3万円からの低価格にて提供しています。 お客様の状況をお伺いし、適切な3Dプリンターの選定をお手伝いいたします。",
+    "url": "https://www.3d-printer.jp/stratasys/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "製造業の成果を出すための FDM 3Dプリンタ導入キャンペーン — 『製造業の成果を出すためのFDM 3Dプリンタ』 導入特別価格キャンペーン 試作、治工具、製造支援まで。 試作期間短縮や外注コスト削減、生産性向上を支援するStratasys F170を期間限定・台数限定の特別条件でご提供。",
+    "url": "https://3dp.stratasys.com/ja/ie-pr-f170",
+    "pass": 3
+   },
+   {
+    "quote": "Stratasys - Wikipedia — Stratasys ... Stratasys （ストラタシス）は米国 ミネソタ州 エデンプレーリーに本拠を構える 3次元造形機 （ラピッドプロトタイピング）、 3Dプリンタ の専業メーカー。",
+    "url": "https://ja.wikipedia.org/wiki/Stratasys",
+    "pass": 3
+   },
+   {
+    "quote": "産業用3Dプリンターおよび積層造形ソリューション | Stratasys — Stratasysの産業用3Dプリンターおよび積層造形ソリューションは、生産用金型、製造補助具、最終用途部品、高度な試作モデル、解剖学的モデル、デジタルデンティストリーに対応しています。 FDM®、PolyJet™、SLA、DLP、PBF技術を採用。",
+    "url": "https://www.stratasys.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ先 | Stratasys™サポートセンター — 地域のテクニカルサポートに関するすべてのお問い合わせ先情報（電子メール、電話番号、住所など）をStratasysサポートセンターで検索できます。",
+    "url": "https://support.stratasys.com/jp/contact-us",
+    "pass": 3
+   },
+   {
+    "quote": "Stratasys Worldwide Office Locations — Address and contact information for the Stratasys headquarters and our regional locations in North America, Latin America, Europe, and Asia Pacific.",
+    "url": "https://www.stratasys.com/en/contact-us/office-locations/",
+    "pass": 3
+   },
+   {
+    "quote": "Stratasys Japan （ストラタシス・ジャパン） — Aug 6, 2026 · ストラタシスは、機能性試作向けPolyJet™ 3Dプリンタ「J850 Core」の国内販売を開始しました。 『J850™ Core』は、高精細な外観評価に加え、ToughONE™材料 を活用した機能評価にも対応します。 デザインレビュー スナップフィット評価 ヒンジ評価 透明部品を含む試作品製作 これらを1台で実現し、製品開発の効率化をサポートし ます。 PolyJet技術をより導入しやすい構成で提供する、新し い選択肢です。 ぜひ詳細をご覧ください。",
+    "url": "https://www.facebook.com/stratasysJP/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies - Stratasys — Read how Siemens Mobility leverages the Stratasys F900 ® and Fortus FDC™ to improve machine utilization, enhance part quality, and accelerate delivery of large-format rolling stock components.",
+    "url": "https://www.stratasys.com/en/resources/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies - Stratasys — Discover how Stratasys Direct uses automated resin removal technology to deliver faster lead times, cost savings, and superior quality. Explore our innovative 3D printing solutions for industries like aerospace, medical, and automotive.",
+    "url": "https://www.stratasys.com/en/stratasysdirect/resources/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printing Case Studies | Stratasys Support Center — In this section you can find Case Studies for all Stratasys technologies: FDM, PolyJet, P3 & SAF. Case Studies illustrates how 3D Printing provided an added value in optimization of the manufacturing process and/or cost reduction for a specific customer.",
+    "url": "https://support.stratasys.com/en/resources/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Stratasys Direct Manufacturing B2B Case Studies & Customer ... — See how Stratasys Direct Manufacturing solves business challenges—real case studies from satisfied customers across industries.",
+    "url": "https://www.casestudies.com/company/stratasys-direct-manufacturing",
+    "pass": 3
+   },
+   {
+    "quote": "Stratasys B2B Case Studies & Customer Successes — See how Stratasys solves business challenges—real case studies from satisfied customers across industries.",
+    "url": "https://www.casestudies.com/company/stratasys",
+    "pass": 3
+   },
+   {
+    "quote": "Stratasys – Revenue, Valuation & Top Competitors – 2026 — About This Data Revenue, valuation, and funding figures for Stratasys are estimates based on publicly available information, industry analysis, regulatory filings, company-provided profile updates, and proprietary data aggregation methods. Employee counts are derived from professional networks and company disclosures. Data Accuracy: While w",
+    "url": "https://compworth.com/company/stratasys",
+    "pass": 3
+   },
+   {
+    "quote": "Stratasys Revenue, Funding & Valuation - prospeo.io — Stratasys has raised a total of $317,000,000 across 4 funding rounds. This investment has helped the company grow and expand its operations. Stratasys has revenue of $564,500,000, estimated valuation of $1,806,200,000, $317,000,000 in total funding. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/stratasys-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Stratasys - 2026 Company Profile, Funding & Competitors - TracxnStratasys (SSYS) Revenue 2009-2026 - Stock AnalysisStratasys - $622.3 M Revenue, Employees & Growth | Kona Equity — Nov 16, 2026 · Explore Stratasys' in-depth company profile, including funding details, key investors, leadership, competitors, and acquisitions. 19 hours ago · Current and historical revenue information for Stratasys Ltd",
+    "url": "https://tracxn.com/d/companies/stratasys/__C5hqNpL3fGCQyT0J0Pc3LRhmg8rJaJVJ6TKEV9maThk",
+    "pass": 3
+   },
+   {
+    "quote": "Stratasys (SSYS) Revenue 2009-2026 - Stock Analysis — 19 hours ago · Current and historical revenue information for Stratasys Ltd. (SSYS) stock, including a chart and comparison to related stocks.",
+    "url": "https://stockanalysis.com/stocks/ssys/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Stratasys - $622.3 M Revenue, Employees & Growth | Kona Equity — Stratasys, has an estimated annual revenue of $622.3 M, with approximately 2,000 employees, headquartered in Eden Prairie, MN, operating in the Manufacturer industry, founded in 2012.",
+    "url": "https://www.konaequity.com/company/stratasys-8444706119/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/stratasys-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "サグラダ・ファミリアで見つけた3Dプリンター（バルセロナの地下で見... Nov 28, 2025 · この記事は2024年のバルセロナ訪問時の体験と、公開されている技術資料を基に執筆しました。 展示されていたプリンターがStratasys社製であることは現地で確認しましたが、具体的な型番や実際の使用状況については、公式発表を確認できていません。",
+    "url": "https://note.com/tokyomakers/n/n571763a76f67",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "サグラダ・ファミリアで見つけた3Dプリンター（バルセロナの地下で見つけた、意外な最新技術）｜東京九段工作ラボ",
+    "url": "https://note.com/tokyomakers/n/n571763a76f67",
+    "pass": 3
+   },
+   {
+    "quote": "サグラダ・ファミリアで見つけた3Dプリンター（バルセロナの地下で見つけた、意外な最新技術）",
+    "url": "https://note.com/tokyomakers/n/n571763a76f67",
+    "pass": 3
+   },
+   {
+    "quote": "最近、去年撮った写真を整理していたら、バルセロナ旅行の写真が出てきました。",
+    "url": "https://note.com/tokyomakers/n/n571763a76f67",
+    "pass": 3
+   },
+   {
+    "quote": "サグラダ・ファミリアの写真を見返していて、そういえば地下の展示スペースでStratasys社の3Dプリンターを見かけたことを思い出したんです。",
+    "url": "https://note.com/tokyomakers/n/n571763a76f67",
+    "pass": 3
+   },
+   {
+    "quote": "日々3Dプリンターを使ってものづくりをしている身としては、思わず立ち止まってしまいました。",
+    "url": "https://note.com/tokyomakers/n/n571763a76f67",
+    "pass": 3
+   },
+   {
+    "quote": "「サグラダ・ファミリアが3Dプリンターを活用してるんだ。どういったところで使っているんだろう」と。",
+    "url": "https://note.com/tokyomakers/n/n571763a76f67",
+    "pass": 3
+   },
+   {
+    "quote": "帰国してから調べてみると、想像以上に本格的な活用をしていることが分かりました。今回は、その調査結果をシェアしたいと思います。",
+    "url": "https://note.com/tokyomakers/n/n571763a76f67",
+    "pass": 3
+   },
+   {
+    "quote": "去年（2024年）の旅行で訪れたサグラダ・ファミリア。",
+    "url": "https://note.com/tokyomakers/n/n571763a76f67",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Stratasys (@Stratasys) / X Read the latest guide that breaks down Stratasys technologies, materials, and design considerations behind 3D printed fixed-wing drones:",
+    "url": "https://x.com/stratasys",
+    "pass": 3
+   },
+   {
+    "quote": "Stratasys Direct (@StratasysDirect) / Posts / X Stratasys Direct has the largest fleet of SLS printers in North America, including 30+ SLS systems, 8 large-frame printers, and 7 more on their way. We also have custom materials for key industries, like aerospace.",
+    "url": "https://x.com/StratasysDirect",
+    "pass": 3
+   },
+   {
+    "quote": "Stratasys EDU (@StratasysEDU) / Posts / X Stratasys EDU (@StratasysEDU) - Posts - 3D printing empowers students and educators, providing them with the ultimate tool for turning ideas... | X (formerly Twitter)",
+    "url": "https://x.com/StratasysEDU",
+    "pass": 3
+   },
+   {
+    "quote": "Stratasys on X: \"Meet the SAF H550 & PowderEase T2! https://t ... The Stratasys H550 SAF 3D printer produces larger end-use parts at higher throughput with automated powder handling.",
+    "url": "https://x.com/Stratasys/status/2122688716045226392",
+    "pass": 3
+   },
+   {
+    "quote": "Stratasys Direct (@StratasysDirect) / Posts / X Join us at Booth #221 at D2P in Uncasville, CT on April 24-25, where Stratasys Direct will showcase the latest in parts manufacturing. Learn about the newest 3D printing technologies, and how you can cut costs and propel product development.",
+    "url": "https://x.com/StratasysDirect",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Stratasys - LinkedIn Stratasys develops industrial grade additive solutions to help you solve critical design and manufacturing challenges, right along your production cycle. Working with you to push the boundaries...",
+    "url": "https://www.linkedin.com/company/stratasys/",
+    "pass": 3
+   },
+   {
+    "quote": "Stratasys | LinkedIn Stratasys develops industrial grade additive solutions to help you solve critical design and manufacturing challenges, right along your production cycle. Working with you to push the boundaries...",
+    "url": "https://in.linkedin.com/company/stratasys",
+    "pass": 3
+   },
+   {
+    "quote": "Stratasys - LinkedIn Stratasys develops industrial grade additive solutions to help you solve critical design and manufacturing challenges, right along your production cycle. Working with you to push the boundaries...",
+    "url": "https://sg.linkedin.com/company/stratasys",
+    "pass": 3
+   },
+   {
+    "quote": "Stratasys: Jobs | LinkedIn Proven in production. | Stratasys develops industrial grade additive solutions to help you solve critical design and manufacturing challenges, right along your production cycle.",
+    "url": "https://www.linkedin.com/company/stratasys/jobs",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Stratasys | Rehovot - FacebookStratasys Direct Manufacturing | Minnetonka MN - FacebookFrom the Formnext floor to the foundry. With Neo800+ and NEW ...You can learn a lot about additive from a spec ... - FacebookAs additive manufacturing advances into production ... - FacebookWhat a week. What a venue. What a community. Everything ...Stratasys’s offers a range of industrial 3D printers that can ..",
+    "url": "https://www.facebook.com/stratasys/",
+    "pass": 3
+   },
+   {
+    "quote": "Stratasys Direct Manufacturing | Minnetonka MN - FacebookFrom the Formnext floor to the foundry. With Neo800+ and NEW ...You can learn a lot about additive from a spec ... - FacebookAs additive manufacturing advances into production ... - FacebookWhat a week. What a venue. What a community. Everything ...Stratasys’s offers a range of industrial 3D printers that can ... Jun 10, 2026 · As 2025 comes",
+    "url": "https://www.facebook.com/StratasysDirectManufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": "As additive manufacturing advances into production ... - Facebook Nov 4, 2026 · Don't miss the unveiling! Register now ️ https://www.stratasys. com/en/resources/events/formnext- 2026/?utm_campaign=OT-NA- 000144&utm_medium=social&utm_source =linkedin&utm_content=WE-000421",
+    "url": "https://www.facebook.com/stratasys/videos/trusted-by-manufacturers-proven-in-production/1126607919738823/",
+    "pass": 3
+   },
+   {
+    "quote": "What a week. What a venue. What a community. Everything ... Stratasys can help customers move from early concept models through the functional prototyping using 3D printing much faster than you can do with any traditional methods of manufacturing.",
+    "url": "https://www.facebook.com/stratasys/videos/what-a-week-what-a-venue-what-a-communityeverything-additive-2026-uk-brought-tog/2139080466678944/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.stratasys.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.stratasys.com/siteassets/logos/icons/gm-logo.webp?v=4a633e",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.stratasys.co.jp/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/jei_info/n/na1aae90e676f",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stratasys.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3d-printer.jp/stratasys/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/Stratasys",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stratasys.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.stratasys.com/jp/contact-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.stratasys.com/en/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/stratasys-direct-manufacturing",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://compworth.com/company/stratasys",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/stratasys-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/stratasys/__C5hqNpL3fGCQyT0J0Pc3LRhmg8rJaJVJ6TKEV9maThk",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://stockanalysis.com/stocks/ssys/revenue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tokyomakers/n/n571763a76f67",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/stratasys",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/StratasysDirect",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/StratasysEDU",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Stratasys/status/2122688716045226392",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/stratasys/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/stratasys",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://sg.linkedin.com/company/stratasys",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/stratasys/jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/stratasys/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/StratasysDirectManufacturing/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/stratasys/videos/trusted-by-manufacturers-proven-in-production/1126607919738823/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/stratasys/videos/what-a-week-what-a-venue-what-a-communityeverything-additive-2026-uk-brought-tog/2139080466678944/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/stratasys",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/StratasysDirect",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Stratasys",
+   "results": [
+    "https://ja.wikipedia.org/wiki/Stratasys",
+    "https://grokipedia.com/page/Stratasys",
+    "https://en.wikipedia.org/wiki/Stratasys",
+    "https://www.stratasys.com/",
+    "https://hub.stratasys.com/s/?language=en_US",
+    "https://www.stratasys.com/en/stratasysdirect/",
+    "https://careers.stratasys.com/",
+    "https://virtualfactory.stratasys.com/",
+    "https://hub.stratasys.com/s/product-list?language=en_US"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Stratasys 日本 導入",
+   "results": [
+    "https://www.stratasys.co.jp/resources/case-studies/",
+    "https://note.com/jei_info/n/na1aae90e676f",
+    "https://www.stratasys.co.jp/",
+    "https://www.3d-printer.jp/stratasys/index.html",
+    "https://3dp.stratasys.com/ja/ie-pr-f170",
+    "https://prtimes.jp/main/html/rd/p/000000095.000050375.html",
+    "https://www.ctiweb.co.jp/2026/09/17/【3dプリンタ】ストラタシスの大型sla-3dプリンタ「neo800/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Stratasys 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Stratasys Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/Stratasys",
+    "https://www.stratasys.co.jp/",
+    "https://support.stratasys.com/jp/contact-us",
+    "https://www.stratasys.com/en/contact-us/office-locations/",
+    "https://www.facebook.com/stratasysJP/",
+    "https://www.stratasys.co.jp/about-us/",
+    "https://www.stratasys.com/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Stratasys manufacturing customer case study",
+   "results": [
+    "https://www.stratasys.com/en/resources/case-studies/",
+    "https://www.stratasys.com/en/stratasysdirect/resources/case-studies/",
+    "https://support.stratasys.com/en/resources/case-studies",
+    "https://www.casestudies.com/company/stratasys-direct-manufacturing",
+    "https://www.casestudies.com/company/stratasys",
+    "https://www.postprocess.com/wp-content/uploads/2024/12/Stratasys-Direct-Manufacturing-Case-Study-V2-Final.pdf",
+    "https://prototypingsolutions.com/wp-content/uploads/2026/06/Stratasys-Direct-Manufacturing-FDM-BASE-Case-Study.pdf"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Stratasys white label OR reseller OR partner program",
+   "results": [
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/",
+    "https://www.vizrt.com/partner-program/",
+    "https://partner.vw.com/partner",
+    "https://upcloud.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://www.nutanix.com/partners/resellers"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Stratasys founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/stratasys",
+    "https://prospeo.io/c/stratasys-revenue",
+    "https://tracxn.com/d/companies/stratasys/__C5hqNpL3fGCQyT0J0Pc3LRhmg8rJaJVJ6TKEV9maThk",
+    "https://stockanalysis.com/stocks/ssys/revenue/",
+    "https://www.konaequity.com/company/stratasys-8444706119/",
+    "https://investors.stratasys.com/financial-information",
+    "https://investors.stratasys.com/financial-information/financial-results"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Stratasys",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/hirokimiyano",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/tokyomakers/n/n571763a76f67",
+    "https://note.com/dymol/n/n743a216b014c",
+    "https://note.com/yoneyan_ss/n/n745f1f64a5d7",
+    "https://note.com/hayakawagomi/n/n682bacc31330"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Stratasys",
+   "results": [
+    "https://x.com/stratasys",
+    "https://x.com/StratasysDirect",
+    "https://x.com/StratasysEDU",
+    "https://x.com/Stratasys/status/2122688716045226392",
+    "https://x.com/Stratasys/status/2117648770884116632",
+    "https://x.com/Stratasys/status/2117950083358499286",
+    "https://help.x.com/en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Stratasys",
+   "results": [
+    "https://www.linkedin.com/company/stratasys/",
+    "https://in.linkedin.com/company/stratasys",
+    "https://sg.linkedin.com/company/stratasys",
+    "https://www.linkedin.com/company/stratasys/jobs",
+    "https://il.linkedin.com/company/stratasys",
+    "https://ca.linkedin.com/company/stratasys/jobs",
+    "https://in.linkedin.com/company/stratasys/jobs"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Stratasys",
+   "results": [
+    "https://www.facebook.com/stratasys/",
+    "https://www.facebook.com/StratasysDirectManufacturing/",
+    "https://www.facebook.com/stratasys/videos/trusted-by-manufacturers-proven-in-production/1126607919738823/",
+    "https://www.facebook.com/stratasys/videos/what-a-week-what-a-venue-what-a-communityeverything-additive-2026-uk-brought-tog/2139080466678944/",
+    "https://www.facebook.com/MNManufactured/videos/stratasyss-offers-a-range-of-industrial-3d-printers-that-can-manufacture-all-sor/1447033290904546/",
+    "https://www.facebook.com/stratasys/videos/you-can-learn-a-lot-about-additive-from-a-spec-sheet-you-can-learn-more-from-the/4644126542485232/",
+    "https://www.facebook.com/stratasys/videos/investment-casting-tooling/2578313875984790/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Stratasys note 社長",
+   "results": [
+    "https://en.wikipedia.org/wiki/Stratasys",
+    "https://investors.stratasys.com/company-information/management-team",
+    "https://investors.stratasys.com/corporate-governance/board-of-directors",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://www.theofficialboard.com/org-chart/stratasys",
+    "https://finance.yahoo.co.jp/quote/SSYS/profile"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Stratasys X 投稿",
+   "results": [
+    "https://x.com/stratasys",
+    "https://x.com/StratasysDirect",
+    "https://www.instagram.com/stratasys/",
+    "https://www.stratasys.com/",
+    "https://www.stratasys-china.com/",
+    "https://www.bilibili.com/video/BV11B7866EPP/",
+    "https://investors.stratasys.com/news-events/press-releases/detail/999/stratasys-unveils-h550-at-formnext-2026-scaling"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部32頁・検索13回）"
+ }
+}

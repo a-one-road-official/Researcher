@@ -1,0 +1,462 @@
+{
+ "name": "安新精密科技有限公司",
+ "aliases": [],
+ "context": "旧営業リスト｜Carbon Composite/CFRP｜未接触",
+ "researched_at": "2026-12-01T15:53:38.375232+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "安新精密科技有限公司 - 104人力銀行 — 安新精密科技有限公司 - 104人力銀行 104人力銀行 https://www.104.com.tw > 找公司",
+    "url": "https://www.104.com.tw/company/1a2x6bmku1",
+    "pass": 3
+   },
+   {
+    "quote": "安新精密科技有限公司 — 安新精密科技有限公司 台灣公司網 https://twincn.com > item",
+    "url": "https://twincn.com/item.aspx?no=53724285",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.unx.com.tw/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.104.com.tw/company/1a2x6bmku1",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/UNXtech/?locale=ja_JP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://twincn.com/item.aspx?no=53724285",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mitsubishielectric.co.jp/fa/document/others/support/china-partner/china-partner.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.nagase.co.jp/company/group/northeast-asia/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.104.com.tw/company/1a2x6bmku1",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cycnctools.com/ja/aboutus",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unx.com.tw/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.104.com.tw/company/1a2x6bmku1",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://twincn.com/item.aspx?no=53724285",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/UNXtech/?locale=ja_JP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962Mq-TVgQ11oJo1l_PGgONer8iT7P9NNFcICBgs4Z_4D1-D_C3h",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anrltd.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://thed2mco.com/case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://proto3000.com/resources/case_studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agentz.ai/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/henrythe9th_theres-a-founder-who-generates-1b-in-arr-activity-7301243523054329857-WCj9",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://dealroom.co/news/125967-emergent-hits-100m-arr-in-8-months-as-ai-coding-boom-accelerates/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.foxconn.com/en-us/press-center/press-releases/latest-news/1585",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/NateEatonReporter/posts/the-founder-of-a-chinese-industrial-company-is-drawing-attention-after-he-handed/1458264542523034/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "安新精密科技有限公司",
+   "results": [
+    "https://www.unx.com.tw/",
+    "https://www.104.com.tw/company/1a2x6bmku1",
+    "https://www.facebook.com/UNXtech/?locale=ja_JP",
+    "https://twincn.com/item.aspx?no=53724285",
+    "https://www.huaxinjk.com/",
+    "https://www.youtube.com/@UNXtech",
+    "https://www.hspt-hershine.com/",
+    "https://findbiz.nat.gov.tw/fts/company/29145032",
+    "https://www.findcompany.com.tw/安新精密科技有限公司",
+    "https://www.twincn.com/item.aspx?no=53724285"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "株式会社安新精密科技有限公司",
+   "results": [
+    "https://twincn.com/item.aspx?no=53724285",
+    "https://www.yasushin.jp/?srsltid=AY6E961FHeTHNIijHHeebNqIZ-72yUk6Jl15U_17X_aICtZUEJD_J16w",
+    "http://www.grandrise-precision.com/site-page/f1bb441ab38d4213.html",
+    "https://mono.ipros.com/search/company/?prefecture=100036",
+    "https://ch-prcure-kyoni.com/catalog/upload/docs/b4df05ce5dfc077d28375cfee936a0fe2a6581bd.pdf",
+    "https://osaka.taiwantrade.com/upload/images/activity/2c94d02d9169f37001924b78f37f006d.pdf",
+    "https://www.lenovo.com/content/dam/lenovo/site-design/esg-document-library/global/corp-policies/gsc/List_of_Lenovo_Mfg_Sites_and_Suppliers.pdf?srsltid=AY6E963tHipiabVJrfyL22Mvp8BpAobpm6_UVV8nc5gCEyDlCHT0L9pR",
+    "https://www.nagase.co.jp/company/group/northeast-asia/",
+    "http://mobile.yasushin.com/",
+    "https://www.unx.com.tw/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "安新精密科技有限公司 株式会社",
+   "results": [
+    "https://www.unx.com.tw/",
+    "https://www.104.com.tw/company/1a2x6bmku1",
+    "https://findbiz.nat.gov.tw/fts/company/53724285",
+    "https://www.facebook.com/UNXtech/?locale=ja_JP",
+    "https://twincn.com/item.aspx?no=53724285",
+    "http://www.precisiontechnology.top/",
+    "https://www.mtb2b.tw/zh-TW/exhibitors/2388/about",
+    "http://www.grandrise-precision.com/site-page/f1bb441ab38d4213.html",
+    "https://baike.baidu.com/item/%E5%AE%A3%E5%9F%8E%E6%89%98%E6%96%B0%E7%B2%BE%E5%AF%86%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/51245170",
+    "https://www.findcompany.com.tw/安新精密科技有限公司"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "安新精密科技有限公司 日本 導入",
+   "results": [
+    "https://www.unx.com.tw/",
+    "https://www.104.com.tw/company/1a2x6bmku1",
+    "https://www.facebook.com/UNXtech/?locale=ja_JP",
+    "https://twincn.com/item.aspx?no=53724285",
+    "https://www.advancision.com/?lang=jp",
+    "https://www.walsin.com.my/walsin/overview/overview.aspx?l=_ch",
+    "http://yaxinscrewmould.com/index.php?m=home&c=Lists&a=index&tid=1",
+    "http://www.aceinpower.com/",
+    "https://anjet.com/zh-cht/",
+    "https://www.twincn.com/item.aspx?no=53724285"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "安新精密科技有限公司 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.mitsubishielectric.co.jp/fa/document/others/support/china-partner/china-partner.pdf",
+    "https://www.nagase.co.jp/company/group/northeast-asia/",
+    "https://www.104.com.tw/company/1a2x6bmku1",
+    "https://www.cycnctools.com/ja/aboutus",
+    "https://www.raiden-corp.co.jp/partners/",
+    "https://www.bosikst.com/jp/aboutus.html",
+    "https://www.schpt.com.tw/jp/about.php",
+    "https://osaka.taiwantrade.com/upload/images/activity/2c94d02d9169f37001924b78f37f006d.pdf",
+    "https://www.hamasho.com.cn/index.php?m=Product&a=maker&l=cn",
+    "https://ejje.weblio.jp/content/日本法人"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "安新精密科技有限公司 Japan",
+   "results": [
+    "https://www.unx.com.tw/",
+    "https://www.104.com.tw/company/1a2x6bmku1",
+    "https://twincn.com/item.aspx?no=53724285",
+    "https://www.facebook.com/UNXtech/?locale=ja_JP",
+    "https://www.fit-foxconn.com/",
+    "https://www.advancision.com/?lang=jp",
+    "https://www.walsin.com.my/walsin/overview/overview.aspx?l=_ch",
+    "https://www.anjimicro.com/jp/",
+    "https://www.cycnctools.com/ja/",
+    "https://www.findcompany.com.tw/安新精密科技有限公司"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "安新精密科技有限公司 manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962Mq-TVgQ11oJo1l_PGgONer8iT7P9NNFcICBgs4Z_4D1-D_C3h",
+    "https://www.anrltd.com/case-studies",
+    "https://thed2mco.com/case-study",
+    "https://proto3000.com/resources/case_studies/",
+    "https://appliedmfg.com/case-studies/",
+    "https://gmggroup.org/wp-content/uploads/2024/07/Case-Study-Fabricating-Change-Through-Additive-Manufacturing-1.pdf",
+    "https://www.hcltech.com/case-study/manufacturing-redesign-drives-flexible-product-delivery-for-automotive-oem",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://dac.digital/machine-learning-use-cases-in-manufacturing/",
+    "https://www.newayprecision.com/study-cases"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "安新精密科技有限公司 white label OR reseller OR partner program",
+   "results": [
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.agentz.ai/partners",
+    "https://webinone.com/reseller-program",
+    "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "https://wayfront.com/blog/white-label-reseller-programs",
+    "https://v2cloud.com/blog/white-label-saas-software-to-resell",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://bidscube.com/blog/how-to-choose-white-label-reseller-program/",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "安新精密科技有限公司 founded funding employees revenue",
+   "results": [
+    "https://www.linkedin.com/posts/henrythe9th_theres-a-founder-who-generates-1b-in-arr-activity-7301243523054329857-WCj9",
+    "https://dealroom.co/news/125967-emergent-hits-100m-arr-in-8-months-as-ai-coding-boom-accelerates/",
+    "https://www.foxconn.com/en-us/press-center/press-releases/latest-news/1585",
+    "https://www.facebook.com/NateEatonReporter/posts/the-founder-of-a-chinese-industrial-company-is-drawing-attention-after-he-handed/1458264542523034/",
+    "https://www.biomedtracker.com/CompanyReport.cfm?CompanyID=46359",
+    "https://growjo.com/company/New_Engen",
+    "https://hennge.com/global/info/press/20250327_arr/",
+    "https://media-aseholdco.todayir.com/20210616120850438663645_en.pdf",
+    "https://advcloudfiles.advantech.com/investor/Shareholder-Annual-Report/113/1-en.pdf",
+    "https://www.cybo.com/TW-biz/安新精密科技有限公司"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com 安新精密科技有限公司",
+   "results": [
+    "https://note.com/zhenren63/n/n94f240d54210",
+    "https://note.com/better_equation/n/nd5cb43dc3dd5",
+    "https://note.com/zhenren63/n/nc8ac61ac25b8",
+    "https://note.com/souco/n/na0ec0316f934",
+    "https://note.com/zhenren63/n/n932109f9d0cf",
+    "https://note.com/thomasfa/n/n8f30e8f40704",
+    "https://note.com/kmoriyama/n/n34fc45d65ec5",
+    "https://note.com/kagawatomo/n/n7453ed8b85b6",
+    "https://note.com/hirokimiyano/n/nc7316aa044cb",
+    "https://note.com/china_case/n/n73844fef8f6d"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com 安新精密科技有限公司",
+   "results": [
+    "https://x.com/elephantech_jp",
+    "https://x.com/TWexcellence_jp",
+    "https://x.com/BeatingOfficial/article/2106563734328185230",
+    "https://x.com/MMTCJP",
+    "https://x.com/BTCdayu/article/2053597011975590365",
+    "https://x.com/pushu1228/status/2124854040534401408?lang=bn",
+    "https://x.com/cha747888/status/2125813468188312029",
+    "https://x.com/ErikWilcox91338",
+    "https://x.com/GongShi80265",
+    "https://x.com/CPAJim2021/status/1475555719122456582"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com 安新精密科技有限公司",
+   "results": [
+    "https://www.linkedin.com/posts/keysight-optical-design-engineering_techpapertuesday-photonics-machzehndermodulator-activity-7515796025618448385-NGma",
+    "https://tw.linkedin.com/in/%E6%98%B1%E5%AE%89-%E8%B3%B4-90862a266",
+    "https://www.linkedin.com/posts/philippe-lavoie-utias_aeroacoustics-airframenoise-utias-activity-7490574449163816960-U0SQ",
+    "https://cn.linkedin.com/in/hua-luo-a4032799",
+    "https://sg.linkedin.com/in/marcus-yap-26042017",
+    "https://tw.linkedin.com/directory/companies/u-1",
+    "https://tw.linkedin.com/in/lai-k-b48514139/en",
+    "https://cn.linkedin.com/in/yu-chen-2794b987",
+    "https://cn.linkedin.com/in/qin-li-62400a102"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com 安新精密科技有限公司",
+   "results": [
+    "https://www.facebook.com/UNXtech/",
+    "https://www.facebook.com/fatengtw/videos/%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%B3%E3%82%B2%E3%83%BC%E3%83%A0%E5%BA%97%E3%82%92%E9%96%8B%E6%A5%AD%E3%81%97%E3%81%9F%E3%81%84%E3%81%91%E3%82%8C%E3%81%A9%E4%BD%95%E3%81%8B%E3%82%89%E5%A7%8B%E3%82%81%E3%82%8C%E3%81%B0%E3%81%84%E3%81%84%E3%81%8B%E3%82%8F%E3%81%8B%E3%82%89%E3%81%AA%E3%81%84%E6%96%B9%E3%81%B8-%E9%A3%9B%E9%A8%B0%E7%B2%BE%E5%AF%86%E7%A7%91%E6%8A%80fateng-%E3%81%AB%E3%81%8A%E4%BB%BB%E3%81%9B%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84-%E9%96%8B%E6%A5%AD%E3%81%8B%E3%82%89%E9%81%8B%E5%96%B6%E3%81%BE%E3%81%A7%E5%AE%89%E5%BF%83%E3%81%AE%E3%83%AF%E3%83%B3%E3%82%B9%E3%83%88%E3%83%83%E3%83%97%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%82%92%E3%81%94/1060448953592638/",
+    "https://www.facebook.com/ANStek3528/",
+    "https://www.facebook.com/UNXtech/posts/%E7%9C%8B%E8%B5%B7%E4%BE%86%E5%83%8F%E6%98%AF%E8%9C%82%E5%B7%A2%E4%BD%86%E9%80%99%E4%B8%8D%E6%98%AF%E8%9C%9C%E8%9C%82%E7%9A%84%E5%AE%B6%E9%80%99%E6%98%AF%E4%B8%80%E7%89%87%E9%8B%81%E5%90%88%E9%87%91%E6%9D%90%E6%96%99%E8%A3%A1%E9%9D%A2%E8%97%8F%E8%91%97%E8%88%AA%E5%A4%AA%E7%94%A2%E6%A5%AD%E9%9D%9E%E5%B8%B8%E6%84%9B%E7%94%A8%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8%E5%85%AD%E8%A7%92%E5%BD%A2%E8%9C%82%E5%B7%A2%E7%B5%90%E6%A7%8B%E7%B5%90%E6%A7%8B%E8%A4%87%E9%9B%9C%E6%88%90%E6%9C%AC%E8%BC%83%E9%AB%98%E8%80%8C%E7%82%BA%E4%BB%80%E9%BA%BC%E8%88%AA%E5%A4%AA%E7%94%A2%E6%A5%AD%E5%B0%8D%E5%AE%83%E6%83%85%E6%9C%89%E7%8D%A8%E9%8D%BE%E5%9B%A0%E7%82%BA%E5%AE%83%E6%9C%89%E4%B8%89%E5%80%8B%E5%84%AA%E5%8B%A2%E8%B6%85%E8%BC%95/1211309484031853/",
+    "https://www.facebook.com/p/%E8%89%AF%E6%B3%89%E7%B2%BE%E5%AF%86%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8-100054326508838/",
+    "https://www.facebook.com/p/%E7%B7%AF%E8%99%B9%E7%B2%BE%E5%AF%86%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8-100064225501352/",
+    "https://www.facebook.com/100070176780381/videos/1482767900462604/",
+    "https://www.facebook.com/hdf83186869/videos/",
+    "https://www.facebook.com/toshin22555316/",
+    "https://www.facebook.com/lai0723/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "安新精密科技有限公司 note 社長",
+   "results": [
+    "https://www.linkedin.com/posts/keysight-optical-design-engineering_techpapertuesday-photonics-machzehndermodulator-activity-7515796025618448385-NGma",
+    "https://note.com/zhenren63/n/n94f240d54210",
+    "https://www.szshuori.com/article/29/zjsr.html",
+    "https://twincn.com/item.aspx?no=53724285",
+    "https://www.stcn.com/article/detail/1568941.html",
+    "https://note.com/better_equation/n/nd5cb43dc3dd5",
+    "https://www.youtube.com/watch?v=RjHGZKiWpak",
+    "https://www.luxshare-ict.com/",
+    "https://www.twincn.com/item.aspx?no=53724285",
+    "https://www.findcompany.com.tw/安新精密科技有限公司"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "安新精密科技有限公司 X 投稿",
+   "results": [
+    "https://x.com/hashtag/advanced",
+    "https://www.mitsubishielectric.co.jp/ja/",
+    "https://www.tok.co.jp/",
+    "https://www.d1net.com/digital/case/586334.html",
+    "https://www.inter-bee.com/ja/forvisitors/exhibitor_info/detail/detail.php?id=474",
+    "https://channels.weixin.qq.com/",
+    "https://www.soumu.go.jp/johotsusintokei/linkdata/r06_03_houkoku.pdf",
+    "https://www.instagram.com/reel/Da0UDKbRXsy/",
+    "https://www.ithome.com/1/009/279.htm",
+    "https://www.facebook.com/UNXtech/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）"
+ }
+}

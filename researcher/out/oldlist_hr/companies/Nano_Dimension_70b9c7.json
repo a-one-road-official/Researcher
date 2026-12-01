@@ -1,0 +1,1620 @@
+{
+ "name": "Nano Dimension",
+ "aliases": [],
+ "context": "旧営業リスト｜AM/Composite AM/DfAM｜未接触",
+ "researched_at": "2026-12-01T16:49:09.042622+00:00",
+ "official_url": "https://www.nano-di.com/",
+ "identified_by": "search:ddgs:google:Nano Dimension",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2012",
+    "url": "https://stockanalysis.com/stocks/nndm/company/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Industrial 3D Printing | Leading in Additive Manufacturing",
+    "url": "https://www.nano-di.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Advanced 3D Printing",
+    "url": "https://www.nano-di.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Production SMD Software",
+    "url": "https://www.nano-di.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Self-Powering 3D Printed Electronic Motors on Micro Drones",
+    "url": "https://www.nano-di.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AME spurs new innovation with the advent of self-powering 3D printed electronic motors",
+    "url": "https://www.nano-di.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Digital Printing Equipment",
+    "url": "https://www.nano-di.com/",
+    "pass": 1
+   },
+   {
+    "quote": "PCB Prototyping & SMT Assembly",
+    "url": "https://www.nano-di.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Nano Dimension Product Brochures",
+    "url": "https://www.nano-di.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Videos by Nano Dimension",
+    "url": "https://www.nano-di.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Nano Dimension’s Post-Acquisition Focus Turns to Profitability",
+    "url": "https://www.nano-di.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Your browser does not support HTML5 video.",
+    "url": "https://www.nano-di.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Redefining production with digital manufacturing solutions.",
+    "url": "https://www.nano-di.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A digital manufacturing strategy that uses industrial 3d printed electronics to succeed",
+    "url": "https://www.nano-di.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Design products like never before",
+    "url": "https://www.nano-di.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Deliver new, previously unimagined parts and devices for electronics, aerospace, medical and other industries",
+    "url": "https://www.nano-di.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Nano Dimension’s AME platform delivers significant environmental improvement over traditional production:",
+    "url": "https://www.nano-di.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Rewrite the economic equation for production",
+    "url": "https://www.nano-di.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Take days, not weeks or months, to generate new prototypes",
+    "url": "https://www.nano-di.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Significantly save time and costs through tool-free, low-volume high-mix processes",
+    "url": "https://www.nano-di.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Reduce reliance on supply chains through localized and distributed production",
+    "url": "https://www.nano-di.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Reinventing the electronics production industry with additively manufactured electronics (AME)",
+    "url": "https://www.nano-di.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Bringing ECAD and MCAD together for seamless 3D electronics design to prototyping",
+    "url": "https://www.nano-di.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“The ability to manufacture RF systems in house offers an exciting new means for rapid and affordable prototyping and volume manufacturing.”",
+    "url": "https://www.nano-di.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“Nano Dimension’s AME technology helped us to achieve an original product prototype and it simplified the manufacturing process compared to traditional methods.”",
+    "url": "https://www.nano-di.com/",
+    "pass": 1
+   },
+   {
+    "quote": "To have high-density components quickly available with reduced effort by means of 3D printing gives us a competitive edge in the development process.”",
+    "url": "https://www.nano-di.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Advanced 3D Printing",
+    "url": "https://www.nano-di.com/become-a-partner",
+    "pass": 1
+   },
+   {
+    "quote": "Production SMD Software",
+    "url": "https://www.nano-di.com/become-a-partner",
+    "pass": 1
+   },
+   {
+    "quote": "Self-Powering 3D Printed Electronic Motors on Micro Drones",
+    "url": "https://www.nano-di.com/become-a-partner",
+    "pass": 1
+   },
+   {
+    "quote": "AME spurs new innovation with the advent of self-powering 3D printed electronic motors",
+    "url": "https://www.nano-di.com/become-a-partner",
+    "pass": 1
+   },
+   {
+    "quote": "Digital Printing Equipment",
+    "url": "https://www.nano-di.com/become-a-partner",
+    "pass": 1
+   },
+   {
+    "quote": "PCB Prototyping & SMT Assembly",
+    "url": "https://www.nano-di.com/become-a-partner",
+    "pass": 1
+   },
+   {
+    "quote": "Nano Dimension Product Brochures",
+    "url": "https://www.nano-di.com/become-a-partner",
+    "pass": 1
+   },
+   {
+    "quote": "Videos by Nano Dimension",
+    "url": "https://www.nano-di.com/become-a-partner",
+    "pass": 1
+   },
+   {
+    "quote": "Nano Dimension’s Post-Acquisition Focus Turns to Profitability",
+    "url": "https://www.nano-di.com/become-a-partner",
+    "pass": 1
+   },
+   {
+    "quote": "Products Overview - Nano Dimension",
+    "url": "https://www.nano-di.com/product-overview",
+    "pass": 1
+   },
+   {
+    "quote": "Advanced 3D Printing",
+    "url": "https://www.nano-di.com/product-overview",
+    "pass": 1
+   },
+   {
+    "quote": "Production SMD Software",
+    "url": "https://www.nano-di.com/product-overview",
+    "pass": 1
+   },
+   {
+    "quote": "Self-Powering 3D Printed Electronic Motors on Micro Drones",
+    "url": "https://www.nano-di.com/product-overview",
+    "pass": 1
+   },
+   {
+    "quote": "AME spurs new innovation with the advent of self-powering 3D printed electronic motors",
+    "url": "https://www.nano-di.com/product-overview",
+    "pass": 1
+   },
+   {
+    "quote": "Digital Printing Equipment",
+    "url": "https://www.nano-di.com/product-overview",
+    "pass": 1
+   },
+   {
+    "quote": "PCB Prototyping & SMT Assembly",
+    "url": "https://www.nano-di.com/product-overview",
+    "pass": 1
+   },
+   {
+    "quote": "Nano Dimension Product Brochures",
+    "url": "https://www.nano-di.com/product-overview",
+    "pass": 1
+   },
+   {
+    "quote": "Videos by Nano Dimension",
+    "url": "https://www.nano-di.com/product-overview",
+    "pass": 1
+   },
+   {
+    "quote": "Nano Dimension’s Post-Acquisition Focus Turns to Profitability",
+    "url": "https://www.nano-di.com/product-overview",
+    "pass": 1
+   },
+   {
+    "quote": "Bringing a New Production Model Into Reality",
+    "url": "https://www.nano-di.com/product-overview",
+    "pass": 1
+   },
+   {
+    "quote": "Nano Dimension is peerless in that it is the sole developer and provider of additively manufactured electronics (AME) systems.",
+    "url": "https://www.nano-di.com/product-overview",
+    "pass": 1
+   },
+   {
+    "quote": "The ability to 3D print fully functional circuits and high-performance devices presents the industry with a growing alternative to PCB factory production.",
+    "url": "https://www.nano-di.com/product-overview",
+    "pass": 1
+   },
+   {
+    "quote": "See our latest AME printer in action",
+    "url": "https://www.nano-di.com/product-overview",
+    "pass": 1
+   },
+   {
+    "quote": "Surface Mount Technology (SMT), or Pick and Place, consists of compact light industrial robotics that automatically place and solder integrated circuits, processors, and other complex components onto circuit boards.",
+    "url": "https://www.nano-di.com/product-overview",
+    "pass": 1
+   },
+   {
+    "quote": "Our SMT comports with our new AME output as well as traditional printed circuit boards (PCBs).",
+    "url": "https://www.nano-di.com/product-overview",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Inkjet Solutions From Image to Print. Explore the full array of production-capable technologies for faster and smarter printing.",
+    "url": "https://www.nano-di.com/product-overview",
+    "pass": 1
+   },
+   {
+    "quote": "Advanced 3D Printing",
+    "url": "https://www.nano-di.com/essemtec-smt-equipment",
+    "pass": 1
+   },
+   {
+    "quote": "Production SMD Software",
+    "url": "https://www.nano-di.com/essemtec-smt-equipment",
+    "pass": 1
+   },
+   {
+    "quote": "Self-Powering 3D Printed Electronic Motors on Micro Drones",
+    "url": "https://www.nano-di.com/essemtec-smt-equipment",
+    "pass": 1
+   },
+   {
+    "quote": "AME spurs new innovation with the advent of self-powering 3D printed electronic motors",
+    "url": "https://www.nano-di.com/essemtec-smt-equipment",
+    "pass": 1
+   },
+   {
+    "quote": "Digital Printing Equipment",
+    "url": "https://www.nano-di.com/essemtec-smt-equipment",
+    "pass": 1
+   },
+   {
+    "quote": "PCB Prototyping & SMT Assembly",
+    "url": "https://www.nano-di.com/essemtec-smt-equipment",
+    "pass": 1
+   },
+   {
+    "quote": "Nano Dimension Product Brochures",
+    "url": "https://www.nano-di.com/essemtec-smt-equipment",
+    "pass": 1
+   },
+   {
+    "quote": "Videos by Nano Dimension",
+    "url": "https://www.nano-di.com/essemtec-smt-equipment",
+    "pass": 1
+   },
+   {
+    "quote": "Nano Dimension’s Post-Acquisition Focus Turns to Profitability",
+    "url": "https://www.nano-di.com/essemtec-smt-equipment",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Industrial 3D Printing | Leading in Additive Manufacturing",
+    "url": "https://www.nano-di.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://www.nano-di.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Aerospace and Defense",
+    "url": "https://www.nano-di.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Manufacturing",
+    "url": "https://www.nano-di.com/",
+    "pass": 1
+   },
+   {
+    "quote": "'Nano Dimension sees Additively Manufacturing Electronics as part of its core.' - Nano General Manager AME Nir Sade",
+    "url": "https://www.nano-di.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Redefining production with digital manufacturing solutions.",
+    "url": "https://www.nano-di.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Nano Dimension Strengthens Board with Technology and Growth Experts to Accelerate Global Manufacturing Platform Expansion",
+    "url": "https://www.nano-di.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A digital manufacturing strategy that uses industrial 3d printed electronics to succeed",
+    "url": "https://www.nano-di.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Deliver new, previously unimagined parts and devices for electronics, aerospace, medical and other industries",
+    "url": "https://www.nano-di.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Eliminate delays caused by human or machine error",
+    "url": "https://www.nano-di.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Inkjet Software, Drive Electronics, Components & Services",
+    "url": "https://www.nano-di.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“The ability to manufacture RF systems in house offers an exciting new means for rapid and affordable prototyping and volume manufacturing.”",
+    "url": "https://www.nano-di.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“Nano Dimension’s AME technology helped us to achieve an original product prototype and it simplified the manufacturing process compared to traditional methods.”",
+    "url": "https://www.nano-di.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Revolutionize Your Manufacturing Process",
+    "url": "https://www.nano-di.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://www.nano-di.com/become-a-partner",
+    "pass": 1
+   },
+   {
+    "quote": "Aerospace and Defense",
+    "url": "https://www.nano-di.com/become-a-partner",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Manufacturing",
+    "url": "https://www.nano-di.com/become-a-partner",
+    "pass": 1
+   },
+   {
+    "quote": "'Nano Dimension sees Additively Manufacturing Electronics as part of its core.' - Nano General Manager AME Nir Sade",
+    "url": "https://www.nano-di.com/become-a-partner",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing (AM) Design Partners",
+    "url": "https://www.nano-di.com/become-a-partner",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://www.nano-di.com/product-overview",
+    "pass": 1
+   },
+   {
+    "quote": "Aerospace and Defense",
+    "url": "https://www.nano-di.com/product-overview",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Manufacturing",
+    "url": "https://www.nano-di.com/product-overview",
+    "pass": 1
+   },
+   {
+    "quote": "'Nano Dimension sees Additively Manufacturing Electronics as part of its core.' - Nano General Manager AME Nir Sade",
+    "url": "https://www.nano-di.com/product-overview",
+    "pass": 1
+   },
+   {
+    "quote": "The ability to 3D print fully functional circuits and high-performance devices presents the industry with a growing alternative to PCB factory production.",
+    "url": "https://www.nano-di.com/product-overview",
+    "pass": 1
+   },
+   {
+    "quote": "Surface Mount Technology (SMT), or Pick and Place, consists of compact light industrial robotics that automatically place and solder integrated circuits, processors, and other complex components onto circuit boards.",
+    "url": "https://www.nano-di.com/product-overview",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Inkjet Solutions From Image to Print. Explore the full array of production-capable technologies for faster and smarter printing.",
+    "url": "https://www.nano-di.com/product-overview",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://www.nano-di.com/essemtec-smt-equipment",
+    "pass": 1
+   },
+   {
+    "quote": "Aerospace and Defense",
+    "url": "https://www.nano-di.com/essemtec-smt-equipment",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Manufacturing",
+    "url": "https://www.nano-di.com/essemtec-smt-equipment",
+    "pass": 1
+   },
+   {
+    "quote": "'Nano Dimension sees Additively Manufacturing Electronics as part of its core.' - Nano General Manager AME Nir Sade",
+    "url": "https://www.nano-di.com/essemtec-smt-equipment",
+    "pass": 1
+   },
+   {
+    "quote": "Easily integrates into any production line.",
+    "url": "https://www.nano-di.com/essemtec-smt-equipment",
+    "pass": 1
+   },
+   {
+    "quote": "Revolutionize Your Manufacturing Process",
+    "url": "https://www.nano-di.com/essemtec-smt-equipment",
+    "pass": 1
+   },
+   {
+    "quote": "Global Inkjet Systems | Industrial Inkjet printing",
+    "url": "https://www.nano-di.com/global-inkjet-systems",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://www.nano-di.com/global-inkjet-systems",
+    "pass": 1
+   },
+   {
+    "quote": "Aerospace and Defense",
+    "url": "https://www.nano-di.com/global-inkjet-systems",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Manufacturing",
+    "url": "https://www.nano-di.com/global-inkjet-systems",
+    "pass": 1
+   },
+   {
+    "quote": "'Nano Dimension sees Additively Manufacturing Electronics as part of its core.' - Nano General Manager AME Nir Sade",
+    "url": "https://www.nano-di.com/global-inkjet-systems",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Inkjet Solutions From Image to Print",
+    "url": "https://www.nano-di.com/global-inkjet-systems",
+    "pass": 1
+   },
+   {
+    "quote": "Proven methods for industrial applications.",
+    "url": "https://www.nano-di.com/global-inkjet-systems",
+    "pass": 1
+   },
+   {
+    "quote": "A flexibly configurable IDS for industrial inkjet applications.",
+    "url": "https://www.nano-di.com/global-inkjet-systems",
+    "pass": 1
+   },
+   {
+    "quote": "Revolutionize Your Manufacturing Process",
+    "url": "https://www.nano-di.com/global-inkjet-systems",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Manufacturing - Nano Dimension",
+    "url": "https://www.nano-di.com/industrial-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://www.nano-di.com/industrial-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Aerospace and Defense",
+    "url": "https://www.nano-di.com/industrial-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Manufacturing",
+    "url": "https://www.nano-di.com/industrial-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "'Nano Dimension sees Additively Manufacturing Electronics as part of its core.' - Nano General Manager AME Nir Sade",
+    "url": "https://www.nano-di.com/industrial-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "A new era of manufacturing with new levels of productivity",
+    "url": "https://www.nano-di.com/industrial-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "We are advancing towards technologies such as additive manufacturing of electronics (AME) that are digital from start to finish to meet the speed and efficiency expectations of Industry 4.0.",
+    "url": "https://www.nano-di.com/industrial-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Our light-industrial production model is opening up a new era of:",
+    "url": "https://www.nano-di.com/industrial-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Nano Dimension’s DragonFly system offers electronics device manufacturers an appealing alternative to traditional factory methods that impose heavy environmental impacts. With AME processes, there is:",
+    "url": "https://www.nano-di.com/industrial-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Like most DragonFly 3D printed output, the radio frequency device had performance comparable to or better than factory-produced circuits",
+    "url": "https://www.nano-di.com/industrial-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Revolutionize Your Manufacturing Process",
+    "url": "https://www.nano-di.com/industrial-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Parts Manufacturing - Nano Dimension",
+    "url": "https://www.nano-di.com/parts-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://www.nano-di.com/parts-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Aerospace and Defense",
+    "url": "https://www.nano-di.com/parts-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Manufacturing",
+    "url": "https://www.nano-di.com/parts-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "'Nano Dimension sees Additively Manufacturing Electronics as part of its core.' - Nano General Manager AME Nir Sade",
+    "url": "https://www.nano-di.com/parts-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "From additive manufacturing to robotic assembly and finishing, Nano Dimension production solutions can transform your process",
+    "url": "https://www.nano-di.com/parts-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Proven technology in multiple industrial applications",
+    "url": "https://www.nano-di.com/parts-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Revolutionize Your Manufacturing Process",
+    "url": "https://www.nano-di.com/parts-manufacturing",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Solutions for Inkjet OEMs",
+    "url": "https://www.nano-di.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Solutions for Inkjet OEMs",
+    "url": "https://www.nano-di.com/become-a-partner",
+    "pass": 1
+   },
+   {
+    "quote": "Solutions for Inkjet OEMs",
+    "url": "https://www.nano-di.com/product-overview",
+    "pass": 1
+   },
+   {
+    "quote": "Solutions for Inkjet OEMs",
+    "url": "https://www.nano-di.com/essemtec-smt-equipment",
+    "pass": 1
+   },
+   {
+    "quote": "Solutions for Inkjet OEMs",
+    "url": "https://www.nano-di.com/global-inkjet-systems",
+    "pass": 1
+   },
+   {
+    "quote": "Solutions for Inkjet OEMs",
+    "url": "https://www.nano-di.com/industrial-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Solutions for Inkjet OEMs",
+    "url": "https://www.nano-di.com/parts-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Solutions for Inkjet OEMs",
+    "url": "https://www.nano-di.com/resources",
+    "pass": 1
+   },
+   {
+    "quote": "Solutions for Inkjet OEMs",
+    "url": "https://www.nano-di.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Solutions for Inkjet OEMs",
+    "url": "https://www.nano-di.com/about-nano-dimension",
+    "pass": 1
+   },
+   {
+    "quote": "Solutions for Inkjet OEMs",
+    "url": "https://www.nano-di.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Solutions for Inkjet OEMs",
+    "url": "https://www.nano-di.com/essemtec-smt-equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "Solutions for Inkjet OEMs",
+    "url": "https://www.nano-di.com/careers/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "'Nano Dimension sees Additively Manufacturing Electronics as part of its core.' - Nano General Manager AME Nir Sade",
+    "url": "https://www.nano-di.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Nano Dimension’s Post-Acquisition Focus Turns to Profitability",
+    "url": "https://www.nano-di.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Senior Scientist, Space and Intelligence Systems, L3 Harris Corporation.",
+    "url": "https://www.nano-di.com/",
+    "pass": 1
+   },
+   {
+    "quote": "'Nano Dimension sees Additively Manufacturing Electronics as part of its core.' - Nano General Manager AME Nir Sade",
+    "url": "https://www.nano-di.com/become-a-partner",
+    "pass": 1
+   },
+   {
+    "quote": "Nano Dimension’s Post-Acquisition Focus Turns to Profitability",
+    "url": "https://www.nano-di.com/become-a-partner",
+    "pass": 1
+   },
+   {
+    "quote": "'Nano Dimension sees Additively Manufacturing Electronics as part of its core.' - Nano General Manager AME Nir Sade",
+    "url": "https://www.nano-di.com/product-overview",
+    "pass": 1
+   },
+   {
+    "quote": "Nano Dimension’s Post-Acquisition Focus Turns to Profitability",
+    "url": "https://www.nano-di.com/product-overview",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Inkjet Solutions From Image to Print. Explore the full array of production-capable technologies for faster and smarter printing.",
+    "url": "https://www.nano-di.com/product-overview",
+    "pass": 1
+   },
+   {
+    "quote": "'Nano Dimension sees Additively Manufacturing Electronics as part of its core.' - Nano General Manager AME Nir Sade",
+    "url": "https://www.nano-di.com/essemtec-smt-equipment",
+    "pass": 1
+   },
+   {
+    "quote": "Nano Dimension’s Post-Acquisition Focus Turns to Profitability",
+    "url": "https://www.nano-di.com/essemtec-smt-equipment",
+    "pass": 1
+   },
+   {
+    "quote": "'Nano Dimension sees Additively Manufacturing Electronics as part of its core.' - Nano General Manager AME Nir Sade",
+    "url": "https://www.nano-di.com/global-inkjet-systems",
+    "pass": 1
+   },
+   {
+    "quote": "Nano Dimension’s Post-Acquisition Focus Turns to Profitability",
+    "url": "https://www.nano-di.com/global-inkjet-systems",
+    "pass": 1
+   },
+   {
+    "quote": "Explore the full array of production technologies for faster and smarter printing.",
+    "url": "https://www.nano-di.com/global-inkjet-systems",
+    "pass": 1
+   },
+   {
+    "quote": "'Nano Dimension sees Additively Manufacturing Electronics as part of its core.' - Nano General Manager AME Nir Sade",
+    "url": "https://www.nano-di.com/industrial-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Nano Dimension’s Post-Acquisition Focus Turns to Profitability",
+    "url": "https://www.nano-di.com/industrial-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "L3 Harris RF Circuit",
+    "url": "https://www.nano-di.com/industrial-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Miniaturized packaged arrays maintain essential electrical performance",
+    "url": "https://www.nano-di.com/industrial-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "'Nano Dimension sees Additively Manufacturing Electronics as part of its core.' - Nano General Manager AME Nir Sade",
+    "url": "https://www.nano-di.com/parts-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Nano Dimension’s Post-Acquisition Focus Turns to Profitability",
+    "url": "https://www.nano-di.com/parts-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "'Nano Dimension sees Additively Manufacturing Electronics as part of its core.' - Nano General Manager AME Nir Sade",
+    "url": "https://www.nano-di.com/resources",
+    "pass": 1
+   },
+   {
+    "quote": "Nano Dimension’s Post-Acquisition Focus Turns to Profitability",
+    "url": "https://www.nano-di.com/resources",
+    "pass": 1
+   },
+   {
+    "quote": "'Nano Dimension sees Additively Manufacturing Electronics as part of its core.' - Nano General Manager AME Nir Sade",
+    "url": "https://www.nano-di.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Nano Dimension’s Post-Acquisition Focus Turns to Profitability",
+    "url": "https://www.nano-di.com/resources/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "'Nano Dimension sees Additively Manufacturing Electronics as part of its core.' - Nano General Manager AME Nir Sade",
+    "url": "https://www.nano-di.com/about-nano-dimension",
+    "pass": 1
+   },
+   {
+    "quote": "Nano Dimension’s Post-Acquisition Focus Turns to Profitability",
+    "url": "https://www.nano-di.com/about-nano-dimension",
+    "pass": 1
+   },
+   {
+    "quote": "Nano Dimension (Nasdaq, NNDM) is a provider of intelligent machines that are changing the way the world manufactures.",
+    "url": "https://www.nano-di.com/about-nano-dimension",
+    "pass": 1
+   },
+   {
+    "quote": "Thanks to a series of strategic acquisitions, our unprecedented 3D printing capabilities are now integrating with the most advanced factory robotics and the latest developments in hardware and software, including neural-network Deep Learning AI.",
+    "url": "https://www.nano-di.com/about-nano-dimension",
+    "pass": 1
+   },
+   {
+    "quote": "Want to work as part of our teams? Check out the career page",
+    "url": "https://www.nano-di.com/about-nano-dimension",
+    "pass": 1
+   },
+   {
+    "quote": "'Nano Dimension sees Additively Manufacturing Electronics as part of its core.' - Nano General Manager AME Nir Sade",
+    "url": "https://www.nano-di.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Nano Dimension’s Post-Acquisition Focus Turns to Profitability",
+    "url": "https://www.nano-di.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Are you passionate about innovation? Do you like to find creative solutions to old challenges? Do you thrive as part of a committed and passionate team? If your answer is yes to any of these questions, consider a career at Nano Dimension.",
+    "url": "https://www.nano-di.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "The people who work at Nano Dimension are the company’s most valuable resource, involved in a range of fields related to 3D printing, nano-chemistry, and game changing technologies. As part of our team, you will transform the world of electronics.",
+    "url": "https://www.nano-di.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "'Nano Dimension sees Additively Manufacturing Electronics as part of its core.' - Nano General Manager AME Nir Sade",
+    "url": "https://www.nano-di.com/essemtec-smt-equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "Nano Dimension’s Post-Acquisition Focus Turns to Profitability",
+    "url": "https://www.nano-di.com/essemtec-smt-equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "'Nano Dimension sees Additively Manufacturing Electronics as part of its core.' - Nano General Manager AME Nir Sade",
+    "url": "https://www.nano-di.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Nano Dimension’s Post-Acquisition Focus Turns to Profitability",
+    "url": "https://www.nano-di.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Are you passionate about innovation? Do you like to find creative solutions to old challenges? Do you thrive as part of a committed and passionate team? If your answer is yes to any of these questions, consider a career at Nano Dimension.",
+    "url": "https://www.nano-di.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "The people who work at Nano Dimension are the company’s most valuable resource, involved in a range of fields related to 3D printing, nano-chemistry, and game changing technologies. As part of our team, you will transform the world of electronics.",
+    "url": "https://www.nano-di.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Nano Dimension Ltd. (Nasdaq: NNDM) has historically delivered advanced digital manufacturing technologies, including serving customers across the defense, aerospace, automotive, electronics and medical device industry segments. For more information, please visit",
+    "url": "https://investors.nano-di.com/investor-relations/default.aspx",
+    "pass": 3
+   },
+   {
+    "quote": "According to Matan, “PayEm has offered real flexibility. With its transparency, I feel confident issuing cards to employees, making employees happier. No one has to wait on reimbursements. They have their own corporate cards; it’s been a win-win for everyone and a total 180º. Everything is simpler and streamlined.”",
+    "url": "https://www.payem.co/case-studies/nano-dimension",
+    "pass": 3
+   },
+   {
+    "quote": "Nano Dimension (NNDM) Revenue 2013-2026",
+    "url": "https://stockanalysis.com/stocks/nndm/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "NASDAQ: NNDM · Real-Time Price · USD",
+    "url": "https://stockanalysis.com/stocks/nndm/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Nano Dimension Revenue",
+    "url": "https://stockanalysis.com/stocks/nndm/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Nano Dimension had revenue of $31.92M in the quarter ending September 30, 2026, with 18.71% growth. This brings the company's total for the last twelve months to $125.92M, up 54.14% year-over-year. In the year 2025, Nano Dimension had annual revenue of $102.44M with 77.30% growth.",
+    "url": "https://stockanalysis.com/stocks/nndm/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue, also called sales, is the amount of money a company receives from its business activities, such as sales of",
+    "url": "https://stockanalysis.com/stocks/nndm/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Nano Dimension Announces Essemtec’s New U.S. Headquarters Amid Accelerating Revenue Growth and Strong Aerospace and Defense Demand",
+    "url": "https://stockanalysis.com/stocks/nndm/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Nano Dimension have?",
+    "url": "https://investors.nano-di.com/investor-faq/",
+    "pass": 3
+   },
+   {
+    "quote": "As of year end 2025, Nano Dimension has over 450 employees globally.",
+    "url": "https://investors.nano-di.com/investor-faq/",
+    "pass": 3
+   },
+   {
+    "quote": "American Depository Receipts are traded in the U.S. on the NASDAQ under the symbol: NNDM [1 ADR = 50 ordinary shares].",
+    "url": "https://investors.nano-di.com/investor-faq/",
+    "pass": 3
+   },
+   {
+    "quote": "NASDAQ: NNDM · Real-Time Price · USD",
+    "url": "https://stockanalysis.com/stocks/nndm/company/",
+    "pass": 3
+   },
+   {
+    "quote": "The acquisition of the tube form in organisms can be called the",
+    "url": "https://note.com/katakuri22/n/nd4d469650852?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "By pulling the skin (surface = 2D boundary) into the body and passing it through, organisms acquired a new structure that harbors a",
+    "url": "https://note.com/katakuri22/n/nd4d469650852?hl=en",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Contact us now to speak to an expert",
+    "url": "https://www.nano-di.com/about-nano-dimension",
+    "pass": 1
+   },
+   {
+    "quote": "Please email our IR representative at",
+    "url": "https://investors.nano-di.com/investor-faq/",
+    "pass": 3
+   },
+   {
+    "quote": "page on the company website or via email at",
+    "url": "https://investors.nano-di.com/investor-faq/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "プリント配線板製造用NanoDimension社製『3Dプリンタ装置』導入について ｜日本シイエムケイ株式会社",
+    "url": "https://www.cmk-corp.com/product/topics/topics000403.html",
+    "pass": 3
+   },
+   {
+    "quote": "Nano Dimensionが日本企業と提携 | 3DP id.arts",
+    "url": "https://idarts.co.jp/3dp/nano_dimensions_zuken/",
+    "pass": 3
+   },
+   {
+    "quote": "Nano Dimensionが日本企業と提携",
+    "url": "https://idarts.co.jp/3dp/nano_dimensions_zuken/",
+    "pass": 3
+   },
+   {
+    "quote": "3DプリンタベンチャーNano Dimensionが日本の電子機器設計ツール大手ベンダーと提携",
+    "url": "https://idarts.co.jp/3dp/nano_dimensions_zuken/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Nano Dimension — “Nano Dimension’s AME technology helped us to achieve an original product prototype and it simplified the manufacturing process compared to traditional methods.”",
+    "url": "https://www.nano-di.com/",
+    "pass": 3
+   },
+   {
+    "quote": "プリント配線板製造用NanoDimension社製『3Dプリンタ装置』導入につい... — プリント配線板製造用NanoDimension社製『3Dプリンタ装置』導入について 当社は、プリント配線板製造用NanoDimension製『3Dプリンタ装置』を導入し、3Dプリンタの特徴である設計上の自由度を活かし、",
+    "url": "https://www.cmk-corp.com/product/topics/topics000403.html",
+    "pass": 3
+   },
+   {
+    "quote": "Nano Dimensionが日本企業と提携 | 3DP id.arts — Apr 9, 2017 · 3Dプリントによる多層基板の設計から製造までのシームレスな環境を提供することを発表した。 Nano Dimensionと図研は、3Dプリントのユーザーエクスペリエンス向上および多層プリント基板の試作納期を改善する取り組みのため協業することを発表。",
+    "url": "https://idarts.co.jp/3dp/nano_dimensions_zuken/",
+    "pass": 3
+   },
+   {
+    "quote": "Nano Dimension、次世代マイクロ3Dプリンタ「Exa 250vx」を発表 — Nov 24, 2024 · 「Exa 250vx」は、Nano Dimensionのマイクロ製造分野における強力なプレゼンスを示すものであり、同社の戦略的な事業拡大を後押しする重要なステップとなる。",
+    "url": "https://idarts.co.jp/3dp/nano-dimension-exa-250vx/",
+    "pass": 3
+   },
+   {
+    "quote": "Nano Dimension — Nano Dimension’s AME platform delivers significant environmental improvement over traditional production: Industrial Inkjet Software, Drive Electronics, Components & Services. Reinventing the electronics production industry with additively manufactured electronics (AME)",
+    "url": "https://www.nano-di.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Consumer Products - Nano Dimension — Generate fully functional 3D electronic circuitry in house with Nano Dimension’s DragonFly. Explore the potential for new products with the free-form printing of metals and dielectric polymers.",
+    "url": "https://www.nano-di.com/consumer-products",
+    "pass": 3
+   },
+   {
+    "quote": "Nano Dimension | Investor Relations — Nano Dimension Ltd. (Nasdaq: NNDM) has historically delivered advanced digital manufacturing technologies, including serving customers across the defense, aerospace, automotive, electronics and medical device industry segments.",
+    "url": "https://investors.nano-di.com/investor-relations/default.aspx",
+    "pass": 3
+   },
+   {
+    "quote": "Nano Dimensionが日本企業と提携 | 3DP id.arts — Apr 9, 2017 · Nano Dimensionと図研は、3Dプリントのユーザーエクスペリエンス向上および多層プリント基板の試作納期を改善する取り組みのため協業することを発表。 Nano Dimensionは、今回の提携により図研のシステムレベル設計ソリューション「CR-8000 Design Force」が持つネイティブ3D設計情報を活用した電子技術の実装プロセスへの適用を目指す。 また同社は図研と協力し、Design Forceと同社製品をより一層活用することで、設計から製造データ出力、その最適化までのシームレスな環境をユーザーに提供する。",
+    "url": "https://idarts.co.jp/3dp/nano_dimensions_zuken/",
+    "pass": 3
+   },
+   {
+    "quote": "SEC Filings - Nano Dimension — Other Filings Displaying 1 to 20 (of 745 filings)",
+    "url": "https://investors.nano-di.com/sec-filings-1/default.aspx",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies - Nano Dimension — Jun 26, 2025 · Read about how Nano Dimension customers make novel electronics designs a reality, how miniaturization is enabled, how they improve electronics assembly and more",
+    "url": "https://www.nano-di.com/resources/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Nano Dimension Case Study - PayEm — For the last seven years, Nano Dimension has been disrupting, reshaping, and defining the future of how connected devices are made. Nano Dimension’s unique products, all developed and manufactured in-house in Israel, combine three advanced technologies: 3D inkjet, 3D software, and nanomaterials.",
+    "url": "https://www.payem.co/case-studies/nano-dimension",
+    "pass": 3
+   },
+   {
+    "quote": "Nano Dimension (NNDM) Revenue 2013-2026 - Stock Analysis — 3 days ago · In the year 2025, Nano Dimension had annual revenue of $102.44M with 77.30% growth. Revenue data is provided by Fiscal.ai and updates within minutes after each earnings release, which is every three months for this company. Revenue geography data is provided by S&P Global Market Intelligence.",
+    "url": "https://stockanalysis.com/stocks/nndm/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Investor FAQ - Nano Dimension — Nano Dimension’s Board of Directors combines experienced executives with extensive background in managing and developing emerging companies. For more information on our Board members, please click here.",
+    "url": "https://investors.nano-di.com/investor-faq/",
+    "pass": 3
+   },
+   {
+    "quote": "Nano Dimension - Financials, Funding, Investors, Acquisitions — Get a detailed breakdown of Nano Dimension's estimated departmental budgets, including marketing, finance, human resources, IT, and more, to gain insight into Nano Dimension's resource allocation and financial priorities",
+    "url": "https://www.zoominfo.com/financial/nano-dimension-ltd/368533145",
+    "pass": 3
+   },
+   {
+    "quote": "Nano Dimension (NNDM) Company Profile & Description — 19 hours ago · The company sells its products to aerospace, defense, automotive, electronics, medical, research, and academia, as well as government organizations. Nano Dimension Ltd. is headquartered in Waltham, Massachusetts.",
+    "url": "https://stockanalysis.com/stocks/nndm/company/",
+    "pass": 3
+   },
+   {
+    "quote": "Nano Dimension - 2026 Company Profile, Team, Funding ... - Tracxn — Mar 18, 2026 · Nano Dimension is a public company based in Ness Ziona (Israel), founded in 2012 by Simon Fried, Dagi Ben-Noon and Amit Dror. It operates as a Cloud-based precision additive manufacturing systems and nano inks for electronics. Nano Dimension has raised $5.25M in funding.",
+    "url": "https://tracxn.com/d/companies/nanodimension/__cYDzsi_n9bkc1FYbc6ZoKfFWvCacqCBiT1JKWXJE5Ug",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Nano Dimension Ltd. ADR（NNDM）最新株価・配当情報と今後の見通し |... Nano Dimension Ltd. ADR（NNDM）の最新株価、配当情報、業績動向を徹底解説！ 今後の見通しや投資のポイントを専門家視点でわかりやすく紹介。 初心者から上級者まで役立つnoteの記事が満載！",
+    "url": "https://money.note.com/us-companies/NNDM",
+    "pass": 3
+   },
+   {
+    "quote": "Boundary Studies 6 - Dimensions and Boundaries｜So Nano Aug 29, 2026 · One of the 'shapes' that is not allowed in two dimensions but is allowed in three dimensions is a solid with a hole through it (donut shape/tube shape). Humans are this too",
+    "url": "https://note.com/katakuri22/n/nd4d469650852?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "△Boundary Studies 6 - Dimensions and Boundaries｜So Nano ─ △学",
+    "url": "https://note.com/katakuri22/n/nd4d469650852?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "△Boundary Studies 6 - Dimensions and Boundaries",
+    "url": "https://note.com/katakuri22/n/nd4d469650852?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "mathematician and astronomer Euclid",
+    "url": "https://note.com/katakuri22/n/nd4d469650852?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "in his book 'Elements',",
+    "url": "https://note.com/katakuri22/n/nd4d469650852?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Point = that which has no part",
+    "url": "https://note.com/katakuri22/n/nd4d469650852?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Line = length without breadth",
+    "url": "https://note.com/katakuri22/n/nd4d469650852?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Surface = that which has length and breadth only",
+    "url": "https://note.com/katakuri22/n/nd4d469650852?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Solid = that which has length, breadth, and height",
+    "url": "https://note.com/katakuri22/n/nd4d469650852?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Nano Dimension - LinkedIn Nano Dimension machines serve cross-industry needs by depositing proprietary consumable conductive and dielectric materials simultaneously, while concurrently integrating in-situ capacitors ...",
+    "url": "https://www.linkedin.com/company/nano-dimension",
+    "pass": 3
+   },
+   {
+    "quote": "Nano Dimension - LinkedIn Nano Dimension machines serve cross-industry needs by depositing proprietary consumable conductive and dielectric materials simultaneously, while concurrently integrating in-situ capacitors,...",
+    "url": "https://uk.linkedin.com/company/nano-dimension",
+    "pass": 3
+   },
+   {
+    "quote": "Nano Dimension | LinkedIn Nano Dimension machines serve cross-industry needs by depositing proprietary consumable conductive and dielectric materials simultaneously, while concurrently integrating in-situ capacitors,...",
+    "url": "https://ch.linkedin.com/company/nano-dimension",
+    "pass": 3
+   },
+   {
+    "quote": "Nano Dimension - LinkedIn Nano Dimension machines serve cross-industry needs by depositing proprietary consumable conductive and dielectric materials simultaneously, while concurrently integrating in-situ capacitors,...",
+    "url": "https://il.linkedin.com/company/nano-dimension",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Nano Dimension - FacebookNano Dimensions - FacebookNano Dimension - Nano Dimension VP Sales Gilad Reshef ...Nano Dimension - Nano Dimension's Fabrica division proudly ...Nano Dimension - Nano Dimension's Fabrica division proudly ...Nano Dimension Ltd NNDM - FacebookNNDM - Nano Dimension Stock Discussion | Facebook Aug 28, 2024 · Nano Dimension is here, showcasing our groundbreaking micro and indus",
+    "url": "https://www.facebook.com/nanodimensiontech/",
+    "pass": 3
+   },
+   {
+    "quote": "Nano Dimensions - Facebook Nano Dimensions is on Facebook. Join Facebook to connect with Nano Dimensions and others you may know. Facebook gives people the power to share and makes...",
+    "url": "https://www.facebook.com/nanodimensions/",
+    "pass": 3
+   },
+   {
+    "quote": "Nano Dimension - Nano Dimension VP Sales Gilad Reshef ... Sep 26, 2019 · Nano Dimension VP Sales Gilad Reshef discusses how 3D printing technology is transforming the healthcare industry in Hong Kong this week with 3D print embedded sensors, multi-layer PCBs and miniaturized modules with conductive components and complex geometries.",
+    "url": "https://www.facebook.com/nanodimensiontech/posts/2342007839353643/",
+    "pass": 3
+   },
+   {
+    "quote": "Nano Dimension - Nano Dimension's Fabrica division proudly ... Feb 16, 2023 · Nano Dimension - Nano Dimension's Fabrica division proudly presents its new transparent material, T-700, suitable for production of parts requiring translucency.",
+    "url": "https://www.facebook.com/nanodimensiontech/photos/nano-dimensions-fabrica-division-proudly-presents-its-new-transparent-material-t/614639787338831/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Nano Dimension (@NanoDimensionX) / Posts / X Sep 9, 2014 · Nano Dimension is turning the page: from acquisitions to integration. New article on how the @Markforged & @DesktopMetal deals set the stage for profitability and cohesion across additive manufacturing.",
+    "url": "https://x.com/NanoDimensionX",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.nano-di.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nano-di.com/become-a-partner",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nano-di.com/product-overview",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nano-di.com/essemtec-smt-equipment",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nano-di.com/global-inkjet-systems",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nano-di.com/industrial-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nano-di.com/parts-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nano-di.com/resources",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nano-di.com/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nano-di.com/about-nano-dimension",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nano-di.com/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nano-di.com/essemtec-smt-equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nano-di.com/careers/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.nano-di.com/wp-content/uploads/2022/03/we-shorten-the-manufacturing-desktop-new.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.nano-di.com/wp-content/uploads/2023/04/customers-scaled-1.webp",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.cmk-corp.com/product/topics/topics000403.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://idarts.co.jp/3dp/nano_dimensions_zuken/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://idarts.co.jp/3dp/nano-dimension-exa-250vx/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%AB%E3%83%A1%E3%83%83%E3%83%88",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%8A%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/search-maker",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://investors.nano-di.com/investor-relations/default.aspx",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://idarts.co.jp/3dp/nano_dimensions_zuken/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Nanotechnology",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.payem.co/case-studies/nano-dimension",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nutanix.com/partners/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.namesilo.com/reseller",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.seoreseller.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stockanalysis.com/stocks/nndm/revenue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://investors.nano-di.com/investor-faq/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/financial/nano-dimension-ltd/368533145",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stockanalysis.com/stocks/nndm/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://money.note.com/us-companies/NNDM",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/katakuri22/n/nd4d469650852?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/nano-dimension",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/company/nano-dimension",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ch.linkedin.com/company/nano-dimension",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://il.linkedin.com/company/nano-dimension",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/nanodimensiontech/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/nanodimensions/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/nanodimensiontech/posts/2342007839353643/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/nanodimensiontech/photos/nano-dimensions-fabrica-division-proudly-presents-its-new-transparent-material-t/614639787338831/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/NanoDimensionX",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Nano Dimension",
+   "results": [
+    "https://grokipedia.com/page/Nano_Dimension",
+    "https://www.nano-di.com/",
+    "https://finance.yahoo.com/quote/NNDM/?fr=sycsrp_catchall",
+    "https://investors.nano-di.com/investor-relations/default.aspx",
+    "https://www.nano-di.com/about-nano-dimension",
+    "https://stockanalysis.com/stocks/nndm/",
+    "https://www.youtube.com/@NanoDimension",
+    "https://investors.nano-di.com/sec-filings-1/default.aspx"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "Nano Dimension 日本 導入",
+   "results": [
+    "https://www.nano-di.com/",
+    "https://www.cmk-corp.com/product/topics/topics000403.html",
+    "https://idarts.co.jp/3dp/nano_dimensions_zuken/",
+    "https://idarts.co.jp/3dp/nano-dimension-exa-250vx/",
+    "https://prtimes.jp/main/html/rd/p/000000005.000064726.html",
+    "https://www.zuken.co.jp/news/nano_dimension_3d_printing/",
+    "https://3druck.com/ja/産業/nano-dimensionは、aiを活用した3dプリント融合からの撤退を検/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nano Dimension 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/バルメット",
+    "https://ja.wikipedia.org/wiki/ナイアンティック",
+    "https://www.indexpro.co.jp/distributor/search-maker",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://jpmktg.winbond.com/",
+    "https://www.anthropic.com/news/opening-our-tokyo-office",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nano Dimension Japan",
+   "results": [
+    "https://www.nano-di.com/",
+    "https://www.nano-di.com/consumer-products",
+    "https://investors.nano-di.com/investor-relations/default.aspx",
+    "https://idarts.co.jp/3dp/nano_dimensions_zuken/",
+    "https://investors.nano-di.com/sec-filings-1/default.aspx",
+    "https://www.reuters.com/jp/markets/companies/NNDM.O/",
+    "https://finance.yahoo.co.jp/quote/NNDM/profile"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nano Dimension manufacturing customer case study",
+   "results": [
+    "https://en.wikipedia.org/wiki/Nanotechnology",
+    "https://www.nano-di.com/resources/case-studies",
+    "https://www.nano-di.com/",
+    "https://www.payem.co/case-studies/nano-dimension",
+    "https://www.youtube.com/watch?v=UWP_VqQRnxQ",
+    "https://mayafiles.tase.co.il/rpdf/1277001-1278000/P1277159-00.pdf",
+    "https://www.linkedin.com/posts/nano-dimension_download-the-customer-success-story-learn-activity-7168580101566124032-WMl6"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nano Dimension white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.nutanix.com/partners/resellers",
+    "https://www.namesilo.com/reseller",
+    "https://www.seoreseller.com/",
+    "https://aws.amazon.com/partners/programs/",
+    "https://learn.microsoft.com/en-us/partner-center/benefits/benefits-at-a-glance",
+    "https://www.databricks.com/partners/partner-program"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nano Dimension founded funding employees revenue",
+   "results": [
+    "https://stockanalysis.com/stocks/nndm/revenue/",
+    "https://investors.nano-di.com/investor-faq/",
+    "https://www.zoominfo.com/financial/nano-dimension-ltd/368533145",
+    "https://stockanalysis.com/stocks/nndm/company/",
+    "https://tracxn.com/d/companies/nanodimension/__cYDzsi_n9bkc1FYbc6ZoKfFWvCacqCBiT1JKWXJE5Ug",
+    "https://www.sec.gov/Archives/edgar/data/1643303/000141057825001043/nndm-20241231xex99d1.htm",
+    "https://compworth.com/company/nano-dimension"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Nano Dimension",
+   "results": [
+    "https://money.note.com/us-companies/NNDM",
+    "https://note.com/katakuri22/n/nd4d469650852?hl=en",
+    "https://note.com/nob75note/n/neda788abf87d?hl=en",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/yoneyan_ss/n/n745f1f64a5d7",
+    "https://note.com/kbtfn744/n/n3ede47e1b160"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Nano Dimension",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Nano Dimension",
+   "results": [
+    "https://www.linkedin.com/company/nano-dimension",
+    "https://uk.linkedin.com/company/nano-dimension",
+    "https://ch.linkedin.com/company/nano-dimension",
+    "https://il.linkedin.com/company/nano-dimension",
+    "https://nl.linkedin.com/company/nano-dimension",
+    "https://de.linkedin.com/company/nano-dimension",
+    "https://www.linkedin.com/in/david-stehlin"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Nano Dimension",
+   "results": [
+    "https://www.facebook.com/nanodimensiontech/",
+    "https://www.facebook.com/nanodimensions/",
+    "https://www.facebook.com/nanodimensiontech/posts/2342007839353643/",
+    "https://www.facebook.com/nanodimensiontech/photos/nano-dimensions-fabrica-division-proudly-presents-its-new-transparent-material-t/614639787338831/",
+    "https://www.facebook.com/nanodimensiontech/posts/614639814005495/",
+    "https://www.facebook.com/groups/665238654169030/",
+    "https://www.facebook.com/groups/2744733619073816/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nano Dimension note 社長",
+   "results": [
+    "https://dimension-note.jp/",
+    "https://www.nano-di.com/leadership",
+    "https://investors.nano-di.com/press-releases/news-details/2026/Nano-Dimension-Reaffirms-Its-Commitment-to-Markforged-Its-Customers-and-Global-Partner-Network/default.aspx",
+    "https://www.nano-di.com/",
+    "https://il.linkedin.com/in/moshe-rozenbaum",
+    "https://investors.nano-di.com/investor-relations/default.aspx",
+    "https://dimension-note.jp/articles/interview"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nano Dimension X 投稿",
+   "results": [
+    "https://x.com/NanoDimensionX",
+    "https://www.nano-di.com/",
+    "https://oiccpress.com/ijnd/about/submissions",
+    "https://www.worldscientific.com/page/nano/submission-guidelines",
+    "https://stockanalysis.com/stocks/nndm/",
+    "https://finance.yahoo.com/quote/NNDM/profile/?fr=sycsrp_catchall",
+    "https://www.mdpi.com/journal/nanomaterials/instructions"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式13頁／PDF・画像2件／外部30頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式13頁／PDF・画像2件／外部30頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式13頁／PDF・画像2件／外部30頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式13頁／PDF・画像2件／外部30頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式13頁／PDF・画像2件／外部30頁・検索13回）"
+ }
+}

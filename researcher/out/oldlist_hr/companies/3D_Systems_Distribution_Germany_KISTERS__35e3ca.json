@@ -1,0 +1,356 @@
+{
+ "name": "3D Systems Distribution Germany KISTERS AG",
+ "aliases": [],
+ "context": "旧営業リスト｜AM equipment distribution｜未接触",
+ "researched_at": "2026-12-01T16:23:40.976067+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "3D Systems Distribution Germany KISTERS AG | Exhibitor ... — Rely on highest precision in 3D printing of casting models – the wax 3D printers from 3D Systems offer uncompromising detail accuracy, true wax materials and maximum efficiency for investment casting processes, whether in jewellery manufacturing or industrial production.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/kisters-ag.html",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.kisters.eu/de/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3dvs.jp/case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.kisters.eu/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3dvs.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.rapidtech-3d.de/en/p/kisters-ag-3d-systems-distribution-deutschland.137113?_p=c",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kisters-ag.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kisters.eu/products-services/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3dnatives.com/de/3d-druck-branchenbuch/kisters-3d-systems-3d-drucker-distribution-deutschland/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kisters.eu/de/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rapidtech-3d.de/en/p/kisters-ag-3d-systems-distribution-deutschland.137113?_p=c",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rapidtech-3d.de/de/p/kisters-ag-3d-systems-distribution-deutschland.137113?_p=e",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kisters.eu/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rapidtech-3d.de/index.php/en/p/kisters-ag-3d-systems-distribution-deutschland.137113?_p=e",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kisters.eu/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kisters.net/precision-manufacturing-cad-visualization/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kisters.eu/products-services/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.ampulse.online/company/kisters-ag",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/kisters-ag-profile_b5c6d9b3f42e0cfb",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/kisters/__h-t020yYRsOeXGPw3gjSzh-nTLMELlO0llnucZQVpkw",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.kisters.eu/about/our-company/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "3D Systems Distribution Germany KISTERS AG 日本 導入",
+   "results": [
+    "https://www.kisters.eu/de/",
+    "https://www.3dvs.jp/case-study",
+    "https://www.kisters.eu/",
+    "https://www.3dvs.jp/",
+    "https://3dvs.jimdoweb.com/casestudy/np/",
+    "https://viewer.kisters.de/jp/シリーズ/3dviewstationシリーズ.html",
+    "https://ja.3dsystems.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "3D Systems Distribution Germany KISTERS AG 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.rapidtech-3d.de/en/p/kisters-ag-3d-systems-distribution-deutschland.137113?_p=c",
+    "https://www.kisters-ag.com/",
+    "https://www.kisters.eu/products-services/",
+    "https://www.3dnatives.com/de/3d-druck-branchenbuch/kisters-3d-systems-3d-drucker-distribution-deutschland/",
+    "https://www.kisters.com.au/",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/kisters-ag.html",
+    "https://www.kisters.eu/contact/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "3D Systems Distribution Germany KISTERS AG Japan",
+   "results": [
+    "https://www.kisters.eu/de/",
+    "https://www.rapidtech-3d.de/en/p/kisters-ag-3d-systems-distribution-deutschland.137113?_p=c",
+    "https://www.rapidtech-3d.de/de/p/kisters-ag-3d-systems-distribution-deutschland.137113?_p=e",
+    "https://www.kisters.eu/",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/kisters-ag.html",
+    "https://www.3dnatives.com/de/3d-druck-branchenbuch/kisters-3d-systems-3d-drucker-distribution-deutschland/",
+    "https://www.kisters-3dp.de/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "3D Systems Distribution Germany KISTERS AG manufacturing customer case study",
+   "results": [
+    "https://www.rapidtech-3d.de/index.php/en/p/kisters-ag-3d-systems-distribution-deutschland.137113?_p=e",
+    "https://www.kisters.eu/",
+    "https://www.kisters.net/precision-manufacturing-cad-visualization/",
+    "https://www.kisters.eu/products-services/",
+    "https://3druck.com/en/3d-printer-dealer/registration-2/kisters-ag/",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/kisters-ag.html",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/kisters-ag/mf_6_0011051879_4718213_10000133202501.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "3D Systems Distribution Germany KISTERS AG white label OR reseller OR partner program",
+   "results": [
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://www.mycompanyworks.com/reseller",
+    "https://www.teachable.com/partners",
+    "https://sketchup.trimble.com/en/resellers"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "3D Systems Distribution Germany KISTERS AG founded funding employees revenue",
+   "results": [
+    "https://www.ampulse.online/company/kisters-ag",
+    "https://rocketreach.co/kisters-ag-profile_b5c6d9b3f42e0cfb",
+    "https://tracxn.com/d/companies/kisters/__h-t020yYRsOeXGPw3gjSzh-nTLMELlO0llnucZQVpkw",
+    "https://www.kisters.eu/about/our-company/",
+    "https://www.crunchbase.com/organization/kisters",
+    "https://prospeo.io/c/3d-systems-revenue",
+    "https://www.chemeurope.com/en/companies/23847/kisters-ag.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 3D Systems Distribution Germany KISTERS AG",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com 3D Systems Distribution Germany KISTERS AG",
+   "results": [
+    "https://x.com/3dsystems",
+    "https://jf.x.com/images/media-preview/2121987075251835221",
+    "https://x.com/3dprinteros",
+    "https://x.com/G3Dsys",
+    "https://x.com/3dmicromacag",
+    "https://x.com/humilliatedTina",
+    "https://x.com/ByRobertMurray/status/2126423613406691718"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 3D Systems Distribution Germany KISTERS AG",
+   "results": [
+    "https://www.linkedin.com/company/kisters",
+    "https://ch.linkedin.com/company/3d-systems-gmbh",
+    "https://de.linkedin.com/company/3dviewstation",
+    "https://www.linkedin.com/company/3dviewstation",
+    "https://de.linkedin.com/in/germar-nikol-07629a17",
+    "https://be.linkedin.com/in/ignace-clarizia-74872834a",
+    "https://be.linkedin.com/in/edgar-wetzel-16739a11"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 3D Systems Distribution Germany KISTERS AG",
+   "results": [
+    "https://www.facebook.com/3DSystems3DDrucker/",
+    "https://www.facebook.com/Kisters-AG-120471441325526/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/Kisters-AG-3D-Drucker-107372150792544/",
+    "https://www.facebook.com/KISTERS.AG/about/",
+    "https://www.facebook.com/3DSystems3DDrucker/posts/2455666041340259/",
+    "https://www.facebook.com/3DSystems3DDrucker/posts/3d-systems-3d-drucker-live-auf-der-rapidtech-erfurt-httpsmailchimpkistersde3d-dr/252229713854061/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "3D Systems Distribution Germany KISTERS AG note 社長",
+   "results": [
+    "https://www.zprinter.de/about/",
+    "https://www.kisters-ag.com/",
+    "https://www.rapidtech-3d.de/en/p/kisters-ag-3d-systems-distribution-deutschland.137113?_p=c",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/kisters-ag.html",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/kisters-ag/mf_6_0011051879_4718213_10000133202501.html",
+    "https://www.projet-3d-drucker.de/about/",
+    "https://www.kisters.eu/de/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "3D Systems Distribution Germany KISTERS AG X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）"
+ }
+}

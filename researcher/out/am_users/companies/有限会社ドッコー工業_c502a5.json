@@ -1,0 +1,636 @@
+{
+ "name": "有限会社ドッコー工業",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T16:06:17.396228+00:00",
+ "official_url": "https://dokko.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "■住所",
+    "value": "〒661-0961 兵庫県尼崎市戸ノ内町５−８−２４",
+    "url": "https://dokko.com/access1.html",
+    "pass": 1
+   },
+   {
+    "label": "�Aご住所",
+    "value": "〒",
+    "url": "https://dokko.com/buy.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "1個からの小ロット品・現物からの複製品・試作品",
+    "url": "https://dokko.com/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "＊ご相談の上、必要な製品に適した方法で製作致します",
+    "url": "https://dokko.com/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "1個からの小ロット品・現物からの複製品・試作品",
+    "url": "https://www.dokko.com/product.html",
+    "pass": 3
+   },
+   {
+    "quote": "＊ご相談の上、必要な製品に適した方法で製作致します",
+    "url": "https://www.dokko.com/product.html",
+    "pass": 3
+   },
+   {
+    "quote": "ドッコー工業の製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2075230/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2075230/category/",
+    "pass": 3
+   },
+   {
+    "quote": "家電製品・自動車・機械部品・雑貨品などのプラスチック・ゴムの",
+    "url": "https://mono.ipros.com/company/detail/2075230/category/",
+    "pass": 3
+   },
+   {
+    "quote": "少ロット製品や試作品の製作に使用されております",
+    "url": "https://mono.ipros.com/company/detail/2075230/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2075230/",
+    "pass": 3
+   },
+   {
+    "quote": "ご相談の上、必要な製品に適した成形方法で製作致します！",
+    "url": "https://mono.ipros.com/company/detail/2075230/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/2075230/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "で、エポキシ樹脂やウレタン樹脂を注入して成形します",
+    "url": "https://dokko.com/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "ABS相当品・透明樹脂・耐熱樹脂・ゴムなど",
+    "url": "https://dokko.com/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では、様々なタイプのエポキシ樹脂を取り揃えております",
+    "url": "https://dokko.com/deotikku.html",
+    "pass": 1
+   },
+   {
+    "quote": "ABS樹脂・PP樹脂・アクリル樹脂・エンプラ樹脂相当品",
+    "url": "https://dokko.com/deotikku.html",
+    "pass": 1
+   },
+   {
+    "quote": "エポキシ樹脂 デオチック(DEORTIC)特長",
+    "url": "https://dokko.com/deotikku.html",
+    "pass": 1
+   },
+   {
+    "quote": "ナチュラル色、白系の樹脂、透明の樹脂などを着色します",
+    "url": "https://dokko.com/deotikku.html",
+    "pass": 1
+   },
+   {
+    "quote": "＊上記記述は、デオチック（エポキシ樹脂）及びその付属品にのみ適用されます",
+    "url": "https://dokko.com/deotikku.html",
+    "pass": 1
+   },
+   {
+    "quote": "＊趣味用透明エポキシ樹脂DOCシリーズの購入はDOCオンラインショップからもできます",
+    "url": "https://dokko.com/buy.html",
+    "pass": 1
+   },
+   {
+    "quote": "オンラインショップ（趣味用透明エポキシ樹脂関係のみ）で承ることができます",
+    "url": "https://dokko.com/buy.html",
+    "pass": 1
+   },
+   {
+    "quote": "デオチックDOCシリーズ（趣味用透明エポキシ樹脂）専用オンラインショップ",
+    "url": "https://dokko.com/buy.html",
+    "pass": 1
+   },
+   {
+    "quote": "で、エポキシ樹脂やウレタン樹脂を注入して成形します",
+    "url": "https://www.dokko.com/product.html",
+    "pass": 3
+   },
+   {
+    "quote": "ABS相当品・透明樹脂・耐熱樹脂・ゴムなど",
+    "url": "https://www.dokko.com/product.html",
+    "pass": 3
+   },
+   {
+    "quote": "当社では、エポキシ樹脂での注型を主体として真空注型品を",
+    "url": "https://mono.ipros.com/company/detail/2075230/category/",
+    "pass": 3
+   },
+   {
+    "quote": "また、樹脂の製造販売（1kgからの特別注文エポキシ系樹脂も製作）や、",
+    "url": "https://mono.ipros.com/company/detail/2075230/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "1個からの小ロット品・現物からの複製品・試作品",
+    "url": "https://dokko.com/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "は、小ロット・試作品のプラスチック・ゴムの成形品に適しています",
+    "url": "https://dokko.com/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "中空ロール・パッキン・シリコーン試作品・・・ｅｔｃ",
+    "url": "https://dokko.com/si-seikei.html",
+    "pass": 1
+   },
+   {
+    "quote": "真空注型用・常圧注型用・低圧注入機用（小ロット成形・試作品成形用）",
+    "url": "https://dokko.com/deotikku.html",
+    "pass": 1
+   },
+   {
+    "quote": "＊単品資料及は、個別に資料請求をして下さい",
+    "url": "https://dokko.com/deotikku.html",
+    "pass": 1
+   },
+   {
+    "quote": "1個からの小ロット品・現物からの複製品・試作品",
+    "url": "https://www.dokko.com/product.html",
+    "pass": 3
+   },
+   {
+    "quote": "は、小ロット・試作品のプラスチック・ゴムの成形品に適しています",
+    "url": "https://www.dokko.com/product.html",
+    "pass": 3
+   },
+   {
+    "quote": "少ロット製品や試作品の製作に使用されております",
+    "url": "https://mono.ipros.com/company/detail/2075230/category/",
+    "pass": 3
+   },
+   {
+    "quote": "押さえて少ロット及び試作に適した成形を行っております",
+    "url": "https://mono.ipros.com/company/detail/2075230/",
+    "pass": 3
+   },
+   {
+    "quote": "金型を使用しない、１個からの極少ロット（小ロット）のプラスチック・",
+    "url": "https://mono.ipros.com/company/detail/2075230/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "＊簡易型・金型による１個からの成形を行っております",
+    "url": "https://dokko.com/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "型（真空成形型・ウレタン発泡型等）製作用・治具製作用・FRP積層用",
+    "url": "https://dokko.com/deotikku.html",
+    "pass": 1
+   },
+   {
+    "quote": "＊簡易型・金型による１個からの成形を行っております",
+    "url": "https://www.dokko.com/product.html",
+    "pass": 3
+   },
+   {
+    "quote": "家電製品・自動車・機械部品・雑貨品などのプラスチック・ゴムの",
+    "url": "https://mono.ipros.com/company/detail/2075230/category/",
+    "pass": 3
+   },
+   {
+    "quote": "金型を使用しない、１個からの極少ロット（小ロット）のプラスチック・",
+    "url": "https://mono.ipros.com/company/detail/2075230/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "古い破損した電気部品 破損を修理（欠損部をパテで造形） シリコーン型を作成",
+    "url": "https://dokko.com/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "や３Dプリンター造形物の表面を仕上げしたものを",
+    "url": "https://dokko.com/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "業務用・家庭用３Dプリンタで造形",
+    "url": "https://dokko.com/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "古い破損した電気部品 破損を修理（欠損部をパテで造形） シリコーン型を作成",
+    "url": "https://www.dokko.com/product.html",
+    "pass": 3
+   },
+   {
+    "quote": "や３Dプリンター造形物の表面を仕上げしたものを",
+    "url": "https://www.dokko.com/product.html",
+    "pass": 3
+   },
+   {
+    "quote": "業務用・家庭用３Dプリンタで造形",
+    "url": "https://www.dokko.com/product.html",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせは、",
+    "url": "https://dokko.com/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせは、",
+    "url": "https://dokko.com/si-seikei.html",
+    "pass": 1
+   },
+   {
+    "quote": "＊注文・見積り用のフォームメール・Eメールのボタンは、下の方にあります",
+    "url": "https://dokko.com/buy.html",
+    "pass": 1
+   },
+   {
+    "quote": "は、フォームメール・Eメール・ファックス・電話・",
+    "url": "https://dokko.com/buy.html",
+    "pass": 1
+   },
+   {
+    "quote": "注文・見積り用のフォームメール・Eメールのボタンは、下の方にあります",
+    "url": "https://dokko.com/buy.html",
+    "pass": 1
+   },
+   {
+    "quote": "ができない場合は、メール（下記アドレス）・電話などで、ご相談ください",
+    "url": "https://dokko.com/buy.html",
+    "pass": 1
+   },
+   {
+    "quote": "フォームメール・Eメール・ファックス・電話",
+    "url": "https://dokko.com/buy.html",
+    "pass": 1
+   },
+   {
+    "quote": "＊Eメールの場合は、",
+    "url": "https://dokko.com/buy.html",
+    "pass": 1
+   },
+   {
+    "quote": "＊Eメールの場合は、下記�@〜�Gの項目をコピーして、送信メールに貼り付け、",
+    "url": "https://dokko.com/buy.html",
+    "pass": 1
+   },
+   {
+    "quote": "、金額・ご注文の確認を、メール・ファックスの返信もしくは、電話でお知らせください",
+    "url": "https://dokko.com/buy.html",
+    "pass": 1
+   },
+   {
+    "quote": "お客様からの返信メールを確認後、出荷",
+    "url": "https://dokko.com/buy.html",
+    "pass": 1
+   },
+   {
+    "quote": "＊代金を振込んだ後、メール・電話・ファックスで、振込が完了したことを弊社までお知らせ",
+    "url": "https://dokko.com/buy.html",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせは、",
+    "url": "https://dokko.com/frp.html",
+    "pass": 1
+   },
+   {
+    "quote": "また、この目的のためにお問い合わせの記録を残すことがあります",
+    "url": "https://dokko.com/postmail/postmail.html",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせは、",
+    "url": "https://www.dokko.com/product.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ドッコー工業の製品・サービス一覧｜イプロスものづくり — Nov 30, 2018 · ドッコー工業 の製品・サービス一覧です。 ご相談の上、必要な製品に適した成形方法で製作致します！ 当社では、FRP成形・真空注型・簡易型による成形等で、型代のウエイトを 押さえて少ロット及び試作に適した成形を行っております。",
+    "url": "https://mono.ipros.com/company/detail/2075230/category/",
+    "pass": 3
+   },
+   {
+    "quote": "ドッコー工業ホームページ｜みせーる — 《ドッコー工業ホームページ》さんからのメッセージ 1個からの少ロット・試作品等のプラスチック・ゴムの成形（真空注型・FRP等）、原料樹脂「デオチック」、真空脱泡機「しんくうくん」、大型受注生産乾燥炉などの販売等をご案内しております。",
+    "url": "https://www.me-sale.net/cgi-bin/ms-search/detail.cgi?id=4203",
+    "pass": 3
+   },
+   {
+    "quote": "真空注型品 ドッコー工業 | イプロスものづくり — 当社では、エポキシ樹脂での注型を主体として真空注型品を 取り扱っております。 家電製品・自動車・機械部品・雑貨品などのプラスチック・ゴムの 少ロット製品や試作品の製作に使用されております。 ご要望の際はお気軽に、お問い合わせください。",
+    "url": "https://mono.ipros.com/product/detail/2000414304/",
+    "pass": 3
+   },
+   {
+    "quote": "金属製品加工・板金プレス加工・金型設計試作の株式会社ドッコ。 会社...会社紹介 - ドッコーホーム - dokko.comdeortic.comドッコー工業 | 企業情報 | イプロスものづくり事業概要 | 株式会社ヨドコウ有限会社ドッコー工業の会社概要・製品情報 | Metoree — CS活動 株式会社ドッコのCS (Customer Satisfaction)活動とは、お客様に満足いただき、期待に応えられる“製品とサービスの実現”をスローガンとし、日々企業活動に取り組んでおります。 ドッコーホーム 会社情報 スマホサイトはこちら！ 有限会社ドッコー工業 TEL 06-6498-2883 FAX 06-6498-3428 e-mail ：mail@dokko.com 〒661-0961 兵庫県尼崎市戸ノ内町5－8－24 Google地図 www.dokko.com 弊社では、工業用・",
+    "url": "http://www.dokko.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "ドッコー工業 | 企業情報 | イプロスものづくり — Nov 30, 2018 · ドッコー工業の企業情報や製品・サービス、関連カタログをご紹介。 ご相談の上、必要な製品に適した成形方法で製作致します！ イプロスものづくりでは、製造・加工受託など製造業向けの情報を多数掲載。",
+    "url": "https://mono.ipros.com/company/detail/2075230/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社ドッコー工業の会社概要・製品情報 | Metoree — お客様からメーカーに対して問い合わせ・見積もりを行うと、内容がメーカーに通知されます。 メーカーの対応が遅い場合、メトリーがお客様に代わって催促のメール・電話を実施します。",
+    "url": "https://metoree.com/companies/1012464/",
+    "pass": 3
+   },
+   {
+    "quote": "会社紹介 - ドッコーホーム - dokko.com — ドッコーホーム 会社情報 スマホサイトはこちら！ 有限会社ドッコー工業 TEL 06-6498-2883 FAX 06-6498-3428 e-mail ：mail@dokko.com 〒661-0961 兵庫県尼崎市戸ノ内町5－8－24 Google地図 www.dokko.com",
+    "url": "https://www.dokko.com/indust.html",
+    "pass": 3
+   },
+   {
+    "quote": "deortic.com — 弊社では、工業用・工芸趣味用など様々なエポキシ樹脂を提供させて頂いております。 エポキシ樹脂等の 工芸・趣味用 透明エポキシ樹脂関係だけの 有限会社ドッコー工業 代表： 06－6498－2883 ファックス： 06－6498－3428",
+    "url": "https://deortic.com/",
+    "pass": 3
+   },
+   {
+    "quote": "購入・質問方法 - ドッコーホームSP — ご質問・資料請求は、こちらからお願いいたします。 有限会社ドッコー工業 電話直通： 06－6435－8090 ＊電話がつながらない時は、代表：06－6498－2883 ファックス： 06－6498－3428 質問メール： situmon@dokko.com",
+    "url": "https://www.dokko.com/sp/buy.html",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://dokko.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dokko.com/product.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dokko.com/si-seikei.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dokko.com/deotikku.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dokko.com/access1.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dokko.com/buy.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dokko.com/frp.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dokko.com/postmail/postmail.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.dokko.com/product.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2075230/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daiko-product.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.dokko.co.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2075230/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/1012464/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.fukko-japan.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yodoko.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://den-ko.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ドッコー工業 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.dokko.com/product.html",
+    "https://mono.ipros.com/company/detail/2075230/category/",
+    "https://daiko-product.com/",
+    "https://www.me-sale.net/cgi-bin/ms-search/detail.cgi?id=4203",
+    "https://mono.ipros.com/product/detail/2000414304/",
+    "https://dokko.com/sp/product.html",
+    "https://deortic.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ドッコー工業 会社概要 事業内容",
+   "results": [
+    "http://www.dokko.co.jp/company.html",
+    "https://mono.ipros.com/company/detail/2075230/",
+    "https://metoree.com/companies/1012464/",
+    "https://www.dokko.com/indust.html",
+    "https://deortic.com/",
+    "https://dokko.com/",
+    "https://www.yodoko.co.jp/company/business.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ドッコー工業 お問い合わせ メール",
+   "results": [
+    "https://www.fukko-japan.com/contact/",
+    "https://www.yodoko.co.jp/contact/",
+    "https://den-ko.co.jp/contact/",
+    "https://www.nitto-kohki.co.jp/contact/",
+    "https://www.dokko.com/sp/buy.html",
+    "https://deortic.com/",
+    "https://dokko.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ドッコー工業",
+   "results": [
+    "https://note.com/daikidomon/n/n238268ba8967",
+    "https://note.com/fine_cobra2363/n/nbd3107d9cb3d",
+    "https://note.com/lbfsvqpqo/n/n1365a33cc2b6",
+    "https://note.com/ijudogo_dm/n/naf79812da0ae",
+    "https://note.com/tokasimnet/n/n8bb1e2673d84",
+    "https://note.com/clipcorporation/n/n4cac8f9572da",
+    "https://note.com/base_g/n/n0a81987c843a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ドッコー工業",
+   "results": [
+    "https://x.com/dokkoi0622",
+    "https://x.com/kakko_sensei",
+    "https://x.com/Liberaliobot/status/2126155247009829193",
+    "https://x.com/takoyuki_ktr/status/2042727815318245617",
+    "https://x.com/riyuuuuuuuuum/status/2110972606618956048",
+    "https://x.com/kakopalofficial",
+    "https://x.com/kerori_main/status/2126890736373366816"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ドッコー工業",
+   "results": [
+    "https://www.linkedin.com/company/doosan",
+    "https://jp.linkedin.com/in/和也-丹羽-aba20a59",
+    "https://ca.linkedin.com/company/linkedin",
+    "https://www.linkedin.com/home?originalSubdomain=co",
+    "https://jp.linkedin.com/company/mcdecauxinc",
+    "https://in.linkedin.com/in/niharika-kuravi",
+    "https://uk.linkedin.com/in/rebekahcprice"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ドッコー工業",
+   "results": [
+    "https://www.facebook.com/fujikowa/",
+    "https://www.facebook.com/p/株式会社シプコー工業-100079506185456/",
+    "https://www.facebook.com/FUJI.GUIDE/",
+    "https://www.facebook.com/fujiwpc/",
+    "https://www.facebook.com/toko.denki/",
+    "https://www.facebook.com/chukotei/posts/湘南高圧タンク工業-パーフェクター13ではなくパーフェクター11です-id19613-モデルサイズ11ft-年式2021年-出品エリア富山日本海側-今回ご紹介す/1825865991852329/",
+    "https://www.facebook.com/p/株式会社ショーコー-100057370490971/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ドッコー工業 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://deortic.com/",
+    "https://www.dokko.com/indust.html",
+    "https://dokko.com/",
+    "https://note.com/docodemo_shacho"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ドッコー工業 X 投稿",
+   "results": [
+    "https://mono.ipros.com/product/detail/2000414304/",
+    "https://www.dokko.com/product.html",
+    "https://deortic.com/",
+    "https://dokko.com/",
+    "https://x.com/fuyumemochimoch/status/2127165681892560907",
+    "https://x.com/WZP_kuso_suono/status/2036568391801249868",
+    "https://www.n-coke.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部9頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部9頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部9頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部9頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部9頁・検索9回）"
+ }
+}

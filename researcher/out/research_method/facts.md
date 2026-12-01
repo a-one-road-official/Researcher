@@ -339,21 +339,21 @@
 ## 統計（e-Stat・工業統計・経済センサス）の読み方と時系列の作り方（how to use Japanese government statistics time series）
 - 文脈：統計
 - 手順・やり方：
+  - 「e-Statの使い方: 統計表の探し方からCSV取得・Excel整形まで | Hakky Handbook」（https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel）
+  - 「e-Statの使い方: 統計表の探し方からCSV取得・Excel整形まで」（https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel）
+  - 「地域・時系列・過去年度は提供形式ごとの絞り込み方法と調査年月で確認する」（https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel）
+  - 「目的の表が見つかっても、取得方法や出力設定が合わなければ、分析前にデータの確認や整形が必要です」（https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel）
+  - 「統計名や必要な項目に合わせて検索し、用途に合う方法で取得して、ExcelやPythonなどの利用環境に合わせて整えます」（https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel）
+  - 「検索結果で地域区分を絞る、データベースの軸を組み替える、地域別のCSVを選ぶなど、提供状況に合う方法を使います」（https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel）
+  - 「過去表の取得方法は、ファイルとデータベースで異なります」（https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel）
+  - 「e-Stat、jSTAT MAPの活用方法を紹介するwebサイトです」（https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel）
+  - 「システムの操作方法を具体的なシナリオに沿ってご紹介する活用マニュアルなど、e-Statの利活用に役立つコンテンツを幅広く提供しています」（https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel）
+  - 「（統計表の表示方法については、「表表示」を参照してください」（https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel）
+  - 「統計を探す方法には、「すべて（政府統計の一覧から探す）」から公開している全ての…」（https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel）
+  - 「「統計データを探す」では、統計を探す手順について解説します」（https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel）
+  - 「統計を探す方法は、「すべて（政府統計一覧）から探す）」、「主要な統計（基幹統計）から探す」、「キーワードで探す（検索オプション）」などがあります」（https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel）
   - 「ビッグデータを活用した商業動態統計調査（試験調査：家電大型専門店分野）」（https://www.e-stat.go.jp/stat-search/files?toukei=00200553&result_page=1）
   - 「を持っていれば、次の方法で」（https://note.com/yukionoguchi/n/n72456a1984f8）
-  - 「のデータをExcelでダウンロードするための方法は、「」（https://note.com/yukionoguchi/n/n72456a1984f8）
-  - 「これらのサイトの使い方は、「」（https://note.com/yukionoguchi/n/n72456a1984f8）
-  - 「折角データベース方式を導入しながら、古い方法のほうが便利だという皮肉な結果になっている」（https://note.com/yukionoguchi/n/n72456a1984f8）
-  - 「経済データは普通は項目を選び、その後に期間を選ぶというのが普通の利用方法なので、」（https://note.com/yukionoguchi/n/n72456a1984f8）
-  - 「2. How to Request 2」（https://www.stat-search.boj.or.jp/info/api_manual_en.pdf）
-  - 「This User Manual provides an overview of how to use the API. For important points to」（https://www.stat-search.boj.or.jp/info/api_manual_en.pdf）
-  - 「2. How to Request」（https://www.stat-search.boj.or.jp/info/api_manual_en.pdf）
-  - 「three methods. The API provides users with access to all available data, similar to the search」（https://www.stat-search.boj.or.jp/info/api_manual_en.pdf）
-  - 「Data Retrieval Method Scope of Accessible Data Output File Format」（https://www.stat-search.boj.or.jp/info/api_manual_en.pdf）
-  - 「Here are some examples of how to specify Layers:」（https://www.stat-search.boj.or.jp/info/api_manual_en.pdf）
-  - 「(Example) How to Count the Specified Upper Limit.」（https://www.stat-search.boj.or.jp/info/api_manual_en.pdf）
-  - 「(Example) How to Count the Search Upper Limit per Request.」（https://www.stat-search.boj.or.jp/info/api_manual_en.pdf）
-  - 「[How to Specify Parameters for the Next Search]」（https://www.stat-search.boj.or.jp/info/api_manual_en.pdf）
 - 突き合わせ・推定：
   - 「家庭からの二酸化炭素排出量の推計に係る実態調査 試験調査」（https://www.e-stat.go.jp/stat-search/files?toukei=00200553&result_page=1）
   - 「「データベースから探す」の最初は「人口推計」」（https://note.com/yukionoguchi/n/n72456a1984f8）
@@ -371,21 +371,21 @@
   - 「家庭からの二酸化炭素排出量の推計に係る実態調査 試験調査」（https://www.e-stat.go.jp/stat-search?toukei=00200553）
   - 「同ウェブサイトにて、四半期速報および年次推計などの各種データや解説が提供されている」（https://note.com/keisemi/n/naf14ab3c9062）
 - 一次情報の探し方：
-  - 「経済センサス‐活動調査 | すべて | 統計データを探す | 政府統計の総合窓口」（https://www.e-stat.go.jp/stat-search?toukei=00200553）
-  - 「e-Stat（政府統計の総合窓口）の使い方」（https://www.lib.u-tokyo.ac.jp/sites/default/files/database/manual/text/estatnyumon.pdf）
-  - 「• e-Stat（政府統計の総合窓口） とは」（https://www.lib.u-tokyo.ac.jp/sites/default/files/database/manual/text/estatnyumon.pdf）
-  - 「• 「分野」から統計を探す場合の方法ーまとめ」（https://www.lib.u-tokyo.ac.jp/sites/default/files/database/manual/text/estatnyumon.pdf）
-  - 「e-Stat（政府統計の総合窓口） とは、」（https://www.lib.u-tokyo.ac.jp/sites/default/files/database/manual/text/estatnyumon.pdf）
-  - 「経済センサス‐活動調査 | ファイル | 統計データを探す | 政府統計の総合窓口」（https://www.e-stat.go.jp/stat-search/files?toukei=00200553&result_page=1）
-  - 「e-Statは、日本の統計が閲覧できる政府統計ポータルサイトです」（https://www.e-stat.go.jp/stat-search/files?toukei=00200553&result_page=1）
-  - 「疾病、傷害及び死因の統計分類（基本分類）」（https://www.e-stat.go.jp/stat-search/files?toukei=00200553&result_page=1）
-  - 「疾病、傷害及び死因の統計分類（疾病分類）」（https://www.e-stat.go.jp/stat-search/files?toukei=00200553&result_page=1）
-  - 「疾病、傷害及び死因の統計分類（死因分類）」（https://www.e-stat.go.jp/stat-search/files?toukei=00200553&result_page=1）
-  - 「統計名(50音)」（https://www.e-stat.go.jp/stat-search/files?toukei=00200553&result_page=1）
-  - 「一般職国家公務員在職状況統計表（人事統計報告）」（https://www.e-stat.go.jp/stat-search/files?toukei=00200553&result_page=1）
-  - 「連合会を組織する共済組合における医療状況実態統計調査」（https://www.e-stat.go.jp/stat-search/files?toukei=00200553&result_page=1）
-  - 「法人企業統計調査附帯調査 四半期別GDP速報（1次速報）のための一部項目早期調査」（https://www.e-stat.go.jp/stat-search/files?toukei=00200553&result_page=1）
-  - 「介護給付費等実態統計（旧：介護給付費等実態調査）」（https://www.e-stat.go.jp/stat-search/files?toukei=00200553&result_page=1）
+  - 「e-Statの使い方: 統計表の探し方からCSV取得・Excel整形まで | Hakky Handbook」（https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel）
+  - 「e-Statの使い方: 統計表の探し方からCSV取得・Excel整形まで」（https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel）
+  - 「e-Statでは統計名や項目名に応じて検索対象と入口を選び、目的の統計表を探す」（https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel）
+  - 「政府統計の総合窓口（政府統計のポータルサイト）e-Statでは、統計データを統計表ファイルまたはデータベース形式で取得できます」（https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel）
+  - 「統計名や必要な項目に合わせて検索し、用途に合う方法で取得して、ExcelやPythonなどの利用環境に合わせて整えます」（https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel）
+  - 「統計名か項目名かで、検索先が変わります」（https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel）
+  - 「e-Statは各府省が登録した統計データの検索窓口です」（https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel）
+  - 「「政府統計」：政府統計名や統計の概要を探す」（https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel）
+  - 「「データセット」：個別の統計表ファイルやデータベースの内容を探す」（https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel）
+  - 「統計名が分からず、「医師数」「児童数」など項目名だけ分かる場合は「データセット」を選びます」（https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel）
+  - 「統計名が不明：分野または統計を作成した府省から探す」（https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel）
+  - 「統計名が分かる：キーワード検索で統計名を入力する」（https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel）
+  - 「総務省統計局の操作マニュアルでは、総務省所管の基幹統計調査である国勢調査を、分野「人口・世帯」または組織「総務省」から探す例が示されています」（https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel）
+  - 「検索結果の政府統計コード（例：00100502）を控えると、対象を識別しやすくなります」（https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel）
+  - 「ファイル | 統計データを探す | 政府統計の総合窓口」（https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel）
 - 失敗・落とし穴：
   - 「各機関のホームページには該当する政府統計の「調査概要」「調査結果」「利用上の注意」「公表予定」「お問い合わせ先」等の情報が掲載されております」（https://www.e-stat.go.jp/stat-search/files?toukei=00200553&result_page=1）
   - 「取り方、表の形、業種の母数と企業等の数と売上の数え方、記号などの落とし穴、利用の条件を、取った記録と公式の説明でまとめます」（https://gomumari.com/knowledge/keizai-census-katsuyo/）
@@ -403,21 +403,23 @@
   - 「相関と因果・母集団と標本・バイアスの把握」（https://isvd.or.jp/guides/data-literacy-estat-resas-guide）
   - 「バイアスの型を見抜く」（https://isvd.or.jp/guides/data-literacy-estat-resas-guide）
 - 実例：
+  - 「Hakkyの案件事例や提供するソリューションを確認する」（https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel）
+  - 「検索結果の政府統計コード（例：00100502）を控えると、対象を識別しやすくなります」（https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel）
+  - 「ただし、総務省所管の基幹統計調査である国勢調査の平成2年結果のように、データベースのみで提供される例もあります」（https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel）
+  - 「検索結果で地域区分を絞る、データベースの軸を組み替える、地域別のCSVを選ぶなど、提供状況に合う方法を使います」（https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel）
+  - 「検索結果画面では「集計地域区分で絞込み」から全国や都道府県などを選べます」（https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel）
+  - 「総務省所管の基幹統計調査である国勢調査では、平成2年結果がデータベース形式だけで提供されています」（https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel）
+  - 「検索結果の【DB】を押すと、レイアウト設定画面に進みます」（https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel）
+  - 「主要な統計調査の結果表をデータベース化し、政府統計の総合窓口（ｅ－Ｓｔａｔ）を通じて、表の検索、データ抽出、表表示、グラフの作成、データのダウンロード等の機能を提供しています」（https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel）
+  - 「消費者事故等に関する情報の集約及び分析の取りまとめ結果の報告」（https://www.e-stat.go.jp/stat-search/files?toukei=00200553&result_page=1）
   - 「この調査では、事業所数、従業者数、売上（収入）金額等の産業横断的な事項や製造品出荷額等の産業に特化した事項などの結果を、産業分類別、地域別などの区分で提供しています」（https://www.e-stat.go.jp/stat-search/files?toukei=00200553&result_page=1）
   - 「衆議院議員総選挙 最高裁判所裁判官国民審査結果調」（https://www.e-stat.go.jp/stat-search/files?toukei=00200553&result_page=1）
   - 「地方公共団体における人事評価結果の活用状況等調査」（https://www.e-stat.go.jp/stat-search/files?toukei=00200553&result_page=1）
   - 「関税及び内国消費税脱税事件に係る犯則調査結果」（https://www.e-stat.go.jp/stat-search/files?toukei=00200553&result_page=1）
   - 「関税及び内国消費税の申告内容の輸入事後調査結果」（https://www.e-stat.go.jp/stat-search/files?toukei=00200553&result_page=1）
   - 「採石業者の業務の状況に関する報告書の集計結果」（https://www.e-stat.go.jp/stat-search/files?toukei=00200553&result_page=1）
-  - 「各機関のホームページには該当する政府統計の「調査概要」「調査結果」「利用上の注意」「公表予定」「お問い合わせ先」等の情報が掲載されております」（https://www.e-stat.go.jp/stat-search/files?toukei=00200553&result_page=1）
-  - 「（例えば売上高、営業利益等々）があり、それを業種別、企業規模別等に知る必要があるので、データベース方式は大変有用だ」（https://note.com/yukionoguchi/n/n72456a1984f8）
-  - 「折角データベース方式を導入しながら、古い方法のほうが便利だという皮肉な結果になっている」（https://note.com/yukionoguchi/n/n72456a1984f8）
-  - 「1. Example of Parameters Specification and Output Files 24」（https://www.stat-search.boj.or.jp/info/api_manual_en.pdf）
-  - 「2. Example of Parameter Specification 26」（https://www.stat-search.boj.or.jp/info/api_manual_en.pdf）
-  - 「refers to the portion preceding "<Parameter>," is fixed and case-sensitive.」（https://www.stat-search.boj.or.jp/info/api_manual_en.pdf）
-  - 「Both Parameter Names and their values are case-insensitive. Additionally, when specifying」（https://www.stat-search.boj.or.jp/info/api_manual_en.pdf）
-  - 「represent any weekly frequency. In the case of the '/getDataLayer,' if "W" is specified as the」（https://www.stat-search.boj.or.jp/info/api_manual_en.pdf）
-  - 「frequencies cannot be mixed in a single request. For example, to retrieve codes for "W1" and "W4,"」（https://www.stat-search.boj.or.jp/info/api_manual_en.pdf）
+- 検索結果の抜粋：
+  - 「e-Statの使い方: 統計表の探し方からCSV取得・Excel整形まで | Hakky ... — Nov 12, 2026 · e-Statで統計表を検索し、CSVやExcelでダウンロードして分析に使うまでの手順を説明します。 統計表検索とデータベース形式の違い、古い調査の取得方法、地域や時系列の絞り込み、取得後の文字コードや列指向形式の整形の注意点を実例を交えて紹介します。」（https://book.st-hakky.com/data-analysis/estat-statistics-table-search-csv-excel）
 
 ## 業界分析・業界構造の調べ方（一次情報から）（industry analysis primary sources method）
 - 文脈：業界
@@ -963,6 +965,7 @@
 ## 出典の独立性と確度の判定（ソース・トライアンギュレーション）（source triangulation independence confidence grading）
 - 文脈：凄腕・突き合わせ
 - 手順・やり方：
+  - 「Independence was judged by method/data, not by outlet count」（https://mohitagw15856.github.io/pm-claude-skills/skill/source-triangulation.html）
   - 「通常検索・エージェント型検索・Deep Research・ファイル検索を使い分ける」（https://note.com/gtminami/n/n5d18b36d3acc）
   - 「現在の主要AIサービスには、最新Web情報を取得する検索、複数の検索を自律的に進めるエージェント型検索、長時間の調査と統合を行うDeep Research、アップロード資料から関連箇所を検索するファイル検索・RAGなどがあります」（https://note.com/gtminami/n/n5d18b36d3acc）
   - 「では、適切な方法が異なります」（https://note.com/gtminami/n/n5d18b36d3acc）
@@ -977,8 +980,14 @@
   - 「調査方法が違う」（https://note.com/gtminami/n/n5d18b36d3acc）
   - 「一方、効果はタスク、利用者、利用方法、評価指標によって異なります」（https://note.com/gtminami/n/n5d18b36d3acc）
   - 「使用する調査方法：」（https://note.com/gtminami/n/n5d18b36d3acc）
-  - 「通常検索・エージェント型検索・Deep Research・ファイル検索を使い分けられる」（https://note.com/gtminami/n/n5d18b36d3acc）
 - 突き合わせ・推定：
+  - 「npx get-skill add mohitagw15856/source-triangulation」（https://skillmd.com/skills/mohitagw15856/source-triangulation）
+  - 「https://mohitagw15856.github.io/pm-claude-skills/skill/source-triangulation.html」（https://skillmd.com/skills/mohitagw15856/source-triangulation）
+  - 「source: https://skillmd.com/skills/mohitagw15856/source-triangulation」（https://skillmd.com/skills/mohitagw15856/source-triangulation）
+  - 「Source Triangulation — AI Agent Skill for Claude, ChatGPT & Gemini」（https://mohitagw15856.github.io/pm-claude-skills/skill/source-triangulation.html）
+  - 「› Source Triangulation」（https://mohitagw15856.github.io/pm-claude-skills/skill/source-triangulation.html）
+  - 「“Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/source-triangulation.html”」（https://mohitagw15856.github.io/pm-claude-skills/skill/source-triangulation.html）
+  - 「<div data-pm-skill="source-triangulation"></div>」（https://mohitagw15856.github.io/pm-claude-skills/skill/source-triangulation.html）
   - 「企業の公式発表を、第三者が検証した市場評価のように扱っていた」（https://note.com/gtminami/n/n5d18b36d3acc）
   - 「検証を始めるための入口です」（https://note.com/gtminami/n/n5d18b36d3acc）
   - 「AI活用成熟度のフェーズ4では、問い、前提、仮説、代替案、判断基準を整理しました」（https://note.com/gtminami/n/n5d18b36d3acc）
@@ -987,13 +996,6 @@
   - 「原典へ戻って照合する」（https://note.com/gtminami/n/n5d18b36d3acc）
   - 「反証・限界・矛盾・取得漏れを確認する」（https://note.com/gtminami/n/n5d18b36d3acc）
   - 「情報源同士の矛盾候補を見つける」（https://note.com/gtminami/n/n5d18b36d3acc）
-  - 「将来予測は、確認済み事実ではなく仮説です」（https://note.com/gtminami/n/n5d18b36d3acc）
-  - 「内部提案を外部情報で検証する」（https://note.com/gtminami/n/n5d18b36d3acc）
-  - 「ただし、出力は最終成果物ではなく、重要主張を検証するための調査下書きとして扱います」（https://note.com/gtminami/n/n5d18b36d3acc）
-  - 「文章をそのまま検証せず、重要主張へ分解する」（https://note.com/gtminami/n/n5d18b36d3acc）
-  - 「中心命題を支える重要主張から検証する」（https://note.com/gtminami/n/n5d18b36d3acc）
-  - 「記事や提案の全文章を、同じ密度で検証する必要はありません」（https://note.com/gtminami/n/n5d18b36d3acc）
-  - 「文章を`FACT`と分類しただけでは、検証は完了していません」（https://note.com/gtminami/n/n5d18b36d3acc）
 - 一次情報の探し方：
   - 「どの情報源を最終根拠として採用するか」（https://note.com/gtminami/n/n5d18b36d3acc）
   - 「AIが情報を提示したことと、人間がその情報を判断材料として採用したことは分けます」（https://note.com/gtminami/n/n5d18b36d3acc）
@@ -1027,6 +1029,8 @@
   - 「The point is complementary bias. Pair breadth with depth, self-report with observation, recall with records.」（https://www.monitoringevaluationstudio.com/resources/reference/triangulation）
   - 「Agreement across sources raises confidence; it does not establish causation. Three sources can share the same underlying bias.」（https://www.monitoringevaluationstudio.com/resources/reference/triangulation）
 - 実例：
+  - 「Example Trigger Phrases」（https://skillmd.com/skills/mohitagw15856/source-triangulation）
+  - 「## Example Trigger Phrases」（https://skillmd.com/skills/mohitagw15856/source-triangulation）
   - 「AIの調査結果を、どこまで信じてよいのか？出典・反証・不確実性を管理する基本設計｜南翔伍 / AIコンパニオンとSNSの間くらいの「Jams」開発中」（https://note.com/gtminami/n/n5d18b36d3acc）
   - 「AIの調査結果を、どこまで信じてよいのか？出典・反証・不確実性を管理する基本設計」（https://note.com/gtminami/n/n5d18b36d3acc）
   - 「重要なのは、検索結果を大量に集めることでも、参考文献の数を増やすことでもありません」（https://note.com/gtminami/n/n5d18b36d3acc）
@@ -1040,8 +1044,6 @@
   - 「複数国の事例比較」（https://note.com/gtminami/n/n5d18b36d3acc）
   - 「Deep Researchは、複数ステップの探索、情報源の評価、質問の改善、結果の統合をまとめて進める用途に向いています」（https://note.com/gtminami/n/n5d18b36d3acc）
   - 「回答が検索結果ではなく、モデルの一般知識を混ぜていないか」（https://note.com/gtminami/n/n5d18b36d3acc）
-  - 「検索結果のスニペット」（https://note.com/gtminami/n/n5d18b36d3acc）
-  - 「研究結果を対象外へ一般化していないか確認する」（https://note.com/gtminami/n/n5d18b36d3acc）
 
 ## 非上場企業の売上・従業員数を推定する実務（官報・決算公告・求人）（estimate private company revenue headcount methods）
 - 文脈：凄腕・推定
@@ -2467,6 +2469,8 @@
 ## OSINTの出どころ評価と検証の型（intelligencenotes・osint-software）（OSINT source verification framework reliability grading provenance）
 - 文脈：探し先
 - 手順・やり方：
+  - 「Mastering the OSINT Framework for Modern Digital Investigations | McAfee Institute」（https://www.mcafeeinstitute.edu/blog/open-source-intelligence-guide-2026?srsltid=AY6E962QyAkH6rgUPfIdhrlVbhY5DNRVoI_ir5pJ7n_PbNIUeUc5I5aa）
+  - 「open source intelligence framework」（https://www.mcafeeinstitute.edu/blog/open-source-intelligence-guide-2026?srsltid=AY6E962QyAkH6rgUPfIdhrlVbhY5DNRVoI_ir5pJ7n_PbNIUeUc5I5aa）
   - 「Explored the significance of grading frameworks, like the 3x5x2 model, and how these practices enhance the credibility, operational security, and effectiveness of sharing OSINT.」（https://www.osint.uk/content/embracing-grading-handling-and-dissemination-practices-in-osint）
   - 「Modern investigative work increasingly relies upon open-source intelligence (OSINT). However, an effective intelligence-gathering process depends on more than just collecting data: structured practices of grading, handling, and securely disseminating intelligence are essential. These methods help guarantee operational security, foster credibility, and enable effective collaboration.」（https://www.osint.uk/content/embracing-grading-handling-and-dissemination-practices-in-osint）
   - 「Any information OSINT investigators obtain should be recorded through the frameworks discussed in this article.」（https://www.osint.uk/content/embracing-grading-handling-and-dissemination-practices-in-osint）
@@ -2480,8 +2484,6 @@
   - 「Grading between private and public sector investigators is also valuable. It standardises methods and builds confidence. It enhances the audibility of intelligence, a critical element of compliance and operational oversight. For example, assigning confidence levels and grades can further refine assessments, helping investigators prioritise and corroborate their intelligence more effectively.」（https://www.osint.uk/content/embracing-grading-handling-and-dissemination-practices-in-osint）
   - 「Embedding intelligence grading into OSINT so it aligns with other intelligence disciplines can help investigators achieve better operational outcomes, protect sources, and engender confidence in their findings. Adopting such methodologies forms a best practice and is increasingly necessary in today's high-speed, high-stakes investigative environment.」（https://www.osint.uk/content/embracing-grading-handling-and-dissemination-practices-in-osint）
   - 「Altss Private Markets OSINT Verification Standard | Altss Frameworks」（https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence）
-  - 「Inspect the methodology」（https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence）
-  - 「The Altss standard for verifying publicly accessible private-markets information: Berkeley Protocol-aligned source, item and content verification, the three evidence dimensions with origin kept separate from collection method, source grading, ICD 203 language for judgments, and source-rights recording.」（https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence）
 - 突き合わせ・推定：
   - 「observed, derived and estimated data」（https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence）
   - 「DERIVED and ESTIMATED values have no origin of their own. Their origin is the set of origins of their inputs.」（https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence）
@@ -2687,6 +2689,11 @@
 ## 代表値の採り方と照合の品質（entity resolution の survivorship・精度と再現率）（entity resolution survivorship rules precision recall human review）
 - 文脈：同一性
 - 手順・やり方：
+  - 「within the same code-free workflow used for matching. This preparation helps exact, fuzzy, and phonetic matching methods compare equivalent values and reduces missed matches caused by formatting differences. However, a shared address should be treated as supporting evidence rather than proof that two records represent the same person or organization.」（https://dataladder.com/a-guide-to-entity-resolution-tools-for-enterprise-data-projects/）
+  - 「10-million-record benchmark methodology」（https://dataladder.com/a-guide-to-entity-resolution-tools-for-enterprise-data-projects/）
+  - 「How to Use Metaphone and Double Metaphone Algorithms for Phonetic Name Matching」（https://dataladder.com/a-guide-to-entity-resolution-tools-for-enterprise-data-projects/）
+  - 「CRM Data Cleansing: How to Audit, Clean, and Maintain Customer Records」（https://dataladder.com/a-guide-to-entity-resolution-tools-for-enterprise-data-projects/）
+  - 「How to Detect Duplicate Invoices Using Fuzzy and Numeric Matching」（https://dataladder.com/a-guide-to-entity-resolution-tools-for-enterprise-data-projects/）
   - 「What entity resolution is, how it works step by step, how to measure it, and where enterprises use it, with a worked example, primary sources and the challenges to plan for.」（https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution）
   - 「The comparison step inside entity resolution」（https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution）
   - 「Pairwise decisions must become entities. The simplest approach takes connected components of the link graph. That has a known danger: if A matches B and B matches C, all three merge even if A and C are clearly different, and one wrong link can chain two large clusters together. More careful methods use cluster-level scoring, constraints (“these two must never merge”) or correlation clustering.」（https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution）
@@ -2697,11 +2704,6 @@
   - 「Merging decides which records belong together. Survivorship decides what the resulting entity looks like. A wrong merge shows up as a golden record containing two companies' addresses; a survivorship bug shows up as a correctly merged entity displaying a stale address. Those need different fixes, and a system that assembles the record inside the merge step cannot tell you which one happened.」（https://entitybind.com/guides/survivorship-and-golden-records）
   - 「The recency step needs a timestamp, and there are several available. Choosing the wrong one is a quiet, persistent source of stale golden records.」（https://entitybind.com/guides/survivorship-and-golden-records）
   - 「Merging and survivorship are separate steps with separate failure modes, and keeping them separate is what makes an unmerge possible.」（https://entitybind.com/guides/survivorship-and-golden-records）
-  - 「7 pages name this method as the working behind what they claim.」（https://entitybind.com/guides/survivorship-and-golden-records）
-  - 「; the gate figures come from the stub-adjudicated continuous-integration run and are a floor rather than a ceiling. The two are never averaged. Entity Bind holds no SOC 2, no ISO 27001 and no other certification, and claims none. Every figure, with the population it was measured over and the method behind both recordings, is set out on」（https://entitybind.com/guides/survivorship-and-golden-records）
-  - 「The precision/recall/F-score framework above is the stable, vendor-neutral way to score matching quality. What has sharpened since 2026 is how teams turn those scores into an operational」（https://tilores.io/content/precision-and-recall-in-entity-identity-resolution）
-  - 「how to evaluate entity resolution systems (Binette et al., 2024)」（https://tilores.io/content/precision-and-recall-in-entity-identity-resolution）
-  - 「argues for an entity-centric framework that estimates both cluster-level and pairwise precision and recall, because pairwise metrics alone can misrepresent how well records are grouped into correct entities.」（https://tilores.io/content/precision-and-recall-in-entity-identity-resolution）
 - 突き合わせ・推定：
   - 「Principled, interpretable, can estimate without labels」（https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution）
   - 「For each field, estimate two probabilities:」（https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution）
@@ -2716,6 +2718,12 @@
   - 「Probabilistic methods combine several pieces of evidence and estimate how strongly a pair resembles a true match versus a non-match.」（https://edukatesingapore.com/2026/09/10/data-deduplication-and-entity-resolution/）
   - 「9. Estimate implementation and maintenance effort」（https://dataladder.com/best-entity-resolution-software/）
 - 一次情報の探し方：
+  - 「DataMatch Enterprise combines data profiling, cleansing,」（https://dataladder.com/a-guide-to-entity-resolution-tools-for-enterprise-data-projects/）
+  - 「Data Profiling Integration」（https://matchdatapro.com/entity-resolution-software/）
+  - 「identifies null rates, format inconsistencies, and value distributions before standardisation runs. Teams that skip profiling consistently see 15–25% lower recall because unstandardised fields produce artificially low similarity scores.」（https://matchdatapro.com/entity-resolution-software/）
+  - 「Match Data Pro is a cloud SaaS platform with no long-term contract. The full pipeline covers data profiling, cleansing, standardisation, AI-powered fuzzy matching, Senzing-powered entity resolution, survivorship and golden record creation, CASS address verification, and job automation — in one configurable platform.」（https://matchdatapro.com/entity-resolution-software/）
+  - 「Deployment is immediate. Connect your data sources via import connectors, configure your matching rules and thresholds, run a profiling pass, and execute your first job. Most teams complete their initial entity resolution run within 48 hours of signing up.」（https://matchdatapro.com/entity-resolution-software/）
+  - 「With a cloud SaaS platform like Match Data Pro, initial setup takes 24–48 hours: connect your data source, run a profiling pass to understand field quality, configure matching rules and thresholds, and execute your first job. Fine-tuning thresholds based on initial results typically takes another 1–2 days.」（https://matchdatapro.com/entity-resolution-software/）
   - 「What entity resolution is, how it works step by step, how to measure it, and where enterprises use it, with a worked example, primary sources and the challenges to plan for.」（https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution）
   - 「Never write a field from a source that only identifies something adjacent. An address on a trademark filing is the address the filer had when they filed, not the company's registered address, and folding it in silently competes against a register whose job is to be current.」（https://entitybind.com/guides/survivorship-and-golden-records）
   - 「2. Data Profiling and Standardization」（https://dataladder.com/a-guide-to-entity-resolution-tools-for-enterprise-data-projects/）
@@ -2725,12 +2733,16 @@
   - 「3. Linking and profiling」（https://www.rudderstack.com/blog/what-is-entity-resolution/）
   - 「PDF and DOCX manifestations of one document;」（https://edukatesingapore.com/2026/09/10/data-deduplication-and-entity-resolution/）
   - 「A repository contains five identical copies of a PDF and one later corrected edition. Checksums collapse the exact copies into one storage identity, while the corrected edition remains a distinct version linked to the same logical document.」（https://edukatesingapore.com/2026/09/10/data-deduplication-and-entity-resolution/）
-  - 「Combines profiling, cleansing, matching, deduplication and golden-record creation in a code-free workflow」（https://dataladder.com/best-entity-resolution-software/）
 - 失敗・落とし穴：
   - 「One mistake in the matching criteria can hide many true matches.」（https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution）
   - 「Conflating them is the commonest architectural mistake in this area, and it produces bugs that are very hard to diagnose because they present as matching errors.」（https://entitybind.com/guides/survivorship-and-golden-records）
   - 「High-consequence identity systems should generally bias toward review when evidence is ambiguous.」（https://edukatesingapore.com/2026/09/10/data-deduplication-and-entity-resolution/）
 - 実例：
+  - 「DataMatch Enterprise can profile, cleanse, standardize, and match these records using configurable multi-field rules and thresholds. Teams must define what constitutes a household for their specific use case and route ambiguous relationships for review. A shared address or telephone number should be treated as relationship evidence rather than proof of a duplicate identity. Learn more about」（https://dataladder.com/a-guide-to-entity-resolution-tools-for-enterprise-data-projects/）
+  - 「This supports use cases including merchant deduplication, counterparty consolidation, customer 360, and the customer-data layer of」（https://dataladder.com/a-guide-to-entity-resolution-tools-for-enterprise-data-projects/）
+  - 「finance and insurance data-quality use cases」（https://dataladder.com/a-guide-to-entity-resolution-tools-for-enterprise-data-projects/）
+  - 「Example: Record A matches Record B (score 0.88). Record B matches Record C (score 0.82). Record A and Record C score only 0.61 directly. Graph resolution identifies A, B, and C as one cluster and produces a single golden record.」（https://matchdatapro.com/entity-resolution-software/）
+  - 「handles cases with no shared identifier — matching purely on composite fuzzy scores across name, address, phone, and email fields. This makes it viable for cross-system entity resolution where legacy systems assigned their own internal IDs with no overlap.」（https://matchdatapro.com/entity-resolution-software/）
   - 「What entity resolution is, how it works step by step, how to measure it, and where enterprises use it, with a worked example, primary sources and the challenges to plan for.」（https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution）
   - 「The two errors, false merges and missed matches, are not equally costly, so the right threshold depends on the use case.」（https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution）
   - 「jon.smith@example.net」（https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution）
@@ -2741,11 +2753,6 @@
   - 「A worked example (illustrative)」（https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution）
   - 「Precision is the share of declared matches that are correct (TP/(TP+FP)). Recall is the share of true matches you found (TP/(TP+FN)). F1 is their harmonic mean. Example: a run declares 1,000 matching pairs and 950 are right, while there were 1,250 true pairs. Precision is 95%, recall is 76% and F1 is about 0.84.」（https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution）
   - 「Pew found healthcare institutions tend to err toward avoiding false merges, so failure to link a patient’s own records is the more common problem. In sanctions screening a missed match is the costly error, while false positives burden analysts. In marketing a missed duplicate is usually minor. Set thresholds per use case.」（https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution）
-  - 「resolves a record as it arrives, for example at sign-up or transaction time. Most organisations need a batch-resolved base plus incremental or real-time updates against it. See」（https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution）
-  - 「Entity resolution use cases」（https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution）
-  - 「The number of rules grows without bound. New sources, formats and volumes force constant updates, and corner cases still slip through.」（https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution）
-  - 「Set thresholds per use case, not globally.」（https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution）
-  - 「It depends on the data, the method and where you set the threshold. Measure precision and recall on a labelled sample, and expect to trade one against the other. The right balance differs by use case: sanctions screening and patient matching tolerate errors very differently from marketing.」（https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution）
 - 検索結果の抜粋：
   - 「Survivorship Rules and Golden Records | Entity Bind — Oct 12, 2026 · Modelled as a field, survivorship can drop pass-through facts before assembling a record that will be stored, and an export can be filtered to what is genuinely redistributable. Per-field provenance also makes disagreement legible instead of embarrassing.」（https://entitybind.com/guides/survivorship-and-golden-records）
   - 「Golden records: what entity resolution actually decides — Aug 29, 2026 · Entity resolution decides which records are the same thing; survivorship decides which value survives into the golden record. Deterministic rules resolve the clean majority, probabilistic scoring handles the residue, and the threshold you choose is a business decision about whether a false merge or a missed duplicate costs mo」（https://prolyz.com/blog/master-data-management-entity-resolution）
@@ -3492,7 +3499,7 @@
   - 「. One account reaches 100+ third-party data sources, OneScan runs your input across the sources you choose and keeps attribution on every result so you can grade each provider properly, Cases in Forensic Mode keep the search history behind every grade, shared team Cases make calibration easy, and SargeBot can draft a PDF report that you verify, grade and sign.」（https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/）
   - 「OSINT investigation guides, case studies and tooling deep-dives from the UserSearch team.」（https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/）
   - 「Here are some examples of Admiralty Code ratings and subsequent actions to be taken:」（https://kravensecurity.com/source-reliability-and-information-credibility/）
-- 突き合わせ・推定：記載なし（読んだ16頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
 
 ## e-Stat・統計の探し方の実務家の書き手（元自治体職員・統計の専門家の note とブログ）（e-Stat practical search techniques statistical code metadata notes）
 - 文脈：探し先・書き手
@@ -5588,6 +5595,7 @@
 ## 出典の三角測量の表（主張×出典の行列・独立性の判定・一致と食い違いの採点）（source triangulation matrix independence scoring）
 - 文脈：裏取り
 - 手順・やり方：
+  - 「Using multiple data sources, methods, or perspectives to cross-verify findings and strengthen the validity of evaluation conclusions.」（https://www.monitoringevaluationstudio.com/resources/reference/triangulation）
   - 「Research triangulation is the deliberate comparison of multiple methods, data sources, or perspectives around the same underlying Product question.」（https://craftuplearn.com/blog/triangulation-research-combine-data-sources-pro-pm）
   - 「Triangulation does not mean “use three methods”」（https://craftuplearn.com/blog/triangulation-research-combine-data-sources-pro-pm）
   - 「Two genuinely complementary methods may be enough for a decision. A complex question may require several datasets, participant contexts, analysts, or competing explanations.」（https://craftuplearn.com/blog/triangulation-research-combine-data-sources-pro-pm）
@@ -5602,8 +5610,8 @@
   - 「Methods contribute different kinds of evidence. Do not treat one method as the universal validator of another.」（https://craftuplearn.com/blog/triangulation-research-combine-data-sources-pro-pm）
   - 「Convergence is not truth, and methods are not equal votes」（https://craftuplearn.com/blog/triangulation-research-combine-data-sources-pro-pm）
   - 「Evidence does not become strong because more method names appear in a column.」（https://craftuplearn.com/blog/triangulation-research-combine-data-sources-pro-pm）
-  - 「every method is insensitive to the same missing context.」（https://craftuplearn.com/blog/triangulation-research-combine-data-sources-pro-pm）
 - 突き合わせ・推定：
+  - 「Triangulation planned during evaluation design costs almost nothing extra. Attempted after data collection, it usually cannot be done at all, because the second source was never gathered.」（https://www.monitoringevaluationstudio.com/resources/reference/triangulation）
   - 「Research Triangulation: Combine Product Evidence | CraftUp」（https://craftuplearn.com/blog/triangulation-research-combine-data-sources-pro-pm）
   - 「Research triangulation is the deliberate comparison of multiple methods, data sources, or perspectives around the same underlying Product question.」（https://craftuplearn.com/blog/triangulation-research-combine-data-sources-pro-pm）
   - 「Disagreement is not failed triangulation.」（https://craftuplearn.com/blog/triangulation-research-combine-data-sources-pro-pm）
@@ -5618,7 +5626,6 @@
   - 「Method triangulation:」（https://craftuplearn.com/blog/triangulation-research-combine-data-sources-pro-pm）
   - 「Investigator triangulation:」（https://craftuplearn.com/blog/triangulation-research-combine-data-sources-pro-pm）
   - 「Theory triangulation:」（https://craftuplearn.com/blog/triangulation-research-combine-data-sources-pro-pm）
-  - 「method and data-source triangulation」（https://craftuplearn.com/blog/triangulation-research-combine-data-sources-pro-pm）
 - 一次情報の探し方：
   - 「. GOV.UK (2026). Warns that multiple sources may create false corroboration when they repeat the same primary source.」（https://abstractopedia.org/mechanisms/source_triangulation_matrix/）
   - 「The Home Office methodology names 'false corroboration' (several sources citing one primary source) as a hazard to avoid; it does not describe an independence-counting matrix or balance check.」（https://abstractopedia.org/mechanisms/source_triangulation_matrix/）
@@ -5706,6 +5713,8 @@
   - 「Triangulation does not necessarily imply seeking complete agreement across data sources. The goal is not a singular, unified interpretation. It is to acknowledge and explore the complexities and contradictions that may emerge.」（https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html）
   - 「different types of triangulation」（https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html）
 - 失敗・落とし穴：
+  - 「Zumbraegel, Tobias」（https://www.cambridge.org/core/journals/perspectives-on-politics/article/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method/45E710F27CEC6E739B015E10A161E140）
+  - 「Hassmann, Tobias」（https://www.cambridge.org/core/journals/perspectives-on-politics/article/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method/45E710F27CEC6E739B015E10A161E140）
   - 「of research findings. It involves using multiple data sources, methods, theories, or investigators to validate findings and to minimize potential biases.」（https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html）
   - 「This helps to reduce the risk of relying on a single source that may be biased or incomplete.」（https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html）
   - 「. A team with diverse backgrounds and perspectives can reduce that bias and add depth to the analysis.」（https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html）
@@ -5719,9 +5728,8 @@
   - 「Combining embedded and outside-observer perspectives reduces the bias either group carries alone.」（https://veridatainsights.com/expert-interviews-research/）
   - 「How Do You Select and Sample Experts Without Building in Bias?」（https://veridatainsights.com/expert-interviews-research/）
   - 「reduces bias and captures decision-making mechanisms more completely」（https://veridatainsights.com/expert-interviews-research/）
-  - 「Dealing with Personal Biases」（https://www.cambridge.org/core/journals/perspectives-on-politics/article/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method/45E710F27CEC6E739B015E10A161E140）
-  - 「, 207–9). Interviewing inside and outside experts holds promises but also pitfalls (see the summary in」（https://www.cambridge.org/core/journals/perspectives-on-politics/article/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method/45E710F27CEC6E739B015E10A161E140）
 - 実例：
+  - 「Exploring the relationship between IT development, poverty and cybercrime: an Armenia case study」（https://www.cambridge.org/core/journals/perspectives-on-politics/article/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method/45E710F27CEC6E739B015E10A161E140）
   - 「For example, one data source may suggest a particular theme while another reveals contradictory evidence. That discrepancy is worth investigating. Researchers should explore the reasons behind the differences and consider how they might shape the overall interpretation of the findings.」（https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html）
   - 「For example, a researcher might interview comparable groups at different sites. Or they might revisit the same group over time. Either way, the aim is to see whether a theme rests on one setting or one moment.」（https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html）
   - 「For example, in a study exploring patient experiences with a new medication, data triangulation might compare interviews with patients and focus groups with healthcare providers. It might also draw on analysis of patient medical records.」（https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html）
@@ -5736,8 +5744,7 @@
   - 「Case Study: Recruiting YouTubers For Market Research – Veridata Insights」（https://veridatainsights.com/expert-interviews-research/）
   - 「). However, members of the elite are not necessarily knowledgeable about the political process or event of interest. In this case, they do not qualify as experts and the researcher should desist from selecting them as interview partners. For most research objectives, the selection of expert interview partners should therefore be problem- and expertise-centered rather than status-oriented.」（https://www.cambridge.org/core/journals/perspectives-on-politics/article/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method/45E710F27CEC6E739B015E10A161E140）
   - 「). Inside experts are decision makers who actually shaped the political or social process of interest. In this case, expert interviews are a proxy for participant observation (Pouliot」（https://www.cambridge.org/core/journals/perspectives-on-politics/article/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method/45E710F27CEC6E739B015E10A161E140）
-  - 「The case for mid- and low-level insiders:」（https://www.cambridge.org/core/journals/perspectives-on-politics/article/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method/45E710F27CEC6E739B015E10A161E140）
-- 一次情報の探し方：記載なし（読んだ22頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ29頁・検索12回）
 
 ## 統計の改訂の片寄りの検定（平均改訂のt検定・改訂の起きやすさ・推計方法の変更による改訂）（revision bias significance test mean revision t-test methodological revisions）
 - 文脈：統計の版
@@ -9540,21 +9547,21 @@
 ## 会社の公告方法を登記簿で確かめてから決算公告を探す方法（電子公告のURL・持分会社の公告不要）（company public notice method commercial register electronic public notice Japan）
 - 文脈：会社の数字
 - 手順・やり方：
-  - 「Q1-9.現在、電子公告を実施している会社を知る方法はありますか？」（https://www.n-koukoku.com/0140%20faq/00%20faq.html）
-  - 「Q2-7.公告方法が官報で決算のみ電子公告だった会社が、公告方法全部を電子公告に変更した場合、登記していた決算用のアドレスはどうなりますか？」（https://www.n-koukoku.com/0140%20faq/00%20faq.html）
-  - 「Q3-1.調査申込みは、公告方法の定款変更後でないとできないのですか？」（https://www.n-koukoku.com/0140%20faq/00%20faq.html）
-  - 「Ａ．法人が定款等で公告をする方法を「電子公告」としている会社は、法定公告（決算公告を除く）を行う場合、その電子公告が適法に行われているかを第三者である電子公告調査機関の調査を受けなければなりません（会社法第941条）」（https://www.n-koukoku.com/0140%20faq/00%20faq.html）
-  - 「また債権者保護手続きの際、公告方法が官報の場合は「官報＋個別催告」しか方法はありませんが、公告方法が電子公告の場合は「官報＋電子公告」が選べます」（https://www.n-koukoku.com/0140%20faq/00%20faq.html）
-  - 「法人が定款等で公告をする方法を「電子公告」としていても、法令で「～は官報で公告し、～」とある場合には必ず官報公告をしなければいけません」（https://www.n-koukoku.com/0140%20faq/00%20faq.html）
-  - 「株式会社の行う法定公告には、定款で定めた方法による公告（株主通知、基準日設定、株券廃止、事業譲渡などの公告）と、必ず官報が必要な公告（合併公告、吸収分割公告、資本金の額の減少公告などの債権者保護手続き、解散公告）に分かれます」（https://www.n-koukoku.com/0140%20faq/00%20faq.html）
-  - 「Ａ．定款には公告方法として電子公告を行う旨だけ（及び予備的方法まで）定めれば足ります」（https://www.n-koukoku.com/0140%20faq/00%20faq.html）
-  - 「Ａ．登記アドレスは、登記簿（登記記録）の「公告をする方法」欄に記載されているURLです」（https://www.n-koukoku.com/0140%20faq/00%20faq.html）
-  - 「公告方法を変更した後に迎える決算から対象となりますので、導入した最初の年は当該１期分だけの掲載となります」（https://www.n-koukoku.com/0140%20faq/00%20faq.html）
-  - 「Ａ．まず、公告方法を電子公告に変更登記すると登記簿の「公告をする方法」欄には新しい登記アドレスが登記されます」（https://www.n-koukoku.com/0140%20faq/00%20faq.html）
-  - 「ただし、登記アドレスから決算公告もたどれるため決算公告のアドレスが登記されている必要が無い場合には、公告をする方法の変更登記と併せて貸借対照表にかかる情報の提供を受けるために必要な事項の抹消の登記を申請する必要があります」（https://www.n-koukoku.com/0140%20faq/00%20faq.html）
-  - 「Ａ．現在官報や新聞を公告方法としている会社様が、これから「公告をする方法」を電子公告に変更登記をするのが前提ということであれば、お申込は可能です」（https://www.n-koukoku.com/0140%20faq/00%20faq.html）
-  - 「なお、公告内容の公開を直前まで避けたいときは、公告ファイル(PDF)を公告アドレスに掲載しておき、電子公告ページにリンクを作成しない、という方法もあります」（https://www.n-koukoku.com/0140%20faq/00%20faq.html）
-  - 「公告とは？意味や公告方法の種類、変更手続きを解説 - 起業・開業お役立ち情報 - 弥生株式会社【公式】」（https://www.yayoi-kk.co.jp/kigyo/oyakudachi/kokoku/）
+  - 「中央区 咲道税理士 株式会社設立道場 ４ 公告の方法」（http://www.aceconsulting.co.jp/article/15109782.html）
+  - 「株式会社設立道場 ４ 公告の方法」（http://www.aceconsulting.co.jp/article/15109782.html）
+  - 「会社の公告の方法は登記事項で、次のいずれかを定款で定めることができます」（http://www.aceconsulting.co.jp/article/15109782.html）
+  - 「１ 官報に掲載する方法」（http://www.aceconsulting.co.jp/article/15109782.html）
+  - 「２ 時事に関する事項を掲載する日刊新聞紙に掲載する方法」（http://www.aceconsulting.co.jp/article/15109782.html）
+  - 「定款に定めがない場合は、官報に掲載する方法となります（会社法第９３９条第４項）」（http://www.aceconsulting.co.jp/article/15109782.html）
+  - 「これらの公告方法については、「官報に掲載する方法および電子公告」や「Ａ紙およびＢ紙」のように重畳して定めることができますが、「官報に掲載する方法または電子公告」や「Ａ紙またはＢ紙」のように選択的に定めることはできません（大正５年１２月１９日民事甲１９５２号）」（http://www.aceconsulting.co.jp/article/15109782.html）
+  - 「また、「○○の場合以外はＡ紙、○○の場合はＢ紙」というように、各事項につき、それぞれの公告方法を定めることもできません」（http://www.aceconsulting.co.jp/article/15109782.html）
+  - 「一般的には官報公告を選択している会社が多く、実務上弊害がなければ問題ありませんが、各々の方法にメリット・デメリットがありますので、しっかり考えてください」（http://www.aceconsulting.co.jp/article/15109782.html）
+  - 「設立時の公告方法は「当会社の公告は、官報に掲載する方法により行う」（http://www.aceconsulting.co.jp/article/15109782.html）
+  - 「合併公告・資本金の額の減少公告・準備金の額の減少公告・解散公告などのように、法令により官報掲載が義務づけられているものと、決算公告・株券提出公告・基準日設定公告などのように、定款で定められた方法により行うものがあります」（http://www.aceconsulting.co.jp/article/15109782.html）
+  - 「公告方法を“官報に掲載”とする場合のメリットは、費用の安さです」（http://www.aceconsulting.co.jp/article/15109782.html）
+  - 「官報に掲載する方法を選択する場合、定款の記載に注意が必要です」（http://www.aceconsulting.co.jp/article/15109782.html）
+  - 「『当会社の公告は、官報に掲載する方法により行う」（http://www.aceconsulting.co.jp/article/15109782.html）
+  - 「登記独特の用語で、日本語的に美しくないように感じるかもしれませんが、法務局に確認したところ、“公告する方法”なので、“○○に掲載する”という表現になるそうです」（http://www.aceconsulting.co.jp/article/15109782.html）
 - 突き合わせ・推定：
   - 「決算公告の官報掲載期限｜いつまでに申し込めばいい？逆算スケジュール完全ガイド」（https://media.denshi-kessan-koukoku.com/columns/denshi-koukoku-touki/）
   - 「会社法の「遅滞なく」の実務解釈、総会後2〜6週間が目安の申込締切、繁忙期の注意点、3月・12月決算など決算期別の逆算スケジュール表を網羅」（https://media.denshi-kessan-koukoku.com/columns/denshi-koukoku-touki/）
@@ -9567,22 +9574,26 @@
   - 「食い違いに気づいたら、どちらが正しいのかを整理してください」（https://kabushiki-kaisha-setsuritsu.com/kessan-kokoku-hoho/）
   - 「Estimated reading time: 9 minutes」（https://www.mofo.com/resources/insights/220504-summary-update-enforcement）
 - 一次情報の探し方：
-  - 「Q1-4.電子公告は、官報公告または新聞公告と比較してどのようなメリットがありますか？」（https://www.n-koukoku.com/0140%20faq/00%20faq.html）
-  - 「Q1-5.電子公告を採用すれば、官報での公告はすべて不要になるのですか？」（https://www.n-koukoku.com/0140%20faq/00%20faq.html）
-  - 「Q1-8.決算公告も電子公告調査を受けなければならないのでしょうか？」（https://www.n-koukoku.com/0140%20faq/00%20faq.html）
-  - 「Q2-2.電子公告を導入する場合、定款にも登記アドレス(URL)も定める必要はありますか？」（https://www.n-koukoku.com/0140%20faq/00%20faq.html）
-  - 「Q2-3.「登記アドレス」や「公告アドレス」とはなんですか？」（https://www.n-koukoku.com/0140%20faq/00%20faq.html）
-  - 「Q2-4.登記アドレスや公告アドレスは一般的にどのように定めているか教えてください」（https://www.n-koukoku.com/0140%20faq/00%20faq.html）
-  - 「Q2-5.登記アドレスを自社ホームページ以外に定めることはできますか？」（https://www.n-koukoku.com/0140%20faq/00%20faq.html）
-  - 「Q2-6.決算を電子公告（電磁的計算書類の開示を含む）でする際の注意点はなんですか？」（https://www.n-koukoku.com/0140%20faq/00%20faq.html）
-  - 「Q2-7.公告方法が官報で決算のみ電子公告だった会社が、公告方法全部を電子公告に変更した場合、登記していた決算用のアドレスはどうなりますか？」（https://www.n-koukoku.com/0140%20faq/00%20faq.html）
-  - 「Q3-6.公告ファイル(PDF)にパスワードの設定をしてもいいですか？」（https://www.n-koukoku.com/0140%20faq/00%20faq.html）
-  - 「Q3-7.公告ファイル(PDF)を暗号化してもいいですか？」（https://www.n-koukoku.com/0140%20faq/00%20faq.html）
-  - 「Q3-8.公告ファイル(PDF)は公告文に影響しない修正でも再提出が必要ですか？」（https://www.n-koukoku.com/0140%20faq/00%20faq.html）
-  - 「Ａ．会社法第941条には法定公告（会社法第440条の決算公告を除く）を電子公告で行う際には、調査機関に調査を求めなければならない旨が定められています」（https://www.n-koukoku.com/0140%20faq/00%20faq.html）
-  - 「1.登記アドレス（登記簿に記載されているURL）から公告アドレス（公告文面のURL）まで画面の指示に従って、またパスワード等を入力しなくても無料で誰もが閲覧できるか」（https://www.n-koukoku.com/0140%20faq/00%20faq.html）
-  - 「Ａ．法人が定款等で公告をする方法を「電子公告」としている会社は、法定公告（決算公告を除く）を行う場合、その電子公告が適法に行われているかを第三者である電子公告調査機関の調査を受けなければなりません（会社法第941条）」（https://www.n-koukoku.com/0140%20faq/00%20faq.html）
+  - 「優しい会社設立（法人設立登記）は、咲道税理士にお任せください！」（http://www.aceconsulting.co.jp/article/15109782.html）
+  - 「会社の公告の方法は登記事項で、次のいずれかを定款で定めることができます」（http://www.aceconsulting.co.jp/article/15109782.html）
+  - 「１ 官報に掲載する方法」（http://www.aceconsulting.co.jp/article/15109782.html）
+  - 「定款に定めがない場合は、官報に掲載する方法となります（会社法第９３９条第４項）」（http://www.aceconsulting.co.jp/article/15109782.html）
+  - 「これらの公告方法については、「官報に掲載する方法および電子公告」や「Ａ紙およびＢ紙」のように重畳して定めることができますが、「官報に掲載する方法または電子公告」や「Ａ紙またはＢ紙」のように選択的に定めることはできません（大正５年１２月１９日民事甲１９５２号）」（http://www.aceconsulting.co.jp/article/15109782.html）
+  - 「一般的には官報公告を選択している会社が多く、実務上弊害がなければ問題ありませんが、各々の方法にメリット・デメリットがありますので、しっかり考えてください」（http://www.aceconsulting.co.jp/article/15109782.html）
+  - 「設立時の公告方法は「当会社の公告は、官報に掲載する方法により行う」（http://www.aceconsulting.co.jp/article/15109782.html）
+  - 「会社は決算公告など、各種の情報を公告することが諸法令により義務付けられています」（http://www.aceconsulting.co.jp/article/15109782.html）
+  - 「合併公告・資本金の額の減少公告・準備金の額の減少公告・解散公告などのように、法令により官報掲載が義務づけられているものと、決算公告・株券提出公告・基準日設定公告などのように、定款で定められた方法により行うものがあります」（http://www.aceconsulting.co.jp/article/15109782.html）
+  - 「しかし、決算公告などは、公告をしなくても実際に罰則が科せられたことはないと言われているので、実務上弊害がなければ、公告をしないケースが圧倒的に多いのが現実です」（http://www.aceconsulting.co.jp/article/15109782.html）
+  - 「公告方法を“官報に掲載”とする場合のメリットは、費用の安さです」（http://www.aceconsulting.co.jp/article/15109782.html）
+  - 「官報に掲載する方法を選択する場合、定款の記載に注意が必要です」（http://www.aceconsulting.co.jp/article/15109782.html）
+  - 「『当会社の公告は、官報に掲載する方法により行う」（http://www.aceconsulting.co.jp/article/15109782.html）
+  - 「登記独特の用語で、日本語的に美しくないように感じるかもしれませんが、法務局に確認したところ、“公告する方法”なので、“○○に掲載する”という表現になるそうです」（http://www.aceconsulting.co.jp/article/15109782.html）
+  - 「かつて、「官報に公告する」という書き方だと登記が通らず、補正になった事があります」（http://www.aceconsulting.co.jp/article/15109782.html）
 - 失敗・落とし穴：
+  - 「官報に掲載する方法を選択する場合、定款の記載に注意が必要です」（http://www.aceconsulting.co.jp/article/15109782.html）
+  - 「最後になりますが、公告に限らずインターネットに情報を掲載する際は、セキュリティーに細心の注意を払いましょう」（http://www.aceconsulting.co.jp/article/15109782.html）
+  - 「名変は省略できたりできなかったりして注意が必要」（https://www.fukuoka-shihousyoshi.jp/column/9093）
+  - 「Movable Type移行の5ステップ｜記事の移し方と注意点」（https://lassic.co.jp/media/column/electronic-public-notice/）
   - 「Q2-6.決算を電子公告（電磁的計算書類の開示を含む）でする際の注意点はなんですか？」（https://www.n-koukoku.com/0140%20faq/00%20faq.html）
   - 「なお法令により、巡回調査は取得に１回失敗しても３つの異なるプロバイダを切り替えながらシステムによる自動調査と人間による手動調査で計６回アクセスして確認するようになっています」（https://www.n-koukoku.com/0140%20faq/00%20faq.html）
   - 「ただし、決算公告は他の公告と違い、5年間の掲載が求められていますので注意が必要です」（https://www.n-koukoku.com/0140%20faq/00%20faq.html）
@@ -9594,26 +9605,22 @@
   - 「官報公告を利用する際の注意点は、後述する電子公告に比べて費用がかかることです」（https://www.yayoi-kk.co.jp/kigyo/oyakudachi/kokoku/）
   - 「新聞公告を利用する際の注意点は、他の公告方法に比べて費用が高額になることです」（https://www.yayoi-kk.co.jp/kigyo/oyakudachi/kokoku/）
   - 「なお、決算公告以外の法定公告は電子公告調査を受ける必要がありますが、この調査にかかる費用は10万～20万円かかり、それも含めると官報に掲載する費用の3万～20万円より多くなる場合もあるため、注意が必要です」（https://www.yayoi-kk.co.jp/kigyo/oyakudachi/kokoku/）
-  - 「電子公告を利用する場合にも注意点があります」（https://www.yayoi-kk.co.jp/kigyo/oyakudachi/kokoku/）
-  - 「定款の書き方は？記載事項ごとの書き方のポイントや注意点も解説」（https://www.yayoi-kk.co.jp/kigyo/oyakudachi/kokoku/）
-  - 「定款変更にかかる費用は？手続きの流れや注意点を解説」（https://www.yayoi-kk.co.jp/kigyo/oyakudachi/kokoku/）
-  - 「また、決算公告以外では調査機関の費用がかかる点に注意が必要です」（https://www.yayoi-kk.co.jp/kigyo/oyakudachi/kokoku/）
 - 実例：
-  - 「Q1-6.電子公告調査結果通知書とはどんなものですか？」（https://www.n-koukoku.com/0140%20faq/00%20faq.html）
-  - 「Q4-3.調査期間が終了したら、何日で調査結果通知書が届きますか？」（https://www.n-koukoku.com/0140%20faq/00%20faq.html）
-  - 「調査終了後に弊社で作成する調査結果通知書は、末尾に公告ファイルを結合する必要があります」（https://www.n-koukoku.com/0140%20faq/00%20faq.html）
-  - 「Ａ．PDFファイルには複数の暗号化がありますが、AES 256bitの暗号化をされてしまうと調査結果通知書が作成できません」（https://www.n-koukoku.com/0140%20faq/00%20faq.html）
-  - 「調査結果通知書作成の際、暗号化を解除するために管理者パスワードを教えていただく必要がございますので、ご注意ください」（https://www.n-koukoku.com/0140%20faq/00%20faq.html）
-  - 「Ａ．弊社では、調査終了の翌営業日に調査結果通知書を発行し、メール送信と紙面郵送をいたします」（https://www.n-koukoku.com/0140%20faq/00%20faq.html）
-  - 「ただし、すぐに削除される会社様の中には、2/5 24:00 までの調査の場合に「2/5までの調査」という言葉が、お申込人から複数人を介した結果、web担当者には「2/5までの調査＝2/5 0:00には調査が終了＝2/5 の昼間には削除しても良い」と伝わってしまい、調査最終日の日中に削除されてしまうケースがよくあります」（https://www.n-koukoku.com/0140%20faq/00%20faq.html）
-  - 「Ａ．調査結果通知書は調査対象法人ごとに作成しますので、法人の数だけ調査が必要になります」（https://www.n-koukoku.com/0140%20faq/00%20faq.html）
-  - 「また調査結果通知書は、法人ごと、根拠条項ごとに作成しますので、調査対象の公告ファイルが１つであっても根拠法ごとに調査が必要となります」（https://www.n-koukoku.com/0140%20faq/00%20faq.html）
-  - 「主要企業の官報公告事例と実務への影響を解説」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-yarikata/）
-  - 「掲載内容によって料金は異なりますが、例えば決算公告の場合、一般的には7万円程度の費用がかかります」（https://www.yayoi-kk.co.jp/kigyo/oyakudachi/kokoku/）
-  - 「必要になるケースの判定基準、会社法789条・799条の根拠、官報費用の目安から申込期限までを一括で確認できます」（https://media.denshi-kessan-koukoku.com/columns/denshi-koukoku-touki/）
-  - 「食べチョクの決算公告はどこで見れる？運営会社ビビッドガーデンの実例で解説」（https://media.denshi-kessan-koukoku.com/columns/denshi-koukoku-touki/）
-  - 「内容・調べ方・合同会社USJとの違いを実例で解説し、自分で調べる手順も紹介します」（https://media.denshi-kessan-koukoku.com/columns/denshi-koukoku-touki/）
-  - 「決算公告ニュース:9/14〜9/20は非上場企業HUMAN MADEの官報公告事例と、HEROZ・gumi・野村HDなど上場企業の決算発表シーズン本格化が話題となりました」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-yarikata/）
+  - 「しかし、決算公告などは、公告をしなくても実際に罰則が科せられたことはないと言われているので、実務上弊害がなければ、公告をしないケースが圧倒的に多いのが現実です」（http://www.aceconsulting.co.jp/article/15109782.html）
+  - 「会社が公告をする場面はいくつかあり、例えば」（https://www.fukuoka-shihousyoshi.jp/column/9093）
+  - 「例えば、会社の合併や分割をしたい場合に、債権者保の護を目的として公告をします」（https://www.fukuoka-shihousyoshi.jp/column/9093）
+  - 「例えば公告方法を官報公告にしている会社が合併をする場合、」（https://www.fukuoka-shihousyoshi.jp/column/9093）
+  - 「*2 Japan External Trade Organization (JETRO) website, "Setting Up Business in Japan (Model Case Commentary)." (」（https://www.moj.go.jp/EN/MINJI/m_minji06_00001.html）
+  - 「(in case with property contributed in kind)」（https://www.moj.go.jp/EN/MINJI/m_minji06_00001.html）
+  - 「(i) in cases where the total value specified in the articles of incorporation with respect to the property except for money and promising to be transferred after the formation of stock companies (hereinafter referred to as “Property Contributed in Kind, etc.”) does not exceed 5,000,000 yen;」（https://www.moj.go.jp/EN/MINJI/m_minji06_00001.html）
+  - 「(ii) in cases where the value specified in the articles of incorporation with a market price does not exceed the value as the market price; and」（https://www.moj.go.jp/EN/MINJI/m_minji06_00001.html）
+  - 「In cases where a Stock Company to be incorporated is a Company with Board of Directors, there must be three or more Directors at Incorporation (Article 39, paragraph (1) of Companies Act).」（https://www.moj.go.jp/EN/MINJI/m_minji06_00001.html）
+  - 「In case without a board of directors, the following methods are deemed to be acceptable:」（https://www.moj.go.jp/EN/MINJI/m_minji06_00001.html）
+  - 「In case where any of the methods above is not used, all the directors at incorporation is to be the representative directors at incorporation (Article 349, paragraph (1) of Companies Act).」（https://www.moj.go.jp/EN/MINJI/m_minji06_00001.html）
+  - 「The Directors at Incorporation (referring to the Directors at Incorporation and Company Auditor at Incorporation in cases where the Stock Company to be incorporated is a Company with Company Auditor(s)) must investigate the following matters without delay after their election (Article 46, paragraph (1) of Companies Act):」（https://www.moj.go.jp/EN/MINJI/m_minji06_00001.html）
+  - 「(i) that, with respect to the Property Contributed in Kind, etc. in the cases listed in Article 33, paragraph (10), item (i) or item (ii) (if listed in item (ii), limited to the securities under such item), the value specified in the articles of incorporation is reasonable;」（https://www.moj.go.jp/EN/MINJI/m_minji06_00001.html）
+  - 「In case of application in writing, the representative person or the agent of the applicant must prepare an application form for registration, attach the prescribed documents to it and submit them to the registry office with jurisdiction over the location of the head office of the stock company (*).」（https://www.moj.go.jp/EN/MINJI/m_minji06_00001.html）
+  - 「For an example of description as to the application for the registration of establishment of a stock company in the case of the application in writing, please see here.」（https://www.moj.go.jp/EN/MINJI/m_minji06_00001.html）
 
 ## 統計の改訂方針（周期の直し・方法の変更・誤りの訂正）と訂正の大きさの判定（Eurostat・ESS の改訂方針の手引き・各国統計局の改訂方針）（statistical revision policy guidelines error correction magnitude routine methodological revisions ESS handbook）
 - 文脈：推定
@@ -10185,6 +10192,9 @@
 ## 調査の判断記録（決める問い・持ち主・見直しの日・撤回の条件）を分析の報告に付ける実務（情報機関・コンサル・投資）（decision log review date reversal trigger analysis assumptions）
 - 文脈：手順
 - 手順・やり方：
+  - 「Each option should be feasible, mutually understandable, and described fairly. If one column says ‘strategic platform’ and another says ‘keep old bad system,’ the decision was made before the table was opened. Use a relevant prioritization method from the」（https://data-panda.com/post/product-decision-records）
+  - 「customer-needs prioritization frameworks」（https://data-panda.com/post/product-decision-records）
+  - 「NIST Secure Software Development Framework」（https://data-panda.com/post/product-decision-records）
   - 「, and how to create a practical decision log template for modern teams.」（https://plane.so/blog/decision-log-what-it-is-why-teams-use-it-and-template）
   - 「Decision quality improves when teams can review past outcomes. A decision log template enables teams to revisit earlier choices, compare expected impact with actual results, and refine their decision-making frameworks.」（https://plane.so/blog/decision-log-what-it-is-why-teams-use-it-and-template）
   - 「Engineering teams frequently evaluate architecture patterns, infrastructure setups, frameworks, and integration approaches. These decisions influence system performance, scalability, and maintenance effort over time.」（https://plane.so/blog/decision-log-what-it-is-why-teams-use-it-and-template）
@@ -10197,10 +10207,9 @@
   - 「Step 3: Decide where the log will live」（https://plane.so/blog/decision-log-what-it-is-why-teams-use-it-and-template）
   - 「Step 4: Define ownership and workflow」（https://plane.so/blog/decision-log-what-it-is-why-teams-use-it-and-template）
   - 「Step 5: Review and update regularly」（https://plane.so/blog/decision-log-what-it-is-why-teams-use-it-and-template）
-  - 「Q2. How to write a decision log?」（https://plane.so/blog/decision-log-what-it-is-why-teams-use-it-and-template）
-  - 「A decision log tracks the actual choices made and the reasoning behind them. It explains why a direction was chosen, which alternatives were evaluated, and who approved the final call. In short, action logs track execution steps, while decision logs track strategic and operational decisions.」（https://plane.so/blog/decision-log-what-it-is-why-teams-use-it-and-template）
-  - 「What is product positioning? Strategies and how to create one」（https://plane.so/blog/decision-log-what-it-is-why-teams-use-it-and-template）
 - 実例：
+  - 「Examples include pricing migrations, supplier commitments, supported platforms, data models, physical interfaces, or a public promise.」（https://data-panda.com/post/product-decision-records）
+  - 「The following case and all thresholds in it are hypothetical.」（https://data-panda.com/post/product-decision-records）
   - 「For example, a product team may log a prioritization decision based on customer feedback and projected impact. Months later, they can evaluate performance data against that original reasoning. This」（https://plane.so/blog/decision-log-what-it-is-why-teams-use-it-and-template）
   - 「Some decisions affect multiple teams or have long-term operational impact. Examples include workflow changes, tooling adoption, pricing adjustments, or delivery model changes.」（https://plane.so/blog/decision-log-what-it-is-why-teams-use-it-and-template）
   - 「A concise statement that clearly describes the decision. This makes the decision log searchable and easy to scan. For example, “Adopt feature-based release cycles” communicates intent immediately.」（https://plane.so/blog/decision-log-what-it-is-why-teams-use-it-and-template）
@@ -10210,9 +10219,9 @@
   - 「A decision log serves a different purpose. It documents the decisions made in response to those risks, assumptions, or issues. For example, a risk entry may identify a potential vendor delay, while the decision log records the final decision to switch vendors or adjust timelines.」（https://plane.so/blog/decision-log-what-it-is-why-teams-use-it-and-template）
   - 「What is a bug life cycle? Stages, workflow, and examples」（https://plane.so/blog/decision-log-what-it-is-why-teams-use-it-and-template）
   - 「Every team, every use case,」（https://plane.so/blog/decision-log-what-it-is-why-teams-use-it-and-template）
-- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ19頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ19頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ19頁・検索12回）
 
 ## 空の検索結果・取れない本文の原因を層に分けて切り分ける実務（検索語・取得・抜き出し・答えの層・RAGとデータジャーナリズムの失敗記録）（diagnosing empty search results retrieval vs extraction failure data journalism data diary）
 - 文脈：手法

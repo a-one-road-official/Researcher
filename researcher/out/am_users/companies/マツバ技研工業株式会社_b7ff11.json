@@ -1,0 +1,1202 @@
+{
+ "name": "マツバ技研工業株式会社",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T16:04:51.042225+00:00",
+ "official_url": "https://www.matsuba-jp.com",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "松葉 宗治",
+    "url": "https://www.matsuba-jp.com/company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社工場所在地",
+    "value": "〒547-0002 大阪市平野区加美東1丁目13番46号",
+    "url": "https://www.matsuba-jp.com/company/",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "第二工場",
+    "value": "〒547-0002 大阪市平野区加美東1丁目14番14号 TEL:06-6792-2829",
+    "url": "https://www.matsuba-jp.com/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "プラスチックの板加工品製造販売真空成型の製造･販売",
+    "url": "https://www.matsuba-jp.com/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "試作品と量産品では型にどんな違いがありますか？",
+    "url": "https://www.matsuba-jp.com/",
+    "pass": 1
+   },
+   {
+    "quote": "多様化するお客様ニーズにお応えするため、多品種、小ロットに対応できるように、「小回りのきく」フレキシブル性に富んだ生産ラインを構築しております",
+    "url": "https://www.matsuba-jp.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "人口木材型は発泡合成樹脂のため、表面のザラツキがあるため、成形品は透明性に欠ける（試作品向きである）",
+    "url": "https://www.matsuba-jp.com/about-shinkuseikei/",
+    "pass": 1
+   },
+   {
+    "quote": "表面状態は良く、耐久力もかなりあり、少量生産、試作品、中量生産にも品質良い成型品をつくることができる",
+    "url": "https://www.matsuba-jp.com/about-shinkuseikei/",
+    "pass": 1
+   },
+   {
+    "quote": "試作、少量生産多品種向きで安価で作成できる",
+    "url": "https://www.matsuba-jp.com/about-shinkuseikei/",
+    "pass": 1
+   },
+   {
+    "quote": "試作納期３～６日程度です",
+    "url": "https://www.matsuba-jp.com/about-shinkuseikei/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品の場合10個～100個も可能です",
+    "url": "https://www.matsuba-jp.com/about-shinkuseikei/",
+    "pass": 1
+   },
+   {
+    "quote": "単品のL字型、連結のコの字型でも製品だけで自立します",
+    "url": "https://www.matsuba-jp.com/nls-product/",
+    "pass": 1
+   },
+   {
+    "quote": "用途などのニーズヒアリングし、提案を行い、試作品を提示します",
+    "url": "https://www.matsuba-jp.com/products-list/conductivity-tray/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は、トレーの製造工程がフレキシブルであり、小ロットからの対応が可能で製造コストにもメリットがあります",
+    "url": "https://www.matsuba-jp.com/products-list/conductivity-tray/",
+    "pass": 1
+   },
+   {
+    "quote": "芳香剤、ブラシ、文具、くし等、素材はペットが多く透明性が良く強度があり、ＰＰ（ピアレ）はソフトな感じがして少し強度は弱く金型のコストが安く小ロットで出来ます",
+    "url": "https://www.matsuba-jp.com/products-list/etc-tray/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "弁当容器、お菓子容器、果物容器、詰合せギフト容器、電子部品トレー文具トレー、玩具セット、自動車部品トレー",
+    "url": "https://www.matsuba-jp.com/",
+    "pass": 1
+   },
+   {
+    "quote": "医療用容器の場合は、特に衛生的な品質が要求され、精度と機能を持ち合わせ商品自身の形状や性能をパッケージで保護し、医療器が動かない様に固定させます",
+    "url": "https://www.matsuba-jp.com/products-list/",
+    "pass": 1
+   },
+   {
+    "quote": "弁当容器、お菓子容器、果物容器、饅頭トレー、ゼリー容器、チョコレートトレー、モナカ容器、和菓子容器、わらび餅容器、シホンケーキ、洋菓子、詰合せギフト容器、電子部品トレー、液晶トレー、基盤トレー、船舶通信機器、圧着端子トレー、受信機トレー、釣り具トレー、文具トレー、玩具セット、自動車部品トレー、教材製品トレー",
+    "url": "https://www.matsuba-jp.com/products-list/biodd-plastic-tray/",
+    "pass": 1
+   },
+   {
+    "quote": "圧空成形の場合は、金型の周囲を密閉して枠を被せて圧縮空気を吹き入れて加圧成形する点が異なりますが、基本的には変わらない成型方法です",
+    "url": "https://www.matsuba-jp.com/about-shinkuseikei/",
+    "pass": 1
+   },
+   {
+    "quote": "材料保持枠を中心にして加熱装置、金型テーブル、プラグテーブル等があり、材料をクランプ、加熱、成形、取り出しと材料が同一個所にとどまって成形を完了します",
+    "url": "https://www.matsuba-jp.com/about-shinkuseikei/",
+    "pass": 1
+   },
+   {
+    "quote": "真空成型は、加熱したシートを空気圧によって金型に密着させる成形方法ですが、真空の力だけでは成形が甘くなり大気圧以上の圧力は掛けることができません",
+    "url": "https://www.matsuba-jp.com/about-shinkuseikei/",
+    "pass": 1
+   },
+   {
+    "quote": "特殊機として自動車内装品の成形に利用している",
+    "url": "https://www.matsuba-jp.com/about-shinkuseikei/",
+    "pass": 1
+   },
+   {
+    "quote": "金型の費用が安く取り数が凹型よりは少ないです",
+    "url": "https://www.matsuba-jp.com/about-shinkuseikei/",
+    "pass": 1
+   },
+   {
+    "quote": "一般的には食品トレー等に用いられ金型の費用は凸型より少し高く取り数は凸型より多く取れるため、コストが安く上がります",
+    "url": "https://www.matsuba-jp.com/about-shinkuseikei/",
+    "pass": 1
+   },
+   {
+    "quote": "凸金型と凹金型の弱点を補う成形方法で凸凹金型を同時に使用して成形する方法で天面と側面と均等に強度を出してバランスの良い成形品が出来上がります",
+    "url": "https://www.matsuba-jp.com/about-shinkuseikei/",
+    "pass": 1
+   },
+   {
+    "quote": "だだし、金型代は片面より両面のため製造コストはかかります",
+    "url": "https://www.matsuba-jp.com/about-shinkuseikei/",
+    "pass": 1
+   },
+   {
+    "quote": "金型納期３週間位です",
+    "url": "https://www.matsuba-jp.com/about-shinkuseikei/",
+    "pass": 1
+   },
+   {
+    "quote": "金型に0.5㎜、１㎜、2㎜、の盛り付けは不可能です",
+    "url": "https://www.matsuba-jp.com/about-shinkuseikei/",
+    "pass": 1
+   },
+   {
+    "quote": "金型に面した側としていない側とでは厚みの精度にバラ付きが発生します",
+    "url": "https://www.matsuba-jp.com/about-shinkuseikei/",
+    "pass": 1
+   },
+   {
+    "quote": "金型の凹型にわずかなアンダーカットのへこみを付けて材料の収縮によりそのまま成形すればよいです",
+    "url": "https://www.matsuba-jp.com/about-shinkuseikei/",
+    "pass": 1
+   },
+   {
+    "quote": "金型の凸型にアンダーカットのある成形品はノックアウト装置で成形品を突き出します",
+    "url": "https://www.matsuba-jp.com/about-shinkuseikei/",
+    "pass": 1
+   },
+   {
+    "quote": "割り型を使用する場合は、最初から型にヒンジを付けてアンダーカット部分を動くように作成する金型です",
+    "url": "https://www.matsuba-jp.com/about-shinkuseikei/",
+    "pass": 1
+   },
+   {
+    "quote": "凹型のコーナーが甘くなったり、金型に密着しなくなります",
+    "url": "https://www.matsuba-jp.com/about-shinkuseikei/",
+    "pass": 1
+   },
+   {
+    "quote": "真空成形において金型温度条件は、製品の仕上がりを大きく左右します",
+    "url": "https://www.matsuba-jp.com/about-shinkuseikei/",
+    "pass": 1
+   },
+   {
+    "quote": "金型温度を高くする樹脂は、ポリエチレン、ポリプロピレン、ポリカーボネートで、これらの樹脂は温調器を接続して80℃前後に温めてから始動することが望ましいです",
+    "url": "https://www.matsuba-jp.com/about-shinkuseikei/",
+    "pass": 1
+   },
+   {
+    "quote": "金型温度が中程度の樹脂は、ポリスチレン、ＡＢＳ、これらの樹脂は成形開始後50℃程度になってから冷却水を通しその温度を保持します",
+    "url": "https://www.matsuba-jp.com/about-shinkuseikei/",
+    "pass": 1
+   },
+   {
+    "quote": "金型温度を低くする樹脂は、ＰＶＣ、Ａ－ＰＥＴで、これらの樹脂は成型前に温調器を通して規定温度より僅か低い温度までウオームアップしてから自動制御をするようにします",
+    "url": "https://www.matsuba-jp.com/about-shinkuseikei/",
+    "pass": 1
+   },
+   {
+    "quote": "金型とテーブルの間のパッキンが破れて漏れることもあり、注意が必要です",
+    "url": "https://www.matsuba-jp.com/about-shinkuseikei/",
+    "pass": 1
+   },
+   {
+    "quote": "真空成型によるフェイスシールドは、初期リリースから改良を重ね廉価で安定的な供給が可能であり、医療関係先をはじめ多くのユーザー様から高評価をいただいております",
+    "url": "https://www.matsuba-jp.com/nls-product/",
+    "pass": 1
+   },
+   {
+    "quote": "真空成型は、熱可塑性樹脂（適度な温度に加熱すると軟化して可塑性をもち、冷却すると固化する樹脂）のシートを成型する方法ですが、金型を工夫することによるある程度複雑な形状を成型することが可能で、かつ、廉価に製造できます",
+    "url": "https://www.matsuba-jp.com/nls-product/",
+    "pass": 1
+   },
+   {
+    "quote": "マツバ技研工業では、食品容器や医療容器を製造しており、衛生的な製造ラインを保有しております",
+    "url": "https://www.matsuba-jp.com/nls-product/",
+    "pass": 1
+   },
+   {
+    "quote": "形状も弊社の金型設計力により薄く軽量で透明度が高い割に、しっかりとしたつくりとなっています",
+    "url": "https://www.matsuba-jp.com/nls-product/",
+    "pass": 1
+   },
+   {
+    "quote": "銀行の受付、コンビニ、医療施設,ファミリーレストラン、",
+    "url": "https://www.matsuba-jp.com/nls-product/",
+    "pass": 1
+   },
+   {
+    "quote": "また、特殊な精密部品トレーの場合、機能的に強度や精度を高めるために、逆型で金型を作成し真空成型を行う設計などで対応します",
+    "url": "https://www.matsuba-jp.com/products-list/conductivity-tray/",
+    "pass": 1
+   },
+   {
+    "quote": "自動ロボットに対応したトレーの場合は、精密部品の形状にあわせて部品が動かないように固定させ、かつ、端子にキズをつけないために重ね防止となるようなトレー形状を制作します",
+    "url": "https://www.matsuba-jp.com/products-list/conductivity-tray/",
+    "pass": 1
+   },
+   {
+    "quote": "電子部品、ＩＣ基盤、医療機器、通信機器、ＡＶ機器、電子機器等、障害を起こさない為に輸送などに使用されるトレ ーです",
+    "url": "https://www.matsuba-jp.com/products-list/conductivity-tray/",
+    "pass": 1
+   },
+   {
+    "quote": "形状が自動ロボットで供給されますので精度が必要で有り、異物混入も許されません",
+    "url": "https://www.matsuba-jp.com/products-list/conductivity-tray/",
+    "pass": 1
+   },
+   {
+    "quote": "逆ティパーの金型で真空成形をおこない凹の個所の部分に凸の部分が嵌まり込むように形状を仕込み勘合によって止まる形状となっておりWパックともいいます",
+    "url": "https://www.matsuba-jp.com/products-list/conductivity-tray/",
+    "pass": 1
+   },
+   {
+    "quote": "基盤トレー・電子部品トレー・液晶トレー・OA機器トレー・医療機器トレー 通信機器トレー・AV機器トレー・工業用製品の形状はマス型の形状トレーから、製品の形状に合わせた専用トレーまで様々な「異形トレー」を生産しています",
+    "url": "https://www.matsuba-jp.com/products-list/conductivity-tray/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボット対応トレーの場合はマス目とピッチと寸法精度が要求されます",
+    "url": "https://www.matsuba-jp.com/products-list/conductivity-tray/",
+    "pass": 1
+   },
+   {
+    "quote": "医療品用トレーおよび医療用機器 | 製品紹介 | マツバ技研工業株式会社",
+    "url": "https://www.matsuba-jp.com/products-list/medical-tray/",
+    "pass": 1
+   },
+   {
+    "quote": "医療用容器の場合は、特に衛生的な品質が要求され、精度と機能を持ち合わせ商品自身の形状や性能をパッケージで保護し、医療器が動かない様に固定させます",
+    "url": "https://www.matsuba-jp.com/products-list/medical-tray/",
+    "pass": 1
+   },
+   {
+    "quote": "主な用途：医療用機器、注射器、ドリンク剤、薬品トレー、目薬容器、芳香剤",
+    "url": "https://www.matsuba-jp.com/products-list/medical-tray/",
+    "pass": 1
+   },
+   {
+    "quote": "医療品・薬品等、よく薬用品のパッケージに使用されるトレーです",
+    "url": "https://www.matsuba-jp.com/products-list/medical-tray/",
+    "pass": 1
+   },
+   {
+    "quote": "医療品は集塵機で洗浄して居りますが異物を削除し、又、静電気も除去しております",
+    "url": "https://www.matsuba-jp.com/products-list/medical-tray/",
+    "pass": 1
+   },
+   {
+    "quote": "真空によって柔らかくなったシートを成形ゾーンで真空を掛けて金型と密着させます",
+    "url": "https://www.matsuba-jp.com/products-list/blister-pack/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチックのシートと金型に密着した成型品を冷却すると、シートが金型と同じ形状で成型されます",
+    "url": "https://www.matsuba-jp.com/products-list/blister-pack/",
+    "pass": 1
+   },
+   {
+    "quote": "金型の形状により、特性がことなりますので、パッケージする商品に合わせて検討するのがベターです",
+    "url": "https://www.matsuba-jp.com/products-list/blister-pack/",
+    "pass": 1
+   },
+   {
+    "quote": "金型は凹型より凸型の方が綺麗に磨きやすくできるのでコストが安く商品もきれいにできます",
+    "url": "https://www.matsuba-jp.com/products-list/blister-pack/",
+    "pass": 1
+   },
+   {
+    "quote": "芳香剤、ブラシ、文具、くし等、素材はペットが多く透明性が良く強度があり、ＰＰ（ピアレ）はソフトな感じがして少し強度は弱く金型のコストが安く小ロットで出来ます",
+    "url": "https://www.matsuba-jp.com/products-list/etc-tray/",
+    "pass": 1
+   },
+   {
+    "quote": "真空成型によるフェイスシールドは、初期リリースから改良を重ね廉価で安定的な供給が可能であり、医療関係先をはじめ多くのユーザー様から高評価をいただいております",
+    "url": "https://www.matsuba-jp.com/products-list/etc-tray/",
+    "pass": 1
+   },
+   {
+    "quote": "老人ホーム、量販店、コンビニ、医療施設など",
+    "url": "https://matsuba-jp.com/mcm/wp-content/uploads/2024/03/partion.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "医療・介護施設、セミナー・講演・授業など",
+    "url": "https://matsuba-jp.com/mcm/wp-content/uploads/2024/03/shiled.pdf",
+    "pass": 2
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "製品の保護、製品の固定化、製品に対しての強度、製品の機能性、輸送時の緩衝材、コスト、成形品の方向性、詰め替えの能率化等です",
+    "url": "https://www.matsuba-jp.com/products-list/",
+    "pass": 1
+   },
+   {
+    "quote": "生分解／二酸化炭素低減製品 | 製品紹介 | マツバ技研工業株式会社",
+    "url": "https://www.matsuba-jp.com/products-list/biodd-plastic-tray/",
+    "pass": 1
+   },
+   {
+    "quote": "生分解性とは、微生物の働きにより、製品が分子レベルまで分解し、最終的には二酸化炭素と水となって自然界へと循環していく性質をいいます",
+    "url": "https://www.matsuba-jp.com/products-list/biodd-plastic-tray/",
+    "pass": 1
+   },
+   {
+    "quote": "生分解性プラスチックは通常のプラスチックと同様に使うことが、使用後は自然界に存在する二酸化炭素と水になるので環境負荷が少ない製品です",
+    "url": "https://www.matsuba-jp.com/products-list/biodd-plastic-tray/",
+    "pass": 1
+   },
+   {
+    "quote": "炭酸カルシウムを５１％以上混錬した製品は燃焼時に温室効果ガスの発生を抑制する効果が有り、炭酸カルシウムは燃焼時の中和剤として利用されており、可燃処理出来る素材です",
+    "url": "https://www.matsuba-jp.com/products-list/biodd-plastic-tray/",
+    "pass": 1
+   },
+   {
+    "quote": "この製品をあっらゆる分野でプラスチック容器に代わる二酸化炭素の排出量を削減する事が出来ます",
+    "url": "https://www.matsuba-jp.com/products-list/biodd-plastic-tray/",
+    "pass": 1
+   },
+   {
+    "quote": "これからの時代どのように環境に優しく二酸化炭素の排出を抑え、サステナブルな製品開発は必須と考えています",
+    "url": "https://www.matsuba-jp.com/products-list/biodd-plastic-tray/",
+    "pass": 1
+   },
+   {
+    "quote": "弁当容器、お菓子容器、果物容器、饅頭トレー、ゼリー容器、チョコレートトレー、モナカ容器、和菓子容器、わらび餅容器、シホンケーキ、洋菓子、詰合せギフト容器、電子部品トレー、液晶トレー、基盤トレー、船舶通信機器、圧着端子トレー、受信機トレー、釣り具トレー、文具トレー、玩具セット、自動車部品トレー、教材製品トレー",
+    "url": "https://www.matsuba-jp.com/products-list/biodd-plastic-tray/",
+    "pass": 1
+   },
+   {
+    "quote": "目的や用途に合わせた様々なデザイン・形状・素材の選択など、製品の企画から商品化までを「ものづくり」の基本従い、一貫した生産管理、品質管理の下で、データ管理をシステム化しております",
+    "url": "https://www.matsuba-jp.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の高さ（深さ）等によりコーナーが伸ばされて薄くなりやすいです",
+    "url": "https://www.matsuba-jp.com/about-shinkuseikei/",
+    "pass": 1
+   },
+   {
+    "quote": "アンダーカットのある成形品は、アイスクリームの製品とか勘合式の成形品等、密封容器に使用されていますが、成型方法、離型方法、離型手段として次のような特徴を挙げることができます",
+    "url": "https://www.matsuba-jp.com/about-shinkuseikei/",
+    "pass": 1
+   },
+   {
+    "quote": "真空成形において金型温度条件は、製品の仕上がりを大きく左右します",
+    "url": "https://www.matsuba-jp.com/about-shinkuseikei/",
+    "pass": 1
+   },
+   {
+    "quote": "技術と衛生的でフレキシブルな製造ラインの設計力などを駆使し、新型コロナウイルスの感染拡大防止に役立つ製品を開発しました",
+    "url": "https://www.matsuba-jp.com/nls-product/",
+    "pass": 1
+   },
+   {
+    "quote": "まず、２製品の開発を行いリリースいたしました",
+    "url": "https://www.matsuba-jp.com/nls-product/",
+    "pass": 1
+   },
+   {
+    "quote": "本製品の特徴の一つは、透明性を確保するため(A-PETを素材として採用しました",
+    "url": "https://www.matsuba-jp.com/nls-product/",
+    "pass": 1
+   },
+   {
+    "quote": "先行リリースしましたフェイスシールドと同様に、新型コロナウイルス飛沫感染防止のために有用な製品です",
+    "url": "https://www.matsuba-jp.com/nls-product/",
+    "pass": 1
+   },
+   {
+    "quote": "製品はL字型となっており、二つをジョインすることによりコの字となります",
+    "url": "https://www.matsuba-jp.com/nls-product/",
+    "pass": 1
+   },
+   {
+    "quote": "単品のL字型、連結のコの字型でも製品だけで自立します",
+    "url": "https://www.matsuba-jp.com/nls-product/",
+    "pass": 1
+   },
+   {
+    "quote": "低公害容器、導電性トレー、ブリスターパック等の製品開発にも取り組んでおります",
+    "url": "https://www.matsuba-jp.com/facilities/",
+    "pass": 1
+   },
+   {
+    "quote": "マツバ技研では、異物除去装置、金属探知機を導入し、製品への異物混入リスクを回避しております",
+    "url": "https://www.matsuba-jp.com/facilities/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック容器において品質管理は重要で、生産、製造管理を行い安心・安全な製品を提供に努めております",
+    "url": "https://www.matsuba-jp.com/facilities/",
+    "pass": 1
+   },
+   {
+    "quote": "マツバ技研工業では、除電、除塵機能を備えたイオン除塵エアーを内蔵した脇坂エンジニアリング（株）制DM-1型式の異物除去装置を導入しており、製品の中に混入した抜きカス、毛髪、ゴミ、ほこり等を除去しております",
+    "url": "https://www.matsuba-jp.com/facilities/",
+    "pass": 1
+   },
+   {
+    "quote": "製品によっては、素材などの兼ね合いで、手作業で作業を行うものもあります",
+    "url": "https://www.matsuba-jp.com/facilities/",
+    "pass": 1
+   },
+   {
+    "quote": "より良い製品を造るためあらゆる分野の設備が揃っています",
+    "url": "https://www.matsuba-jp.com/facilities/",
+    "pass": 1
+   },
+   {
+    "quote": "食品トレー | 製品紹介 | マツバ技研工業株式会社",
+    "url": "https://www.matsuba-jp.com/products-list/food-tray/",
+    "pass": 1
+   },
+   {
+    "quote": "精密部品トレー・導電性トレー | 製品紹介 | マツバ技研工業株式会社",
+    "url": "https://www.matsuba-jp.com/products-list/conductivity-tray/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の保護、製品の固定化、製品に対しての強度、製品の機能性、輸送時の緩衝材、コスト、成形品の方向性、詰め替えの能率化等です",
+    "url": "https://www.matsuba-jp.com/products-list/conductivity-tray/",
+    "pass": 1
+   },
+   {
+    "quote": "トレー設計は、製品を安全に運ぶことも重要ですが、トレー設計により生産効率にも大きく左右します",
+    "url": "https://www.matsuba-jp.com/products-list/conductivity-tray/",
+    "pass": 1
+   },
+   {
+    "quote": "基盤トレー・電子部品トレー・液晶トレー・OA機器トレー・医療機器トレー 通信機器トレー・AV機器トレー・工業用製品の形状はマス型の形状トレーから、製品の形状に合わせた専用トレーまで様々な「異形トレー」を生産しています",
+    "url": "https://www.matsuba-jp.com/products-list/conductivity-tray/",
+    "pass": 1
+   },
+   {
+    "quote": "部品仕切りトレーは、製品に傷がついたり破損しないように保護しています",
+    "url": "https://www.matsuba-jp.com/products-list/conductivity-tray/",
+    "pass": 1
+   },
+   {
+    "quote": "化粧品トレー | 製品紹介 | マツバ技研工業株式会社",
+    "url": "https://www.matsuba-jp.com/products-list/osmetics-tray/",
+    "pass": 1
+   },
+   {
+    "quote": "パッケージ商品はビン製品なども多く商品の見栄えをよくするとともに商品の破損などを低減するように設計しております",
+    "url": "https://www.matsuba-jp.com/products-list/osmetics-tray/",
+    "pass": 1
+   },
+   {
+    "quote": "医療品用トレーおよび医療用機器 | 製品紹介 | マツバ技研工業株式会社",
+    "url": "https://www.matsuba-jp.com/products-list/medical-tray/",
+    "pass": 1
+   },
+   {
+    "quote": "品質第一に要求された商品で肉厚が均等で製品の勘合が厳しい為、技術が要求されます",
+    "url": "https://www.matsuba-jp.com/products-list/medical-tray/",
+    "pass": 1
+   },
+   {
+    "quote": "ブリスターパック | 製品紹介 | マツバ技研工業株式会社",
+    "url": "https://www.matsuba-jp.com/products-list/blister-pack/",
+    "pass": 1
+   },
+   {
+    "quote": "用途は、日用雑貨、お菓子、プラモデル、おもちゃ、化粧品、薬品、歯ブラシ、接着剤、電子部品、医薬品、玩具、電子機器など様々な製品に用いられています",
+    "url": "https://www.matsuba-jp.com/products-list/blister-pack/",
+    "pass": 1
+   },
+   {
+    "quote": "その他 | 製品紹介 | マツバ技研工業株式会社",
+    "url": "https://www.matsuba-jp.com/products-list/etc-tray/",
+    "pass": 1
+   },
+   {
+    "quote": "新しい生活様式対応製品で２件の意匠登録を行っております",
+    "url": "https://www.matsuba-jp.com/products-list/etc-tray/",
+    "pass": 1
+   },
+   {
+    "quote": "サステナブルな製品開発の取り組み | マツバ技研工業株式会社",
+    "url": "https://www.matsuba-jp.com/topics/%E3%82%B5%E3%82%B9%E3%83%86%E3%83%8A%E3%83%96%E3%83%AB%E3%81%AA%E8%A3%BD%E5%93%81%E9%96%8B%E7%99%BA%E3%81%AE%E5%8F%96%E3%82%8A%E7%B5%84%E3%81%BF/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社ではとうもろこしの澱粉を主原料として製造されたプラスチックシート（エコスターチ）を使って、農業資材、果実の容器、詰め合わせ容器、お菓子のゲス（お菓子のトレイ容器）、ギフト製品容器などを製造しております",
+    "url": "https://www.matsuba-jp.com/topics/%E3%82%B5%E3%82%B9%E3%83%86%E3%83%8A%E3%83%96%E3%83%AB%E3%81%AA%E8%A3%BD%E5%93%81%E9%96%8B%E7%99%BA%E3%81%AE%E5%8F%96%E3%82%8A%E7%B5%84%E3%81%BF/",
+    "pass": 1
+   },
+   {
+    "quote": "アフターコロナで、一時的にプラスティックの使用頻度は減るかもしてませんが、バイオマスプラスチックなど環境配慮型の製品需要は今後も増え続けることは間違いと思われます",
+    "url": "https://www.matsuba-jp.com/topics/%E3%82%B5%E3%82%B9%E3%83%86%E3%83%8A%E3%83%96%E3%83%AB%E3%81%AA%E8%A3%BD%E5%93%81%E9%96%8B%E7%99%BA%E3%81%AE%E5%8F%96%E3%82%8A%E7%B5%84%E3%81%BF/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では、樹脂メーカーなどが製造・供給されて各種シートや添加剤（コンパウンド）などを検討し、サステナブルな製品開発を今後も続けてまいります",
+    "url": "https://www.matsuba-jp.com/topics/%E3%82%B5%E3%82%B9%E3%83%86%E3%83%8A%E3%83%96%E3%83%AB%E3%81%AA%E8%A3%BD%E5%93%81%E9%96%8B%E7%99%BA%E3%81%AE%E5%8F%96%E3%82%8A%E7%B5%84%E3%81%BF/",
+    "pass": 1
+   },
+   {
+    "quote": "可能な限り感染拡大を抑えて、社会的、経済的な影響を軽減する製品開発と 、安定的な製品供給を行う",
+    "url": "https://matsuba-jp.com/mcm/wp-content/uploads/2024/03/shiled.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "、製品・技術・サービス",
+    "url": "https://www.atengineer.com/pr/matsuba-jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "マツバ技研工業株式会社の製品・技術・サービス",
+    "url": "https://www.atengineer.com/pr/matsuba-jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "製品・研究開発（建築・土木・プラント・設備）",
+    "url": "https://ja.nc-net.or.jp/company/79456/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "お菓子トレー（トレイ）、冷凍食品トレー（トレイ）、食品トレー（トレイ）、勘合容器等、よく使われ、その食品の用途に応じて適正な材質を選び（強度が高い、透明度が有る、冷凍に適している...",
+    "url": "https://www.matsuba-jp.com/products-list/",
+    "pass": 1
+   },
+   {
+    "quote": "ポリオレフィン樹脂系の燃焼時と比較した場合およそ４５％のＣＯ２が削減されます",
+    "url": "https://www.matsuba-jp.com/products-list/biodd-plastic-tray/",
+    "pass": 1
+   },
+   {
+    "quote": "「真空成型（形）とは熱可塑性樹脂（適度な温度に加熱すると軟化して可塑性をもち、冷却すると固化する樹脂）のシートを加工する一つの方法で加熱軟化したシートを真空の圧力（型の微細な穴から空気を抜き真空にします）で変形させたまま冷却して成形品をつくる方法です",
+    "url": "https://www.matsuba-jp.com/about-shinkuseikei/",
+    "pass": 1
+   },
+   {
+    "quote": "５．真空成型品の材質による収縮率の差",
+    "url": "https://www.matsuba-jp.com/about-shinkuseikei/",
+    "pass": 1
+   },
+   {
+    "quote": "鋳造型を使用するときは鋳造所の得意とする材質、加工の素材を選んで作成します",
+    "url": "https://www.matsuba-jp.com/about-shinkuseikei/",
+    "pass": 1
+   },
+   {
+    "quote": "人口木材型は密度の高い発泡合成樹脂で木型と異なり成形に依って型には方向性やひび割れが起きない",
+    "url": "https://www.matsuba-jp.com/about-shinkuseikei/",
+    "pass": 1
+   },
+   {
+    "quote": "発泡合成樹脂のため、NC機械対応が容易で寸法精度形状に向いている",
+    "url": "https://www.matsuba-jp.com/about-shinkuseikei/",
+    "pass": 1
+   },
+   {
+    "quote": "人口木材型は発泡合成樹脂のため、表面のザラツキがあるため、成形品は透明性に欠ける（試作品向きである）",
+    "url": "https://www.matsuba-jp.com/about-shinkuseikei/",
+    "pass": 1
+   },
+   {
+    "quote": "材料としてはエポキシ、ポリエステル、フェノール等の樹脂があり、それに補強材、増量剤を入れて使用することが多いです",
+    "url": "https://www.matsuba-jp.com/about-shinkuseikei/",
+    "pass": 1
+   },
+   {
+    "quote": "成形温度の高い樹脂は温水を通し温度を上げある程度の温度を保たないとよい成型ができない",
+    "url": "https://www.matsuba-jp.com/about-shinkuseikei/",
+    "pass": 1
+   },
+   {
+    "quote": "凸型の側壁は平滑に仕上げておくと離型しやすく、特に流動性の高い材質はポリエチレン、ポリプロピレンには必ず必要である",
+    "url": "https://www.matsuba-jp.com/about-shinkuseikei/",
+    "pass": 1
+   },
+   {
+    "quote": "材質PET、PS、PP、ABS、PPF、等の異色の成型も可能です",
+    "url": "https://www.matsuba-jp.com/about-shinkuseikei/",
+    "pass": 1
+   },
+   {
+    "quote": "肉厚調整のため、形状変更が容易にできる材質及び構造であること",
+    "url": "https://www.matsuba-jp.com/about-shinkuseikei/",
+    "pass": 1
+   },
+   {
+    "quote": "金型温度を高くする樹脂は、ポリエチレン、ポリプロピレン、ポリカーボネートで、これらの樹脂は温調器を接続して80℃前後に温めてから始動することが望ましいです",
+    "url": "https://www.matsuba-jp.com/about-shinkuseikei/",
+    "pass": 1
+   },
+   {
+    "quote": "金型温度が中程度の樹脂は、ポリスチレン、ＡＢＳ、これらの樹脂は成形開始後50℃程度になってから冷却水を通しその温度を保持します",
+    "url": "https://www.matsuba-jp.com/about-shinkuseikei/",
+    "pass": 1
+   },
+   {
+    "quote": "金型温度を低くする樹脂は、ＰＶＣ、Ａ－ＰＥＴで、これらの樹脂は成型前に温調器を通して規定温度より僅か低い温度までウオームアップしてから自動制御をするようにします",
+    "url": "https://www.matsuba-jp.com/about-shinkuseikei/",
+    "pass": 1
+   },
+   {
+    "quote": "穴径はシートの材質、厚み、表面に対する美観の要求度等によって異なります",
+    "url": "https://www.matsuba-jp.com/about-shinkuseikei/",
+    "pass": 1
+   },
+   {
+    "quote": "ポリエチレン、ポリプロピレン等では径が大きすぎると孔の中に樹脂が流れ込んで突起が成形されたり、穴が開いたりするので注意が必要です",
+    "url": "https://www.matsuba-jp.com/about-shinkuseikei/",
+    "pass": 1
+   },
+   {
+    "quote": "真空成型は、熱可塑性樹脂（適度な温度に加熱すると軟化して可塑性をもち、冷却すると固化する樹脂）のシートを成型する方法ですが、金型を工夫することによるある程度複雑な形状を成型することが可能で、かつ、廉価に製造できます",
+    "url": "https://www.matsuba-jp.com/nls-product/",
+    "pass": 1
+   },
+   {
+    "quote": "また、用いる樹脂を工夫することにより強度や透明度などを確保することが可能です",
+    "url": "https://www.matsuba-jp.com/nls-product/",
+    "pass": 1
+   },
+   {
+    "quote": "お菓子トレー（トレイ）、冷凍食品トレー（トレイ）、食品トレー（トレイ）、勘合容器等、よく使われ、その食品の用途に応じて適正な材質を選び（強度が高い、透明度が有る、冷凍に適している、新しい形状のパッケージを製造）が出来ます",
+    "url": "https://www.matsuba-jp.com/products-list/food-tray/",
+    "pass": 1
+   },
+   {
+    "quote": "商品の特徴や特性を生かした透明性や耐熱性、耐寒性やバリア性に優れた材質を考慮に入れ、用途に合わせて製造いたします",
+    "url": "https://www.matsuba-jp.com/products-list/food-tray/",
+    "pass": 1
+   },
+   {
+    "quote": "勘合容器は本体と蓋を密封する容器で取り外しが出来又、材質の異なる方式で成形する事も出来ます",
+    "url": "https://www.matsuba-jp.com/products-list/food-tray/",
+    "pass": 1
+   },
+   {
+    "quote": "冷凍食品トレーは、一般的に、冷凍容器に最適な材質を使いトレーの加工および価格を検討すると真空成形はベターな選択となります",
+    "url": "https://www.matsuba-jp.com/products-list/food-tray/",
+    "pass": 1
+   },
+   {
+    "quote": "材質は、ポリプロピレン（PP）で衝撃性、耐久性、耐寒性においても優れています",
+    "url": "https://www.matsuba-jp.com/products-list/food-tray/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では、樹脂メーカーなどが製造・供給されて各種シートや添加剤（コンパウンド）などを検討し、サステナブルな製品開発を今後も続けてまいります",
+    "url": "https://www.matsuba-jp.com/topics/%E3%82%B5%E3%82%B9%E3%83%86%E3%83%8A%E3%83%96%E3%83%AB%E3%81%AA%E8%A3%BD%E5%93%81%E9%96%8B%E7%99%BA%E3%81%AE%E5%8F%96%E3%82%8A%E7%B5%84%E3%81%BF/",
+    "pass": 1
+   },
+   {
+    "quote": "材質は PET なので透明度は抜群で超軽量、嵌め込む方式で、道具いらずで組み立て・解体が簡単にでき、",
+    "url": "https://matsuba-jp.com/mcm/wp-content/uploads/2024/03/partion.pdf",
+    "pass": 2
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "E-mail: info@matsuba-jp.com",
+    "url": "https://www.matsuba-jp.com/products-list/",
+    "pass": 1
+   },
+   {
+    "quote": "E-mail: info@matsuba-jp.com",
+    "url": "https://www.matsuba-jp.com/products-list/biodd-plastic-tray/",
+    "pass": 1
+   },
+   {
+    "quote": "E-mail: info@matsuba-jp.com",
+    "url": "https://www.matsuba-jp.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "E-mail: info@matsuba-jp.com",
+    "url": "https://www.matsuba-jp.com/about-shinkuseikei/",
+    "pass": 1
+   },
+   {
+    "quote": "E-mail: info@matsuba-jp.com",
+    "url": "https://www.matsuba-jp.com/nls-product/",
+    "pass": 1
+   },
+   {
+    "quote": "E-mail: info@matsuba-jp.com",
+    "url": "https://www.matsuba-jp.com/facilities/",
+    "pass": 1
+   },
+   {
+    "quote": "E-mail: info@matsuba-jp.com",
+    "url": "https://www.matsuba-jp.com/products-list/food-tray/",
+    "pass": 1
+   },
+   {
+    "quote": "E-mail: info@matsuba-jp.com",
+    "url": "https://www.matsuba-jp.com/products-list/conductivity-tray/",
+    "pass": 1
+   },
+   {
+    "quote": "E-mail: info@matsuba-jp.com",
+    "url": "https://www.matsuba-jp.com/products-list/osmetics-tray/",
+    "pass": 1
+   },
+   {
+    "quote": "E-mail: info@matsuba-jp.com",
+    "url": "https://www.matsuba-jp.com/products-list/medical-tray/",
+    "pass": 1
+   },
+   {
+    "quote": "E-mail: info@matsuba-jp.com",
+    "url": "https://www.matsuba-jp.com/products-list/blister-pack/",
+    "pass": 1
+   },
+   {
+    "quote": "E-mail: info@matsuba-jp.com",
+    "url": "https://www.matsuba-jp.com/products-list/etc-tray/",
+    "pass": 1
+   },
+   {
+    "quote": "E-mail: info@matsuba-jp.com",
+    "url": "https://www.matsuba-jp.com/topics/%E3%82%B5%E3%82%B9%E3%83%86%E3%83%8A%E3%83%96%E3%83%AB%E3%81%AA%E8%A3%BD%E5%93%81%E9%96%8B%E7%99%BA%E3%81%AE%E5%8F%96%E3%82%8A%E7%B5%84%E3%81%BF/",
+    "pass": 1
+   },
+   {
+    "quote": "メール info@matsuba-jp.com",
+    "url": "https://matsuba-jp.com/mcm/wp-content/uploads/2024/03/partion.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "メール info@matsuba-jp.com",
+    "url": "https://matsuba-jp.com/mcm/wp-content/uploads/2024/03/shiled.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "お問い合わせ - 真空成形・真空成型ならマツバ技研工業株式会社 大阪のプラスチック容器・トレー製造",
+    "url": "https://ja.nc-net.or.jp/company/79456/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社からの連絡に必要な電子メールアドレスを用意してそのアドレスを当社に対して登録すること",
+    "url": "https://ja.nc-net.or.jp/company/79456/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、会員に対し、会員が登録情報として提供した電子メールアドレス宛に電子メールにより随時必要な事項の通知または連絡を行うものとします",
+    "url": "https://ja.nc-net.or.jp/company/79456/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "かかる連絡は、通常電子メールが到達する期間が経過した時に会員に到達したものとします",
+    "url": "https://ja.nc-net.or.jp/company/79456/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "A-PET（Amorphous \"アモルファス\"-PET）",
+    "url": "https://www.matsuba-jp.com/nls-product/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社概要 - マツバ技研工業株式会社マツバ技研工業株式会社 | マツバ技研工業は、真空成型・真空成形・ブ...会社概要 ｜株式会社ミツバ - MITSUBAマツバ技研工業株式会社 - 会社概要マツバ技研工業株式会社 | 加工会社ナビマツバ技研工業の企業概要・売上・業績など｜Yahoo!しごとカタログOutline - 会社概要｜株式会社マツバラ — 全従業員の生活を向上させ、同時に地域社会の発展に貢献する。 品質、コスト、納期のニーズに対応し、信頼される企業を目指す。 業務内容マツバ技研工業は、プラスティック成型加工におけるオリジナル品の製造･販売を中心とする専門メーカです。 続きを読む: 真空成形（深絞り）商品パッケージ マスクシールドを開発しました マツバ技研では、プラスチック真空成型で成型一体型のマスクシールドを新開発を致しました。 成型一体型のため、顔に… 続きを読む: マスクシー",
+    "url": "https://www.matsuba-jp.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 ｜株式会社ミツバ - MITSUBAマツバ技研工業株式会社 - 会社概要マツバ技研工業株式会社 | 加工会社ナビマツバ技研工業の企業概要・売上・業績など｜Yahoo!しごとカタログOutline - 会社概要｜株式会社マツバラ — 株式会社ミツバ －私たちは、多様化するモビリティ市場において、「モーター・制御・機構」の技術で、お客さまの安全・安心ニーズに応える商品をグローバルに提供しています－ マツバ技研工業株式会社の事業概要 弊社はプラスチック成型加工、真空成型 (真空成形)のプラスチック容器・ブリスターパック・食品容器・導電性トレー・生分解性プラスチック等、オリジナル品の専門メーカーです。 マツバ技研工業株式会社の 詳細情報 創業 1975年2月 設立 1985年3月 郵便番号 〒547-0002 住所 大阪府大阪市平野区加美東一丁目13-46 電話番号 0667922829",
+    "url": "https://www.mitsuba.co.jp/jp/company/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "マツバ技研工業株式会社 - 会社概要 — マツバ技研工業株式会社の事業概要 弊社はプラスチック成型加工、真空成型 (真空成形)のプラスチック容器・ブリスターパック・食品容器・導電性トレー・生分解性プラスチック等、オリジナル品の専門メーカーです。",
+    "url": "https://www.atengineer.com/pr/matsuba-jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "マツバ技研工業株式会社 | 加工会社ナビ — マツバ技研工業株式会社の 詳細情報 創業 1975年2月 設立 1985年3月 郵便番号 〒547-0002 住所 大阪府大阪市平野区加美東一丁目13-46 電話番号 0667922829 公式サイト https://www.matsuba-jp.com/",
+    "url": "https://eigyo-mfg.com/service/navi/company/x4b7JZbAKz8q",
+    "pass": 3
+   },
+   {
+    "quote": "マツバ技研工業の企業概要・売上・業績など｜Yahoo!しごとカタログ — マツバ技研工業株式会社の企業概要を掲載。 就職・転職に役立つマツバ技研工業株式会社の事業や業績の情報やチャートをリサーチでき、 企業分析や採用の調査としてご活用いただけます。",
+    "url": "https://jobcatalog.yahoo.co.jp/company/2000237415/information/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - マツバ技研工業株式会社 — 業務案内の送付をご希望の場合は、ご住所をご入力ください。 受付後自動返信メールをお送りします。 1、2時間経過してもメールが届かない場合は、お手数ですが、お電話でのご連絡ををお願いします。",
+    "url": "https://www.matsuba-jp.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 真空成形・真空成型ならマツバ技研工業株式会社 大阪... — 大阪市で真空成形によるプラスチック容器・トレーの設計・製造を行うマツバ技研工業です。 食品容器から精密部品のトレーまで、お客様のニーズに合わせた高品質な製品をご提供。 試作や小ロットのご相談も承ります。",
+    "url": "https://ja.nc-net.or.jp/company/79456/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "マツバ技研工業株式会社 | マツバ技研工業は、真空成型・真空成形・ブ... — お問合せから納品まで お見積依頼及び製品内容へのご質問などお気軽にお問い合わせください お問合せから納品までの流れ 詳細はこちら お問い合わせフォーム お気軽にお問い合わせください",
+    "url": "https://www.matsuba-jp.com/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.matsuba-jp.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.matsuba-jp.com/products-list/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.matsuba-jp.com/products-list/biodd-plastic-tray/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.matsuba-jp.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.matsuba-jp.com/about-shinkuseikei/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.matsuba-jp.com/nls-product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.matsuba-jp.com/facilities/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.matsuba-jp.com/products-list/food-tray/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.matsuba-jp.com/products-list/conductivity-tray/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.matsuba-jp.com/products-list/osmetics-tray/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.matsuba-jp.com/products-list/medical-tray/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.matsuba-jp.com/products-list/blister-pack/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.matsuba-jp.com/products-list/etc-tray/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.matsuba-jp.com/products-list/food-tray/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.matsuba-jp.com/products-list/medical-tray/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.matsuba-jp.com/products-list/blister-pack/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.matsuba-jp.com/products-list/biodd-plastic-tray/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.matsuba-jp.com/products-list/conductivity-tray/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.matsuba-jp.com/products-list/osmetics-tray/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.matsuba-jp.com/products-list/etc-tray/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.matsuba-jp.com/nls-product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.matsuba-jp.com/topics/%E3%82%B5%E3%82%B9%E3%83%86%E3%83%8A%E3%83%96%E3%83%AB%E3%81%AA%E8%A3%BD%E5%93%81%E9%96%8B%E7%99%BA%E3%81%AE%E5%8F%96%E3%82%8A%E7%B5%84%E3%81%BF/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.matsuba-jp.com/nls-product/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://matsuba-jp.com/mcm/wp-content/uploads/2024/03/partion.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://matsuba-jp.com/mcm/wp-content/uploads/2024/03/shiled.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "http://matsuba-jp.com/mcm/wp-content/uploads/2024/02/img_product13.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://matsuba-jp.com/mcm/wp-content/uploads/2024/03/0001_co2_reduction_products_03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://matsuba-jp.com/mcm/wp-content/uploads/2024/03/0002_co2_reduction_products_01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://matsuba-jp.com/mcm/wp-content/uploads/2024/03/0000_co2_reduction_products_02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://matsuba-jp.com/mcm/wp-content/uploads/2024/03/new_life_style_product01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://matsuba-jp.com/mcm/wp-content/uploads/2024/03/new_life_style_product03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://matsuba-jp.com/mcm/wp-content/uploads/2024/03/new_life_style_product04.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://matsuba-jp.com/mcm/wp-content/uploads/2024/02/img_product01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://matsuba-jp.com/mcm/wp-content/uploads/2024/02/img_product14_lb.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://matsuba-jp.com/mcm/wp-content/uploads/2024/02/img_product10_lb.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://matsuba-jp.com/mcm/wp-content/uploads/2024/03/product_try_2k21f.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://matsuba-jp.com/mcm/wp-content/uploads/2024/03/product_try_2k21d.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.mitsuba.co.jp/jp/company/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atengineer.com/pr/matsuba-jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.matsuba-g.co.jp/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/79456/inquiry/input/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "マツバ技研工業 取扱製品 試作 小ロット",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "マツバ技研工業 会社概要 事業内容",
+   "results": [
+    "https://www.matsuba-jp.com/company/",
+    "https://www.mitsuba.co.jp/jp/company/outline.html",
+    "https://www.atengineer.com/pr/matsuba-jp/company",
+    "https://eigyo-mfg.com/service/navi/company/x4b7JZbAKz8q",
+    "https://jobcatalog.yahoo.co.jp/company/2000237415/information/",
+    "https://www.matsuba-jp.com/",
+    "https://www.k-matsubara.co.jp/outline/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "マツバ技研工業 お問い合わせ メール",
+   "results": [
+    "https://www.matsuba-jp.com/contact/",
+    "http://www.matsuba-g.co.jp/contact.html",
+    "https://ja.nc-net.or.jp/company/79456/inquiry/input/",
+    "https://www.matsuba-jp.com/",
+    "https://gikenkk.co.jp/contact.html",
+    "https://www.atengineer.com/pr/matsuba-jp/inquiry",
+    "https://www.gikenkogyo.com/contact.aspx"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com マツバ技研工業",
+   "results": [
+    "https://note.com/takumigiken/all",
+    "https://note.com/takumigiken/m/m549b80e867c0",
+    "https://note.com/kaisyakachitrend/n/n6207f3b1dac4",
+    "https://note.com/takumigiken/n/nd5fec55f5e10",
+    "https://note.com/takumigiken/n/n29934dffa295",
+    "https://note.com/takumigiken/n/n6e5050022e07",
+    "https://note.com/takumigiken/n/n8e5814f816da"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com マツバ技研工業",
+   "results": [
+    "https://x.com/matsuba0617",
+    "https://help.x.com/en/using-x",
+    "https://x.com/matsuba_p",
+    "https://help.x.com/en/using-x/create-x-account",
+    "https://x.com/Matsuba10",
+    "https://x.com/hashtag/マツバ",
+    "https://x.com/matsuba_factory"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com マツバ技研工業",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com マツバ技研工業",
+   "results": [
+    "https://www.facebook.com/matsubakiko/",
+    "https://www.facebook.com/kenshi.matsuba/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/p/有限会社マツバ精工-100063683810232/",
+    "https://www.facebook.com/kenjiro.matsuba/",
+    "https://www.facebook.com/permalink.php/?story_fbid=366305482398757&id=100070579240645"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "マツバ技研工業 note 社長",
+   "results": [
+    "https://www.matsuba-jp.com/company/",
+    "https://compalyze.co.jp/company/1120001021676",
+    "https://houjin.jp/c/1120001021676",
+    "https://www.atengineer.com/pr/matsuba-jp/company",
+    "https://www.matsuba-jp.com/",
+    "https://review-dark.com/theme_detail?theme_id=983892",
+    "http://matoya-giken-syacho.seesaa.net/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "マツバ技研工業 X 投稿",
+   "results": [
+    "https://www.matsuba-jp.com/company/",
+    "https://www.youtube.com/channel/UCKu3WTxZBv5SfFjqVC7KcQQ",
+    "https://www.matsuba-jp.com/",
+    "https://www.youtube.com/channel/UCUDAGNZhFl5gWIToav-9gjg",
+    "https://x.com/matsuba0617/status/2121080343147299098",
+    "https://x.com/matsubration/status/2127064202548547900",
+    "https://matsuba.fanbox.cc/posts/8729474"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式23頁／PDF・画像14件／外部4頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式23頁／PDF・画像14件／外部4頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式23頁／PDF・画像14件／外部4頁・検索9回）"
+ }
+}

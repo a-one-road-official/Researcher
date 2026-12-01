@@ -1,0 +1,266 @@
+{
+ "name": "三栄金属工業所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T16:12:41.966176+00:00",
+ "official_url": "https://www.eonet.ne.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "連絡先": [
+   {
+    "quote": "Outlook for Windows メールアカウント新規作成方法（IMAP）",
+    "url": "https://www.eonet.ne.jp/",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "三栄金属工業所の金属製品（Sカン、Sフック、吊金具、補助金具、金物など）をホームページ限定モデルでお届けいたします！",
+    "url": "http://www.zaiman.bz/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "私たち三栄金属工業所では、様々な材質から、お客様のご要望のデザイン・サイズ・形で1つからお作りすることが可能です",
+    "url": "http://www.zaiman.bz/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "三栄金属工業所はコ型・コの字ボルト、金具のカスタムオーダーができ... — 当社では、ステンレス製のコ型ボルトをサイズ豊富に取り揃えております。 用途に合わせて、お選びいただけます。 三栄金属工業所の金属製品（Sカン、Sフック、吊金具、補助金具、金物など）をホームページ限定モデルでお届けいたします！",
+    "url": "http://www.zaiman.bz/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社三栄金属製作所 - Facebook荻田建築事務所 | 生野区で、50年以上金属加工業を続けられている【㈱...三栄金属工業所はコ型・コの字ボルト、金具のカスタムオーダーができ... 🧹5S活動報告🧹 毎月土曜の出勤日は、5S活動日 ️ 今月は、営業部をpick up！ 1階事務所の入口の、金具が浮いてるのを発見👀 小さな気付きが、大きな怪我防止になります！ どの部署も怪我をしないように、【セーフティ (安全)】 に力を入れています💪 中田製作所さんでは、アルミ精密部品の切削加工に特化した工場内をじっくり見学できます。 職人さんの技や先端機械が織りなす精密加工の現場を間近で体感できる貴重な機会！ ものづくりの裏側や技術の凄さを深く学べる充実の60分間です。 コ型・コの字ボルト、金具のカスタムオーダーなら大阪の三栄金属工業所にお問い合わせください。 私たち三栄金属工業所では、様々な材",
+    "url": "https://www.facebook.com/metal.working/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.eonet.ne.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.eonet.ne.jp/setup/mail/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.eonet.ne.jp/setup/mail/imap/win/olwin_setup.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.eonet.ne.jp/setup/security/mcafee_multi/inst_win.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.eonet.ne.jp/news/1499/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.eonet.ne.jp/news/1496/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://san-kk.co.jp/technical/item/test/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.zaiman.bz/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sm-tech.co.jp/column/prototype-small-lot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.san-ei-metal.co.jp/contact/contact.php",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sanei-kogyo.co.jp/contact/general/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sanei-kogyo.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/metal.working/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "三栄金属工業所 取扱製品 試作 小ロット",
+   "results": [
+    "https://san-kk.co.jp/technical/item/test/",
+    "http://www.zaiman.bz/",
+    "https://www.sm-tech.co.jp/column/prototype-small-lot/",
+    "https://www.sanei-sansyou.co.jp/",
+    "https://mono.ipros.com/product/detail/2000433450/",
+    "https://san-kk.co.jp/technical/",
+    "https://www.san-ei-metal.co.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三栄金属工業所 会社概要 事業内容",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "三栄金属工業所 お問い合わせ メール",
+   "results": [
+    "https://www.san-ei-metal.co.jp/contact/contact.php",
+    "https://www.sanei-kogyo.co.jp/contact/general/",
+    "https://www.sanei-kogyo.co.jp/contact/",
+    "https://sanei-kougyo.co.jp/contact.html",
+    "https://www.sankometal.co.jp/contact/",
+    "http://www.sanei-ofunato.co.jp/contact.html",
+    "https://roadheating.com/contact"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 三栄金属工業所",
+   "results": [
+    "https://note.com/biz_com/n/nbdf3ece372c8",
+    "https://note.com/monodukuritown/n/nb6c752a23a5a",
+    "https://note.com/azconnect/n/n1e6244865db8",
+    "https://note.com/monodukuritown/n/nacef4df977a1",
+    "https://note.com/yajima1113/n/n7d295ebac57e",
+    "https://note.com/mobio_osaka/n/n8b2fa3cad9fe",
+    "https://note.com/seiyo_koyou/n/n16392c30cb8b"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 三栄金属工業所",
+   "results": [
+    "https://x.com/SaneiJidousya",
+    "https://x.com/hashtag/三栄金属製作所",
+    "https://x.com/kansaimetal",
+    "https://x.com/karube_sanei",
+    "https://x.com/saneibags",
+    "https://x.com/zet265",
+    "https://x.com/sanei_shouji_jp"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 三栄金属工業所",
+   "results": [
+    "https://www.linkedin.com/company/（株）光金属工業所",
+    "https://jp.linkedin.com/in/和也-三木-536a08184",
+    "https://www.linkedin.com/check/en",
+    "https://es.linkedin.com/in/aristide-andrea-d-b03228102",
+    "https://vn.linkedin.com/in/shingo-yoshimoto-67b22180",
+    "https://jp.linkedin.com/company/（株）北田金属工業所",
+    "https://fr.linkedin.com/in/bruno-hohmann-5b08172"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 三栄金属工業所",
+   "results": [
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/Metalworking/",
+    "https://www.facebook.com/metal.working/posts/こんにちは花園工場の島田です前社の三晃工業様より三栄金属製作所が引き継ぎ早くも１か月が経とうとしています三晃工業様の前従業員の方も三栄金属に残って頂き親切に技術/1574948989262873/",
+    "https://www.facebook.com/metal.working/photos/1301385928648215/",
+    "https://www.facebook.com/photo/?fbid=1153298296790313",
+    "https://www.facebook.com/smrjkinki/posts/活動報告株式会社三栄金属製作所様へj-net21取材を行いました令和7年5月19日月曜外国人材の定着支援と海外展開で経営を安定化させた株式会社三栄金属製作所大阪/1143042471197597/",
+    "https://www.facebook.com/photo/?fbid=1140095761443900"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三栄金属工業所 note 社長",
+   "results": [
+    "http://www.zaiman.bz/company/",
+    "http://www.zaiman.bz/",
+    "https://note.com/monodukuritown/n/nb6c752a23a5a",
+    "https://note.com/azconnect/n/n1e6244865db8",
+    "https://www.prex-hrd.or.jp/column/prexisland_ja_8275/",
+    "https://saneikougyou.com/company/",
+    "https://sanei-1970.com/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三栄金属工業所 X 投稿",
+   "results": [
+    "https://www.facebook.com/metal.working/",
+    "http://www.zaiman.bz/",
+    "https://x.com/hashtag/三栄金属製作所",
+    "https://x.com/MIKI_METALWORKS/status/2126917777550352872",
+    "https://www.san-ei-metal.co.jp/",
+    "https://sanei-1970.com/",
+    "https://www.instagram.com/p/DbrpvuClB1Z/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部7頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部7頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部7頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部7頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部7頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部7頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部7頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部7頁・検索9回）",
+  "製品分野": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部7頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部7頁・検索9回）"
+ }
+}

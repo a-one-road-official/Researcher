@@ -1,0 +1,238 @@
+{
+ "name": "トキワ精工株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T16:08:38.403161+00:00",
+ "official_url": "http://www.tokiwa-sk.co.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "粉末成型の金型、部品加工、大阪市西成区のトキワ精工 — 2025/03/19 製品加工事例を多数更新しました。 弊社製品は1点限りのオーダー型です、是非ご覧ください。 2024/12/19 レーザーテクスチャー加工実績を追加しました。 2024/11/20 設備情報の更新を行いました。 2015/03/26 採用情報 UPしました。 専門分野 加工実績 設備 ...",
+    "url": "http://www.tokiwa-sk.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "粉末成型の金型、部品加工、大阪市西成区のトキワ精工 — Mar 26, 2015 · お問い合せ・見積依頼 弊社へのご質問、ご用命は… メールでのお問い合せは、 下記メールフォームに必要事項とお問い合わせ内容を記入して、u0003次へボタンを押してください。 * は必須項目となります。",
+    "url": "http://www.tokiwa-sk.co.jp/form/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "トキワ 精工 - -- | LinkedIn -- · 職歴: トキワ精工株式会社 · 場所: 5500001 · LinkedInのつながり1人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInでトキワ 精工さんのプロフィールを閲覧しましょう。",
+    "url": "https://jp.linkedin.com/in/精工-トキワ-1a91b9385",
+    "pass": 3
+   },
+   {
+    "quote": "goo mtmr - トキワ精工㍿ - 専務 | LinkedIn トキワ精工㍿ - 専務 · 職歴: トキワ精工㍿ · 場所: 大阪府。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInでgoo mtmrさんのプロフィールを閲覧しましょう。",
+    "url": "https://jp.linkedin.com/in/goo-mtmr-87113615a",
+    "pass": 3
+   },
+   {
+    "quote": "アグパルサ トム - 趣味を仕事に、想像を形に | LinkedIn ものづくりの現場で直面する課題は、必ずしも「既存の方法」だけで解決できるわけではありません。 トキワ精工は、金型製作から精密部品加工までを一貫して対応できる生産体制と、長年培った職人のノウハウ、最先端の加工設備を駆使して、…",
+    "url": "https://jp.linkedin.com/in/10k8agpalsa",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.tokiwa-sk.co.jp",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.tokiwa-corp.com/kobo/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/product/detail/2000884151/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokiwa-jp.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://towa-seikou.co.jp/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/in/精工-トキワ-1a91b9385",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/goo-mtmr-87113615a",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/10k8agpalsa",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "トキワ精工 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.tokiwa-corp.com/kobo/",
+    "https://mono.ipros.com/product/detail/2000884151/",
+    "http://www.tokiwa-sk.co.jp/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://toyoseiko.jp/",
+    "https://ja.nc-net.or.jp/company/78564/",
+    "https://www.tokiwa-net.com/s/product/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "トキワ精工 会社概要 事業内容",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "トキワ精工 お問い合わせ メール",
+   "results": [
+    "https://www.tokiwa-jp.com/contact/",
+    "http://towa-seikou.co.jp/contact.html",
+    "http://www.tokiwa-sk.co.jp/form/",
+    "https://tkws.co.jp/inquiry/",
+    "https://tokiwa-ltd.co.jp/contact/",
+    "https://towaseiko.com/お問合せ/",
+    "https://tokiwaseiki.net/contact"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com トキワ精工",
+   "results": [
+    "https://note.com/t_okiwalab",
+    "https://note.com/t_okiwalab/n/n1a7725853d38?hl=en",
+    "https://note.com/cosmake/n/n23ebf1a36633",
+    "https://note.com/cosmake/all",
+    "https://note.com/cosmake/n/nea514d55099b",
+    "https://note.com/t_okiwalab/n/n1a7725853d38",
+    "https://note.com/cosmake/n/nea5fc307aec3"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com トキワ精工",
+   "results": [
+    "https://x.com/21GIFU_roudou/status/2105536951076155565",
+    "https://x.com/tokiwaseiki",
+    "https://x.com/tokiwa_914",
+    "https://x.com/tokurikiseiko",
+    "https://x.com/tokiwa_0p0",
+    "https://x.com/tokiwa_system",
+    "https://x.com/tokiwa_asagaya"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com トキワ精工",
+   "results": [
+    "https://jp.linkedin.com/in/精工-トキワ-1a91b9385",
+    "https://jp.linkedin.com/in/goo-mtmr-87113615a",
+    "https://jp.linkedin.com/in/10k8agpalsa",
+    "https://jp.linkedin.com/company/tokiwa-cosmetics-international",
+    "https://jp.linkedin.com/company/top-seiko-co-ltd",
+    "https://www.linkedin.com/",
+    "https://jp.linkedin.com/posts/10k8agpalsa_難削材も微細形状も思いのまま希少技術lbmで加工の常識を変える-activity-7381881415547863040-6yH8"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com トキワ精工",
+   "results": [
+    "https://www.facebook.com/tokiwasteel/",
+    "https://www.facebook.com/tokiwasystem/",
+    "https://www.facebook.com/tokiwatokiwaprinting/",
+    "https://www.facebook.com/tokiwalloy/",
+    "https://www.facebook.com/SEIKOHK/",
+    "https://www.facebook.com/tokiwaseiki/",
+    "https://www.facebook.com/tokiwa.hd/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "トキワ精工 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.com/sadaaki",
+    "https://business.nikkei.com/atcl/gen/19/00298/063000015/",
+    "https://www.tokiwa-corp.com/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "トキワ精工 X 投稿",
+   "results": [
+    "http://www.tokiwa-sk.co.jp/",
+    "https://x.com/TKWcos",
+    "https://x.com/Tokiwa757/status/2062078718085067206",
+    "https://x.com/Tokiwa757/status/2090760555502153970",
+    "https://x.com/TKWcos/status/2088973654591959536",
+    "https://x.com/toki_gra/status/2125899363440333255",
+    "https://x.com/TKWcos/status/2111452153571361052"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）",
+  "取扱製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）",
+  "製品分野": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）"
+ }
+}

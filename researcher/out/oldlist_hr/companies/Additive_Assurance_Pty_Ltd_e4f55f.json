@@ -1,0 +1,386 @@
+{
+ "name": "Additive Assurance Pty Ltd",
+ "aliases": [],
+ "context": "旧営業リスト｜AM quality monitoring｜未接触",
+ "researched_at": "2026-12-01T16:28:45.460854+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   },
+   {
+    "quote": "I want to contact a business listed on your website",
+    "url": "https://www.australiacheck.com/vic/additive-assurance-1",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "Australian Private Company",
+    "url": "https://www.australiacheck.com/vic/additive-assurance-1",
+    "pass": 3
+   },
+   {
+    "quote": "Additive Assurance Pty Ltd is a Victoria based Australian Private Company, its ABN was registered 20th February 2019. It's registered for GST.",
+    "url": "https://www.australiacheck.com/vic/additive-assurance-1",
+    "pass": 3
+   },
+   {
+    "quote": "Melcon Property Services Pty Ltd",
+    "url": "https://www.australiacheck.com/vic/additive-assurance-1",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Additive Assurance Pty Ltd - Business Information - Australia ... — Additive Assurance Pty Ltd is a Victoria based Australian Private Company, its ABN was registered 20th February 2019. It's registered for GST.",
+    "url": "https://www.australiacheck.com/vic/additive-assurance-1",
+    "pass": 3
+   },
+   {
+    "quote": "Additive Assurance Pty Ltd - Monash University — Additive Assurance is commercialising a novel in-situ monitoring tool for metal 3D printing, providing quality control, fast and accurate reproducibility and full process traceability with real-time defect alerts.",
+    "url": "https://www.monash.edu/monash-innovation/impact/spinouts/additive-assurance",
+    "pass": 3
+   },
+   {
+    "quote": "Additive Assurance Pty Ltd - Company Profile and News — Feb 20, 2019 · Additive Assurance Pty Ltd operates as an industrial machinery manufacturing company. The Company provides solutions for quality assurance of components made with additive manufacturing.",
+    "url": "https://www.bloomberg.com/profile/company/2215640D:AU",
+    "pass": 3
+   },
+   {
+    "quote": "Additive Assurance 2026 Company Profile: Valuation, Funding ...ADDITIVE ASSURANCE PTY LTD | Australia Companies DirectoryAdditive Assurance社と国内販売代理店契約を締結 | 株式会社NTTデー... — Information on valuation, funding, cap tables, investors, and executives for Additive Assurance. Use the PitchBook Platform to explore the full profile. ADDITIVE ASSURANCE PTY LTD was deregistered on Dec 12 2017 as an Australian ",
+    "url": "https://pitchbook.com/profiles/company/433087-84",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "NF Additives - FacebookMetal Additive Manufacturing magazine - FacebookComplete Assurance Pty Ltd - FacebookProfessional Assurance Pty Ltd | Melbourne VIC - Facebook Oct 22, 2026 · Clean Brakes. Better Performance. NF Additives Brake Cleaner - Powerful cleaning for the parts that keep you moving. 🛠🚗 Every Engine Needs It! 🔥 Dec 13, 2019 · Additive Assurance, a spin-out of Monash University, Melbou",
+    "url": "https://www.facebook.com/NFadditives/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Marten Jurg - Additive Assurance | LinkedInAdditive Assurance - Monash InnovationADDITIVE ASSURANCE PTY LTD 623 370 543 - Proposed Deregistration Experience: Additive Assurance · Education: Monash University · Location: Melbourne · 500+ connections on LinkedIn. View Marten Jurg’s profile on LinkedIn, a professional community of 1 billion... Their mission is to help unlock the potential of metal ad",
+    "url": "https://au.linkedin.com/in/mjurg",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.nttdata-xam.com/news/info/article_8906/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://additiveassurance.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.metal-am.com/additive-aadditive-assurance-expands-into-japan-with-xamssurance-expands-into-japan-with-xam/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://additiveassurance.com/press.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E7%A7%A6%E8%8B%B1%E4%B9%8B",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://additiveassurance.com/about.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.monash.edu/monash-innovation/impact/spinouts/additive-assurance",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.australiacheck.com/vic/additive-assurance-1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://additiveassurance.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://additiveassurance.com/about.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.monash.edu/monash-innovation/impact/spinouts/additive-assurance",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/2215640D:AU",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://additiveassurance.com/resources.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://additiveassurance.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://amtil.com.au/amhub-additiveassurance-electronics-amtil/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.russellfinex.com/in/case-studies/additive-assurance-improves-3d-printing-efficiency/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/433087-84",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/additiveassurance/__ObQkMqaQMv6HK47CqsXDIWUPtLuSVueQOA9E9WDqZuY",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/additive-assurance",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/additive-assurance/v1aevy0kg9mbh8vke",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/NFadditives/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://au.linkedin.com/in/mjurg",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Additive Assurance Pty Ltd 日本 導入",
+   "results": [
+    "https://www.nttdata-xam.com/news/info/article_8906/",
+    "https://additiveassurance.com/",
+    "https://www.metal-am.com/additive-aadditive-assurance-expands-into-japan-with-xamssurance-expands-into-japan-with-xam/",
+    "https://additiveassurance.com/press.html",
+    "https://www.powdersight.com/news/3484",
+    "https://3druck.com/ja/産業/additive-assuranceが金属3dプリント向けamirisを日本に導入/",
+    "https://3druck.com/ja/産業/additive-assuranceは金属3dプリントのリアルタイム監視を日本に/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Additive Assurance Pty Ltd 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/秦英之",
+    "https://additiveassurance.com/about.html",
+    "https://www.monash.edu/monash-innovation/impact/spinouts/additive-assurance",
+    "https://www.australiacheck.com/vic/additive-assurance-1",
+    "https://au.linkedin.com/in/mjurg",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Additive Assurance Pty Ltd Japan",
+   "results": [
+    "https://additiveassurance.com/",
+    "https://additiveassurance.com/about.html",
+    "https://www.monash.edu/monash-innovation/impact/spinouts/additive-assurance",
+    "https://www.bloomberg.com/profile/company/2215640D:AU",
+    "https://pitchbook.com/profiles/company/433087-84",
+    "https://asic.hkcorporationsearch.com/companies/623370543/",
+    "https://www.nttdata-xam.com/news/info/article_8906/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Additive Assurance Pty Ltd manufacturing customer case study",
+   "results": [
+    "https://additiveassurance.com/resources.html",
+    "https://additiveassurance.com/",
+    "https://amtil.com.au/amhub-additiveassurance-electronics-amtil/",
+    "https://www.russellfinex.com/in/case-studies/additive-assurance-improves-3d-printing-efficiency/",
+    "https://www.russellfinex.com/en/case-studies/additive-assurance-improves-3d-printing-efficiency/",
+    "https://www.monash.edu/monash-innovation/impact/spinouts/additive-assurance",
+    "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Additive Assurance Pty Ltd white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Additive Assurance Pty Ltd founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/433087-84",
+    "https://tracxn.com/d/companies/additiveassurance/__ObQkMqaQMv6HK47CqsXDIWUPtLuSVueQOA9E9WDqZuY",
+    "https://www.crunchbase.com/organization/additive-assurance",
+    "https://www.thecompanycheck.com/company/b/additive-assurance/v1aevy0kg9mbh8vke",
+    "https://www.cbinsights.com/company/additive-assurance/financials",
+    "https://acquirezy.com/organization/additive-assurance",
+    "https://www.caplight.com/company/additiveassurance"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Additive Assurance Pty Ltd",
+   "results": [
+    "https://note.com/nk_wonlavo120/n/n02900b4ad598?hl=en",
+    "https://note.com/worldpeace2024",
+    "https://note.com/nk_wonlavo120/n/n02900b4ad598",
+    "https://note.com/uscpa_study/n/n189a9ca35de0",
+    "https://note.com/gusaoyukkuri/n/na20719adee3f",
+    "https://note.com/tsukune64__/n/ncd50947830b8",
+    "https://note.com/osirius3150/n/n5105c880ad9c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Additive Assurance Pty Ltd",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Additive Assurance Pty Ltd",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Additive Assurance Pty Ltd",
+   "results": [
+    "https://www.facebook.com/MonashDeepNeuron/posts/1331536930650243/",
+    "https://www.facebook.com/Envass/posts/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/NFadditives/",
+    "https://www.facebook.com/metalAMmag/posts/additive-assurance-a-spin-out-of-monash-university-melbourne-australia-has-launc/3545143892177628/",
+    "https://www.facebook.com/people/Complete-Assurance-Pty-Ltd/100063680415739/",
+    "https://www.facebook.com/passurance/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Additive Assurance Pty Ltd note 社長",
+   "results": [
+    "https://additiveassurance.com/",
+    "https://www.cbinsights.com/company/additive-assurance/people",
+    "https://www.monash.edu/monash-innovation/impact/spinouts/additive-assurance",
+    "https://pitchbook.com/profiles/company/433087-84",
+    "https://au.linkedin.com/company/additive-assurance",
+    "https://www.bloomberg.com/profile/company/2215640D:AU",
+    "https://additiveassurance.com/contact.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Additive Assurance Pty Ltd X 投稿",
+   "results": [
+    "https://x.com/AdditiveAssured",
+    "https://additiveassurance.com/",
+    "https://www.monash.edu/monash-innovation/impact/spinouts/additive-assurance",
+    "https://au.linkedin.com/in/mjurg",
+    "https://www.monash.edu/monash-innovation/impact/generator-founders/additive-assurance",
+    "https://additiveassurance.com/contact.html",
+    "https://publishednotices.asic.gov.au/browsesearch-notices/notice-details/ADDITIVE-ASSURANCE-PTY-LTD-623370543/43bb34c6-a569-488f-b0cd-87667034d418"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部22頁・検索12回）"
+ }
+}

@@ -1,0 +1,498 @@
+{
+ "name": "株式会社寺内製作所",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T16:20:13.142885+00:00",
+ "official_url": "http://www.terauchi-mfg.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "住所",
+    "value": "〒 612-0042　京都市伏見区深草芳永町666",
+    "url": "https://www.terauchi-mfg.co.jp/company/access.html",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "本社・工場 〒 612-0042 京都市伏見区深草芳永町666 Tel：075-641-5201（代） Fax：075-647-2085 アクセス",
+    "url": "https://www.terauchi-mfg.co.jp/company/aboutus.html",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者役員",
+    "value": "代表取締役社長　植月 邦彦 取締役　　　　　樋口 武 取締役　　　　　奥田 智 取締役　　　　　古家野 彰平",
+    "url": "https://www.terauchi-mfg.co.jp/company/aboutus.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "181名",
+    "url": "https://www.terauchi-mfg.co.jp/company/aboutus.html",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先銀行",
+    "value": "京都銀行、三菱UFJ銀行",
+    "url": "https://www.terauchi-mfg.co.jp/company/aboutus.html",
+    "pass": 1
+   },
+   {
+    "label": "主要取引先 （五十音順、敬称略）",
+    "value": "株式会社ＩＨＩ 株式会社ＩＨＩエアロスペース 株式会社ＩＨＩジェットサービス 川崎重工業株式会社 カヤバ株式会社 櫻護謨株式会社 株式会社ジャムコ ZIMMER BIOMET 新明和工業株式会社 株式会社SUBARU 住友精密工業株式会社 ナブテスコ株式会社 株式会社日立製作所 防衛省 三菱重工業株式会社 三菱電線工業株式会社 横浜ゴム株式会社 株式会社YDKテクノロジーズ",
+    "url": "https://www.terauchi-mfg.co.jp/company/aboutus.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "製品分野": [
+   {
+    "quote": "創業100年を越える航空宇宙・発電用分野のボルト・ナットや精密機械加工品に特化した完成品製造会社です",
+    "url": "https://www.terauchi-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "私達は、航空宇宙・発電分野（産業ガスタービン）用ボルト・ナットや小物機械加工品の部品製造メーカーです",
+    "url": "https://www.terauchi-mfg.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "私達は航空機の機体やエンジン、装備品、産業ガスタービンや医療品（薬事法適用外品）用のボルト・ナットやピン、リベットの各種ファスナー類、機械加工部品を得意とした部品製造企業です",
+    "url": "https://www.terauchi-mfg.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "昭和の時代から日本の空を守ってきた航空機の交換用ファスナーから、ボーイング社やGE社、ロールスロイス社などの最新機用部品加工まで、年代を通して幅広く製造しております",
+    "url": "https://www.terauchi-mfg.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "陸軍より航空機用ねじ部品の供給を要請される",
+    "url": "https://www.terauchi-mfg.co.jp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "防衛庁発足と同時に航空自衛隊指定登録業者となる",
+    "url": "https://www.terauchi-mfg.co.jp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "産業機部門から撤退、航空宇宙防衛・ガスタービン部門に特化を決定",
+    "url": "https://www.terauchi-mfg.co.jp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "JIS Q 9100「品質マネジメント－航空宇宙－」の認証を取得",
+    "url": "https://www.terauchi-mfg.co.jp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、航空機・宇宙用ロケット分野に使用される、ボルト・ナットやさまざまな形状の部品を製造しています",
+    "url": "https://www.terauchi-mfg.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "会社規模は大きくありませんが、「航空・宇宙」という専門性の高い分野で勝負しています",
+    "url": "https://www.terauchi-mfg.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、これからの時代を見据え、「航空・宇宙」分野でさらに磨きをかけていきたいと考えています",
+    "url": "https://www.terauchi-mfg.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "航空・宇宙分野関係の方はもちろん、他の分野の方も歓迎します",
+    "url": "https://www.terauchi-mfg.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "2025年7月4日（金） 京都産業大学様と京都航空宇宙産業ネットワークが連携協定を締結しました！！",
+    "url": "https://www.terauchi-mfg.co.jp/ompany/",
+    "pass": 1
+   },
+   {
+    "quote": "2024年（R6）10月16日（水）～19日（土）2024国際航空宇宙展（JA2024）に参加致しました",
+    "url": "https://www.terauchi-mfg.co.jp/ompany/",
+    "pass": 1
+   },
+   {
+    "quote": "2024年（R6）5月8日（水）H3ロケット開発及び試験機2号機打ち上げ成功における感謝状を拝受いたしました",
+    "url": "https://www.terauchi-mfg.co.jp/ompany/",
+    "pass": 1
+   },
+   {
+    "quote": "航空機エンジン、航空機器、宇宙機器、飛翔体機器、発電用タービン、陸舶用エンジン、原子力機器、産業用機械および人工骨（薬事法適用除外品）用部品",
+    "url": "https://www.terauchi-mfg.co.jp/company/aboutus.html",
+    "pass": 1
+   },
+   {
+    "quote": "繊維機械の部品製造を軸に近年では半導体製造装置業界、自動車産業界などからも注目していただいています",
+    "url": "https://www.terauchi.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "当社では、機械メーカーの図面を基に金型の製作からプレス加工、機械加工、熱処理、研磨、仕上げ加工に至るまでの一連の製造工程をすべて自社で対応することができるとともに、たゆまぬ作業の効率化への取組みにより価格面でお客様のニーズにお応えできるよう日々努力を重ねています",
+    "url": "https://www.terauchi.co.jp/about/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "チタン合金（6AL-4V)",
+    "url": "https://www.terauchi-mfg.co.jp/product/various.html",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ合金、チタン合金等",
+    "url": "https://www.terauchi-mfg.co.jp/product/various.html",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ねじ・ボルト・ナットの寺内製作所 — 1913年創業の信頼と実績 TERAUCHIのテクノロジーは、 人と未来を結びます 寺内製作所の加工部品は、 次の100年を創ります 地域の貢献とともに、 京都から世界へ 1913年創業の信頼と実績 1",
+    "url": "https://www.terauchi-mfg.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "「寺内製作所」の代理店80社 注目ランキング【2026年】| Metoree — 実際の口コミ・ランキング・評価から比較・お選び頂けます。 2026年11月時点での寺内製作所の代理店の注目ランキングは、1位: 大喜産業、 2位: NaITO、 3位: ジェイテクトセールスです。",
+    "url": "https://metoree.com/companies/4656/distributors/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社寺内製作所 | 精密機械部品の製造 — 精密機械部品の製造 繊維機械部品の製造により培われた生産技術・設備により一貫生産を主体とした短納期・低コスト・高品質な部品を提供いたします。",
+    "url": "https://www.terauchi.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "製品案内｜ボルト・ナットの寺内製作所 — 私達は航空機の機体やエンジン、装備品、産業ガスタービンや医療品（薬事法適用外品）用のボルト・ナットやピン、リベットの各種ファスナー類、機械加工部品を得意とした部品製造企業です。",
+    "url": "https://www.terauchi-mfg.co.jp/product/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社寺内製作所 | 精密機械部品の製造 — 会社概要 繊維機械部品の製造により培われた生産技術・設備により一貫生産を主体とした短納期・低コスト・高品質な部品を提供いたします。 また、様々な加工法の組合せも得意とし、新しい製造法をご提案できます。",
+    "url": "https://www.terauchi.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 株式会社寺内製作所ねじ・ボルト・ナットの寺内製作所会社概要｜ボルト・ナットの寺内製作所会社概要 - tsconveyor.co.jp寺内製作所会社概要 - tsconveyor.co.jp株式会社寺内製作所 - 会社概要 — 将来ビジョン 一人ひとりが現状や先例に満足せず、より良い作業方法や業務に向けて創意工夫を惜しまない。 このことがお客様の満足度充足と企業発展への近道だと考えています。 これを念頭に全社員一丸となって事業に取り組んでいるところです。 創業は大正2年。 創業100年を越える航空宇宙・発電用分野のボルト・ナットや精密機械加工品に特化した完成品製造会社です。 特に材料調達から機械加工・特殊工程（熱処理、非破壊検査、表面処理等）、品質保証までの一貫生産体制が強みです。 本社・工場 〒612-0042 京都市伏見区深草芳永町666 Tel： 075-641-5201",
+    "url": "https://www.terauchi.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜ボルト・ナットの寺内製作所会社概要 - tsconveyor.co.jp寺内製作所会社概要 - tsconveyor.co.jp株式会社寺内製作所 - 会社概要 — 本社・工場 〒612-0042 京都市伏見区深草芳永町666 Tel： 075-641-5201 （代） Fax： 075-647-2085 《東部営業所》 〒335-0023 戸田市本町4丁目14-12 TEL (048)445-3484 【事業内容】ローラーコンベヤ、ホイールコンベヤ、各種コンベヤ 各種運搬機器及び部品の製造販売 【役員】 代表取締役社長 ： 市原靖健 取締役：市原義也 取締役：池崎正恵 監査役：加藤正親 株式会社寺内製作所 テラウチのコンベヤが物流の合理化をサポートします。 寺内製作所は1913年創業以来90余年、ネジ部品から各種締結部品、さらにはその加工技術を活かした精密機械加工へと展開してき",
+    "url": "https://www.terauchi-mfg.co.jp/company/aboutus.html",
+    "pass": 3
+   },
+   {
+    "quote": "寺内製作所会社概要 - tsconveyor.co.jp — 株式会社寺内製作所 テラウチのコンベヤが物流の合理化をサポートします。",
+    "url": "https://tsconveyor.co.jp/2008/company.html",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "従来技術を重視しながら新しいシステムや技術・設備を加えて、最適品質の製品を供給するという経営方針のもと、その担い手となる若い人材を大切にし、外部講習会への参加や社内研修会の実施などその育成に力を注いでいます",
+    "url": "https://www.terauchi.co.jp/about/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 竹内製作所株式会社寺田製作所 | Shimada-shi Shizuoka - FacebookFacebook - log in or sign up10月23日（土）に開催される「女性首長によるびじょんネットワ... - ...株式会社 京都寺内 | Kyoto-shi Kyoto - Facebook寺内由美 - Facebook寺内 Profiles - Facebook Jan 12, 2023 · 株式会社 竹内製作所. 89 followers · 11 talking about this. Machine Shop Sep 10, 2026 · 株式会社寺田製作所, Shimada-shi. 312 followers · 1 talking about this · 2 were here. テラダは各種乾燥機を中心に様々な機械を設計・販売をする会社です Co",
+    "url": "https://www.facebook.com/takeuchimfg/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社寺田製作所 | Shimada-shi Shizuoka - FacebookFacebook - log in or sign up10月23日（土）に開催される「女性首長によるびじょんネットワ... - ...株式会社 京都寺内 | Kyoto-shi Kyoto - Facebook寺内由美 - Facebook寺内 Profiles - Facebook Sep 10, 2026 · 株式会社寺田製作所, Shimada-shi. 312 followers · 1 talking about this · 2 were here. テラダは各種乾燥機を中心に様々な機械を設計・販売をする会社です Connect with friends and the world around you on Facebook. Sep 29, 2021 · 10月23日（土）に開催される「",
+    "url": "https://www.facebook.com/webterada.jp/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.terauchi-mfg.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.terauchi-mfg.co.jp/company/access.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.terauchi-mfg.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.terauchi-mfg.co.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.terauchi-mfg.co.jp/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.terauchi-mfg.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.terauchi-mfg.co.jp/ompany/",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.terauchi-mfg.co.jp/company/aboutus.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.terauchi-mfg.co.jp/product/various.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.terauchi-mfg.co.jp/company/img/index_pic01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.terauchi-mfg.co.jp/product/img/index_pic00.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.terauchi-mfg.co.jp/product/img/index_pic04.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.terauchi-mfg.co.jp/product/img/index_pic05.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.terauchi-mfg.co.jp/product/img/index_pic06.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.terauchi-mfg.co.jp/product/img/index_pic01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.terauchi-mfg.co.jp/product/img/index_pic02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.terauchi-mfg.co.jp/product/img/index_pic03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.terauchi-mfg.co.jp/product/img/index_pic04.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.terauchi-mfg.co.jp/product/img/index_pic05.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.terauchi-mfg.co.jp/product/img/index_pic06.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.terauchi-mfg.co.jp/company/img/aboutus_pic02_test_0630.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/4656/distributors/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.terauchi.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.terauchi.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/takeuchimfg/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/webterada.jp/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "寺内製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.terauchi-mfg.co.jp/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://metoree.com/companies/4656/distributors/",
+    "https://www.terauchi.co.jp/",
+    "https://www.terauchi-mfg.co.jp/product/",
+    "https://www.tsconveyor.co.jp/",
+    "https://denken-ec.com/trial/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "寺内製作所 会社概要 事業内容",
+   "results": [
+    "https://www.terauchi.co.jp/",
+    "https://www.terauchi.co.jp/about/",
+    "https://www.terauchi-mfg.co.jp/company/aboutus.html",
+    "http://www.tsconveyor.co.jp/i/company.html",
+    "https://tsconveyor.co.jp/2008/company.html",
+    "https://www.atengineer.com/pr/terauchi-mfg/company",
+    "https://www.terauchi-mfg.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "寺内製作所 お問い合わせ メール",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com 寺内製作所",
+   "results": [
+    "https://note.com/ouzansha",
+    "https://note.com/lithograph/n/n2b626be7b236",
+    "https://note.com/sakuminn/n/nbe24a9ef7760",
+    "https://note.com/rivas_bucho/n/n207e8948f209",
+    "https://tales.note.com/",
+    "https://note.com/gifted_chimp6915/n/nd25afc5766bb",
+    "https://note.com/yaandyu0423/n/n2f87467d4487"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 寺内製作所",
+   "results": [
+    "https://x.com/atsushi_terau",
+    "https://x.com/x_terada",
+    "https://x.com/terakoh_tera",
+    "https://x.com/kagayaki_fac",
+    "https://x.com/TRce_tera",
+    "https://x.com/WQEkE8acBj58370",
+    "https://x.com/taiyokyugu"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 寺内製作所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 寺内製作所",
+   "results": [
+    "https://www.facebook.com/takeuchimfg/",
+    "https://www.facebook.com/webterada.jp/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/kyototerauchi/",
+    "https://www.facebook.com/public/寺内/",
+    "https://www.facebook.com/yumiterauchi/",
+    "https://www.facebook.com/bijonet/posts/10月23日土に開催される女性首長によるびじょんネットワークの登壇者を紹介します徳島商工会議所会頭株式会社寺内製作所-代表取締役寺内-カツコ-氏主に繊維機械部品/623765299033461/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "寺内製作所 note 社長",
+   "results": [
+    "https://www.terauchi-mfg.co.jp/company/aboutus.html",
+    "https://www.nikkan.co.jp/articles/view/370842",
+    "https://www.terauchi-mfg.co.jp/2025/06/25/2025年（令和7年）春の叙勲「旭日単光章」を受章い/",
+    "https://www.terauchi.co.jp/",
+    "https://www.terauchi.co.jp/about/",
+    "https://www.tsconveyor.co.jp/",
+    "https://homarenote.com/people/yamamoto-shigenori-4945d229a005"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "寺内製作所 X 投稿",
+   "results": [
+    "https://www.terauchi-mfg.co.jp/",
+    "https://www.terauchi.co.jp/author/terauchi/",
+    "https://www.instagram.com/p/C4pimmHB85g/",
+    "https://www.tsconveyor.co.jp/",
+    "https://x.com/Teralab/status/1159322785392447488",
+    "https://x.com/terakoh_tera",
+    "https://search.yahoo.co.jp/realtime/search/寺内?ei=UTF-8"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式9頁／PDF・画像12件／外部6頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式9頁／PDF・画像12件／外部6頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式9頁／PDF・画像12件／外部6頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式9頁／PDF・画像12件／外部6頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式9頁／PDF・画像12件／外部6頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式9頁／PDF・画像12件／外部6頁・検索9回）"
+ }
+}

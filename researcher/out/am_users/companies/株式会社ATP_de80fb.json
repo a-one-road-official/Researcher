@@ -1,0 +1,917 @@
+{
+ "name": "株式会社ＡＴＰ",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T15:50:43.163150+00:00",
+ "official_url": "https://www.k-atp.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "取扱材料": [
+   {
+    "quote": "金属加工をメインに樹脂などの非鉄金属などの",
+    "url": "https://www.k-atp.com/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂加工、3次元金型、各種数物、なんでもご相談下さい",
+    "url": "https://www.k-atp.com/projects-7",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "小ロット、短納期も得意としております",
+    "url": "https://www.k-atp.com/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロット 試作品 短納期も迅速対応致します",
+    "url": "https://www.k-atp.com/",
+    "pass": 1
+   },
+   {
+    "quote": "試作単品ものから数物まで幅広く製作を行っております",
+    "url": "https://www.k-atp.com/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "http://mizunami.dr-kanjuku.net/",
+    "url": "https://www.k-atp.com/about-9",
+    "pass": 1
+   },
+   {
+    "quote": "Negara Brunei Darussalam",
+    "url": "https://atptourstore.com/ja/pages/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B-%E7%A7%81%E3%81%9F%E3%81%A1?srsltid=AY6E96090atH2UjFNvI2nJmC39nTVLWfPazh010dYtJLSLVeS5WjLTvc",
+    "pass": 3
+   },
+   {
+    "quote": "Instead of just following match results, I have been researching apparel, shoes, rackets, strings, overgrips, dampeners, and sometimes even the doubles players.",
+    "url": "https://note.com/takefumisato/n/nf2de7d493298?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Even though the ATP Finals look the same every year, when you line up 10 years' worth of data, a completely different landscape emerges.",
+    "url": "https://note.com/takefumisato/n/nf2de7d493298?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Exam Security（試験の公正性）",
+    "url": "https://note.com/nomurat/n/n2202dcb03d05",
+    "pass": 3
+   },
+   {
+    "quote": "専門のExam Integrity（試験の公正性）チームによる調査や、第三者によるデータ・フォレンジックを含む統計的な検査も行われています",
+    "url": "https://note.com/nomurat/n/n2202dcb03d05",
+    "pass": 3
+   },
+   {
+    "quote": "研修の内容がExam Content Outline（ECO：試験内容概要）から大きく外れる可能性は小さくなります",
+    "url": "https://note.com/nomurat/n/n2202dcb03d05",
+    "pass": 3
+   },
+   {
+    "quote": "PMI：New PMP Exam and Training Requirement Changes",
+    "url": "https://note.com/nomurat/n/n2202dcb03d05",
+    "pass": 3
+   },
+   {
+    "quote": "PMI：PMP Exam Preparation",
+    "url": "https://note.com/nomurat/n/n2202dcb03d05",
+    "pass": 3
+   },
+   {
+    "quote": "PMI Authorized Training Partner Program Details",
+    "url": "https://note.com/nomurat/n/n2202dcb03d05",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "2023年11月 入札事業開始 防衛省の受注を受ける",
+    "url": "https://www.k-atp.com/about-6",
+    "pass": 1
+   },
+   {
+    "quote": "​自動車関連の部品、精密部品など",
+    "url": "https://www.k-atp.com/services-1",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂加工、3次元金型、各種数物、なんでもご相談下さい",
+    "url": "https://www.k-atp.com/projects-7",
+    "pass": 1
+   },
+   {
+    "quote": "建設、製造、情報技術、研究開発、公共事業、教育、医療では、プロジェクトの見え方が違います",
+    "url": "https://note.com/nomurat/n/n2202dcb03d05",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "TEL0572-68-9622 mail:atp@agate.plala.or.jp 青木まで",
+    "url": "https://www.k-atp.com/about-7",
+    "pass": 1
+   },
+   {
+    "quote": "あるいは、下のお問い合わせ方法をご確認ください",
+    "url": "https://atptourstore.com/ja/pages/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B-%E7%A7%81%E3%81%9F%E3%81%A1?srsltid=AY6E96090atH2UjFNvI2nJmC39nTVLWfPazh010dYtJLSLVeS5WjLTvc",
+    "pass": 3
+   },
+   {
+    "quote": "サイズについて、ご注文、返品手続き、その他何でもご質問がございますか？下の問い合わせフォームを使用して使用し、お問い合わせをお送りください",
+    "url": "https://atptourstore.com/ja/pages/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B-%E7%A7%81%E3%81%9F%E3%81%A1?srsltid=AY6E96090atH2UjFNvI2nJmC39nTVLWfPazh010dYtJLSLVeS5WjLTvc",
+    "pass": 3
+   },
+   {
+    "quote": "Reason for contacting（任意）",
+    "url": "https://atptourstore.com/ja/pages/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B-%E7%A7%81%E3%81%9F%E3%81%A1?srsltid=AY6E96090atH2UjFNvI2nJmC39nTVLWfPazh010dYtJLSLVeS5WjLTvc",
+    "pass": 3
+   },
+   {
+    "quote": "最新のニュース、特別オファー、プロモーションをメールで受け取るために購読してください",
+    "url": "https://atptourstore.com/ja/pages/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B-%E7%A7%81%E3%81%9F%E3%81%A1?srsltid=AY6E96090atH2UjFNvI2nJmC39nTVLWfPazh010dYtJLSLVeS5WjLTvc",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社 エーティ・プランニング - Advanced Technology & Planning Co., Ltd.",
+    "url": "https://www.atp.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "各種お問い合わせはこちらのフォームからお願い致します",
+    "url": "https://www.atp.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "第二新卒/未経験者採用に関するお問い合わせ",
+    "url": "https://www.atp.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "各種ご相談、お問い合わせをご利用になる方の個人情報の取り扱いについて以下に示します",
+    "url": "https://www.atp.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "E-Mail：privacy＠atp.co.jp",
+    "url": "https://www.atp.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "＊メールを送られる際は＠を半角に変更して送信下さい",
+    "url": "https://www.atp.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "入力いただいたメールアドレスに自動返信メールが送信されます",
+    "url": "https://www.atp.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "24時間以内にメールが届かない場合には、メールのトラブルが発生していることが考えられます",
+    "url": "https://www.atp.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社 案内 - Advanced Technology & Planning Co., Ltd. — 会社 案内 - Advanced Technology & Planning Co., Ltd. 株式会社 エーティ・プランニング https://www.atp.co.jp > company",
+    "url": "https://www.atp.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 ｜ 企業・グループ情報 ｜ 株式会社 ATP — 会社概要 ｜ 企業・グループ情報 ｜ 株式会社 ATP 株式会社ATP https://atp-re.com > company > outline",
+    "url": "https://atp-re.com/company/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 ATP ホールディングス（東京都）の 会社概要 ・役員 — 株式会社 ATP ホールディングス（東京都）の 会社概要 ・役員 Compalyze https://compalyze.co.jp > ... > SIer・ITコンサルティング",
+    "url": "https://compalyze.co.jp/company/5011201022100",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社ATP - Big Advance — 株式 会社ATP - Big Advance big-advance.site https://www.big-advance.site > profile",
+    "url": "https://www.big-advance.site/c/137/1382/profile",
+    "pass": 3
+   },
+   {
+    "quote": "Contact Us | ATP Tour | Tennis — Contact Us | ATP Tour | Tennis ATP Tour https://www.atptour.com > contact-us",
+    "url": "https://www.atptour.com/en/contact-us",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - ATP Store — お問い合わせ - ATP Store ATP Store https://atptourstore.com > pages > お問い合わせ-私たち",
+    "url": "https://atptourstore.com/ja/pages/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B-%E7%A7%81%E3%81%9F%E3%81%A1?srsltid=AY6E96090atH2UjFNvI2nJmC39nTVLWfPazh010dYtJLSLVeS5WjLTvc",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - Advanced Technology & Planning Co., Ltd. — お問い合わせ - Advanced Technology & Planning Co., Ltd. 株式会社 エーティ・プランニング https://www.atp.co.jp > contact",
+    "url": "https://www.atp.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "Contact Us | ATP Electronics — Contact Us | ATP Electronics ATP Electronics, Inc. https://www.atpinc.com > about > contact-us",
+    "url": "https://www.atpinc.com/jp/about/contact-us",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ CONTACT - 株式会社ATP — お問い合わせ CONTACT - 株式会社ATP 株式会社ATP https://atp-re.com > contact",
+    "url": "https://atp-re.com/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "第14回 ATP 上方番組大賞、TikTok動画も受賞 広がる ... - note 第14回 ATP 上方番組大賞、TikTok動画も受賞 広がる ... - note note https://note.com > ビジネス > マーケティング",
+    "url": "https://note.com/deinko/n/n64adba9e4e28",
+    "pass": 3
+   },
+   {
+    "quote": "第43回 ATP 賞、縦型ショートドラマに門戸 30分以内なら話数 ... 第43回 ATP 賞、縦型ショートドラマに門戸 30分以内なら話数 ... note https://note.com > ビジネス > マーケティング",
+    "url": "https://note.com/deinko/n/n0f1e03c716ac",
+    "pass": 3
+   },
+   {
+    "quote": "ATP Finals Begins. Announcement of #SatoResearch ... - note ATP Finals Begins. Announcement of #SatoResearch ... - note note https://note.com > スポーツ > 硬式テニス",
+    "url": "https://note.com/takefumisato/n/nf2de7d493298?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "ATP ファイナルズに進むのは誰なのか？シナー不在で変わった ... ATP ファイナルズに進むのは誰なのか？シナー不在で変わった ... note https://note.com > スポーツ > 硬式テニス",
+    "url": "https://note.com/takefumisato/n/ne7431e0f3cae",
+    "pass": 3
+   },
+   {
+    "quote": "第5回 私が ATP にならなかった理由｜Nick/野村隆昌PMP,PMI ... 第5回 私が ATP にならなかった理由｜Nick/野村隆昌PMP,PMI ... note https://note.com > キャリア > スキル習得",
+    "url": "https://note.com/nomurat/n/n2202dcb03d05",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "▶ 第14回ATP上方番組大賞、TikTok動画も受賞 広がる「番組」の定義【11/30】｜DEINKO",
+    "url": "https://note.com/deinko/n/n64adba9e4e28",
+    "pass": 3
+   },
+   {
+    "quote": "▶ 第14回ATP上方番組大賞、TikTok動画も受賞 広がる「番組」の定義【11/30】",
+    "url": "https://note.com/deinko/n/n64adba9e4e28",
+    "pass": 3
+   },
+   {
+    "quote": "一般社団法人全日本テレビ番組製作社連盟（ATP）は、関西発の優れた番組を表彰する「第14回ATP上方番組大賞」の受賞作品を発表しました。",
+    "url": "https://note.com/deinko/n/n64adba9e4e28",
+    "pass": 3
+   },
+   {
+    "quote": "2025年10月から2026年9月に制作・放送された作品が対象で、48のエントリーの中から「番組部門」と「短編・コーナー部門」で優秀賞10作品、「新人部門」で3名が選ばれました。",
+    "url": "https://note.com/deinko/n/n64adba9e4e28",
+    "pass": 3
+   },
+   {
+    "quote": "この事業は、SARTRAS（授業目的公衆送信補償金等管理協会）の共通目的基金の助成を受けて行われています。",
+    "url": "https://note.com/deinko/n/n64adba9e4e28",
+    "pass": 3
+   },
+   {
+    "quote": "番組部門では7作品が優秀賞を受賞しました。",
+    "url": "https://note.com/deinko/n/n64adba9e4e28",
+    "pass": 3
+   },
+   {
+    "quote": "ドキュメンタリーでは、結成50年を迎えた漫才コンビの歩みを描くNHK大阪放送局の『オール阪神・巨人 50年の漫才道』（キョウ・クリエイト）が選ばれました。",
+    "url": "https://note.com/deinko/n/n64adba9e4e28",
+    "pass": 3
+   },
+   {
+    "quote": "オール阪神・巨人 50年の漫才道 製作会社：キョウ・クリエイト 放送局：NHK大阪放送局",
+    "url": "https://note.com/deinko/n/n64adba9e4e28",
+    "pass": 3
+   },
+   {
+    "quote": "▶ 第43回ATP賞、縦型ショートドラマに門戸 30分以内なら話数無制限で応募可能に【12/1】｜DEINKO",
+    "url": "https://note.com/deinko/n/n0f1e03c716ac",
+    "pass": 3
+   },
+   {
+    "quote": "▶ 第43回ATP賞、縦型ショートドラマに門戸 30分以内なら話数無制限で応募可能に【12/1】",
+    "url": "https://note.com/deinko/n/n0f1e03c716ac",
+    "pass": 3
+   },
+   {
+    "quote": "一般社団法人全日本テレビ番組製作社連盟（ATP）は、「第43回ATP賞テレビグランプリ」の作品募集を始めました。",
+    "url": "https://note.com/deinko/n/n0f1e03c716ac",
+    "pass": 3
+   },
+   {
+    "quote": "対象は2026年4月から2027年3月までに国内で放送・配信された番組です。",
+    "url": "https://note.com/deinko/n/n0f1e03c716ac",
+    "pass": 3
+   },
+   {
+    "quote": "ドキュメンタリー、情報・バラエティ、ドラマの3部門と新人賞で作品を受け付けます。",
+    "url": "https://note.com/deinko/n/n0f1e03c716ac",
+    "pass": 3
+   },
+   {
+    "quote": "2026年4〜12月分（第Ⅰ期）は2027年1月29日（金）17時、2027年1〜3月分（第Ⅱ期）は3月31日（水）17時です。",
+    "url": "https://note.com/deinko/n/n0f1e03c716ac",
+    "pass": 3
+   },
+   {
+    "quote": "新人賞は1年分をまとめて受け付け、3月31日に締め切ります。",
+    "url": "https://note.com/deinko/n/n0f1e03c716ac",
+    "pass": 3
+   },
+   {
+    "quote": "今回の大きな変更点は、1話30分以内のドラマやシリーズ番組の扱いです。",
+    "url": "https://note.com/deinko/n/n0f1e03c716ac",
+    "pass": 3
+   },
+   {
+    "quote": "ATP Finals Begins. Announcement of #SatoResearch and Alcaraz vs. Medvedev Commentary｜佐藤 武文｜TENNISNOISE テニスを軸に、ラケットスポーツと都市文化を編集する。",
+    "url": "https://note.com/takefumisato/n/nf2de7d493298?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "ATP Finals Begins. Announcement of #SatoResearch and Alcaraz vs. Medvedev Commentary",
+    "url": "https://note.com/takefumisato/n/nf2de7d493298?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "佐藤 武文｜TENNISNOISE テニスを軸に、ラケットスポーツと都市文化を編集する。",
+    "url": "https://note.com/takefumisato/n/nf2de7d493298?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "When the ATP Finals begin, another annual tradition of mine also kicks off.",
+    "url": "https://note.com/takefumisato/n/nf2de7d493298?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This is the 10th year.",
+    "url": "https://note.com/takefumisato/n/nf2de7d493298?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Instead of just following match results, I have been researching apparel, shoes, rackets, strings, overgrips, dampeners, and sometimes even the doubles players.",
+    "url": "https://note.com/takefumisato/n/nf2de7d493298?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Honestly, it is quite a lot of work (laughs).",
+    "url": "https://note.com/takefumisato/n/nf2de7d493298?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "But as I continued, I realized something.",
+    "url": "https://note.com/takefumisato/n/nf2de7d493298?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "ATPファイナルズに進むのは誰なのか？シナー不在で変わったトリノへの道｜佐藤 武文｜TENNISNOISE テニスを軸に、ラケットスポーツと都市文化を編集する。",
+    "url": "https://note.com/takefumisato/n/ne7431e0f3cae",
+    "pass": 3
+   },
+   {
+    "quote": "ATPファイナルズに進むのは誰なのか？シナー不在で変わったトリノへの道",
+    "url": "https://note.com/takefumisato/n/ne7431e0f3cae",
+    "pass": 3
+   },
+   {
+    "quote": "佐藤 武文｜TENNISNOISE テニスを軸に、ラケットスポーツと都市文化を編集する。",
+    "url": "https://note.com/takefumisato/n/ne7431e0f3cae",
+    "pass": 3
+   },
+   {
+    "quote": "シーズン終盤になると気になってくるのが、ATPファイナルズの出場権争いです。",
+    "url": "https://note.com/takefumisato/n/ne7431e0f3cae",
+    "pass": 3
+   },
+   {
+    "quote": "年間を通じて獲得したポイント上位8名だけが立てる舞台。",
+    "url": "https://note.com/takefumisato/n/ne7431e0f3cae",
+    "pass": 3
+   },
+   {
+    "quote": "グランドスラムとはまた違う特別な大会です。",
+    "url": "https://note.com/takefumisato/n/ne7431e0f3cae",
+    "pass": 3
+   },
+   {
+    "quote": "だからこそ、毎年アジアンスウィングのシーズンになると「誰がエリート８に入るのか？」が大きな見どころになります。",
+    "url": "https://note.com/takefumisato/n/ne7431e0f3cae",
+    "pass": 3
+   },
+   {
+    "quote": "そして今年は、例年以上にその争いが面白くなっています。",
+    "url": "https://note.com/takefumisato/n/ne7431e0f3cae",
+    "pass": 3
+   },
+   {
+    "quote": "第5回 私がATPにならなかった理由｜Nick/野村隆昌PMP,PMI-ACP 有限会社システムマネジメントアンドコントロール取締役社長",
+    "url": "https://note.com/nomurat/n/n2202dcb03d05",
+    "pass": 3
+   },
+   {
+    "quote": "Nick/野村隆昌PMP,PMI-ACP 有限会社システムマネジメントアンドコントロール取締役社長",
+    "url": "https://note.com/nomurat/n/n2202dcb03d05",
+    "pass": 3
+   },
+   {
+    "quote": "私は、2003年から、プロジェクトマネジメント協会（Project Management Institute：PMI）のR.E.P.（Registered Education Provider）でしたが、その制度終了時、認定トレーニング・パートナー（Authorized Training Partner：ATP）になる道を選びませんでした。",
+    "url": "https://note.com/nomurat/n/n2202dcb03d05",
+    "pass": 3
+   },
+   {
+    "quote": "制度の存在を知らなかったわけではありません。ATPになれば、PMIが開発した公式教材を使い、PMP試験の受験資格として認められる研修を提供できます。受講者にとっても、その研修が受験要件を満たすかどうかを判断しやすくなります。教育事業者として考えれば、ATPの名称とロゴは、分かりやすい信頼の印になります。",
+    "url": "https://note.com/nomurat/n/n2202dcb03d05",
+    "pass": 3
+   },
+   {
+    "quote": "PMIが嫌いだからではありません。公式教材に価値がないと思っているからでもありません。むしろ、20年以上にわたってPMIのガイドを使い、PMP試験対策を続けてきたからこそ、公式教材を中核として届ける役割に、自分の仕事を限定したくなかったのです。",
+    "url": "https://note.com/nomurat/n/n2202dcb03d05",
+    "pass": 3
+   },
+   {
+    "quote": "第4回 日本語版を読むために、英語版を基準にします",
+    "url": "https://note.com/nomurat/n/n2202dcb03d05",
+    "pass": 3
+   },
+   {
+    "quote": "」では、日本語版を無条件の正本とせず、英語版や原典へ戻って確認する理由を書きました。今回は、その姿勢が、なぜATPにならないという判断につながったのかを整理します。",
+    "url": "https://note.com/nomurat/n/n2202dcb03d05",
+    "pass": 3
+   },
+   {
+    "quote": "私が提供したいのは、コンテンツの配信ではありません。学習者がプロジェクトマネジメントを考えるための材料と方法です。",
+    "url": "https://note.com/nomurat/n/n2202dcb03d05",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "ATP Tour (@atptour) / X ATP Tour (@atptour) / X X https://x.com > atptour",
+    "url": "https://x.com/atptour",
+    "pass": 3
+   },
+   {
+    "quote": "ATP Tour (@atptour) / X ATP Tour (@atptour) / X X https://x.com > atptour > all",
+    "url": "https://x.com/atptour/all",
+    "pass": 3
+   },
+   {
+    "quote": "Highlights by ATP Tour (@atptour) / X Highlights by ATP Tour (@atptour) / X X https://x.com > atptour > highlights",
+    "url": "https://x.com/atptour/highlights",
+    "pass": 3
+   },
+   {
+    "quote": "Articles by ATP Tour (@atptour) / X Articles by ATP Tour (@atptour) / X X https://x.com > atptour > articles",
+    "url": "https://x.com/atptour/articles",
+    "pass": 3
+   },
+   {
+    "quote": "ATP Tour on X : \"Now that's one way to save a break point ... ATP Tour on X : \"Now that's one way to save a break point ... X https://x.com > @atptour",
+    "url": "https://x.com/atptour/status/2119443956492890304",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "ATP Tour - LinkedIn ATP Tour - LinkedIn LinkedIn https://www.linkedin.com > atp-tour",
+    "url": "https://www.linkedin.com/company/atp-tour",
+    "pass": 3
+   },
+   {
+    "quote": "ATP Media - LinkedIn ATP Media - LinkedIn LinkedIn https://uk.linkedin.com > atp-media",
+    "url": "https://uk.linkedin.com/company/atp-media",
+    "pass": 3
+   },
+   {
+    "quote": "Andre Silva - Chief Tour Officer @ ATP Tour - LinkedIn Andre Silva - Chief Tour Officer @ ATP Tour - LinkedIn LinkedIn https://www.linkedin.com > ...",
+    "url": "https://www.linkedin.com/in/andre-silva-3a2799a",
+    "pass": 3
+   },
+   {
+    "quote": "Yash Shah - ATP Tour - LinkedIn Yash Shah - ATP Tour - LinkedIn LinkedIn https://www.linkedin.com > yash-sha...",
+    "url": "https://www.linkedin.com/in/yash-shah-57360216",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "ATP Tour (@ATPTour) - Facebook ATP Tour (@ATPTour) - Facebook Facebook https://www.facebook.com > ... > Sports league",
+    "url": "https://www.facebook.com/ATPTour/",
+    "pass": 3
+   },
+   {
+    "quote": "ATP Tour (@ATPTour) - Mentions | Facebook ATP Tour (@ATPTour) - Mentions | Facebook Facebook https://www.facebook.com > ... > Sports league > ATP Tour",
+    "url": "https://www.facebook.com/ATPTour/mentions/",
+    "pass": 3
+   },
+   {
+    "quote": "How Does ATP Tennis Work - Facebook How Does ATP Tennis Work - Facebook Facebook https://www.facebook.com > how-does-atp-tennis-work",
+    "url": "https://www.facebook.com/fb-answers/how-does-atp-tennis-work/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.k-atp.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.k-atp.com/about-9",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.k-atp.com/about-6",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.k-atp.com/%E9%87%91%E5%B1%9E%E5%90%8D%E5%88%BA%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.k-atp.com/blank-2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.k-atp.com/about-3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.k-atp.com/services-1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.k-atp.com/about-1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.k-atp.com/about-7",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.k-atp.com/projects-7",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.k-atp.com/services-9",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.k-atp.com/%E9%87%91%E5%B1%9E%E5%90%8D%E5%88%BA-nfc%E3%82%AB%E3%83%BC%E3%83%89-%E3%82%B0%E3%83%83%E3%82%BA%E4%BA%8B%E6%A5%AD",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/download/1955-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/10134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atp.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://atp-re.com/company/outline/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mid-tenshoku.com/agency/a-8818/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atptour.com/en/contact-us",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://atptourstore.com/ja/pages/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B-%E7%A7%81%E3%81%9F%E3%81%A1?srsltid=AY6E96090atH2UjFNvI2nJmC39nTVLWfPazh010dYtJLSLVeS5WjLTvc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atp.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/deinko/n/n64adba9e4e28",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/deinko/n/n0f1e03c716ac",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/takefumisato/n/nf2de7d493298?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/takefumisato/n/ne7431e0f3cae",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/atptour",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/atptour/all",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/atptour/highlights",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/atptour/articles",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/atp-tour",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/company/atp-media",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/andre-silva-3a2799a",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/yash-shah-57360216",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ATPTour/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ATPTour/mentions/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/fb-answers/how-does-atp-tennis-work/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/nomurat/n/n2202dcb03d05",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/atptour",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/atptour/status/2119443956492890304",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ATP 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/download/1955-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "http://www.plus-atlas.co.jp/trial.php",
+    "https://www.hotty.co.jp/product/shasyutsuseikei/",
+    "https://www.xeffect.com/small/",
+    "https://www.rd-stuff.com/injectionmolding-lp/",
+    "https://toolless.com/ja/low-volume-enclosure-manufacturing/",
+    "https://www.furutaka-netsel.co.jp/utility/elec_26_small-lot"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ATP 会社概要 事業内容",
+   "results": [
+    "https://www.atp.co.jp/company/",
+    "https://atp-re.com/company/outline/",
+    "https://mid-tenshoku.com/agency/a-8818/",
+    "https://compalyze.co.jp/company/5011201022100",
+    "https://www.big-advance.site/c/137/1382/profile",
+    "https://www.k-atp.com/about-9",
+    "https://job.mynavi.jp/27/pc/search/corp63235/outline.html",
+    "https://metoree.com/companies/6070/",
+    "https://atp-re.com/company/",
+    "https://www.atpinc.com/jp/about/about-atp-electronics"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "ATP お問い合わせ メール",
+   "results": [
+    "https://www.atptour.com/en/contact-us",
+    "https://atptourstore.com/ja/pages/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B-%E7%A7%81%E3%81%9F%E3%81%A1?srsltid=AY6E96090atH2UjFNvI2nJmC39nTVLWfPazh010dYtJLSLVeS5WjLTvc",
+    "https://www.atp.co.jp/contact/",
+    "https://www.atpinc.com/jp/about/contact-us",
+    "https://atp-re.com/contact/",
+    "https://www.paltek.co.jp/semiconductor/maker/atp/inquiry/index.html",
+    "https://atptourexperiences.com/contact-us",
+    "https://www.atplearning.com/contact-us/",
+    "https://atpgolftour.com/atpgoannaijoshinew.html",
+    "https://atptourstore.com/ja/pages/お問い合わせ-私たち"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:note.com ATP",
+   "results": [
+    "https://note.com/deinko/n/n64adba9e4e28",
+    "https://note.com/deinko/n/n0f1e03c716ac",
+    "https://note.com/takefumisato/n/nf2de7d493298?hl=en",
+    "https://note.com/takefumisato/n/ne7431e0f3cae",
+    "https://note.com/ample_robin7948/n/n741f2712bc57?hl=en",
+    "https://note.com/erpninja/n/n223f6856c0a5?hl=en",
+    "https://note.com/tiktok/n/naee5cea537e5",
+    "https://note.com/battle_research/n/n6d18f9fbe537?hl=en",
+    "https://note.com/guruguru_tennis/n/n151e4ff28d9b",
+    "https://note.com/lymph_yurufuwa/n/n5aebcb95d09b"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com ATP",
+   "results": [
+    "https://x.com/atptour",
+    "https://x.com/atptour/all",
+    "https://x.com/atptour/highlights",
+    "https://x.com/atptour/articles",
+    "https://x.com/atptour/status/2115202390009799093",
+    "https://x.com/ATPChallenger",
+    "https://x.com/ATPMedia",
+    "https://x.com/atptour/reposts",
+    "https://x.com/atptour/status/2105561188063232361",
+    "https://x.com/AtpLive"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com ATP",
+   "results": [
+    "https://www.linkedin.com/company/atp-tour",
+    "https://uk.linkedin.com/company/atp-media",
+    "https://www.linkedin.com/in/andre-silva-3a2799a",
+    "https://www.linkedin.com/in/yash-shah-57360216",
+    "https://mc.linkedin.com/jobs/view/key-accounts-specialist-partnerships-at-atp-tour-4192400934",
+    "https://www.linkedin.com/in/fernando-sanchez-7b8b5248",
+    "https://www.linkedin.com/pulse/levelling-up-atp-1000-series-contest-tennis-audiences-davin-mirde",
+    "https://mc.linkedin.com/jobs/view/senior-specialist-tournament-relations-at-atp-tour-4094751247",
+    "https://www.linkedin.com/in/brett-byron-99778632",
+    "https://www.linkedin.com/company/atp"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com ATP",
+   "results": [
+    "https://www.facebook.com/ATPTour/",
+    "https://www.facebook.com/ATPTour/mentions/",
+    "https://www.facebook.com/fb-answers/how-does-atp-tennis-work/",
+    "https://www.facebook.com/TennisTV/videos/point-of-the-year-tennis-tennistv-ruud-davidovichfokina-atp/1615281156542332/",
+    "https://www.facebook.com/ATPTour/videos/back-home-and-dialed-in-atp-tour-players-are-ready-for-the-north-american-swing/1566745831462413/",
+    "https://www.facebook.com/fb-answers/what-is-atp-in-tennis-stand-for/",
+    "https://www.facebook.com/ATPTour/videos/built-for-the-next-generation-on-and-off-the-court-discover-the-pif-atp-next-gen/941932308740239/",
+    "https://www.facebook.com/nittoatpfinals/",
+    "https://www.facebook.com/ATPTour/posts/everything-you-need-to-know-about-the-prestigious-atp-no-club-including-exclusiv/1724202082396976/",
+    "https://www.facebook.com/ATPTour/about/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ATP note 社長",
+   "results": [
+    "https://www.atptour.com/en/media/daily-media-notes",
+    "https://note.com/nomurat/n/n2202dcb03d05",
+    "https://www.atptour.com/en/news/atp-appoints-eno-polo-chief-executive-officer",
+    "https://x.com/sadaaki",
+    "https://www.youtube.com/watch?v=ukDOPFuGGAU",
+    "https://www.atptour.com/en/corporate/people-and-culture",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://note.com/jgc_parallel/n/n1cfaef6858bd",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ATP X 投稿",
+   "results": [
+    "https://x.com/atptour",
+    "https://x.com/atptour/status/2119443956492890304",
+    "https://www.atptour.com/en/corporate/rulebook",
+    "https://www.instagram.com/atptour/",
+    "https://x.com/ATPMedia",
+    "https://atpmedia.tv/",
+    "https://www.facebook.com/ATPTour/",
+    "https://www.tiktok.com/@atptour",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3874471/",
+    "https://x.com/ATP9140/with_replies"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部27頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部27頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部27頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部27頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部27頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部27頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部27頁・検索9回）",
+  "取扱製品": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部27頁・検索9回）"
+ }
+}

@@ -1,0 +1,384 @@
+{
+ "name": "華茂精工有限公司",
+ "aliases": [],
+ "context": "旧営業リスト｜Carbon Composite/CFRP｜未接触",
+ "researched_at": "2026-12-01T15:59:08.611578+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "華茂精工有限公司 - 公司登記查詢中心 — 華茂精工有限公司 FARMAO CORP. 統編:24589937,地址:臺中市神岡區社口里社口街336巷1號",
+    "url": "https://www.findcompany.com.tw/華茂精工有限公司",
+    "pass": 3
+   },
+   {
+    "quote": "華茂精工有限公司｜官司訴訟紀錄・工商登記查詢（統一編號 24589937）... — 如何查詢華茂精工有限公司的工商登記資料？ 在法律人 LawPlayer 搜尋「華茂精工有限公司」或統一編號「24589937」，即可查看公司登記、資本額、董監事名單、所營事業及判決書紀錄。 資料來源為經濟部商業司與財政部。",
+    "url": "https://lawplayer.com/company/24589937",
+    "pass": 3
+   },
+   {
+    "quote": "華茂精工有限公司 - alltwcompany.com — 華茂精工有限公司位於台中市神岡區，營業登記地址:台中市神岡區社口里社口街336巷1號，華茂精工有限公司的統一編號:24589937，營業稅籍分類屬於塑膠原料批發，華茂精工有限公司的負責人是林莉娟，資本額:5,000,000元，商業司營業登記狀態:核准設立",
+    "url": "https://alltwcompany.com/nd-C-24589937-華茂精工有限公司.html",
+    "pass": 3
+   },
+   {
+    "quote": "華茂精工有限公司｜統編24589937｜負責人林莉娟｜公司登記資料 — 華茂精工有限公司，統一編號 24589937，登記負責人林莉娟，登記行業「塑膠原料批發」，登記地址位於臺中市神岡區社口街336巷1號，2014 年（民國 103 年）核准設立。",
+    "url": "https://mygov.tw/company/24589937",
+    "pass": 3
+   },
+   {
+    "quote": "華茂精工有限公司 · 林莉娟 · 臺中市神岡區社口里社口街336巷1號華茂精工有限公司｜官司訴訟紀錄・工商登記查詢（統一編號 24589937）...華茂精工有限公司-公司登記查詢 (台灣) — 華茂精工有限公司 統一編號為 24589937. 代表負責人為 林莉娟. 所在地為臺中市神岡區社口里社口街336巷1號。 如何查詢華茂精工有限公司的工商登記資料？ 在法律人 LawPlayer 搜尋「華茂精工有限公司」或統一編號「24589937」，即可查看公司登記、資本額、董監事名單、所營事業及判決書紀錄。 資料來源為經濟部商業司與財政部。 華茂精工有限公司的商業情報,代表人:林莉娟,地址:臺中市神岡區社口里社口街336巷1號,統編:24589937,資本額:3,000,000,董監事:林莉娟,設立日期:103年07月24日,營業項目:管理顧問業,其他化學製品批發業,紡織顧問業,其他顧問服務業,",
+    "url": "https://opengovtw.com/ban/24589937",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.findcompany.com.tw/%E8%8F%AF%E8%8C%82%E7%B2%BE%E5%B7%A5%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://lawplayer.com/company/24589937",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://farmost-tech.com/",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.teammax.com.tw/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.findcompany.com.tw/%E8%8F%AF%E8%8C%82%E7%B2%BE%E5%B7%A5%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://alltwcompany.com/nd-C-24589937-%E8%8F%AF%E8%8C%82%E7%B2%BE%E5%B7%A5%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mygov.tw/company/24589937",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://opengovtw.com/ban/24589937",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.dmgmori.com/news-and-media/customer-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://highvaluemanufacturingconsulting.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://compworth.com/company/founded",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/483534-37",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tooljunction.io/ai-tools/codeium/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/sumsub",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "華茂精工有限公司",
+   "results": [
+    "https://findbiz.nat.gov.tw/fts/company/24589937",
+    "https://twincn.com/item.aspx?no=24589937",
+    "https://info.technews.tw/company/24589937-%E8%8F%AF%E8%8C%82%E7%B2%BE%E5%B7%A5%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8",
+    "https://www.104.com.tw/company/aoj5e80",
+    "https://www.farmost-tech.com/yellowpageMobile/info.html",
+    "https://www.huamod.com/",
+    "https://www.taiwanhandtools.com.tw/html/company_detial.php?PKey=487",
+    "https://www.1111.com.tw/corp/68987939/",
+    "https://bestpride.com.tw/",
+    "https://www.findcompany.com.tw/華茂精工有限公司"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "株式会社華茂精工有限公司",
+   "results": [
+    "https://wahmou.com.cn/gywm",
+    "https://wahmou.com.cn/sy",
+    "https://www.qcc.com/firm/f923534ee2dcc6b690aa8a4e13b5379d.html",
+    "https://farmost-tech.com/",
+    "https://baike.baidu.com/item/广东华茂精密制造股份有限公司/63347063",
+    "https://kamo.co.jp/company/outline",
+    "https://www.104.com.tw/company/1a2x6bizx5"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "華茂精工有限公司 株式会社",
+   "results": [
+    "http://www.hanashige.jp/",
+    "https://kamo.co.jp/company/outline",
+    "https://www.kamo-japan.com/",
+    "https://www.kamo-japan.com/Pg700",
+    "https://wahmou.com.cn/sy",
+    "https://wahmou.com.cn/gywm",
+    "https://www.farmost-tech.com/info.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "華茂精工有限公司 日本 導入",
+   "results": [
+    "https://www.findcompany.com.tw/華茂精工有限公司",
+    "https://lawplayer.com/company/24589937",
+    "https://farmost-tech.com/",
+    "https://www.teammax.com.tw/",
+    "https://tazmo.co.jp/en/",
+    "https://www.homag.com/ja",
+    "https://www.ieatpe.org.tw/TMKB/ebook/magazine.aspx?id=12772"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "華茂精工有限公司 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "華茂精工有限公司 Japan",
+   "results": [
+    "https://www.findcompany.com.tw/華茂精工有限公司",
+    "https://alltwcompany.com/nd-C-24589937-華茂精工有限公司.html",
+    "https://mygov.tw/company/24589937",
+    "https://opengovtw.com/ban/24589937",
+    "https://lawplayer.com/company/24589937",
+    "https://www.companys.com.tw/24589937",
+    "https://farmost-tech.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "華茂精工有限公司 manufacturing customer case study",
+   "results": [
+    "https://en.dmgmori.com/news-and-media/customer-stories",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://highvaluemanufacturingconsulting.com/case-studies/",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://e.huawei.com/en/case-studies",
+    "https://kpmg.com/in/en/services/kpmg-case-studies.html",
+    "https://cdn2.hubspot.net/hubfs/2612720/Case+Studies+PDFs/Manufacturing+Cloud+Customer+Portal.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "華茂精工有限公司 white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.servicenow.com/partners.html",
+    "https://upcloud.com/partner-program/",
+    "https://www.vizrt.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "華茂精工有限公司 founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/founded",
+    "https://pitchbook.com/profiles/company/483534-37",
+    "https://www.tooljunction.io/ai-tools/codeium/company",
+    "https://getlatka.com/companies/sumsub",
+    "https://corpdigest.com/company/bmo",
+    "https://xinsanban.eastmoney.com/Article/NoticeContent?id=AN202608251828427018",
+    "https://pilu.tianyancha.com/announcement/db4450a0f40fcf878f45b47b431500ff"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 華茂精工有限公司",
+   "results": [
+    "https://note.com/madayumiko_0516",
+    "https://note.com/eager_tiger5557",
+    "https://note.com/dashboard",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/taida_reizi/n/ncf7255a9db72",
+    "https://note.com/yaosame/n/na6c517dc018d"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 華茂精工有限公司",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com 華茂精工有限公司",
+   "results": [
+    "https://tw.linkedin.com/company/teammax-corp",
+    "https://www.linkedin.com/pub/dir/華茂/陳",
+    "https://tw.linkedin.com/in/eric華茂-陳-3957a9118",
+    "https://za.linkedin.com/company/mibfa",
+    "https://www.linkedin.com/",
+    "https://ch.linkedin.com/in/vasee-moorthy-md-phd-21791599",
+    "https://cz.linkedin.com/in/bartlomiej-zbigniew-bornus-663579133"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 華茂精工有限公司",
+   "results": [
+    "https://www.facebook.com/huamao528/",
+    "https://www.facebook.com/Hwamao1996/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/profile.php/?id=61572015332818",
+    "https://www.facebook.com/p/華茂興業有限公司-100063801670566/",
+    "https://www.facebook.com/Hwamao1996/services/",
+    "https://www.facebook.com/MaxChangeROI/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "華茂精工有限公司 note 社長",
+   "results": [
+    "https://www.findcompany.com.tw/華茂精工有限公司",
+    "https://opengovtw.com/ban/24589937",
+    "https://lawplayer.com/company/24589937",
+    "https://mygov.tw/company/24589937",
+    "https://www.companys.com.tw/24589937",
+    "https://alltwcompany.com/nd-C-24589937-華茂精工有限公司.html",
+    "https://teamtaiwan.info/24589937"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "華茂精工有限公司 X 投稿",
+   "results": [
+    "https://www.findcompany.com.tw/華茂精工有限公司",
+    "https://opengovtw.com/ban/24589937",
+    "https://mygov.tw/company/24589937",
+    "https://lawplayer.com/company/24589937",
+    "https://alltwcompany.com/nd-C-24589937-華茂精工有限公司.html",
+    "https://info.technews.tw/company/24589937-華茂精工有限公司",
+    "https://farmost-tech.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索15回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索15回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索15回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索15回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索15回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索15回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索15回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索15回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索15回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索15回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索15回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索15回）"
+ }
+}

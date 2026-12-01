@@ -1,0 +1,473 @@
+{
+ "name": "有限会社臼田精工",
+ "aliases": [],
+ "context": "ipros_all:オーダーメイド",
+ "researched_at": "2026-12-01T15:49:11.122875+00:00",
+ "official_url": "https://usudaseiko.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒501-3924 岐阜県関市迫間624番地",
+    "url": "https://usudaseiko.com/company/index.html",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "臼田幸治",
+    "url": "https://usudaseiko.com/company/index.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "社員数",
+    "value": "14名",
+    "url": "https://usudaseiko.com/company/index.html",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "納入先・取引先",
+    "value": "(株)アイキテック／アサヒフォージ(株)／愛同工業(株)／(株)飯田工業／(株)エイト工業／(株)オティックス／(株)オンダ製作所／（株）甲府明電舎／九州武蔵精密(株)／(株)三宝フォージング／新日本金属工業(株)／真和工業（株）／（株）関ヶ原製作所／第一ビニール（株）／ダイキャスト東和産業（株）／大東工業（株）／大同プレーンベアリング（株）／大同メタル工業（株）／知多鋼業（株）／蔦機械金属（株）／ＴＰＲ（株）／（株）トウチュウ／中日本ダイカスト工業（株）／富士精密（株）／藤田裸子工業(株)／ブリヂストンフローテック（株）／碧海工機（株）／北勢ダイキャスト工業（株）／（株）水生活製作所／水谷産業（株）／三井金属ダイカスト（株）／名光精機（株）／柳河精機（株）／（株）Ｂ.Ｆ.Ｃ／（株）ＴＹＫ／アドバンス電気工業（株）／（株）日本パーツ製作所／岐阜機械商事(株)／三五商事(株)／（株）新栄商會／ダイドー（株）／（株）東海理化クリエイト／東商（株）／東洋機械金属（株）／（株）フジイ金型／（株）山善／吉田機械興業（株） その他150 社以上（順不同）",
+    "url": "https://usudaseiko.com/company/index.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "承るほとんどの案件がオーダーメイドの為、いつも挑戦の連続です",
+    "url": "https://usudaseiko.com/",
+    "pass": 1
+   },
+   {
+    "quote": "スプレー塗布ロボット、取り出しロボット、自動トリミングプレス、返り材投入装置は弊社標準仕様をご用意しておりますが、ユーザー様のご要望に合わせてオーダーメイドでのご提案も可能です",
+    "url": "https://usudaseiko.com/business/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "構築提案から製造までを一貫して行い、そのほとんどがオーダーメイド",
+    "url": "https://mono.ipros.com/company/detail/2116175/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "有限会社 臼田精工ではロボットシステムや自動化装置・専用機、治具工具などの構築提案から製造までを一貫して行います",
+    "url": "https://usudaseiko.com/",
+    "pass": 1
+   },
+   {
+    "quote": "様々なロボットシステムや自動化装置・専用機、治具工具などの構築提案から製造までを一貫して行います",
+    "url": "https://usudaseiko.com/",
+    "pass": 1
+   },
+   {
+    "quote": "特にアルミダイカストの周辺設備構築に特化しており、スプレーロボット・取り出しロボット・トリミングプレス・トリミングプレス型など、多くのダイカストメーカー様にご採用いただいております",
+    "url": "https://usudaseiko.com/",
+    "pass": 1
+   },
+   {
+    "quote": "事業紹介 | 有限会社 臼田精工ではロボットシステムや自動化装置・専用機、治具工具などの構築提案から製造までを一貫して行います",
+    "url": "https://usudaseiko.com/business/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "スプレー塗布ロボット、取り出しロボット、自動トリミングプレス、返り材投入装置は弊社標準仕様をご用意しておりますが、ユーザー様のご要望に合わせてオーダーメイドでのご提案も可能です",
+    "url": "https://usudaseiko.com/business/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "近年はトリミングプレス後のバリ取りロボットや、バリ取り装置、ショット機などの次工程インライン化のご要望も多くなっていますが、それらも一括でご提案が可能です",
+    "url": "https://usudaseiko.com/business/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "近年では産業用ロボットを使用する事案も多くなっておりますが、弊社では2000年頃からロボットの取り扱いを始めており、効果的な導入のご提案が可能です",
+    "url": "https://usudaseiko.com/business/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "企業情報 | 有限会社 臼田精工ではロボットシステムや自動化装置・専用機、治具工具などの構築提案から製造までを一貫して行います",
+    "url": "https://usudaseiko.com/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "採用情報 | 有限会社 臼田精工ではロボットシステムや自動化装置・専用機、治具工具などの構築提案から製造までを一貫して行います",
+    "url": "https://usudaseiko.com/recruit/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "私の父が自宅の車庫にフライスを置き、部品や治具の製作を始めました",
+    "url": "https://usudaseiko.com/recruit/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "③電気設計、試運転調整、ロボット教示",
+    "url": "https://usudaseiko.com/recruit/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "様々なロボットシステムや自動化装置、専用機、治具工具などの",
+    "url": "https://mono.ipros.com/company/detail/2116175/",
+    "pass": 3
+   },
+   {
+    "quote": "特にアルミダイカストの周辺設備構築に特化しており、スプレーロボット・",
+    "url": "https://mono.ipros.com/company/detail/2116175/",
+    "pass": 3
+   },
+   {
+    "quote": "取り出しロボット・トリミングプレス・トリミングプレス型など、",
+    "url": "https://mono.ipros.com/company/detail/2116175/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2116175/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/2116175/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "臼田精工 | 企業 情報 - イプロス ものづくり — 臼田精工 | 企業 情報 - イプロス ものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2116175/",
+    "pass": 3
+   },
+   {
+    "quote": "有限 会社 臼田精工 ではロボットシステムや自動化装置・専用 ... — 有限 会社 臼田精工 ではロボットシステムや自動化装置・専用 ... usudaseiko.com https://usudaseiko.com",
+    "url": "https://usudaseiko.com/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社 臼田精工 （岐阜県）の 会社概要 ・役員 | Compalyze — 有限会社 臼田精工 （岐阜県）の 会社概要 ・役員 | Compalyze Compalyze https://compalyze.co.jp > 企業検索 > 機械・設備",
+    "url": "https://compalyze.co.jp/company/4200002019551",
+    "pass": 3
+   },
+   {
+    "quote": "有限 会社臼田精工 | 加工 会社 ナビ - 営業製作所 — 有限 会社臼田精工 | 加工 会社 ナビ - 営業製作所 営業製作所株式会社 https://eigyo-mfg.com > TOP > 岐阜県の加工会社",
+    "url": "https://eigyo-mfg.com/service/navi/company/e2cermJ2XcMn",
+    "pass": 3
+   },
+   {
+    "quote": "有限 会社臼田精工 | 関の工場参観日 — 有限 会社臼田精工 | 関の工場参観日 関の工場参観日 https://kojosankanbi.jp > factories",
+    "url": "https://kojosankanbi.jp/factories/2026_005",
+    "pass": 3
+   },
+   {
+    "quote": "プライバシーポリシー | 有限会社 臼田精工 ではロボット ... — プライバシーポリシー | 有限会社 臼田精工 ではロボット ... usudaseiko.com https://usudaseiko.com > プライバシーポリシー",
+    "url": "https://usudaseiko.com/privacy-policy/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "臼田精工 | 企業情報 - イプロス ものづくり — 臼田精工 | 企業情報 - イプロス ものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2116175/",
+    "pass": 3
+   },
+   {
+    "quote": "(有) 臼田精工 (USUDA WORKS Co.,ltd.) | Seki-shi Gifu - Facebook — (有) 臼田精工 (USUDA WORKS Co.,ltd.) | Seki-shi Gifu - Facebook Facebook https://www.facebook.com > ... > Industrial Company",
+    "url": "https://www.facebook.com/p/%E6%9C%89%E8%87%BC%E7%94%B0%E7%B2%BE%E5%B7%A5USUDA-WORKS-Coltd-100064067740359/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "異業種参入、面白いですね。FANUCの使い手： 本業の自動化機械製造の... 若生幸也@公共政策シンクタンク (@twakao). 10 likes 600 views. 異業種参入、面白いですね。 FANUCの使い手： 本業の自動化機械製造の技、バナナ栽培に 岐阜県関市の臼田精工、農園名「萬笑園」に込めた思いとは：中日新聞Web",
+    "url": "https://x.com/twakao/status/2038534194532384926",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "(有) 臼田精工 (USUDA WORKS Co.,ltd.) | Seki-shi Gifu - Facebook (有) 臼田精工 (USUDA WORKS Co.,ltd.) | Seki-shi Gifu - Facebook Facebook https://www.facebook.com > ... > Industrial Company",
+    "url": "https://www.facebook.com/p/%E6%9C%89%E8%87%BC%E7%94%B0%E7%B2%BE%E5%B7%A5USUDA-WORKS-Coltd-100064067740359/",
+    "pass": 3
+   },
+   {
+    "quote": "参加企業紹介 vol.03 有限会社 臼田精工 ｜関市 工場の機械 ... 参加企業紹介 vol.03 有限会社 臼田精工 ｜関市 工場の機械 ... Facebook https://www.facebook.com > kojo.sankanbi.seki > posts",
+    "url": "https://www.facebook.com/kojo.sankanbi.seki/posts/-%E5%8F%82%E5%8A%A0%E4%BC%81%E6%A5%AD%E7%B4%B9%E4%BB%8B-vol03%E6%9C%89%E9%99%90%E4%BC%9A%E7%A4%BE%E8%87%BC%E7%94%B0%E7%B2%BE%E5%B7%A5%E9%96%A2%E5%B8%82-%E5%B7%A5%E5%A0%B4%E3%81%AE%E6%A9%9F%E6%A2%B0%E3%81%A5%E3%81%8F%E3%82%8A%E3%81%A8%E3%83%90%E3%83%8A%E3%83%8A%E8%BE%B2%E5%9C%92%E4%B8%80%E8%A6%8B%E9%96%A2%E4%BF%82%E3%81%AA%E3%81%95%E3%81%9D%E3%81%86%E3%81%AA2%E3%81%A4%E3%82%92%E3%81%A4%E3%81%AA%E3%81%90%E6%8A%80%E8%A1%93%E3%81%A8%E3%81%AF%E5%B7%A5%E5%A0%B4%E3%81%A7%E4%BD%BF%E3%82%8F%E3%82%8C%E3%82%8B%E8%87%AA%E5%8B%95%E5%8C%96%E7%9C%81%E4%BA%BA%E5%8C%96%E8%A8%AD%E5%82%99%E3%82%92%E8%A3%BD%E9%80%A0%E3%81%99%E3%82%8B%E6%9C%89%E9%99%90%E4%BC%9A/1902325704483464/",
+    "pass": 3
+   },
+   {
+    "quote": "臼田精工 - Home | Facebook 臼田精工 - Home | Facebook Facebook https://www.facebook.com > ...",
+    "url": "https://www.facebook.com/508377419245842",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://usudaseiko.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://usudaseiko.com/business/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://usudaseiko.com/company/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://usudaseiko.com/recruit/index.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/10134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2116175/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compalyze.co.jp/company/4200002019551",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2116175/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/p/%E6%9C%89%E8%87%BC%E7%94%B0%E7%B2%BE%E5%B7%A5USUDA-WORKS-Coltd-100064067740359/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/twakao/status/2038534194532384926",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/%E6%9C%89%E8%87%BC%E7%94%B0%E7%B2%BE%E5%B7%A5USUDA-WORKS-Coltd-100064067740359/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kojo.sankanbi.seki/posts/-%E5%8F%82%E5%8A%A0%E4%BC%81%E6%A5%AD%E7%B4%B9%E4%BB%8B-vol03%E6%9C%89%E9%99%90%E4%BC%9A%E7%A4%BE%E8%87%BC%E7%94%B0%E7%B2%BE%E5%B7%A5%E9%96%A2%E5%B8%82-%E5%B7%A5%E5%A0%B4%E3%81%AE%E6%A9%9F%E6%A2%B0%E3%81%A5%E3%81%8F%E3%82%8A%E3%81%A8%E3%83%90%E3%83%8A%E3%83%8A%E8%BE%B2%E5%9C%92%E4%B8%80%E8%A6%8B%E9%96%A2%E4%BF%82%E3%81%AA%E3%81%95%E3%81%9D%E3%81%86%E3%81%AA2%E3%81%A4%E3%82%92%E3%81%A4%E3%81%AA%E3%81%90%E6%8A%80%E8%A1%93%E3%81%A8%E3%81%AF%E5%B7%A5%E5%A0%B4%E3%81%A7%E4%BD%BF%E3%82%8F%E3%82%8C%E3%82%8B%E8%87%AA%E5%8B%95%E5%8C%96%E7%9C%81%E4%BA%BA%E5%8C%96%E8%A8%AD%E5%82%99%E3%82%92%E8%A3%BD%E9%80%A0%E3%81%99%E3%82%8B%E6%9C%89%E9%99%90%E4%BC%9A/1902325704483464/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/508377419245842",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "臼田精工 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://mono.ipros.com/cg2/%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E7%94%9F%E7%94%A3/",
+    "https://partners.solize.com/manufacturing/technology/rapid-mold",
+    "https://orangedesign.co.jp/business_content/production/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://www.yasuhisa.co.jp/metal_processing_prototype/",
+    "https://www.youtube.com/watch?v=hUn4tT9VgWU",
+    "https://usudaseiko.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "臼田精工 会社概要 事業内容",
+   "results": [
+    "https://mono.ipros.com/company/detail/2116175/",
+    "https://usudaseiko.com/index.html",
+    "https://compalyze.co.jp/company/4200002019551",
+    "https://eigyo-mfg.com/service/navi/company/e2cermJ2XcMn",
+    "https://kojosankanbi.jp/factories/2026_005",
+    "https://www.buffett-code.com/company/aktbdh66fa/",
+    "https://usudaseiko.com/recruit/index.html",
+    "https://www.facebook.com/p/%E6%9C%89%E8%87%BC%E7%94%B0%E7%B2%BE%E5%B7%A5USUDA-WORKS-Coltd-100064067740359/",
+    "https://www.fanuc.co.jp/ja/product/robot/article/np202509-09.html",
+    "https://usudaseiko.com/business/index.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "臼田精工 お問い合わせ メール",
+   "results": [
+    "https://usudaseiko.com/privacy-policy/index.html",
+    "https://mono.ipros.com/company/detail/2116175/",
+    "https://www.facebook.com/p/%E6%9C%89%E8%87%BC%E7%94%B0%E7%B2%BE%E5%B7%A5USUDA-WORKS-Coltd-100064067740359/",
+    "http://usudasouken.com/mail.html",
+    "http://www.usuda.co.jp/contact.html",
+    "https://kojosankanbi.jp/factories/2026_005",
+    "https://eigyo-mfg.com/service/navi/company/e2cermJ2XcMn",
+    "https://ushioseiko.com/contact/",
+    "https://www.ozak.co.jp/contact/",
+    "https://usudaseiko.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com 臼田精工",
+   "results": [
+    "https://note.com/clipcorporation/n/n1c9bfdb464b5",
+    "https://note.com/m_usuda",
+    "https://note.com/hiroshiusuda/n/n9d0984aad12e?hl=en",
+    "https://note.com/hiroshiusuda/n/nbe9aa6e23898?hl=en",
+    "https://note.com/usuda_y/n/nc685db959f37",
+    "https://note.com/startuppers/n/nbf14d6d8a88c",
+    "https://note.com/hiroshiusuda/n/n882baaa358d9?hl=en",
+    "https://note.com/usuda_y/n/n437093b5a0c4"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:x.com 臼田精工",
+   "results": [
+    "https://x.com/keiryoukeisoku",
+    "https://x.com/sonoda51",
+    "https://x.com/kobababababa12",
+    "https://x.com/twakao/status/2038534194532384926",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/inuinu3usuta3",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://x.com/sanadaseiko",
+    "https://x.com/usudayasushi",
+    "https://x.com/dScH9p1zL07jbBu"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com 臼田精工",
+   "results": [
+    "https://www.linkedin.com/pub/dir/Cameron/Doan",
+    "https://jp.linkedin.com/pub/dir/Kouji/Kouji/jp-0-%E6%97%A5%E6%9C%AC?trk=public_profile_samename-see-all-local",
+    "https://jp.linkedin.com/in/taichi-nakayama-48ab39ba"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 3
+  },
+  {
+   "query": "site:facebook.com 臼田精工",
+   "results": [
+    "https://www.facebook.com/p/%E6%9C%89%E8%87%BC%E7%94%B0%E7%B2%BE%E5%B7%A5USUDA-WORKS-Coltd-100064067740359/",
+    "https://www.facebook.com/kojo.sankanbi.seki/posts/-%E5%8F%82%E5%8A%A0%E4%BC%81%E6%A5%AD%E7%B4%B9%E4%BB%8B-vol03%E6%9C%89%E9%99%90%E4%BC%9A%E7%A4%BE%E8%87%BC%E7%94%B0%E7%B2%BE%E5%B7%A5%E9%96%A2%E5%B8%82-%E5%B7%A5%E5%A0%B4%E3%81%AE%E6%A9%9F%E6%A2%B0%E3%81%A5%E3%81%8F%E3%82%8A%E3%81%A8%E3%83%90%E3%83%8A%E3%83%8A%E8%BE%B2%E5%9C%92%E4%B8%80%E8%A6%8B%E9%96%A2%E4%BF%82%E3%81%AA%E3%81%95%E3%81%9D%E3%81%86%E3%81%AA2%E3%81%A4%E3%82%92%E3%81%A4%E3%81%AA%E3%81%90%E6%8A%80%E8%A1%93%E3%81%A8%E3%81%AF%E5%B7%A5%E5%A0%B4%E3%81%A7%E4%BD%BF%E3%82%8F%E3%82%8C%E3%82%8B%E8%87%AA%E5%8B%95%E5%8C%96%E7%9C%81%E4%BA%BA%E5%8C%96%E8%A8%AD%E5%82%99%E3%82%92%E8%A3%BD%E9%80%A0%E3%81%99%E3%82%8B%E6%9C%89%E9%99%90%E4%BC%9A/1902325704483464/",
+    "https://www.facebook.com/508377419245842",
+    "https://www.facebook.com/kiyoshi.yamashita.58/posts/tawawa%E3%81%B6%E3%81%A9%E3%81%86%E3%81%AE%E6%A3%AE%E3%81%8B%E3%82%89%E5%A4%9A%E8%B3%80%E5%9D%82%E6%9E%97%E9%81%93%E3%82%92%E5%8C%97%E9%80%B2321%E3%81%AB%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%81%97%E3%81%9F%E3%81%B0%E3%81%8B%E3%82%8A%E3%81%AE%E3%83%90%E3%83%8A%E3%83%8A%E3%82%B9%E3%83%A0%E3%83%BC%E3%82%B8%E3%83%BC%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89tawawa%E3%81%95%E3%82%93%E3%81%AB%E7%AB%8B%E3%81%A1%E5%AF%84%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F%E4%B8%B8%E3%81%94%E3%81%A8%E3%83%90%E3%83%8A%E3%83%8A%E3%82%B9%E3%83%A0%E3%83%BC%E3%82%B8%E3%83%BC%E3%81%AF%E6%BF%83%E5%8E%9A%E3%81%AA%E3%83%90%E3%83%8A/3854894021307992/",
+    "https://www.facebook.com/koujiusuda/posts/%E5%87%BA%E5%BA%97%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B-11%E6%9C%8814%E6%97%A5%E5%9C%9F%E3%81%AF-%E9%96%A2%E3%81%AE%E5%B7%A5%E5%A0%B4%E5%8F%82%E8%A6%B3%E6%97%A5-%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%83%E3%83%88%E3%81%AB%E5%87%BA%E5%BA%97%E3%81%97%E3%81%BE%E3%81%99-%E5%AE%9F%E3%81%AF%E4%BB%8A%E5%9B%9E%E8%87%BC%E7%94%B0%E7%B2%BE%E5%B7%A5%E3%81%A8%E3%81%97%E3%81%A6%E3%82%82%E5%88%9D%E3%82%81%E3%81%A6-11%E6%9C%8813%E6%97%A5%E9%87%9114%E6%97%A5%E5%9C%9F%E3%81%AE2%E6%97%A5%E9%96%93-%E9%96%A2%E3%81%AE%E5%B7%A5%E5%A0%B4%E5%8F%82%E8%A6%B3%E6%97%A5%E3%81%AB%E5%8F%82%E5%8A%A0%E3%81%97/10241788760033573/",
+    "https://www.facebook.com/kiyoshi.yamashita.58/photos/3854894004641327/",
+    "https://www.facebook.com/p/%E3%81%B5%E3%81%A9%E3%81%86%E3%81%AE%E6%A3%AE%E3%83%88%E3%83%AC%E3%82%A4%E3%83%AB%E3%83%A9%E3%83%B3%E3%83%8A%E3%83%BC%E3%82%BA%E5%8D%94%E4%BC%9A202508-61579094200607/",
+    "https://www.facebook.com/ainsoph.ripple.tateshina/posts/%E8%87%AA%E5%AE%B6%E8%A3%BD%E3%83%AC%E3%83%A2%E3%83%8D%E3%83%BC%E3%83%89-%E3%82%A2%E3%82%A4%E3%83%B3%E3%82%BD%E3%83%95-%E3%82%A2%E3%82%A4%E3%83%B3%E3%82%BD%E3%83%95%E3%83%AA%E3%83%97%E3%83%AB-%E8%93%BC%E7%A7%91%E3%83%A9%E3%83%B3%E3%83%81-veganburger-%E3%82%B0%E3%83%AB%E3%83%86%E3%83%B3%E3%83%95%E3%83%AA%E3%83%BC%E3%82%B9%E3%82%A4%E3%83%BC%E3%83%84-ainsoph/793005140139985/",
+    "https://www.facebook.com/sekicity/posts/%E4%BB%8A%E6%B3%89%E7%94%B1%E7%B4%80%E9%9B%84%E3%81%95%E3%82%93%E5%8F%99%E5%8B%B2%E5%8F%97%E7%AB%A0-%E8%B1%8A%E5%AE%9F%E7%B2%BE%E5%B7%A5%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E5%8F%96%E7%B7%A0%E5%BD%B9%E4%BC%9A%E9%95%B7%E3%81%AE%E4%BB%8A%E6%B3%89%E7%94%B1%E7%B4%80%E9%9B%84%E3%81%95%E3%82%93%E3%81%8C%E4%BB%A4%E5%92%8C8%E5%B9%B4%E6%98%A5%E3%81%AE%E5%8F%99%E5%8B%B2%E3%81%A7%E6%97%AD%E6%97%A5%E5%8D%98%E5%85%89%E7%AB%A0%E3%82%92%E5%8F%97%E7%AB%A0%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%81%93%E3%81%AE%E3%81%93%E3%81%A8%E3%81%AE%E5%A0%B1%E5%91%8A%E3%81%AB26%E6%97%A5%E5%B8%82%E9%95%B7%E3%81%AE%E5%85%83%E3%82%92%E3%81%94%E8%A8%AA%E5%95%8F%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%BE/1455054473314766/",
+    "https://www.facebook.com/100064067740359/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "臼田精工 note 社長",
+   "results": [
+    "https://usudaseiko.com/interview/fumihiro-funato/index.html",
+    "https://www.fanuc.co.jp/ja/product/robot/article/np202509-09.html",
+    "https://www.robot-digest.com/contents/?id=1756964691-753143",
+    "https://www.nikkan.co.jp/articles/view/670762",
+    "https://note.com/mobio_osaka/n/n692073b17d68",
+    "https://note.com/100cosme",
+    "https://usudaseiko.com/interview/son-kainan/index.html",
+    "https://note.com/okudaseiko/n/nb2bae51add13",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://usudaseiko.com/company/index.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "臼田精工 X 投稿",
+   "results": [
+    "https://usudaseiko.com/interview/fumihiro-funato/index.html",
+    "https://usudaseiko.com/2021/03/11/327/index.html",
+    "https://x.com/theotheo935",
+    "https://www.instagram.com/p/DVKTIPwkhfn/",
+    "https://www.chunichi.co.jp/article/1229710",
+    "https://syukatsu-kaigi.jp/companies/47565/word_mouths",
+    "https://www.youtube.com/watch?v=nw4kmYuTgmk",
+    "https://www.instagram.com/reel/DUiAdEmEwBy/",
+    "https://usudaseiko.com/",
+    "https://usudaseiko.com/business/index.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部11頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部11頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部11頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部11頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部11頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部11頁・検索9回）"
+ }
+}

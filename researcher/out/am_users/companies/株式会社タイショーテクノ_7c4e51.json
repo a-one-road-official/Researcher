@@ -1,0 +1,657 @@
+{
+ "name": "株式会社タイショーテクノ",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T16:11:29.120297+00:00",
+ "official_url": "http://www.taishotechno.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "〒594-1144 大阪府和泉市テクノステージ１丁目５番２号 TEL 0725-53-5580（代表）/ FAX 0725-53-5570 メールアドレス info@taishotechno.co.jp",
+    "url": "https://www.taishotechno.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "株式会社シマノ / 株式会社ジェイテクトプレシジョンベアリング / 三菱電線工業株式会社",
+    "url": "https://www.taishotechno.co.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "製品の品質向上への更なるニーズ、新素材を使った製品開発の一助になる",
+    "url": "https://www.taishotechno.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の品質向上への更なるニーズ、新素材を使った製品開発の一助になる",
+    "url": "https://www.taishotechno.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "精密冷間鍛造の利点は、複雑多彩な製品形状を省資源・省エネルギーで実現できることにあります",
+    "url": "https://www.taishotechno.co.jp/technical/",
+    "pass": 1
+   },
+   {
+    "quote": "一貫したレイアウト設計により、工程数の最適化、材料歩留まりの向上が可能になり、トータルコスト低減と生産リードタイム短縮につながり、製品の高品質化・高機能化を図ることができます",
+    "url": "https://www.taishotechno.co.jp/technical/",
+    "pass": 1
+   },
+   {
+    "quote": "また、独自ノウハウとアイデア、設備・技術の総合力で、加工が難しいとされてきた材質や形状の製品化を実現しています",
+    "url": "https://www.taishotechno.co.jp/technical/",
+    "pass": 1
+   },
+   {
+    "quote": "僅かな細部の違いを突き詰め、こだわりぬき、やり遂げるという、小さな積み重ねが、技術レベルを押し上げ、製品価値に直結します",
+    "url": "https://www.taishotechno.co.jp/technical/",
+    "pass": 1
+   },
+   {
+    "quote": "新製品の試作・開発プロジェクトには、社長・専務も参加します",
+    "url": "https://www.taishotechno.co.jp/technical/",
+    "pass": 1
+   },
+   {
+    "quote": "メンバーが一丸となり、アイデアを出し合って製品の創造性を高めています",
+    "url": "https://www.taishotechno.co.jp/technical/",
+    "pass": 1
+   },
+   {
+    "quote": "作業員による工程内でのチェックに加え、変化点や出荷時などは認定された検査員が更に厳しい目で製品チェックを行います",
+    "url": "https://www.taishotechno.co.jp/technical/",
+    "pass": 1
+   },
+   {
+    "quote": "○薄肉異形製品 の精密冷間鍛造 を、鍛造工程及び金型の設計・開発を行い、可能にした",
+    "url": "https://www.taishotechno.co.jp/pdf/tech03.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "『日持向上剤向けに、新たな一手 ― マスキング素材ラインナップ拡充のご紹介』",
+    "url": "http://www.taishotechnos.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "当該期間中は主要高速道路及び大会実施会場周辺の一般道で大規模な交通規制が実施されることから、道路状況等が予測困難な為、状況に応じて集荷時間等の変更などの影響にて弊社製品輸送にも多大な影響が出ることが予想されます",
+    "url": "http://www.taishotechnos.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "生産集約された製造委託製品の生産を本格的に開始いたしました",
+    "url": "http://www.taishotechnos.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "一部の製造委託製品の生産集約に関するお知らせ（第２報）",
+    "url": "http://www.taishotechnos.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "一部の製造委託製品の生産集約に関するお知らせ",
+    "url": "http://www.taishotechnos.co.jp/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "精密冷間鍛造の受託加工、試作加工、ご相談は、株式会社タイショーテクノへ",
+    "url": "https://www.taishotechno.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "精密冷間鍛造の受託加工、試作加工、ご相談は、株式会社タイショーテクノへ",
+    "url": "https://www.taishotechno.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "精密冷間鍛造の受託加工、試作加工、ご相談は、株式会社タイショーテクノへ",
+    "url": "https://www.taishotechno.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "精密冷間鍛造の受託加工、試作加工、ご相談は、株式会社タイショーテクノへ",
+    "url": "https://www.taishotechno.co.jp/technical/",
+    "pass": 1
+   },
+   {
+    "quote": "そして、試作開発に成功したのち、量産化のための改良、さらに生産量の増加を見越した自動化に向けた改良へと進みます",
+    "url": "https://www.taishotechno.co.jp/technical/",
+    "pass": 1
+   },
+   {
+    "quote": "新製品の試作・開発プロジェクトには、社長・専務も参加します",
+    "url": "https://www.taishotechno.co.jp/technical/",
+    "pass": 1
+   },
+   {
+    "quote": "また、それらの試作データを蓄積し、技術の承継にも役立てています",
+    "url": "https://www.taishotechno.co.jp/technical/",
+    "pass": 1
+   },
+   {
+    "quote": "自動化に適さない難加工品や少量品は、技術者の高い技術と丁寧な作業で作り上げます",
+    "url": "https://www.taishotechno.co.jp/technical/",
+    "pass": 1
+   },
+   {
+    "quote": "高齢化社会を見据え、鍛造技術を活用した骨接合プレート・人工関節などの整形インプラント部品を試作・開発",
+    "url": "https://www.taishotechno.co.jp/technical/",
+    "pass": 1
+   },
+   {
+    "quote": "精密冷間鍛造の受託加工、試作加工、ご相談は、株式会社タイショーテクノへ",
+    "url": "https://www.taishotechno.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "精密冷間鍛造の受託加工、試作加工、ご相談は、株式会社タイショーテクノへ",
+    "url": "https://www.taishotechno.co.jp/newsposting/%E6%97%A5%E5%88%8A%E5%B7%A5%E6%A5%AD%E6%96%B0%E8%81%9E%E7%A4%BE%E7%99%BA%E8%A1%8C%E3%81%AE%E5%A1%91%E6%80%A7%E5%8A%A0%E5%B7%A5%E3%81%AE%E7%B7%8F%E5%90%88%E5%B0%82%E9%96%80%E8%AA%8C%E3%80%8C%E3%83%97/",
+    "pass": 1
+   },
+   {
+    "quote": "精密冷間鍛造の受託加工、試作加工、ご相談は、株式会社タイショーテクノへ",
+    "url": "https://www.taishotechno.co.jp/newsposting/%E4%BC%9A%E9%95%B7%E3%81%AE%E5%B2%A1%E5%AE%A4%E9%A4%8A%E5%AD%90%E3%81%8C%E6%97%A5%E6%9C%AC%E5%A1%91%E6%80%A7%E5%8A%A0%E5%B7%A5%E5%AD%A6%E4%BC%9A2024%E5%B9%B4%E5%BA%A6%E3%81%AE%E5%8A%9F%E5%8A%B4/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "メールアドレス info@taishotechno.co.jp",
+    "url": "https://www.taishotechno.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "メンテナンス作業中においては、ホームページの閲覧及びお問い合わせサービスを一時休止いたします",
+    "url": "http://www.taishotechnos.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせフォームからのセールス等は固くお断りいたします",
+    "url": "http://www.taishotechnos.co.jp/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "なお、セールスメール等を送られた場合には然るべき措置を取らせて頂きます",
+    "url": "http://www.taishotechnos.co.jp/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせは、お電話、または",
+    "url": "http://www.taishotechnos.co.jp/inquiry/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "また、独自ノウハウとアイデア、設備・技術の総合力で、加工が難しいとされてきた材質や形状の製品化を実現しています",
+    "url": "https://www.taishotechno.co.jp/technical/",
+    "pass": 1
+   },
+   {
+    "quote": "さらに今後、レアメタルや複合材・接合材等の鍛造製造事業、マイクロ（超小物）部品の開発研究などに挑戦してゆきます",
+    "url": "https://www.taishotechno.co.jp/technical/",
+    "pass": 1
+   },
+   {
+    "quote": "底面集合組織の形成を抑制したAZ31Bマグネシウム合金板材の室温深絞り成形性に及ぼすプロセス因子の影響（Vol.64- No.744）",
+    "url": "https://www.taishotechno.co.jp/wp-content/uploads/2024/05/51c4512df08fadf5f19294969976e477.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "摩擦発熱式パンチによるマグネシウム合金板の深絞り加工性改善",
+    "url": "https://www.taishotechno.co.jp/wp-content/uploads/2024/05/51c4512df08fadf5f19294969976e477.pdf",
+    "pass": 2
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "弊社の強みは、精密冷間鍛造と金属プレス加工の設備・技術を組み合わせた高精度な仕上がりであり、それは、金型の設計・製作、工程レイアウト設計まで自社で行なっていることで実現されています",
+    "url": "https://www.taishotechno.co.jp/technical/",
+    "pass": 1
+   },
+   {
+    "quote": "鍛造加工、板金加工、金型加工それぞれの部署の連携を高めることで、効率的な生産体制を構築しています",
+    "url": "https://www.taishotechno.co.jp/technical/",
+    "pass": 1
+   },
+   {
+    "quote": "高齢化社会を見据え、鍛造技術を活用した骨接合プレート・人工関節などの整形インプラント部品を試作・開発",
+    "url": "https://www.taishotechno.co.jp/technical/",
+    "pass": 1
+   },
+   {
+    "quote": "スプロケット Sprocket ／ SCM415（３）新規性 日本初 （６）開発完了時期 ２００４／０６",
+    "url": "https://www.taishotechno.co.jp/pdf/tech03.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "○冷間鍛造後、機械加工+冷間鍛造 ○鍛造工程・金型を設計・開発",
+    "url": "https://www.taishotechno.co.jp/pdf/tech03.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "○薄肉異形製品 の精密冷間鍛造 を、鍛造工程及び金型の設計・開発を行い、可能にした",
+    "url": "https://www.taishotechno.co.jp/pdf/tech03.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "プレス成形時に生じるショックラインを平滑化させる金型の表面形状設計方法(Vol.64-No.748)",
+    "url": "https://www.taishotechno.co.jp/wp-content/uploads/2024/05/51c4512df08fadf5f19294969976e477.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "自動車プレスラインのワレ検査装置の開発と品質保証技術",
+    "url": "https://www.taishotechno.co.jp/wp-content/uploads/2024/05/51c4512df08fadf5f19294969976e477.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "福永 修大トヨタ自動車九州株式会社 グループ 長",
+    "url": "https://www.taishotechno.co.jp/wp-content/uploads/2024/05/51c4512df08fadf5f19294969976e477.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "梅原 勇トヨタ自動車九州株式会社 グループ長",
+    "url": "https://www.taishotechno.co.jp/wp-content/uploads/2024/05/51c4512df08fadf5f19294969976e477.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "松永 賢一トヨタ自動車九州株式会社 部 長",
+    "url": "https://www.taishotechno.co.jp/wp-content/uploads/2024/05/51c4512df08fadf5f19294969976e477.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "社名＝株式会社タイショーテクノ、住所＝大阪府和泉市テクノステージ1-5-2、社長＝岡室知憲、資本金＝5000万円、事業内容＝精密冷間鍛造、板金加工、金型設計",
+    "url": "https://note.com/tsugiyuki_toppa/n/n8cdfdde7841e",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "マシニングセンター［Ｖ３３］（牧野）・・１台（CAM付）",
+    "url": "https://www.taishotechno.co.jp/technical/",
+    "pass": 1
+   },
+   {
+    "quote": "（２）部品／材料名称 Parts/Material name",
+    "url": "https://www.taishotechno.co.jp/pdf/tech03.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "鍛造，粉末成形分野での技術開発・研究と学会活動への貢献",
+    "url": "https://www.taishotechno.co.jp/wp-content/uploads/2024/05/51c4512df08fadf5f19294969976e477.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Food ingredients Vietnam 2018",
+    "url": "http://www.taishotechnos.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "City, Vietnam(ブースNo.F21)",
+    "url": "http://www.taishotechnos.co.jp/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社タイショーテクノ — 製品の品質向上への更なるニーズ、新素材を使った製品開発の一助になる。 その思いを胸に、株式会社タイショーテクノは日々新たなチャレンジを続けます。 Policy ご挨拶・理念 Policy 製品の新たな価値と可能性に挑み続ける",
+    "url": "https://www.taishotechno.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社タイショーテクノス | 食品添加物や工業薬品の製造販売を行っ... — (株)タイショーテクノスは食品から工業薬品まで、人々の暮らしを技術で支えます。 安心と安全を追求し、お客様の信頼と満足を得られる質の高い製品・サービスを提供します。",
+    "url": "http://www.taishotechnos.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "タイショーテクノのカタログ一覧 | イプロスものづくり — Apr 22, 2015 · タイショーテクノは、特許取得や新工法の開発等、高度な製造技術を蓄積しております。 また、日々技術革新を行っており、いち早くお客様のご要望を実現できる体制を維持しております。 大ロットから、試作、多品種小ロットまで対応できます。",
+    "url": "https://mono.ipros.com/company/detail/2046107/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要・事業概要 - 株式会社タイショーテクノ会社概要 - 会社案内｜株式会社タイショーテクノス会社案内｜株式会社タイショーテクノス株式会社タイショーテクノ会社概要｜ノズル・ニードル・金属加工の「株式会社タイショー」 | 株...精密ノズル・マルチノズル 金属加工 装置製造なら「株式会社タイショ...ダイショーテクノ株式会社 — 安全管理措置 当社は、お客様等の個人情報を正確かつ最新の内容に保つよう努めるとともに、不正なアクセス、改ざん、漏えい、滅失及び毀損から保護する 為、必要な安全管理措置を講じます。 継続的改善 (株)タイショーテクノスの会社概要・役員・組織図をご紹介。 事業内容：食品添加物・食品素材（保存料、日持向上剤、品質改良剤、着色料、香料、寒天・ゲル化剤、機能性素材）工業用防腐・防かび剤、食品工場用サニテーション薬剤の製造販売。 (株)タイショーテクノスの会社案内です。会社",
+    "url": "https://www.taishotechno.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 会社案内｜株式会社タイショーテクノス会社案内｜株式会社タイショーテクノス株式会社タイショーテクノ会社概要｜ノズル・ニードル・金属加工の「株式会社タイショー」 | 株...精密ノズル・マルチノズル 金属加工 装置製造なら「株式会社タイショ...ダイショーテクノ株式会社 — (株)タイショーテクノスの会社概要・役員・組織図をご紹介。 事業内容：食品添加物・食品素材（保存料、日持向上剤、品質改良剤、着色料、香料、寒天・ゲル化剤、機能性素材）工業用防腐・防かび剤、食品工場用サニテーション薬剤の製造販売。 (株)タイショーテクノスの会社案内です。会社概要、社長ごあいさつ、沿革、事業拠点、研究開発、品質についてご紹介し ... その思いを胸に、株式会社タイショーテクノは日々新たなチャレンジを続けます。 Policy ご挨拶・理念 Policy 製品の新たな価値と可能性に挑み続ける 未来を",
+    "url": "https://www.taishotechnos.co.jp/company/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内｜株式会社タイショーテクノス — (株)タイショーテクノスの会社案内です。会社概要、社長ごあいさつ、沿革、事業拠点、研究開発、品質についてご紹介し ...",
+    "url": "https://www.taishotechnos.co.jp/company/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社タイショーテクノ — その思いを胸に、株式会社タイショーテクノは日々新たなチャレンジを続けます。 Policy ご挨拶・理念 Policy 製品の新たな価値と可能性に挑み続ける 未来を拓くモノづくりのフロンティア精神 詳しくはこちら 技術・設備 Technical 進化を続ける技術力",
+    "url": "https://www.taishotechno.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜株式会社タイショーテクノス — お問い合わせフォームからのセールス等は固くお断りいたします。 なお、セールスメール等を送られた場合には然るべき措置を取らせて頂きます。 お問い合わせは、お電話、または メールフォーム にて承っております。",
+    "url": "http://www.taishotechnos.co.jp/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社タイショーテクノ — 株式会社タイショーテクノ 大阪府和泉市テクノステージ1丁目5番2号 TEL.0725-53-5580 FAX.0725-53-5570 ご挨拶・理念 技術・設備 会社概要 新着情報 ブログ 採用情報 お問い合わせ プライバシーポリシー © TAISHO TECHNO inc.",
+    "url": "https://www.taishotechno.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜株式会社タイショーテクノス — 弊社からのメールが迷惑メールとして扱われている場合がございます。 大変申し訳ございませんが、営業日4日以上経っても返信が無い場合は 電話でお問い合わせをお願いいたします。",
+    "url": "https://www.taishotechnos.co.jp/inquiry/thanks/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "中小社長コラム⑧子育てと経営を両立した社長／タイショーテクノ／岡室... Sep 1, 2025 · 大正製作所は2006年に「タイショーテクノ」に社名変更した。 さらに事業拡張に伴い、本社を和泉市へ移転。 そして50周年の節目にあたる2022年に、息子の知憲が社長を承継し、岡室は会長に就任した。",
+    "url": "https://note.com/tsugiyuki_toppa/n/n8cdfdde7841e",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "中小社長コラム⑧子育てと経営を両立した社長／タイショーテクノ／岡室養子会長｜経済記者／作家／鳥羽田継之（tsugiyuki toppada）",
+    "url": "https://note.com/tsugiyuki_toppa/n/n8cdfdde7841e",
+    "pass": 3
+   },
+   {
+    "quote": "中小社長コラム⑧子育てと経営を両立した社長／タイショーテクノ／岡室養子会長",
+    "url": "https://note.com/tsugiyuki_toppa/n/n8cdfdde7841e",
+    "pass": 3
+   },
+   {
+    "quote": "経済記者／作家／鳥羽田継之（tsugiyuki toppada）",
+    "url": "https://note.com/tsugiyuki_toppa/n/n8cdfdde7841e",
+    "pass": 3
+   },
+   {
+    "quote": "左から小林吉美取締役、岡室養子会長、岡室知憲社長",
+    "url": "https://note.com/tsugiyuki_toppa/n/n8cdfdde7841e",
+    "pass": 3
+   },
+   {
+    "quote": "中小企業経営者コラム 第8回 株式会社タイショーテクノ（大阪府和泉市）、岡室養子（おかむろ・ようこ）会長",
+    "url": "https://note.com/tsugiyuki_toppa/n/n8cdfdde7841e",
+    "pass": 3
+   },
+   {
+    "quote": "タイショーテクノの会長、岡室養子が社長に就任したのは、1991年のことだ。当時、日本全体に占める女性経営者は5％以下であり、男女雇用機会均等法の施行から6年が経っていたが、まだまだ会社における女性の役割は事務・お茶くみと目されていた。岡室は父の後を継ぎ経営者となった。",
+    "url": "https://note.com/tsugiyuki_toppa/n/n8cdfdde7841e",
+    "pass": 3
+   },
+   {
+    "quote": "岡室は、四姉妹の三女として生まれた。小さなころから工場で技術者の仕事を見たり、ラジオを分解するのが好きな子供だった。そんな技術者の素養を見込まれ、実家の商売が悪化すると、母に頼まれ、会社を手伝うようになる。",
+    "url": "https://note.com/tsugiyuki_toppa/n/n8cdfdde7841e",
+    "pass": 3
+   },
+   {
+    "quote": "岡室の実家の会社である「大正(だいしょう)製作所」は、大阪府堺市でミシン部品や自転車部品のプレス加工と冷間鍛造を手がけていた。冷間鍛造とは、常温で金属を叩いて圧力を加える事で目的の形状に成形する加工法。戦国時代の鉄砲産地として知られる堺市は金属加工が盛んな地であり、現在でも世界的な自転車部品メーカーが立地している。岡室の父は、腕のいいミシンの技術者で商才もあったが、次第に放漫経営となり、会社を傾かせてしまった。",
+    "url": "https://note.com/tsugiyuki_toppa/n/n8cdfdde7841e",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.taishotechno.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taishotechno.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taishotechno.co.jp/business/",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taishotechno.co.jp/technical/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taishotechno.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taishotechno.co.jp/newsposting/%E6%97%A5%E5%88%8A%E5%B7%A5%E6%A5%AD%E6%96%B0%E8%81%9E%E7%A4%BE%E7%99%BA%E8%A1%8C%E3%81%AE%E5%A1%91%E6%80%A7%E5%8A%A0%E5%B7%A5%E3%81%AE%E7%B7%8F%E5%90%88%E5%B0%82%E9%96%80%E8%AA%8C%E3%80%8C%E3%83%97/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taishotechno.co.jp/newsposting/%E4%BC%9A%E9%95%B7%E3%81%AE%E5%B2%A1%E5%AE%A4%E9%A4%8A%E5%AD%90%E3%81%8C%E6%97%A5%E6%9C%AC%E5%A1%91%E6%80%A7%E5%8A%A0%E5%B7%A5%E5%AD%A6%E4%BC%9A2024%E5%B9%B4%E5%BA%A6%E3%81%AE%E5%8A%9F%E5%8A%B4/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.taishotechno.co.jp/pdf/tech01.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.taishotechno.co.jp/pdf/tech03.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.taishotechno.co.jp/wp-content/uploads/2024/05/51c4512df08fadf5f19294969976e477.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.taishotechno.co.jp/pc/images/company/main.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.taishotechno.co.jp/pc/images/top/business.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "http://www.taishotechnos.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://thai.emidas.com/ja/process/prototype/22/345",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taishotechnos.co.jp/company/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taishotechnos.co.jp/company/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.taishotechnos.co.jp/inquiry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ta1sho.com/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tsugiyuki_toppa/n/n8cdfdde7841e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tsugiyuki_toppa/n/n8cdfdde7841e",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "タイショーテクノ 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.taishotechno.co.jp/",
+    "http://www.taishotechnos.co.jp/",
+    "https://thai.emidas.com/ja/process/prototype/22/345",
+    "https://mono.ipros.com/company/detail/2046107/catalog/",
+    "https://thai.emidas.com/ja/process/prototype",
+    "https://ta1sho.com/",
+    "https://www.tyro-teq.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "タイショーテクノ 会社概要 事業内容",
+   "results": [
+    "https://www.taishotechno.co.jp/company/",
+    "https://www.taishotechnos.co.jp/company/outline.html",
+    "https://www.taishotechnos.co.jp/company/index.html",
+    "https://www.taishotechno.co.jp/",
+    "https://ta1sho.com/office.html",
+    "https://ta1sho.com/",
+    "https://daisyo-techno.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "タイショーテクノ お問い合わせ メール",
+   "results": [
+    "http://www.taishotechnos.co.jp/inquiry/",
+    "https://www.taishotechno.co.jp/contact/",
+    "https://ta1sho.com/contact.html.php",
+    "https://www.taishotechnos.co.jp/inquiry/thanks/",
+    "https://www.tosho.cc/contact/",
+    "https://www.tstech.co.jp/contact/",
+    "https://www.taisho1.co.jp/info/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com タイショーテクノ",
+   "results": [
+    "https://note.com/tsugiyuki_toppa/n/n8cdfdde7841e",
+    "https://note.com/taisho_loveup",
+    "https://note.com/taisho_loveup/all",
+    "https://note.com/tsugiyuki_toppa/n/n8cdfdde7841e?hl=en",
+    "https://note.com/yuu_noteid/n/nd6b290c4fdc6",
+    "https://note.com/hirokazu_nakao/n/n146ae516d7cc",
+    "https://note.com/passificbrewing/n/n09b8f910b8bb"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com タイショーテクノ",
+   "results": [
+    "https://x.com/taisyo_kun",
+    "https://x.com/tisyoriser",
+    "https://x.com/taisyoupants",
+    "https://x.com/ray_showtech/status/2041818209842819225",
+    "https://x.com/taisho__",
+    "https://x.com/hashtag/タイショーくん",
+    "https://x.com/ZuizuiDaison/status/1632698609019023362"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com タイショーテクノ",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com タイショーテクノ",
+   "results": [
+    "https://www.facebook.com/shotechno/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/viscothailand/",
+    "https://www.facebook.com/taihotecno/",
+    "https://www.facebook.com/people/有限会社タイショウ/100057178551921/",
+    "https://www.facebook.com/TaishoCoffee/",
+    "https://www.facebook.com/barbosanagoya/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "タイショーテクノ note 社長",
+   "results": [
+    "https://www.taishotechnos.co.jp/company/index.html",
+    "https://www.taishotechnos.co.jp/company/outline.html",
+    "https://note.com/tsugiyuki_toppa/n/n8cdfdde7841e",
+    "https://www.taishotechno.co.jp/newsposting/代表取締役社長交代のお知らせ/",
+    "https://compalyze.co.jp/company/8120101043861",
+    "https://www.taishotechno.co.jp/policy/",
+    "https://www.tstech.co.jp/company/management/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "タイショーテクノ X 投稿",
+   "results": [
+    "https://www.taishotechno.co.jp/",
+    "https://taishotechnos.co.jp/",
+    "https://x.com/taisho0730",
+    "https://x.com/taisyoupants",
+    "https://p5or9zzf.fanbox.cc/plans",
+    "https://www.pixiv.net/users/10211041",
+    "https://www.youtube.com/channel/UCYnGIyx_WETApc9NstoJopg"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式7頁／PDF・画像5件／外部8頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式7頁／PDF・画像5件／外部8頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式7頁／PDF・画像5件／外部8頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式7頁／PDF・画像5件／外部8頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式7頁／PDF・画像5件／外部8頁・検索9回）"
+ }
+}

@@ -1,0 +1,312 @@
+{
+ "name": "太洋テクノレックス株式会社 本社　和歌山",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T16:10:37.621112+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "太洋テクノレックス | 企業情報 | イプロス太洋テクノレックス 株式会社 | 公益財団法人わかやま産業振興財団企業情報 | 太洋テクノレックス 本社 和歌山 - Powered by イプロスも... — TAIYO FPC SOLUTIONS！ 太洋テクノレックス株式会社は、フレキシブルプリント配線板 (FPC)の試作・開発とプリント配線板テストシステムのフィールドで活動し続けています。 会社概要 ... 加工内容・自社製品の紹介 当社は主にFPCの要素開発・試作、量産を行っております。 国内でも数少ないFPCの一貫生産体制で「試作短納期から量産まで」対応できるメーカーとして、国内外の様々なメーカーからのニーズに対応しております。 太洋テクノレックス 本社 和歌山の企業情報や製品・サービス、関連カタログをご紹介。 FPC設計・試作・量産から、基板通電検査・外観検査システム、FA自動化ま",
+    "url": "https://www.ipros.com/company/detail/2050559/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "太洋テクノレックス株式会社は、和歌山県和歌山市に本社を置く電気機... 💡太洋テクノレックス株式会社は、和歌山県和歌山市に本社を置く電気機器メーカー。 旧社名は太洋工業株式会社（TAIYO INDUSTRIAL CO., LTD.）。",
+    "url": "https://x.com/listedcorp_inc/status/2074687937426649458",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.taiyo-tx.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2050559/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ecomp.taiyo-xelcom.info/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%AA%E6%B4%8B%E3%83%86%E3%82%AF%E3%83%8E%E3%83%AC%E3%83%83%E3%82%AF%E3%82%B9",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taiyo-tx.com/company/info.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taiyo-tx.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taiyo-tx.com/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ecomp.taiyo-xelcom.info/contactus/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://taiyo-xelcom.info/contactus/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/listedcorp_inc/status/2074687937426649458",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "太洋テクノレックス 本社 和歌山",
+   "results": [
+    "https://ja.wikipedia.org/wiki/太洋テクノレックス",
+    "https://www.taiyo-tx.com/company/info.html",
+    "https://www.taiyo-tx.com/",
+    "https://pr.mono.ipros.com/taiyo-kougyo/information/",
+    "https://compalyze.co.jp/company/9170001002004",
+    "https://www.ipros.com/company/detail/2050559/",
+    "https://www.pref.wakayama.lg.jp/prefg/060600/d00215696.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社太洋テクノレックス 本社 和歌山",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "太洋テクノレックス 本社 和歌山 株式会社",
+   "results": [
+    "https://ja.wikipedia.org/wiki/太洋テクノレックス",
+    "https://www.taiyo-tx.com/company/info.html",
+    "https://www.taiyo-tx.com/",
+    "https://www.ipros.com/company/detail/2050559/",
+    "https://pr.mono.ipros.com/taiyo-kougyo/",
+    "https://pr.mono.ipros.com/taiyo-kougyo/information/",
+    "https://compalyze.co.jp/company/9170001002004"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "太洋テクノレックス　本社　和歌山",
+   "results": [
+    "https://ja.wikipedia.org/wiki/太洋テクノレックス",
+    "https://www.taiyo-tx.com/company/info.html",
+    "https://www.taiyo-tx.com/",
+    "https://pr.mono.ipros.com/taiyo-kougyo/information/",
+    "https://compalyze.co.jp/company/9170001002004",
+    "https://www.ipros.com/company/detail/2050559/",
+    "https://www.pref.wakayama.lg.jp/prefg/060600/d00215696.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "太洋テクノレックス本社和歌山",
+   "results": [
+    "https://ja.wikipedia.org/wiki/太洋テクノレックス",
+    "https://www.taiyo-tx.com/company/info.html",
+    "https://www.taiyo-tx.com/",
+    "https://pr.mono.ipros.com/taiyo-kougyo/information/",
+    "https://pr.mono.ipros.com/taiyo-kougyo/",
+    "https://compalyze.co.jp/company/9170001002004",
+    "https://www.ipros.com/company/detail/2050559/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "太洋テクノレックス 本社 和歌山 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.taiyo-tx.com/",
+    "https://mono.ipros.com/company/detail/2050559/category/",
+    "https://ecomp.taiyo-xelcom.info/",
+    "https://www.taiyo-tx.com/company/",
+    "https://mono.ipros.com/company/detail/2050559/catalog/",
+    "https://www.ipros.com/company/detail/2050559/",
+    "https://pr.mono.ipros.com/taiyo-kougyo/product/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "太洋テクノレックス 本社 和歌山 会社概要 事業内容",
+   "results": [
+    "https://ja.wikipedia.org/wiki/太洋テクノレックス",
+    "https://www.taiyo-tx.com/company/info.html",
+    "https://www.taiyo-tx.com/company/",
+    "https://www.ipros.com/company/detail/2050559/",
+    "https://yarukiouendan.or.jp/digitalguide/太洋テクノレックス-株式会社/",
+    "https://pr.mono.ipros.com/taiyo-kougyo/information/",
+    "https://compalyze.co.jp/company/9170001002004"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "太洋テクノレックス 本社 和歌山 お問い合わせ メール",
+   "results": [
+    "https://www.taiyo-tx.com/contact.html",
+    "https://ecomp.taiyo-xelcom.info/contactus/",
+    "https://taiyo-xelcom.info/contactus/",
+    "https://www.sanki.taiyo-xelcom.info/contactus/",
+    "https://electroforming.taiyo-xelcom.info/contactus/",
+    "https://www.taiyo-tx.com/ir/contact.html",
+    "https://ecomp.taiyo-xelcom.info/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 太洋テクノレックス 本社 和歌山",
+   "results": [
+    "https://note.com/honmanomemo/n/nf8f1e6be28ec",
+    "https://note.com/pocoa_420/n/nb2003b558194",
+    "https://note.com/satsuma_logic/n/nf756a26d2370",
+    "https://note.com/tag/vm/investment_money/company-6663",
+    "https://note.com/pocoa_420/n/ne38f95ad1e07",
+    "https://note.com/pocoa_420/n/nb41acbe706e2",
+    "https://note.com/ready_guppy3801"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 太洋テクノレックス 本社 和歌山",
+   "results": [
+    "https://x.com/Hireharea/status/2059118527018357044",
+    "https://x.com/listedcorp_inc/status/2074687937426649458",
+    "https://x.com/listedcorp_inc/status/2074687806191047095",
+    "https://x.com/listedcorp_inc/status/2081021658672816378",
+    "https://x.com/hashtag/太洋テクノレックス",
+    "https://x.com/onionbibit/status/2058847781159403892",
+    "https://x.com/Hireharea/status/2061248751193489636"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 太洋テクノレックス 本社 和歌山",
+   "results": [
+    "https://jp.linkedin.com/posts/koichi-tani-b7a908102_太洋テクノレックス株式会社より宇宙環境試験em環境試験に関する有償受託契約を受注-activity-7482378415149330433-bhMK",
+    "https://za.linkedin.com/in/nadine-meintjes-467047160",
+    "https://www.linkedin.com/in/adamrobinsonatx",
+    "https://mx.linkedin.com/in/gybran-sánchez-wegpq8",
+    "https://jp.linkedin.com/company/（株）キーレックス",
+    "https://www.linkedin.com/feed/update/urn:li:activity:7419797082800058370",
+    "https://hu.linkedin.com/in/judit-csenge-vizi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 太洋テクノレックス 本社 和歌山",
+   "results": [
+    "https://www.facebook.com/61575569255291/",
+    "https://www.facebook.com/wadaisolar/posts/太洋テクノレックス株式会社様に訪問させていただきましたbwscへの挑戦についてのご報告やお礼今後の目標についてお話しましたこれからも応援よろしくお願いいたします/864395299067064/",
+    "https://www.facebook.com/bringonthegoodtimes/",
+    "https://www.facebook.com/sorexcompany/",
+    "https://www.facebook.com/p/太洋電機産業株式会社-100063696323883/",
+    "https://www.facebook.com/ptaiyosha/",
+    "https://www.facebook.com/61575569255291/posts/action-workshop宇宙関連製造業編参加企業インタビュー公開①創業60年の技術を宇宙へ和歌山発太洋テクノレックスがkii-space-hubで見つけた/122153798666852308/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "太洋テクノレックス 本社 和歌山 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/太洋テクノレックス",
+    "https://www.taiyo-tx.com/company/info.html",
+    "https://www.taiyo-tx.com/company/",
+    "https://shikiho.toyokeizai.net/stocks/6663/corporate",
+    "https://prtimes.jp/main/html/rd/p/000000002.000174177.html",
+    "https://compalyze.co.jp/company/9170001002004",
+    "https://yarukiouendan.or.jp/digitalguide/太洋テクノレックス-株式会社/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "太洋テクノレックス 本社 和歌山 X 投稿",
+   "results": [
+    "https://ja.wikipedia.org/wiki/太洋テクノレックス",
+    "https://www.taiyo-tx.com/",
+    "https://www.taiyo-tx.com/company/info.html",
+    "https://yarukiouendan.or.jp/digitalguide/太洋テクノレックス-株式会社/",
+    "https://compalyze.co.jp/company/9170001002004",
+    "https://taiyo-xelcom.info/",
+    "https://x.com/Hireharea/status/2059118527018357044"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部10頁・検索14回）",
+  "事業内容": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部10頁・検索14回）",
+  "代表者": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部10頁・検索14回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部10頁・検索14回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部10頁・検索14回）",
+  "取引先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部10頁・検索14回）",
+  "拠点": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部10頁・検索14回）",
+  "取扱製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部10頁・検索14回）",
+  "取扱材料": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部10頁・検索14回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部10頁・検索14回）",
+  "製品分野": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部10頁・検索14回）",
+  "AM関連": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部10頁・検索14回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部10頁・検索14回）"
+ }
+}

@@ -1,0 +1,2149 @@
+{
+ "name": "株式会社渡辺製作所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T15:57:33.010958+00:00",
+ "official_url": "https://www.watanabe-mfg.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表",
+    "value": "代表取締役　渡邊　悠一",
+    "url": "https://www.watanabe-mfg.co.jp/corp/profile/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒561-0841　大阪府豊中市名神口3-7-6 google map",
+    "url": "https://www.watanabe-mfg.co.jp/corp/profile/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業所",
+    "value": "全国の事業所と工場の詳細",
+    "url": "https://www.watanabe-mfg.co.jp/corp/profile/",
+    "pass": 1
+   },
+   {
+    "label": "業務内容",
+    "value": "CAD/CAM操作、機械加工など 試作モデル・部品・金型などの製作",
+    "url": "https://www.watanabe-mfg.co.jp/recruit/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "社員数",
+    "value": "65名",
+    "url": "https://www.watanabe-mfg.co.jp/corp/profile/",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "【大阪工場】8",
+    "value": "30～17：15",
+    "url": "https://www.watanabe-mfg.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "label": "【東京・富士工場】8",
+    "value": "45～17：30",
+    "url": "https://www.watanabe-mfg.co.jp/recruit/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "開発段階における部品や治具を主要製品として",
+    "url": "https://www.watanabe-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "複雑形状の切削品、既製品への追加工",
+    "url": "https://www.watanabe-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "『製品に対して抱く「お客様の満足度」は「当社の満足度」と同じである』という考えのもと、今後も「自分たちが真に満足できる製品」の製作に努めて参ります",
+    "url": "https://www.watanabe-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "状況によっては当社より加工を外注することもありますが、その製品の検査は当社でもしています",
+    "url": "https://www.watanabe-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "図面やデータだけでなく、その製品の用途や目的もお伝えいただけましたら、最適な試作工法を提案致します",
+    "url": "https://www.watanabe-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の形状はアルミYH75材で加工しています",
+    "url": "https://www.watanabe-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "「試作＝量産前提の製品」であると十分に認識し、量産までの工程においてお役立ていただける高品質な製品の製作に努めております",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "積層方向に割れやすいので（壊れやすいので）製品に力があまり掛からない、形状確認用の試作に適しています",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "一方で、製品の表面がザラザラした質感に仕上がるため、意匠品の試作に用いる方は少ないです（ペーパー仕上げでもツルツルにはなりません）",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "ですが、吸湿性があるので塗料により製品が膨張する場合があります",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂の板材・ブロック材を切り貼りし、製品を作ります",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "特に当社の仕上げる透明製品は「非常に美しい」とご好評いただいております",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "光造形もしくは切削加工にて、マスター（コピー元となる製品）を作ります",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "材料が固まったらゴム型を開き、製品を取り出します",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "これを繰り返し、マスターと同じ形状の製品を作る方法を「真空注型」といいます",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "形状にもよりますが、もし複数個の同じ形状の製品が必要な場合、全てを切削加工で用意するよりも、真空注型により用意する方が安価で済むことが多いです",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "生涯ロット数は量産型には敵いませんが、量産時と同じ材料での製品を、短期間でご用意致します",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "一方の後者は、シリコンゴム製品を作る際にシリコンゴム型では作れないので、プラスチック型を用います",
+    "url": "https://www.watanabe-mfg.co.jp/business/casting/",
+    "pass": 1
+   },
+   {
+    "quote": "いずれの場合も、製品材料には二液硬化性樹脂（主剤と硬化剤の２つの液剤を混ぜ合わせると化学反応で固まる材料）を用います",
+    "url": "https://www.watanabe-mfg.co.jp/business/casting/",
+    "pass": 1
+   },
+   {
+    "quote": "数量が5～20個ぐらいで、精度はそれほど求められず、とりあえず形状・製品が欲しい場合は、真空注型での製作をオススメしております",
+    "url": "https://www.watanabe-mfg.co.jp/business/casting/",
+    "pass": 1
+   },
+   {
+    "quote": "注型材料が十分に硬化したら、ゴム型を再度分割し、硬化した製品（注型品）を取り出します",
+    "url": "https://www.watanabe-mfg.co.jp/business/casting/",
+    "pass": 1
+   },
+   {
+    "quote": "（３）真空中でゴム型に注型材料を流し込み、製品を複製します",
+    "url": "https://www.watanabe-mfg.co.jp/business/casting/",
+    "pass": 1
+   },
+   {
+    "quote": "※製品の物性は形状や成形条件によって異なります",
+    "url": "https://www.watanabe-mfg.co.jp/business/casting/",
+    "pass": 1
+   },
+   {
+    "quote": "どちらの金型も製品形状部とモールドベース部で構成されています",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "製品サイズ・形状・材質・条件によりカセット金型で対応できない場合はモールド組込型を製作致します",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "工期短縮のため製品形状部の型材には切削加工性・放電加工性に優れたアルミYH75を採用",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "また駒替えで類似製品ができる場合も同様です",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "製品状態と成形条件をご確認いただきながら、ご指示の条件で成形も可能",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "ご注文いただける前提でお客様のご要望により製品を在庫することは可能です",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "その場合は製品にボイドの欠けがあることをご了承いただくようにお願い致します",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/specialmold/",
+    "pass": 1
+   },
+   {
+    "quote": "製品形状がそれほど複雑で無かったり、サイズが小さいようであれば、「板材成形＋射出成形」より製品形状の金型を製作させていただき射出成形した方がコストメリットがある場合もございます（製品が複数個を要する場合で）",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/specialmold/",
+    "pass": 1
+   },
+   {
+    "quote": "されたい事や最終製品の用途なども相談いただけましたら、どのようにお役に立てるかを検討し、お客様にメリットのある提案を致します",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/specialmold/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂の種類によって、収縮率が大きく異なる為、製品寸法は±1ｍｍとなっております",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/specialmold/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂既製品板厚表（ 0.5MB）",
+    "url": "https://www.watanabe-mfg.co.jp/business/cuttingwork/plastic/",
+    "pass": 1
+   },
+   {
+    "quote": "今まで、一度ワークを取り外し固定箇所を変更、目視による基準合わせの後に再度の加工をしていた難形状と言われる製品も、5軸加工機では、ワークを取り外すことなく、高速に・精密に加工をすることができます（ワークの脱着時間が短縮でき、また基準合わせも不要になるため精度も向上します）",
+    "url": "https://www.watanabe-mfg.co.jp/business/cuttingwork/metal/",
+    "pass": 1
+   },
+   {
+    "quote": "専門協力会社による板金・端子製品の手配も当社にて可能です",
+    "url": "https://www.watanabe-mfg.co.jp/business/cuttingwork/metal/",
+    "pass": 1
+   },
+   {
+    "quote": "製品は主に複合機や業務用自動機などの試作機に組み込まれております",
+    "url": "https://www.watanabe-mfg.co.jp/business/cuttingwork/gear/",
+    "pass": 1
+   },
+   {
+    "quote": "もし、アンダーカット形状の製品を切削加工で作ろうとした場合、製品を分割・貼合での加工、もしくは５軸加工ということになりますが、いずれも手間と時間が掛かり、それに比例してコストも掛かってしまいます",
+    "url": "https://www.watanabe-mfg.co.jp/business/rapid/",
+    "pass": 1
+   },
+   {
+    "quote": "（ただし、用いる材料が特殊材であることから、製品サイズが大きかったり個数が多かったりすると、工期や価格も高くなる場合があります）",
+    "url": "https://www.watanabe-mfg.co.jp/business/rapid/sla/",
+    "pass": 1
+   },
+   {
+    "quote": "ですが、吸湿性があるので塗料により製品が膨張する場合があります",
+    "url": "https://www.watanabe-mfg.co.jp/business/rapid/sls/",
+    "pass": 1
+   },
+   {
+    "quote": "光造形は最小ピッチが0.05mmですが、3Dプリンタは0.016mmで積層ができ、より製品の表面がなめらかな造形が可能です（ピッチ指示がない場合は、通常は0.029mmで積層いたします）",
+    "url": "https://www.watanabe-mfg.co.jp/business/rapid/3dp/",
+    "pass": 1
+   },
+   {
+    "quote": "過去に試作した製品のほか、既製品（量産品）を提供いただき、一部の形状を変更致します",
+    "url": "https://www.watanabe-mfg.co.jp/business/automobilecomponents/",
+    "pass": 1
+   },
+   {
+    "quote": "そして、その図面を元に加工した製品が２つありました",
+    "url": "https://www.watanabe-mfg.co.jp/2022/02/ichido-p2/staffblog/",
+    "pass": 1
+   },
+   {
+    "quote": "検査員：製品[no.1]はOKです",
+    "url": "https://www.watanabe-mfg.co.jp/2022/02/ichido-p2/staffblog/",
+    "pass": 1
+   },
+   {
+    "quote": "でも製品[no.2]は少しだけ位置度がNGでした",
+    "url": "https://www.watanabe-mfg.co.jp/2022/02/ichido-p2/staffblog/",
+    "pass": 1
+   },
+   {
+    "quote": "検査員：え…でも、位置度の算出式に入れたら、製品[no.2]の位置度は「0.113」になるので、NGなんです…",
+    "url": "https://www.watanabe-mfg.co.jp/2022/02/ichido-p2/staffblog/",
+    "pass": 1
+   },
+   {
+    "quote": "ベテラン検：では、こうすると分かりやすいですか？次の図は、製品の左上を基準として、図面上の穴位置、各製品の穴位置をプロットしたものです",
+    "url": "https://www.watanabe-mfg.co.jp/2022/02/ichido-p2/staffblog/",
+    "pass": 1
+   },
+   {
+    "quote": "製品[no.2]の穴位置は、「10±0.05」を表すレンジ0.1mmの正方形（水色）には入っていますが、図面上の位置度（薄緑色）「φ0.1」の中には入っていないのです",
+    "url": "https://www.watanabe-mfg.co.jp/2022/02/ichido-p2/staffblog/",
+    "pass": 1
+   },
+   {
+    "quote": "製品[no.2]は作り直します",
+    "url": "https://www.watanabe-mfg.co.jp/2022/02/ichido-p2/staffblog/",
+    "pass": 1
+   },
+   {
+    "quote": "こうして加工者さんは製品[no.2]を作り直し、無事に納品できましたとさ",
+    "url": "https://www.watanabe-mfg.co.jp/2022/02/ichido-p2/staffblog/",
+    "pass": 1
+   },
+   {
+    "quote": "フライス加工（マシニング加工）で加工した製品にスベスベ（細かな表面粗さ）を求める場合は、工夫をしないといけません",
+    "url": "https://www.watanabe-mfg.co.jp/2016/09/placutra16/staffblog/",
+    "pass": 1
+   },
+   {
+    "quote": "少ない点数の製品を短納期で作る会社が「試作メーカー」です",
+    "url": "https://www.watanabe-mfg.co.jp/wp-content/uploads/watanabe_profile2024.min_.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "当社は創業以来、試作品を中心に数えきれない種類の製品や部品を製造して参りました",
+    "url": "https://www.watanabe-mfg.co.jp/wp-content/uploads/watanabe_profile2024.min_.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "「今日より明日」常に技術向上に努め信頼される製品会社を創る",
+    "url": "https://www.watanabe-mfg.co.jp/wp-content/uploads/watanabe_profile2024.min_.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "三明電子産業㈱様と取引開始 (製品組立事業を開始)",
+    "url": "https://f-watanabe.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "製品組立、ケーブル加工を主とした庄福事業所を開設",
+    "url": "https://f-watanabe.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ（製品・一般・採用） | 株式会社渡辺製作所",
+    "url": "https://wtb.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "長年の実績と技術力で、品質の高い製品を手頃な価格で提供しているのが特徴",
+    "url": "https://note.com/keen_knot9653/n/nac7d38f1b9d2",
+    "pass": 3
+   },
+   {
+    "quote": "大手メーカーにも製品を供給しており、その技術力は業界でも高く評価されています",
+    "url": "https://note.com/keen_knot9653/n/nac7d38f1b9d2",
+    "pass": 3
+   },
+   {
+    "quote": "派手な広告を打たない分、製品の品質に注力し、コストパフォーマンスに優れた製品を世に送り出しているメーカーなんです",
+    "url": "https://note.com/keen_knot9653/n/nac7d38f1b9d2",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "切削加工（樹脂・金属）1個からOK！",
+    "url": "https://www.watanabe-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂切削加工で表面粗さRa1.6はでるのか？",
+    "url": "https://www.watanabe-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂流動シミュレーションを社内に設備しているので、打ち合わせの際に充填解析・反り解析結果をご覧いただきながらゲート位置を決めていただくなどが可能です（",
+    "url": "https://www.watanabe-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "NC旋盤＋ホブ盤＋ＭＣで樹脂製の精密ギア・プーリーを製作しています",
+    "url": "https://www.watanabe-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂型を用いてシリコンゴムを真空注型で製作致します",
+    "url": "https://www.watanabe-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工（樹脂・金属）1個からOK！",
+    "url": "https://www.watanabe-mfg.co.jp/corp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "温調機も設備しPBT・PPSなどの高機能樹脂の成形実績も豊富",
+    "url": "https://www.watanabe-mfg.co.jp/corp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "ＭＣ切削加工－樹脂全般とアルミを精密に切削",
+    "url": "https://www.watanabe-mfg.co.jp/corp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂製ギア加工－NC旋盤とホブ盤で複合形状のギアを製作",
+    "url": "https://www.watanabe-mfg.co.jp/corp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工（樹脂・金属）1個からOK！",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "紫外線レーザーを照射することで硬化するエポキシ系樹脂を、0.1mmの厚みで重ねて、造形を行う方法",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "マシニングセンタなどの加工機を用いて、樹脂板・ブロックを切削加工する方法",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂の板材・ブロック材を切り貼りし、製品を作ります",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "二次加工もお任せください（塗装・印刷・レーザーマーキング・樹脂メッキなど）",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "ただし、結晶性樹脂は溶剤での貼り合せができません",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "一般樹脂の相当品（グレード）がありますが、その物性値は汎用樹脂（エンプラ）のものとは、全く異なります",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "汎用・エンプラ樹脂の旋盤加工からギア加工（歯切り）、PIN打ちや3Dカム形状などの２次加工まで",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂・アルミのMC切削加工を１個から｜試作専門の渡辺製作所",
+    "url": "https://www.watanabe-mfg.co.jp/business/cuttingwork/",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工（樹脂・金属）1個からOK！",
+    "url": "https://www.watanabe-mfg.co.jp/business/cuttingwork/",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工（樹脂・金属）1個からOK！",
+    "url": "https://www.watanabe-mfg.co.jp/business/casting/",
+    "pass": 1
+   },
+   {
+    "quote": "シリコンゴムを用いたゴム型を用いる注型と、樹脂を彫り込んだプラスチック型を用いる注型です",
+    "url": "https://www.watanabe-mfg.co.jp/business/casting/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック型は金型の樹脂版のイメージで、主にマシニングセンターで製作します",
+    "url": "https://www.watanabe-mfg.co.jp/business/casting/",
+    "pass": 1
+   },
+   {
+    "quote": "いずれの場合も、製品材料には二液硬化性樹脂（主剤と硬化剤の２つの液剤を混ぜ合わせると化学反応で固まる材料）を用います",
+    "url": "https://www.watanabe-mfg.co.jp/business/casting/",
+    "pass": 1
+   },
+   {
+    "quote": "真空注型で用いる材料は「ウレタン」「エポキシ」「シリコン」で、いずれも二液硬化性樹脂に限られます",
+    "url": "https://www.watanabe-mfg.co.jp/business/casting/",
+    "pass": 1
+   },
+   {
+    "quote": "注型用の樹脂材料はウレタン・エポキシ・シリコン",
+    "url": "https://www.watanabe-mfg.co.jp/business/casting/",
+    "pass": 1
+   },
+   {
+    "quote": "当社で取り扱い可能な注型材料はウレタン・エポキシ・シリコンの二液硬化性樹脂です",
+    "url": "https://www.watanabe-mfg.co.jp/business/casting/",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工（樹脂・金属）1個からOK！",
+    "url": "https://www.watanabe-mfg.co.jp/corp/access/",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工（樹脂・金属）1個からOK！",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂流動シミュレーション（金型充填・反り解析）",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "ゲート寄与（どのゲートから入った樹脂がどこまで入るか）",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "製品サイズ・形状・材質・条件によりカセット金型で対応できない場合はモールド組込型を製作致します",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂流動解析（金型充填・射出成形） | 試作メーカーの渡辺製作所－単品加工－金型・成形・切削",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/caeswp/",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工（樹脂・金属）1個からOK！",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/caeswp/",
+    "pass": 1
+   },
+   {
+    "quote": "2015年に樹脂流動解析CAE「",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/caeswp/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂流動解析は、当社へ金型製作および射出成形を",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/caeswp/",
+    "pass": 1
+   },
+   {
+    "quote": "ゲート寄与（どのゲートから入った樹脂がどこまで入るか）",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/caeswp/",
+    "pass": 1
+   },
+   {
+    "quote": "支給樹脂で板材の射出成形／丸棒の押出成形 | 試作金型・少ロット射出成形",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/specialmold/",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工（樹脂・金属）1個からOK！",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/specialmold/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は樹脂切削の設備と金型・成形の設備があるので、",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/specialmold/",
+    "pass": 1
+   },
+   {
+    "quote": "ご依頼いただいている板材成形案件の多くが特殊な高機能樹脂です",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/specialmold/",
+    "pass": 1
+   },
+   {
+    "quote": "高機能樹脂は多くの場合にボイドや反りの発生があります",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/specialmold/",
+    "pass": 1
+   },
+   {
+    "quote": "色付きの樹脂はボイドの有無が切削してみないと分かりません",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/specialmold/",
+    "pass": 1
+   },
+   {
+    "quote": "対応樹脂の例：POM・ABS・PBT・PPSなど ※透明樹脂は不可",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/specialmold/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂の種類によって、収縮率が大きく異なる為、製品寸法は±1ｍｍとなっております",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/specialmold/",
+    "pass": 1
+   },
+   {
+    "quote": "マシニング切削－樹脂・プラスチック | 試作メーカーの渡辺製作所－単品加工－金型・成形・切削",
+    "url": "https://www.watanabe-mfg.co.jp/business/cuttingwork/plastic/",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工（樹脂・金属）1個からOK！",
+    "url": "https://www.watanabe-mfg.co.jp/business/cuttingwork/plastic/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂・プラスチックのマシニング加工・精密切削",
+    "url": "https://www.watanabe-mfg.co.jp/business/cuttingwork/plastic/",
+    "pass": 1
+   },
+   {
+    "quote": "当社はもともと樹脂材料を彫刻機で加工し、貼り合わせて試作品を製作する事業からスタートしています",
+    "url": "https://www.watanabe-mfg.co.jp/business/cuttingwork/plastic/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂既製品板厚表（ 0.5MB）",
+    "url": "https://www.watanabe-mfg.co.jp/business/cuttingwork/plastic/",
+    "pass": 1
+   },
+   {
+    "quote": "※下記はあくまで材料問屋の取扱材料に基づいたものです",
+    "url": "https://www.watanabe-mfg.co.jp/business/cuttingwork/plastic/",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工（樹脂・金属）1個からOK！",
+    "url": "https://www.watanabe-mfg.co.jp/business/cuttingwork/metal/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂製ギヤ・歯車の試作を１個から｜試作専門業者の渡辺製作所",
+    "url": "https://www.watanabe-mfg.co.jp/business/cuttingwork/gear/",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工（樹脂・金属）1個からOK！",
+    "url": "https://www.watanabe-mfg.co.jp/business/cuttingwork/gear/",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工（樹脂・金属）1個からOK！",
+    "url": "https://www.watanabe-mfg.co.jp/business/rapid/",
+    "pass": 1
+   },
+   {
+    "quote": "（ナイロン12ベース粉末樹脂）",
+    "url": "https://www.watanabe-mfg.co.jp/business/rapid/",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工（樹脂・金属）1個からOK！",
+    "url": "https://www.watanabe-mfg.co.jp/business/rapid/sla/",
+    "pass": 1
+   },
+   {
+    "quote": "紫外線レーザーを照射することで硬化するエポキシ系樹脂を、0.1mmの厚みで重ねて、造形を行う方法",
+    "url": "https://www.watanabe-mfg.co.jp/business/rapid/sla/",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工（樹脂・金属）1個からOK！",
+    "url": "https://www.watanabe-mfg.co.jp/business/rapid/sls/",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工（樹脂・金属）1個からOK！",
+    "url": "https://www.watanabe-mfg.co.jp/business/rapid/3dp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社で用いている3Dプリンタは、インクジェットヘッドから紫外線硬化樹脂をテーブルに塗布し、積層してモデルを形成する方式です",
+    "url": "https://www.watanabe-mfg.co.jp/business/rapid/3dp/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "試作メーカーの渡辺製作所－単品加工－金型・成形・切削 | 試作メーカーの(株)渡辺製作所のWEBサイトです",
+    "url": "https://www.watanabe-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作メーカーの(株)渡辺製作所のWEBサイトです",
+    "url": "https://www.watanabe-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "単品加工、少ロット加工を短納期",
+    "url": "https://www.watanabe-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "１個だけ・少量－大歓迎！",
+    "url": "https://www.watanabe-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "【数多くの試作実績】関西では老舗の試作メーカー",
+    "url": "https://www.watanabe-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "51年に渡り試作品の製作を専門で行なって参りました",
+    "url": "https://www.watanabe-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "これまで、航空機分野・自動車分野・OA機器分野・弱電分野・医療分野・産業機械分野と幅広い分野における試作モデル・試作部品の納入実績があり、ワーキングモデルの品質・精度はもちろん、特にデザインモデル（意匠品・外装品）における仕上がりは、各分野のお客様にご好評いただいております",
+    "url": "https://www.watanabe-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作モデル・試作部品の製作がおありでしたら、ぜひ当社にご用命ください",
+    "url": "https://www.watanabe-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "（試作専門業者ですので、少ロットでのご用件に最適です",
+    "url": "https://www.watanabe-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "【幅広い対応力】試作における上流から下流まで幅広く対応",
+    "url": "https://www.watanabe-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "創業当時は彫刻機や職人の手加工・汎用加工機による製作が主でしたが、NC制御技術・3Dモデリングの登場に伴い、当社でもマシニングセンター・NC加工機（フライス・旋盤）を導入、現在では金型製作設備・射出成形機・光造形機などの設備も充実し、印刷・レーザーマーキング・表面処理などの二次工程にも対応、試作モデル・試作部品を高品質・短納期でお渡しできる体制になりました",
+    "url": "https://www.watanabe-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品は“デザインモデル”と“ワーキングモデル”の２つに分類できます",
+    "url": "https://www.watanabe-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "デザインモデルとは「外観・意匠性」「質感」が優先される試作品のことです",
+    "url": "https://www.watanabe-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ワーキングモデルとは機能性を評価するための試作品です",
+    "url": "https://www.watanabe-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "寸法公差の厳しい試作品などで、検査までご要望の場合は、ぜひ当社までご相談ください",
+    "url": "https://www.watanabe-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作といっても、その用途や目的は様々",
+    "url": "https://www.watanabe-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "図面やデータだけでなく、その製品の用途や目的もお伝えいただけましたら、最適な試作工法を提案致します",
+    "url": "https://www.watanabe-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "フットワーク軽く機転を利かせ、貴社にとって都合の良い試作メーカーとして、お役に立ちたいです",
+    "url": "https://www.watanabe-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社内で試作金型を製作し、すぐ隣の部屋で射出成形",
+    "url": "https://www.watanabe-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "量産時に試作データを活かすため、トライ成形の際にお立ち会いいただくお客様もいらっしゃいます（要相談・要予約）",
+    "url": "https://www.watanabe-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "主に複合機や業務用自動機の試作機に組み込まれる部品です",
+    "url": "https://www.watanabe-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "2001 試作の渡辺製作所",
+    "url": "https://www.watanabe-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要 | 試作メーカーの渡辺製作所－単品加工－金型・成形・切削",
+    "url": "https://www.watanabe-mfg.co.jp/corp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "試作メーカーの(株)渡辺製作所のWEBサイトです",
+    "url": "https://www.watanabe-mfg.co.jp/corp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "試作金型－最短工期15日～",
+    "url": "https://www.watanabe-mfg.co.jp/corp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "2001 試作の渡辺製作所",
+    "url": "https://www.watanabe-mfg.co.jp/corp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "事業内容 | 試作メーカーの渡辺製作所－単品加工－金型・成形・切削",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "試作メーカーの(株)渡辺製作所のWEBサイトです",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は「試作専門の会社」で今まで数々のデザインモデル・ワーキングモデルの製作を手掛けて参りました",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "「試作＝量産前提の製品」であると十分に認識し、量産までの工程においてお役立ていただける高品質な製品の製作に努めております",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "これまで、航空機分野・自動車分野・OA機器分野・弱電分野・医療分野・産業機械分野における試作モデル・部品の納入実績があり、ワーキングモデル（試作部品）の品質・精度はもちろん、特にデザインモデル（意匠品・外装品）における仕上がりは、各分野のお客様にご好評いただいております",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "試作モデル・試作部品の製作がおありでしたら、ぜひ当社へご用命ください",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "積層方向に割れやすいので（壊れやすいので）製品に力があまり掛からない、形状確認用の試作に適しています",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "一方で、製品の表面がザラザラした質感に仕上がるため、意匠品の試作に用いる方は少ないです（ペーパー仕上げでもツルツルにはなりません）",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "当社で最も歴史と実績のある事業で、プラスチック試作の筆頭といえる工法です",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "打ち合わせ→試作金型の起工→射出成形→仕上げ",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "通常は１～２ヵ月ほど掛かる量産金型に対し、試作金型は圧倒的な速さで起工し成形を行います（２週間ほど）",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "2001 試作の渡辺製作所",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂・アルミのMC切削加工を１個から｜試作専門の渡辺製作所",
+    "url": "https://www.watanabe-mfg.co.jp/business/cuttingwork/",
+    "pass": 1
+   },
+   {
+    "quote": "試作メーカーの(株)渡辺製作所のWEBサイトです",
+    "url": "https://www.watanabe-mfg.co.jp/business/cuttingwork/",
+    "pass": 1
+   },
+   {
+    "quote": "2001 試作の渡辺製作所",
+    "url": "https://www.watanabe-mfg.co.jp/business/cuttingwork/",
+    "pass": 1
+   },
+   {
+    "quote": "真空注型／シリコンゴム加工 | 試作メーカーの渡辺製作所－単品加工－金型・成形・切削",
+    "url": "https://www.watanabe-mfg.co.jp/business/casting/",
+    "pass": 1
+   },
+   {
+    "quote": "試作メーカーの(株)渡辺製作所のWEBサイトです",
+    "url": "https://www.watanabe-mfg.co.jp/business/casting/",
+    "pass": 1
+   },
+   {
+    "quote": "真空注型は、同じ形状のモデル（部品）を複数個、小ロットで生産することに最適な方法です",
+    "url": "https://www.watanabe-mfg.co.jp/business/casting/",
+    "pass": 1
+   },
+   {
+    "quote": "※大きさや形状、試作品の用途によって向き不向きがございます",
+    "url": "https://www.watanabe-mfg.co.jp/business/casting/",
+    "pass": 1
+   },
+   {
+    "quote": "試作成形と同様に、精密端子やバスバーなど金属・板金部品の",
+    "url": "https://www.watanabe-mfg.co.jp/business/casting/",
+    "pass": 1
+   },
+   {
+    "quote": "これまで、自動車分野・OA機器分野・弱電分野における試作モデル・試作部品の成形・納入実績がございます",
+    "url": "https://www.watanabe-mfg.co.jp/business/casting/",
+    "pass": 1
+   },
+   {
+    "quote": "2001 試作の渡辺製作所",
+    "url": "https://www.watanabe-mfg.co.jp/business/casting/",
+    "pass": 1
+   },
+   {
+    "quote": "事業所案内 | 試作メーカーの渡辺製作所－単品加工－金型・成形・切削",
+    "url": "https://www.watanabe-mfg.co.jp/corp/access/",
+    "pass": 1
+   },
+   {
+    "quote": "試作メーカーの(株)渡辺製作所のWEBサイトです",
+    "url": "https://www.watanabe-mfg.co.jp/corp/access/",
+    "pass": 1
+   },
+   {
+    "quote": "2001 試作の渡辺製作所",
+    "url": "https://www.watanabe-mfg.co.jp/corp/access/",
+    "pass": 1
+   },
+   {
+    "quote": "試作金型と射出成形｜小ロット、少量生産｜渡辺製作所",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "試作メーカーの(株)渡辺製作所のWEBサイトです",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "成形実績の多くは自動車の試作部品で、コネクター・電装部品・エアコンパネル・ステアリング・充電器部品・クリップなど様々です",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "試作金型を用いた射出成形のメリットには、小ロット・少量生産が可能なこと、工期が短いこと（短納期）、調整や改造が迅速に行えること等があります",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "当社内では、手に収まる程度の大きさの物で、小ロット・少量生産を基本としています（半量産まで）サイズが大きい物やショット数が多い案件の場合は、協力会社や海外企業と連携して対応いたします",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "2001 試作の渡辺製作所",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂流動解析（金型充填・射出成形） | 試作メーカーの渡辺製作所－単品加工－金型・成形・切削",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/caeswp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作メーカーの(株)渡辺製作所のWEBサイトです",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/caeswp/",
+    "pass": 1
+   },
+   {
+    "quote": "2001 試作の渡辺製作所",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/caeswp/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "試作メーカーの渡辺製作所－単品加工－金型・成形・切削 | 試作メーカーの(株)渡辺製作所のWEBサイトです",
+    "url": "https://www.watanabe-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "開発段階における部品や治具を主要製品として",
+    "url": "https://www.watanabe-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "これまで、航空機分野・自動車分野・OA機器分野・弱電分野・医療分野・産業機械分野と幅広い分野における試作モデル・試作部品の納入実績があり、ワーキングモデルの品質・精度はもちろん、特にデザインモデル（意匠品・外装品）における仕上がりは、各分野のお客様にご好評いただいております",
+    "url": "https://www.watanabe-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "創業当時は彫刻機や職人の手加工・汎用加工機による製作が主でしたが、NC制御技術・3Dモデリングの登場に伴い、当社でもマシニングセンター・NC加工機（フライス・旋盤）を導入、現在では金型製作設備・射出成形機・光造形機などの設備も充実し、印刷・レーザーマーキング・表面処理などの二次工程にも対応、試作モデル・試作部品を高品質・短納期でお渡しできる体制になりました",
+    "url": "https://www.watanabe-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社内で試作金型を製作し、すぐ隣の部屋で射出成形",
+    "url": "https://www.watanabe-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "短納期を実現のために、金型にはカセット式もしくは組込式を採用",
+    "url": "https://www.watanabe-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要 | 試作メーカーの渡辺製作所－単品加工－金型・成形・切削",
+    "url": "https://www.watanabe-mfg.co.jp/corp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "試作金型－最短工期15日～",
+    "url": "https://www.watanabe-mfg.co.jp/corp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "カセット金型とモールド組込型で低コスト短納期でアップ",
+    "url": "https://www.watanabe-mfg.co.jp/corp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "その他に家電・医療・航空・通信・産業機器など",
+    "url": "https://www.watanabe-mfg.co.jp/corp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "事業内容 | 試作メーカーの渡辺製作所－単品加工－金型・成形・切削",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "これまで、航空機分野・自動車分野・OA機器分野・弱電分野・医療分野・産業機械分野における試作モデル・部品の納入実績があり、ワーキングモデル（試作部品）の品質・精度はもちろん、特にデザインモデル（意匠品・外装品）における仕上がりは、各分野のお客様にご好評いただいております",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "金型の作りが異なりますが、大まかには量産成形と変わりません",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "打ち合わせ→試作金型の起工→射出成形→仕上げ",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "通常は１～２ヵ月ほど掛かる量産金型に対し、試作金型は圧倒的な速さで起工し成形を行います（２週間ほど）",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "そのスピードの第一要因は、金型材料にアルミ材を用いることです",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、金型製作と射出成形を同一工場内でしており、金型の修正や緊急対応も迅速に柔軟に取れるようにしております",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "精度が求められるのであれば、切削加工もしくは金型＋射出成形を提案致します",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "真空注型／シリコンゴム加工 | 試作メーカーの渡辺製作所－単品加工－金型・成形・切削",
+    "url": "https://www.watanabe-mfg.co.jp/business/casting/",
+    "pass": 1
+   },
+   {
+    "quote": "金型を起工し成形する工程に比べ、短納期・低コストで仕上がります（その反面、金型成形より寸法安定性・ロット数において劣ります",
+    "url": "https://www.watanabe-mfg.co.jp/business/casting/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック型は金型の樹脂版のイメージで、主にマシニングセンターで製作します",
+    "url": "https://www.watanabe-mfg.co.jp/business/casting/",
+    "pass": 1
+   },
+   {
+    "quote": "数量が数十個～100個以上になると、金型＋射出成形の方にコストメリットの軍配が上がるかもしれません",
+    "url": "https://www.watanabe-mfg.co.jp/business/casting/",
+    "pass": 1
+   },
+   {
+    "quote": "これまで、自動車分野・OA機器分野・弱電分野における試作モデル・試作部品の成形・納入実績がございます",
+    "url": "https://www.watanabe-mfg.co.jp/business/casting/",
+    "pass": 1
+   },
+   {
+    "quote": "事業所案内 | 試作メーカーの渡辺製作所－単品加工－金型・成形・切削",
+    "url": "https://www.watanabe-mfg.co.jp/corp/access/",
+    "pass": 1
+   },
+   {
+    "quote": "大阪第２工場（金型工場）",
+    "url": "https://www.watanabe-mfg.co.jp/corp/access/",
+    "pass": 1
+   },
+   {
+    "quote": "試作金型と射出成形｜小ロット、少量生産｜渡辺製作所",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ製のカセット簡易金型を用いて圧倒的な速さで射出成形品を作り出しています",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "成形実績の多くは自動車の試作部品で、コネクター・電装部品・エアコンパネル・ステアリング・充電器部品・クリップなど様々です",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "試作金型を用いた射出成形のメリットには、小ロット・少量生産が可能なこと、工期が短いこと（短納期）、調整や改造が迅速に行えること等があります",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂流動シミュレーション（金型充填・反り解析）",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "解析結果をもとに金型製作のための打ち合わせを行うことができます",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "形状確認をしながら金型製作の打ち合わせができます",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "短納期を実現するカセット金型とモールド組込型",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "どちらの金型も製品形状部とモールドベース部で構成されています",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "製品サイズ・形状・材質・条件によりカセット金型で対応できない場合はモールド組込型を製作致します",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "当社の金型工場は、成形工場の目の前にあります",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "※黄色部と青色部の加工でOK（緑色部の加工不要 → 量産金型よりは低コスト）",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "量産金型のようなイチから全てを加工する金型に比べ短納期・低コストで製作できます",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "金型構造上で高硬度が必要な細薄形状の部位には部分的にNAK材を用いることもございます",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ金型の生涯ロット目安は500ショットです",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "量産金型ではスライド機構を用いるアンダーカット箇所について当社では置き駒（入れ子）で対応しております",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "部分的な形状変更や寸法変更がある場合は金型改造を承ります",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "※新規で金型を製作した方が短納期・低コストになる場合もございます",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "※協力会社では２色成形金型の製作が可能です",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "特別にご指示が無い場合、通常の当社の金型保管期間は、おおよそ１年間です",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "※金型や電極の写真撮影が必要な場合は事前にお申し付けください",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "※通常、使用した電極は金型製作後に破棄・リサクル致します",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "同屋内で金型を製作しているため金型修正や改造、想定外の事態などにも迅速対応できます",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "一次成形品を金型をインサートし二次成形を行う方法で２色成形のご依頼にも対応しています",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "甚だしい反りやねじれ、寸法公差外があった場合は成形条件の見直しや金型修正を実施しますが、その影響で納期延長のお願いに至ることがございます",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂流動解析（金型充填・射出成形） | 試作メーカーの渡辺製作所－単品加工－金型・成形・切削",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/caeswp/",
+    "pass": 1
+   },
+   {
+    "quote": "ゲート位置は金型製作のスタッフがこれまでの感覚を元に検討し、お客様へ提案して参りました",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/caeswp/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂流動解析は、当社へ金型製作および射出成形を",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/caeswp/",
+    "pass": 1
+   },
+   {
+    "quote": "支給樹脂で板材の射出成形／丸棒の押出成形 | 試作金型・少ロット射出成形",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/specialmold/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は樹脂切削の設備と金型・成形の設備があるので、",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/specialmold/",
+    "pass": 1
+   },
+   {
+    "quote": "板材の成形用の金型は既に所有しておりますので、ペレットを支給いただけますと、加工が可能です",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/specialmold/",
+    "pass": 1
+   },
+   {
+    "quote": "製品形状がそれほど複雑で無かったり、サイズが小さいようであれば、「板材成形＋射出成形」より製品形状の金型を製作させていただき射出成形した方がコストメリットがある場合もございます（製品が複数個を要する場合で）",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/specialmold/",
+    "pass": 1
+   },
+   {
+    "quote": "金型温調30℃～140℃で対応可能です",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/specialmold/",
+    "pass": 1
+   },
+   {
+    "quote": "基準サイズは100mm×120mm×板厚10mmです（金型サイズが100×120のため収縮で一回り小さくあがります）",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/specialmold/",
+    "pass": 1
+   },
+   {
+    "quote": "本金型はプレート突き出しを採用しております",
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/specialmold/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "切削・ギア・造形・注型は1個から承ります",
+    "url": "https://www.watanabe-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "創業当時は彫刻機や職人の手加工・汎用加工機による製作が主でしたが、NC制御技術・3Dモデリングの登場に伴い、当社でもマシニングセンター・NC加工機（フライス・旋盤）を導入、現在では金型製作設備・射出成形機・光造形機などの設備も充実し、印刷・レーザーマーキング・表面処理などの二次工程にも対応、試作モデル・試作部品を高品質・短納期でお渡しできる体制になりました",
+    "url": "https://www.watanabe-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "（光造形・粉末造形・３Ｄプリントなどの）造形品は強度面・耐熱性・精度面において弱い箇所があるため、ワーキングモデルはもっぱら切削品・注型品・成形品になることが多いです",
+    "url": "https://www.watanabe-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "光造形（ABSライク）においては「仕上げアリ」と「仕上げナシ」をご選択いただいております",
+    "url": "https://www.watanabe-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "強度や耐熱性を要する場合は光造形（靭性グレード）や粉末造形（高靱性・高耐熱）を提案しています",
+    "url": "https://www.watanabe-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "光造形を注型マスターとすれば、よりコストを抑えられると思われます（形状次第です）",
+    "url": "https://www.watanabe-mfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "紫外線レーザーを照射することで硬化するエポキシ系樹脂を、0.1mmの厚みで重ねて、造形を行う方法",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "プログラミング→光造形→荒仕上（サポート除去）→本仕上げ（外観面の積層除去）→コーティング（塗装）",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "光造形の工程は深夜稼働も可能なので、切削加工に比べ",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "光造形の通常の積層ピッチは0.1mmです",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "一般的なコピー用紙の厚みも0.1mmなのですが、ちょうどコピー用紙を数十枚重ねた際の側面のガタガタの様な形状が、光造形品の側面にも出てきます",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "耐熱・耐薬・靭性に優れた材料 粉末造形（SLS）",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "PA12系粉末材料",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "粉末状の材料をレーザーで焼結させ、0.1mmの積層ピッチで積み上げて造形する方法",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "粉末造形の工程は深夜稼働も可能なので、切削加工に比べ",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "また、光造形と同様に積層目も出ます",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "当社で取り扱っている積層方式の造形は、光造形・粉末造形・３Ｄプリントの３つがありますが、この中で",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "そのため、ツメ形状のような靭性を必要とする形状品には、粉末造形が向いていると思います",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "微細な造形が得意 ３Ｄプリント（3DP）",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "テーブルにインクジェット方式で材料を吹き付け、積層ピッチ16～32μm（0.016～0.032mm）で積み上げて造形する方法",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "光造形もしくは切削加工にて、マスター（コピー元となる製品）を作ります",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "光造形・粉末造形・３Ｄプリントは、いずれも工法は積層方式です",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "真空注型は、光造形または切削加工でマスターを製作してから注型工程に入るため、工期は長めになります",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "光造形でもソコソコの精度が出ますが、光造形の材料は吸湿性があるため、保管環境によっては形状変化（湿気による膨張など）が起こりえます",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "光造（SCR735・TSR821）、粉末造形（PA12相当）です",
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "KITAMURA 305×254×305",
+    "url": "https://www.watanabe-mfg.co.jp/business/cuttingwork/",
+    "pass": 1
+   },
+   {
+    "quote": "KITAMURA 600×600×300",
+    "url": "https://www.watanabe-mfg.co.jp/business/cuttingwork/",
+    "pass": 1
+   },
+   {
+    "quote": "光造形で製作、艶仕上げ、塗装",
+    "url": "https://www.watanabe-mfg.co.jp/business/casting/",
+    "pass": 1
+   },
+   {
+    "quote": "光造形のマスターに艶仕上げ・塗装することで、注型品に艶（テカ）が出ます",
+    "url": "https://www.watanabe-mfg.co.jp/business/casting/",
+    "pass": 1
+   },
+   {
+    "quote": "（１）3Dデータから切削加工もしくは光造形でマスターを製作します",
+    "url": "https://www.watanabe-mfg.co.jp/business/casting/",
+    "pass": 1
+   },
+   {
+    "quote": "マスターモデルは光造形もしくは切削加工により製作",
+    "url": "https://www.watanabe-mfg.co.jp/business/casting/",
+    "pass": 1
+   },
+   {
+    "quote": "光造形では複雑な形状であっても、切削加工に比べ短時間・低コストで製作できます（その反面、寸法安定性が劣ります）",
+    "url": "https://www.watanabe-mfg.co.jp/business/casting/",
+    "pass": 1
+   },
+   {
+    "quote": "また、時間経過に伴い寸法が安定しにくい（湿気により膨張）光造形のマスターは、起工できるゴム型の数に限りがあります",
+    "url": "https://www.watanabe-mfg.co.jp/business/casting/",
+    "pass": 1
+   },
+   {
+    "quote": "高精密光造形にてマスターを用意し、注型",
+    "url": "https://www.watanabe-mfg.co.jp/business/casting/",
+    "pass": 1
+   },
+   {
+    "quote": "積層造形なのでアンダーカット形状も再現可能",
+    "url": "https://www.watanabe-mfg.co.jp/business/rapid/",
+    "pass": 1
+   },
+   {
+    "quote": "積層造形とは、3Dデータの形状を任意のピッチ（厚み）で輪切り状態に分割し、１層を作っては重ね、１層作っては重ね・・・を繰り返して形状を作っていく方法です",
+    "url": "https://www.watanabe-mfg.co.jp/business/rapid/",
+    "pass": 1
+   },
+   {
+    "quote": "積層造形のうち、当社では光造形・粉末造形・3Dプリントでの加工をお受けしております",
+    "url": "https://www.watanabe-mfg.co.jp/business/rapid/",
+    "pass": 1
+   },
+   {
+    "quote": "積層造形の特徴に、アンダーカット形状も一体品として加工ができることがあります",
+    "url": "https://www.watanabe-mfg.co.jp/business/rapid/",
+    "pass": 1
+   },
+   {
+    "quote": "一方、積層方式の造形である光造形・粉末造形・3Dプリントは、多くの場合、加工工程（描画・積層）のほとんどを機械に任せることができます",
+    "url": "https://www.watanabe-mfg.co.jp/business/rapid/",
+    "pass": 1
+   },
+   {
+    "quote": "そのため、一般的には切削加工より造形の方が安いといわれます",
+    "url": "https://www.watanabe-mfg.co.jp/business/rapid/",
+    "pass": 1
+   },
+   {
+    "quote": "積層造形の注意点として、材料が限られること（専用の材料しか使えない）、積層方向に壊れやすいこと（強度が弱い）、0.5mm以下の形状は造形が難しいことがあります",
+    "url": "https://www.watanabe-mfg.co.jp/business/rapid/",
+    "pass": 1
+   },
+   {
+    "quote": "光造形の積層（積層ピッチ0.1mm）",
+    "url": "https://www.watanabe-mfg.co.jp/business/rapid/",
+    "pass": 1
+   },
+   {
+    "quote": "光造形の通常の積層ピッチは0.1mmです",
+    "url": "https://www.watanabe-mfg.co.jp/business/rapid/",
+    "pass": 1
+   },
+   {
+    "quote": "一般的なコピー用紙の厚みも0.1mmなのですが、ちょうどコピー用紙を数十枚重ねた際の側面のガタガタの様な形状が、光造形品の側面にも出てきます",
+    "url": "https://www.watanabe-mfg.co.jp/business/rapid/",
+    "pass": 1
+   },
+   {
+    "quote": "ラピッドプロトタイピングに用いる材料は、いずれも造形専用の材料であり、汎用プラスチックの“相当品”ですのでご注意ください",
+    "url": "https://www.watanabe-mfg.co.jp/business/rapid/",
+    "pass": 1
+   },
+   {
+    "quote": "（ナイロン12ベース粉末樹脂）",
+    "url": "https://www.watanabe-mfg.co.jp/business/rapid/",
+    "pass": 1
+   },
+   {
+    "quote": "光造形、粉末造形、3Dプリント",
+    "url": "https://www.watanabe-mfg.co.jp/business/rapid/",
+    "pass": 1
+   },
+   {
+    "quote": "SCR735 （光造形用材料・ABSライク）",
+    "url": "https://www.watanabe-mfg.co.jp/business/rapid/",
+    "pass": 1
+   },
+   {
+    "quote": "SCR737 （光造形用材料・高靱性・高強度）",
+    "url": "https://www.watanabe-mfg.co.jp/business/rapid/",
+    "pass": 1
+   },
+   {
+    "quote": "TSR821 （光造形用材料・高靱性）",
+    "url": "https://www.watanabe-mfg.co.jp/business/rapid/",
+    "pass": 1
+   },
+   {
+    "quote": "PA2200 （粉末造形用材料）",
+    "url": "https://www.watanabe-mfg.co.jp/business/rapid/",
+    "pass": 1
+   },
+   {
+    "quote": "焼結粉末ナイロン（PA12）",
+    "url": "https://www.watanabe-mfg.co.jp/business/rapid/",
+    "pass": 1
+   },
+   {
+    "quote": "造形材料・一般材料を折ってみました（材料破断比較）",
+    "url": "https://www.watanabe-mfg.co.jp/business/rapid/",
+    "pass": 1
+   },
+   {
+    "quote": "光造形（SLA） | 試作メーカーの渡辺製作所－単品加工－金型・成形・切削",
+    "url": "https://www.watanabe-mfg.co.jp/business/rapid/sla/",
+    "pass": 1
+   },
+   {
+    "quote": "光造形とは、紫外線照射で硬化する特殊材料を用いた積層方式のラピッド造形工法の一つです",
+    "url": "https://www.watanabe-mfg.co.jp/business/rapid/sla/",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工ほどではありませんが精度も良く、真空注型用のマスターとしても光造形品はよく利用されています",
+    "url": "https://www.watanabe-mfg.co.jp/business/rapid/sla/",
+    "pass": 1
+   },
+   {
+    "quote": "光造形品にはサポートや積層目が残るので、基本的には造形後に仕上げ作業（ペーパー磨き）を行い、さらにサフェーサもしくはクリアコートで塗装します",
+    "url": "https://www.watanabe-mfg.co.jp/business/rapid/sla/",
+    "pass": 1
+   },
+   {
+    "quote": "紫外線レーザーを照射することで硬化するエポキシ系樹脂を、0.1mmの厚みで重ねて、造形を行う方法",
+    "url": "https://www.watanabe-mfg.co.jp/business/rapid/sla/",
+    "pass": 1
+   },
+   {
+    "quote": "プログラミング→光造形→荒仕上（サポート除去）→本仕上げ（外観面の積層除去）→コーティング（塗装）",
+    "url": "https://www.watanabe-mfg.co.jp/business/rapid/sla/",
+    "pass": 1
+   },
+   {
+    "quote": "SCR735 （光造形用材料・ABSライク）",
+    "url": "https://www.watanabe-mfg.co.jp/business/rapid/sla/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "フォームからご送信いただくか、履歴書および職業経歴書をメールもしくはご郵送ください",
+    "url": "https://www.watanabe-mfg.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "なお、Ｅメールでのご連絡でも結構です",
+    "url": "https://www.watanabe-mfg.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "TEL：06-6332-9881 E-MAIL：",
+    "url": "https://www.watanabe-mfg.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ（製品・一般・採用） | 株式会社渡辺製作所",
+    "url": "https://wtb.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせは、お電話または下記フォームより承っています",
+    "url": "https://wtb.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "当フォームでは、お客様からのお問い合わせ、ご相談、お見積もり専用です",
+    "url": "https://f-watanabe.com/contact/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社概要 | 株式会社渡辺製作所会社案内 | 株式会社渡辺製作所事業内容 - 株式会社渡辺製作所事業内容 | 株式会社 渡辺製作所会社概要 | 試作メーカーの渡辺製作所－単品加工－金型・成形・切削会社概要｜株式会社渡辺製作所株式会社渡辺製作所 — Jul 3, 2020 · 代表取締役 渡邉敬之 会社概要 ... 沿革 2020年 7月 静岡市駿河区西島に㈱渡辺製作所を設立 9月 静岡ワイヤーハーネス㈱様と取引開始 10月 静岡市清水区中矢部町の2Fに事務所を開設 12月 静岡ワイヤーハーネス㈱様より小分け事業を開始 私自身は2019年に代表取締役に就任し、それまで社是として掲げていた「仁」を継続しながら、急速に変化し続ける時代に合わせて会社をアップデートさせる不易流行の方針で日々変革に励行しています。 小分事業 加工品やメーカー梱包品の箱詰、袋詰め品をご指定の数量へ詰め直す作業です。 【",
+    "url": "https://f-watanabe.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容 | 株式会社 渡辺製作所 — 株式会社渡辺製作所は、精密さが求められる微細加工から、3000mmクラスの大型筐体製作まで幅広い加工技術を保有しています。 鉄、銅、ステンレス、アルミなど各種金属に対応し、試作から量産まで、お客様のモノづくりをトータルでサポートいたします。",
+    "url": "https://www.watanabe-mfg.jp/business.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 試作メーカーの渡辺製作所－単品加工－金型・成形・切削会社概要｜株式会社渡辺製作所株式会社渡辺製作所 — ※当社内で対応が難しい加工の場合も協力会社で対応できないか最大限の検討に努めます。 ※加工品と併せて用いる部品を misumi などから購入し、納品も可能です（購入のみのご依頼は基本的にお断りしております）。 株式会社渡辺製作所は、継手やバルブ部品、電機部品、医療機器部品、加湿器部品などの製造をしております。 株式会社 渡辺製作所 お電話でのお問い合わせ 営業開発本部（東京支店） 03-3538-6690 受付時間 9:00〜18:00 （土日祝を除く） FAX 03-3538-6691 [PDF] FAX専用お問い合わせシート Sitemap ホーム レンジフード 製品を探す オーダーメイド メンテナンス、アフター部材",
+    "url": "https://www.watanabe-mfg.co.jp/corp/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜株式会社渡辺製作所 — 株式会社渡辺製作所は、継手やバルブ部品、電機部品、医療機器部品、加湿器部品などの製造をしております。",
+    "url": "http://www.watanabe-ss.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社渡辺製作所 — 株式会社 渡辺製作所 お電話でのお問い合わせ 営業開発本部（東京支店） 03-3538-6690 受付時間 9:00〜18:00 （土日祝を除く） FAX 03-3538-6691 [PDF] FAX専用お問い合わせシート Sitemap ホーム レンジフード 製品を探す オーダーメイド メンテナンス、アフター部材",
+    "url": "https://wtb.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ（製品・一般・採用） | 株式会社渡辺製作所 — 株式会社 渡辺製作所 お電話でのお問い合わせ 営業開発本部（東京支店） 03-3538-6690 受付時間 9:00〜18:00 （土日祝を除く） FAX 03-3538-6691 [PDF] FAX専用お問い合わせシート",
+    "url": "https://wtb.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社渡辺製作所 — お電話でのお問い合わせ 054-340-2081 受付時間：平日9:00~17:00 メールフォームでのお問い合わせ 当フォームでは、お客様からのお問い合わせ、ご相談、お見積もり専用です。 営業・宣伝目的の送信は固くお断りいたします。",
+    "url": "https://f-watanabe.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社渡辺製作所 — お問い合わせ 弊社製品についてのお問い合わせは、こちらで受付しております。 電話・FAX TEL 042-625-6721（平日 8:00～17:30） FAX 042-623-4594 メールアドレス アドレス watanabe-ss@kk-watanabe.co.jp",
+    "url": "http://www.kk-watanabe.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 金属熱処理総合メーカー | 株式会社渡辺製作所の公式... — 渡辺製作所のお問い合わせページです。 お電話でのお問い合わせは025-374-2146まで。 受付時間は平日8時から17時までになります。 メールフォームでのお問い合わせは、以下の必要事項を入力の上、お問い合わせください。",
+    "url": "https://www.watanetu.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "問い合わせ | 微細溶接、エンコーダの渡辺製作所 — カタログは必要ですか？ (Catalog?) ご連絡は (Do we contact with you?) Eメール (E-mail) お電話 (Phone?) 連絡事項をお書き下さい。 (Write hear)",
+    "url": "http://we-watanabe.co.jp/contact.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "キッチンの快適さが変わる！渡辺製作所 深型レンジフード WAS-60AK (H... 今回ご紹介する「渡辺製作所 深型レンジフード WAS-60AK (H300)」は、シンプルで使いやすく、コストパフォーマンスに優れた定番モデルとして多くの家庭で選ばれています。 実際にどんな魅力があるのか、詳しく見ていきましょう。",
+    "url": "https://note.com/keen_knot9653/n/nac7d38f1b9d2",
+    "pass": 3
+   },
+   {
+    "quote": "関西老舗の試作メーカー。一貫した体制で単品から量産品までスピーデ... Feb 25, 2025 · 今回インタビューした社長はこちら！ 株式会社渡辺製作所 代表取締役 渡邊 悠一 氏 樹脂切削から金型製作・樹脂成型へ技術を広げ、多分野での試作に対応 創業から50年。 株式会社渡辺製作所は関西では老舗の試作メーカーである。",
+    "url": "https://note.com/mobio_osaka/n/n658ab54179ed",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "キッチンの快適さが変わる！渡辺製作所 深型レンジフード WAS-60AK(H300)徹底レビュー｜Amazonレビュー研究所",
+    "url": "https://note.com/keen_knot9653/n/nac7d38f1b9d2",
+    "pass": 3
+   },
+   {
+    "quote": "キッチンの快適さが変わる！渡辺製作所 深型レンジフード WAS-60AK(H300)徹底レビュー",
+    "url": "https://note.com/keen_knot9653/n/nac7d38f1b9d2",
+    "pass": 3
+   },
+   {
+    "quote": "キッチンの換気扇選びで悩んでいませんか？料理中の煙やニオイをしっかり排出してくれるレンジフードは、快適なキッチン環境を作る重要なアイテムです。",
+    "url": "https://note.com/keen_knot9653/n/nac7d38f1b9d2",
+    "pass": 3
+   },
+   {
+    "quote": "今回ご紹介する「渡辺製作所 深型レンジフード WAS-60AK(H300)」は、シンプルで使いやすく、コストパフォーマンスに優れた定番モデルとして多くの家庭で選ばれています。実際にどんな魅力があるのか、詳しく見ていきましょう。",
+    "url": "https://note.com/keen_knot9653/n/nac7d38f1b9d2",
+    "pass": 3
+   },
+   {
+    "quote": "渡辺製作所は、日本国内でレンジフードを専門に製造している信頼性の高いメーカーです。長年の実績と技術力で、品質の高い製品を手頃な価格で提供しているのが特徴。大手メーカーにも製品を供給しており、その技術力は業界でも高く評価されています。",
+    "url": "https://note.com/keen_knot9653/n/nac7d38f1b9d2",
+    "pass": 3
+   },
+   {
+    "quote": "派手な広告を打たない分、製品の品質に注力し、コストパフォーマンスに優れた製品を世に送り出しているメーカーなんです。",
+    "url": "https://note.com/keen_knot9653/n/nac7d38f1b9d2",
+    "pass": 3
+   },
+   {
+    "quote": "WAS-60AK(H300)の基本スペックをチェック ✅",
+    "url": "https://note.com/keen_knot9653/n/nac7d38f1b9d2",
+    "pass": 3
+   },
+   {
+    "quote": "まずは、この製品の基本的な仕様を確認しておきましょう。",
+    "url": "https://note.com/keen_knot9653/n/nac7d38f1b9d2",
+    "pass": 3
+   },
+   {
+    "quote": "関西老舗の試作メーカー。一貫した体制で単品から量産品までスピーディに対応する技術力が強み｜MOBIO（ものづくりビジネスセンター大阪）公式note",
+    "url": "https://note.com/mobio_osaka/n/n658ab54179ed",
+    "pass": 3
+   },
+   {
+    "quote": "関西老舗の試作メーカー。一貫した体制で単品から量産品までスピーディに対応する技術力が強み",
+    "url": "https://note.com/mobio_osaka/n/n658ab54179ed",
+    "pass": 3
+   },
+   {
+    "quote": "MOBIO（ものづくりビジネスセンター大阪）公式note",
+    "url": "https://note.com/mobio_osaka/n/n658ab54179ed",
+    "pass": 3
+   },
+   {
+    "quote": "■樹脂切削から金型製作・樹脂成型へ技術を広げ、多分野での試作に対応",
+    "url": "https://note.com/mobio_osaka/n/n658ab54179ed",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社渡辺製作所は関西では老舗の試作メーカーである。",
+    "url": "https://note.com/mobio_osaka/n/n658ab54179ed",
+    "pass": 3
+   },
+   {
+    "quote": "樹脂の切削加工から始まった同社は「試作＝量産前提の製品」であることを重視し、ある時期から金型製作にも力を注いできた。",
+    "url": "https://note.com/mobio_osaka/n/n658ab54179ed",
+    "pass": 3
+   },
+   {
+    "quote": "当初はOA機器分野での受注が大半だったが、金型が定着してからは自動車分野や医療分野での受注も多い。",
+    "url": "https://note.com/mobio_osaka/n/n658ab54179ed",
+    "pass": 3
+   },
+   {
+    "quote": "その他にも航空機分野、弱電分野、産業機械分野などからも引き合いがある。",
+    "url": "https://note.com/mobio_osaka/n/n658ab54179ed",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "株式会社渡辺製作所（公式?）・・葛飾金町 (@we_tokyo000) / Posts / ... Epson LP-S120なのにXerox Phaser 3040とプリンター名が表示される。どうもXeroxのOEMらしい。Epsonのwin10ドライバーでは全く動かなかったから、まだ数枚しか印刷してないが、使えそうで新品を買わなくて済んだ。",
+    "url": "https://x.com/we_tokyo000",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 渡辺製作所 | Shinjuku-ku Tokyo - Facebook渡辺製作所単品加工・試作の渡辺製作所 | Amagasaki-shi Hyogo株式会社渡部製作所〜天然木の家〜 | Sapporo-shi Hokkaido渡辺教具製作所株式会社渡辺製作所 - Facebook(株)渡辺製作所 | Facebook Jan 1, 2023 · ソーシャルディスタンスを保ちながら 是非体調お気を付け下さいm (__)m 渡辺製作所営業日 8月11日（火）通常 8月17日（月）FAX対応のみ 8月19日（水）より通常営業致します。 19、20日は出荷短縮の可能性がありますので お早めにご用命ください。 Feb 29, 2020 · This content isn't available right now When this happens, it's usually bec",
+    "url": "https://www.facebook.com/watanabeseisakusyo/",
+    "pass": 3
+   },
+   {
+    "quote": "渡辺製作所単品加工・試作の渡辺製作所 | Amagasaki-shi Hyogo株式会社渡部製作所〜天然木の家〜 | Sapporo-shi Hokkaido渡辺教具製作所株式会社渡辺製作所 - Facebook(株)渡辺製作所 | Facebook Feb 29, 2020 · This content isn't available right now When this happens, it's usually because the owner only shared it with a small group of people, changed who can see it or it's been deleted. 渡辺製作所 Jul 25, 2018 Jul 25, 2024 · 06-6332-9881 06-6332-9886 osaka-info@watanabe-",
+    "url": "https://www.facebook.com/watanabelathe/",
+    "pass": 3
+   },
+   {
+    "quote": "単品加工・試作の渡辺製作所 | Amagasaki-shi Hyogo株式会社渡部製作所〜天然木の家〜 | Sapporo-shi Hokkaido渡辺教具製作所株式会社渡辺製作所 - Facebook(株)渡辺製作所 | Facebook Jul 25, 2024 · 06-6332-9881 06-6332-9886 osaka-info@watanabe-mfg.co.jp 試作部品の専門工場 渡辺製作所 超！ 短納期対応 1個だけ・少量製作を大歓迎！ 試作の工法提案・実績が豊富！ 株式会社渡部製作所〜天然木の家〜, Sapporo. 560 followers · 2 talking about this. 木のぬくもりがあふれる天然木の家。いつまでも住みやすい我が家を。 Dec 25, 2025 · 渡辺教具製作所. 46 likes. 地球儀・星座早見の渡辺教具製作所です。 株",
+    "url": "https://www.facebook.com/watanabe.mfg/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社渡部製作所〜天然木の家〜 | Sapporo-shi Hokkaido渡辺教具製作所株式会社渡辺製作所 - Facebook(株)渡辺製作所 | Facebook 株式会社渡部製作所〜天然木の家〜, Sapporo. 560 followers · 2 talking about this. 木のぬくもりがあふれる天然木の家。いつまでも住みやすい我が家を。 Dec 25, 2025 · 渡辺教具製作所. 46 likes. 地球儀・星座早見の渡辺教具製作所です。 株式会社渡辺製作所, 山下町1193. 6 likes. 自動車用エアコン配管部品製造を中心とした自動車部品メーカーです。 Mar 12, 2012 · Facebook is showing information to help you better understand the purpose of a Page. ",
+    "url": "https://www.facebook.com/watanabe.seisakusho/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.watanabe-mfg.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.watanabe-mfg.co.jp/corp/profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.watanabe-mfg.co.jp/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.watanabe-mfg.co.jp/business/cuttingwork/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.watanabe-mfg.co.jp/business/casting/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.watanabe-mfg.co.jp/corp/access/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/caeswp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/specialmold/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.watanabe-mfg.co.jp/business/cuttingwork/plastic/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.watanabe-mfg.co.jp/business/cuttingwork/metal/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.watanabe-mfg.co.jp/business/cuttingwork/gear/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.watanabe-mfg.co.jp/business/rapid/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.watanabe-mfg.co.jp/business/rapid/sla/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.watanabe-mfg.co.jp/business/rapid/sls/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.watanabe-mfg.co.jp/business/rapid/3dp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.watanabe-mfg.co.jp/business/casting/silicone/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.watanabe-mfg.co.jp/business/automobilecomponents/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.watanabe-mfg.co.jp/business/jigu/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.watanabe-mfg.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.watanabe-mfg.co.jp/2022/02/ichido-p2/staffblog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.watanabe-mfg.co.jp/2016/09/placutra16/staffblog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.watanabe-mfg.co.jp/business/mold/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.watanabe-mfg.co.jp/business/cuttingwork/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.watanabe-mfg.co.jp/business/cuttingwork/metal/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.watanabe-mfg.co.jp/business/cuttingwork/plastic/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.watanabe-mfg.co.jp/business/cuttingwork/gear/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.watanabe-mfg.co.jp/wp-content/uploads/watanabe_profile2024.min_.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.watanabe-mfg.co.jp/wp-content/uploads/watanabe_profile2024.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.watanabe-mfg.co.jp/wp-content/uploads/material01.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.watanabe-mfg.co.jp/wp-content/uploads/gear_worm_list.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.watanabe-mfg.co.jp/wp-content/uploads/gaiyou.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==",
+    "status": "error",
+    "method": ""
+   },
+   {
+    "url": "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==",
+    "status": "error",
+    "method": ""
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://f-watanabe.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.watanabe-mfg.jp/business.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wtb.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://f-watanabe.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.kk-watanabe.jp/contact.html",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/keen_knot9653/n/nac7d38f1b9d2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/mobio_osaka/n/n658ab54179ed",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/we_tokyo000",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/watanabeseisakusyo/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/watanabelathe/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/watanabe.mfg/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/watanabe.seisakusho/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "渡辺製作所 取扱製品 試作 小ロット",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "渡辺製作所 会社概要 事業内容",
+   "results": [
+    "https://f-watanabe.com/company/",
+    "https://www.watanabe-mfg.jp/business.html",
+    "https://www.watanabe-mfg.co.jp/corp/profile/",
+    "http://www.watanabe-ss.co.jp/company.html",
+    "https://wtb.co.jp/",
+    "https://wtb.co.jp/company/",
+    "https://f-watanabe.com/service/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "渡辺製作所 お問い合わせ メール",
+   "results": [
+    "https://wtb.co.jp/contact/",
+    "https://f-watanabe.com/contact/",
+    "http://www.kk-watanabe.jp/contact.html",
+    "https://www.watanetu.jp/contact/",
+    "http://we-watanabe.co.jp/contact.html",
+    "http://www.watanabe-ss.co.jp/contact.html",
+    "https://watanabe-factory.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 渡辺製作所",
+   "results": [
+    "https://note.com/keen_knot9653/n/nac7d38f1b9d2",
+    "https://note.com/witty_rabbit6280/n/nd0c3116d6063",
+    "https://note.com/witty_rabbit6280",
+    "https://note.com/mobio_osaka/n/n658ab54179ed",
+    "https://note.com/witty_rabbit6280/n/nebc3ca078a3f",
+    "https://tales.note.com/",
+    "https://note.com/nycinc/n/n8911a1297a09"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 渡辺製作所",
+   "results": [
+    "https://jf.x.com/images/media-preview/2122215796277727511",
+    "https://x.com/we_tokyo000",
+    "https://x.com/Watanabedenki_",
+    "https://x.com/wmworks2019",
+    "https://x.com/hashtag/渡部製作所",
+    "https://x.com/fe02eaOe9A9PTFO",
+    "https://x.com/Watanabedenki_/status/2053097663286120928"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 渡辺製作所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 渡辺製作所",
+   "results": [
+    "https://www.facebook.com/watanabeseisakusyo/",
+    "https://www.facebook.com/watanabelathe/",
+    "https://www.facebook.com/watanabe.mfg/",
+    "https://www.facebook.com/watanabe.seisakusho/",
+    "https://www.facebook.com/p/株式会社渡辺製作所-100063171014170/",
+    "https://www.facebook.com/pages/(株)渡辺製作所/315719468494576/",
+    "https://www.facebook.com/p/渡辺教具製作所-100068350873182/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "渡辺製作所 note 社長",
+   "results": [
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://www.watanabe-mfg.co.jp/president_page/",
+    "http://kk-watasei.com/company/",
+    "https://wtb.co.jp/company/",
+    "https://f-watanabe.com/company/",
+    "https://note.com/mobio_osaka/n/n658ab54179ed",
+    "https://www.watanabe-lab.co.jp/recruit/greetings/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "渡辺製作所 X 投稿",
+   "results": [
+    "https://wtb.co.jp/",
+    "https://watanabeseisakusyo.com/",
+    "https://www.watanabe-seisaku.com/",
+    "https://x.com/fe02eaOe9A9PTFO/status/2123332608746799270",
+    "https://x.com/fe02eaOe9A9PTFO/status/2122866970702094541",
+    "https://realsound.jp/book/2026/11/post-2594502.html",
+    "https://times.abema.tv/articles/-/10292391"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式27頁／PDF・画像7件／外部12頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式27頁／PDF・画像7件／外部12頁・検索9回）"
+ }
+}

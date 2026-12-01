@@ -1,0 +1,1957 @@
+{
+ "name": "Carbon",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜返信あり",
+ "researched_at": "2026-12-01T16:12:05.955242+00:00",
+ "official_url": "https://carbon3d.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Top 3D Printing Service and Additive Manufacturing | Carbon",
+    "url": "https://www.carbon3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Custom Production Software",
+    "url": "https://www.carbon3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Printer Operating System",
+    "url": "https://www.carbon3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Printer OS Release Notes",
+    "url": "https://www.carbon3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "M3 3D Printer",
+    "url": "https://www.carbon3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "M2 3D Printer",
+    "url": "https://www.carbon3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "L1 3D Printer",
+    "url": "https://www.carbon3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Automatic Print Preperation",
+    "url": "https://www.carbon3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Find a Production Partner",
+    "url": "https://www.carbon3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Become a Production Partner",
+    "url": "https://www.carbon3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Designing for DLS Process",
+    "url": "https://www.carbon3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Design, develop, and print",
+    "url": "https://www.carbon3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Radically Better Products",
+    "url": "https://www.carbon3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our customers create products with exceptional mechanical properties using our advanced photopolymer resins, computational design tools, and 3D printing hardware.",
+    "url": "https://www.carbon3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our customers’ creativity is the essential catalyst that unlocks radically better products.",
+    "url": "https://www.carbon3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Carbon offers a combination of technologies that enable brands to design, develop, and manufacture data-driven, high-performance comfort and protection products that are breezy, aesthetic, and custom.",
+    "url": "https://www.carbon3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Shop Products Powered by Carbon",
+    "url": "https://www.carbon3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "3D Printers",
+    "url": "https://www.carbon3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "and Proven in Your Industry",
+    "url": "https://www.carbon3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "EPX 86FR a Solve to a Burning Problem",
+    "url": "https://www.carbon3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Why Clinicians Should Consider 3D Printed Dentures and Splints For Patients",
+    "url": "https://www.carbon3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "DB 4000 vs. Lucitone Digital Print: A Performance Benchmark",
+    "url": "https://www.carbon3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "From Prototype to Patient",
+    "url": "https://www.carbon3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Closing the Digital Gap: How Carbon & Keystone Industries’ FP3D Brought Precision, Predictability and Patient Satisfaction to Removable Partial Dentures",
+    "url": "https://www.carbon3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Lattice at Scale: How OECHSLER Built a High-Volume Additive Production Business with Carbon",
+    "url": "https://www.carbon3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Custom Production Software",
+    "url": "https://www.carbon3d.com/certified-production-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Printer Operating System",
+    "url": "https://www.carbon3d.com/certified-production-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Printer OS Release Notes",
+    "url": "https://www.carbon3d.com/certified-production-partners",
+    "pass": 1
+   },
+   {
+    "quote": "M3 3D Printer",
+    "url": "https://www.carbon3d.com/certified-production-partners",
+    "pass": 1
+   },
+   {
+    "quote": "M2 3D Printer",
+    "url": "https://www.carbon3d.com/certified-production-partners",
+    "pass": 1
+   },
+   {
+    "quote": "L1 3D Printer",
+    "url": "https://www.carbon3d.com/certified-production-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Automatic Print Preperation",
+    "url": "https://www.carbon3d.com/certified-production-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Find a Production Partner",
+    "url": "https://www.carbon3d.com/certified-production-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Become a Production Partner",
+    "url": "https://www.carbon3d.com/certified-production-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Designing for DLS Process",
+    "url": "https://www.carbon3d.com/certified-production-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Scale to Production with the Carbon Partner Network",
+    "url": "https://www.carbon3d.com/certified-production-partners",
+    "pass": 1
+   },
+   {
+    "quote": "The Carbon Partner Network (CPN) is a global ecosystem of leading industry design firms and contract manufacturers who are experts in the Carbon idea-to-production platform. Find a partner based on your needs and leverage the power of the Carbon platform to design, develop, and produce radically better products.",
+    "url": "https://www.carbon3d.com/certified-production-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Leverage application-specific expertise from Carbon Design Partners to optimize your product for the Carbon platform.",
+    "url": "https://www.carbon3d.com/certified-production-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Produce Parts Locally",
+    "url": "https://www.carbon3d.com/certified-production-partners",
+    "pass": 1
+   },
+   {
+    "quote": "CPN partners are trained in Carbon technology. Many have industry certifications, such as ISO 9001, ISO 13485, and IATF 16949 as well as experience in programs that require PPAP submission, and can work with you to produce the best version of your product.",
+    "url": "https://www.carbon3d.com/certified-production-partners",
+    "pass": 1
+   },
+   {
+    "quote": "The Carbon platform allows CPN partners to create high-quality, end-use parts faster than traditional manufacturing methods: CPN partners can help take your project from prototype to production, all on the same platform– shortening production timelines and scaling to production of any volume.",
+    "url": "https://www.carbon3d.com/certified-production-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Production Partners operate Carbon printers for scalable manufacturing. Design Partners specialize in Carbon Design Engine and advanced lattice development. Some partners offer both capabilities.",
+    "url": "https://www.carbon3d.com/certified-production-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Sao Tome and Principe",
+    "url": "https://www.carbon3d.com/certified-production-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Tell us about your project",
+    "url": "https://www.carbon3d.com/certified-production-partners",
+    "pass": 1
+   },
+   {
+    "quote": "What is the timeline for your project?",
+    "url": "https://www.carbon3d.com/certified-production-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Is this project a prototype or intended for production?",
+    "url": "https://www.carbon3d.com/certified-production-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Low Volume Production",
+    "url": "https://www.carbon3d.com/certified-production-partners",
+    "pass": 1
+   },
+   {
+    "quote": "High Volume Production",
+    "url": "https://www.carbon3d.com/certified-production-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Do you require any specific certifications for production?",
+    "url": "https://www.carbon3d.com/certified-production-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Do you require a specific build volume or printer?",
+    "url": "https://www.carbon3d.com/certified-production-partners",
+    "pass": 1
+   },
+   {
+    "quote": "3D Printing Resource Library - Carbon",
+    "url": "https://www.carbon3d.com/resources/category/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Custom Production Software",
+    "url": "https://www.carbon3d.com/resources/category/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Printer Operating System",
+    "url": "https://www.carbon3d.com/resources/category/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Printer OS Release Notes",
+    "url": "https://www.carbon3d.com/resources/category/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "M3 3D Printer",
+    "url": "https://www.carbon3d.com/resources/category/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "M2 3D Printer",
+    "url": "https://www.carbon3d.com/resources/category/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "L1 3D Printer",
+    "url": "https://www.carbon3d.com/resources/category/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Automatic Print Preperation",
+    "url": "https://www.carbon3d.com/resources/category/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Find a Production Partner",
+    "url": "https://www.carbon3d.com/resources/category/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Become a Production Partner",
+    "url": "https://www.carbon3d.com/resources/category/case-studies",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Top 3D Printing Service and Additive Manufacturing | Carbon",
+    "url": "https://www.carbon3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Sherpa Design Collaborates with Monterey Bay Aquarium Research Institute to Address Manufacturing Challenge for Underwater Robot",
+    "url": "https://www.carbon3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "From Prototype to Production: How Prototek Scaled an Industrial Additive Practice with Carbon",
+    "url": "https://www.carbon3d.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The Carbon Partner Network (CPN) is a global ecosystem of leading industry design firms and contract manufacturers who are experts in the Carbon idea-to-production platform. Find a partner based on your needs and leverage the power of the Carbon platform to design, develop, and produce radically better products.",
+    "url": "https://www.carbon3d.com/certified-production-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Expertise",
+    "url": "https://www.carbon3d.com/certified-production-partners",
+    "pass": 1
+   },
+   {
+    "quote": "The Carbon platform allows CPN partners to create high-quality, end-use parts faster than traditional manufacturing methods: CPN partners can help take your project from prototype to production, all on the same platform– shortening production timelines and scaling to production of any volume.",
+    "url": "https://www.carbon3d.com/certified-production-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Production Partners operate Carbon printers for scalable manufacturing. Design Partners specialize in Carbon Design Engine and advanced lattice development. Some partners offer both capabilities.",
+    "url": "https://www.carbon3d.com/certified-production-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Enabling Cost-Effective Customization At Scale With Digital Manufacturing",
+    "url": "https://www.carbon3d.com/certified-production-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Making Industrial Drone Flight Possible with Digital Aerolus",
+    "url": "https://www.carbon3d.com/certified-production-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Sherpa Design Collaborates with Monterey Bay Aquarium Research Institute to Address Manufacturing Challenge for Underwater Robot",
+    "url": "https://www.carbon3d.com/certified-production-partners",
+    "pass": 1
+   },
+   {
+    "quote": "From Prototype to Production: How Prototek Scaled an Industrial Additive Practice with Carbon",
+    "url": "https://www.carbon3d.com/certified-production-partners",
+    "pass": 1
+   },
+   {
+    "quote": "Sherpa Design Collaborates with Monterey Bay Aquarium Research Institute to Address Manufacturing Challenge for Underwater Robot",
+    "url": "https://www.carbon3d.com/resources/category/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "From Prototype to Production: How Prototek Scaled an Industrial Additive Practice with Carbon",
+    "url": "https://www.carbon3d.com/resources/category/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Sherpa Design Collaborates with Monterey Bay Aquarium Research Institute to Address Manufacturing Challenge for Underwater Robot - Carbon",
+    "url": "https://www.carbon3d.com/resources/case-study/sherpa-design-collaborates-with-monterey-bay-aquarium-research-institute-to-address-manufacturing-challenge-for-underwater-robot",
+    "pass": 1
+   },
+   {
+    "quote": "Sherpa Design Collaborates with Monterey Bay Aquarium Research Institute to Address Manufacturing Challenge for Underwater Robot",
+    "url": "https://www.carbon3d.com/resources/case-study/sherpa-design-collaborates-with-monterey-bay-aquarium-research-institute-to-address-manufacturing-challenge-for-underwater-robot",
+    "pass": 1
+   },
+   {
+    "quote": "Design and Manufacturing Challenges",
+    "url": "https://www.carbon3d.com/resources/case-study/sherpa-design-collaborates-with-monterey-bay-aquarium-research-institute-to-address-manufacturing-challenge-for-underwater-robot",
+    "pass": 1
+   },
+   {
+    "quote": "MBARI evaluated multiple paths forward, including metal additive manufacturing. While technically viable, metal printing introduced cost and complexity considerations that made it less attractive for this application. As a result, MBARI explored polymer additive manufacturing using Carbon’s Digital Light Synthesis",
+    "url": "https://www.carbon3d.com/resources/case-study/sherpa-design-collaborates-with-monterey-bay-aquarium-research-institute-to-address-manufacturing-challenge-for-underwater-robot",
+    "pass": 1
+   },
+   {
+    "quote": "to support both the design-for-additive-manufacturing (DfAM) strategy and fabrication of the part. Sherpa differentiates itself from many other production partners by offering design and product development services in addition to prototyping and batch production runs.",
+    "url": "https://www.carbon3d.com/resources/case-study/sherpa-design-collaborates-with-monterey-bay-aquarium-research-institute-to-address-manufacturing-challenge-for-underwater-robot",
+    "pass": 1
+   },
+   {
+    "quote": "Evaluating Additive + Subtractive Manufacturing",
+    "url": "https://www.carbon3d.com/resources/case-study/sherpa-design-collaborates-with-monterey-bay-aquarium-research-institute-to-address-manufacturing-challenge-for-underwater-robot",
+    "pass": 1
+   },
+   {
+    "quote": "Initial review of the CAD model and reference drawings made it clear that the part’s internal fluid passages and overall geometry were well-suited for additive manufacturing. However, certain external features, including threads, sealing surfaces, and interfaces requiring tight concentricity, exceeded what could be achieved with printing alone.",
+    "url": "https://www.carbon3d.com/resources/case-study/sherpa-design-collaborates-with-monterey-bay-aquarium-research-institute-to-address-manufacturing-challenge-for-underwater-robot",
+    "pass": 1
+   },
+   {
+    "quote": "The team identified a hybrid approach: combining Carbon DLS printing with post-process 5-axis CNC machining. This strategy leveraged additive manufacturing for geometric complexity while using subtractive processes to achieve required surface finishes and tolerances.",
+    "url": "https://www.carbon3d.com/resources/case-study/sherpa-design-collaborates-with-monterey-bay-aquarium-research-institute-to-address-manufacturing-challenge-for-underwater-robot",
+    "pass": 1
+   },
+   {
+    "quote": "Sherpa is a Carbon partner focused on the full workflow from product development to design for additive manufacturing and all the way through to small batch production. The Sherpa team can start with anything– a napkin sketch or fully developed CAD. Through a series of DFM changes, printing, and feedback, the team can improve costs, reduce time, and even address part aesthetics.",
+    "url": "https://www.carbon3d.com/resources/case-study/sherpa-design-collaborates-with-monterey-bay-aquarium-research-institute-to-address-manufacturing-challenge-for-underwater-robot",
+    "pass": 1
+   },
+   {
+    "quote": "Sherpa applied this expertise to the MBARI application, and following collaborative reviews between both manufacturing teams, features were categorized based on whether they could be produced additively or required machining.",
+    "url": "https://www.carbon3d.com/resources/case-study/sherpa-design-collaborates-with-monterey-bay-aquarium-research-institute-to-address-manufacturing-challenge-for-underwater-robot",
+    "pass": 1
+   },
+   {
+    "quote": "In practice, this shifted the manufacturing split from an initially print-heavy approach to a balanced combination of additive and subtractive processes.",
+    "url": "https://www.carbon3d.com/resources/case-study/sherpa-design-collaborates-with-monterey-bay-aquarium-research-institute-to-address-manufacturing-challenge-for-underwater-robot",
+    "pass": 1
+   },
+   {
+    "quote": "This project highlights how Carbon’s engineering-grade materials and DLS technology, combined with the DfAM and manufacturing expertise of Sherpa, can support complex, performance-driven applications where traditional manufacturing approaches may fall short.",
+    "url": "https://www.carbon3d.com/resources/case-study/sherpa-design-collaborates-with-monterey-bay-aquarium-research-institute-to-address-manufacturing-challenge-for-underwater-robot",
+    "pass": 1
+   },
+   {
+    "quote": "Shaun Janvier DMD – Implant Cosmetic Family Dentistry",
+    "url": "https://www.carbon3d.com/resources/case-study/closing-the-digital-gap-how-carbon-keystone-industries-fp3d-brought-precision-predictability-and-patient-satisfaction-to-removable-partial-dentures",
+    "pass": 1
+   },
+   {
+    "quote": "is a family dental practice in Sanford, Maine, providing implant, cosmetic, and general dentistry services. The practice operates four operatories and serves approximately 1,400 patients using a modern, digitally supported workflow.",
+    "url": "https://www.carbon3d.com/resources/case-study/closing-the-digital-gap-how-carbon-keystone-industries-fp3d-brought-precision-predictability-and-patient-satisfaction-to-removable-partial-dentures",
+    "pass": 1
+   },
+   {
+    "quote": "Contract Manufacturer",
+    "url": "https://www.carbon3d.com/resources/case-study/closing-the-digital-gap-how-carbon-keystone-industries-fp3d-brought-precision-predictability-and-patient-satisfaction-to-removable-partial-dentures",
+    "pass": 1
+   },
+   {
+    "quote": "Sherpa Design Collaborates with Monterey Bay Aquarium Research Institute to Address Manufacturing Challenge for Underwater Robot",
+    "url": "https://www.carbon3d.com/resources/case-study/closing-the-digital-gap-how-carbon-keystone-industries-fp3d-brought-precision-predictability-and-patient-satisfaction-to-removable-partial-dentures",
+    "pass": 1
+   },
+   {
+    "quote": "From Prototype to Production: How Prototek Scaled an Industrial Additive Practice with Carbon",
+    "url": "https://www.carbon3d.com/resources/case-study/closing-the-digital-gap-how-carbon-keystone-industries-fp3d-brought-precision-predictability-and-patient-satisfaction-to-removable-partial-dentures",
+    "pass": 1
+   },
+   {
+    "quote": "Not in the market for a printer but want to understand pricing for your part? Get a quote from a certified Carbon production partner. These manufacturers are certified experts in the Carbon DLS 3D printing process––from design to production.",
+    "url": "https://www.carbon3d.com/products/carbon-3d-printer-pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Improvements to the Carbon platform add new features and capabilities in design and automation, fleet and factory management, and printing and post-processing. These updates can instantaneously deliver improved print outcomes, better workflow management, new design capabilities, and seamless support for new resins.",
+    "url": "https://www.carbon3d.com/products/carbon-3d-printer-pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Not in the market for a printer but still want Carbon DLS-printed parts? Find a certified Carbon production partner to get your parts made. These manufacturers are certified experts in the Carbon DLS 3D printing process—from design to production.",
+    "url": "https://www.carbon3d.com/products/carbon-3d-printer-pricing",
+    "pass": 1
+   },
+   {
+    "quote": "The L and M Series printers and Smart Part Washer offer versatility and enable scalable manufacturing.",
+    "url": "https://www.carbon3d.com/products/carbon-3d-printer-pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Find the right material for your project, from consumer product elastomers to high-temperature automotive materials.",
+    "url": "https://www.carbon3d.com/products/carbon-3d-printer-pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Adaptive Manufacturing: Earlens Case Study",
+    "url": "https://www.carbon3d.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Absolute Dental Services Creates Premium Dentures Using Carbon’s Digital Manufacturing Platform",
+    "url": "https://www.carbon3d.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "How ARaymond saved 14% in costs for low-volume automotive part production",
+    "url": "https://www.carbon3d.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "The digital manufacturing platform for everything from jigs and fixtures to high-performance industrial components.",
+    "url": "https://www.carbon3d.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Sherpa Design Collaborates with Monterey Bay Aquarium Research Institute to Address Manufacturing Challenge for Underwater Robot",
+    "url": "https://www.carbon3d.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "From Prototype to Production: How Prototek Scaled an Industrial Additive Practice with Carbon",
+    "url": "https://www.carbon3d.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Bring Better Automotive Products to Market Faster",
+    "url": "https://www.carbon3d.com/industries/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "BEST-IN-CLASS AUTOMOTIVE MATERIALS",
+    "url": "https://www.carbon3d.com/industries/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "The trailer-tow connector cap needed to meet the automotive industry’s standard engineering and quality requirements — specifically, USCAR-2 validation and ISO 9000 certification — to guarantee the protection of the electrical connector against external elements and maintain a seal at 105 °C.",
+    "url": "https://www.carbon3d.com/industries/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing Manager, APTIV",
+    "url": "https://www.carbon3d.com/industries/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "“Moving forward we are putting more effort and resources on using additive manufacturing technologies for the production of parts for Lamborghini vehicles, and in working with Carbon, we have found a partner that shares our vision for creating best-in-class products that push the limits of what’s possible.”",
+    "url": "https://www.carbon3d.com/industries/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "ARaymond Saves 14% in Costs for Low-volume Automotive Part Production",
+    "url": "https://www.carbon3d.com/industries/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "CEO, ARaymond Automotive North America",
+    "url": "https://www.carbon3d.com/industries/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "Find a production partner that meets your needs from the Carbon Production Network of global manufacturing experts.",
+    "url": "https://www.carbon3d.com/industries/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "Sherpa Design Collaborates with Monterey Bay Aquarium Research Institute to Address Manufacturing Challenge for Underwater Robot",
+    "url": "https://www.carbon3d.com/industries/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "From Prototype to Production: How Prototek Scaled an Industrial Additive Practice with Carbon",
+    "url": "https://www.carbon3d.com/industries/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial 3D Printing Services - Carbon",
+    "url": "https://www.carbon3d.com/industries/industrial",
+    "pass": 1
+   },
+   {
+    "quote": "BEST-IN-CLASS INDUSTRIAL MATERIALS",
+    "url": "https://www.carbon3d.com/industries/industrial",
+    "pass": 1
+   },
+   {
+    "quote": "“Other plastics used in additive manufacturing wouldn’t be able to hold up to everything you’re going to get through this whole process. It has to hold up to being pressurized, to the cold of space, to the heat from the sun…really it was the high-temperature Carbon CE 221 material that drove this. It was the whole reason that NASA was able to produce this on an additive technology.”",
+    "url": "https://www.carbon3d.com/industries/industrial",
+    "pass": 1
+   },
+   {
+    "quote": "Find a production partner that meets your needs from the Carbon Production Network of global manufacturing experts.",
+    "url": "https://www.carbon3d.com/industries/industrial",
+    "pass": 1
+   },
+   {
+    "quote": "Sherpa Design Collaborates with Monterey Bay Aquarium Research Institute to Address Manufacturing Challenge for Underwater Robot",
+    "url": "https://www.carbon3d.com/industries/industrial",
+    "pass": 1
+   },
+   {
+    "quote": "From Prototype to Production: How Prototek Scaled an Industrial Additive Practice with Carbon",
+    "url": "https://www.carbon3d.com/industries/industrial",
+    "pass": 1
+   },
+   {
+    "quote": "Carbon’s advanced additive manufacturing technology transforms the MedTech design and production process, offering faster, patient-specific solutions with consistent accuracy and repeatability.",
+    "url": "https://www.carbon3d.com/industries/medtech",
+    "pass": 1
+   },
+   {
+    "quote": "After evaluating other manufacturing solutions like low-cost aluminum tooling, Preceptis found the Carbon DLS process with Carbon MPU 100 material via Resolution Medical covered all of their needs thanks to its biocompatible materials, ability to rapidly iterate design, like-molded part quality, and on-demand production capabilities.",
+    "url": "https://www.carbon3d.com/industries/medtech",
+    "pass": 1
+   },
+   {
+    "quote": "ViscoTec is a manufacturer of dosing solutions focused on progressive cavity technology. Its Puredyne",
+    "url": "https://www.carbon3d.com/industries/medtech",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Business Email Address",
+    "url": "https://www.carbon3d.com/resources/case-study/closing-the-digital-gap-how-carbon-keystone-industries-fp3d-brought-precision-predictability-and-patient-satisfaction-to-removable-partial-dentures",
+    "pass": 1
+   },
+   {
+    "quote": "Contact us for Details",
+    "url": "https://www.carbon3d.com/products/carbon-3d-printer-pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Business Email Address",
+    "url": "https://www.carbon3d.com/resources/case-study/enabling-cost-effective-customization-at-scale-with-digital-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Exhibition/Catalogue display to showcase your products and solutions is also available. For more information, Please contact us at",
+    "url": "https://www.cmtevents.com/aboutevent.aspx?ev=261210",
+    "pass": 3
+   },
+   {
+    "quote": "Stop iterating and start executing. Contact us today to discuss your product or operational challenges.",
+    "url": "https://carbonmfg.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Please feel free to contact us to discuss the potential for your company's business or assets to generate carbon credits.",
+    "url": "https://note.com/green_carbon/n/n73a5c526388c?hl=en",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Become a Partner - Carbon",
+    "url": "https://www.carbon3d.com/become-a-partner",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "カーボンプライシングは日本でいつから？2026年度本格開始の制度を徹底解説",
+    "url": "https://carbon-credit.co.jp/contents/carbon-pricing-japan-start",
+    "pass": 3
+   },
+   {
+    "quote": "カーボンプライシングは日本でいつから？2026年度本格開始の制度を徹底解説 読み込まれました",
+    "url": "https://carbon-credit.co.jp/contents/carbon-pricing-japan-start",
+    "pass": 3
+   },
+   {
+    "quote": "日本のカーボンプライシングのこれまでと現状",
+    "url": "https://carbon-credit.co.jp/contents/carbon-pricing-japan-start",
+    "pass": 3
+   },
+   {
+    "quote": "「カーボンプライシングは日本でいつ始まるの？」「自社にはどんな影響があるの？」",
+    "url": "https://carbon-credit.co.jp/contents/carbon-pricing-japan-start",
+    "pass": 3
+   },
+   {
+    "quote": "日本では、2026年度から「GX-ETS（排出量取引制度）」が本格運用される予定です",
+    "url": "https://carbon-credit.co.jp/contents/carbon-pricing-japan-start",
+    "pass": 3
+   },
+   {
+    "quote": "日本でも2023年2月に「GX実現に向けた基本方針」が閣議決定され、本格導入の段階に入りました",
+    "url": "https://carbon-credit.co.jp/contents/carbon-pricing-japan-start",
+    "pass": 3
+   },
+   {
+    "quote": "この記事では、カーボンプライシングの基本から日本での導入スケジュール、企業への具体的な影響まで、実務に役立つ情報をお届けします",
+    "url": "https://carbon-credit.co.jp/contents/carbon-pricing-japan-start",
+    "pass": 3
+   },
+   {
+    "quote": "このように各国で導入が進む背景には、カーボンニュートラル目標の達成に向けた強い決意があり、日本企業にとっても世界の動向への対応が重要になっています",
+    "url": "https://carbon-credit.co.jp/contents/carbon-pricing-japan-start",
+    "pass": 3
+   },
+   {
+    "quote": "日本の気候変動対策は、1997年の京都議定書採択を契機に本格化しました",
+    "url": "https://carbon-credit.co.jp/contents/carbon-pricing-japan-start",
+    "pass": 3
+   },
+   {
+    "quote": "2005年には京都議定書が発効し、日本は2008年から2012年の第一約束期間に温室効果ガス排出量を1990年比で6%削減する目標を掲げました",
+    "url": "https://carbon-credit.co.jp/contents/carbon-pricing-japan-start",
+    "pass": 3
+   },
+   {
+    "quote": "日本は2030年度に2013年度比で46%削減、さらに2050年カーボンニュートラルの実現を目指すことを宣言",
+    "url": "https://carbon-credit.co.jp/contents/carbon-pricing-japan-start",
+    "pass": 3
+   },
+   {
+    "quote": "東京都と埼玉県が独自の排出量取引制度を運用",
+    "url": "https://carbon-credit.co.jp/contents/carbon-pricing-japan-start",
+    "pass": 3
+   },
+   {
+    "quote": "これらの自治体制度は、日本における排出量取引の先行事例として貴重な知見を提供しています",
+    "url": "https://carbon-credit.co.jp/contents/carbon-pricing-japan-start",
+    "pass": 3
+   },
+   {
+    "quote": "【東京都の排出量取引制度（2010年度 開始）】",
+    "url": "https://carbon-credit.co.jp/contents/carbon-pricing-japan-start",
+    "pass": 3
+   },
+   {
+    "quote": "・特徴：東京都と連携しており、排出枠の相互利用が可能",
+    "url": "https://carbon-credit.co.jp/contents/carbon-pricing-japan-start",
+    "pass": 3
+   },
+   {
+    "quote": "東京都・埼玉県の制度は、対象事業所に対して省エネ設備への投資インセンティブを与えることで、確実な排出削減実績を上げています",
+    "url": "https://carbon-credit.co.jp/contents/carbon-pricing-japan-start",
+    "pass": 3
+   },
+   {
+    "quote": "2023年4月、日本政府の主導で",
+    "url": "https://carbon-credit.co.jp/contents/carbon-pricing-japan-start",
+    "pass": 3
+   },
+   {
+    "quote": "GXリーグには、トヨタ自動車、日立製作所、三菱商事、大阪ガスなど、日本を代表する企業約679社が参画しています（2024年10月時点）",
+    "url": "https://carbon-credit.co.jp/contents/carbon-pricing-japan-start",
+    "pass": 3
+   },
+   {
+    "quote": "試行的GX-ETSを経て、いよいよ2026年度から日本の脱炭素実現を推進する本格的な「成長志向型カーボンプライシング制度」が導入されます",
+    "url": "https://carbon-credit.co.jp/contents/carbon-pricing-japan-start",
+    "pass": 3
+   },
+   {
+    "quote": "「成長志向型」という言葉には、日本政府の明確な意図が込められています",
+    "url": "https://carbon-credit.co.jp/contents/carbon-pricing-japan-start",
+    "pass": 3
+   },
+   {
+    "quote": "これに対し、日本が目指すのは「企業の脱炭素投資を後押しし、経済成長と環境保護を両立させる」アプローチです",
+    "url": "https://carbon-credit.co.jp/contents/carbon-pricing-japan-start",
+    "pass": 3
+   },
+   {
+    "quote": "実際、GXリーグに参加している企業からは「規制ではなく支援があるのが心強い」という声も聞かれており、日本経済の構造転換を促す政策的な枠組みとして期待されています",
+    "url": "https://carbon-credit.co.jp/contents/carbon-pricing-japan-start",
+    "pass": 3
+   },
+   {
+    "quote": "急激な価格上昇による企業負担を抑えるため、日本政府は価格上限設定などの激変緩和措置を検討中",
+    "url": "https://carbon-credit.co.jp/contents/carbon-pricing-japan-start",
+    "pass": 3
+   },
+   {
+    "quote": "日本全体の温室効果ガス排出削減目標を達成するうえで、エネルギー部門の変革と技術革新が極めて重要となっています",
+    "url": "https://carbon-credit.co.jp/contents/carbon-pricing-japan-start",
+    "pass": 3
+   },
+   {
+    "quote": "日本の電力業界は現在、大きな転換期を迎えています",
+    "url": "https://carbon-credit.co.jp/contents/carbon-pricing-japan-start",
+    "pass": 3
+   },
+   {
+    "quote": "Japan–Malaysia Cross-Border Carbon Capture and Storage Project — Grokipedia",
+    "url": "https://grokipedia.com/page/JapanMalaysia_Cross-Border_Carbon_Capture_and_Storage_Project",
+    "pass": 3
+   },
+   {
+    "quote": "Japan–Malaysia Cross-Border Carbon Capture and Storage Project",
+    "url": "https://grokipedia.com/page/JapanMalaysia_Cross-Border_Carbon_Capture_and_Storage_Project",
+    "pass": 3
+   },
+   {
+    "quote": "is a collaborative effort to capture CO₂ emissions in Japan, liquefy them, transport them by ship, and inject them into depleted offshore natural gas fields in Malaysia for long-term geological storage, establishing the first cross-border",
+    "url": "https://grokipedia.com/page/JapanMalaysia_Cross-Border_Carbon_Capture_and_Storage_Project",
+    "pass": 3
+   },
+   {
+    "quote": "The project addresses Japan's limited domestic CO₂ storage capacity by leveraging Malaysia's offshore reservoirs, while positioning Malaysia as a potential regional CCS hub through partnerships involving state-owned",
+    "url": "https://grokipedia.com/page/JapanMalaysia_Cross-Border_Carbon_Capture_and_Storage_Project",
+    "pass": 3
+   },
+   {
+    "quote": "and Japanese firms such as Mitsui & Co.",
+    "url": "https://grokipedia.com/page/JapanMalaysia_Cross-Border_Carbon_Capture_and_Storage_Project",
+    "pass": 3
+   },
+   {
+    "quote": "This initiative supports Japan's broader CCS commercialization strategy, targeting significant annual storage volumes to contribute to",
+    "url": "https://grokipedia.com/page/JapanMalaysia_Cross-Border_Carbon_Capture_and_Storage_Project",
+    "pass": 3
+   },
+   {
+    "quote": "Japan's Domestic CCS Limitations",
+    "url": "https://grokipedia.com/page/JapanMalaysia_Cross-Border_Carbon_Capture_and_Storage_Project",
+    "pass": 3
+   },
+   {
+    "quote": "Japan possesses limited onshore and offshore geological formations suitable for large-scale",
+    "url": "https://grokipedia.com/page/JapanMalaysia_Cross-Border_Carbon_Capture_and_Storage_Project",
+    "pass": 3
+   },
+   {
+    "quote": "Projections indicate that Japan's CO2 emissions management to meet its 2050 net-zero target will necessitate annual storage of 120 to 240 million tons, a scale unattainable through domestic resources alone and driving the pursuit of overseas options.",
+    "url": "https://grokipedia.com/page/JapanMalaysia_Cross-Border_Carbon_Capture_and_Storage_Project",
+    "pass": 3
+   },
+   {
+    "quote": "Historically, Japan's domestic",
+    "url": "https://grokipedia.com/page/JapanMalaysia_Cross-Border_Carbon_Capture_and_Storage_Project",
+    "pass": 3
+   },
+   {
+    "quote": "Early discussions between Japan and Malaysia on cross-border carbon dioxide export-import frameworks emerged in the early 2020s, driven by Japan's need to leverage regional storage opportunities amid its constrained domestic geological sites for",
+    "url": "https://grokipedia.com/page/JapanMalaysia_Cross-Border_Carbon_Capture_and_Storage_Project",
+    "pass": 3
+   },
+   {
+    "quote": "A pivotal formal commitment came in October 2023, when Japan's Ministry of Economy, Trade and Industry (METI), alongside the",
+    "url": "https://grokipedia.com/page/JapanMalaysia_Cross-Border_Carbon_Capture_and_Storage_Project",
+    "pass": 3
+   },
+   {
+    "quote": "Japan Organization for Metals and Energy Security (JOGMEC)",
+    "url": "https://grokipedia.com/page/JapanMalaysia_Cross-Border_Carbon_Capture_and_Storage_Project",
+    "pass": 3
+   },
+   {
+    "quote": "This agreement outlined collaborative studies on safe CO2 shipment from Japan to Malaysia's offshore reservoirs, marking an initial step toward operationalizing cross-border CCS.",
+    "url": "https://grokipedia.com/page/JapanMalaysia_Cross-Border_Carbon_Capture_and_Storage_Project",
+    "pass": 3
+   },
+   {
+    "quote": "Subsequent negotiations culminated in October 2025 with a bilateral memorandum between the Japanese and Malaysian governments to jointly promote",
+    "url": "https://grokipedia.com/page/JapanMalaysia_Cross-Border_Carbon_Capture_and_Storage_Project",
+    "pass": 3
+   },
+   {
+    "quote": "Japan's diplomatic push for such international collaborations reflects its broader policy imperative to secure overseas storage solutions, enabling harder-to-abate industries to contribute to",
+    "url": "https://grokipedia.com/page/JapanMalaysia_Cross-Border_Carbon_Capture_and_Storage_Project",
+    "pass": 3
+   },
+   {
+    "quote": "The development of the Japan–Malaysia cross-border CCS project advanced through initial bilateral agreements in the early 2020s, including a memorandum of cooperation signed in 2024 to outline regulatory frameworks for CO2 transport and storage.",
+    "url": "https://grokipedia.com/page/JapanMalaysia_Cross-Border_Carbon_Capture_and_Storage_Project",
+    "pass": 3
+   },
+   {
+    "quote": "Pre-2030 phases encompass feasibility studies to assess storage sites and transport logistics, alongside infrastructure enhancements such as liquefaction facilities in Japan and offshore injection capabilities in Malaysia.",
+    "url": "https://grokipedia.com/page/JapanMalaysia_Cross-Border_Carbon_Capture_and_Storage_Project",
+    "pass": 3
+   },
+   {
+    "quote": "Contingent milestones include securing final regulatory approvals under international frameworks and executing the first shipments of liquefied CO2 from Japan to Malaysian fields, which could serve as precursors to sustained commercial activity.",
+    "url": "https://grokipedia.com/page/JapanMalaysia_Cross-Border_Carbon_Capture_and_Storage_Project",
+    "pass": 3
+   },
+   {
+    "quote": "CO2 Capture and Liquefaction in Japan",
+    "url": "https://grokipedia.com/page/JapanMalaysia_Cross-Border_Carbon_Capture_and_Storage_Project",
+    "pass": 3
+   },
+   {
+    "quote": "The liquefied CO2 is transported from Japan to Malaysia via specialized liquefied CO2 (LCO2) carriers designed for safe and efficient maritime shipment to",
+    "url": "https://grokipedia.com/page/JapanMalaysia_Cross-Border_Carbon_Capture_and_Storage_Project",
+    "pass": 3
+   },
+   {
+    "quote": "Kansai Electric Power contributes emissions from its energy production activities, representing sectors with high CO2 output that benefit from offshore storage solutions due to Japan's constrained domestic capacity. As a key partner, it supports the initiative by providing",
+    "url": "https://grokipedia.com/page/JapanMalaysia_Cross-Border_Carbon_Capture_and_Storage_Project",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese entities, including Mitsui and Kansai Electric, collaborate on deploying",
+    "url": "https://grokipedia.com/page/JapanMalaysia_Cross-Border_Carbon_Capture_and_Storage_Project",
+    "pass": 3
+   },
+   {
+    "quote": "at emission sources in Japan, integrating these with liquefaction and export processes to form a cohesive value chain. This joint approach draws on shared technological advancements in",
+    "url": "https://grokipedia.com/page/JapanMalaysia_Cross-Border_Carbon_Capture_and_Storage_Project",
+    "pass": 3
+   },
+   {
+    "quote": "Alignment with Japan's Net-Zero Goals",
+    "url": "https://grokipedia.com/page/JapanMalaysia_Cross-Border_Carbon_Capture_and_Storage_Project",
+    "pass": 3
+   },
+   {
+    "quote": "DeCarbon Tokyo 2026-Tokyo- Event | Conference | Summit",
+    "url": "https://www.cmtevents.com/aboutevent.aspx?ev=261210",
+    "pass": 3
+   },
+   {
+    "quote": "CMT has arranged special discounted room rate at JPY 47,234 nett (Superior King / Deluxe Twin) per room per night not including breakfast (subject to room & rate availability) for conference delegates at Tokyo Marriott Hotel.",
+    "url": "https://www.cmtevents.com/aboutevent.aspx?ev=261210",
+    "pass": 3
+   },
+   {
+    "quote": "Tokyo 140-0001",
+    "url": "https://www.cmtevents.com/aboutevent.aspx?ev=261210",
+    "pass": 3
+   },
+   {
+    "quote": "Japan's carbon transition is entering a defining phase.",
+    "url": "https://www.cmtevents.com/aboutevent.aspx?ev=261210",
+    "pass": 3
+   },
+   {
+    "quote": "DeCarbon Tokyo 2026",
+    "url": "https://www.cmtevents.com/aboutevent.aspx?ev=261210",
+    "pass": 3
+   },
+   {
+    "quote": "from government, GX-League companies, major emitters, trading houses, financial institutions, project developers, technology providers, investors & international climate leaders, the conference provides a practical platform to explore how Japan can accelerate its carbon transition while strengthening its position within the global carbon economy.",
+    "url": "https://www.cmtevents.com/aboutevent.aspx?ev=261210",
+    "pass": 3
+   },
+   {
+    "quote": "Structured around three interconnected themes, DeCarbon Tokyo follows the natural progression of every corporate decarbonisation journey:",
+    "url": "https://www.cmtevents.com/aboutevent.aspx?ev=261210",
+    "pass": 3
+   },
+   {
+    "quote": "will provide a complimentary introductory workshop for qualified Japanese corporate buyers beginning their carbon removal journey.",
+    "url": "https://www.cmtevents.com/aboutevent.aspx?ev=261210",
+    "pass": 3
+   },
+   {
+    "quote": "DeCarbon Tokyo 2026 is designed to accelerate market development by connecting the organisations that will shape Japan's carbon future.",
+    "url": "https://www.cmtevents.com/aboutevent.aspx?ev=261210",
+    "pass": 3
+   },
+   {
+    "quote": "Whether you are reducing emissions, navigating compliance obligations, investing in low-carbon technologies or building carbon removal portfolios, DeCarbon Tokyo provides direct access to the people, policies & partnerships driving the next phase of the market.",
+    "url": "https://www.cmtevents.com/aboutevent.aspx?ev=261210",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Carbon - 日本カーボン株式会社 — 日本カーボンについて 会社沿革 事業所案内 環境への取り組み コンプライアンス 人権の尊重 製品情報 炭素繊維製品 特殊炭素製品 人造黒鉛電極 炭化ケイ素連続繊維 電池材料 その他製品 用途別で探す 技術・研究開発 株主・投資家情報 IRライブラリ 財務 ...",
+    "url": "https://www.carbon.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Home - 東京炭素工業株式会社 — Aug 17, 2026 · Home Serviceカーボン・グラファイト加工 Carbon・Graphiteカーボン・グラファイトの紹介 Company会社案内 Battery Divisionタイヤ電池プロジェクト Newsお知らせ ABOUT USEnglish",
+    "url": "https://tokyotanso.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan–Malaysia Cross-Border Carbon Capture and Storage Project — The Japan–Malaysia Cross-Border Carbon Capture and Storage Project is a collaborative effort to capture CO₂ emissions in Japan, liquefy them, transport them by ship, and inject them into depleted offshore natural gas fields in Malaysia for long-…",
+    "url": "https://grokipedia.com/page/JapanMalaysia_Cross-Border_Carbon_Capture_and_Storage_Project",
+    "pass": 3
+   },
+   {
+    "quote": "Nippon Carbon Co., Ltd. — Nippon Carbon is a pioneering company in the carbon industry that has been leading the industry with its high-level development power and extensive business fields.",
+    "url": "https://www.carbon.co.jp/english/",
+    "pass": 3
+   },
+   {
+    "quote": "DeCarbon Tokyo 2026-Tokyo- Event | Conference | Summit — 16 hours ago · At the same time, global climate policy & corporate standards are accelerating demand for high-integrity carbon credits & permanent carbon removals, making Asia, & particularly Japan, one of the most important emerging carbon markets. DeCarbon Tokyo 2026 is where these developments converge.",
+    "url": "https://www.cmtevents.com/aboutevent.aspx?ev=261210",
+    "pass": 3
+   },
+   {
+    "quote": "Asahi Carbon Co., Ltd. — Our company is one of top manufacturers in Japan that produces and sells carbon black. We introduce our CSR policy and efforts to safety, quality and environment.",
+    "url": "https://www.asahicarbon.co.jp/global_site/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon 3Dプリンタ — 試作から最終製品まで使用可能なアメリカ発の樹脂3Dプリンタ・Carbonの日本語サイトです。",
+    "url": "https://www.carbon3d.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon Manufacturing — Expert product and process development, strategic global sourcing, and production scaling. Carbon Manufacturing helps startups launch faster and manufacturers optimize performance. Discovery calls are free.",
+    "url": "https://carbonmfg.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon B2B Case Studies & Customer Successes — See how Carbon solves business challenges—real case studies from satisfied customers across industries.",
+    "url": "https://www.casestudies.com/company/carbon3d",
+    "pass": 3
+   },
+   {
+    "quote": "ESG & Carbon Customer Stories | Karbon by Planet Sustech — Explore ESG and carbon customer stories across industries, covering BRSR, CBAM, emissions reduction, Scope 3, net zero, LCA, ISO verification and ESG ratings.",
+    "url": "https://www.planetsustech.com/resources/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Top 3D Printing Service and Additive Manufacturing | Carbon — From rapid prototyping to end-use parts, the Carbon Digital Light Synthesis Process is the dream of Additive Manufacturing realized.",
+    "url": "https://www.carbon3d.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study A carbon production facility Protecting the ... — The customer’s air carbon solution, a carbon capture technology designed to replace oil-based plastics with greenhouse gas-based plastics, needed to reduce the volatile organic compounds (VOCs) emitted as part of the manufacturing process.",
+    "url": "https://www.cecoenviro.com/wp-content/uploads/2024/02/CECO-Case-Study-Carbon-Prod-FacilityFINAL.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon - 2026 Company Profile, Team, Funding & Competitors ...Carbon Health Revenue 2024: $240.8M, $450M Raised - getlatka.comCarbon – Industry Ranking & Company Valuation – 2026Carbon Health 2026 Company Profile: Valuation, Funding ...Carbon – Revenue, Valuation & Top Competitors – 2026 – LagosCarbon Infuse Revenue, Funding & Valuation - prospeo.ioCarbon - 2026 Company Profile, Team, Funding & Co",
+    "url": "https://tracxn.com/d/companies/carbon/__-v6nRCRKFiXBSZ9r8T0Bxs_SgQB8tsOJwvSerV-AytI",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon Health Revenue 2024: $240.8M, $450M Raised - getlatka.com — Oct 14, 2026 · Carbon Health 2024 revenue: $240.8M. Valuation (2021): $3.3B. Total funding: $450M across 2 rounds. 1.1K employees. Founded 2015. Updated Oct 14, 2026.",
+    "url": "https://getlatka.com/companies/carbonhealth.com",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon – Industry Ranking & Company Valuation – 2026 — Carbon Revenue & Valuation Carbon reportedly generates an annual revenue of $127.4M. This translates to an estimated $215.9K in revenue per employee for Carbon. Across all rounds, Carbon has brought in $742M in funding. Carbon is currently valued at $2.4B according to available data.",
+    "url": "https://compworth.com/company/carbon",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon Health 2026 Company Profile: Valuation, Funding ...Carbon – Revenue, Valuation & Top Competitors – 2026 – LagosCarbon Infuse Revenue, Funding & Valuation - prospeo.ioCarbon - 2026 Company Profile, Team, Funding & Competitors ... — Information on valuation, funding, cap tables, investors, and executives for Carbon Health. Use the PitchBook Platform to explore the full profile. Discover Carbo",
+    "url": "https://pitchbook.com/profiles/company/166357-54",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon – Revenue, Valuation & Top Competitors – 2026 – Lagos — Discover Carbon's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/getcarbonco",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Key developments include a memorandum of cooperation signed between the two nations to enable cross-border CO₂ transport under international frameworks, alongside joint ventures for liquefied CO₂ carrier operations involving entities like Mitsui O.S.K. Lines (MOL), Malaysia Marine and Heavy Engineering (MISC), and Petronas.",
+    "url": "https://grokipedia.com/page/JapanMalaysia_Cross-Border_Carbon_Capture_and_Storage_Project",
+    "pass": 3
+   },
+   {
+    "quote": "Liquefaction facilities are planned for integration near emission sources, such as terminals associated with KEPCO's power stations, facilitating efficient handover to specialized liquefied CO2 (LCO2) carriers.",
+    "url": "https://grokipedia.com/page/JapanMalaysia_Cross-Border_Carbon_Capture_and_Storage_Project",
+    "pass": 3
+   },
+   {
+    "quote": "The liquefied CO2 is transported from Japan to Malaysia via specialized liquefied CO2 (LCO2) carriers designed for safe and efficient maritime shipment to",
+    "url": "https://grokipedia.com/page/JapanMalaysia_Cross-Border_Carbon_Capture_and_Storage_Project",
+    "pass": 3
+   },
+   {
+    "quote": "Upon arrival in Malaysian waters, the CO2 undergoes injection into depleted offshore natural gas fields, which Petronas manages as suitable geological repositories for long-term sequestration.",
+    "url": "https://grokipedia.com/page/JapanMalaysia_Cross-Border_Carbon_Capture_and_Storage_Project",
+    "pass": 3
+   },
+   {
+    "quote": "Safety protocols emphasize risk mitigation during transport and storage, including carrier designs for LCO2 integrity and ongoing monitoring of injection sites to prevent leakage and verify geological stability.",
+    "url": "https://grokipedia.com/page/JapanMalaysia_Cross-Border_Carbon_Capture_and_Storage_Project",
+    "pass": 3
+   },
+   {
+    "quote": "'s shipping arm, contribute to local infrastructure by participating in joint ventures for liquefied CO2 carrier operations, enabling efficient receipt and transfer at Malaysian facilities en route to storage sites.",
+    "url": "https://grokipedia.com/page/JapanMalaysia_Cross-Border_Carbon_Capture_and_Storage_Project",
+    "pass": 3
+   },
+   {
+    "quote": "primarily relies on the London Protocol, which governs marine pollution prevention and includes amendments allowing CO2 export for storage under bilateral arrangements between exporting and importing states to ensure environmental safety.",
+    "url": "https://grokipedia.com/page/JapanMalaysia_Cross-Border_Carbon_Capture_and_Storage_Project",
+    "pass": 3
+   },
+   {
+    "quote": "CMT has arranged special discounted room rate at JPY 47,234 nett (Superior King / Deluxe Twin) per room per night not including breakfast (subject to room & rate availability) for conference delegates at Tokyo Marriott Hotel.",
+    "url": "https://www.cmtevents.com/aboutevent.aspx?ev=261210",
+    "pass": 3
+   },
+   {
+    "quote": "Exhibition / catalogue display can be arranged upon request. Contact",
+    "url": "https://www.cmtevents.com/aboutevent.aspx?ev=261210",
+    "pass": 3
+   },
+   {
+    "quote": "Be part of the conversations that will define the future of carbon management, compliance markets & carbon removals in Japan & across Asia.",
+    "url": "https://www.cmtevents.com/aboutevent.aspx?ev=261210",
+    "pass": 3
+   },
+   {
+    "quote": "We conduct deep technical due diligence on hardware acquisitions and execute turnaround strategies to maximize portfolio value post-purchase.",
+    "url": "https://carbonmfg.com/",
+    "pass": 3
+   },
+   {
+    "quote": "End-to-end design for manufacturability leading to a flawless product launch generating $32M in revenue.",
+    "url": "https://carbonmfg.com/",
+    "pass": 3
+   },
+   {
+    "quote": "A listed railway PSU automates SEBI BRSR across facilities and suppliers",
+    "url": "https://www.planetsustech.com/resources/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "A listed financier moves from narrative ESG to evidenced disclosure",
+    "url": "https://www.planetsustech.com/resources/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon Health Revenue 2024: $240.8M, $450M Raised",
+    "url": "https://getlatka.com/companies/carbonhealth.com",
+    "pass": 3
+   },
+   {
+    "quote": "revenue, valuation & funding",
+    "url": "https://getlatka.com/companies/carbonhealth.com",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon Health revenue",
+    "url": "https://getlatka.com/companies/carbonhealth.com",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon Health's annual revenue was $240.8M in December 2024 (source not recorded), the most recent figure on record.",
+    "url": "https://getlatka.com/companies/carbonhealth.com",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon Health founders & employees",
+    "url": "https://getlatka.com/companies/carbonhealth.com",
+    "pass": 3
+   },
+   {
+    "quote": "Eren Bali founded Carbon Health in 2015. Carbon Health has 1,100 employees (November 2025).",
+    "url": "https://getlatka.com/companies/carbonhealth.com",
+    "pass": 3
+   },
+   {
+    "quote": "What is Carbon Health's revenue?",
+    "url": "https://getlatka.com/companies/carbonhealth.com",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon Health's annual revenue was",
+    "url": "https://getlatka.com/companies/carbonhealth.com",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Carbon Health have?",
+    "url": "https://getlatka.com/companies/carbonhealth.com",
+    "pass": 3
+   },
+   {
+    "quote": "employees as of November 2025.",
+    "url": "https://getlatka.com/companies/carbonhealth.com",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/carbonhealth.com",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/carbonhealth.com",
+    "pass": 3
+   },
+   {
+    "quote": "On November 24, 2026 (local time Nov 23), big news arrived for Google's development tool",
+    "url": "https://note.com/n_zela01/n/n7fbbb4dc3f17?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "1. The Ultimate Mastermind, \"Carbon,\" Has Arrived on the Pro Plan!",
+    "url": "https://note.com/n_zela01/n/n7fbbb4dc3f17?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Do carbon spikes really make you faster? I verified it with ... Jun 23, 2026 · The honest answer at this point is that carbon spikes are not 'magic shoes that definitely make you faster,' but rather that their effects may vary depending on the athlete's characteristics.",
+    "url": "https://note.com/sprint_lab/n/n2f7fed3e5c5c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Types of Carbon Credits and How Companies Can Utilize Them Jul 7, 2026 · Green Carbonは、「生命の力で、地球を救う」をビジョンとして掲げ、国内外でカーボンクレジット創出・登録・販売までを一気通貫してサポートする事業を展開しています。",
+    "url": "https://note.com/green_carbon/n/n73a5c526388c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[Breaking News] The Most Powerful AI, \"Gemini 4 Carbon,\" Is ... 6 days ago · The most powerful brain in the series, Gemini 4 Carbon —previously exclusive to the top-tier plan—has now been made available on more accessible tiers, and at the same time, the quota display interface has been given a clean, fresh overhaul.",
+    "url": "https://note.com/n_zela01/n/n7fbbb4dc3f17?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "【2026/11】Gemini 4「Carbon / Argon / Hydrogen」とは？ GPT・Claud... Nov 13, 2026 · Carbon と Hydrogen の価格や性能は、Google公式ブログや報道・比較サイトの情報をもとにしています。 Hydrogen は発表直後のため、第三者による評価はまだ少ない状況です。 GPT・Claude との対応関係は、価格帯と役割から筆者が整理したものです。",
+    "url": "https://note.com/mq_gauss/n/nc7f540d434d5",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "Do carbon spikes really make you faster? I verified it with research data.｜SURGE|足が速くなる",
+    "url": "https://note.com/sprint_lab/n/n2f7fed3e5c5c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Do carbon spikes really make you faster? I verified it with research data.",
+    "url": "https://note.com/sprint_lab/n/n2f7fed3e5c5c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "When the world record for the 400m hurdles was set at the 2021 Tokyo Olympics, \"carbon spikes\" became a hot topic around the world. Since then, many sprinters have started using carbon spikes. But do they actually make you faster? I will check using research data.",
+    "url": "https://note.com/sprint_lab/n/n2f7fed3e5c5c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "What are carbon spikes?",
+    "url": "https://note.com/sprint_lab/n/n2f7fed3e5c5c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon spikes are track and field shoes with a",
+    "url": "https://note.com/sprint_lab/n/n2f7fed3e5c5c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "carbon fiber plate embedded in the",
+    "url": "https://note.com/sprint_lab/n/n2f7fed3e5c5c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "energy is lost when the foot bends during ground contact.",
+    "url": "https://note.com/sprint_lab/n/n2f7fed3e5c5c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "By inserting a carbon plate,",
+    "url": "https://note.com/sprint_lab/n/n2f7fed3e5c5c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Types of Carbon Credits and How Companies Can Utilize Them｜Green Carbon 公式note",
+    "url": "https://note.com/green_carbon/n/n73a5c526388c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Types of Carbon Credits and How Companies Can Utilize Them",
+    "url": "https://note.com/green_carbon/n/n73a5c526388c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "An easy-to-understand guide covering J-Credits, voluntary credits, JCM/overseas credits, Scope 3, and insetting.",
+    "url": "https://note.com/green_carbon/n/n73a5c526388c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon credits are attracting attention not only as something to 'purchase,' but also as something to 'generate' from a company's own business operations and assets.",
+    "url": "https://note.com/green_carbon/n/n73a5c526388c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "1. Introduction: Why do companies need to understand carbon credits now?",
+    "url": "https://note.com/green_carbon/n/n73a5c526388c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The importance of decarbonized management, GX, and addressing Scope 1, 2, and 3 is increasing.",
+    "url": "https://note.com/green_carbon/n/n73a5c526388c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "With the GX-ETS becoming mandatory starting in April 2026, interest in emission reductions and credit utilization is growing, particularly among large corporations.",
+    "url": "https://note.com/green_carbon/n/n73a5c526388c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "On the other hand, there are multiple types of carbon credits, and the system to choose depends on the objective.",
+    "url": "https://note.com/green_carbon/n/n73a5c526388c?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[Breaking News] The Most Powerful AI, \"Gemini 4 Carbon,\" Is Now Available on the Pro Plan! A Simple Guide to Antigravity's Updated Quota Display｜ぴこる",
+    "url": "https://note.com/n_zela01/n/n7fbbb4dc3f17?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[Breaking News] The Most Powerful AI, \"Gemini 4 Carbon,\" Is Now Available on the Pro Plan! A Simple Guide to Antigravity's Updated Quota Display",
+    "url": "https://note.com/n_zela01/n/n7fbbb4dc3f17?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\"I saw on the news today that 'Gemini 4 Carbon has been released!' But what's so great about it?\"",
+    "url": "https://note.com/n_zela01/n/n7fbbb4dc3f17?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\"When I opened Antigravity, the quota display in the settings had changed, and the 'Argon quota' was gone! Is this a bug!?\"",
+    "url": "https://note.com/n_zela01/n/n7fbbb4dc3f17?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "On November 24, 2026 (local time Nov 23), big news arrived for Google's development tool",
+    "url": "https://note.com/n_zela01/n/n7fbbb4dc3f17?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The most powerful brain in the series,",
+    "url": "https://note.com/n_zela01/n/n7fbbb4dc3f17?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "—previously exclusive to the top-tier plan—has now been made available on more accessible tiers, and at the same time,",
+    "url": "https://note.com/n_zela01/n/n7fbbb4dc3f17?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "the quota display interface has been given a clean, fresh overhaul",
+    "url": "https://note.com/n_zela01/n/n7fbbb4dc3f17?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "【2026/11】Gemini 4「Carbon / Argon / Hydrogen」とは？ GPT・Claudeとの比較まとめ｜MQ |統計とコーディングとトレードと",
+    "url": "https://note.com/mq_gauss/n/nc7f540d434d5",
+    "pass": 3
+   },
+   {
+    "quote": "【2026/11】Gemini 4「Carbon / Argon / Hydrogen」とは？ GPT・Claudeとの比較まとめ",
+    "url": "https://note.com/mq_gauss/n/nc7f540d434d5",
+    "pass": 3
+   },
+   {
+    "quote": "「Gemini 4 Carbon」「Gemini 4 Hydrogen」という名前を最近よく見かけるけれど、 これまでの「Pro」や「Flash」とどう違うの？と感じている方も多いのではないでしょうか。",
+    "url": "https://note.com/mq_gauss/n/nc7f540d434d5",
+    "pass": 3
+   },
+   {
+    "quote": "Googleは Gemini 4 世代から、",
+    "url": "https://note.com/mq_gauss/n/nc7f540d434d5",
+    "pass": 3
+   },
+   {
+    "quote": "ProやFlashといった名前をやめ、元素の名前（Carbon＝炭素、Argon＝アルゴン、Hydrogen＝水素）を使う",
+    "url": "https://note.com/mq_gauss/n/nc7f540d434d5",
+    "pass": 3
+   },
+   {
+    "quote": "Gemini 4 の3モデル、それぞれの役割",
+    "url": "https://note.com/mq_gauss/n/nc7f540d434d5",
+    "pass": 3
+   },
+   {
+    "quote": "これまで使っていた 3.1 Pro / 3.8 Flash は、どのモデルに置き換わるのか",
+    "url": "https://note.com/mq_gauss/n/nc7f540d434d5",
+    "pass": 3
+   },
+   {
+    "quote": "OpenAI（GPT）や Anthropic（Claude）のモデルとの対応関係",
+    "url": "https://note.com/mq_gauss/n/nc7f540d434d5",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Carbon (@Carbon) / X Using Carbon’s Design Engine and EPU Pro, we’ve engineered an inflatable midsole that mimics the softness of marshmallows, without sacrificing strength. Watch the video to see how we did it!",
+    "url": "https://x.com/carbon",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon (@carbon_app) / X Carbon embeds are out! Try pasting a Carbon URL in Medium to automatically embed your carbon image (with copyable code), or embed it in your own blog, site, or presentation with the new \"Copy Embed\" button!",
+    "url": "https://x.com/carbon_app",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon (@CarbonTerminal) / X Global FX is Now On-Chain Since launching 62 FX pairs, Carbon has facilitated over $100m volume just in FX alone Carbon offers the lowest spreads anywhere for all forex pairs.",
+    "url": "https://x.com/CarbonTerminal",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon (@carbonphysicsai) / X The Carbon Model Package will include: the model itself, its tested operating range, the evidence behind it, and a built-in safeguard that hands uncertain cases back to full simulation.",
+    "url": "https://x.com/carbonphysicsai",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Carbon - LinkedIn Integrated end-use materials, software, and 3D printers enable teams to accelerate bringing products to market — from idea to production. Create radically better products with Carbon.",
+    "url": "https://www.linkedin.com/company/carbon/",
+    "pass": 3
+   },
+   {
+    "quote": "Carbon - LinkedIn At Carbon, we believe that access to credit and quality financial services is a human right. Our mission is to empower all people with the financial access they need to pursue a life of dignity...",
+    "url": "https://www.linkedin.com/company/carbonup",
+    "pass": 3
+   },
+   {
+    "quote": "CARBON | LinkedIn CARBON | 19.128 seguidores no LinkedIn. Mais que blindar carros, protegemos vidas, sonhos e conquistas. | Temos orgulho de ser a maior empresa de blindagem de veículos civis do mundo.",
+    "url": "https://br.linkedin.com/company/carboncars",
+    "pass": 3
+   },
+   {
+    "quote": "Alt Carbon | LinkedIn Alt Carbon is a deeptech science and data company, building agri infrastructure for climate action. We aim to make South Asia a hub for Carbon Dioxide Removal (CDR) through technology pathways...",
+    "url": "https://in.linkedin.com/company/alt-carbon",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Carbon - FacebookCarbone Training Systems | Eatontown NJ - FacebookFacebook - log in or sign uplogitech g413 carbon - Keyboards & Keypads - FacebookLog Into FacebookLogitech G413 Carbon Keyboard - Keyboards & Keypads ...Carbon Brief - Facebook Nov 18, 2026 · Carbon. 9,039 followers · 53 talking about this. Groovin' Techno with a piece of darkness and melody! Progressive Minimal at its best Oct 25,",
+    "url": "https://www.facebook.com/Carbon.Official.Music/",
+    "pass": 3
+   },
+   {
+    "quote": "Carbone Training Systems | Eatontown NJ - FacebookFacebook - log in or sign uplogitech g413 carbon - Keyboards & Keypads - FacebookLog Into FacebookLogitech G413 Carbon Keyboard - Keyboards & Keypads ...Carbon Brief - Facebook Oct 25, 2026 · Carbone Training Systems, Eatontown. 1,503 followers · 7,693 were here. Only gym in Monmouth County to be voted Best since 2013. Customized programs by certif",
+    "url": "https://www.facebook.com/CarboneFitness/",
+    "pass": 3
+   },
+   {
+    "quote": "logitech g413 carbon - Keyboards & Keypads - Facebook logitech g413 carbon - $20, in Dallas, Texas. Browse similar Electronics & Computers or message the seller to buy locally.",
+    "url": "https://l.facebook.com/marketplace/item/2444933075984971/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.carbon3d.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.carbon3d.com/certified-production-partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.carbon3d.com/certified-production-partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.carbon3d.com/resources/category/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.carbon3d.com/resources/case-study/sherpa-design-collaborates-with-monterey-bay-aquarium-research-institute-to-address-manufacturing-challenge-for-underwater-robot",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.carbon3d.com/resources/case-study/closing-the-digital-gap-how-carbon-keystone-industries-fp3d-brought-precision-predictability-and-patient-satisfaction-to-removable-partial-dentures",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.carbon3d.com/products/carbon-3d-printer-pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.carbon3d.com/industries",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.carbon3d.com/industries/automotive",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.carbon3d.com/industries/industrial",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.carbon3d.com/industries/medtech",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://go.carbon3d.com/powered-by-carbon",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.carbon3d.com/industries/consumer/footwear",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.carbon3d.com/industries/consumer/helmets",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.carbon3d.com/industries/consumer/saddles",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.carbon3d.com/industries/consumer/wheelchair-cushions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.carbon3d.com/resources/case-study/enabling-cost-effective-customization-at-scale-with-digital-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.carbon3d.com/resources/category/case-studies/tag/cpn",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.carbon3d.com/become-a-partner",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.carbon3d.com/dental-production-network",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' viewBox%3D'0 0 111 111'%2F%3E",
+    "status": "error",
+    "method": ""
+   },
+   {
+    "url": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' viewBox%3D'0 0 200 200'%2F%3E",
+    "status": "error",
+    "method": ""
+   },
+   {
+    "url": "https://res.cloudinary.com/carbon3d/image/upload/q_auto,f_auto/partners/logos/logo-biomerics.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://res.cloudinary.com/carbon3d/image/upload/q_auto,f_auto/partners/logos/aprios_logo_rgb.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.carbon.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.mitsuichemicals.com/jp/sustainability/beplayer-replayer/soso/archive/column/common/2026-0910-04",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mirasus.jp/environment/19929",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://carbon-credit.co.jp/contents/carbon-pricing-japan-start",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ejje.weblio.jp/content/%E6%97%A5%E6%9C%AC%E6%B3%95%E4%BA%BA",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://context.reverso.net/%E7%BF%BB%E8%A8%B3/%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%8B%B1%E8%AA%9E/%E7%B7%8F%E4%BB%A3%E7%90%86%E5%BA%97",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tokyotanso.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.carbon.co.jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://grokipedia.com/page/JapanMalaysia_Cross-Border_Carbon_Capture_and_Storage_Project",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.carbon.co.jp/english/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cmtevents.com/aboutevent.aspx?ev=261210",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asahicarbon.co.jp/global_site/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://carbonmfg.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/carbon3d",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.planetsustech.com/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.carbon3d.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.seoreseller.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/carbon/__-v6nRCRKFiXBSZ9r8T0Bxs_SgQB8tsOJwvSerV-AytI",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://getlatka.com/companies/carbonhealth.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/carbon",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/166357-54",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sprint_lab/n/n2f7fed3e5c5c?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/green_carbon/n/n73a5c526388c?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/n_zela01/n/n7fbbb4dc3f17?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/mq_gauss/n/nc7f540d434d5",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/carbon",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/carbon_app",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/CarbonTerminal",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/carbonphysicsai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/carbon/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/carbonup",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://br.linkedin.com/company/carboncars",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/alt-carbon",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Carbon.Official.Music/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/CarboneFitness/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://l.facebook.com/marketplace/item/2444933075984971/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Carbon 日本 導入",
+   "results": [
+    "https://www.carbon.co.jp/",
+    "https://jp.mitsuichemicals.com/jp/sustainability/beplayer-replayer/soso/archive/column/common/2026-0910-04",
+    "https://mirasus.jp/environment/19929",
+    "https://carbon-credit.co.jp/contents/carbon-pricing-japan-start",
+    "https://www.carbon.co.jp/ir/",
+    "https://www.murc.jp/library/column/qmt_250620/",
+    "https://shizen-hatch.net/2026/02/27/carbon_tax/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Carbon 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ejje.weblio.jp/content/日本法人",
+    "https://context.reverso.net/翻訳/日本語-英語/総代理店",
+    "https://tokyotanso.com/",
+    "https://www.carbon.co.jp/products/",
+    "https://www.carbonmagic.com/",
+    "https://www.asahicarbon.co.jp/",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Carbon Japan",
+   "results": [
+    "https://grokipedia.com/page/JapanMalaysia_Cross-Border_Carbon_Capture_and_Storage_Project",
+    "https://www.carbon.co.jp/english/",
+    "https://www.cmtevents.com/aboutevent.aspx?ev=261210",
+    "https://www.asahicarbon.co.jp/global_site/index.html",
+    "https://www.carbon3d.co.jp/",
+    "https://www.tokaicarbon.co.jp/en/",
+    "https://www.carbon.co.jp/",
+    "https://www.jcoal.or.jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "Carbon manufacturing customer case study",
+   "results": [
+    "https://carbonmfg.com/",
+    "https://www.casestudies.com/company/carbon3d",
+    "https://www.planetsustech.com/resources/case-studies",
+    "https://www.carbon3d.com/",
+    "https://www.cecoenviro.com/wp-content/uploads/2024/02/CECO-Case-Study-Carbon-Prod-FacilityFINAL.pdf",
+    "https://www.trane.com/commercial/north-america/us/en/about-us/newsroom/case-studies.html",
+    "https://www.carbonchain.com/case-studies"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Carbon white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://www.seoreseller.com/",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://partners.spectrum.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Carbon founded funding employees revenue",
+   "results": [
+    "https://tracxn.com/d/companies/carbon/__-v6nRCRKFiXBSZ9r8T0Bxs_SgQB8tsOJwvSerV-AytI",
+    "https://getlatka.com/companies/carbonhealth.com",
+    "https://compworth.com/company/carbon",
+    "https://pitchbook.com/profiles/company/166357-54",
+    "https://compworth.com/company/getcarbonco",
+    "https://prospeo.io/c/carbon-infuse-revenue",
+    "https://tracxn.com/d/companies/carbon/__7oh0WQaJoYYNHuYWI8NAxvYWxJs0wCgJuUQjIyqiZ_Q"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Carbon",
+   "results": [
+    "https://note.com/sprint_lab/n/n2f7fed3e5c5c?hl=en",
+    "https://note.com/green_carbon/n/n73a5c526388c?hl=en",
+    "https://note.com/n_zela01/n/n7fbbb4dc3f17?hl=en",
+    "https://note.com/mq_gauss/n/nc7f540d434d5",
+    "https://note.com/carbon_farming",
+    "https://note.com/fish_and_worms/n/n12148c437d63?hl=en",
+    "https://note.com/coconut_1122_/n/n73f25e80ee06?hl=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Carbon",
+   "results": [
+    "https://x.com/carbon",
+    "https://x.com/carbon_app",
+    "https://x.com/CarbonTerminal",
+    "https://x.com/carbonphysicsai",
+    "https://x.com/carbon_robotics",
+    "https://x.com/carbon_cats",
+    "https://x.com/trycarbonio"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Carbon",
+   "results": [
+    "https://www.linkedin.com/company/carbon/",
+    "https://www.linkedin.com/company/carbonup",
+    "https://br.linkedin.com/company/carboncars",
+    "https://in.linkedin.com/company/alt-carbon",
+    "https://ie.linkedin.com/company/carbon-group",
+    "https://fk.linkedin.com/products/intellitect-carbon/",
+    "https://in.linkedin.com/company/carbon-resources"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Carbon",
+   "results": [
+    "https://www.facebook.com/Carbon.Official.Music/",
+    "https://www.facebook.com/CarboneFitness/",
+    "https://secure.facebook.com/",
+    "https://l.facebook.com/marketplace/item/2444933075984971/",
+    "https://secure.facebook.com/login/",
+    "https://l.facebook.com/marketplace/item/2582369728936223/",
+    "https://www.facebook.com/carbonbrief/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Carbon note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://carbonnote.mkviot.com/",
+    "https://www.carbonote.jp/",
+    "https://www.tokaicarbon.co.jp/company/officer.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Carbon X 投稿",
+   "results": [
+    "https://www.sciencedirect.com/journal/carbon/publish/guide-for-authors",
+    "https://www.sciencedirect.com/journal/carbon",
+    "https://www.xueshu.com/sci/40093/03.html",
+    "https://www.letpub.com.cn/index.php?page=journalapp&view=detail&journalid=1525&xuanxiangk_id=2",
+    "https://wenku.baidu.com/view/24418a19bd64783e08122b16.html",
+    "https://muchong.com/html/201112/3288612.html",
+    "https://muchong.com/html/201607/10512473.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部39頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部39頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部39頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部39頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部39頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部39頁・検索12回）"
+ }
+}

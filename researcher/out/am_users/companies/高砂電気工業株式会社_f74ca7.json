@@ -1,0 +1,1345 @@
+{
+ "name": "高砂電気工業株式会社",
+ "aliases": [],
+ "context": "ipros_all:オーダーメイド",
+ "researched_at": "2026-12-01T16:07:44.473901+00:00",
+ "official_url": "http://www.takasago-elec.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役会長　浅井　直也 代表取締役社長（未来創造カンパニー長） 平谷　治之 代表取締役社長（流体制御システムカンパニー長） 田中　雄一朗",
+    "url": "https://takasago-elec.co.jp/company/history/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "265名(2026年12月時点、非正規社員含む)",
+    "url": "https://takasago-elec.co.jp/company/history/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "ソレノイドバルブ（電磁弁）およびポンプを中心とする流体制御機器等の設計・製造・販売",
+    "url": "https://takasago-elec.co.jp/company/history/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "（株）島津製作所 （株）日立ハイテク （株）堀場製作所 Beckman Coulter, Inc. Cytiva",
+    "url": "https://takasago-elec.co.jp/company/history/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "お客さまのご希望に合わせた製品をカスタマイズして納品いたします",
+    "url": "https://takasago-elec.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "お客さまのご希望に合わせて電磁弁・ポンプなどを組みつけた製品を納品いたします",
+    "url": "https://takasago-elec.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社既製品のバルブ、ポンプ、マニフォールドをご購入いただけます",
+    "url": "https://takasago-elec.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社の製品カタログのダウンロードはこちらから",
+    "url": "https://takasago-elec.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品一覧 | 電磁弁・バルブ・マイクロポンプの専門メーカー高砂電気工業",
+    "url": "https://takasago-elec.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "当社には1万点以上の製品があり、",
+    "url": "https://takasago-elec.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "お客さまのご希望に合わせた製品をカスタマイズして納品いたします",
+    "url": "https://takasago-elec.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "お客さまのご希望に合わせて電磁弁・ポンプなどを組みつけた製品を納品いたします",
+    "url": "https://takasago-elec.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "既製品の大量販売を専門としているメーカーが多い中、高砂電気工業は流体制御の課題解決カンパニーとして、お客さまのあらゆる製品設計要求に対して柔軟にご対応致します",
+    "url": "https://takasago-elec.co.jp/about/customize/",
+    "pass": 1
+   },
+   {
+    "quote": "既成部品の組み合わせによって出来上がるのでコストを抑えた形で必要なスペックを満たした製品を納品することができます",
+    "url": "https://takasago-elec.co.jp/about/customize/",
+    "pass": 1
+   },
+   {
+    "quote": "お客さまのご希望に合わせた製品をカスタマイズして納品いたします",
+    "url": "https://takasago-elec.co.jp/about/customize/",
+    "pass": 1
+   },
+   {
+    "quote": "お客さまのご希望に合わせて電磁弁・ポンプなどを組みつけた製品を納品いたします",
+    "url": "https://takasago-elec.co.jp/about/customize/",
+    "pass": 1
+   },
+   {
+    "quote": "電磁弁やポンプなどコンポーネンツを複数組み合わせて、マニフォールドなどで流路を繋ぎ、一連の流体制御機能を実現するように組み付けた製品を弊社ではインテグレーション製品と呼んでいます",
+    "url": "https://takasago-elec.co.jp/about/integration/",
+    "pass": 1
+   },
+   {
+    "quote": "ご希望の仕様と全体の流路図をご掲示いただければ、最適なコンポーネンツの選択と配置を検討し、インテグレーション製品のご提案を致します",
+    "url": "https://takasago-elec.co.jp/about/integration/",
+    "pass": 1
+   },
+   {
+    "quote": "高砂電気工業のインテグレーション製品は高い技術と提案力で",
+    "url": "https://takasago-elec.co.jp/about/integration/",
+    "pass": 1
+   },
+   {
+    "quote": "お客さまのご希望に合わせた製品をカスタマイズして納品いたします",
+    "url": "https://takasago-elec.co.jp/about/integration/",
+    "pass": 1
+   },
+   {
+    "quote": "お客さまのご希望に合わせて電磁弁・ポンプなどを組みつけた製品を納品いたします",
+    "url": "https://takasago-elec.co.jp/about/integration/",
+    "pass": 1
+   },
+   {
+    "quote": "今後においては、ウェアラブルデバイスやモバイルデバイスやスマート農業の分野などでも私たちの製品が使われることになるでしょう",
+    "url": "https://takasago-elec.co.jp/about/miniaturization/",
+    "pass": 1
+   },
+   {
+    "quote": "お客さまのご希望に合わせた製品をカスタマイズして納品いたします",
+    "url": "https://takasago-elec.co.jp/about/miniaturization/",
+    "pass": 1
+   },
+   {
+    "quote": "お客さまのご希望に合わせて電磁弁・ポンプなどを組みつけた製品を納品いたします",
+    "url": "https://takasago-elec.co.jp/about/miniaturization/",
+    "pass": 1
+   },
+   {
+    "quote": "当社には1万点以上の製品があり、",
+    "url": "https://takasago-elec.co.jp/productcat/valves/",
+    "pass": 1
+   },
+   {
+    "quote": "当社には1万点以上の製品があり、",
+    "url": "https://takasago-elec.co.jp/productcat/pumps/",
+    "pass": 1
+   },
+   {
+    "quote": "当社には1万点以上の製品があり、",
+    "url": "https://takasago-elec.co.jp/productcat/manifolds-chips/",
+    "pass": 1
+   },
+   {
+    "quote": "当社には1万点以上の製品があり、",
+    "url": "https://takasago-elec.co.jp/productcat/liquid-system-module/",
+    "pass": 1
+   },
+   {
+    "quote": "当社には1万点以上の製品があり、",
+    "url": "https://takasago-elec.co.jp/productcat/fittings/",
+    "pass": 1
+   },
+   {
+    "quote": "特に医療分野で培った品質管理の経験を活かし、航空宇宙分野においても高品質・高水準な製品を提供いたします",
+    "url": "https://takasago-elec.co.jp/productbiz/%E8%88%AA%E7%A9%BA%E5%AE%87%E5%AE%99/",
+    "pass": 1
+   },
+   {
+    "quote": "高砂電気工業は、小型耐薬液バルブやポンプの専門メーカーとして、長年積み重ねた専門技術と、問題解決型の製品提案により、その主たる採用分野である分析装置の発展に、流体メカの側面から貢献してまいりました",
+    "url": "https://takasago-elec.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "分析機器は、医用診断、環境測定、タンパクなど最先端分野での物質の特定、食の安全を含めた品質管理など、人々の健康と美しい地球環境維持のために今や欠かせない装置であり、その内部で高砂電気工業の製品が毎日活躍を続けております",
+    "url": "https://takasago-elec.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "当社はグローバルレベルでの目標を掲げ、優れた品質と性能を持つ製品をつくり続け、国際社会に貢献したいと願っています",
+    "url": "https://takasago-elec.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "この認証は、製品の設計・製造についての品質管理が国際規格に基づいて実施されていることを、国際的な品質保証機関によって認められた場合に取得できるものです",
+    "url": "https://takasago-elec.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "漏れ検知バルブが「中小企業優秀新技術・新製品賞」で奨励賞を受賞",
+    "url": "https://takasago-elec.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "我々は、これまでに世界の50か国以上に、延べ10,000機種以上の製品を販売してきました",
+    "url": "https://takasago-elec.co.jp/company/topmessage/",
+    "pass": 1
+   },
+   {
+    "quote": "「高性能・長寿命の機能部品を作り出すことを目指して”Durability in all products“を信条に製品の良さが販路を広げるメーカーでありたいと希って来ました」",
+    "url": "https://takasago-elec.co.jp/company/topmessage/",
+    "pass": 1
+   },
+   {
+    "quote": "30年以上前の弊社の製品カタログに記載していた創業者の言葉です",
+    "url": "https://takasago-elec.co.jp/company/topmessage/",
+    "pass": 1
+   },
+   {
+    "quote": "この創業者の思いを胸に、流体制御システムカンパニーはこれからも、長年培ってきた流体制御技術を基盤に、お客様の課題解決に向けて、高性能・長寿命、そして高品質な製品を提供してまいります",
+    "url": "https://takasago-elec.co.jp/company/topmessage/",
+    "pass": 1
+   },
+   {
+    "quote": "また、少量多品種生産の強みを活かし、よりスピード感のある製品提供や自動化の推進を通じて、お客様にとって一層魅力的なモノづくりを目指して進化していきます",
+    "url": "https://takasago-elec.co.jp/company/topmessage/",
+    "pass": 1
+   },
+   {
+    "quote": "一般的に製品のライフサイクルには「導入期・成長期・成熟期・衰退期」の4段階がありますが、これを当社のビジネスに当てはめた場合、お客様の製品開発・商品化のステージは「研究ステージ、開発ステージ、市場導入ステージ、量産ステージ」と置き換えることができます",
+    "url": "https://takasago-elec.co.jp/company/topmessage/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の製品の仕様が決定され、量産ステージに進む段階である成長期には安定性、安全性、再現性など間違いのない品質の製品を提供すべく社内の体制を移行させます",
+    "url": "https://takasago-elec.co.jp/company/topmessage/",
+    "pass": 1
+   },
+   {
+    "quote": "流体制御の専門店として、お客様のあらゆる製品設計要求に対し柔軟に対応致します",
+    "url": "https://mono.ipros.com/product/detail/2000223364/",
+    "pass": 3
+   },
+   {
+    "quote": "長年の豊富な実績例と新鮮なアイデアをベースに、個別のご要望に応じて、様々な製品カスタマイズを積極的にご提案します",
+    "url": "https://mono.ipros.com/product/detail/2000223364/",
+    "pass": 3
+   },
+   {
+    "quote": "世界最小クラスの小型バルブFV・FLVシリーズを開発するなど、小型・微小流体制御製品の開発を行っております",
+    "url": "https://mono.ipros.com/product/detail/2000223364/",
+    "pass": 3
+   },
+   {
+    "quote": "ご希望の仕様と全体の流路図を提示いただければ、最適なコンポーネンツの選択と配置を検討し、インテグレーション製品のご提案を致します",
+    "url": "https://mono.ipros.com/product/detail/2000223364/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス一覧 (152)",
+    "url": "https://mono.ipros.com/product/detail/2000223364/",
+    "pass": 3
+   },
+   {
+    "quote": "エンバイロ・ビジョン株式会社 会社案内/総合製品カタログ",
+    "url": "https://mono.ipros.com/product/detail/2000223364/",
+    "pass": 3
+   },
+   {
+    "quote": "設計・試作・ロット数など、お客様の条件に合わせて製品仕様をフレキシブルに調整することが可能です",
+    "url": "https://takasago-elec.co.jp/request/",
+    "pass": 3
+   },
+   {
+    "quote": "、製品・技術・サービス",
+    "url": "https://www.atengineer.com/pr/takasago-elec/company",
+    "pass": 3
+   },
+   {
+    "quote": "弊社取扱製品は、ソレノイド式ダイアフラムバルブ、ピンチバルブなどの電磁弁、エアオペレートバルブ、低消費電力バルブなどの様々な駆動源を持つバルブ製品、定量吐出ポンプ、ピエゾマイクロポンプ、小型シリンジポンプなどのマイクロポンプ類、マニフォールド製品や微小流体用のチップ類なども取り扱いしています",
+    "url": "https://www.atengineer.com/pr/takasago-elec/company",
+    "pass": 3
+   },
+   {
+    "quote": "高砂電気工業株式会社の製品・技術・サービス",
+    "url": "https://www.atengineer.com/pr/takasago-elec/company",
+    "pass": 3
+   },
+   {
+    "quote": "流体制御の専門店として、お客様のあらゆる製品設計要求に対し柔軟に対応致します",
+    "url": "https://www.atengineer.com/pr/takasago-elec/company",
+    "pass": 3
+   },
+   {
+    "quote": "長年の豊富な実績例と新鮮なアイデアをベースに、個別のご要望に応じて、様々な製品カスタマイズを積極的にご提案します",
+    "url": "https://www.atengineer.com/pr/takasago-elec/company",
+    "pass": 3
+   },
+   {
+    "quote": "世界最小クラスの小型バルブFV・FLVシリーズを開発するなど、小型・微小流体制御製品の開発を行っております",
+    "url": "https://www.atengineer.com/pr/takasago-elec/company",
+    "pass": 3
+   },
+   {
+    "quote": "ご希望の仕様と全体の流路図を提示いただければ、最適なコンポーネンツの選択と配置を検討し、インテグレーション製品のご提案を致します",
+    "url": "https://www.atengineer.com/pr/takasago-elec/company",
+    "pass": 3
+   },
+   {
+    "quote": "高砂製品は、水質分析装置、排気ガス分析機など、環境関連の測定装置に搭載され、豊かな地球環境の保護に役立っています",
+    "url": "https://www.atengineer.com/pr/takasago-elec/company",
+    "pass": 3
+   },
+   {
+    "quote": "高砂製品は、血液分析装置や人口透析機などへの利用を通じ、人々の健康を守って行きたいと願っています",
+    "url": "https://www.atengineer.com/pr/takasago-elec/company",
+    "pass": 3
+   },
+   {
+    "quote": "高砂製品は、高機能の流体制御機器として、常に業界最先端の技術を目指しています",
+    "url": "https://www.atengineer.com/pr/takasago-elec/company",
+    "pass": 3
+   },
+   {
+    "quote": "先日、名古屋に日帰り出張した際に訪れた高砂電気工業という電磁バルブを製造している企業が他社のブースを間借りして自社製品を展示しているので見に行くことにした",
+    "url": "https://note.com/takaoharada/n/n1f455bba2a7c",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "お客さまの必要要件を満たす試作品製造のご相談はこちらから",
+    "url": "https://takasago-elec.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "マイクロ流路チップ試作専門店のチップマート",
+    "url": "https://takasago-elec.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "1枚から試作を承ります",
+    "url": "https://takasago-elec.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "設計・実験機や試作機の提案・さらには量産装置の立ち上げまでを視野に入れた",
+    "url": "https://takasago-elec.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "お客さまの必要要件を満たす試作品製造のご相談はこちらから",
+    "url": "https://takasago-elec.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "試作１個から流路チップが欲しい",
+    "url": "https://takasago-elec.co.jp/about/customize/",
+    "pass": 1
+   },
+   {
+    "quote": "お客さまの必要要件を満たす試作品製造のご相談はこちらから",
+    "url": "https://takasago-elec.co.jp/about/customize/",
+    "pass": 1
+   },
+   {
+    "quote": "お客さまはシステムのコンセプトと、ご希望の機能さえ示していただければ、設計・部品選定・試作品制作までを一連で対応いたします",
+    "url": "https://takasago-elec.co.jp/about/integration/",
+    "pass": 1
+   },
+   {
+    "quote": "お客さまの必要要件を満たす試作品製造のご相談はこちらから",
+    "url": "https://takasago-elec.co.jp/about/integration/",
+    "pass": 1
+   },
+   {
+    "quote": "分析検体、試料の少量化、精度向上にお役立ていただけます",
+    "url": "https://takasago-elec.co.jp/about/miniaturization/",
+    "pass": 1
+   },
+   {
+    "quote": "お客さまの必要要件を満たす試作品製造のご相談はこちらから",
+    "url": "https://takasago-elec.co.jp/about/miniaturization/",
+    "pass": 1
+   },
+   {
+    "quote": "Customization（個別設計）、Miniaturization（小型化）、Integration（統合化）を強みとして、10,000種を超える流体制御機器を開発し、少量多品種生産にノウハウを蓄積してきました",
+    "url": "https://takasago-elec.co.jp/productbiz/%E8%88%AA%E7%A9%BA%E5%AE%87%E5%AE%99/",
+    "pass": 1
+   },
+   {
+    "quote": "また、少量多品種生産の強みを活かし、よりスピード感のある製品提供や自動化の推進を通じて、お客様にとって一層魅力的なモノづくりを目指して進化していきます",
+    "url": "https://takasago-elec.co.jp/company/topmessage/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様のステージが導入期、すなわち新商品の研究・開発段階には、品質や完成度を追求するよりもスピード感のある試作品提供を心掛けます",
+    "url": "https://takasago-elec.co.jp/company/topmessage/",
+    "pass": 1
+   },
+   {
+    "quote": "マイクロ流路チップ試作専門店 Chip Mart 高砂電気工業 | イプロスものづくり",
+    "url": "https://mono.ipros.com/product/detail/2000223364/",
+    "pass": 3
+   },
+   {
+    "quote": "マイクロ流路チップ試作専門店 Chip Mart",
+    "url": "https://mono.ipros.com/product/detail/2000223364/",
+    "pass": 3
+   },
+   {
+    "quote": "１枚からでも試作OK！マイクロ流路チップの試作を承ります",
+    "url": "https://mono.ipros.com/product/detail/2000223364/",
+    "pass": 3
+   },
+   {
+    "quote": "Chip Martは流路チップ試作専門店です",
+    "url": "https://mono.ipros.com/product/detail/2000223364/",
+    "pass": 3
+   },
+   {
+    "quote": "1枚からチップの試作を承ります",
+    "url": "https://mono.ipros.com/product/detail/2000223364/",
+    "pass": 3
+   },
+   {
+    "quote": "高砂電気のチップマートでは、こうしたニーズにお応えすべく、少量多品種の試作チップをご提供致します",
+    "url": "https://mono.ipros.com/product/detail/2000223364/",
+    "pass": 3
+   },
+   {
+    "quote": "お客様個々のニーズに合わせたオーダーメイド設計を得意とし、グローバルに展開していています",
+    "url": "https://mono.ipros.com/product/detail/2000223364/",
+    "pass": 3
+   },
+   {
+    "quote": "少量の試作にもご対応致しますので、遠慮なくお聞かせください",
+    "url": "https://mono.ipros.com/product/detail/2000223364/",
+    "pass": 3
+   },
+   {
+    "quote": "エンジンブロック亀裂補修 エムエス工法 鋳鉄割補修 鋳物試作",
+    "url": "https://mono.ipros.com/product/detail/2000223364/",
+    "pass": 3
+   },
+   {
+    "quote": "試作＝切削の常識を覆す！【金型レス鋳造デジタルキャスト】",
+    "url": "https://mono.ipros.com/product/detail/2000223364/",
+    "pass": 3
+   },
+   {
+    "quote": "【試作テスト・サンプル受付中】新機能材料の受託加工サービス！",
+    "url": "https://mono.ipros.com/product/detail/2000223364/",
+    "pass": 3
+   },
+   {
+    "quote": "洗浄、硬化、水の殺菌に役立つ紫外線装置の無料貸出＆試作",
+    "url": "https://mono.ipros.com/product/detail/2000223364/",
+    "pass": 3
+   },
+   {
+    "quote": "試作のご依頼 | 電磁弁・バルブ・マイクロポンプの専門メーカー高砂電気工業",
+    "url": "https://takasago-elec.co.jp/request/",
+    "pass": 3
+   },
+   {
+    "quote": "設計・試作・ロット数など、お客様の条件に合わせて製品仕様をフレキシブルに調整することが可能です",
+    "url": "https://takasago-elec.co.jp/request/",
+    "pass": 3
+   },
+   {
+    "quote": "お客様個々のニーズに合わせたオーダーメイド設計を得意としています",
+    "url": "https://www.atengineer.com/pr/takasago-elec/company",
+    "pass": 3
+   },
+   {
+    "quote": "少量の試作にもご対応致しますので、遠慮なくお聞かせください",
+    "url": "https://www.atengineer.com/pr/takasago-elec/company",
+    "pass": 3
+   },
+   {
+    "quote": "宇宙関連のバルブというのは基本、大量生産するものではないのでオーダーメイドとなるから参入企業が少ないといった感じの説明を受けた（自分は理系ではないので解釈が異なっていたらすみません）",
+    "url": "https://note.com/takaoharada/n/n1f455bba2a7c",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "インターステラテクノロジズの国産ロケットZEROの挑戦を支える小型電磁弁",
+    "url": "https://takasago-elec.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "民間宇宙輸送のリーディング企業、インターステラテクノロジズ株式会社（本社：北海道広尾郡大樹町、以下 IST）が開発・製造する小型人工衛星打上げロケット「ZERO」のエンジン部分に、当社の小型電磁弁が採用されました",
+    "url": "https://takasago-elec.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "今回の採用は、日本の宇宙産",
+    "url": "https://takasago-elec.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "分析計・医療機器用耐食電磁弁の専用工場として、クリーンルーム棟を建設",
+    "url": "https://takasago-elec.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "航空宇宙産業における品質マネジメントシステムJISQ9100/AS9100/EN9100認証を取得",
+    "url": "https://takasago-elec.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "航空宇宙産業における品質マネジメントシステムJISQ9100/AS9100/EN9100認証を解約",
+    "url": "https://takasago-elec.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "医療診断、理化学、環境分析、インクジェットプリンター、燃料電池などさまざまな分野で採用されております",
+    "url": "https://takasago-elec.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "航空宇宙、医療などの分野ではデバイスの小型化・軽量化が求められ、それに合わせてバルブやポンプも小型化する必要があります",
+    "url": "https://takasago-elec.co.jp/about/miniaturization/",
+    "pass": 1
+   },
+   {
+    "quote": "精密金型を使用して射出成形した樹脂板を接合した、量産性に優れたチップです",
+    "url": "https://takasago-elec.co.jp/productcat/manifolds-chips/",
+    "pass": 1
+   },
+   {
+    "quote": "医療 | 電磁弁・バルブ・マイクロポンプの専門メーカー高砂電気工業",
+    "url": "https://takasago-elec.co.jp/productbiz/%E5%8C%BB%E7%99%82/",
+    "pass": 1
+   },
+   {
+    "quote": "分析機器や医療機器、燃料電池、ドラッグデリバリーシステム、再生医療（細胞培養）などに最適です",
+    "url": "https://takasago-elec.co.jp/productbiz/%E7%B4%B0%E8%83%9E%E5%9F%B9%E9%A4%8A%E9%96%A2%E9%80%A3/",
+    "pass": 1
+   },
+   {
+    "quote": "航空宇宙 | 電磁弁・バルブ・マイクロポンプの専門メーカー高砂電気工業",
+    "url": "https://takasago-elec.co.jp/productbiz/%E8%88%AA%E7%A9%BA%E5%AE%87%E5%AE%99/",
+    "pass": 1
+   },
+   {
+    "quote": "特に医療分野で培った品質管理の経験を活かし、航空宇宙分野においても高品質・高水準な製品を提供いたします",
+    "url": "https://takasago-elec.co.jp/productbiz/%E8%88%AA%E7%A9%BA%E5%AE%87%E5%AE%99/",
+    "pass": 1
+   },
+   {
+    "quote": "医療分野40年の経験にもとづく高度な品質管理、工程管理",
+    "url": "https://takasago-elec.co.jp/productbiz/%E8%88%AA%E7%A9%BA%E5%AE%87%E5%AE%99/",
+    "pass": 1
+   },
+   {
+    "quote": "インターステラテクノロジズの国産ロケットZEROの挑戦を支える小型電磁弁",
+    "url": "https://takasago-elec.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "民間宇宙輸送のリーディング企業、インターステラテクノロジズ株式会社（本社：北海道広尾郡大樹町、以下 IST）が開発・製造する小型人工衛星打上げロケット「ZERO」のエンジン部分に、当社の小型電磁弁が採用されました",
+    "url": "https://takasago-elec.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "今回の採用は、日本の宇宙産",
+    "url": "https://takasago-elec.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "スポーツや医療、労働現場など、様々な分野で熱中症対策や適切な水分管理の重要性が一層注目されています",
+    "url": "https://takasago-elec.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "リングポンプ RP CⅢシリーズが「獺祭MOONプロジェクト」にて宇宙へ飛び立ちました！",
+    "url": "https://takasago-elec.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "10月26日、種子島宇宙センターから H3ロケット7号機 で「獺祭MOONプロジェクト～phase1～」で製造された日本酒醸造装置が打ち上げられました",
+    "url": "https://takasago-elec.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "世界を変える「顕微観察」技術！宇宙実験用ユニットに、当社のピエゾマイクロポンプを採用いただきました",
+    "url": "https://takasago-elec.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体センサーをベースにした顕微観察技術で、対物レンズ不要な指先サイズの顕微観察装置の開発・販売をしています",
+    "url": "https://takasago-elec.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "中日新聞で、宇宙醸造ビールづくりに挑戦する取り組みが紹介されました",
+    "url": "https://takasago-elec.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "CBCラジオ「つぼイノリオの聞けば聞くほど」で、当社の歴史や宇宙ビジネスへの取り組みが紹介されました",
+    "url": "https://takasago-elec.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "「日経ビジネス」で宇宙ビール醸造デバイスについて紹介されました",
+    "url": "https://takasago-elec.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "医療物資増産に対し国から感謝状を頂きました",
+    "url": "https://takasago-elec.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "テレビ東京系列6局「辛坊×ホリエモン 宇宙はこんなに近かった!!」に登場",
+    "url": "https://takasago-elec.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "朝日新聞に高砂電気工業のパリ航空ショーへの出展が紹介されました",
+    "url": "https://takasago-elec.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "その対象市場も、再生医療から航空宇宙までと幅広い分野に渡り、それぞれの業界独特の要求仕様にも柔軟に対応した設計開発を行ってきました",
+    "url": "https://takasago-elec.co.jp/company/topmessage/",
+    "pass": 1
+   },
+   {
+    "quote": "BioServe Space Technologiesは、アメリカのコロラド大学ボルダー校内の航空宇宙工学科内にあるセンターです",
+    "url": "https://takasago-elec.co.jp/case/p17693/",
+    "pass": 1
+   },
+   {
+    "quote": "これまで90件以上の宇宙ミッションで、微小重力環境下での生命科学の実験について、ハードウェアの設計や構築などを行ってきました",
+    "url": "https://takasago-elec.co.jp/case/p17693/",
+    "pass": 1
+   },
+   {
+    "quote": "試作＝切削の常識を覆す！【金型レス鋳造デジタルキャスト】",
+    "url": "https://mono.ipros.com/product/detail/2000223364/",
+    "pass": 3
+   },
+   {
+    "quote": "医療・診断機器や各種分析装置用の、小型ダイアフラムバルブ（耐食電磁弁）、マイクロポンプのトップメーカーです",
+    "url": "https://www.atengineer.com/pr/takasago-elec/company",
+    "pass": 3
+   },
+   {
+    "quote": "今回、ビッグサイトを訪問したのは宇宙ビジネス関連の展示会を見るためだ",
+    "url": "https://note.com/takaoharada/n/n1f455bba2a7c",
+    "pass": 3
+   },
+   {
+    "quote": "宇宙関連のバルブというのは基本、大量生産するものではないのでオーダーメイドとなるから参入企業が少ないといった感じの説明を受けた（自分は理系ではないので解釈が異なっていたらすみません）",
+    "url": "https://note.com/takaoharada/n/n1f455bba2a7c",
+    "pass": 3
+   },
+   {
+    "quote": "そして、宇宙ステーションでビールを醸造する計画もあるという話を聞いた",
+    "url": "https://note.com/takaoharada/n/n1f455bba2a7c",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "精密金型を使用して射出成形した樹脂板を接合した、量産性に優れたチップです",
+    "url": "https://takasago-elec.co.jp/productcat/manifolds-chips/",
+    "pass": 1
+   },
+   {
+    "quote": "材質はアクリル、ポリスチレンが可能です",
+    "url": "https://takasago-elec.co.jp/productcat/manifolds-chips/",
+    "pass": 1
+   },
+   {
+    "quote": "耐薬品性マニフォールド材質は 耐薬品性に優れたPEEKを使用しています",
+    "url": "https://takasago-elec.co.jp/productcat/manifolds-chips/",
+    "pass": 1
+   },
+   {
+    "quote": "シール、ガスケット材質として FKM、FFKMが選べます",
+    "url": "https://takasago-elec.co.jp/productcat/manifolds-chips/",
+    "pass": 1
+   },
+   {
+    "quote": "耐薬品性マニフォールド材質は、高い耐薬品性をもつPEEK、PPS、PTFEなどから最適なものをお選びいただけます",
+    "url": "https://takasago-elec.co.jp/productcat/manifolds-chips/",
+    "pass": 1
+   },
+   {
+    "quote": "集積度アップ：PMMA（アクリル）樹脂板を積層した特殊なマニフォールドです",
+    "url": "https://takasago-elec.co.jp/productcat/manifolds-chips/",
+    "pass": 1
+   },
+   {
+    "quote": "フッ素樹脂の加工品であり、耐食性に優れています",
+    "url": "https://takasago-elec.co.jp/productcat/fittings/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂チューブをポート部分に挿し込むだけで、とても簡単に配管が可能です",
+    "url": "https://takasago-elec.co.jp/productcat/fittings/",
+    "pass": 1
+   },
+   {
+    "quote": "オリフィス径、接液部材質、接続種類もご要望に応じて豊富なバリエーションがあります",
+    "url": "https://takasago-elec.co.jp/productbiz/%E5%8C%BB%E7%94%A8%E5%88%86%E6%9E%90/",
+    "pass": 1
+   },
+   {
+    "quote": "接液部材質には、PEEK、PPS、FFKM、PTFEを使用しており耐蝕性に優れています",
+    "url": "https://takasago-elec.co.jp/productbiz/%E6%B6%B2%E3%82%AF%E3%83%AD%E3%80%81%E3%82%AC%E3%82%B9%E3%82%AF%E3%83%AD/",
+    "pass": 1
+   },
+   {
+    "quote": "・1.5MPaまでの耐高圧仕様・耐薬品性に優れた接液材質",
+    "url": "https://takasago-elec.co.jp/productbiz/%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC/",
+    "pass": 1
+   },
+   {
+    "quote": "オリフィス径、接液部材質、接続種類もご要望に応じて豊富なバリエーションがあります",
+    "url": "https://takasago-elec.co.jp/productbiz/%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC/",
+    "pass": 1
+   },
+   {
+    "quote": "・希望のチューブサイズや材質でも希望の流体圧力まで耐えられるよう、内部構造を最適化しました",
+    "url": "https://takasago-elec.co.jp/case/p17693/",
+    "pass": 1
+   },
+   {
+    "quote": "流 体 : 下記接液部材質に適合する各種流体",
+    "url": "https://takasago-elec.co.jp/wp/wp-content/uploads/2023/07/SDMP302D.pdf",
+    "pass": 2
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "この継手についてご質問や見積依頼等ありましたら、お気軽にお問い合わせださい",
+    "url": "https://takasago-elec.co.jp/productcat/fittings/",
+    "pass": 1
+   },
+   {
+    "quote": "uniel2001@hanmail.net",
+    "url": "https://takasago-elec.co.jp/company/global/",
+    "pass": 1
+   },
+   {
+    "quote": "contact@flowtechnique.fr",
+    "url": "https://takasago-elec.co.jp/company/global/",
+    "pass": 1
+   },
+   {
+    "quote": "※詳しくはお問い合わせ、またはPDFをダウンロードしてください",
+    "url": "https://mono.ipros.com/product/detail/2000223364/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 電磁弁・バルブ・マイクロポンプの専門メーカー高砂電気工業",
+    "url": "https://takasago-elec.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "#1902, HALLA SIGMA VALLEY, 545 Dunchon-daero, Jungwon-gu, seongnam-si, Gyeongi-do, 13215 Korea",
+    "url": "https://takasago-elec.co.jp/company/global/",
+    "pass": 1
+   },
+   {
+    "quote": "p.stamm@pumpen-ventile.de",
+    "url": "https://takasago-elec.co.jp/company/global/",
+    "pass": 1
+   },
+   {
+    "quote": "Parc Bel Air la Foret Rambouillet 6 Rue Maryse BASTIE 78125 GAZERAN France",
+    "url": "https://takasago-elec.co.jp/company/global/",
+    "pass": 1
+   },
+   {
+    "quote": "| 人へ °14-03-12|U-Kee-am-En- ene wel 1 ウエリュウロ COC 1",
+    "url": "https://takasago-elec.co.jp/wp/wp-content/uploads/2023/07/SDMP302D.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ッ A 標準動作条件 AR ME - MAME : 25C、流体 : 精製水、",
+    "url": "https://takasago-elec.co.jp/wp/wp-content/uploads/2023/07/SDMP306D.pdf",
+    "pass": 2
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "電磁弁・バルブ・マイクロポンプ専門メーカーの高砂電気工業株式会社 — マイクロ流路チップ試作専門店のチップマート。 1枚から試作を承ります。 弊社既製品のバルブ、ポンプ、マニフォールドをご購入いただけます。 弊社の製品カタログのダウンロードはこちらから。",
+    "url": "https://takasago-elec.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "マイクロ流路チップ試作専門店 Chip Mart 高砂電気工業 | イプロスも... — 量産前に種々の流路パターンで最適設計を実証しておきたいですよね。 高砂電気のチップマートでは、こうしたニーズにお応えすべく、少量多品種の試作チップをご提供致します。 ※詳しくはお問い合わせ、またはPDFをダウンロードしてください。",
+    "url": "https://mono.ipros.com/product/detail/2000223364/",
+    "pass": 3
+   },
+   {
+    "quote": "試作のご依頼 | 電磁弁・バルブ・マイクロポンプの専門メーカー高砂電... — 高砂電気工業は、設計・試作・ロット数など、お客様の条件に合わせて製品仕様をフレキシブルに調整することが可能です。 他社で断られたり、「こんなことできるのか？ 」とお悩みの場合も、まずは一度ご相談ください。",
+    "url": "https://takasago-elec.co.jp/request/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要・沿革 | 電磁弁・バルブ・マイクロポンプの専門メーカー高砂...電磁弁・バルブ・マイクロポンプ専門メーカーの高砂電気工業株式会社会社概要・沿革｜高砂工業株式会社高砂電機工業株式会社 – 高砂電機工業株式会社のウェブサイトです。事業案内 – 高砂電機工業株式会社高砂電気工業株式会社 - 会社概要会社概要 | 高砂電機株式会社 — 高砂電気工業の会社概要・沿革です。 当社は1959年の創立以来、60年以上に渡って流体制御に携わり様々な企業の課題を解決する製品を製造して参りました。 これからも多くのお客様に満足いただけるよう、様々な分野へ挑戦し続けて参ります。 高砂電気工業が得意とする小型化。 私たちの技術力が多くの業界に選ばれています。 お客さまの必要要件を満たす試作品製造のご相談はこちらから。 マイクロ流路チップ試作専門店のチップマート。 1枚から試作を承ります。 名古屋中小企業投",
+    "url": "https://takasago-elec.co.jp/company/history/",
+    "pass": 3
+   },
+   {
+    "quote": "電磁弁・バルブ・マイクロポンプ専門メーカーの高砂電気工業株式会社 — 高砂電気工業が得意とする小型化。 私たちの技術力が多くの業界に選ばれています。 お客さまの必要要件を満たす試作品製造のご相談はこちらから。 マイクロ流路チップ試作専門店のチップマート。 1枚から試作を承ります。",
+    "url": "https://takasago-elec.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "高砂電気工業株式会社 - 会社概要 — 高砂電気工業株式会社の製品・技術・サービス 弊社は、50年以上にわたり、5000種を超える電磁弁や、その他流体制御機器の専門メーカーとして、液体・気体の自動制御や精密制御に関する技術を提供して参りました。",
+    "url": "https://www.atengineer.com/pr/takasago-elec/company",
+    "pass": 3
+   },
+   {
+    "quote": "高砂電気工業株式会社 - takasago-elec.co.jp — 採用に関するお問い合わせやメッセージはこちらよりお願いいたします。 （※は必須項目） ... フォームの調子が悪い場合は、上記項目を記入の上こちらまで。 general@takasago-elec.co.jp",
+    "url": "https://takasago-elec.co.jp/jp/saiyou-mail.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "SPEXA -SPACE BUSINESS EXPO-｜takaoharada - note（ノート） Apr 25, 2024 · 先日、名古屋に日帰り出張した際に訪れた高砂電気工業という電磁バルブを製造している企業が他社のブースを間借りして自社製品を展示しているので見に行くことにした。 宇宙関連事業もやっていることに驚いた。",
+    "url": "https://note.com/takaoharada/n/n1f455bba2a7c",
+    "pass": 3
+   },
+   {
+    "quote": "宇宙ビール、応援します ｜風兎@緑内障 Nov 10, 2026 · 研究開発型ブリュワーISEKADOと微量流体制御の高砂電気工業 space-brewing.jp 日本の企業が、JAXAのきぼう有償利用制度を活用して、国際宇宙ステーション（ISS）の「きぼう」日本実験棟で宇宙微小重力環境でのビール酵母発酵挙動を検証します。",
+    "url": "https://note.com/kinok_kabu/n/n059b68f710df",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "SPEXA -SPACE BUSINESS EXPO-｜takaoharada",
+    "url": "https://note.com/takaoharada/n/n1f455bba2a7c",
+    "pass": 3
+   },
+   {
+    "quote": "SPEXA -SPACE BUSINESS EXPO-",
+    "url": "https://note.com/takaoharada/n/n1f455bba2a7c",
+    "pass": 3
+   },
+   {
+    "quote": "東京ビッグサイトに行ったのは久しぶりだ。多分、6年半ぶりとかそんなレベルだと思う。",
+    "url": "https://note.com/takaoharada/n/n1f455bba2a7c",
+    "pass": 3
+   },
+   {
+    "quote": "やっぱり、不便な場所だ。よく、コミケ大好きなオタクたちはお盆休みと年末年始にここに来て何時間も並ぶよねと感心する。",
+    "url": "https://note.com/takaoharada/n/n1f455bba2a7c",
+    "pass": 3
+   },
+   {
+    "quote": "今回、ビッグサイトを訪問したのは宇宙ビジネス関連の展示会を見るためだ。",
+    "url": "https://note.com/takaoharada/n/n1f455bba2a7c",
+    "pass": 3
+   },
+   {
+    "quote": "先日、名古屋に日帰り出張した際に訪れた高砂電気工業という電磁バルブを製造している企業が他社のブースを間借りして自社製品を展示しているので見に行くことにした。",
+    "url": "https://note.com/takaoharada/n/n1f455bba2a7c",
+    "pass": 3
+   },
+   {
+    "quote": "宇宙関連のバルブというのは基本、大量生産するものではないのでオーダーメイドとなるから参入企業が少ないといった感じの説明を受けた（自分は理系ではないので解釈が異なっていたらすみません）。",
+    "url": "https://note.com/takaoharada/n/n1f455bba2a7c",
+    "pass": 3
+   },
+   {
+    "quote": "そして、宇宙ステーションでビールを醸造する計画もあるという話を聞いた。映画「オデッセイ」で火星に取り残された主人公が野菜を栽培していたが、何かそれみたいだなと思った。実現して欲しいと思う。",
+    "url": "https://note.com/takaoharada/n/n1f455bba2a7c",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "高砂電気工業株式会社 (@takasagoelec) / X 高砂電気工業は、10,000種を超える電磁弁やポンプ、その他流体機器の専門メーカーとして、分析機器などの様々な分野で液体・気体の自動制御や精密制御に関する技術を提供して参りました。",
+    "url": "https://x.com/takasagoelec",
+    "pass": 3
+   },
+   {
+    "quote": "高砂電気工業株式会社 高砂電気工業株式会社 (@takasagoelec). 185 views. 拡散・ご支援お願いします🙏【残りあと2週間！ 】ISEKADOのビール工場レポート 🍻🚀by 宇宙増殖酵母でつくったビールで乾杯したい！ https://t.co/kDDTwyZatt #クラウドファンディングCAMPFIRE @campfirejpより",
+    "url": "https://x.com/takasagoelec/status/1983325776700420296",
+    "pass": 3
+   },
+   {
+    "quote": "高砂電気工業株式会社 高砂電気工業株式会社 (@takasagoelec). 164 views. 拡散希望！ 【宇宙滞在時代に向けて宇宙でのお酒造りが加速？ 】獺祭MOONプロジェクト、世界初の清酒醸造試験へ。 宇宙でビールを作るプロジェクトも",
+    "url": "https://x.com/takasagoelec/status/1980480672969158881",
+    "pass": 3
+   },
+   {
+    "quote": "高砂電気工業株式会社 on X: \"高砂ボウリング部 7月も活動してきまし... 高砂電気工業は、10,000種を超える電磁弁やポンプ、その他流体機器の専門メーカーとして、分析機器などの様々な分野で液体・気体の自動制御や精密制御に関する技術を提供して参りました。お客様個々のニーズに合わせた ...",
+    "url": "https://x.com/takasagoelec/status/2080230104756781515",
+    "pass": 3
+   },
+   {
+    "quote": "\"#高砂電気工業株式会社\" - Results on X | Live Posts & Updates Results for \"#高砂電気工業株式会社\" on X (Twitter). Find the latest posts, discussions, and updates about #高砂電気工業株式会社. 1 results found.",
+    "url": "https://x.com/hashtag/高砂電気工業株式会社",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "高砂電気工業（株） | LinkedIn About us Website http://takasago-elec.co.jp External link for 高砂電気工業（株） Industry Retail Company size 201-500 employees Headquarters 名古屋市緑区, 愛知県",
+    "url": "https://www.linkedin.com/company/高砂電気工業（株）",
+    "pass": 3
+   },
+   {
+    "quote": "田中 雄一朗 - 高砂電気工業 (株) | LinkedIn杉浦 博之 - 高砂電気工業（株） - 最高技術責任者 | LinkedIn高砂工業（株） - LinkedInTorkii Pertin - Student at Indian Institute of Technology ...Nakka Chandrakiran - M.tech in Robotics and intelligent ...Kenya Yoshino - Singapore | Professional Profile | LinkedIn · 職歴: 高砂電気工業株式会社 流体制御システムカンパニー · 場所: 緑区 · LinkedInのつながり387人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで田中 雄一朗さんのプロフィールを閲覧しましょう。 高砂電気工業（株",
+    "url": "https://jp.linkedin.com/in/雄一朗-田中-168650212",
+    "pass": 3
+   },
+   {
+    "quote": "杉浦 博之 - 高砂電気工業（株） - 最高技術責任者 | LinkedIn高砂工業（株） - LinkedInTorkii Pertin - Student at Indian Institute of Technology ...Nakka Chandrakiran - M.tech in Robotics and intelligent ...Kenya Yoshino - Singapore | Professional Profile | LinkedIn 高砂電気工業（株） - 最高技術責任者 · 職歴: 高砂電気工業（株） · 場所: 碧南 · LinkedInのつながり14人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで杉浦 博之さんのプロフィールを閲覧しましょう。 高砂工業（株） Machinery Manufacturing 土岐市",
+    "url": "https://jp.linkedin.com/in/博之-杉浦-109015213",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://takasago-elec.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://takasago-elec.co.jp/company/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://takasago-elec.co.jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://takasago-elec.co.jp/company/access/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://takasago-elec.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://takasago-elec.co.jp/about/customize/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://takasago-elec.co.jp/about/integration/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://takasago-elec.co.jp/about/miniaturization/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://takasago-elec.co.jp/productcat/valves/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://takasago-elec.co.jp/productcat/pumps/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://takasago-elec.co.jp/productcat/manifolds-chips/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://takasago-elec.co.jp/productcat/liquid-system-module/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://takasago-elec.co.jp/productcat/fittings/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://takasago-elec.co.jp/productbiz/%E5%8C%BB%E7%99%82/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://takasago-elec.co.jp/productbiz/%E5%8C%BB%E7%94%A8%E5%88%86%E6%9E%90/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://takasago-elec.co.jp/productbiz/%E7%92%B0%E5%A2%83%E5%88%86%E6%9E%90/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://takasago-elec.co.jp/productbiz/%E6%B6%B2%E3%82%AF%E3%83%AD%E3%80%81%E3%82%AC%E3%82%B9%E3%82%AF%E3%83%AD/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://takasago-elec.co.jp/productbiz/%E9%A3%9F%E5%93%81/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://takasago-elec.co.jp/productbiz/%E3%83%A9%E3%82%A4%E3%83%95%E3%83%BB%E3%83%90%E3%82%A4%E3%82%AA%E3%82%B5%E3%82%A4%E3%82%A8%E3%83%B3%E3%82%B9/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://takasago-elec.co.jp/productbiz/%E7%B4%B0%E8%83%9E%E5%9F%B9%E9%A4%8A%E9%96%A2%E9%80%A3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://takasago-elec.co.jp/productbiz/%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://takasago-elec.co.jp/productbiz/%E8%88%AA%E7%A9%BA%E5%AE%87%E5%AE%99/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://takasago-elec.co.jp/case/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://takasago-elec.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://takasago-elec.co.jp/company/topmessage/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://takasago-elec.co.jp/company/global/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://takasago-elec.co.jp/case/p17693/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://takasago-elec.co.jp/jp/mono-dzukuri.pdf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://takasago-elec.co.jp/wp/wp-content/uploads/2021/09/sdmp302.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://takasago-elec.co.jp/wp/wp-content/uploads/2021/09/sdmp306.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://takasago-elec.co.jp/wp/wp-content/uploads/2021/09/sdmp320.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://takasago-elec.co.jp/wp/wp-content/uploads/2023/07/SDMP302D.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://takasago-elec.co.jp/wp/wp-content/uploads/2023/07/SDMP306D.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://takasago-elec.co.jp/assets/img/common/img_header05.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://takasago-elec.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/product/detail/2000223364/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://takasago-elec.co.jp/request/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://takasago-elec.co.jp/company/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://takasago-elec.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atengineer.com/pr/takasago-elec/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://takasago-elec.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://takasago1956.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://takasago-elec.co.jp/jp/saiyou-mail.html",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/takaoharada/n/n1f455bba2a7c",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kinok_kabu/n/n059b68f710df",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/takasagoelec",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/takasagoelec/status/1983325776700420296",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/takasagoelec/status/1980480672969158881",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/takasagoelec/status/2080230104756781515",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/高砂電気工業（株）",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/雄一朗-田中-168650212",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/博之-杉浦-109015213",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/takasagoelec",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/高砂電気工業株式会社",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "高砂電気工業 取扱製品 試作 小ロット",
+   "results": [
+    "https://takasago-elec.co.jp/",
+    "https://mono.ipros.com/product/detail/2000223364/",
+    "https://takasago-elec.co.jp/request/",
+    "https://www.takasagodenki.co.jp/product/",
+    "https://www.takasagodenki.co.jp/",
+    "http://microfluidic-chipmart.jp/",
+    "https://www.incom.co.jp/corporation/catalog_document_detail.php?company_id=4728&paper_id=9873"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "高砂電気工業 会社概要 事業内容",
+   "results": [
+    "https://takasago-elec.co.jp/company/history/",
+    "https://takasago-elec.co.jp/",
+    "https://www.atengineer.com/pr/takasago-elec/company",
+    "https://www.takasago-inc.co.jp/company/about/",
+    "https://takasago1956.com/company/",
+    "https://www.takasagodenki.co.jp/",
+    "https://www.takasagodenki.co.jp/works/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "高砂電気工業 お問い合わせ メール",
+   "results": [
+    "https://takasago-elec.co.jp/contact/",
+    "https://takasago1956.com/contact/",
+    "https://takasago-elec.co.jp/jp/saiyou-mail.html",
+    "https://takasago-co.jp/contact/",
+    "http://www.takasagodento.com/postmail/postmail.html",
+    "https://www.takasago-inc.co.jp/contact/",
+    "https://www.takasagodenki.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 高砂電気工業",
+   "results": [
+    "https://note.com/takaoharada/n/n1f455bba2a7c",
+    "https://note.com/kinok_kabu/n/n059b68f710df",
+    "https://note.com/company_scope/n/nbe997b15aa4e",
+    "https://note.com/biz_analysis_y/n/n64d8baf386de",
+    "https://note.com/modern_lion4531/n/n33beead0a643",
+    "https://note.com/bigdreamnet/n/n4aca0c26159e",
+    "https://note.com/company_scope/n/n36438cbd7e11"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 高砂電気工業",
+   "results": [
+    "https://x.com/takasagoelec",
+    "https://x.com/takasagoelec/status/1983325776700420296",
+    "https://x.com/takasagoelec/status/1980480672969158881",
+    "https://x.com/takasagoelec/status/2080230104756781515",
+    "https://x.com/takasagoelec/status/1998268168989794602",
+    "https://x.com/takasagoelec/status/2059069095786713360",
+    "https://x.com/takasagoelec/status/2081668272752370040"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 高砂電気工業",
+   "results": [
+    "https://www.linkedin.com/company/高砂電気工業（株）",
+    "https://jp.linkedin.com/in/雄一朗-田中-168650212",
+    "https://jp.linkedin.com/in/博之-杉浦-109015213",
+    "https://www.linkedin.com/company/高砂工業（株）",
+    "https://sg.linkedin.com/in/kenyayoshino",
+    "https://in.linkedin.com/in/torkii-pertin",
+    "https://in.linkedin.com/in/nakka-chandrakiran-a2491a385"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 高砂電気工業",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "高砂電気工業 note 社長",
+   "results": [
+    "https://the-innovator.jp/interviewees/asai_naoya/",
+    "https://compalyze.co.jp/company/2180001028392",
+    "https://www.bizrea.net/cases/takasago-electric",
+    "https://careerpark-agent.jp/interview/318-2",
+    "https://takasago-elec.co.jp/news/p8149/",
+    "https://takasago-elec.co.jp/news/p17522/",
+    "https://www.takasagodenki.co.jp/2021/11/15/弊社　役員人事のご案内/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "高砂電気工業 X 投稿",
+   "results": [
+    "https://x.com/takasagoelec",
+    "https://x.com/hashtag/高砂電気工業株式会社",
+    "https://takasago-elec.co.jp/",
+    "https://takasago-elec.co.jp/recruit/",
+    "https://prtimes.jp/main/html/rd/p/000000002.000170984.html",
+    "https://www.takasagodenki.co.jp/",
+    "https://www.takasago-ss.co.jp/products/power_electronics/dc/dzx/02.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式27頁／PDF・画像7件／外部20頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式27頁／PDF・画像7件／外部20頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式27頁／PDF・画像7件／外部20頁・検索9回）"
+ }
+}

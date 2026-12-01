@@ -1,0 +1,559 @@
+{
+ "name": "株式会社ティーエイチエー",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T15:55:22.772716+00:00",
+ "official_url": "https://tha-inc.net",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "本社及び営業部、技術設計部 愛知県岡崎市江口二丁目5番地4 TEL：（0564）53-4052　代表 FAX：（0564）53-8024 製造部 愛知県岡崎市赤渋町北浦14番地1 TEL：（0564）55-3391　代表 FAX：（0564）55-3390",
+    "url": "https://tha-inc.net/pages/19/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "納入先",
+    "value": "納入先 株式会社アイシン 株式会社デンソー アイシンシロキ株式会社 本田技研工業株式会社 他トヨタグループ各社",
+    "url": "https://tha-inc.net/pages/19/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "・ASSY後の製品に対する要求仕様に合うかの完成品検査",
+    "url": "https://tha-inc.net/",
+    "pass": 1
+   },
+   {
+    "quote": "・バラバラの製品を一定数別に計数して箱に入れたい",
+    "url": "https://tha-inc.net/",
+    "pass": 1
+   },
+   {
+    "quote": "・人で繋ぐ2〜10工程をローダーやロボットで繋ぎ、製品に合った作業時間へ高速化",
+    "url": "https://tha-inc.net/",
+    "pass": 1
+   },
+   {
+    "quote": "その実績で培った技術とノウハウを柔軟に応用し、お客様の現場をトータルサポート、課題に「成長のチャンス」を見出し、競争力の高い品質に結びつけるアイディア、製品、サービスをあらゆる角度からご提案いたします",
+    "url": "https://tha-inc.net/",
+    "pass": 1
+   },
+   {
+    "quote": "製品情報｜圧入・試験装置から手作業自動化・省スペース自動化まで対応する専用機メーカーです",
+    "url": "https://tha-inc.net/pages/28/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の製品や作業と数多くの当社の実績を合わせることで唯一の",
+    "url": "https://tha-inc.net/pages/28/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(54)",
+    "url": "https://mono.ipros.com/company/detail/206061/",
+    "pass": 3
+   },
+   {
+    "quote": "・製品の全ての方向からの検査（目視検査の自動化）",
+    "url": "https://mono.ipros.com/company/detail/206061/",
+    "pass": 3
+   },
+   {
+    "quote": "2022年、今までの金属加工では、複数の製品の対応や重量制限により断念した新たな治具に挑戦すべく、3Dプリンタを導入しました",
+    "url": "https://mono.ipros.com/company/detail/206061/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (54)",
+    "url": "https://mono.ipros.com/company/detail/206061/",
+    "pass": 3
+   },
+   {
+    "quote": "、製品・技術・サービス",
+    "url": "https://www.atengineer.com/pr/tha-inc/company",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ティーエイチエーの製品・技術・サービス",
+    "url": "https://www.atengineer.com/pr/tha-inc/company",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "株式会社ティーエイチエーは愛知県岡崎市から、ロボットを含めた自動化装置や省力化機器、組立機、圧入機などを通して、生産性・品質向上に貢献致します",
+    "url": "https://tha-inc.net/",
+    "pass": 1
+   },
+   {
+    "quote": "あいちロボット産業クラスター推進協議会 入会致しました",
+    "url": "https://tha-inc.net/",
+    "pass": 1
+   },
+   {
+    "quote": "現在手作業している箇所を治具もしくは機械化し、社員のみなさまの業務を改善するシンプルな解決を目指します",
+    "url": "https://tha-inc.net/",
+    "pass": 1
+   },
+   {
+    "quote": "フィルムはがしやカットなど自動化するために必要な治具の開発",
+    "url": "https://tha-inc.net/",
+    "pass": 1
+   },
+   {
+    "quote": "（圧入・検査・組立・ロボット・搬送など様々な場面に対応）",
+    "url": "https://tha-inc.net/",
+    "pass": 1
+   },
+   {
+    "quote": "スカラ・多関節・協働ロボ等のロボット等も対応可能",
+    "url": "https://tha-inc.net/",
+    "pass": 1
+   },
+   {
+    "quote": "・人で繋ぐ2〜10工程をローダーやロボットで繋ぎ、製品に合った作業時間へ高速化",
+    "url": "https://tha-inc.net/",
+    "pass": 1
+   },
+   {
+    "quote": "・一般的な機械ではできないような人の作業動作を、ロボットと治具開発により自動化（擬人化）",
+    "url": "https://tha-inc.net/",
+    "pass": 1
+   },
+   {
+    "quote": "複雑な動きなので、想定しているロボットの動作が実際にできるか不安だ",
+    "url": "https://tha-inc.net/",
+    "pass": 1
+   },
+   {
+    "quote": "圧入機や品質や生産性の向上、ロボットによる自動化など、お気軽にご相談ください",
+    "url": "https://tha-inc.net/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車などの部品の組立機や試験装置などで培った幅広い実績と技術力で、昨今のロボットを含めた自動化・品質向上のための機械製作に社員一丸で取り組んでおります",
+    "url": "https://tha-inc.net/pages/19/",
+    "pass": 1
+   },
+   {
+    "quote": "初心者でも、ロボットを操作したいなどの思いだけでもOK",
+    "url": "https://tha-inc.net/pages/36/",
+    "pass": 1
+   },
+   {
+    "quote": "検査工程は複数あるが、同仕様としその工程間をロボットで繋ぐ提案が大半",
+    "url": "https://tha-inc.net/pages/62/",
+    "pass": 1
+   },
+   {
+    "quote": "ただしロボット導入するとなると、タクトが目標に届かず、途中ロボットがチャックできない箇所が判明",
+    "url": "https://tha-inc.net/pages/62/",
+    "pass": 1
+   },
+   {
+    "quote": "治具製作し、検査機器メーカーの協力のもと",
+    "url": "https://tha-inc.net/pages/62/",
+    "pass": 1
+   },
+   {
+    "quote": "ある程度自動機械がそろっている場合の、搬送用としてのロボットの導入で済むケースと違い、",
+    "url": "https://tha-inc.net/pages/62/",
+    "pass": 1
+   },
+   {
+    "quote": "自動化にあたり解決するテーマ・改善が必要のためテストや治具の開発を進めてからのケースが多くあります",
+    "url": "https://tha-inc.net/pages/62/",
+    "pass": 1
+   },
+   {
+    "quote": "工程数も多いが、細分化し、運ぶところはスペースの条件もありロボットになる構想までは行った",
+    "url": "https://tha-inc.net/pages/66/",
+    "pass": 1
+   },
+   {
+    "quote": "現状の工程において、容器の交換などの工程で使用している治具自体が、ロボットでは寸法的問題や複雑動作になり、カメラなどで認識しながらやろうとしてもNGという回答",
+    "url": "https://tha-inc.net/pages/66/",
+    "pass": 1
+   },
+   {
+    "quote": "現状の治具で必要な要素+自動化に合わせる要素",
+    "url": "https://tha-inc.net/pages/66/",
+    "pass": 1
+   },
+   {
+    "quote": "（同じ治具ですが違うテーマの検証が必要なケースもあります）",
+    "url": "https://tha-inc.net/pages/66/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボット動作を仮定した全体工程の再検証し、",
+    "url": "https://tha-inc.net/pages/66/",
+    "pass": 1
+   },
+   {
+    "quote": "自動化にあたり解決するテーマ・改善が必要のためテストや治具の開発を先に進めてないと成立するかどうか分からないケースも多くあります",
+    "url": "https://tha-inc.net/pages/66/",
+    "pass": 1
+   },
+   {
+    "quote": "「寄り添った提案」を心がけ、「自動化」を中心に圧入機・検査装置・搬送・ロボットなど様々な機械設備を提供しております",
+    "url": "https://mono.ipros.com/company/detail/206061/",
+    "pass": 3
+   },
+   {
+    "quote": "圧入や試験・計測装置、またロボットも含めた専用機設計製作メーカーです",
+    "url": "https://mono.ipros.com/company/detail/206061/",
+    "pass": 3
+   },
+   {
+    "quote": "などにもより精密に応えるべく、ロボットを自社導入し、搬送の役割だけではなく、作業自体を変われるどうか検証や提案にまで発展させております",
+    "url": "https://mono.ipros.com/company/detail/206061/",
+    "pass": 3
+   },
+   {
+    "quote": "「ある時はロボットで、ある時はロボット無し」で、長所短所も理解した実績からお客様に合ったフレキシブルな提案を目指します",
+    "url": "https://mono.ipros.com/company/detail/206061/",
+    "pass": 3
+   },
+   {
+    "quote": "2022年、今までの金属加工では、複数の製品の対応や重量制限により断念した新たな治具に挑戦すべく、3Dプリンタを導入しました",
+    "url": "https://mono.ipros.com/company/detail/206061/",
+    "pass": 3
+   },
+   {
+    "quote": "・自動用ロボットプログラム製作及びティーチング",
+    "url": "https://mono.ipros.com/company/detail/206061/",
+    "pass": 3
+   },
+   {
+    "quote": "様々な課題に対しての装置や治具を通しての解決を図ります",
+    "url": "https://mono.ipros.com/company/detail/206061/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "3Dプリンタ（Markgforged）－2022年導入",
+    "url": "https://tha-inc.net/pages/19/",
+    "pass": 1
+   },
+   {
+    "quote": "2022年、今までの金属加工では、複数の製品の対応や重量制限により断念した新たな治具に挑戦すべく、3Dプリンタを導入しました",
+    "url": "https://mono.ipros.com/company/detail/206061/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "圧入については、試作段階においても、荷重など数値面でも提案できる試験装置を自社開発し、仕様や設計上の問題点を含めた様々な相談を承っております",
+    "url": "https://mono.ipros.com/company/detail/206061/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "専用機・試験装置・自動化装置の設計製作｜THA（愛知県岡崎 ... — 専用機・試験装置・自動化装置の設計製作｜THA（愛知県岡崎 ... 株式会社 ティーエイチエー https://tha-inc.net > pages",
+    "url": "https://tha-inc.net/pages/19/",
+    "pass": 3
+   },
+   {
+    "quote": "ティーエイチエー | 企業情報 | イプロスものづくり — ティーエイチエー | 企業情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 産業用機械",
+    "url": "https://mono.ipros.com/company/detail/206061/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 ティーエイチエー - 会社概要 - engineer — 株式会社 ティーエイチエー - 会社概要 - engineer atengineer.com https://www.atengineer.com > tha-inc > company",
+    "url": "https://www.atengineer.com/pr/tha-inc/company",
+    "pass": 3
+   },
+   {
+    "quote": "圧入・試験装置と手作業自動化に強い専用機メーカー｜省 ... — 圧入・試験装置と手作業自動化に強い専用機メーカー｜省 ... 株式会社 ティーエイチエー https://tha-inc.net",
+    "url": "https://tha-inc.net/",
+    "pass": 3
+   },
+   {
+    "quote": "まずは相談しないと進みません。品質向上や自動化解決の入口 ... — まずは相談しないと進みません。品質向上や自動化解決の入口 ... 株式会社 ティーエイチエー https://tha-inc.net > pages",
+    "url": "https://tha-inc.net/pages/54/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://tha-inc.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tha-inc.net/pages/19/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tha-inc.net/pages/28/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tha-inc.net/pages/6/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tha-inc.net/pages/36/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tha-inc.net/pages/37/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tha-inc.net/pages/62/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tha-inc.net/pages/66/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/10134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/206061/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atengineer.com/pr/tha-inc/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tisi.jp/inq/cti/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.toa-global.com/ja/contactus",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ティーエイチエー 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://partners.solize.com/manufacturing/technology/rapid-mold",
+    "https://www.hotty.co.jp/product/shasyutsuseikei/",
+    "https://www.xeffect.com/small/",
+    "https://www.rd-stuff.com/injectionmolding-lp/",
+    "https://www.kknaigai.co.jp/column/parts-prototypeproduction-smalllot/",
+    "https://mono.ipros.com/company/detail/206061/category/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ティーエイチエー 会社概要 事業内容",
+   "results": [
+    "https://tha-inc.net/pages/19/",
+    "https://mono.ipros.com/company/detail/206061/",
+    "https://www.atengineer.com/pr/tha-inc/company",
+    "https://tha-inc.net/",
+    "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=4011802028554",
+    "https://ja.nc-net.or.jp/company/83727/product/2/class/110004/?kbn=seisan",
+    "https://doda.jp/DodaFront/View/Company/j_id__10128029016/",
+    "https://www.instagram.com/tha_jp/",
+    "https://en-hyouban.com/company/10007258745/",
+    "https://ja.nc-net.or.jp/company/83727/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "ティーエイチエー お問い合わせ メール",
+   "results": [
+    "https://tha-inc.net/pages/54/",
+    "https://www.tis.jp/inq/cti/",
+    "https://www.toa-global.com/ja/contactus",
+    "https://thm-co.jp/contact",
+    "https://www.tainstruments.com/%E9%80%A3%E7%B5%A1%E5%85%88/?lang=ja",
+    "https://tha-inc.com/contact",
+    "https://www.toakikai.co.jp/contact/",
+    "https://www.thk.com/jp/ja/inquiry/",
+    "https://www.te.com/ja/customer-support/connect-with-us.html",
+    "https://ja.nc-net.or.jp/company/83727/inquiry/input/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com ティーエイチエー",
+   "results": [
+    "https://note.com/ai_shacho/n/nd3876140ef55",
+    "https://note.com/dice420jp/n/n2ebd499f4ba7",
+    "https://note.com/clipcorporation/n/n265f7fe4f42f",
+    "https://note.com/math2model/n/n02aa1f529e0c",
+    "https://note.com/_____noma/n/ndc6d0f55ddbd",
+    "https://note.com/tmgoome/n/n61dbf7a3dd6b",
+    "https://note.com/light_pansy5980/n/n75d5694a6f2c",
+    "https://note.com/flower_boy/n/n33d0e047334d",
+    "https://note.com/sat3214/n/n2615fa791662",
+    "https://note.com/toh_it"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:x.com ティーエイチエー",
+   "results": [
+    "https://x.com/aet_online_shop",
+    "https://x.com/koreatickett/status/1946157810364117432",
+    "https://x.com/aet_inc",
+    "https://x.com/bandai_ridertoy/status/2126136015865950284",
+    "https://x.com/AzusaTadokoro/status/969840840267870208",
+    "https://x.com/netkeiba/status/1964650930093351302",
+    "https://x.com/TOMO_SAKURAI_/status/2121407840946676145",
+    "https://x.com/f_Tatsu_ya/status/1773847311493595301",
+    "https://x.com/tomorrowlandltd/status/2115679084693033281",
+    "https://x.com/KITKATJapan/with_replies?lang=he"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com ティーエイチエー",
+   "results": [
+    "https://www.linkedin.com/pulse/2026%E5%B9%B4%E6%B3%A8%E7%9B%AE%E3%83%86%E3%82%A3%E3%83%BC%E3%82%A8%E3%82%A4%E3%83%81%E3%82%A4%E3%83%BC%E3%82%A2%E3%83%BC%E3%83%AB%E3%82%A8%E3%83%A0%E3%82%A8%E3%83%BC%E3%82%A8%E3%83%AB%E3%83%93%E3%83%BC%E3%82%A2%E3%83%BC%E3%83%AB%E3%82%A4%E3%83%BC%E3%82%A8%E3%83%BC%E3%82%B1%E3%83%BC-7516237955707940864-7cxzf/",
+    "https://www.linkedin.com/pulse/2026%E5%B9%B4%E6%B3%A8%E7%9B%AE%E3%83%86%E3%82%A3%E3%83%BC%E3%82%A4%E3%83%BC%E3%82%A8%E3%83%AB%E3%82%A4%E3%83%BC%E3%82%A8%E3%82%A4%E3%83%81%E3%82%A8%E3%83%BC%E3%82%A8%E3%83%8C%E3%83%87%E3%82%A3%E3%83%BC%E3%82%A8%E3%83%AB%E3%82%A4%E3%83%BC%E3%82%A2%E3%83%BC%E3%83%AB%E3%82%B7%E3%83%BC%E3%82%AA%E3%83%BC%E3%82%A8%E3%83%8C%E3%82%A8%E3%82%B9%E3%83%A6%E3%83%BC%E3%82%A8%E3%83%A0%E3%83%94%E3%83%BC%E3%83%86%E3%82%A3%E3%83%BC%E3%82%A2%E3%82%A4-7516322618061434880-tgcof/",
+    "https://jp.linkedin.com/pulse/2026%E5%B9%B4%E6%B3%A8%E7%9B%AE%E3%82%B7%E3%83%BC%E3%82%AA%E3%83%BC%E3%82%A8%E3%83%8C%E3%83%96%E3%82%A4%E3%82%A4%E3%83%BC%E3%82%A8%E3%83%83%E3%82%AF%E3%82%B9%E3%83%87%E3%82%A3%E3%83%BC%E3%83%86%E3%82%A3%E3%83%BC%E3%82%A8%E3%82%A4%E3%83%81%E3%82%A8%E3%82%A4%E3%83%81%E3%82%A8%E3%83%BC%E3%82%A8%E3%83%A0%E3%82%A8%E3%83%A0%E3%82%A4%E3%83%BC%E3%82%A2%E3%83%BC%E3%83%AB%E3%83%93%E3%83%BC%E3%82%A2%E3%82%A4%E3%83%86-7516305579976458240-onfnf",
+    "https://www.linkedin.com/pulse/2026%E5%B9%B4%E6%B3%A8%E7%9B%AE%E3%82%A8%E3%83%A0%E3%82%A4%E3%83%BC%E3%83%87%E3%82%A3%E3%83%BC%E3%82%A2%E3%82%A4%E3%83%A6%E3%83%BC%E3%82%A8%E3%83%A0%E3%83%96%E3%82%A4%E3%82%AA%E3%83%BC%E3%82%A8%E3%83%AB%E3%83%86%E3%82%A3%E3%83%BC%E3%82%A8%E3%83%BC%E3%82%B8%E3%83%BC%E3%82%A4%E3%83%BC-7516235731841875969-tarrf/",
+    "https://www.linkedin.com/pulse/2026%E5%B9%B4%E6%B3%A8%E7%9B%AE14%E3%83%93%E3%83%BC%E3%82%A2%E3%82%A4%E3%83%86%E3%82%A3%E3%83%BC%E3%82%A8%E3%83%BC%E3%82%A8%E3%83%8C%E3%82%A4%E3%83%BC%E3%83%87%E3%82%A3%E3%83%BC%E3%82%A2%E3%82%A4%E3%82%AA%E3%83%BC%E3%82%A8%E3%83%AB%E3%82%A8%E3%83%BC%E3%82%A8-7516426434501050368-cpgcf/",
+    "https://jp.linkedin.com/pulse/2026%E5%B9%B4%E6%B3%A8%E7%9B%AE%E3%82%A8%E3%82%A4%E3%83%81%E3%82%A8%E3%83%BC%E3%82%A2%E3%82%A4%E3%82%A2%E3%83%BC%E3%83%AB%E3%82%A8%E3%83%AB%E3%82%AA%E3%83%BC%E3%82%A8%E3%82%B9%E3%82%A8%E3%82%B9%E3%82%A8%E3%83%BC%E3%82%A8%E3%83%8C%E3%83%87%E3%82%A3%E3%83%BC%E3%82%B8%E3%83%BC%E3%82%A2%E3%83%BC%E3%83%AB%E3%82%AA%E3%83%BC%E3%83%80%E3%83%96%E3%83%AA%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%BC%E3%82%A8%E3%82%A4%E3%83%81-7516396723158753281-kaypf",
+    "https://jp.linkedin.com/pulse/2026%E5%B9%B4%E6%B3%A8%E7%9B%AE%E7%A9%BA%E6%B0%97%E3%82%B7%E3%83%BC%E3%82%A8%E3%83%BC%E3%82%A2%E3%83%BC%E3%83%AB%E3%82%B8%E3%83%BC%E3%82%AA%E3%83%BC%E3%82%A2%E3%82%A4%E3%82%A8%E3%83%8C%E3%82%A8%E3%82%B9%E3%83%A6%E3%83%BC%E3%82%A8%E3%83%AB%E3%82%A8%E3%83%BC%E3%83%86%E3%82%A3-7516351715143557120-faeyf",
+    "https://jp.linkedin.com/pulse/2026%E5%B9%B4%E6%B3%A8%E7%9B%AE%E8%87%AA%E5%8B%95%E8%BB%8A%E3%83%86%E3%82%A3%E3%83%BC%E3%82%A8%E3%82%A4%E3%83%81%E3%82%A4%E3%83%BC%E3%82%A2%E3%83%BC%E3%83%AB%E3%82%A8%E3%83%A0%E3%82%A8%E3%83%BC%E3%82%A8%E3%83%AB%E7%AE%A1%E7%90%86%E3%83%96%E3%82%A4%E3%82%A8%E3%83%BC%E3%82%A8%E3%83%AB%E3%83%96%E3%82%A4%E3%82%A4%E3%83%BC%E5%B8%82%E5%A0%B4%E3%81%AE%E6%9C%80%E6%96%B0%E5%8B%95%E5%90%91-7516212603313090560-n2pgf",
+    "https://www.linkedin.com/pulse/2026%E5%B9%B4%E6%B3%A8%E7%9B%AE%E3%83%86%E3%82%A3%E3%83%BC%E3%82%AA%E3%83%BC%E3%82%AA%E3%83%BC%E3%83%86%E3%82%A3%E3%83%BC%E3%82%A8%E3%82%A4%E3%83%81%E3%82%A4%E3%83%BC%E3%83%87%E3%82%A3%E3%83%BC%E3%83%93%E3%83%BC%E3%82%A4%E3%83%BC%E3%82%A8%E3%83%AB%E3%83%86%E3%82%A3%E3%83%BC%E5%B8%82%E5%A0%B4%E3%81%AE%E6%9C%80%E6%96%B0%E5%8B%95%E5%90%91%E4%B8%BB%E8%A6%81%E4%BC%81%E6%A5%AD%E7%94%A8%E9%80%94-7516298377651974144-iaruf/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com ティーエイチエー",
+   "results": [
+    "https://www.facebook.com/HAT.Co.Ltd/?locale=ja_JP",
+    "https://www.facebook.com/100078455845685/posts/hunter-x-hunter-eps-100-sub-indo-anime-fyp-hunterxhunter-manga-animeindonesia/950827447542441/",
+    "https://www.facebook.com/LiveSellingBrandMercury/videos/4710494775829393/",
+    "https://www.facebook.com/junya.kamisaki/",
+    "https://www.facebook.com/ukuleleshoptantan/posts/tkitki-ukulele-hk-2t-tenor/1812512373479775/",
+    "https://www.facebook.com/et.lab.1992/videos/-%E6%9B%B8%E7%B1%8D%E4%BA%88%E7%B4%84%E5%8F%97%E4%BB%98%E4%B8%AD%E3%83%8D%E3%82%A4%E3%83%86%E3%82%A3%E3%83%96%E7%99%BA%E9%9F%B3%E3%81%8C%E6%9C%80%E7%9F%AD%E3%81%A7%E8%BA%AB%E3%81%AB%E4%BB%98%E3%81%8F-%E3%81%93%E3%81%A9%E3%82%82%E8%8B%B1%E8%AA%9E%E7%AD%8B%E3%83%88%E3%83%AC%E7%94%B0%E4%B8%AD%E6%A0%84%E4%B8%80-%E8%91%972026%E5%B9%B48%E6%9C%8820%E6%97%A5%E7%99%BA%E5%A3%B2%E8%8B%B1%E8%AA%9E%E3%81%8C%E8%8B%A6%E6%89%8B%E3%81%AA%E4%BF%9D%E8%AD%B7%E8%80%85%E3%81%A7%E3%82%82%E5%A4%A7%E4%B8%88%E5%A4%AB%E8%A6%AA%E5%AD%90%E3%81%A7%E9%81%8A%E3%81%B3%E3%81%AA%E3%81%8C%E3%82%89%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%81%AB%E3%81%AA%E3%81%84%E8%8B%B1%E8%AA%9E/1358643699764310/",
+    "https://www.facebook.com/SeattleFire/videos/the-sixth-episode-of-season-3-was-recorded-last-year-but-the-information-is-stil/1678240277296491/",
+    "https://www.facebook.com/reinysensei/posts/%E5%B0%8F%EF%BC%94%E5%A8%98%E3%81%AE%E8%8B%B1%E5%8D%98%E8%AA%9E%E3%81%AE%E3%82%B9%E3%83%9A%E3%83%AB%E3%81%AE%E8%A6%9A%E3%81%88%E6%96%B9%E7%A7%81%E3%81%8C%E4%B8%AD%E5%AD%A6%E7%94%9F%E3%81%AE%E6%99%82%E3%81%AB%E3%82%84%E3%81%A3%E3%81%A6%E3%81%9F%E3%82%84%E3%82%8A%E6%96%B9%E3%81%AF%E3%81%A8%E3%81%93%E3%81%A8%E3%82%93%E6%9B%B8%E3%81%8F%E3%81%A0%E3%81%A3%E3%81%9F%E3%81%AE%E3%81%A7%E6%9C%80%E5%88%9D%E3%81%AF%E3%81%9D%E3%82%8C%E3%82%92%E3%82%84%E3%82%89%E3%81%9B%E3%81%A6%E3%81%84%E3%81%9F%E3%82%82%E3%81%AE%E3%81%AE%E5%A8%98%E3%81%AF%E3%81%9D%E3%81%AE%E3%82%84%E3%82%8A%E6%96%B9%E3%81%A7%E3%81%AF%E5%85%A8%E7%84%B6%E8%A6%9A%E3%81%88%E3%82%89%E3%82%8C%E3%81%9A%E9%A0%AD%E3%82%92%E6%8A%B1%E3%81%88%E3%81%A6%E3%81%84%E3%81%9F/2021128515938279/",
+    "https://www.facebook.com/cha.fukujuen/",
+    "https://www.facebook.com/profile.php/?id=100092749933866"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ティーエイチエー note 社長",
+   "results": [
+    "https://note.com/ai_shacho/n/nd3876140ef55",
+    "https://note.com/ai_shacho/n/n4f9f55532375",
+    "https://note.com/ai_shacho",
+    "https://note.com/ai_shacho/m/m90f0299a5c9e",
+    "https://note.com/ai_shacho/m/m9c1138b05ffd",
+    "https://note.com/ai_shacho/n/nb8f0c427e7f1",
+    "https://note.com/ai_shacho/n/ned1ca25d0c66",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/tychan"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ティーエイチエー X 投稿",
+   "results": [
+    "https://x.com/tachikawa_tokyo/status/1631181903012265986",
+    "https://tha-inc.net/",
+    "https://ja.nc-net.or.jp/company/83727/",
+    "https://www.instagram.com/tha_jp/",
+    "https://en-hyouban.com/company/10007258745/",
+    "https://www.defect-inspectiondevice.com/automatic_equipment/tha.html",
+    "https://join.biglobe.ne.jp/mobile/sim/gurashi/app_0180/",
+    "https://help.x.com/ja",
+    "https://www.tandh.net/",
+    "https://www.h-a-t.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部7頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部7頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部7頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部7頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部7頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部7頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部7頁・検索9回）"
+ }
+}

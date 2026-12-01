@@ -1,0 +1,646 @@
+{
+ "name": "サンワイズ株式会社 本社",
+ "aliases": [],
+ "context": "ipros_all:オーダーメイド",
+ "researched_at": "2026-12-01T15:54:10.654314+00:00",
+ "official_url": "https://www.sunwizz.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "195名（2026年12月1日現在）",
+    "url": "https://www.sunwizz.co.jp/company/outline/",
+    "pass": 1
+   },
+   {
+    "label": "従業員",
+    "value": "22名（2026年12月1日現在）",
+    "url": "https://www.sunwizz.co.jp/company/aboutgroup/",
+    "pass": 1
+   },
+   {
+    "label": "従業員",
+    "value": "195名（2026年12月1日現在）",
+    "url": "https://www.sunwizz.co.jp/company/aboutgroup/",
+    "pass": 1
+   },
+   {
+    "label": "従業員",
+    "value": "10名（2026年12月1日現在）",
+    "url": "https://www.sunwizz.co.jp/company/aboutgroup/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業所",
+    "value": "●本社・本社第1工場・本社第2工場（ googleマップ ） 〒424-0204 静岡県静岡市清水区興津中町848 本社営業所 TEL:054-360-3222 / FAX: 054-360-3227 資材課 TEL:054-360-3228 / FAX: 054-360-3270 ●札幌連絡所 （ googleマップ ） 〒003-0001 北海道札幌市白石区東札幌一条3-4-10-201 TEL:011-867-9033 / FAX: 011-867-9087 ●東北・北海道営業所 （ googleマップ ） 〒982-0037 宮城県仙台市太白区富沢西4-1-16 TEL:022-395-8790 / FAX: 022-395-8795 ●東京第1営業所・第2営業所 （ googleマップ ） 〒105-0011 東京都港区芝公園1-2-8 AMANO芝公園ビル4階 TEL:03-3438-0255 / FAX: 03-3438-0256 ●関西営業所 （ googleマップ ） 〒564-0051 大阪府吹田市豊津町13-15 TEL:06-6155-6085 / FAX: 0",
+    "url": "https://www.sunwizz.co.jp/company/outline/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "1) 建築用建具商品の製造及び販売 2) 建築用内装商品の製造及び販売 3) 建築用硝子商品の製造及び販売 4) インテリア商品の製造及び販売 5) 屋外ブース商品の製造及び販売 6) 屋内ブース商品の製造及び販売 7) 電気制御装置の設計、製造、販売 8) 内装仕上工事業 9) 建具工事業 10) 建築工事業 11) ガラス工事業 12) 電気工事業及び電気通信工事業 13) 上記各号に関連する事業",
+    "url": "https://www.sunwizz.co.jp/company/outline/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "静岡市清水区興津中町903-1",
+    "url": "https://www.sunwizz.co.jp/company/aboutgroup/",
+    "pass": 1
+   },
+   {
+    "label": "本社所在地",
+    "value": "静岡市清水区興津中町848",
+    "url": "https://www.sunwizz.co.jp/company/aboutgroup/",
+    "pass": 1
+   },
+   {
+    "label": "本社所在地",
+    "value": "静岡市清水区興津中町887-1",
+    "url": "https://www.sunwizz.co.jp/company/aboutgroup/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "サンワイズの建具は、お客様のご要望をもとに製品化するカスタムメイド品です",
+    "url": "https://www.sunwizz.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ニーズや課題、設置環境などに応じた、既製品にはない一品一様の建具をご提案いたします",
+    "url": "https://www.sunwizz.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "お弁当工場、惣菜工場、水産加工場、食肉加工場、乳製品加工場、製菓工場、製パン工場、青果市場、清涼飲料工場、酒造、学校給食センターなど",
+    "url": "https://www.sunwizz.co.jp/company/outline/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は、こうしたニーズにお応えするため、常に新しい技術や製品の開発に取り組んできました",
+    "url": "https://www.sunwizz.co.jp/company/greeting/",
+    "pass": 1
+   },
+   {
+    "quote": "開口率34％から70％まで、豊富にラインナップしています",
+    "url": "https://www.sunwizz.co.jp/product/ga/",
+    "pass": 1
+   },
+   {
+    "quote": "片側フランジで面付けタイプの“ＧＴＳ”、両側フランジ挟み込みタイプの“ＧＴ”、壁厚に合わせて見込み寸法を指定できる屋内間仕切り用の“ＧＴＩ”、屋外仕様の“ＧＴＯ”の４種類をラインナップしています",
+    "url": "https://www.sunwizz.co.jp/product/ga/",
+    "pass": 1
+   },
+   {
+    "quote": "両側フランジ挟み込みタイプの\"GU\"、片側フランジで面付けタイプの\"GUS\"、壁厚に合わせて見込み寸法を指定できる屋内間仕切り用の\"GUI\"、簡易庇と水切りを標準装備した、外壁用の\"GUO\"の4種類をラインナップしています",
+    "url": "https://www.sunwizz.co.jp/product/ga/",
+    "pass": 1
+   },
+   {
+    "quote": "片側フランジで面付けタイプの“ＧＴＳ-ＦＦ”、両側フランジ挟み込みタイプの“ＧＴ-ＦＦ”、壁厚に合わせて見込み寸法を指定できる屋内間仕切り用の“ＧＴＩ-ＦＦ”の３種類をラインナップしています",
+    "url": "https://www.sunwizz.co.jp/product/ga/",
+    "pass": 1
+   },
+   {
+    "quote": "抗菌･抗ウイルス性、耐汚染性、耐久性等に優れた製品もあり、 不特定多数の人が利用するトイレに多種多様なニーズに応じた機能性を付加できます",
+    "url": "https://www.sunwizz.co.jp/product/partition/",
+    "pass": 1
+   },
+   {
+    "quote": "片側フランジで面付けタイプの“ＧＴＳ-ＦＦ”、両側フランジ挟み込みタイプの“ＧＴ-ＦＦ”、壁厚に合わせて見込み寸法を指定できる屋内間仕切り用の“ＧＴＩ-ＦＦ”の３種類をラインナップしています",
+    "url": "https://www.sunwizz.co.jp/product-db/item_63",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "半導体デバイス製造、プリント基板製造、液晶パネル製造、ケミカル、各種塗装ブースなど",
+    "url": "https://www.sunwizz.co.jp/company/outline/",
+    "pass": 1
+   },
+   {
+    "quote": "クリーンルームは、半導体や電子部品、医薬品などの製造・研究開発に欠かせない設備であり、その用途や求められる性能も年々高度化、多様化しています",
+    "url": "https://www.sunwizz.co.jp/company/greeting/",
+    "pass": 1
+   },
+   {
+    "quote": "使用するパネルは、もともとプレハブ冷蔵庫用のプレハブパネルで気密性・断熱性能に優れており、今では工場内事務所や休憩室などのファクトリーブースはもとより、食品工場や医薬品工場、精密機械や半導体工場などの大規模なクリーンルームまで幅広く使われています",
+    "url": "https://www.sunwizz.co.jp/product/partition/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "〒105-0011 東京都港区芝公園1-2-8 AMANO芝公園ビル4階",
+    "url": "https://www.sunwizz.co.jp/company/outline/",
+    "pass": 1
+   },
+   {
+    "quote": "9 Ng. 6 P. Trịnh Công Sơn, Tây Hồ, Hà Nội, Vietnam",
+    "url": "https://www.sunwizz.co.jp/company/outline/",
+    "pass": 1
+   },
+   {
+    "quote": "東京都港区芝公園1-2-8 AMANO芝公園ビル4階（",
+    "url": "https://www.sunwizz.co.jp/company/office/",
+    "pass": 1
+   },
+   {
+    "quote": "9 Ng. 6 P. Trịnh Công Sơn, Tây Hồ, Hà Nội, Vietnam（",
+    "url": "https://www.sunwizz.co.jp/company/office/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "採用に関するお問い合わせは弊社の採用担当窓口にて承っております",
+    "url": "https://www.sunwizz.co.jp/company/saiyou/",
+    "pass": 1
+   },
+   {
+    "quote": "メールフォームでのお問い合わせはこちらからお気軽にご連絡ください",
+    "url": "https://www.sunwizz.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "メールフォームでのお問い合わせはこちらからお気軽にご連絡ください",
+    "url": "https://www.sunwizz.co.jp/product/dg/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "と連携し、特注制御盤を設計",
+    "url": "https://www.sunwizz.co.jp/jirei/",
+    "pass": 1
+   },
+   {
+    "quote": "すべて1mm単位のオーダーメイド",
+    "url": "https://www.sunwizz.co.jp/product-db/item_1",
+    "pass": 1
+   },
+   {
+    "quote": "サンワイズのアルミフラッシュドアは一品一品オーダーメイドで製作しています",
+    "url": "https://www.sunwizz.co.jp/product-db/item_1",
+    "pass": 1
+   },
+   {
+    "quote": "すべて1mm単位のオーダーメイド",
+    "url": "https://www.sunwizz.co.jp/product-db/item_39",
+    "pass": 1
+   },
+   {
+    "quote": "すべて1mm単位のオーダーメイド",
+    "url": "https://www.sunwizz.co.jp/product-db/item_49",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "窓系商品及び複層ガラスの製造工場として、アルミ製窓枠、樹脂製窓枠切断、加工、組立て、ガラス等の面板の窓枠への組込みをしています",
+    "url": "https://www.sunwizz.co.jp/company/factory/",
+    "pass": 1
+   },
+   {
+    "quote": "扉の内部はアルミフレーム、芯材にはセラミックハニカムを使用して、軽量化を図っています",
+    "url": "https://www.sunwizz.co.jp/product-db/search",
+    "pass": 1
+   },
+   {
+    "quote": "Hi ペアは、樹脂スペーサーを使用した複層ガラスです",
+    "url": "https://www.sunwizz.co.jp/product/double/",
+    "pass": 1
+   },
+   {
+    "quote": "スペーサーには樹脂を使用し、ガラス周縁部の結露低減も図っています",
+    "url": "https://www.sunwizz.co.jp/product/double/",
+    "pass": 1
+   },
+   {
+    "quote": "台車の衝突による損傷から壁を守る、樹脂製の台車ガードです",
+    "url": "https://www.sunwizz.co.jp/product/dg/",
+    "pass": 1
+   },
+   {
+    "quote": "ガラスのほかポリカやアクリルなどの樹脂板にも対応",
+    "url": "https://www.sunwizz.co.jp/product-db/item_49",
+    "pass": 1
+   },
+   {
+    "quote": "面板に樹脂材を使用したもの、マーキング無しの指定を",
+    "url": "https://www.sunwizz.co.jp/dcms_media/other/13290-WKT-015-04.pdf",
+    "pass": 2
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社概要 - 株式会社サンワイズ — 本社所在地 群馬県伊勢崎市香林二丁目785番地1 電話番号 0270－75－5836 FAX番号 0270－75－5837 創立日 1981年5月23日 資本金 10,000,000円 事業内容 ・プラスチック、ゴム、ダイカスト用射出成形機の販売 ・成形機ならびに周辺機器販売",
+    "url": "https://sunwise.jp/company/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.sunwizz.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunwizz.co.jp/company/outline/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunwizz.co.jp/company/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunwizz.co.jp/company/aboutgroup/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunwizz.co.jp/company/saiyou/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunwizz.co.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunwizz.co.jp/jirei/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunwizz.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunwizz.co.jp/company/greeting/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunwizz.co.jp/company/factory/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunwizz.co.jp/company/office/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunwizz.co.jp/product-db/search",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunwizz.co.jp/product/ga/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunwizz.co.jp/product/ga/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunwizz.co.jp/product/interlock/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunwizz.co.jp/product/interlock/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunwizz.co.jp/product/double/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunwizz.co.jp/product/double/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunwizz.co.jp/product/fridge/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunwizz.co.jp/product/fridge/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunwizz.co.jp/product/partition/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunwizz.co.jp/product/partition/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunwizz.co.jp/product/rha/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunwizz.co.jp/product/rha/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunwizz.co.jp/product/dg/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunwizz.co.jp/product/dg/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunwizz.co.jp/product-db/item_63",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunwizz.co.jp/product-db/item_1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunwizz.co.jp/product-db/item_39",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunwizz.co.jp/product-db/item_49",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.sunwizz.co.jp/dcms_media/other/sunwizz_calendar.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.sunwizz.co.jp/dcms_media/other/13290-WKT-015-04.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.sunwizz.co.jp/dcms_media/image/product_item_op_ISI.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sunwizz.co.jp/dcms_media/image/product_control-panel_4.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sunwizz.co.jp/dcms_media/image/product_fridge.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sunwizz.co.jp/dcms_media/image/product_panel.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sunwizz.co.jp/dcms_media/image/product_bounetsu.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sunwizz.co.jp/dcms_media/image/product_sheetshutter.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sunwizz.co.jp/dcms_media/image/product_easter.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sunwizz.co.jp/dcms_media/image/product_icon_boukadoor.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sunwizz.co.jp/dcms_media/image/product_item_op_ISI.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sunwizz.co.jp/dcms_media/image/product_control-panel_4.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sunwizz.co.jp/dcms_media/image/product_fridge.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sunwizz.co.jp/dcms_media/image/product_panel.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.sunwizz.biz/catalog/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://sunwise.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sunwise.jp/contact-2/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "サンワイズ 本社 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.sunwizz.co.jp/company/outline/",
+    "https://www.sunwizz.co.jp/",
+    "https://www.sunwizz.biz/catalog/",
+    "https://www.ipros.com/product/detail/2000153225/",
+    "https://www.sanwa-q.co.jp/",
+    "https://sunwise.jp/business/",
+    "http://www.sunwith.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "サンワイズ 本社 会社概要 事業内容",
+   "results": [
+    "https://www.sunwizz.co.jp/company/outline/",
+    "https://www.sunwizz.co.jp/company/",
+    "https://sunwise.jp/company/",
+    "https://3ys.biz/company",
+    "https://mono.ipros.com/company/detail/306798/",
+    "https://www.sunwith.co.jp/company/outline.html",
+    "https://www.sbic.co.jp/investeecompany/detail/index.php?id=1402"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "サンワイズ 本社 お問い合わせ メール",
+   "results": [
+    "https://www.sunwizz.co.jp/contact/others/",
+    "https://www.sunwizz.co.jp/contact/",
+    "https://sunwise.jp/contact-2/",
+    "https://www.sunwizz.biz/contact/contact-product.cgi",
+    "https://www.sunwa-jp.co.jp/inquiry/",
+    "https://sunwels.jp/contact/",
+    "https://sun-y-s.com/contact"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com サンワイズ 本社",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/3wa/n/nc440a448270a",
+    "https://note.com/",
+    "https://note.com/cognitive_01/n/n3934bacf82eb",
+    "https://note.com/bostoncareer/n/ne8e433fc6194",
+    "https://note.com/mistergadgetnet/n/ne8624f8e7ec9",
+    "https://note.com/tool_kobo/n/neb389ac136e6"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com サンワイズ 本社",
+   "results": [
+    "https://x.com/tzhf3u6ysnnqs01",
+    "https://x.com/kessan_db/status/2115549201241374730",
+    "https://x.com/sanwainfo/status/2127599017265910175",
+    "https://help.x.com/zh-cn/using-x",
+    "https://x.com/sanwa_neji",
+    "https://x.com/sanwadenshi",
+    "https://x.com/sanwainfo"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com サンワイズ 本社",
+   "results": [
+    "https://jp.linkedin.com/in/敦史-永井-888970177",
+    "https://www.linkedin.com/pub/dir/泰史/千田",
+    "https://business.linkedin.com/br/pt/advertise/ads",
+    "https://jp.linkedin.com/company/サンワテクノス（株）",
+    "https://www.linkedin.com/",
+    "https://uk.linkedin.com/in/yixuan-mao-69a99b387",
+    "https://au.linkedin.com/in/takero-izuhara-4a1a22105"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com サンワイズ 本社",
+   "results": [
+    "https://www.facebook.com/sunwizz.official/",
+    "https://www.facebook.com/sunwizz.official/posts/公式ホームページリニューアル️2024年11月に弊社ホームページをシンプルで見やすいデザインへリニューアルいたしましたトップページ-のurlに変更はございません/609541801445400/",
+    "https://secure.facebook.com/login/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/sunwizz.official/posts/東京営業所移転のお知らせ平素より格別のご愛顧を賜りまして誠にありがとうございますこのたび弊社では業務拡大に伴い東京営業所を下記住所へ移転する運びとなりました今後/259036089725208/",
+    "https://www.facebook.com/sunwizz.official/posts/弊社の取材記事が本日の日本経済新聞に掲載されました会員限定ではありますがこちらのサイトからも閲覧できますぜひご覧ください/287358146893002/",
+    "https://www.facebook.com/sunwizz.official/posts/静岡県静岡市清水区にある建具メーカーサンワイズ株式会社ですこれから新商品などの情報を発信していきますのでぜひフォローやいいねしてくださいねhpはこちら-http/143495391279279/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "サンワイズ 本社 note 社長",
+   "results": [
+    "https://www.sunwizz.co.jp/company/outline/",
+    "https://www.sunwizz.co.jp/company/greeting/",
+    "https://compalyze.co.jp/company/7010401090632",
+    "https://compalyze.co.jp/company/8080001001825",
+    "https://3ys.biz/company",
+    "https://sunwise.jp/company/",
+    "https://www.sunwith.co.jp/company/outline.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "サンワイズ 本社 X 投稿",
+   "results": [
+    "https://www.sunwizz.co.jp/company/outline/",
+    "https://x.com/tzhf3u6ysnnqs01",
+    "https://www.sunwizz.co.jp/",
+    "https://www.sunwizz.biz/catalog/",
+    "https://x.com/sanwainfo",
+    "http://www.sunwith.co.jp/",
+    "https://www.sunwith.co.jp/company/outline.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "代表者": "記載なし（3回確認済み：公式30頁／PDF・画像14件／外部3頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式30頁／PDF・画像14件／外部3頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式30頁／PDF・画像14件／外部3頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式30頁／PDF・画像14件／外部3頁・検索9回）"
+ }
+}

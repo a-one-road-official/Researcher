@@ -1,0 +1,318 @@
+{
+ "name": "株式会社アルファメディアテクノロジー",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T15:47:43.140792+00:00",
+ "official_url": "https://amt.co.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "HOME - 株式会社 アルファメディアテクノロジー — HOME - 株式会社 アルファメディアテクノロジー 株式会社アルファメディアテクノロジー https://amt.co.jp",
+    "url": "https://amt.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社 案内 - 株式 会社アルファメディアテクノロジー — 会社 案内 - 株式 会社アルファメディアテクノロジー 株式会社アルファメディアテクノロジー https://amt.co.jp > company",
+    "url": "https://amt.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "アルファメディアテクノロジー | 企業 情報 | イプロスものづくり — アルファメディアテクノロジー | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > ソフトウェア",
+    "url": "https://mono.ipros.com/company/detail/2096952/",
+    "pass": 3
+   },
+   {
+    "quote": "事業 紹介 - 株式 会社アルファメディアテクノロジー — 事業 紹介 - 株式 会社アルファメディアテクノロジー 株式会社アルファメディアテクノロジー https://amt.co.jp > project",
+    "url": "https://amt.co.jp/project/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社アルファメディアテクノロジー - Compalyze — 株式 会社アルファメディアテクノロジー - Compalyze Compalyze https://compalyze.co.jp > 企業検索 > 半導体・電子部品",
+    "url": "https://compalyze.co.jp/company/3140001089413",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社アルファメディアテクノロジー （兵庫県神戸市中央区 ... — 株式 会社アルファメディアテクノロジー （兵庫県神戸市中央区 ... 企業クリップ https://clip-corporation.com > ... > 企業詳細",
+    "url": "https://clip-corporation.com/company-matching/company-details/?corporate_number=3140001089413",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - アルファメディアテクノロジー — お問い合わせ - アルファメディアテクノロジー 株式会社アルファメディアテクノロジー https://amt.co.jp > contact",
+    "url": "https://amt.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "製品・サービス(3)",
+    "url": "https://mono.ipros.com/company/detail/2096952/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (3)",
+    "url": "https://mono.ipros.com/company/detail/2096952/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "受託生産を試作から量産までおこなっております",
+    "url": "https://mono.ipros.com/company/detail/2096952/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "試験設備、測定機器、試験治具のことなら当社におまかせください！",
+    "url": "https://mono.ipros.com/company/detail/2096952/",
+    "pass": 3
+   },
+   {
+    "quote": "試験設備、測定機器試験治具の総合メーカーです",
+    "url": "https://mono.ipros.com/company/detail/2096952/",
+    "pass": 3
+   },
+   {
+    "quote": "■各半導体メーカー向けLSIテストシステムのハード・ソフトウェアの",
+    "url": "https://mono.ipros.com/company/detail/2096952/",
+    "pass": 3
+   },
+   {
+    "quote": "半導体テスト装置ハードウェアアプリ 開発受託サービス",
+    "url": "https://mono.ipros.com/company/detail/2096952/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://amt.co.jp/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2096952/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.alphamedia.co.jp/inquiry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://alphatc.co.jp/inquiry/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "アルファメディアテクノロジー 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://amt.co.jp/",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://kabu-alpha.com/service/service_molding.html",
+    "https://www.hotty.co.jp/product/shasyutsuseikei/",
+    "https://www.daytech.co.jp/prototype-mold-technology",
+    "https://www.alfact.com/prototype/",
+    "https://mono.ipros.com/company/detail/2096952/category/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "アルファメディアテクノロジー 会社概要 事業内容",
+   "results": [
+    "https://amt.co.jp/company/",
+    "https://mono.ipros.com/company/detail/2096952/",
+    "https://amt.co.jp/project/",
+    "https://compalyze.co.jp/company/3140001089413",
+    "https://clip-corporation.com/company-matching/company-details/?corporate_number=3140001089413",
+    "https://www.buffett-code.com/company/6ayl25hhs7/",
+    "https://job-power.jp/info.php?type=cUser&id=C0000193",
+    "https://www.alphamedia.co.jp/company/outline/",
+    "https://baseconnect.in/companies/c4689b61-78bd-4fef-89a1-7c5cba6917f9"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "アルファメディアテクノロジー お問い合わせ メール",
+   "results": [
+    "https://amt.co.jp/contact/",
+    "https://www.alphamedia.co.jp/inquiry/",
+    "https://alphatc.co.jp/inquiry/",
+    "https://www.alpha-prm.jp/inquiry.html",
+    "https://www.alpha-tec.co.jp/contact",
+    "https://www.alpha-mail.jp/support/help/mail_l_2_013.html",
+    "https://mypage.otsuka-shokai.co.jp/inquiry/index?hidSeihinBunrui1=MzA=&hidSeihinBunrui2=MDAwNQ==&hidUketsukeKbn=MQ==&hidSeihinBunrui3=MDAy&navi=1",
+    "https://alpha-technology.jp/contact/",
+    "https://www.alfa-mentech.co.jp/contact/",
+    "https://alpha-kabu.com/support/contact/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "site:note.com アルファメディアテクノロジー",
+   "results": [
+    "https://note.com/offtopic/n/n5a6929fdca00",
+    "https://note.com/asialink/n/necb7b9979bf0",
+    "https://note.com/sonycorporation/n/nc7954d1404be",
+    "https://note.com/growthengineinc/n/n53f8170f1f68",
+    "https://note.com/alphatechnology/n/n1c8e74bbc5dc?hl=ko",
+    "https://note.com/haru_consulting/n/n7fb81041c62f",
+    "https://note.com/sonycorporation/n/nbb62b7af6a8c",
+    "https://note.com/tag/%E3%82%A2%E3%83%AB%E3%83%95%E3%82%A1%E4%B8%96%E4%BB%A3",
+    "https://note.com/enxross/n/n56fdbd1bd430",
+    "https://note.com/sonycorporation/n/nc201ec6bc5bf"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com アルファメディアテクノロジー",
+   "results": [
+    "https://x.com/hiraki_neko/status/1871164997348508064",
+    "https://x.com/japan_mac/status/2114259856056254570",
+    "https://x.com/HRzine_jp/status/2127651434170823021",
+    "https://x.com/TechnoCoreJP",
+    "https://x.com/AlphabySony_JP/status/2069225173102825637",
+    "https://x.com/masahiro_hiraki",
+    "https://x.com/HIKARI_AX_PR",
+    "https://x.com/AlphabySony_JP",
+    "https://x.com/XenoSpectrumJP/status/2125079325724860580",
+    "https://x.com/_plusalpha_/status/2125494461769900074"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com アルファメディアテクノロジー",
+   "results": [
+    "https://jp.linkedin.com/pulse/adapting-workplace-generation-alpha-tony-reeves-qzhde?tl=ja",
+    "https://jp.linkedin.com/company/mican-technologies-ltd",
+    "https://jp.linkedin.com/in/%E9%9B%85%E6%98%AD-%E5%A1%A9%E5%B1%B1-64926342",
+    "https://jp.linkedin.com/pulse/gen-alpha-rising-ai-native-generation-thats-rewriting-rules-s5lfe?tl=ja",
+    "https://jp.linkedin.com/in/makoto1118",
+    "https://www.linkedin.com/in/nilslahr/ja",
+    "https://jp.linkedin.com/company/boe-technology-group",
+    "https://jp.linkedin.com/posts/adk_%E9%A1%A7%E5%AE%A2%E4%BD%93%E9%A8%93%E3%81%AE%E5%A4%89%E9%9D%A9%E3%82%92%E7%9B%AE%E6%8C%87%E3%81%97%E3%81%A6%E6%88%A6%E7%95%A5%E3%83%86%E3%82%AF%E3%83%8E%E3%83%AD%E3%82%B8%E3%83%BC%E3%81%8B%E3%82%89%E5%BA%83%E5%91%8A%E3%81%BE%E3%81%A7%E4%B8%80%E6%B0%97%E9%80%9A%E8%B2%AB%E3%81%A7%E3%81%8D%E3%82%8Bibm%E3%81%A8adk-activity-6568067156813148160-Cu6K",
+    "https://jp.linkedin.com/in/tomoemakino/ja",
+    "https://linkedin.com/company/deepcore-inc?ref=www.venturecapitalarchive.com&utm_source=www.venturecapitalarchive.com&utm_medium=referral"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:facebook.com アルファメディアテクノロジー",
+   "results": [
+    "https://www.facebook.com/KK.alphamedia/",
+    "https://www.facebook.com/business/help/1010927809958006?locale=ja_JP",
+    "https://www.facebook.com/mitsubishidenki/posts/%E4%B8%89%E8%8F%B1%E9%9B%BB%E6%A9%9F%E8%BC%B8%E5%85%A5%E4%BC%9A%E7%9B%9B%E5%A4%A7%E3%81%AB%E9%96%89%E5%B9%95-%E7%9F%A5%E8%83%BD-%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E3%81%A7%E6%9C%AA%E6%9D%A5%E3%82%92%E5%85%B1%E5%89%B5-%E6%9C%80%E5%85%88%E7%AB%AF%E3%83%86%E3%82%AF%E3%83%8E%E3%83%AD%E3%82%B8%E3%83%BC%E3%81%A8%E6%B7%B1%E3%81%84%E5%8D%94%E6%A5%AD%E3%81%AE%E5%AE%9F%E7%B8%BE%E3%81%AB%E3%82%88%E3%82%8A%E7%94%A3%E6%A5%AD%E3%81%8B%E3%82%89%E7%94%9F%E6%B4%BB%E3%81%B8%E3%81%AE%E4%BE%A1%E5%80%A4%E3%82%92%E6%8F%90%E4%BE%9B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-%E4%B8%BB%E3%81%AA%E3%83%8F%E3%82%A4%E3%83%A9%E3%82%A4%E3%83%88-13%E4%BB%B6%E3%81%AE%E6%88%A6%E7%95%A5%E7%9A%84/1637795115060498/",
+    "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%A2%E3%83%AB%E3%83%95%E3%82%A1%E3%83%86%E3%83%83%E3%82%AF-100063840465564/",
+    "https://www.facebook.com/adk.jp/posts/ibm-adk%E7%95%B0%E3%81%AA%E3%82%8B%E4%BC%81%E6%A5%AD%E6%96%87%E5%8C%96%E3%81%AE%E5%85%B1%E5%89%B5%E3%81%8C%E4%BE%A1%E5%80%A4%E3%82%92%E7%94%9F%E3%82%80-web%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2thinkbusiness%E3%81%AB-%E6%97%A5%E6%9C%ACibm-%E6%88%A6%E7%95%A5%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3%E7%B5%B1%E6%8B%AC-%E5%9F%B7%E8%A1%8C%E5%BD%B9%E5%93%A1-%E6%B1%A0%E7%94%B0-%E5%92%8C%E6%98%8E%E6%B0%8F/2473849582675316/",
+    "https://www.facebook.com/birthlabazabu/posts/123%E6%9C%A8-%E7%89%B9%E5%88%A5%E3%83%88%E3%83%BC%E3%82%AF%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E9%96%8B%E5%82%AC-%E6%9C%AA%E8%B8%8F%E5%B3%B0%E9%80%A3%E5%B1%B1-%E3%83%86%E3%82%AF%E3%83%8E%E3%83%AD%E3%82%B8%E3%83%BC%E3%81%AE%E9%80%B2%E5%8C%96%E3%81%A8%E3%81%A8%E3%82%82%E3%81%AB%E5%A4%89%E3%82%8F%E3%82%8B%E7%A9%BA%E9%96%93%E3%81%A8%E5%A0%B4%E3%81%AE%E6%9C%AA%E6%9D%A5-%E3%82%8F%E3%81%9F%E3%81%97%E3%81%9F%E3%81%A1%E3%81%8C%E6%9A%AE%E3%82%89%E3%81%99%E7%A9%BA%E9%96%93%E3%82%84%E4%BA%BA%E3%81%8C%E9%9B%86%E3%81%BE%E3%82%8B%E5%A0%B4%E3%81%AF%E3%83%86%E3%82%AF%E3%83%8E%E3%83%AD%E3%82%B8%E3%83%BC%E3%81%AE%E9%80%B2%E5%8C%96%E3%81%A8%E3%81%A8%E3%82%82%E3%81%AB/1128856883242356/",
+    "https://www.facebook.com/seikatsusha.ddm/posts/%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E3%81%8C%E5%89%8D%E6%8F%90%E3%81%A8%E3%81%AA%E3%81%A3%E3%81%9F%E6%96%B0%E3%81%97%E3%81%84%E3%83%95%E3%82%A3%E3%82%B8%E3%82%AB%E3%83%AB%E3%81%A8%E3%81%AF-%E3%83%A1%E7%92%B0%E7%A0%94%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A9%E3%83%A02026-%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88vol4%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E7%92%B0%E5%A2%83%E7%A0%94%E7%A9%B6%E6%89%80%E3%81%AB%E3%82%88%E3%82%8B%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A9%E3%83%A0%E6%83%85%E5%A0%B1%E5%9C%8F%E3%81%AE%E3%81%B2%E3%82%89%E3%81%8D%E6%96%B97%E3%81%A4%E3%81%AE%E8%AA%8D%E7%9F%A5%E3%82%BF%E3%82%A4%E3%83%97%E3%81%A8%CE%B1%E4%B8%96%E4%BB%A3/1737633425032218/",
+    "https://about.facebook.com/media-gallery/?_ga=2.239495371.936850203.1625608127-989903684.1625608127",
+    "https://www.facebook.com/hokkaidoUniv.lmd/posts/%E6%97%A5%E6%9C%AC%E6%B8%AF%E6%B9%BE%E5%8D%94%E4%BC%9A-%E8%AB%96%E6%96%87%E8%B3%9E%E3%82%92%E5%8F%97%E8%B3%9E%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E5%9C%9F%E6%9C%A8%E5%AD%A6%E4%BC%9A%E3%81%AB%E6%8E%B2%E8%BC%89%E3%81%95%E3%82%8C%E3%81%9F%E4%B8%8B%E8%A8%98%E3%81%AE%E8%AB%96%E6%96%87%E3%81%AE%E5%8F%96%E7%B5%84%E3%81%BF%E3%81%8C%E6%97%A5%E6%9C%AC%E6%B8%AF%E6%B9%BE%E5%8D%94%E4%BC%9A-%E8%AB%96%E6%96%87%E8%B3%9E%E3%82%92%E5%8F%97%E8%B3%9E%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E6%9C%AC%E7%A0%94%E7%A9%B6%E3%81%AF%E5%8C%97%E6%B5%B7%E9%81%93%E5%A4%A7%E5%AD%A6%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%A2%E3%83%AB%E3%83%95%E3%82%A1%E6%B0%B4%E5%B7%A5%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%84/1179482110644233/",
+    "https://www.facebook.com/アルファメディアテクノロジー-479690682079005/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "アルファメディアテクノロジー note 社長",
+   "results": [
+    "https://note.com/alphatc_id",
+    "https://amt.co.jp/",
+    "https://note.com/alphatechnology",
+    "https://www.alphamedia.co.jp/company/outline/",
+    "https://compalyze.co.jp/company/3140001089413",
+    "https://note.com/firebrand",
+    "https://tgnr.jp/company/alphamedia/",
+    "https://jobtalk.jp/companies/7912792",
+    "https://www.alpha-food.co.jp/news/detail.php?pkId=71",
+    "https://amt.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "アルファメディアテクノロジー X 投稿",
+   "results": [
+    "https://amt.co.jp/",
+    "https://x.com/alphatech_ltd",
+    "https://amt.co.jp/project/fa/",
+    "https://syukatsu-kaigi.jp/companies/112601",
+    "https://seikatsusha-ddm.com/article/17132/",
+    "https://nft-times.jp/ai/111073/",
+    "https://x.com/alphatech_ltd/status/1229218861888630784",
+    "https://dxpo.jp/college/front/x-algorithm.html",
+    "https://www.advertimes.com/20260203/article533101/",
+    "https://amt.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部5頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部5頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部5頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部5頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部5頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部5頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部5頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部5頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部5頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部5頁・検索9回）"
+ }
+}

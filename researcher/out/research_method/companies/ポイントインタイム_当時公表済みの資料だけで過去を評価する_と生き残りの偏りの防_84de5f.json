@@ -8,7 +8,7 @@
  ],
  "context": "検証",
  "kind": "market",
- "researched_at": "2026-11-10T18:06:19.817952+00:00",
+ "researched_at": "2026-12-01T15:50:51.284941+00:00",
  "evidence": {
   "手順・やり方": [
    {
@@ -104,6 +104,50 @@
    {
     "quote": "Wald, A. (1943). A Method of Estimating Plane Vulnerability Based on Damage of Survivors. Statistical Research Group, Columbia University.",
     "url": "https://www.bellstatistics.com/glossary/survivorship-bias",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "The researchers estimated the size of survivorship bias across the United States mutual fund industry as 0.9% annum. Additionally, they defined and measured survivorship bias as the following:",
+    "url": "https://thedecisionlab.com/biases/survivorship-bias",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "A fiscal period-end is not the date investors learned the result. The release or filing timestamp is the important boundary. Prices, analyst estimates, ownership filings and sector classifications also need their own availability treatment.",
+    "url": "https://tesseraalpha.com/methodology/backtesting-survivorship-lookahead",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "US GDP preliminary estimates land roughly 30 days after quarter-end, and final figures can be revised for up to three years.",
+    "url": "https://www.scoopanalytics.com/blog/point-in-time-analysis-why-data-snapshotting-matters-in-business-decisions",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Early 2008 to 2009 US job-loss estimates of 4.8 million were later revised to 8.7 million, an 81% understatement of the crisis at the time it was unfolding.",
+    "url": "https://www.scoopanalytics.com/blog/point-in-time-analysis-why-data-snapshotting-matters-in-business-decisions",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "What makes survivorship bias distinctive is its direction. Most sampling problems add noise or a bias of unknown sign. Removing the failures almost always pushes estimated returns up and estimated risk down, so it produces exactly the kind of result people are hoping to find.",
+    "url": "https://riskhub.org/blogs/survivorship-bias-in-quantitative-analysis",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Removing the worst paths also removes the worst drawdowns, so volatility, tail risk and maximum drawdown estimates are flattered too. A risk model calibrated on survivors understates the loss distribution it is supposed to describe.",
+    "url": "https://riskhub.org/blogs/survivorship-bias-in-quantitative-analysis",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Probability of default models must be estimated on cohorts that retain defaults, withdrawals and early repayments. Data migrations are a prime moment for defaulted names to vanish, so the default count should be reconciled before and after any system change.",
+    "url": "https://riskhub.org/blogs/survivorship-bias-in-quantitative-analysis",
     "pass": 3,
     "first_seen": "2026-11-06"
    }
@@ -658,50 +702,6 @@
     "first_seen": "2026-11-06"
    }
   ],
-  "突き合わせ・推定": [
-   {
-    "quote": "The researchers estimated the size of survivorship bias across the United States mutual fund industry as 0.9% annum. Additionally, they defined and measured survivorship bias as the following:",
-    "url": "https://thedecisionlab.com/biases/survivorship-bias",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "A fiscal period-end is not the date investors learned the result. The release or filing timestamp is the important boundary. Prices, analyst estimates, ownership filings and sector classifications also need their own availability treatment.",
-    "url": "https://tesseraalpha.com/methodology/backtesting-survivorship-lookahead",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "US GDP preliminary estimates land roughly 30 days after quarter-end, and final figures can be revised for up to three years.",
-    "url": "https://www.scoopanalytics.com/blog/point-in-time-analysis-why-data-snapshotting-matters-in-business-decisions",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Early 2008 to 2009 US job-loss estimates of 4.8 million were later revised to 8.7 million, an 81% understatement of the crisis at the time it was unfolding.",
-    "url": "https://www.scoopanalytics.com/blog/point-in-time-analysis-why-data-snapshotting-matters-in-business-decisions",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "What makes survivorship bias distinctive is its direction. Most sampling problems add noise or a bias of unknown sign. Removing the failures almost always pushes estimated returns up and estimated risk down, so it produces exactly the kind of result people are hoping to find.",
-    "url": "https://riskhub.org/blogs/survivorship-bias-in-quantitative-analysis",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Removing the worst paths also removes the worst drawdowns, so volatility, tail risk and maximum drawdown estimates are flattered too. A risk model calibrated on survivors understates the loss distribution it is supposed to describe.",
-    "url": "https://riskhub.org/blogs/survivorship-bias-in-quantitative-analysis",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Probability of default models must be estimated on cohorts that retain defaults, withdrawals and early repayments. Data migrations are a prime moment for defaulted names to vanish, so the default count should be reconciled before and after any system change.",
-    "url": "https://riskhub.org/blogs/survivorship-bias-in-quantitative-analysis",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
   "実例": [
    {
     "quote": "Survivorship bias occurs because we have a tendency to focus on successful outcomes while overlooking examples of failure, but why do we do this? Why don’t we weigh a group’s successes and failures equally when judging their behavior? Here are a few behavioral science insights that might explain this tendency:",
@@ -889,37 +889,32 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/ku2t/n/n73300b122872",
+    "url": "https://note.com/nakanoam/n/nafb26eef1ed8",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/jiro_nakagawa/n/nf8c14dbdc2dc",
+    "url": "https://note.com/noted_jacana411/n/n0482c82e8010",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.reddit.com/r/Bogleheads/comments/1u4h4e0/if_past_performance_is_not_indicative_of_future/?tl=ja",
-    "status": "robots_disallowed",
-    "method": ""
+    "url": "https://www.saa.or.jp/learning/journal/prize/26.html",
+    "status": "ok",
+    "method": "http"
    },
    {
-    "url": "https://researchmap.jp/blogs/blog_entries/view/1169682/1a934445e917db74bb7a92a52eb9248c?frame_id=2030915",
+    "url": "https://koara.lib.keio.ac.jp/xoonips/modules/xoonips/download.php/KO40003001-00002016-3190.pdf?file_id=126917",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://catalog.lib.kyushu-u.ac.jp/opac_detail_md/?lang=0&amode=MD100000&bibid=7183617",
     "status": "ok",
     "method": "browser"
    },
    {
-    "url": "https://note.com/utokyo_phd_papa/n/n250bcff4ff63",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.jp/n/n7917dc1cdfe9?gs=e77efbc78f2dc2dbba3eaa2ee55e54af",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.dir.co.jp/report/research/law-research/securities/20161021_011341.pdf",
+    "url": "http://www.ffr-plus.jp/material/pdf/0006/risk_meter_quantification_04.pdf",
     "status": "ok",
     "method": "pdf"
    },
@@ -929,59 +924,59 @@
     "method": "http"
    },
    {
-    "url": "https://fxreplay.com/ja/playbooks/education/why-backtesting-is-the-missing-link-in-most-trading-strategies",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.saa.or.jp/curriculum/foundation/pdf/sample_qa.pdf",
+    "url": "https://www.dir.co.jp/report/research/law-research/securities/20161021_011341.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.worldoftest.com/ja/node/7036/",
+    "url": "https://www.gate.com/ja/learn/articles/what-is-backtesting/160",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%83%E3%82%AF%E3%83%86%E3%82%B9%E3%83%88",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://fxreplay.com/ja/playbooks/education/the-5-kpis-that-matter-most-in-backtesting-a-strategy",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.moomoo.com/ja/community/feed/can-backtesting-trading-strategies-really-give-you-an-advantage-114087633747973",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://investmentbridge.co.jp/business/ir-consulting/column/analyst-report/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/nakanoam/n/nafb26eef1ed8",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.saa.or.jp/learning/journal/each_title/2019/03.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://media.tcdigital.jp/ai-knowledge-flow/articles/financial-time-series-forecasting-pitfalls/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.jpx.co.jp/equities/follow-up/jr4eth0000004vj2-att/mklp77000000lyr3.pdf",
+    "url": "http://www.jardis.org/publications/cdr/14/cdr-14-article2.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.mri.co.jp/knowledge/column/20251216_2.html",
-    "status": "http_404",
+    "url": "https://www.boj.or.jp/finsys/c_aft/workshop/data/fsc1012a1.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://wkc.who.int/docs/librariesprovider24/hedrm-documents/research-methods/9789240076259-ja-c4-5.pdf?sfvrsn=5209cd77_2",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.fsa.go.jp/cpaaob/shinsakensa/kouhyou/20140714/01.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://note.com/tad_shimizu/n/nc866bb279f4b",
+    "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.scoopanalytics.com/blog/point-in-time-analysis-why-data-snapshotting-matters-in-business-decisions",
+    "url": "https://www.saa.or.jp/dc/sale/apps/journal/JournalShowDetail.do?goDownload=&itmNo=39000",
     "status": "ok",
-    "method": "http"
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.belletk.com/atarasiikigyoukachikoujyouhenosonae201709.pdf",
+    "status": "http_403",
+    "method": "pdf"
    },
    {
     "url": "https://riskhub.org/blogs/survivorship-bias-in-quantitative-analysis",
@@ -989,9 +984,14 @@
     "method": "http"
    },
    {
-    "url": "https://www.reddit.com/r/statistics/comments/okvglq/q_how_does_survivorship_bias_impact_survival/",
-    "status": "robots_disallowed",
-    "method": ""
+    "url": "https://www.bellstatistics.com/glossary/survivorship-bias",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://algoseek.com/blog/data-guides/survivorship-bias-in-backtesting-what-to-ask-a-data-vendor/",
+    "status": "ok",
+    "method": "http"
    },
    {
     "url": "https://thedecisionlab.com/biases/survivorship-bias",
@@ -999,9 +999,9 @@
     "method": "http"
    },
    {
-    "url": "https://www.bellstatistics.com/glossary/survivorship-bias",
-    "status": "ok",
-    "method": "http"
+    "url": "https://www.reddit.com/r/statistics/comments/okvglq/q_how_does_survivorship_bias_impact_survival/",
+    "status": "robots_disallowed",
+    "method": ""
    },
    {
     "url": "https://quant.stackexchange.com/questions/81631/simple-approach-to-estimate-survivorship-bias-in-backtest",
@@ -1020,10 +1020,10 @@
     "https://note.com/automationjp/n/nedc6c5889a1e",
     "https://note.com/right_minnow9076/n/n62a51fb5e91c",
     "https://note.com/tata_15/n/n11ebe7d5b8be",
-    "https://note.com/qvb/n/n931062c31482",
     "https://note.com/kite_vrc/n/n1ec0dae76693",
-    "https://note.com/ezuremanagement/n/n3e69d2b40cb9",
-    "https://note.com/masa13_/n/n1f4df2dd4113"
+    "https://note.com/qvb/n/n931062c31482",
+    "https://note.com/ocaml/n/n8f68d0fce028",
+    "https://note.com/ocaml/n/n9c32fca2750b"
    ],
    "engines": [
     "ddgs:google",
@@ -1034,16 +1034,16 @@
   {
    "query": "ポイントインタイム（当時公表済みの資料だけで過去を評価する）と生き残りの偏りの防ぎ方（アナリスト・バックテスト・調査） note",
    "results": [
-    "https://note.com/ku2t/n/n73300b122872",
-    "https://note.com/jiro_nakagawa/n/nf8c14dbdc2dc",
-    "https://www.reddit.com/r/Bogleheads/comments/1u4h4e0/if_past_performance_is_not_indicative_of_future/?tl=ja",
-    "https://researchmap.jp/blogs/blog_entries/view/1169682/1a934445e917db74bb7a92a52eb9248c?frame_id=2030915",
-    "https://note.com/utokyo_phd_papa/n/n250bcff4ff63",
-    "https://note.jp/n/n7917dc1cdfe9",
-    "https://www.help-note.com/hc/ja/articles/40855099018777-%E3%82%A2%E3%83%8A%E3%83%AA%E3%83%86%E3%82%A3%E3%82%AF%E3%82%B9-%CE%B2-%E8%A8%98%E4%BA%8B%E3%82%92%E5%88%86%E6%9E%90%E3%81%99%E3%82%8B",
-    "https://note.com/shikaku_tokyo/n/n80a3f046c30e",
-    "http://benesse.jp/news/kosodate/join/20121202080027.html",
-    "https://learn.microsoft.com/ja-jp/azure/machine-learning/offline-retrieval-point-in-time-join-concepts?view=azureml-api-2"
+    "https://note.com/nakanoam/n/nafb26eef1ed8",
+    "https://note.com/noted_jacana411/n/n0482c82e8010",
+    "https://www.saa.or.jp/learning/journal/prize/26.html",
+    "https://koara.lib.keio.ac.jp/xoonips/modules/xoonips/download.php/KO40003001-00002016-3190.pdf?file_id=126917",
+    "https://doi.org/10.15017/7183617",
+    "http://www.ffr-plus.jp/material/pdf/0006/risk_meter_quantification_04.pdf",
+    "https://note.com/nifty_ixora2994/n/n79f8c7d2b06b",
+    "https://money-bu-jpx.com/news/article008352/",
+    "https://www.belletk.com/atarasiikigyoukachikoujyouhenosonae201709.pdf",
+    "https://btctiming.com/ja/blog/lookahead-bias-onchain-backtest"
    ],
    "engines": [
     "ddgs:bing",
@@ -1054,15 +1054,15 @@
   {
    "query": "ポイントインタイム（当時公表済みの資料だけで過去を評価する）と生き残りの偏りの防ぎ方（アナリスト・バックテスト・調査） やり方",
    "results": [
-    "https://www.dir.co.jp/report/research/law-research/securities/20161021_011341.pdf",
     "https://recruit.group.gmo/engineer/jisedai/blog/cv-in-financial-time-series/",
-    "https://fxreplay.com/ja/playbooks/education/why-backtesting-is-the-missing-link-in-most-trading-strategies",
-    "https://www.saa.or.jp/curriculum/foundation/pdf/sample_qa.pdf",
-    "https://www.worldoftest.com/ja/node/7036",
-    "https://www.moomoo.com/ja/community/feed/can-backtesting-trading-strategies-really-give-you-an-advantage-114087633747973",
-    "https://investmentbridge.co.jp/business/ir-consulting/column/analyst-report/",
-    "https://www.jenova.ai/ja/resources/ai-options-backtesting-agent",
-    "https://www.invest-concierge.com/terms/backtest",
+    "https://www.dir.co.jp/report/research/law-research/securities/20161021_011341.pdf",
+    "https://www.gate.com/ja/learn/articles/what-is-backtesting/160",
+    "https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%83%E3%82%AF%E3%83%86%E3%82%B9%E3%83%88",
+    "https://fxreplay.com/ja/playbooks/education/the-5-kpis-that-matter-most-in-backtesting-a-strategy",
+    "http://www.jardis.org/publications/cdr/14/cdr-14-article2.pdf",
+    "https://mersol.mri.co.jp/column/0129/",
+    "https://ftsouken.com/articles/data-leak-backtesting",
+    "https://media.tcdigital.jp/ai-knowledge-flow/articles/financial-time-series-forecasting-pitfalls/",
     "https://sggroup.jp/ja/article/macro-research-workbench/macro-regime-point-in-time/"
    ],
    "engines": [
@@ -1074,16 +1074,16 @@
   {
    "query": "ポイントインタイム（当時公表済みの資料だけで過去を評価する）と生き残りの偏りの防ぎ方（アナリスト・バックテスト・調査） 事例",
    "results": [
-    "https://investmentbridge.co.jp/business/ir-consulting/column/analyst-report/",
-    "https://note.com/nakanoam/n/nafb26eef1ed8",
-    "https://www.saa.or.jp/learning/journal/each_title/2019/03.html",
-    "https://researchmap.jp/blogs/blog_entries/view/1169682/1a934445e917db74bb7a92a52eb9248c?frame_id=2030915",
-    "https://media.tcdigital.jp/ai-knowledge-flow/articles/financial-time-series-forecasting-pitfalls/",
-    "https://www.jpx.co.jp/equities/follow-up/jr4eth0000004vj2-att/mklp77000000lyr3.pdf",
-    "https://www.mri.co.jp/knowledge/column/20251216_2.html",
-    "https://www.pictet.co.jp/investment-information/market/deep-insight/20240130.html",
-    "https://suuteki.ai-yobikou.com/field/data-interpretation/ri-01/text",
-    "https://learn.microsoft.com/ja-jp/azure/machine-learning/offline-retrieval-point-in-time-join-concepts?view=azureml-api-2"
+    "http://www.ffr-plus.jp/material/pdf/0006/risk_meter_quantification_04.pdf",
+    "https://www.boj.or.jp/finsys/c_aft/workshop/data/fsc1012a1.pdf",
+    "https://wkc.who.int/docs/librariesprovider24/hedrm-documents/research-methods/9789240076259-ja-c4-5.pdf?sfvrsn=5209cd77_2",
+    "https://www.fsa.go.jp/cpaaob/shinsakensa/kouhyou/20140714/01.pdf",
+    "https://note.com/tad_shimizu/n/nc866bb279f4b",
+    "https://www.saa.or.jp/dc/sale/apps/journal/JournalShowDetail.do?goDownload=&itmNo=39000",
+    "https://www.belletk.com/atarasiikigyoukachikoujyouhenosonae201709.pdf",
+    "https://www.biometrics.gr.jp/news/all/ASA.pdf",
+    "https://www.biprogy.com/pdf/tec_info/21.pdf",
+    "https://btctiming.com/ja/blog/lookahead-bias-onchain-backtest"
    ],
    "engines": [
     "ddgs:google",
@@ -1094,16 +1094,16 @@
   {
    "query": "point in time data survivorship bias research analyst method",
    "results": [
-    "https://www.scoopanalytics.com/blog/point-in-time-analysis-why-data-snapshotting-matters-in-business-decisions",
     "https://riskhub.org/blogs/survivorship-bias-in-quantitative-analysis",
-    "https://www.reddit.com/r/statistics/comments/okvglq/q_how_does_survivorship_bias_impact_survival/",
-    "https://thedecisionlab.com/biases/survivorship-bias",
     "https://www.bellstatistics.com/glossary/survivorship-bias",
+    "https://algoseek.com/blog/data-guides/survivorship-bias-in-backtesting-what-to-ask-a-data-vendor/",
+    "https://thedecisionlab.com/biases/survivorship-bias",
+    "https://www.reddit.com/r/statistics/comments/okvglq/q_how_does_survivorship_bias_impact_survival/",
     "https://quant.stackexchange.com/questions/81631/simple-approach-to-estimate-survivorship-bias-in-backtest",
+    "https://metricgate.com/blogs/survivorship-bias/",
     "https://www.sciencedirect.com/science/article/pii/S0304405X99000409",
     "https://medium.com/data-science-collective/survivorship-bias-for-humans-how-to-spot-the-data-that-isnt-there-973dff1a8a00",
-    "https://sharpely.in/blogs/bias-free-backtesting-explained-sharpely-uses-point-time-data-avoid-look/",
-    "https://powakadata.com/survivorship-bias-backtesting.html"
+    "https://en.wikipedia.org/wiki/Survivorship_bias"
    ],
    "engines": [
     "ddgs:google",
@@ -1119,60 +1119,28 @@
     "https://note.com/right_minnow9076/n/n62a51fb5e91c",
     "https://note.com/tata_15/n/n11ebe7d5b8be",
     "https://note.com/qvb/n/n931062c31482",
+    "https://note.com/ocaml/n/n8f68d0fce028",
     "https://note.com/masa13_/n/n1f4df2dd4113",
-    "https://note.com/ore_ore/n/n44a250debaba",
-    "https://note.com/major_duck1729/n/n1425d76ac17b",
+    "https://note.com/",
     "https://note.com/todd547/n/nf06d432f2d9b",
-    "https://note.com/k_abe_raxus/n/n9bfc1aabc922"
+    "https://note.com/kzi_workshop/n/n8e37278e651a"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 13
+   "n_hits": 14
   },
   {
    "query": "site:x.com ポイントインタイム（当時公表済みの資料だけで過去を評価する）と生き残りの偏りの防ぎ方（アナリスト・バックテスト・調査）",
    "results": [
-    "https://x.com/Hatsuse_Kannon/status/2081364399068258532",
-    "https://x.com/Qkn3R/status/2097588776055005348",
+    "https://x.com/okikusan_public/status/2125104908898869670",
+    "https://x.com/uchita_success/status/2113562547790217698",
     "https://communitynotes.x.com/guide/ja/contributing/writing-and-rating-impact",
-    "https://x.com/Ecccm2Ecccm/status/2092222628350357999",
-    "https://x.com/toyomane/status/2055225594061975814",
-    "https://x.com/sharoushi_drill/status/2112396182421147990",
-    "https://x.com/Dataibridge_01/status/2118932542636396618"
-   ],
-   "engines": [
-    "ddgs:bing"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "site:linkedin.com ポイントインタイム（当時公表済みの資料だけで過去を評価する）と生き残りの偏りの防ぎ方（アナリスト・バックテスト・調査）",
-   "results": [
-    "https://jp.linkedin.com/pulse/story-points-vs-time-estimates-which-one-use-claudio-gutierrez-pmp-59znc?tl=ja",
-    "https://jp.linkedin.com/pulse/評価調整会議の進め方と目的納得感を生む目線合わせの技術-伸幸-石井-7qavc",
-    "https://jp.linkedin.com/pulse/stages-project-evaluation-basic-principles-useful-tools-paturyan-49jbf?tl=ja",
-    "https://jp.linkedin.com/pulse/turning-historical-data-future-valuation-insights-guide-5mduc?tl=ja",
-    "https://jp.linkedin.com/pulse/why-performance-appraisals-stink-most-people-dont-look-tony-moorcroft?tl=ja",
-    "https://jp.linkedin.com/posts/健佑-大原-664537208_組織を腐らせる人事考課のngパターンについて-最も罪深いのは現場の一次評価-activity-7440973479673327616-JHcw",
-    "https://jp.linkedin.com/pulse/self-assessing-your-leadership-overcoming-self-bias-two-jack-craven-ouacc?tl=ja"
-   ],
-   "engines": [
-    "ddgs:bing"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "site:facebook.com ポイントインタイム（当時公表済みの資料だけで過去を評価する）と生き残りの偏りの防ぎ方（アナリスト・バックテスト・調査）",
-   "results": [
-    "https://www.facebook.com/impress.madonomori/posts/windows-11の新しい復旧オプションポイントインタイム-リストアが一般提供ユーザーデータも復旧対象osがぶっ壊れても24時間以内のシステム状態に戻せる/1645920194208837/",
-    "https://www.facebook.com/dsol.sijirei/photos/cisco-secure-endpoint旧amp-for-endpointsのページを更新しました巧妙化する脅威に対してポイントインタイムpoint-in-t/1867865660080080/",
-    "https://www.facebook.com/dsol.sijirei/posts/cisco-secure-endpoint旧amp-for-endpointsのページを更新しました巧妙化する脅威に対してポイントインタイムpoint-in-t/1867138923486087/",
-    "https://www.facebook.com/watarutb/posts/武田熙先生のあまり世に知られていない資料です原pdfから武術部分だけの抜き出し以前にも紹介したかもしれませんが武田熙-通背拳法/37889794233999702/",
-    "https://www.facebook.com/imitsu.jp/videos/人事評価を経営に活かす自社に合うシステムを無料診断/1733604454337935/",
-    "https://www.facebook.com/strategicfunnel/videos/ひとつの資料を1日で完成させる/28634201626211331/",
-    "https://www.facebook.com/guricoproduce/videos/書いただけで授業が変わるとは考えにくい国の資料にこう書いてありました自分たちの打ち手についてです内容は表形式になりデジタルで届くようになるここまでが前回までの話/1068667069105014/"
+    "https://communitynotes.x.com/guide/ja/contributing/rating-notes",
+    "https://x.com/structure_mind/status/2115763410755637522",
+    "https://x.com/engneer678/status/2115761592000483801",
+    "https://x.com/J_Matsugami/status/2124283222758773074"
    ],
    "engines": [
     "ddgs:google"
@@ -1180,17 +1148,49 @@
    "n_hits": 7
   },
   {
+   "query": "site:linkedin.com ポイントインタイム（当時公表済みの資料だけで過去を評価する）と生き残りの偏りの防ぎ方（アナリスト・バックテスト・調査）",
+   "results": [
+    "https://jp.linkedin.com/pulse/評価調整会議の進め方と目的納得感を生む目線合わせの技術-伸幸-石井-7qavc",
+    "https://jp.linkedin.com/pulse/turning-historical-data-future-valuation-insights-guide-5mduc?tl=ja",
+    "https://www.linkedin.com/posts/青地-豊間根-b617811ba_研修資料はとはなぜなにどうで組み立てる-研修だけでなくすべての説明-activity-7240010163804422144-t0xx",
+    "https://www.linkedin.com/posts/intetour_24252627卒生対象業界別イメージ調査コンサル業界編-資料ダウンロード-activity-7105754314081538048-c7eP",
+    "https://jp.linkedin.com/posts/健佑-大原-664537208_組織を腐らせる人事考課のngパターンについて-最も罪深いのは現場の一次評価-activity-7440973479673327616-JHcw",
+    "https://jp.linkedin.com/posts/miraif-co-jp_昔の評価に今日を足す-過去の失敗だけで今の能力や向き不向きを判断していませんか-activity-7513357896781340672-5CRX",
+    "https://jp.linkedin.com/pulse/job-evaluation-using-point-factor-nikhil-maini?tl=ja"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ポイントインタイム（当時公表済みの資料だけで過去を評価する）と生き残りの偏りの防ぎ方（アナリスト・バックテスト・調査）",
+   "results": [
+    "https://www.facebook.com/impress.madonomori/posts/windows-11の新しい復旧オプションポイントインタイム-リストアが一般提供ユーザーデータも復旧対象osがぶっ壊れても24時間以内のシステム状態に戻せる/1645920194208837/",
+    "https://www.facebook.com/gendaibusiness/posts/black-lives-matter運動のなかで人種主義を唱えた歴史上の人物の銅像や記念碑などが破壊されることがあったこれに対して日本でもsnsなどで現代の価値/3994851733864960/",
+    "https://www.facebook.com/dsol.sijirei/posts/cisco-secure-endpoint旧amp-for-endpointsのページを更新しました巧妙化する脅威に対してポイントインタイムpoint-in-t/1867138923486087/",
+    "https://www.facebook.com/dsol.sijirei/photos/cisco-secure-endpoint旧amp-for-endpointsのページを更新しました巧妙化する脅威に対してポイントインタイムpoint-in-t/1867865660080080/",
+    "https://www.facebook.com/hidezero/videos/chatgptに聞くと自分でも気づかなかったクセが見えてきます今回使うのはchatgptとの過去のやり取りから自分の発言や行動の傾向を整理するプロンプトですいき/1727111505267115/",
+    "https://www.facebook.com/strategicfunnel/videos/ひとつの資料を1日で完成させる/28634201626211331/",
+    "https://www.facebook.com/helpyou.jp/videos/aiで資料をつくれる時代だからこそ伝わる資料の価値が問われています今回のテーマはaiにはつくれないプロの資料とはプロが手がける資料には情報を整理するだけでなく見/1767282861026267/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
    "query": "ポイントインタイム（当時公表済みの資料だけで過去を評価する）と生き残りの偏りの防ぎ方（アナリスト・バックテスト・調査） note 社長",
    "results": [
-    "https://note.com/utokyo_phd_papa/n/n250bcff4ff63",
-    "https://note.com/ku2t/n/n73300b122872",
-    "https://www.reddit.com/r/Bogleheads/comments/1u4h4e0/if_past_performance_is_not_indicative_of_future/?tl=ja",
-    "https://researchmap.jp/blogs/blog_entries/view/1169682/1a934445e917db74bb7a92a52eb9248c?frame_id=2030915",
-    "https://note.com/jiro_nakagawa/n/nf8c14dbdc2dc",
-    "https://note.jp/n/n7917dc1cdfe9",
-    "https://www.gsm.kyoto-u.ac.jp/wp-content/uploads/KAFM-WJ012%E7%A0%94%E7%A9%B6%E3%83%8E%E3%83%BC%E3%83%88_%E5%B2%A1%E7%94%B0_%E7%A0%82%E5%B7%9D.pdf",
-    "https://www.jpx.co.jp/equities/follow-up/jr4eth0000004vj2-att/mklp77000000lyr3.pdf",
-    "https://note.com/kabuberry_/n/nce46f6d65d6f",
+    "https://note.com/nakanoam/n/nafb26eef1ed8",
+    "https://www.saa.or.jp/learning/journal/each_title/2023/05.html",
+    "https://koara.lib.keio.ac.jp/xoonips/modules/xoonips/download.php/KO40003001-00002016-3190.pdf?file_id=126917",
+    "https://note.com/noted_jacana411/n/n0482c82e8010",
+    "https://www.nikkoir.co.jp/lab/whisper/post-4.html",
+    "https://doi.org/10.15017/7183617",
+    "https://www.belletk.com/atarasiikigyoukachikoujyouhenosonae201709.pdf",
+    "https://money-bu-jpx.com/news/article008352/",
+    "https://note.com/shared_research/n/n67b0381eeeb1",
     "https://btctiming.com/ja/blog/lookahead-bias-onchain-backtest"
    ],
    "engines": [
@@ -1202,16 +1202,16 @@
   {
    "query": "ポイントインタイム（当時公表済みの資料だけで過去を評価する）と生き残りの偏りの防ぎ方（アナリスト・バックテスト・調査） X 投稿",
    "results": [
-    "https://communitynotes.x.com/guide/ja/contributing/writing-and-rating-impact",
-    "https://dxpo.jp/college/front/digitalmarketing/x-algorithm.html",
-    "https://prtimes.com/magazine/twitter-measurement-of-effectiveness/",
-    "https://note.com/ogataka/n/n51f144be23b1",
-    "https://researchmap.jp/blogs/blog_entries/view/1169682/1a934445e917db74bb7a92a52eb9248c?frame_id=2030915",
-    "https://www.wantedly.com/companies/liddell/post_articles/985591",
-    "https://www.nikkei.com/article/DGXZQOUD233LN0T20C25A9000000/",
-    "https://jp.edanz.com/blog/qol96",
-    "https://camtsuku.com/guide/3811",
-    "https://learn.microsoft.com/ja-jp/azure/machine-learning/offline-retrieval-point-in-time-join-concepts?view=azureml-api-2"
+    "https://x.com/brighthelmer/status/2127340982211633396",
+    "https://kclpure.kcl.ac.uk/portal/files/193447355/The_Data_Journalism_Handbook_2_JP.pdf",
+    "https://assets.bbhub.io/company/sites/59/2022/01/2021_Bloomberg_ESG_Investment_Report.pdf",
+    "https://unistyleinc.com/techniques/1544",
+    "https://www.ipa.go.jp/publish/wp-dx/qv6pgp0000000txx-att/000093706.pdf",
+    "https://www.vdec.u-tokyo.ac.jp/REPORT/VDECReport24.pdf",
+    "https://www.toshi.or.jp/app-def/wp/wp-content/uploads/2021/10/reportg36.pdf",
+    "https://www.j-mac.or.jp/wordpress/wp-content/uploads/2021/11/proceedings10.pdf",
+    "https://inside-insead.vercel.app/students/blog?post=P3%20%E9%81%B8%E6%8A%9E%E6%8E%88%E6%A5%AD%EF%BC%88Elective%EF%BC%89%E3%81%94%E7%B4%B9%E4%BB%8B-1",
+    "https://btctiming.com/ja/blog/lookahead-bias-onchain-backtest"
    ],
    "engines": [
     "ddgs:bing",
@@ -1223,15 +1223,15 @@
    "query": "point in time data survivorship bias research analyst method site:linkedin.com",
    "results": [
     "https://www.linkedin.com/advice/3/how-can-you-avoid-survivorship-bias-when-backtesting-f7hxc",
+    "https://www.linkedin.com/pulse/survivorship-bias-training-rick-jacobs-he-him-",
     "https://www.linkedin.com/posts/yanzhonghuang_how-to-build-a-point-in-time-pit-equity-activity-7396352125276078081-mpce",
-    "https://www.linkedin.com/pulse/research-public-survivor-bias-meets-customer-trust-christina-garnett-2gfae",
+    "https://www.linkedin.com/top-content/workplace-trends/understanding-workplace-bias/understanding-survivorship-bias-examples/",
+    "https://www.linkedin.com/pulse/invest-intelligently-backtesting-bias-how-we-avoid-mark-lyck",
     "https://www.linkedin.com/pulse/how-does-quant-researcher-actually-discover-new-trading-mehul-mehta-3qw4f",
-    "https://www.linkedin.com/posts/david-innocent-5427a3199_one-of-the-fastest-ways-to-weaken-a-study-activity-7487054800744951808-09_b",
-    "https://www.linkedin.com/pulse/survivorship-bias-higher-education-stuart-norton-wcjcc",
-    "https://sg.linkedin.com/company/financialfilingscom",
-    "https://www.linkedin.com/posts/baak_my-phd-advisor-told-me-the-first-step-in-activity-7518544142180806656-_aub",
-    "https://uk.linkedin.com/in/gnedenko",
-    "https://in.linkedin.com/jobs/view/data-research-specialist-equity-strategy-at-acuity-analytics-4473663947"
+    "https://www.linkedin.com/in/tim-mccabe-88a0a091",
+    "https://www.linkedin.com/in/edward-man-931594234",
+    "https://ca.linkedin.com/jobs/view/vp-quantitative-research-td-asset-management-at-td-4490524979",
+    "https://au.linkedin.com/in/andrew-skabar"
    ],
    "engines": [
     "ddgs:google",
@@ -1242,6 +1242,6 @@
  ],
  "missing": {},
  "new_this_run": {},
- "runs": 12,
+ "runs": 13,
  "first_researched_at": "2026-11-06T17:25:05.206776+00:00"
 }

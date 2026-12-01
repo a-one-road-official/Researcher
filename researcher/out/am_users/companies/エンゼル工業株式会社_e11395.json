@@ -1,0 +1,773 @@
+{
+ "name": "エンゼル工業株式会社",
+ "aliases": [],
+ "context": "ipros_all:オーダーメイド",
+ "researched_at": "2026-12-01T15:59:08.967460+00:00",
+ "official_url": "http://www.angel-k.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒612-8486 京都市伏見区羽束師古川町205-4 TEL (075)921-7311 FAX (075)933-6038 E-mail info＠angel-k.co.jp",
+    "url": "https://www.angel-k.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒612-8486 京都市伏見区羽束師古川町205-4 TEL (075)921-7311 FAX (075)933-6038",
+    "url": "https://www.angel-k.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒612-8486 京都市伏見区羽束師古川町205-4 TEL (075)921-7311 FAX (075)933-6038 E-mail info＠angel-k.co.jp",
+    "url": "https://angel-k.shop-pro.jp/?mode=f1",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "社員数",
+    "value": "30名",
+    "url": "https://www.angel-k.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "label": "社員数",
+    "value": "30名",
+    "url": "https://angel-k.shop-pro.jp/?mode=f1",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "当社の製品はもちろん、他社既製品においても、十分な評価検証を行い、品質を保証できる製品のみを提供しています",
+    "url": "https://www.angel-k.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品情報- ジャンクションボックス・各種スイッチならエンゼル工業株式会社",
+    "url": "https://www.angel-k.co.jp/category/products/",
+    "pass": 1
+   },
+   {
+    "quote": "わたしたちは ご依頼のあった製品の設計 試作開発から量産化まで どこにも負けないスピードで 立ち上げることを心掛けております",
+    "url": "https://www.angel-k.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "また 最新鋭の環境試験機など 各種検査装置を駆使し 常に改善改良をはかり お客様に安心して使っていだける製品作りに 全社員一丸となって取り組んでおります",
+    "url": "https://www.angel-k.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社もこの「ジャンクションボックス」の開発に力を注ぎ 次々と新しい製品を送り出してきました",
+    "url": "https://www.angel-k.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "エンゼルの次のステージは 太陽電池を「作る」から「守る」へを合言葉にメンテナンス商品など更なる製品開発へと取り組んで参ります",
+    "url": "https://www.angel-k.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "O&M製品 メンテナンス商品- ジャンクションボックス・各種スイッチならエンゼル工業株式会社",
+    "url": "https://www.angel-k.co.jp/category/products/om/",
+    "pass": 1
+   },
+   {
+    "quote": "各種機器・製品組み立て- ジャンクションボックス・各種スイッチならエンゼル工業株式会社",
+    "url": "https://www.angel-k.co.jp/category/products/assemblydevices/",
+    "pass": 1
+   },
+   {
+    "quote": "その他の製品- ジャンクションボックス・各種スイッチならエンゼル工業株式会社",
+    "url": "https://www.angel-k.co.jp/category/products/others/",
+    "pass": 1
+   },
+   {
+    "quote": "・製品本来の目的以外の用途には使用しないでください",
+    "url": "https://www.angel-k.co.jp/category/products/others/",
+    "pass": 1
+   },
+   {
+    "quote": "・本製品を落したり、故意に放り投げたり、折り曲げたりするなどの乱暴な扱いをしないでください",
+    "url": "https://www.angel-k.co.jp/category/products/others/",
+    "pass": 1
+   },
+   {
+    "quote": "本製品が傷ついたり、変形したりすることがあります",
+    "url": "https://www.angel-k.co.jp/category/products/others/",
+    "pass": 1
+   },
+   {
+    "quote": "・本製品は洗って繰り返しご利用いただけます",
+    "url": "https://www.angel-k.co.jp/category/products/others/",
+    "pass": 1
+   },
+   {
+    "quote": "本製品の故障、損傷、またはその使用中に生じた直接または間接の損害につきましては、",
+    "url": "https://www.angel-k.co.jp/category/products/others/",
+    "pass": 1
+   },
+   {
+    "quote": "製品試作・作図/設計・治具/工具作成・機械加工・設備調整等",
+    "url": "https://www.angel-k.co.jp/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "延長ケーブル 加工品目 お客様のお困りごとを、まずはお気軽にご相談ください",
+    "url": "https://www.angel-k.co.jp/wp-content/uploads/2020/11/leaflet_print_1016m.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "延長ケーブル 加工品目 お客様のお困りごとを、まずはお気軽にご相談ください",
+    "url": "https://www.angel-k.co.jp/wp-content/uploads/2020/10/leaflet_print_1016m.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "わたしたちはご依頼のあった製品の設計試作開発から量産化まで、どこにも負けないスピードで立ち上げることを心掛けております",
+    "url": "https://angel-k.shop-pro.jp/?mode=f1",
+    "pass": 3
+   },
+   {
+    "quote": "また、最新鋭の環境試験機など各種検査装置を駆使し常に改善改良をはかり、お客様に安心して使っていだける製品作りに全社員一丸となって取り組んでおります",
+    "url": "https://angel-k.shop-pro.jp/?mode=f1",
+    "pass": 3
+   },
+   {
+    "quote": "弊社もこの「ジャンクションボックス」の開発に力を注ぎ、次々と新しい製品を送り出してきました",
+    "url": "https://angel-k.shop-pro.jp/?mode=f1",
+    "pass": 3
+   },
+   {
+    "quote": "エンゼルの次のステージは、太陽電池を「作る」から「守る」へを合言葉にメンテナンス商品など更なる製品開発へと取り組んで参ります",
+    "url": "https://angel-k.shop-pro.jp/?mode=f1",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "弊社では、太陽光発電用ジャンクションボックス、スイッチ、コネクタの設計から量産、治工具類の設計・開発を全て自社内で行っておりますので、お客様のご要望にあったオーダーメイド・カスタムメイドも対応可能です",
+    "url": "https://www.angel-k.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "昭和36年（1961年）の創業以来 半世紀にわたり エンゼル工業は お客様それぞれの御要望に応じた オーダーメイドのスイッチ コネクタを 手掛けてまいりました",
+    "url": "https://www.angel-k.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "わたしたちは ご依頼のあった製品の設計 試作開発から量産化まで どこにも負けないスピードで 立ち上げることを心掛けております",
+    "url": "https://www.angel-k.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では、太陽光発電用ジャンクションボックス、スイッチ、コネクタの設計から量産、治工具類の設計・開発を全て自社内で行っておりますのでお客様のご要望にあったオーダーメイド・カスタムメイドも対応可能です",
+    "url": "https://www.angel-k.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロットから量産までお客様のニーズにお応えいたします",
+    "url": "https://www.angel-k.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "また、材料販売、弊社在庫品であれば小ロット販売もしております",
+    "url": "https://www.angel-k.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "製品試作・作図/設計・治具/工具作成・機械加工・設備調整等",
+    "url": "https://www.angel-k.co.jp/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "オーダーメイドスイッチ- ジャンクションボックス・各種スイッチならエンゼル工業株式会社",
+    "url": "https://www.angel-k.co.jp/category/products/ordermade/",
+    "pass": 1
+   },
+   {
+    "quote": "Point Li NEU p また、コネクタ単品や各社専用ツールなども取り扱っています",
+    "url": "https://www.angel-k.co.jp/wp-content/uploads/2020/11/leaflet_print_1016m.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "| Sepa rately エンゼル工業ではツールの単品販売も行っております",
+    "url": "https://www.angel-k.co.jp/wp-content/uploads/2020/11/leaflet_print_1016m.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Point Li NEU p また、コネクタ単品や各社専用ツールなども取り扱っています",
+    "url": "https://www.angel-k.co.jp/wp-content/uploads/2020/10/leaflet_print_1016m.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "| Sepa rately エンゼル工業ではツールの単品販売も行っております",
+    "url": "https://www.angel-k.co.jp/wp-content/uploads/2020/10/leaflet_print_1016m.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "昭和36年（1961年）の創業以来半世紀にわたりエンゼル工業はお客様それぞれの御要望に応じたオーダーメイドのスイッチコネクタを手掛けてまいりました",
+    "url": "https://angel-k.shop-pro.jp/?mode=f1",
+    "pass": 3
+   },
+   {
+    "quote": "わたしたちはご依頼のあった製品の設計試作開発から量産化まで、どこにも負けないスピードで立ち上げることを心掛けております",
+    "url": "https://angel-k.shop-pro.jp/?mode=f1",
+    "pass": 3
+   },
+   {
+    "quote": "弊社では、太陽光発電用ジャンクションボックス、スイッチ、コネクタの設計から量産、治工具類の設計・開発を全て自社内で行っておりますのでお客様のご要望にあったオーダーメイド・カスタムメイドも対応可能です",
+    "url": "https://angel-k.shop-pro.jp/?mode=f1",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットから量産までお客様のニーズにお応えいたします",
+    "url": "https://angel-k.shop-pro.jp/?mode=f1",
+    "pass": 3
+   },
+   {
+    "quote": "また、材料販売、弊社在庫品であれば小ロット販売もしております",
+    "url": "https://angel-k.shop-pro.jp/?mode=f1",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "3Dプリンター教室夏休み特別講座開講！2日間で夏休みの工作を完成しよう！",
+    "url": "https://www.angel-k.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "エンゼルものづくりラボ・3Dプリンタ教室 開校",
+    "url": "https://www.angel-k.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "その後は、数日かけて3Dプリンタによるフルカラー出力",
+    "url": "https://www.angel-k.co.jp/category/products/others/",
+    "pass": 1
+   },
+   {
+    "quote": "https://www.angel-k.co.jp/amp/",
+    "url": "https://www.angel-k.co.jp/category/products/others/",
+    "pass": 1
+   },
+   {
+    "quote": "3D プリンタ（光造形方式）",
+    "url": "https://www.angel-k.co.jp/facilities/",
+    "pass": 1
+   },
+   {
+    "quote": "VISA / DINERS / MASTER / JCB / AMEX がご利用になれます",
+    "url": "https://angel-k.shop-pro.jp/?mode=f1",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "完全防水のフロートスイッチや航空機にも採用されているスイッチの製造ノウハウを生かして、貴社の新しいスイッチ開発のお手伝いをいたします",
+    "url": "https://www.angel-k.co.jp/category/products/",
+    "pass": 1
+   },
+   {
+    "quote": "FA機器や半導体製造装置など、産業用のケーブルとコネクタを幅広く取り扱っております",
+    "url": "https://www.angel-k.co.jp/category/products/",
+    "pass": 1
+   },
+   {
+    "quote": "FA機器や半導体製造装置など、産業用のケーブルとコネクタを幅広く取り扱っております",
+    "url": "https://www.angel-k.co.jp/category/products/harness/",
+    "pass": 1
+   },
+   {
+    "quote": "製品試作・作図/設計・治具/工具作成・機械加工・設備調整等",
+    "url": "https://www.angel-k.co.jp/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "やる気と元気がある方・治具や工具等を考えられる方（楽に生産させてあげたいと考えられる方）・何か新しいものを作りたい方",
+    "url": "https://www.angel-k.co.jp/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "完全防水のフロートスイッチや航空機にも採用されているスイッチの製造ノウハウを生かして、貴社の新しいスイッチ開発のお手伝いをいたします",
+    "url": "https://www.angel-k.co.jp/category/products/ordermade/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "エンゼル工業本社での撮影日・納期等については、後ほどこちらからメールでご連絡いたします",
+    "url": "https://www.angel-k.co.jp/category/products/others/",
+    "pass": 1
+   },
+   {
+    "quote": "※ カタログのダウンロードはカタログボタンから、詳細につきましてはお問い合わせフォームからご連絡ください",
+    "url": "https://www.angel-k.co.jp/category/products/cableaccessories/",
+    "pass": 1
+   },
+   {
+    "quote": "※ カタログのダウンロードはカタログボタンから、詳細につきましてはお問い合わせフォームからご連絡ください",
+    "url": "https://www.angel-k.co.jp/category/products/connector/",
+    "pass": 1
+   },
+   {
+    "quote": "（こちらの商品のご購入は、お問い合わせフォームボタンからどうぞ）",
+    "url": "https://www.angel-k.co.jp/category/products/connector/",
+    "pass": 1
+   },
+   {
+    "quote": "※ カタログのダウンロードはカタログボタンから、詳細につきましてはお問い合わせフォームからご連絡ください",
+    "url": "https://www.angel-k.co.jp/category/products/junctionbox/",
+    "pass": 1
+   },
+   {
+    "quote": "E-mail info＠angel-k.co.jp",
+    "url": "https://angel-k.shop-pro.jp/?mode=f1",
+    "pass": 3
+   },
+   {
+    "quote": "はじめに不良品があった旨をメール・電話でお知らせ下さい",
+    "url": "https://angel-k.shop-pro.jp/?mode=f1",
+    "pass": 3
+   },
+   {
+    "quote": "返品・交換理由等を明記して頂き、 メールをお送りください",
+    "url": "https://angel-k.shop-pro.jp/?mode=f1",
+    "pass": 3
+   },
+   {
+    "quote": "ご注文後、当店の在庫確認後のメール（受注メール）に従って、下記の指定口座へお振り込みください",
+    "url": "https://angel-k.shop-pro.jp/?mode=f1",
+    "pass": 3
+   },
+   {
+    "quote": "※ 受注メールより5日以内にご入金がない場合は、キャンセル扱いとなりますのでご注意ください",
+    "url": "https://angel-k.shop-pro.jp/?mode=f1",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "PV-MS (樹脂) PV-MS-HZ (樹脂) PV-MS-PLS(金属) PV-MS-EV02-HZ (金属)",
+    "url": "https://www.angel-k.co.jp/wp-content/uploads/2020/11/leaflet_print_1016m.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "PV-MS (樹脂) PV-MS-HZ (樹脂) PV-MS-PLS(金属) PV-MS-EV02-HZ (金属)",
+    "url": "https://www.angel-k.co.jp/wp-content/uploads/2020/10/leaflet_print_1016m.pdf",
+    "pass": 2
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ジャンクションボックス・各種スイッチならエンゼル工業株式会社 — エンゼル工業の社風として、自由な発想による自由なものづくりというのがあります。 こんなものを作ってみたいという「キモチ」を「カタチ」にしたいという人財 大歓迎です！ あなたと私の夢実現のために、エンゼル工業で共に働きましょう！ 採用情報",
+    "url": "https://www.angel-k.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内｜エンゼル工業エンゼル工業の製品・サービス一覧｜イプロスものづくり- 株式会社THエンゼルの公式企業サイトです % — ハーネス 単線、多芯加工、その他線種を問わず加工対応可能です。 小ロットから量産までお客様のニーズにお応えいたします。 また、材料販売、弊社在庫品であれば小ロット販売もしております。 Feb 25, 2019 · エンゼル工業 の製品・サービス一覧です。 ジャンクションボックス、各種スイッチの開発から量産までなら当社へ！ 当社は、太陽光発電モジュール用ジャンクションボックス、各種スイッチの 開発・製造をオーダーメイドで承っております。 THエンゼルは、コーティング剤など自動車用ケミカルのOEM/ODM開発製造メーカーです。 PB（プライベートブランド）など、小ロットから短納期対応します。 どうぞ株式会社THエンゼルにご用命ください。",
+    "url": "https://angel-k.shop-pro.jp/?mode=f1",
+    "pass": 3
+   },
+   {
+    "quote": "エンゼル工業の製品・サービス一覧｜イプロスものづくり — Feb 25, 2019 · エンゼル工業 の製品・サービス一覧です。 ジャンクションボックス、各種スイッチの開発から量産までなら当社へ！ 当社は、太陽光発電モジュール用ジャンクションボックス、各種スイッチの 開発・製造をオーダーメイドで承っております。",
+    "url": "https://mono.ipros.com/company/detail/2077759/category/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内- ジャンクションボックス・各種スイッチならエンゼル工業株...ジャンクションボックス・各種スイッチならエンゼル工業株式会社会社案内｜エンゼル工業会社概要 – エンゼル産業株式会社会社案内 – エンゼル産業株式会社エンゼル工業株式会社の会社概要【2026年最新】| SalesNow DBエンゼル工業株式会社 | 加工会社ナビ — 事業紹介 弊社では、太陽光発電用ジャンクションボックス、スイッチ、コネクタの設計から量産、治工具類の設計・開発を全て自社内で行っておりますのでお客様のご要望にあったオーダーメイド・カスタムメイドも対応可能です。 About Us 会社案内 弊社では、太陽光発電用ジャンクションボックス、スイッチ、コネクタの設計から量産、治工具類の設計・開発を全て自社内で行っておりますので、お客様のご要望にあったオーダーメイド・カスタムメイドも対応可能です。 事業紹介 弊社で",
+    "url": "https://www.angel-k.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内｜エンゼル工業会社概要 – エンゼル産業株式会社会社案内 – エンゼル産業株式会社エンゼル工業株式会社の会社概要【2026年最新】| SalesNow DBエンゼル工業株式会社 | 加工会社ナビ — 事業紹介 弊社では、太陽光発電用ジャンクションボックス、スイッチ、コネクタの設計から量産、治工具類の設計・開発を全て自社内で行っておりますのでお客様のご要望にあったオーダーメイド・カスタムメイドも対応可能です。 プラスチック製品の高品質、低コスト、納期短縮を実現する ビジネスパートナーの皆様、消費者の皆様に支えられ、 エンゼル産業株式会社は1949年の創業以来、長年にわたり歩みを重ねてまいりました。 これからも人材教育、技術革新を怠ることなく、安定した高品質の製品づくりに邁進して参ります。 Aug 6, 2024 · 主な事業は、電線・ケーブル製造事業とスイッチの生産事業であり、太陽光",
+    "url": "https://angel-k.shop-pro.jp/?mode=f1",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 – エンゼル産業株式会社会社案内 – エンゼル産業株式会社エンゼル工業株式会社の会社概要【2026年最新】| SalesNow DBエンゼル工業株式会社 | 加工会社ナビ — プラスチック製品の高品質、低コスト、納期短縮を実現する ビジネスパートナーの皆様、消費者の皆様に支えられ、 エンゼル産業株式会社は1949年の創業以来、長年にわたり歩みを重ねてまいりました。 これからも人材教育、技術革新を怠ることなく、安定した高品質の製品づくりに邁進して参ります。 Aug 6, 2024 · 主な事業は、電線・ケーブル製造事業とスイッチの生産事業であり、太陽光パネルなども製造しています。 エンゼル工業株式会社は、建設、製造、電設資材、太陽光パネルなどの産業で活躍しています。 文章は正しいですか？ エンゼル工業株式会社の 概要 同社は、オーダーメイドのスイッチやコネクタの設計・製造を手がけて",
+    "url": "https://www.angel-inc.co.jp/company/profile",
+    "pass": 3
+   },
+   {
+    "quote": "エンゼル工業株式会社の会社概要【2026年最新】| SalesNow DB — Aug 6, 2024 · 主な事業は、電線・ケーブル製造事業とスイッチの生産事業であり、太陽光パネルなども製造しています。 エンゼル工業株式会社は、建設、製造、電設資材、太陽光パネルなどの産業で活躍しています。 文章は正しいですか？",
+    "url": "https://salesnow.jp/db/companies/jcbk7n4bsw00wgr1",
+    "pass": 3
+   },
+   {
+    "quote": "エンゼル工業株式会社 | 加工会社ナビ — エンゼル工業株式会社の 概要 同社は、オーダーメイドのスイッチやコネクタの設計・製造を手がけています。 特に太陽光発電装置向けのジャンクションボックスの開発・生産に強みを持っています。 また、太陽光発電メンテナンス製品も提供しています。",
+    "url": "https://eigyo-mfg.com/service/navi/company/2xCQFtGr2Rjq",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 太陽光延長ケーブル MC4、TS4等メーカー純正コネクタ... — MC4 TS4 QC4等純正コネクタ付き片端ケーブルを5m〜販売。大量仕入れ・自社加工・環境試験により高品質&低価格でご提供。創業62年 エンゼル工業株式会社",
+    "url": "https://angel-k.shop-pro.jp/customer/inquiries/new",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "エンゼル工業株式会社 - Facebook Oct 12, 2022 · エンゼル工業 も協賛させていただき、会場で「エンゼルマスクラッ クン」を配らせてもらいました。 弊社社長が始球式を 担当させてもらいました。 気温も高く暑い日ですが、心も熱くなり、本当に良い 試合で感動しました。",
+    "url": "https://www.facebook.com/p/エンゼル工業株式会社-100070865922935/",
+    "pass": 3
+   },
+   {
+    "quote": "エンゼル工業株式会社 - Facebook エンゼル工業株式会社. 3 likes. お客様の困ったお助け企業",
+    "url": "https://www.facebook.com/people/エンゼル工業株式会社/100070865922935/",
+    "pass": 3
+   },
+   {
+    "quote": "【会員企業『エンゼル工業株式会社』さまをご紹介 】 昭和36年創業。 ... 【会員企業『エンゼル工業株式会社』さまをご紹介📺】 昭和36年創業。 マイクロスイッチの製造販売から始まったエンゼル工業株式会社。 今では、太陽電池から電気を取り出すための部品 ジャンクションボックスを主力商品とし、スイッチ、コネクタ、ケーブルなど、手掛けるものは幅広い ...",
+    "url": "https://www.facebook.com/kyotocci/videos/会員企業エンゼル工業株式会社さまをご紹介昭和３６年創業マイクロスイッチの製造販売から始まったエンゼル工業株式会社今では太陽電池から電気を取り出すための部品-ジャ/1742871119870287/",
+    "pass": 3
+   },
+   {
+    "quote": "エンゼル工業株式会社 - 今日はトライアルビジョン様主催の、高校3年... エンゼル工業も協賛させていただき、会場で「エンゼルマスクラックン」を配らせてもらいました。 弊社社長が始球式を担当させてもらいました。 気温も高く暑い日ですが、心も熱くなり、本当に良い試合で感動しました。",
+    "url": "https://www.facebook.com/100070865922935/posts/今日はトライアルビジョン様主催の高校3年生の卒業野球試合に出席させてもらいましたエンゼル工業も協賛させていただき会場でエンゼルマスクラックンを配らせてもらいまし/193260649712798/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.angel-k.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.angel-k.co.jp/category/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.angel-k.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.angel-k.co.jp/category/products/om/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.angel-k.co.jp/category/products/assemblydevices/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.angel-k.co.jp/category/products/harness/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.angel-k.co.jp/category/products/others/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.angel-k.co.jp/facilities/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.angel-k.co.jp/careers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.angel-k.co.jp/category/products/cableaccessories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.angel-k.co.jp/category/products/connector/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.angel-k.co.jp/category/products/junctionbox/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.angel-k.co.jp/category/products/assemblytool/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.angel-k.co.jp/category/products/ordermade/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.angel-k.co.jp/products/%E3%82%A8%E3%83%B3%E3%82%BC%E3%83%AB%E3%83%9E%E3%82%B9%E3%82%AF%E3%83%A9%E3%83%83%E3%82%AF%E3%83%B3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.angel-k.co.jp/products/%E3%83%AA%E3%82%A2%E3%83%AB3d%E3%83%95%E3%82%A3%E3%82%AE%E3%83%A5%E3%82%A2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.angel-k.co.jp/products/%E3%82%A8%E3%83%B3%E3%82%BC%E3%83%AB%E3%83%9E%E3%82%B8%E3%83%83%E3%82%AF%E3%83%91%E3%83%BC%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3-2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.angel-k.co.jp/products/%E3%82%A8%E3%83%B3%E3%82%BC%E3%83%AB%E3%83%9E%E3%82%B9%E3%82%AF%E3%83%A9%E3%83%83%E3%82%AF%E3%83%B3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.angel-k.co.jp/products/%E3%83%AA%E3%82%A2%E3%83%AB3d%E3%83%95%E3%82%A3%E3%82%AE%E3%83%A5%E3%82%A2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.angel-k.co.jp/products/%E3%82%A8%E3%83%B3%E3%82%BC%E3%83%AB%E3%83%9E%E3%82%B8%E3%83%83%E3%82%AF%E3%83%91%E3%83%BC%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3-2/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.angel-k.co.jp/wp-content/uploads/2020/10/sc1.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.angel-k.co.jp/wp-content/uploads/2020/10/sc2.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.angel-k.co.jp/wp-content/uploads/2020/10/sc4.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.angel-k.co.jp/wp-content/uploads/2020/11/leaflet_print_1016m.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.angel-k.co.jp/wp-content/uploads/2020/10/leaflet_print_1016m.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.angel-k.co.jp/asset/img/products_kv.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.angel-k.co.jp/wp-content/uploads/2020/10/%E5%90%84%E7%A8%AE%E6%A9%9F%E5%99%A8%E3%83%BB%E8%A3%BD%E5%93%81%E7%B5%84%E3%81%BF%E7%AB%8B%E3%81%A61.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "http://www.zen.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://angel-k.shop-pro.jp/?mode=f1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://angel-k.shop-pro.jp/?mode=f1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.angel-inc.co.jp/company/profile",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.angel-inc.co.jp/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://angel-k.shop-pro.jp/customer/inquiries/new",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/p/エンゼル工業株式会社-100070865922935/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/people/エンゼル工業株式会社/100070865922935/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kyotocci/videos/会員企業エンゼル工業株式会社さまをご紹介昭和３６年創業マイクロスイッチの製造販売から始まったエンゼル工業株式会社今では太陽電池から電気を取り出すための部品-ジャ/1742871119870287/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/100070865922935/posts/今日はトライアルビジョン様主催の高校3年生の卒業野球試合に出席させてもらいましたエンゼル工業も協賛させていただき会場でエンゼルマスクラックンを配らせてもらいまし/193260649712798/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "エンゼル工業 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.angel-k.co.jp/",
+    "http://www.zen.co.jp/",
+    "https://angel-k.shop-pro.jp/?mode=f1",
+    "https://mono.ipros.com/company/detail/2077759/category/",
+    "https://denken-ec.com/trial/",
+    "https://www.angel-k.co.jp/category/products/assemblydevices/",
+    "https://www.th-angel.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エンゼル工業 会社概要 事業内容",
+   "results": [
+    "https://www.angel-k.co.jp/about/",
+    "https://angel-k.shop-pro.jp/?mode=f1",
+    "https://www.angel-inc.co.jp/company/profile",
+    "https://salesnow.jp/db/companies/jcbk7n4bsw00wgr1",
+    "https://eigyo-mfg.com/service/navi/company/2xCQFtGr2Rjq",
+    "https://www.angel-k.co.jp/",
+    "https://www.angel-inc.co.jp/company"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エンゼル工業 お問い合わせ メール",
+   "results": [
+    "https://www.angel-k.co.jp/contactus/",
+    "https://www.angel-inc.co.jp/contact",
+    "https://angel-k.shop-pro.jp/customer/inquiries/new",
+    "https://www.nihonangel.co.jp/contact/",
+    "https://www.trackenzeru.com/contact",
+    "https://www.angel-k.co.jp/",
+    "https://www.angel-w-u.com/問い合わせ"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com エンゼル工業",
+   "results": [
+    "https://note.com/good_dill292/n/nd37ac70ffc6b",
+    "https://note.com/tousi525/n/ncedb2393b58a",
+    "https://note.com/hydroxide_/n/ne6df5d0ed004",
+    "https://note.com/puririn_flute/n/ncef6bc1938dc",
+    "https://note.com/netshops/n/n08c9baff5c25",
+    "https://note.com/angelkidswear/n/n1e8541c7ff31",
+    "https://note.com/ronjii/n/n171b8f5a7bb3"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com エンゼル工業",
+   "results": [
+    "https://x.com/pqb7WakVra34421/status/2110475060486271192",
+    "https://x.com/heisei_pipekun/status/2125786604002488574",
+    "https://x.com/ZIKKYO9999/status/2103606594693120317",
+    "https://x.com/AngelDINER_",
+    "https://x.com/bht_mitumi",
+    "https://x.com/angelmanjyu",
+    "https://x.com/elts0718/status/1862140236383600877"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com エンゼル工業",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com エンゼル工業",
+   "results": [
+    "https://www.facebook.com/p/エンゼル工業株式会社-100070865922935/",
+    "https://www.facebook.com/people/エンゼル工業株式会社/100070865922935/",
+    "https://www.facebook.com/kyotocci/videos/会員企業エンゼル工業株式会社さまをご紹介昭和３６年創業マイクロスイッチの製造販売から始まったエンゼル工業株式会社今では太陽電池から電気を取り出すための部品-ジャ/1742871119870287/",
+    "https://www.facebook.com/100070865922935/posts/今日はトライアルビジョン様主催の高校3年生の卒業野球試合に出席させてもらいましたエンゼル工業も協賛させていただき会場でエンゼルマスクラックンを配らせてもらいまし/193260649712798/",
+    "https://www.facebook.com/login.php/",
+    "https://www.facebook.com/100070865922935/posts/エンゼルマスクラックンがセブンイレブンで販売中です以前からセブンイレブン山科東野門口町店様で販売頂いてましたが今回このような大きなスペースをお借りして大々的にア/204813258557537/",
+    "https://www.facebook.com/100070865922935/posts/2022京滋マシンツールソリューションフェアーにエンゼルマジックパーテーションを展示させて頂きました工作機器メーカー様が出展されている展示会の休憩スペースに設置/180624074309789/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エンゼル工業 note 社長",
+   "results": [
+    "https://angel-k.shop-pro.jp/?mode=f1",
+    "https://www.youtube.com/watch?v=v1DqYUent6c",
+    "https://www.angel-k.co.jp/news/【京都商工会議所-職員による会員企業紹介動画】/",
+    "https://the-shashi.com/tse/6486/ceo/",
+    "https://kitaishihon.com/company/6486/board-of-director",
+    "https://www.angel-inc.co.jp/company",
+    "https://the-shashi.com/tse/6486/executives/ceo/nakazawa-ryota/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エンゼル工業 X 投稿",
+   "results": [
+    "https://www.angel-k.co.jp/",
+    "https://www.instagram.com/angelkougyo/",
+    "https://www.angel-k.co.jp/category/news/",
+    "https://angel-k.shop-pro.jp/?mode=f1",
+    "https://x.com/pqb7WakVra34421/status/2110475060486271192",
+    "https://x.com/i/status/2077959755121992144",
+    "https://www.instagram.com/p/CuWL1k-L45Z/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式20頁／PDF・画像7件／外部10頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式20頁／PDF・画像7件／外部10頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式20頁／PDF・画像7件／外部10頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式20頁／PDF・画像7件／外部10頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式20頁／PDF・画像7件／外部10頁・検索9回）"
+ }
+}

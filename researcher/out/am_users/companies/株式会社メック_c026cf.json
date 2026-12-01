@@ -1,0 +1,1222 @@
+{
+ "name": "株式会社メック",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T16:04:26.955965+00:00",
+ "official_url": "https://m-mec.com",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役 三宅 正恭",
+    "url": "https://www.m-mec.com/company/info",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒470-0371 愛知県豊田市御船町滝128番地",
+    "url": "https://www.m-mec.com/company/info",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "30名",
+    "url": "https://www.m-mec.com/company/info",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "豊田鉄工株式会社、株式会社FTS、株式会社東海理化、トヨタ紡織株式会社、近藤工業株式会社、",
+    "url": "https://www.m-mec.com/company/info",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "業務内容",
+    "value": "自動車部品試作製造、プレス金型設計製作",
+    "url": "https://www.m-mec.com/company/info",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "株式会社メック| 試作・金型・プレス部品のことなら",
+    "url": "https://www.m-mec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品・型・治具・ゲージおよび号口用プレス金型は",
+    "url": "https://www.m-mec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "量産メーカーでは対応できない、少量号口対応も可能",
+    "url": "https://www.m-mec.com/product",
+    "pass": 1
+   },
+   {
+    "quote": "試作メーカーでNC旋盤を保有している工場は少ないのでは無いでしょうか？",
+    "url": "https://www.m-mec.com/technology_01/processing/technology5",
+    "pass": 1
+   },
+   {
+    "quote": "試作メーカーでNC旋盤を保有している工場は少ないのでは無いでしょうか？",
+    "url": "https://www.m-mec.com/technology/05",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品試作製造、プレス金型設計製作",
+    "url": "https://www.m-mec.com/company/info",
+    "pass": 1
+   },
+   {
+    "quote": "１９７３年の創業以来続けてきたブラウン管検査装置の流れを汲む事業で、１台で多品種のパネルを点灯検査できるというコンセプトの装置開発を得意としています",
+    "url": "https://www.mecc.co.jp/profile/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "株式会社メック| 試作・金型・プレス部品のことなら",
+    "url": "https://www.m-mec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品・型・治具・ゲージおよび号口用プレス金型は",
+    "url": "https://www.m-mec.com/",
+    "pass": 1
+   },
+   {
+    "quote": "CO2ロボット溶接機",
+    "url": "https://www.m-mec.com/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "高精度で製品を加工することが可能なため、金型の製作や検査ゲージの製作に使用致します",
+    "url": "https://www.m-mec.com/technology_01/processing/technology5",
+    "pass": 1
+   },
+   {
+    "quote": "簡易的な検査ゲージや組付け治具であれば、汎用機で加工を行います",
+    "url": "https://www.m-mec.com/technology_01/processing/technology5",
+    "pass": 1
+   },
+   {
+    "quote": "高精度で製品を加工することが可能なため、金型の製作や検査ゲージの製作に使用致します",
+    "url": "https://www.m-mec.com/technology/05",
+    "pass": 1
+   },
+   {
+    "quote": "簡易的な検査ゲージや組付け治具であれば、汎用機で加工を行います",
+    "url": "https://www.m-mec.com/technology/05",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品試作製造、プレス金型設計製作",
+    "url": "https://www.m-mec.com/company/info",
+    "pass": 1
+   },
+   {
+    "quote": "豊田ものづくりブランドに認定（金型反転機【反転くん】）",
+    "url": "https://www.m-mec.com/company/info",
+    "pass": 1
+   },
+   {
+    "quote": "高精度で製品を加工することが可能なため、金型の製作や検査ゲージの製作に使用致します",
+    "url": "https://www.m-mec.com/technology_01/processing",
+    "pass": 1
+   },
+   {
+    "quote": "同シリーズは、半導体を搭載するパッケージ基板の銅表面処理剤として、世界中のパッケージ基板メーカーに広く採用されています",
+    "url": "https://www.mec-co.com/ir/investors/business/",
+    "pass": 3
+   },
+   {
+    "quote": "基板は半導体から発生する熱により温められたり冷やされたりを繰り返すため、銅と樹脂の密着性が弱いと基板が剥がれてしまいます",
+    "url": "https://www.mec-co.com/ir/investors/business/",
+    "pass": 3
+   },
+   {
+    "quote": "石油ショックによる物価上昇で省エネ時代に突入した1973年、福岡県小郡市に医療機器のメンテナンスを行う会社が設立されました",
+    "url": "https://www.mecc.co.jp/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "医療機器のメンテナンス業務、生体現象写込装置の開発",
+    "url": "https://www.mecc.co.jp/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "今後は医療・ヘルスケア向けに特化してまいります",
+    "url": "https://www.mecc.co.jp/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "メック株式会社（以下、メック）は、電子基板や半導体パッケージ基板の製造で用いられる化学薬品の開発・製造・販売を主力とする企業です",
+    "url": "https://note.com/kakuka0904/n/nbcfcfb623d17",
+    "pass": 3
+   },
+   {
+    "quote": "特に半導体を搭載する有機パッケージ基板向けの銅表面処理薬品で世界トップクラスのシェアを持つ企業として知られています",
+    "url": "https://note.com/kakuka0904/n/nbcfcfb623d17",
+    "pass": 3
+   },
+   {
+    "quote": "CZシリーズ: 半導体パッケージ基板向けの超粗化系密着向上剤です",
+    "url": "https://note.com/kakuka0904/n/nbcfcfb623d17",
+    "pass": 3
+   },
+   {
+    "quote": "また、自動車のADAS（先進運転支援）用基板などには初代CZ-8100も引き続き使用されており、自動車の電子化ニーズ拡大に伴いCZ-8101や後述のV-Bondシリーズも車載向けで伸長しています",
+    "url": "https://note.com/kakuka0904/n/nbcfcfb623d17",
+    "pass": 3
+   },
+   {
+    "quote": "以上のように、メックは電子基板の表面処理薬剤を中核とし、半導体パッケージ基板、高密度多層基板、フレキシブル基板、ディスプレイパネルといった幅広い電子材料分野をカバーする製品群を展開しています",
+    "url": "https://note.com/kakuka0904/n/nbcfcfb623d17",
+    "pass": 3
+   },
+   {
+    "quote": "特に今後成長が見込まれる有機半導体パッケージ基板市場や高密度実装基板市場で、メックの薬品は不可欠な存在となっています",
+    "url": "https://note.com/kakuka0904/n/nbcfcfb623d17",
+    "pass": 3
+   },
+   {
+    "quote": "今回は、日本の半導体・電子材料セクターにおいて「利益率が異常に高く、世界シェアを独占している」にもかかわらず、一般の認知度はまだ低いメック（4971）を徹底深掘りします",
+    "url": "https://note.com/loyal_myrtle1528/n/n88d863c0e069",
+    "pass": 3
+   },
+   {
+    "quote": "同社が扱うのは、半導体チップを搭載するパッケージ基板の製造工程で、銅（配線）と樹脂（絶縁材）の密着性を極限まで高める「超粗化（そか）処理剤」などの化学薬品です",
+    "url": "https://note.com/loyal_myrtle1528/n/n88d863c0e069",
+    "pass": 3
+   },
+   {
+    "quote": "本メンバーシップでは、目まぐるしく変化する半導体業界の「今」と「これから」…",
+    "url": "https://note.com/loyal_myrtle1528/n/n88d863c0e069",
+    "pass": 3
+   },
+   {
+    "quote": "半導体パッケージ基板の製造に使用される化学薬品の開発、製造、販売を主な事業とする企業",
+    "url": "https://note.com/fisco_jp/n/n0e70c17e5ccc",
+    "pass": 3
+   },
+   {
+    "quote": "同社の中核をなす技術は、半導体パッケージ基板における銅の表面処理技術であり、物質同士の接合部「界面」に新たな価値を生み出すことで、電子機器の高性能化・小型軽量化に寄与するものだ",
+    "url": "https://note.com/fisco_jp/n/n0e70c17e5ccc",
+    "pass": 3
+   },
+   {
+    "quote": "薬品売上の約3分の2を占める主力製品「CZシリーズ」は、半導体パッケージ基板の銅表面に凹凸を形成し、樹脂との密着性を高める薬品で、高温環境でも剥がれにくい信頼性の高い基板を実現する",
+    "url": "https://note.com/fisco_jp/n/n0e70c17e5ccc",
+    "pass": 3
+   },
+   {
+    "quote": "CZシリーズは、半導体パッケージ基板向けの銅表面処理剤として圧倒的な技術的優位性と信頼性を誇る",
+    "url": "https://note.com/fisco_jp/n/n0e70c17e5ccc",
+    "pass": 3
+   },
+   {
+    "quote": "CZは北米の大手半導体メーカーによる承認を受け、世界中のパッケージ基板メーカーに採用が拡大",
+    "url": "https://note.com/fisco_jp/n/n0e70c17e5ccc",
+    "pass": 3
+   },
+   {
+    "quote": "半導体市場のさらなる拡大や次世代通信ネットワーク（5G/6G）、IoT、AI、自動運転などの進展",
+    "url": "https://note.com/fisco_jp/n/n0e70c17e5ccc",
+    "pass": 3
+   },
+   {
+    "quote": "序章：半導体市場の「知られざる支配者」メック",
+    "url": "https://note.com/paul1211/n/nb415d2ad8bae",
+    "pass": 3
+   },
+   {
+    "quote": "本noteは、東京証券取引所プライム市場に上場するメック株式会社（証券コード：4971）が、なぜ半導体パッケージ基板という最先端分野で「世界シェアほぼ独占」という圧倒的な地位を築き、高収益を上げ続けているのか、その技術的優位性の核心に迫るものです",
+    "url": "https://note.com/paul1211/n/nb415d2ad8bae",
+    "pass": 3
+   },
+   {
+    "quote": "これらの現代技術を支える半導体パッケージは、基板上の金属配線と樹脂の「密着性」という根本的な課題を抱えています",
+    "url": "https://note.com/paul1211/n/nb415d2ad8bae",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "非常に高精度で作られており、製品のはめ合いは±0.01で管理",
+    "url": "https://www.m-mec.com/product",
+    "pass": 1
+   },
+   {
+    "quote": "1.) 得意先要望にプラスαした良い製品を提供し長期発展をはかる",
+    "url": "https://www.m-mec.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "高精度で製品を加工することが可能なため、金型の製作や検査ゲージの製作に使用致します",
+    "url": "https://www.m-mec.com/technology_01/processing/technology5",
+    "pass": 1
+   },
+   {
+    "quote": "製品の特性を理解し、NC機・汎用機の使い分けを行います",
+    "url": "https://www.m-mec.com/technology_01/processing/technology5",
+    "pass": 1
+   },
+   {
+    "quote": "弊社が保有している3Dスキャナーを用いて実在している製品や治工具を造形する事が出来ます",
+    "url": "https://www.m-mec.com/technology_01/processing/technology5",
+    "pass": 1
+   },
+   {
+    "quote": "まだ実在しない物であっても金属加工で培われた技術を発揮し軽量で高精度、120℃の熱や外部からの衝撃や圧力にも強い製品をCADで設計し製作する技術力があります",
+    "url": "https://www.m-mec.com/technology_01/processing/technology5",
+    "pass": 1
+   },
+   {
+    "quote": "アルミやステンレスとの複合製品も製作可能で様々なバリエーションの中からお客様に選んで頂くことが出来ます",
+    "url": "https://www.m-mec.com/technology_01/processing/technology5",
+    "pass": 1
+   },
+   {
+    "quote": "ワイヤー加工機で作業する時って、ワークから製品が落ちそうで怖くないですか？",
+    "url": "https://www.m-mec.com/original-waiya",
+    "pass": 1
+   },
+   {
+    "quote": "高精度で製品を加工することが可能なため、金型の製作や検査ゲージの製作に使用致します",
+    "url": "https://www.m-mec.com/technology/05",
+    "pass": 1
+   },
+   {
+    "quote": "製品の特性を理解し、NC機・汎用機の使い分けを行います",
+    "url": "https://www.m-mec.com/technology/05",
+    "pass": 1
+   },
+   {
+    "quote": "弊社が保有している3Dスキャナーを用いて実在している製品や治工具を造形する事が出来ます",
+    "url": "https://www.m-mec.com/technology/05",
+    "pass": 1
+   },
+   {
+    "quote": "まだ実在しない物であっても金属加工で培われた技術を発揮し軽量で高精度、120℃の熱や外部からの衝撃や圧力にも強い製品をCADで設計し製作する技術力があります",
+    "url": "https://www.m-mec.com/technology/05",
+    "pass": 1
+   },
+   {
+    "quote": "アルミやステンレスとの複合製品も製作可能で様々なバリエーションの中からお客様に選んで頂くことが出来ます",
+    "url": "https://www.m-mec.com/technology/05",
+    "pass": 1
+   },
+   {
+    "quote": "高精度で製品を加工することが可能なため、金型の製作や検査ゲージの製作に使用致します",
+    "url": "https://www.m-mec.com/technology_01/processing",
+    "pass": 1
+   },
+   {
+    "quote": "当社の製品は、さまざまな電子機器に使用される電子基板・部品の信頼性向上や生産効率向上等に役立っています",
+    "url": "https://www.mec-co.com/ir/investors/business/",
+    "pass": 3
+   },
+   {
+    "quote": "CZシリーズは、密着向上技術を使用した製品の一つで、当社の薬品売上の約6割を占める主力製品です",
+    "url": "https://www.mec-co.com/ir/investors/business/",
+    "pass": 3
+   },
+   {
+    "quote": "これを防いでいるのが当社製品CZシリーズです",
+    "url": "https://www.mec-co.com/ir/investors/business/",
+    "pass": 3
+   },
+   {
+    "quote": "この装置を皮切りに、国内外のブラウン管工場に次々と製品を送り込むことになり、当社の礎が築かれることとなりました",
+    "url": "https://www.mecc.co.jp/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "当社はこれからも独自の技術で、当社にしかできない製品を市場に提供し、社会に貢献してまいります",
+    "url": "https://www.mecc.co.jp/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "実は分からないことだらけなのですが、当社の技術者たちに、製品を作り出すときには、「しっかりとお客様の声を聞こう",
+    "url": "https://www.mecc.co.jp/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "取り扱い製品は大きく分けて「薬品」「機械」「資材」「その他」の4種ですが、売上の約95％は薬品事業が占めています",
+    "url": "https://note.com/kakuka0904/n/nbcfcfb623d17",
+    "pass": 3
+   },
+   {
+    "quote": "製品ラインナップ: メックのコア技術は、**「界面価値創造技術」**と称する表面処理・密着性向上・微細配線形成の技術群であり、これらを応用した薬品群が事業の柱です",
+    "url": "https://note.com/kakuka0904/n/nbcfcfb623d17",
+    "pass": 3
+   },
+   {
+    "quote": "主力製品は以下のように用途分野ごとにシリーズ化されています ：",
+    "url": "https://note.com/kakuka0904/n/nbcfcfb623d17",
+    "pass": 3
+   },
+   {
+    "quote": "CZシリーズはメックの看板製品であり、薬品売上全体の約3分の2（約66％）を占めています",
+    "url": "https://note.com/kakuka0904/n/nbcfcfb623d17",
+    "pass": 3
+   },
+   {
+    "quote": "さらに第3世代として、新製品の「CZ-8201」「CZ-8401」も開発されており、5G通信やアンテナ一体型パッケージ（AiP）など新たな用途向けに採用が進んでいます",
+    "url": "https://note.com/kakuka0904/n/nbcfcfb623d17",
+    "pass": 3
+   },
+   {
+    "quote": "その他の製品・技術: メックは電子基板用薬品以外にも、薬品処理装置や各種前後処理装置などの電子基板用機械設備、および銅箔・ドライフィルムレジストなどの電子基板用資材の提供も手掛けています",
+    "url": "https://note.com/kakuka0904/n/nbcfcfb623d17",
+    "pass": 3
+   },
+   {
+    "quote": "以上のように、メックは電子基板の表面処理薬剤を中核とし、半導体パッケージ基板、高密度多層基板、フレキシブル基板、ディスプレイパネルといった幅広い電子材料分野をカバーする製品群を展開しています",
+    "url": "https://note.com/kakuka0904/n/nbcfcfb623d17",
+    "pass": 3
+   },
+   {
+    "quote": "実際、同社は電子基板・部品向け市場のニーズを先取りし、IoTやAI、自動運転といった成長分野向けの高密度・高信頼性基板用製品や、スマートフォン・タブレットのディスプレイ製造用薬品の開発に注力しています",
+    "url": "https://note.com/kakuka0904/n/nbcfcfb623d17",
+    "pass": 3
+   },
+   {
+    "quote": "将来的に5G/6G通信やAI用途で要求される高速・低損失基板への対応技術（後述の無粗化技術など）も開発中であり、成長市場に向けた製品ポートフォリオを強化しています",
+    "url": "https://note.com/kakuka0904/n/nbcfcfb623d17",
+    "pass": 3
+   },
+   {
+    "quote": "製品としては、薬品、機械、資材、その他と4つの種別を取り扱っているが、",
+    "url": "https://note.com/fisco_jp/n/n0e70c17e5ccc",
+    "pass": 3
+   },
+   {
+    "quote": "薬品売上の約3分の2を占める主力製品「CZシリーズ」は、半導体パッケージ基板の銅表面に凹凸を形成し、樹脂との密着性を高める薬品で、高温環境でも剥がれにくい信頼性の高い基板を実現する",
+    "url": "https://note.com/fisco_jp/n/n0e70c17e5ccc",
+    "pass": 3
+   },
+   {
+    "quote": "製品別では、",
+    "url": "https://note.com/fisco_jp/n/n0e70c17e5ccc",
+    "pass": 3
+   },
+   {
+    "quote": "なぜ同社の主力製品は、競合の追随を許さない「絶対的な信頼性」を誇るのか",
+    "url": "https://note.com/paul1211/n/nb415d2ad8bae",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "樹脂や3Dプリンターでの検査ゲージも製作も可能です",
+    "url": "https://www.m-mec.com/product",
+    "pass": 1
+   },
+   {
+    "quote": "銅表面を少し溶かしザラザラに加工することで、独特な凹凸形状を作り出し、銅と樹脂との密着性を高め、パッケージ基板の信頼性向上に貢献しています",
+    "url": "https://www.mec-co.com/ir/investors/business/",
+    "pass": 3
+   },
+   {
+    "quote": "基板は半導体から発生する熱により温められたり冷やされたりを繰り返すため、銅と樹脂の密着性が弱いと基板が剥がれてしまいます",
+    "url": "https://www.mec-co.com/ir/investors/business/",
+    "pass": 3
+   },
+   {
+    "quote": "銅表面に微細な凹凸（ザラザラ）を形成し、樹脂との密着性を飛躍的に高める薬品で、高温環境下でも層剥がれしにくい信頼性の高い基板実装を可能にします",
+    "url": "https://note.com/kakuka0904/n/nbcfcfb623d17",
+    "pass": 3
+   },
+   {
+    "quote": "主に従来型のプリント基板（FR-4など）や中～低層数のビルドアップ基板で、内層銅と絶縁樹脂の密着性を確保・向上するために用いられます",
+    "url": "https://note.com/kakuka0904/n/nbcfcfb623d17",
+    "pass": 3
+   },
+   {
+    "quote": "液晶ディスプレイパネル等で使われる樹脂フィルム上のCOF（Chip on Film）回路形成に広く用いられており、フラットパネルディスプレイ分野ではデファクトスタンダードとなっています",
+    "url": "https://note.com/kakuka0904/n/nbcfcfb623d17",
+    "pass": 3
+   },
+   {
+    "quote": "異種金属が共存する場合に銅だけを選択的に溶解除去し、他の金属や樹脂は侵さないという高度な表面処理技術で、接着剤や溶剤を使わずに金属と樹脂を接合するメック独自のプロセス（後述のアマルファ技術を含む）にも応用されています",
+    "url": "https://note.com/kakuka0904/n/nbcfcfb623d17",
+    "pass": 3
+   },
+   {
+    "quote": "加えて、**「アマルファ（Amalpha）」**という独自の樹脂-金属直接接合技術を保有しており、接着剤を介さずに樹脂と金属を強固に結合させる表面処理プロセスを開発しています",
+    "url": "https://note.com/kakuka0904/n/nbcfcfb623d17",
+    "pass": 3
+   },
+   {
+    "quote": "同社が扱うのは、半導体チップを搭載するパッケージ基板の製造工程で、銅（配線）と樹脂（絶縁材）の密着性を極限まで高める「超粗化（そか）処理剤」などの化学薬品です",
+    "url": "https://note.com/loyal_myrtle1528/n/n88d863c0e069",
+    "pass": 3
+   },
+   {
+    "quote": "薬品売上の約3分の2を占める主力製品「CZシリーズ」は、半導体パッケージ基板の銅表面に凹凸を形成し、樹脂との密着性を高める薬品で、高温環境でも剥がれにくい信頼性の高い基板を実現する",
+    "url": "https://note.com/fisco_jp/n/n0e70c17e5ccc",
+    "pass": 3
+   },
+   {
+    "quote": "1990年代半ば、基板材料がセラミックからオーガニック樹脂へと移行する中で顕在化した「銅と樹脂の剥がれ」問題に対し、同社が開発していた薬品CZが有効であることが判明、問題解決の決定打となった",
+    "url": "https://note.com/fisco_jp/n/n0e70c17e5ccc",
+    "pass": 3
+   },
+   {
+    "quote": "これらの現代技術を支える半導体パッケージは、基板上の金属配線と樹脂の「密着性」という根本的な課題を抱えています",
+    "url": "https://note.com/paul1211/n/nb415d2ad8bae",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "樹脂や3Dプリンターでの検査ゲージも製作も可能です",
+    "url": "https://www.m-mec.com/product",
+    "pass": 1
+   },
+   {
+    "quote": "AMADA : SPH-30",
+    "url": "https://www.m-mec.com/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンター",
+    "url": "https://www.m-mec.com/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "3D レーザープログラム CAM",
+    "url": "https://www.m-mec.com/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "ワイヤープログラム 2D CADCAM",
+    "url": "https://www.m-mec.com/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "産業用3Dプリンター",
+    "url": "https://www.m-mec.com/technology_01/processing/technology5",
+    "pass": 1
+   },
+   {
+    "quote": "弊社が保有している3Dスキャナーを用いて実在している製品や治工具を造形する事が出来ます",
+    "url": "https://www.m-mec.com/technology_01/processing/technology5",
+    "pass": 1
+   },
+   {
+    "quote": "産業用3Dプリンター",
+    "url": "https://www.m-mec.com/technology/05",
+    "pass": 1
+   },
+   {
+    "quote": "弊社が保有している3Dスキャナーを用いて実在している製品や治工具を造形する事が出来ます",
+    "url": "https://www.m-mec.com/technology/05",
+    "pass": 1
+   },
+   {
+    "quote": "産業用3Dプリンター「Markforged」を導入",
+    "url": "https://www.m-mec.com/company/info",
+    "pass": 1
+   },
+   {
+    "quote": "加えて、**「アマルファ（Amalpha）」**という独自の樹脂-金属直接接合技術を保有しており、接着剤を介さずに樹脂と金属を強固に結合させる表面処理プロセスを開発しています",
+    "url": "https://note.com/kakuka0904/n/nbcfcfb623d17",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社概要・沿革 | メック株式会社 — 〒660-0822 兵庫県尼崎市杭瀬南新町3丁目4番1号 TEL. 06-6401-8160（代表） 主な事業内容 電子基板・部品製造用薬品の開発、製造販売及び、機械装置、各種資材の販売 設立年月日 1969年5月1日 資本金 594,142,400円 上場市場 東京証券取引所プライム市場（証券コード ...",
+    "url": "https://www.mec-co.com/company/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "メックの事業 | メック ... - メック株式会社 — メックの事業 メックは創業以来、電子基板・部品製造用薬品の開発、製造、販売を主な事業としています。 社名の由来は、「機械（Machinery)」＋「電子（Electronics）」＋「化学（Chemistry）」＝MEC（メック）です。",
+    "url": "https://www.mec-co.com/ir/investors/business/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 株式会社メック_総合会社概要 – 株式会社メック / MEC GROUP会社概要 | 株式会社メック会社概要｜シート・フィルム検査装置のメックメック株式会社 会社概要 - mec.co — 当時の従業員はわずか3人。 これがメックの始まりです。 やがて、メンテナンスの傍らで開発していた「生体現象写込装置」を完成。 この装置は長い間、全国の多くの病院で活躍しました。 企業理念 会社概要 沿革 アクセス セキュリティ アクション グループ会社 事業内容 事業内容紹介 医学評価センター その他 サステナビリティ お知らせ プレスリリース お問い合わせ 社員採用情報 メッセージ 部署紹介 環境・研修・制度 よくある質問 一般 ... 電気施工管理技士 1級 第一種電気工事士,第二種電気工事士 その他多数資格所持 事業内容 化学プラント設備の設計、施工管理、点検整備、保守管理及び設備機",
+    "url": "https://www.mecc.co.jp/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 – 株式会社メック / MEC GROUP会社概要 | 株式会社メック会社概要｜シート・フィルム検査装置のメックメック株式会社 会社概要 - mec.co — 企業理念 会社概要 沿革 アクセス セキュリティ アクション グループ会社 事業内容 事業内容紹介 医学評価センター その他 サステナビリティ お知らせ プレスリリース お問い合わせ 社員採用情報 メッセージ 部署紹介 環境・研修・制度 よくある質問 一般 ... 電気施工管理技士 1級 第一種電気工事士,第二種電気工事士 その他多数資格所持 事業内容 化学プラント設備の設計、施工管理、点検整備、保守管理及び設備機器･部品の販売 取引銀行 香川銀行、三菱UFJ銀行、日本政策金融公庫 反面、この自然に恵まれた地球において、経済発展と共に悪化する地球環境を憂慮し、次世代に対する責任として環境の保全が最重要課題であることを強く認",
+    "url": "https://www.gomec.co.jp/corporate/profile",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 株式会社メック — 電気施工管理技士 1級 第一種電気工事士,第二種電気工事士 その他多数資格所持 事業内容 化学プラント設備の設計、施工管理、点検整備、保守管理及び設備機器･部品の販売 取引銀行 香川銀行、三菱UFJ銀行、日本政策金融公庫",
+    "url": "http://www.mec-j.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | メック株式会社 — まれにお返事を差し上げる中で「アドレスエラー」で返信できない場合がございます。 お問い合わせの際アドレスを今一度ご確認ください。 お問い合わせが完了しますと、お問い合わせ記録メールを自動送信いたします。",
+    "url": "https://www.mec-co.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問合わせ – 株式会社メック / MEC GROUP — その他 サステナビリティ お知らせ プレスリリース お問い合わせ 社員採用情報 メッセージ 部署紹介 環境・研修・制度 よくある質問 一般社員 募集要項 中途社員 募集要項 医師採用情報 募集要項 大阪校 採用情報 医学生アルバイト X YouTube Instagram Privacy Policy",
+    "url": "https://www.gomec.co.jp/corporate/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社メック — お問い合わせ ホームページをご利用いただきありがとうございます。 弊社についてご意見・ご不明な点などがございましたら、下記までご連絡頂きます様お願いします。 TEL・FAX・MAIL TEL 0877-85-3363（平日 8:30～17:30） FAX 0877-85-3364 0877-63-3388 (船舶専用) MAIL ...",
+    "url": "http://www.mec-j.co.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社メック_放送機器 — お問い合わせ この度は株式会社メックのホームページをご覧いただき有難うございます。 以下の番号にご連絡いただくか、下記のフォームからお問い合わせください。 （営業時間：午前9時から午後5時まで） お電話・FAXでのお問い合わせ TEL:0942-41-2101 FAX ...",
+    "url": "https://www.mecc.co.jp/broadcast/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社メック_総合 — お問い合わせ 株式会社メックのホームページをご覧いただきありがとうございます。 お電話またはフォームよりお気軽にお問い合わせください。 （営業時間：9:00〜17:00） お電話・FAXでのお問い合わせ TEL: 0942-72-7266 / FAX: 0942-73-3545",
+    "url": "https://www.mecc.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "業務でのお問い合わせの場合は「社名・団体名」「部署名」は必ずご記入下さい",
+    "url": "https://www.mec-co.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせの際アドレスを今一度ご確認ください",
+    "url": "https://www.mec-co.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせが完了しますと、お問い合わせ記録メールを自動送信いたします",
+    "url": "https://www.mec-co.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ記録メールが届かない場合は次の項目をご覧ください",
+    "url": "https://www.mec-co.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "（特定アドレス以外からのメールを受信拒否していませんか？ / メールアドレスに誤りはございませんか？）",
+    "url": "https://www.mec-co.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "ドメイン指定受信を設定している方は「@mec-np.com」からのメールを受信可能にご設定ください",
+    "url": "https://www.mec-co.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "その他、メックに関するお問い合わせ",
+    "url": "https://www.gomec.co.jp/corporate/contact",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "メック（4971）詳報：事業概要と成長見通し｜ようじ Nov 9, 2025 · 以上のように、メックは電子基板の表面処理薬剤を中核とし、半導体パッケージ基板、高密度多層基板、フレキシブル基板、ディスプレイパネルといった幅広い電子材料分野をカバーする製品群を展開しています。",
+    "url": "https://note.com/kakuka0904/n/nbcfcfb623d17",
+    "pass": 3
+   },
+   {
+    "quote": "【メック（4971）】パッケージ基板の隠れた支配者〜あら利62%のバケモ... Jul 13, 2026 · 今回は、日本の半導体・電子材料セクターにおいて「利益率が異常に高く、世界シェアを独占している」にもかかわらず、一般の認知度はまだ低いメック（4971）を徹底深掘りします。",
+    "url": "https://note.com/loyal_myrtle1528/n/n88d863c0e069",
+    "pass": 3
+   },
+   {
+    "quote": "【取材レポート】メック：電子基板の銅表面処理剤で世界トップシェア... Aug 13, 2025 · メックは、半導体パッケージ基板の製造に使用される化学薬品の開発、製造、販売を主な事業とする企業である。 製品としては、薬品、機械、資材、その他と4つの種別を取り扱っているが、薬品が全売上高の約95％を占めている。",
+    "url": "https://note.com/fisco_jp/n/n0e70c17e5ccc",
+    "pass": 3
+   },
+   {
+    "quote": "なぜメック（4971）の牙城は崩れないのか？銅の「界面」を制する化学... Nov 5, 2025 · 1990年代、メックはこの課題をある化学薬品で解決し、業界のデファクトスタンダードとなりました 。 しかし、なぜ発売から四半世紀以上が経過した今も、競合他社はその牙城を崩せないのでしょうか？",
+    "url": "https://note.com/paul1211/n/nb415d2ad8bae",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "メック（4971）詳報：事業概要と成長見通し｜ようじ",
+    "url": "https://note.com/kakuka0904/n/nbcfcfb623d17",
+    "pass": 3
+   },
+   {
+    "quote": "メック（4971）詳報：事業概要と成長見通し",
+    "url": "https://note.com/kakuka0904/n/nbcfcfb623d17",
+    "pass": 3
+   },
+   {
+    "quote": "メック株式会社（以下、メック）は、電子基板や半導体パッケージ基板の製造で用いられる化学薬品の開発・製造・販売を主力とする企業です 。取り扱い製品は大きく分けて「薬品」「機械」「資材」「その他」の4種ですが、売上の約95％は薬品事業が占めています 。本社は兵庫県尼崎市にあり、電子基板用薬品の分野でグローバル展開を行っています。特に半導体を搭載する有機パッケージ基板向けの銅表面処理薬品で世界トップクラスのシェアを持つ企業として知られています 。",
+    "url": "https://note.com/kakuka0904/n/nbcfcfb623d17",
+    "pass": 3
+   },
+   {
+    "quote": "製品ラインナップ: メックのコア技術は、**「界面価値創造技術」**と称する表面処理・密着性向上・微細配線形成の技術群であり、これらを応用した薬品群が事業の柱です 。主力製品は以下のように用途分野ごとにシリーズ化されています ：",
+    "url": "https://note.com/kakuka0904/n/nbcfcfb623d17",
+    "pass": 3
+   },
+   {
+    "quote": "CZシリーズ: 半導体パッケージ基板向けの超粗化系密着向上剤です。銅表面に微細な凹凸（ザラザラ）を形成し、樹脂との密着性を飛躍的に高める薬品で、高温環境下でも層剥がれしにくい信頼性の高い基板実装を可能にします 。ブランド名「CZ」は「Copper Zarazara（銅をザラザラにする）」に由来し、その名の通り銅表面を粗化処理することで密着度を向上させる独自技術です 。CZシリーズはメックの看板製品であり、薬品売上全体の約3分の2（約66％）を占めています 。現在の主力薬剤は第2世代の「CZ-8101」で、PC・サーバー・スマートフォン向けのパッケージ基板製造に幅広く採用されています 。また、自動車のADAS（先進運転支援）用基板などには初代CZ-8100も引き続き使用されており、自動車の電子化ニーズ拡大に伴いCZ-8101や後述のV-Bondシリーズも車載向けで伸長しています 。さらに第3",
+    "url": "https://note.com/kakuka0904/n/nbcfcfb623d17",
+    "pass": 3
+   },
+   {
+    "quote": "V-Bondシリーズ: 多層プリント配線板向けの密着向上剤です 。主に従来型のプリント基板（FR-4など）や中～低層数のビルドアップ基板で、内層銅と絶縁樹脂の密着性を確保・向上するために用いられます。車載電子機器、衛星通信デバイス、スマートフォンのメインボードなど、幅広い用途で活用されており、CZシリーズほどの粗化を必要としない場合に適した薬品です 。近年では車載用電子部品や通信インフラ向けなどで需要が増加しており、メックは2025年にV-Bondシリーズの売上拡大を見込んでいます 。",
+    "url": "https://note.com/kakuka0904/n/nbcfcfb623d17",
+    "pass": 3
+   },
+   {
+    "quote": "EXEシリーズ: フレキシブル基板向けの異方性エッチング剤で、微細配線形成を実現する薬品です 。液晶ディスプレイパネル等で使われる樹脂フィルム上のCOF（Chip on Film）回路形成に広く用いられており、フラットパネルディスプレイ分野ではデファクトスタンダードとなっています 。EXEシリーズに代表される微細配線技術によって、ディスプレイ用配線パターンを高精度に加工できるため、LCDテレビの生産台数が同社業績に影響を与えるほど普及しています 。2018年以降はスマートフォンなどモバイル機器向けのフレキ基板にもこの技術が浸透し始めました 。EXEシリーズは配線パターンの精度向上と製造コスト低減を両立できることから、フレキ基板製造に不可欠な薬品となっており、薬品売上全体の約20％前後を占めています 。同シリーズの粗利率は非常に高く、約80％にも達するとも報じられています 。",
+    "url": "https://note.com/kakuka0904/n/nbcfcfb623d17",
+    "pass": 3
+   },
+   {
+    "quote": "SFシリーズ: こちらもフレキシブル基板向けの薬品で、選択エッチング用の銅除去剤に分類されます 。異種金属が共存する場合に銅だけを選択的に溶解除去し、他の金属や樹脂は侵さないという高度な表面処理技術で、接着剤や溶剤を使わずに金属と樹脂を接合するメック独自のプロセス（後述のアマルファ技術を含む）にも応用されています 。この技術はスマートフォンやタブレットのタッチセンサーパネル製造工程でも採用されており、例えばiPhoneやiPadのタッチパネル製造にメックの薬品が使われています 。",
+    "url": "https://note.com/kakuka0904/n/nbcfcfb623d17",
+    "pass": 3
+   },
+   {
+    "quote": "【メック（4971）】パッケージ基板の隠れた支配者〜あら利62%のバケモノ薬品メーカーがAI・ガラス基板革命で大化けする全貌〜｜Semiconductor Geek",
+    "url": "https://note.com/loyal_myrtle1528/n/n88d863c0e069",
+    "pass": 3
+   },
+   {
+    "quote": "【メック（4971）】パッケージ基板の隠れた支配者〜あら利62%のバケモノ薬品メーカーがAI・ガラス基板革命で大化けする全貌〜",
+    "url": "https://note.com/loyal_myrtle1528/n/n88d863c0e069",
+    "pass": 3
+   },
+   {
+    "quote": "今回は、日本の半導体・電子材料セクターにおいて「利益率が異常に高く、世界シェアを独占している」にもかかわらず、一般の認知度はまだ低いメック（4971）を徹底深掘りします。",
+    "url": "https://note.com/loyal_myrtle1528/n/n88d863c0e069",
+    "pass": 3
+   },
+   {
+    "quote": "直近の2025年12月期決算では、売上高209億円（前年比+14.9%）、営業利益57億円（同+26.0%）を叩き出し、過去最高益を更新。続く中計期間（〜2027年12月期）に向けても、生成AIサーバー向けFC-BGA基板の多層化・大型化特需を背景に、売上目標を250億円へ上方修正するなど爆発的な成長フェーズに突入しています。",
+    "url": "https://note.com/loyal_myrtle1528/n/n88d863c0e069",
+    "pass": 3
+   },
+   {
+    "quote": "1. 会社概要：兵庫から世界を動かす「界面コントロールのスペシャリスト」",
+    "url": "https://note.com/loyal_myrtle1528/n/n88d863c0e069",
+    "pass": 3
+   },
+   {
+    "quote": "メックは1969年、兵庫県尼崎市で誕生した電子基板・部品製造用薬品の専門メーカーです。現在も兵庫県に本社を置き、台湾、中国、タイ、ヨーロッパなどにグローバル展開しています。",
+    "url": "https://note.com/loyal_myrtle1528/n/n88d863c0e069",
+    "pass": 3
+   },
+   {
+    "quote": "同社が扱うのは、半導体チップを搭載するパッケージ基板の製造工程で、銅（配線）と樹脂（絶縁材）の密着性を極限まで高める「超粗化（そか）処理剤」などの化学薬品です。",
+    "url": "https://note.com/loyal_myrtle1528/n/n88d863c0e069",
+    "pass": 3
+   },
+   {
+    "quote": "一見すると地味な薬品会社ですが、その技術力はファウンドリ世界最大手のTSMCを巻き込む生成AIエコシステム、そして日本のイビデンや新光電気工業、さらには台湾の欣興電子（Unimicron）といった世界最高峰のパッケージ基板メーカーの「絶対基準」として深く組み込まれています。",
+    "url": "https://note.com/loyal_myrtle1528/n/n88d863c0e069",
+    "pass": 3
+   },
+   {
+    "quote": "【取材レポート】メック：電子基板の銅表面処理剤で世界トップシェア、超微細加工ニーズに応える界面技術のパイオニア｜FISCO",
+    "url": "https://note.com/fisco_jp/n/n0e70c17e5ccc",
+    "pass": 3
+   },
+   {
+    "quote": "【取材レポート】メック：電子基板の銅表面処理剤で世界トップシェア、超微細加工ニーズに応える界面技術のパイオニア",
+    "url": "https://note.com/fisco_jp/n/n0e70c17e5ccc",
+    "pass": 3
+   },
+   {
+    "quote": "半導体パッケージ基板の製造に使用される化学薬品の開発、製造、販売を主な事業とする企業",
+    "url": "https://note.com/fisco_jp/n/n0e70c17e5ccc",
+    "pass": 3
+   },
+   {
+    "quote": "である。製品としては、薬品、機械、資材、その他と4つの種別を取り扱っているが、",
+    "url": "https://note.com/fisco_jp/n/n0e70c17e5ccc",
+    "pass": 3
+   },
+   {
+    "quote": "を占めている。また、海外売上高比率は、日本国内の代理店経由による韓国の顧客への販売も含めると、約80％に及ぶ。",
+    "url": "https://note.com/fisco_jp/n/n0e70c17e5ccc",
+    "pass": 3
+   },
+   {
+    "quote": "同社の中核をなす技術は、半導体パッケージ基板における銅の表面処理技術であり、物質同士の接合部「界面」に新たな価値を生み出すことで、電子機器の高性能化・小型軽量化に寄与するものだ。",
+    "url": "https://note.com/fisco_jp/n/n0e70c17e5ccc",
+    "pass": 3
+   },
+   {
+    "quote": "出典：同社「2025年12月期第1四半期決算説明会資料」",
+    "url": "https://note.com/fisco_jp/n/n0e70c17e5ccc",
+    "pass": 3
+   },
+   {
+    "quote": "薬品売上の約3分の2を占める主力製品「CZシリーズ」は、半導体パッケージ基板の銅表面に凹凸を形成し、樹脂との密着性を高める薬品で、高温環境でも剥がれにくい信頼性の高い基板を実現する。また、薬品売上の約20％を占めるエッチング剤（EXEシリーズなど）は、フレキシブル基板の微細配線形成に不可欠な薬品で、配線パターンの精度向上と製造コストの低減を両立する。",
+    "url": "https://note.com/fisco_jp/n/n0e70c17e5ccc",
+    "pass": 3
+   },
+   {
+    "quote": "なぜメック（4971）の牙城は崩れないのか？銅の「界面」を制する化学メーカーの技術的モート｜パウロ",
+    "url": "https://note.com/paul1211/n/nb415d2ad8bae",
+    "pass": 3
+   },
+   {
+    "quote": "なぜメック（4971）の牙城は崩れないのか？銅の「界面」を制する化学メーカーの技術的モート",
+    "url": "https://note.com/paul1211/n/nb415d2ad8bae",
+    "pass": 3
+   },
+   {
+    "quote": "序章：半導体市場の「知られざる支配者」メック",
+    "url": "https://note.com/paul1211/n/nb415d2ad8bae",
+    "pass": 3
+   },
+   {
+    "quote": "本noteは、東京証券取引所プライム市場に上場するメック株式会社（証券コード：4971）が、なぜ半導体パッケージ基板という最先端分野で「世界シェアほぼ独占」という圧倒的な地位を築き、高収益を上げ続けているのか、その技術的優位性の核心に迫るものです。",
+    "url": "https://note.com/paul1211/n/nb415d2ad8bae",
+    "pass": 3
+   },
+   {
+    "quote": "AIプロセッサ、5G通信、データセンター。これらの現代技術を支える半導体パッケージは、基板上の金属配線と樹脂の「密着性」という根本的な課題を抱えています。1990年代、メックはこの課題をある化学薬品で解決し、業界のデファクトスタンダードとなりました 。",
+    "url": "https://note.com/paul1211/n/nb415d2ad8bae",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、なぜ発売から四半世紀以上が経過した今も、競合他社はその牙城を崩せないのでしょうか？",
+    "url": "https://note.com/paul1211/n/nb415d2ad8bae",
+    "pass": 3
+   },
+   {
+    "quote": "本有料noteでは、この「知られざる支配者」の強さの秘密を、その核心技術、市場戦略、そして未来への布石という多角的な視点から徹底的に解明します。",
+    "url": "https://note.com/paul1211/n/nb415d2ad8bae",
+    "pass": 3
+   },
+   {
+    "quote": "なぜ同社の主力製品は、競合の追随を許さない「絶対的な信頼性」を誇るのか。その技術的優位性の源泉を深掘りします。",
+    "url": "https://note.com/paul1211/n/nb415d2ad8bae",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "メック ┃ 海外生活19年目 (@MekPiisua) / X 現在 南米 パラグアイ │ ラッパー │ YouTuber : チャンネル登録者数 36,000人 │ 1980 東京生まれ │ バツイチ 子無し │ ADHD + ASD 合併症 │ お問い合わせは DMではなく mekpiisua@gmail.com にお願い致します。",
+    "url": "https://x.com/MekPiisua",
+    "pass": 3
+   },
+   {
+    "quote": "医学教育支援 メック (@mec__official) / X 全国の医学生・医師国家試験受験生の皆さまをサポートする企業、メックの公式アカウントです。 医師国家試験、CBT、その他試験情報、メック模試、MEC Net.など各種サービスや医学英語の無料コンテンツなどの情報をお届けします。 医学生全力応援！",
+    "url": "https://x.com/mec__official",
+    "pass": 3
+   },
+   {
+    "quote": "C-MECシーメック（医学生・医師のキャリアアップをサポート） (@MEC95... 医学生・医師のキャリアアップをサポートするC-MECシーメックのアカウントです。 医師のための試験対策・教育動画配信サイトアカウント：@Doctors_Study",
+    "url": "https://x.com/MEC95856945",
+    "pass": 3
+   },
+   {
+    "quote": "医学教育支援 メック on X: \" メック直前講座 配信開始！ 本日「国試... 📣メック直前講座 配信開始！ 本日「国試サマライズ メジャー」の【消化器】が配信開始しました！ 🎥 購入はMEC Net.から https://t.co/VK9yBhtQQS 今後も各講座を順次配信！ 次回は【内分泌代謝】11/5（木）に配信予定です。",
+    "url": "https://x.com/mec__official/status/2115352871797719390",
+    "pass": 3
+   },
+   {
+    "quote": "meck（メック） on X: \"#原作の隣に自分の作品を貼る\" Apr 13, 2026 · Post Log inSign up Post meck（メック） on X: \"#原作の隣に自分の作品を貼る\" meck（メック） @meck0210 #原作の隣に自分の作品を貼る",
+    "url": "https://x.com/meck0210/status/2043695830776061956",
+    "pass": 3
+   },
+   {
+    "quote": "meck（メック） on X: \"私のXの投稿から感じられる人間性を、文字を使... Nov 20, 2026 · 私のXの投稿から感じられる人間性を、文字を使わず1枚の画像で表して下さい。 あなたの偏見を全力で投影してください。 【結果】 は？ Made with Grok Imagine Make your own 3:42 PM · Nov 20, 2026 · 143",
+    "url": "https://x.com/meck0210/status/2123804132826030285",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "メック株式会社 | Ichikawa-shi Chiba - Facebook Jul 18, 2026 · メック株式会社, Ichikawa-shi. 28 likes · 19 were here. 千葉県市川市で無電極UVランプシステムおよび産業用自動機械等を製造し",
+    "url": "https://www.facebook.com/メック株式会社-1583371705253815/",
+    "pass": 3
+   },
+   {
+    "quote": "メック株式会社 | Ichikawa-shi Chiba - Facebook おはようございます。 メック株式会社は本日より年末年始休業とさせていた だきます。 本年も大変お世話になりありがとうございました。 2024年は1月5日から営業いたします。 良い年をお迎え下さい。 来年も何卒よろしくお願いします🎍",
+    "url": "https://www.facebook.com/p/メック株式会社-100049585736159/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.m-mec.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.m-mec.com/product",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.m-mec.com/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.m-mec.com/equipment",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.m-mec.com/technology_01/processing/technology5",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.m-mec.com/original-waiya",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.m-mec.com/recruit",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.m-mec.com/technology/05",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.m-mec.com/company/info",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.m-mec.com/technology_01/processing",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.m-mec.com/application/files/8017/0174/3369/product_01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.m-mec.com/application/files/5717/0174/3369/product_02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.m-mec.com/application/files/3017/1271/5728/product_03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.m-mec.com/application/files/1117/0174/3370/product_04.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.m-mec.com/application/files/9017/0174/3370/product_05.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.m-mec.com/application/files/2117/1515/2669/product-1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.m-mec.com/application/files/5617/0174/3370/product_06.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.m-mec.com/application/files/4217/0174/3370/product_07.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.m-mec.com/application/files/4917/1220/9965/product-2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.m-mec.com/application/files/3317/1515/2586/product_09.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.m-mec.com/application/files/7017/1515/2586/product_10.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.m-mec.com/application/files/3217/1515/2586/product_11.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.sm-tech.co.jp/column/prototype-small-lot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipros.com/cg1/%E6%88%90%E5%BD%A2/%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.zen.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mec-co.com/company/profile/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.mec-co.com/ir/investors/business/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.mecc.co.jp/profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mec-co.com/contact/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.gomec.co.jp/corporate/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.mec-j.co.jp/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kakuka0904/n/nbcfcfb623d17",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/loyal_myrtle1528/n/n88d863c0e069",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/fisco_jp/n/n0e70c17e5ccc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/paul1211/n/nb415d2ad8bae",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/MekPiisua",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/mec__official",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/MEC95856945",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/mec__official/status/2115352871797719390",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/メック株式会社-1583371705253815/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/メック株式会社-100049585736159/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/meck0210/status/2043695830776061956",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/meck0210/status/2123804132826030285",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "メック 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.sm-tech.co.jp/column/prototype-small-lot/",
+    "https://www.ipros.com/cg1/成形/小ロット/",
+    "http://www.zen.co.jp/",
+    "https://www.n-bareru.co.jp/2026/09/16/prototype-small-lot-plating-guide/",
+    "https://kouno-ss.com/small-lot/",
+    "https://www.m-mec.com/",
+    "https://mono.ipros.com/cg2/受託試作/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "メック 会社概要 事業内容",
+   "results": [
+    "https://www.mec-co.com/company/profile/",
+    "https://www.mec-co.com/ir/investors/business/",
+    "https://www.mecc.co.jp/profile/",
+    "https://www.gomec.co.jp/corporate/profile",
+    "http://www.mec-j.co.jp/company.html",
+    "http://www.mec-co.jp/company.htm",
+    "https://www.mec-ins.co.jp/company/profile/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "メック お問い合わせ メール",
+   "results": [
+    "https://www.mec-co.com/contact/",
+    "https://www.gomec.co.jp/corporate/contact",
+    "http://www.mec-j.co.jp/contact.html",
+    "https://www.mecc.co.jp/broadcast/contact",
+    "https://www.mecc.co.jp/contact/",
+    "https://mec-oym.co.jp/mec-contact/",
+    "https://m-e-c.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com メック",
+   "results": [
+    "https://note.com/kakuka0904/n/nbcfcfb623d17",
+    "https://note.com/loyal_myrtle1528/n/n88d863c0e069",
+    "https://note.com/fisco_jp/n/n0e70c17e5ccc",
+    "https://note.com/paul1211/n/nb415d2ad8bae",
+    "https://note.com/hsho488/n/n2d0a58b3017b",
+    "https://note.com/pocoa_420/n/nc2f9f7766853",
+    "https://tales.note.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com メック",
+   "results": [
+    "https://x.com/MekPiisua",
+    "https://x.com/mec__official",
+    "https://x.com/MEC95856945",
+    "https://x.com/mec__official/status/2115352871797719390",
+    "https://x.com/meck0210",
+    "https://x.com/ErnestMeckling",
+    "https://x.com/mec__official/status/2127704261421367504"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com メック",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com メック",
+   "results": [
+    "https://www.facebook.com/メック株式会社-1583371705253815/",
+    "https://www.facebook.com/p/メック株式会社-100049585736159/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/kmek.co.jp/",
+    "https://www.facebook.com/p/株式会社メックソリューション-100063571929124/",
+    "https://www.facebook.com/mecactas/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "メック note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://www.mec-co.com/company/directors/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://shachojp.com/p/mec-company",
+    "https://note.com/sadaaki",
+    "https://the-shashi.com/tse/4971/executives/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "メック X 投稿",
+   "results": [
+    "https://x.com/meck0210/status/2043695830776061956",
+    "https://encount.press/archives/1037536/",
+    "https://yutura.net/news/archives/166234",
+    "https://x.com/meck0210/status/2123804132826030285",
+    "https://www.chichi-pui.com/users/user_pxuyKy6y_d/collections/?age_limit=R18",
+    "https://www.chichi-pui.com/users/user_pxuyKy6y_d/collections/",
+    "https://help.x.com/ja/using-x/articles"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式10頁／PDF・画像12件／外部21頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式10頁／PDF・画像12件／外部21頁・検索9回）"
+ }
+}

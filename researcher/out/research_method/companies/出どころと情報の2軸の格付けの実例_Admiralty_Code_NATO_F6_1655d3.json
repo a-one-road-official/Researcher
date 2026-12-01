@@ -8,8 +8,262 @@
  ],
  "context": "突き合わせ・推定",
  "kind": "market",
- "researched_at": "2026-11-10T17:26:14.320522+00:00",
+ "researched_at": "2026-12-01T15:47:46.079994+00:00",
  "evidence": {
+  "手順・やり方": [
+   {
+    "quote": "Intelligence analysis methodology: how to produce a defensible assessment",
+    "url": "https://preventio.live/knowledge/source-evaluation-admiralty-code",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "The correct intelligence analysis methodology, step by step: requirements, collection, source evaluation, structured analytic techniques, estimative language, confidence levels and BLUF reporting.",
+    "url": "https://preventio.live/knowledge/source-evaluation-admiralty-code",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "How to run open-source intelligence for events: define collection requirements, work sources, validate dates and URLs, and turn findings into an actionable security briefing.",
+    "url": "https://preventio.live/knowledge/source-evaluation-admiralty-code",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "Probability yardsticks, confidence levels and analytic standards: how to phrase intelligence judgements so decision-makers read them the way the analyst intended.",
+    "url": "https://preventio.live/knowledge/source-evaluation-admiralty-code",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "help you evaluate data, demonstrate your methodology, and clearly communicate your analysis work.",
+    "url": "https://kravensecurity.com/source-reliability-and-information-credibility/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "How the Admiralty (NATO) system grades source reliability A to F and information credibility 1 to 6, why most open-source items start at F6, how corroboration moves grades, and how to grade results from aggregated data sources.",
+    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Disclaimer: This article is for education and for lawful, authorised professional research. Use these methods only where you have a legitimate purpose and a lawful basis, and follow the laws and platform terms that apply to you, including data protection law such as the UK GDPR and EU GDPR. See our",
+    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "The oldest and most widely used scheme for this is the Admiralty system. This guide explains how it works, why so much open-source material starts at the bottom of the scale, how corroboration moves grades up, and how to grade results that reach you through an aggregated platform.",
+    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "(fourth edition, 2023), treats evaluation, an appraisal of source reliability and information credibility, as a step in processing that comes before analysis. That order matters for commercial teams too. Grade on collection, then analyse. If you grade after you have formed a view, the view will seep into the grades.",
+    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Here is the manual method we teach. It works in a spreadsheet, and it works better when the grades are stored as structured data your tools can read.",
+    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Step One: Split the Item into Source and Claim",
+    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Step Two: Grade the Source on History, Not Feel",
+    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Step Three: Grade the Claim on Corroboration and Plausibility",
+    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Step Four: Store the Grade as a Machine Tag",
+    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Step Five: Convert to STIX Confidence When You Share",
+    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Corroboration is the engine of the whole system, and independence is what makes it count. Two sources that both copied the same original post are one source. Before you upgrade anything, ask whether the second source had its own access to the facts: a different dataset, a different collection method, a different moment in time.",
+    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "OSINT Report Template: How to Write Findings Other Analysts Can Check",
+    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Demystifying Source Reliability: How To Ensure Credible CTI - Kraven Security",
+    "url": "https://kravensecurity.com/source-reliability-and-information-credibility/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Demystifying Source Reliability: How to Ensure Credible CTI",
+    "url": "https://kravensecurity.com/source-reliability-and-information-credibility/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": ", you must evaluate them separately. This disciplined separation provides a structured framework to cut through the noise and improve your threat prioritization.",
+    "url": "https://kravensecurity.com/source-reliability-and-information-credibility/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "How to Measure Source Reliability and Information Credibility",
+    "url": "https://kravensecurity.com/source-reliability-and-information-credibility/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": ", you need a consistent method to measure its reliability and credibility.. This isn’t a gut feeling; it’s a methodical process based on a defined set of criteria.",
+    "url": "https://kravensecurity.com/source-reliability-and-information-credibility/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Data Provenance and Methodology:",
+    "url": "https://kravensecurity.com/source-reliability-and-information-credibility/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "methods used to analyze it",
+    "url": "https://kravensecurity.com/source-reliability-and-information-credibility/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "This robust framework provides a standard, unambiguous language for discussing source reliability and information credibility when performing intelligence analysis. Its",
+    "url": "https://kravensecurity.com/source-reliability-and-information-credibility/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Another popular framework, particularly within law enforcement communities, is the",
+    "url": "https://kravensecurity.com/source-reliability-and-information-credibility/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Step 1: Evaluate the Source (“GlitchFactor”)",
+    "url": "https://kravensecurity.com/source-reliability-and-information-credibility/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Step 2: Evaluate the Information (The “DataWipe” Ransomware)",
+    "url": "https://kravensecurity.com/source-reliability-and-information-credibility/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Step 3: Combine and Act",
+    "url": "https://kravensecurity.com/source-reliability-and-information-credibility/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Now you know how the Admiralty Code works, let’s explore some of the challenges of applying this framework to real-world CTI work.",
+    "url": "https://kravensecurity.com/source-reliability-and-information-credibility/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "The Admiralty Code framework was designed for evaluating “bomb and bullet” military intelligence, usually gathered through covert human sources. As such, applying this traditional intelligence framework to the cyber domain is not without its challenges.",
+    "url": "https://kravensecurity.com/source-reliability-and-information-credibility/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Even with a defined framework, grading has a human element. An analyst’s personal experience,",
+    "url": "https://kravensecurity.com/source-reliability-and-information-credibility/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Evaluating OSINT: Why It Matters and How to Do It Right - SOS Intelligence",
+    "url": "https://sosintel.co.uk/evaluating-osint-why-it-matters-and-how-to-do-it-right/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Evaluating OSINT: Why It Matters and How to Do It Right",
+    "url": "https://sosintel.co.uk/evaluating-osint-why-it-matters-and-how-to-do-it-right/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "In short, evaluation is what separates noise from insight. It’s not just a good practice – it’s a critical step that determines the overall value and credibility of your intelligence output.",
+    "url": "https://sosintel.co.uk/evaluating-osint-why-it-matters-and-how-to-do-it-right/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "One widely recognised method for evaluating sources and information is the Admiralty Code, also known as the NATO Source Reliability and Information Credibility grading system. It uses a two-part alphanumeric rating to assess:",
+    "url": "https://sosintel.co.uk/evaluating-osint-why-it-matters-and-how-to-do-it-right/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Once you’ve identified what you’re looking for and established your evaluation criteria, the next step is to put those principles into practice. Evaluating sources effectively requires both critical thinking and a methodical approach. Below are some techniques that can help analysts assess the credibility, authenticity, and relevance of open source material.",
+    "url": "https://sosintel.co.uk/evaluating-osint-why-it-matters-and-how-to-do-it-right/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Even with a solid framework and a set of reliable techniques, OSINT evaluation often comes down to the fine details – the subtle clues, the consistency checks, and the instinct honed by experience. This section offers practical, hands-on advice to help you refine your evaluation skills and avoid common pitfalls.",
+    "url": "https://sosintel.co.uk/evaluating-osint-why-it-matters-and-how-to-do-it-right/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Maintain a record of how you’ve assessed each source – including decisions around credibility, context, and any verification steps taken. This is especially important in collaborative environments or when intelligence may need to be defended later. Tools like analyst notebooks, spreadsheets, or structured databases can help you track this clearly.",
+    "url": "https://sosintel.co.uk/evaluating-osint-why-it-matters-and-how-to-do-it-right/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Structured templates and tools from the OSINT community that support methodical evaluation and reporting.",
+    "url": "https://sosintel.co.uk/evaluating-osint-why-it-matters-and-how-to-do-it-right/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Absence of a Structured Framework",
+    "url": "https://sosintel.co.uk/evaluating-osint-why-it-matters-and-how-to-do-it-right/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Whether you’re using the Admiralty Code, applying structured frameworks, or leveraging specialised tools, the goal remains the same: to produce intelligence that is accurate, reliable, and actionable. Evaluation isn’t a final step in the OSINT process – it’s woven throughout.",
+    "url": "https://sosintel.co.uk/evaluating-osint-why-it-matters-and-how-to-do-it-right/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
   "一次情報の探し方": [
    {
     "quote": "A signed filing obtained directly from the official registry; a certificate transparency log entry; a court's own docket system.",
@@ -279,282 +533,18 @@
     "pass": 3,
     "first_seen": "2026-11-05"
    }
-  ],
-  "手順・やり方": [
-   {
-    "quote": "Intelligence analysis methodology: how to produce a defensible assessment",
-    "url": "https://preventio.live/knowledge/source-evaluation-admiralty-code",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "The correct intelligence analysis methodology, step by step: requirements, collection, source evaluation, structured analytic techniques, estimative language, confidence levels and BLUF reporting.",
-    "url": "https://preventio.live/knowledge/source-evaluation-admiralty-code",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "How to run open-source intelligence for events: define collection requirements, work sources, validate dates and URLs, and turn findings into an actionable security briefing.",
-    "url": "https://preventio.live/knowledge/source-evaluation-admiralty-code",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "Probability yardsticks, confidence levels and analytic standards: how to phrase intelligence judgements so decision-makers read them the way the analyst intended.",
-    "url": "https://preventio.live/knowledge/source-evaluation-admiralty-code",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "help you evaluate data, demonstrate your methodology, and clearly communicate your analysis work.",
-    "url": "https://kravensecurity.com/source-reliability-and-information-credibility/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "How the Admiralty (NATO) system grades source reliability A to F and information credibility 1 to 6, why most open-source items start at F6, how corroboration moves grades, and how to grade results from aggregated data sources.",
-    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Disclaimer: This article is for education and for lawful, authorised professional research. Use these methods only where you have a legitimate purpose and a lawful basis, and follow the laws and platform terms that apply to you, including data protection law such as the UK GDPR and EU GDPR. See our",
-    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "The oldest and most widely used scheme for this is the Admiralty system. This guide explains how it works, why so much open-source material starts at the bottom of the scale, how corroboration moves grades up, and how to grade results that reach you through an aggregated platform.",
-    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "(fourth edition, 2023), treats evaluation, an appraisal of source reliability and information credibility, as a step in processing that comes before analysis. That order matters for commercial teams too. Grade on collection, then analyse. If you grade after you have formed a view, the view will seep into the grades.",
-    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Here is the manual method we teach. It works in a spreadsheet, and it works better when the grades are stored as structured data your tools can read.",
-    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Step One: Split the Item into Source and Claim",
-    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Step Two: Grade the Source on History, Not Feel",
-    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Step Three: Grade the Claim on Corroboration and Plausibility",
-    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Step Four: Store the Grade as a Machine Tag",
-    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Step Five: Convert to STIX Confidence When You Share",
-    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Corroboration is the engine of the whole system, and independence is what makes it count. Two sources that both copied the same original post are one source. Before you upgrade anything, ask whether the second source had its own access to the facts: a different dataset, a different collection method, a different moment in time.",
-    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "OSINT Report Template: How to Write Findings Other Analysts Can Check",
-    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Demystifying Source Reliability: How To Ensure Credible CTI - Kraven Security",
-    "url": "https://kravensecurity.com/source-reliability-and-information-credibility/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Demystifying Source Reliability: How to Ensure Credible CTI",
-    "url": "https://kravensecurity.com/source-reliability-and-information-credibility/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": ", you must evaluate them separately. This disciplined separation provides a structured framework to cut through the noise and improve your threat prioritization.",
-    "url": "https://kravensecurity.com/source-reliability-and-information-credibility/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "How to Measure Source Reliability and Information Credibility",
-    "url": "https://kravensecurity.com/source-reliability-and-information-credibility/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": ", you need a consistent method to measure its reliability and credibility.. This isn’t a gut feeling; it’s a methodical process based on a defined set of criteria.",
-    "url": "https://kravensecurity.com/source-reliability-and-information-credibility/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Data Provenance and Methodology:",
-    "url": "https://kravensecurity.com/source-reliability-and-information-credibility/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "methods used to analyze it",
-    "url": "https://kravensecurity.com/source-reliability-and-information-credibility/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "This robust framework provides a standard, unambiguous language for discussing source reliability and information credibility when performing intelligence analysis. Its",
-    "url": "https://kravensecurity.com/source-reliability-and-information-credibility/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Another popular framework, particularly within law enforcement communities, is the",
-    "url": "https://kravensecurity.com/source-reliability-and-information-credibility/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Step 1: Evaluate the Source (“GlitchFactor”)",
-    "url": "https://kravensecurity.com/source-reliability-and-information-credibility/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Step 2: Evaluate the Information (The “DataWipe” Ransomware)",
-    "url": "https://kravensecurity.com/source-reliability-and-information-credibility/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Step 3: Combine and Act",
-    "url": "https://kravensecurity.com/source-reliability-and-information-credibility/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Now you know how the Admiralty Code works, let’s explore some of the challenges of applying this framework to real-world CTI work.",
-    "url": "https://kravensecurity.com/source-reliability-and-information-credibility/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "The Admiralty Code framework was designed for evaluating “bomb and bullet” military intelligence, usually gathered through covert human sources. As such, applying this traditional intelligence framework to the cyber domain is not without its challenges.",
-    "url": "https://kravensecurity.com/source-reliability-and-information-credibility/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Even with a defined framework, grading has a human element. An analyst’s personal experience,",
-    "url": "https://kravensecurity.com/source-reliability-and-information-credibility/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Evaluating OSINT: Why It Matters and How to Do It Right - SOS Intelligence",
-    "url": "https://sosintel.co.uk/evaluating-osint-why-it-matters-and-how-to-do-it-right/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Evaluating OSINT: Why It Matters and How to Do It Right",
-    "url": "https://sosintel.co.uk/evaluating-osint-why-it-matters-and-how-to-do-it-right/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "In short, evaluation is what separates noise from insight. It’s not just a good practice – it’s a critical step that determines the overall value and credibility of your intelligence output.",
-    "url": "https://sosintel.co.uk/evaluating-osint-why-it-matters-and-how-to-do-it-right/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "One widely recognised method for evaluating sources and information is the Admiralty Code, also known as the NATO Source Reliability and Information Credibility grading system. It uses a two-part alphanumeric rating to assess:",
-    "url": "https://sosintel.co.uk/evaluating-osint-why-it-matters-and-how-to-do-it-right/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Once you’ve identified what you’re looking for and established your evaluation criteria, the next step is to put those principles into practice. Evaluating sources effectively requires both critical thinking and a methodical approach. Below are some techniques that can help analysts assess the credibility, authenticity, and relevance of open source material.",
-    "url": "https://sosintel.co.uk/evaluating-osint-why-it-matters-and-how-to-do-it-right/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Even with a solid framework and a set of reliable techniques, OSINT evaluation often comes down to the fine details – the subtle clues, the consistency checks, and the instinct honed by experience. This section offers practical, hands-on advice to help you refine your evaluation skills and avoid common pitfalls.",
-    "url": "https://sosintel.co.uk/evaluating-osint-why-it-matters-and-how-to-do-it-right/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Maintain a record of how you’ve assessed each source – including decisions around credibility, context, and any verification steps taken. This is especially important in collaborative environments or when intelligence may need to be defended later. Tools like analyst notebooks, spreadsheets, or structured databases can help you track this clearly.",
-    "url": "https://sosintel.co.uk/evaluating-osint-why-it-matters-and-how-to-do-it-right/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Structured templates and tools from the OSINT community that support methodical evaluation and reporting.",
-    "url": "https://sosintel.co.uk/evaluating-osint-why-it-matters-and-how-to-do-it-right/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Absence of a Structured Framework",
-    "url": "https://sosintel.co.uk/evaluating-osint-why-it-matters-and-how-to-do-it-right/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Whether you’re using the Admiralty Code, applying structured frameworks, or leveraging specialised tools, the goal remains the same: to produce intelligence that is accurate, reliable, and actionable. Evaluation isn’t a final step in the OSINT process – it’s woven throughout.",
-    "url": "https://sosintel.co.uk/evaluating-osint-why-it-matters-and-how-to-do-it-right/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/jpnca/n/n5bed3a92cb08",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/poncorocoro/n/nd71662d63db8",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/poncorocoro/n/n0c7829aee1af",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://note.com/yama_note_365/n/n83fb14e8bce1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/jpnca/n/n5bed3a92cb08",
     "status": "ok",
     "method": "http"
    },
@@ -564,32 +554,17 @@
     "method": "http"
    },
    {
+    "url": "https://note.com/poncorocoro/n/n0c7829aee1af",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/poncorocoro/n/nd71662d63db8",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://note.com/poncorocoro/n/n444668066be4",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Admiralty_code",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://yasashii-cybersecurity.com/osint-information-evaluation-guide/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://intelligencenotes.com/08-Guides--and--Manuals/Analytical-Frameworks/Admiralty-Code",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://preventio.live/knowledge/source-evaluation-admiralty-code",
     "status": "ok",
     "method": "http"
    },
@@ -599,9 +574,19 @@
     "method": "http"
    },
    {
-    "url": "https://intelligencenotes.com/08-Guides--and--Manuals/OSINT-Methodologies/Source-Verification-Framework",
+    "url": "https://conservationcriminology.com/wp-content/uploads/2019/09/6x6-Admiralty-System.pdf",
+    "status": "network_error:ConnectTimeout",
+    "method": "pdf"
+   },
+   {
+    "url": "https://yasashii-cybersecurity.com/osint-information-evaluation-guide/",
     "status": "ok",
     "method": "http"
+   },
+   {
+    "url": "https://www.neco.navy.mil/necoattach/N0038326RMB17.pdf",
+    "status": "network_error:SSLError",
+    "method": "pdf"
    },
    {
     "url": "https://www.matthewwold.net/post/intelligence-grading-why-the-admiralty-code-matters",
@@ -609,12 +594,97 @@
     "method": "http"
    },
    {
-    "url": "https://github.com/UseOSINT/Skills/blob/main/skills/investigate-anything/reference/source-grading.md",
+    "url": "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://kravensecurity.com/source-reliability-and-information-credibility/",
+    "url": "https://www.sans.org/blog/enhance-your-cyber-threat-intelligence-with-the-admiralty-system",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Admiralty_code",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eosgmbh.com/en/admiralty-code-for-the-verification-of-information/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/jessicastutzman_osint-opensourceintelligence-intelligenceanalysis-activity-7432120971609714688-IopK",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.dogesec.com/blog/representing_admiralty_codes_in_stix/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.blockint.nl/intel-analysis/critical-review-of-the-admiralty-code/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wis-jma.go.jp/sataid/sc/IR20200630.Z1440",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://rde.ac/journal/view.php?doi=10.5395/rde.2018.43.2.e25",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "http://www.jamstec.go.jp/jamstec-j/XBR/bv/foram/bvforum32.html",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://trexlabel.com/ja/glossary/516/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nids.mod.go.jp/publication/commentary/commentary449.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/13733661",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://anticitizenone.medium.com/source-reliability-grading-and-analysis-483eeb57df1a",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://sosintel.co.uk/evaluating-osint-why-it-matters-and-how-to-do-it-right/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://intelligencenotes.com/08-Guides--and--Manuals/OSINT-Methodologies/Source-Verification-Framework",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://intelligencenotes.com/08-Guides--and--Manuals/Analytical-Frameworks/Admiralty-Code",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://github.com/UseOSINT/Skills/blob/main/skills/investigate-anything/reference/source-grading.md",
     "status": "ok",
     "method": "http"
    }
@@ -624,13 +694,13 @@
   {
    "query": "出どころと情報の2軸の格付けの実例（Admiralty Code・NATO・F6の扱い・格上げの条件） site:note.com",
    "results": [
-    "https://note.com/jpnca/n/n5bed3a92cb08",
-    "https://note.com/poncorocoro/n/nd71662d63db8",
-    "https://note.com/poncorocoro/n/n0c7829aee1af",
     "https://note.com/yama_note_365/n/n83fb14e8bce1",
+    "https://note.com/jpnca/n/n5bed3a92cb08",
     "https://note.com/poncorocoro/n/n591851fd08c3",
+    "https://note.com/poncorocoro/n/n0c7829aee1af",
+    "https://note.com/poncorocoro/n/nd71662d63db8",
     "https://note.com/poncorocoro/n/n444668066be4",
-    "https://note.com/anbou_navi/n/nbd35cb219aff"
+    "https://note.com/ibdginza/n/n3b7073d4cae7"
    ],
    "engines": [
     "ddgs:bing"
@@ -639,60 +709,87 @@
   },
   {
    "query": "出どころと情報の2軸の格付けの実例（Admiralty Code・NATO・F6の扱い・格上げの条件） note",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
-  },
-  {
-   "query": "出どころと情報の2軸の格付けの実例（Admiralty Code・NATO・F6の扱い・格上げの条件） やり方",
    "results": [
-    "https://en.wikipedia.org/wiki/Admiralty_code",
-    "https://yasashii-cybersecurity.com/osint-information-evaluation-guide/",
-    "https://intelligencenotes.com/08-Guides--and--Manuals/Analytical-Frameworks/Admiralty-Code",
-    "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
-    "https://preventio.live/knowledge/source-evaluation-admiralty-code",
     "https://pangearesearch.substack.com/p/the-admiralty-code-nato-6x6-system",
-    "https://eosgmbh.com/en/admiralty-code-for-the-verification-of-information/"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "出どころと情報の2軸の格付けの実例（Admiralty Code・NATO・F6の扱い・格上げの条件） 事例",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
-  },
-  {
-   "query": "Admiralty code source reliability information credibility grading OSINT practice examples",
-   "results": [
-    "https://en.wikipedia.org/wiki/Admiralty_code",
-    "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
-    "https://intelligencenotes.com/08-Guides--and--Manuals/OSINT-Methodologies/Source-Verification-Framework",
-    "https://intelligencenotes.com/08-Guides--and--Manuals/Analytical-Frameworks/Admiralty-Code",
-    "https://preventio.live/knowledge/source-evaluation-admiralty-code",
+    "https://conservationcriminology.com/wp-content/uploads/2019/09/6x6-Admiralty-System.pdf",
+    "https://yasashii-cybersecurity.com/osint-information-evaluation-guide/",
+    "https://www.neco.navy.mil/necoattach/N0038326RMB17.pdf",
     "https://www.matthewwold.net/post/intelligence-grading-why-the-admiralty-code-matters",
-    "https://github.com/UseOSINT/Skills/blob/main/skills/investigate-anything/reference/source-grading.md",
-    "https://kravensecurity.com/source-reliability-and-information-credibility/"
+    "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
+    "https://www.nids.mod.go.jp/publication/commentary/commentary350.html",
+    "https://trexlabel.com/ja/glossary/516/"
    ],
    "engines": [
-    "ddgs:bing",
-    "ddgs:google"
+    "yahoo_jp"
    ],
    "n_hits": 8
   },
   {
+   "query": "出どころと情報の2軸の格付けの実例（Admiralty Code・NATO・F6の扱い・格上げの条件） やり方",
+   "results": [
+    "https://www.sans.org/blog/enhance-your-cyber-threat-intelligence-with-the-admiralty-system",
+    "https://pangearesearch.substack.com/p/the-admiralty-code-nato-6x6-system",
+    "https://en.wikipedia.org/wiki/Admiralty_code",
+    "https://eosgmbh.com/en/admiralty-code-for-the-verification-of-information/",
+    "https://www.linkedin.com/posts/jessicastutzman_osint-opensourceintelligence-intelligenceanalysis-activity-7432120971609714688-IopK",
+    "https://www.dogesec.com/blog/representing_admiralty_codes_in_stix/",
+    "https://www.blockint.nl/intel-analysis/critical-review-of-the-admiralty-code/",
+    "https://now.nsf.gov/kb_view.do?sysparm_article=KB0014319",
+    "https://conservationcriminology.com/wp-content/uploads/2019/09/6x6-Admiralty-System.pdf"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "出どころと情報の2軸の格付けの実例（Admiralty Code・NATO・F6の扱い・格上げの条件） 事例",
+   "results": [
+    "https://yasashii-cybersecurity.com/osint-information-evaluation-guide/",
+    "https://www.wis-jma.go.jp/sataid/sc/IR20200630.Z1440",
+    "https://rde.ac/DOIx.php?id=10.5395/rde.2018.43.2.e25",
+    "http://www.jamstec.go.jp/jamstec-j/XBR/bv/foram/bvforum32.html",
+    "https://trexlabel.com/ja/glossary/516/",
+    "https://www.nids.mod.go.jp/publication/commentary/commentary449.html",
+    "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
+    "https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/13733661",
+    "https://researchmap.jp/blogs/blog_entries/view/88140/6e907f79687d0818b4f8d233544769c6?frame_id=754755&lang=en"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Admiralty code source reliability information credibility grading OSINT practice examples",
+   "results": [
+    "https://www.linkedin.com/posts/jessicastutzman_osint-opensourceintelligence-intelligenceanalysis-activity-7432120971609714688-IopK",
+    "https://eosgmbh.com/en/admiralty-code-for-the-verification-of-information/",
+    "https://www.sans.org/blog/enhance-your-cyber-threat-intelligence-with-the-admiralty-system",
+    "https://anticitizenone.medium.com/source-reliability-grading-and-analysis-483eeb57df1a",
+    "https://www.blockint.nl/intel-analysis/critical-review-of-the-admiralty-code/",
+    "https://pangearesearch.substack.com/p/the-admiralty-code-nato-6x6-system",
+    "https://sosintel.co.uk/evaluating-osint-why-it-matters-and-how-to-do-it-right/",
+    "https://en.wikipedia.org/wiki/Admiralty_code",
+    "https://www.dogesec.com/blog/representing_admiralty_codes_in_stix/",
+    "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
    "query": "site:note.com 出どころと情報の2軸の格付けの実例（Admiralty Code・NATO・F6の扱い・格上げの条件）",
    "results": [
-    "https://note.com/poncorocoro/n/nd71662d63db8",
-    "https://note.com/jpnca/n/n5bed3a92cb08",
-    "https://note.com/poncorocoro/n/n0c7829aee1af",
-    "https://note.com/poncorocoro/n/n591851fd08c3",
     "https://note.com/yama_note_365/n/n83fb14e8bce1",
+    "https://note.com/poncorocoro/n/n591851fd08c3",
+    "https://note.com/jpnca/n/n5bed3a92cb08",
+    "https://note.com/poncorocoro/n/nd71662d63db8",
+    "https://note.com/poncorocoro/n/n0c7829aee1af",
     "https://note.com/poncorocoro/n/n444668066be4",
-    "https://note.com/anbou_navi/n/nbd35cb219aff"
+    "https://note.com/yorosu13/n/n77ef4ba541d0"
    ],
    "engines": [
     "ddgs:google"
@@ -702,31 +799,29 @@
   {
    "query": "site:x.com 出どころと情報の2軸の格付けの実例（Admiralty Code・NATO・F6の扱い・格上げの条件）",
    "results": [
+    "https://x.com/ViKu1111/status/2076386652188987747",
     "https://x.com/grok/status/2113953616864145785",
     "https://x.com/admiralty_code_",
-    "https://x.com/saltydog16411/status/1765587341857767840",
-    "https://x.com/deepone5950/status/1988706349769973775",
     "https://x.com/JASDF_PAO/status/1158295719079366656",
-    "https://x.com/grok/status/2098669509930267082",
-    "https://x.com/FLIGHTNZ/status/2035735523671802294",
-    "https://x.com/aitech_komoriya/status/2087513177424847138"
+    "https://x.com/gryffin0901/status/2124567581063610696",
+    "https://x.com/ai_yobikou/status/2120645264696320361",
+    "https://x.com/ryo_miu/status/2120372312692416611"
    ],
    "engines": [
-    "ddgs:bing",
     "ddgs:google"
    ],
-   "n_hits": 8
+   "n_hits": 7
   },
   {
    "query": "site:linkedin.com 出どころと情報の2軸の格付けの実例（Admiralty Code・NATO・F6の扱い・格上げの条件）",
    "results": [
-    "https://www.linkedin.com/posts/jessicastutzman_osint-opensourceintelligence-intelligenceanalysis-activity-7432120971609714688-IopK",
     "https://www.linkedin.com/pulse/assessing-source-credibility-osint-applying-admiralty-matthias-wilson-chqif",
-    "https://fr.linkedin.com/pulse/navigating-information-jungle-how-admiralty-code-can-your-jan-novák-qllrf?tl=fr",
+    "https://www.linkedin.com/pulse/navigating-information-jungle-how-admiralty-code-can-your-jan-novák-qllrf",
+    "https://jp.linkedin.com/pulse/戦場を指揮するnatoのc5isr市場が統合防衛情報の未来を牽引-rahul-salunkhe-qgd4c",
+    "https://be.linkedin.com/in/james-appathurai-99a6904",
     "https://www.linkedin.com/posts/alwynswart-fulcrumanalytics_the-nato-admiralty-score-how-to-rate-your-activity-7421136893293068288-Q--Q",
-    "https://www.linkedin.com/posts/cosive_the-admiralty-system-nato-ajp-21-gives-activity-7307552088933183488-J1wr",
     "https://www.linkedin.com/posts/forensicosint_matthias-wilsonrecently-shared-a-practical-activity-7333477156246667266-FlIV",
-    "https://jp.linkedin.com/pulse/navigating-information-jungle-how-admiralty-code-can-your-jan-novák-qllrf?tl=ja"
+    "https://www.linkedin.com/posts/cosive_heres-a-cheat-sheet-for-ranking-the-credibility-activity-7309730950572060672-UwHH"
    ],
    "engines": [
     "ddgs:google"
@@ -736,87 +831,78 @@
   {
    "query": "site:facebook.com 出どころと情報の2軸の格付けの実例（Admiralty Code・NATO・F6の扱い・格上げの条件）",
    "results": [
+    "https://www.facebook.com/StratComCOE/",
     "https://www.facebook.com/Rinya.Watanabe/posts/iphone-と-ipad-が機密-nato-情報の取り扱いに承認されましたドイツ政府による厳格なセキュリティテストと広範な評価を経てiphone-と-ipad/3833355320301447/",
     "https://www.facebook.com/pressajp/posts/英スターマー首相わが国の情報機関および他のnato諸国の評価によれば早ければ2030年にもロシアがnatoを攻撃する可能性があるウクライナ戦争であれだけ損耗して/1545010880314794/",
-    "https://www.facebook.com/wongwingtsan/posts/2014年のマイダン革命の真実を当時natoの情報軍人であったジャックボー大佐が語りますジャックボー大佐はスイス陸軍の元軍事情報分析官であり多くの著書を持つ作家/24587657647555387/",
+    "https://www.facebook.com/Mofa.Japan/posts/茂木外務大臣は訪日中のnato加盟国常駐代表等との意見交換を行い双方は欧州大西洋とインド太平洋の安全保障は密接に関連しているとの認識の下日本とnatonatoと/1410774511090013/",
+    "https://www.facebook.com/mod.japn/posts/5月26日小泉防衛大臣はnato-戦略的コミュニケーション研究センターに派遣される山北２等陸佐から出国報告を受けました山北２佐は戦略的コミュニケーションの分野に/1468321478667248/",
     "https://www.facebook.com/nihonmatsu/photos/ご指摘ありがとうございます重要な論点だと思いますただこの点については国連憲章の解釈と実務運用に整理が必要ですまず国連憲章51条は加盟国に限定しない形で自衛権を規/25216311174644424/",
-    "https://www.facebook.com/pressajp/posts/ウォールストリートジャーナルがアメリカの情報機関の分析としてロシアのプーチン大統領がnatoの結束を試すためことしの秋から3年後の2029年にかけて加盟国を攻撃/1597618698387345/",
-    "https://www.facebook.com/kaorusaitovoice/videos/番外-エルナザックの音域をスペクトラムで見てみようソプラノの歌手にとってモーツァルトの魔笛はf6が必要なためになかなか歌うのは難しいとされています動画は音声デー/789540261227760/",
-    "https://www.facebook.com/TheSocialImpact.co.jp/posts/2851480158255471/"
+    "https://www.facebook.com/reel/2587588821653462/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing"
    ],
    "n_hits": 7
   },
   {
    "query": "出どころと情報の2軸の格付けの実例（Admiralty Code・NATO・F6の扱い・格上げの条件） note 社長",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://sentry-magazine.com/ja/%E6%88%A6%E7%95%A5%E7%9A%84%E5%8D%94%E5%8A%9B%E9%96%A2%E4%BF%82-%E3%81%AE%E5%BC%B7%E5%8C%96/",
+    "https://yasashii-cybersecurity.com/osint-information-evaluation-guide/",
+    "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
+    "https://note.com/ndsystems_jp/n/n4b6c1ba47433/comments",
+    "https://trexlabel.com/ja/glossary/516/",
+    "https://www.nids.mod.go.jp/publication/commentary/commentary350.html",
+    "https://researchmap.jp/blogs/blog_entries/view/88140/6e907f79687d0818b4f8d233544769c6?frame_id=754755&lang=en",
+    "https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/13733661",
+    "https://note.com/hirokimiyano/n/n5e0a5e1356e7"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
   },
   {
    "query": "出どころと情報の2軸の格付けの実例（Admiralty Code・NATO・F6の扱い・格上げの条件） X 投稿",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://pangearesearch.substack.com/p/the-admiralty-code-nato-6x6-system",
+    "https://en.wikipedia.org/wiki/Admiralty_code",
+    "https://www.linkedin.com/posts/jessicastutzman_osint-opensourceintelligence-intelligenceanalysis-activity-7432120971609714688-IopK",
+    "https://www.dogesec.com/blog/representing_admiralty_codes_in_stix/",
+    "https://www.blockint.nl/intel-analysis/critical-review-of-the-admiralty-code/",
+    "https://yasashii-cybersecurity.com/osint-information-evaluation-guide/",
+    "https://conservationcriminology.com/wp-content/uploads/2019/09/6x6-Admiralty-System.pdf",
+    "https://www.acams.org/ja/training/webinars/masterclass-global-sanctions-predictions-for-2027",
+    "https://ndupress.ndu.edu/Portals/68/Documents/jfq/jfq-82/jfq-82_62-67_Tomlin.pdf"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
   },
   {
    "query": "Admiralty code source reliability information credibility grading OSINT practice examples site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/pulse/assessing-source-credibility-osint-applying-admiralty-matthias-wilson-chqif",
     "https://www.linkedin.com/posts/jessicastutzman_osint-opensourceintelligence-intelligenceanalysis-activity-7432120971609714688-IopK",
-    "https://www.linkedin.com/posts/forensicosint_matthias-wilsonrecently-shared-a-practical-activity-7333477156246667266-FlIV",
-    "https://www.linkedin.com/posts/chintangurjar_threatintelligence-osint-cybersecurity-activity-7245197389475594241-1XF4",
-    "https://www.linkedin.com/pulse/navigating-information-jungle-how-admiralty-code-can-your-jan-novák-qllrf",
-    "https://www.linkedin.com/posts/cosive_the-admiralty-system-nato-ajp-21-gives-activity-7307552088933183488-J1wr",
-    "https://www.linkedin.com/posts/adamgoss1_cybersecurity-threatintelligence-infosec-activity-7345405984170733568-2-h6"
+    "https://www.linkedin.com/pulse/assessing-source-credibility-osint-applying-admiralty-matthias-wilson-chqif",
+    "https://www.linkedin.com/posts/jessicastutzman_ifp-osint-opensourceintelligence-activity-7431823623679766528-eUP9",
+    "https://www.linkedin.com/posts/jessicastutzman_osint-humint-intelligencefundamentals-activity-7427457749053272064-ZI-O",
+    "https://www.linkedin.com/posts/jessicastutzman_intelligence-intelligenceanalysis-analyticstandards-activity-7424124125759299584-GtvN",
+    "https://www.linkedin.com/pulse/trust-me-bro-its-legit-matthias-wilson-uzyrf",
+    "https://www.linkedin.com/top-content/corporate-social-responsibility/understanding-misinformation-impact/assessing-source-credibility-for-information/",
+    "https://www.linkedin.com/posts/jessicastutzman_intelligenceanalysis-analytictradecraft-activity-7422275524808327168-PJ8D",
+    "https://www.linkedin.com/pulse/osint-future-arno-reuser-fdxxf"
    ],
    "engines": [
-    "ddgs:google"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 9
   }
  ],
  "missing": {
-  "突き合わせ・推定": "記載なし（読んだ16頁・検索12回）"
+  "突き合わせ・推定": "記載なし（読んだ30頁・検索12回）"
  },
- "new_this_run": {
-  "失敗・落とし穴": [
-   {
-    "quote": "Circular reporting is when a single original claim is republished by multiple outlets and mistaken for independent corroboration. It artificially inflates credibility ratings and is the most common source-evaluation error in open-source intelligence.",
-    "url": "https://preventio.live/knowledge/source-evaluation-admiralty-code",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   }
-  ],
-  "手順・やり方": [
-   {
-    "quote": "Intelligence analysis methodology: how to produce a defensible assessment",
-    "url": "https://preventio.live/knowledge/source-evaluation-admiralty-code",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "The correct intelligence analysis methodology, step by step: requirements, collection, source evaluation, structured analytic techniques, estimative language, confidence levels and BLUF reporting.",
-    "url": "https://preventio.live/knowledge/source-evaluation-admiralty-code",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "How to run open-source intelligence for events: define collection requirements, work sources, validate dates and URLs, and turn findings into an actionable security briefing.",
-    "url": "https://preventio.live/knowledge/source-evaluation-admiralty-code",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "Probability yardsticks, confidence levels and analytic standards: how to phrase intelligence judgements so decision-makers read them the way the analyst intended.",
-    "url": "https://preventio.live/knowledge/source-evaluation-admiralty-code",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   }
-  ]
- },
- "runs": 22,
+ "new_this_run": {},
+ "runs": 23,
  "first_researched_at": "2026-11-05T09:11:14.119716+00:00"
 }

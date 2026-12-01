@@ -1,0 +1,761 @@
+{
+ "name": "株式会社寿精密",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T16:14:09.514416+00:00",
+ "official_url": "http://www.koto-buki.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者名",
+    "value": "米倉 勝治",
+    "url": "https://yarukiouendan.or.jp/digitalguide/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E5%AF%BF%E7%B2%BE%E5%AF%86/",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "和歌山県伊都郡かつらぎ町東渋田651-23",
+    "url": "https://yarukiouendan.or.jp/digitalguide/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E5%AF%BF%E7%B2%BE%E5%AF%86/",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "167名",
+    "url": "https://yarukiouendan.or.jp/digitalguide/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E5%AF%BF%E7%B2%BE%E5%AF%86/",
+    "pass": 3
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "・パナソニック株式会社 ・株式会社村田製作所 ・マクセル株式会社",
+    "url": "https://yarukiouendan.or.jp/digitalguide/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E5%AF%BF%E7%B2%BE%E5%AF%86/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "オリジナル製品も手がけ、すべてのニーズに対応しています",
+    "url": "https://www.koto-buki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "量産単体部品はもちろん、グループネットワークを十分に生かしアッセンブリーした製品の供給も可能です",
+    "url": "https://www.koto-buki.co.jp/assembly/",
+    "pass": 1
+   },
+   {
+    "quote": "和歌山県の主要な金属製品製造業関連企業一覧｜企業クリップ",
+    "url": "https://note.com/clipcorporation/n/n7b20990559a5",
+    "pass": 3
+   },
+   {
+    "quote": "和歌山県の主要な金属製品製造業関連企業一覧",
+    "url": "https://note.com/clipcorporation/n/n7b20990559a5",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "寿精密 | 金型製作・プレス量産・アッセンブリーまでワンストップで",
+    "url": "https://www.koto-buki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社だからできる設計から金型製作、",
+    "url": "https://www.koto-buki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金型製作から創業した当社ですが、お客様のご要望にお応えし続け、30年を超えた現在では、量産から納品まで行う「総合製造企業」として、成長いたしました",
+    "url": "https://www.koto-buki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "海外でお困りの企業様にも国内と変わらない設計から、金型製作、プレス量産、アッセンブリーまでの一貫生産を「ジャパンクオリティー」で提供しています",
+    "url": "https://www.koto-buki.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "一貫体制と安定供給そして確かな技術力で金型製作・プレス量産部品製作・アッセンブリーを提供いたします",
+    "url": "https://www.koto-buki.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "当社で制作・加工した金型製作をはじめ、プレス量産部品、アッセンブリー、設備・自動製作品などを随時アップしてまいります",
+    "url": "https://www.koto-buki.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "1986 年に金型製作会社として創業し、40 年となりました",
+    "url": "https://www.koto-buki.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "商品が時代のニーズやコストに応えられなければ退場させられると同様、ものづくりの原点である金型設計もまた例外ではありません",
+    "url": "https://www.koto-buki.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "その中で当社は時代の変化を機敏に感じ取り、コスト削減のための海外進出から、クオリティが求められる時代に戻りつつある現代においても、お客様のニーズを越える、超精密& 高精度な金型の設計製作から試作、量産、溶接、組み立て加工まで、高い技術能力、設備力でユーザーニーズに対応してまいりました",
+    "url": "https://www.koto-buki.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "当ブログでは、開発から金型製作、アッセンブリー、海外生産など、",
+    "url": "https://www.koto-buki.co.jp/blog/1717/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は樹脂・プラスチック射出成形用の金型および金型部品の",
+    "url": "https://kotobukiseimitsu.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "CAD設計・各種加工・金型製作・射出成形までの一貫生産、ゴム加工をおこなっております",
+    "url": "https://kotobukiseimitsu.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "国内ではできない様な、金型のご相談にも対応させて頂きます",
+    "url": "https://kotobukiseimitsu.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "（金型工場の3軒隣）",
+    "url": "https://kotobukiseimitsu.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "・精密金属金型及び部品設計、製造、組立",
+    "url": "https://yarukiouendan.or.jp/digitalguide/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E5%AF%BF%E7%B2%BE%E5%AF%86/",
+    "pass": 3
+   },
+   {
+    "quote": "超精密金型・装置、金型部品及び量産金属プレス部品の生産を設計から生産と一気通貫事業を通して御客様のニーズにお応えいたします",
+    "url": "https://yarukiouendan.or.jp/digitalguide/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E5%AF%BF%E7%B2%BE%E5%AF%86/",
+    "pass": 3
+   },
+   {
+    "quote": "安定した生産により品質安定に繋がりメンテ時間の短縮の実績があり、金型部品に提案しています",
+    "url": "https://yarukiouendan.or.jp/digitalguide/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E5%AF%BF%E7%B2%BE%E5%AF%86/",
+    "pass": 3
+   },
+   {
+    "quote": "精密金型の設計・製作、プレス加工、アセンブリ、設備開発",
+    "url": "https://note.com/from_startups/n/n062a9d060c57",
+    "pass": 3
+   },
+   {
+    "quote": "精密金型の製作からプレス加工、組み立てまで一貫して手掛ける",
+    "url": "https://note.com/from_startups/n/n062a9d060c57",
+    "pass": 3
+   },
+   {
+    "quote": "俺もスタートアップから落ち延びた後、PEファンド投資先の金型メーカーの経営支援に従事したことがあるが、長期目線での工場の生産性向上などは中々素人では価値が出せない領域だと痛感することが多かった",
+    "url": "https://note.com/from_startups/n/n062a9d060c57",
+    "pass": 3
+   },
+   {
+    "quote": "自動車用・産業用鉛蓄電池の製造・販売、蓄電ソリューション",
+    "url": "https://note.com/from_startups/n/n062a9d060c57",
+    "pass": 3
+   },
+   {
+    "quote": "1916年に蓄電池の製造・販売を開始して以来、日本のモータリゼーションと産業発展を支えてきた、国内の自動車用・産業用蓄電池の有力プレイヤーだ",
+    "url": "https://note.com/from_startups/n/n062a9d060c57",
+    "pass": 3
+   },
+   {
+    "quote": "美容室、精密金型メーカー、自転車卸、ガス配管工事、蓄電池メーカー、エンタメ居酒屋",
+    "url": "https://note.com/from_startups/n/n062a9d060c57",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社三和金型製作所 | 和歌山県和歌山市中島５５２番地の３",
+    "url": "https://note.com/clipcorporation/n/n430301b869ac",
+    "pass": 3
+   },
+   {
+    "quote": "半導体・フラットパネルディスプレイ製造装置製造業",
+    "url": "https://note.com/clipcorporation/n/n430301b869ac",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "その中で当社は時代の変化を機敏に感じ取り、コスト削減のための海外進出から、クオリティが求められる時代に戻りつつある現代においても、お客様のニーズを越える、超精密& 高精度な金型の設計製作から試作、量産、溶接、組み立て加工まで、高い技術能力、設備力でユーザーニーズに対応してまいりました",
+    "url": "https://www.koto-buki.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "今の製造業を取り巻く、変動の激しい多品種少量生産に対応する汎用性に優れたラインでお客様にお応えいたします",
+    "url": "https://www.koto-buki.co.jp/assembly/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "47/3 Moo 2 Tambol Nongsamsaak,",
+    "url": "https://www.koto-buki.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Amphur Banbung,Chonburi20170(THAILAND)",
+    "url": "https://www.koto-buki.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "自社生産の金属・樹脂部品を使用し、組立からブリスターパッキングまでを行っています",
+    "url": "https://www.koto-buki.co.jp/assembly/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は樹脂・プラスチック射出成形用の金型および金型部品の",
+    "url": "https://kotobukiseimitsu.co.jp/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "寿精密 | 金型製作・プレス量産・アッセンブリーまでワンストップで — 寿精密が選ばれる理由 開発から一貫生産を行い、スムーズな工程で高品質を維持。 また海外にも拠点を持ち、生産のみならず技術指導も可能。 オリジナル製品も手がけ、すべてのニーズに対応しています。",
+    "url": "http://www.koto-buki.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 寿精密 — 事業内容 Business 当社は樹脂・プラスチック射出成形用の金型および金型部品の CAD設計・各種加工・金型製作・射出成形までの一貫生産、ゴム加工をおこなっております。 金型事業部 more 成形事業部 more ゴム事業部 more 金型の海外調達",
+    "url": "https://kotobukiseimitsu.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "寿精密 | 金型製作・プレス量産・アッセンブリーまでワンストップで — 寿精密が選ばれる理由 開発から一貫生産を行い、スムーズな工程で高品質を維持。 また海外にも拠点を持ち、生産のみならず技術指導も可能。 オリジナル製品も手がけ、すべてのニーズに対応しています。",
+    "url": "https://www.koto-buki.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 寿精密 | 公益財団法人わかやま産業振興財団KABUSHIKIKAISHA KOTOBUKISEIMITSU 株式会社寿精密株式会社 寿精密 和歌山県 伊都郡かつらぎ町 — デジタル版和歌山中小企業ガイドブック 株式会社 寿精密 デジタルブックで見る ダイヤモンドパンチ・ダイ ㈱寿精密 本社 ㈱寿精密 鹿児島工場 中国東莞工場 タイ チョンブリ工場 超精密&高精度な金型の設計から試作、量産、解析、溶接、組立、加工まで、高い技術力、設備力でユーザーニーズに対応し、また品質確保、納期厳守、コスト競争渦にも努力を惜しまず、これからも成長すると予想される、I T製品や電気自動車・蓄電池などに携わることで更なる成長が見込める企業です。 Nov 3, 2023 · 1986 年に金型製作会社として創業し、約30 年となりました。 品質、納期、コストにも努力を惜しまず今後の急激な経済の変化にも",
+    "url": "https://yarukiouendan.or.jp/digitalguide/株式会社-寿精密/",
+    "pass": 3
+   },
+   {
+    "quote": "会社情報 | 寿精密 — お客様の「不」を解消することに喜びを感じ、それを使命とする。 1986 年に金型製作会社として創業し、40 年となりました。 この間日本の製造業は大きな山、そして谷を経験し、取り巻く環境も一変いたしました。",
+    "url": "https://www.koto-buki.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 | 株式会社 寿精密 — 会社案内 当社はお客様のニーズに応えるトータルプランナーとして、設計からの一貫生産体制を確立しております。 お客様にご満足いただける製品を提供できるよう、日夜努力を続けてまいりました。",
+    "url": "https://www.kotobukiseimitsu.co.jp/company/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "②ファンドバックドの事例6選。——その多様性と共通項 寿精密は和歌山県伊都郡、歴史の授業で習ったことがあるだろう真言宗の総本山である高野山金剛峰寺のほど近くに立地する会社だ。 ファンドバックドは都市圏にばかり所在しているわけじゃない。 寧ろ、数で言ったら地方立地の会社の方が多数派であろう。",
+    "url": "https://note.com/from_startups/n/n062a9d060c57",
+    "pass": 3
+   },
+   {
+    "quote": "和歌山県の主要な金属製品製造業関連企業一覧｜企業クリップ Jul 28, 2025 · 株式会社寿精密 ｜ 和歌山県伊都郡かつらぎ町大字東渋田651－23 紀州ファスナー工業株式会社 ｜ 和歌山県御坊市塩屋町北塩屋521番地1 株式会社ダイヤテック ｜ 和歌山県岩出市南大池112番地",
+    "url": "https://note.com/clipcorporation/n/n7b20990559a5",
+    "pass": 3
+   },
+   {
+    "quote": "和歌山県の主要な生産用機械器具製造業関連企業一覧 Jul 31, 2025 · 株式会社海南精密 | 和歌山県海南市岡田428番地 株式会社小松原 | 和歌山県和歌山市加太2362番地45 株式会社フジメック | 和歌山県有田郡有田川町大字奥字出合300番7 株式会社寿精密 | 和歌山県伊都郡かつらぎ町大字東渋田651－23",
+    "url": "https://note.com/clipcorporation/n/n430301b869ac",
+    "pass": 3
+   },
+   {
+    "quote": "和歌山県の主要なその他の製造業関連企業一覧｜企業クリップ Aug 8, 2025 · 株式会社寿精密 | 和歌山県伊都郡かつらぎ町大字東渋田651－23 株式会社オルト・ファクトリーサービス | 和歌山県紀の川市桃山町調月523番地12 株式会社ユニワールド | 和歌山県有田市千田72番地",
+    "url": "https://note.com/clipcorporation/n/n7498094c3275",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "②ファンドバックドの事例６選。——その多様性と共通項｜フロスタの中の人",
+    "url": "https://note.com/from_startups/n/n062a9d060c57",
+    "pass": 3
+   },
+   {
+    "quote": "②ファンドバックドの事例６選。——その多様性と共通項",
+    "url": "https://note.com/from_startups/n/n062a9d060c57",
+    "pass": 3
+   },
+   {
+    "quote": "だが、仕組みのイメージを掴めても、実際にPEファンドが投資している会社（ファンドバックド）のイメージが湧かなければ、キャリアの選択肢として具体的に考えていく気にもならないだろう。",
+    "url": "https://note.com/from_startups/n/n062a9d060c57",
+    "pass": 3
+   },
+   {
+    "quote": "今回は、ファンドバックドの事例を6社ほど紹介する。",
+    "url": "https://note.com/from_startups/n/n062a9d060c57",
+    "pass": 3
+   },
+   {
+    "quote": "PEファンドのウェブサイトに掲載されている情報や公開されているニュース記事などから、2026年3月時点で未だEXITしていない＝PEファンドが支援中の事例をピックアップした。",
+    "url": "https://note.com/from_startups/n/n062a9d060c57",
+    "pass": 3
+   },
+   {
+    "quote": "キミの中で、ファンドバックドのイメージがより膨らむと良いと思う。",
+    "url": "https://note.com/from_startups/n/n062a9d060c57",
+    "pass": 3
+   },
+   {
+    "quote": "なお、俺が紹介する6社は、あくまでファンドバックドの多様性を示すために選んだ例であって、個別の企業に対して何らかの評価を下す意図はないことは先に断っておく。",
+    "url": "https://note.com/from_startups/n/n062a9d060c57",
+    "pass": 3
+   },
+   {
+    "quote": "① 株式会社ティ・ケー・エス（美容室チェーン）",
+    "url": "https://note.com/from_startups/n/n062a9d060c57",
+    "pass": 3
+   },
+   {
+    "quote": "和歌山県の主要な金属製品製造業関連企業一覧｜企業クリップ",
+    "url": "https://note.com/clipcorporation/n/n7b20990559a5",
+    "pass": 3
+   },
+   {
+    "quote": "和歌山県の主要な金属製品製造業関連企業一覧",
+    "url": "https://note.com/clipcorporation/n/n7b20990559a5",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社寿精密 ｜ 和歌山県伊都郡かつらぎ町大字東渋田６５１－２３",
+    "url": "https://note.com/clipcorporation/n/n7b20990559a5",
+    "pass": 3
+   },
+   {
+    "quote": "紀州ファスナー工業株式会社 ｜ 和歌山県御坊市塩屋町北塩屋５２１番地１",
+    "url": "https://note.com/clipcorporation/n/n7b20990559a5",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ダイヤテック ｜ 和歌山県岩出市南大池１１２番地",
+    "url": "https://note.com/clipcorporation/n/n7b20990559a5",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社出水製作所 ｜ 和歌山県岩出市金池８８番地の２",
+    "url": "https://note.com/clipcorporation/n/n7b20990559a5",
+    "pass": 3
+   },
+   {
+    "quote": "小川工業株式会社 ｜ 和歌山県橋本市隅田町真土３９番地",
+    "url": "https://note.com/clipcorporation/n/n7b20990559a5",
+    "pass": 3
+   },
+   {
+    "quote": "高砂機械工業株式会社 ｜ 和歌山県和歌山市加太２３６２－２４",
+    "url": "https://note.com/clipcorporation/n/n7b20990559a5",
+    "pass": 3
+   },
+   {
+    "quote": "和歌山県の主要な生産用機械器具製造業関連企業一覧｜企業クリップ",
+    "url": "https://note.com/clipcorporation/n/n430301b869ac",
+    "pass": 3
+   },
+   {
+    "quote": "和歌山県の主要な生産用機械器具製造業関連企業一覧",
+    "url": "https://note.com/clipcorporation/n/n430301b869ac",
+    "pass": 3
+   },
+   {
+    "quote": "森川鉄工株式会社 | 和歌山県和歌山市雑賀崎２０１７番地の３２",
+    "url": "https://note.com/clipcorporation/n/n430301b869ac",
+    "pass": 3
+   },
+   {
+    "quote": "海南工機株式会社 | 和歌山県海南市船尾２６０番地の１００",
+    "url": "https://note.com/clipcorporation/n/n430301b869ac",
+    "pass": 3
+   },
+   {
+    "quote": "前田鉄工株式会社 | 和歌山県海草郡紀美野町長谷９５７番地の２",
+    "url": "https://note.com/clipcorporation/n/n430301b869ac",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社大輝製作所 | 和歌山県岩出市南大池１１２番地",
+    "url": "https://note.com/clipcorporation/n/n430301b869ac",
+    "pass": 3
+   },
+   {
+    "quote": "福原ニードル株式会社 | 和歌山県西牟婁郡白浜町堅田２７５３番地の１",
+    "url": "https://note.com/clipcorporation/n/n430301b869ac",
+    "pass": 3
+   },
+   {
+    "quote": "上野山鉄工株式会社 | 和歌山県和歌山市平尾８７５番地４",
+    "url": "https://note.com/clipcorporation/n/n430301b869ac",
+    "pass": 3
+   },
+   {
+    "quote": "和歌山県の主要なその他の製造業関連企業一覧｜企業クリップ",
+    "url": "https://note.com/clipcorporation/n/n7498094c3275",
+    "pass": 3
+   },
+   {
+    "quote": "和歌山県の主要なその他の製造業関連企業一覧",
+    "url": "https://note.com/clipcorporation/n/n7498094c3275",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社橋本漆芸 | 和歌山県海南市岡田５６９番地の１",
+    "url": "https://note.com/clipcorporation/n/n7498094c3275",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社やまもとブラシ | 和歌山県海南市且来１４番地の３",
+    "url": "https://note.com/clipcorporation/n/n7498094c3275",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社アカサカ | 和歌山県海南市九品寺１９６番地",
+    "url": "https://note.com/clipcorporation/n/n7498094c3275",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社中紀美工 | 和歌山県有田郡有田川町大字上中島字下町２９８",
+    "url": "https://note.com/clipcorporation/n/n7498094c3275",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社坂部ブラシ | 和歌山県海南市九品寺４６５番地２",
+    "url": "https://note.com/clipcorporation/n/n7498094c3275",
+    "pass": 3
+   },
+   {
+    "quote": "アイエムティー株式会社 | 和歌山県日高郡印南町大字西ノ地１３３３番地",
+    "url": "https://note.com/clipcorporation/n/n7498094c3275",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "株式会社寿精密ホールディングス 第3期決算公告 和歌山県伊都郡かつら... 官報決算データベース (@kessan_db). 35 views. 株式会社寿精密ホールディングス 第3期決算公告 和歌山県伊都郡かつらぎ町 純利益：2億1179万1000円 (黒字転換) 総資産：49億5058万円 (前期比 1.28%)",
+    "url": "https://x.com/kessan_db/status/2077723209538101535",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社寿精密 第38期決算公告 和歌山県伊都郡かつらぎ町 純利益：6... 官報決算データベース (@kessan_db). 38 views. 株式会社寿精密 第38期決算公告 和歌山県伊都郡かつらぎ町 純利益：6億8483万9000円 (前期比+88.01%) 総資産：47億7155万6000円 (前期比+17.15%)",
+    "url": "https://x.com/kessan_db/status/2077723634333106380",
+    "pass": 3
+   },
+   {
+    "quote": "【公式】ハローワーク橋本 (@hw_hashimoto) / X 工場見学・相談会のお知らせ【株式会社寿精密】 【工場見学会】 実施日時：6月18日（火）14:00～ 【相談会】 実施日時：6月25日（火）13:30～ 実施日時：6月26日（水）10:00～ 実際の職場を見ることができるよい機会です！ ぜひご参加ください！",
+    "url": "https://x.com/hw_hashimoto",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "原 良久 - 寿精密 - 製造部長 | LinkedIn 寿精密 - 製造部長 · 職歴: 寿精密 · 場所: 8900061。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで原 良久さんのプロフィールを閲覧しましょう。",
+    "url": "https://jp.linkedin.com/in/良久-原-22057b2ba",
+    "pass": 3
+   },
+   {
+    "quote": "若松 功聖 - -- | LinkedIn -- · 職歴: 株式会社寿精密 · 場所: 鹿児島都市部。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで若松 功聖さんのプロフィールを閲覧しましょう。",
+    "url": "https://jp.linkedin.com/in/功聖-若松-5a6284284",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "（株）寿精密 - Facebook寿精密 - Facebook(株)寿精密 - Facebook寿精密株式会社 - Facebook（株）寿精密 - 本日より仕事始め 皆さま、本年も（株）寿精密を宜し...株式会社寿精密 - Facebook（株）寿精密 - WEBサイト、会社ホームページを一新しました‼️... | F... Apr 15, 2023 · 【地域未来牽引企業】 経済産業省より（株）寿精密が地域未来牽引企業に選 定されました。 全国選定企業数2148社、和歌山県では47社です。 全国で中小企業（小規模含む）は、約381万社あると 言われ、その中から選定頂いた事は光栄です。 寿精密 - Facebook ... 寿精密 (株)寿精密 寿精密株式会社 Jan 6, 2019 · こんにちは♪ 寿花美です🤗 会社から車🚗で20分位 和歌山は橋本市の恋野で 『Koino Tulip",
+    "url": "https://www.facebook.com/KPJ.KPK.KTT.KHC.KHK/",
+    "pass": 3
+   },
+   {
+    "quote": "寿精密 - Facebook 寿精密 - Facebook ... 寿精密",
+    "url": "https://www.facebook.com/寿精密-443030389428310/",
+    "pass": 3
+   },
+   {
+    "quote": "(株)寿精密 - Facebook (株)寿精密",
+    "url": "https://www.facebook.com/株寿精密-335132076556330/",
+    "pass": 3
+   },
+   {
+    "quote": "寿精密株式会社 - Facebook 寿精密株式会社",
+    "url": "https://www.facebook.com/寿精密株式会社-425425687542102/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.koto-buki.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.koto-buki.co.jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.koto-buki.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.koto-buki.co.jp/blog/1717/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.koto-buki.co.jp/assembly/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.koto-buki.co.jp/wp-content/uploads/2016/10/common_sidenavi_02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://ktm.co.jp/2026/08/12/prototype-small-lot-domestic/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fukuda-kk.com/service/?doing_wp_cron=1796141682.3809370994567871093750",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kotobukiseimitsu.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yarukiouendan.or.jp/digitalguide/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E5%AF%BF%E7%B2%BE%E5%AF%86/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/from_startups/n/n062a9d060c57",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/clipcorporation/n/n7b20990559a5",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/clipcorporation/n/n430301b869ac",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/clipcorporation/n/n7498094c3275",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/kessan_db/status/2077723209538101535",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kessan_db/status/2077723634333106380",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hw_hashimoto",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/良久-原-22057b2ba",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/功聖-若松-5a6284284",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/KPJ.KPK.KTT.KHC.KHK/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/寿精密-443030389428310/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/株寿精密-335132076556330/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/寿精密株式会社-425425687542102/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "寿精密 取扱製品 試作 小ロット",
+   "results": [
+    "https://ktm.co.jp/2026/08/12/prototype-small-lot-domestic/",
+    "http://www.koto-buki.co.jp/",
+    "https://fukuda-kk.com/service/",
+    "https://www.zen.co.jp/",
+    "https://san-kk.co.jp/technical/item/test/",
+    "https://ktm.co.jp/service/",
+    "https://kouno-ss.com/small-lot/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "寿精密 会社概要 事業内容",
+   "results": [
+    "https://kotobukiseimitsu.co.jp/",
+    "https://www.koto-buki.co.jp/",
+    "https://yarukiouendan.or.jp/digitalguide/株式会社-寿精密/",
+    "https://www.koto-buki.co.jp/company/",
+    "https://www.kotobukiseimitsu.co.jp/company/",
+    "https://www.satsuma-net.jp/material/files/group/14/kigyousyoukai-kotobukiseimitsu.pdf",
+    "https://ja.nc-net.or.jp/company/99283"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "寿精密 お問い合わせ メール",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com 寿精密",
+   "results": [
+    "https://note.com/from_startups/n/n062a9d060c57",
+    "https://note.com/clipcorporation/n/n7b20990559a5",
+    "https://note.com/clipcorporation/n/n430301b869ac",
+    "https://note.com/clipcorporation/n/n7498094c3275",
+    "https://tales.note.com/hikawa_2023/wp0tx1cxu0bls/episodes/e5payw5jgyks8",
+    "https://note.com/wagyumafia/n/nc928b89912f1",
+    "https://note.com/omsyouki/n/n119b71ee0db8"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 寿精密",
+   "results": [
+    "https://x.com/kessan_db/status/2077723209538101535",
+    "https://x.com/kessan_db/status/2077723634333106380",
+    "https://x.com/qBYHCcsKeT63525/status/2113609800030593410",
+    "https://x.com/hw_hashimoto",
+    "https://x.com/kotobuki_0931",
+    "https://x.com/kotobukiempire",
+    "https://x.com/kotobukimedical"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 寿精密",
+   "results": [
+    "https://jp.linkedin.com/in/良久-原-22057b2ba",
+    "https://jp.linkedin.com/in/功聖-若松-5a6284284",
+    "https://www.linkedin.com/pub/dir/寿建/+",
+    "https://www.linkedin.com/pub/dir/寿荣/吴",
+    "https://tw.linkedin.com/company/鴻海精密工業股份有限公司",
+    "https://cn.linkedin.com/in/乐志-陈-9b5539167",
+    "https://cn.linkedin.com/in/寿保-曾-9560b31a6"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 寿精密",
+   "results": [
+    "https://www.facebook.com/KPJ.KPK.KTT.KHC.KHK/",
+    "https://www.facebook.com/寿精密-443030389428310/",
+    "https://www.facebook.com/株寿精密-335132076556330/",
+    "https://www.facebook.com/寿精密株式会社-425425687542102/",
+    "https://www.facebook.com/株式会社寿精密-111605977238000/",
+    "https://www.facebook.com/KPJ.KPK.KTT.KHC.KHK/posts/本日より仕事始め皆さま本年も株寿精密を宜しくお願い申し上げます️/2264396273841826/",
+    "https://www.facebook.com/KPJ.KPK.KTT.KHC.KHK/posts/1818633925084732/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "寿精密 note 社長",
+   "results": [
+    "https://hataracoorde.com/wakayamahataraconer/②株式会社　寿精密/",
+    "https://hataracoorde.com/cms/hataraco-wp/wp-content/uploads/2024/02/【寿精密・社長】まとめコメント-3.pdf",
+    "https://catr.jp/companies/ec520/208603",
+    "https://www.koto-buki.co.jp/company/",
+    "https://www.koto-buki.co.jp/blog/1240/",
+    "https://www.chuokai-wakayama.or.jp/wp/wp-content/uploads/jirei_h27_9.pdf",
+    "https://www.koto-buki-recruiting.com/project-category/1president/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "寿精密 X 投稿",
+   "results": [
+    "https://www.koto-buki.co.jp/",
+    "https://www.instagram.com/kotobukigram.wakayama/",
+    "https://www.koto-buki.co.jp/blog/",
+    "https://kotobukiseimitsu.co.jp/",
+    "https://www.facebook.com/KPJ.KPK.KTT.KHC.KHK/",
+    "https://www.instagram.com/p/DahdddriTS7/",
+    "https://x.com/hisaton/status/2127690684895523119"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部17頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部17頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部17頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部17頁・検索9回）"
+ }
+}

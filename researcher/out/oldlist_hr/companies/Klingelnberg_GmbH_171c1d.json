@@ -1,0 +1,394 @@
+{
+ "name": "Klingelnberg GmbH",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜AI送信済み",
+ "researched_at": "2026-12-01T16:18:08.446986+00:00",
+ "official_url": "https://klingelnberg.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "「From Data to Value: Building the Smart Factory with AIKTEC –…",
+    "url": "https://klingelnberg.com/jp/",
+    "pass": 1
+   },
+   {
+    "quote": "The Company's products are used by customers in automotive, eMobility, truck, aircraft, agriculture, construction, power tool, robotics and marine industries and by a diverse set of customers serving various industrial equipment markets.",
+    "url": "https://japan.ahk.de/en/membership/member-directory/klingelnberg-japan-ltd",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "KLINGELNBERG JAPAN LTD. / 日本クリンゲルンベルグ株式会社",
+    "url": "https://japan.ahk.de/ja/membership/member-directory/klingelnberg-japan-ltd.",
+    "pass": 3
+   },
+   {
+    "quote": "日本クリンゲルンベルグは1954年に設立され、70年にわたり日本市場に貢献してきました",
+    "url": "https://japan.ahk.de/ja/membership/member-directory/klingelnberg-japan-ltd.",
+    "pass": 3
+   },
+   {
+    "quote": "KLINGELNBERG JAPAN LTD.",
+    "url": "https://japan.ahk.de/en/membership/member-directory/klingelnberg-japan-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Klingelnberg Japan was founded in 1954 and has been successfully serving the Japanese market for 70 years.",
+    "url": "https://japan.ahk.de/en/membership/member-directory/klingelnberg-japan-ltd",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "On the background of many innovations in the areas of calculation, production, and measuring technology, Klingelnberg sees itself as a leader in this sector.",
+    "url": "https://japan.ahk.de/en/membership/member-directory/klingelnberg-japan-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Klingelnberg business units include four product lines:",
+    "url": "https://japan.ahk.de/en/membership/member-directory/klingelnberg-japan-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Klingelnberg Precision Measuring Centers",
+    "url": "https://japan.ahk.de/en/membership/member-directory/klingelnberg-japan-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "The Company's products are used by customers in automotive, eMobility, truck, aircraft, agriculture, construction, power tool, robotics and marine industries and by a diverse set of customers serving various industrial equipment markets.",
+    "url": "https://japan.ahk.de/en/membership/member-directory/klingelnberg-japan-ltd",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "KLINGELNBERG GmbH Information - RocketReachKlingelnberg — Company Profile | The Company CheckKLINGELNBERG GROUP Information - RocketReach — KLINGELNBERG GmbH is a Machinery Manufacturing, Hand, Power And Lawn-Care Tools, and Consumer Goods company located in Nordrhein-Westfalen, DE with $295.8 million in revenue and 300 employees. Find top employees, contact details and business statistics at Rock",
+    "url": "https://rocketreach.co/klingelnberg-gmbh-profile_b5fca598f64e81fe",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "KLINGELNBERG GmbH - LinkedIn Please follow our profile \"KLINGELNBERG GROUP\" at: https://www.linkedin.com/company/klingelnberg-group There you will find all the latest information, job vacancies, and news about the ...",
+    "url": "https://www.linkedin.com/company/klingelnberg-gmbh",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Klingelnberg GmbH Profiles | Facebook View the profiles of people named Klingelnberg GmbH. Join Facebook to connect with Klingelnberg GmbH and others you may know. Facebook gives people the...",
+    "url": "https://www.facebook.com/public/Klingelnberg-GmbH/",
+    "pass": 3
+   },
+   {
+    "quote": "KLINGELNBERG Group | Hückeswagen - FacebookKlingelnberg GmbH - FacebookOver 80 years of success story of Klingelnberg precision ...Klingelnberg GmbH - FacebookKLINGELNBERG - Congratulations: Our Klingelnberg Calibration ...KLINGELNBERG - The Klingelnberg American team is gearing up ... KLINGELNBERG präsentiert auf der MAKTEK Eurasia 2026 das Präzisionsmesszentrum P 40 und zeigt, wie moderne Messte",
+    "url": "https://www.facebook.com/Klingelnberg.Group/",
+    "pass": 3
+   },
+   {
+    "quote": "Klingelnberg GmbH - Facebook Klingelnberg GmbH",
+    "url": "https://www.facebook.com/Klingelnberg-GmbH-165169596843090/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://klingelnberg.com/jp/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://japan.ahk.de/ja/membership/member-directory/klingelnberg-japan-ltd.",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.klingelnberg(japan)_ltd.f2274300cdd40ca5bb12450eb6664344.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E7%A7%A6%E8%8B%B1%E4%B9%8B",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atlassian.com/ja/blog/atlassian-japan-launched",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://japan.ahk.de/en/membership/member-directory/klingelnberg-japan-ltd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.klingelnberg(japan)_ltd.f2274300cdd40ca5bb12450eb6664344.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.seoreseller.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://prospeo.io/c/klingelnberg-group-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/klingelnberg-ag/50529542",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/klingelnberg-gmbh-profile_b5fca598f64e81fe",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/klingelnberg-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/public/Klingelnberg-GmbH/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Klingelnberg.Group/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Klingelnberg-GmbH-165169596843090/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Klingelnberg GmbH 日本 導入",
+   "results": [
+    "https://klingelnberg.com/jp/企業",
+    "https://klingelnberg.com/jp/企業/会社概要",
+    "https://japan.ahk.de/ja/membership/member-directory/klingelnberg-japan-ltd.",
+    "https://www.dnb.com/business-directory/company-profiles.klingelnberg(japan)_ltd.f2274300cdd40ca5bb12450eb6664344.html",
+    "https://www.bloomberg.com/profile/company/KLINGZ:JP",
+    "https://x.com/klingelnberg_jp",
+    "https://jp.linkedin.com/company/klingelnberg-japan-ltd"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Klingelnberg GmbH 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://ja.wikipedia.org/wiki/秦英之",
+    "https://klingelnberg.com/en/",
+    "https://www.atlassian.com/ja/blog/atlassian-japan-launched",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.netapp.com/ja/company/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Klingelnberg GmbH Japan",
+   "results": [
+    "https://klingelnberg.com/jp/",
+    "https://klingelnberg.com/jp/企業/会社概要",
+    "https://japan.ahk.de/en/membership/member-directory/klingelnberg-japan-ltd",
+    "https://www.dnb.com/business-directory/company-profiles.klingelnberg(japan)_ltd.f2274300cdd40ca5bb12450eb6664344.html",
+    "https://japan.ahk.de/ja/membership/member-directory/klingelnberg-japan-ltd.",
+    "https://www.facebook.com/p/Klingelnberg-Japan-100086983997532/",
+    "https://www.linkedin.com/company/klingelnberg-japan-ltd"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Klingelnberg GmbH manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Klingelnberg GmbH white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://partner.vw.com/",
+    "https://www.seoreseller.com/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.aktion.com/",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Klingelnberg GmbH founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/klingelnberg-group-revenue",
+    "https://klingelnberg.com/fileadmin/Investors/Annual_Report_2025_26_en.pdf",
+    "https://www.zoominfo.com/c/klingelnberg-ag/50529542",
+    "https://rocketreach.co/klingelnberg-gmbh-profile_b5fca598f64e81fe",
+    "https://www.thecompanycheck.com/company/b/klingelnberg/7yarobdybv55k4uk2",
+    "https://rocketreach.co/klingelnberg-group-profile_b6a241f4c87d18af",
+    "https://klingelnberg.com/en/investors/financial-reports/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Klingelnberg GmbH",
+   "results": [
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/sikakusiken/n/n5a35f88034a3",
+    "https://note.com/shinsuke510/n/n383a2d993990",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/math_translator/n/n5d2600a29405",
+    "https://note.com/taida_reizi/n/nce434b91bd49"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Klingelnberg GmbH",
+   "results": [
+    "https://x.com/KlingelnbergG",
+    "https://x.com/klingelnberg_jp",
+    "https://x.com/BottleneckFindr/status/2061401226839798108",
+    "https://x.com/",
+    "https://x.com/NFLSTROUD/status/2123533406470545762",
+    "https://x.com/Ty_Clevenger/status/2123556803954847949",
+    "https://x.com/BastionMediaFR/status/2111423458085315043"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Klingelnberg GmbH",
+   "results": [
+    "https://www.linkedin.com/company/klingelnberg-gmbh",
+    "https://in.linkedin.com/company/klingelnberg-group",
+    "https://www.linkedin.com/company/klingelnberg-group",
+    "https://de.linkedin.com/company/klingelnberg-group",
+    "https://sg.linkedin.com/company/klingelnberg-group",
+    "https://in.linkedin.com/company/klingelnberg-ag"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 6
+  },
+  {
+   "query": "site:facebook.com Klingelnberg GmbH",
+   "results": [
+    "https://www.facebook.com/public/Klingelnberg-GmbH/",
+    "https://www.facebook.com/Klingelnberg.Group/",
+    "https://www.facebook.com/Klingelnberg-GmbH-165169596843090/",
+    "https://www.facebook.com/Klingelnberg.Group/videos/over-80-years-of-success-story-of-klingelnberg-precision-measurement-technology/3859713680958121/",
+    "https://www.facebook.com/pages/Klingelnberg-GmbH/149304762289288/",
+    "https://www.facebook.com/Klingelnberg.Group/photos/congratulations-our-klingelnberg-calibration-laboratory-received-accreditation-a/558237912972036/",
+    "https://www.facebook.com/Klingelnberg.Group/photos/the-klingelnberg-american-team-is-gearing-up-for-the-show-join-us-at-booth-177-a/1393170782812074/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Klingelnberg GmbH note 社長",
+   "results": [
+    "https://de.wikipedia.org/wiki/Klingelnberg",
+    "https://klingelnberg.com/en/company/leadership/",
+    "https://klingelnberg.com/en/investors/corporate-governance/executive-committee/",
+    "https://www.theofficialboard.com/org-chart/klingelnberg",
+    "https://www.cbinsights.com/company/klingelnberg/people",
+    "https://www.xing.com/profile/Tomas_Kirschenfauth",
+    "https://openregister.de/company/DE-HRB-R3306-37950"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Klingelnberg GmbH X 投稿",
+   "results": [
+    "https://x.com/KlingelnbergG",
+    "https://klingelnberg.com/en/",
+    "https://klingelnberg.com/",
+    "https://klingelnberg.com/en/company/",
+    "https://klingelnberg.com/en/investors/",
+    "https://klingelnberg.com/en/industry-solutions/",
+    "https://x.com/kimmonismus/status/2126801750636265667"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）"
+ }
+}

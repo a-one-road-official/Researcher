@@ -1,0 +1,449 @@
+{
+ "name": "東邦ケミカル工業株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T16:14:39.483079+00:00",
+ "official_url": "http://www.tohofrp.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "住所",
+    "value": "〒522-0201　滋賀県彦根市高宮町3015 Tel.0749-28-0378　Fax.0749-28-0379",
+    "url": "https://www.tohofrp.com/company/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "彦根市高宮町3015番地",
+    "url": "https://www.shigaplaza.or.jp/lims/registered_companies/2023-5587",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "谷村　基雄",
+    "url": "https://www.tohofrp.com/company/",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "代表取締役　谷村　基雄",
+    "url": "https://www.shigaplaza.or.jp/lims/registered_companies/2023-5587",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "介護用浴槽、洗面器椅子、機械カバー類、音響施設用リッジパネル、船舶用アンテナカバー、航空機内装部品、車輌部品、FRP成形用型、開発・試作協力",
+    "url": "https://www.tohofrp.com/company/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "株式会社エフタックル、オージー技研株式会社、株式会社エヌケーエス、株式会社LIXIL、ヤマハ発動機株式会社、日本真空化学株式会社、ダイワ建材株式会社",
+    "url": "https://www.tohofrp.com/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "24\t\t\t\t\t\t\t\t\t人",
+    "url": "https://www.shigaplaza.or.jp/lims/registered_companies/2023-5587",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "介護用浴槽、洗面器椅子、機械カバー類、音響施設用リッジパネル、船舶用アンテナカバー、航空機内装部品、車輌部品、FRP成形用型、開発・試作協力",
+    "url": "https://www.tohofrp.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "FRP成形用型や試作協力、FRP技能検定練習用型販売も取り扱っています",
+    "url": "https://mono.ipros.com/company/detail/2116281/category/",
+    "pass": 3
+   },
+   {
+    "quote": "設計打合せ、木型、FRP型、試作、量産品はベトナム生産可能、材料設計可能",
+    "url": "https://www.shigaplaza.or.jp/lims/registered_companies/2023-5587",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "介護用浴槽、洗面器椅子、機械カバー類、音響施設用リッジパネル、船舶用アンテナカバー、航空機内装部品、車輌部品、FRP成形用型、開発・試作協力",
+    "url": "https://www.tohofrp.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "GFRP、C-FRP、KFRP介護用浴槽、航空機用部材、船舶アンテナカバー、ロケット用部材、浄水場攪拌機部材、車両用部材、ポンプ、機械カバー",
+    "url": "https://www.shigaplaza.or.jp/lims/registered_companies/2023-5587",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "樹脂は不飽和ポリエステル、ビニルエステル、エポキシ、フェノールなどを",
+    "url": "https://www.tohofrp.com/works/",
+    "pass": 1
+   },
+   {
+    "quote": "補強層には、耐熱性と耐薬品性に優れるビニルエステル系樹脂を用いる他、寸法安定性や耐久性を目的とし、バック層にはエポキシ樹脂を用いています",
+    "url": "https://www.tohofrp.com/works/",
+    "pass": 1
+   },
+   {
+    "quote": "資本金300万円とし、染色用助剤、尿素メラミン樹脂の製造販売を生業とする",
+    "url": "https://www.tohofrp.com/history/",
+    "pass": 1
+   },
+   {
+    "quote": "落綿樹脂加工及び建材用壁材の製造販売を開始",
+    "url": "https://www.tohofrp.com/history/",
+    "pass": 1
+   },
+   {
+    "quote": "不飽和ポリエステル樹脂を用いたFRP成形品の製造販売を開始",
+    "url": "https://www.tohofrp.com/history/",
+    "pass": 1
+   },
+   {
+    "quote": "FRPプール用樹脂型 | 【公式】東邦ケミカル工業株式会社",
+    "url": "https://www.tohofrp.com/items/295/",
+    "pass": 1
+   },
+   {
+    "quote": "注型人大用樹脂型 | 【公式】東邦ケミカル工業株式会社",
+    "url": "https://www.tohofrp.com/items/185/",
+    "pass": 1
+   },
+   {
+    "quote": "エポキシ、フェノールなどの樹脂と硝子、カーボン、有機繊維などの",
+    "url": "https://mono.ipros.com/company/detail/2116281/category/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "製品案内 | 【公式】東邦ケミカル工業株式会社",
+    "url": "https://www.tohofrp.com/category/items/",
+    "pass": 1
+   },
+   {
+    "quote": "東邦ケミカル工業の製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2116281/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2116281/category/",
+    "pass": 3
+   },
+   {
+    "quote": "FRP成形加工技術では、何処にも負けません！お客様のニーズに合わせた製品をご提供",
+    "url": "https://mono.ipros.com/company/detail/2116281/category/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "製品案内 | 【公式】東邦ケミカル工業株式会社 — Aug 31, 2020 · 製品案内 について 【公式】東邦ケミカル工業株式会社 滋賀県彦根市のFRP成形加工業者 お客様の求めているモノをご提供し ...",
+    "url": "http://www.tohofrp.com/category/items/",
+    "pass": 3
+   },
+   {
+    "quote": "東邦ケミカル工業の製品・サービス一覧｜イプロスものづくり — Jan 22, 2025 · 東邦ケミカル工業 の製品・サービス一覧です。 お客様の求めているモノをご提供！ FRP成形用型のことならお任せください 東邦ケミカル工業株式会社は、樹脂と繊維を組み合わせた製品を 受託製造し、高品質なFRP製品を提供する会社です。",
+    "url": "https://mono.ipros.com/company/detail/2116281/category/",
+    "pass": 3
+   },
+   {
+    "quote": "成形品受託サービス 東邦ケミカル工業 | イプロスものづくり — 東邦ケミカル工業株式会社は、樹脂と繊維を組み合わせた製品を 受託製造し、高品質なFRP製品を提供する会社です。 企業理念として、人間の心がこもる製品作りを重視し、お客様の ニーズに合わせた製品を提供することを目指しています。",
+    "url": "https://mono.ipros.com/product/detail/2001509127/",
+    "pass": 3
+   },
+   {
+    "quote": "FRP専門企業 東邦ケミカル工業株式会社 — FRPの技術を中心に、東邦ケミカル工業株式会社はお客様の要望にお応え致します。 FRP業界専門商社・（株）アチーブ様のテクニカルパートナーとして様々な企画を立ち上げております。 ... FRP成型加工技術では、何処にも負けません！",
+    "url": "http://www.achieve-f.co.jp/chemical/",
+    "pass": 3
+   },
+   {
+    "quote": "事業紹介 - 【公式】東邦ケミカル工業株式会社東邦化学工業株式会社 | 環境と化学の調和を志向して幅広い産業分野に...東邦ケミカル工業 株式会社 ｜ 滋賀県産業支援プラザ 製造業受発注マ...FRP専門企業 東邦ケミカル工業株式会社FRP専門企業 東邦ケミカル工業株式会社～会社概要～東邦化学工業とは | 東邦化学工業株式会社採用サイト — See full list on tohofrp.com See full list on tohofrp.com See full list on tohofrp.com 環境と化学の調和を志向して幅広い産業分野に貢献しております （公財）滋賀県産業支援プラザが滋賀県内の販路を拡大したい事業者と、滋賀県の企業に発注したい事業者や業務を依頼したい事業者とのマッチングを支援する受発注のマッチングサイトです。 FRPの技術を中心に、東邦ケミカル工業株式会社",
+    "url": "http://www.tohofrp.com/works/",
+    "pass": 3
+   },
+   {
+    "quote": "東邦ケミカル工業 株式会社 ｜ 滋賀県産業支援プラザ 製造業受発注マ...FRP専門企業 東邦ケミカル工業株式会社FRP専門企業 東邦ケミカル工業株式会社～会社概要～東邦化学工業とは | 東邦化学工業株式会社採用サイト — （公財）滋賀県産業支援プラザが滋賀県内の販路を拡大したい事業者と、滋賀県の企業に発注したい事業者や業務を依頼したい事業者とのマッチングを支援する受発注のマッチングサイトです。 FRPの技術を中心に、東邦ケミカル工業株式会社はお客様の要望にお応え致します。 FRP業界専門商社・（株）アチーブ様のテクニカルパートナーとして様々な企画を立ち上げております。 ... FRP成型加工技術では、何処にも負けません！ FRP成型加工技術では、何処にも負けません！ お客様の求めているモノを誠意を込めて作る！をモットーにお仕事させて頂きます。 お悩みの事があれば、一度ご連絡下さい。 私た",
+    "url": "https://www.shigaplaza.or.jp/lims/registered_companies/2023-5587",
+    "pass": 3
+   },
+   {
+    "quote": "概要・アクセス | 【公式】東邦ケミカル工業株式会社 — 企業理念企業活動は、土地と資本と労働を使い財貨サービスを生み出す行為で、サービスや財貨に人間の心がこもらなければ、真の利益は生み出せない。品質方針私たちは、FRP（強化プラスチック）を製造し最高の技術・品質でお客様の信頼に応えるために、QMSを継続的に改善し、各部署に品質 ...",
+    "url": "https://www.tohofrp.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "FRP専門企業 東邦ケミカル工業株式会社～会社概要～ — FRP成型加工技術では、何処にも負けません！ お客様の求めているモノを誠意を込めて作る！をモットーにお仕事させて頂きます。 お悩みの事があれば、一度ご連絡下さい。",
+    "url": "http://www.achieve-f.co.jp/chemical/gaiyou.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問合せ | 【公式】東邦ケミカル工業株式会社 — FRP成形加工技術では、何処にも負けません！ お客様の求めているモノを誠意を込めて作る！ をモットーにお仕事させて頂きます。 お悩みの事があれば、一度ご連絡下さい。 TEL.0749-28-0378FAX.0749-28-0379送信フォーム",
+    "url": "http://www.tohofrp.com/contact/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "mizuno.tanimura@gmail.com",
+    "url": "http://www.achieve-f.co.jp/chemical/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.tohofrp.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tohofrp.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tohofrp.com/works/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tohofrp.com/category/items/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tohofrp.com/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tohofrp.com/items/295/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tohofrp.com/items/185/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tohofrp.com/items/1/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tohofrp.com/items/189/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.dokko.com/product.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2116281/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shigaplaza.or.jp/lims/registered_companies/2023-5587",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.achieve-f.co.jp/chemical/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://toho-chem.co.jp/ir/inquiry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.toho.ne.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.toho-kaken.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "東邦ケミカル工業 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.dokko.com/product.html",
+    "http://www.tohofrp.com/category/items/",
+    "https://mono.ipros.com/company/detail/2116281/category/",
+    "https://mono.ipros.com/product/detail/2001509127/",
+    "http://www.achieve-f.co.jp/chemical/",
+    "http://www.tohofrp.com/",
+    "https://toho-chem.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "東邦ケミカル工業 会社概要 事業内容",
+   "results": [
+    "http://www.tohofrp.com/works/",
+    "https://www.shigaplaza.or.jp/lims/registered_companies/2023-5587",
+    "http://www.achieve-f.co.jp/chemical/",
+    "https://www.tohofrp.com/company/",
+    "http://www.achieve-f.co.jp/chemical/gaiyou.html",
+    "https://toho-chem.co.jp/",
+    "https://toho-chem.co.jp/toho-recruit/about.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "東邦ケミカル工業 お問い合わせ メール",
+   "results": [
+    "https://toho-chem.co.jp/ir/inquiry/",
+    "https://www.toho.ne.jp/contact/",
+    "http://www.toho-kaken.co.jp/contact/",
+    "https://www.toho-chem-lab.jp/contact/",
+    "http://www.tohofrp.com/contact/",
+    "https://www.tohokaseikogyo.co.jp/contact/",
+    "https://toho-tobo.co.jp/toiawase.htm"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 東邦ケミカル工業",
+   "results": [
+    "https://note.com/tag/vm/investment_money/company-4409",
+    "https://note.com/touhoublog7",
+    "https://note.com/just_sable6529/n/n191d14e397b3",
+    "https://note.com/wise_gnu1332/n/n5d4aac87a98c",
+    "https://note.com/lukehide/n/n8f6dd4f5978a",
+    "https://note.com/clipcorporation/n/n5d7228228d8a",
+    "https://note.com/touhoublog7/n/nffd7be46d9ec"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 東邦ケミカル工業",
+   "results": [
+    "https://about.x.com/en",
+    "https://x.com/tohokenso1712/status/2125391733068542449",
+    "https://x.com/rSu8bySbnrSIDPX/status/2104751789384106071",
+    "https://help.x.com/zh-cn/using-x",
+    "https://x.com/keihin_panel/status/2125367984202129623",
+    "https://x.com/otsukinomonoga/status/2127737513003593924",
+    "https://x.com/kessan_db/status/1962451718089896415"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 東邦ケミカル工業",
+   "results": [
+    "https://www.linkedin.com/pub/dir/保/青木/jp-0-日本",
+    "https://nl.linkedin.com/in/windmolenscheepsbouwer-ir-ing-albert-jacob-goudriaan-msc-bsc-57508819b",
+    "https://ch.linkedin.com/in/dr-stefan-m-toth-2520481ba",
+    "https://jp.linkedin.com/company/東邦化学工業（株）",
+    "https://jp.linkedin.com/company/watanabe-chemical-co-ltd",
+    "https://www.linkedin.com/",
+    "https://hu.linkedin.com/in/judit-csenge-vizi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 東邦ケミカル工業",
+   "results": [
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/pages/東邦化学工業/111683805517930/",
+    "https://www.facebook.com/p/東邦電気工業-100063471609996/",
+    "https://www.facebook.com/p/大協ケミカル工業-100069862940279/",
+    "https://www.facebook.com/daisuke.takenaka1/",
+    "https://www.facebook.com/ryo.iwamoto11/",
+    "https://www.facebook.com/p/東邦工業株式会社-100063542372393/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "東邦ケミカル工業 note 社長",
+   "results": [
+    "https://www.tohofrp.com/history/",
+    "https://www.tohofrp.com/company/",
+    "https://toho-chem.co.jp/profile/message/",
+    "https://kigyo-scope.jp/company/4409/ceo/",
+    "https://sustainability.toho-chem.co.jp/governance/officer/",
+    "https://shachojp.com/p/toho-chemical",
+    "https://the-shashi.com/tse/4409/ceo/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "東邦ケミカル工業 X 投稿",
+   "results": [
+    "https://www.tohofrp.com/",
+    "https://x.com/hashtag/東邦化学工業",
+    "https://x.com/toho_denki",
+    "https://toho-chem.co.jp/",
+    "https://minkabu.jp/news/4674624",
+    "https://jobcatalog.yahoo.co.jp/company/1100000329/review/",
+    "https://www.tohomachinery.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部7頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部7頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部7頁・検索9回）"
+ }
+}

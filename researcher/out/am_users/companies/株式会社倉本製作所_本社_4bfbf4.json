@@ -1,0 +1,312 @@
+{
+ "name": "株式会社倉本製作所 本社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T16:04:28.651726+00:00",
+ "official_url": "http://www.kuramoto-ss.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒537-0012 大阪市東成区大今里2丁目5番11号",
+    "url": "https://www.kuramoto-ss.com/company.html",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表",
+    "value": "荒⽊ 康師",
+    "url": "https://www.kuramoto-ss.com/company.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "ステンレスを原材料とし、金属を加工した製品を生産・提供",
+    "url": "https://www.kuramoto-ss.com/",
+    "pass": 1
+   },
+   {
+    "quote": "原材料などを加工することにより製品を生産・提供する産業、いわゆる製造業という分野です",
+    "url": "https://www.kuramoto-ss.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ひとくちに製造業といっても職種は多種多様ではありますが、当社は主にステンレスを原材料とし、金属を加工し製品を作っています",
+    "url": "https://www.kuramoto-ss.com/",
+    "pass": 1
+   },
+   {
+    "quote": "最近は多くの工場でオートメーション化が進む中で当社では、ほぼすべての工程を手作業で行い、職人の手による精密な製品・お客様のニーズにあった製品をひとつづつ丁寧に作り上げご提供させていただいております",
+    "url": "https://www.kuramoto-ss.com/",
+    "pass": 1
+   },
+   {
+    "quote": "「確かな製品とよりよい品質」をモットーに、お客様のニーズに沿った製品をご提供させていただきます",
+    "url": "https://www.kuramoto-ss.com/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "実用的かつユニークな製品の製作に努力・研究を重ねる",
+    "url": "https://www.kuramoto-ss.com/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "単にスクリーンといっても用途により、手のひらサイズ～３０ｃｍ前後の大小様々なサイズがあり、組み込まれる装置にあったパンチングプレートやメッシュを選定し製品をつくりあげています",
+    "url": "https://www.kuramoto-ss.com/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "蓄積された技術と豊富な経験であらゆるご要望に対応できる製品作りを第一に考えています",
+    "url": "https://www.kuramoto-ss.com/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "あらかじめ制作する製品の「金型」をつくり、プレス機械に取り付け、上下で挟んで圧力をかけて成形することをいいます",
+    "url": "https://www.kuramoto-ss.com/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "平面状の金属板を回転させ、「へら」と呼ばれる棒を押し当て、少しづつ変形させて製品をつくります",
+    "url": "https://www.kuramoto-ss.com/service.html",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "加工には機械も使用しますが、長年培ってきた磨き抜かれた職人の手作業による技術でお客様からの細かな要望にも柔軟に対応し、小ロットでの生産を可能としております",
+    "url": "https://www.kuramoto-ss.com/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス金型よりヘラ型は簡単で少量でも安価にできます",
+    "url": "https://www.kuramoto-ss.com/service.html",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "深江工場の設立と共に溶接ロボットによる産業機器・器具の溶接加工を開始し年々生産を増加",
+    "url": "https://www.kuramoto-ss.com/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "金属の板材を「金型」で挟み、プレス機械で加圧する塑性加工法のことをいいます",
+    "url": "https://www.kuramoto-ss.com/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "あらかじめ制作する製品の「金型」をつくり、プレス機械に取り付け、上下で挟んで圧力をかけて成形することをいいます",
+    "url": "https://www.kuramoto-ss.com/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "「金型」が完成すれば、安定した品物が安価に量産できます",
+    "url": "https://www.kuramoto-ss.com/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "プレス金型よりヘラ型は簡単で少量でも安価にできます",
+    "url": "https://www.kuramoto-ss.com/service.html",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.kuramoto-ss.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kuramoto-ss.com/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kuramoto-ss.com/service.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.kuramoto.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kuramoto.co.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kuramotoinc.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kuramoto.co.jp/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.7tak.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "倉本製作所 本社 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.kuramoto-ss.com/",
+    "https://www.kuramoto.co.jp/",
+    "http://www.kuramoto-ss.com/company.html",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://kurodaseiki.co.jp/3-3",
+    "https://morpha.co.jp/work/precision/",
+    "https://www.kubo-co.net/column/3572.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "倉本製作所 本社 会社概要 事業内容",
+   "results": [
+    "http://www.kuramoto-ss.com/company.html",
+    "https://www.kuramoto.co.jp/company",
+    "https://www.kuramotoinc.co.jp/company/",
+    "https://www.kuramoto.co.jp/",
+    "https://www.jp-shimamura.com/kuramoto",
+    "https://www.7tak.co.jp/business-content/",
+    "https://www.kuramotoinc.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "倉本製作所 本社 お問い合わせ メール",
+   "results": [
+    "https://www.kuramoto-ss.com/contact.php",
+    "https://www.kuramoto.co.jp/contact",
+    "https://www.7tak.co.jp/contact/",
+    "http://kuramotogumi.com/contactus/",
+    "https://kawamotoss.co.jp/contact/",
+    "https://www.kuramoto-tekkohsyo.co.jp/contact/",
+    "https://www.sakuramoto.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 倉本製作所 本社",
+   "results": [
+    "https://note.com/takuzona",
+    "https://note.com/gifted_crane4186/n/nfa73d31158fb",
+    "https://note.com/tatsuya_sabato/n/n3d592f1aba0a",
+    "https://tales.note.com/",
+    "https://note.com/news_stock/n/n0cad8d81bb77",
+    "https://note.com/pocoa_420/n/n05b0b7705ecb",
+    "https://note.com/fond_eagle8663/n/n8b86a3a72146"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 倉本製作所 本社",
+   "results": [
+    "https://x.com/tadano_suji/status/2077968965419385195",
+    "https://help.x.com/en/using-x",
+    "https://x.com/cityhunting",
+    "https://x.com/kuramoto_sake",
+    "https://help.x.com/zh-cn/using-x",
+    "https://x.com/rinakura01/status/2107448339268763749",
+    "https://x.com/Rin_683_kuramot/status/2108197202246222277"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 倉本製作所 本社",
+   "results": [
+    "https://jp.linkedin.com/in/智史-倉本-8895b51a4",
+    "https://www.linkedin.com/company/komatsu",
+    "https://jp.linkedin.com/in/聡-鈴木-8b8a38178",
+    "https://business.linkedin.com/de/de/advertise/ads/business-manager",
+    "https://business.linkedin.com/fr-fr/sales-solutions/social-selling/le-social-selling-index-ssi",
+    "https://www.linkedin.com/",
+    "https://au.linkedin.com/company/login-nl"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 倉本製作所 本社",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "倉本製作所 本社 note 社長",
+   "results": [
+    "https://shachomeikan.jp/industry_article/5827",
+    "http://www.kuramoto-ss.com/company.html",
+    "https://note.com/keizokuramoto",
+    "https://www.7tak.co.jp/company-information/",
+    "https://www.kuramoto.co.jp/",
+    "https://www.kuramotoinc.co.jp/company/",
+    "https://www.kuramoto.co.jp/company"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "倉本製作所 本社 X 投稿",
+   "results": [
+    "https://www.kuramoto.co.jp/",
+    "http://www.kuramoto-ss.com/company.html",
+    "https://www.kuramoto.co.jp/company",
+    "https://www.jp-shimamura.com/kuramoto",
+    "https://x.com/cityhunting",
+    "https://x.com/kmz_secretbase/status/2117186879309406629",
+    "https://www.kuramotoinc.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部5頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部5頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部5頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部5頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部5頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部5頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部5頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部5頁・検索9回）"
+ }
+}

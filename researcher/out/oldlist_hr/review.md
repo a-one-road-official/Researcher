@@ -2700,6 +2700,12 @@
 - 「Prior to joining Kandou AI, Taher was Vice President at Quest Global, where he served as Strategic Client Partner for a leading Japanese semiconductor company and delivered long-term engineering agreements. Previously, he was Vice President and General Manager at Intel, managing a Custom Silicon bus」（https://www.kandou.ai/about）
 - 「【速報】中国 日本人の「ビザ免除措置」2年間延長を発表」（https://newsdig.tbs.co.jp/articles/withbloomberg/2548995）
 
+## OrangeQS（https://orangeqs.com/）
+- 「[The moment three competitors bowed to the same supplier, a chill ran down my spine] The Netherlands secured a quantum chip 'testing device' for 2.8 billion yen. What does it entail? #QuantumComputer #ASML #Semiconductor #Netherlands #DeepTech #Investment #JapaneseEconomy #PosuTori #QuantumChip #Fou」（https://note.com/glad_auklet4142/n/n940e335fb99f?hl=en）
+- 「[The moment three competitors bowed to the same supplier, a chill ran down my spine] The Netherlands secured a quantum chip 'testing device' for 2.8 billion yen. What does it entail? #QuantumComputer #ASML #Semiconductor #Netherlands #DeepTech #Investment #JapaneseEconomy #PosuTori #QuantumChip #Fou」（https://note.com/glad_auklet4142/n/n940e335fb99f?hl=en）
+- 「ポス鳥（ビジネス＆投資NEWS解説）おそらく日本で１番「事業の失敗例を載せているnoteアカウント」」（https://note.com/glad_auklet4142/n/n940e335fb99f?hl=en）
+- 「Current and prior investments include Skorpios Technologies, Sarcos Robotics (NASDAQ: STRC), Exagen (NASDAQ: XGN), BayoTech, Sencure, Infinitum Electric, Flexiramics, FibeRio (acquired by Clarcor), xF Technologies, TriLumina (acquired by Lumentum), SoundEnergy, OPNT, BioFlyte, Circular Genomics, Sma」（https://www.cottonwood.vc/cottonwood-technology-fund-invests-in-orange-quantum-systems/）
+
 ## NKE Austria GmbH（https://www.nke.at/）
 - 「NKE AUSTRIA bearings-承格軸承股份有限公司│JNS日本滾針軸承、STIEBER德國單向軸承、HEPHAIST日本直線軸承 台灣總代理」（https://www.hklbearings.com/en/products/27DZz8arU0IzEtI8）
 - 「Today, as part of the Fersa corporate group, we combine our rich Austrian heritage with Fersa´s global manufacturing and quality capabilities to deliver exceptional industrial bearing solutions worldwide.」（https://industry.fersa.com/about_us）
@@ -2727,6 +2733,11 @@
 - 「Japan cyberattacks expose long-known vulnerabilities and lack of capacity」（https://resiliencemedia.co/orbital-industries-an-alphafold-for-materials-science-raises-50m/）
 - 「For years, Japan was seen as relatively immune to cyberattacks: its unique adoption of non-standard software and the use of...」（https://resiliencemedia.co/orbital-industries-an-alphafold-for-materials-science-raises-50m/）
 
+## Fortify（https://www.3dfortify.com）
+- 「24時間365日の日本語サポートは、リアルタイム性が求められる金融機関にとって生命線です」（https://www.fortify.jp/）
+- 「FORTIFY in Japanese - Cambridge Dictionary」（https://dictionary.cambridge.org/dictionary/english-japanese/fortify）
+- 「– English–Japanese dictionary」（https://dictionary.cambridge.org/dictionary/english-japanese/fortify）
+
 ## Moment Energy（https://momentenergy.com）
 - 「日本の与党議員、IUU漁業への認識を高める議員グループを結成」（https://mezha.net/jp/news/686d0f98_moment_energy_raises/）
 - 「日本の衆議院、比例代表の31議席削減法案を可決」（https://mezha.net/jp/news/686d0f98_moment_energy_raises/）
@@ -2747,6 +2758,9 @@
 - 「日本市場初披露となる４つのイノベーション」（https://www.ums.swiss/jp/united-machining-solutions/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E3%81%A8%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/jimtof/）
 - 「日本初披露の新技術から実加工・デモ、自動化ソリューションまで、UMSの幅広い技術をご紹介します」（https://www.ums.swiss/jp/united-machining-solutions/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E3%81%A8%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/jimtof/）
 - 「With total sales of over USD 1.5 billion, UNITED MACHINING SOLUTIONS is one of the largest machine tool manufacturers in the world. With around 5,000 employees at over 50 global production, service and sales locations, UNITED MACHINING SOLUTIONS is close to its customers and highly efficient.」（https://www.ums.swiss/en/united-machining-solutions/）
+
+## Altendorf GmbH（https://altendorf.com）
+- 「１０万円相当の高級キーボードを作る日本の職人」（https://www.youtube.com/watch?v=Qv1rSauEkYM）
 
 ## AB MACH（https://abmach.it）
 - 「AB Mach has been in the field of numerically controlled work centers for more than 20 years, and is specialized in the servicing, revision, maintenance and re-building of all types of CNCs, with particular regard to the Japanese ones.」（https://www.machinetools.com/en/companies/8418-ab-mach-srl）
@@ -2863,6 +2877,9 @@
 - 「トヨタの“メイド・イン・USA”ピックアップトラック「タンドラ」の一部改良モデルが今冬に日本導入予定」（https://www.caranddriver.co.jp/newcar/128425/）
 - 「トヨタが一部改良を果たした米国生産のピックアップトラック「タンドラ」を今冬に日本で発売すると予告」（https://www.caranddriver.co.jp/newcar/128425/）
 
+## HUBMASTER Warehouse Automation Systems（https://hubmaster-system.com/）
+- 「The HUBMASTER® Multi-Aisle Stacker Crane System is built with components from first European, Japanese, and American manufacturers.」（https://hubmaster-system.com/after-sales/technical-service-partners）
+
 ## Airtech Advanced Materials Group（https://www.airtech.com/）
 - 「InterSpiN-Projekt Japan」（https://www.composites-united.com/en/airtech-advanced-materials-group-celebrates-50th-anniversary-with-a-new-location-in-india/）
 - 「Composites United e.V. is a network of companies and research institutions that covers the entire value chain for fiber-based high-performance applicationsn in Germany, Austria and Switzerland. There are also international representations in Japan and China.」（https://www.composites-united.com/en/airtech-advanced-materials-group-celebrates-50th-anniversary-with-a-new-location-in-india/）
@@ -2909,6 +2926,11 @@
 - 「Study in Japan | UNIcamp S」（https://unicampsca.com/en/japan）
 - 「Japan suits students looking for a distinctive academic experience with strong institutional quality.」（https://unicampsca.com/en/japan）
 
+## JC Chemical（https://www.jcchemical.net/）
+- 「JC Chemical Corporation, LTD. Collaborates with Japan’s Sumitomo Corporation on Bioenergy… Expanding Global Operations - EDAILY」（https://en.edaily.co.kr/news/eda202608045266/）
+- 「JC Chemical Corporation, LTD. Collaborates with Japan’s Sumitomo Corporation on Bioenergy… Expanding Global Operations」（https://en.edaily.co.kr/news/eda202608045266/）
+- 「[Edaily Reporter Shin Ha-yeon ] JC Chemical Corporation, LTD.(137950)announced on the 4th that it has signed a memorandum of understanding (MOU) with Sumitomo Corporation, a Japanese general trading company, to collaborate on eco-friendly bioenergy projects.」（https://en.edaily.co.kr/news/eda202608045266/）
+
 ## Sepoong Polymer（http://www.sppolymer.co.kr/）
 - 「extending our exports to Japan, China, Southeast Asia and Mexico.」（https://www.slideshare.net/slideshow/sepoong-catalog/35117580）
 
@@ -2930,6 +2952,14 @@
 ## 先進複材科技股份有限公司（）
 - 「產品外銷歐美、日本等市場，廣泛應用於交通運輸、能源及高端製造產業」（https://www.518.com.tw/company-Q1w5Y6.html）
 
+## 勝鵬應用材料有限公司（）
+- 「單軸向碳纖維補強材料是以臺灣塑膠工業股份有限公司生產之700ksi等級碳纖維（TC36S）與玻璃纖維為原材料，並引進全球最先進的德國機械設備和日本復合材料技術生產而成之高性能碳纖維補強材料」（https://vip.arch-world.com.tw/Intro_82390.html）
+- 「單軸向碳纖維補強材料是以臺灣塑膠工業股份有限公司生產之700ksi等級碳纖維（TC36S）與玻璃纖維為原材料，並引進全球最先進的德國機械設備和日本復合材料技術生產而成之高性能碳纖維補強材料」（https://www.arch-world.com.tw/Company/82390.html）
+
+## AMFREE（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
+- 「Stream Japan (Extended Mix) by Amfree | Listen online for free on SoundCloud」（https://soundcloud.com/amfree-official/japan-extended-mix）
+- 「Stream Japan by Amfree | Listen online for free on SoundCloud」（https://soundcloud.com/amfree-official/japan）
+
 ## Metalpine GmbH（https://www.metalpine.at）
 - 「METALPINE is part of the internationally represented htm Group (hightech metal invest) with locations in Germany, Austria, Bahrain and Japan.」（https://metalpine.at/）
 - 「METALPINE is part of the internationally represented htm Group (hightech metal invest) with locations in Germany, Austria, Bahrain and Japan.」（https://metalpine.at/）
@@ -2938,3 +2968,8 @@
 - 「Swedish VBN Components AB is announcing the cooperation with HTL Co. Japan Ltd. as their distributor for VBN’s Vibenite materials.」（https://blog.wor-con.com/en/industry/vbn-components-and-htl-sign-strategic-partnership/）
 - 「After more than ten years of product development and sales, the company is now ready to reenforce its presence on the Japanese market, together with」（https://blog.wor-con.com/en/industry/vbn-components-and-htl-sign-strategic-partnership/）
 - 「“We are proud and honoured to have agreed with HTL, a Japanese enterprise in the field of high technology business, to represent us in the area of additive manufacturing. We are convinced that this strategic agreement will be most important in the business development on the Japanese market,” says」（https://blog.wor-con.com/en/industry/vbn-components-and-htl-sign-strategic-partnership/）
+
+## Fortify（https://www.3dfortify.com）
+- 「24時間365日の日本語サポートは、リアルタイム性が求められる金融機関にとって生命線です」（https://www.fortify.jp/）
+- 「FORTIFY in Japanese - Cambridge Dictionary」（https://dictionary.cambridge.org/dictionary/english-japanese/fortify）
+- 「– English–Japanese dictionary」（https://dictionary.cambridge.org/dictionary/english-japanese/fortify）

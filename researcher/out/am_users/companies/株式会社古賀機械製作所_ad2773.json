@@ -1,0 +1,1442 @@
+{
+ "name": "株式会社古賀機械製作所",
+ "aliases": [],
+ "context": "ipros_all:オーダーメイド",
+ "researched_at": "2026-12-01T16:03:12.219132+00:00",
+ "official_url": "https://kogakikai.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "事業内容": [
+   {
+    "label": "事業紹介",
+    "value": "製品開発事業 オーダーメイド事業 ロボットシステム事業",
+    "url": "https://kogakikai.co.jp/",
+    "pass": 1
+   },
+   {
+    "label": "事業案内",
+    "value": "BUSINESS",
+    "url": "https://kogakikai.co.jp/",
+    "pass": 1
+   },
+   {
+    "label": "事業紹介",
+    "value": "製品開発事業 オーダーメイド事業 ロボットシステム事業",
+    "url": "https://kogakikai.co.jp/business/original.php",
+    "pass": 1
+   },
+   {
+    "label": "事業案内",
+    "value": "BUSINESS",
+    "url": "https://kogakikai.co.jp/business/original.php",
+    "pass": 1
+   },
+   {
+    "label": "事業紹介",
+    "value": "製品開発事業 オーダーメイド事業 ロボットシステム事業",
+    "url": "https://kogakikai.co.jp/company/profile/",
+    "pass": 1
+   },
+   {
+    "label": "事業案内",
+    "value": "BUSINESS",
+    "url": "https://kogakikai.co.jp/company/profile/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "自動化装置、専用機、加工機の開発・製造",
+    "url": "https://kogakikai.co.jp/company/profile/",
+    "pass": 1
+   },
+   {
+    "label": "事業紹介",
+    "value": "製品開発事業 オーダーメイド事業 ロボットシステム事業",
+    "url": "https://kogakikai.co.jp/business/order.php",
+    "pass": 1
+   },
+   {
+    "label": "事業案内",
+    "value": "BUSINESS",
+    "url": "https://kogakikai.co.jp/business/order.php",
+    "pass": 1
+   },
+   {
+    "label": "事業紹介",
+    "value": "製品開発事業 オーダーメイド事業 ロボットシステム事業",
+    "url": "https://kogakikai.co.jp/business/robot.php",
+    "pass": 1
+   },
+   {
+    "label": "事業案内",
+    "value": "BUSINESS",
+    "url": "https://kogakikai.co.jp/business/robot.php",
+    "pass": 1
+   },
+   {
+    "label": "事業紹介",
+    "value": "製品開発事業 オーダーメイド事業 ロボットシステム事業",
+    "url": "https://kogakikai.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "label": "事業案内",
+    "value": "BUSINESS",
+    "url": "https://kogakikai.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "label": "事業紹介",
+    "value": "製品開発事業 オーダーメイド事業 ロボットシステム事業",
+    "url": "https://kogakikai.co.jp/product/microtap/",
+    "pass": 1
+   },
+   {
+    "label": "事業案内",
+    "value": "BUSINESS",
+    "url": "https://kogakikai.co.jp/product/microtap/",
+    "pass": 1
+   },
+   {
+    "label": "事業紹介",
+    "value": "製品開発事業 オーダーメイド事業 ロボットシステム事業",
+    "url": "https://kogakikai.co.jp/product/presstap/",
+    "pass": 1
+   },
+   {
+    "label": "事業案内",
+    "value": "BUSINESS",
+    "url": "https://kogakikai.co.jp/product/presstap/",
+    "pass": 1
+   },
+   {
+    "label": "事業紹介",
+    "value": "製品開発事業 オーダーメイド事業 ロボットシステム事業",
+    "url": "https://kogakikai.co.jp/product/thomson/",
+    "pass": 1
+   },
+   {
+    "label": "事業案内",
+    "value": "BUSINESS",
+    "url": "https://kogakikai.co.jp/product/thomson/",
+    "pass": 1
+   },
+   {
+    "label": "事業紹介",
+    "value": "製品開発事業 オーダーメイド事業 ロボットシステム事業",
+    "url": "https://kogakikai.co.jp/introduction/finishing/",
+    "pass": 1
+   },
+   {
+    "label": "事業案内",
+    "value": "BUSINESS",
+    "url": "https://kogakikai.co.jp/introduction/finishing/",
+    "pass": 1
+   },
+   {
+    "label": "事業紹介",
+    "value": "製品開発事業 オーダーメイド事業 ロボットシステム事業",
+    "url": "https://kogakikai.co.jp/product/cutting/",
+    "pass": 1
+   },
+   {
+    "label": "事業案内",
+    "value": "BUSINESS",
+    "url": "https://kogakikai.co.jp/product/cutting/",
+    "pass": 1
+   },
+   {
+    "label": "事業紹介",
+    "value": "製品開発事業 オーダーメイド事業 ロボットシステム事業",
+    "url": "https://kogakikai.co.jp/introduction/press/",
+    "pass": 1
+   },
+   {
+    "label": "事業案内",
+    "value": "BUSINESS",
+    "url": "https://kogakikai.co.jp/introduction/press/",
+    "pass": 1
+   },
+   {
+    "label": "事業紹介",
+    "value": "製品開発事業 オーダーメイド事業 ロボットシステム事業",
+    "url": "https://kogakikai.co.jp/introduction/check/",
+    "pass": 1
+   },
+   {
+    "label": "事業案内",
+    "value": "BUSINESS",
+    "url": "https://kogakikai.co.jp/introduction/check/",
+    "pass": 1
+   },
+   {
+    "label": "事業紹介",
+    "value": "製品開発事業 オーダーメイド事業 ロボットシステム事業",
+    "url": "https://kogakikai.co.jp/introduction/convey/",
+    "pass": 1
+   },
+   {
+    "label": "事業案内",
+    "value": "BUSINESS",
+    "url": "https://kogakikai.co.jp/introduction/convey/",
+    "pass": 1
+   },
+   {
+    "label": "事業紹介",
+    "value": "製品開発事業 オーダーメイド事業 ロボットシステム事業",
+    "url": "https://kogakikai.co.jp/introduction/robot/",
+    "pass": 1
+   },
+   {
+    "label": "事業案内",
+    "value": "BUSINESS",
+    "url": "https://kogakikai.co.jp/introduction/robot/",
+    "pass": 1
+   },
+   {
+    "label": "事業紹介",
+    "value": "製品開発事業 オーダーメイド事業 ロボットシステム事業",
+    "url": "https://kogakikai.co.jp/company/message/",
+    "pass": 1
+   },
+   {
+    "label": "事業案内",
+    "value": "BUSINESS",
+    "url": "https://kogakikai.co.jp/company/message/",
+    "pass": 1
+   },
+   {
+    "label": "事業紹介",
+    "value": "製品開発事業 オーダーメイド事業 ロボットシステム事業",
+    "url": "https://kogakikai.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "label": "事業案内",
+    "value": "BUSINESS",
+    "url": "https://kogakikai.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "label": "事業紹介",
+    "value": "製品開発事業 オーダーメイド事業 ロボットシステム事業",
+    "url": "https://kogakikai.co.jp/product/cantap/",
+    "pass": 1
+   },
+   {
+    "label": "事業案内",
+    "value": "BUSINESS",
+    "url": "https://kogakikai.co.jp/product/cantap/",
+    "pass": 1
+   },
+   {
+    "label": "事業紹介",
+    "value": "製品開発事業 オーダーメイド事業 ロボットシステム事業",
+    "url": "https://kogakikai.co.jp/product/robotsystem/",
+    "pass": 1
+   },
+   {
+    "label": "事業案内",
+    "value": "BUSINESS",
+    "url": "https://kogakikai.co.jp/product/robotsystem/",
+    "pass": 1
+   },
+   {
+    "label": "事業紹介",
+    "value": "製品開発事業 オーダーメイド事業 ロボットシステム事業",
+    "url": "https://kogakikai.co.jp/news/%E9%87%91%E5%B1%9E%E3%83%97%E3%83%AC%E3%82%B9%E5%8A%A0%E5%B7%A5%E6%8A%80%E8%A1%93%E5%B1%95-%E5%90%8D%E5%8F%A4%E5%B1%8B%E3%81%B8%E5%87%BA%E5%B1%95%E3%81%97%E3%81%BE%E3%81%99/",
+    "pass": 1
+   },
+   {
+    "label": "事業案内",
+    "value": "BUSINESS",
+    "url": "https://kogakikai.co.jp/news/%E9%87%91%E5%B1%9E%E3%83%97%E3%83%AC%E3%82%B9%E5%8A%A0%E5%B7%A5%E6%8A%80%E8%A1%93%E5%B1%95-%E5%90%8D%E5%8F%A4%E5%B1%8B%E3%81%B8%E5%87%BA%E5%B1%95%E3%81%97%E3%81%BE%E3%81%99/",
+    "pass": 1
+   },
+   {
+    "label": "事業紹介",
+    "value": "製品開発事業 オーダーメイド事業 ロボットシステム事業",
+    "url": "https://kogakikai.co.jp/news/%E9%87%91%E5%B1%9E%E3%83%97%E3%83%AC%E3%82%B9%E5%8A%A0%E5%B7%A5%E6%8A%80%E8%A1%93%E5%B1%95-2026-%E5%90%8D%E5%8F%A4%E5%B1%8B%E3%81%B8%E5%87%BA%E5%B1%95%E3%81%97%E3%81%BE%E3%81%99/",
+    "pass": 1
+   },
+   {
+    "label": "事業案内",
+    "value": "BUSINESS",
+    "url": "https://kogakikai.co.jp/news/%E9%87%91%E5%B1%9E%E3%83%97%E3%83%AC%E3%82%B9%E5%8A%A0%E5%B7%A5%E6%8A%80%E8%A1%93%E5%B1%95-2026-%E5%90%8D%E5%8F%A4%E5%B1%8B%E3%81%B8%E5%87%BA%E5%B1%95%E3%81%97%E3%81%BE%E3%81%99/",
+    "pass": 1
+   },
+   {
+    "label": "事業紹介",
+    "value": "製品開発事業 オーダーメイド事業 ロボットシステム事業",
+    "url": "https://kogakikai.co.jp/news/%E9%87%91%E5%B1%9E%E3%83%97%E3%83%AC%E3%82%B9%E5%8A%A0%E5%B7%A5%E6%8A%80%E8%A1%93%E5%B1%952026-%E5%A4%A7%E9%98%AA%E3%81%B8%E5%87%BA%E5%B1%95%E3%81%97%E3%81%BE%E3%81%99/",
+    "pass": 1
+   },
+   {
+    "label": "事業案内",
+    "value": "BUSINESS",
+    "url": "https://kogakikai.co.jp/news/%E9%87%91%E5%B1%9E%E3%83%97%E3%83%AC%E3%82%B9%E5%8A%A0%E5%B7%A5%E6%8A%80%E8%A1%93%E5%B1%952026-%E5%A4%A7%E9%98%AA%E3%81%B8%E5%87%BA%E5%B1%95%E3%81%97%E3%81%BE%E3%81%99/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "住所",
+    "value": "〒587-0061　大阪府堺市美原区今井88-1",
+    "url": "https://kogakikai.co.jp/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "【本社】〒587-0061　大阪府堺市美原区今井 88-1 Tel.072-289-7207 【第2工場】〒587-0061 大阪府堺市美原区今井94",
+    "url": "https://kogakikai.co.jp/company/profile/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒587-0061　大阪府堺市美原区今井88-1",
+    "url": "https://kogakikai.co.jp/business/robot.php",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒587-0061 大阪府堺市美原区今井８８－１",
+    "url": "https://www.atengineer.com/pr/kogakikai/company",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役社長",
+    "value": "古賀 弘司",
+    "url": "https://kogakikai.co.jp/company/profile/",
+    "pass": 1
+   },
+   {
+    "label": "代表者名",
+    "value": "古賀 弘司",
+    "url": "https://www.atengineer.com/pr/kogakikai/company",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "17名",
+    "url": "https://kogakikai.co.jp/company/profile/",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "工場の未来を変える",
+    "value": "多品種・多工程の自動化を可能にするロボットシステム",
+    "url": "https://kogakikai.co.jp/business/robot.php",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "全世界でお客様の生産活動をサポートするべく、多種多様な製品を開発製造し続けています",
+    "url": "https://kogakikai.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品ラインナップや仕様などをご確認いただけます",
+    "url": "https://kogakikai.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "自社開発製品で生産性向上をサポート｜古賀機械製作所のオリジナル製品",
+    "url": "https://kogakikai.co.jp/business/original.php",
+    "pass": 1
+   },
+   {
+    "quote": "全世界でお客様の生産活動をサポートするべく、多種多様な製品を開発製造し続けています",
+    "url": "https://kogakikai.co.jp/business/original.php",
+    "pass": 1
+   },
+   {
+    "quote": "製品ラインナップや仕様などをご確認いただけます",
+    "url": "https://kogakikai.co.jp/business/original.php",
+    "pass": 1
+   },
+   {
+    "quote": "現場ニーズを反映して製作された当社オリジナル機械のラインナップです",
+    "url": "https://kogakikai.co.jp/business/original.php",
+    "pass": 1
+   },
+   {
+    "quote": "製品について知りたい方はこちらをご覧ください",
+    "url": "https://kogakikai.co.jp/business/original.php",
+    "pass": 1
+   },
+   {
+    "quote": "全世界でお客様の生産活動をサポートするべく、多種多様な製品を開発製造し続けています",
+    "url": "https://kogakikai.co.jp/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "製品ラインナップや仕様などをご確認いただけます",
+    "url": "https://kogakikai.co.jp/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "全世界でお客様の生産活動をサポートするべく、多種多様な製品を開発製造し続けています",
+    "url": "https://kogakikai.co.jp/business/order.php",
+    "pass": 1
+   },
+   {
+    "quote": "製品ラインナップや仕様などをご確認いただけます",
+    "url": "https://kogakikai.co.jp/business/order.php",
+    "pass": 1
+   },
+   {
+    "quote": "作業効率や使い勝手を踏まえた製作により、既製品にはない使い心地と品質を保証します",
+    "url": "https://kogakikai.co.jp/business/order.php",
+    "pass": 1
+   },
+   {
+    "quote": "製品について知りたい方はこちらをご覧ください",
+    "url": "https://kogakikai.co.jp/business/order.php",
+    "pass": 1
+   },
+   {
+    "quote": "全世界でお客様の生産活動をサポートするべく、多種多様な製品を開発製造し続けています",
+    "url": "https://kogakikai.co.jp/business/robot.php",
+    "pass": 1
+   },
+   {
+    "quote": "製品ラインナップや仕様などをご確認いただけます",
+    "url": "https://kogakikai.co.jp/business/robot.php",
+    "pass": 1
+   },
+   {
+    "quote": "製品について知りたい方はこちらをご覧ください",
+    "url": "https://kogakikai.co.jp/business/robot.php",
+    "pass": 1
+   },
+   {
+    "quote": "産業機械の製品情報一覧はこちら｜オリジナル産業機械の古賀機械製作所",
+    "url": "https://kogakikai.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "全世界でお客様の生産活動をサポートするべく、多種多様な製品を開発製造し続けています",
+    "url": "https://kogakikai.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "製品ラインナップや仕様などをご確認いただけます",
+    "url": "https://kogakikai.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "産業機械の製品情報一覧はこちら｜オリジナル産業機械の古賀機械製作所",
+    "url": "https://kogakikai.co.jp/product/microtap/",
+    "pass": 1
+   },
+   {
+    "quote": "全世界でお客様の生産活動をサポートするべく、多種多様な製品を開発製造し続けています",
+    "url": "https://kogakikai.co.jp/product/microtap/",
+    "pass": 1
+   },
+   {
+    "quote": "製品ラインナップや仕様などをご確認いただけます",
+    "url": "https://kogakikai.co.jp/product/microtap/",
+    "pass": 1
+   },
+   {
+    "quote": "産業機械の製品情報一覧はこちら｜オリジナル産業機械の古賀機械製作所",
+    "url": "https://kogakikai.co.jp/product/presstap/",
+    "pass": 1
+   },
+   {
+    "quote": "全世界でお客様の生産活動をサポートするべく、多種多様な製品を開発製造し続けています",
+    "url": "https://kogakikai.co.jp/product/presstap/",
+    "pass": 1
+   },
+   {
+    "quote": "製品ラインナップや仕様などをご確認いただけます",
+    "url": "https://kogakikai.co.jp/product/presstap/",
+    "pass": 1
+   },
+   {
+    "quote": "産業機械の製品情報一覧はこちら｜オリジナル産業機械の古賀機械製作所",
+    "url": "https://kogakikai.co.jp/product/thomson/",
+    "pass": 1
+   },
+   {
+    "quote": "全世界でお客様の生産活動をサポートするべく、多種多様な製品を開発製造し続けています",
+    "url": "https://kogakikai.co.jp/product/thomson/",
+    "pass": 1
+   },
+   {
+    "quote": "製品ラインナップや仕様などをご確認いただけます",
+    "url": "https://kogakikai.co.jp/product/thomson/",
+    "pass": 1
+   },
+   {
+    "quote": "全世界でお客様の生産活動をサポートするべく、多種多様な製品を開発製造し続けています",
+    "url": "https://kogakikai.co.jp/introduction/finishing/",
+    "pass": 1
+   },
+   {
+    "quote": "製品ラインナップや仕様などをご確認いただけます",
+    "url": "https://kogakikai.co.jp/introduction/finishing/",
+    "pass": 1
+   },
+   {
+    "quote": "最大200ヵ所のタップ加工が必要な製品が多品種、且つタップ配列パターンが複数種あった為、生産能力に課題があった",
+    "url": "https://kogakikai.co.jp/introduction/finishing/",
+    "pass": 1
+   },
+   {
+    "quote": "長時間自動運転に加え、製品の品質安定化に繋がりました",
+    "url": "https://kogakikai.co.jp/introduction/finishing/",
+    "pass": 1
+   },
+   {
+    "quote": "産業機械の製品情報一覧はこちら｜オリジナル産業機械の古賀機械製作所",
+    "url": "https://kogakikai.co.jp/product/cutting/",
+    "pass": 1
+   },
+   {
+    "quote": "全世界でお客様の生産活動をサポートするべく、多種多様な製品を開発製造し続けています",
+    "url": "https://kogakikai.co.jp/product/cutting/",
+    "pass": 1
+   },
+   {
+    "quote": "製品ラインナップや仕様などをご確認いただけます",
+    "url": "https://kogakikai.co.jp/product/cutting/",
+    "pass": 1
+   },
+   {
+    "quote": "全世界でお客様の生産活動をサポートするべく、多種多様な製品を開発製造し続けています",
+    "url": "https://kogakikai.co.jp/introduction/press/",
+    "pass": 1
+   },
+   {
+    "quote": "製品ラインナップや仕様などをご確認いただけます",
+    "url": "https://kogakikai.co.jp/introduction/press/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の組立工程を作業員による手作業の生産ラインで行っていた為、人員の確保と経費に問題がありました",
+    "url": "https://kogakikai.co.jp/introduction/press/",
+    "pass": 1
+   },
+   {
+    "quote": "製品を1つ製作するのに、複数台のプレスを使用していた為、工場内スペースと設備コストが多く掛かり、効率が良くありませんでした",
+    "url": "https://kogakikai.co.jp/introduction/press/",
+    "pass": 1
+   },
+   {
+    "quote": "全世界でお客様の生産活動をサポートするべく、多種多様な製品を開発製造し続けています",
+    "url": "https://kogakikai.co.jp/introduction/check/",
+    "pass": 1
+   },
+   {
+    "quote": "製品ラインナップや仕様などをご確認いただけます",
+    "url": "https://kogakikai.co.jp/introduction/check/",
+    "pass": 1
+   },
+   {
+    "quote": "非常に手間が掛かり、製品コストがかかっていました",
+    "url": "https://kogakikai.co.jp/introduction/check/",
+    "pass": 1
+   },
+   {
+    "quote": "計測器では検査しづらい複雑な形状のワークがあり、不良品は製品組立時に判明する事で取り除いていました",
+    "url": "https://kogakikai.co.jp/introduction/check/",
+    "pass": 1
+   },
+   {
+    "quote": "メッキ後の製品にハンドドリルでネジさらえをして、メッキ詰まりを取り除いていましたが非効率的でした",
+    "url": "https://kogakikai.co.jp/introduction/check/",
+    "pass": 1
+   },
+   {
+    "quote": "作業員により、仕上がった製品の内径と厚み形状を検査していましたが、不良品を良品にするトラブルも少なからずありました",
+    "url": "https://kogakikai.co.jp/introduction/check/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の内径と厚み形状を検査し、良品か不良品かに振り分けます",
+    "url": "https://kogakikai.co.jp/introduction/check/",
+    "pass": 1
+   },
+   {
+    "quote": "ワークの凹凸穴を作業員が計測器を使用して測っていましたが、ＮＧワークを見落とすヒューマンエラーが時々あり、製品の品質確保に影響していました",
+    "url": "https://kogakikai.co.jp/introduction/check/",
+    "pass": 1
+   },
+   {
+    "quote": "全世界でお客様の生産活動をサポートするべく、多種多様な製品を開発製造し続けています",
+    "url": "https://kogakikai.co.jp/introduction/convey/",
+    "pass": 1
+   },
+   {
+    "quote": "製品ラインナップや仕様などをご確認いただけます",
+    "url": "https://kogakikai.co.jp/introduction/convey/",
+    "pass": 1
+   },
+   {
+    "quote": "短尺ブランク材を専用の供給装置を付けたプレス設備で生産していましたが、新製品の生産の為に新規に同様の設備が必要になりました",
+    "url": "https://kogakikai.co.jp/introduction/convey/",
+    "pass": 1
+   },
+   {
+    "quote": "全世界でお客様の生産活動をサポートするべく、多種多様な製品を開発製造し続けています",
+    "url": "https://kogakikai.co.jp/introduction/robot/",
+    "pass": 1
+   },
+   {
+    "quote": "製品ラインナップや仕様などをご確認いただけます",
+    "url": "https://kogakikai.co.jp/introduction/robot/",
+    "pass": 1
+   },
+   {
+    "quote": "作業者が製品の箱詰め作業を長時間行っており、作業環境改善と労働負荷低減が課題でした",
+    "url": "https://kogakikai.co.jp/introduction/robot/",
+    "pass": 1
+   },
+   {
+    "quote": "全世界でお客様の生産活動をサポートするべく、多種多様な製品を開発製造し続けています",
+    "url": "https://kogakikai.co.jp/company/message/",
+    "pass": 1
+   },
+   {
+    "quote": "製品ラインナップや仕様などをご確認いただけます",
+    "url": "https://kogakikai.co.jp/company/message/",
+    "pass": 1
+   },
+   {
+    "quote": "全世界でお客様の生産活動をサポートするべく、多種多様な製品を開発製造し続けています",
+    "url": "https://kogakikai.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "製品ラインナップや仕様などをご確認いただけます",
+    "url": "https://kogakikai.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "産業機械の製品情報一覧はこちら｜オリジナル産業機械の古賀機械製作所",
+    "url": "https://kogakikai.co.jp/product/cantap/",
+    "pass": 1
+   },
+   {
+    "quote": "全世界でお客様の生産活動をサポートするべく、多種多様な製品を開発製造し続けています",
+    "url": "https://kogakikai.co.jp/product/cantap/",
+    "pass": 1
+   },
+   {
+    "quote": "製品ラインナップや仕様などをご確認いただけます",
+    "url": "https://kogakikai.co.jp/product/cantap/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "タップ加工機・切断機・プレス加工機から各種自動化装置、ロボットを活用したシステムまで高品質な機械を製作",
+    "url": "https://kogakikai.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "「KOGA ROBOTROOM」は複数メーカーの最先端ロボットを展示するショールームです",
+    "url": "https://kogakikai.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボット導入をご検討のお客様や学生様までご見学いただけます",
+    "url": "https://kogakikai.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ー最適なロボットシステムの提供を目指してー",
+    "url": "https://kogakikai.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "タップ加工機・切断機・プレス加工機からロボットシステムまで高度な産業機器をオリジナルで製作｜古賀機械製作所（大阪）",
+    "url": "https://kogakikai.co.jp/business/original.php",
+    "pass": 1
+   },
+   {
+    "quote": "タップ加工機をはじめ、切断機、プレス加工機、供給ロボット、シュリンクラベラー装着機など",
+    "url": "https://kogakikai.co.jp/business/original.php",
+    "pass": 1
+   },
+   {
+    "quote": "産業用ロボットを活用した自動化システムをご提案いたします",
+    "url": "https://kogakikai.co.jp/business/original.php",
+    "pass": 1
+   },
+   {
+    "quote": "タップ加工機・切断機・プレス加工機からロボットシステムまで高度な産業機器をオリジナルで製作｜古賀機械製作所（大阪）",
+    "url": "https://kogakikai.co.jp/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス用2アームロボットKR-60を開発",
+    "url": "https://kogakikai.co.jp/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス用内装型ロボットKRS-100を開発",
+    "url": "https://kogakikai.co.jp/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "多関節ロボットによるプレス自動化装置の開発",
+    "url": "https://kogakikai.co.jp/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "タップ加工機・切断機・プレス加工機からロボットシステムまで高度な産業機器をオリジナルで製作｜古賀機械製作所（大阪）",
+    "url": "https://kogakikai.co.jp/business/order.php",
+    "pass": 1
+   },
+   {
+    "quote": "産業用ロボットを活用した自動化システムをご提案いたします",
+    "url": "https://kogakikai.co.jp/business/order.php",
+    "pass": 1
+   },
+   {
+    "quote": "産業用ロボットシステムインテグレータ（ロボットSIer）｜古賀機械製作所",
+    "url": "https://kogakikai.co.jp/business/robot.php",
+    "pass": 1
+   },
+   {
+    "quote": "タップ加工機・切断機・プレス加工機からロボットシステムまで高度な産業機器をオリジナルで製作｜古賀機械製作所（大阪）",
+    "url": "https://kogakikai.co.jp/business/robot.php",
+    "pass": 1
+   },
+   {
+    "quote": "多品種・多工程の自動化を可能にするロボットシステム",
+    "url": "https://kogakikai.co.jp/business/robot.php",
+    "pass": 1
+   },
+   {
+    "quote": "現在、産業用ロボットを活用したオートメーションが進んでおり自動車、電子、電機業界などが牽引しておりますが、他産業では今後市場が拡大する見通しです",
+    "url": "https://kogakikai.co.jp/business/robot.php",
+    "pass": 1
+   },
+   {
+    "quote": "古賀機械製作所は、様々な環境で使えるロボットシステムを構築し、生産性の向上に貢献します",
+    "url": "https://kogakikai.co.jp/business/robot.php",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットにも複数の役割が求められ、用途拡大の需要が高まっています",
+    "url": "https://kogakikai.co.jp/business/robot.php",
+    "pass": 1
+   },
+   {
+    "quote": "高温・騒音・振動・粉塵など人体への負担が大きい場所での作業をロボット化",
+    "url": "https://kogakikai.co.jp/business/robot.php",
+    "pass": 1
+   },
+   {
+    "quote": "加熱炉やプレス機などへの素材投入や取り出し作業をロボットアームに置き換えることで作業者の負担削減、安全性が向上",
+    "url": "https://kogakikai.co.jp/business/robot.php",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットシステムにより多品種・多工程作業の自動化が可能です",
+    "url": "https://kogakikai.co.jp/business/robot.php",
+    "pass": 1
+   },
+   {
+    "quote": "「KOGA ROBOTROOM」は複数メーカーの最先端ロボットを展示するショールームです",
+    "url": "https://kogakikai.co.jp/business/robot.php",
+    "pass": 1
+   },
+   {
+    "quote": "ロボット導入をご検討のお客様や学生様までご見学いただけます",
+    "url": "https://kogakikai.co.jp/business/robot.php",
+    "pass": 1
+   },
+   {
+    "quote": "タップ加工機・切断機・プレス加工機からロボットシステムまで高度な産業機器をオリジナルで製作｜古賀機械製作所（大阪）",
+    "url": "https://kogakikai.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "金型内にタップユニットを組み込むことで、プレス加工と同時にねじ切り加工が可能",
+    "url": "https://kogakikai.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "専用機やロボットなどあらゆる場所に搭載し、タップ加工自動化を実現",
+    "url": "https://kogakikai.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "産業用ロボットを活用した自動化システムをご提案いたします",
+    "url": "https://kogakikai.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "タップ加工機・切断機・プレス加工機からロボットシステムまで高度な産業機器をオリジナルで製作｜古賀機械製作所（大阪）",
+    "url": "https://kogakikai.co.jp/product/microtap/",
+    "pass": 1
+   },
+   {
+    "quote": "産業用ロボットを活用した自動化システムをご提案いたします",
+    "url": "https://kogakikai.co.jp/product/microtap/",
+    "pass": 1
+   },
+   {
+    "quote": "タップ加工機・切断機・プレス加工機からロボットシステムまで高度な産業機器をオリジナルで製作｜古賀機械製作所（大阪）",
+    "url": "https://kogakikai.co.jp/product/presstap/",
+    "pass": 1
+   },
+   {
+    "quote": "金型内タップユニットはプレス加工の工程の中に組み込み、従来は別工程で行っていた",
+    "url": "https://kogakikai.co.jp/product/presstap/",
+    "pass": 1
+   },
+   {
+    "quote": "従来プレス加工後に別工程で行っていたタップ加工を金型内で同時に行うことで工程の集約を実現します",
+    "url": "https://kogakikai.co.jp/product/presstap/",
+    "pass": 1
+   },
+   {
+    "quote": "タップユニットをプレス金型内に組み込むことで、プレス加工と同時にタップ加工を行い、加工忘れを防止します",
+    "url": "https://kogakikai.co.jp/product/presstap/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス金型内でタップ加工を行うユニットにはプレス機の上下動を利用して駆動する「メカ式」とサーボモーターによって駆動する「サーボ式」があります",
+    "url": "https://kogakikai.co.jp/product/presstap/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では加工条件の柔軟な設定やメンテナンス性、複数金型への展開を想定した場合、コストメリットの高いサーボ式タップユニットを採用しています",
+    "url": "https://kogakikai.co.jp/product/presstap/",
+    "pass": 1
+   },
+   {
+    "quote": "ユニットのコンパクト化により金型への内蔵が容易となり、コスト低減に貢献します",
+    "url": "https://kogakikai.co.jp/product/presstap/",
+    "pass": 1
+   },
+   {
+    "quote": "これによりタップが折れた状態で加工を継続してしまうことを防ぎ、加工不良の発生や金型・設備への影響を最小限に抑えます",
+    "url": "https://kogakikai.co.jp/product/presstap/",
+    "pass": 1
+   },
+   {
+    "quote": "産業用ロボットを活用した自動化システムをご提案いたします",
+    "url": "https://kogakikai.co.jp/product/presstap/",
+    "pass": 1
+   },
+   {
+    "quote": "タップ加工機・切断機・プレス加工機からロボットシステムまで高度な産業機器をオリジナルで製作｜古賀機械製作所（大阪）",
+    "url": "https://kogakikai.co.jp/product/thomson/",
+    "pass": 1
+   },
+   {
+    "quote": "産業用ロボットを活用した自動化システムをご提案いたします",
+    "url": "https://kogakikai.co.jp/product/thomson/",
+    "pass": 1
+   },
+   {
+    "quote": "タップ加工機・切断機・プレス加工機からロボットシステムまで高度な産業機器をオリジナルで製作｜古賀機械製作所（大阪）",
+    "url": "https://kogakikai.co.jp/introduction/finishing/",
+    "pass": 1
+   },
+   {
+    "quote": "4軸のタップヘッドを直行ロボットへ搭載",
+    "url": "https://kogakikai.co.jp/introduction/finishing/",
+    "pass": 1
+   },
+   {
+    "quote": "直交ロボットによりタップユニットを高速・高精度で指定場所へ移載・タップ加工の連続動作によりタクトタイムを大幅短縮を実現",
+    "url": "https://kogakikai.co.jp/introduction/finishing/",
+    "pass": 1
+   },
+   {
+    "quote": "タップ加工機・切断機・プレス加工機からロボットシステムまで高度な産業機器をオリジナルで製作｜古賀機械製作所（大阪）",
+    "url": "https://kogakikai.co.jp/product/cutting/",
+    "pass": 1
+   },
+   {
+    "quote": "産業用ロボットを活用した自動化システムをご提案いたします",
+    "url": "https://kogakikai.co.jp/product/cutting/",
+    "pass": 1
+   },
+   {
+    "quote": "タップ加工機・切断機・プレス加工機からロボットシステムまで高度な産業機器をオリジナルで製作｜古賀機械製作所（大阪）",
+    "url": "https://kogakikai.co.jp/introduction/press/",
+    "pass": 1
+   },
+   {
+    "quote": "治具の交換により多様なワークに対応可能になりました",
+    "url": "https://kogakikai.co.jp/introduction/press/",
+    "pass": 1
+   },
+   {
+    "quote": "ストライカー制御（金型の自動制御）により、複数の工程をプレス１台で出来るようになりました",
+    "url": "https://kogakikai.co.jp/introduction/press/",
+    "pass": 1
+   },
+   {
+    "quote": "排出時の蓋閉じと排出コンベアへの搬送は多軸ロボットを使用し、作業員の工数も削減されました",
+    "url": "https://kogakikai.co.jp/introduction/press/",
+    "pass": 1
+   },
+   {
+    "quote": "安全面も確保し、そしてセンサーによるワークの検知装置を導入することで金型保護、安定生産も可能にした",
+    "url": "https://kogakikai.co.jp/introduction/press/",
+    "pass": 1
+   },
+   {
+    "quote": "トランスファーの動きに合わせて、短い時間の中で金型への投入までの自動化を実現しました",
+    "url": "https://kogakikai.co.jp/introduction/press/",
+    "pass": 1
+   },
+   {
+    "quote": "タップ加工機・切断機・プレス加工機からロボットシステムまで高度な産業機器をオリジナルで製作｜古賀機械製作所（大阪）",
+    "url": "https://kogakikai.co.jp/introduction/check/",
+    "pass": 1
+   },
+   {
+    "quote": "検査するボルトをパレットに64個並べると、スカラロボットが１つずつボルトを取り、ネジ検査を行います",
+    "url": "https://kogakikai.co.jp/introduction/check/",
+    "pass": 1
+   },
+   {
+    "quote": "パーツフィーダーから送られたボルトを、スカラロボット2台を使用して1台はカメラによる貫通確認検査、もう1台は測長検査を行います",
+    "url": "https://kogakikai.co.jp/introduction/check/",
+    "pass": 1
+   },
+   {
+    "quote": "タップ加工機・切断機・プレス加工機からロボットシステムまで高度な産業機器をオリジナルで製作｜古賀機械製作所（大阪）",
+    "url": "https://kogakikai.co.jp/introduction/convey/",
+    "pass": 1
+   },
+   {
+    "quote": "積込みマガジンテーブルからブランク材を多軸ロボットが取出しプレスへ供給、プレス後もロボットがワークを次工程へ搬送します",
+    "url": "https://kogakikai.co.jp/introduction/convey/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットラインにすることで無人での生産を可能にしました",
+    "url": "https://kogakikai.co.jp/introduction/convey/",
+    "pass": 1
+   },
+   {
+    "quote": "色々なサイズ、形状のワークをロボットラインへ供給するのが難しく、供給部が自動化出来ていませんでした",
+    "url": "https://kogakikai.co.jp/introduction/convey/",
+    "pass": 1
+   },
+   {
+    "quote": "様々なワークに対応したディスタックフィーダーから、天吊りした多関節ロボットがワークをロボットラインへ供給します",
+    "url": "https://kogakikai.co.jp/introduction/convey/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "樹脂・皮・紙など様々なプレス加工に対応するトムソンスタンピングプレス",
+    "url": "https://kogakikai.co.jp/business/original.php",
+    "pass": 1
+   },
+   {
+    "quote": "金属部品と樹脂成型部品の組み立てと検査工程のすべての工程を1台の機械による自動化し、すべてを内製可能にしたことで外注費の削減に成功",
+    "url": "https://kogakikai.co.jp/introduction/robot/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "御社の課題に合わせた提案｜産業機械のオーダーメイドなら古賀機械製作所",
+    "url": "https://kogakikai.co.jp/business/order.php",
+    "pass": 1
+   },
+   {
+    "quote": "共につくることを信念に世界で唯一のオーダーメイドマシンを製作いたします",
+    "url": "https://kogakikai.co.jp/business/order.php",
+    "pass": 1
+   },
+   {
+    "quote": "現場の状況をお聞きしながら、お客さまの条件に対応したオーダーメイド機械を製作します",
+    "url": "https://kogakikai.co.jp/business/order.php",
+    "pass": 1
+   },
+   {
+    "quote": "多品種・多工程の自動化を可能にするロボットシステム",
+    "url": "https://kogakikai.co.jp/business/robot.php",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットシステムにより多品種・多工程作業の自動化が可能です",
+    "url": "https://kogakikai.co.jp/business/robot.php",
+    "pass": 1
+   },
+   {
+    "quote": "最大200ヵ所のタップ加工が必要な製品が多品種、且つタップ配列パターンが複数種あった為、生産能力に課題があった",
+    "url": "https://kogakikai.co.jp/introduction/finishing/",
+    "pass": 1
+   },
+   {
+    "quote": "電動シリンダを使用することにより、加工位置を容易に設定変更でき、多品種にも対応可能、加工時間も縮小できました",
+    "url": "https://kogakikai.co.jp/introduction/finishing/",
+    "pass": 1
+   },
+   {
+    "quote": "また、特殊な形状のワークは搬送時の安定性が悪く、多品種のワークへの対応が難点でした",
+    "url": "https://kogakikai.co.jp/introduction/press/",
+    "pass": 1
+   },
+   {
+    "quote": "また多品種ワークの搬送自動化も対応可能になりました",
+    "url": "https://kogakikai.co.jp/introduction/robot/",
+    "pass": 1
+   },
+   {
+    "quote": "多品種のワークに段替えせずに対応できる供給装置を取り付けました",
+    "url": "https://kogakikai.co.jp/introduction/robot/",
+    "pass": 1
+   },
+   {
+    "quote": "そういった背景に加えて、IoT（モノのインターネット）やAI（人口知能）、ロボットを活用した産業革新の動きが広がりを見せ、以前の産業用ロボットは、自動化と大量生産だけが目的とされていましたが、最近では多品種生産やスマート工場の実現に不可欠な存在となっています",
+    "url": "https://kogakikai.co.jp/company/message/",
+    "pass": 1
+   },
+   {
+    "quote": "多品種ワークにも柔軟に対応し、後工程の自動化を強力に推進します",
+    "url": "https://kogakikai.co.jp/news/%E9%87%91%E5%B1%9E%E3%83%97%E3%83%AC%E3%82%B9%E5%8A%A0%E5%B7%A5%E6%8A%80%E8%A1%93%E5%B1%95-2026-%E5%90%8D%E5%8F%A4%E5%B1%8B%E3%81%B8%E5%87%BA%E5%B1%95%E3%81%97%E3%81%BE%E3%81%99/",
+    "pass": 1
+   },
+   {
+    "quote": "多品種ワークにも柔軟に対応し、後工程の自動化を強力に推進します",
+    "url": "https://kogakikai.co.jp/news/%E9%87%91%E5%B1%9E%E3%83%97%E3%83%AC%E3%82%B9%E5%8A%A0%E5%B7%A5%E6%8A%80%E8%A1%93%E5%B1%952026-%E5%A4%A7%E9%98%AA%E3%81%B8%E5%87%BA%E5%B1%95%E3%81%97%E3%81%BE%E3%81%99/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "古賀機械製作所のカタログ一覧 | イプロスものづくり — Sep 1, 2000 · 古賀機械製作所は、タップ加工・切断機・プレス加工機からロボットシステム・各種自動化装置の設計から製造までを行う機械メーカーですタップ加工・プレス加工・切断機などの製品開発をはじめ、ロボットシステムや自動化装置の設計・製造を事業とし ...",
+    "url": "https://mono.ipros.com/company/detail/72468/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "タップ加工、切断機、プレス加工機械｜産業機械は古賀機械製作所（大... — タップ加工、切断機、プレス加工機械機及び、その自動化装置、ゴム加工機、包装機関係など。 お客様のご要望に合わせ、使いやすく高レベルの製品を開発・改良・サポートしていく為、日々技術の向上に努めており、導入例は2000機を超えました。",
+    "url": "https://kogakikai.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "小型材料向け自動タップ加工装置「カンタップ」（古賀機械製作所）︱ ... — 【製品特長】 ・マスターねじによる高速動作：送りネジとサーボモーターの直結駆動により、高い加工効率と位置決め精度を実現 ・振動吸収機能：スピンドルのゆらぎ機構で下穴の位置ズレを吸収し、タップ負荷の緩和や作業の連続性を高める",
+    "url": "https://www.smri.asia/jp/hamasho/products/4815",
+    "pass": 3
+   },
+   {
+    "quote": "古賀機械製作所の製品・サービス一覧｜イプロスものづくり — Sep 1, 2000 · 工作機械への材料投入・取り出し作業をロボットにより自動化するシステム！ 本システムは、ファナック製多軸ロボットを活用し、NC旋盤2台に対する ワーク投入・取り出し・パレタイズまでを行う一連のロボットシステムです。",
+    "url": "https://mono.ipros.com/company/detail/72468/category/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 古賀機械株式会社古賀機械製作所 - 会社概要会社案内 | 株式会社 古賀古賀機械製作所 | 企業情報 | イプロスものづくり株式会社古賀機械製作所株式会社古賀機械製作所 | ものづくり技術百科 — 古賀機械へのアクセス 所在地 〒840-0211 佐賀県佐賀市大和町大字東山田3667-4 JR九州佐賀駅タクシーで20分 長崎大分線 佐賀大和インター車で5分 有限会社 古賀機械 0952-62-4731 営業時間：8:00から17:00 定休日：日曜・祝日、第1土曜日を除く土曜日 お問い合わせは ... 株式会社古賀機械製作所 事業概要 設備紹介 大阪府にある 株式会社古賀機械製作所 の会社情報です。 事業概要 、製品・技術・サービス 、設備紹介 などを掲載しています。 株式会社古賀は、スピード、課題解決力、情報力をもって製造現場の生産技術をサポートする技術商社です。 栃木県に",
+    "url": "https://kogakikai.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社古賀機械製作所 - 会社概要 — 株式会社古賀機械製作所 事業概要 設備紹介 大阪府にある 株式会社古賀機械製作所 の会社情報です。 事業概要 、製品・技術・サービス 、設備紹介 などを掲載しています。",
+    "url": "https://www.atengineer.com/pr/kogakikai/company",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 | 株式会社 古賀古賀機械製作所 | 企業情報 | イプロスものづくり株式会社古賀機械製作所株式会社古賀機械製作所 | ものづくり技術百科 — 株式会社古賀は、スピード、課題解決力、情報力をもって製造現場の生産技術をサポートする技術商社です。 栃木県に鹿沼と宇都宮、熊本営業所を含め3拠点で事業展開をしております。 Sep 1, 2000 · タップ加工・切断機・プレス加工機からロボットシステム・各種自動化装置の設計から製造までを行う機械メーカーです タップ加工・プレス加工・切断機などの製品開発をはじめ、ロボットシステムや自動化装置の設計・製造を事業としています。 セールスポイント 古賀機械製作所は、様々な生産工程の自動化・省人化装置の設計・開発・製造を行う機械メーカーです。 構想から設計・部品加工・組立・電気制御・立ち上げまでを一貫体制で業界問わず過去2000機以上の納入実績があ",
+    "url": "https://www.eg-koga.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "古賀機械製作所 | 企業情報 | イプロスものづくり株式会社古賀機械製作所株式会社古賀機械製作所 | ものづくり技術百科 — Sep 1, 2000 · タップ加工・切断機・プレス加工機からロボットシステム・各種自動化装置の設計から製造までを行う機械メーカーです タップ加工・プレス加工・切断機などの製品開発をはじめ、ロボットシステムや自動化装置の設計・製造を事業としています。 セールスポイント 古賀機械製作所は、様々な生産工程の自動化・省人化装置の設計・開発・製造を行う機械メーカーです。 構想から設計・部品加工・組立・電気制御・立ち上げまでを一貫体制で業界問わず過去2000機以上の納入実績があります。 Oct 11, 2026 · タップ加工機やロボットシステムなど、生産設備の自動化装置を設計・製作する、大阪府堺市の会社。 株式会社古賀機械製作所の技術・実績・設備を公式サイトの公開情報から",
+    "url": "https://mono.ipros.com/company/detail/72468/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社古賀機械製作所 — セールスポイント 古賀機械製作所は、様々な生産工程の自動化・省人化装置の設計・開発・製造を行う機械メーカーです。 構想から設計・部品加工・組立・電気制御・立ち上げまでを一貫体制で業界問わず過去2000機以上の納入実績があります。",
+    "url": "https://sakacil.com/detail/?id=15679",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社古賀機械製作所 Oct 30, 2025 · 株式会社古賀機械製作所 Oct 21 昨日の出荷の様子です。 本日から3日間お客様先へ据付、立上げ作業の予定で す。 コンベアにバラ置きしたワークをスカラロボットでピ ッキングしてプレスへ供給するシステムです。",
+    "url": "https://www.facebook.com/株式会社古賀機械製作所-107909398422785/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社古賀機械製作所 - Facebook 最後までがんばって一年を終えたいと思います #古賀機械製作所 #産業機械 #自動化 #省人化 #ロボット #タップ加工 #生産設備 #機械 #堺市 #ものづくり #ロボットシステムインテグレーター #ロボットSIer #KOGArobotandmachine #Robot #IndustrialRobots #IndustrialMachinery #Robots # ...",
+    "url": "https://www.facebook.com/people/株式会社古賀機械製作所/100076131116461/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社古賀機械製作所 on Reels | Dhruv Goel · Go Go Go! Dec 28, 2023 · 株式会社古賀機械製作所 doerptonsSettgc5f40g2ut26lrie84c71f263itiuetD0agt9mbm,8mt2 · Shared with Public Follow",
+    "url": "https://www.facebook.com/reel/903107387896666/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社古賀機械製作所 Dec 25, 2025 · 速度・加工ストロークなどを高精度に制御できます。 マイクロタップは専用機やロボットに取り付けてタッ プ加工が出来るタップ専用ユニットとなっています。 タップ加工の自動化をお考えの際は古賀機械にご相談 ください。",
+    "url": "https://www.facebook.com/p/株式会社古賀機械製作所-100076131116461/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://kogakikai.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kogakikai.co.jp/business/original.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kogakikai.co.jp/company/profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kogakikai.co.jp/business/order.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kogakikai.co.jp/business/robot.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kogakikai.co.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kogakikai.co.jp/product/microtap/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kogakikai.co.jp/product/presstap/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kogakikai.co.jp/product/thomson/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kogakikai.co.jp/introduction/finishing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kogakikai.co.jp/product/cutting/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kogakikai.co.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kogakikai.co.jp/introduction/press/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kogakikai.co.jp/introduction/check/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kogakikai.co.jp/introduction/convey/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kogakikai.co.jp/introduction/robot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kogakikai.co.jp/company/message/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kogakikai.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kogakikai.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kogakikai.co.jp/product/cantap/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kogakikai.co.jp/product/robotsystem/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kogakikai.co.jp/news/%E9%87%91%E5%B1%9E%E3%83%97%E3%83%AC%E3%82%B9%E5%8A%A0%E5%B7%A5%E6%8A%80%E8%A1%93%E5%B1%95-%E5%90%8D%E5%8F%A4%E5%B1%8B%E3%81%B8%E5%87%BA%E5%B1%95%E3%81%97%E3%81%BE%E3%81%99/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kogakikai.co.jp/news/%E9%87%91%E5%B1%9E%E3%83%97%E3%83%AC%E3%82%B9%E5%8A%A0%E5%B7%A5%E6%8A%80%E8%A1%93%E5%B1%95-2026-%E5%90%8D%E5%8F%A4%E5%B1%8B%E3%81%B8%E5%87%BA%E5%B1%95%E3%81%97%E3%81%BE%E3%81%99/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kogakikai.co.jp/news/%E9%87%91%E5%B1%9E%E3%83%97%E3%83%AC%E3%82%B9%E5%8A%A0%E5%B7%A5%E6%8A%80%E8%A1%93%E5%B1%952026-%E5%A4%A7%E9%98%AA%E3%81%B8%E5%87%BA%E5%B1%95%E3%81%97%E3%81%BE%E3%81%99/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://kogakikai.co.jp/product/img/w_delta.png",
+    "status": "http_404",
+    "method": "ocr"
+   },
+   {
+    "url": "https://kogakikai.co.jp/product/presstap/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kogakikai.co.jp/product/cutting/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kogakikai.co.jp/product/robotsystem/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/72468/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kurodaseiki.co.jp/3-3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kogakikai.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atengineer.com/pr/kogakikai/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eg-koga.co.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kogakikai.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://furu1940.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.koga-gear.com/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/株式会社古賀機械製作所-107909398422785/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/people/株式会社古賀機械製作所/100076131116461/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/reel/903107387896666/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/株式会社古賀機械製作所-100076131116461/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "古賀機械製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/company/detail/72468/catalog/",
+    "https://kurodaseiki.co.jp/3-3",
+    "https://kogakikai.co.jp/",
+    "https://www.smri.asia/jp/hamasho/products/4815",
+    "https://mono.ipros.com/company/detail/72468/category/",
+    "https://kouno-ss.com/small-lot/",
+    "https://www.eg-koga.co.jp/products1"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "古賀機械製作所 会社概要 事業内容",
+   "results": [
+    "https://kogakikai.com/company/",
+    "https://www.atengineer.com/pr/kogakikai/company",
+    "https://www.eg-koga.co.jp/company",
+    "https://mono.ipros.com/company/detail/72468/",
+    "https://sakacil.com/detail/?id=15679",
+    "https://gijutsu-hyakka.com/companies/kogakikai/",
+    "https://kogakikai.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "古賀機械製作所 お問い合わせ メール",
+   "results": [
+    "https://kogakikai.com/contact/",
+    "https://furu1940.co.jp/contact/",
+    "https://www.koga-gear.com/contact",
+    "https://www.kogasw.com/お問い合わせ/",
+    "https://kogakikai.co.jp/",
+    "https://www.eg-koga.co.jp/contact-us",
+    "http://www.furukawa-ss.co.jp/postmail/index.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 古賀機械製作所",
+   "results": [
+    "https://note.com/sankituushin/n/nad13a8271281",
+    "https://note.com/sankituushin/n/n79418e844699",
+    "https://note.com/asahikigyou/n/n0b80c1e7c862",
+    "https://note.com/pocoa_420/n/nb3025a256adb",
+    "https://note.com/nanimonokamaketa/n/nd2d396740b99",
+    "https://note.com/bizentate1272/n/n60c3050cf8bb",
+    "https://note.com/atotsugi_jamp/n/n55c65808e2d7"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 古賀機械製作所",
+   "results": [
+    "https://x.com/koga_MFG",
+    "https://x.com/koga_gear",
+    "https://x.com/YoichiroKoga",
+    "https://x.com/mineseisakusho",
+    "https://x.com/koga_gear/status/1815633435031122176",
+    "https://x.com/kiaikinniku",
+    "https://x.com/kogaplaza"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 古賀機械製作所",
+   "results": [
+    "https://jp.linkedin.com/in/masao-koga-b7282616a",
+    "https://jp.linkedin.com/in/古賀機械-森田-00902534a",
+    "https://www.linkedin.com/in/yokichi/ja",
+    "https://es.linkedin.com/in/aristide-andrea-d-b03228102",
+    "https://ro.linkedin.com/in/ana-cristina-varga-0376257b",
+    "https://pt.linkedin.com/in/miguel-roque-martins-68a7713",
+    "https://pk.linkedin.com/in/abu-bakr-aman-46818b38a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 古賀機械製作所",
+   "results": [
+    "https://www.facebook.com/株式会社古賀機械製作所-107909398422785/",
+    "https://www.facebook.com/people/株式会社古賀機械製作所/100076131116461/",
+    "https://www.facebook.com/reel/903107387896666/",
+    "https://www.facebook.com/p/株式会社古賀機械製作所-100076131116461/",
+    "https://www.facebook.com/有-古賀機械-215297875191564/",
+    "https://www.facebook.com/株式会社古賀機械製作所-107909398422785/videos/1171302700345899/",
+    "https://www.facebook.com/people/株式会社-古賀歯車製作所/100078819399753/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "古賀機械製作所 note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "古賀機械製作所 X 投稿",
+   "results": [
+    "https://www.instagram.com/kogakikai/",
+    "https://www.instagram.com/reel/Dd-z7u8RaB-/",
+    "https://kogakikai.co.jp/",
+    "https://www.instagram.com/p/Df1f0QZGToF/",
+    "https://www.instagram.com/kogakikai/reel/Dd-z7u8RaB-/",
+    "https://x.com/koga_MFG",
+    "https://x.com/koga_gear"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式24頁／PDF・画像4件／外部12頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式24頁／PDF・画像4件／外部12頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式24頁／PDF・画像4件／外部12頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式24頁／PDF・画像4件／外部12頁・検索9回）"
+ }
+}
