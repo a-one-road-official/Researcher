@@ -2259,7 +2259,7 @@
   - note.com と ja.wikipedia.org：品目の重なり 5/15（33%）
   - note.com と hrbc.porters.jp：品目の重なり 4/12（33%）
   - ja.wikipedia.org と www.youtube.com：品目の重なり 3/10（30%）
-  - hrbc.porters.jp と www.manufacturing-hr.com：品目の重なり 1/5（20%）
+  - hrbc.porters.jp と shachomeikan.jp：品目の重なり 1/5（20%）
 
 ## 出どころが1か所だけの欄（裏が薄い。穴埋めの検索の対象・4-23）
 - フジアルテ株式会社｜売上・規模［不明］

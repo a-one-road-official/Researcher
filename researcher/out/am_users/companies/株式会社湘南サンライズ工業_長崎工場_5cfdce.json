@@ -1,0 +1,397 @@
+{
+ "name": "株式会社湘南サンライズ工業 長崎工場",
+ "aliases": [],
+ "context": "ipros_all:受注生産",
+ "researched_at": "2026-12-01T17:34:11.539900+00:00",
+ "official_url": "http://shonansunrise.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "弊社では最新の設備を積極的に導入し、お客様のご要望に応える高品質な製品を製作しています",
+    "url": "https://shonansunrise.com/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様のご要望により設計、製作させて頂きました製品をご紹介します",
+    "url": "https://shonansunrise.com/",
+    "pass": 1
+   },
+   {
+    "quote": "湘南サンライズ工業 長崎工場は、ISO9001を認証取得し、お客様が満足していただく事のできる品質管理体制で、製品造りを行っています",
+    "url": "https://shonansunrise.com/",
+    "pass": 1
+   },
+   {
+    "quote": "スマートフオン、ゲーム機、家電、パソコン、自動車など皆さんの生活に欠かせない製品には当社の技術が使われています",
+    "url": "https://shonansunrise.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2046260/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/2046260/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "株式会社湘南サンライズ工業はスマートフォンやゲーム機などの通信機器、自動車、家電、医療機等に使用される精密コネクター用の金型部品を製造販売する会社です",
+    "url": "https://shonansunrise.com/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車の電子化やAI、ロボットなどの最先端の技術に貢献できる仕事です",
+    "url": "https://shonansunrise.com/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は、創業以来一貫して超精密金型部品の製造に携わって参りました",
+    "url": "https://shonansunrise.com/profile",
+    "pass": 1
+   },
+   {
+    "quote": "スマートフォン等の通信機器、ゲーム機、自動車、家電等に使われている精密コネクター用の金型部品を製造しています",
+    "url": "https://shonansunrise.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "また電気自動車の普及に代表されるようにあらゆるものが電気化されていきます",
+    "url": "https://shonansunrise.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "スマートフオン、ゲーム機、家電、パソコン、自動車など皆さんの生活に欠かせない製品には当社の技術が使われています",
+    "url": "https://shonansunrise.com/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "超精密金型部品の製造販売の湘南サンライズ工業",
+    "url": "https://mono.ipros.com/company/detail/2046260/",
+    "pass": 3
+   },
+   {
+    "quote": "湘南サンライズ工業は、昭和59年の創業以来、一貫して超精密金型部品の製造に携わって参りました",
+    "url": "https://mono.ipros.com/company/detail/2046260/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "材質 ＳＫＤ－11（ＨＲＣ58°）",
+    "url": "https://shonansunrise.com/products",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "図面をメール、FAXで送付下されば即日見積り致します",
+    "url": "https://shonansunrise.com/products",
+    "pass": 1
+   },
+   {
+    "quote": "お客さまとの電話、メール対応",
+    "url": "https://shonansunrise.com/recruit",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://shonansunrise.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shonansunrise.com/profile",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shonansunrise.com/products",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shonansunrise.com/machine",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shonansunrise.com/products",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shonansunrise.com/recruit",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shonansunrise.com/machine",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shonansunrise.com/profile",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shonansunrise.com/1546",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shonansunrise.com/machine/ea-8pmatc-4",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shonansunrise.com/machine/ea-8pv_advanceatc-4",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shonansunrise.com/machine/mp1200",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shonansunrise.com/machine/ea-8pmatc-4",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shonansunrise.com/machine/ea-8pv_advanceatc-4",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shonansunrise.com/machine/mp1200",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2046260/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/7672/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://metoree.com/companies/7672/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.city.saikai.nagasaki.jp/soshiki/shoko/2/4/1/10/12802.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.city.saikai.nagasaki.jp/soshiki/shoko/2/4/1/10/12802.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2046260/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "湘南サンライズ工業 長崎工場 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/company/detail/2046260/",
+    "https://metoree.com/companies/7672/",
+    "https://shonansunrise.com/",
+    "https://www.intermold.jp/2023/outline/search_2023_detail/190/",
+    "https://www.city.saikai.nagasaki.jp/soshiki/shoko/2/4/1/10/12802.html",
+    "https://www.jdmia.or.jp/srvchg/search/member.php?C_ID=487",
+    "https://www.pasonacareer.jp/job/81039243/",
+    "https://api01-platform.stream.co.jp/apiservice/plt3/MzU0Mg%3D%3D%23MTc2Mw%3D%3D%23280%23168%230%233FE200D1C000%23O29mZg%3D%3D%23",
+    "https://www.nikkan.co.jp/articles/view/391643"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "湘南サンライズ工業 長崎工場 会社概要 事業内容",
+   "results": [
+    "https://shonansunrise.com/profile",
+    "https://metoree.com/companies/7672/",
+    "https://www.city.saikai.nagasaki.jp/soshiki/shoko/2/4/1/10/12802.html",
+    "https://mono.ipros.com/company/detail/2046260/",
+    "https://www.pasonacareer.jp/job/81039243/",
+    "https://doda.jp/DodaFront/View/CompanyJobs/j_id__10007008114/",
+    "http://www.nagasaki-kenkoren.jp/member/shonansunrise/",
+    "https://www.jdmia.or.jp/srvchg/search/member.php?C_ID=487",
+    "https://shonansunrise.com/",
+    "http://shonansunrise.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "湘南サンライズ工業 長崎工場 お問い合わせ メール",
+   "results": [
+    "https://www.city.saikai.nagasaki.jp/soshiki/shoko/2/4/1/10/12802.html",
+    "https://mono.ipros.com/company/detail/2046260/",
+    "https://shonansunrise.com/",
+    "https://doda.jp/DodaFront/View/CompanyJobs/j_id__10007008114/",
+    "https://www.jdmia.or.jp/srvchg/search/member.php?C_ID=487",
+    "https://www.industry-sasebo.jp/corporation/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%80%80%E6%B9%98%E5%8D%97%E3%82%B5%E3%83%B3%E3%83%A9%E3%82%A4%E3%82%BA%E5%B7%A5%E6%A5%AD",
+    "https://www.sunriseindustry.biz/contact",
+    "http://www.nagasaki-kenkoren.jp/member/shonansunrise/",
+    "https://sunrise-nagasaki.com/contact/",
+    "http://shonansunrise.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com 湘南サンライズ工業 長崎工場",
+   "results": [
+    "https://note.com/clipcorporation/n/n789dfc79b761",
+    "https://note.com/mmww/n/nb56122acca93",
+    "https://note.com/clipcorporation/n/ncac634f36080",
+    "https://note.com/clipcorporation/n/n2cbddc784d34",
+    "https://note.com/clipcorporation/n/ndf38f2b2fb8e",
+    "https://note.com/clipcorporation/n/n6df6680fe957",
+    "https://note.com/1tetsu_minhaya/n/n903fda973c28",
+    "https://note.com/ocaml/n/n25a2c177afc3",
+    "https://note.com/ocaml/n/n27b7431b0b5e",
+    "https://note.com/ocaml/n/n9c32fca2750b"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com 湘南サンライズ工業 長崎工場",
+   "results": [
+    "https://x.com/trademark_bot/status/2073841634114982289",
+    "https://x.com/Sunrise_FMN/status/2123667200032780787",
+    "https://x.com/ktn_tvnagasaki/status/2091299384696647882",
+    "https://x.com/Sunrise_FMN/status/2115971956189311322",
+    "https://x.com/Sunrise_FMN/status/2123662584398430563",
+    "https://x.com/Sunrise_FMN/status/2123670770442477830",
+    "https://x.com/ktn_tvnagasaki/status/2122981690037653507"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 湘南サンライズ工業 長崎工場",
+   "results": [
+    "https://jp.linkedin.com/in/真悟-竹井-598364216",
+    "https://www.linkedin.com/pub/dir/俊明/柴田",
+    "https://ch.linkedin.com/in/melissa-mulholland",
+    "https://jp.linkedin.com/in/浩之-阿部-760327235",
+    "https://uk.linkedin.com/in/sue-williamson-164439140",
+    "https://www.linkedin.com/company/almaknowsfood",
+    "https://id.linkedin.com/in/rizki-ahmad-rifai-6b8930143"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 湘南サンライズ工業 長崎工場",
+   "results": [
+    "https://www.facebook.com/TeamHIRO76/videos/%E3%82%B5%E3%82%A4%E3%83%B3%E3%83%8F%E3%82%A6%E3%82%B9%E6%A7%98-b-com-cm%E5%87%BA%E6%BC%94%E6%98%A0%E5%83%8F-%E6%A1%90%E7%9F%B3%E4%B8%96%E5%A5%88%E3%81%A8%E7%91%A0%E5%8A%A0%E3%81%8C%E5%87%BA%E6%BC%94%E5%8D%94%E5%8A%9B%E3%81%95%E3%81%9B%E3%81%A6%E3%81%84%E3%81%9F%E3%81%A0%E3%81%84%E3%81%9F%E6%98%A0%E5%83%8F%E3%81%A7%E3%81%99-%E3%82%B5%E3%82%A4%E3%83%B3%E3%83%8F%E3%82%A6%E3%82%B9%E6%A7%98-b-com-cm-cm%E3%81%AF%E3%82%B5%E3%83%B3%E3%83%86%E3%83%AC%E3%83%93-like-a/283319712494686/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/itoigawa.sunrise/",
+    "https://www.facebook.com/pages/サンライズ工業株式会社/132869233450198/",
+    "https://www.facebook.com/CHR2785/",
+    "https://www.facebook.com/INTERMOLD/posts/intermold2021金型展2021金属プレス加工技術展2021日本金型工業会ブース出展企業の紹介株式会社湘南サンライズ工業ホームページurl-httpsh/3751177921593712/",
+    "https://www.facebook.com/sunrisegogo/videos/こんにちは工場長の大久保です今日はプロッターカッティングマシンの紹介をします主にシールの半抜きやケース化粧箱の試作品などをカットする機械です機会があれば是非ご依/3810068135734048/",
+    "https://www.facebook.com/shonan.ss1001/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "湘南サンライズ工業 長崎工場 note 社長",
+   "results": [
+    "https://doda.jp/DodaFront/View/CompanyJobs/j_id__10007008114/",
+    "https://metoree.com/companies/7672/",
+    "https://shonansunrise.com/",
+    "https://www.city.saikai.nagasaki.jp/soshiki/shoko/2/4/1/10/12802.html",
+    "https://mono.ipros.com/company/detail/2046260/",
+    "https://www.jdmia.or.jp/srvchg/search/member.php?C_ID=487",
+    "https://www.nikkan.co.jp/articles/view/391643",
+    "https://www.pasonacareer.jp/job/81039243/",
+    "http://www.nagasaki-kenkoren.jp/member/shonansunrise/",
+    "https://shonansunrise.com/profile"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "湘南サンライズ工業 長崎工場 X 投稿",
+   "results": [
+    "https://shonansunrise.com/",
+    "https://api01-platform.stream.co.jp/apiservice/plt3/MzU0Mg%3D%3D%23MTc2Mw%3D%3D%23280%23168%230%233FE200D1C000%23O29mZg%3D%3D%23",
+    "https://www.city.saikai.nagasaki.jp/soshiki/shoko/2/4/1/10/12802.html",
+    "https://mono.ipros.com/company/detail/2046260/",
+    "https://metoree.com/companies/7672/",
+    "https://www.nikkan.co.jp/articles/view/391643",
+    "https://www.pasonacareer.jp/job/81039243/",
+    "https://www.jdmia.or.jp/srvchg/search/member.php?C_ID=487",
+    "http://www.nagasaki-kenkoren.jp/member/shonansunrise/",
+    "http://shonansunrise.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式15頁／PDF・画像0件／外部6頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式15頁／PDF・画像0件／外部6頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式15頁／PDF・画像0件／外部6頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式15頁／PDF・画像0件／外部6頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式15頁／PDF・画像0件／外部6頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式15頁／PDF・画像0件／外部6頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式15頁／PDF・画像0件／外部6頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式15頁／PDF・画像0件／外部6頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式15頁／PDF・画像0件／外部6頁・検索9回）"
+ }
+}

@@ -1,0 +1,913 @@
+{
+ "name": "inVirtus Technologies",
+ "aliases": [],
+ "context": "旧営業リスト｜RFID・資産追跡｜未接触",
+ "researched_at": "2026-12-01T18:18:25.893744+00:00",
+ "official_url": "https://www.invirtus.io/",
+ "identified_by": "given",
+ "profile": {
+  "株主": [
+   {
+    "label": "6. Equity Crowdfunding",
+    "value": "01-Oct-2019    Completed Generating Revenue",
+    "url": "https://pitchbook.com/profiles/company/323070-13",
+    "pass": 3
+   },
+   {
+    "label": "Total funding",
+    "value": "$1,400,000",
+    "url": "https://prospeo.io/c/invirtus-technologies-revenue",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$86,000",
+    "url": "https://prospeo.io/c/invirtus-technologies-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "134, Rue Paul Bellamy, Nantes, Pays de la Loire 44000, FR",
+    "url": "https://prospeo.io/c/invirtus-technologies-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2018",
+    "url": "https://prospeo.io/c/invirtus-technologies-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "J'ai apprécié leur professionnalisme, leur motivation et leur expertise technique tout au long de ce projet.",
+    "url": "https://www.invirtus.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Je dois vous féliciter pour la qualité de votre système qui est très rassurant pour le suivi de nos valises de matériel qui voyagent toutes les semaines dans le monde entier. Auparavant nous avons utilisé d’autres équipements avec une fiabilité douteuse. La précision de la localisation est impressionnante pour un prix très raisonnable.",
+    "url": "https://www.invirtus.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Un tag RFID émet son identifiant dès qu’il est activé par le lecteur RFID à proximité.",
+    "url": "https://www.invirtus.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Que vos besoins concernent des équipements en intérieur et/ou en extérieur, qu’ils nécessitent une localisation précise et/ou une détection au sein d’une zone, en France et/ou à l’International, inVirtus technologies a les solutions qu’il vous faut !",
+    "url": "https://www.invirtus.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Ce tracker hybride a été pensé pour s’adapter à des environnements complexes grâce à ses dimensions restraintes. Il permet aux entreprises d’améliorer l’efficacité de leurs opérations dans les usines, hôpitaux, sites logistiques et bien d’autres, grâce a une solution complète permettant de localiser vos actifs de façon précise et en temps réel.",
+    "url": "https://www.invirtus.io/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Nous avons développé notre propre plateforme compatible avec d’autres devices (étiquette code-barre et RFID), avec votre ERP, WMS ou toute autre plateforme externe. Notre interface est entièrement personnalisable selon votre activité et vos besoins !",
+    "url": "https://www.invirtus.io/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "inVirtus Cloud vous permet d’avoir une précision à moins d’un mètre. Créer vos propres alertes en temps réel et obtenez des graphiques d’analyse de flux à travers un logiciel simple d’utilisation.",
+    "url": "https://www.invirtus.io/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Que diriez-vous de gérer l’ensemble de vos données sur une seule et même plateforme de manière intuitive et autonome ? Nous avons développé notre propre plateforme compatible avec d’autres inputs (étiquette code-barres et RFID), avec votre ERP, WMS ou toute autre plateforme externe. Notre interface est entièrement personnalisable selon votre activité et vos besoins !",
+    "url": "https://www.invirtus.io/solutions/invirtus-cloud/",
+    "pass": 1
+   },
+   {
+    "quote": "Ajoutez, modifiez ou supprimez facilement des équipements. Consultez leurs caractéristiques ou toute autre information que souhaitez renseigner, leurs événements et positions historiques",
+    "url": "https://www.invirtus.io/solutions/invirtus-cloud/",
+    "pass": 1
+   },
+   {
+    "quote": "Sur l’application mobile inVirtus™, déclarez simplement un dommage constaté. Définissez les maintenances préventives de vos équipements, gérez et analysez leurs statuts sur la plateforme pour augmenter votre productivité.",
+    "url": "https://www.invirtus.io/solutions/invirtus-cloud/",
+    "pass": 1
+   },
+   {
+    "quote": "De nombreuses entreprises sont désormais conscientes de leur impact environnemental.",
+    "url": "https://www.invirtus.io/solutions/invirtus-cloud/",
+    "pass": 1
+   },
+   {
+    "quote": "Toutes les questions fréquentes à propos de la plateforme inVirtus Cloud :",
+    "url": "https://www.invirtus.io/solutions/invirtus-cloud/",
+    "pass": 1
+   },
+   {
+    "quote": "Plusieurs technologies existent en géolocalisation et correspondent à différents besoins : Indoor/outdoor, France/Monde, précision, fréquence, quantité taille et valeur des actifs...",
+    "url": "https://www.invirtus.io/solutions/invirtus-cloud/",
+    "pass": 1
+   },
+   {
+    "quote": "inVirtus propose une API qui permet de remonter les données de géolocalisation dans n'importe quel système tiers de type ERP ou EMS/WMS. InVirtus Cloud peut être hébergée dans le cloud ou on-premise (sur vos serveurs).",
+    "url": "https://www.invirtus.io/solutions/invirtus-cloud/",
+    "pass": 1
+   },
+   {
+    "quote": "La plateforme inVirtus Cloud permet d'importer des annuaires d'utilisateurs prééxistants dans d'autres systèmes. L’authentification unique (SSO) est prise en charge en SAML2 et OIDC.",
+    "url": "https://www.invirtus.io/solutions/invirtus-cloud/",
+    "pass": 1
+   },
+   {
+    "quote": "Comment faire pour ajouter à la plateforme mes propres informations métiers ?",
+    "url": "https://www.invirtus.io/solutions/invirtus-cloud/",
+    "pass": 1
+   },
+   {
+    "quote": "La géolocalisation est devenue, grâce aux différentes technologies développées, extrêmement fiable. Le système GPS, initié dans les années 1960, est désormais très fiable et propose plusieurs systèmes (GPS américain, Galileo européen, Glonass russe....).",
+    "url": "https://www.invirtus.io/solutions/invirtus-cloud/",
+    "pass": 1
+   },
+   {
+    "quote": "La mauvaise fiabilité perçue du GPS provient souvent plus de la couverture réseau qui permet de récupérer les positions d'un objet que de la couverture satellitaire. InVirtus propose des trackers multi-connectés, compatibles avec tous les systèmes GPS et de nombreux réseaux de communication, comme le LoRa, la 2G, le LTE-M et le NB IoT.",
+    "url": "https://www.invirtus.io/solutions/invirtus-cloud/",
+    "pass": 1
+   },
+   {
+    "quote": "La plateforme inVirtus reporte sur une carte de type Google map la dernière position connue de votre équipement. La fiabilité ou précision est de 5m en GPS, et peut atteindre les 1m en BLE.",
+    "url": "https://www.invirtus.io/solutions/invirtus-cloud/",
+    "pass": 1
+   },
+   {
+    "quote": "ou un pilote de quelques semaines à 3 mois sur une zone représentative.",
+    "url": "https://www.invirtus.io/solutions/geolocalisation-interieur/",
+    "pass": 1
+   },
+   {
+    "quote": "Pour aller plus loin sur les technologies (BLE, UWB, Wi-Fi, RFID) et les niveaux de précision, voir notre",
+    "url": "https://www.invirtus.io/solutions/geolocalisation-interieur/",
+    "pass": 1
+   },
+   {
+    "quote": "Écran e-paper de 5,33 cm ou 7,36 cm, contenu modifiable à distance (texte, QR code, priorité)",
+    "url": "https://www.invirtus.io/solutions/geolocalisation-interieur/",
+    "pass": 1
+   },
+   {
+    "quote": "Une ancre porte jusqu'à 50 m en intérieur dans un hall dégagé, beaucoup moins dans des locaux cloisonnés ou près de parois métalliques. Le nombre d'ancres dépend donc des zones à distinguer, pas de la surface : nous le confirmons par un relevé sur site.",
+    "url": "https://www.invirtus.io/solutions/geolocalisation-interieur/",
+    "pass": 1
+   },
+   {
+    "quote": "suivre les ordres de fabrication, les en-cours et les chariots de ligne en ligne, et afficher la priorité sur un tag e-paper.",
+    "url": "https://www.invirtus.io/solutions/geolocalisation-interieur/",
+    "pass": 1
+   },
+   {
+    "quote": "retrouver un outil, un banc ou un équipement de calibration, et savoir lesquels approchent de leur contrôle.",
+    "url": "https://www.invirtus.io/solutions/geolocalisation-interieur/",
+    "pass": 1
+   },
+   {
+    "quote": "Quelle est la précision de la géolocalisation indoor BLE ?",
+    "url": "https://www.invirtus.io/solutions/geolocalisation-interieur/",
+    "pass": 1
+   },
+   {
+    "quote": "Avec des ancres BLE classiques, l'équipement est localisé dans une zone ou une pièce (atelier, travée, quai, service). C'est suffisant pour la grande majorité des besoins : savoir où se trouve un équipement et combien il en reste par zone. Une position au point près demande des ancres à angle d'arrivée ou de l'UWB, plus coûteuses.",
+    "url": "https://www.invirtus.io/solutions/geolocalisation-interieur/",
+    "pass": 1
+   },
+   {
+    "quote": "Non. L'ancre ivScan Poseidon fonctionne sur pile pendant 5 ans et transmet par LoRaWAN : elle se fixe au mur, au plafond ou sur un rack sans câble. L'ancre ivScan Chronos demande seulement une prise et une connexion Ethernet ou Wi-Fi.",
+    "url": "https://www.invirtus.io/solutions/geolocalisation-interieur/",
+    "pass": 1
+   },
+   {
+    "quote": "Oui. Les tags se fixent sur les chariots, les lots ou les dossiers d'ordre de fabrication. Avec l'ivBeacon Display, l'information de l'ordre (référence, QR code, priorité) s'affiche directement sur le tag et se met à jour à distance.",
+    "url": "https://www.invirtus.io/solutions/geolocalisation-interieur/",
+    "pass": 1
+   },
+   {
+    "quote": "En BLE par zones, comptez environ 2 à 6 € par équipement et par mois sur 5 ans, matériel, abonnement et installation compris, selon la taille du parc. Le détail est sur notre page",
+    "url": "https://www.invirtus.io/solutions/geolocalisation-interieur/",
+    "pass": 1
+   },
+   {
+    "quote": "prix d'un système de localisation d'équipements",
+    "url": "https://www.invirtus.io/solutions/geolocalisation-interieur/",
+    "pass": 1
+   },
+   {
+    "quote": "Le stockage ou l’accès technique est nécessaire dans la finalité d’intérêt légitime de stocker des préférences qui ne sont pas demandées par l’abonné ou l’utilisateur.",
+    "url": "https://www.invirtus.io/solutions/starter-kit/",
+    "pass": 1
+   },
+   {
+    "quote": "Le stockage ou l’accès technique est nécessaire pour créer des profils d’utilisateurs afin d’envoyer des publicités, ou pour suivre l’utilisateur sur un site web ou sur plusieurs sites web ayant des finalités marketing similaires.",
+    "url": "https://www.invirtus.io/solutions/starter-kit/",
+    "pass": 1
+   },
+   {
+    "quote": "Enregistrer les préférences",
+    "url": "https://www.invirtus.io/solutions/starter-kit/",
+    "pass": 1
+   },
+   {
+    "quote": "InVirtus Technologies 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "url": "https://pitchbook.com/profiles/company/323070-13",
+    "pass": 3
+   },
+   {
+    "quote": "Developer of asset tracking equipment and software designed to provide seamless indoor and outdoor geolocation.",
+    "url": "https://pitchbook.com/profiles/company/323070-13",
+    "pass": 3
+   },
+   {
+    "quote": "2ndary - Private",
+    "url": "https://pitchbook.com/profiles/company/323070-13",
+    "pass": 3
+   },
+   {
+    "quote": "Developer of asset tracking equipment and software designed to provide seamless indoor and outdoor geolocation. The company's equipment reduces the time spent on asset tracking, automates inventories, optimizes asset use and maintenance, enabling clients to have real-time information about their assets and reducing their operating costs.",
+    "url": "https://pitchbook.com/profiles/company/323070-13",
+    "pass": 3
+   },
+   {
+    "quote": "Privately Held (backing)",
+    "url": "https://pitchbook.com/profiles/company/323070-13",
+    "pass": 3
+   },
+   {
+    "quote": "Business/Productivity Software",
+    "url": "https://pitchbook.com/profiles/company/323070-13",
+    "pass": 3
+   },
+   {
+    "quote": "Want to dig into this profile?",
+    "url": "https://pitchbook.com/profiles/company/323070-13",
+    "pass": 3
+   },
+   {
+    "quote": "12. Secondary Transaction - Private",
+    "url": "https://pitchbook.com/profiles/company/323070-13",
+    "pass": 3
+   },
+   {
+    "quote": "01-Apr-2026",
+    "url": "https://pitchbook.com/profiles/company/323070-13",
+    "pass": 3
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/323070-13",
+    "pass": 3
+   },
+   {
+    "quote": "Calculated using Exit Type probabilities, the company’s stage, and PitchBook’s historical returns data.",
+    "url": "https://pitchbook.com/profiles/company/323070-13",
+    "pass": 3
+   },
+   {
+    "quote": "Developer of asset tracking equipment and software designed to provide seamless indoor and outdoor geolocation. The comp",
+    "url": "https://pitchbook.com/profiles/company/323070-13",
+    "pass": 3
+   },
+   {
+    "quote": "Private Equity-Backed",
+    "url": "https://pitchbook.com/profiles/company/323070-13",
+    "pass": 3
+   },
+   {
+    "quote": "PitchBook’s non-financial metrics help you gauge a company’s traction and growth using web presence and social reach.",
+    "url": "https://pitchbook.com/profiles/company/323070-13",
+    "pass": 3
+   },
+   {
+    "quote": "InVirtus Technologies’s primary industry is Electronic Equipment and Instruments.",
+    "url": "https://pitchbook.com/profiles/company/323070-13",
+    "pass": 3
+   },
+   {
+    "quote": "Is InVirtus Technologies a private or public company?",
+    "url": "https://pitchbook.com/profiles/company/323070-13",
+    "pass": 3
+   },
+   {
+    "quote": "InVirtus Technologies is a Private company.",
+    "url": "https://pitchbook.com/profiles/company/323070-13",
+    "pass": 3
+   },
+   {
+    "quote": "Opt out of sale of personal data and targeted advertising",
+    "url": "https://pitchbook.com/profiles/company/323070-13",
+    "pass": 3
+   },
+   {
+    "quote": "Manage Consent Preferences",
+    "url": "https://pitchbook.com/profiles/company/323070-13",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/323070-13",
+    "pass": 3
+   },
+   {
+    "quote": "Our project is based on connected objects sending a lot of real-time information.",
+    "url": "https://prospeo.io/c/invirtus-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/invirtus-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Programming languages",
+    "url": "https://prospeo.io/c/invirtus-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Willows Birds of Prey & Wildlife Trail",
+    "url": "https://prospeo.io/c/invirtus-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "WES Enterprises - Home of Boskos",
+    "url": "https://prospeo.io/c/invirtus-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "inVirtus Technologies has approximately",
+    "url": "https://prospeo.io/c/invirtus-technologies-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "La traçabilité en intérieur, composée de tags et d’ancres miniaturisés, est très simple à implanter et à déployer puisqu’elle ne nécessite aucune infrastructure.",
+    "url": "https://www.invirtus.io/solutions/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Nous avons développé notre propre plateforme compatible avec d’autres devices (étiquette code-barre et RFID), avec votre ERP, WMS ou toute autre plateforme externe. Notre interface est entièrement personnalisable selon votre activité et vos besoins !",
+    "url": "https://www.invirtus.io/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Que diriez-vous de gérer l’ensemble de vos données sur une seule et même plateforme de manière intuitive et autonome ? Nous avons développé notre propre plateforme compatible avec d’autres inputs (étiquette code-barres et RFID), avec votre ERP, WMS ou toute autre plateforme externe. Notre interface est entièrement personnalisable selon votre activité et vos besoins !",
+    "url": "https://www.invirtus.io/solutions/invirtus-cloud/",
+    "pass": 1
+   },
+   {
+    "quote": "La plateforme inVirtus Cloud est entièrement personnalisable selon votre métier : il est très facile d'y définir et ajouter des champs personnalisables, des photos et codes-barres d'équipements ou tout autre type d'information.",
+    "url": "https://www.invirtus.io/solutions/invirtus-cloud/",
+    "pass": 1
+   },
+   {
+    "quote": "Avec des ancres BLE classiques, l'équipement est localisé dans une zone ou une pièce (atelier, travée, quai, service). C'est suffisant pour la grande majorité des besoins : savoir où se trouve un équipement et combien il en reste par zone. Une position au point près demande des ancres à angle d'arrivée ou de l'UWB, plus coûteuses.",
+    "url": "https://www.invirtus.io/solutions/geolocalisation-interieur/",
+    "pass": 1
+   },
+   {
+    "quote": "À l'unité ou par import en masse dans la plateforme. Pour une association temporaire, l'opération se fait depuis l'application mobile InVirtus en scannant un QR code ou un code-barres.",
+    "url": "https://www.invirtus.io/solutions/geolocalisation-interieur/",
+    "pass": 1
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/323070-13",
+    "pass": 3
+   },
+   {
+    "quote": "InVirtus Technologies has 16 total employees.",
+    "url": "https://pitchbook.com/profiles/company/323070-13",
+    "pass": 3
+   },
+   {
+    "quote": "What is InVirtus Technologies’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/323070-13",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for InVirtus Technologies is",
+    "url": "https://pitchbook.com/profiles/company/323070-13",
+    "pass": 3
+   },
+   {
+    "quote": "inVirtus Technologies Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/invirtus-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "inVirtus Technologies Revenue",
+    "url": "https://prospeo.io/c/invirtus-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At inVirtus Technologies",
+    "url": "https://prospeo.io/c/invirtus-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/invirtus-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/invirtus-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/invirtus-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of inVirtus Technologies?",
+    "url": "https://prospeo.io/c/invirtus-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "inVirtus Technologies generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/invirtus-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/invirtus-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/invirtus-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does inVirtus Technologies have?",
+    "url": "https://prospeo.io/c/invirtus-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/invirtus-technologies-revenue",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Les alertes peuvent concerner un équipement unique, une famille d'équipements, tous les équipements, et se traduisent par un email, un SMS, une notification à un ou plusieurs utilisateurs, ou une combinaison des 3.",
+    "url": "https://www.invirtus.io/solutions/invirtus-cloud/",
+    "pass": 1
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/323070-13",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/invirtus-technologies-revenue",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "inVirtus Technologies - Spécialiste géolocalisation de matériel — Comment ça marche ? Que vos besoins concernent des équipements en intérieur et/ou en extérieur, qu’ils nécessitent une localisation précise et/ou une détection au sein d’une zone, en France et/ou à l’International, inVirtus technologies a les solutions qu’il vous faut !",
+    "url": "https://www.invirtus.io/",
+    "pass": 3
+   },
+   {
+    "quote": "inVirtus Technologies - LinkedIn 日本 — inVirtus Technologies | LinkedInのフォロワー数5,646人。 Geolocation and asset tracking solutions.📍 | Our project is based on connected objects sending a lot of real-time information. We want to...",
+    "url": "https://jp.linkedin.com/company/invirtus-technologies/",
+    "pass": 3
+   },
+   {
+    "quote": "InVirtus Technologies - SINEORA — VIVATECHの日本における公式アンバサダーであるSINEORA（シンノラ）は、開催に合わせて、3つのテーマを設定。 パリにいる代表の今井がリアル会場に出展されているブースを取材。 そして、各テーマの分野におけるエキスパートの方々をコメンテーター",
+    "url": "https://www.sineora.com/ja/startup/invirtus-technologies",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Asset Tracking: BLE, RFID & GPS | InVirtus ... — InVirtus Technologies designs BLE tags, RFID readers, GPS trackers and the inVirtus Cloud platform in Nantes, France, to track industrial assets indoors and outdoors.",
+    "url": "https://www.invirtus.io/en/",
+    "pass": 3
+   },
+   {
+    "quote": "inVirtus Technologies - LinkedIn — inVirtus Technologies | 5,646 followers on LinkedIn. Geolocation and asset tracking solutions.📍 | Our project is based on connected objects sending a lot of real-time information. We want to ...",
+    "url": "https://www.linkedin.com/company/invirtus-technologies",
+    "pass": 3
+   },
+   {
+    "quote": "inVirtus Technologies - Spécialiste géolocalisation de matériel — Ils ont adopté les solutions inVirtus Technologies J'ai travaillé avec InVirtus pour développer un outil pour le suivi de l'outillage sur l'ensemble des sites d'Airbus. J'ai apprécié leur professionnalisme, leur motivation et leur expertise technique tout au long de ce projet.",
+    "url": "https://www.invirtus.io/",
+    "pass": 3
+   },
+   {
+    "quote": "InVirtus Technologies - SINEORA — In this edition, we met Mr. Nishikawa, head of partnerships and Program Manager for Orange Fab Japan. Orange is one of the main French telecommunications company.",
+    "url": "https://www.sineora.com/ja/startup/invirtus-technologies",
+    "pass": 3
+   },
+   {
+    "quote": "InVirtus Technologies 2026 Company Profile: Valuation ... — Information on valuation, funding, cap tables, investors, and executives for InVirtus Technologies. Use the PitchBook Platform to explore the full profile.",
+    "url": "https://pitchbook.com/profiles/company/323070-13",
+    "pass": 3
+   },
+   {
+    "quote": "InVirtus Technologies - Products, Competitors, Financials ... — InVirtus Technologies provides geolocation solutions for equipment across multiple sectors. The company offers IoT services for asset tracking and inventory management, using indoor and outdoor geolocation technologies including Bluetooth Low Energy, RFID, and LoRa/Smart GSM networks.",
+    "url": "https://www.cbinsights.com/company/invirtus-technologies",
+    "pass": 3
+   },
+   {
+    "quote": "inVirtus Technologies Revenue, Funding & Valuation — inVirtus Technologies has revenue of $1,197,770, estimated valuation of $3,900,000, $1,400,000 in total funding. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/invirtus-technologies-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "InVirtus Technologies 2026 Company Profile: Valuation ...InVirtus Technologies – Business Snapshot & Rival Analysis – 2026Invisible Technologies Revenue 2024: $134M, $2B Valuation - LATKAInvirtus 2026 Company Profile: Valuation, Investors ...InVirtus Technologies: Revenue, Competitors, Alternatives — Information on valuation, funding, cap tables, investors, and executives for InVirtus Technologies",
+    "url": "https://pitchbook.com/profiles/company/323070-13",
+    "pass": 3
+   },
+   {
+    "quote": "InVirtus Technologies – Business Snapshot & Rival Analysis – 2026 — Discover InVirtus Technologies's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/invirtus-technologies",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "SALON MOBILITY FOR BUSINESS - 14- 15 OCTOBRE 2026 Disruptif dans le monde de la Géolocalisation Indoor-Outdoor, @inVirtus Technologies renouvelle sa participation au Salon Mobility for Business 2024 ; découvrez leur offre avant de venir les rencontrer les 9 et 10 octobre prochain ! lnkd.in/eRcNYcS5",
+    "url": "https://x.com/Salon_Mobility",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "inVirtus Technologies - LinkedIn inVirtus Technologies | 5,625 followers on LinkedIn. Geolocation and asset tracking solutions.📍 | Our project is based on connected objects sending a lot of real-time information.",
+    "url": "https://www.linkedin.com/company/invirtus-technologies",
+    "pass": 3
+   },
+   {
+    "quote": "Raphael Pantais - InVirtus Technologies | LinkedInAxel Gohier - inVirtus Technologies | LinkedInivScan Athena - LinkedInInvirtus, Inc - LinkedIn · Expérience : InVirtus Technologies · Formation : Ecole Centrale Nantes · Lieu : Nantes · 500 relations ou plus sur LinkedIn. Consultez le profil de Raphael Pantais sur LinkedIn, une... Expérience : inVirtus Technologies · Lieu : Nantes · 500 relations o",
+    "url": "https://fr.linkedin.com/in/raphael-pantais-28a5025",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Pitch InVirtus Technologies | GAGNANT DU CONCOURS DE PITCH ... Pitch InVirtus Technologies | GAGNANT DU CONCOURS DE PITCH 2018. La Géolocalisation automatique et maîtrisée de vos équipements mobiles et stratégiques. | By Startup Golf Cup",
+    "url": "https://www.facebook.com/startupgolfcup/videos/pitch-invirtus-technologies/292070331504066/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.invirtus.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.invirtus.io/solutions/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.invirtus.io/solutions/invirtus-cloud/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.invirtus.io/solutions/geolocalisation-interieur/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.invirtus.io/solutions/starter-kit/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://invirtus.co/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/invirtus-technologies/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/invirtus-technologies",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.inventvm.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sineora.com/ja/startup/invirtus-technologies",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/323070-13",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.virtuos.com/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.infor.com/customer-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/invirtus-technologies-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/invirtus/pfewlz3jo95kiae0k",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/323070-13",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/invirtus-technologies",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Salon_Mobility",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/invirtus-technologies",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://fr.linkedin.com/in/raphael-pantais-28a5025",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/startupgolfcup/videos/pitch-invirtus-technologies/292070331504066/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/invirtus-technologies",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "inVirtus Technologies 日本 導入",
+   "results": [
+    "https://www.invirtus.io/",
+    "https://www.invirtus.io/en/",
+    "https://invirtus.co/",
+    "https://jp.linkedin.com/company/invirtus-technologies/",
+    "https://www.sineora.com/ja/startup/invirtus-technologies",
+    "https://www.infor.com/ja-jp/customer-stories",
+    "https://www.itmedia.co.jp/business/articles/2610/16/news041.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "inVirtus Technologies 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.invirtus.io/en/",
+    "https://www.linkedin.com/company/invirtus-technologies",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.inventvm.com/",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.innotech.co.jp/",
+    "https://www.smith-nephew.com/contact-us/companyinfo"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "inVirtus Technologies Japan",
+   "results": [
+    "https://www.invirtus.io/en/",
+    "https://www.invirtus.io/",
+    "https://www.sineora.com/ja/startup/invirtus-technologies",
+    "https://pitchbook.com/profiles/company/323070-13",
+    "https://www.cbinsights.com/company/invirtus-technologies",
+    "https://invirtus.co/",
+    "https://jp.linkedin.com/company/invirtus-technologies/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "inVirtus Technologies manufacturing customer case study",
+   "results": [
+    "https://www.invirtus.io/en/",
+    "https://www.invirtus.io/en/industrial-ble-beacons/",
+    "https://www.virtuos.com/customers",
+    "https://www.infor.com/customer-stories",
+    "https://invirtus.co/",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.linkedin.com/company/invirtus-technologies"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "inVirtus Technologies white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://www.nutanix.com/partners/resellers",
+    "https://upcloud.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "inVirtus Technologies founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/invirtus-technologies-revenue",
+    "https://www.thecompanycheck.com/company/b/invirtus/pfewlz3jo95kiae0k",
+    "https://pitchbook.com/profiles/company/323070-13",
+    "https://compworth.com/company/invirtus-technologies",
+    "https://getlatka.com/companies/invisible-technologies",
+    "https://pitchbook.com/profiles/company/125942-14",
+    "https://growjo.com/company/InVirtus_Technologies"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com inVirtus Technologies",
+   "results": [
+    "https://note.com/ready_guppy3801",
+    "https://note.com/dashboard",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/seigo77",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/taida_reizi/n/ncf7255a9db72"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com inVirtus Technologies",
+   "results": [
+    "https://x.com/_Invirtus",
+    "https://x.com/Invirtus",
+    "https://x.com/",
+    "https://x.com/Salon_Mobility",
+    "https://x.com/paysdelaloire/status/2067497846438347079",
+    "https://x.com/ronteau",
+    "https://x.com/invgaming"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com inVirtus Technologies",
+   "results": [
+    "https://www.linkedin.com/company/invirtus-technologies",
+    "https://www.linkedin.com/company/in-virtus",
+    "https://in.linkedin.com/company/innovirtuz",
+    "https://fr.linkedin.com/in/raphael-pantais-28a5025",
+    "https://fr.linkedin.com/in/axel-gohier",
+    "https://ma.linkedin.com/products/invirtus-technologies-ivscan-athena/",
+    "https://www.linkedin.com/company/invirtus-inc"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com inVirtus Technologies",
+   "results": [
+    "https://www.facebook.com/InvirtusHEMA/",
+    "https://www.facebook.com/InVirtus0/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/startupgolfcup/videos/pitch-invirtus-technologies/292070331504066/",
+    "https://www.facebook.com/InVirtusWealthPartners/",
+    "https://www.facebook.com/invirtus.coaching.consutling/",
+    "https://www.facebook.com/MyFrenchStartup/posts/startup-invirtus-technologies-spécialiste-de-la-géolocalisation-invirtus_tech-ht/2915547265174088/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "inVirtus Technologies note 社長",
+   "results": [
+    "https://www.invirtus.io/en/",
+    "https://www.invirtus.io/",
+    "https://www.linkedin.com/company/invirtus-technologies",
+    "https://www.cbinsights.com/company/invirtus/people",
+    "https://www.crunchbase.com/person/raphael-pantais",
+    "https://www.thecompanycheck.com/company/b/invirtus/pfewlz3jo95kiae0k",
+    "https://www.cbinsights.com/company/invirtus-technologies/people"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "inVirtus Technologies X 投稿",
+   "results": [
+    "https://x.com/_Invirtus",
+    "https://invirtus.co/",
+    "https://www.invirtus.io/",
+    "https://www.invirtus.io/en/",
+    "https://sso.dev.invirtus.io/app/",
+    "https://www.linkedin.com/company/invirtus-technologies",
+    "https://cloud.invirtus.io/app/security/login"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部22頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部22頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部22頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部22頁・検索12回）"
+ }
+}

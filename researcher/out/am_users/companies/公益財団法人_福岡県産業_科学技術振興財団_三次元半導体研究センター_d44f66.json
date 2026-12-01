@@ -1,0 +1,717 @@
+{
+ "name": "公益財団法人　福岡県産業・科学技術振興財団　三次元半導体研究センター",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T17:32:56.816410+00:00",
+ "official_url": "http://jiss.ist.or.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "研究開発棟では、複数の半導体チップを三次元に積層する等、関連製品の高密度化・パッケージ化を図るために必要な機器を整備しており、皆様の研究開発、試作・評価を支援します",
+    "url": "https://jiss.ist.or.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "また、開発した半導体製品の実環境下での実証実験や、評価・改良を行う設備・ノウハウを提供します",
+    "url": "https://jiss.ist.or.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "月に設立された「三次元半導体研究センター」と「社会システム実証センター」を統合し、設計・試作開発から評価・解析、さらには製品化に至る実証評価までを一貫して支援する拠点として「福岡超集積半導体ソリューションセンター」を開設しました",
+    "url": "https://jiss.ist.or.jp/about/greeting/",
+    "pass": 1
+   },
+   {
+    "quote": "素材・装置・部品メーカーが垣根を越えて結集し、大学や研究機関との連携を一層強化することで、新技術・新製品の創出を加速させ、持続的なイノベーションを推進します",
+    "url": "https://jiss.ist.or.jp/about/greeting/",
+    "pass": 1
+   },
+   {
+    "quote": "福岡超集積半導体ソリューションセンターは、複数の半導体チップを三次元に積層する等、関連製品の高密度化・",
+    "url": "https://jiss.ist.or.jp/about/semiconductor/",
+    "pass": 1
+   },
+   {
+    "quote": "また、将来必要とされる新しい社会システムとそれを支える先端半導体の開発・製品化を促進するため、開発した",
+    "url": "https://jiss.ist.or.jp/about/semiconductor/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製品の実環境下での実証実験や、評価・改良を行う設備・ノウハウを提供します",
+    "url": "https://jiss.ist.or.jp/about/semiconductor/",
+    "pass": 1
+   },
+   {
+    "quote": "また、開発した半導体製品実証実験や、評価・改良を行う設備・ノウハウを提供します",
+    "url": "https://jiss.ist.or.jp/about/semiconductor/",
+    "pass": 1
+   },
+   {
+    "quote": "将来必要とされる新しい社会システムとそれを支える先端半導体の開発・製品化を促進するため、開発した半導体製品の実環境下での実証実験や、評価・改良を行う設備・ノウハウを提供します",
+    "url": "https://jiss.ist.or.jp/about/semiconductor/",
+    "pass": 1
+   },
+   {
+    "quote": "三次元半導体研究センターは、最先端半導体の開発・製品化を推進するため、研究開発から試作、評価・解析までを一貫して支援する国内唯一の公的機関です",
+    "url": "https://www.espec.co.jp/sustainability/closeup/2025-02/",
+    "pass": 3
+   },
+   {
+    "quote": "当社や当社製品に対するご意見・ご要望をお聞かせください",
+    "url": "https://www.espec.co.jp/sustainability/closeup/2025-02/",
+    "pass": 3
+   },
+   {
+    "quote": "環境試験器のデファクトスタンダードであり、製品への信頼感があります",
+    "url": "https://www.espec.co.jp/sustainability/closeup/2025-02/",
+    "pass": 3
+   },
+   {
+    "quote": "今後は発熱や電気的な計測・評価など、より複合的な試験が求められてくると思いますので、こうした複合的な試験に対応した製品の開発をお願いします",
+    "url": "https://www.espec.co.jp/sustainability/closeup/2025-02/",
+    "pass": 3
+   },
+   {
+    "quote": "2025年8月25日、2011年開所の半導体の実装分野で設計・試作から評価・解析までを一貫して支援する「三次元半導体研究センター」と、半導体製品の実環境下での実証・評価を支援する「社会システム実証センター」を統合し、「福岡超集積半導体ソリューションセンター」が開所されました",
+    "url": "https://www.espec.co.jp/sustainability/closeup/2025-02/",
+    "pass": 3
+   },
+   {
+    "quote": "5G/IoT社会の実現を支えるアンリツグループ製品を製造 東北アンリツ株式会社を訪問",
+    "url": "https://www.espec.co.jp/sustainability/closeup/2025-02/",
+    "pass": 3
+   },
+   {
+    "quote": "中小企業の製品開発や技術開発を支援する 地方独立行政法人東京都立産業技術研究センターを訪問",
+    "url": "https://www.espec.co.jp/sustainability/closeup/2025-02/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "研究開発棟では、複数の半導体チップを三次元に積層する等、関連製品の高密度化・パッケージ化を図るために必要な機器を整備しており、皆様の研究開発、試作・評価を支援します",
+    "url": "https://jiss.ist.or.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "月に設立された「三次元半導体研究センター」と「社会システム実証センター」を統合し、設計・試作開発から評価・解析、さらには製品化に至る実証評価までを一貫して支援する拠点として「福岡超集積半導体ソリューションセンター」を開設しました",
+    "url": "https://jiss.ist.or.jp/about/greeting/",
+    "pass": 1
+   },
+   {
+    "quote": "パッケージ化を図るために必要な機器を整備しており、皆様の研究開発、試作・評価を支援します",
+    "url": "https://jiss.ist.or.jp/about/semiconductor/",
+    "pass": 1
+   },
+   {
+    "quote": "福岡超集積半導体ソリューションセンターは、半導体分野で「設計～実装～試作～評価」を",
+    "url": "https://jiss.ist.or.jp/about/semiconductor/",
+    "pass": 1
+   },
+   {
+    "quote": "福岡超集積半導体ソリューションセンターは、後工程（半導体実装分野）において設計から実装・試作が可能な環境を提供します",
+    "url": "https://jiss.ist.or.jp/about/semiconductor/",
+    "pass": 1
+   },
+   {
+    "quote": "最先端半導体の研究開発から試作、評価・解析までを一貫して支援する国内唯一の公的機関",
+    "url": "https://www.espec.co.jp/sustainability/closeup/2025-02/",
+    "pass": 3
+   },
+   {
+    "quote": "三次元半導体研究センターは、最先端半導体の開発・製品化を推進するため、研究開発から試作、評価・解析までを一貫して支援する国内唯一の公的機関です",
+    "url": "https://www.espec.co.jp/sustainability/closeup/2025-02/",
+    "pass": 3
+   },
+   {
+    "quote": "試作工程としては、通常のプリント基板製造ラインに加え、基板内部に部品を搭載する実装装置も有しています",
+    "url": "https://www.espec.co.jp/sustainability/closeup/2025-02/",
+    "pass": 3
+   },
+   {
+    "quote": "これにより、設計から生産（試作）、評価・解析という一連の「流れ」をつくり出すことができます",
+    "url": "https://www.espec.co.jp/sustainability/closeup/2025-02/",
+    "pass": 3
+   },
+   {
+    "quote": "福岡大学では、研究開発テーマの企画や、試作品の設計・シミュレーションなど、研究開発テーマにどのようにアプローチしていくかといったプランニングを主に行っています",
+    "url": "https://www.espec.co.jp/sustainability/closeup/2025-02/",
+    "pass": 3
+   },
+   {
+    "quote": "こうした福岡大学ならではの知見に加え、当センターがモノづくりのプロフェッショナルとして、試作プロセスの設計や使用部材の最適化といったモノづくりのノウハウを提供することで、企業における技術課題の解決に向けた支援を行っています",
+    "url": "https://www.espec.co.jp/sustainability/closeup/2025-02/",
+    "pass": 3
+   },
+   {
+    "quote": "また、福岡大学 半導体実装研究所と長年取り組んでいる基板の中に部品を埋め込む「部品内蔵技術」を用いたパワーデバイの開発では、実際に試作品を作って、電気的な評価などを行っています",
+    "url": "https://www.espec.co.jp/sustainability/closeup/2025-02/",
+    "pass": 3
+   },
+   {
+    "quote": "2025年8月25日、2011年開所の半導体の実装分野で設計・試作から評価・解析までを一貫して支援する「三次元半導体研究センター」と、半導体製品の実環境下での実証・評価を支援する「社会システム実証センター」を統合し、「福岡超集積半導体ソリューションセンター」が開所されました",
+    "url": "https://www.espec.co.jp/sustainability/closeup/2025-02/",
+    "pass": 3
+   },
+   {
+    "quote": "本センターでは、設計・試作から評価・解析および実証までをワンストップで提供し、半導体の組み立てや検査といった「後工程」における先進技術の研究開発支援を行います",
+    "url": "https://www.espec.co.jp/sustainability/closeup/2025-02/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "| 福岡超集積半導体ソリューションセンター（旧三次元半導体研究センター / 旧社会システム実証センター） 公益財団法人福岡県産業 科学技術振興財団",
+    "url": "https://jiss.ist.or.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "研究開発棟では、複数の半導体チップを三次元に積層する等、関連製品の高密度化・パッケージ化を図るために必要な機器を整備しており、皆様の研究開発、試作・評価を支援します",
+    "url": "https://jiss.ist.or.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "また、開発した半導体製品の実環境下での実証実験や、評価・改良を行う設備・ノウハウを提供します",
+    "url": "https://jiss.ist.or.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "アクセス | 福岡超集積半導体ソリューションセンター（旧三次元半導体研究センター / 旧社会システム実証センター） 公益財団法人福岡県産業 科学技術振興財団",
+    "url": "https://jiss.ist.or.jp/access/",
+    "pass": 1
+   },
+   {
+    "quote": "公益財団法人福岡県産業 科学技術振興財団 福岡超集積半導体ソリューションセンター",
+    "url": "https://jiss.ist.or.jp/access/",
+    "pass": 1
+   },
+   {
+    "quote": "研究開発棟（旧 三次元半導体研究センター）：092-331-8550",
+    "url": "https://jiss.ist.or.jp/access/",
+    "pass": 1
+   },
+   {
+    "quote": "福岡都市高速・西九州自動車道利用、前原I.C下車すぐ",
+    "url": "https://jiss.ist.or.jp/access/",
+    "pass": 1
+   },
+   {
+    "quote": "前原駅南口から乗車、半導体センター前下車 ※平日朝のみ",
+    "url": "https://jiss.ist.or.jp/access/",
+    "pass": 1
+   },
+   {
+    "quote": "センター長挨拶 | 福岡超集積半導体ソリューションセンター（旧三次元半導体研究センター / 旧社会システム実証センター） 公益財団法人福岡県産業 科学技術振興財団",
+    "url": "https://jiss.ist.or.jp/about/greeting/",
+    "pass": 1
+   },
+   {
+    "quote": "福岡超集積半導体ソリューションセンター長挨拶",
+    "url": "https://jiss.ist.or.jp/about/greeting/",
+    "pass": 1
+   },
+   {
+    "quote": "がもたらす影響は極めて大きく、自動運転、教育、医療など幅広い分野に波及し、特に",
+    "url": "https://jiss.ist.or.jp/about/greeting/",
+    "pass": 1
+   },
+   {
+    "quote": "を組み込んだ手術支援ロボットや、データセンターを基盤とする新たな産業の創出へとつながっていきます",
+    "url": "https://jiss.ist.or.jp/about/greeting/",
+    "pass": 1
+   },
+   {
+    "quote": "そして、これらの技術革新を根底から支えるのが半導体です",
+    "url": "https://jiss.ist.or.jp/about/greeting/",
+    "pass": 1
+   },
+   {
+    "quote": "月、半導体産業の振興を目的として",
+    "url": "https://jiss.ist.or.jp/about/greeting/",
+    "pass": 1
+   },
+   {
+    "quote": "月に設立された「三次元半導体研究センター」と「社会システム実証センター」を統合し、設計・試作開発から評価・解析、さらには製品化に至る実証評価までを一貫して支援する拠点として「福岡超集積半導体ソリューションセンター」を開設しました",
+    "url": "https://jiss.ist.or.jp/about/greeting/",
+    "pass": 1
+   },
+   {
+    "quote": "前身の「三次元半導体研究センター」は、福岡大学・友景肇教授（",
+    "url": "https://jiss.ist.or.jp/about/greeting/",
+    "pass": 1
+   },
+   {
+    "quote": "教授は「今後の半導体産業振興の鍵は、チップを積層して性能を高める",
+    "url": "https://jiss.ist.or.jp/about/greeting/",
+    "pass": 1
+   },
+   {
+    "quote": "「福岡超集積半導体ソリューションセンター」は、これまでの実績と知見を継承しつつ、技術の集積、知識の集積、そして人の集積を実現する場として発展させていきたいと考えています",
+    "url": "https://jiss.ist.or.jp/about/greeting/",
+    "pass": 1
+   },
+   {
+    "quote": "「後工程・集積化といえば福岡」、「福岡といえば最先端半導体実装」と広く認知される研究開発拠点の形成に、今後も全力で取り組んでまいります",
+    "url": "https://jiss.ist.or.jp/about/greeting/",
+    "pass": 1
+   },
+   {
+    "quote": "福岡超集積半導体ソリューションセンター | 福岡超集積半導体ソリューションセンター（旧三次元半導体研究センター / 旧社会システム実証センター） 公益財団法人福岡県産業 科学技術振興財団",
+    "url": "https://jiss.ist.or.jp/about/semiconductor/",
+    "pass": 1
+   },
+   {
+    "quote": "福岡超集積半導体ソリューションセンターは、複数の半導体チップを三次元に積層する等、関連製品の高密度化・",
+    "url": "https://jiss.ist.or.jp/about/semiconductor/",
+    "pass": 1
+   },
+   {
+    "quote": "また、将来必要とされる新しい社会システムとそれを支える先端半導体の開発・製品化を促進するため、開発した",
+    "url": "https://jiss.ist.or.jp/about/semiconductor/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製品の実環境下での実証実験や、評価・改良を行う設備・ノウハウを提供します",
+    "url": "https://jiss.ist.or.jp/about/semiconductor/",
+    "pass": 1
+   },
+   {
+    "quote": "これらを通じて、世界をリードする半導体最先端実装拠点として、新技術の研究・開発により新産業の創出・育成に",
+    "url": "https://jiss.ist.or.jp/about/semiconductor/",
+    "pass": 1
+   },
+   {
+    "quote": "福岡超集積半導体ソリューションセンターは、半導体分野で「設計～実装～試作～評価」を",
+    "url": "https://jiss.ist.or.jp/about/semiconductor/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体分野は前工程と後工程で分かれていますが、前工程の微細化は技術的及び経済的に限界を迎えつつあります",
+    "url": "https://jiss.ist.or.jp/about/semiconductor/",
+    "pass": 1
+   },
+   {
+    "quote": "福岡超集積半導体ソリューションセンターは、後工程（半導体実装分野）において設計から実装・試作が可能な環境を提供します",
+    "url": "https://jiss.ist.or.jp/about/semiconductor/",
+    "pass": 1
+   },
+   {
+    "quote": "また、開発した半導体製品実証実験や、評価・改良を行う設備・ノウハウを提供します",
+    "url": "https://jiss.ist.or.jp/about/semiconductor/",
+    "pass": 1
+   },
+   {
+    "quote": "企業等の皆様に福岡超集積半導体ソリューションセンターができること",
+    "url": "https://jiss.ist.or.jp/about/semiconductor/",
+    "pass": 1
+   },
+   {
+    "quote": "福岡超集積半導体ソリューションセンターは、メーカー、業種の壁を越えた開発環境を提供することを目指しています",
+    "url": "https://jiss.ist.or.jp/about/semiconductor/",
+    "pass": 1
+   },
+   {
+    "quote": "福岡超集積半導体ソリューションセンターでは、３つの柱で企業の皆様の開発をサポートできます",
+    "url": "https://jiss.ist.or.jp/about/semiconductor/",
+    "pass": 1
+   },
+   {
+    "quote": "将来必要とされる新しい社会システムとそれを支える先端半導体の開発・製品化を促進するため、開発した半導体製品の実環境下での実証実験や、評価・改良を行う設備・ノウハウを提供します",
+    "url": "https://jiss.ist.or.jp/about/semiconductor/",
+    "pass": 1
+   },
+   {
+    "quote": "福岡超集積半導体ソリューションセンターをご利用いただいている企業の皆様の交流の場、付加価値創出につながる企業の垣根を超えた交流の場提供します（年数回程度開催）",
+    "url": "https://jiss.ist.or.jp/about/semiconductor/",
+    "pass": 1
+   },
+   {
+    "quote": "福岡超集積半導体ソリューションセンター及び福岡大学半導体実装研究所で構成される共同体（プラットフォーム）",
+    "url": "https://jiss.ist.or.jp/about/semiconductor/",
+    "pass": 1
+   },
+   {
+    "quote": "研究開発棟の一部設備機器の使用停止について（お知らせ） | 福岡超集積半導体ソリューションセンター（旧三次元半導体研究センター / 旧社会システム実証センター） 公益財団法人福岡県産業 科学技術振興財団",
+    "url": "https://jiss.ist.or.jp/%E7%A0%94%E7%A9%B6%E9%96%8B%E7%99%BA%E6%A3%9F%E3%81%AE%E4%B8%80%E9%83%A8%E8%A8%AD%E5%82%99%E6%A9%9F%E5%99%A8%E3%81%AE%E4%BD%BF%E7%94%A8%E5%81%9C%E6%AD%A2%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BC%88/",
+    "pass": 1
+   },
+   {
+    "quote": "世界をリードする半導体最先端実装拠点として新産業の創出・育成に貢献 公益財団法人福岡県産業・科学技術振興財団 三次元半導体研究センターを訪問 | Close-Up ESPEC | サステナビリティ | エスペック",
+    "url": "https://www.espec.co.jp/sustainability/closeup/2025-02/",
+    "pass": 3
+   },
+   {
+    "quote": "世界をリードする半導体最先端実装拠点として新産業の創出・育成に貢献 公益財団法人福岡県産業・科学技術振興財団 三次元半導体研究センターを訪問",
+    "url": "https://www.espec.co.jp/sustainability/closeup/2025-02/",
+    "pass": 3
+   },
+   {
+    "quote": "世界をリードする半導体最先端実装拠点として新産業の",
+    "url": "https://www.espec.co.jp/sustainability/closeup/2025-02/",
+    "pass": 3
+   },
+   {
+    "quote": "三次元半導体研究センターは、2011年に先端成長産業育成を目指した福岡県の「シリコンシーベルト福岡プロジェクト」の一環として福岡県糸島市に開所されました",
+    "url": "https://www.espec.co.jp/sustainability/closeup/2025-02/",
+    "pass": 3
+   },
+   {
+    "quote": "世界をリードする半導体最先端実装拠点として、新産業の創出・育成に取り組まれている同センターを取材しました",
+    "url": "https://www.espec.co.jp/sustainability/closeup/2025-02/",
+    "pass": 3
+   },
+   {
+    "quote": "※現在の名称は「福岡超集積半導体ソリューションセンター」",
+    "url": "https://www.espec.co.jp/sustainability/closeup/2025-02/",
+    "pass": 3
+   },
+   {
+    "quote": "最先端半導体の研究開発から試作、評価・解析までを一貫して支援する国内唯一の公的機関",
+    "url": "https://www.espec.co.jp/sustainability/closeup/2025-02/",
+    "pass": 3
+   },
+   {
+    "quote": "三次元半導体研究センター様の役割を教えてください",
+    "url": "https://www.espec.co.jp/sustainability/closeup/2025-02/",
+    "pass": 3
+   },
+   {
+    "quote": "三次元半導体研究センターは、最先端半導体の開発・製品化を推進するため、研究開発から試作、評価・解析までを一貫して支援する国内唯一の公的機関です",
+    "url": "https://www.espec.co.jp/sustainability/closeup/2025-02/",
+    "pass": 3
+   },
+   {
+    "quote": "近年、5Gや生成AI、自動運転の普及に伴い、半導体の高性能化が進んでいます",
+    "url": "https://www.espec.co.jp/sustainability/closeup/2025-02/",
+    "pass": 3
+   },
+   {
+    "quote": "半導体は回路が微細化すればするほど性能が向上しますが、すでに微細化は数nm（ナノメートル：10億分の1メートル）まで進み、物理的な限界を迎えつつあります",
+    "url": "https://www.espec.co.jp/sustainability/closeup/2025-02/",
+    "pass": 3
+   },
+   {
+    "quote": "そのため、当センターが持つ複数の半導体チップを垂直に積み上げる「三次元実装技術」が性能向上につながると注目を集めています",
+    "url": "https://www.espec.co.jp/sustainability/closeup/2025-02/",
+    "pass": 3
+   },
+   {
+    "quote": "三次元半導体部長（兼）社会システム実証部長 小野 昌志様",
+    "url": "https://www.espec.co.jp/sustainability/closeup/2025-02/",
+    "pass": 3
+   },
+   {
+    "quote": "三次元半導体研究センター様の特徴を教えてください",
+    "url": "https://www.espec.co.jp/sustainability/closeup/2025-02/",
+    "pass": 3
+   },
+   {
+    "quote": "福岡大学 半導体実装研究所様との連携にも積極的に取り組まれているのですね",
+    "url": "https://www.espec.co.jp/sustainability/closeup/2025-02/",
+    "pass": 3
+   },
+   {
+    "quote": "クライアントの企業が、理論的な領域や未踏領域へのチャレンジなど高度なサポートを必要とされる場合は、福岡大学 半導体実装研究所と連携した支援を行っています",
+    "url": "https://www.espec.co.jp/sustainability/closeup/2025-02/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車関連で用いられる半導体の信頼性評価では、-50℃～＋150℃といった厳しい温度環境下での試験を行っています",
+    "url": "https://www.espec.co.jp/sustainability/closeup/2025-02/",
+    "pass": 3
+   },
+   {
+    "quote": "また、福岡大学 半導体実装研究所と長年取り組んでいる基板の中に部品を埋め込む「部品内蔵技術」を用いたパワーデバイの開発では、実際に試作品を作って、電気的な評価などを行っています",
+    "url": "https://www.espec.co.jp/sustainability/closeup/2025-02/",
+    "pass": 3
+   },
+   {
+    "quote": "※半導体部品の技術の標準化を図ることを目的とした規格",
+    "url": "https://www.espec.co.jp/sustainability/closeup/2025-02/",
+    "pass": 3
+   },
+   {
+    "quote": "を用いて半導体パッケージの信頼性試験を実施する様子",
+    "url": "https://www.espec.co.jp/sustainability/closeup/2025-02/",
+    "pass": 3
+   },
+   {
+    "quote": "半導体の信頼性や耐久性、輸送による影響などを評価",
+    "url": "https://www.espec.co.jp/sustainability/closeup/2025-02/",
+    "pass": 3
+   },
+   {
+    "quote": "「福岡超集積半導体ソリューションセンター」開所",
+    "url": "https://www.espec.co.jp/sustainability/closeup/2025-02/",
+    "pass": 3
+   },
+   {
+    "quote": "2025年8月25日、2011年開所の半導体の実装分野で設計・試作から評価・解析までを一貫して支援する「三次元半導体研究センター」と、半導体製品の実環境下での実証・評価を支援する「社会システム実証センター」を統合し、「福岡超集積半導体ソリューションセンター」が開所されました",
+    "url": "https://www.espec.co.jp/sustainability/closeup/2025-02/",
+    "pass": 3
+   },
+   {
+    "quote": "本センターでは、設計・試作から評価・解析および実証までをワンストップで提供し、半導体の組み立てや検査といった「後工程」における先進技術の研究開発支援を行います",
+    "url": "https://www.espec.co.jp/sustainability/closeup/2025-02/",
+    "pass": 3
+   },
+   {
+    "quote": "公益財団法人 福岡県産業・科学技術振興財団 福岡超集積半導体ソリューションセンター",
+    "url": "https://www.espec.co.jp/sustainability/closeup/2025-02/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "機器利用につきましては、研究員にお問い合わせいただきますようよろしくお願いいたします",
+    "url": "https://jiss.ist.or.jp/%E7%A0%94%E7%A9%B6%E9%96%8B%E7%99%BA%E6%A3%9F%E3%81%AE%E4%B8%80%E9%83%A8%E8%A8%AD%E5%82%99%E6%A9%9F%E5%99%A8%E3%81%AE%E4%BD%BF%E7%94%A8%E5%81%9C%E6%AD%A2%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BC%88/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://jiss.ist.or.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jiss.ist.or.jp/access/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jiss.ist.or.jp/about/greeting/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jiss.ist.or.jp/about/semiconductor/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jiss.ist.or.jp/%E7%A0%94%E7%A9%B6%E9%96%8B%E7%99%BA%E6%A3%9F%E3%81%AE%E4%B8%80%E9%83%A8%E8%A8%AD%E5%82%99%E6%A9%9F%E5%99%A8%E3%81%AE%E4%BD%BF%E7%94%A8%E5%81%9C%E6%AD%A2%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BC%88/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.espec.co.jp/sustainability/closeup/2025-02/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D125102387",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.espec.co.jp/sustainability/closeup/2025-02/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D125102387",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.krp.co.jp/labplus/search/detail/2119.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "公益財団法人 福岡県産業・科学技術振興財団 三次元半導体研究センター 取扱製品 試作 小ロット",
+   "results": [
+    "https://jiss.ist.or.jp/",
+    "https://www.espec.co.jp/sustainability/closeup/2025-02/",
+    "https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D125102387",
+    "https://mono.ipros.com/company/detail/2048320/category/",
+    "https://www.robot-system.jp/support/4402",
+    "https://www.fitc.pref.fukuoka.jp/link/",
+    "https://jiss.ist.or.jp/facility/",
+    "https://www.pref.fukuoka.lg.jp/site/chiji-top/advance.html",
+    "https://www.youtube.com/watch?v=wfMuE4pQ8qg"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "公益財団法人 福岡県産業・科学技術振興財団 三次元半導体研究センター 会社概要 事業内容",
+   "results": [
+    "https://jiss.ist.or.jp/",
+    "https://www.espec.co.jp/sustainability/closeup/2025-02/",
+    "https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D125102387",
+    "https://mono.ipros.com/company/detail/2048320/",
+    "https://en-hyouban.com/company/10013303160/user_kuchikomi/3635204/",
+    "https://jiss.ist.or.jp/facility/",
+    "https://www.robot-system.jp/support/4402",
+    "https://www.krp.co.jp/labplus/search/detail/2119.html",
+    "https://www.pref.fukuoka.lg.jp/site/chiji-top/advance.html",
+    "https://www.ist.or.jp/foundation"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "公益財団法人 福岡県産業・科学技術振興財団 三次元半導体研究センター お問い合わせ メール",
+   "results": [
+    "https://jiss.ist.or.jp/guide/riyouguide_20260327/",
+    "https://www.krp.co.jp/labplus/search/detail/2119.html",
+    "https://jiss.ist.or.jp/",
+    "https://mono.ipros.com/company/detail/2048320/",
+    "https://www.pref.fukuoka.lg.jp/site/chiji-top/advance.html",
+    "https://www.robot-system.jp/support/4402",
+    "https://jiep.or.jp/tech-committees/pdf/2022fujiko_meeting.pdf",
+    "https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D125102387",
+    "https://www.espec.co.jp/sustainability/closeup/2025-02/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com 公益財団法人 福岡県産業・科学技術振興財団 三次元半導体研究センター",
+   "results": [
+    "https://note.com/sankituushin/n/nfb3b51f15079",
+    "https://note.com/fujii_hideaki/n/n72383129411e",
+    "https://note.com/mune22/n/nb852e02ca6d3",
+    "https://note.com/yo4shi80/n/n852405fde6ff",
+    "https://note.com/yamada_kazuro/n/n2b12351daf99",
+    "https://note.com/chaka689/n/nae718756abc3",
+    "https://note.com/y44901726/n/n3b556ac26405",
+    "https://note.com/semicontimes/n/n8241847ca465"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:x.com 公益財団法人 福岡県産業・科学技術振興財団 三次元半導体研究センター",
+   "results": [
+    "https://x.com/hama_photon_pr",
+    "https://x.com/rjp_news",
+    "https://x.com/hama_photon_pr/all",
+    "https://x.com/Pref_Fukuoka/status/1793099460467425734",
+    "https://x.com/noastec_h",
+    "https://x.com/JSF_SMT",
+    "https://x.com/AichiScienceinf",
+    "https://x.com/Akira_Amari/status/2061633517650575674",
+    "https://x.com/meti_kyushu",
+    "https://x.com/JST_info"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com 公益財団法人 福岡県産業・科学技術振興財団 三次元半導体研究センター",
+   "results": [
+    "https://jp.linkedin.com/in/%E4%B8%8A%E6%9D%89-%E6%94%BF%E6%AC%A1masaji-1929b589",
+    "https://jp.linkedin.com/in/%E5%8D%9A%E5%9B%BD-%E5%B0%BE%E5%B7%9D-420012a2",
+    "https://jp.linkedin.com/in/%E6%95%8F%E8%A1%8C-%E6%B8%A1%E9%82%8A-a0bba4a2",
+    "https://jp.linkedin.com/in/namikoshi-noriko-58b61647",
+    "https://jp.linkedin.com/in/%E6%98%8C%E5%B9%B8-%E5%AE%AE%E6%9C%AC-91a861352",
+    "https://jp.linkedin.com/in/田中精一-ist　s-tanaka-42b89456",
+    "https://jp.linkedin.com/company/公益財団法人福岡県産業・科学技術振興財団",
+    "https://www.linkedin.com/in/charmi-fehr-6971147",
+    "https://in.linkedin.com/company/linkedin",
+    "https://ca.linkedin.com/in/stephanie-fadous-06739522"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "site:facebook.com 公益財団法人 福岡県産業・科学技術振興財団 三次元半導体研究センター",
+   "results": [
+    "https://www.facebook.com/kouzakisatoshi/videos/%E7%A6%8F%E5%B2%A1%E8%B6%85%E9%9B%86%E7%A9%8D%E5%8D%8A%E5%B0%8E%E4%BD%93%E3%82%BD%E3%83%AA%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E9%96%8B%E6%89%80%E5%BC%8F-%E6%9C%AC%E6%97%A58%E6%9C%8825%E6%97%A515%E6%99%82%E3%82%88%E3%82%8A%E7%A6%8F%E5%B2%A1%E8%B6%85%E9%9B%86%E7%A9%8D%E5%8D%8A%E5%B0%8E%E4%BD%93%E3%82%BD%E3%83%AA%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E9%96%8B%E6%89%80%E5%BC%8F%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F-%E5%8D%8A%E5%B0%8E%E4%BD%93%E5%AE%9F%E8%A3%85%E5%88%86%E9%87%8E%E3%81%A7%E8%A8%AD%E8%A8%88%E3%81%8B%E3%82%89%E5%AE%9F%E8%A3%85%E8%A9%A6%E4%BD%9C/1977877269696145/",
+    "https://www.facebook.com/kouzakisatoshi/posts/%E7%A6%8F%E5%B2%A1%E8%B6%85%E9%9B%86%E7%A9%8D%E5%8D%8A%E5%B0%8E%E4%BD%93%E3%82%BD%E3%83%AA%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E9%96%8B%E6%89%80%E5%BC%8F-%E6%9C%AC%E6%97%A58%E6%9C%8825%E6%97%A515%E6%99%82%E3%82%88%E3%82%8A%E7%A6%8F%E5%B2%A1%E8%B6%85%E9%9B%86%E7%A9%8D%E5%8D%8A%E5%B0%8E%E4%BD%93%E3%82%BD%E3%83%AA%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E9%96%8B%E6%89%80%E5%BC%8F%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F-%E5%8D%8A%E5%B0%8E%E4%BD%93%E5%AE%9F%E8%A3%85%E5%88%86%E9%87%8E%E3%81%A7%E8%A8%AD%E8%A8%88%E3%81%8B%E3%82%89%E5%AE%9F%E8%A3%85%E8%A9%A6%E4%BD%9C/24409469228706993/",
+    "https://www.facebook.com/100064269716437/posts/第6回フジコミーティング開催のお知らせ今回のフジコミーティングでは福岡大学半導体実装研究所と三次元半導体研究センターの全研究員が最終報告を行いfujiko-fo/1567342003278165/",
+    "https://www.facebook.com/",
+    "https://www.facebook.com/61564329220950/",
+    "https://www.facebook.com/people/三次元半導体研究センター/100064269716437/",
+    "https://www.facebook.com/people/公益財団法人やまぐち産業振興財団/100063524373675/",
+    "https://www.facebook.com/ISIT.KYUSHU/",
+    "https://www.facebook.com/fais.chusho/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "公益財団法人 福岡県産業・科学技術振興財団 三次元半導体研究センター note 社長",
+   "results": [
+    "https://jiss.ist.or.jp/",
+    "https://www.pref.fukuoka.lg.jp/press-release/fukuoka-handoutai.html",
+    "https://www.espec.co.jp/sustainability/closeup/2025-02/",
+    "https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D125102387",
+    "https://www.itoshima-shigoto.jp/010/11223315810/11223315810.html",
+    "https://note.com/mune22/n/nb852e02ca6d3",
+    "https://www.robot-system.jp/support/4402",
+    "https://jiep.or.jp/tech-committees/pdf/2022fujiko_meeting.pdf",
+    "https://prtimes.jp/main/html/rd/p/000000005.000148007.html",
+    "https://compalyze.co.jp/company/3290005001045"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "公益財団法人 福岡県産業・科学技術振興財団 三次元半導体研究センター X 投稿",
+   "results": [
+    "https://jiss.ist.or.jp/",
+    "https://www.espec.co.jp/sustainability/closeup/2025-02/",
+    "https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D125102387",
+    "https://jiss.ist.or.jp/facility/",
+    "https://www.robot-system.jp/support/4402",
+    "https://mono.ipros.com/company/detail/2048320/",
+    "https://en-hyouban.com/company/10013303160/user_kuchikomi/3635204/",
+    "https://www.pref.fukuoka.lg.jp/site/chiji-top/advance.html",
+    "https://www.cis.fukuoka-u.ac.jp/~suetsugu/IMAP-FU/index.html",
+    "https://www.ist.or.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部5頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部5頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部5頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部5頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部5頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部5頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部5頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部5頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部5頁・検索9回）"
+ }
+}

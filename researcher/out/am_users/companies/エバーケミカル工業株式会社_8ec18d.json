@@ -1,0 +1,781 @@
+{
+ "name": "エバーケミカル工業株式会社",
+ "aliases": [],
+ "context": "ipros_all:オーダーメイド",
+ "researched_at": "2026-12-01T17:37:28.935454+00:00",
+ "official_url": "http://www.evach.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本　　社",
+    "value": "〒587-0062 大阪府堺市美原区太井360-11 TEL. 072-363-2344",
+    "url": "https://www.evach.co.jp/profile",
+    "pass": 1
+   },
+   {
+    "label": "所 在 地",
+    "value": "本社工場 研究所 大阪府堺市美原区太井360-11 第２工場　　　　　大阪府堺市美原区太井386-12",
+    "url": "https://www.evach.co.jp/profile",
+    "pass": 1
+   },
+   {
+    "label": "所  在  地",
+    "value": "JI. Pulogadung Kawasan No.17 Industri Pulogadung Jakarta Timur – 13920, Indonesia",
+    "url": "https://www.evach.co.jp/eci-company",
+    "pass": 1
+   },
+   {
+    "label": "本　　社",
+    "value": "〒587-0062 大阪府堺市美原区太井360-11 TEL. 072-363-2344",
+    "url": "https://www.evach.co.jp/company",
+    "pass": 1
+   },
+   {
+    "label": "所 在 地",
+    "value": "本社工場 研究所 大阪府堺市美原区太井360-11 第２工場　　　　　大阪府堺市美原区太井386-12",
+    "url": "https://www.evach.co.jp/company",
+    "pass": 1
+   },
+   {
+    "label": "本　　社",
+    "value": "〒587-0062 大阪府堺市美原区太井360-11 TEL. 072-363-2344",
+    "url": "https://www.evach.co.jp/history",
+    "pass": 1
+   },
+   {
+    "label": "所 在 地",
+    "value": "本社工場 研究所 大阪府堺市美原区太井360-11 第２工場　　　　　大阪府堺市美原区太井386-12",
+    "url": "https://www.evach.co.jp/history",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "第２工場",
+    "value": "〒587-0062 大阪府堺市美原区太井386-12",
+    "url": "https://www.evach.co.jp/profile",
+    "pass": 1
+   },
+   {
+    "label": "第２工場",
+    "value": "〒587-0062 大阪府堺市美原区太井386-12",
+    "url": "https://www.evach.co.jp/company",
+    "pass": 1
+   },
+   {
+    "label": "第２工場",
+    "value": "〒587-0062 大阪府堺市美原区太井386-12",
+    "url": "https://www.evach.co.jp/history",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代　　表",
+    "value": "取締役会長　　　　八木　秀郎 代表取締役社長　　八木　俊衡",
+    "url": "https://www.evach.co.jp/profile",
+    "pass": 1
+   },
+   {
+    "label": "代　　表",
+    "value": "取締役会長　　　　八木　秀郎 代表取締役社長　　八木　俊衡",
+    "url": "https://www.evach.co.jp/company",
+    "pass": 1
+   },
+   {
+    "label": "代　　表",
+    "value": "取締役会長　　　　八木　秀郎 代表取締役社長　　八木　俊衡",
+    "url": "https://www.evach.co.jp/history",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "切削油剤 ホーマー油剤 塑性加工油剤 洗浄剤 金属表面処理剤 特殊潤滑剤などの研究開発、並びに製造、販売",
+    "url": "https://www.evach.co.jp/profile",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "金属加工油剤の製造及び販売",
+    "url": "https://www.evach.co.jp/eci-company",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "切削油剤 ホーマー油剤 塑性加工油剤 洗浄剤 金属表面処理剤 特殊潤滑剤などの研究開発、並びに製造、販売",
+    "url": "https://www.evach.co.jp/company",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "切削油剤 ホーマー油剤 塑性加工油剤 洗浄剤 金属表面処理剤 特殊潤滑剤などの研究開発、並びに製造、販売",
+    "url": "https://www.evach.co.jp/history",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "14名",
+    "url": "https://mono.ipros.com/company/detail/2055630/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱材料": [
+   {
+    "quote": "更に、金属以外にセラミックス、プラスチックス、その他の分野にも進出しています",
+    "url": "https://www.evach.co.jp/profile",
+    "pass": 1
+   },
+   {
+    "quote": "更に、金属以外にセラミックス、プラスチックス、その他の分野にも進出しています",
+    "url": "https://www.evach.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "更に、金属以外にセラミックス、プラスチックス、その他の分野にも進出しています",
+    "url": "https://www.evach.co.jp/history",
+    "pass": 1
+   },
+   {
+    "quote": "加工方法、加工材質、性能を選択するだけで",
+    "url": "https://www.evach.co.jp/lineup",
+    "pass": 1
+   },
+   {
+    "quote": "更に現在は、金属以外にセラミックス、プラスチックス、その他の分野にも進出しています",
+    "url": "https://mono.ipros.com/company/detail/2055630/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "当社は創業時より、精密部品から自動車、航空機、産業機械部品加工時に不可欠な",
+    "url": "https://www.evach.co.jp/profile",
+    "pass": 1
+   },
+   {
+    "quote": "当社は創業時より、精密部品から自動車、航空機、産業機械部品加工時に不可欠な",
+    "url": "https://www.evach.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "当社は創業時より、精密部品から自動車、航空機、産業機械部品加工時に不可欠な",
+    "url": "https://www.evach.co.jp/history",
+    "pass": 1
+   },
+   {
+    "quote": "水溶性切削油剤(エマルジョン) 自動車部品メーカー 様",
+    "url": "https://www.evach.co.jp/case",
+    "pass": 1
+   },
+   {
+    "quote": "エバーケミカルでは精密部品から自動車、航空機、産業機械部品加工時に不可欠な金属加工油剤の研究開発並びに製造販売を行っています",
+    "url": "https://mono.ipros.com/company/detail/2055630/category/",
+    "pass": 3
+   },
+   {
+    "quote": "エバーケミカル工業株式会社は、創業時より、精密部品から自動車、航空機、産業機械部品加工時に不可欠な金属加工油剤の研究開発並びに製造販売を行っています",
+    "url": "https://mono.ipros.com/company/detail/2055630/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "従来は日本より製品を輸入し、合弁会社先の商社様に販売をして頂いておりました",
+    "url": "https://www.evach.co.jp/eci-company",
+    "pass": 1
+   },
+   {
+    "quote": "現地生産を開始してから間もないですが、弊社製品での問題の解決事例も多く、",
+    "url": "https://www.evach.co.jp/eci-company",
+    "pass": 1
+   },
+   {
+    "quote": "製品情報 | 油剤等の製造・販売は大阪府堺市のエバーケミカル工業株式会社",
+    "url": "https://www.evach.co.jp/evachfc",
+    "pass": 1
+   },
+   {
+    "quote": "当社製品はお客様に毎日ご使用いただく製品です",
+    "url": "https://www.evach.co.jp/evachfc",
+    "pass": 1
+   },
+   {
+    "quote": "化学的に、発想力と創造性を持って、要望にお応え出来るように製品開発を心掛けています",
+    "url": "https://www.evach.co.jp/evachfc",
+    "pass": 1
+   },
+   {
+    "quote": "製品情報 | 油剤等の製造・販売は大阪府堺市のエバーケミカル工業株式会社",
+    "url": "https://www.evach.co.jp/development",
+    "pass": 1
+   },
+   {
+    "quote": "当社製品はお客様に毎日ご使用いただく製品です",
+    "url": "https://www.evach.co.jp/development",
+    "pass": 1
+   },
+   {
+    "quote": "化学的に、発想力と創造性を持って、要望にお応え出来るように製品開発を心掛けています",
+    "url": "https://www.evach.co.jp/development",
+    "pass": 1
+   },
+   {
+    "quote": "製品案内 | 油剤等の製造・販売は大阪府堺市のエバーケミカル工業株式会社",
+    "url": "https://www.evach.co.jp/lineup",
+    "pass": 1
+   },
+   {
+    "quote": "円筒研磨機で従来より他社製品を使用している30代男性の方で手荒れを起こしている方がおられた",
+    "url": "https://www.evach.co.jp/case",
+    "pass": 1
+   },
+   {
+    "quote": "弊社製品のエバックSNを提案しテストして頂いた",
+    "url": "https://www.evach.co.jp/case",
+    "pass": 1
+   },
+   {
+    "quote": "他社製品からエバックＳＮに変更し加工性能の低下・腐敗の問題も起きず、手荒れ改善した為採用",
+    "url": "https://www.evach.co.jp/case",
+    "pass": 1
+   },
+   {
+    "quote": "他社製品を使用してNC旋盤で加工をされていた会社でアルミのAC4A・AC4Bの加工の後タンクに黒い泡が溢れる",
+    "url": "https://www.evach.co.jp/case",
+    "pass": 1
+   },
+   {
+    "quote": "エバーケミカル工業の製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2055630/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(14)",
+    "url": "https://mono.ipros.com/company/detail/2055630/category/",
+    "pass": 3
+   },
+   {
+    "quote": "加工において、材料の変色・液の青色変色を抑えた製品です",
+    "url": "https://mono.ipros.com/company/detail/2055630/category/",
+    "pass": 3
+   },
+   {
+    "quote": "沈降性が良好で泡立ちが非常に少ない製品です",
+    "url": "https://mono.ipros.com/company/detail/2055630/category/",
+    "pass": 3
+   },
+   {
+    "quote": "phを低く抑えているため、手荒れの心配が殆どない製品です",
+    "url": "https://mono.ipros.com/company/detail/2055630/category/",
+    "pass": 3
+   },
+   {
+    "quote": "【事例】特殊な加工 ～アルミ製品製造業 様～",
+    "url": "https://mono.ipros.com/company/detail/2055630/category/",
+    "pass": 3
+   },
+   {
+    "quote": "エバーケミカル工業の開発油剤を導入したアルミ製品製造業様の事例を紹介します",
+    "url": "https://mono.ipros.com/company/detail/2055630/category/",
+    "pass": 3
+   },
+   {
+    "quote": "他社製品を使用してNC旋盤で加工をされていた同社では、",
+    "url": "https://mono.ipros.com/company/detail/2055630/category/",
+    "pass": 3
+   },
+   {
+    "quote": "また、喉の痛み・目の痛みを訴えていた方も当製品をテストしてから痛みが",
+    "url": "https://mono.ipros.com/company/detail/2055630/category/",
+    "pass": 3
+   },
+   {
+    "quote": "同社では、円筒研磨機で従来より他社製品を使用している30代男性の方で",
+    "url": "https://mono.ipros.com/company/detail/2055630/category/",
+    "pass": 3
+   },
+   {
+    "quote": "そこで、肌荒れ改善の実績がある当社製品の「エバックSN」を提案し、",
+    "url": "https://mono.ipros.com/company/detail/2055630/category/",
+    "pass": 3
+   },
+   {
+    "quote": "測定ゲージの動き問題が多発していましたが、当製品は加工性を維持したまま",
+    "url": "https://mono.ipros.com/company/detail/2055630/category/",
+    "pass": 3
+   },
+   {
+    "quote": "のご要望に合わせて、オーダーメイドの製品を承っております",
+    "url": "https://mono.ipros.com/company/detail/2055630/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(14)",
+    "url": "https://mono.ipros.com/company/detail/2055630/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (14)",
+    "url": "https://mono.ipros.com/company/detail/2055630/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "作業者の悩みの切削油剤による手荒れを改善！オーダーメイドで様々な問題を解決します ※解決したお悩み事を掲載した導入事例集を進呈中",
+    "url": "https://mono.ipros.com/company/detail/2055630/category/",
+    "pass": 3
+   },
+   {
+    "quote": "エバーケミカルでは１次性能（加工性）、２次性能（付帯機能）、３次性能（環境・安全）を踏まえて最新の技術とノウハウを駆使して、お客様ごとにご提案、オーダーメイドを承っています",
+    "url": "https://mono.ipros.com/company/detail/2055630/category/",
+    "pass": 3
+   },
+   {
+    "quote": "工作機械の悪臭・錆びの原因である切削油の腐敗をオーダーメイドの切削油で解決！工作機械の効率アップや手荒れ改善 ※導入事例 進呈",
+    "url": "https://mono.ipros.com/company/detail/2055630/category/",
+    "pass": 3
+   },
+   {
+    "quote": "少量多品種にも対応！ニーズに合わせた最適な油剤を提案！オーダーメイドも可能！",
+    "url": "https://mono.ipros.com/company/detail/2055630/category/",
+    "pass": 3
+   },
+   {
+    "quote": "少量多品種商品や、従来どこのメーカーも対応出来なかった内容にも取り組みます",
+    "url": "https://mono.ipros.com/company/detail/2055630/category/",
+    "pass": 3
+   },
+   {
+    "quote": "のご要望に合わせて、オーダーメイドの製品を承っております",
+    "url": "https://mono.ipros.com/company/detail/2055630/category/",
+    "pass": 3
+   },
+   {
+    "quote": "また、お客様ごとのオーダーメイドを承っています",
+    "url": "https://mono.ipros.com/company/detail/2055630/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "油剤等の製造・販売は大阪府堺市の エバーケミカル工業 株式会社 — 油剤等の製造・販売は大阪府堺市の エバーケミカル工業 株式会社 エバーケミカル工業 https://www.evach.co.jp",
+    "url": "https://www.evach.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "エバーケミカル工業 の 製品 ・サービス一覧｜イプロスものづくり — エバーケミカル工業 の 製品 ・サービス一覧｜イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > ... > エバーケミカル工業株式会社",
+    "url": "https://mono.ipros.com/company/detail/2055630/category/",
+    "pass": 3
+   },
+   {
+    "quote": "エバーケミカル工業 の切削油4 製品 ・人気ランキング - Metoree — エバーケミカル工業 の切削油4 製品 ・人気ランキング - Metoree Metoree https://metoree.com > 保護材・保護機器 > 切削油",
+    "url": "https://metoree.com/categories/3173/42421/",
+    "pass": 3
+   },
+   {
+    "quote": "エバーケミカル工業 のトライボロジー関連 製品 — エバーケミカル工業 のトライボロジー関連 製品 ジュンツウネット21 https://www.juntsu.co.jp > rowa > evach > listevach",
+    "url": "https://www.juntsu.co.jp/kaishabox/rowa/evach/listevach.php",
+    "pass": 3
+   },
+   {
+    "quote": "エバーケミカル工業 — エバーケミカル工業 MECT2027 https://mect-japan.com > visitor > Information > index",
+    "url": "https://mect-japan.com/2025/visitor/Information/index/charge_no=82",
+    "pass": 3
+   },
+   {
+    "quote": "会社情報 | 油剤等の製造・販売は大阪府堺市の エバーケミカル ... — 会社情報 | 油剤等の製造・販売は大阪府堺市の エバーケミカル ... エバーケミカル工業 https://www.evach.co.jp > company",
+    "url": "https://www.evach.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "油剤等の製造・販売は大阪府堺市の エバーケミカル工業 株式 会社 — 油剤等の製造・販売は大阪府堺市の エバーケミカル工業 株式 会社 エバーケミカル工業 https://www.evach.co.jp > eci-company",
+    "url": "https://www.evach.co.jp/eci-company",
+    "pass": 3
+   },
+   {
+    "quote": "エバーケミカル工業 | 企業 情報 | イプロスものづくり — エバーケミカル工業 | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > その他製造",
+    "url": "https://mono.ipros.com/company/detail/2055630/",
+    "pass": 3
+   },
+   {
+    "quote": "エバーケミカル工業 株式会社の 会社概要 - マイナビ転職 — エバーケミカル工業 株式会社の 会社概要 - マイナビ転職 マイナビ転職 https://tenshoku.mynavi.jp > company",
+    "url": "https://tenshoku.mynavi.jp/company/453007/",
+    "pass": 3
+   },
+   {
+    "quote": "エバーケミカル工業 株式会社の 会社概要 ・製品情報 | Metoree — エバーケミカル工業 株式会社の 会社概要 ・製品情報 | Metoree Metoree https://metoree.com > 会社一覧",
+    "url": "https://metoree.com/companies/42421/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 油剤等の製造・販売は大阪府堺市の エバー ... — お問い合わせ | 油剤等の製造・販売は大阪府堺市の エバー ... エバーケミカル工業 https://www.evach.co.jp > pre-contact",
+    "url": "https://www.evach.co.jp/pre-contact",
+    "pass": 3
+   },
+   {
+    "quote": "エバーケミカル工業 の製品・サービス一覧｜イプロスものづくり — エバーケミカル工業 の製品・サービス一覧｜イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > ... > エバーケミカル工業株式会社",
+    "url": "https://mono.ipros.com/company/detail/2055630/category/",
+    "pass": 3
+   },
+   {
+    "quote": "エバーケミカル工業 株式会社の会社概要・製品情報 | Metoree — エバーケミカル工業 株式会社の会社概要・製品情報 | Metoree Metoree https://metoree.com > 会社一覧",
+    "url": "https://metoree.com/companies/42421/",
+    "pass": 3
+   },
+   {
+    "quote": "エバーケミカル工業 株式会社の会社概要 - マイナビ転職 — エバーケミカル工業 株式会社の会社概要 - マイナビ転職 マイナビ転職 https://tenshoku.mynavi.jp > company",
+    "url": "https://tenshoku.mynavi.jp/company/453007/",
+    "pass": 3
+   },
+   {
+    "quote": "エバーケミカル工業 株式会社 (@ever_chemical) - Instagram — エバーケミカル工業 株式会社 (@ever_chemical) - Instagram Instagram https://www.instagram.com > ever_chemical",
+    "url": "https://www.instagram.com/ever_chemical/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.evach.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.evach.co.jp/profile",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.evach.co.jp/eci-company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.evach.co.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.evach.co.jp/history",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.evach.co.jp/evachfc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.evach.co.jp/development",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.evach.co.jp/lineup",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.evach.co.jp/case",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.evach.co.jp/technology",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.evach.co.jp/recruit",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://fonts.gstatic.com/s/i/productlogos/translate/v14/24px.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.evach.co.jp/library/587ebd001257f81214c2e877/67abf32ae2630d404a248696.jpg",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.evach.co.jp/library/587ebd001257f81214c2e877/6748091bf7c60c2339843439.jpg",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.evach.co.jp/library/587ebd001257f81214c2e877/6748091fc30b4b22f301eb10.jpg",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.evach.co.jp/library/587ebd001257f81214c2e877/67a56d0aef0e7c3ef3f2d657.png",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.evach.co.jp/library/587ebd001257f81214c2e877/67a56d161a2b1641293070ce.png",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.evach.co.jp/library/587ebd001257f81214c2e877/67a56d1f767e7e3ca992f581.png",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.evach.co.jp/library/587ebd001257f81214c2e877/67a56d28ef0e7c3ef3f2d674.png",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.evach.co.jp/library/587ebd001257f81214c2e877/67a56d31fe0f6f4130aec36c.png",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.evach.co.jp/library/587ebd001257f81214c2e877/67a56d3931990b3b8762d7e9.png",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.evach.co.jp/library/587ebd001257f81214c2e877/67933acb9df617360f010203.png",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.evach.co.jp/library/587ebd001257f81214c2e877/675be2a59223f77f1c69abba.png",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2055630/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/categories/3173/42421/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2055630/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2055630/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/42421/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "エバーケミカル工業 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.evach.co.jp/",
+    "https://mono.ipros.com/company/detail/2055630/category/",
+    "https://metoree.com/categories/3173/42421/",
+    "https://www.juntsu.co.jp/kaishabox/rowa/evach/listevach.php",
+    "https://mect-japan.com/2025/visitor/Information/index/charge_no=82",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://www.instagram.com/ever_chemical/",
+    "https://monodukuri-review.com/categories/plan-trial/%E3%82%A8%E3%83%90%E3%83%BC%E3%82%B1%E3%83%9F%E3%82%AB%E3%83%AB%E5%B7%A5%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-3/",
+    "https://www.xeffect.com/small/",
+    "https://mono.ipros.com/company/detail/2055630/catalog/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "エバーケミカル工業 会社概要 事業内容",
+   "results": [
+    "https://www.evach.co.jp/company",
+    "https://www.evach.co.jp/eci-company",
+    "https://mono.ipros.com/company/detail/2055630/",
+    "https://tenshoku.mynavi.jp/company/453007/",
+    "https://metoree.com/companies/42421/",
+    "https://www.buffett-code.com/company/3apy5dhpq7/",
+    "https://www.careercross.com/company/detail-543508",
+    "https://doda.jp/DodaFront/View/Company/j_id__10010092463/",
+    "https://mect-japan.com/2023/visitor/information/index/charge_no=100",
+    "https://compalyze.co.jp/company/3120101021401"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "エバーケミカル工業 お問い合わせ メール",
+   "results": [
+    "https://www.evach.co.jp/pre-contact",
+    "https://mono.ipros.com/company/detail/2055630/category/",
+    "https://metoree.com/companies/42421/",
+    "https://tenshoku.mynavi.jp/company/453007/",
+    "https://www.instagram.com/ever_chemical/",
+    "https://www.careercross.com/company/detail-543508",
+    "https://efforce-che.com/inq/",
+    "https://biz-maps.com/item/0W1w7BRB1B",
+    "https://www.juntsu.co.jp/kaishabox/3065.php",
+    "https://www.everclean.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com エバーケミカル工業",
+   "results": [
+    "https://note.com/clipcorporation/n/nd98b7a21782b",
+    "https://note.com/yumi0415/n/n1c0f4cb33c39",
+    "https://note.com/nikkei_r_bizdata/n/n1ea5112e025e",
+    "https://note.com/gelotty/n/n64f4e79e5151",
+    "https://note.com/clipcorporation/n/n789dfc79b761",
+    "https://note.com/clipcorporation/n/na10fa0c54203",
+    "https://note.com/nekota_toure/n/n3dc51e2f8b9b",
+    "https://note.com/clipcorporation/n/n75b5f26f6ad0",
+    "https://note.com/clipcorporation/n/n98b93209203e",
+    "https://note.com/clipcorporation/n/n2cbddc784d34"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:x.com エバーケミカル工業",
+   "results": [
+    "https://x.com/SikaJapan/status/1965943375762280695",
+    "https://x.com/SikaJapan",
+    "https://x.com/Nihonkazai",
+    "https://x.com/hw_waka/status/2041036014593155275",
+    "https://x.com/minamisuna1/status/2114672014200086961",
+    "https://x.com/ricky_365days/with_replies",
+    "https://x.com/hashtag/%E3%81%8B%E3%81%B6%E3%83%9F%E3%83%8B",
+    "https://x.com/everPR_official",
+    "https://x.com/evercoat_jp",
+    "https://x.com/evercolor1"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:linkedin.com エバーケミカル工業",
+   "results": [
+    "https://www.linkedin.com/pub/dir/Tooru/Shimizu",
+    "https://www.linkedin.com/pub/dir/+/%E5%AF%8C%E6%A8%AB",
+    "https://jp.linkedin.com/pub/dir/Tooru/Shimizu",
+    "https://jp.linkedin.com/pulse/365nm-i-line%E3%83%95%E3%82%A9%E3%83%88%E3%83%AC%E3%82%B8%E3%82%B9%E3%83%88%E5%B8%82%E5%A0%B4%E3%83%88%E3%83%83%E3%83%9710%E4%BC%81%E6%A5%AD-tiercel-track-fvn1e",
+    "https://jp.linkedin.com/pulse/%E8%87%AA%E5%8B%95%E8%BB%8A%E7%94%A8%E7%A9%BA%E8%AA%BF%E9%83%A8%E5%93%81%E3%81%AE%E6%97%A5%E6%9C%AC%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC%E4%B8%80%E8%A6%A7-refraction-rules-ght5e",
+    "https://jp.linkedin.com/directory/companies/more-1",
+    "https://jp.linkedin.com/pulse/%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB365nm%E3%83%95%E3%82%A9%E3%83%88%E3%83%AC%E3%82%B8%E3%82%B9%E3%83%88%E5%B8%82%E5%A0%B4%E3%81%AE%E3%82%B7%E3%82%A7%E3%82%A2%E6%88%90%E9%95%B7%E6%A9%9F%E4%BC%9A%E8%A6%8F%E6%A8%A1%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E5%BA%83%E7%AF%84%E3%81%AA%E8%AA%BF%E6%9F%BBcagr-11620262033%E4%BA%88%E6%B8%AC-eyrie-edge-sp4me",
+    "https://jp.linkedin.com/pub/dir/+/Togashi/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://www.linkedin.com/company/ever-neuro-pharma",
+    "https://www.linkedin.com/in/evervelasquez"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com エバーケミカル工業",
+   "results": [
+    "https://www.facebook.com/Selffish.Reel.OH/posts/%E3%82%AA%E3%83%BC%E3%83%90%E3%83%BC%E3%83%9B%E3%83%BC%E3%83%AB-%E5%AE%9F%E7%B8%BE23%E5%B9%B4-33000%E5%8F%B0%E8%B6%85-som%E5%85%AC%E8%AA%8D%E6%95%B4%E5%82%99%E5%A3%AB-jb%E3%83%88%E3%83%BC%E3%83%8A%E3%83%A1%E3%83%B3%E3%83%88%E7%B5%8C%E9%A8%93%E5%85%83%E3%83%90%E3%82%B9%E3%83%97%E3%83%AD-%E3%83%AB%E3%82%A2%E3%83%BC%E3%83%9E%E3%82%AC%E3%82%B8%E3%83%B3%E3%83%84%E3%83%A9%E3%82%B0%E3%83%A9%E3%81%AB%E3%82%82%E6%8E%B2%E8%BC%89-%E3%83%97%E3%83%AD%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%83%AA%E3%83%B3%E3%82%AF%E3%81%ABbs%E3%83%95%E3%82%B8%E5%90%8D%E5%93%81%E5%86%8D/1722185463247098/",
+    "https://www.facebook.com/marinenet.tokyo/photos/%E6%9C%AC%E6%97%A5%E3%82%88%E3%82%8A%E6%96%B0%E5%B9%B4%E5%BA%A6%E5%96%B6%E6%A5%AD%E9%96%8B%E5%A7%8B%E3%81%A8%E3%81%84%E3%81%86%E3%81%93%E3%81%A8%E3%81%A7%E3%83%9E%E3%83%AA%E3%83%B3%E3%83%8D%E3%83%83%E3%83%88%E3%82%B5%E3%82%A4%E3%83%88%E3%82%82%E5%B0%91%E3%81%97%E3%82%A4%E3%83%A1%E3%83%81%E3%82%A7%E3%83%B3%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E3%81%AE%E3%83%90%E3%83%8A%E3%83%BC%E3%82%92%E3%82%B9%E3%83%A9%E3%82%A4%E3%83%89%E5%BD%A2%E5%BC%8F%E3%81%AB%E3%81%97%E3%81%A6%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F%E4%BC%9A%E5%93%A1%E6%8E%A2%E8%A8%AA4%E6%9C%88%E5%8F%B7%E3%81%AF%E8%8F%85%E5%8E%9F%E6%B1%BD%E8%88%B9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%81%AE%E5%BA%AD/1290908807655453/",
+    "https://www.facebook.com/JapanMaritimeDaily/posts/2026%E5%B9%B411%E6%9C%8816%E6%97%A5%E4%BB%98%E3%81%AE%E3%83%98%E3%83%83%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B3%E4%B8%AD%E5%9B%BD%E9%80%A0%E8%88%B9%E6%89%80%E4%BC%91%E7%9C%A0%E5%86%8D%E7%A8%BC%E5%83%8D%E7%B6%9A%E3%81%8F%E6%96%B0%E9%80%A0%E5%86%8D%E9%96%8B%E5%95%86%E8%88%B9%E6%96%B0%E8%A6%8F%E5%8F%82%E5%85%A5%E3%82%82%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC-vlcc%E5%B8%82%E6%B3%81%E9%AB%98%E9%A8%B0-%E4%BB%8A%E5%BE%8C%E3%81%AE%E8%A6%8B%E9%80%9A%E3%81%972%E5%95%86%E8%88%B9%E4%B8%89%E4%BA%95%E3%82%A8%E3%83%8D%E3%83%AB%E3%82%AE%E3%83%BC%E4%BA%8B%E6%A5%AD%E6%9C%AC%E9%83%A8%E3%82%AB%E3%83%BC/1850212140445998/",
+    "https://www.facebook.com/mokukatsu/photos/%E7%AC%AC22%E5%9B%9E%E6%9C%A8%E6%9D%90%E6%B4%BB%E7%94%A8%E3%82%B3%E3%83%B3%E3%82%AF%E3%83%BC%E3%83%AB%E5%84%AA%E7%A7%80%E8%B3%9E-%E6%9E%97%E9%87%8E%E5%BA%81%E9%95%B7%E5%AE%98%E8%B3%9E%E3%83%AD%E3%83%BC%E3%82%BD%E3%83%B3%E9%A4%A8%E6%9E%97%E6%9C%A8%E6%88%B8%E7%94%BA%E5%BA%97%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%AD%E3%83%BC%E3%82%BD%E3%83%B3%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%84%E3%83%BC%E3%83%89%E3%83%83%E3%82%B0%E3%82%B9%E6%9C%89%E9%99%90%E4%BC%9A%E7%A4%BE%E3%82%B1%E3%83%9F%E3%82%AB%E3%83%AB%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3%E4%B8%80%E7%B4%9A%E5%BB%BA%E7%AF%89%E5%A3%AB%E4%BA%8B%E5%8B%99%E6%89%80%E5%BB%A3%E7%80%AC%E9%9A%86%E5%BF%97%E5%BB%BA%E7%AF%89%E8%A8%AD%E8%A8%88%E4%BA%8B/4629441003760483/",
+    "https://www.facebook.com/matsukiyococokara/videos/cm%E3%82%B3%E3%82%B3%E3%82%AB%E3%83%A9%E3%83%95%E3%82%A1%E3%82%A4%E3%83%B3%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F/1158626867533209/?locale=de_DE",
+    "https://www.facebook.com/konno.random/",
+    "https://www.facebook.com/JapanMaritimeDaily/posts/-%E6%97%A5%E6%9C%AC%E6%B5%B7%E4%BA%8B%E6%96%B0%E8%81%9E-%E9%9B%BB%E5%AD%90%E7%89%88-2024_06_13-2024%E5%B9%B406%E6%9C%8813%E6%97%A5%E4%BB%98%E3%81%AE%E3%83%98%E3%83%83%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B31%E9%9D%A2%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%82%BF%E3%83%B3%E3%82%B3%E8%88%B9%E4%B8%BB%E3%81%AE%E7%AE%A1%E7%90%86%E9%83%A8%E9%96%80-%E9%99%90%E7%95%8C%E3%81%AB%E5%9C%B0%E5%9F%9F%E8%A6%8F%E5%88%B6%E3%81%AB%E8%AD%A6%E9%90%98%E9%83%BD%E5%86%85%E3%81%A7%E3%82%BF%E3%83%B3%E3%82%AB%E3%83%BC%E3%82%B5%E3%83%9F%E3%83%83%E3%83%88/990888969711657/",
+    "https://www.facebook.com/kansaicross/posts/%E4%BB%8A%E9%80%B1%E6%9C%AB%E9%96%8B%E5%82%AC20261025%E6%97%A5-%E9%96%A2%E8%A5%BF%E3%82%B7%E3%82%AF%E3%83%AD%E3%82%AF%E3%83%AD%E3%82%B9-%E7%AC%AC1%E6%88%A6-%E6%A1%82%E5%B7%9D%E3%81%AE%E5%87%BA%E5%BA%97%E7%B4%B9%E4%BB%8B%E3%81%A7%E3%81%99-%E7%89%B9%E5%88%A5%E5%8D%94%E8%B3%9B%E3%81%AE%E3%83%AC%E3%82%A4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%8F%E3%83%96%E3%82%B2%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%E3%82%88%E3%82%8A%E5%85%A5%E8%B3%9E%E8%80%85%E3%81%AB%E8%B3%9E%E5%93%81%E3%81%8C%E8%B4%88%E3%82%89%E3%82%8C%E3%81%BE%E3%81%99-%E5%87%BA%E5%BA%97%E3%82%82%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99-%E3%81%9D%E3%81%AE/1749217337208137/",
+    "https://www.facebook.com/geomedical.co.jp/videos/%E5%8D%8A%E5%9C%B0%E4%B8%8B%E5%AE%A4-gm-mold%E3%81%A7%E9%99%A4%E3%82%AB%E3%83%93-gm-concrete-s%E3%81%A7%E9%98%B2%E3%82%AB%E3%83%93/498663530924749/",
+    "https://www.facebook.com/NCHJapan/videos/nd-165-%E3%81%AF%E6%9C%80%E6%96%B0%E3%81%AE%E6%8A%80%E8%A1%93%E3%81%A7%E9%96%8B%E7%99%BA%E3%81%95%E3%82%8C%E3%81%9F%E6%B0%B4%E6%BA%B6%E6%80%A7%E8%84%B1%E8%84%82%E6%B4%97%E6%B5%84%E5%89%A4%E3%81%A7%E3%81%99%E3%82%B3%E3%83%B3%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%88%E3%82%BF%E3%82%A4%E3%83%AB%E9%87%91%E5%B1%9E%E3%82%B4%E3%83%A0%E7%AD%89%E3%81%AE%E8%A8%AD%E5%82%99%E3%82%84%E8%A3%BD%E5%93%81%E3%81%AB%E5%AE%89%E5%85%A8%E3%81%AB%E4%BD%BF%E7%94%A8%E3%81%A7%E3%81%8D%E3%81%BE%E3%81%99%E8%A9%B3%E7%B4%B0%E3%81%AFnch%E3%81%AB%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84http/556308828973266/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "エバーケミカル工業 note 社長",
+   "results": [
+    "https://www.evach.co.jp/",
+    "https://www.instagram.com/ever_chemical/",
+    "https://monodukuri-review.com/categories/plan-trial/%E3%82%A8%E3%83%90%E3%83%BC%E3%82%B1%E3%83%9F%E3%82%AB%E3%83%AB%E5%B7%A5%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-3/",
+    "https://metoree.com/categories/3173/42421/",
+    "https://doda.jp/DodaFront/View/Company/j_id__10010092463/",
+    "https://www.openwork.jp/a0C10000019Mt1t/compa/a0C1000000qbT61/",
+    "https://www.juntsu.co.jp/kaishabox/3065.php",
+    "https://www.jac-recruitment.jp/search/NJB2295966/",
+    "https://compalyze.co.jp/company/3120101021401",
+    "https://www.nikkan.co.jp/articles/view/81384"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "エバーケミカル工業 X 投稿",
+   "results": [
+    "https://www.instagram.com/ever_chemical/",
+    "https://www.evach.co.jp/",
+    "https://www.evach.co.jp/case",
+    "https://metoree.com/categories/9574/",
+    "https://www.evach.co.jp/evachfc",
+    "https://www.openwork.jp/company.php?m_id=a0C10000019Mt1t",
+    "https://www.juntsu.co.jp/item/cl070202solublecuttingoil.php",
+    "https://metoree.com/categories/3173/",
+    "https://www.instagram.com/p/Dat8n8qAWXG/",
+    "https://www.juntsu.co.jp/kaishabox/3065.php"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式11頁／PDF・画像12件／外部5頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式11頁／PDF・画像12件／外部5頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式11頁／PDF・画像12件／外部5頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式11頁／PDF・画像12件／外部5頁・検索9回）"
+ }
+}

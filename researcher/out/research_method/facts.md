@@ -5,54 +5,56 @@
 ## デスクリサーチで書かれていない数字を推定する方法（desk research estimating unpublished numbers）
 - 文脈：推定
 - 手順・やり方：
-  - 「フェルミ推定の考え方5ステップ」（https://www.onecareer.jp/articles/1056）
-  - 「ここでは、架空のカフェの売上を例に、解き方を5つのステップで紹介します」（https://www.onecareer.jp/articles/1056）
-  - 「「会社の強み」面接でどう伝える？独自調査で見えた他の就活生と差別化する方法を解説」（https://unistyleinc.com/techniques/1459）
-  - 「また、6業界300人以上のESを調査してわかった会社の強みを効果的に伝える方法を解説していきます」（https://unistyleinc.com/techniques/1459）
-  - 「【就活】面接でのキャリアプランの答え方！職種別例文6選と作成のコツ」（https://unistyleinc.com/techniques/1459）
-  - 「嘘をつかずに誠実さを伝えるコツから、留年期間を強みに変えるアピール術まで、面接における「留年理由」の対策をまとめました」（https://unistyleinc.com/techniques/1459）
-  - 「地鳴らしにジョインした超大型巨人の数をフェルミ推定してみた！」（https://note.com/tag/%E3%83%95%E3%82%A7%E3%83%AB%E3%83%9F%E6%8E%A8%E5%AE%9A）
-  - 「集団面接の完全対策|流れ・入退室マナーから頻出質問、受かるコツまで網羅」（https://unistyleinc.com/techniques/1459）
-  - 「個人面接との違いや、回答が被った時の対処法など、通過するためのコツを紹介します」（https://unistyleinc.com/techniques/1459）
-  - 「フェルミ推定は訓練すればするほどスラスラ解けるようになる一方で、未経験者にはまるでやり方が思いつかない特殊な課題」（https://www.onecareer.jp/articles/1056）
-  - 「・面接官が非常に鋭く、算出方法に対して、すぐに質問をしてくるタイプだったので、負けずに返答することを意識した」（https://www.onecareer.jp/articles/1056）
-  - 「現役東大生が書いた 地頭を鍛えるフェルミ推定ノート――「6パターン・5ステップ」でどんな難問もスラスラ解ける!」（https://www.onecareer.jp/articles/1056）
-  - 「東大生が書いた 問題を解く力を鍛えるケース問題ノート 50の厳選フレームワークで、どんな難問もスッキリ「地図化」」（https://www.onecareer.jp/articles/1056）
-  - 「【デロイト新卒 完全攻略マニュアル】ES・TG-WEB・人物面接・ケース・3日間Job・最終面接まで全ステップ｜元Big4面接官が「合否を分ける一語」を特定」（https://note.com/tag/%E3%83%95%E3%82%A7%E3%83%AB%E3%83%9F%E6%8E%A8%E5%AE%9A）
-  - 「デロイトのケース面接過去問6選｜新卒向けの練習方法と解説」（https://unistyleinc.com/techniques/1459）
+  - 「統合失調症の寛解後、週20時間未満で働く40代は日本に何人いるのか？──統計から見えた「A型900人」のリアルと地方での働き方」（https://note.com/tag/%E3%83%95%E3%82%A7%E3%83%AB%E3%83%9F%E6%8E%A8%E5%AE%9A）
+  - 「ケース面接対策｜フェルミ推定から売上向上まで「型」で解く【就活の基本⑤】」（https://note.com/tag/%E3%83%95%E3%82%A7%E3%83%AB%E3%83%9F%E6%8E%A8%E5%AE%9A）
+  - 「ケース面接 フェルミ推定の桁ずれ切り分け：桁が合わない原因を3手順で直す練習法」（https://note.com/tag/%E3%83%95%E3%82%A7%E3%83%AB%E3%83%9F%E6%8E%A8%E5%AE%9A）
+  - 「ケース面接の過去問まとめ｜コンサル9社の出題傾向と練習方法」（https://unistyleinc.com/techniques/1459）
+  - 「就活における圧迫面接の質問例・対策方法・特徴を解説しています」（https://unistyleinc.com/techniques/1459）
+  - 「CDBエージェント（コンサル特化型転職支援）」（https://consul-data-bank.com/insight/11106/）
+  - 「フェルミ推定の解き方5ステップと、面接でそのまま話せる例題20問の回答例」（https://consul-data-bank.com/insight/11106/）
+  - 「頻出4パターン（存在数・フロー・売上・市場規模）と、難易度・想定時間つきの練習の進め方」（https://consul-data-bank.com/insight/11106/）
+  - 「就活・新卒選考の方は、「解き方5ステップ」と「基礎数値一覧」から順に読み進めるのがおすすめです」（https://consul-data-bank.com/insight/11106/）
+  - 「典型例が「ラーメン店の年商を推定してください」（https://consul-data-bank.com/insight/11106/）
+  - 「フェルミ推定の解き方5ステップ」（https://consul-data-bank.com/insight/11106/）
+  - 「フェルミ推定は、どんな問題でも次の5ステップで解けます」（https://consul-data-bank.com/insight/11106/）
+  - 「面接では、このステップを「声に出しながら」進めることが重要です」（https://consul-data-bank.com/insight/11106/）
+  - 「面接で差がつくのは、ステップ1の「前提確認」とステップ5の「検証」です」（https://consul-data-bank.com/insight/11106/）
+  - 「5ステップを、面接でそのまま話せる形で通してみます」（https://consul-data-bank.com/insight/11106/）
 - 突き合わせ・推定：
-  - 「フェルミ推定とは？例題・企業の出題例13選！考え方と解答例も紹介｜就活サイト【ワンキャリア】」（https://www.onecareer.jp/articles/1056）
-  - 「フェルミ推定とは？例題・企業の出題例13選！考え方と解...」（https://www.onecareer.jp/articles/1056）
-  - 「そこで今回はフェルミ推定って何？という方でも解きやすい簡単な例題から実際の選考で出題された例題を用いて、フェルミ推定のノウハウをお伝えしたいと思います」（https://www.onecareer.jp/articles/1056）
-  - 「フェルミ推定の考え方5ステップ」（https://www.onecareer.jp/articles/1056）
-  - 「そんな中で実際に商品をモノにするには「わけの分からない数字も論理的思考力だけで推定する」力が求められました」（https://www.onecareer.jp/articles/1056）
-  - 「フェルミ推定とは、実際に調査することが難しい数量や規模を、最低限の知識と論理的思考力を使って短時間で推定する手法です」（https://www.onecareer.jp/articles/1056）
-  - 「例えば「日本にある電柱の数」など一見予想がつかない数値を、国土面積や身近にある電柱の数などから論理的に推定します」（https://www.onecareer.jp/articles/1056）
-  - 「正直に申し上げますと、筆者が初めてフェルミ推定のお題を見たときの感想は「知るかそんなもん」でした」（https://www.onecareer.jp/articles/1056）
-  - 「しかしながら、フェルミ推定は思いのほか仕事の現場で役立ちます」（https://www.onecareer.jp/articles/1056）
-  - 「そんな中で実際に商品をモノにするには「わけのわからない数字も論理的思考力だけで推定する」力が求められました」（https://www.onecareer.jp/articles/1056）
-  - 「フェルミ推定は社会人生活を送る上で、極めて実践的な技術」（https://www.onecareer.jp/articles/1056）
-  - 「フェルミ推定は、」（https://www.onecareer.jp/articles/1056）
-  - 「以下、フェルミ推定を出題する企業をご紹介します」（https://www.onecareer.jp/articles/1056）
-  - 「地鳴らしにジョインした超大型巨人の数をフェルミ推定してみた！」（https://note.com/tag/%E3%83%95%E3%82%A7%E3%83%AB%E3%83%9F%E6%8E%A8%E5%AE%9A）
-  - 「「日本にコンビニは何店舗？」正解を知らなくても概数を出せるフェルミ推定の考え方」（https://note.com/tag/%E3%83%95%E3%82%A7%E3%83%AB%E3%83%9F%E6%8E%A8%E5%AE%9A）
+  - 「フェルミ推定で考える『薬局のリアル』｜くじらの判断軸 #016-2」（https://note.com/tag/%E3%83%95%E3%82%A7%E3%83%AB%E3%83%9F%E6%8E%A8%E5%AE%9A）
+  - 「【フェルミ推定】日本で年間何本の傘が売れる？普通に計算すると「半分」しか当たらない理由」（https://note.com/tag/%E3%83%95%E3%82%A7%E3%83%AB%E3%83%9F%E6%8E%A8%E5%AE%9A）
+  - 「コンサル就活のフェルミ推定・ケース面接対策！理系学生が押さえたい基本の考え方」（https://note.com/tag/%E3%83%95%E3%82%A7%E3%83%AB%E3%83%9F%E6%8E%A8%E5%AE%9A）
+  - 「ケース面接対策｜フェルミ推定から売上向上まで「型」で解く【就活の基本⑤】」（https://note.com/tag/%E3%83%95%E3%82%A7%E3%83%AB%E3%83%9F%E6%8E%A8%E5%AE%9A）
+  - 「【10】総合商社のケース面接・フェルミ推定完全攻略」（https://note.com/tag/%E3%83%95%E3%82%A7%E3%83%AB%E3%83%9F%E6%8E%A8%E5%AE%9A）
+  - 「AIにフェルミ推定を5回解かせたら、答えは最大1.8倍ばらついた｜前提の比較とプロンプト全文」（https://note.com/tag/%E3%83%95%E3%82%A7%E3%83%AB%E3%83%9F%E6%8E%A8%E5%AE%9A）
+  - 「フェルミ推定とは？例題20問と解き方を回答付きで解説【コンサル面接対策】」（https://consul-data-bank.com/insight/11106/）
+  - 「フェルミ推定とは、正確なデータが手元にない数量を、論理的な分解と仮定の積み上げで概算する思考法です」（https://consul-data-bank.com/insight/11106/）
+  - 「フェルミ推定の解き方5ステップと、面接でそのまま話せる例題20問の回答例」（https://consul-data-bank.com/insight/11106/）
+  - 「コンサルファームへの転職を検討していて、ケース面接・フェルミ推定に不安がある」（https://consul-data-bank.com/insight/11106/）
+  - 「志望ファームでフェルミ推定が実際に出るのか知りたい」（https://consul-data-bank.com/insight/11106/）
+  - 「フェルミ推定とは?30秒でわかる基本」（https://consul-data-bank.com/insight/11106/）
+  - 「フェルミ推定は、この実務能力を短時間で確認できるため、選考の定番になっています」（https://consul-data-bank.com/insight/11106/）
+  - 「桁を間違えずに素早く計算し、結果を検証する力」（https://consul-data-bank.com/insight/11106/）
+  - 「フェルミ推定とケース面接は混同されがちですが、問われていることが異なります」（https://consul-data-bank.com/insight/11106/）
 - 一次情報の探し方：
-  - 「【回答例付】面接で「あなたを採用するメリットは何か」と聞かれた際の答え方」（https://unistyleinc.com/techniques/1459）
-  - 「面接では「あなたを採用するメリットは何か」と聞かれることがあります」（https://unistyleinc.com/techniques/1459）
-  - 「本記事では面接で「あなたを採用するメリットは何か」を聞かれた際の答え方やポイントを解説します」（https://unistyleinc.com/techniques/1459）
-  - 「日常生活からビジネスまで幅広い場面で応用され、採用試験ではコンサルティングファームや投資銀行、総合商社などで多く出題されます」（https://www.onecareer.jp/articles/1056）
-  - 「下手をすれば国の統計データしか頼りになる情報がないかもしれません」（https://www.onecareer.jp/articles/1056）
-  - 「企業が採用試験でフェルミ推定を出題する目的は、限られた情報と時間の中で学生が最善の答えをいかに導き出せるかを見ることです」（https://www.onecareer.jp/articles/1056）
-  - 「書籍を使う際には、各問題の解法を単に学ぶだけでなく、「なぜそのアプローチが採用されているのか？」を考えながら読み進めることで、応用力が高まります」（https://www.onecareer.jp/articles/1056）
-  - 「リヴァイ兵長を採用して、掃除だけ頼んでいませんか？AIが使えない会社の話」（https://note.com/tag/%E3%83%95%E3%82%A7%E3%83%AB%E3%83%9F%E6%8E%A8%E5%AE%9A）
-  - 「"EV charging" market size filetype:pdf site:.org」（https://consul-data-bank.com/insight/5868/）
-  - 「「-求人 -転職」のように除外語を足すと、目的と関係ないページが検索結果から消え、原典に近い資料が上位に残ります」（https://consul-data-bank.com/insight/5868/）
-  - 「コマンドは一次情報を保証するものではありません」（https://consul-data-bank.com/insight/5868/）
-  - 「同じ「情報ソース」でも、一次情報なのか、データを集約したものなのか、仮説のヒントなのかで扱いが変わります」（https://consul-data-bank.com/insight/5868/）
-  - 「国内①：政府統計の総合窓口（e-Stat）｜総務省統計局」（https://consul-data-bank.com/insight/5868/）
-  - 「さらに、数字を探すなら「統計」「実態調査」、企業の発表を探すなら「決算説明資料」など、資料の種類を追加します」（https://iri-group.jp/knowledge/knowhow/framework/desk-research/）
-  - 「"発注" "飲食店" filetype:pdf」（https://iri-group.jp/knowledge/knowhow/framework/desk-research/）
+  - 「統合失調症の寛解後、週20時間未満で働く40代は日本に何人いるのか？──統計から見えた「A型900人」のリアルと地方での働き方」（https://note.com/tag/%E3%83%95%E3%82%A7%E3%83%AB%E3%83%9F%E6%8E%A8%E5%AE%9A）
+  - 「【2027年度版】EYストラテジー・アンド・コンサルティング 企業研究＆転職戦略ガイド｜業界分析・決算公告で見る業績・職位別年収から選考対策まで徹底解説」（https://note.com/tag/%E3%83%95%E3%82%A7%E3%83%AB%E3%83%9F%E6%8E%A8%E5%AE%9A）
+  - 「#549 統計学が楽しくなってきた」（https://note.com/tag/%E3%83%95%E3%82%A7%E3%83%AB%E3%83%9F%E6%8E%A8%E5%AE%9A）
+  - 「その後、HR部に所属し採用活動、採用に関する業務効率化、採用管理システム導入におけるPMを行い、企業規模の大幅な拡大に貢献」（https://consul-data-bank.com/insight/11106/）
+  - 「ファームによって異なる出題傾向・出題形式と、面接官が本当に見ているポイント（一次情報）」（https://consul-data-bank.com/insight/11106/）
+  - 「本記事は、国内最大級のコンサルタントプラットフォーム「コンサルデータバンク（CDB）」が、コンサル特化転職エージェント「CDBエージェント」の中途選考支援で得られた一次情報（出題傾向・候補者フィードバック）をもとに作成しています」（https://consul-data-bank.com/insight/11106/）
+  - 「例題の参考数値は、政府統計・業界団体統計・調査会社の公表データ等の出典を明記しています」（https://consul-data-bank.com/insight/11106/）
+  - 「＼4社の求人・先行難易度を比較しませんか？／」（https://consul-data-bank.com/insight/11106/）
+  - 「「今回は、人口という確実な数値から出発できる需要側のアプローチを採用します」（https://consul-data-bank.com/insight/11106/）
+  - 「※出典:総務省「人口推計」(2026年6月概算値)、総務省「令和2年国勢調査」、総務省「労働力調査」(2026年)、総務省「住民基本台帳に基づく人口、人口動態及び世帯数」(2025年1月1日現在)、厚生労働省「人口動態統計」(2024年概数)、国土地理院「全国都道府県市区町村別面積調」、日本フランチャイズチェーン協会統計ほか」（https://consul-data-bank.com/insight/11106/）
+  - 「「数値を置きやすい①を採用し、②を最後の検算に使います」（https://consul-data-bank.com/insight/11106/）
+  - 「:約180億膳規模(輸入統計等に基づく推計」（https://consul-data-bank.com/insight/11106/）
+  - 「:この問いには公的な単一の確定値はありませんが、業界統計(実働台数 × 日車あたり運送回数)から1日70万〜90万回規模と推計され、上記の答えと整合します」（https://consul-data-bank.com/insight/11106/）
+  - 「:決算からの逆算で国内1店舗あたり年商1.5億円前後 = 日販40万円規模と推計される(繁忙店はさらに上)」（https://consul-data-bank.com/insight/11106/）
+  - 「:大手3社の平均日販は約55万〜70万円で、セブン-イレブンが約70万円で最大(各社決算)」（https://consul-data-bank.com/insight/11106/）
 - 失敗・落とし穴：
+  - 「(4)他に受けている業界および他の業界ではダメな理由志望動機のフレームワークに基づき、成し遂げたいこと・企業選びのポイント及びそのきっかけとなる経験を書いた上で次に他の業界ではなく志望業界の理由について話しましょう」（https://unistyleinc.com/techniques/1459）
+  - 「:桁に注意して概算する(きれいな丸め値を使う)」（https://consul-data-bank.com/insight/11106/）
   - 「「卒論のテーマは何ですか？」面接で失敗しない回答法【回答例付】」（https://unistyleinc.com/techniques/1459）
   - 「面接で「大学を選んだ理由」を答える際のポイント①正直に語る②専門外の人でも理解できるように言葉選びに注意する③自分の言葉で語る」（https://unistyleinc.com/techniques/1459）
   - 「面接で希望勤務地の質問に対する考え方・答える際の注意点・回答例について解説します」（https://unistyleinc.com/techniques/1459）
@@ -66,24 +68,22 @@
   - 「カンペを見ながら話している前提としてカンペを作ること、見ることがダメということはありません」（https://unistyleinc.com/techniques/1459）
   - 「その結果、不確実な状況にも柔軟に対応でき、失敗を恐れずに挑戦することで変化をチャンスに変える力が養われます」（https://unistyleinc.com/techniques/1459）
   - 「企業側の意図■課題や困難に対する乗り越え方を見たい社会人になると、失敗や挫折など乗り越えるべき壁が出てきます」（https://unistyleinc.com/techniques/1459）
-  - 「具体的な数字やエピソードがない具体的な数字やエピソードがなければ、あなたの成果を正しく伝えられない可能性が高いので注意しましょう」（https://unistyleinc.com/techniques/1459）
-  - 「​​また、よくある志望動機の作成パターンとして、(6)の同業比較から考え始めてしまうことが挙げられますが、狭い視点から1社1社考えることは難しく、また論理性に欠けるケースも多いため注意しましょう」（https://unistyleinc.com/techniques/1459）
 - 実例：
-  - 「例えば新しい経営企画や戦略を立てる際、すべてのデータがそろうことはまれ」（https://www.onecareer.jp/articles/1056）
-  - 「例えば、「カフェの売上はいくらか」という問いでは、1店舗かチェーン全体か、1日分か1年分かによって答えが変わります」（https://www.onecareer.jp/articles/1056）
-  - 「最後に、計算結果に無理がないか確認しましょう」（https://www.onecareer.jp/articles/1056）
-  - 「例えば、10席が10時間ずっと満席だった場合、来客数は「10席 × 2人／時間 × 10時間＝200人」です」（https://www.onecareer.jp/articles/1056）
-  - 「【完全版】ケース面接必勝法｜元面接官が「受かる考え方」を全部書きました（例題6問・小技15個・1.3万字）」（https://note.com/tag/%E3%83%95%E3%82%A7%E3%83%AB%E3%83%9F%E6%8E%A8%E5%AE%9A）
-  - 「ケース面接ニキ / コンサル転職とキャリアの話」（https://note.com/tag/%E3%83%95%E3%82%A7%E3%83%AB%E3%83%9F%E6%8E%A8%E5%AE%9A）
-  - 「元外コン面接官が書類からケース面接まで全部まとめた【コンサル転職の参考書】」（https://note.com/tag/%E3%83%95%E3%82%A7%E3%83%AB%E3%83%9F%E6%8E%A8%E5%AE%9A）
-  - 「フェルミ推定を「数字当て」で終わらせない分解のしかた｜ケース面接につながる例題3問・ツリー図つき」（https://note.com/tag/%E3%83%95%E3%82%A7%E3%83%AB%E3%83%9F%E6%8E%A8%E5%AE%9A）
-  - 「例えば「日本にある電柱の数」など一見予想がつかない数値を、国土面積や身近にある電柱の数などから論理的に推定します」（https://www.onecareer.jp/articles/1056）
-  - 「以上より、約9万8,000軒あるという結果になります」（https://www.onecareer.jp/articles/1056）
-  - 「その結果、6,000万 × 2 × 365日で、438億本程度使われていると推測可能です」（https://www.onecareer.jp/articles/1056）
-  - 「例えば、「自分の街にあるコンビニの数」や「一日に消費されるペットボトルの本数」などを推定してみると良いでしょう」（https://www.onecareer.jp/articles/1056）
-  - 「加えて、実際のケース問題と組み合わせることで、より実践的なスキルを身につけることができます」（https://www.onecareer.jp/articles/1056）
-  - 「例えば、企業が新市場に参入する際の売上予測をフェルミ推定の手法で試算してみることで、ビジネス視点も養うことが可能です」（https://www.onecareer.jp/articles/1056）
-  - 「例えば、戦略コンサルティングファームでは「ロジックの一貫性」が特に重視される一方、IT企業では「データ活用力」や「ビジネスモデルの理解」が求められることが多いです」（https://www.onecareer.jp/articles/1056）
+  - 「【最新版】コンサル・難関企業の選考対策・完全ガイド｜ES・Webテスト・面接43問・ケース面接100本対策」（https://note.com/tag/%E3%83%95%E3%82%A7%E3%83%AB%E3%83%9F%E6%8E%A8%E5%AE%9A）
+  - 「コンサル就活のフェルミ推定・ケース面接対策！理系学生が押さえたい基本の考え方」（https://note.com/tag/%E3%83%95%E3%82%A7%E3%83%AB%E3%83%9F%E6%8E%A8%E5%AE%9A）
+  - 「ケース面接対策｜フェルミ推定から売上向上まで「型」で解く【就活の基本⑤】」（https://note.com/tag/%E3%83%95%E3%82%A7%E3%83%AB%E3%83%9F%E6%8E%A8%E5%AE%9A）
+  - 「【10】総合商社のケース面接・フェルミ推定完全攻略」（https://note.com/tag/%E3%83%95%E3%82%A7%E3%83%AB%E3%83%9F%E6%8E%A8%E5%AE%9A）
+  - 「では、何を見られているのか？｜AIケース面接・本選考完全対策」（https://note.com/tag/%E3%83%95%E3%82%A7%E3%83%AB%E3%83%9F%E6%8E%A8%E5%AE%9A）
+  - 「ケース面接 フェルミ推定の桁ずれ切り分け：桁が合わない原因を3手順で直す練習法」（https://note.com/tag/%E3%83%95%E3%82%A7%E3%83%AB%E3%83%9F%E6%8E%A8%E5%AE%9A）
+  - 「ケース面接の過去問まとめ｜コンサル9社の出題傾向と練習方法」（https://unistyleinc.com/techniques/1459）
+  - 「コンサルファームへの転職を検討していて、ケース面接・フェルミ推定に不安がある」（https://consul-data-bank.com/insight/11106/）
+  - 「桁を間違えずに素早く計算し、結果を検証する力」（https://consul-data-bank.com/insight/11106/）
+  - 「CDBエージェントが支援した選考事例でも、評価の優先度は「①思考プロセス ②コミュニケーション ③数字の正確さ」の順で、数字の精度は最後です」（https://consul-data-bank.com/insight/11106/）
+  - 「フェルミ推定とケース面接は混同されがちですが、問われていることが異なります」（https://consul-data-bank.com/insight/11106/）
+  - 「フェルミ推定は「数量を概算する」問題で、ケース面接は「課題を分析し、打ち手を提案する」問題です」（https://consul-data-bank.com/insight/11106/）
+  - 「では、その売上を1.5倍にするには?」という二段階の出題で、フェルミ推定がそのままケース面接の入口になります」（https://consul-data-bank.com/insight/11106/）
+  - 「:結果を別の角度から確かめ、実感値と照らす」（https://consul-data-bank.com/insight/11106/）
+  - 「①の結果と桁が一致するので、3,000万〜3,300万本と答えます」（https://consul-data-bank.com/insight/11106/）
 - 検索結果の抜粋：
   - 「What Is Desk Research? Meaning, Methodology, ExamplesDesk Research: A Step-by-Step Method | MI ToolsDesk Research: What It Is, Methods & When to Use It | PRSScope and financial impact of unpublished data and unused ...Desk Research: Step-by-Step Guide & Tips | UXAtlasDesk research: finding and evaluating sources you can rely onDesk Research: What It Is, 12 Sources, and Steps (2026) — Jun 24, 2026 」（https://www.meltwater.com/en/blog/desk-research）
   - 「What Is Desk Research? Meaning, Methodology, ExamplesDesk Research: A Step-by-Step Method | MI ToolsDesk Research: What It Is, Methods & When to Use It | PRSDesk Research: Step-by-Step Guide & Tips | UXAtlasScope and financial impact of unpublished data and unused ...Desk research: finding and evaluating sources you can rely onDesk Research: What It Is, 12 Sources, and Steps (2026) — Jun 24, 2026 」（https://www.meltwater.com/en/blog/desk-research）
@@ -2866,25 +2866,37 @@
 ## コンサルの調べ方（目的・予想の仮説・公益社団法人の調査報告）（consulting desk research hypothesis expected answer association reports）
 - 文脈：分析の型
 - 手順・やり方：
-  - 「コンサルのリサーチ実務どうやるの？4つのステップを実例交え解説！ - Rally Note〜激しい環境変化を乗り越えるためのビジネスマガジン〜」（https://note.rallygrowth.co.jp/recommend/consultant-research/）
-  - 「コンサルのリサーチ実務どうやるの？4つのステップを実例交え解説！」（https://note.rallygrowth.co.jp/recommend/consultant-research/）
-  - 「「リサーチのレベルを高める良いやり方やコツはあるの？」」（https://note.rallygrowth.co.jp/recommend/consultant-research/）
-  - 「この記事を読めば、リサーチの種類や方法から具体的なリサーチの事例について理解が深まっていくはずです」（https://note.rallygrowth.co.jp/recommend/consultant-research/）
-  - 「3.リサーチの方法とポイント」（https://note.rallygrowth.co.jp/recommend/consultant-research/）
-  - 「3-2.リサーチの全体像・手順を設計する」（https://note.rallygrowth.co.jp/recommend/consultant-research/）
-  - 「4-2．リサーチの作業手順」（https://note.rallygrowth.co.jp/recommend/consultant-research/）
-  - 「では実際にどのような手順でリサーチを行っていけば良いのでしょうか」（https://note.rallygrowth.co.jp/recommend/consultant-research/）
-  - 「次章ではリサーチの方法とポイントについて解説していきます」（https://note.rallygrowth.co.jp/recommend/consultant-research/）
-  - 「それぞれリサーチを進めていく大枠の手順は同じです」（https://note.rallygrowth.co.jp/recommend/consultant-research/）
-  - 「入社後すぐにアナリストとして任されることが多い「デスクリサーチ」を例に方法と注意すべきポイントを解説」（https://note.rallygrowth.co.jp/recommend/consultant-research/）
-  - 「上記のように整理することで効率よく次のステップを進めることができます」（https://note.rallygrowth.co.jp/recommend/consultant-research/）
-  - 「リサーチの全体的な計画を立てることでデータの収集方法や情報源、調査にかかるスケジュールを明確にすることができます」（https://note.rallygrowth.co.jp/recommend/consultant-research/）
-  - 「その後の分析やアウトプット作成に繋げるために欠かせないステップです」（https://note.rallygrowth.co.jp/recommend/consultant-research/）
-  - 「上記のように背景、目的などを整理した後、リサーチの全体像・手順を設計したうえで、以下のステップ・参考情報をもとにリサーチを行いました」（https://note.rallygrowth.co.jp/recommend/consultant-research/）
+  - 「＜無料ダウンロード＞ マーケ戦略をシャープにする「正しい仮説の立案・検証方法」」（https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/）
+  - 「弊社が日常的に行っている定量調査、なかでもWebアンケート調査を例に、基本的な進め方を解説していきます」（https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/）
+  - 「＜関連コラム＞ アンケート調査とは？意味や特徴、目的、手順について基礎からご紹介」（https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/）
+  - 「＜無料視聴＞ 調査の”設計”に必要な仮説思考と検証方法」（https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/）
+  - 「このコラムでは、定性調査と定量調査の基本的な違いと役割についてや、活用方法、組み合わせが生み出すシナジーなどについて解説します」（https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/）
+  - 「＜無料ダウンロード＞ アンケート調査を成功させるコツ」（https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/）
+  - 「アンケート調査を成功させるコツをレポートにまとめました」（https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/）
+  - 「この記事では、マーケティングにおける商品開発とは何かについて、その進め方や活用できるフレームワーク、さらには成功に導くための重要ポイントなどを解説します」（https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/）
+  - 「また、大学等の教育機関へ1万人規模の実証データを提供し、PBL（課題解決型学習）教育の支援も行っています」（https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/）
+  - 「マーケ戦略をシャープにする「正しい仮説の立案・検証方法」」（https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/）
+  - 「本紙では、リサーチにおける「仮説」の立案方法と検証のプロセスに焦点を当て、「消費者ニーズに基づく製品開発」に活きる、「仮説構築」のノウハウとコツをご紹介」（https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/）
+  - 「アンケート調査とは？意味や特徴、目的、手順について基礎からご紹介」（https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/）
+  - 「生活者の声を聞き、それを分析し、生活者のニーズとして、商品開発やプロモーション活動を検討する前に把握しておくことで、生活者に受け入れられる可能性がより高い商品・サービスを開発することができ、より受け入れられやすい方法で販売することもできます」（https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/）
+  - 「これまで数多くのリサーチ課題を解決に導いてきたアスマークが、マーケティングリサーチの基礎を3つのステップ（マーケティングプロセスと仮説設計編・リサーチ設計編・調査票作成編）に分けてレクチャー」（https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/）
+  - 「● 「コンセプト調査」のやり方が分からない」（https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/）
 - 突き合わせ・推定：
-  - 「こともあり戦略や調査設計時の仮説構築のために使われることが多いです」（https://note.rallygrowth.co.jp/recommend/consultant-research/）
-  - 「どのような情報になるか事前に仮説をたてておくことも重要です」（https://note.rallygrowth.co.jp/recommend/consultant-research/）
-  - 「仮説に基づいて示唆出し、アウトプットの整理」（https://note.rallygrowth.co.jp/recommend/consultant-research/）
+  - 「調査における仮説とは？仮説を調査に落とし込む3つのポイントを紹介 - 【公式】| 市場調査・マーケティングリサーチ会社のアスマーク」（https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/）
+  - 「調査における仮説とは？仮説を調査に落とし込む3つのポイントを紹介」（https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/）
+  - 「そのためには、調査を始める前に仮説を明確にすることが欠かせません」（https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/）
+  - 「調査における仮説とは、過去の知見や分析をもとに導き出される「」（https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/）
+  - 「「仮説」を調査に落とし込むための調査設計のポイントは次の3つです」（https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/）
+  - 「＜無料ダウンロード＞ マーケ戦略をシャープにする「正しい仮説の立案・検証方法」」（https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/）
+  - 「本紙では、リサーチ仮説の立案から検証に至るまでの実務的プロセスで解説いたします」（https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/）
+  - 「企画設計の内容を検証するために必要な調査項目や設問、選択肢を具体的に作成します」（https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/）
+  - 「アンケート調査の本質は、この仮説を検証することにあります」（https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/）
+  - 「また、仮説は調査の方向性を定めるだけでなく、得られた結果をどのように解釈するか、その」（https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/）
+  - 「言い換えれば、仮説は「」（https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/）
+  - 「ほかにも、仮説があることで、マーケティング戦略全体の意思決定もスムーズになります」（https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/）
+  - 「仮説の例として、とある企業で「商品の売れ行きが落ちている」という課題がある場合を考えていきます」（https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/）
+  - 「この課題に対する仮説とは、」（https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/）
+  - 「たとえば、過去の知見から「パッケージが奇抜すぎること」が原因として考えられる場合には、「パッケージデザインが奇抜すぎるから、売れ行きが落ちているのではないか？」といった仮説を立てることができます」（https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/）
 - 一次情報の探し方：
   - 「日本ロジスティクスシステム協会などの公益社団法人の調査報告・統計結果」（https://note.rallygrowth.co.jp/recommend/consultant-research/）
   - 「現在のメンバーは6名ですが、事業拡大に伴い採用を強化しています」（https://note.rallygrowth.co.jp/recommend/consultant-research/）
@@ -2895,24 +2907,30 @@
   - 「Rally Growthに関する情報を1ファイルのPDFでまとめて見ることができるため、まとまった資料をご希望の方は以下リンクよりご請求ください」（https://note.rallygrowth.co.jp/recommend/consultant-research/）
   - 「＜Rally Growth 会社概要・採用情報資料 イメージ＞」（https://note.rallygrowth.co.jp/recommend/consultant-research/）
 - 失敗・落とし穴：
+  - 「確証バイアスとは、「自分が立てた仮説を支持する情報ばかりに注目してしまい、仮説の反証データを見逃す危険」のことを指します」（https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/）
+  - 「また、特定の情報を先に提示することで、その後の回答に影響を与えてしまう「順序バイアス」にも注意が必要です」（https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/）
+  - 「また、設計として、質問を「①ニーズの特定」⇒「②使いやすさの評価」の順にすることで、回答者のバイアスを防いでいます」（https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/）
+  - 「このように、質問の順序や表現といった回答者の心理にまで配慮した設計を行うことで、初めてバイアスを軽減させたデータを集めることが可能になります」（https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/）
+  - 「● 仮説の立て方を誤り、調査を失敗したことがある」（https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/）
+  - 「アンケートを作るにあたり、よくある失敗例と失敗しないための……」（https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/）
   - 「入社後すぐにアナリストとして任されることが多い「デスクリサーチ」を例に方法と注意すべきポイントを解説」（https://note.rallygrowth.co.jp/recommend/consultant-research/）
   - 「次世代のマテハン「物流ロボット」を解説！導入のメリットと注意点」（https://note.rallygrowth.co.jp/recommend/consultant-research/）
 - 実例：
+  - 「そして最終的に、その結果を意思決定に活かすための示唆へとつなげていきます」（https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/）
+  - 「また、仮説は調査の方向性を定めるだけでなく、得られた結果をどのように解釈するか、その」（https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/）
+  - 「その結果、調査に不要な設問を減らすことができ、」（https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/）
+  - 「仮に、調査によって下表のような結果が得られたとします」（https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/）
+  - 「この結果の場合、当初の仮説とは異なる事実が浮かび上がります」（https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/）
+  - 「調査の結果、「ターゲット層は週に3回以上利用したいと思っている」というデータ（行動意向）は得られるかもしれません」（https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/）
+  - 「抽象的な内容ではなく、特定の要因と結果の関係が具体的に示されていること」（https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/）
+  - 「これら3つのポイントを満たした質の高い仮説を立て、「調査設計の3つのポイント」で紹介したことを実践し、得られた結果を丁寧に検証していくことが大切です」（https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/）
+  - 「調査設計における仮説は、単なる推測ではなく、調査の方向性を定義し、結果の解釈に一貫性を与える基盤となります」（https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/）
+  - 「ユーザビリティテストをモニターに依頼する方法とは？メリットや事例まで紹介」（https://www.asmarq.co.jp/column/column-cat/how_to/hypothesis_research/）
   - 「コンサルのリサーチ実務どうやるの？4つのステップを実例交え解説！ - Rally Note〜激しい環境変化を乗り越えるためのビジネスマガジン〜」（https://note.rallygrowth.co.jp/recommend/consultant-research/）
   - 「コンサルのリサーチ実務どうやるの？4つのステップを実例交え解説！」（https://note.rallygrowth.co.jp/recommend/consultant-research/）
   - 「リサーチは販売戦略やサービス開発戦略を検討する際に市場の声を集めたり、システム導入のベンダー選定時に各社の情報を収集する際など、多様なケースで欠かせないもの」（https://note.rallygrowth.co.jp/recommend/consultant-research/）
   - 「この記事を読めば、リサーチの種類や方法から具体的なリサーチの事例について理解が深まっていくはずです」（https://note.rallygrowth.co.jp/recommend/consultant-research/）
   - 「市場規模・動向や生活者のトレンドなど、既に存在する調査結果、文献などをインターネットを使って情報収集する調査」（https://note.rallygrowth.co.jp/recommend/consultant-research/）
-  - 「ベンダー情報や課題解決につながるサービスに関する情報を収集するケースなども、このデスクリサーチに該当します」（https://note.rallygrowth.co.jp/recommend/consultant-research/）
-  - 「例えば、「なぜ買いたいと思ったのか」「商品を使い続けている理由」など、数値化できない想いや価値観、行動背景がわかります」（https://note.rallygrowth.co.jp/recommend/consultant-research/）
-  - 「例えば、特定の質問に【はい】と答えた人は○％、【いいえ】と答えた人は▲％といった表し方でデータを確認します」（https://note.rallygrowth.co.jp/recommend/consultant-research/）
-  - 「データの集計がしやすい点や結果に対して共通認識を持ちやすく解釈がしやすいことも定量調査の特徴です」（https://note.rallygrowth.co.jp/recommend/consultant-research/）
-  - 「例えば、リサーチを行いながら以下の点について整理を行います」（https://note.rallygrowth.co.jp/recommend/consultant-research/）
-  - 「背景・目的を確認できていないと無数にある情報の中から手当たり次第に調べていくことになり、結果的に無駄な情報を収集することになります」（https://note.rallygrowth.co.jp/recommend/consultant-research/）
-  - 「例えば、新商品の市場導入を検討している場合を例に挙げると」（https://note.rallygrowth.co.jp/recommend/consultant-research/）
-  - 「リサーチ結果を明確な形で整理し、洞察に基づいた示唆をまとめることで、リサーチの成果を最大限に活用できます」（https://note.rallygrowth.co.jp/recommend/consultant-research/）
-  - 「リサーチ結果はただ情報を集めるだけでなく、組織内での意思決定や戦略策定に活かすために必要」（https://note.rallygrowth.co.jp/recommend/consultant-research/）
-  - 「という想定で、デスクトップリサーチを行った事例をご紹介します」（https://note.rallygrowth.co.jp/recommend/consultant-research/）
 - 検索結果の抜粋：
   - 「コンサル のリサーチ実務どうやるの？4つのステップを実例 ... — コンサル のリサーチ実務どうやるの？4つのステップを実例 ... ラリーグロース株式会社 https://note.rallygrowth.co.jp > おすすめ」（https://note.rallygrowth.co.jp/recommend/consultant-research/）
   - 「コンサルのリサーチ実務どうやるの？4つのステップを実例交え解説！ -... — Nov 12, 2023 · この記事を読めば、リサーチの種類や方法から具体的なリサーチの事例について理解が深まっていくはずです。 ぜひ、最後まで読んでお役立てください。 【記事監修】安孫子 悠介 コンサルティングファームRally Growth株式会社の取締役。」（https://note.rallygrowth.co.jp/recommend/consultant-research/）
@@ -3818,8 +3836,8 @@
   - 「‘, for example, or, in the wake of the collapse of Carillion」（https://onlinejournalismblog.com/2020/03/04/how-to-find-stories-in-company-accounts-and-only-three-of-them-involve-numbers/）
   - 「, for example, highlight (in a」（https://onlinejournalismblog.com/2020/03/04/how-to-find-stories-in-company-accounts-and-only-three-of-them-involve-numbers/）
   - 「, for example, includes a whole ‘」（https://onlinejournalismblog.com/2020/03/04/how-to-find-stories-in-company-accounts-and-only-three-of-them-involve-numbers/）
-- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ18頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ18頁・検索12回）
 
 ## 統計の調査年と実績年・裾切り・臨時雇用者で数字がずれる点の実務の解説（survey year vs reference year statistics pitfalls Japan census）
 - 文脈：一次情報の探し方
@@ -4739,38 +4757,42 @@
 ## 統計の改訂の大きさの測り方（速報と確報の差・改訂の出どころを定義の変更と新しい情報に分ける・リアルタイムの値）（statistical data revisions analysis real-time vintages revision size bias preliminary final）
 - 文脈：改訂
 - 手順・やり方：
-  - 「W e survey these methods, and provide guidance on choosing one, depending on whether」（https://centaur.reading.ac.uk/78512/1/encyc_final.pdf）
-  - 「benchmark revisions make use of major periodic source data, as well as methodological」（https://centaur.reading.ac.uk/78512/1/encyc_final.pdf）
-  - 「3In the case of the US, the Bureau of Economic Analysis provides descriptions of the methodologies」（https://centaur.reading.ac.uk/78512/1/encyc_final.pdf）
-  - 「employed at: http://www.bea.gov/methodologies/index.htm#national_meth」（https://centaur.reading.ac.uk/78512/1/encyc_final.pdf）
-  - 「3 F orecasting methods and a model of the behaviour」（https://centaur.reading.ac.uk/78512/1/encyc_final.pdf）
-  - 「expecting somehow to get cider . [Kishor and Koenig (2012)]」（https://centaur.reading.ac.uk/78512/1/encyc_final.pdf）
-  - 「F or step (2) we need an estimate of ^yT . Suppose the SO simply sets yT +1T =wT +1T , so」（https://centaur.reading.ac.uk/78512/1/encyc_final.pdf）
-  - 「the second step of the three-stage forecasting strategy set out above, would result in」（https://centaur.reading.ac.uk/78512/1/encyc_final.pdf）
-  - 「(7) provides an estimate of ^yT , as required by step (2) of the forecasting strategy.」（https://centaur.reading.ac.uk/78512/1/encyc_final.pdf）
-  - 「Galvªo (2017) proposes a one-step method to jointly estimate the parameters of」（https://centaur.reading.ac.uk/78512/1/encyc_final.pdf）
-  - 「lagged values, and Bayesian methods were sometimes adopted: see, e.g., Doan, Litterman」（https://centaur.reading.ac.uk/78512/1/encyc_final.pdf）
-  - 「vintage, i.e., Yt+1 for t = 1; 2;:::T , where Yt+1 =:::;y t+1t 1;yt+1t . The h-step ahead」（https://centaur.reading.ac.uk/78512/1/encyc_final.pdf）
-  - 「to work relatively well. W e use the statistical framework of Jacobs and van Norden (2011)」（https://centaur.reading.ac.uk/78512/1/encyc_final.pdf）
-  - 「autoregressive model for forecasting. The statistical framework of Jacobs and van Norden」（https://centaur.reading.ac.uk/78512/1/encyc_final.pdf）
-  - 「model as a coherent statistical framework for deriving the properties of single-equation」（https://centaur.reading.ac.uk/78512/1/encyc_final.pdf）
+  - 「and reliability as minimizing GDP revisions. SAs rely in one of the compilation methods described above」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「revisions should not be neglected. To that end. we follow the framework of Galvao (2017) to construct」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「3 we analyse the unconditional properties of data revisions . Section 4 outlines our theoretical framework」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「policy making purposes. In particular, we qualify methodological changes as revisions. For instance」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「ESA2010 methodology in September 2014 are both considered as data revisions.」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「period where the restrictions imposed on the movement of people aﬀected the traditional methods of data」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「and methodological notes that are available on their website. See for instance Eurostat: https://」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「Following Aruoba (2008) methodology, we start by assessing the statistical behaviour of revisions based」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「The ﬁrst step is to assess the ﬁrst statistical property, i.e. the desirability of total revisions mean to be」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「Analysis, Methods, and Applications in Macroeconomics and Finance, for comments and support. All remaining errors are our own.」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「incorporate improved methods, more-current weights, and more-recent data.」（https://www.philadelphiafed.org/-/media/frbp/assets/working-papers/2008/wp08-4.pdf）
+  - 「later releases and because the index methodology changed over time after the real-time index」（https://www.philadelphiafed.org/-/media/frbp/assets/working-papers/2008/wp08-4.pdf）
+  - 「added news. Mork (1987) used GMM methods to show that “final” NIPA data contain news,」（https://www.philadelphiafed.org/-/media/frbp/assets/working-papers/2008/wp08-4.pdf）
+  - 「A complicating factor in th e government’s decision about how to develop data is the」（https://www.philadelphiafed.org/-/media/frbp/assets/working-papers/2008/wp08-4.pdf）
+  - 「methods to predict revisions for many different variables.」（https://www.philadelphiafed.org/-/media/frbp/assets/working-papers/2008/wp08-4.pdf）
 - 突き合わせ・推定：
-  - 「tional approach would be to estimate the forecasting model using the latest vintage of」（https://centaur.reading.ac.uk/78512/1/encyc_final.pdf）
-  - 「data revisions we are able to improve the reliability of output gap estimates in real time」（https://centaur.reading.ac.uk/78512/1/encyc_final.pdf）
-  - 「This article considers the implications of the nature of the estimates of macroeconomic」（https://centaur.reading.ac.uk/78512/1/encyc_final.pdf）
-  - 「estimates, for forecasting the future values of those variables. Excellent general surveys」（https://centaur.reading.ac.uk/78512/1/encyc_final.pdf）
-  - 「including details of the nature and timing of their updates to initial estimates (i.e., data」（https://centaur.reading.ac.uk/78512/1/encyc_final.pdf）
-  - 「in terms of its processing of source data to generate initial estimates of macroeconomic」（https://centaur.reading.ac.uk/78512/1/encyc_final.pdf）
-  - 「second estimate (equivalently, rst revision) reveals the truth. Later on, we describe」（https://centaur.reading.ac.uk/78512/1/encyc_final.pdf）
-  - 「BEA publishes its rst or  advanceestimates of quarterly national accounts data about」（https://centaur.reading.ac.uk/78512/1/encyc_final.pdf）
-  - 「a month after the quarter in question. These estimates are necessarily based on only」（https://centaur.reading.ac.uk/78512/1/encyc_final.pdf）
-  - 「formerly known as the  preliminaryand  nalestimates, but are now simply the second」（https://centaur.reading.ac.uk/78512/1/encyc_final.pdf）
-  - 「and third estimates. As described by Landefeld, Seskin and F raumeni (2008), 25% of the」（https://centaur.reading.ac.uk/78512/1/encyc_final.pdf）
-  - 「GDP components at the time of the release of the rst estimate are trend-based data」（https://centaur.reading.ac.uk/78512/1/encyc_final.pdf）
-  - 「trend-based data in the second and third estimates is 23% and 13% respectively. Hence」（https://centaur.reading.ac.uk/78512/1/encyc_final.pdf）
-  - 「to incorporate new annual source data into the estimates. Finally, comprehensive or」（https://centaur.reading.ac.uk/78512/1/encyc_final.pdf）
-  - 「In terms of the question we posed - why data revisions? - the need for timely estimates」（https://centaur.reading.ac.uk/78512/1/encyc_final.pdf）
+  - 「Oﬃcial estimates of economic growth are regularly revised and therefore forecasts for GDP growth are」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「the reasons for Statistical Agencies (SAs) to revise their estimates. In order to be timely and reliable,」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「SAs have an explicit interest in not revising their initial GDP estimates too much, while they are」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「Oﬃcial estimates of economic growth serve as a basis on which CBs forecast future growth. However,」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「those estimates are regularly revised and forecasts for GDP growth are done on the basis of ever-changing」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「According to our hypothesis, statisticians consider that the initial GDP growth estimates are accurate」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「Oﬃcial estimates of economic growth serve as a basis on which CBs forecast future growth. They are」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「as it comes from structural annual sources. Therefore, the quarterly data need to be partially estimated.」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「collection fosters SAs to revise the contribution of GDP expenditure components, while GDP estimates」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「be noted that we explicitly omit the GDP ﬂash releases, i.e. the very ﬁrst GDP estimates as they are not」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「As a result, our series of “ﬁrst releases (y tt+3)” coincides with the Eurostat’s estimate for GDP, which is」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「This indicates that the initial announcement is an unbiased estimate of the ﬁnal value. Second, we look at」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「why SAs are frequently updating their GDP estimates and making some assumptions for the missing」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「Nowadays the preliminary GDP ﬂash estimate for many countries is published about 30 days after the end」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「GDP estimates released about 45 days and 65 days after the end of the reference quarter t. The t + 65」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
 - 一次情報の探し方：
+  - 「PDF ISBN 978-92-899-6222-3 ISSN 1725-2806 doi:10.2866/706494 QB-AR-23-094-EN-N」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「https://ec.europa.eu/eurostat/cros/system/files/Quality Aspects-02-T-Revisions of Economic Official Statistics v1.0.pdf」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「https://ec.europa.eu/eurostat/documents/4031688/8971242/KS-02-18-142-EN-N.pdf/e7f85f07-91db-4312-8118-f729c75878c7?t=1528447068000」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF.pdf/42d365e5-8a65-42f4-bc0b-aacb02c93cf7?t=1558683870000」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
   - 「inflow of new data extracted from primary sources w ith vintages identification procedures. It」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf）
   - 「databases usually cover only subsets of variables available in primary sources (key indicators), on」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf）
   - 「Analysis for Sub-Annual Economic Statistics (http://www.oecd.org/dataoecd/44/39/40309491.pdf).」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf）
@@ -4782,42 +4804,38 @@
   - 「http://www.oecd.org/dataoecd/20/26/34350524.pdf.」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
   - 「2005, Paris http://www.oecd.org/dataoecd/55/17/35010765.pdf.」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
   - 「Paris. http://www.oecd.org/dataoecd/13/49/35440080.pdf」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
-  - 「http://www.oecd.org/dataoecd/44/38/40309461.pdf?contentId=40309462」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
-  - 「http://www.oecd.org/dataoecd/45/29/36561675.pdf」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
-  - 「http://www.cirano.qc.ca/fin/Real-timeData/2007/McKenzie.pdf」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
-  - 「http://www.oecd.org/dataoecd/47/15/40315408.pdf」（https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/c8/c8ae853fefd861c83703527f05876a6910e5a942fe84102be13fccedc457a7f2.pdf）
 - 失敗・落とし穴：
-  - 「revisions and to limit them to the case of importan t errors. When significant mistakes occur, the」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf）
-  - 「communication of the mistake should be frank and th e revised data should be published at the」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf）
-  - 「Bias or unusual behaviour in the revision process of preliminary data might reveal some problems」（https://circabc.europa.eu/sd/a/37d2ae19-d15f-4cff-8b8b-14f39bca7fac/ESS%20guidelines%20on%20revision%20policy.pdf）
-  - 「(rationality tests), i.e. revisions should not be biased and therefore present a zero mean, revisions should be small」（https://www.suerf.org/wp-content/uploads/2024/02/SUERF-Policy-Brief-807_Asimakopoulos-et-al.pdf）
-  - 「In those studies where the potential pitfalls of relying on current-vintage data have been」（https://www.philadelphiafed.org/-/media/frbp/assets/events/2001/real-time-data-analysis/koenig.pdf）
-  - 「assumption holds, unbiased estimates of the parameters linking true GDP growth to the real-time-」（https://www.philadelphiafed.org/-/media/frbp/assets/events/2001/real-time-data-analysis/koenig.pdf）
-  - 「to Equation 3 yields an unbiased and consistent estimate of ". Less obviously, var(T(t)) # var(w(t)),」（https://www.philadelphiafed.org/-/media/frbp/assets/events/2001/real-time-data-analysis/koenig.pdf）
-  - 「forecast that is unbiased, conditional on the restricted information set. Swanson (1996) and」（https://www.philadelphiafed.org/-/media/frbp/assets/events/2001/real-time-data-analysis/koenig.pdf）
-  - 「government at time t, applying least squares to Equation 3' will yield an unbiased estimate of ".」（https://www.philadelphiafed.org/-/media/frbp/assets/events/2001/real-time-data-analysis/koenig.pdf）
-  - 「inconsistent estimate of " and a biased forecast of y(T).」（https://www.philadelphiafed.org/-/media/frbp/assets/events/2001/real-time-data-analysis/koenig.pdf）
-  - 「will be unbiased. We argued that in many cases one can expect to obtain more precise coefficient」（https://www.philadelphiafed.org/-/media/frbp/assets/events/2001/real-time-data-analysis/koenig.pdf）
-  - 「on the right-hand side. This approach yields unbiased coefficient estimates if, and only if, revisions」（https://www.philadelphiafed.org/-/media/frbp/assets/events/2001/real-time-data-analysis/koenig.pdf）
-  - 「vintage data (x(t)t)–are unbiased if revisions to the left-hand-side variable are uncorrelated with」（https://www.philadelphiafed.org/-/media/frbp/assets/events/2001/real-time-data-analysis/koenig.pdf）
-  - 「Ehrbeck, Tilman and Robert Waldmann (1996) “Why Are Professional Forecasters Biased?」（https://www.philadelphiafed.org/-/media/frbp/assets/events/2001/real-time-data-analysis/koenig.pdf）
-  - 「Laster, David, Paul Bennett, and In Sun Geoum (1999) “Rational Bias in Economic Forecasts,”」（https://www.philadelphiafed.org/-/media/frbp/assets/events/2001/real-time-data-analysis/koenig.pdf）
+  - 「properties (rationality tests), i.e. revisions should not be biased and therefore present a zero mean,」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「This indicates that the initial announcement is an unbiased estimate of the ﬁnal value. Second, we look at」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「initial announcement is biased in terms of size and then subsequently reduced in following releases for」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「rates, then clearly policy mistakes could be made if the central bank does not account for data」（https://www.philadelphiafed.org/-/media/frbp/assets/working-papers/2008/wp08-4.pdf）
+  - 「biased and inefficient based on ex-post tests, while Aruoba (2008) found the same result for U.S.」（https://www.philadelphiafed.org/-/media/frbp/assets/working-papers/2008/wp08-4.pdf）
+  - 「To some extent, the findings that initial data releases are biased and inefficient relative to」（https://www.philadelphiafed.org/-/media/frbp/assets/working-papers/2008/wp08-4.pdf）
+  - 「papers that were actually able to do so. In part, that may be because bias that is observed after the」（https://www.philadelphiafed.org/-/media/frbp/assets/working-papers/2008/wp08-4.pdf）
+  - 「and led to biased forecasts. Trivellato-Rettore (1986) showed that data errors (using Italian data)」（https://www.philadelphiafed.org/-/media/frbp/assets/working-papers/2008/wp08-4.pdf）
+  - 「The sign of this measure indicates wether on average the estimate of the earlier releases is biased. This bias is positive (negative) if the sign of the statistics is negative (positive). However, since revisions of opposite sign cancel out, this measure, often also called “average bias”, is of limited use.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「A modified t-test can be performed to determine whether the mean revision is statistically different from zero, which may give an insight on wether an actual bias exists in the preliminary estimates. The t statistics is computed as」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「It indicates the average size of the revisions. However, unlike the mean revision, it does not provide an indication of the directional bias and it is therefore more stable.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「Finally, this correlation measure is used to assess wether there is bias in the revision process (that is, if the revision process is in some way predictable).」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「Is the average level of revision close to zero, or is there an indication that a possible bias exists in the earlier estimate?」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「In those studies where the potential pitfalls of relying on current-vintage data have been」（https://www.dallasfed.org/~/media/documents/research/papers/2000/wp0004.pdf）
+  - 「assumption holds, unbiased estimates of the parameters linking true GDP growth to the real-time-」（https://www.dallasfed.org/~/media/documents/research/papers/2000/wp0004.pdf）
 - 実例：
-  - 「it ignores the fact that it will be revised. In some cases, the costs of this approach are」（https://centaur.reading.ac.uk/78512/1/encyc_final.pdf）
-  - 「for example, Croushore and Stark (2001)), we are able to look back and gauge how well」（https://centaur.reading.ac.uk/78512/1/encyc_final.pdf）
-  - 「to what might be expected to work for forecasters today. As an example, by forecasting」（https://centaur.reading.ac.uk/78512/1/encyc_final.pdf）
-  - 「3In the case of the US, the Bureau of Economic Analysis provides descriptions of the methodologies」（https://centaur.reading.ac.uk/78512/1/encyc_final.pdf）
-  - 「the superscript the quarterly vintage (or estimate). In the case of US BEA data, the」（https://centaur.reading.ac.uk/78512/1/encyc_final.pdf）
-  - 「also be modelled and forecasted. It is generally the case that the models we discuss」（https://centaur.reading.ac.uk/78512/1/encyc_final.pdf）
-  - 「5For example, there are 8 benchmark revisions in the data vintages from 1965Q3 up 2010Q1. In fact」（https://centaur.reading.ac.uk/78512/1/encyc_final.pdf）
-  - 「or on the later estimate. F or example, consider the revision between the rst-estimates」（https://centaur.reading.ac.uk/78512/1/encyc_final.pdf）
-  - 「and the PF assumes this is the case. That is, the SO makes no attempt to process the」（https://centaur.reading.ac.uk/78512/1/encyc_final.pdf）
-  - 「A number of extensions and generalizations are possible. F or example, Howrey (1978)」（https://centaur.reading.ac.uk/78512/1/encyc_final.pdf）
-  - 「motivated by, and generalises, the simpler cases described in sections 3.2 and 3.3.」（https://centaur.reading.ac.uk/78512/1/encyc_final.pdf）
-  - 「(2017) estimates the forecasting model  a DSGE model in her case  with nal (true」（https://centaur.reading.ac.uk/78512/1/encyc_final.pdf）
-  - 「revisions are integrated of order zero (written I (0)). So, for example, Yt+1t 1 and Ytt 1」（https://centaur.reading.ac.uk/78512/1/encyc_final.pdf）
-  - 「Carriero, Clements and Galvªo (2015)). F or example, let yt+1t = 400 Yt+1t  Yt+1t 1 be」（https://centaur.reading.ac.uk/78512/1/encyc_final.pdf）
-  - 「If n is set equal to 2, for example, then values after the rst revision are assumed to」（https://centaur.reading.ac.uk/78512/1/encyc_final.pdf）
+  - 「for example Garrat, Lee, Mise, and Shields (2008), Clements and Galv˜ ao(2012), Clements and Galv˜ ao」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「2Another strand in the literature on revisions focused on ﬁscal variables, see for example Asimakopoulos, Paredes, and」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「for forecasting, see for example Garrat, Lee, Mise, and Shields (2008), Clements and Galv˜ ao(2012),」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「4Another strand in the literature on revisions focused on ﬁscal variables, see for example Asimakopoulos, Paredes, and」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「possible.” In our case, then the hypothesis is that SAs dislike revisions to their ﬁrst GDP release, which」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「We ﬁnd that indeed this is the case for Germany, France, Italy and Spain. The new incoming data」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「The deﬁnition of “ﬁnal” data is not a trivial one and varies across the literature. For example Aruoba」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「France and net trade in Italy are also above 1. Property (P3) would be compromised in these cases.」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「in the next section that this is not the case anymore when one considers GDP expenditure components」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「example, Kishor and Koenig (2012) is proposing a Kalman Filter approach to a state space model with」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「GDP and its revisions. For example, at any given quarter t we have one new release for t − 3 quarter (the」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「time the one quarter ahead and four quarters ahead forecast. For example, we ﬁrst estimate our CV-VAR」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「of the cases compared to the standard V-VAR model that does not utilise the expenditures components. In」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「instances these improvements are also statistically signiﬁcant and there is no case at all where the V-VAR」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「outperform our CV-VAR model in any case. We even ﬁnd that for Spain during the pre-Covid period our」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
 
 ## 名寄せ・突き合わせの前の鍵の棚卸し（キーごとの欠損率・複合キーの失敗例：同じビルの別会社）（entity matching key profiling missing rate composite key false merge）
 - 文脈：突き合わせ
@@ -10888,11 +10906,62 @@
 
 ## 名寄せの前の標準化の実務（異体字・機種依存文字・表記ゆれ辞書・標準化してから照合・法人番号では事業所・拠点を区別できない粒度の違い）-求人 -就活（entity resolution standardization before matching variant kanji normalization establishment vs legal entity granularity）
 - 文脈：名寄せ
-- 手順・やり方：記載なし（読んだ15頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ15頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ15頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ15頁・検索12回）
-- 実例：記載なし（読んだ15頁・検索12回）
+- 手順・やり方：
+  - 「、既存リストを提案や窓口の違いで分類する方法は」（https://cocorobi.co.jp/column/sales-list-fields/）
+  - 「本文の会社名、ファイル名、閾値、件数、表、記入例は、設計手順を説明するための仮定です」（https://cocorobi.co.jp/column/sales-list-fields/）
+  - 「BtoB営業のICP・ペルソナを定義する手順」（https://cocorobi.co.jp/column/sales-list-fields/）
+  - 「具体的な取得・利用・第三者提供の適法性は、個別の取扱方法に応じて確認してください」（https://cocorobi.co.jp/column/sales-list-fields/）
+  - 「同じ企業へ複数回連絡するため、接触履歴は追記型にします」（https://cocorobi.co.jp/column/sales-list-fields/）
+  - 「例えば接触停止状態は接触前に必須でも、その作成方法は共通台帳からの参照です」（https://cocorobi.co.jp/column/sales-list-fields/）
+  - 「データ辞書には、項目名だけでなく、管理単位、定義、データ型、必須になる時点、元データ、空欄の意味、入力・更新責任、検収条件を記載します」（https://cocorobi.co.jp/column/sales-list-fields/）
+  - 「入力ルールは、データ型と値の意味をセットで定義します」（https://cocorobi.co.jp/column/sales-list-fields/）
+  - 「CSVの列は、項目キー、表示名、判断用途、保存形式、必須時点、空欄の意味、取得元、入力方法、更新担当、確認・検証などです」（https://cocorobi.co.jp/column/sales-list-fields/）
+  - 「次の区分から各3〜5行程度、合計15〜25行程度を選ぶ方法があります」（https://cocorobi.co.jp/column/sales-list-fields/）
+  - 「必須項目、型、対象判定」（https://cocorobi.co.jp/column/sales-list-fields/）
+  - 「以下は実際に差し戻した行の匿名化例ではなく、検収方法を説明する仮定の記入例です」（https://cocorobi.co.jp/column/sales-list-fields/）
+- 突き合わせ・推定：
+  - 「1. 営業リストの項目は「使う判断」から逆算する」（https://cocorobi.co.jp/column/sales-list-fields/）
+  - 「使う判断から項目を逆算し、必須・加点・除外の条件を分ける」（https://cocorobi.co.jp/column/sales-list-fields/）
+  - 「実在企業の取材記録、顧客の声、こころびの支援実績、品質検証結果ではありません」（https://cocorobi.co.jp/column/sales-list-fields/）
+  - 「図1：営業判断→必要情報→項目の逆算フロー」（https://cocorobi.co.jp/column/sales-list-fields/）
+  - 「重要なのは「何がないと営業開始できないか」と「後で照合に必要か」を分けることです」（https://cocorobi.co.jp/column/sales-list-fields/）
+  - 「社内企業IDは社内システムで発行し、法人番号は法人の照合、拠点IDは支店・営業所の識別、担当者IDは人物と所属履歴の管理に使います」（https://cocorobi.co.jp/column/sales-list-fields/）
+  - 「法人番号が未取得の場合は、正式社名・本店所在地・公式サイトなどを照合候補として残し、確認が済むまで統合を保留します」（https://cocorobi.co.jp/column/sales-list-fields/）
+  - 「入力値の原文、照合用に整えた値、照合結果を分けて保存すると、後から誤統合を戻しやすくなります」（https://cocorobi.co.jp/column/sales-list-fields/）
+  - 「既存市場で確かめた条件と、新市場で検証する仮説条件も区別すると、過去の受注先だけにターゲットが固定されません」（https://cocorobi.co.jp/column/sales-list-fields/）
+  - 「「役割仮説」と「本人確認済み」を区別すると、引き継ぎ先も質問すべき点を理解できます」（https://cocorobi.co.jp/column/sales-list-fields/）
+  - 「法人番号が一致する行は同一法人として照合できますが、拠点別に管理している行なら拠点IDを分けて保持します」（https://cocorobi.co.jp/column/sales-list-fields/）
+  - 「停止情報は共通台帳またはCRMの正本へ集約し、CSVの出力、架電ツールへの取込、メール配信の実行直前にも照合します」（https://cocorobi.co.jp/column/sales-list-fields/）
+  - 「13桁文字列・法人照合時」（https://cocorobi.co.jp/column/sales-list-fields/）
+  - 「CSVの列は、項目キー、表示名、判断用途、保存形式、必須時点、空欄の意味、取得元、入力方法、更新担当、確認・検証などです」（https://cocorobi.co.jp/column/sales-list-fields/）
+  - 「停止要望は対象ID・チャネル・受付日を記録し、実行前に再照合」（https://cocorobi.co.jp/column/sales-list-fields/）
+- 一次情報の探し方：
+  - 「では、法人番号や法人名による法人情報の検索に加え、所在地・従業員数・業種などの条件検索、REST API、法人基本情報等のCSV・PDF・JSONダウンロードが提供されています（2026年11月30日確認）」（https://cocorobi.co.jp/column/sales-list-fields/）
+  - 「Gビズインフォには法人情報の検索・API・データダウンロード手段があるため、定期更新の情報源候補になりますが、自社の営業メモを公的データで上書きするのではなく、項目ごとに正本を決めることが重要です」（https://cocorobi.co.jp/column/sales-list-fields/）
+  - 「公的情報は法人基本、会話情報は購買状況というように役割を分けます」（https://cocorobi.co.jp/column/sales-list-fields/）
+  - 「これは入力ルールの不備を見つけるための初期確認例であり、統計的な品質保証や全件の正確性を保証するサンプル数ではありません」（https://cocorobi.co.jp/column/sales-list-fields/）
+  - 「元ファイルの行数が、採用・除外・保留などの処理結果と突合できる」（https://cocorobi.co.jp/column/sales-list-fields/）
+- 失敗・落とし穴：
+  - 「自動取得の失敗時は前の確認日を維持し、「取得失敗」「再確認待ち」を追加します」（https://cocorobi.co.jp/column/sales-list-fields/）
+  - 「これがあれば、数値の誤りが見つかったときに、元ファイルのどの列から作られた値かを追えます」（https://cocorobi.co.jp/column/sales-list-fields/）
+  - 「ルールの誤りなら辞書を改訂し、対象範囲を再検査してから再納品します」（https://cocorobi.co.jp/column/sales-list-fields/）
+  - 「分からない値を推測で埋めるより、未確認として確認タスクを残す方が、対象判定や接触可否の誤りを避けられます」（https://cocorobi.co.jp/column/sales-list-fields/）
+- 実例：
+  - 「実在企業の取材記録、顧客の声、こころびの支援実績、品質検証結果ではありません」（https://cocorobi.co.jp/column/sales-list-fields/）
+  - 「例えば資本金を取得できても、自社のターゲティング・提案・優先順位のどこにも使わないなら、必須項目にする理由は弱いでしょう」（https://cocorobi.co.jp/column/sales-list-fields/）
+  - 「たとえば「対象か」を判断するなら業種・規模・地域、「今連絡できるか」なら既存顧客・商談中・NG・最終接触日、「誰へ連絡するか」なら部署・役職・連絡先、「次に何をするか」なら前回結果・次回行動・期限です」（https://cocorobi.co.jp/column/sales-list-fields/）
+  - 「例えば「従業員数」を追加するなら、「200人以上なら専任担当へ割り当てる」という利用場面まで書きます」（https://cocorobi.co.jp/column/sales-list-fields/）
+  - 「入力値の原文、照合用に整えた値、照合結果を分けて保存すると、後から誤統合を戻しやすくなります」（https://cocorobi.co.jp/column/sales-list-fields/）
+  - 「例えば、国内のBtoB SaaSを販売し、従業員規模を営業対象の条件に使うケースを考えます」（https://cocorobi.co.jp/column/sales-list-fields/）
+  - 「判定結果を「対象・対象外・要確認」に分ける」（https://cocorobi.co.jp/column/sales-list-fields/）
+  - 「図5：最終接触→結果→次回行動→期限の管理フロー」（https://cocorobi.co.jp/column/sales-list-fields/）
+  - 「少なくとも最終接触日時、チャネル、接触結果、確認できた事実、次回行動、期限、担当者は営業データとして持たせます」（https://cocorobi.co.jp/column/sales-list-fields/）
+  - 「ポイントは、結果と次回行動を分けることです」（https://cocorobi.co.jp/column/sales-list-fields/）
+  - 「「資料送付」は結果ではなく行動であり、「担当者不在」「時期未定」「現行運用に課題あり」といった相手側の状態とは別です」（https://cocorobi.co.jp/column/sales-list-fields/）
+  - 「例えば、架電記録に「担当者不在」と残っていて、最終試行日時はある一方、最終会話日時が空欄であれば、その空欄は正しい状態です」（https://cocorobi.co.jp/column/sales-list-fields/）
+  - 「一方、接触結果が「継続フォロー」で次回行動も入力されているのに、期限が空欄なら、営業担当へ確認します」（https://cocorobi.co.jp/column/sales-list-fields/）
+  - 「既存顧客や競合の除外は自社の営業方針として扱い、すべてのケースが法律上一律に禁止されるかのような説明はしません」（https://cocorobi.co.jp/column/sales-list-fields/）
+  - 「例えば担当部署を今日公式サイトで確認し、値が前回と同じだった場合、「値の更新日時」は変わらなくても「確認日時」は今日になります」（https://cocorobi.co.jp/column/sales-list-fields/）
 
 ## 相手国の言語と政府ドメイン・ファイル形式で一次文書を探す逆方向の検索と、専門の書き手を推薦リストでたどる方法（調査報道・OSINT・GIJN）-求人 -就活（find hidden documents foreign language government domain filetype reverse search find experts newsletter recommendations OSINT）
 - 文脈：一次情報の探し方
@@ -10904,11 +10973,11 @@
 
 ## 要約・翻訳の段で1件の事例が「複数」「相次ぐ」に広がる誇張と日付の混同を原文照合で見つける手順（別のモデル・人での照合）-求人 -就活（detect overgeneralization single case to multiple in summaries date confusion verify against original text）
 - 文脈：検証
-- 手順・やり方：記載なし（読んだ15頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ15頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ15頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ15頁・検索12回）
-- 実例：記載なし（読んだ15頁・検索12回）
+- 手順・やり方：記載なし（読んだ23頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ23頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ23頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ23頁・検索12回）
+- 実例：記載なし（読んだ23頁・検索12回）
 
 ## 決算公告を公告の方法（官報・日刊新聞・電子公告）から探す手順と、電子公告の掲載期間・官報だけの検索の網羅の穴（登記の公告をする方法の欄を先に見る）-求人 -就活（find company financial statement public notice by publication method electronic public notice Japan coverage gap）
 - 文脈：method
@@ -14844,22 +14913,24 @@
 ## 実質の持ち主（UBO）と名義役員・秘匿法域のたどり方（EBU Spotlight・OCCRP の手引き・登記の原本で確かめる・暫定の印）（beneficial ownership tracing nominee directors secrecy jurisdictions OSINT tutorial EBU Spotlight OCCRP）
 - 文脈：同一性・所有
 - 手順・やり方：
-  - 「STEP4：」（https://www.tdb.co.jp/services/lineup/ubo/）
-  - 「STEP3：」（https://www.tdb.co.jp/services/lineup/ubo/）
-  - 「確認の方法は、顧客の代表者等から申告を受ける方法です（施行規則の定め）」（https://note.com/amlcftmukudori/n/ne95e558ca244）
-  - 「犯収法令で定められた確認の方法は、顧客の代表者等から申告を受ける方法です」（https://note.com/amlcftmukudori/n/ne95e558ca244）
-  - 「【前提法令：入門①】AMLとは？マネーロンダリングの3ステップと実務の全体像」（https://note.com/amlcftmukudori/n/ne95e558ca244）
-  - 「それぞれの業務そのものの進め方は、別の章の記事で扱っています」（https://note.com/amlcftmukudori/n/n5fc3c39bb120）
-  - 「通常の確認と、厳格な顧客管理（EDD）のときの確認方法の違いまで、順番に見ていきます」（https://note.com/amlcftmukudori/n/n5fc3c39bb120）
-  - 「25%超ルールの計算方法と、間接保有を合算するしくみ（支配法人でない会社の保有は含めません）」（https://note.com/amlcftmukudori/n/n5fc3c39bb120）
-  - 「通常の確認とEDDでの確認方法の違い、「UBOが見当たらない」と言われたときの考え方」（https://note.com/amlcftmukudori/n/n5fc3c39bb120）
-  - 「そのうえで、顧客の申告内容の真正性を基礎付ける証跡を求める手順の有効性を確保するため、証跡徴求の基準や方針をあらかじめ文書化しておくことが必要だと述べています」（https://note.com/amlcftmukudori/n/n5fc3c39bb120）
-  - 「AML実務担当者・士業・金融機関コンプライアンス担当者向けの実務完結型ガイドです」（https://note.com/amlcftmukudori/n/n5fc3c39bb120）
-  - 「施行規則が定める方法は、次の2つを足し合わせるものです」（https://note.com/amlcftmukudori/n/nf1f7c8491c0e）
-  - 「掛け算で28%と出しても、足し算で110%と出しても、規則の方法とは合いません」（https://note.com/amlcftmukudori/n/nf1f7c8491c0e）
-  - 「現地の登録代理人や専門家への照会を検討する方法もありますが、時間と費用がかかります」（https://note.com/amlcftmukudori/n/nf1f7c8491c0e）
-  - 「これまで「名義人を立てて実際の出資者を伏せる」というやり方で進出していた場合、今後は当局に対して実質的所有者の情報を正確に提出・管理しなければならず、」（https://note.com/vnhr/n/n62aa660f36ef）
+  - 「Wiseが実質的支配者（UBO）を認証する方法 | Wiseヘルプセンター」（https://wise.com/ja/help/articles/5eYfavTeNDAg3mT4xznvau/wise%E3%81%8B%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85ubo%E3%82%92%E8%AA%8D%E8%A8%BC%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95）
+  - 「Wiseが実質的支配者（UBO）を認証する方法」（https://wise.com/ja/help/articles/5eYfavTeNDAg3mT4xznvau/wise%E3%81%8B%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85ubo%E3%82%92%E8%AA%8D%E8%A8%BC%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95）
+  - 「支払いを受け取るためにインドの法人を認証する方法」（https://wise.com/ja/help/articles/5eYfavTeNDAg3mT4xznvau/wise%E3%81%8B%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85ubo%E3%82%92%E8%AA%8D%E8%A8%BC%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95）
+  - 「アメリカでWiseデビットカード（Wise Multi-Currency Card）を取得する方法」（https://wise.com/ja/help/articles/5eYfavTeNDAg3mT4xznvau/wise%E3%81%8B%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85ubo%E3%82%92%E8%AA%8D%E8%A8%BC%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95）
+  - 「中国の法人に中国・元（CNY）を送金する方法」（https://wise.com/ja/help/articles/5eYfavTeNDAg3mT4xznvau/wise%E3%81%8B%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85ubo%E3%82%92%E8%AA%8D%E8%A8%BC%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95）
+  - 「①の実質的支配者の判断方法 （FATF勧告）」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
+  - 「第２に、上記以外の方法により実質的支配を行っている者」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
+  - 「なお、この段階的な判断方法を、カスケーディング方式（段階方式）といいます」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
+  - 「上記以外の方法により実質的支配を行っている者がいないか」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
+  - 「段階型の欠点： 実質的支配者の判断が難しいこと」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
+  - 「議決権を通じた影響力を有する者と、それ以外の方法による影響」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
+  - 「要は、どの類型の実質的支配者に該当するか疑義があるケース」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
+  - 「等をする際に、顧客の実質的支配者を合理的な方法により」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
+  - 「ない)、又は(b)その他の方法によりパートナーシップの経営を支配している者」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
+  - 「実質的支配者（／PSC）の定義 並列型の定義」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
 - 突き合わせ・推定：
+  - 「部認め られたが、推定覆滅の主張は認め られなかった」（https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf）
+  - 「体制を検証する と と もに、必要に応じ て組織変更や必要な」（https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf）
   - 「間接保有は「掛け算」ではなく「合算」で判定すること（施行規則の定め）」（https://note.com/amlcftmukudori/n/ne95e558ca244）
   - 「図解5：間接保有の例：掛け算ではなく合算」（https://note.com/amlcftmukudori/n/ne95e558ca244）
   - 「図解6：間接保有の判定（掛け算ではなく合算）」（https://note.com/amlcftmukudori/n/ne95e558ca244）
@@ -14873,25 +14944,27 @@
   - 「アジア言語におけるビジネスIDデータ検証、言語間のヒューリスティック翻字解析、非構造化データのキュレーション、ビジネスから地理のIDデータ検証など、いくつかの分野における特許の共同保有者でもある」（https://c-datalab.com/ja/blog/idr-matching_20240628）
   - 「「役職定年」と「定年」の功罪を、運用する側の論拠から検証する」（https://jinjibu.jp/spcl/goglobal/cl/detl/6206/）
   - 「資本関係を何層も遡ってUBOを特定し、反社・制裁リストと照合し、株主や役員の変化を追い続ける」（https://timewell.jp/columns/kyb-antisocial-check-guide）
-  - 「法域をまたぐUltimate Beneficial Owner（UBO）検証 | Reevol Academy」（https://academy.reevol.com/ja/buyer-supplier-risk/ubo-verification-cross-border/）
-  - 「法域をまたぐUBO検証は再現可能なシーケンスに従う」（https://academy.reevol.com/ja/buyer-supplier-risk/ubo-verification-cross-border/）
 - 一次情報の探し方：
-  - 「厳格な確認が必要な場合は、株主名簿や有価証券報告書など、議決権の保有状況を示す書類の確認も行います（施行規則の定め）」（https://note.com/amlcftmukudori/n/ne95e558ca244）
-  - 「国内では、2022年1月に、商業登記所による実質的支配者情報一覧の保管制度が始まっています」（https://note.com/amlcftmukudori/n/ne95e558ca244）
-  - 「金融庁FAQは、申告の真正性を裏付ける資料の例として、株主名簿、有価証券報告書、法人税確定申告書の別表等を挙げ、実質的支配者リスト制度を活用することも考えられるとしています」（https://note.com/amlcftmukudori/n/ne95e558ca244）
-  - 「ハイリスク取引にあたる場合は、資本多数決法人なら、株主名簿や有価証券報告書など議決権の保有状況を示す書類も確認し、代表者等からの申告も受けます」（https://note.com/amlcftmukudori/n/ne95e558ca244）
-  - 「登記事項証明書（履歴事項全部証明書）をもらう」（https://note.com/argentroi/n/n20e6a3206229）
-  - 「株主名簿や有価証券報告書など、議決権の保有状況を示す書類の確認です」（https://note.com/amlcftmukudori/n/nf1f7c8491c0e）
-  - 「基本確認：名称・本店所在地を確認した／事業内容を、定款や登記事項証明書など規則が挙げる書類で確認した／取引目的を確認した／取引担当者（代表者等）の本人特定事項を確認した」（https://note.com/amlcftmukudori/n/nf1f7c8491c0e）
-  - 「企業登録内容の変更登記を行う際、実質的支配者に関する情報の追加提出が必要です」（https://note.com/vnhr/n/n62aa660f36ef）
-  - 「→ すでに名義貸しスキームを用いている場合、変更登記の手続き時に当局へ真の所有者情報を開示しなければならず、過去の名義スキームが問題視される可能性があります」（https://note.com/vnhr/n/n62aa660f36ef）
-  - 「UBOの定義は国によって異なるが、多くの場合「25％の閾値」が採用されている」（https://www.onamae.com/business/article/242733/）
-  - 「また、相手企業の商号変更や本店移転といった登記変更があった際は、背後の資本も動いている可能性があるため、定期チェックを待たずに再確認を行う体制を構築すべきでしょう」（https://www.onamae.com/business/article/242733/）
-  - 「つまり、法人の実態を把握するためには、登記上の代表者を確認するだけでなく、「最終的に誰がその法人を所有・支配しているのか」という視点を持つことが大切です」（https://www.riskeyes.jp/hansha-check-column/347）
-  - 「※実際の該当性は法人形態や支配関係などによって異なるため、公的機関の最新情報をご確認ください」（https://www.riskeyes.jp/hansha-check-column/347）
-  - 「これは、株式会社（特例有限会社を含む）が自ら作成した実質的支配者リストについて法務局へ申出を行い、登記官が所定の添付書面により内容を確認したうえで保管し、認証文付きの写しを交付する制度です」（https://www.riskeyes.jp/hansha-check-column/347）
-  - 「欧州では、このそれぞれの持ち分を掛け合わすこの計算方法が採用されています」（https://c-datalab.com/ja/blog/idr-matching_20240628）
+  - 「また、実質的支配者が変更されても変更登記義務はありません」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
+  - 「不動産登記には、SPCの名称しか出ない為、背後の投資家の名前を隠すことが可能」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
+  - 「（例：イギリスでは、法人の実質的支配者が登記事項）」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
+  - 「英国で、2017年マネロン法の「実質的支配者」の定義と、会社登記との関係での「PSC」の定義は異なります」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
+  - 「登記制度 あり （PSC Registerなど） なし」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
+  - 「もっとも、欧州指令では、登記・登録を見るだけでは足りない旨を記載」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
+  - 「ためにどのように登記／登録情報の精度・鮮度を確保するか」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
+  - 「本人確認の精度をあげる施策を取るか（リスクベースアプローチでの公的個人認」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
+  - 「登記の一部ではなく、金融機関も、一」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
+  - 「にならい登記事項とし一般閲覧可とするか （プライバシーは要検討）」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
+  - 「英国や米国等では、対象会社に、登記義務、変更登記義務」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
+  - 「私見としては、日本でも、将来的に、登記の一部に組み込む」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
+  - 「虚偽の登記を発見し、訴追し、是正されるための措置」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
+  - 「登記・登録簿での実質的支配者の英語表記も含め、グ」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
+  - 「（c)上記の情報を公的に利用可能にすること」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
 - 失敗・落とし穴：
+  - 「AI面接のメリットと注意点｜導入前に確認したい5つのポイント」（https://jinjibu.jp/spcl/goglobal/cl/detl/6206/）
+  - 「日系企業及びその駐在員が注意すべき マ レー シア法務 ・ コ ン プ」（https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf）
+  - 「（9） 指名委員会等設置会社の場合には、 一部異な る手続があ る点には注意が必要であ る」（https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf）
+  - 「注意が必要である（改正民法 589 条 2 項）」（https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf）
   - 「UBO（実質的支配者）とは？重要性や確認方法・注意点も解説 | ビジネスコンシェルジュ powered by お名前.com」（https://www.onamae.com/business/article/242733/）
   - 「UBO（実質的支配者）とは？重要性や確認方法・注意点も解説」（https://www.onamae.com/business/article/242733/）
   - 「海外対応おすすめの反社チェックツール10選を徹底比較！海外・国際取引における反社チェックとは？注意点や方法を解説」（https://www.onamae.com/business/article/242733/）
@@ -14903,26 +14976,22 @@
   - 「海外取引では制裁対象者による所有にも注意する」（https://www.riskeyes.jp/hansha-check-column/347）
   - 「ここで注意したいのは、「25％以上」ではなく「25％を超える」という点です」（https://www.riskeyes.jp/hansha-check-column/347）
   - 「ここで注意したいのは、」（https://www.riskeyes.jp/hansha-check-column/347）
-  - 「同じ「50％」という数字が出てきますが、制度の目的や判定方法を混同しないよう注意しましょう」（https://www.riskeyes.jp/hansha-check-column/347）
-  - 「株主構成や資本関係は変化するため、過去の情報だけで判断せず、情報の最新性にも注意が必要です」（https://www.riskeyes.jp/hansha-check-column/347）
-  - 「資源が豊富な企業であっても、UBOコンプライアンスに取り組む際に同じような罠にはまることがあります」（https://jinjibu.jp/spcl/goglobal/cl/detl/6206/）
-  - 「問題：国ごとに「実質的所有者」の定義が異なるため、誤りが生じやすくなります」（https://jinjibu.jp/spcl/goglobal/cl/detl/6206/）
 - 実例：
-  - 「When the OECD reviewed 400-plus bribery cases」（https://www.lexisnexis.com/pdf/The-Hidden-World-of-Beneficial-Ownership.pdf）
-  - 「200 cases of grand corruption. The New York Times」（https://www.lexisnexis.com/pdf/The-Hidden-World-of-Beneficial-Ownership.pdf）
-  - 「Below is an example showing how beneficial」（https://www.lexisnexis.com/pdf/The-Hidden-World-of-Beneficial-Ownership.pdf）
-  - 「THE UK – A CASE STUDY OF PROGRESS?」（https://www.lexisnexis.com/pdf/The-Hidden-World-of-Beneficial-Ownership.pdf）
-  - 「審査結果を踏まえ、日本は重点フォローアップ国となりました」（https://note.com/amlcftmukudori/n/ne95e558ca244）
-  - 「迷いやすい4つのケースと、「見当たらない」と言われたときの考え方」（https://note.com/amlcftmukudori/n/n5fc3c39bb120）
-  - 「→ 代表取締役をUBO扱いするケースが一般的」（https://note.com/argentroi/n/n20e6a3206229）
-  - 「UBOが海外に住んでる／外国籍のケースはさらに慎重に」（https://note.com/argentroi/n/n20e6a3206229）
-  - 「【顧客管理：入門③】本人確認の現場で迷う5つのケースと判断軸」（https://note.com/amlcftmukudori/n/nf1f7c8491c0e）
-  - 「ため、判断基準も個別のケースに合わせて変動します」（https://www.onamae.com/business/article/242733/）
-  - 「例えば、一部の株主に対して株主の保有分を超える議決権が付与されている場合や、非公式な手段による実質的支配が認められるケースにおいては、それに準じた判断基準が適用されることがあります」（https://www.onamae.com/business/article/242733/）
-  - 「結果、犯収法違反による逮捕・勾留・口座の凍結、国際的な金融制裁の対象となるリスクなどあります」（https://www.onamae.com/business/article/242733/）
-  - 「なお、企業取引において実質的支配者リストの開示義務はないため、開示拒否されるケースもあります」（https://www.onamae.com/business/article/242733/）
-  - 「例えば、少数株主で経営に影響を与えられない立場の株主はUBOには該当しません」（https://www.onamae.com/business/article/242733/）
-  - 「例えば、米国・EU圏では25％が標準的な閾値ですが、インドでは10％、南アフリカでは金融機関に対して5％を閾値するなど、国によって違いがあります」（https://www.onamae.com/business/article/242733/）
+  - 「25%ルールの当てはめで迷いやすい境界の事例は、【顧客管理：完全版 4/8】にまとめています」（https://note.com/amlcftmukudori/n/ne95e558ca244）
+  - 「25%ルールの当てはめで迷いやすい境界の事例は、【顧客管理：完全版 4/8】にまとめています」（https://note.com/amlcftmukudori/n/nf1f7c8491c0e）
+  - 「犯罪組織等が、法人を購入し、預金口座も承継し、振込詐欺等に利用するケースが報告されています」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
+  - 「①は、例えば、法人の支配株主や、陰の支配者です」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
+  - 「②は、例えば、名義貸しの場合の名義借人です」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
+  - 「要は、どの類型の実質的支配者に該当するか疑義があるケース」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
+  - 「判断が困難なケースもあること（SPC等）」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
+  - 「例えば、1号実質的支配者か、2号実質的支配者かの疑義」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
+  - 「支配株主は、例えば、企業の一定の割合（例えば25％）以上を所有してい」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
+  - 「15 各国は、例えば、以下のメカニズムを1つ以上適用することに」（https://www.nakasaki-law.com/wp-content/211209_bo.pdf）
+  - 「から 、例えば、中期経営計画等の期間に合わせた期」（https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf）
+  - 「間（3 ～ 5 年間）に設定するケースのほかに も 、退」（https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf）
+  - 「渡制限期間 と同期間に設定さ れるケース も あれば、」（https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf）
+  - 「譲渡制限期間よ り も短期間に設定さ れるケース も ある」（https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf）
+  - 「載のいずれかの類型に該当するケースが多 く 見受け られる」（https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf）
 - 検索結果の抜粋：
   - 「【03顧客管理-完全版#5】法人UBO特定 25%ルールの実務適用と境界線｜A... — May 6, 2026 · 最新の改正情報は警察庁・金融庁ホームページ等でご確認ください。 本章の要旨（120〜160字）：法人顧客の実質的支配者（UBO）特定は犯収法施行規則第11条第2項の4パターン（25%超→支配的影響力→収益分配権→代表者フォールバック）で完結します。」（https://note.com/amlcftmukudori/n/n5fc3c39bb120）
   - 「【顧客管理：実務①】KYB実務ガイド──UBO特定の判断フローと外国法人対... — Apr 4, 2026 · 最新の改正情報は金融庁ホームページ等でご確認ください。 この記事では、法人顧客の確認（KYB）で中心になる実質的支配者（UBO）の特定を取り上げます。 判定の順序、間接保有の数え方、外国法人で情報が取れないときの考え方を整理します。」（https://note.com/amlcftmukudori/n/nf1f7c8491c0e）
@@ -16540,54 +16609,60 @@
 ## 統計の不適切事案・訂正の検証報告から学ぶ点検（影響の期間・遡及の有無・公表されなかった方法の変更）（official statistics error investigation report revision affected period lessons）
 - 文脈：統計の読み方
 - 手順・やり方：
-  - 「告書（5 月 13 日取りまとめ）で決定された方法に基づき、建設工事受注動態統計調査及び」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「て決定された方法に基づいて、以下の期間における建設工事受注動態統計調査及び建設」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「た方法に基づいて遡及改定を行い、推計値を算出しました※注１」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「問題発見時の対応方法の明確化及び問題の発見と解決を奨励する風土の形成」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「推計方法の見直し過程で、集計実務を担当する係長以下と、推計方法を」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「集計方法を含めた業務マニュアルの作成がされていれば、当該マニュアル」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「［問題発見時の対応方法の明確化及び問題の発見と解決を奨励する風土の」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「事後対応が不適切となった背景には、問題発見時の対応方法が不明確で」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「ることから、これをなくし問題発見時の対応方法を事前に定め明確化すべき」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「計算方法の誤り、③完成予定年月の書き換え、④公文書管理の不徹底の問題点」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「具体的には、調査対象となる建築物の選定方法について、これまで都道府県が」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「着工統計調査等の情報から抽出する方法に変更し、令和３年１月以降、国が直接」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「各統計の目的・意義、各調査項目の定義、集計・推計方法、回収率等の統」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「・ 統計は様々な誤差要因を含み得るものであることを踏まえ、 適切な利用方法に関する情」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「【特性１】 性格の異なる多くのステップから形成され、 各ステップに様々な立場の者が携わ」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
+  - 「家計調査における事務についてみると、総務省統計局が調査票の設計、調査方法等の企画・設計、調査地域の選定等を、都道府県が統計調査員の選任・指導、調査世帯の選定等をそれぞれ実施している」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「公的統計の整備に関する予算については、各府省等において、統計作成に係る経費の規模等に応じて、独立した予算科目として計上していたり、一般の事務経費等と合わせて計上していたりしていて、予算計上の方法は区々となっており、統一的に把握できるようにはなっていない」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「ア(ア)のとおり、公的統計の整備に関する予算は、府省等ごとに予算計上の方法が区々となっているが、統計事業に係る予算は、総務省政策統括官が取りまとめて公表している国の統計予算を用いるなどして把握できる」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「注（1） 厚生労働省所管の基幹統計調査については、新型コロナウイルス感染症に係る対応等のため、同省において調書を作成することが困難であったことから、一部執行状況の集計の対象としていない（「翌年度以降返納額」欄）」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「都道府県に交付された基幹統計調査に係る調査委託費の執行状況について、新型コロナウイルス感染症に係る対応等のため確認することができなかった厚生労働省を除く4省について確認したところ、いずれも交付年度中又は交付の翌年度までに精算を行い、その残額は国庫に返納されていた」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「報告者の数、報告者の具体的な選定の方法、法第13条に規定する報告義務を負う個人又は法人その他の団体を記載する」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「どのような組織を用いて、又は、経由して統計調査を行うのか、調査員調査、郵送調査、オンライン調査、その他の別について明らかにした上で、具体的な実施方法について記載する」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「調査計画に記載する調査方法には、調査員調査、郵送調査、オンライン調査等があるが、」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「このため、統計調査ごとに、調査対象の範囲等に応じて適当な調査方法が採用されている」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「図表2-2-11 各調査方法の長所及び短所」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「また、第1の3（3）のとおり厚生労働省所管の賃金構造調査において調査計画と異なる調査方法で調査を実施したことに伴って都道府県労働局において、統計調査の実施に要する経費を、厚生労働本省から示達されるなどした一般会計の歳出科目ではなく、一般会計と区分経理されている労働保険特別会計の歳出科目から支出するなどの適切でない会計処理が行われていた」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「そこで、各府省等が2年3月末現在で実施している50基幹統計調査及び248一般統計調査、計298統計調査について、各府省等及び会計実地検査を行った11都道府県における調査票の集計方法、回収方法等の状況を検査した」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「このように、調査計画に定められている調査周期と異なる調査周期の調査票の情報を提出時点の調査票の情報に合算して同じ調査周期の調査結果とする集計方法では、実態を示すことができないことから、作成される調査結果は精度が低いものになっていると思料された」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「そして、同省は、統計の品質向上の観点から、過去分の調査票について関係機関と集計方法等の見直しを検討して、3年4月分の集計以降、都道府県から別途提出を受けた過去分の調査票について提出時点の調査周期の調査票の情報に含めずに集計している」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「また、31年の一斉点検では、賃金構造調査のほか、厚生労働省所管の港湾運送事業雇用実態調査（一般統計調査）においても、調査計画と異なる調査方法により調査票を配布して回収していたことが報告されている」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
 - 突き合わせ・推定：
-  - 「再発防止策検討・国土交通省所管統計検証タスクフォース」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「建設総合統計の推計値を算出し、その数値を政府統計の総合窓口「e-Stat」に公表しまし」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「なお、推計値の算出過程における過去データの精査」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「た方法に基づいて遡及改定を行い、推計値を算出しました※注１」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「第２章 検証委員会報告書等による指摘事項」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「第２章 検証委員会報告書等による指摘事項等 ...................................................... 4」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「１． 検証委員会報告書 ................................................................................... 4」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「土交通省 所管統計検証タスクフォース構成員」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「管統計検証タスクフォース」（令和４年１月２０日設置）において、以下のとおり顧問」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「・ 再発防止策検討及び所管統計の検証について」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「・ 追加調査、所管統計の点検検証、再発防止策の検討の進捗状況」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「この際、検証委員会報告書（令和４年１月 14 日に「建設工事受注動態統計調」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「査の不適切処理に係る検証委員会」（以下「検証委員会」という」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「に合わせて所管統計の点検及び検証を行ったほか、総務省統計委員会が取りまと」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「第２章 検証委員会報告書等による指摘事項等」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
+  - 「また、厚生労働省についてみると、同省は、専門性の高い統計業務の例として、合計特殊出生率等の我が国の人口動態把握の基礎となる各種指標や生命表等の加工統計の作成・評価、さらには、これらの指標や加工統計を活用した国の施策の実施に必要となる将来推計や、施策の実施による効果の定量的な分析等が挙げられるとしている」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「統計調査ごとの執行額の集計に当たっては、各統計調査の実施のための経費に、これに付随して発生する、調査区管理、試験調査等を含む準備経費と、検証、公表等の事後的な経費を合算している」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「「標本調査」 調査の対象全体の中から一部を抽出して、この抽出した部分のみ調査し、その結果から全体について値を推定しようとする調査」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「3 公的統計に対する点検検証の取組状況」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「毎勤不適切事案を受けて実施された公的統計に対する点検検証等の取組状況及び再発防止に向けた取組状況は、次のようになっていた」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「（1）31年の一斉点検、検証等の結果等」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「ア 31年の一斉点検、検証等の結果」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「その後、点検検証部会は、総務省政策統括官から報告された31年の一斉点検の結果について検証を行い、24基幹統計調査及び154一般統計調査に不適切な対応があったことを公表した」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「イ 31年の一斉点検及び検証に基づく態様別の影響度区分」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「点検検証部会は、総務省政策統括官から報告された31年の一斉点検の結果について検証を行い、」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「そこで、基幹統計調査について、31年の一斉点検における報告及び検証の結果に基づき、態様別に影響度区分を整理したところ、」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「のとおり、点検検証部会において「数値の誤りも利用上の支障も生じない場合」（Ⅰ）又は「数値の誤りは生じていないが、利用上の支障を来す場合」（Ⅱ）に分類されている「公表期日の遅延」等の態様が多くを占めていた」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「に示した態様のうち、「利用上重大な影響が生じると考えられる数値の誤り」（Ⅳ）に分類されている「承認された調査計画や対外的な説明内容に照らして、実際の調査方法、復元推計の実施状況に問題がある」の態様は、国が交付する給付金等の金額の算定根拠として直接的に用いられている毎勤調査の1統計調査のみとなっていた」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「図表2-3-1 31年の一斉点検及び検証に基づく態様別影響度区分別の基幹統計調査数」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「承認された調査計画や対外的な説明内容に照らして、実際の調査方法、復元推計の実施状況に問題がある」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
 - 一次情報の探し方：
-  - 「第６回 建設工事受注動態統計調査の不適切処理に係る」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「再発防止策検討・国土交通省所管統計検証タスクフォース」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「（１）建設工事受注動態統計調査の遡及改定の結果について」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「（２）「国土交通省統計改革プラン」（案）について」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「資料 2 国土交通省統計改革プラン～開かれ、使われ、改善し続ける統計へ～(案)」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「参考資料 公的統計の総合的品質向上に向けて（建議）概要（総務省統計委員会）」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「建設工事受注動態統計調査の不適切処理に係る遡及改定について」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「今般、「建設工事受注動態統計調査の不適切処理に係る遡及改定に関する検討会議」の報」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「告書（5 月 13 日取りまとめ）で決定された方法に基づき、建設工事受注動態統計調査及び」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「建設総合統計の推計値を算出し、その数値を政府統計の総合窓口「e-Stat」に公表しまし」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「「建設工事受注動態統計調査の不適切処理に係る遡及改定に関する検討会議」におい」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「て決定された方法に基づいて、以下の期間における建設工事受注動態統計調査及び建設」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「訂正した数値は、政府統計の総合窓口「e-Stat」に掲載しています」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「・建設工事受注動態統計調査（e-Stat）」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「※令和 4年 4 月分及び同年 5 月分の建設工事受注動態統計調査については、遡及改定の対象ではあ」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
+  - 「第2 検査の結果 | 公的統計の整備に関する会計検査の結果について | 検査要請 | 会計検査院」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「公的統計の整備に関する会計検査の結果について 目次」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「公的統計の整備に関する会計検査の結果について」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「1 公的統計の整備に関する業務の実施体制」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「（1）各府省等及び統計センターにおける業務の実施体制」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「各府省等は、法に基づく公的統計の作成・提供、統計調査及び統計情報処理に関する理論又は技術の研究その他統計の作成を円滑にする目的をもって行うなどの業務（以下「統計業務」という」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「）を主に担当する部局（以下「統計主管部局」という」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「）において、基幹統計を作成したり、当該府省等内の統計業務の管理を行ったりなどしている」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「また、個別の行政ニーズに直結する統計については、当該行政の担当部署が作成するなどしている」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「30年度には統計改革の推進に必要な体制の整備等のために、内閣府等3府省の人員が増員されるなどしている」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「統計業務を本務とする職員 統計業務を専担とする職員又は統計業務と統計業務以外の業務とを兼務する職員のうち統計業務を本務とする職員（統計調査員、非常勤職員及び臨時職員を除く」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「図表2-1-1 統計従事職員の配置状況（平成24年度～令和元年度）」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「また、統計従事職員が配置されていない外務省、環境省及び防衛省は除いている」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「注（3） 「基幹統計数」欄は令和2年3月末現在の状況であり、複数府省が共管している2統計を除いている」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「主な府省等における統計主管部局の設置状況等をみると、次のとおり、所管する統計、統計調査の規模や内容、さらに、調査を地方公共団体が行うか、地方支分部局が行うかなどにより、異なる状況となっている」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
 - 失敗・落とし穴：
+  - 「しかし、令和2年10月末に厚生労働省に対して、3府県が行った全数調査の結果が適正に集計結果に反映されているか確認したところ、同省は、「500人以上規模の事業所」について全数調査とする取扱いに戻した後、全ての調査票を回収していたのに、3府県の79事業所に係る調査票を集計に含めておらず、集計誤りが生じていたことが判明した」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「のとおり、点検検証部会において「数値の誤りも利用上の支障も生じない場合」（Ⅰ）又は「数値の誤りは生じていないが、利用上の支障を来す場合」（Ⅱ）に分類されている「公表期日の遅延」等の態様が多くを占めていた」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「に示した態様のうち、「利用上重大な影響が生じると考えられる数値の誤り」（Ⅳ）に分類されている「承認された調査計画や対外的な説明内容に照らして、実際の調査方法、復元推計の実施状況に問題がある」の態様は、国が交付する給付金等の金額の算定根拠として直接的に用いられている毎勤調査の1統計調査のみとなっていた」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「のとおり、点検検証部会において、前記のとおり「数値の誤りも利用上の支障も生じない場合」（Ⅰ）等に分類されている「公表遅延」等の態様が多数を占めていて、基幹統計調査と異なり、「利用上重大な影響が生じると考えられる数値の誤り」（Ⅱ）に該当するものはなかった」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「この1統計調査は、平成30年調査で調査終了となった環境省所管の環境にやさしい企業行動調査であり、数値誤りは訂正済みである」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「これらの統計分析審査官は、各府省等に派遣されて常駐し、集計結果の公表前の分析的審査、公表済みの統計の点検や誤りの是正、調査設計変更時の影響分析・補正手段の検討、誤りが発覚した事案への対応や再発防止策の検討等を行うとしていた」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
   - 「で見つかった誤りについても併せて訂正を行いました」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
   - 「※注１：以下の誤りについて、併せて訂正を行っています」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
   - 「・ 令和３年４月分の下請け受注高における事業者からの報告誤り」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
@@ -16597,28 +16672,22 @@
   - 「れなかったうえ、誤りが発見された後にも、その事実を公表しなかった」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
   - 「また、オープン化によって衆目によるチェック・気付きを集めることは、統計の誤り」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
   - 「誤りを早期に発見するためのチェック手法を徹底するとともに、誤りに関する」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「疑義及び誤りを発見した場合には、令和２年９月策定の「公表数値の誤りに」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「関する疑義及び誤り発見後の対応について」に則って対応するよう、改めて」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「統計改善プラットフォームは、誤りの疑義についての相談窓口機能を担うも」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「統計専門家の参画を得て、「統計品質改善会議」を設置し、統計の誤り・そ」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「誤りの未然防止やデータの保存管理の効率性の観点からも、積極的に統計業」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「５ 誤りの発見・発生時の適切対処の徹底」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
 - 実例：
-  - 「（１）建設工事受注動態統計調査の遡及改定の結果について」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「資料 1 遡及改定の結果（概要）」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「１．結果の概要」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「第３章 所管統計の点検結果概要」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「第３章 所管統計の点検結果概要 ......................................................................... 8」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「（５）内閣府から依頼があった基幹統計調査の文書管理に関する点検結果 ........... 9」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「・ 建設工事受注動態統計調査の遡及改定の結果について」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「等、公文書管理法の規定が遵守されていない事例が認められた」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「これらを受け、国土交通省所管の９つの基幹統計について点検を行った結果の」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「（５）内閣府から依頼があった基幹統計調査の文書管理に関する点検結果」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「物量（移入量）に、差異が生じているケースがある」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「物量の合計はほぼ合致しているが、例えば、Ａ港からＢ港に到着するまでの」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「今般の一連の不適切処理事案の原因と、所管統計の点検結果をもとに、国土」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「状況を把握し、共通課題の解決や好事例の横展開をする等、横断的に改善を」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
-  - 「総務省は、点検・診断結果も踏まえ、 「統計作成ガイドブック」を策定」（https://www.mlit.go.jp/sogoseisaku/jouhouka/content/001752039.pdf）
+  - 「第2 検査の結果 | 公的統計の整備に関する会計検査の結果について | 検査要請 | 会計検査院」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「公的統計の整備に関する会計検査の結果について 目次」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「第2 検査の結果」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「公的統計の整備に関する会計検査の結果について」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「統計センターが製表を行う統計調査については、社会・経済情勢に対応した統計データを迅速かつ的確に作成するために、総務省が定める基準に沿って、期限までに製表結果を作成し総務省に提出することとなっている」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「そして、27年度から令和元年度までの国の統計予算を基にするなどして、会計検査院において各府省等から改めて調書を徴して統計事業に係る予算を集計した結果は第1の3（1）オのとおりである」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「すなわち、人事院が毎年公表している国家公務員給与等実態調査（業務統計）の結果を基に単価を算出し、これに上記の年度別の統計従事職員数を乗じると、令和元年度で132億余円となる（平成27年度から令和元年度までの統計従事職員に係る給与等の試算額については」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「検査の結果、」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「このように、調査計画に定められている調査周期と異なる調査周期の調査票の情報を提出時点の調査票の情報に合算して同じ調査周期の調査結果とする集計方法では、実態を示すことができないことから、作成される調査結果は精度が低いものになっていると思料された」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「上記について事例を示すと、次のとおりである」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「＜事例＞ 調査計画に定められていない郵送により調査票の提出を受けていたもの（労働力調査）」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「総務省は、国民の就業及び不就業の状態を明らかにするための基礎資料を得ることを目的として、労働力調査を実施し、その結果に基づき労働力統計を作成している」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「上記検査の結果等について、前記の4府省に対して見解を徴したところ、総務省は、賃金構造調査のように調査計画と異なる調査方法により調査票の配布及び回収を行っていたものとは異なり、調査票の配布については統計調査員が実施しており調査計画を遵守していることから、調査計画の変更までは要しないとしていた」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「上記の状況を踏まえ、総務省政策統括官においては、調査計画と異なる調査方法により調査を行っている実態が常態化していないか、今後、各府省等が実施する統計調査について、調査方法等の実態把握を行い、調査計画の変更又は調査方法等の見直しが想定されるなどの事態が見受けられた場合には、その結果を踏まえ、適正化に努める必要がある」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
+  - 「「標本調査」 調査の対象全体の中から一部を抽出して、この抽出した部分のみ調査し、その結果から全体について値を推定しようとする調査」（https://report.jbaudit.go.jp/org/r02/YOUSEI5/2020-r02-Y5020-0.htm）
 
 ## 掲載された年率・CAGRの算出方法の確かめ方（端点の複利・平均・回帰・期間の区切り）（how to verify reported CAGR annual growth rate calculation method endpoints）
 - 文脈：数字の点検

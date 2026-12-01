@@ -1,0 +1,276 @@
+{
+ "name": "株式会社ケイテイエフ",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T18:01:11.170579+00:00",
+ "official_url": "http://www.kyoto-ktf.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "設備紹介 – 株式会社ケイテイエフ — タレパン (タレットパンチプレスでの加工)→レーザー加工→タップ加工を行った後、再び倉庫に収めるといった一連の作業を自動処理化し、多品種・小ロットはもちろん、生産量が多い場合にもその効果を発揮するシステムが取り入れられています。",
+    "url": "https://kyoto-ktf.jp/equipment/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ケイテイエフ – 最先端設備と熟練の技術者が集う精密板金加工... — 株式会社ケイテイエフ – 最先端設備と熟練の技術者が集う精密板金加工メーカー",
+    "url": "https://kyoto-ktf.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ケイテイエフの製品・サービス一覧｜イプロスものづくり — Jul 18, 2013 · ケイテイエフ の製品・サービス一覧です。 最先端の設備と熟練した技術者たちが集う精密板金加工メーカーKTF 株式会社ケイテイエフでは、精密板金加工を始め、照明器具・医療用器具などの各種産業用工作機器の製造を行っております。",
+    "url": "https://mono.ipros.com/company/detail/2034801/category/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 – 株式会社ケイテイエフ — 会社名：株式会社ケイテイエフ・代表取締役社長：奥田忠男・設立：平成4年・資本金：3,000万円",
+    "url": "https://kyoto-ktf.jp/company/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 – 株式会社ケイテイエフ — Think Basic（原点思考） 株式会社ケイテイエフは、創業当初より常に最先端の設備を導入し続け、 コスト・納期・品質ともにお客様のご要望にお応えできるように精進してきました。",
+    "url": "https://kyoto-ktf.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ケイテイエフ（京都府）の会社概要 | Compalyze — 事業概要 株式会社ケイテイエフは、京都府に本社を置く精密板金加工および製缶加工メーカーです。 同社は、0.5mmの薄板から厚板まで、多品種少量生産から量産品、試作品まで幅広い顧客ニーズに対応しています。",
+    "url": "https://compalyze.co.jp/company/4130001038378",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ケイテイエフの会社概要・製品情報 | Metoree株式会社ケイテイエフの会社概要・求人情報【2026年時点】| SalesNow ...株式会社ケイテイエフ（京都府亀岡市） 概要 - 企業情報株式会社ケイテイエフ（金属製品製造業） — 会社概要 株式会社ケイテイエフは、1992年に設立された精密板金・製缶加工を行うメーカーです。 抜き加工、曲げ加工、溶接といった板金加工事業のほか、高速道路照明、制御盤、半導体液晶部品、鉄道車両関係部品等の製作、組立も行っています。 Sep 18, 2026 · 株式会社ケイテイエフの会社概要・法人情報。 求人情報も確認できます。 所在地は京都府城陽市、正社員規模（推定）は約56名。 SalesNow DBで企業データを無料で確認。 会社法人等番号は、法務省（オンライン登記情報検索サービス）で確認できます。 会社法人等番号は登記所が指定する識別番号",
+    "url": "https://metoree.com/companies/46901/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ケイテイエフの会社概要・求人情報【2026年時点】| SalesNow ... — Sep 18, 2026 · 株式会社ケイテイエフの会社概要・法人情報。 求人情報も確認できます。 所在地は京都府城陽市、正社員規模（推定）は約56名。 SalesNow DBで企業データを無料で確認。",
+    "url": "https://salesnow.jp/db/companies/jcba91rx4jp56726",
+    "pass": 3
+   },
+   {
+    "quote": "よくあるご質問（FAQ） – 株式会社ケイテイエフ — もちろん、またご要望であれば当社でご用意することも可能です。 その他、ご不明点等がございましたら以下のお問合せフォームよりご連絡ください。 お問い合わせフォームはこちら",
+    "url": "https://kyoto-ktf.jp/contact/qa/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.kyoto-ktf.jp",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://kyoto-ktf.jp/equipment/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.furutaka-netsel.co.jp/utility/elec_26_small-lot",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://kyoto-ktf.jp/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://kyoto-ktf.jp/company/profile/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://kyoto-ktf.jp/company/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://compalyze.co.jp/company/4130001038378",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://kt-inc.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyoto-ktf.jp/contact/qa/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kfc-net.co.jp/contact",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ケイテイエフ 取扱製品 試作 小ロット",
+   "results": [
+    "https://kyoto-ktf.jp/equipment/",
+    "https://www.furutaka-netsel.co.jp/utility/elec_26_small-lot",
+    "https://kyoto-ktf.jp/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://mono.ipros.com/company/detail/2034801/category/",
+    "https://www.norimen.com/item-menu.html",
+    "http://k-tech-art.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ケイテイエフ 会社概要 事業内容",
+   "results": [
+    "https://kyoto-ktf.jp/company/profile/",
+    "https://kyoto-ktf.jp/company/",
+    "https://compalyze.co.jp/company/4130001038378",
+    "https://metoree.com/companies/46901/",
+    "https://salesnow.jp/db/companies/jcba91rx4jp56726",
+    "https://data-link-plus.com/jp/corporation/9130001035924",
+    "https://growth-100-oku.smrj.go.jp/companies/pdf/03853-00.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ケイテイエフ お問い合わせ メール",
+   "results": [
+    "https://kt-inc.jp/contact/",
+    "https://kyoto-ktf.jp/contact/qa/",
+    "https://www.kfc-net.co.jp/contact",
+    "https://www.ktk.gr.jp/contact/",
+    "https://kef.co.jp/contacts",
+    "https://www.kt-holdings.co.jp/お問い合わせ/",
+    "https://norimen.com/script/mailform/otoiawase/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ケイテイエフ",
+   "results": [
+    "https://note.com/tender_plover13/n/n3024a4c2448a",
+    "https://note.com/nekota0513/n/n9f95d052a7d0",
+    "https://note.com/peta1908/n/nec1e1e7922e5",
+    "https://note.com/keibatansho/n/n1cb9f3ede429",
+    "https://note.com/socialunrest/n/ne42ec0deba13",
+    "https://note.com/kt_notice/n/ne88a6646cfba",
+    "https://note.com/kt_notice/n/n74317849cbd3"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ケイテイエフ",
+   "results": [
+    "https://about.x.com/en",
+    "https://x.com/9keity78597",
+    "https://x.com/KIKI_x",
+    "https://x.com/__KeikoKaty__",
+    "https://x.com/ktrttyun",
+    "https://x.com/kaedekatie",
+    "https://x.com/shoujoeros"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ケイテイエフ",
+   "results": [
+    "https://www.linkedin.com/in/kgreifeld",
+    "https://www.linkedin.com/pub/dir/ケイテイ/コウ",
+    "https://jp.linkedin.com/company/株式会社ケイティ・ジャパン",
+    "https://uk.linkedin.com/in/katie-stephens-84b62913",
+    "https://za.linkedin.com/company/mibfa",
+    "https://jp.linkedin.com/company/kmf-co-jp",
+    "https://uk.linkedin.com/in/charis-hickey-23808818"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ケイテイエフ",
+   "results": [
+    "https://www.facebook.com/pages/株式会社ケイティエフ/1079746911885000/",
+    "https://www.facebook.com/katieford10.11/",
+    "https://www.facebook.com/株式会社ケイティエフ-116351836422480/",
+    "https://www.facebook.com/transpersonal.co.jp/",
+    "https://www.facebook.com/p/株式会社ケイエムテイ-61551639907437/",
+    "https://www.facebook.com/p/株式会社ケイアンドエフオフィス-100037905972034/",
+    "https://www.facebook.com/p/株式会社ケイティー-100063489733128/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ケイテイエフ note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://kyoto-ktf.jp/company/profile/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://kyoto-ktf.jp/company/history/",
+    "https://jobtalk.jp/companies/152006/answers?question_codes=president"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ケイテイエフ X 投稿",
+   "results": [
+    "https://kyoto-ktf.jp/",
+    "https://www.youtube.com/@株式会社ケイテイエフ",
+    "https://www.youtube.com/watch?v=X0fXYM7kG48",
+    "https://kyoto-ktf.jp/company/",
+    "https://x.com/KIKI_x",
+    "https://x.com/shoujoeros",
+    "https://tfcorp.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "取扱製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "製品分野": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）"
+ }
+}

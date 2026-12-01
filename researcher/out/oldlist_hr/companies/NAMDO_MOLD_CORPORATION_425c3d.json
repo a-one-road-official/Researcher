@@ -1,0 +1,539 @@
+{
+ "name": "NAMDO MOLD CORPORATION.",
+ "aliases": [],
+ "context": "旧営業リスト｜Carbon/CNT/Composite｜未接触",
+ "researched_at": "2026-12-01T17:30:50.377397+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {},
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "http://www.ndmold.co.kr/v2/eng/main.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.toyoda-gosei.com/news/details.php?id=447",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nagatsu.co.jp/en/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.matsuurausa.com/injection-mold-autodesk/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nagatsu.co.jp/en/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mold.co.jp/eng/company/list.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jdmia.or.jp/japanbrand/detailpage.php?C_ID=160",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lydiagong2009.en.made-in-china.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.ndmold.co.kr/v2/eng/main.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://en.daido-chem.co.jp/seikei/injection.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sayama-mold.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nagatsu.co.jp/en/production-system/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crescentind.com/case-studies-crescent-industries",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://icomold.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mold-craft.com/experience-overview/injection-mold-manufacture-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mack.com/markets/industrial/consumer-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.ndmold.co.kr/v2/eng/main.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mycompanyworks.com/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wayfront.com/features/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.ndmold.co.kr/v2/eng/main.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dealroom.co/news/140035-namdo-market-raises-4m-series-a-to-scale-its-wholesale-market-os/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dodsoco.ogc.osd.mil/Portals/102/Documents/Conflicts/2024%2025K%20FY2023.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.brookings.edu/wp-content/uploads/2017/04/CEQ-Handbook-2022-Vol2.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "NAMDO MOLD CORPORATION.",
+   "results": [
+    "http://www.ndmold.co.kr/v2/eng/main.php",
+    "https://ndmold.en.ec21.com/",
+    "https://www.dyntool.com/",
+    "https://www.dme.net/",
+    "https://www.kenmold.com/",
+    "https://www.nypromold.com/",
+    "https://icomold.com/",
+    "https://www.mincogroup.com/",
+    "https://thacoindustries.com/en/affiliates/mold-company/",
+    "http://www.ndmold.co.kr/Forest/html/eng/index.htm?PID=0102"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "株式会社NAMDO MOLD CORPORATION.",
+   "results": [
+    "http://www.ndmold.co.kr/v2/eng/main.php",
+    "http://www.ndmold.co.kr/v2/jap/sub.php?PID=0503&action=Read&idx=101",
+    "https://www.scribd.com/document/416421230/ghhjgh",
+    "http://www.ndmold.co.kr/",
+    "https://app.biopharmiq.com/company-lists/small-molecule-pharmaceuticals",
+    "http://www.vistaps.com/byindustry.pdf",
+    "https://www.scribd.com/document/551785354/byprovince",
+    "http://www.vistaps.com/byprovince.pdf",
+    "http://www.ndmold.co.kr/Forest/html/eng/index.htm?PID=0102",
+    "https://www.emis.com/php/company-profile/KR/Namdo_Mold_CorporationLtd_en_4269819.html"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "NAMDO MOLD CORPORATION. 株式会社",
+   "results": [
+    "http://www.ndmold.co.kr/v2/eng/main.php",
+    "https://nagatsu.co.jp/en/company/",
+    "http://www.mold.co.jp/eng/company/group.htm",
+    "https://thacoindustries.com/en/affiliates/mold-company/",
+    "http://en.npmold-tech.com/",
+    "http://www.ndht.kr/company/history.php",
+    "http://namdoengineering.co.kr/",
+    "http://namdo-bs.co.kr/index_en.php",
+    "https://www.tmw-integral.com/company-network.html",
+    "http://www.ndmold.co.kr/Forest/html/eng/index.htm?PID=0102"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ＮＡＭＤＯ　ＭＯＬＤ　ＣＯＲＰＯＲＡＴＩＯＮ．",
+   "results": [
+    "http://www.ndmold.co.kr/v2/eng/main.php",
+    "http://www.ndmold.co.kr/Forest/html/eng/index.htm?PID=0102",
+    "https://ndmold.en.ec21.com/",
+    "https://ndmold21.tradekorea.com/",
+    "http://www.ndmold.co.kr/v2/eng/sub.php?PID=0101",
+    "https://sg.kompass.com/c/namdo-mold-factory-2-co-ltd/kr069995/",
+    "http://www.ndmold.co.kr/Forest/html/eng/index.htm?PID=0204",
+    "https://www.volza.com/company-profile/namdo-mold-corp-11525523/export/",
+    "https://panjiva.com/Namdo-Mold-Co-Ltd/3702200",
+    "https://www.emis.com/php/company-profile/KR/Namdo_Mold_CorporationLtd_en_4269819.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "NAMDOMOLDCORPORATION.",
+   "results": [
+    "http://www.ndmold.co.kr/v2/eng/main.php",
+    "https://strongmancorporation.com/",
+    "https://www.namcor.us/contact",
+    "https://namcnational.org/",
+    "https://nadc1.com/news.html",
+    "https://www.linkedin.com/company/mammothcorporation",
+    "https://www.namctristate.org/about-us",
+    "https://domno.com/en-us/pages/about-us?srsltid=AY6E962FeSoMcaLysMWkFuvuCBTyaeJ079N_xaijn784GilluVBa4q8W",
+    "https://www.namcnorcal.org/legacy",
+    "http://ndmold.co.kr/Forest/html/eng/index.htm?PID=0101"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "NAMDO MOLD CORPORATION. Japan",
+   "results": [
+    "http://www.ndmold.co.kr/v2/eng/main.php",
+    "http://en.daido-chem.co.jp/seikei/injection.html",
+    "https://sayama-mold.com/",
+    "https://nagatsu.co.jp/en/production-system/",
+    "https://www.daiho-gr.co.jp/english/business/mold.html",
+    "https://kanto-seisakusyo.jp/en/concept/global/",
+    "https://www.af.co.th/affiliated-companies",
+    "https://www.npr-riken.co.jp/en/business/mim/",
+    "https://ndmold.en.ec21.com/",
+    "http://www.ndmold.co.kr/Forest/html/eng/index.htm?PID=0102"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "NAMDO MOLD CORPORATION. 日本",
+   "results": [
+    "http://www.ndmold.co.kr/v2/eng/main.php",
+    "https://nagatsu.co.jp/en/company/",
+    "https://www.jdmia.or.jp/japanbrand/companylist.php",
+    "https://www.mold.co.jp/eng/",
+    "http://www.nitto-p.co.jp/english/products_mold.html",
+    "http://intermold.jp/2012/english/nikkin/",
+    "https://www.globalspec.com/local/3064/C_JP",
+    "https://nipponpulpmold.com/jp/company/",
+    "https://kanto-seisakusyo.jp/en/concept/global/",
+    "https://ja.wikipedia.org/wiki/日本モウルド工業"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "NAMDO MOLD CORPORATION. K.K.",
+   "results": [
+    "http://www.ndmold.co.kr/v2/eng/main.php",
+    "http://usa.kk-mold.com/",
+    "https://www.kenmold.com/",
+    "https://nagatsu.co.jp/en/",
+    "http://www.kumdomold.com/",
+    "https://thacoindustries.com/en/affiliates/mold-company/",
+    "https://www.af.co.th/affiliated-companies",
+    "https://www.mold.co.jp/eng/",
+    "http://meihouks.com/en/company.html",
+    "http://www.ndmold.co.kr/Forest/html/eng/index.htm?PID=0102"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "NAMDO MOLD CORPORATION. 日本 導入",
+   "results": [
+    "http://www.ndmold.co.kr/v2/eng/main.php",
+    "https://www.toyoda-gosei.com/news/details.php?id=447",
+    "https://nagatsu.co.jp/en/company/",
+    "https://www.matsuurausa.com/injection-mold-autodesk/",
+    "https://www.mold.co.jp/eng/",
+    "https://www.plasticstoday.com/automotive-mobility/japanese-firms-debut-in-mold-coating-for-auto-parts",
+    "https://kr.linkedin.com/in/kevin-ko-73782988",
+    "https://www.youtube.com/watch?v=Y88aGgsfUxc&vl=ja",
+    "https://www.nttd-es.co.jp/magazine/backnumber/no70/no70-mmi.html",
+    "http://ndmold.co.kr/Forest/html/eng/index.htm?PID=0101"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "NAMDO MOLD CORPORATION. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://nagatsu.co.jp/en/company/",
+    "http://www.mold.co.jp/eng/company/list.htm",
+    "https://www.jdmia.or.jp/japanbrand/detailpage.php?C_ID=160",
+    "https://lydiagong2009.en.made-in-china.com/",
+    "http://www.nittamold.com/",
+    "https://mold-tech.jp/company/",
+    "https://www.hondalex.co.jp/vmmp/about/index.html",
+    "https://www.naniwamold-japan.com/products/",
+    "https://www.naomoto.com/english/company.html",
+    "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "NAMDO MOLD CORPORATION. Japan",
+   "results": [
+    "http://www.ndmold.co.kr/v2/eng/main.php",
+    "http://en.daido-chem.co.jp/seikei/injection.html",
+    "https://sayama-mold.com/",
+    "https://nagatsu.co.jp/en/production-system/",
+    "https://www.daiho-gr.co.jp/english/business/mold.html",
+    "https://kanto-seisakusyo.jp/en/concept/global/",
+    "https://www.af.co.th/affiliated-companies",
+    "https://www.npr-riken.co.jp/en/business/mim/",
+    "http://www.sanyo-ssc.co.jp/en/",
+    "http://www.ndmold.co.kr/Forest/html/eng/index.htm?PID=0102"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "NAMDO MOLD CORPORATION. manufacturing customer case study",
+   "results": [
+    "https://www.crescentind.com/case-studies-crescent-industries",
+    "https://icomold.com/case-studies/",
+    "https://mold-craft.com/experience-overview/injection-mold-manufacture-case-studies/",
+    "https://www.mack.com/markets/industrial/consumer-case-studies/",
+    "https://www.visioneng.us/resources-uk/case-studies/injection-moulding-how-to-acheive-accurate-and-repeatable-quality-control-results/",
+    "https://nanomoldcoating.com/case-studies/",
+    "https://advantechplastics.com/case-studies/",
+    "https://novationindustries.com/news/case-studies/",
+    "https://www.xometry.com/resources/case-studies/",
+    "http://www.ndmold.co.kr/v2/eng/main.php"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "NAMDO MOLD CORPORATION. white label OR reseller OR partner program",
+   "results": [
+    "http://www.ndmold.co.kr/v2/eng/main.php",
+    "https://www.mycompanyworks.com/reseller",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://wayfront.com/features/resellers",
+    "https://webinone.com/reseller-program",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://intandem.vcita.com/partner-program",
+    "https://www.youtube.com/watch?v=K5irRmNExp4",
+    "https://eco-fyle.com/white-label-reseller-partner-program/",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "NAMDO MOLD CORPORATION. founded funding employees revenue",
+   "results": [
+    "http://www.ndmold.co.kr/v2/eng/main.php",
+    "https://dealroom.co/news/140035-namdo-market-raises-4m-series-a-to-scale-its-wholesale-market-os/",
+    "https://dodsoco.ogc.osd.mil/Portals/102/Documents/Conflicts/2024%2025K%20FY2023.pdf",
+    "https://www.brookings.edu/wp-content/uploads/2017/04/CEQ-Handbook-2022-Vol2.pdf",
+    "https://www.naco.org/sites/default/files/documents/CNews_Aug5_2013.pdf",
+    "https://tile.loc.gov/storage-services/master/frd/frdcstdy/no/northkoreacountr00word/northkoreacountr00word.pdf",
+    "https://www.facebook.com/groups/allon4implants/posts/1479608667088764/",
+    "https://www.sec.gov/Archives/edgar/data/1330969/000119312506260675/d424b3.htm",
+    "https://openknowledge.worldbank.org/server/api/core/bitstreams/5a762341-afda-5ca4-883d-61c00b92c77e/content",
+    "https://www.zoominfo.com/c/namdo-mold-corp/480445738"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com NAMDO MOLD CORPORATION.",
+   "results": [
+    "https://note.com/earth_corp/n/n85f39edb97d0?hl=en",
+    "https://note.com/fab_kanano",
+    "https://note.com/terrakei07",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/hirokimiyano",
+    "https://note.com/unmetempathy0111/n/nc00e8abad42a",
+    "https://note.com/gusaoyukkuri/n/na20719adee3f"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com NAMDO MOLD CORPORATION.",
+   "results": [
+    "https://x.com/Namdoo6",
+    "https://x.com/Namdo1434026",
+    "https://jf.x.com/images/media-preview/2123977952945930714",
+    "https://about.x.com/en",
+    "https://x.com/Namdo_gameign",
+    "https://x.com/moldcorporation",
+    "https://x.com/Namsake05/status/2107559508805627990"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com NAMDO MOLD CORPORATION.",
+   "results": [
+    "https://kr.linkedin.com/in/kevin-ko-73782988",
+    "https://th.linkedin.com/in/sunghwan-kim-50252012a",
+    "https://se.linkedin.com/in/mathilda-rasmusson-a48994261",
+    "https://www.linkedin.com/in/namdo-kim-4ba86011",
+    "https://www.linkedin.com/pub/dir/Namdo/+",
+    "https://ca.linkedin.com/in/namdo1",
+    "https://kr.linkedin.com/in/cecille-ha-777649126",
+    "https://ca.linkedin.com/jobs/namdo-mold-co-ltd-linkedin-jobs-greater-calgary-metropolitan-area",
+    "https://in.linkedin.com/company/phoenix-moulds"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com NAMDO MOLD CORPORATION.",
+   "results": [
+    "https://www.facebook.com/groups/FestusAndCrystalCityCuriosities/posts/4230314850571284/",
+    "https://www.facebook.com/Namdo-Mold-1637886743208130/",
+    "https://www.facebook.com/NAMDO-SAMSUNG-INJECTION-MOLD-144756282233456/",
+    "https://www.facebook.com/namdomarine/",
+    "https://www.facebook.com/namdo2102/",
+    "https://www.facebook.com/THESANGACORP/",
+    "https://www.facebook.com/namdo0707/",
+    "https://www.facebook.com/NamDo1989/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "NAMDO MOLD CORPORATION. note 社長",
+   "results": [
+    "http://www.ndmold.co.kr/v2/eng/main.php",
+    "https://sanko-mold.vn/en/about-us-en/message-from-the-ceo-en/",
+    "https://www.youtube.com/watch?v=Y88aGgsfUxc&vl=ja",
+    "https://sayama-mold.com/",
+    "https://www.cgsys.co.jp/en/products/case_study.html",
+    "https://daytech.info/reason/prototype-mold/",
+    "https://www.daiho-gr.co.jp/english/business/mold.html",
+    "https://www.hanyangmold.co.kr/en",
+    "https://www.mold.co.jp/eng/",
+    "http://www.ndmold.co.kr/Forest/html/eng/index.htm?PID=0102"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "NAMDO MOLD CORPORATION. X 投稿",
+   "results": [
+    "https://x.com/nippon_steel_/following",
+    "https://info.ornl.gov/sites/publications/Files/Pub209574.pdf",
+    "https://internet.watch.impress.co.jp/docs/yajiuma/2072344.html",
+    "https://gigazine.net/news/20250202-x-expands-lawsuit-boycott-lego-nestle-pinterest/",
+    "https://toyokeizai.net/articles/-/831411?display=b",
+    "https://note.com/munou_ac/n/neb16fc2a8c3e",
+    "https://twitter.com/search?q=M&E+CONTRACTING+LIMITED",
+    "https://x.com/naghon_sanseido/status/1731194178888249495",
+    "https://www.reddit.com/r/EB2_NIW/comments/1mk7kue/chinese_agents_are_attacking_reputable_us_niw_law/?tl=ja"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

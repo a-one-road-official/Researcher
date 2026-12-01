@@ -1,0 +1,409 @@
+{
+ "name": "株式会社アスネック",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T17:45:47.169341+00:00",
+ "official_url": "http://www.asnek.com",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　　藤田　裕",
+    "url": "https://www.asnek.com/company.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "〒615-0905 京都府京都市右京区梅津石灘町13-1　ベル・ドミール石灘002F TEL. 075-313-3660 FAX. 075-313-3621",
+    "url": "https://www.asnek.com/company.html",
+    "pass": 1
+   },
+   {
+    "label": "本社",
+    "value": "〒615-0905　京都府京都市右京区梅津石灘町13-1　ベル・ドミール石灘002F",
+    "url": "https://www.asnek.com/access.html",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "京都府京都市西京区 西院東今田町10-4メゾンド六角2F",
+    "url": "https://www.kibanavi.com/company/asnek.html",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "プリント基板事業 検査加工 基板材料販売 プリント基板設計 プリント基板製作 基板実装 実装後の加工 カーボン事業 カーボン加工 カーボン試作品製造 カーボン部材販売",
+    "url": "https://www.asnek.com/company.html",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先（順不同）",
+    "value": "シライ電子工業株式会社 グロリヤ電子工業株式会社 株式会社鴻進テック テクノ電子株式会社 近藤電子株式会社 積水樹脂株式会社 他、業務請負検査業務として契約会社数社あり",
+    "url": "https://www.asnek.com/company.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "また、時間との戦いでもある製品開発において、希望するプリント基板をすぐに納品できることは、貴社の競争力の向上を図り、しいては業績の向上に繋がります",
+    "url": "https://www.asnek.com/",
+    "pass": 1
+   },
+   {
+    "quote": "アスネックは小回りの良さを活かし、短期間で高品質な製品を納品できるのがポイントです",
+    "url": "https://www.kibanavi.com/company/asnek.html",
+    "pass": 3
+   },
+   {
+    "quote": "プリント基板のスピーディーな用意ができるアスネックに基板試作を依頼すれば、製品開発力・生産性・競争力アップに繋がること間違いありません",
+    "url": "https://www.kibanavi.com/company/asnek.html",
+    "pass": 3
+   },
+   {
+    "quote": "製品トラブルを原因とした生産性の低下などのリスクを未然に防ぐこと",
+    "url": "https://www.kibanavi.com/company/asnek.html",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "高密度な多層プリント基板の製造・高品質なビルドアップ基板の製造・小ロットからの依頼もOK",
+    "url": "https://www.asnek.com/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品に利用したいプリント基板の製造など、小ロットから注文でき、中量産基板まで承っています",
+    "url": "https://www.asnek.com/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "（２）少量の廃水であり、廃水処理設備費の負担などが出来ない",
+    "url": "https://www.asnek.com/img/aclin.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "スピード納品が自慢！「アスネック」のプリント基板試作の特徴とは？",
+    "url": "https://www.kibanavi.com/company/asnek.html",
+    "pass": 3
+   },
+   {
+    "quote": "プリント基板のスピーディーな用意ができるアスネックに基板試作を依頼すれば、製品開発力・生産性・競争力アップに繋がること間違いありません",
+    "url": "https://www.kibanavi.com/company/asnek.html",
+    "pass": 3
+   },
+   {
+    "quote": "基板試作だけでなく中量産の注文の場合でも、素早い納品を受け付けているほか、小ロットからの注文も可能です",
+    "url": "https://www.kibanavi.com/company/asnek.html",
+    "pass": 3
+   },
+   {
+    "quote": "基板試作でおすすめの会社3選を見る",
+    "url": "https://www.kibanavi.com/company/asnek.html",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "弊社へのお問い合わせの中でも、ビルドアップ基板の製造が可能かどうかというご質問が多くなってきています",
+    "url": "https://www.asnek.com/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社アスネック | プリント基板（PCB）の製造でお困りでしたら、... — 高密度な多層プリント基板の製造・高品質なビルドアップ基板の製造・小ロットからの依頼もOK。 プリント基板の試作品製造に最適です。 設計から承ることにより超短納期を実現しています。",
+    "url": "http://www.asnek.com/",
+    "pass": 3
+   },
+   {
+    "quote": "製品情報 | 株式会社アスネック — 試作品に利用したいプリント基板の製造など、小ロットから注文でき、中量産基板まで承っています。 設計から受けることにより、短納期で納品できる製造工程を整えており、貴社のアイデアをすぐに実際のプリント基板として形にすることができます。",
+    "url": "http://www.asnek.com/product.html",
+    "pass": 3
+   },
+   {
+    "quote": "スピード納品が自慢！「アスネック」のプリント基板試作の特徴とは？プリント基板（PCB）の製造サービス アスネック | イプロスものづくりアスネックの製品・サービス一覧｜イプロスものづくり試作・小ロットでの対応株式会社アスクとは短納期の部品加工屋です — 最短翌日のスピード納品が自慢！ アスネックは小回りの良さを活かし、短期間で高品質な製品を納品できるのがポイントです。地域や作業内容によっては、最短翌日の納品も受け付けています。一般的に3週間程度かかるような注文でも、数日で完成させることが可能です。 プリント基板のスピーディーな用意ができるアスネックに基板試作を依頼すれば、製品開発力・生産性・競争力アップに繋がること間違いありません。また、すぐにでも基板を用意したいなど、緊急の場合にも安心して製作を任せられるでしょう。 検査会社ならではの丁寧な検査 プリント基板の検査をメインに行う会社として",
+    "url": "https://www.kibanavi.com/company/asnek.html",
+    "pass": 3
+   },
+   {
+    "quote": "アスネックの製品・サービス一覧｜イプロスものづくり — Sep 19, 2018 · アスネック の製品・サービス一覧です。 プリント基板（PCB）の製造でお困りでしたら当社にお任せください 株式会社アスネックは、主にプリント基板の製造を行っております。",
+    "url": "https://mono.ipros.com/company/detail/2072509/category/",
+    "pass": 3
+   },
+   {
+    "quote": "プリント基板（PCB）の製造サービス アスネック | イプロスものづくり — 時間との戦いでもある製品開発において、 希望するプリント基板をすぐに納品できることは、 貴社の競争力の向上を図り、しいては業績の向上に繋がります。 ご要望の際はお気軽にお問い合わせください。",
+    "url": "https://mono.ipros.com/product/detail/2000401332/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 | 株式会社アスネック — 株式会社アスネック 代表者 代表取締役 藤田 裕 本社所在地 〒615-0905 京都府京都市右京区梅津石灘町13-1 ベル・ドミール石灘002F TEL. 075-313-3660 FAX. 075-313-3621 資本金 500万円 設立 平成22年4月1日 取引銀行 京都信用金庫 壬生支店 事業内容 プリント基板事業 検査加工",
+    "url": "https://www.asnek.com/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社アスネックの会社概要・製品情報 | MetoreeAsmec,Inc. ／ 会社概要ソフトウェア開発、サーバー・ネットワークシステム構築のアスネット ...会社概要 - 株式会社アスネット会社情報 | アスコネックス株式会社 — 会社概要 株式会社アスネックは、電子基板の材料販売・検査・試作業務を主要業務内容とする製造業企業です。 約20年間、近畿地方にて基板検査などの事業実績を積んだ後、2010年に会社設立を果たしています。 消費者の購買活動にも変化が現れ、これまでITとは縁遠かった産業も、デジタル化、DX化により、人と物とのつながりが始まっております。 この時代の転換期に、アスメック株式会社は自由なベンチャー精神を持って大きな役割を果たす可能性を追求致します。 Mar 10, 2026 · 事業内容 システム開発 インフラ構築 運用保守・評価検証 DX推進窓口 製品情報＆開発実",
+    "url": "https://metoree.com/companies/3173/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社アスネック | プリント基板（PCB）の製造でお困りでしたら、... — 弊社の強みは検査会社として培ってきたノウハウを活かした品質の保証と、中小企業だからこその機動力を活かした、密度の高いプリント基板の製造にあります。 高密度な多層プリント基板の製造・高品質なビルドアップ基板の製造・小ロットからの依頼もOK。",
+    "url": "https://www.asnek.com/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社アスネック — メールでのお問い合わせ セキュリティ対策の一環として、現在メールフォームでのお問い合わせは 閉鎖しております。 まずはお電話にてお問い合わせ下さい。",
+    "url": "http://www.asnek.com/contact2.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社アスネック - Facebook 株式会社アスネック",
+    "url": "https://www.facebook.com/株式会社アスネック-290166234945689/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.asnek.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asnek.com/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asnek.com/product.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asnek.com/technology1.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asnek.com/access.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.asnek.com/img/aclin.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.kibanavi.com/company/asnek.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/3173/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://asmec.co.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://asnet-japan.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://asune.jp/pages/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/株式会社アスネック-290166234945689/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "アスネック 取扱製品 試作 小ロット",
+   "results": [
+    "http://www.asnek.com/",
+    "http://www.asnek.com/product.html",
+    "https://www.kibanavi.com/company/asnek.html",
+    "https://mono.ipros.com/company/detail/2072509/category/",
+    "https://mono.ipros.com/product/detail/2000401332/",
+    "https://denken-ec.com/trial/",
+    "https://www.askk.co.jp/processing/",
+    "https://www.bing.com/aclick?ld=e8GsY3HWMTG3TAob8degzSWzVUCUyxJFoxmX_z9PWiwQsPkZPU0z5ry1xFjsljv6VPE8hfpSIdCn46KjAp6p_lwvEJkgimNXy3x_VfdgiBfPbYAYbKr5nEQ7Ckp9dj6CxWOZHWKd9Fe_BQ31-8r8fZ9nzHI-v7UICtuXvoLOPDcFu9Wcvyw3Nb0d84foWb7YJK2Cb6Kg&u=aHR0cHMlM2ElMmYlMmZ3d3cuYXNzZW1ibHlzb2Z0d2FyZS5jb20lMmZscCUyZmxlZ2FsLWNhc2UtbWFuYWdlbWVudCUzZnV0bV9zb3VyY2UlM2RiaW5nJTI2dXRtX21lZGl1bSUzZHBhaWRfc2VhcmNoJTI2dXRtX2NhbXBhaWduJTNkVlNQJTdjQnJhbmQlN2NVUyU3Y1NlYXJjaCU3Y0RlbW8lMjZ1dG1fY29udGVudCUzZDEzMjI3MTU1MTU2MTM1NzclMjZ1dG1fdGVybSUzZGFzc2VtYmx5JTI1MjBuZW9zJTI2dXRtX2RldmljZSUzZGMlMjZtc2Nsa2lkJTNkNWFkYWNmZGMyYzA5MWIxOWM3YjJhNGQzMmJkZTRiZWM&rlid=5adacfdc2c091b19c7b2a4d32bde4bec",
+    "https://www.bing.com/aclick?ld=e8jdxYF7KdpB4kY2T_aF2-hjVUCUzlZ1RuCEP3FSQajLnME3-SS3PUqhmyv4yet6RDAIANQvWg_edtwqRWYJMRyck6U_QCPX2dmnFqg4NeUXuFHrfITEb4RwgMutRxDEjxQiiyi32UmkybiVZGn5OfpO1DS0czLzBiXzcqQ3P3b3haw6FNIYJgbu_nTA5BoMYhCdgXeA&u=aHR0cHMlM2ElMmYlMmZhbmt0aXZhLmNvbSUyZmhjcCUzZm1zY2xraWQlM2RhODExYzU4MGUzODcxZThhMDA2ZmFlOGZlNDUwMDIyMCUyNnV0bV9zb3VyY2UlM2RiaW5nJTI2dXRtX21lZGl1bSUzZGNwYyUyNnV0bV9jYW1wYWlnbiUzZEFua3RpdmElMjUyMC0lMjUyMENvbXBldGl0aXZlJTI1MjBDb25xdWVzdGluZyUyNnV0bV90ZXJtJTNkaW5sZXh6byUyNTIwdGFyJTI1MjAyMDAlMjZ1dG1fY29udGVudCUzZElubGV4em8&rlid=a811c580e3871e8a006fae8fe4500220",
+    "https://www.bing.com/aclick?ld=e8aHKqTBykqptnVDPU35OQOzVUCUxbu48AL3pMxuqK141-mcC160bMLCdWbZdiV01WEb7m8A38avDHpyF1o4vfE-vAUaxuGb3303oA78Sjrmx6I-Cef5GrAwJOcV5ZquAUM9J60u6yav2WIyqEMZtUlMbIq0XuOYu6DWeCHNmdPoScTrZl6BSt3ZwtdrECmjy764vMZQ&u=aHR0cHMlM2ElMmYlMmZwaXhlbC5ldmVyZXN0dGVjaC5uZXQlMmYzNjUyJTJmY3ElM2Zldl9zaWQlM2QxMCUyNmV2X2xuJTNkYW1wbGlzZXElMjUyMGRlc2lnbmVyJTI2ZXZfbHR4JTNkJTI2ZXZfbHglM2Rrd2QtNzczNzg1NzAyNzU0NjUlM2Fsb2MtMTkwJTI2ZXZfY3J4JTNkNzczNzgzMzM2MzE1MzIlMjZldl9tdCUzZHAlMjZldl9kdmMlM2RjJTI2ZXZfcGh5JTNkMTAyMDU3JTI2ZXZfbG9jJTNkJTI2ZXZfY3glM2Q0NzEzMDM2NTYlMjZldl9heCUzZDEyMzgwNTExODM1NDUwNjglMjZldl9leCUzZCUyNmV2X2VmaWQlM2Q5MjQwOTI1OTc5NjAxNDViMGM2MmY5NTY3ZWI3NjJjOCUzYUclM2FzJTI2dXJsJTNkaHR0cHMlMjUzQSUyNTJGJTI1MkZ3d3cudGhlcm1vZmlzaGVyLmNvbSUyNTJGdXMlMjUyRmVuJTI1MkZob21lJTI1MkZsaWZlLXNjaWVuY2UlMjUyRnNlcXVlbmNpbmclMjUyRm5leHQtZ2VuZXJhdGlvbi1zZXF1ZW5jaW5nJTI1MkZpb24tdG9ycmVudC1uZXh0LWdlbmVyYXRpb24tc2VxdWVuY2luZy13b3JrZmxvdyUyNTJGaW9uLXRvcnJlbnQtbmV4dC1nZW5lcmF0aW9uLXNlcXVlbmNpbmctc2VsZWN0LXRhcmdldHMlMjUyRmFtcGxpc2VxLXRhcmdldC1zZWxlY3Rpb24uaHRtbCUyNTNGY2lkJTI1M0Rjc2RfY2J1X3NidV9yMDFfY29fcGZvLTEwMDRfcGdtLTE2MjRfY29sMDAwMDAwXzBzZV9ibmdfcnNfY2RuX0N1c3RvbS1CcmFuZGVkJTI1MjZlZl9pZCUyNTNEOTI0MDkyNTk3OTYwMTQ1YjBjNjJmOTU2N2ViNzYyYzglMjUzQUclMjUzQXMlMjUyNnNfa3djaWQlMjUzREFMITM2NTIhMTAhNzczNzgzMzM2MzE1MzIhISEhNzczNzg1NzAyNzU0NjUhITQ3MTMwMzY1NiExMjM4MDUxMTgzNTQ1MDY4JTI2bXNjbGtpZCUzZDkyNDA5MjU5Nzk2MDE0NWIwYzYyZjk1NjdlYjc2MmM4&rlid=924092597960145b0c62f9567eb762c8"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "アスネック 会社概要 事業内容",
+   "results": [
+    "https://www.asnek.com/company.html",
+    "https://metoree.com/companies/3173/",
+    "https://asmec.co.jp/company.html",
+    "https://www.asnet.co.jp/company/",
+    "https://www.asnek.com/",
+    "https://www.asnet.co.jp/",
+    "https://asconnex.com/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アスネック お問い合わせ メール",
+   "results": [
+    "http://www.asnek.com/contact2.html",
+    "https://asnet-japan.com/contact/",
+    "https://asune.jp/pages/contact",
+    "https://www.asking.co.jp/contact/",
+    "https://www.sonec-const.co.jp/contact/",
+    "https://asconnex.com/contact/",
+    "https://www.asuken.co.jp/contact/index.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com アスネック",
+   "results": [
+    "https://www.bing.com/aclick?ld=e8YDrGq6d6Ws5G0S0BYqomFDVUCUwnncVSMq9v3QUGLGSOCVGDQH8QCNy2zFwmitQQmIIJl1IR1hERZNgZCD3cPwlW1fBJJBFQbKUrnRan2S1xkG8AFfTnEewhU_DNYc2GeJ8GKdOUlkU1-Bn3u5W3DQqDXaxqweNbChFOcFB-Gp29mil7QcZbmKGEzIaqcCA5_Qi_rw&u=aHR0cHMlM2ElMmYlMmZ3d3cuZXpvaWMuY29tJTJmJTNmdXRtX3Rlcm0lM2Rlem9pYyUyNnV0bV9jYW1wYWlnbiUzZEV6b2ljJTJiTmFtZSUyNnV0bV9zb3VyY2UlM2RiaW5nJTI2dXRtX21lZGl1bSUzZHBwYyUyNmhzYV9hY2MlM2QzNTI3MTY2MTMyJTI2aHNhX2NhbSUzZDE5NDY3OTgzNyUyNmhzYV9ncnAlM2QxMzIxNjEzODg0MDg0MzkyJTI2aHNhX2FkJTNkJTI2aHNhX3NyYyUzZG8lMjZoc2FfdGd0JTNka3dkLTgyNjAxMTcyOTEyNzE1JTNhbG9jLTE5MCUyNmhzYV9rdyUzZGV6b2ljJTI2aHNhX210JTNkcCUyNmhzYV9uZXQlM2RhZHdvcmRzJTI2aHNhX3ZlciUzZDMlMjZtc2Nsa2lkJTNkNmU0MzA2OWY3NWYyMTU5NmM4Yjg2ZDkwN2RlMDFiM2Q&rlid=6e43069f75f21596c8b86d907de01b3d",
+    "https://www.bing.com/aclick?ld=e8GgKbYWt1_k6YQo_Yu1bNcjVUCUzSrVPyWbkHxpqvD4dqLPAHg-DUlucjwygpTQEGFBfvrizGxdv1aUkgNFV3QUzA2dRBZNizw3Xr0d1I2VFD-DLsJoJwtzRutSZv3Sgm15FN8Pi8hJpI4_iJz6Wcxpj_YqyPm1eNYsAPa2mWHWJBfnpM8I5tyHOp5CPEfdjCFqdbYw&u=aHR0cHMlM2ElMmYlMmZyZW1hcmthYmxlLmNvbSUyZiUzZnV0bV9zb3VyY2UlM2RiaW5nJTI2dXRtX21lZGl1bSUzZHBhaWQtc2VhcmNoJTI2dXRtX2NhbXBhaWduJTNkdHQwMS1jbzAxLWRuMDElN2Nnc2UlN2Nwcm9zcCU3Y3B1cmNoYXNlJTdjZ2VuZXJpYy11cyU3YzAyMjQlMjZ1dG1fY29udGVudCUzZHR0MDEtY28wMS1kbjAxJTdjdXMlN2NrZXl3b3JkJTdjZ2VuZXJpYy1leGFjdHNlYXJjaCU3YzAyMjQlMjZ1dG1fdGVybSUzZDQ1ODQ2MTQ2NSUyYzEyNzEwMzcxMDg1NzIwMTAlMmMlMjZtc2Nsa2lkJTNkY2RlMDM0MDg5NGZlMWM5Yjc1MWU1ZjA3OWNlY2MyYzE&rlid=cde0340894fe1c9b751e5f079cecc2c1",
+    "https://www.bing.com/aclick?ld=e8Ndz6_jBVCugrSvPF8fyLdTVUCUzgzdNDvgSTQRxEC087anAnOmcJYfPZbysz_dfBYhrZHF-ThK22_toMLLIo5qxDmbE-7xiMaSKI-XA6fvjUMfOYkrWCGZx8dP9l6nI7EMWYu7BrewRvomTlb8uGxfueO3nQojq5FbnCkbR9otgfCSGrp80wzigYgCpNaxqpU1IGwQ&u=aHR0cHMlM2ElMmYlMmZ3d3cubWVzb25hcnQuY29tJTJmY29sbGVjdGlvbnMlMmZhcnR3b3JrcyUzZnV0bV9zb3VyY2UlM2RiaW5nJTI2dXRtX21lZGl1bSUzZGNwYyUyNnV0bV9jYW1wYWlnbiUzZFNlYXJjaC0lZTUlOTMlODElZTclODklOGMlZTglYWYlOGQtMjYxLjE0JTI2dXRtX2lkJTNkNTIzNzU2NTQ2JTI2dXRtX2NvbnRlbnQlM2QlZTUlOTMlODElZTclODklOGMlZTglYWYlOGQlMjZ1dG1fdGVybSUzZE1lc29uYXJ0JTI2bXNjbGtpZCUzZDFiYmE1NjM5NGQxYjEyNTk4MzA2M2QzNjQ1MDliMzk5&rlid=1bba56394d1b125983063d364509b399",
+    "https://note.com/kydcosales/n/n2936a37989c6",
+    "https://note.com/creat_and/n/n3546efb44cf5",
+    "https://note.com/croquette/n/ncd13e4bcd281",
+    "https://note.com/masamasa_biz/n/n48cf2d371f77",
+    "https://note.com/sydad/n/nac709eb7bad1",
+    "https://note.com/tomap5668/n/na17111bc51bf",
+    "https://note.com/hsroom/n/n594b69af408c"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "site:x.com アスネック",
+   "results": [
+    "https://www.bing.com/aclick?ld=e8_gH83MjrXR_t-3KfhOHuHzVUCUzWHx-xORwETVjL7i5f0idvMRiZpthZRPARNEA4mHwwksG1VAK7jYZX2oeRUrsvknRRcagvLZKnE92jYOXXFkd2c3JABLJ3R5TK4bVm6zTmqTWuuWv9yL7wYQYzSUGn4RdfEWr-nXwD7YWuGNe6JMwfCHAbVqjPO7UDdojZHPnNHA&u=aHR0cHMlM2ElMmYlMmZhZC5kb3VibGVjbGljay5uZXQlMmZzZWFyY2hhZHMlMmZsaW5rJTJmY2xpY2slM2ZsaWQlM2Q0MzcwMDA4Mzc5ODM2NDEzMSUyNmRzX3Nfa3dnaWQlM2Q1ODcwMDAwOTA2NTk5NTY4NCUyNmRzX2FfY2lkJTNkNzU2ODAzNzE1JTI2ZHNfYV9jYWlkJTNkMjM4MjcyMjE1NzMlMjZkc19hX2FnaWQlM2QxOTQxMTYyOTE2MTclMjZkc19hX2xpZCUzZGt3ZC0yNTk2NTY5MSUyNiUyNmRzX2VfYWRpZCUzZDczNDYxNDg0NTI2MjIzJTI2ZHNfZV90YXJnZXRfaWQlM2Rrd2QtNzM0NjE4MzMzNTc4MzklM2Fsb2MtMTkwJTI2JTI2ZHNfZV9uZXR3b3JrJTNkbyUyNmRzX3VybF92JTNkMiUyNmRzX2Rlc3RfdXJsJTNkaHR0cHMlMjUzQSUyNTJGJTI1MkZ3d3cuc3F1YXJlc3BhY2UuY29tJTI1MkZscCUyNTJGY3JlYXRlLWEtd2Vic2l0ZSUyNTNGY2hhbm5lbCUyNTNEcG5iJTI1MjZzdWJjaGFubmVsJTI1M0RiaW5nJTI1MjZjYW1wYWlnbiUyNTNENDU4NTQxMzgzJTI1MjZzdWJjYW1wYWlnbiUyNTNEMTE3NTM4MDE1NDY4ODY3NV9rd2QtNzM0NjE4MzMzNTc4MzklMjUzQWxvYy0xOTBfcCUyNTI2c291cmNlJTI1M0QlMjUyNmdjbGlkJTI1M0Q4NGNkYTVmZGMzNDMxMTU2MGRhNWNlZjJjYjVmMmI3ZiUyNTI2Z2Nsc3JjJTI1M0QzcC5kcyUyNTI2JTI2Z2NsaWQlM2Q4NGNkYTVmZGMzNDMxMTU2MGRhNWNlZjJjYjVmMmI3ZiUyNmdjbHNyYyUzZDNwLmRzJTI2bXNjbGtpZCUzZDg0Y2RhNWZkYzM0MzExNTYwZGE1Y2VmMmNiNWYyYjdmJTI2dXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkY3BjJTI2dXRtX2NhbXBhaWduJTNkcG5iLWJpbmctdXMtZW4tY29yZV93ZWJzaXRlX2dlbmVyYWwtbWl4JTI2dXRtX3Rlcm0lM2RzaXRlJTI2dXRtX2NvbnRlbnQlM2RnZW5lcmFs&rlid=84cda5fdc34311560da5cef2cb5f2b7f",
+    "https://x.com/asuene_inc_",
+    "https://x.com/ASUNE_official",
+    "https://x.com/abokadodoumei/status/2127403176630604112",
+    "https://x.com/genicpress_edit/status/2110521630313324695",
+    "https://x.com/logi_today/status/2109950065716699179",
+    "https://x.com/baffoiw/status/2125169836158500891",
+    "https://x.com/genicpress_edit/status/2117040995665850582"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:linkedin.com アスネック",
+   "results": [
+    "https://www.linkedin.com/posts/novelcameras_asmec-inc-become-our-japanese-agent-since-activity-7399794165393498112-ZhaM",
+    "https://jp.linkedin.com/in/瀧川-正男-6bab1b3a6",
+    "https://jp.linkedin.com/in/隆一-齋藤-398498321",
+    "https://ro.linkedin.com/in/madalina-feraru/en",
+    "https://www.linkedin.com/",
+    "https://ca.linkedin.com/in/tayloralana",
+    "https://uk.linkedin.com/in/charis-hickey-23808818"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com アスネック",
+   "results": [
+    "https://www.bing.com/aclick?ld=e8XmgV1jy5SehExLMICcVUNDVUCUyPFcPIbcjhdNHTsX3ity0I_qGihOZu_zHQHbU5BVPGvFPiFq6PC-2IWcvrSp8hnOKhSMj4kzjA4o2lbWTq8EzDx9x9HpKZqV9hBZWLNpT5sJGQRKus4hcZrYSOiou5P-4a6xtxQTInKEasU0U06tqB5izT8mwNkK_MFBFQzuJfeg&u=aHR0cHMlM2ElMmYlMmZ3d3cuc2hvcGlmeS5jb20lMmZwcGMlMmZpbnN0YWdyYW0tZmFjZWJvb2slM2Z1dG1fbWVkaXVtJTNkY3BjJTI2dXRtX3NvdXJjZSUzZHlhYmluZyUyNmprJTNkZmFjZWJvb2slMjUyMHBhZ2UlMjZ1dG1fc291cmNlJTNkeWFiaW5nJTI2dXRtX21lZGl1bSUzZGNwYyUyNnV0bV9jYW1wYWlnbiUzZFBhaWQlMjUyMFNlYXJjaCUyNTIwLSUyNTIwQmluZyUyNTIwLSUyNTIwVW5pdGVkJTI1MjBTdGF0ZXMlMjUyMC0lMjUyMEZhY2Vib29rJTI1MjAtJTI1MjBFbmdsaXNoJTI2YmluZ2FkZ3JvdXBpZCUzZDEyMzY5NTA4MzM3NDg4MjclMjZiaW5nYWRpZCUzZDc3MzA5NTc1NDU4MjM0JTI2YmluZ2tleXdvcmRpZCUzZDc3MzEwNDY4NDM2OTY4JTI2YmluZ25ldHdvcmslM2RvJTI2Qk9JRCUzZG5vbmUlMjZtc2Nsa2lkJTNkODg0ZWMwOWIxYTQyMWVmNjFhMThhYjk0MTI3ZmM2ZDY&rlid=884ec09b1a421ef61a18ab94127fc6d6",
+    "https://www.facebook.com/株式会社アスネック-290166234945689/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/p/アス-ネックス-100070257556903/",
+    "https://www.facebook.com/asconnex/",
+    "https://www.facebook.com/アスメック株式会社-572979199479031/",
+    "https://www.facebook.com/株式会社アスネックス-101568302338728/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "アスネック note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "http://www.asnek.com/",
+    "https://www.asnek.com/company.html",
+    "https://note.com/bottleneck_ceo",
+    "https://www.bing.com/aclick?ld=e8n0bu7zViHQqTpT-CC6DK4DVUCUzH-2fCrmwR3Bf_TUa-Sb_r9-4NmV0hTnsk6AmD5WyYSWzU9lxdnQdIYdrFYDcm1GVZIitiZh1bzz78OrQdBkGOmJlPp8dBzAk814o2AGjwA1ci_3BGw2QKWyZNnFo_3ISwqy5qkXwJAN_ALzW8LQkLxwXX579unzuhOveyQ-6HAg&u=aHR0cHMlM2ElMmYlMmZ3d3cuYXNzZW1ibHlzb2Z0d2FyZS5jb20lMmZscCUyZmxlZ2FsLWNhc2UtbWFuYWdlbWVudCUzZnV0bV9zb3VyY2UlM2RiaW5nJTI2dXRtX21lZGl1bSUzZHBhaWRfc2VhcmNoJTI2dXRtX2NhbXBhaWduJTNkVlNQJTdjQnJhbmQlN2NVUyU3Y1NlYXJjaCU3Y0RlbW8lMjZ1dG1fY29udGVudCUzZDEzMjI3MTU1MTU2MTM1NzclMjZ1dG1fdGVybSUzZGFzc2VtYmx5JTI1MjBuZW9zJTI2dXRtX2RldmljZSUzZGMlMjZtc2Nsa2lkJTNkZmExOGNmMDRlMGVkMTdmODVmMGNhNDBiZThiNDE5OWI&rlid=fa18cf04e0ed17f85f0ca40be8b4199b"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "アスネック X 投稿",
+   "results": [
+    "http://www.asnek.com/",
+    "https://www.asnek.com/technology.html",
+    "http://www2.wind.ne.jp/asnec/",
+    "https://x.com/asunaki21/status/2127382932100956445",
+    "https://x.com/_incOfficial/status/1861330301135515825",
+    "https://www.youtube.com/watch?v=Nk8QT0a442w",
+    "https://help.x.com/ja/using-x/mentions-and-replies"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部6頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部6頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部6頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部6頁・検索9回）",
+  "製品分野": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部6頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部6頁・検索9回）"
+ }
+}

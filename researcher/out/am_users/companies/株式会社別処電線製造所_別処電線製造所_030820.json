@@ -1,0 +1,405 @@
+{
+ "name": "株式会社別処電線製造所 別処電線製造所",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T17:53:47.798194+00:00",
+ "official_url": "http://www.besho-densen.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "別處 了太郎",
+    "url": "http://www.besho-densen.co.jp/company.php",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "特殊銅撚線・丸編組銅線・平編組銅線の製造販売",
+    "url": "http://www.besho-densen.co.jp/company.php",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "〒567-0878 大阪府茨木市蔵垣内1-2-10",
+    "url": "http://www.besho-densen.co.jp/company.php",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "30名",
+    "url": "https://mono.ipros.com/company/detail/2081571/",
+    "pass": 3
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "トライス株式会社\n加藤金属興業株式会社\n浪江日立化成工業株式会社\n国光カーボン工業株式会社\n株式会社富士カーボン製造所\nオーパック株式会社\nクアーズテック株式会社\n東炭化工株式会社\n東海炭素株式会社\nウシオ電機株式会社\nテンパール工業株式会社\n帝国カーボン工業株式会社\nタツタ電線株式会社\nWashion 共立継器株式会社\n泉州電業株式会社\nミズショー株式会社\n古河エレコム株式会社\n株式会社フジデン\n鐘通株式会社\n双葉電線株式会社\n三愛電機株式会社 (順不同・敬称略)",
+    "url": "https://mono.ipros.com/company/detail/2081571/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "出来るだけ多くの製品にお力添えしたい・・・",
+    "url": "http://www.besho-densen.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様に、時代に、製品に、フレキシブル（柔軟性をもって）に対応させていただきます",
+    "url": "http://www.besho-densen.co.jp/company.php",
+    "pass": 1
+   },
+   {
+    "quote": "人と人との絆が「良い製品」「良いビジネス」を生み出し、「良い未来」を生み出すという基本理念のもと、私たちはこれからも愛される会社を目指していきたいと考えております",
+    "url": "http://www.besho-densen.co.jp/company.php",
+    "pass": 1
+   },
+   {
+    "quote": "製品情報｜株式会社別処電線製造所（BESSHO Wire&Cable）",
+    "url": "http://www.besho-densen.co.jp/products.php",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(4)",
+    "url": "https://mono.ipros.com/company/detail/2081571/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(4)",
+    "url": "https://mono.ipros.com/company/detail/2081571/",
+    "pass": 3
+   },
+   {
+    "quote": "お客様に、時代に、製品に、フレキシブル（柔軟性をもって）に対応します！",
+    "url": "https://mono.ipros.com/company/detail/2081571/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (4)",
+    "url": "https://mono.ipros.com/company/detail/2081571/",
+    "pass": 3
+   },
+   {
+    "quote": "私たちの暮らしをはじめ、産業分野、環境問題解決など、さまざまなシーンで活躍する製品をご紹介します",
+    "url": "https://note.com/mobio_osaka/n/nca3695cd0c80",
+    "pass": 3
+   },
+   {
+    "quote": "このコーナーでは、私たちの暮らしをはじめ、産業分野、環境問題解決など、さまざまなシーンで活躍する製品をご紹介します",
+    "url": "https://note.com/mobio_osaka/n/nca3695cd0c80",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "多品種、小ロット、高品質",
+    "url": "http://www.besho-densen.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "多品種・小ロットが弊社の得意とするところです",
+    "url": "https://mono.ipros.com/company/detail/2081571/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "無酸素軟銅線・裸軟銅線・錫メッキ軟銅線をはじめとし、ニッケルメッキ・アルミ等用途に合わせて様々な材質のものを取り揃えております",
+    "url": "http://www.besho-densen.co.jp/products.php",
+    "pass": 1
+   },
+   {
+    "quote": "その他様々な材質をお客様ニーズに合わせて加工させていただいております",
+    "url": "https://mono.ipros.com/company/detail/2081571/",
+    "pass": 3
+   },
+   {
+    "quote": "チタンなどの特殊素材を使った継手部分の開発などにも取り組んでいる",
+    "url": "https://note.com/mobio_osaka/n/nca3695cd0c80",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "極細線（0.03～0.18m/m）を集束し撚る事で可とう性（柔軟性）屈曲性に優れた導体として、自動車・医療関連など品質が要求される分野で長年使用実績がございます",
+    "url": "http://www.besho-densen.co.jp/products.php",
+    "pass": 1
+   },
+   {
+    "quote": "自動車のカーボンブラシリード線、ブレーカー、アース線などの柔軟性を必要とするところ",
+    "url": "https://note.com/mobio_osaka/n/nca3695cd0c80",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "また、SNS（facebook,instagram)にて情報発信しております",
+    "url": "https://mono.ipros.com/company/detail/2081571/",
+    "pass": 3
+   },
+   {
+    "quote": "instagram:@besshodensen5860",
+    "url": "https://mono.ipros.com/company/detail/2081571/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "私たちの暮らしをはじめ、産業分野、環境問題解決など、さまざまなシ... Jan 15, 2026 · 今回ご紹介する企業はこちら！ 株式会社別処電線製造所 （茨木市蔵垣内1-2-10） TEL 072-624-6001 特殊銅撚線・丸編組銅線・平編組銅線の製造販売を行っています。 水道やガス用のチューブや薄い金属の蛇腹状パイプなど「管」に特化したメーカー。",
+    "url": "https://note.com/mobio_osaka/n/nca3695cd0c80",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "私たちの暮らしをはじめ、産業分野、環境問題解決など、さまざまなシーンで活躍する製品をご紹介します。｜MOBIO（ものづくりビジネスセンター大阪）公式note",
+    "url": "https://note.com/mobio_osaka/n/nca3695cd0c80",
+    "pass": 3
+   },
+   {
+    "quote": "私たちの暮らしをはじめ、産業分野、環境問題解決など、さまざまなシーンで活躍する製品をご紹介します。",
+    "url": "https://note.com/mobio_osaka/n/nca3695cd0c80",
+    "pass": 3
+   },
+   {
+    "quote": "MOBIO（ものづくりビジネスセンター大阪）公式note",
+    "url": "https://note.com/mobio_osaka/n/nca3695cd0c80",
+    "pass": 3
+   },
+   {
+    "quote": "※この記事は、2023年7月に公開された内容です。",
+    "url": "https://note.com/mobio_osaka/n/nca3695cd0c80",
+    "pass": 3
+   },
+   {
+    "quote": "このコーナーでは、私たちの暮らしをはじめ、産業分野、環境問題解決など、さまざまなシーンで活躍する製品をご紹介します。",
+    "url": "https://note.com/mobio_osaka/n/nca3695cd0c80",
+    "pass": 3
+   },
+   {
+    "quote": "特殊銅撚線・丸編組銅線・平編組銅線の製造販売を行っています。",
+    "url": "https://note.com/mobio_osaka/n/nca3695cd0c80",
+    "pass": 3
+   },
+   {
+    "quote": "水道やガス用のチューブや薄い金属の蛇腹状パイプなど「管」に特化したメーカー。",
+    "url": "https://note.com/mobio_osaka/n/nca3695cd0c80",
+    "pass": 3
+   },
+   {
+    "quote": "チタンなどの特殊素材を使った継手部分の開発などにも取り組んでいる。",
+    "url": "https://note.com/mobio_osaka/n/nca3695cd0c80",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.besho-densen.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.besho-densen.co.jp/company.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.besho-densen.co.jp/products.php",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://www.besho-densen.co.jp/shared/download/pdf_sw.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "http://www.besho-densen.co.jp/shared/download/pdf_bw_20230703.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2081571/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2081571/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://besho-densen.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cybo.com/JP-biz/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E5%88%A5%E5%87%A6%E9%9B%BB%E7%B7%9A%E8%A3%BD%E9%80%A0%E6%89%80",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/mobio_osaka/n/nca3695cd0c80",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "別処電線製造所 別処電線製造所 取扱製品 試作 小ロット",
+   "results": [
+    "http://www.besho-densen.co.jp/",
+    "https://www.besho-densen.co.jp/company.php",
+    "https://mono.ipros.com/company/detail/2081571/catalog/",
+    "https://mono.ipros.com/company/detail/2081571/",
+    "https://sv1.m-osaka.com/jp/takumi/16054/",
+    "http://bessho-densen.com/",
+    "https://bessho-densen.com/product/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "別処電線製造所 別処電線製造所 会社概要 事業内容",
+   "results": [
+    "http://www.besho-densen.co.jp/",
+    "https://www.besho-densen.co.jp/company.php",
+    "https://mono.ipros.com/company/detail/2081571/",
+    "https://www.m-osaka.com/exhibitors/539/",
+    "https://compalyze.co.jp/company/9120901011942",
+    "https://metoree.com/companies/8343/",
+    "https://bessho-densen.com/english/profile/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "別処電線製造所 別処電線製造所 お問い合わせ メール",
+   "results": [
+    "https://besho-densen.co.jp/",
+    "https://www.besho-densen.co.jp/contact.php",
+    "https://www.cybo.com/JP-biz/株式会社別処電線製造所",
+    "https://ja.cybo.com/JP-biz/株式会社別処電線製造所",
+    "https://www.findglocal.com/JP/Ibaraki-shi/222004521156821/株式会社　別処電線製造所",
+    "https://www.ibijinesu.com/株式会社-別処電線製造所-072-678-5860",
+    "https://bessho-densen.com/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 別処電線製造所 別処電線製造所",
+   "results": [
+    "https://note.com/mobio_osaka/n/nca3695cd0c80",
+    "https://note.com/clipcorporation/n/ncd20722ba651",
+    "https://note.com/brave_polestar/n/n18d020f7444b",
+    "https://note.com/brave_polestar/n/n2ab7df6babef",
+    "https://note.com/kaisyakachitrend/n/nc355a0100cd6",
+    "https://note.com/holy_clam9118/n/n2aab986ce6c1",
+    "https://note.com/mobio_osaka/n/na075dbeaf4a2"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 別処電線製造所 別処電線製造所",
+   "results": [
+    "https://x.com/besshodensen",
+    "https://x.com/besshodensen/status/1402119534526484482",
+    "https://x.com/besshodensen/status/1318921091247726592",
+    "https://x.com/hashtag/常設展示場",
+    "https://x.com/Ko9392004761398/status/2104919097591148733",
+    "https://x.com/seizousyo",
+    "https://x.com/jnr_diesel/status/2076509895189492099"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 別処電線製造所 別処電線製造所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 別処電線製造所 別処電線製造所",
+   "results": [
+    "https://www.facebook.com/besshodensen/",
+    "https://www.facebook.com/besshodensen/posts/私たちがつくっているのは電線だけではありません一本一本に込める誠実さ人を大切にする想いこの想いをこれからも続きは動画でものづくりの現場-製造業の日常-仕事の裏側/1770863367573699/",
+    "https://www.facebook.com/besshodensen/posts/beautiful-麗しき軟銅撚り線細め-annealed-copper-stranded-cable-工場見学も大歓迎です/1941289430531091/",
+    "https://www.facebook.com/besshodensen/posts/こんにちはまる別です先日弊社は大阪ものづくり優良企業賞-2023-を受賞いたしました匠のマークが目印の令和6年版-ものづくり企業2024の54ページに弊社の紹介/1144960566830652/",
+    "https://www.facebook.com/besshodensen/posts/こんにちはまる別です昨日無事に設営を終えて本日より展示会のスタートです昨日の東京への道中では素晴らしい富士山も拝めました幸先良い今回も素敵なご縁がありますよう願/1711894170137286/",
+    "https://www.facebook.com/besshodensen/posts/𓂃次回の展示会出展が決まりました-𓂃-together-beyond-limits-automotive-world-2027-オートモーティブワールド-会期/1972484940744873/",
+    "https://www.facebook.com/besshodensen/posts/𓂃展示会まであと2ヶ月-𓂃-together-beyond-limits-automotive-world-2027-オートモーティブワールド-会期-2027年/2001520704507963/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "別処電線製造所 別処電線製造所 note 社長",
+   "results": [
+    "https://shachomeikan.jp/industry_article/5617",
+    "https://www.besho-densen.co.jp/company.php",
+    "https://shachomeikan.jp/corporations/25772",
+    "https://compalyze.co.jp/company/9120901011942",
+    "https://www.m-osaka.com/exhibitors/539/",
+    "https://osaka-takumi-monodzukuri.com/company/116054/",
+    "http://www.besho-densen.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "別処電線製造所 別処電線製造所 X 投稿",
+   "results": [
+    "https://x.com/besshodensen",
+    "http://www.besho-densen.co.jp/",
+    "https://www.besho-densen.co.jp/news/news-list.php",
+    "https://www.instagram.com/besshodensen5860/",
+    "https://www.facebook.com/besshodensen/",
+    "https://www.facebook.com/besshodensen/posts/私たちがつくっているのは電線だけではありません一本一本に込める誠実さ人を大切にする想いこの想いをこれからも続きは動画でものづくりの現場-製造業の日常-仕事の裏側/1770863367573699/",
+    "https://shachomeikan.jp/industry_article/5617"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像2件／外部5頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式3頁／PDF・画像2件／外部5頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式3頁／PDF・画像2件／外部5頁・検索9回）"
+ }
+}

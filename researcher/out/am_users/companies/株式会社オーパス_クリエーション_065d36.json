@@ -1,0 +1,496 @@
+{
+ "name": "株式会社オーパス・クリエーション",
+ "aliases": [],
+ "context": "ipros_all:小ロット",
+ "researched_at": "2026-12-01T17:35:42.582186+00:00",
+ "official_url": "https://www.opus-ci.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "住所",
+    "value": "〒550-0021 大阪市西区川口三丁目9-8",
+    "url": "https://www.opus-ci.com/company/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "永井 純二",
+    "url": "https://www.opus-ci.com/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "プラント設備・機器･システム（日本代理店） 液体ガラス事業（カーコーティング、コンクリート･モルタル中性化防止コーティング、 防食コーティング、防汚消臭対策コーティング、建造物防炎対策コーティング、 木材保護長期耐久化コーティング　他） ボルトナット焼付け防止剤等輸入販売 Nanoカーボン切削液・消臭液剤販売 エステート事業",
+    "url": "https://www.opus-ci.com/company/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "株式会社IHI 荏原環境プラント株式会社 住友重機械工業株式会社 日立造船株式会社 明海発電株式会社 宇部興産株式会社 住友共同電力株式会社 東ソー株式会社 日本製鉄株式会社 日本製紙株式会社 株式会社トキワ （記載社名順不同）",
+    "url": "https://www.opus-ci.com/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "当社の幅広い製品に関する知識をつけながら、活躍ができる環境がございます",
+    "url": "https://www.opus-ci.com/",
+    "pass": 1
+   },
+   {
+    "quote": "様々な現場に最適なサービス・製品をご用意しております",
+    "url": "https://www.opus-ci.com/",
+    "pass": 1
+   },
+   {
+    "quote": "取扱い製品 - ㈱オーパス・クリエーション｜特殊プリント建材",
+    "url": "https://www.opus-ci.com/business/",
+    "pass": 1
+   },
+   {
+    "quote": "★★土木学会「表面含浸材の試験方法（案）」性能評価：全項目グレードＡ製品★★",
+    "url": "https://opus-ci.com/wp-content/uploads/3795eadf4078d29f5b3f7c3ca5c5f39d.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品・サービス一覧 (10)",
+    "url": "https://www.ipros.com/product/detail/2000827149/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "プリント、小ロットからご提供いたします",
+    "url": "https://www.opus-ci.com/",
+    "pass": 1
+   },
+   {
+    "quote": "約１㎡から製作可能 小ロット対応",
+    "url": "https://www.opus-ci.com/wp-content/uploads/0781c114c89543262f0faa09b2baa88f.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "約1㎡から製作可能、小ロット対応だから色んな所で使えます",
+    "url": "https://www.opus-ci.com/wp-content/uploads/0781c114c89543262f0faa09b2baa88f.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "約１㎡から製作可能 小ロット対応",
+    "url": "https://www.opus-ci.com/wp-content/uploads/8ee3ddd5d270ed67304dce1544295f67.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "約1㎡から製作可能、小ロット対応だから色んな所で使えます",
+    "url": "https://www.opus-ci.com/wp-content/uploads/8ee3ddd5d270ed67304dce1544295f67.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "オーダーメイド壁タイル：タイ風の柄をオープンキッチンの壁に使用",
+    "url": "https://www.opus-ci.com/wp-content/uploads/8ee3ddd5d270ed67304dce1544295f67.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "約１㎡から製作可能 小ロット対応",
+    "url": "https://www.opus-ci.com/wp-content/uploads/0152d762a1ca46b995d3c055c6cfcf8e.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "約1㎡から製作可能、小ロット対応だから色んな所で使えます",
+    "url": "https://www.opus-ci.com/wp-content/uploads/0152d762a1ca46b995d3c055c6cfcf8e.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "約１㎡から製作可能 小ロット対応",
+    "url": "https://www.opus-ci.com/wp-content/uploads/6f07d29ae527a659b900aedca3b401ff.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "約1㎡から製作可能、小ロット対応だから色んな所で使えます",
+    "url": "https://www.opus-ci.com/wp-content/uploads/6f07d29ae527a659b900aedca3b401ff.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "約1㎡から製作可能、小ロット対応だから色んな所で使えます",
+    "url": "https://www.opus-ci.com/wp-content/uploads/SDGs.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "約１㎡から製作可能 小ロット対応",
+    "url": "https://www.opus-ci.com/wp-content/uploads/02e915b7b24f12938773a12ba5fc2fbb.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "約1㎡から製作可能、小ロット対応だから色んな所で使えます",
+    "url": "https://www.opus-ci.com/wp-content/uploads/02e915b7b24f12938773a12ba5fc2fbb.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "小ロット対応 オリジナル・デザイン対応建材！ オーパス・クリエーション | イプロス",
+    "url": "https://www.ipros.com/product/detail/2000827149/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロット対応 オリジナル・デザイン対応建材！",
+    "url": "https://www.ipros.com/product/detail/2000827149/",
+    "pass": 3
+   },
+   {
+    "quote": "さらに 木材板、金属板、アクリル板といったさまざまな素材へも直接オリジナル・デザインを小ロットから製造する事ができます",
+    "url": "https://www.ipros.com/product/detail/2000827149/",
+    "pass": 3
+   },
+   {
+    "quote": "●特殊プリント建材事業では小ロットから独自のデザイン、写真等を塩ビ･磁器･陶板･カーペットタイル･壁クロス･フィルム･板材等あらゆる建材に対応出来る特殊プリントを行い納入致します",
+    "url": "https://www.ipros.com/product/detail/2000827149/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "特殊プリント、フロアの沈み撓み補正、ドローン＋無足場工法、表層＆表面コーティング、",
+    "url": "https://www.opus-ci.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ドローン調査、無足場・リペアレール工法のヤオキ㈱と業務提携",
+    "url": "https://www.opus-ci.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "海上自衛隊那覇航空基地隊 第1格納庫施設 他",
+    "url": "https://www.opus-ci.com/solution/",
+    "pass": 1
+   },
+   {
+    "quote": "■日野歯科医院 桐板材 ヨーロッパパステル画",
+    "url": "https://www.ipros.com/product/detail/2000827149/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社オーパス・クリエーションは大阪市西区で、液体ガラス事業、特殊プリント建材事業、プラント機器事業、フロア沈み・撓み補修事業、ドローン調査･無足場外装補修並びに塗装事業、Nanoカーボン事業を行って居ります",
+    "url": "https://www.ipros.com/product/detail/2000827149/",
+    "pass": 3
+   },
+   {
+    "quote": "●ドローン調査・無足場工事対応では、ビルやマンション、プラントの外装補修、整備塗装を行う事でセキュリティの維持確保、コストダウンの低減が期待できます",
+    "url": "https://www.ipros.com/product/detail/2000827149/",
+    "pass": 3
+   },
+   {
+    "quote": "子ども手摺【クマ】『pikku kaveri』ブラケット",
+    "url": "https://www.ipros.com/product/detail/2000827149/",
+    "pass": 3
+   },
+   {
+    "quote": "【丸形手摺対応】ガラス用手摺ブラケット『OT-G280-SUS』",
+    "url": "https://www.ipros.com/product/detail/2000827149/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "ULTRA LOW ILLUMINATION HI-VISION CAMERA",
+    "url": "https://opus-ci.com/wp-content/uploads/byakuya.pdf",
+    "pass": 2
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "TEL ：06-6586-5400 Mail ：custminfo@opus-ci.com",
+    "url": "https://opus-ci.com/wp-content/uploads/byakuya.pdf",
+    "pass": 2
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "㈱オーパス・クリエーション｜特殊プリント建材 — 株式会社オーパス・クリエーションはプラントソリューション、長期耐久化コーティング、セキュリティ、ウィルス対策・衛生を軸にお客様に適したサービス・製品をご提案いたします。社名「Opus (作品)」の通り、ビジネスを作品と捉え、より高い完成度を追求します。お客様の信頼・安心と ...",
+    "url": "https://www.opus-ci.com/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロット対応 オリジナル・デザイン対応建材！ オーパス・クリエーシ... — オーパス・クリエーションの小ロット対応 オリジナル・デザイン対応建材！の技術や価格情報などをご紹介。カーペットタイル、磁器タイル、塩ビタイルから木材、金属、他にもさまざまな素材にオリジナルデザインを様々な建材に対応！イプロスではその他床材などBtoB向けの情報を多数掲載 ...",
+    "url": "https://www.ipros.com/product/detail/2000827149/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 - ㈱オーパス・クリエーション｜特殊プリント建材会社概要 - 株式会社オーパス会社概要 | 株式会社オーパス会社概要 ｜ オーパス ─OPUS─会社概要｜株式会社オーパス【Opus Inc.】会社概要 - 株式会社オーパス — 企業理念我々はビジネスを作品として捉え、常に完成度の高い作品を目指し創造と改善の手を休めませんビジネス・仕事とは常に現在進行形であり、マイルストーンはゴールに繋がり、そのゴールは次へのスタートです。だから常に次への改善点が現れます。それを見過ごさない姿勢を持ち ... 会社概要 会社名 株式会社オーパス英文社名 Opus co.,Ltd設立平成13年9月資本金1000万円主要取引銀行みずほ銀行事業内容中小企業・個人事業主向け貸金業住所〒105-0003 東京都港区西新橋2-13-10 SKI虎ノ門3F電話番号03-3501-7577FAX03-3501-7",
+    "url": "https://www.opus-ci.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - ㈱オーパス・クリエーション｜特殊プリント建材 — メールでのお問い合わせはこちらのフォームより承っております。 必要事項にご入力の上、送信してください。 内容を確認しご返信させていただきます。 どうぞお気軽にお問い合わせください。",
+    "url": "https://www.opus-ci.com/contact/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.opus-ci.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.opus-ci.com/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.opus-ci.com/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.opus-ci.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.opus-ci.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.opus-ci.com/solution/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.opus-ci.com/solution/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://opus-ci.com/wp-content/uploads/3795eadf4078d29f5b3f7c3ca5c5f39d.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://opus-ci.com/wp-content/uploads/byakuya.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.opus-ci.com/wp-content/uploads/0781c114c89543262f0faa09b2baa88f.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.opus-ci.com/wp-content/uploads/8ee3ddd5d270ed67304dce1544295f67.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.opus-ci.com/wp-content/uploads/0152d762a1ca46b995d3c055c6cfcf8e.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.opus-ci.com/wp-content/uploads/6f07d29ae527a659b900aedca3b401ff.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.opus-ci.com/wp-content/uploads/SDGs.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.opus-ci.com/wp-content/uploads/02e915b7b24f12938773a12ba5fc2fbb.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.ipros.com/product/detail/2000827149/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sopra-inc.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://o-pus.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://opus-inc.co.jp/contact.html",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://o-pus.com/contact/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "オーパス・クリエーション 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.opus-ci.com/",
+    "https://www.ipros.com/product/detail/2000827149/",
+    "https://sopra-inc.jp/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://mono.ipros.com/product/detail/2000827149/",
+    "https://www.opus-ci.com/business/",
+    "https://www.opusneo.net/試作・量産モデル製作/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "オーパス・クリエーション 会社概要 事業内容",
+   "results": [
+    "https://www.opus-ci.com/",
+    "https://www.opus-ci.com/company/",
+    "https://o-pus.com/company/",
+    "https://ohpass.jp/company/",
+    "https://opus.jp/company/",
+    "https://www.e-opus.jp/company/",
+    "http://www.o-pas.co.jp/company.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "オーパス・クリエーション お問い合わせ メール",
+   "results": [
+    "https://www.opus-ci.com/contact/",
+    "https://opus-inc.co.jp/contact.html",
+    "https://o-pus.com/contact/",
+    "https://www.opus-net.co.jp/contact/",
+    "https://opas.co.jp/siteinfo/contact.html",
+    "https://ohpass.jp/contact/",
+    "https://www.opus-ci.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com オーパス・クリエーション",
+   "results": [
+    "https://note.com/opusnumber",
+    "https://note.com/hayamamasami/n/n8a50480fcba7",
+    "https://note.com/ame_uzume/n/n9db1353f6d00?hl=en",
+    "https://tales.note.com/",
+    "https://note.com/dende2023/n/nd8ffa6eccdec",
+    "https://note.com/shiramio/n/ne0ea5ffc3e88?hl=en",
+    "https://note.com/saooooto/n/n038894b75996?hl=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com オーパス・クリエーション",
+   "results": [
+    "https://x.com/opus_net",
+    "https://x.com/opus_colors",
+    "https://x.com/O_PaS_orch",
+    "https://x.com/AnimeAnime_jp/status/1598259659269607425",
+    "https://x.com/OpusStudio_Inc",
+    "https://x.com/i/trending/2125285396275703925",
+    "https://x.com/opuscreer"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com オーパス・クリエーション",
+   "results": [
+    "https://www.linkedin.com/company/opus-creation",
+    "https://in.linkedin.com/company/opus-kreation",
+    "https://in.linkedin.com/company/opus-architects",
+    "https://fr.linkedin.com/in/benoit-sanders",
+    "https://fr.linkedin.com/company/opusparis",
+    "https://www.linkedin.com/company/opusclip",
+    "https://it.linkedin.com/company/opus-création"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com オーパス・クリエーション",
+   "results": [
+    "https://www.facebook.com/オーパスクリエーション-114738855283467/",
+    "https://www.facebook.com/OpusKreation/",
+    "https://www.facebook.com/p/OpusCreation-100083791863086/",
+    "https://www.facebook.com/opusartwork/",
+    "https://business.facebook.com/groups/663138177920850/",
+    "https://www.facebook.com/sucheta.opuscreations/",
+    "https://www.facebook.com/opuscreationofficial/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "オーパス・クリエーション note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.com/shacho_homon/n/nd91d05fddaf2",
+    "https://www.opus-ci.com/",
+    "https://www.opus-ci.com/company/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/shacho_homon/n/nc4d685ffeaf6"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "オーパス・クリエーション X 投稿",
+   "results": [
+    "https://www.opus-ci.com/",
+    "https://www.opus-ci.com/solution/",
+    "https://aupus.jp/ja",
+    "https://aupus.jp/ja/signin",
+    "https://x.com/claudeai/status/2102471866635919731",
+    "https://x.com/AlterSB0830/status/2097902259048980728",
+    "https://opusx.org/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式7頁／PDF・画像8件／外部5頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式7頁／PDF・画像8件／外部5頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式7頁／PDF・画像8件／外部5頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式7頁／PDF・画像8件／外部5頁・検索9回）"
+ }
+}

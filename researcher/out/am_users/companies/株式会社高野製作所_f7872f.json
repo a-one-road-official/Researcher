@@ -1,0 +1,408 @@
+{
+ "name": "株式会社高野製作所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T17:58:56.844873+00:00",
+ "official_url": "http://www.ginzado.ne.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "【会長】藤川 成康 ／ 【社長】石本 勝一",
+    "url": "http://www.ginzado.ne.jp/company_info",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所　在　地",
+    "value": "【本社】〒955-0072 新潟県三条市元町10-6",
+    "url": "http://www.ginzado.ne.jp/company_info",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "新潟県三条市元町10-6",
+    "url": "http://www.ginzado.ne.jp/inquire",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員・役員",
+    "value": "従業員５人・役員３人",
+    "url": "http://www.ginzado.ne.jp/company_info",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主 な 取 引 先",
+    "value": "（順不同） ・ 資生堂販売株式会社 ・ 株式会社シネックスインフォテック ・ テクニカルジャパン株式会社 ・ 東日本電信電話株式会社 ・ NTTコミュニケーションズ株式会社 ・株式会社マウスコンピューター ・株式会社まほろば工房",
+    "url": "http://www.ginzado.ne.jp/company_info",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "連絡先": [
+   {
+    "quote": "E-MAIL：info@ginzado.ne.jp",
+    "url": "http://www.ginzado.ne.jp/employment",
+    "pass": 1
+   },
+   {
+    "quote": "e-mail stakano@apricot.ocn.ne.jp",
+    "url": "http://takanoss.com/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "弊社製品についてのお問い合わせは、こちらで受付しております",
+    "url": "http://takanoss.com/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "e-mail stakano@apricot.ocn.ne.jp",
+    "url": "http://takanoss.com/contact.html",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "有限会社 高野製作所（公式ホームページ）5軸加工 切削加工試作",
+    "url": "http://www.takano-mc.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "メイン業務は、最先端CAD/CAMと5軸加工機を駆使して試作品削り出し加工",
+    "url": "http://www.takano-mc.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社 高野製作所のホームページ 5軸加工 切削加工試作",
+    "url": "http://www.takano-mc.co.jp/publics/index/5/b_id=9/r_id=1/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "分野は自動車、航空宇宙、金型主要部品",
+    "url": "http://www.takano-mc.co.jp/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "メイン業務は、最先端CAD/CAMと5軸加工機を駆使して試作品削り出し加工",
+    "url": "http://www.takano-mc.co.jp/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "有限会社 高野製作所（公式ホームページ）5軸加工 切削加工試作 — 有限会社 高野製作所のHOMEです",
+    "url": "http://www.takano-mc.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜有限会社 高野製作所（公式ホームページ）5軸加工 切削加工... — 有限会社 高野製作所のホームページ 5軸加工 切削加工試作",
+    "url": "http://www.takano-mc.co.jp/publics/index/3/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 株式会社高野製作所 — 社名 株式会社 高野製作所 代表者 高野 正雄 本社所在地 〒399-4101 長野県駒ケ根市下平292-22 上の原工業団地内 連絡先 TEL 0265-83-0148 FAX 0265-83-6348 e-mail stakano@apricot.ocn.ne.jp 資本金 1000万円 創業 1981年9月1日 従業員数 6名 取引銀行 八十二長野銀行、長野県信用組合、アルプス中央金庫 沿革 1981年9月 1日 ...",
+    "url": "http://takanoss.com/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社高野製作所 — ホーム 事業内容 事業内容について 試作加工について 量産加工について 会社概要 会社概要について 沿革について 設備について 採用情報 募集要項 採用に関するご質問 先輩からのメッセージ 環境への取り組み ヤンマー協力取引先6社 青島工場サイトはこちら",
+    "url": "http://www.takano-ss.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - takanoss.comBUSINESS／事業内容について｜株式会社高野製作所有限会社 高野製作所（公式ホームページ）5軸加工 切削加工試作会社概要 - k-takano.jp会社概要｜有限会社 高野製作所（公式ホームページ）5軸加工 切削加工... — 株式会社高野製作所の概要や理念について紹介しています。 BUSINESS／事業内容について｜株式会社高野製作所｜エネルギー分野、海洋事業、農業などの各分野において工業部品の設計・開発を行っています。 業務内容 メイン業務は、最先端CAD/CAMと5軸加工機を駆使して試作品削り出し加工。 超短納期案件 (リードタイム5日以内)に特化。 分野は自動車、航空宇宙、金型主要部品。 【配 置 図】 敷地：4,873㎡ 建屋：3,766㎡ 2011 Takano Seisakusyo Co.,ltd.All rights reserve",
+    "url": "http://takanoss.com/gaiyou.html",
+    "pass": 3
+   },
+   {
+    "quote": "BUSINESS／事業内容について｜株式会社高野製作所 — BUSINESS／事業内容について｜株式会社高野製作所｜エネルギー分野、海洋事業、農業などの各分野において工業部品の設計・開発を行っています。",
+    "url": "http://www.takano-ss.jp/pages/business-1.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社高野製作所 — 弊社製品についてのお問い合わせは、こちらで受付しております。 電話・FAX TEL 0265-83-0148 FAX 0265-83-6348",
+    "url": "http://takanoss.com/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - takano-mc.co.jpお問い合わせ｜有限会社 高野製作所（公式ホームページ）5軸加工 切削...髙野製作所: お問い合わせお問い合わせ - takano-g.comお問い合わせ｜株式会社髙野工業 — 有限会社 高野製作所のホームページ 5軸加工 切削加工試作 お問い合わせはこちら TEL.0748-23-0558 会員ページ HOME 新着情報・お知らせ 会社概要 採用情報 お問い合わせ 電話番号 メールアドレス ※必須 注) 半角英数字のみ お問い合わせ内容 確認画面へ 大きな地図で見る 有限会社 高野製作所 〒527-0033 滋賀県東近江市東沖野3丁目10番33号 TEL.0748-23-0558 FAX.0748-24-0558 当社へのお問合せ・ご意見ご要望は、以下のフォームよりご送信ください。 * は必須項目です お名前 * メールアドレス * メール",
+    "url": "http://www.takano-mc.co.jp/publics/index/5/b_id=9/r_id=1/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜有限会社 高野製作所（公式ホームページ）5軸加工 切削...髙野製作所: お問い合わせお問い合わせ - takano-g.comお問い合わせ｜株式会社髙野工業 — 電話番号 メールアドレス ※必須 注) 半角英数字のみ お問い合わせ内容 確認画面へ 大きな地図で見る 有限会社 高野製作所 〒527-0033 滋賀県東近江市東沖野3丁目10番33号 TEL.0748-23-0558 FAX.0748-24-0558 当社へのお問合せ・ご意見ご要望は、以下のフォームよりご送信ください。 * は必須項目です お名前 * メールアドレス * メールアドレス (確認) * お問い合わせ内容 * 高野グループのお問い合わせです 高野グループ内のどの会社へのお問い合わせですか？ Contact お問い合わせ お電話でのお問い合わせ Tel メールでのお問い合わせ Mail お問い合わせあり",
+    "url": "http://www.takano-mc.co.jp/publics/index/5/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "株式会社高野製作所はプラスチック製品の生産活動を通じて、安全な商品の開発、環境に配慮した製品作りを目指し全社が一丸となり、環境活動を自主的、継続的に取り組み「環境上健全であり続ける企業を目指す」をスローガンとし企業活動、地球環境の保全に努めていきます",
+    "url": "http://takanoss.com/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "弊社製品についてのお問い合わせは、こちらで受付しております",
+    "url": "http://takanoss.com/contact.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社高野自動車用品製作所高野製作所株式会社高野製作所 - Facebook株式会社高野自動車用品製作所 - 高野自動車用品製作所SNSページを開...Magang di 株式会社 高野製作所 - Facebook高野自動車用品製作所 Profiles - Facebook株式会社高野自動車用品製作所 - 株式会社高野自動車用品製作所 added... Nov 4, 2020 · 高野自動車用品製作所SNSページを開設致しました。 高野自動車用品製作所は主にトラックや自動車の用品 を取り扱っている会社です。 新製品情報や、製品紹介等投稿していきます。 いいね・フォローお願いします！ 高野製作所 ... 高野製作所 株式会社高野製作所 Oct 2, 2020 · Recent Posts 株式会社高野自動車用品製作所 Nov 4, 2020 【製品情報】 日野 17レンジャー（H29.05",
+    "url": "https://www.facebook.com/takanojidosya/",
+    "pass": 3
+   },
+   {
+    "quote": "高野製作所 高野製作所 ... 高野製作所",
+    "url": "https://www.facebook.com/高野製作所-1074730025898588/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社高野製作所 - Facebook 株式会社高野製作所",
+    "url": "https://www.facebook.com/株式会社高野製作所-283256521770528/",
+    "pass": 3
+   },
+   {
+    "quote": "Magang di 株式会社 高野製作所 - Facebook Magang di 株式会社 高野製作所",
+    "url": "https://www.facebook.com/Magang-di-株式会社-高野製作所-724827814229876/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.ginzado.ne.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.ginzado.ne.jp/company_info",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.ginzado.ne.jp/inquire",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.ginzado.ne.jp/employment",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://kouno-ss.com/small-lot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.takano-mc.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aono-ss.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://takanoss.com/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.takano-ss.jp/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "http://takanoss.com/gaiyou.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://takanoss.com/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://takanoss.com/otoiawase.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.takano-mc.co.jp/publics/index/5/b_id=9/r_id=1/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/takanojidosya/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/高野製作所-1074730025898588/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/株式会社高野製作所-283256521770528/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Magang-di-株式会社-高野製作所-724827814229876/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "高野製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://kouno-ss.com/small-lot/",
+    "http://www.takano-mc.co.jp/",
+    "http://www.aono-ss.co.jp/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "http://www.takano-mc.co.jp/publics/index/3/",
+    "http://takanoss.com/service.html",
+    "http://www.takano-ss.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "高野製作所 会社概要 事業内容",
+   "results": [
+    "http://takanoss.com/company.html",
+    "http://www.takano-ss.jp/",
+    "http://takanoss.com/gaiyou.html",
+    "http://www.takano-ss.jp/pages/business-1.html",
+    "http://www.takano-mc.co.jp/publics/index/3/",
+    "http://www.takano-mc.co.jp/",
+    "http://k-takano.jp/html/gaiyou.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "高野製作所 お問い合わせ メール",
+   "results": [
+    "http://takanoss.com/contact.html",
+    "http://takanoss.com/otoiawase.html",
+    "http://www.takano-mc.co.jp/publics/index/5/b_id=9/r_id=1/",
+    "http://www.takano-mc.co.jp/publics/index/5/",
+    "https://takano-ss.net/contact",
+    "https://takano-g.com/pages/74/",
+    "https://www.takano-mfg.com/contact.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 高野製作所",
+   "results": [
+    "https://note.com/",
+    "https://note.com/takano_hiroshi",
+    "https://note.com/ktakano",
+    "https://note.com/takano_hiroshi/n/n47a4e32c6587",
+    "https://note.com/massina/n/nfb2dff58ec83",
+    "https://note.com/wakabayashi1830/n/n9ec0523d35f3",
+    "https://tales.note.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 高野製作所",
+   "results": [
+    "https://x.com/takano_jidosya",
+    "https://x.com/takano_jidosya/status/2062769095389614225",
+    "https://x.com/takano_jidosya/status/2060143700458737964",
+    "https://x.com/i/status/1801412196733489661",
+    "https://x.com/takano_jidosya/status/2111065208395551085",
+    "https://x.com/takano_jidosya/status/1372063252260081669",
+    "https://x.com/takano_jidosya/status/2111064768102781242"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 高野製作所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 高野製作所",
+   "results": [
+    "https://www.facebook.com/takanojidosya/",
+    "https://www.facebook.com/高野製作所-1074730025898588/",
+    "https://www.facebook.com/株式会社高野製作所-283256521770528/",
+    "https://www.facebook.com/Magang-di-株式会社-高野製作所-724827814229876/",
+    "https://www.facebook.com/public/高野自動車用品製作所/",
+    "https://www.facebook.com/takanojidosya/posts/高野自動車用品製作所snsページを開設致しました高野自動車用品製作所は主にトラックや自動車の用品を取り扱っている会社です新製品情報や製品紹介等投稿していきますい/122836502900809/",
+    "https://www.facebook.com/takanojidosya/photos/132530478598078/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "高野製作所 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ノート:高野真",
+    "http://takanoss.com/company.html",
+    "http://takanoss.com/gaiyou.html",
+    "https://note-pr.casio.co.jp/n/n35caf8eca216",
+    "https://the-shashi.com/tse/6952/executives/ceo/takano-shin/",
+    "https://shachojp.com/p/casio-computer",
+    "http://k-takano.jp/html/gaiyou.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "高野製作所 X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部13頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部13頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部13頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部13頁・検索9回）"
+ }
+}

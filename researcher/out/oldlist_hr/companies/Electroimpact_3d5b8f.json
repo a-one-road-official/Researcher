@@ -1,0 +1,1736 @@
+{
+ "name": "Electroimpact",
+ "aliases": [],
+ "context": "旧営業リスト｜AM/Composite AM/DfAM｜未接触",
+ "researched_at": "2026-12-01T17:30:53.646885+00:00",
+ "official_url": "https://www.electroimpact.com/",
+ "identified_by": "search:yahoo_jp:Electroimpact",
+ "profile": {
+  "所在地": [
+   {
+    "label": "Address",
+    "value": "Nagoya city, Minato ward, Meiko 1-8-9",
+    "url": "https://www.japanaerospace.jp/en/exhibitor/192",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "label": "Email",
+    "value": "rafael.dantas@electroimpact.com",
+    "url": "https://www.japanaerospace.jp/en/exhibitor/192",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Our wide range of projects include complete automation assembly systems for commercial aircraft wings, riveting",
+    "url": "https://www.electroimpact.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Innovative Electric Go-Kart Project at BYUI Showcases Engineering Prowess with Electroimpact’s Support",
+    "url": "https://www.electroimpact.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Electroimpact proudly announces its sponsorship of the BYU-Idaho ECEN 499 Senior Design Electric Go Kart Project, spanning two semesters. This collaboration empowers students to delve into the intricacies of electric propulsion systems, focusing on DC brushless motors and Variable Speed Drives (VSD).",
+    "url": "https://www.electroimpact.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Read more about the project",
+    "url": "https://www.electroimpact.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The historic Martin Aircraft factory is advancing digitized automation for more sustainable production of composite aerostructures.",
+    "url": "https://www.electroimpact.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Electroimpact, Toray, and Janicki Advance Processing Technologies for Rapid Manufacture of Large Thermoplastic Composite Parts",
+    "url": "https://www.electroimpact.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Victrex and partner Electroimpact achieve 4000 IPM layup speeds, the next decisive step in the production of large structural components from thermoplastic composites",
+    "url": "https://www.electroimpact.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Last week, Electroimpact participated in the Air Force Global Strike Command’s innovation hub (STRIKEWERX) \"Design Sprint\" event to aid B-52 maintainers throughout the command. As an industry representative, Electroimpact worked alongside airmen and academia partners to design and build rapid prototypes to improve the process for maintenance of brake pads on the B-52 aircraft.",
+    "url": "https://www.electroimpact.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Electroimpact has developed an industrial true 6-axis continuous fiber reinforced 3D printer, enabling the tool-less rapid fabrication of aerospace-grade integrated composite structures.",
+    "url": "https://www.electroimpact.com/",
+    "pass": 1
+   },
+   {
+    "quote": "High-performance thermoplastics combined with a high percentage of continuous fiber reinforcement are used to produce parts with exceptional mechanical properties previously unheard of in the world of 3D printing.",
+    "url": "https://www.electroimpact.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Electroimpact is a highly experienced provider of factory automation and tooling solutions.",
+    "url": "https://www.electroimpact.com/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "Our forte is the integration of automation and tooling into synergistic production",
+    "url": "https://www.electroimpact.com/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "This allows us the flexibility of taking-on multiple very large projects at one time.",
+    "url": "https://www.electroimpact.com/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "This unique approach has resulted in Electroimpact growing to become the largest integrator",
+    "url": "https://www.electroimpact.com/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "as well-versed in smaller product solutions as we are in some of the largest tooling jobs in",
+    "url": "https://www.electroimpact.com/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "Electroimpact’s mission is to be the premier supplier of automated equipment to the worldwide",
+    "url": "https://www.electroimpact.com/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "aircraft industry. To do this, we will hire the best people and remove all barriers which would",
+    "url": "https://www.electroimpact.com/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "prevent them from doing the best job they can.",
+    "url": "https://www.electroimpact.com/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "the project process because the same engineer is involved in every stage of the project, from",
+    "url": "https://www.electroimpact.com/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "Electroimpact is a company of over 500 professionals dedicated to the design and",
+    "url": "https://www.electroimpact.com/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "proud of the fact that over 350 of our employees have engineering degrees.",
+    "url": "https://www.electroimpact.com/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "of the Boeing Corporation's Everett Plant, Electroimpact started its life primarily",
+    "url": "https://www.electroimpact.com/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "Overview of Electroimpact projects",
+    "url": "https://www.electroimpact.com/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "\"True 3D\" Printing",
+    "url": "https://www.electroimpact.com/3d/overview",
+    "pass": 1
+   },
+   {
+    "quote": "Tooling Printed On Demand",
+    "url": "https://www.electroimpact.com/3d/overview",
+    "pass": 1
+   },
+   {
+    "quote": "CAM part programming software suite",
+    "url": "https://www.electroimpact.com/3d/overview",
+    "pass": 1
+   },
+   {
+    "quote": "Training for operators, mechanics, and programmers",
+    "url": "https://www.electroimpact.com/3d/overview",
+    "pass": 1
+   },
+   {
+    "quote": "Partially-reusable support tool system incorporating a water-soluble sacrificial layer for short production runs",
+    "url": "https://www.electroimpact.com/3d/overview",
+    "pass": 1
+   },
+   {
+    "quote": "The amount of capital equipment that is required for modern composite airframe production is untenable for future aircraft programs.",
+    "url": "https://www.electroimpact.com/products/composites-manufacturing/automated-fiber-placement-industry-4",
+    "pass": 1
+   },
+   {
+    "quote": "Electroimpact AFP offers a pathway to getting 4-8x the throughput with the same capital investment used in past programs. Primarily this is done",
+    "url": "https://www.electroimpact.com/products/composites-manufacturing/automated-fiber-placement-industry-4",
+    "pass": 1
+   },
+   {
+    "quote": "Speeding up the lamination process",
+    "url": "https://www.electroimpact.com/products/composites-manufacturing/automated-fiber-placement-industry-4",
+    "pass": 1
+   },
+   {
+    "quote": "Improving the quality of the laminations",
+    "url": "https://www.electroimpact.com/products/composites-manufacturing/automated-fiber-placement-industry-4",
+    "pass": 1
+   },
+   {
+    "quote": "Increase in productivity by up to 8x (reducing AFP system count by the same factor)",
+    "url": "https://www.electroimpact.com/products/composites-manufacturing/automated-fiber-placement-industry-4",
+    "pass": 1
+   },
+   {
+    "quote": "Much smaller factory footprint",
+    "url": "https://www.electroimpact.com/products/composites-manufacturing/automated-fiber-placement-industry-4",
+    "pass": 1
+   },
+   {
+    "quote": "Fewer lamination tools are required (reduced because less parts in process means less tools required, same factor as AFP systems)",
+    "url": "https://www.electroimpact.com/products/composites-manufacturing/automated-fiber-placement-industry-4",
+    "pass": 1
+   },
+   {
+    "quote": "More productivity per employee",
+    "url": "https://www.electroimpact.com/products/composites-manufacturing/automated-fiber-placement-industry-4",
+    "pass": 1
+   },
+   {
+    "quote": "Lower utility consumption (clean rooms require significant HVAC to operate, less footprint means lower energy consumption)",
+    "url": "https://www.electroimpact.com/products/composites-manufacturing/automated-fiber-placement-industry-4",
+    "pass": 1
+   },
+   {
+    "quote": ": Near perfect quality. The laminations produced on Electroimpact AFP systems will pass current quality standards 99+% without any manual intervention.",
+    "url": "https://www.electroimpact.com/products/composites-manufacturing/automated-fiber-placement-industry-4",
+    "pass": 1
+   },
+   {
+    "quote": ": Less than one process error per maintenance interval. A single maintenance interval on average contains about 10,000-14,000 tows on a 16 lane AFP head. MSBF > 10,000.",
+    "url": "https://www.electroimpact.com/products/composites-manufacturing/automated-fiber-placement-industry-4",
+    "pass": 1
+   },
+   {
+    "quote": ": Listed last, but by far the most important contributor to production gains. We are able to demonstrate utilization gains of 3x – 6x depending on the part type.",
+    "url": "https://www.electroimpact.com/products/composites-manufacturing/automated-fiber-placement-industry-4",
+    "pass": 1
+   },
+   {
+    "quote": "Process head improvements include VSSL, ServoCreel and RUC as seen in the following video enhance quality, reliability and performance",
+    "url": "https://www.electroimpact.com/products/composites-manufacturing/automated-fiber-placement-industry-4",
+    "pass": 1
+   },
+   {
+    "quote": "Automatic and nearly instantaneous auto inspection helps us make fantastic gains in Utilization and over all cell productivity",
+    "url": "https://www.electroimpact.com/products/composites-manufacturing/automated-fiber-placement-industry-4",
+    "pass": 1
+   },
+   {
+    "quote": "Four high-rail gantry machine cells for laying up 1300+ pound in-situ wing spars of over 100 feet in length. Cells 3 and 4 were the first production implementation of the ½” ServoCreel AFP head. A robotic head-change system presents empty heads to an operator at a maintenance station, providing ergonomic access for cleaning and reloading, and without disrupting production.",
+    "url": "https://www.electroimpact.com/products/composites-manufacturing/automated-fiber-placement-industry-4",
+    "pass": 1
+   },
+   {
+    "quote": "Integrated laser projection",
+    "url": "https://www.electroimpact.com/products/composites-manufacturing/automated-fiber-placement-industry-4",
+    "pass": 1
+   },
+   {
+    "quote": "- Engine Nacelles, Propulsion Components, and Thrust Reversers",
+    "url": "https://www.electroimpact.com/products/composites-manufacturing/automated-fiber-placement-industry-4",
+    "pass": 1
+   },
+   {
+    "quote": "Integrated multi machine production system for high part count production. System consists of two AFP gantries",
+    "url": "https://www.electroimpact.com/products/composites-manufacturing/automated-fiber-placement-industry-4",
+    "pass": 1
+   },
+   {
+    "quote": "service robot. Machines are 0.5g capable motion platforms. System uses eight tow AFP heads for laying up",
+    "url": "https://www.electroimpact.com/products/composites-manufacturing/automated-fiber-placement-industry-4",
+    "pass": 1
+   },
+   {
+    "quote": "unloading along with laser projection for manual inspection and repair operations. Each sled has an RFID reader",
+    "url": "https://www.electroimpact.com/products/composites-manufacturing/automated-fiber-placement-industry-4",
+    "pass": 1
+   },
+   {
+    "quote": "for detecting what tool is loaded on the sled. This allows the machine to automatically load the correct programs",
+    "url": "https://www.electroimpact.com/products/composites-manufacturing/automated-fiber-placement-industry-4",
+    "pass": 1
+   },
+   {
+    "quote": "System includes four AFP heads, and a touch probe head. All heads are shared between",
+    "url": "https://www.electroimpact.com/products/composites-manufacturing/automated-fiber-placement-industry-4",
+    "pass": 1
+   },
+   {
+    "quote": "the two gantry machines. The service robot moves heads into and out of the cell for machine use. The service robot",
+    "url": "https://www.electroimpact.com/products/composites-manufacturing/automated-fiber-placement-industry-4",
+    "pass": 1
+   },
+   {
+    "quote": "also positions the head for ideal manual access in order to preform offline material loading and head service functions.",
+    "url": "https://www.electroimpact.com/products/composites-manufacturing/automated-fiber-placement-industry-4",
+    "pass": 1
+   },
+   {
+    "quote": "The system has a 7th axis (C') to supplement the more conventional six axes (X, Y, Z, A, B, C) to access the complex curvature in the nose cone area. The machine is equipped with a Q16 head (1/4\" x 16 tows) for all of the fairing and adapter parts. The machine is also equipped with an ATL head for production flat charges.",
+    "url": "https://www.electroimpact.com/products/composites-manufacturing/automated-fiber-placement-industry-4",
+    "pass": 1
+   },
+   {
+    "quote": "\"True 3D\" Printing",
+    "url": "https://www.electroimpact.com/3d/overview.aspx",
+    "pass": 1
+   },
+   {
+    "quote": "Tooling Printed On Demand",
+    "url": "https://www.electroimpact.com/3d/overview.aspx",
+    "pass": 1
+   },
+   {
+    "quote": "CAM part programming software suite",
+    "url": "https://www.electroimpact.com/3d/overview.aspx",
+    "pass": 1
+   },
+   {
+    "quote": "Training for operators, mechanics, and programmers",
+    "url": "https://www.electroimpact.com/3d/overview.aspx",
+    "pass": 1
+   },
+   {
+    "quote": "Partially-reusable support tool system incorporating a water-soluble sacrificial layer for short production runs",
+    "url": "https://www.electroimpact.com/3d/overview.aspx",
+    "pass": 1
+   },
+   {
+    "quote": "Electroimpact Limitation of Liability for Contract Manufactured Parts and Prototyping Services - Rev A",
+    "url": "https://www.electroimpact.com/company/warranty_liability_terms",
+    "pass": 1
+   },
+   {
+    "quote": "In support of their A320neo Leap X engine program, Electroimpact was selected to supply a complete assembly line system to Aircelle’s UK Plant in Burnley.",
+    "url": "https://www.electroimpact.com/assemblysolutions",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://www.electroimpact.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Aerospace Manufacturing Solutions",
+    "url": "https://www.electroimpact.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Electroimpact is a highly experienced aerospace automation company with an exceptional concentration of engineers.",
+    "url": "https://www.electroimpact.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Electroimpact's Advanced Manufacturing: Powering Rocket Lab's Aerospace Innovation",
+    "url": "https://www.electroimpact.com/",
+    "pass": 1
+   },
+   {
+    "quote": "This partnership underscores Electroimpact's commitment to aerospace innovation, playing a crucial role in supporting Rocket Lab's goals and impacting the future of space exploration.",
+    "url": "https://www.electroimpact.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The historic Martin Aircraft factory is advancing digitized automation for more sustainable production of composite aerostructures.",
+    "url": "https://www.electroimpact.com/",
+    "pass": 1
+   },
+   {
+    "quote": "BAE Factory of the Future",
+    "url": "https://www.electroimpact.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Electroimpact has partnered with BAE Systems to create a Factory of the Future. Jig less tooling, collaborative robots and a flexible and reconfigurable factory.",
+    "url": "https://www.electroimpact.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"Imagine the factory floor as a huge chessboard and on it you place large robots, which can pick up an array of different tools. The robots are set on a reconfigurable grid, which can be unlocked and moved to different locations (hence the chessboard analogy). The robots are placed around a central aircraft structure — and then asked to perform various jobs.\"",
+    "url": "https://www.electroimpact.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Read the full article at Aerospace Manufacturing Magazine",
+    "url": "https://www.electroimpact.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Electroimpact has developed an industrial true 6-axis continuous fiber reinforced 3D printer, enabling the tool-less rapid fabrication of aerospace-grade integrated composite structures.",
+    "url": "https://www.electroimpact.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Scalable Composite Robotic Additive Manufacturing (SCRAM)",
+    "url": "https://www.electroimpact.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://www.electroimpact.com/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "Electroimpact is a highly experienced provider of factory automation and tooling solutions.",
+    "url": "https://www.electroimpact.com/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "Heavy Industries, Mitsubishi Heavy Industries, Fuji Heavy Industries, Spirit Aerospace, Vought,",
+    "url": "https://www.electroimpact.com/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "manufacturing, assembly, and any tooling setting or machine alignment. This minimizes the",
+    "url": "https://www.electroimpact.com/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "disconnects that happen at a typical company with an engineer, drafter, manufacturer, and",
+    "url": "https://www.electroimpact.com/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "of the Boeing Corporation's Everett Plant, Electroimpact started its life primarily",
+    "url": "https://www.electroimpact.com/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "expanded its business overseas to act as a major supplier for other major aerospace",
+    "url": "https://www.electroimpact.com/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing - Electroimpact",
+    "url": "https://www.electroimpact.com/3d/overview",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://www.electroimpact.com/3d/overview",
+    "pass": 1
+   },
+   {
+    "quote": "Training for operators, mechanics, and programmers",
+    "url": "https://www.electroimpact.com/3d/overview",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://www.electroimpact.com/products/composites-manufacturing/automated-fiber-placement-industry-4",
+    "pass": 1
+   },
+   {
+    "quote": "Much smaller factory footprint",
+    "url": "https://www.electroimpact.com/products/composites-manufacturing/automated-fiber-placement-industry-4",
+    "pass": 1
+   },
+   {
+    "quote": "The cell operates as a flexible composite deposition environment to support R&D of new manufacturing processes, composite heating technologies, and composite part build methodologies.",
+    "url": "https://www.electroimpact.com/products/composites-manufacturing/automated-fiber-placement-industry-4",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing - Electroimpact",
+    "url": "https://www.electroimpact.com/3d/overview.aspx",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://www.electroimpact.com/3d/overview.aspx",
+    "pass": 1
+   },
+   {
+    "quote": "Training for operators, mechanics, and programmers",
+    "url": "https://www.electroimpact.com/3d/overview.aspx",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://www.electroimpact.com/company/warranty_liability_terms",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://www.electroimpact.com/assemblysolutions",
+    "pass": 1
+   },
+   {
+    "quote": "In support of their A320neo Leap X engine program, Electroimpact was selected to supply a complete assembly line system to Aircelle’s UK Plant in Burnley.",
+    "url": "https://www.electroimpact.com/assemblysolutions",
+    "pass": 1
+   },
+   {
+    "quote": "Electroimpact have supplied a complete turnkey factory solution for the manufacture of Airbus’s A350 aircraft wing. The facility, located in Broughton, North Wales UK, is purpose built for the assembly of Airbus’s first commercial carbon fibre composite wing.",
+    "url": "https://www.electroimpact.com/assemblysolutions",
+    "pass": 1
+   },
+   {
+    "quote": "Electroimpact proposed the overall factory layout and multiple assembly station designs involving flexible automation solutions.",
+    "url": "https://www.electroimpact.com/assemblysolutions",
+    "pass": 1
+   },
+   {
+    "quote": "The modern production solution provided by Electroimpact involves the ‘pulsing’ of full size wings in semi assembled states along a production line. The cells are configured to maximise Electroimpact’s automation solutions.",
+    "url": "https://www.electroimpact.com/assemblysolutions",
+    "pass": 1
+   },
+   {
+    "quote": "Electroimpact provided cell transferable robotic drilling machines that can be deployed to primary assembly cells to tack the wingbox. The pulse movement of the wingbox along the production line sees automation specific cells highly utilize large gantry drilling and slave fastener insertion machines capable of drilling Carbon-Aluminium-Titanium components.",
+    "url": "https://www.electroimpact.com/assemblysolutions",
+    "pass": 1
+   },
+   {
+    "quote": "manually following the automated drilling. The completed wings are removed via the factory overhead crane.",
+    "url": "https://www.electroimpact.com/assemblysolutions",
+    "pass": 1
+   },
+   {
+    "quote": "design, material handling, and factory layout while keeping pace concurrently with the aircraft design development.",
+    "url": "https://www.electroimpact.com/assemblysolutions",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://www.electroimpact.com/company/awards",
+    "pass": 1
+   },
+   {
+    "quote": "\"Recognition of Distinguished Professional Achievement in Aerospace Automated Fastening Manufacturing Processes\"",
+    "url": "https://www.electroimpact.com/company/awards",
+    "pass": 1
+   },
+   {
+    "quote": "\"Recognition of Distinguished Professional Achievement in Aerospace Automated Fastening",
+    "url": "https://www.electroimpact.com/company/awards",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing and Processes\"",
+    "url": "https://www.electroimpact.com/company/awards",
+    "pass": 1
+   },
+   {
+    "quote": "Aerospace Futures Alliance Aerospace Company of the Year",
+    "url": "https://www.electroimpact.com/company/awards",
+    "pass": 1
+   },
+   {
+    "quote": "Electroimpact is proud to receive the Aerospace Company of the Year award from the Aerospace Futures Alliance. This award is given annually to a company recognized as making a significant contribution to the success and future of aerospace in Washington",
+    "url": "https://www.electroimpact.com/company/awards",
+    "pass": 1
+   },
+   {
+    "quote": "State. The award was presented to Dr. Peter Zieve, President of Electroimpact, Inc., by Linda Lanham, Executive Director of the AFA and Governor Jay Inslee at the 2014 Governor’s Aerospace Summit in Everett, Washington on October 1, 2014.",
+    "url": "https://www.electroimpact.com/company/awards",
+    "pass": 1
+   },
+   {
+    "quote": "\"Recognition of Distinguished Professional Achievement in Aerospace Automated Fastening Manufacturing and Processes\"",
+    "url": "https://www.electroimpact.com/company/awards",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://www.electroimpact.com/company/peter-zieve",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://www.electroimpact.com/company/community",
+    "pass": 1
+   },
+   {
+    "quote": "at the University of Washington. The project team is comprised of mechanical, aerospace, electrical, and industrial engineering students.",
+    "url": "https://www.electroimpact.com/company/community",
+    "pass": 1
+   },
+   {
+    "quote": "the process of designing and manufacturing parts.",
+    "url": "https://www.electroimpact.com/company/community",
+    "pass": 1
+   },
+   {
+    "quote": "Washington State University EE 483 : Industrial Controls Laboratory",
+    "url": "https://www.electroimpact.com/company/community",
+    "pass": 1
+   },
+   {
+    "quote": "During Spring Break 2012, Electroimpact gave a 35-hour intensive introductory course on industrial",
+    "url": "https://www.electroimpact.com/company/community",
+    "pass": 1
+   },
+   {
+    "quote": "engaged students with hands-on experience and practical examples widely relevant to factory automation",
+    "url": "https://www.electroimpact.com/company/community",
+    "pass": 1
+   },
+   {
+    "quote": "in aerospace and other industries. Each day concluded with a factory tour where students were able",
+    "url": "https://www.electroimpact.com/company/community",
+    "pass": 1
+   },
+   {
+    "quote": "assembly equipment manufacturer contributed to United Way years ago, but hadn't in years. \"I am most proud of our",
+    "url": "https://www.electroimpact.com/company/community",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://www.electroimpact.com/company/ethicscompliance",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://www.electroimpact.com/company/first",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://www.electroimpact.com/company/patents",
+    "pass": 1
+   },
+   {
+    "quote": "Robotic Manufacturing System with Accurate Control",
+    "url": "https://www.electroimpact.com/company/patents",
+    "pass": 1
+   },
+   {
+    "quote": "A robot mechanism for controlling the position of a machine tool in a large-scale manufacturing assembly includes six rotary axes and one linear axis. Secondary feedback systems are included on at least several of the axes. A controller receives secondary feedback information and uses it to control the position of the machine tool within an accuracy of ±0.3mm.",
+    "url": "https://www.electroimpact.com/company/patents",
+    "pass": 1
+   },
+   {
+    "quote": "System for Loading Collars onto Bolts in Large-Scale Manufacturing Operations",
+    "url": "https://www.electroimpact.com/company/patents",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Warranty & Liability Terms",
+    "url": "https://www.electroimpact.com/",
+    "pass": 1
+   },
+   {
+    "quote": "with vertical responsibility for all work from concept to customer acceptance with minimal bureaucracy and barriers to success.",
+    "url": "https://www.electroimpact.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Through collaboration [with Electroimpact and industry], the NCC believe that AFP-ATL has the ability to reduce the barrier to entry to these game-changing technologies and expand the composite market into other areas such as renewable energy, oil and gas, construction and rail.",
+    "url": "https://www.electroimpact.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"Imagine the factory floor as a huge chessboard and on it you place large robots, which can pick up an array of different tools. The robots are set on a reconfigurable grid, which can be unlocked and moved to different locations (hence the chessboard analogy). The robots are placed around a central aircraft structure — and then asked to perform various jobs.\"",
+    "url": "https://www.electroimpact.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Warranty & Liability Terms",
+    "url": "https://www.electroimpact.com/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "aircraft industry. To do this, we will hire the best people and remove all barriers which would",
+    "url": "https://www.electroimpact.com/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "proud of the fact that over 350 of our employees have engineering degrees.",
+    "url": "https://www.electroimpact.com/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "Warranty & Liability Terms",
+    "url": "https://www.electroimpact.com/3d/overview",
+    "pass": 1
+   },
+   {
+    "quote": "Warranty & Liability Terms",
+    "url": "https://www.electroimpact.com/products/composites-manufacturing/automated-fiber-placement-industry-4",
+    "pass": 1
+   },
+   {
+    "quote": ": Listed last, but by far the most important contributor to production gains. We are able to demonstrate utilization gains of 3x – 6x depending on the part type.",
+    "url": "https://www.electroimpact.com/products/composites-manufacturing/automated-fiber-placement-industry-4",
+    "pass": 1
+   },
+   {
+    "quote": "Warranty & Liability Terms",
+    "url": "https://www.electroimpact.com/3d/overview.aspx",
+    "pass": 1
+   },
+   {
+    "quote": "Warranty & Liability Terms - Electroimpact",
+    "url": "https://www.electroimpact.com/company/warranty_liability_terms",
+    "pass": 1
+   },
+   {
+    "quote": "Warranty & Liability Terms",
+    "url": "https://www.electroimpact.com/company/warranty_liability_terms",
+    "pass": 1
+   },
+   {
+    "quote": "Electroimpact Standard Limited Warranty Terms and Conditions for Equipment and Tooling - Rev J",
+    "url": "https://www.electroimpact.com/company/warranty_liability_terms",
+    "pass": 1
+   },
+   {
+    "quote": "Electroimpact Standard Limited Warranty Terms and Conditions for Contract Manufactured Parts - Rev A",
+    "url": "https://www.electroimpact.com/company/warranty_liability_terms",
+    "pass": 1
+   },
+   {
+    "quote": "Warranty & Liability Terms",
+    "url": "https://www.electroimpact.com/assemblysolutions",
+    "pass": 1
+   },
+   {
+    "quote": "with the challenging geometry of the IFS and the drilling of “Aluminum Honeycomb” material as part of a CFRP/Aluminum stack.",
+    "url": "https://www.electroimpact.com/assemblysolutions",
+    "pass": 1
+   },
+   {
+    "quote": "The C-series Wing assembly System comprises an array of ten assembly cells each with a large static assembly",
+    "url": "https://www.electroimpact.com/assemblysolutions",
+    "pass": 1
+   },
+   {
+    "quote": "Warranty & Liability Terms",
+    "url": "https://www.electroimpact.com/company/awards",
+    "pass": 1
+   },
+   {
+    "quote": "Warranty & Liability Terms",
+    "url": "https://www.electroimpact.com/company/peter-zieve",
+    "pass": 1
+   },
+   {
+    "quote": "scope of a project from inception, negotiations all the way through warranty and spare",
+    "url": "https://www.electroimpact.com/company/peter-zieve",
+    "pass": 1
+   },
+   {
+    "quote": "Warranty & Liability Terms",
+    "url": "https://www.electroimpact.com/company/community",
+    "pass": 1
+   },
+   {
+    "quote": "the first part of the school year leading up to the national FIRST competition. Students",
+    "url": "https://www.electroimpact.com/company/community",
+    "pass": 1
+   },
+   {
+    "quote": "materials, and mentorship. The project was a great learning opportunity for young engineers and resulted in a successful prototype that could carry 70",
+    "url": "https://www.electroimpact.com/company/community",
+    "pass": 1
+   },
+   {
+    "quote": "\"The evening celebrated the third year in a row where revenues held steady despite difficult economic times.",
+    "url": "https://www.electroimpact.com/company/community",
+    "pass": 1
+   },
+   {
+    "quote": "Revenues included contributions from the various United Way campaigns, the Combined Federal Campaign and the Employees",
+    "url": "https://www.electroimpact.com/company/community",
+    "pass": 1
+   },
+   {
+    "quote": "Warranty & Liability Terms",
+    "url": "https://www.electroimpact.com/company/ethicscompliance",
+    "pass": 1
+   },
+   {
+    "quote": "will not be tolerated. Employees should not attempt to pay off customer representatives nor should they agree",
+    "url": "https://www.electroimpact.com/company/ethicscompliance",
+    "pass": 1
+   },
+   {
+    "quote": "legal requirements and fairly compensate their employees. Electroimpact will not work with companies who use Slave Labor or",
+    "url": "https://www.electroimpact.com/company/ethicscompliance",
+    "pass": 1
+   },
+   {
+    "quote": "Warranty & Liability Terms",
+    "url": "https://www.electroimpact.com/company/first",
+    "pass": 1
+   },
+   {
+    "quote": "the first part of the school year leading up to the national FIRST competition. Students",
+    "url": "https://www.electroimpact.com/company/first",
+    "pass": 1
+   },
+   {
+    "quote": "Two of our employees, Mike Dores and Jim Thompson, donated dozens of their own volunteer hours to mentor the team and provide testing and logistical support.",
+    "url": "https://www.electroimpact.com/company/first",
+    "pass": 1
+   },
+   {
+    "quote": "Warranty & Liability Terms",
+    "url": "https://www.electroimpact.com/company/patents",
+    "pass": 1
+   },
+   {
+    "quote": "Warranty & Liability Terms",
+    "url": "https://www.electroimpact.com/company/process",
+    "pass": 1
+   },
+   {
+    "quote": "Warranty & Liability Terms",
+    "url": "https://www.electroimpact.com/company/quality",
+    "pass": 1
+   },
+   {
+    "quote": "at the customer's sites. To meet this requirement, Electroimpact acquired Washington State",
+    "url": "https://www.electroimpact.com/company/quality",
+    "pass": 1
+   },
+   {
+    "quote": "To accomplish this we acquired laser tracker capabilities. These systems are portable coordinate",
+    "url": "https://www.electroimpact.com/company/quality",
+    "pass": 1
+   },
+   {
+    "quote": "Warranty & Liability Terms",
+    "url": "https://www.electroimpact.com/jobs",
+    "pass": 1
+   },
+   {
+    "quote": "It is an honor to acknowledge your efforts as part of a multi-site",
+    "url": "https://www.electroimpact.com/company/images/awards/c17_1998.jpg",
+    "pass": 1
+   },
+   {
+    "quote": "Applicants to and employees of most private employers, state and local governments, educational",
+    "url": "https://www.electroimpact.com/company/eeop_information.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Title VII of the Civil Rights Act of 1964, as amended, protects applicants and employees from discrimination in",
+    "url": "https://www.electroimpact.com/company/eeop_information.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "with a disability who is an applicant or employee, barring undue hardship.",
+    "url": "https://www.electroimpact.com/company/eeop_information.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "The Age Discrimination in Employment Act of 1967, as amended, protects applicants and employees 40 years",
+    "url": "https://www.electroimpact.com/company/eeop_information.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Title II of the Genetic Information Nondiscrimination Act of 2008 protects applicants and employees from",
+    "url": "https://www.electroimpact.com/company/eeop_information.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "classification, referral, and other aspects of employment. GINA also restricts employers’ acquisition of",
+    "url": "https://www.electroimpact.com/company/eeop_information.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "information about genetic tests of applicants, employees, or their family members; the manifestation of",
+    "url": "https://www.electroimpact.com/company/eeop_information.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "services by applicants, employees, or their family members.",
+    "url": "https://www.electroimpact.com/company/eeop_information.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Applicants to and employees of companies with a Federal government contract or subcontract are protected",
+    "url": "https://www.electroimpact.com/company/eeop_information.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "disability who is an applicant or employee, barring undue hardship. Section 503 also requires that Federal",
+    "url": "https://www.electroimpact.com/company/eeop_information.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "be contacted by e-mail at OFCCP-Public@dol.gov, or by calling an OFCCP regional or district office, listed in",
+    "url": "https://www.electroimpact.com/company/eeop_information.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Empowering employees with Human Resources",
+    "url": "https://www.microsoft.com/en/customers/story/23716-electroimpact-dynamics-365-finance",
+    "pass": 3
+   },
+   {
+    "quote": "Knowing that a shift in Human Resources (HR) operations was necessary as part of the modernization effort, Electroimpact engaged",
+    "url": "https://www.microsoft.com/en/customers/story/23716-electroimpact-dynamics-365-finance",
+    "pass": 3
+   },
+   {
+    "quote": "A wider array of fields allows Dynamics 365 Human Resources to store more comprehensive employee data, which supports deeper insights and improved reporting. And generating reports of all that data, which used to be cumbersome, is now easier and faster.",
+    "url": "https://www.microsoft.com/en/customers/story/23716-electroimpact-dynamics-365-finance",
+    "pass": 3
+   },
+   {
+    "quote": "50-999 employees",
+    "url": "https://www.microsoft.com/en/customers/story/23716-electroimpact-dynamics-365-finance",
+    "pass": 3
+   },
+   {
+    "quote": "focused on lowering barriers for domestic small businesses, academic institutions, and other non-",
+    "url": "https://www.energy.gov/sites/default/files/2025-01/Partnership%20Intermediary%20Agreement%20%E2%80%93%20FY24%20Annual%20Report%20%2801.17.2024%29_0.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "are not intended to replace traditional financial assistance or acquisition vehicles. PIAs are best utilized",
+    "url": "https://www.energy.gov/sites/default/files/2025-01/Partnership%20Intermediary%20Agreement%20%E2%80%93%20FY24%20Annual%20Report%20%2801.17.2024%29_0.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "additional flexibility and reducing barriers to entry is imperative. For a comprehensive understanding of",
+    "url": "https://www.energy.gov/sites/default/files/2025-01/Partnership%20Intermediary%20Agreement%20%E2%80%93%20FY24%20Annual%20Report%20%2801.17.2024%29_0.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "outreach and lower barriers of access” (I-6) and 17 “facilitating collaboration, matchmaking, and/or",
+    "url": "https://www.energy.gov/sites/default/files/2025-01/Partnership%20Intermediary%20Agreement%20%E2%80%93%20FY24%20Annual%20Report%20%2801.17.2024%29_0.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "I-6 Providing technical assistance to increase outreach and lower barriers of access for domestic small",
+    "url": "https://www.energy.gov/sites/default/files/2025-01/Partnership%20Intermediary%20Agreement%20%E2%80%93%20FY24%20Annual%20Report%20%2801.17.2024%29_0.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Many of the current PIA Projects are part of, or otherwise support, larger program oƯice project",
+    "url": "https://www.energy.gov/sites/default/files/2025-01/Partnership%20Intermediary%20Agreement%20%E2%80%93%20FY24%20Annual%20Report%20%2801.17.2024%29_0.pdf",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Sales@electroimpact.com",
+    "url": "https://www.electroimpact.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Sales@electroimpact.com",
+    "url": "https://www.electroimpact.com/company/about",
+    "pass": 1
+   },
+   {
+    "quote": "Sales@electroimpact.com",
+    "url": "https://www.electroimpact.com/3d/overview",
+    "pass": 1
+   },
+   {
+    "quote": "Sales@electroimpact.com",
+    "url": "https://www.electroimpact.com/products/composites-manufacturing/automated-fiber-placement-industry-4",
+    "pass": 1
+   },
+   {
+    "quote": "Sales@electroimpact.com",
+    "url": "https://www.electroimpact.com/3d/overview.aspx",
+    "pass": 1
+   },
+   {
+    "quote": "Sales@electroimpact.com",
+    "url": "https://www.electroimpact.com/company/warranty_liability_terms",
+    "pass": 1
+   },
+   {
+    "quote": "Sales@electroimpact.com",
+    "url": "https://www.electroimpact.com/assemblysolutions",
+    "pass": 1
+   },
+   {
+    "quote": "Sales@electroimpact.com",
+    "url": "https://www.electroimpact.com/company/awards",
+    "pass": 1
+   },
+   {
+    "quote": "Sales@electroimpact.com",
+    "url": "https://www.electroimpact.com/company/peter-zieve",
+    "pass": 1
+   },
+   {
+    "quote": "Sales@electroimpact.com",
+    "url": "https://www.electroimpact.com/company/community",
+    "pass": 1
+   },
+   {
+    "quote": "Sales@electroimpact.com",
+    "url": "https://www.electroimpact.com/company/ethicscompliance",
+    "pass": 1
+   },
+   {
+    "quote": "Sales@electroimpact.com",
+    "url": "https://www.electroimpact.com/company/first",
+    "pass": 1
+   },
+   {
+    "quote": "Sales@electroimpact.com",
+    "url": "https://www.electroimpact.com/company/patents",
+    "pass": 1
+   },
+   {
+    "quote": "Sales@electroimpact.com",
+    "url": "https://www.electroimpact.com/company/process",
+    "pass": 1
+   },
+   {
+    "quote": "Sales@electroimpact.com",
+    "url": "https://www.electroimpact.com/company/quality",
+    "pass": 1
+   },
+   {
+    "quote": "Sales@electroimpact.com",
+    "url": "https://www.electroimpact.com/jobs",
+    "pass": 1
+   },
+   {
+    "quote": "be contacted by e-mail at OFCCP-Public@dol.gov, or by calling an OFCCP regional or district office, listed in",
+    "url": "https://www.electroimpact.com/company/eeop_information.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "awards?utm_medium=email&utm_source=govdelivery",
+    "url": "https://www.energy.gov/sites/default/files/2025-01/Partnership%20Intermediary%20Agreement%20%E2%80%93%20FY24%20Annual%20Report%20%2801.17.2024%29_0.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Enter your email and password below to sign in.",
+    "url": "https://www.compositesworld.com/kc/automated-composites/acm-machine-vendors",
+    "pass": 3
+   },
+   {
+    "quote": "Please enter your email below to sign up or sign in",
+    "url": "https://www.compositesworld.com/kc/automated-composites/acm-machine-vendors",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Agencies and Labor Organizations",
+    "url": "https://www.electroimpact.com/company/eeop_information.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "institutions, employment agencies and labor organizations are protected under Federal law from",
+    "url": "https://www.electroimpact.com/company/eeop_information.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "As Electroimpact’s first significant commercial project using the 3DEXPERIENCE platform, it designed and built a riveter for fuselage panel fastening for a Japanese supplier to the major OEMs.",
+    "url": "https://www.3ds.com/insights/customer-stories/electroimpact-digital-design",
+    "pass": 3
+   },
+   {
+    "quote": "Datum’s three decades of quality, trusted work designing and providing metal and composite tooling will support Corvero’s aim of end-to-end integration for global aerospace and defense OEMs and Tier 1s.",
+    "url": "https://www.compositesworld.com/kc/automated-composites/acm-machine-vendors",
+    "pass": 3
+   },
+   {
+    "quote": "These issues became more apparent as the business exited a 15-year period of explosive growth and unlimited cash driven by successive, ever-larger major projects for new aircraft programs for the OEMs (original equipment manufacturers).",
+    "url": "https://www.encorebusiness.com/case-study/electroimpact/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "会社概要 — Electroimpact Japan",
+    "url": "https://electroimpact.co.jp/about",
+    "pass": 3
+   },
+   {
+    "quote": "エレクトロインパクトジャパン株式会社 (Electroimpact Japan, KK)",
+    "url": "https://electroimpact.co.jp/about",
+    "pass": 3
+   },
+   {
+    "quote": "Electroimpact Japan｜Exhibitor List｜JA2024 - JAPAN INTERNATIONAL AEROSPACE EXHIBITION 2024",
+    "url": "https://www.japanaerospace.jp/en/exhibitor/192",
+    "pass": 3
+   },
+   {
+    "quote": "As Electroimpact’s first significant commercial project using the 3DEXPERIENCE platform, it designed and built a riveter for fuselage panel fastening for a Japanese supplier to the major OEMs.",
+    "url": "https://www.3ds.com/insights/customer-stories/electroimpact-digital-design",
+    "pass": 3
+   },
+   {
+    "quote": "For a Japanese Tier 1 supplier, Electroimpact designed and built a large C-frame riveter for fuselage panels on a commercial aircraft. The design team on the project was comprised of early",
+    "url": "https://www.3ds.com/insights/customer-stories/electroimpact-digital-design",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ELECTROIMPACT JAPAN (@ElectroimpactJP) / X — ELECTROIMPACT JAPAN (@ElectroimpactJP) / X X https://x.com > ElectroimpactJP",
+    "url": "https://x.com/ElectroimpactJP",
+    "pass": 3
+   },
+   {
+    "quote": "Electroimpact Japan - LinkedIn — Electroimpact Japan - LinkedIn LinkedIn https://jp.linkedin.com > company > electroimpact-japan",
+    "url": "https://jp.linkedin.com/company/electroimpact-japan",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - Electroimpact Japan — 会社概要 - Electroimpact Japan Electroimpact Japan https://electroimpact.co.jp > about",
+    "url": "https://electroimpact.co.jp/about",
+    "pass": 3
+   },
+   {
+    "quote": "Electroimpact Japan — Electroimpact Japan Electroimpact Japan https://electroimpact.co.jp",
+    "url": "https://electroimpact.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Electroimpact — The Industrial Base — Electroimpact — The Industrial Base theindustrialbase.com https://theindustrialbase.com > companies > electroimpact",
+    "url": "https://theindustrialbase.com/ja/companies/electroimpact",
+    "pass": 3
+   },
+   {
+    "quote": "Contact Us - Electroimpact — Contact Us - Electroimpact Electroimpact https://www.electroimpact.com > cont...",
+    "url": "https://www.electroimpact.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "Electroimpact Japan ｜Exhibitor List｜JA2024 — Electroimpact Japan ｜Exhibitor List｜JA2024 JAPAN INTERNATIONAL AEROSPACE EXHIBITION 2024 https://www.japanaerospace.jp > exhi...",
+    "url": "https://www.japanaerospace.jp/en/exhibitor/192",
+    "pass": 3
+   },
+   {
+    "quote": "Electroimpact - Dassault Systèmes — Electroimpact - Dassault Systèmes Dassault Systèmes https://www.3ds.com > customer-stories",
+    "url": "https://www.3ds.com/insights/customer-stories/electroimpact-digital-design",
+    "pass": 3
+   },
+   {
+    "quote": "Electroimpact's operational efficiencies take off with Dynamics ... — Electroimpact's operational efficiencies take off with Dynamics ... Microsoft https://www.microsoft.com > story",
+    "url": "https://www.microsoft.com/en/customers/story/23716-electroimpact-dynamics-365-finance",
+    "pass": 3
+   },
+   {
+    "quote": "Electroimpact : Home — Electroimpact : Home Electroimpact https://www.electroimpact.com",
+    "url": "https://www.electroimpact.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Electroimpact case study | ManageEngine Log360 — Electroimpact case study | ManageEngine Log360 ManageEngine https://www.manageengine.com > log...",
+    "url": "https://www.manageengine.com/log-management/case-studies/log360-electroimpact-case-study.html",
+    "pass": 3
+   },
+   {
+    "quote": "Electroimpact - pushing the envelope in additive manufacturing — Electroimpact - pushing the envelope in additive manufacturing YouTube https://www.youtube.com > watch",
+    "url": "https://www.youtube.com/watch?v=_BftcgKupoE",
+    "pass": 3
+   },
+   {
+    "quote": "Community Involvement - Electroimpact — Community Involvement - Electroimpact Electroimpact https://www.electroimpact.com > com...",
+    "url": "https://www.electroimpact.com/company/community",
+    "pass": 3
+   },
+   {
+    "quote": "About Us - Electroimpact — About Us - Electroimpact Electroimpact https://www.electroimpact.com > about",
+    "url": "https://www.electroimpact.com/company/about",
+    "pass": 3
+   },
+   {
+    "quote": "Electroimpact Number of Employees 2026 - Revelio Labs — Electroimpact Number of Employees 2026 - Revelio Labs Revelio Labs https://www.reveliolabs.com > emplo...",
+    "url": "https://www.reveliolabs.com/companies/electroimpact/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Electroimpact - Crunchbase Company Profile & Funding — Electroimpact - Crunchbase Company Profile & Funding Crunchbase https://www.crunchbase.com > electro...",
+    "url": "https://www.crunchbase.com/organization/electroimpact",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "ELECTROIMPACT JAPAN (@ElectroimpactJP) / X ELECTROIMPACT JAPAN (@ElectroimpactJP) / X X https://x.com > ElectroimpactJP",
+    "url": "https://x.com/ElectroimpactJP",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Electroimpact | LinkedIn Electroimpact | LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/electroimpact",
+    "pass": 3
+   },
+   {
+    "quote": "Electroimpact UK - LinkedIn Electroimpact UK - LinkedIn LinkedIn https://uk.linkedin.com > company",
+    "url": "https://uk.linkedin.com/company/electroimpact-uk-limited",
+    "pass": 3
+   },
+   {
+    "quote": "Peter Zieve - CEO at Electroimpact - LinkedIn Peter Zieve - CEO at Electroimpact - LinkedIn LinkedIn https://www.linkedin.com > peterzieve",
+    "url": "https://www.linkedin.com/in/peterzieve",
+    "pass": 3
+   },
+   {
+    "quote": "Electroimpact | LinkedIn Electroimpact | LinkedIn LinkedIn https://de.linkedin.com > electroimpact",
+    "url": "https://de.linkedin.com/company/electroimpact?trk=ppro_cprof",
+    "pass": 3
+   },
+   {
+    "quote": "Electroimpact Japan - LinkedIn Electroimpact Japan - LinkedIn LinkedIn https://jp.linkedin.com > company > electroimpact-japan",
+    "url": "https://jp.linkedin.com/company/electroimpact-japan",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.electroimpact.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.electroimpact.com/company/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.electroimpact.com/company/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.electroimpact.com/3d/overview",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.electroimpact.com/products/composites-manufacturing/automated-fiber-placement-industry-4",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.electroimpact.com/3d/overview.aspx",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.electroimpact.com/company/warranty_liability_terms",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.electroimpact.com/assemblysolutions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.electroimpact.com/company/awards",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.electroimpact.com/company/peter-zieve",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.electroimpact.com/company/community",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.electroimpact.com/company/ethicscompliance",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.electroimpact.com/company/first",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.electroimpact.com/company/patents",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.electroimpact.com/company/process",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.electroimpact.com/company/quality",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.electroimpact.com/jobs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.electroimpact.com/3d/overview.aspx",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.electroimpact.com/assemblysolutions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.electroimpact.com/company/images/awards/c17_1998.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.electroimpact.com/products/electroimpactcatalog2026.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.electroimpact.com/company/eeop_information.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.electroimpact.com/products/composites-manufacturing/images/afp4.0webbanner-02.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.electroimpact.com/products/composites-manufacturing/images/quality_webbanner-01.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.electroimpact.com/products/composites-manufacturing/images/reliability_webbanner-01.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.electroimpact.com/products/composites-manufacturing/images/performance_webbanner-01.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://x.com/ElectroimpactJP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/electroimpact-japan",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://electroimpact.co.jp/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%AC%E3%82%AF%E3%83%88%E3%83%AD%E3%82%A4%E3%83%B3%E3%83%91%E3%82%AF%E3%83%88",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://electroimpact.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compalyze.co.jp/company/1180001140628",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://baseconnect.in/companies/88efa8fe-8fed-45ad-bfc9-8ce0a27c76bc",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aichi-nagoya-aerospace.jp/jp/news/files/pdf/e8ab01d96e9226698b11c60b09ecc35b9724615b.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://electroimpact.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/electroimpact-japan",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.japanaerospace.jp/en/exhibitor/192",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3ds.com/insights/customer-stories/electroimpact-digital-design",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.microsoft.com/en/customers/story/23716-electroimpact-dynamics-365-finance",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.manageengine.com/log-management/case-studies/log360-electroimpact-case-study.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.energy.gov/sites/default/files/2025-01/Partnership%20Intermediary%20Agreement%20%E2%80%93%20FY24%20Annual%20Report%20%2801.17.2024%29_0.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.compositesworld.com/kc/automated-composites/acm-machine-vendors",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3ds.com/insights/customer-stories/electroimpact-digital-design",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reveliolabs.com/companies/electroimpact/employees",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.encorebusiness.com/case-study/electroimpact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/ElectroimpactJP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/electroimpact",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/company/electroimpact-uk-limited",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/peterzieve",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/company/electroimpact?trk=ppro_cprof",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/electroimpact-japan",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Electroimpact",
+   "results": [
+    "https://www.electroimpact.com/",
+    "https://www.linkedin.com/company/electroimpact",
+    "https://www.microsoft.com/en/customers/story/23716-electroimpact-dynamics-365-finance",
+    "https://www.azom.com/suppliers.aspx?SupplierID=13709",
+    "https://www.youtube.com/user/AFPatEI",
+    "https://www.electroimpact.com/products/",
+    "https://www.youtube.com/AFPatEI",
+    "https://lynnwoodtimes.com/2026/05/28/electroimpact-20260528/",
+    "https://www.plantautomation-technology.com/suppliers/electroimpact",
+    "https://www.atg.wa.gov/news/news-releases/electroimpact-pay-485k-over-anti-muslim-harassment-retaliation-claims"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Electroimpact 日本 導入",
+   "results": [
+    "https://x.com/ElectroimpactJP",
+    "https://jp.linkedin.com/company/electroimpact-japan",
+    "https://electroimpact.co.jp/about",
+    "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%AC%E3%82%AF%E3%83%88%E3%83%AD%E3%82%A4%E3%83%B3%E3%83%91%E3%82%AF%E3%83%88",
+    "https://www.japanaerospace.jp/jp/exhibitor/192",
+    "https://electroimpact.co.jp/",
+    "https://jp.linkedin.com/posts/electroimpact-japan_1%E5%B9%B4%E3%81%A7%E3%81%93%E3%82%93%E3%81%AA%E3%81%AB%E5%A4%89%E3%82%8F%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F-%E6%98%A8%E5%B9%B4%E3%81%AE%E3%82%A8%E3%83%AC%E3%82%AF%E3%83%88%E3%83%AD%E3%82%A4%E3%83%B3%E3%83%91%E3%82%AF%E3%83%88%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%E3%81%AE%E3%83%81%E3%83%BC%E3%83%A0%E3%81%AF6%E5%90%8D%E3%81%A7%E3%81%97%E3%81%9F%E3%81%8C-activity-7404347217605795842-rGKF",
+    "https://www.hcltech.com/ja-jp/node/808641",
+    "https://www.youtube.com/watch?v=X_86kZx51wo",
+    "https://www.japanaerospace.jp/en/exhibitor/192"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Electroimpact 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://electroimpact.co.jp/",
+    "https://compalyze.co.jp/company/1180001140628",
+    "https://baseconnect.in/companies/88efa8fe-8fed-45ad-bfc9-8ce0a27c76bc",
+    "https://www.aichi-nagoya-aerospace.jp/jp/news/files/pdf/e8ab01d96e9226698b11c60b09ecc35b9724615b.pdf",
+    "https://theindustrialbase.com/ja/companies/electroimpact",
+    "https://www.instagram.com/p/Dc-O8HCEv6E/",
+    "https://ati.novanta.com/ja/ati-and-electroimpact-reinvent-how-nasa-looks-at-carbon-fiber/",
+    "https://jp.linkedin.com/pulse/%E6%97%A5%E6%9C%AC%E3%81%AE%E8%88%AA%E7%A9%BA%E5%AE%87%E5%AE%99%E5%8D%94%E5%83%8D%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC%E3%81%A8%E5%BC%B7%E3%81%BF-cultivar-catch-aqe4e",
+    "https://www.fortunebusinessinsights.com/jp/%E3%83%96%E3%83%AD%E3%82%B0/%E8%87%AA%E5%8B%95%E3%83%95%E3%82%A1%E3%82%A4%E3%83%90%E3%83%BC%E9%85%8D%E7%BD%AE%E4%BC%9A%E7%A4%BE%E3%83%88%E3%83%83%E3%83%97-10-11220",
+    "https://ja.wikipedia.org/wiki/日本サムスン"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Electroimpact Japan",
+   "results": [
+    "https://www.electroimpact.com/contact",
+    "https://electroimpact.co.jp/",
+    "https://jp.linkedin.com/company/electroimpact-japan",
+    "https://www.japanaerospace.jp/en/exhibitor/192",
+    "https://x.com/ElectroimpactJP",
+    "https://electroimpact.co.jp/about",
+    "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%AC%E3%82%AF%E3%83%88%E3%83%AD%E3%82%A4%E3%83%B3%E3%83%91%E3%82%AF%E3%83%88",
+    "https://compalyze.co.jp/company/1180001140628",
+    "https://lightsource.ai/m/suppliers/electroimpact",
+    "https://www.electroimpact.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "Electroimpact manufacturing customer case study",
+   "results": [
+    "https://www.3ds.com/insights/customer-stories/electroimpact-digital-design",
+    "https://www.microsoft.com/en/customers/story/23716-electroimpact-dynamics-365-finance",
+    "https://www.electroimpact.com/",
+    "https://www.manageengine.com/log-management/case-studies/log360-electroimpact-case-study.html",
+    "https://www.youtube.com/watch?v=_BftcgKupoE",
+    "https://www.encorebusiness.com/case-study/electroimpact/",
+    "https://appliedmfg.com/case-studies/",
+    "https://www.epicor.com/en-us/blog/technology-and-data/manufacturing-case-study/",
+    "https://staedean.com/manufacturing/resource/electroimpact-microsoft-dynamics-365-case-study",
+    "https://www.3ds.com/sites/default/files/2022-02/3ds_2021_corp_casestudy_electroimpact_var_a4_hd.pdf"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Electroimpact white label OR reseller OR partner program",
+   "results": [
+    "https://www.electroimpact.com/",
+    "https://www.electroimpact.com/company/community",
+    "https://www.energy.gov/sites/default/files/2025-01/Partnership%20Intermediary%20Agreement%20%E2%80%93%20FY24%20Annual%20Report%20%2801.17.2024%29_0.pdf",
+    "https://www.compositesworld.com/kc/automated-composites/acm-machine-vendors",
+    "https://www.encorebusiness.com/case-study/electroimpact/",
+    "https://www.jeccomposites.com/press/strong-usa-presence-at-jec-world-2024-showcases-thriving-american-composites-market/",
+    "https://aritex-es.com/en/automation-processes-transportation-of-people-and-goods/",
+    "https://www.kuka.com/en-us/industries/kuka-partners",
+    "https://www.electroimpact.com/company/process",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Electroimpact founded funding employees revenue",
+   "results": [
+    "https://www.electroimpact.com/company/about",
+    "https://www.3ds.com/insights/customer-stories/electroimpact-digital-design",
+    "https://www.reveliolabs.com/companies/electroimpact/employees",
+    "https://www.encorebusiness.com/case-study/electroimpact/",
+    "https://www.crunchbase.com/organization/electroimpact",
+    "https://lightsource.ai/m/suppliers/electroimpact",
+    "https://rocketreach.co/electroimpact-profile_b5c6b547f42e0cef",
+    "https://www.owler.com/company/electroimpact/competitors",
+    "https://www.atg.wa.gov/news/news-releases/electroimpact-pay-485k-over-anti-muslim-harassment-retaliation-claims",
+    "https://growjo.com/company/Electroimpact"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com Electroimpact",
+   "results": [
+    "https://note.com/acorn_twp/n/nd4d96058a35f",
+    "https://note.com/dashboard",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/sikakusiken/n/nc6e4f43a9299",
+    "https://note.com/thomasnano/n/nf976333576bb"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:x.com Electroimpact",
+   "results": [
+    "https://x.com/ElectroimpactJP",
+    "https://x.com/k_nagasaka81/status/1999042094808322085",
+    "https://x.com/k_nagasaka81/status/2057065249808011393",
+    "https://x.com/worldskillsuk/with_replies",
+    "https://x.com/ApprenticeWales",
+    "https://x.com/RoboticsPlace",
+    "https://x.com/starrail_sherry/status/2122990053786009617",
+    "https://x.com/mqrvk1/status/2125727439594852526",
+    "https://x.com/RaidenNews/status/2044778864300208279",
+    "https://x.com/electroimpactus"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com Electroimpact",
+   "results": [
+    "https://www.linkedin.com/company/electroimpact",
+    "https://uk.linkedin.com/company/electroimpact-uk-limited",
+    "https://www.linkedin.com/in/peterzieve",
+    "https://de.linkedin.com/company/electroimpact?trk=ppro_cprof",
+    "https://www.linkedin.com/in/erin-stansbury-57957228",
+    "https://www.linkedin.com/in/austin-clark-pe-6a059a136",
+    "https://www.linkedin.com/in/marcus-hicken",
+    "https://www.linkedin.com/posts/electroimpact_aerospacemanufacturing-automation-robotics-activity-7485077613003067393-gBU5",
+    "https://www.linkedin.com/in/kylie-martineau-b7559bb3",
+    "https://www.linkedin.com/in/jeff-m-devlin"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com Electroimpact",
+   "results": [
+    "https://www.facebook.com/WevolverApp/videos/the-patented-vssl-variable-spot-size-laser-by-electroimpacts-afp-group-true-digi/2066640687204642/",
+    "https://www.facebook.com/3Dnatives/videos/6-axis-continuous-fiber-reinforced-3d-printing-credit-electroimpact/767795522996603/",
+    "https://www.facebook.com/WevolverApp/posts/the-patented-vssl-variable-spot-size-laser-by-electroimpacts-afp-group-true-digi/1317723050381802/",
+    "https://www.facebook.com/fireflyspace/videos/take-a-manufacturing-minute-with-us-as-we-talk-through-our-automated-fiber-place/3583255958495055/",
+    "https://www.facebook.com/SubboiNations/videos/tech-trove-30-second-hand-used-mobile-market-greatest-deal-prices-new-store/931905232593883/",
+    "https://www.facebook.com/LynnwoodTimes/posts/perched-atop-its-main-4-story-building-is-a-50-foot-180-pound-christmas-tree-abo/504378303508465/",
+    "https://www.facebook.com/fireflyspace/videos/first-flight-dome-complete-for-antares-330-mlv-built-on-our-automated-fiber-plac/1252167509680527/",
+    "https://www.facebook.com/ZSK.Stickmaschinen/videos/tailored-fiber-placement-introduction-and-advantages/395427917825321/",
+    "https://www.facebook.com/RocketLabCorp/videos/neutrons-stage-1-forward-dome-has-been-built-and-cured-the-dome-has-come-off-the/1669791061259033/",
+    "https://www.facebook.com/jeff.hino.2025/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "Electroimpact note 社長",
+   "results": [
+    "https://www.electroimpact.com/contact",
+    "https://www.seattletimes.com/business/boeing-aerospace/top-aerospace-engineering-firm-electroimpact-cuts-staff-by-9-percent/",
+    "https://lynnwoodtimes.com/2021/01/15/electroimpact-the-nature-of-entrepreneurs-and-the-companies-they-create/",
+    "https://www.bizjournals.com/seattle/news/2024/07/20/electroimpact-peter-zieve-mukilteo.html",
+    "https://www.electroimpact.com/company/engineers",
+    "https://www.mukilteobeacon.com/stories/electroimpacts-founder-confounds-critics-defenders,23439",
+    "https://note.com/denkikogyo/n/n4bc8366914b3",
+    "https://note.com/empire_2026",
+    "https://about.me/PeterZieve",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Electroimpact X 投稿",
+   "results": [
+    "https://www.youtube.com/watch?v=_deslc68RMw",
+    "https://www.youtube.com/watch?v=_BftcgKupoE",
+    "https://www.instagram.com/p/CW7Mpv5lAka/",
+    "https://jp.linkedin.com/company/electroimpact-japan",
+    "https://www.youtube.com/watch?v=VN3gkjfAoy8",
+    "https://x.com/k_nagasaka81/status/2057065249808011393",
+    "https://electroimpact.co.jp/",
+    "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%AC%E3%82%AF%E3%83%88%E3%83%AD%E3%82%A4%E3%83%B3%E3%83%91%E3%82%AF%E3%83%88",
+    "https://x.com/electroimpactus",
+    "https://x.com/ElectroimpactJP"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式20頁／PDF・画像6件／外部25頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式20頁／PDF・画像6件／外部25頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像6件／外部25頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式20頁／PDF・画像6件／外部25頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像6件／外部25頁・検索13回）"
+ }
+}

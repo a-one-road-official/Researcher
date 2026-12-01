@@ -8,43 +8,365 @@
  ],
  "context": "名寄せ",
  "kind": "market",
- "researched_at": "2026-11-10T19:09:14.354854+00:00",
- "evidence": {},
+ "researched_at": "2026-12-01T17:33:39.122563+00:00",
+ "evidence": {
+  "手順・やり方": [
+   {
+    "quote": "、既存リストを提案や窓口の違いで分類する方法は",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "本文の会社名、ファイル名、閾値、件数、表、記入例は、設計手順を説明するための仮定です",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "BtoB営業のICP・ペルソナを定義する手順",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "具体的な取得・利用・第三者提供の適法性は、個別の取扱方法に応じて確認してください",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "同じ企業へ複数回連絡するため、接触履歴は追記型にします",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "例えば接触停止状態は接触前に必須でも、その作成方法は共通台帳からの参照です",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "データ辞書には、項目名だけでなく、管理単位、定義、データ型、必須になる時点、元データ、空欄の意味、入力・更新責任、検収条件を記載します",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "入力ルールは、データ型と値の意味をセットで定義します",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "CSVの列は、項目キー、表示名、判断用途、保存形式、必須時点、空欄の意味、取得元、入力方法、更新担当、確認・検証などです",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "次の区分から各3〜5行程度、合計15〜25行程度を選ぶ方法があります",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "必須項目、型、対象判定",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "以下は実際に差し戻した行の匿名化例ではなく、検収方法を説明する仮定の記入例です",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "では、法人番号や法人名による法人情報の検索に加え、所在地・従業員数・業種などの条件検索、REST API、法人基本情報等のCSV・PDF・JSONダウンロードが提供されています（2026年11月30日確認）",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Gビズインフォには法人情報の検索・API・データダウンロード手段があるため、定期更新の情報源候補になりますが、自社の営業メモを公的データで上書きするのではなく、項目ごとに正本を決めることが重要です",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "公的情報は法人基本、会話情報は購買状況というように役割を分けます",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "これは入力ルールの不備を見つけるための初期確認例であり、統計的な品質保証や全件の正確性を保証するサンプル数ではありません",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "元ファイルの行数が、採用・除外・保留などの処理結果と突合できる",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "実在企業の取材記録、顧客の声、こころびの支援実績、品質検証結果ではありません",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "例えば資本金を取得できても、自社のターゲティング・提案・優先順位のどこにも使わないなら、必須項目にする理由は弱いでしょう",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "たとえば「対象か」を判断するなら業種・規模・地域、「今連絡できるか」なら既存顧客・商談中・NG・最終接触日、「誰へ連絡するか」なら部署・役職・連絡先、「次に何をするか」なら前回結果・次回行動・期限です",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "例えば「従業員数」を追加するなら、「200人以上なら専任担当へ割り当てる」という利用場面まで書きます",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "入力値の原文、照合用に整えた値、照合結果を分けて保存すると、後から誤統合を戻しやすくなります",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "例えば、国内のBtoB SaaSを販売し、従業員規模を営業対象の条件に使うケースを考えます",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "判定結果を「対象・対象外・要確認」に分ける",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "図5：最終接触→結果→次回行動→期限の管理フロー",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "少なくとも最終接触日時、チャネル、接触結果、確認できた事実、次回行動、期限、担当者は営業データとして持たせます",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ポイントは、結果と次回行動を分けることです",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "「資料送付」は結果ではなく行動であり、「担当者不在」「時期未定」「現行運用に課題あり」といった相手側の状態とは別です",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "例えば、架電記録に「担当者不在」と残っていて、最終試行日時はある一方、最終会話日時が空欄であれば、その空欄は正しい状態です",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "一方、接触結果が「継続フォロー」で次回行動も入力されているのに、期限が空欄なら、営業担当へ確認します",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "既存顧客や競合の除外は自社の営業方針として扱い、すべてのケースが法律上一律に禁止されるかのような説明はしません",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "例えば担当部署を今日公式サイトで確認し、値が前回と同じだった場合、「値の更新日時」は変わらなくても「確認日時」は今日になります",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "1. 営業リストの項目は「使う判断」から逆算する",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "使う判断から項目を逆算し、必須・加点・除外の条件を分ける",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "実在企業の取材記録、顧客の声、こころびの支援実績、品質検証結果ではありません",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "図1：営業判断→必要情報→項目の逆算フロー",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "重要なのは「何がないと営業開始できないか」と「後で照合に必要か」を分けることです",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "社内企業IDは社内システムで発行し、法人番号は法人の照合、拠点IDは支店・営業所の識別、担当者IDは人物と所属履歴の管理に使います",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "法人番号が未取得の場合は、正式社名・本店所在地・公式サイトなどを照合候補として残し、確認が済むまで統合を保留します",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "入力値の原文、照合用に整えた値、照合結果を分けて保存すると、後から誤統合を戻しやすくなります",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "既存市場で確かめた条件と、新市場で検証する仮説条件も区別すると、過去の受注先だけにターゲットが固定されません",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "「役割仮説」と「本人確認済み」を区別すると、引き継ぎ先も質問すべき点を理解できます",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "法人番号が一致する行は同一法人として照合できますが、拠点別に管理している行なら拠点IDを分けて保持します",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "停止情報は共通台帳またはCRMの正本へ集約し、CSVの出力、架電ツールへの取込、メール配信の実行直前にも照合します",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "13桁文字列・法人照合時",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "CSVの列は、項目キー、表示名、判断用途、保存形式、必須時点、空欄の意味、取得元、入力方法、更新担当、確認・検証などです",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "停止要望は対象ID・チャネル・受付日を記録し、実行前に再照合",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "自動取得の失敗時は前の確認日を維持し、「取得失敗」「再確認待ち」を追加します",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "これがあれば、数値の誤りが見つかったときに、元ファイルのどの列から作られた値かを追えます",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ルールの誤りなら辞書を改訂し、対象範囲を再検査してから再納品します",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "分からない値を推測で埋めるより、未確認として確認タスクを残す方が、対象判定や接触可否の誤りを避けられます",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ]
+ },
  "figures": {},
  "checked": {
   "pass3": [
+   {
+    "url": "https://ec-rider.net/b2bec/tokuisaki-master-togo/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digital-agency-news.digital.go.jp/articles/2025-10-31-0",
+    "status": "ok",
+    "method": "http"
+   },
    {
     "url": "https://note.com/k2naka/n/n46d8b0b24ecd",
     "status": "ok",
     "method": "http"
    },
    {
+    "url": "https://data-viz-lab.com/accounting-data",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.soumu.go.jp/main_content/000624721.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://shizuoka.repo.nii.ac.jp/record/13650/files/R03-0113.pdf",
+    "status": "http_406",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.jasendai.or.jp/about/pdf/disc_r04_all.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
     "url": "https://www.digital.go.jp/councils/local-governments-character-specification-revise-experts-meeting/149a0bf0-80f5-41d2-abad-7f80202b1405",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.zenrin-ms.co.jp/blog/articles/what-is-address-discrepancy/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.morihamada.com/ja/insights/newsletters/o66093",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://active.nikkeibp.co.jp/atcl/act/19/00795/070700003/?P=2",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://start-link.jp/hubspot-ai/ai/ai-crm-strategy/company-data-deduplication-guide",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03654/061900003/",
     "status": "ok",
     "method": "http"
    },
@@ -54,12 +376,32 @@
     "method": "http"
    },
    {
+    "url": "https://active.nikkeibp.co.jp/atcl/act/19/00795/070700003/?P=2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://www.itea.or.jp/topics/20250813.pdf",
+    "status": "network_error:SSLError",
+    "method": "pdf"
+   },
+   {
+    "url": "https://trexlabel.com/ja/glossary/450/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipa.go.jp/digital/data/ug65p90000001lp7-att/000089404.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://senzing.com/what-is-entity-resolution/",
+    "url": "https://www.sysaudit.gr.jp/members/News/NO222.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
     "status": "ok",
     "method": "http"
    },
@@ -69,12 +411,7 @@
     "method": "http"
    },
    {
-    "url": "https://www.linkedin.com/pulse/what-entity-resolution-how-works-why-matter-midhun-mathew-iuulc",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://cdp.com/glossary/entity-resolution/",
+    "url": "https://senzing.com/what-is-entity-resolution/",
     "status": "ok",
     "method": "http"
    },
@@ -84,9 +421,19 @@
     "method": "http"
    },
    {
-    "url": "https://blog.opencorporates.com/2025/06/17/entity-resolution-for-data-aggregators/",
+    "url": "https://cdp.com/glossary/entity-resolution/",
     "status": "ok",
     "method": "http"
+   },
+   {
+    "url": "https://www.openprisetech.com/blog/company-name-normalization-rules-and-best-practices",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://recordlinker.com/name-normalization-matching/",
+    "status": "ok",
+    "method": "browser"
    }
   ]
  },
@@ -94,33 +441,25 @@
   {
    "query": "名寄せの前の標準化の実務（異体字・機種依存文字・表記ゆれ辞書・標準化してから照合・法人番号では事業所・拠点を区別できない粒度の違い）-求人 -就活 site:note.com",
    "results": [
-    "https://note.com/k2naka/n/n46d8b0b24ecd",
-    "https://www.digital.go.jp/councils/local-governments-character-specification-revise-experts-meeting/149a0bf0-80f5-41d2-abad-7f80202b1405",
-    "https://www.zenrin-ms.co.jp/blog/articles/what-is-address-discrepancy/",
-    "https://www.morihamada.com/ja/insights/newsletters/o66093",
-    "https://active.nikkeibp.co.jp/atcl/act/19/00795/070700003/?P=2",
-    "https://start-link.jp/hubspot-ai/ai/ai-crm-strategy/company-data-deduplication-guide",
-    "https://xtech.nikkei.com/atcl/nxt/column/18/03654/061900003/",
-    "https://invox.jp/storage/spelling-adjust",
-    "https://www.itea.or.jp/topics/20250813.pdf"
+    "https://ec-rider.net/b2bec/tokuisaki-master-togo/"
    ],
    "engines": [
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 1
   },
   {
    "query": "名寄せの前の標準化の実務（異体字・機種依存文字・表記ゆれ辞書・標準化してから照合・法人番号では事業所・拠点を区別できない粒度の違い）-求人 -就活 note",
    "results": [
+    "https://digital-agency-news.digital.go.jp/articles/2025-10-31-0",
     "https://note.com/k2naka/n/n46d8b0b24ecd",
-    "https://www.digital.go.jp/councils/local-governments-character-specification-revise-experts-meeting/149a0bf0-80f5-41d2-abad-7f80202b1405",
-    "https://www.zenrin-ms.co.jp/blog/articles/what-is-address-discrepancy/",
-    "https://www.morihamada.com/ja/insights/newsletters/o66093",
-    "https://active.nikkeibp.co.jp/atcl/act/19/00795/070700003/?P=2",
-    "https://start-link.jp/hubspot-ai/ai/ai-crm-strategy/company-data-deduplication-guide",
-    "https://xtech.nikkei.com/atcl/nxt/column/18/03654/061900003/",
-    "https://invox.jp/storage/spelling-adjust",
-    "https://www.itea.or.jp/topics/20250813.pdf"
+    "https://ec-rider.net/b2bec/tokuisaki-master-togo/",
+    "https://data-viz-lab.com/accounting-data",
+    "https://www.soumu.go.jp/main_content/000624721.pdf",
+    "https://shizuoka.repo.nii.ac.jp/record/13650/files/R03-0113.pdf",
+    "https://www.jasendai.or.jp/about/pdf/disc_r04_all.pdf",
+    "https://www.sysaudit.gr.jp/members/News/NO222.pdf",
+    "https://cocorobi.co.jp/column/sales-list-fields/"
    ],
    "engines": [
     "yahoo_jp"
@@ -130,15 +469,15 @@
   {
    "query": "名寄せの前の標準化の実務（異体字・機種依存文字・表記ゆれ辞書・標準化してから照合・法人番号では事業所・拠点を区別できない粒度の違い）-求人 -就活 やり方",
    "results": [
-    "https://note.com/k2naka/n/n46d8b0b24ecd",
     "https://www.digital.go.jp/councils/local-governments-character-specification-revise-experts-meeting/149a0bf0-80f5-41d2-abad-7f80202b1405",
-    "https://www.zenrin-ms.co.jp/blog/articles/what-is-address-discrepancy/",
-    "https://www.morihamada.com/ja/insights/newsletters/o66093",
-    "https://active.nikkeibp.co.jp/atcl/act/19/00795/070700003/?P=2",
-    "https://start-link.jp/hubspot-ai/ai/ai-crm-strategy/company-data-deduplication-guide",
-    "https://xtech.nikkei.com/atcl/nxt/column/18/03654/061900003/",
     "https://invox.jp/storage/spelling-adjust",
-    "https://www.itea.or.jp/topics/20250813.pdf"
+    "https://active.nikkeibp.co.jp/atcl/act/19/00795/070700003/?P=2",
+    "https://ec-rider.net/b2bec/tokuisaki-master-togo/",
+    "https://www.itea.or.jp/topics/20250813.pdf",
+    "https://trexlabel.com/ja/glossary/450/",
+    "https://www.ipa.go.jp/digital/data/ug65p90000001lp7-att/000089404.pdf",
+    "https://data-viz-lab.com/accounting-data",
+    "https://www.soumu.go.jp/main_content/000624721.pdf"
    ],
    "engines": [
     "yahoo_jp"
@@ -148,15 +487,15 @@
   {
    "query": "名寄せの前の標準化の実務（異体字・機種依存文字・表記ゆれ辞書・標準化してから照合・法人番号では事業所・拠点を区別できない粒度の違い）-求人 -就活 事例",
    "results": [
+    "https://digital-agency-news.digital.go.jp/articles/2025-10-31-0",
     "https://note.com/k2naka/n/n46d8b0b24ecd",
-    "https://www.digital.go.jp/councils/local-governments-character-specification-revise-experts-meeting/149a0bf0-80f5-41d2-abad-7f80202b1405",
-    "https://www.zenrin-ms.co.jp/blog/articles/what-is-address-discrepancy/",
-    "https://www.morihamada.com/ja/insights/newsletters/o66093",
-    "https://active.nikkeibp.co.jp/atcl/act/19/00795/070700003/?P=2",
-    "https://start-link.jp/hubspot-ai/ai/ai-crm-strategy/company-data-deduplication-guide",
-    "https://xtech.nikkei.com/atcl/nxt/column/18/03654/061900003/",
-    "https://invox.jp/storage/spelling-adjust",
-    "https://www.itea.or.jp/topics/20250813.pdf"
+    "https://ec-rider.net/b2bec/tokuisaki-master-togo/",
+    "https://data-viz-lab.com/accounting-data",
+    "https://www.soumu.go.jp/main_content/000624721.pdf",
+    "https://shizuoka.repo.nii.ac.jp/record/13650/files/R03-0113.pdf",
+    "https://www.jasendai.or.jp/about/pdf/disc_r04_all.pdf",
+    "https://www.sysaudit.gr.jp/members/News/NO222.pdf",
+    "https://cocorobi.co.jp/column/sales-list-fields/"
    ],
    "engines": [
     "yahoo_jp"
@@ -166,29 +505,29 @@
   {
    "query": "entity resolution standardization before matching variant kanji normalization establishment vs legal entity granularity",
    "results": [
-    "https://senzing.com/what-is-entity-resolution/",
     "https://www.peopledatalabs.com/data-lab/datafication/entity-resolution-guide",
-    "https://www.linkedin.com/pulse/what-entity-resolution-how-works-why-matter-midhun-mathew-iuulc",
-    "https://cdp.com/glossary/entity-resolution/",
+    "https://senzing.com/what-is-entity-resolution/",
     "https://arxiv.org/html/2503.08087v2",
-    "https://blog.opencorporates.com/2025/06/17/entity-resolution-for-data-aggregators/",
-    "https://recordlinker.com/entity-resolution-ml-data-standardization/",
-    "https://www.zingg.ai/deep-dives/the-what-and-why-of-entity-resolution",
-    "https://www.sanity.io/glossary/entity-resolution",
+    "https://cdp.com/glossary/entity-resolution/",
+    "https://www.openprisetech.com/blog/company-name-normalization-rules-and-best-practices",
+    "https://recordlinker.com/name-normalization-matching/",
+    "https://www.linkedin.com/pulse/what-entity-resolution-how-works-why-matter-midhun-mathew-iuulc",
+    "https://www.dnb.co.uk/resources/master-data/entity-resolution.html",
+    "https://winpure.com/identity-resolution-vs-entity-resolution-what-is-the-difference/",
     "https://idp-software.com/guides/document-enrichment-entity-resolution/"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 15
+   "n_hits": 16
   },
   {
    "query": "site:note.com 名寄せの前の標準化の実務（異体字・機種依存文字・表記ゆれ辞書・標準化してから照合・法人番号では事業所・拠点を区別できない粒度の違い）-求人 -就活",
    "results": [
-    "https://note.com/inventor_ricky/n/ncde9a3e2d6f5",
-    "https://note.com/jack4manastalk/n/n8bdaa740d64c",
-    "https://note.com/z9hg4bk/n/n656f7c990510"
+    "https://note.com/wish11_11/store",
+    "https://note.com/fujikawa/n/nc9d7139c9f4f",
+    "https://note.com/inventor_ricky/n/ncde9a3e2d6f5"
    ],
    "engines": [
     "yahoo_jp"
@@ -209,40 +548,36 @@
   },
   {
    "query": "site:facebook.com 名寄せの前の標準化の実務（異体字・機種依存文字・表記ゆれ辞書・標準化してから照合・法人番号では事業所・拠点を区別できない粒度の違い）-求人 -就活",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
-  },
-  {
-   "query": "名寄せの前の標準化の実務（異体字・機種依存文字・表記ゆれ辞書・標準化してから照合・法人番号では事業所・拠点を区別できない粒度の違い）-求人 -就活 note 社長",
    "results": [
-    "https://note.com/k2naka/n/n46d8b0b24ecd",
-    "https://www.digital.go.jp/councils/local-governments-character-specification-revise-experts-meeting/149a0bf0-80f5-41d2-abad-7f80202b1405",
-    "https://www.zenrin-ms.co.jp/blog/articles/what-is-address-discrepancy/",
-    "https://www.morihamada.com/ja/insights/newsletters/o66093",
-    "https://active.nikkeibp.co.jp/atcl/act/19/00795/070700003/?P=2",
-    "https://start-link.jp/hubspot-ai/ai/ai-crm-strategy/company-data-deduplication-guide",
-    "https://xtech.nikkei.com/atcl/nxt/column/18/03654/061900003/",
-    "https://invox.jp/storage/spelling-adjust",
-    "https://www.itea.or.jp/topics/20250813.pdf"
+    "https://www.facebook.com/p/%E5%B2%A9%E7%94%B0%E5%AE%9C%E4%B9%8B-100090113213771/"
    ],
    "engines": [
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 1
+  },
+  {
+   "query": "名寄せの前の標準化の実務（異体字・機種依存文字・表記ゆれ辞書・標準化してから照合・法人番号では事業所・拠点を区別できない粒度の違い）-求人 -就活 note 社長",
+   "results": [
+    "https://ec-rider.net/b2bec/tokuisaki-master-togo/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 1
   },
   {
    "query": "名寄せの前の標準化の実務（異体字・機種依存文字・表記ゆれ辞書・標準化してから照合・法人番号では事業所・拠点を区別できない粒度の違い）-求人 -就活 X 投稿",
    "results": [
-    "https://note.com/k2naka/n/n46d8b0b24ecd",
     "https://www.digital.go.jp/councils/local-governments-character-specification-revise-experts-meeting/149a0bf0-80f5-41d2-abad-7f80202b1405",
-    "https://www.zenrin-ms.co.jp/blog/articles/what-is-address-discrepancy/",
-    "https://www.morihamada.com/ja/insights/newsletters/o66093",
-    "https://active.nikkeibp.co.jp/atcl/act/19/00795/070700003/?P=2",
-    "https://start-link.jp/hubspot-ai/ai/ai-crm-strategy/company-data-deduplication-guide",
-    "https://xtech.nikkei.com/atcl/nxt/column/18/03654/061900003/",
+    "https://www.itea.or.jp/topics/20250813.pdf",
     "https://invox.jp/storage/spelling-adjust",
-    "https://www.itea.or.jp/topics/20250813.pdf"
+    "https://active.nikkeibp.co.jp/atcl/act/19/00795/070700003/?P=2",
+    "https://www.ipa.go.jp/digital/data/ug65p90000001lp7-att/000089404.pdf",
+    "https://ec-rider.net/b2bec/tokuisaki-master-togo/",
+    "https://trexlabel.com/ja/glossary/450/",
+    "https://data-viz-lab.com/accounting-data",
+    "https://www.soumu.go.jp/main_content/000624721.pdf"
    ],
    "engines": [
     "yahoo_jp"
@@ -251,29 +586,330 @@
   },
   {
    "query": "entity resolution standardization before matching variant kanji normalization establishment vs legal entity granularity site:linkedin.com",
-   "results": [
-    "https://www.linkedin.com/pulse/building-scalable-entity-resolution-pipeline-under-pressure-singhal-kcfrc/",
-    "https://www.linkedin.com/feed/update/urn:li:activity:7512438776879554560/",
-    "https://pl.linkedin.com/pulse/case-study-entity-name-normalization-sanctions-screening-bykmf",
-    "https://www.linkedin.com/posts/joshikav_github-ashmitha-polamarasettiamazonmlchallenge-activity-7510172940735512576-fPtw",
-    "https://www.linkedin.com/pulse/addressing-unified-namespace-entity-resolution-ensuring-kathpal-kqeac",
-    "https://www.linkedin.com/pulse/entity-establishment-l1-layer-ai-processes-before-retrieves-haynes-6jsyc",
-    "https://www.linkedin.com/pulse/when-string-similarity-enough-how-i-solved-company-legal-marques-k4qwf/"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   }
  ],
- "missing": {
-  "手順・やり方": "記載なし（読んだ15頁・検索12回）",
-  "突き合わせ・推定": "記載なし（読んだ15頁・検索12回）",
-  "一次情報の探し方": "記載なし（読んだ15頁・検索12回）",
-  "失敗・落とし穴": "記載なし（読んだ15頁・検索12回）",
-  "実例": "記載なし（読んだ15頁・検索12回）"
+ "missing": {},
+ "new_this_run": {
+  "手順・やり方": [
+   {
+    "quote": "、既存リストを提案や窓口の違いで分類する方法は",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "本文の会社名、ファイル名、閾値、件数、表、記入例は、設計手順を説明するための仮定です",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "BtoB営業のICP・ペルソナを定義する手順",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "具体的な取得・利用・第三者提供の適法性は、個別の取扱方法に応じて確認してください",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "同じ企業へ複数回連絡するため、接触履歴は追記型にします",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "例えば接触停止状態は接触前に必須でも、その作成方法は共通台帳からの参照です",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "データ辞書には、項目名だけでなく、管理単位、定義、データ型、必須になる時点、元データ、空欄の意味、入力・更新責任、検収条件を記載します",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "入力ルールは、データ型と値の意味をセットで定義します",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "CSVの列は、項目キー、表示名、判断用途、保存形式、必須時点、空欄の意味、取得元、入力方法、更新担当、確認・検証などです",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "次の区分から各3〜5行程度、合計15〜25行程度を選ぶ方法があります",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "必須項目、型、対象判定",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "以下は実際に差し戻した行の匿名化例ではなく、検収方法を説明する仮定の記入例です",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "では、法人番号や法人名による法人情報の検索に加え、所在地・従業員数・業種などの条件検索、REST API、法人基本情報等のCSV・PDF・JSONダウンロードが提供されています（2026年11月30日確認）",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Gビズインフォには法人情報の検索・API・データダウンロード手段があるため、定期更新の情報源候補になりますが、自社の営業メモを公的データで上書きするのではなく、項目ごとに正本を決めることが重要です",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "公的情報は法人基本、会話情報は購買状況というように役割を分けます",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "これは入力ルールの不備を見つけるための初期確認例であり、統計的な品質保証や全件の正確性を保証するサンプル数ではありません",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "元ファイルの行数が、採用・除外・保留などの処理結果と突合できる",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "実在企業の取材記録、顧客の声、こころびの支援実績、品質検証結果ではありません",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "例えば資本金を取得できても、自社のターゲティング・提案・優先順位のどこにも使わないなら、必須項目にする理由は弱いでしょう",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "たとえば「対象か」を判断するなら業種・規模・地域、「今連絡できるか」なら既存顧客・商談中・NG・最終接触日、「誰へ連絡するか」なら部署・役職・連絡先、「次に何をするか」なら前回結果・次回行動・期限です",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "例えば「従業員数」を追加するなら、「200人以上なら専任担当へ割り当てる」という利用場面まで書きます",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "入力値の原文、照合用に整えた値、照合結果を分けて保存すると、後から誤統合を戻しやすくなります",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "例えば、国内のBtoB SaaSを販売し、従業員規模を営業対象の条件に使うケースを考えます",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "判定結果を「対象・対象外・要確認」に分ける",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "図5：最終接触→結果→次回行動→期限の管理フロー",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "少なくとも最終接触日時、チャネル、接触結果、確認できた事実、次回行動、期限、担当者は営業データとして持たせます",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ポイントは、結果と次回行動を分けることです",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "「資料送付」は結果ではなく行動であり、「担当者不在」「時期未定」「現行運用に課題あり」といった相手側の状態とは別です",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "例えば、架電記録に「担当者不在」と残っていて、最終試行日時はある一方、最終会話日時が空欄であれば、その空欄は正しい状態です",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "一方、接触結果が「継続フォロー」で次回行動も入力されているのに、期限が空欄なら、営業担当へ確認します",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "既存顧客や競合の除外は自社の営業方針として扱い、すべてのケースが法律上一律に禁止されるかのような説明はしません",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "例えば担当部署を今日公式サイトで確認し、値が前回と同じだった場合、「値の更新日時」は変わらなくても「確認日時」は今日になります",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "1. 営業リストの項目は「使う判断」から逆算する",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "使う判断から項目を逆算し、必須・加点・除外の条件を分ける",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "実在企業の取材記録、顧客の声、こころびの支援実績、品質検証結果ではありません",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "図1：営業判断→必要情報→項目の逆算フロー",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "重要なのは「何がないと営業開始できないか」と「後で照合に必要か」を分けることです",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "社内企業IDは社内システムで発行し、法人番号は法人の照合、拠点IDは支店・営業所の識別、担当者IDは人物と所属履歴の管理に使います",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "法人番号が未取得の場合は、正式社名・本店所在地・公式サイトなどを照合候補として残し、確認が済むまで統合を保留します",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "入力値の原文、照合用に整えた値、照合結果を分けて保存すると、後から誤統合を戻しやすくなります",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "既存市場で確かめた条件と、新市場で検証する仮説条件も区別すると、過去の受注先だけにターゲットが固定されません",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "「役割仮説」と「本人確認済み」を区別すると、引き継ぎ先も質問すべき点を理解できます",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "法人番号が一致する行は同一法人として照合できますが、拠点別に管理している行なら拠点IDを分けて保持します",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "停止情報は共通台帳またはCRMの正本へ集約し、CSVの出力、架電ツールへの取込、メール配信の実行直前にも照合します",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "13桁文字列・法人照合時",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "CSVの列は、項目キー、表示名、判断用途、保存形式、必須時点、空欄の意味、取得元、入力方法、更新担当、確認・検証などです",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "停止要望は対象ID・チャネル・受付日を記録し、実行前に再照合",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "自動取得の失敗時は前の確認日を維持し、「取得失敗」「再確認待ち」を追加します",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "これがあれば、数値の誤りが見つかったときに、元ファイルのどの列から作られた値かを追えます",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ルールの誤りなら辞書を改訂し、対象範囲を再検査してから再納品します",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "分からない値を推測で埋めるより、未確認として確認タスクを残す方が、対象判定や接触可否の誤りを避けられます",
+    "url": "https://cocorobi.co.jp/column/sales-list-fields/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ]
  },
- "new_this_run": {},
- "runs": 9,
+ "runs": 10,
  "first_researched_at": "2026-11-07T07:57:46.885376+00:00"
 }

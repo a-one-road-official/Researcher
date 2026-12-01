@@ -1,0 +1,823 @@
+{
+ "name": "九州リオン株式会社",
+ "aliases": [],
+ "context": "ipros_all:オーダーメイド",
+ "researched_at": "2026-12-01T17:55:19.609457+00:00",
+ "official_url": "https://www.krion.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "事業内容": [
+   {
+    "label": "事業案内",
+    "value": "先輩社員の声 募集要項",
+    "url": "https://krion.co.jp/recruit/index.php",
+    "pass": 1
+   },
+   {
+    "label": "関連法規遵守事項 および取り組み事業",
+    "value": "品質マネジメントシステムISO9001認証取得 医療機器における品質マネジメントシステムISO13485認証取得 医療機器製造業登録事業所 高度管理医療機器販売業・貸与業許可事業所 管理医療機器販売業・貸与業届出事業所 医療機器修理業許可事業所 公益財団法人テクノエイド協会認定補聴器技能者在籍 公益財団法人テクノエイド協会認定補聴器専門店認定 一般財団法人日本補聴器販売店協会加盟 言語聴覚士在籍 医療福祉学校に講師派遣 計量法に関する特定計量器届出修理事業所 特定商取引遵守宣言事業所 個人情報保護法遵守宣言事業所 取り扱い製品に関して大学・研究機関との共同研究 微粒子多点測定ソフトウェア開発 IT統合ソフトウェア自社開発",
+    "url": "https://krion.co.jp/info/4_index_detail.php",
+    "pass": 1
+   },
+   {
+    "label": "事業案内",
+    "value": "先輩社員の声 募集要項",
+    "url": "https://krion.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "label": "事業案内",
+    "value": "先輩社員の声 募集要項",
+    "url": "https://www.krion.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "医療機器事業（補聴器、医用検査機器）、環境機器事業（音響・振動計測器）、微粒子計測器事業（微粒子計測器）の製造、販売およびこれらに関連する部品、機器等の製造、販売、サービス",
+    "url": "https://www.rion.co.jp/corporate/profile.html",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者挨拶",
+    "value": "社会貢献・CSR活動 九州リオンの歩み 取扱製品",
+    "url": "https://krion.co.jp/recruit/index.php",
+    "pass": 1
+   },
+   {
+    "label": "代表取締役社長",
+    "value": "亀山 真人",
+    "url": "https://krion.co.jp/info/4_index_detail.php",
+    "pass": 1
+   },
+   {
+    "label": "代表者挨拶",
+    "value": "社会貢献・CSR活動 九州リオンの歩み 取扱製品",
+    "url": "https://krion.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "label": "代表者挨拶",
+    "value": "社会貢献・CSR活動 九州リオンの歩み 取扱製品",
+    "url": "https://www.krion.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "代表取締役社長 加藤 公規（かとう こうき）",
+    "url": "https://www.rion.co.jp/corporate/profile.html",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "福岡市博多区冷泉町5番18号 ≫GoogleMapで見る TEL：092-281-5361 FAX：092-291-2847",
+    "url": "https://krion.co.jp/info/4_index_detail.php",
+    "pass": 1
+   },
+   {
+    "label": "本社",
+    "value": "〒185-8533 東京都国分寺市東元町3-20-41 地図",
+    "url": "https://www.rion.co.jp/corporate/profile.html",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "売上高",
+    "value": "42億7,233万円（2025年度）",
+    "url": "https://krion.co.jp/info/4_index_detail.php",
+    "pass": 1
+   },
+   {
+    "label": "売上高",
+    "value": "285億195万円 （2026年3月期・連結）",
+    "url": "https://www.rion.co.jp/corporate/profile.html",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "202名",
+    "url": "https://krion.co.jp/info/4_index_detail.php",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "1,003名 （2026年3月31日現在・連結）",
+    "url": "https://www.rion.co.jp/corporate/profile.html",
+    "pass": 3
+   }
+  ],
+  "拠点": [
+   {
+    "label": "福岡営業所",
+    "value": "ＴＥＬ ０９２‐２８１‐５３６６ ＦＡＸ ０９２‐２９１‐２８４７",
+    "url": "https://www.krion.co.jp/_files/service/acousticcamera-rentalcatalog_rev.2.pdf",
+    "pass": 2
+   },
+   {
+    "label": "北九州営業所",
+    "value": "ＴＥＬ ０９３‐９６７‐３４００ ＦＡＸ ０９３‐９６７‐３３６０",
+    "url": "https://www.krion.co.jp/_files/service/acousticcamera-rentalcatalog_rev.2.pdf",
+    "pass": 2
+   },
+   {
+    "label": "鹿児島営業所",
+    "value": "ＴＥＬ ０９９‐２０１‐５８６６ ＦＡＸ ０９９‐２２２‐７７３９",
+    "url": "https://www.krion.co.jp/_files/service/acousticcamera-rentalcatalog_rev.2.pdf",
+    "pass": 2
+   },
+   {
+    "label": "福岡営業所",
+    "value": "ＴＥＬ ０９２‐２８１‐５３６６ ＦＡＸ ０９２‐２９１‐２８４７",
+    "url": "https://krion.co.jp/_files/service/acousticcamera-rentalcatalog_rev.2.pdf",
+    "pass": 2
+   },
+   {
+    "label": "北九州営業所",
+    "value": "ＴＥＬ ０９３‐９６７‐３４００ ＦＡＸ ０９３‐９６７‐３３６０",
+    "url": "https://krion.co.jp/_files/service/acousticcamera-rentalcatalog_rev.2.pdf",
+    "pass": 2
+   },
+   {
+    "label": "鹿児島営業所",
+    "value": "ＴＥＬ ０９９‐２０１‐５８６６ ＦＡＸ ０９９‐２２２‐７７３９",
+    "url": "https://krion.co.jp/_files/service/acousticcamera-rentalcatalog_rev.2.pdf",
+    "pass": 2
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "補聴器をはじめ、医用検査機器、音響振動計測器、微粒子計測器など、リオン製品の販売を担ってまいりました",
+    "url": "https://krion.co.jp/info/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "という企業理念のもと、社員一人ひとりがお客様への貢献を常に意識し、最高の製品と技術を提供し続けてまいります",
+    "url": "https://krion.co.jp/info/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "今後も社会との良好な関係を築きながら、当社製品を通じてお客様の「生活の質の向上」と「環境保全」に寄与すべく、創業100周年に向けて皆様に寄り添いながら歩みを進めてまいります",
+    "url": "https://krion.co.jp/info/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "リアルタイム音源探査システム 製品カタログ",
+    "url": "https://www.krion.co.jp/service/2_index_detail.php",
+    "pass": 1
+   },
+   {
+    "quote": "補聴器をはじめ、医用検査機器、音響振動計測器、微粒子計測器など、リオン製品の販売を担ってまいりました",
+    "url": "https://krion.co.jp/info/",
+    "pass": 1
+   },
+   {
+    "quote": "という企業理念のもと、社員一人ひとりがお客様への貢献を常に意識し、最高の製品と技術を提供し続けてまいります",
+    "url": "https://krion.co.jp/info/",
+    "pass": 1
+   },
+   {
+    "quote": "今後も社会との良好な関係を築きながら、当社製品を通じてお客様の「生活の質の向上」と「環境保全」に寄与すべく、創業100周年に向けて皆様に寄り添いながら歩みを進めてまいります",
+    "url": "https://krion.co.jp/info/",
+    "pass": 1
+   },
+   {
+    "quote": "道路交通騒音、工場騒音、建設工事騒音、航空機騒音など様々な騒音を監視する騒音計から、工場設備の保守保全や製品開発における性能試験、振動公害への対応に欠かせない振動計、そして社会インフラの保全に貢献する地震計まで…",
+    "url": "https://krion.co.jp/info/3_index_detail.php",
+    "pass": 1
+   },
+   {
+    "quote": "、音響振動計測システム製品、",
+    "url": "https://krion.co.jp/info/3_index_detail.php",
+    "pass": 1
+   },
+   {
+    "quote": "取り扱い製品に関して大学・研究機関との共同研究",
+    "url": "https://krion.co.jp/info/4_index_detail.php",
+    "pass": 1
+   },
+   {
+    "quote": "リアルタイム音源探査システム 製品カタログ",
+    "url": "https://krion.co.jp/service/2_index_detail.php",
+    "pass": 1
+   },
+   {
+    "quote": "道路交通騒音、工場騒音、建設工事騒音、航空機騒音など様々な騒音を監視する騒音計から、工場設備の保守保全や製品開発における性能試験、振動公害への対応に欠かせない振動計、そして社会インフラの保全に貢献する地震計まで…",
+    "url": "https://www.krion.co.jp/info/3_index_detail.php",
+    "pass": 1
+   },
+   {
+    "quote": "、音響振動計測システム製品、",
+    "url": "https://www.krion.co.jp/info/3_index_detail.php",
+    "pass": 1
+   },
+   {
+    "quote": "このページは、弊社の販売する製品やサービスに関する情報を、医療関係者（医師・看護師・言語聴覚士 等）、難聴教育関係者、補聴器販売店の方に提供することを目的として作成されており、一般の方への情報提供を目的としたものではありませんのでご了承ください",
+    "url": "https://krion.co.jp/medical_equipments/",
+    "pass": 1
+   },
+   {
+    "quote": "このページは、弊社の販売する製品やサービスに関する情報を、医療関係者（医師・看護師・言語聴覚士 等）、難聴教育関係者、補聴器販売店の方に提供することを目的として作成されており、一般の方への情報提供を目的としたものではありませんのでご了承ください",
+    "url": "https://www.krion.co.jp/medical_equipments/",
+    "pass": 1
+   },
+   {
+    "quote": "製品に関し、第三者への譲渡、使用権設置、複製、変更、ま",
+    "url": "https://www.krion.co.jp/_files/service/acousticcamera-rentalcatalog_rev.2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品に関し、第三者への譲渡、使用権設置、複製、変更、ま",
+    "url": "https://krion.co.jp/_files/service/acousticcamera-rentalcatalog_rev.2.pdf",
+    "pass": 2
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "また、社内においては、オーダーメイド補聴器の製造や、計測器をお客様のニーズに応じてシステム化する設計・製造も行っております",
+    "url": "https://krion.co.jp/info/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "また、社内においては、オーダーメイド補聴器の製造や、計測器をお客様のニーズに応じてシステム化する設計・製造も行っております",
+    "url": "https://krion.co.jp/info/",
+    "pass": 1
+   },
+   {
+    "quote": "リオネット補聴器の九州工場としてオーダーメイド補聴器の製造も行っています",
+    "url": "https://krion.co.jp/info/3_index_detail.php",
+    "pass": 1
+   },
+   {
+    "quote": "オーダーメイド補聴器製造の薬事法認可（平成3年1月製造開始）",
+    "url": "https://krion.co.jp/info/5_index_detail.php",
+    "pass": 1
+   },
+   {
+    "quote": "オーダーメイド補聴器の製造・付帯サービスにおいてISO9001認証取得",
+    "url": "https://krion.co.jp/info/5_index_detail.php",
+    "pass": 1
+   },
+   {
+    "quote": "本社およびオーダーメイド補聴器の工場においてISO9001、ISO13485認証取得",
+    "url": "https://krion.co.jp/info/5_index_detail.php",
+    "pass": 1
+   },
+   {
+    "quote": "リオネット補聴器の九州工場としてオーダーメイド補聴器の製造も行っています",
+    "url": "https://www.krion.co.jp/info/3_index_detail.php",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "※履歴書には、弊社からの連絡に適した連絡方法（E-mailおよび携帯電話など）と連絡先を明記ください",
+    "url": "https://www.krion.co.jp/recruit/11_index_detail.php",
+    "pass": 1
+   },
+   {
+    "quote": "※履歴書には、弊社からの連絡に適した連絡方法（E-mailおよび携帯電話など）と連絡先を明記ください",
+    "url": "https://krion.co.jp/recruit/11_index_detail.php",
+    "pass": 1
+   },
+   {
+    "quote": "Email：support@catec.co.jp http://www.catec.co.jp",
+    "url": "https://www.krion.co.jp/_files/sound_vibrations_news/acousticcameraHextile2_catalog.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "お見積書をメール・ＦＡＸにて送付させて頂きます",
+    "url": "https://www.krion.co.jp/_files/service/acousticcamera-rentalcatalog_rev.2.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "お見積書をメール・ＦＡＸにて送付させて頂きます",
+    "url": "https://krion.co.jp/_files/service/acousticcamera-rentalcatalog_rev.2.pdf",
+    "pass": 2
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "リオンの医用検査機器は、先進の診断技術の普及によって、難聴治療に携わる医療関係者の皆様を支援しています",
+    "url": "https://krion.co.jp/info/3_index_detail.php",
+    "pass": 1
+   },
+   {
+    "quote": "道路交通騒音、工場騒音、建設工事騒音、航空機騒音など様々な騒音を監視する騒音計から、工場設備の保守保全や製品開発における性能試験、振動公害への対応に欠かせない振動計、そして社会インフラの保全に貢献する地震計まで…",
+    "url": "https://krion.co.jp/info/3_index_detail.php",
+    "pass": 1
+   },
+   {
+    "quote": "、航空機騒音観測システム、地震観測ソフトウェア",
+    "url": "https://krion.co.jp/info/3_index_detail.php",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器における品質マネジメントシステムISO13485認証取得",
+    "url": "https://krion.co.jp/info/4_index_detail.php",
+    "pass": 1
+   },
+   {
+    "quote": "リオンの医用検査機器は、先進の診断技術の普及によって、難聴治療に携わる医療関係者の皆様を支援しています",
+    "url": "https://www.krion.co.jp/info/3_index_detail.php",
+    "pass": 1
+   },
+   {
+    "quote": "道路交通騒音、工場騒音、建設工事騒音、航空機騒音など様々な騒音を監視する騒音計から、工場設備の保守保全や製品開発における性能試験、振動公害への対応に欠かせない振動計、そして社会インフラの保全に貢献する地震計まで…",
+    "url": "https://www.krion.co.jp/info/3_index_detail.php",
+    "pass": 1
+   },
+   {
+    "quote": "、航空機騒音観測システム、地震観測ソフトウェア",
+    "url": "https://www.krion.co.jp/info/3_index_detail.php",
+    "pass": 1
+   },
+   {
+    "quote": "このページは、弊社の販売する製品やサービスに関する情報を、医療関係者（医師・看護師・言語聴覚士 等）、難聴教育関係者、補聴器販売店の方に提供することを目的として作成されており、一般の方への情報提供を目的としたものではありませんのでご了承ください",
+    "url": "https://krion.co.jp/medical_equipments/",
+    "pass": 1
+   },
+   {
+    "quote": "このページは、弊社の販売する製品やサービスに関する情報を、医療関係者（医師・看護師・言語聴覚士 等）、難聴教育関係者、補聴器販売店の方に提供することを目的として作成されており、一般の方への情報提供を目的としたものではありませんのでご了承ください",
+    "url": "https://www.krion.co.jp/medical_equipments/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器事業（補聴器、医用検査機器）、環境機器事業（音響・振動計測器）、微粒子計測器事業（微粒子計測器）の製造、販売およびこれらに関連する部品、機器等の製造、販売、サービス",
+    "url": "https://www.rion.co.jp/corporate/profile.html",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "Acoustic camera Hextile/Multitile",
+    "url": "https://www.krion.co.jp/_files/sound_vibrations_news/acousticcameraHextile2_catalog.pdf",
+    "pass": 2
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "九州リオン株式会社 — JQA-QMA16818 JQA-MD0219 九州リオンネットワーク トップ 会社案内 代表者挨拶 企業理念・経営理念 事業案内 会社概要 会社沿革 九州リオンネットワーク 環境・CSR活動 製品情報 リオネット補聴器（KIKOERU） 聴能設備機器 医用検査機器 音響・振動計測器 微粒子計 ...",
+    "url": "https://www.krion.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 九州武内 – 熊本にある小ロット・アイデア対応の金型屋 株式...製品・サービス情報 九州リオン株式会社テクノモデル九州株式会社試作・マーケティング／小ロット生産 | アトラス化成株式会社 — Nov 13, 2025 · 新着情報 夏季休業日のお知らせ 2026年7月22日 GW (ゴールデンウイーク)期間のお知らせ 2026年4月15日 年末年始のお知らせ 2025年12月15日 YouTubeチャンネル、新着動画追加しました。 2025年11月13日 公式instagramオープン 2025年10月1日 JQA-QMA16818 JQA-MD0219 九州リオンネットワーク トップ 会社案内 代表者挨拶 企業理念・経営理念 事業案内 会社概要 会社沿革 九州リオンネットワーク 環境・CSR活動 製品情報 リオネット補聴器（KIKOERU） 聴能設備機器 医用検査機器 音響・",
+    "url": "http://kyushutakeuchi.com/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス情報 九州リオン株式会社 — JQA-QMA16818 JQA-MD0219 九州リオンネットワーク トップ 会社案内 代表者挨拶 企業理念・経営理念 事業案内 会社概要 会社沿革 九州リオンネットワーク 環境・CSR活動 製品情報 リオネット補聴器（KIKOERU） 聴能設備機器 医用検査機器 音響・振動計測器 微粒子計 ...",
+    "url": "https://www.krion.co.jp/product/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 会社案内 九州リオン株式会社事業案内 会社案内 九州リオン株式会社リオン株式会社｜企業情報：会社概要 - RIONリオン株式会社｜企業情報 - RION九州リオン株式会社 - 会社概要九州リオン(株) - joho-fukuoka.or.jp九州リオン | 企業情報 | イプロスものづくり — 会社概要 PAGE TOP ISO9001、ISO13485認証 JQA-QMA16818 JQA-MD0219 補聴器・リオネットセンターについてはこちら！ 言語聴覚士がサポートする「きこえの相談室」はこちら！ 医用検査機器 会社概要 商号 リオン株式会社 会社案内 本社 〒185-8533 東京都国分寺市東元町3-20-41 地図 代表者 代表取締役社長 加藤 公規（かとう こうき） 設立 1944年（昭和19年）6月21日 資本金 20億7,925万円 （2026年3月31日現在） ",
+    "url": "https://www.krion.co.jp/info/4_index_detail.php",
+    "pass": 3
+   },
+   {
+    "quote": "九州リオン株式会社 - 会社概要 — 企業プロフィール 企業名 九州リオン株式会社 企業名かな きゅうしゅうりおん 住所 〒812-0025 福岡県福岡市博多区店屋町5−22 最寄り駅 地下鉄： 中洲川端駅下車 …「5番・7番出口」より徒歩5分 呉服町駅下車 …「1番出口」より徒歩5分 バス：",
+    "url": "https://www.atengineer.com/pr/krion/company",
+    "pass": 3
+   },
+   {
+    "quote": "九州リオン | 企業情報 | イプロスものづくり — Dec 12, 2019 · 九州リオンの企業情報や製品・サービス、関連カタログをご紹介。 リオネット補聴器をはじめ、医用検査機器、音響・振動計測器のことなら当社にお任せください イプロスものづくりでは、民生用電気機器など製造業向けの情報を多数掲載。",
+    "url": "https://mono.ipros.com/company/detail/2084672/",
+    "pass": 3
+   },
+   {
+    "quote": "事業案内 会社案内 九州リオン株式会社 — 補聴器・リオネットセンターについてはこちら！ 言語聴覚士がサポートする「きこえの相談室」はこちら！ 医用検査機器",
+    "url": "https://www.krion.co.jp/info/3_index_detail.php",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 九州リオン株式会社お問い合わせ 九州リオン株式会社リオン株式会社｜お問い合わせ - RIONお問い合わせ｜補聴器｜【公式】リオネットセンターの補聴器情報発信...お問い合わせ - ライオン株式会社お問い合わせ ｜リオネット補聴器お問い合わせ｜株式会社リオン｜お問い合わせはこちら｜迅速丁寧な対... — 電話でのお問い合わせ受付、メールおよびFAXでの回答は 「弊社の休日・土・日・祝日を除く9：00～17：00」とさせていただきます。 補聴器・聴能設備機器に関するお問い合わせ お問い合わせ 電話でのお問い合わせ受付、メールおよびFAXでの回答は 「弊社の休日・土・日・祝日を除く9：00～17：00」とさせていただきます。 お問い合わせ 弊社への電話でのお問い合わせ受付、メールおよびFAXでの回答は 「弊社の休日・土・日・祝日を除く9：00～17：00」とさせていただきます。",
+    "url": "https://www.krion.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ 九州リオン株式会社 — お問い合わせ 電話でのお問い合わせ受付、メールおよびFAXでの回答は 「弊社の休日・土・日・祝日を除く9：00～17：00」とさせていただきます。",
+    "url": "https://www.krion.co.jp/contact/form.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "九州リオン - Facebook 九州リオン - Facebook ... 九州リオン",
+    "url": "https://www.facebook.com/九州リオン-125235277527707/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.krion.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://krion.co.jp/product/index.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://krion.co.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://krion.co.jp/info/index.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://krion.co.jp/recruit/index.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.krion.co.jp/auditory/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.krion.co.jp/service/index.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.krion.co.jp/service/2_index_detail.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.krion.co.jp/recruit/10_index_detail.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.krion.co.jp/recruit/11_index_detail.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://krion.co.jp/info/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://krion.co.jp/info/3_index_detail.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://krion.co.jp/info/4_index_detail.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://krion.co.jp/info/5_index_detail.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://krion.co.jp/auditory/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://krion.co.jp/service/index.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://krion.co.jp/service/2_index_detail.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://krion.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://krion.co.jp/recruit/10_index_detail.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://krion.co.jp/recruit/11_index_detail.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.krion.co.jp/info/3_index_detail.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://krion.co.jp/service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.krion.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://krion.co.jp/medical_equipments/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://krion.co.jp/sound_vibrations/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://krion.co.jp/particle/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.krion.co.jp/medical_equipments/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.krion.co.jp/sound_vibrations/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.krion.co.jp/particle/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.krion.co.jp/product/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.krion.co.jp/_files/sound_vibrations_news/acousticcameraHextile2_catalog.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.krion.co.jp/_files/service/acousticcamera-rentalcatalog_rev.2.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://krion.co.jp/_files/service/acousticcamera-rentalcatalog_rev.2.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://krion.co.jp/_files/product/icon_link.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://krion.co.jp/_files/product/rionetseries420-200_line.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://krion.co.jp/_files/product/category-02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://krion.co.jp/_files/product/AA-H2_2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://krion.co.jp/_files/product/category-04-2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://krion.co.jp/_files/product/category-05.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://krion.co.jp/_files/product/service01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://krion.co.jp/_files/product/service02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://krion.co.jp/sound_vibrations/files/8_img.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.krion.co.jp/sound_vibrations/files/8_img.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.krion.co.jp/_files/product/icon_link.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.krion.co.jp/_files/product/rionetseries420-200_line.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.zen.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://kyushutakeuchi.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rion.co.jp/corporate/profile.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atengineer.com/pr/krion/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rion.co.jp/inquiry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/九州リオン-125235277527707/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "九州リオン 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.krion.co.jp/",
+    "https://www.zen.co.jp/",
+    "http://kyushutakeuchi.com/",
+    "https://www.krion.co.jp/product/",
+    "http://www.plus-atlas.co.jp/trial.php",
+    "https://www.zen.co.jp/area/kyusyu/",
+    "http://techno-q.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "九州リオン 会社概要 事業内容",
+   "results": [
+    "https://www.krion.co.jp/info/4_index_detail.php",
+    "https://www.rion.co.jp/corporate/profile.html",
+    "https://www.atengineer.com/pr/krion/company",
+    "https://mono.ipros.com/company/detail/2084672/",
+    "https://www.krion.co.jp/info/3_index_detail.php",
+    "https://www.joho-fukuoka.or.jp/k-car-supplierpark/pdf/kyushu-rion.pdf",
+    "https://www.rion.co.jp/corporate/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "九州リオン お問い合わせ メール",
+   "results": [
+    "https://www.krion.co.jp/contact/",
+    "https://www.krion.co.jp/contact/form.html",
+    "https://www.rion.co.jp/inquiry/",
+    "https://lion-logistics.jp/contact/",
+    "https://e-mimi.jp/contact/",
+    "https://www.lion.co.jp/ja/contact/index.php",
+    "https://www.rionet.jp/inquiry/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 九州リオン",
+   "results": [
+    "https://note.com/vivid_hippo3454/n/n06fc900081eb",
+    "https://note.com/tabidane_travel/n/n297689b5a258",
+    "https://note.com/mame_travel/n/nfeda296836d6",
+    "https://note.com/rosy_cobra6987/n/n4f444eba12cc",
+    "https://note.com/eomtraveler/n/n8c34998b79b5",
+    "https://note.com/2view/n/n51b0f38cf56b",
+    "https://note.com/tatsuya_sabato/n/n3fcfa12800bd"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 九州リオン",
+   "results": [
+    "https://x.com/rionnJP/status/802363615663693824",
+    "https://x.com/rion_tp120",
+    "https://x.com/Rion_neko24/status/2117291911379914828",
+    "https://x.com/Rion_neko24/status/2117401908684247105",
+    "https://x.com/aeon_kyushu",
+    "https://x.com/hikari_rion",
+    "https://x.com/bar_noir_rion"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 九州リオン",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 九州リオン",
+   "results": [
+    "https://www.facebook.com/九州リオン-125235277527707/",
+    "https://www.facebook.com/dessertre.on/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/e.rion0610/",
+    "https://www.facebook.com/2017.comm/",
+    "https://www.facebook.com/people/リオン-Rion/100054004410725/",
+    "https://www.facebook.com/dessertre.on/posts/127181365488376/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "九州リオン note 社長",
+   "results": [
+    "https://www.krion.co.jp/info/4_index_detail.php",
+    "https://www.krion.co.jp/info/1_index_detail.php",
+    "https://jinji.keyman-pro.com/person/2966026",
+    "https://keyman-db.smart-letter.com/keymans/537597",
+    "https://shachojp.com/p/rion",
+    "https://www.rion.co.jp/news/news_250217.pdf",
+    "https://www.rion.co.jp/news/pdf/news_240215.pdf"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "九州リオン X 投稿",
+   "results": [
+    "https://ja.wikipedia.org/wiki/泉りおん",
+    "https://www.krion.co.jp/",
+    "https://www.krion.co.jp/sound_vibrations_news/15_index_detail.php",
+    "https://x.com/Kiyu_remon/status/2126957691809693745",
+    "https://x.com/QanvaS_kyusan/status/2127372088545538352",
+    "https://search.yahoo.co.jp/realtime/search/＃RION/",
+    "https://help.x.com/ja/using-x/mentions-and-replies"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "取引先": "記載なし（3回確認済み：公式30頁／PDF・画像15件／外部6頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式30頁／PDF・画像15件／外部6頁・検索9回）"
+ }
+}

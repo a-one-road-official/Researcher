@@ -1,0 +1,395 @@
+{
+ "name": "HEUNGJIN A.T.",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T17:31:12.727547+00:00",
+ "official_url": "http://www.atg21.co.kr",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {},
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.atg21.co.kr/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.hyundainews.com/us/en/media/pressreleases/40904",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.jetro.go.jp/biznews/2024/07/b2de3f8013608e0a.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://robotstart.info/article/2025/10/31/381388.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mhi.com/news/25110601.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://atkeytech.ntt-at.com/optic1_distributor.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.te.com/ja/customer-support/authorized-distributors.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://growth-dx.com/column/agency_dealer/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://hjtnd.com/147",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.opensanctions.org/entities/NK-SDroXJVYCzBxqr5Gn3bsTo/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://main.un.org/securitycouncil/en/sanctions/1718/materials/summaries/entity/korea-heungjin-trading-company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://researchmap.jp/ryuhzin",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "http://heungjintm.koreasme.com/htm.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.researchgate.net/publication/363926980_An_Investigation_of_Construction_Project_Efficiency_Perception_Gaps_and_the_Interrelationships_of_Critical_Factors",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://mujin-corp.com/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://repository.gatech.edu/bitstreams/01171ad4-ec16-4a07-8a99-aa2fb0db73b3/download",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=K5irRmNExp4",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://wayfront.com/blog/white-label-reseller-programs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cookiedeal.io/en/company-search/6118105124/HEUNGJIN-CO.%2CLTD.",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cookiedeal.io/en/company-search/3038136503/HEUNGJIN-ENVIRONMENT-CO.%2C-LTD.",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/165637-18",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://cookiedeal.io/en/company-search/6058113202/HEUNGJIN-PAINT-SALE-CO.%2C-LTD.",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "HEUNGJIN A.T. 日本 導入",
+   "results": [
+    "https://www.hyundainews.com/us/en/media/pressreleases/40904",
+    "https://www.jetro.go.jp/biznews/2024/07/b2de3f8013608e0a.html",
+    "https://robotstart.info/article/2025/10/31/381388.html",
+    "https://www.mhi.com/news/25110601.html",
+    "https://www.mlit.go.jp/report/press/content/002023816.pdf",
+    "https://www.jmd.co.jp/article.php?no=317159",
+    "https://bsrweb.jp/article/131888?srsltid=AY6E962CfdPqCPQHBVunIkVPyUfRt6xJvE1jGxmFPo2Q6zlbHDJYlyCv",
+    "https://www.kanematsu.co.jp/press/release/20260206_release",
+    "https://jp.wsj.com/articles/the-fight-over-humanoid-robots-has-shut-down-a-car-factory-for-the-first-time-4807cb94",
+    "https://www.emis.com/php/company-profile/KR/Heungjin_At_Co_Ltd_en_21669943.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "HEUNGJIN A.T. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://atkeytech.ntt-at.com/optic1_distributor.html",
+    "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "https://www.te.com/ja/customer-support/authorized-distributors.html",
+    "https://growth-dx.com/column/agency_dealer/",
+    "https://motoro.co.jp/parentcom/corporate/m-kaigaidairiten/",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://tht-japan.com/import",
+    "https://www.youtube.com/watch?v=Gcr01pLRick",
+    "https://www.bgent.net/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "HEUNGJIN A.T. Japan",
+   "results": [
+    "http://hjtnd.com/147",
+    "https://www.opensanctions.org/entities/NK-SDroXJVYCzBxqr5Gn3bsTo/",
+    "https://main.un.org/securitycouncil/en/sanctions/1718/materials/summaries/entity/korea-heungjin-trading-company",
+    "https://researchmap.jp/ryuhzin",
+    "http://www.hjico.com/eng/",
+    "https://www.youtube.com/watch?v=q2d2ERCz0Xk",
+    "http://heungjintm.koreasme.com/",
+    "https://www.komachine.com/en/companies/heungjin-t-d/products/3581-block-lifter-machinery",
+    "https://hjtnd.en.ec21.com/",
+    "https://www.emis.com/php/company-profile/KR/Heungjin_At_Co_Ltd_en_21669943.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "HEUNGJIN A.T. manufacturing customer case study",
+   "results": [
+    "http://heungjintm.koreasme.com/htm.html",
+    "https://www.researchgate.net/publication/363926980_An_Investigation_of_Construction_Project_Efficiency_Perception_Gaps_and_the_Interrelationships_of_Critical_Factors",
+    "https://mujin-corp.com/resources/case-studies",
+    "https://repository.gatech.edu/bitstreams/01171ad4-ec16-4a07-8a99-aa2fb0db73b3/download",
+    "https://www.tandfonline.com/doi/full/10.1080/14799855.2021.1942848",
+    "https://en.global-tohnichi.com/support/index.html",
+    "https://www.oecd.org/content/dam/oecd/en/publications/reports/2004/09/oecd-papers-volume-4-issue-4_g1gh3f99/oecd_papers-v4-4-en.pdf",
+    "https://polytechnic.purdue.edu/research/research-awards",
+    "http://www.hjtnd.com/",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "HEUNGJIN A.T. white label OR reseller OR partner program",
+   "results": [
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://webinone.com/reseller-program",
+    "https://www.youtube.com/watch?v=K5irRmNExp4",
+    "https://wayfront.com/blog/white-label-reseller-programs",
+    "https://hostkey.com/about-us/reseller-program/white-label-reseller-hosting/",
+    "https://www.globalindustrial.com/reseller?srsltid=AY6E960lAn6tfzZXzkithGJLUOa9R4bre51Lj5VJv1mLHj83g8sZiIUl",
+    "https://www.sensflo.ai/partnerships/partner-programs/reseller",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://helloreferrals.com/resellers/",
+    "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "HEUNGJIN A.T. founded funding employees revenue",
+   "results": [
+    "https://cookiedeal.io/en/company-search/6118105124/HEUNGJIN-CO.%2CLTD.",
+    "https://cookiedeal.io/en/company-search/3038136503/HEUNGJIN-ENVIRONMENT-CO.%2C-LTD.",
+    "https://pitchbook.com/profiles/company/165637-18",
+    "https://cookiedeal.io/en/company-search/6058113202/HEUNGJIN-PAINT-SALE-CO.%2C-LTD.",
+    "https://www.seco.admin.ch/dam/de/sd-web/3VGwhvGPJT8H/Nordkorea_2026-11-13.pdf",
+    "https://www.tandfonline.com/doi/full/10.1080/14799855.2021.1942848",
+    "https://unsolprodfiles.blob.core.windows.net/publiclegacyxmlfiles/EN/consolidatedLegacyByNAME.html",
+    "https://ilr.law.uiowa.edu/sites/ilr.law.uiowa.edu/files/2022-10/The%20Virtue%20of%20Common%20Ownership%20in%20an%20Era%20of%20Corporate%20Compliance%20.pdf",
+    "https://www.emis.com/php/company-profile/KR/Heungjin_At_Co_Ltd_en_21669943.html",
+    "https://www.emis.com/php/company-profile/KR/Heungjin_Auto_en_23366859.html"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com HEUNGJIN A.T.",
+   "results": [
+    "https://note.com/korilakkuma0714/n/n8c216c746f74",
+    "https://note.com/kind_swift9270/n/ndd2b10b047eb",
+    "https://note.com/rerere_workar/n/nbb345ca149c2",
+    "https://note.com/shelby97/n/n836dc69eb9eb",
+    "https://note.com/juicy_ruff787/all",
+    "https://note.com/genial_holly7584/n/n4278a02cb772",
+    "https://note.com/dockingbay94/n/n15aa5891b40f",
+    "https://note.com/dockingbay94/n/n506e28954658",
+    "https://note.com/dockingbay94/n/n4ff7a97688a7",
+    "https://note.com/dockingbay94/n/na5371f49069d"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com HEUNGJIN A.T.",
+   "results": [
+    "https://x.com/solty_tsubuyaki/status/1381427817125085187",
+    "https://x.com/steady_note/status/2097832988440707455",
+    "https://jf.x.com/images/media-preview/2106005528241422751",
+    "https://x.com/KNTFootball/status/2059253158371536994",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/toujoursyuri",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://x.com/TheAthleticFC/status/2065215376603136246",
+    "https://x.com/OneFootball/status/2107456086433493315"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:linkedin.com HEUNGJIN A.T.",
+   "results": [
+    "https://www.linkedin.com/in/heung-jin-oh",
+    "https://my.linkedin.com/in/ts-ahmad-zadli-zahid-72609177",
+    "https://kr.linkedin.com/in/heung-jin-kwon-5b088255",
+    "https://kr.linkedin.com/in/hj-heung-jin-kim-5586b5b",
+    "https://kr.linkedin.com/in/heungjin-chung-b48aa1134",
+    "https://kr.linkedin.com/in/soo-heung-jin-8a967424a",
+    "https://www.linkedin.com/in/joongki-jeong-6660015a",
+    "https://kr.linkedin.com/in/heung-jin-yoo-h-j-005ab91b",
+    "https://www.linkedin.com/company/korea-institute-of-finance/",
+    "https://www.linkedin.com/pub/dir/Heung-jin/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:facebook.com HEUNGJIN A.T.",
+   "results": [
+    "https://www.facebook.com/heungjin.park.1/",
+    "https://www.facebook.com/p/Heung-Jin-Moons-Friends-100063540694177/",
+    "https://www.facebook.com/CrocsinMongolia/videos/crocs-ootd-with-kim-chae-won-and-heung-jin/1604306150232353/",
+    "https://www.facebook.com/100063540694177/posts/words-on-heung-jin-nims-ascension-on-january-2-1984-by-dr-bo-hi-pak-heung-jin-ni/620518873409464/",
+    "https://www.facebook.com/100063540694177/posts/hoon-sook-nim-whenever-i-danced-it-was-with-heung-jin-nim-and-through-dancing-i/3036104619741487/",
+    "https://www.facebook.com/100063540694177/photos/heung-jin-moon-korean%EB%AC%B8%ED%9D%A5%EC%A7%84-october-23-1966-january-2-1984-this-page-is-dedicated-t/529975063687801/?locale=zh_TW",
+    "https://www.facebook.com/Jesuslovegarden.org/posts/korean-union-church-of-manila-ptr-dae-heung-jin-at-jesus-love-garden/1075918559168643/",
+    "https://www.facebook.com/100063540694177/posts/-happy-35-holy-wedding-anniversary-of-heung-jin-nim-and-hoon-sook-nim-true-fathe/2368674213151201/",
+    "https://www.facebook.com/100063540694177/posts/today-37-years-ago-on-january-2-1984-our-dear-elder-brother-heung-jin-moon-enter/3934075476611059/",
+    "https://www.facebook.com/public/HeungJin-Ahn/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "HEUNGJIN A.T. note 社長",
+   "results": [
+    "https://www.youtube.com/watch?v=ukDOPFuGGAU",
+    "https://x.com/sadaaki",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/hennge",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://note.com/sadaaki",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://diamond.jp/articles/-/388572",
+    "https://www.linkedin.com/news/story/note%E3%81%AB%E5%89%B5%E3%82%8B%E4%BA%BA%E3%81%8C%E9%9B%86%E3%81%BE%E3%82%8B%E7%90%86%E7%94%B1-4462755/",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "HEUNGJIN A.T. X 投稿",
+   "results": [
+    "https://x.com/HuXijin_GT",
+    "https://www.marinetraffic.com/cs/ais/details/ships/shipid:714710/mmsi:440965000/imo:9695298/vessel:HEUNG%20A%20YOUNG",
+    "https://x.com/archivehyunsung",
+    "https://www.soompi.com/article/1797252wpp/breaking-newjeans-haerin-and-hyein-to-return-to-ador",
+    "http://twitter.com/wearehynt",
+    "https://www.reddit.com/r/NewJeans/comments/zc3av1/221204_haerin_and_hanni_twitter_update/?tl=ja",
+    "https://www.facebook.com/enharchive/?locale=es_LA",
+    "https://x.com/WORLDMUSICAWARD/status/2031700173613633922",
+    "https://x.com/ENHYPEN",
+    "https://heungjin.co/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

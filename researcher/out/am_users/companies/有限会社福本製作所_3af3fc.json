@@ -1,0 +1,422 @@
+{
+ "name": "有限会社福本製作所",
+ "aliases": [],
+ "context": "ipros_all:少量",
+ "researched_at": "2026-12-01T17:51:32.155966+00:00",
+ "official_url": "http://www.fukumoto3.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地・連絡先",
+    "value": "〒544-0012 大阪市生野区巽西 2-8-23",
+    "url": "https://www.fukumoto3.com/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "3名",
+    "url": "https://www.fukumoto3.com/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "設備性能と熟練技術者の技能を組み合わせ、安定した品質と高い精度を確保した製品提供に努めています",
+    "url": "https://www.fukumoto3.com/",
+    "pass": 1
+   },
+   {
+    "quote": "福本製作所の製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2061564/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2061564/category/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "精密部品加工は福本製作所｜大阪 生野区で焼入れ材の切削・小ロット試作に対応",
+    "url": "https://www.fukumoto3.com/",
+    "pass": 1
+   },
+   {
+    "quote": "福本製作所は単品製作から小ロット、特注加工まで",
+    "url": "https://www.fukumoto3.com/",
+    "pass": 1
+   },
+   {
+    "quote": "試作、小ロット承ります",
+    "url": "https://www.fukumoto3.com/",
+    "pass": 1
+   },
+   {
+    "quote": "福本製作所は、製缶・板金・溶接を中心に、単品から小ロットまで幅広く対応する金属加工工場です",
+    "url": "https://www.fukumoto3.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ステンレス・鉄・アルミを中心に、タンク、架台、カバー、フレーム、ケースなど幅広い特注品を製作しています",
+    "url": "https://www.fukumoto3.com/",
+    "pass": 1
+   },
+   {
+    "quote": "一点物の試作から小ロット製作まで対応し、製作可否に関するご相談や、仕様検討段階のご依頼にも柔軟に対応しております",
+    "url": "https://www.fukumoto3.com/",
+    "pass": 1
+   },
+   {
+    "quote": "主な加工品 – 精密部品加工は福本製作所｜大阪 生野区で焼入れ材の切削・小ロット試作に対応",
+    "url": "https://www.fukumoto3.com/product/",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要 – 精密部品加工は福本製作所｜大阪 生野区で焼入れ材の切削・小ロット試作に対応",
+    "url": "https://www.fukumoto3.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "有限会社福本製作所は、NC旋盤・マシニングセンターによる少量多品種の部品加工を中心に、幅広い製作ニーズに対応している加工メーカーです",
+    "url": "https://www.fukumoto3.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "機械設備 – 精密部品加工は福本製作所｜大阪 生野区で焼入れ材の切削・小ロット試作に対応",
+    "url": "https://www.fukumoto3.com/machine/",
+    "pass": 1
+   },
+   {
+    "quote": "会社沿革 – 精密部品加工は福本製作所｜大阪 生野区で焼入れ材の切削・小ロット試作に対応",
+    "url": "https://www.fukumoto3.com/history/",
+    "pass": 1
+   },
+   {
+    "quote": "ブログ一覧 – 精密部品加工は福本製作所｜大阪 生野区で焼入れ材の切削・小ロット試作に対応",
+    "url": "https://www.fukumoto3.com/blog/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品や小ロットの製造など、1個単位でのご注文でもお任せください",
+    "url": "https://www.fsk-fukumoto.co.jp/pages/57/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "機械部品加工、治具、金型部品加工を主に行っております",
+    "url": "https://www.fukumoto3.com/",
+    "pass": 1
+   },
+   {
+    "quote": "各種部品加工、金型部品（焼入れ、研磨）等も承ります",
+    "url": "https://www.fukumoto3.com/",
+    "pass": 1
+   },
+   {
+    "quote": "有限会社福本製作所は、機械部品加工、治具、金型部品加工を主に",
+    "url": "https://mono.ipros.com/company/detail/2061564/category/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "Mastercam 3D 2台",
+    "url": "https://www.fukumoto3.com/machine/",
+    "pass": 1
+   },
+   {
+    "quote": "BobCAD-CAM 1台",
+    "url": "https://www.fukumoto3.com/machine/",
+    "pass": 1
+   },
+   {
+    "quote": "一貫品を目指しマシニング/CADCAMを導入",
+    "url": "https://www.fukumoto3.com/history/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "精密部品加工は福本製作所｜大阪 生野区で焼入れ材の切削・小ロット試... — (有)福本製作所は、“モノづくりの町”大阪市生野区にある精密部品加工工場です。 機械部品加工、治具、金型部品加工を主に行っております。 3Dデータによる製作可能。 焼入れ材等の切削可能。 試作、小ロット承ります。",
+    "url": "https://www.fukumoto3.com/",
+    "pass": 3
+   },
+   {
+    "quote": "当社の取組｜福本製作所株式会社（公式ホームページ）精密部品加工は福本製作所｜大阪 生野区で焼入れ材の切削・小ロット試...福本製作所の製品・サービス一覧｜イプロスものづくり試作・小ロット・補給品 - kanto-seisakusyo.jp福本製作所株式会社（公式ホームページ）試作・小ロットプレス加工サービス | 株式会社福田工業 — 試作品や小ロットの製造など、1個単位でのご注文でもお任せください。 コストダウンや生産効率向上、製造工程簡略化など、ご要望に応じて企画・提案させていただきます。 まずは漠然としたイメージでもよいのでお気軽にご相談ください。 プラスチック金型用スプール 《Type 1》SKD61 焼入れ プラスチック金型用スプール 《Type 2》 Sep 28, 2017 · ものづくりにチャレンジする精密部品加工工場です！ 有限会社福本製作所は、機械部品加工、治具、金型部品",
+    "url": "https://www.fsk-fukumoto.co.jp/pages/57/",
+    "pass": 3
+   },
+   {
+    "quote": "福本製作所の製品・サービス一覧｜イプロスものづくり — Sep 28, 2017 · ものづくりにチャレンジする精密部品加工工場です！ 有限会社福本製作所は、機械部品加工、治具、金型部品加工を主に 行っている会社です。 3Dデータによる製作や、焼入れ材等の切削などが可能で、 試作や小ロットも承ります。",
+    "url": "https://mono.ipros.com/company/detail/2061564/category/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 – 精密部品加工は福本製作所｜大阪 生野区で焼入れ材の切削... — 会社概要福本製作所について有限会社福本製作所は、NC旋盤・マシニングセンターによる少量多品種の部品加工を中心に、幅広い製作ニーズに対応している加工メーカーです。",
+    "url": "https://www.fukumoto3.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容｜福本製作所株式会社（公式ホームページ） — 「設計」では、構想設計や詳細設計、3Dモデリングなど企画内容を具体的な形にしていきます。 「開発」では設計内容をもとに試作品の製造や各種テストを行い、高い品質の製品を効率的に生産できる仕組みを構築します。",
+    "url": "https://www.fsk-fukumoto.co.jp/pages/58/",
+    "pass": 3
+   },
+   {
+    "quote": "福本製作所株式会社（公式ホームページ） — Mar 11, 2024 · → 会社案内 それが大きくても、小さくても、その製品が人間社会に貢献できるもの、必要とされていると認識されたなら、誠心誠意”それに挑戦しよう”をモットーに昭和23年より活動してまいりました。",
+    "url": "https://www.fsk-fukumoto.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ – 精密部品加工は福本製作所｜大阪 生野区で焼入れ材の... — 福本製作所お問い合わせ 気軽にご相談ください アクセス お問い合わせ 【住所】〒544-0012 大阪市生野区巽西 2-8-23 【電話】06-6751-5742 ホーム 機械設備 主な加工品 会社概要 会社沿革 お問い合わせ",
+    "url": "https://www.fukumoto3.com/contact/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.fukumoto3.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fukumoto3.com/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fukumoto3.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fukumoto3.com/machine/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fukumoto3.com/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fukumoto3.com/blog/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.fukumoto3.com/wp-content/uploads/2025/11/products_r2_c3-300x227.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.fukumoto3.com/wp-content/uploads/2025/11/products_r4_c2-300x227.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.fukumoto3.com/wp-content/uploads/2025/11/products_r12_c2-300x227.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.fukumoto3.com/wp-content/uploads/2026/07/kaisyagaiyouheader.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.fukumoto3.com/wp-content/uploads/2026/07/1-45.webp",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.fsk-fukumoto.co.jp/pages/57/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2061564/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fukumoto-arch.jp/company/outline",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fukumotogishi.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fukumoto-arch.jp/contact",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "福本製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.fukumoto3.com/",
+    "https://www.fsk-fukumoto.co.jp/pages/57/",
+    "https://mono.ipros.com/company/detail/2061564/category/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://fukuda-kk.com/service/",
+    "https://www.fukumoto3.com/feed/",
+    "https://www.fsk-fukumoto.co.jp/",
+    "https://www.bing.com/aclick?ld=e8GC-wnEdeoPyPGBQbP3ptyzVUCUxihqQLV8Dzx7hxQ0hqOaQrTP_h9wupRyAtKbLJ7LZQDyJR_fNFczPdR33aBxc0znJHvu2HGCnNltWsb1w8KTjY3nqtaPz-U5tER8xhpT7lUgRkZn-E-qiftjpXwXyOWaEQkbmw7hKFk-505Y3Rlkf_XfUJUvIC7-JO2TTj5bTSmQ&u=aHR0cHMlM2ElMmYlMmZ3d3cuZmFudWN3b3JsZC5jb20lMmZyZXF1ZXN0LWEtcXVvdGUlMmYlM2Z1dG1faWQlM2QzNTUxNTk3NTYlMjZtc2Nsa2lkJTNkODMzOWI1MWViNjhkMTQ5NzAwYzdkZTExYmZjZjgzY2QlMjZ1dG1fc291cmNlJTNkYmluZyUyNnV0bV9tZWRpdW0lM2RjcGMlMjZ1dG1fY2FtcGFpZ24lM2RMTV9CcmFuZGVkX1RJRSUyNTJGRkFOVUNXT1JMRCUyNnV0bV90ZXJtJTNkZmFudWN3b3JsZCUyNTIwY29tJTI2dXRtX2NvbnRlbnQlM2RGYW51Y3dvcmxkJTI1MjBDb20&rlid=8339b51eb68d149700c7de11bfcf83cd"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "福本製作所 会社概要 事業内容",
+   "results": [
+    "https://www.fukumoto3.com/",
+    "https://www.fukumoto3.com/company/",
+    "https://fukumoto-arch.jp/company/outline",
+    "https://www.fsk-fukumoto.co.jp/pages/58/",
+    "https://www.fsk-fukumoto.co.jp/",
+    "https://www.fukumoto-kk.co.jp/corp.html",
+    "https://www.fukumoto-kk.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "福本製作所 お問い合わせ メール",
+   "results": [
+    "https://fukumotogishi.com/contact/",
+    "https://www.fukumoto3.com/contact/",
+    "https://fukumoto-arch.jp/contact",
+    "https://fukumoto-inc.co.jp/お問い合わせ/",
+    "https://fbbison.co.jp/contact/",
+    "https://fujimoto-mfg.jp/contact/",
+    "https://www.fukusei.co.jp/Inquiry/Form/Inquiry"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 福本製作所",
+   "results": [
+    "https://note.com/fukumoto_pro/n/n957da14109af",
+    "https://note.com/fukumoto_pro/n/nb926fe480eda",
+    "https://note.com/fukumoto_pro",
+    "https://note.com/fukumoto_pro/n/n1858adfe482d",
+    "https://note.com/fukumoto330123",
+    "https://note.com/fukumoto_pro/n/n262debce3d23?hl=en",
+    "https://tales.note.com/",
+    "https://www.bing.com/aclick?ld=e8M_BtrpzGxhgiczh2PslqsDVUCUz_P8-Oh7IltpCoqvW3g4d6mrmrjwWzHTeht77cM8PhKEs82DvweBVLk0Z3tQpAC3WCWSN0JhjkZtBYezblypXHUm-ZhU3C-t768ummSz4q0eSIcrcuNZuhS5p9iDoKb-XYQkhCcLiCrvTVrv7icBiIGW4AWGiMKnEllR9WZ0ZBVQ&u=aHR0cHMlM2ElMmYlMmZqcC50cmlwLmNvbSUyZnRyYWlucyUyZmphcGFuJTJmcm91dGUlMmZ5dWZ1aW4tdG8tZnVrdW9rYSUyZiUzZmxvY2FsZSUzZGphX2pwJTI2Y3VyciUzZGpweSUyNmFsbGlhbmNlaWQlM2QxNDg4NiUyNnNpZCUzZDMyMDg3ODY4JTI2YWxsaWFuY2VpZCUzZDE0ODg2JTI2c2lkJTNkMzIwODc4NjglMjZwcGNpZCUzZGFkaWQtNzM4NzM4MDYxNTA3ODFfYWtpZC1rd2QtNzM4NzQxOTkxNDkzMzBfYWRnaWQtMTE4MTk3NzI1OTA3MDg0MSUyNnV0bV9zb3VyY2UlM2RiaW5nJTI2dXRtX21lZGl1bSUzZGNwYyUyNnV0bV9jYW1wYWlnbiUzZDU3MTI2NTkyMiUyNm1zY2xraWQlM2QwNmJhZTg4MjFiZmUxNWNjYmI5MTgzOGQxMjg1NGNhZg&rlid=06bae8821bfe15ccbb91838d12854caf"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:x.com 福本製作所",
+   "results": [
+    "https://x.com/fpricom",
+    "https://www.bing.com/aclick?ld=e8V1aUa6b0GTAnNICbSxE1QjVUCUyCfbckVM7_cd-P58qremeSJnB_s83wWvOQg-zzCKaa3KdrH9cptx7Q_GphXKLJCreTx2c1IXYR0ImXrhzLHbQVTJvswDu518UyNaScVQgVQcfn0B4aEzDCpRqEfD_qVyBm4FvIEawIz2i2uyyBlB6D6Yxx_AYkWyJxb-89OhVx1A&u=aHR0cHMlM2ElMmYlMmZqcC50cmlwLmNvbSUyZnRyYWlucyUyZmphcGFuJTJmcm91dGUlMmZ5dWZ1aW4tdG8tZnVrdW9rYSUyZiUzZmxvY2FsZSUzZGphX2pwJTI2Y3VyciUzZGpweSUyNmFsbGlhbmNlaWQlM2QxNDg4NiUyNnNpZCUzZDMyMDg3ODY4JTI2YWxsaWFuY2VpZCUzZDE0ODg2JTI2c2lkJTNkMzIwODc4NjglMjZwcGNpZCUzZGFkaWQtNzM4NzM4MDYxNTA3ODFfYWtpZC1rd2QtNzM4NzQxOTkxNDkzMzBfYWRnaWQtMTE4MTk3NzI1OTA3MDg0MSUyNnV0bV9zb3VyY2UlM2RiaW5nJTI2dXRtX21lZGl1bSUzZGNwYyUyNnV0bV9jYW1wYWlnbiUzZDU3MTI2NTkyMiUyNm1zY2xraWQlM2Q2ZGM2OWU1MTcyYzgxNmU4ZGVlZWY1NWU3YjQzY2RmNg&rlid=6dc69e5172c816e8deeef55e7b43cdf6",
+    "https://www.bing.com/aclick?ld=e8wo4m_zFd-bNubKsHub9BKjVUCUy8iYwg16Op7BEyLfsApy4Retdz-KOF8hRWRrokaXa_62QxWXKRe9uTbeBQTerfjggkTGwdjk6yL5fqPCgxUNpwYmXwkBlNx93780OJZxo6LvcnAW0E5C865lDpG1A-KyZSp0leuVNLKy_qPC0QCRHbIpH5ZkasXyWxiW7XUs3Xkw&u=aHR0cHMlM2ElMmYlMmZ3d3cuYm9va2luZy5jb20lMmZob3RlbCUyZmpwJTJmZmF2LWt1bWFtb3RvLmphLmh0bWwlM2ZhaWQlM2QyMzI4MTQ5JTI2cGFnZW5hbWUlM2RmYXYta3VtYW1vdG8lMjZsYWJlbCUzZG1zbi1HM1J4QWM1eFlKS3hVUGgwZHhfYmR3LTgwMDU4Mzc2MjcxMzAyJTNhdGlrd2QtODAwNTg1NDcwMDU5NjElM2Fsb2MtMTkwJTNhbmVvJTNhbXRlJTNhbHA0ODc5MiUzYWRlYyUzYWNpZDUxODY3NDAwNCUzYWFnaWQxMjgwOTMxNzExMTAyMDAzJTNhY2xraWQ1OWUwYjQ0YTYxZDExYWRiY2ZlZmRmNDU2ODVhZGIwOSUyNnV0bV9jYW1wYWlnbiUzZEhvdGVsJTI1MjAtJTI1MjBKYXBhbiUyNTIwMiUyNnV0bV9tZWRpdW0lM2RjcGMlMjZ1dG1fc291cmNlJTNkYmluZyUyNnV0bV90ZXJtJTNkRzNSeEFjNXhZSkt4VVBoMGR4X2JkdyUyNm1zY2xraWQlM2Q1OWUwYjQ0YTYxZDExYWRiY2ZlZmRmNDU2ODVhZGIwOSUyNnV0bV9jb250ZW50JTNkNzY1MTg5MiUyNTIwLSUyNTIwRkFWJTI1MjBIT1RFTCUyNTIwS1VNQU1PVE8&rlid=59e0b44a61d11adbcfefdf45685adb09",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/ishiss_co_jp/status/2064942013540429896",
+    "https://x.com/fukumoto_pro/status/2096901531971027169",
+    "https://x.com/fukumoto_pro",
+    "https://x.com/frozen_pump",
+    "https://x.com/isao_707"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:linkedin.com 福本製作所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 福本製作所",
+   "results": [
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/fukumoto.works.ltd/",
+    "https://www.facebook.com/rin.fukumoto/",
+    "https://www.facebook.com/yoshihisa.fukumoto.16/",
+    "https://www.facebook.com/fukumotogishi/",
+    "https://www.facebook.com/福本義肢製作所-101650711229930/videos/最高の組み合わせ-/2792205837725711/",
+    "https://www.facebook.com/profile.php/?id=100057368653065"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "福本製作所 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.fsk-fukumoto.co.jp/pages/19/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://www.fsk-fukumoto.co.jp/",
+    "https://www.nejinews.co.jp/archives/19519",
+    "https://www.nejinews.co.jp/archives/19609"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "福本製作所 X 投稿",
+   "results": [
+    "https://www.fukumoto3.com/",
+    "https://www.fsk-fukumoto.co.jp/",
+    "https://x.com/fukumoto_pro/status/2109585032100901110",
+    "https://x.com/fukumoto_pro/status/2109585037876453691",
+    "https://www.instagram.com/p/DRjj5UwE1x9/",
+    "https://note.com/fukumoto_pro/n/nad38b0996b69",
+    "https://note.com/fukumoto_pro/n/nb926fe480eda"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式6頁／PDF・画像5件／外部5頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式6頁／PDF・画像5件／外部5頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像5件／外部5頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式6頁／PDF・画像5件／外部5頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式6頁／PDF・画像5件／外部5頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式6頁／PDF・画像5件／外部5頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式6頁／PDF・画像5件／外部5頁・検索9回）"
+ }
+}

@@ -1,0 +1,280 @@
+{
+ "name": "有限会社エフォト",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T17:38:29.295278+00:00",
+ "official_url": "https://effort2006.crayonsite.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "福岡県遠賀郡芦屋町山鹿114-2",
+    "url": "https://effort2006.crayonsite.com/p/2/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "製造　4名　事務　2名　計6名",
+    "url": "https://effort2006.crayonsite.com/p/2/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "坂下　光浩",
+    "url": "https://effort2006.crayonsite.com/p/2/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主な取引先",
+    "value": "衛生機器メーカー様 自動車メーカー様",
+    "url": "https://effort2006.crayonsite.com/p/2/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "金属プレス金型・付属冶工具製作等・精密汎用部品加工・機械加工検査冶具製作・プレス金型のメンテナンス（修理・修正等）金型・冶工具製品・設計等、その他ご相談承ります",
+    "url": "https://effort2006.crayonsite.com/p/2/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "金属プレス金型設計、製作",
+    "url": "https://effort2006.crayonsite.com/p/2/",
+    "pass": 1
+   },
+   {
+    "quote": "金属プレス金型・付属冶工具製作等・精密汎用部品加工・機械加工検査冶具製作・プレス金型のメンテナンス（修理・修正等）金型・冶工具製品・設計等、その他ご相談承ります",
+    "url": "https://effort2006.crayonsite.com/p/2/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://effort2006.crayonsite.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://effort2006.crayonsite.com/p/2/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://eht.co.jp/small-lot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://image-khobho.jp/home/list-of-services/prototypes-smalllots-models/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dokko.com/product.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://effort-web.co.jp/gaiyou",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.effort-corporation.com/corp-company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://effort-reform.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.effort-japan.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.effort-inc.com/contact-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.best-effort.co.jp/contact.html",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "エフォト 取扱製品 試作 小ロット",
+   "results": [
+    "https://eht.co.jp/small-lot/",
+    "https://image-khobho.jp/home/list-of-services/prototypes-smalllots-models/",
+    "https://www.dokko.com/product.html",
+    "http://www.zen.co.jp/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://www.tritek.co.jp/service_category/small-lot/",
+    "https://clover-1950.co.jp/column/oem-faq/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エフォト 会社概要 事業内容",
+   "results": [
+    "https://effort-web.co.jp/gaiyou",
+    "https://www.effort-corporation.com/corp-company/",
+    "https://effort-reform.com/about/",
+    "https://effort2006.crayonsite.com/p/2/",
+    "http://best-effort.biz/corporate.html",
+    "https://www.effort2016.jp/company.htm",
+    "http://effort-inc.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エフォト お問い合わせ メール",
+   "results": [
+    "https://www.effort-japan.com/contact/",
+    "http://www.effort-inc.com/contact-us/",
+    "http://www.best-effort.co.jp/contact.html",
+    "https://www.effort.co.jp/contact",
+    "https://www.golfeffort.co.jp/contact.asp",
+    "http://best-effort.biz/contact.html",
+    "https://www.effort-ic.com/mail/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com エフォト",
+   "results": [
+    "https://note.com/",
+    "https://note.com/shirokuma_shiro/n/n6be0e11b404d",
+    "https://note.com/k0tono_ha/n/n2741ab6f7132",
+    "https://note.com/ehotokegames1010/n/nf3ac4a1220f8",
+    "https://note.com/kotatsu_ai_jadc/n/n71c71f7e47cd",
+    "https://note.com/yearman/n/n5faa71778c58",
+    "https://note.com/tenmonza/n/n2645a6717a24"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com エフォト",
+   "results": [
+    "https://x.com/carloseffort_",
+    "https://x.com/EffortStable",
+    "https://x.com/effort_suginami",
+    "https://x.com/_xie_photo",
+    "https://x.com/besteffort_jpn",
+    "https://x.com/effortresult28",
+    "https://x.com/evereffort2013"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com エフォト",
+   "results": [
+    "https://www.linkedin.com/company/effortz",
+    "https://www.linkedin.com/company/team-effort-inc",
+    "https://in.linkedin.com/company/effortz",
+    "https://zw.linkedin.com/company/group-effort-initiative",
+    "https://ca.linkedin.com/company/the-effort-trust-company",
+    "https://in.linkedin.com/in/effort-matters-a33759413",
+    "https://uk.linkedin.com/company/joint-effort-io"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com エフォト",
+   "results": [
+    "https://www.facebook.com/epsonphotojp/",
+    "https://www.facebook.com/efforttamada/",
+    "https://business.facebook.com/groups/carova4x4beachclean/",
+    "https://www.facebook.com/nfotollc/",
+    "https://www.facebook.com/p/エフォートフットボールクラブ-100048194483619/",
+    "https://www.facebook.com/EffortChurch/",
+    "https://www.facebook.com/effort.fc/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エフォト note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/sadaaki",
+    "https://plus-note.jp/message/",
+    "https://note.com/saiyou_dekirukun/all"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エフォト X 投稿",
+   "results": [
+    "https://x.com/septem47/status/2095108729410601249",
+    "https://x.com/",
+    "https://help.x.com/ja/using-x/posting-gifs-and-pictures",
+    "https://les-koko.com/",
+    "https://myfans.jp/",
+    "https://help.x.com/ja/using-x/how-to-post",
+    "https://efake.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部9頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部9頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部9頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部9頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部9頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部9頁・検索9回）"
+ }
+}

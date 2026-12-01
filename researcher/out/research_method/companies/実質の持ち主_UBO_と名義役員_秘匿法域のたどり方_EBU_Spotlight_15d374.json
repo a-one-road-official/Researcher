@@ -8,62 +8,20 @@
  ],
  "context": "同一性・所有",
  "kind": "market",
- "researched_at": "2026-11-10T19:11:14.961317+00:00",
+ "researched_at": "2026-12-01T17:35:56.250355+00:00",
  "evidence": {
-  "SNS・note（note・本文）": [
+  "突き合わせ・推定": [
    {
-    "quote": "【顧客管理：入門④】UBO（実質的支配者）とは──法人の「真の所有者」を特定する犯収法の判定フロー｜むくどり｜AML実務ノート",
-    "url": "https://note.com/amlcftmukudori/n/ne95e558ca244",
+    "quote": "部認め られたが、推定覆滅の主張は認め られなかった",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
     "pass": 3,
-    "first_seen": "2026-11-10"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "【顧客管理：実務①】KYB実務ガイド──UBO特定の判断フローと外国法人対応｜むくどり｜AML実務ノート",
-    "url": "https://note.com/amlcftmukudori/n/nf1f7c8491c0e",
+    "quote": "体制を検証する と と もに、必要に応じ て組織変更や必要な",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
     "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "【顧客管理：完全版 4/8】法人UBO特定 25%ルールの実務適用と境界線｜むくどり｜AML実務ノート",
-    "url": "https://note.com/amlcftmukudori/n/n5fc3c39bb120",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "【顧客管理：入門④】UBO（実質的支配者）とは──法人の「真の所有者」を特定する犯収法の判定フロー｜AMLコンプラの人[むくどり]",
-    "url": "https://note.com/amlcftmukudori/n/ne95e558ca244",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "【顧客管理：入門④】UBO（実質的支配者）とは──法人の「真の所有者」を特定する犯収法の判定フロー",
-    "url": "https://note.com/amlcftmukudori/n/ne95e558ca244",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "実質的支配者（UBO）は、法人を実質的に支配する自然人のことで、法人顧客の取引時確認で確認します。たとえば、株主が個人3人で出資比率が40%・35%・25%の会社では、代表取締役が実質的支配者とは限りません。",
-    "url": "https://note.com/amlcftmukudori/n/ne95e558ca244",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "この記事では、実質的支配者（UBO）の考え方と判定の順序を、犯収法と施行規則の定めに沿って、具体的な場面を交えながら整理します。KYB（法人の確認）の全体像は、【顧客管理：実務①】KYB実務ガイドもあわせてご覧ください。最後によくある質問にもお答えします。",
-    "url": "https://note.com/amlcftmukudori/n/ne95e558ca244",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "実質的支配者（UBO）とは何か、なぜ法人の取引時確認で確認するのか",
-    "url": "https://note.com/amlcftmukudori/n/ne95e558ca244",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "判定の順序と、議決権の50%超を持つ人がいる場合の例外",
-    "url": "https://note.com/amlcftmukudori/n/ne95e558ca244",
-    "pass": 3,
-    "first_seen": "2026-11-08"
+    "first_seen": "2026-12-01"
    },
    {
     "quote": "間接保有は「掛け算」ではなく「合算」で判定すること（施行規則の定め）",
@@ -72,38 +30,32 @@
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "図解1：実質的支配者の判定の順序（資本多数決法人・それ以外）",
+    "quote": "図解5：間接保有の例：掛け算ではなく合算",
     "url": "https://note.com/amlcftmukudori/n/ne95e558ca244",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "【顧客管理：実務①】KYB実務ガイド──UBO特定の判断フローと外国法人対応｜AMLコンプラの人[むくどり]",
-    "url": "https://note.com/amlcftmukudori/n/nf1f7c8491c0e",
+    "quote": "図解6：間接保有の判定（掛け算ではなく合算）",
+    "url": "https://note.com/amlcftmukudori/n/ne95e558ca244",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "【顧客管理：実務①】KYB実務ガイド──UBO特定の判断フローと外国法人対応",
-    "url": "https://note.com/amlcftmukudori/n/nf1f7c8491c0e",
+    "quote": "掛け算では24%ですが、合算では40%になり、25%超に当たります",
+    "url": "https://note.com/amlcftmukudori/n/ne95e558ca244",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "本記事は執筆時点の法令に基づきます。最新の改正情報は金融庁ホームページ等でご確認ください。",
-    "url": "https://note.com/amlcftmukudori/n/nf1f7c8491c0e",
+    "quote": "そのうえで、信頼に足る証跡を求める場合は、必要に応じて複数の資料を検証することが必要としています",
+    "url": "https://note.com/amlcftmukudori/n/ne95e558ca244",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "この記事では、法人顧客の確認（KYB）で中心になる実質的支配者（UBO）の特定を取り上げます。判定の順序、間接保有の数え方、外国法人で情報が取れないときの考え方を整理します。",
-    "url": "https://note.com/amlcftmukudori/n/nf1f7c8491c0e",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "KYBとは何か、個人の取引時確認（KYC）と何が違うのか",
-    "url": "https://note.com/amlcftmukudori/n/nf1f7c8491c0e",
+    "quote": "→ 情報の信頼性、本人確認書類の真正性、制裁リストとの照合など",
+    "url": "https://note.com/argentroi/n/n20e6a3206229",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
@@ -114,333 +66,465 @@
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "外国法人や多層構造で情報が取れないときの考え方と、実務チェックリスト",
+    "quote": "掛け算で28%と出しても、足し算で110%と出しても、規則の方法とは合いません",
     "url": "https://note.com/amlcftmukudori/n/nf1f7c8491c0e",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "図解1：KYC（個人）とKYB（法人）の確認項目",
-    "url": "https://note.com/amlcftmukudori/n/nf1f7c8491c0e",
+    "quote": "従来の反社会的な勢力との関連性調査は、情報を収集して照合するために多大な時間とリソースを必要としました",
+    "url": "https://www.onamae.com/business/article/242733/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "法人KYCと実質的支配者(UBO)確認の流れ｜ロイのたわ言",
-    "url": "https://note.com/argentroi/n/n20e6a3206229",
+    "quote": "反社チェックツールは自動化された工程を通じて、データベースや情報源から迅速に情報を収集・照合します",
+    "url": "https://www.onamae.com/business/article/242733/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "法人KYCと実質的支配者(UBO)確認の流れ",
-    "url": "https://note.com/argentroi/n/n20e6a3206229",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "法人のお客さんと取引するときって、個人のKYCよりちょっとややこしいんだよね。",
-    "url": "https://note.com/argentroi/n/n20e6a3206229",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "なんでかっていうと、法人そのものの実態と、中の“人”もチェックしないといけないから。",
-    "url": "https://note.com/argentroi/n/n20e6a3206229",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "① まず会社そのものを確認する（法人KYC）",
-    "url": "https://note.com/argentroi/n/n20e6a3206229",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "「この会社って、ちゃんと存在してる？」「何やってる会社？」を確認するパート。",
-    "url": "https://note.com/argentroi/n/n20e6a3206229",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "登記事項証明書（履歴事項全部証明書）をもらう",
-    "url": "https://note.com/argentroi/n/n20e6a3206229",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "→ 会社名・所在地・役員・資本金・事業目的が正しいかチェック。",
-    "url": "https://note.com/argentroi/n/n20e6a3206229",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "【顧客管理：完全版 4/8】法人UBO特定 25%ルールの実務適用と境界線｜AMLコンプラの人[むくどり]",
-    "url": "https://note.com/amlcftmukudori/n/n5fc3c39bb120",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "【顧客管理：完全版 4/8】法人UBO特定 25%ルールの実務適用と境界線",
-    "url": "https://note.com/amlcftmukudori/n/n5fc3c39bb120",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "最新の改正情報は警察庁・金融庁ホームページ等でご確認ください。",
-    "url": "https://note.com/amlcftmukudori/n/n5fc3c39bb120",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "この記事は、顧客管理の完全版（全8回）の第4回です。前の回は第3回「個人のお客さまの判断フロー」、次の回は第5回「継続的顧客管理の義務範囲」です。この完全版は、顧客管理の目線から、制裁・届出・記録・体制との接点まで一続きで見通せる、AML全体の入口となる1作として書いています。それぞれの業務そのものの進め方は、別の章の記事で扱っています。",
-    "url": "https://note.com/amlcftmukudori/n/n5fc3c39bb120",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "https://note.com/amlcftmukudori/n/n9e84a1f8164d",
-    "url": "https://note.com/amlcftmukudori/n/n5fc3c39bb120",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "法人顧客の実質的支配者（UBO）は、どこまで遡るか、間接保有をどう数えるかで迷いやすい部分です。この章では、特定のルールを、4つのパターンと25%超の判定（間接保有の合算を含む）を中心に整理します。通常の確認と、厳格な顧客管理（EDD）のときの確認方法の違いまで、順番に見ていきます。",
-    "url": "https://note.com/amlcftmukudori/n/n5fc3c39bb120",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "本シリーズは全8回で、第7回にチェックリスト50問、第8回に社内展開テンプレ3種と付録Excel（CDD判定シート）を用意しています。",
-    "url": "https://note.com/amlcftmukudori/n/n5fc3c39bb120",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "実質的支配者（UBO）の4つのパターンと、当てはめる順番",
-    "url": "https://note.com/amlcftmukudori/n/n5fc3c39bb120",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
-  ],
-  "検索結果の抜粋": [
-   {
-    "quote": "【03顧客管理-完全版#5】法人UBO特定 25%ルールの実務適用と境界線｜A... — May 6, 2026 · 最新の改正情報は警察庁・金融庁ホームページ等でご確認ください。 本章の要旨（120〜160字）：法人顧客の実質的支配者（UBO）特定は犯収法施行規則第11条第2項の4パターン（25%超→支配的影響力→収益分配権→代表者フォールバック）で完結します。",
-    "url": "https://note.com/amlcftmukudori/n/n5fc3c39bb120",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "【顧客管理：実務①】KYB実務ガイド──UBO特定の判断フローと外国法人対... — Apr 4, 2026 · 最新の改正情報は金融庁ホームページ等でご確認ください。 この記事では、法人顧客の確認（KYB）で中心になる実質的支配者（UBO）の特定を取り上げます。 判定の順序、間接保有の数え方、外国法人で情報が取れないときの考え方を整理します。",
-    "url": "https://note.com/amlcftmukudori/n/nf1f7c8491c0e",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "法人KYCと実質的支配者 (UBO)確認の流れ｜ロイのたわ言 — Dec 11, 2025 · 法人のお客さんと取引するときって、個人のKYCよりちょっとややこしいんだよね。 なんでかっていうと、法人そのものの実態と、中の“人”もチェックしないといけないから。 ざっくり流れを話すと、こんな感じ。",
-    "url": "https://note.com/argentroi/n/n20e6a3206229",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "【ベトナム会社法改正】名義貸しスキームは終焉へ──「実質的所有者」... — Jul 11, 2025 · 2025年7月1日、ベトナムで施行された改正企業法（第76/2025/QH15号）は、企業の**「実質的所有者（UBO：Ultimate Beneficial Owner）」** に関する情報の申告・管理を義務化しました。",
-    "url": "https://note.com/vnhr/n/n62aa660f36ef",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "【顧客管理：入門④】UBO（実質的支配者）とは──法人の「真の所有者」... — May 26, 2026 · この記事では、実質的支配者（UBO）の考え方と判定の順序を、犯収法と施行規則の定めに沿って、具体的な場面を交えながら整理します。 KYB（法人の確認）の全体像は、【顧客管理：実務①】KYB実務ガイドもあわせてご覧ください。",
-    "url": "https://note.com/amlcftmukudori/n/ne95e558ca244",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "【03顧客管理-完全版#5】法人UBO特定 25%ルールの実務適用と境界線｜A... — May 6, 2026 · 最新の改正情報は警察庁・金融庁ホームページ等でご確認ください。 本章の要旨（120〜160字）：法人顧客の実質的支配者（UBO）特定は犯収法施行規則第11条第2項の4パターン（25%超→支配的影響力→収益分配権→代表者フォールバック）で完結します。本章は同条第3項の間接保有合算と、EDD時に ...",
-    "url": "https://note.com/amlcftmukudori/n/n5fc3c39bb120",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "法人KYCと実質的支配者 (UBO)確認の流れ｜ロイのたわ言 — Dec 11, 2025 · → 情報の信頼性、本人確認書類の真正性、制裁リストとの照合など。 ③ 法人KYCの情報とUBO情報を合わせて、リスク評価する ここが“AML担当の腕の見せどころ”。 事業内容が妙に複雑じゃない？ 株主が海外のタックスヘイブン？ UBOが何人も入れ替わってる？",
-    "url": "https://note.com/argentroi/n/n20e6a3206229",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "【顧客管理：実務①】KYB実務ガイド──UBO特定の判断フローと外国法人対... — Apr 4, 2026 · 本記事は執筆時点の法令に基づきます。最新の改正情報は金融庁ホームページ等でご確認ください。 この記事では、法人顧客の確認（KYB）で中心になる実質的支配者（UBO）の特定を取り上げます。判定の順序、間接保有の数え方、外国法人で情報が取れないときの考え方を整理します。 この ...",
-    "url": "https://note.com/amlcftmukudori/n/nf1f7c8491c0e",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "UBO の複雑な関係 - コンプライアンス・データラボ — UBO の複雑な関係 - コンプライアンス・データラボ コンプライアンス・データラボ https://c-datalab.com > blog > idr-matching_20240628",
+    "quote": "アジア言語におけるビジネスIDデータ検証、言語間のヒューリスティック翻字解析、非構造化データのキュレーション、ビジネスから地理のIDデータ検証など、いくつかの分野における特許の共同保有者でもある",
     "url": "https://c-datalab.com/ja/blog/idr-matching_20240628",
     "pass": 3,
     "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "「役職定年」と「定年」の功罪を、運用する側の論拠から検証する",
+    "url": "https://jinjibu.jp/spcl/goglobal/cl/detl/6206/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "資本関係を何層も遡ってUBOを特定し、反社・制裁リストと照合し、株主や役員の変化を追い続ける",
+    "url": "https://timewell.jp/columns/kyb-antisocial-check-guide",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "法域をまたぐUltimate Beneficial Owner（UBO）検証 | Reevol Academy",
+    "url": "https://academy.reevol.com/ja/buyer-supplier-risk/ubo-verification-cross-border/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "法域をまたぐUBO検証は再現可能なシーケンスに従う",
+    "url": "https://academy.reevol.com/ja/buyer-supplier-risk/ubo-verification-cross-border/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "UBO検証とは何か、なぜ越境輸出企業に重要なのか",
+    "url": "https://academy.reevol.com/ja/buyer-supplier-risk/ubo-verification-cross-border/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "UBO検証は、買い手を所有または支配している者を特定し、その人物や法人について法的リスク、制裁、信用リスクを確認する",
+    "url": "https://academy.reevol.com/ja/buyer-supplier-risk/ubo-verification-cross-border/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "貿易取引における標準KYCとUBO検証は何が違うのか",
+    "url": "https://academy.reevol.com/ja/buyer-supplier-risk/ubo-verification-cross-border/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "UBO検証は25%の所有または支配、もしくは所有関係が不透明な場合の支配的個人（FATF 勧告24、2022年3月改訂）という基準で自然人を特定する",
+    "url": "https://academy.reevol.com/ja/buyer-supplier-risk/ubo-verification-cross-border/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "買い手のUBO検証が不十分であることの実際のコストは",
+    "url": "https://academy.reevol.com/ja/buyer-supplier-risk/ubo-verification-cross-border/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "UNODCとGlobal Financial Integrityは、過少・過大申告などのスキームを通じて毎年数千億が動くと推計しており、不透明な所有構造が多くの活動を可能にしている",
+    "url": "https://academy.reevol.com/ja/buyer-supplier-risk/ubo-verification-cross-border/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "名義株主や無記名株式は検証をどう複雑にするか",
+    "url": "https://academy.reevol.com/ja/buyer-supplier-risk/ubo-verification-cross-border/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "名義委託者（nominator）の本人開示を求め、登記簿の記録や、登記簿に記録がない場合は宣誓供述で検証する",
+    "url": "https://academy.reevol.com/ja/buyer-supplier-risk/ubo-verification-cross-border/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "FATF相互審査は、完全に運用され検証メカニズムを備えた中央BO登記簿を実現している国が少数であることを示している",
+    "url": "https://academy.reevol.com/ja/buyer-supplier-risk/ubo-verification-cross-border/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "PSC記載と買い手の開示を照合し、本人確認ステータスが稼働後は保存し、PSCを制裁リストでスクリーニングする",
+    "url": "https://academy.reevol.com/ja/buyer-supplier-risk/ubo-verification-cross-border/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "UBO提出の受領証を求め、公開情報のあるフリーゾーンでは当該情報で検証する",
+    "url": "https://academy.reevol.com/ja/buyer-supplier-risk/ubo-verification-cross-border/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "UBO検証は貿易信用保険やファクタリングにどう影響するか",
+    "url": "https://academy.reevol.com/ja/buyer-supplier-risk/ubo-verification-cross-border/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "輸出者のための実務的なUBO検証ワークフロー",
+    "url": "https://academy.reevol.com/ja/buyer-supplier-risk/ubo-verification-cross-border/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "The Financial Action Task Force (FATF) estimates that $2 trillion is laundered globally each year, with opaque ownership structures facilitating 70% of these transactions. Traditional investigation methods take 40-60 hours per complex ownership structure, creating bottlenecks that criminals exploit.",
+    "url": "https://www.flagright.com/post/the-role-of-ai-in-unmasking-beneficial-ownership-structures",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "companies. The World Bank has estimated that",
+    "url": "https://www.lexisnexis.com/pdf/The-Hidden-World-of-Beneficial-Ownership.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "reported in 2014 that an estimated 8% – more than",
+    "url": "https://www.lexisnexis.com/pdf/The-Hidden-World-of-Beneficial-Ownership.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "An estimated 8% – more",
+    "url": "https://www.lexisnexis.com/pdf/The-Hidden-World-of-Beneficial-Ownership.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
    }
   ],
-  "SNS・note（Facebook・検索結果の抜粋）": [
+  "失敗・落とし穴": [
    {
-    "quote": "LSEG - 効果的な #UBO (実質的支配者）コンプライアンスを行うために... Jul 22, 2024 · のような点を考慮する必要があるのでしょうか。こち らをご覧くだい >> lseg.group/3Wtdisu ＃UBO＃実質的支配者#最終受益者#コンプライアンス",
-    "url": "https://www.facebook.com/LSEGJapan/photos/効果的な-ubo-実質的支配者コンプライアンスを行うためにはどのような点を考慮する必要があるのでしょうかこちらをご覧くだい-lseggroup3wtdisuub/958564096283081/",
+    "quote": "AI面接のメリットと注意点｜導入前に確認したい5つのポイント",
+    "url": "https://jinjibu.jp/spcl/goglobal/cl/detl/6206/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "日系企業及びその駐在員が注意すべき マ レー シア法務 ・ コ ン プ",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "（9） 指名委員会等設置会社の場合には、 一部異な る手続があ る点には注意が必要であ る",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "注意が必要である（改正民法 589 条 2 項）",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "UBO（実質的支配者）とは？重要性や確認方法・注意点も解説 | ビジネスコンシェルジュ powered by お名前.com",
+    "url": "https://www.onamae.com/business/article/242733/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "【合作前先過照妖鏡？秒懂大公司都在查的「UBO 最終受益所有人」是什... 【合作前先過照妖鏡？秒懂大公司都在查的「UBO 最終受益所有人」是什麼】 在進行商業合作、或與銀行有往來時，有時會看到一個名詞：「UBO（Ultimate Beneficial Owner，即最終受益所有人）」 ── 白話來說，就是要說清楚背後是誰在掌控這家公司，畢竟「公司負責人」可能只是路邊找來簽名的人頭 ...",
-    "url": "https://www.facebook.com/LawMangaShare/videos/合作前先過照妖鏡秒懂大公司都在查的ubo-最終受益所有人是什麼在進行商業合作或與銀行有往來時有時會看到一個名詞uboultimate-beneficial-ow/2037841383490375/",
+    "quote": "UBO（実質的支配者）とは？重要性や確認方法・注意点も解説",
+    "url": "https://www.onamae.com/business/article/242733/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "LSEG - 効果的な #UBO (実質的支配者）コンプライアンスを行うために... Jul 22, 2024 · 効果的な #UBO (実質的支配者）コンプライアンスを行うためには、どのような点を考慮する必要があるのでしょうか。 こちらをご覧くだい >> lseg.group/3Wtdisu ＃UBO ＃実質的支配者 #最終受益者 #コンプライアンス",
-    "url": "https://www.facebook.com/LSEGJapan/photos/効果的な-ubo-実質的支配者コンプライアンスを行うためにはどのような点を考慮する必要があるのでしょうかこちらをご覧くだい-lseggroup3wtdisuub/958564096283081/",
+    "quote": "海外対応おすすめの反社チェックツール10選を徹底比較！海外・国際取引における反社チェックとは？注意点や方法を解説",
+    "url": "https://www.onamae.com/business/article/242733/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "【合作前先過照妖鏡？秒懂大公司都在查的「UBO 最終受益所有人」是什... UBO 審查機制的出現，就是為了確保商場上沒有這些隱藏的 八點檔，讓雙方都能基於真實透明的背景，建立穩穩的 合作信任！ 💬 你是否有聽說過一些不查不知道，一查發現一堆問題的 合作公司、人物呢? 歡迎在留言區分享！",
-    "url": "https://www.facebook.com/LawMangaShare/videos/合作前先過照妖鏡秒懂大公司都在查的ubo-最終受益所有人是什麼在進行商業合作或與銀行有往來時有時會看到一個名詞uboultimate-beneficial-ow/2037841383490375/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
-  ],
-  "SNS・note（note・検索結果の抜粋）": [
-   {
-    "quote": "【顧客管理：実務①】KYB実務ガイド──UBO特定の判断フローと外国法人対... Apr 4, 2026 · 最新の改正情報は金融庁ホームページ等でご確認ください。 この記事では、法人顧客の確認（KYB）で中心になる実質的支配者（UBO）の特定を取り上げます。 判定の順序、間接保有の数え方、外国法人で情報が取れないときの考え方を整理します。",
-    "url": "https://note.com/amlcftmukudori/n/nf1f7c8491c0e",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "【03顧客管理-完全版#5】法人UBO特定 25%ルールの実務適用と境界線｜A... May 6, 2026 · 最新の改正情報は警察庁・金融庁ホームページ等でご確認ください。 本章の要旨（120〜160字）：法人顧客の実質的支配者（UBO）特定は犯収法施行規則第11条第2項の4パターン（25%超→支配的影響力→収益分配権→代表者フォールバック）で完結します。",
-    "url": "https://note.com/amlcftmukudori/n/n5fc3c39bb120",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "法人KYCと実質的支配者 (UBO)確認の流れ｜ロイのたわ言 Dec 11, 2025 · 法人のお客さんと取引するときって、個人のKYCよりちょっとややこしいんだよね。 なんでかっていうと、法人そのものの実態と、中の“人”もチェックしないといけないから。 ざっくり流れを話すと、こんな感じ。",
-    "url": "https://note.com/argentroi/n/n20e6a3206229",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "【顧客管理：入門④】UBO（実質的支配者）とは──法人の「真の所有者」... May 26, 2026 · この記事では、実質的支配者（UBO）の考え方と判定の順序を、犯収法と施行規則の定めに沿って、具体的な場面を交えながら整理します。 KYB（法人の確認）の全体像は、【顧客管理：実務①】KYB実務ガイドもあわせてご覧ください。",
-    "url": "https://note.com/amlcftmukudori/n/ne95e558ca244",
+    "quote": "ここでは、UBOコンプライアンスにおける注意点を解説します",
+    "url": "https://www.onamae.com/business/article/242733/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "【顧客管理：実務①】KYB実務ガイド──UBO特定の判断フローと外国法人対... Apr 4, 2026 · 本記事は執筆時点の法令に基づきます。最新の改正情報は金融庁ホームページ等でご確認ください。 この記事では、法人顧客の確認（KYB）で中心になる実質的支配者（UBO）の特定を取り上げます。判定の順序、間接保有の数え方、外国法人で情報が取れないときの考え方を整理します。 この ...",
-    "url": "https://note.com/amlcftmukudori/n/nf1f7c8491c0e",
+    "quote": "実質的支配者（UBO）とは？確認方法と判断基準、取引先調査の注意点を解説 | RISK EYES",
+    "url": "https://www.riskeyes.jp/hansha-check-column/347",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "法人KYCと実質的支配者 (UBO)確認の流れ｜ロイのたわ言 Dec 11, 2025 · → 情報の信頼性、本人確認書類の真正性、制裁リストとの照合など。 ③ 法人KYCの情報とUBO情報を合わせて、リスク評価する ここが“AML担当の腕の見せどころ”。 事業内容が妙に複雑じゃない？ 株主が海外のタックスヘイブン？ UBOが何人も入れ替わってる？",
-    "url": "https://note.com/argentroi/n/n20e6a3206229",
+    "quote": "実質的支配者（UBO）とは？確認方法と判断基準、取引先調査の注意点を解説",
+    "url": "https://www.riskeyes.jp/hansha-check-column/347",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "【03顧客管理-完全版#5】法人UBO特定 25%ルールの実務適用と境界線｜A... May 6, 2026 · 最新の改正情報は警察庁・金融庁ホームページ等でご確認ください。 本章の要旨（120〜160字）：法人顧客の実質的支配者（UBO）特定は犯収法施行規則第11条第2項の4パターン（25%超→支配的影響力→収益分配権→代表者フォールバック）で完結します。本章は同条第3項の間接保有合算と、EDD時に ...",
-    "url": "https://note.com/amlcftmukudori/n/n5fc3c39bb120",
+    "quote": "本記事では、実質的支配者の意味や25％・50％の判断基準、確認方法、取引先調査で注意したいポイントをわかりやすく解説します",
+    "url": "https://www.riskeyes.jp/hansha-check-column/347",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "【顧客管理：入門④】 UBO （ 実質 的支配者）とは    法人の「真 ... 【顧客管理：入門④】 UBO （ 実質 的支配者）とは    法人の「真 ... note https://note.com > ビジネス > 法務・コンプライアンス・知財",
-    "url": "https://note.com/amlcftmukudori/n/ne95e558ca244",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
-  ],
-  "SNS・note（LinkedIn・検索結果の抜粋）": [
-   {
-    "quote": "デューデリジェンス201:専門家のための実践的なUBO戦術 Jun 30, 2025 · 私は、調査官がケイマン諸島で指名された取締役を数週間かけて追いかけ、実際のUBOが10年前の英国の裁判所提出書類に記載されていたり、2019年のLinkedIn投稿で「コンサルタント」として本物の管理者が登場していたのを見たことがあります。",
-    "url": "https://jp.linkedin.com/pulse/due-diligence-201-practical-ubo-tactics-experts-cynthia-ugwu-fayte?tl=ja",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Due Diligence 201: Practical UBO Tactics for Experts - LinkedIn Jun 30, 2025 · Let's talk about a practical approach to UBO tracing that prioritises efficiency, accuracy, and real-world constraints.",
-    "url": "https://www.linkedin.com/pulse/due-diligence-201-practical-ubo-tactics-experts-cynthia-ugwu-fayte/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Dominance vs. Accumulation: Understanding UBO Identification ... Nov 25, 2024 · Let’s connect and discuss how your organization approaches UBO identification or the challenges you’ve encountered!",
-    "url": "https://www.linkedin.com/pulse/dominance-vs-accumulation-understanding-ubo-methods-sunil-i8nvf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Due Diligence 201: Practical UBO Tactics for Experts - LinkedIn Jun 30, 2025 · In corporate intelligence, tracing Ultimate Beneficial Owners (UBOs) is one of the most fundamental yet often misunderstood steps in due diligence.",
-    "url": "https://www.linkedin.com/pulse/due-diligence-201-practical-ubo-tactics-experts-cynthia-ugwu-fayte/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Exposing UBOs: OSINT Methodology for Investigative ... For journalists, exposing the Ultimate Beneficial Owner (UBO)—the real person behind the corporate veil—is key to holding power to account.",
-    "url": "https://www.linkedin.com/posts/eurovisionnews-spotlight_tracing-beneficial-ownership-with-osint-for-activity-7404090131718119425-v9hK",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Derek Bowler – Investigative Journalist | OSINT, Digital ...Eurovision News Spotlight | LinkedInUBO investigation techniques: Tracing ownership via public ...NOMINEE SHAREHOLDERS AND DIRECTORS IN OFFSHORE AND ONSHORE ... I set up and ran a verification service for eyewitness media used by more than 100 public service broadcasters, then founded an OSINT and fact-checking network of 30 broadcasters ",
-    "url": "https://ch.linkedin.com/in/bowlerderek",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "究極の実質的所有権の未来 - LinkedIn 日本 Jan 27, 2026 · 金融監督の世界は変わりつつあります。今日、世界の権威は一つの主要な目標に注力しています。それは、複雑な企業構造の背後にいる真の人物を特定することです。この概念は「究極の実益的所有権 コアコンセプト:UBOとは誰か? 金融行動タスクフォースによると (FATF)UBOとは「自然人」のこと ...",
-    "url": "https://jp.linkedin.com/pulse/future-ultimate-beneficial-ownership-ubo-kcpdc?tl=ja",
+    "quote": "取引先調査における実質的支配者の確認方法と注意点",
+    "url": "https://www.riskeyes.jp/hansha-check-column/347",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "UBOsとPSC:企業を規制リスクにさらす見落とされがちな違い May 19, 2025 · 本記事では、UBOとPSCの核心的な違いを探り、企業がしばしばそれらを誤認または省略しがちである理由を検証し、これらのますます複雑化する状況を乗り越えるための実践的なアドバイスを提供します。",
-    "url": "https://jp.linkedin.com/pulse/ubos-vs-pscs-overlooked-distinction-thats-exposing-wilgenhof-plante-ecehe?tl=ja",
+    "quote": "海外取引では制裁対象者による所有にも注意する",
+    "url": "https://www.riskeyes.jp/hansha-check-column/347",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "Due Diligence 201: Practical UBO Tactics for Experts - LinkedIn Jun 30, 2025 · In corporate intelligence, tracing Ultimate Beneficial Owners (UBOs) is one of the most fundamental yet often misunderstood steps in due diligence. For experienced investigators, compliance ...",
-    "url": "https://www.linkedin.com/pulse/due-diligence-201-practical-ubo-tactics-experts-cynthia-ugwu-fayte/",
+    "quote": "ここで注意したいのは、「25％以上」ではなく「25％を超える」という点です",
+    "url": "https://www.riskeyes.jp/hansha-check-column/347",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "Understanding the UBO for AML, ABC and sanctions - LinkedIn Mar 29, 2026 · Understanding who the UBO is enables institutions to assess risk more accurately, detect illicit activity, and comply with regulatory obligations related to money laundering, sanctions, and ...",
-    "url": "https://www.linkedin.com/pulse/understanding-ubo-aml-abc-sanctions-mikael-gustafsson-aclkf",
+    "quote": "ここで注意したいのは、",
+    "url": "https://www.riskeyes.jp/hansha-check-column/347",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "Derek Bowler – Investigative Journalist | OSINT, Digital ...Eurovision News Spotlight | LinkedInExposing UBOs: OSINT Methodology for Investigative ...#enhancedduediligence #edd #aml #kyc #osint #merchantrisk # ... As a member of the EBU Academy faculty, Derek developed and delivered digital forensic and OSINT training to thousands of journalists across more than 50 countries. He also contributed t",
-    "url": "https://ch.linkedin.com/in/bowlerderek",
+    "quote": "同じ「50％」という数字が出てきますが、制度の目的や判定方法を混同しないよう注意しましょう",
+    "url": "https://www.riskeyes.jp/hansha-check-column/347",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "UBOとは？実質的支配者の意味と判定の流れを図解で解説 | 酒井 星輝 実質的支配者（UBO）とは？ 法人の議決権の25%超を持つなど、その法人を実質的に支配している自然人のことです。 該当する人がいない場合は、代表者などが実質的支配者になります。 判定の流れを図解でまとめました。 https://lnkd.in/gDe-6t2k UBOとは？",
-    "url": "https://jp.linkedin.com/posts/ssakai68_uboとは実質的支配者の意味と判定の流れを図解で解説-activity-7524670754525888513-1hmD",
+    "quote": "株主構成や資本関係は変化するため、過去の情報だけで判断せず、情報の最新性にも注意が必要です",
+    "url": "https://www.riskeyes.jp/hansha-check-column/347",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "デューデリジェンス201:専門家のための実践的なUBO戦術 Jun 30, 2025 · 企業インテリジェンスにおいて、究極の実質的所有者の追跡 (UBOs 経験豊富な調査官、コンプライアンス担当者、リスクアナリストにとって、これは単なる理論的な作業以上のものです。これは戦術的な挑戦であり、しばしば行き止まりやノミネートされた取締役、そしてオフショアの不透明性 ...",
-    "url": "https://jp.linkedin.com/pulse/due-diligence-201-practical-ubo-tactics-experts-cynthia-ugwu-fayte?tl=ja",
+    "quote": "資源が豊富な企業であっても、UBOコンプライアンスに取り組む際に同じような罠にはまることがあります",
+    "url": "https://jinjibu.jp/spcl/goglobal/cl/detl/6206/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "Dominance vs. Accumulation: Understanding UBO Identification ... Nov 25, 2024 · Two primary methods are used to identify UBOs: Dominance and Accumulation. Understanding the nuances of these methods is essential for effective AML/KYC compliance.",
-    "url": "https://www.linkedin.com/pulse/dominance-vs-accumulation-understanding-ubo-methods-sunil-i8nvf",
+    "quote": "問題：国ごとに「実質的所有者」の定義が異なるため、誤りが生じやすくなります",
+    "url": "https://jinjibu.jp/spcl/goglobal/cl/detl/6206/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "なぜ重要か：UBO規制は複雑で誤りはコストに直結します",
+    "url": "https://jinjibu.jp/spcl/goglobal/cl/detl/6206/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "【失敗事例から学ぶ】面接代行を入れたのに採用数が伸び悩む要因",
+    "url": "https://jinjibu.jp/spcl/goglobal/cl/detl/6206/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "十分なリソースを持つ企業であっても、UBOコンプライアンスへの対応において同じような落とし穴に陥ることがあります",
+    "url": "https://goglobal.co.jp/news/849/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "2022年以降のロシア関連の制裁執行は、間接的支配や多層中間体の特定失敗を浮き彫りにしている",
+    "url": "https://academy.reevol.com/ja/buyer-supplier-risk/ubo-verification-cross-border/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Algorithmic Bias and False Positives",
+    "url": "https://www.flagright.com/post/the-role-of-ai-in-unmasking-beneficial-ownership-structures",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Machine learning models can develop biases based on training data. If most historical enforcement actions targeted entities from specific countries, models may over-flag entities from those countries while under-weighting genuine risks elsewhere.",
+    "url": "https://www.flagright.com/post/the-role-of-ai-in-unmasking-beneficial-ownership-structures",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Regularly test models for bias across protected categories and jurisdictions. Maintain balanced training datasets. Implement human-in-the-loop review for high-stakes decisions. Monitor false positive rates and continuously retune models.",
+    "url": "https://www.flagright.com/post/the-role-of-ai-in-unmasking-beneficial-ownership-structures",
     "pass": 3,
     "first_seen": "2026-11-08"
    }
   ],
   "実例": [
+   {
+    "quote": "25%ルールの当てはめで迷いやすい境界の事例は、【顧客管理：完全版 4/8】にまとめています",
+    "url": "https://note.com/amlcftmukudori/n/ne95e558ca244",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "25%ルールの当てはめで迷いやすい境界の事例は、【顧客管理：完全版 4/8】にまとめています",
+    "url": "https://note.com/amlcftmukudori/n/nf1f7c8491c0e",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "犯罪組織等が、法人を購入し、預金口座も承継し、振込詐欺等に利用するケースが報告されています",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "①は、例えば、法人の支配株主や、陰の支配者です",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "②は、例えば、名義貸しの場合の名義借人です",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "要は、どの類型の実質的支配者に該当するか疑義があるケース",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "判断が困難なケースもあること（SPC等）",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "例えば、1号実質的支配者か、2号実質的支配者かの疑義",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "支配株主は、例えば、企業の一定の割合（例えば25％）以上を所有してい",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "15 各国は、例えば、以下のメカニズムを1つ以上適用することに",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "から 、例えば、中期経営計画等の期間に合わせた期",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "間（3 ～ 5 年間）に設定するケースのほかに も 、退",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "渡制限期間 と同期間に設定さ れるケース も あれば、",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "譲渡制限期間よ り も短期間に設定さ れるケース も ある",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "載のいずれかの類型に該当するケースが多 く 見受け られる",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "正民法 404 条） 、 例えば、 遅延利息 （改正民法 419 条 1 項） 、",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "をいい、例えば、約定利率の定めのない金銭消費貸借契約",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "が、約定利率を定めない事例はあま り 想定さ れず、後述の",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "こ れに よ り 、 例えば、",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "例えば、2020 年 4 月 1 日から 2023 年 3 月 31 日まで",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "例えば、A 社の従業",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "不足が原因で生じた事故に よ っ て死亡した とい う 事例におい",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "の事例では、不法行為では不法行為時",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "仲裁人報償金は定額化さ れてお り 、例えば、請求金額が",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "その結果、宅配・郵便",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
    {
     "quote": "When the OECD reviewed 400-plus bribery cases",
     "url": "https://www.lexisnexis.com/pdf/The-Hidden-World-of-Beneficial-Ownership.pdf",
@@ -862,141 +946,391 @@
     "first_seen": "2026-11-08"
    }
   ],
-  "失敗・落とし穴": [
+  "SNS・note（X・検索結果の抜粋）": [
    {
-    "quote": "UBO（実質的支配者）とは？重要性や確認方法・注意点も解説 | ビジネスコンシェルジュ powered by お名前.com",
-    "url": "https://www.onamae.com/business/article/242733/",
+    "quote": "小職は前々から繰り返し主張していますが、AML/CFTや経済安保、及び増... 小職は前々から繰り返し主張していますが、AML/CFTや経済安保、及び増加する日中仕手筋によるウルフパックへの対応の観点からも、G7の中で日本だけが導入していない、義務的なUBO（実質的支配者）の登録・開示制度の整備は急務だと思います",
+    "url": "https://x.com/yota1967/status/2062491152008511554",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "太田洋@SPEC on X: \"本日、内閣官房に、「法人等の実質的支配者（BO）... UBOとも呼ばれる）について義務的登録制度が整備されていない我が国において、BOの義務的登録制度を創設するための新法の整備は、AML/CFTや経済安保の観点、さらには消費者保護の観点からも喫緊の課題であり、その観点から新法創設を強く支持する意見を ...",
+    "url": "https://x.com/yota1967/status/2103101232512741821",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "従来から小職が主張してきた法人の実質支配者（UBO）の登録・開示制度... 従来から小職が主張してきた法人の実質支配者（UBO）の登録・開示制度、遂に新法へ。 AML/CFTだけでなく経済安保の観点からも極めて重要であり、早急な新法の整備を強く期待したい！",
+    "url": "https://x.com/yota1967/status/2070384402451034364",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "UBO（実質的支配者）とは？重要性や確認方法・注意点も解説",
-    "url": "https://www.onamae.com/business/article/242733/",
+    "quote": "東南アジアM&A、外資規制を「名義借り（ノミニー構造）」で回避する3... ①税務:登記株主で課税され利益送金が詰む ②銀行:株主記録と実態の不一致で送金ブロック ③UBO:実質支配者の年次開示で名義借りが露見 回避策は名義でなく契約で実質支配を。 踏んだ方は？",
+    "url": "https://x.com/921_kunii/status/2067082965222654002",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "海外対応おすすめの反社チェックツール10選を徹底比較！海外・国際取引における反社チェックとは？注意点や方法を解説",
-    "url": "https://www.onamae.com/business/article/242733/",
+    "quote": "『法人の実質的支配者把握、新法で届け出義務…マネロン対策や経済安保... アクティビストメディア (@actvmda_info). 10 likes. 『法人の実質的支配者把握、新法で届け出義務…マネロン対策や経済安保で未整備はG7で日本のみ』 当方のアカウント名的な文脈で読むと、ウルフパック戦術への対応実務への影響はあるかもしれません BOの奥の奥（UBOや資金提供者）が大事かも ...",
+    "url": "https://x.com/actvmda_info/status/2070493796790624594",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "ここでは、UBOコンプライアンスにおける注意点を解説します",
-    "url": "https://www.onamae.com/business/article/242733/",
+    "quote": "カンボジア太郎 on X: \"【カンボジアニュース】東京を蝕むプリンスグ... 【カンボジアニュース】東京を蝕むプリンスグループの全貌：多重国籍と不動産に潜む巨額洗浄のスキーム カンボジア拠点の国際犯罪組織プリンスグループ。その「影の司令塔」の変遷と、日本での資産隠匿工作の実態が判明しました。今回の調査で、日本の法制度における実質的支配者（UBO ...",
+    "url": "https://x.com/Cambodiataro/status/2054139329287708908",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "【顧客管理：入門④】 UBO （ 実質 的支配者）とは    法人の「真 ... 【顧客管理：入門④】 UBO （ 実質 的支配者）とは    法人の「真 ... note https://note.com > 政治・経済 > 政策・法律",
+    "url": "https://note.com/amlcftmukudori/n/ne95e558ca244",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "実務①】KYB実務ガイド UBO 特定の判断フローと外国法人対応 実務①】KYB実務ガイド UBO 特定の判断フローと外国法人対応 note https://note.com > ビジネス > 法務・コンプライアンス・知財",
+    "url": "https://note.com/amlcftmukudori/n/nf1f7c8491c0e",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "【顧客管理：実務①】KYB実務ガイド──UBO特定の判断フローと外国法人対... Apr 4, 2026 · 最新の改正情報は金融庁ホームページ等でご確認ください。 この記事では、法人顧客の確認（KYB）で中心になる実質的支配者（UBO）の特定を取り上げます。 判定の順序、間接保有の数え方、外国法人で情報が取れないときの考え方を整理します。",
+    "url": "https://note.com/amlcftmukudori/n/nf1f7c8491c0e",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "【03顧客管理-完全版#5】法人UBO特定 25%ルールの実務適用と境界線｜A... May 6, 2026 · 最新の改正情報は警察庁・金融庁ホームページ等でご確認ください。 本章の要旨（120〜160字）：法人顧客の実質的支配者（UBO）特定は犯収法施行規則第11条第2項の4パターン（25%超→支配的影響力→収益分配権→代表者フォールバック）で完結します。",
+    "url": "https://note.com/amlcftmukudori/n/n5fc3c39bb120",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "法人KYCと実質的支配者 (UBO)確認の流れ｜ロイのたわ言 Dec 11, 2025 · 法人のお客さんと取引するときって、個人のKYCよりちょっとややこしいんだよね。 なんでかっていうと、法人そのものの実態と、中の“人”もチェックしないといけないから。 ざっくり流れを話すと、こんな感じ。",
+    "url": "https://note.com/argentroi/n/n20e6a3206229",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "【顧客管理：入門④】UBO（実質的支配者）とは──法人の「真の所有者」... May 26, 2026 · この記事では、実質的支配者（UBO）の考え方と判定の順序を、犯収法と施行規則の定めに沿って、具体的な場面を交えながら整理します。 KYB（法人の確認）の全体像は、【顧客管理：実務①】KYB実務ガイドもあわせてご覧ください。",
+    "url": "https://note.com/amlcftmukudori/n/ne95e558ca244",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "実質的支配者（UBO）とは？確認方法と判断基準、取引先調査の注意点を解説 | RISK EYES",
-    "url": "https://www.riskeyes.jp/hansha-check-column/347",
+    "quote": "【顧客管理：実務①】KYB実務ガイド──UBO特定の判断フローと外国法人対... Apr 4, 2026 · 本記事は執筆時点の法令に基づきます。最新の改正情報は金融庁ホームページ等でご確認ください。 この記事では、法人顧客の確認（KYB）で中心になる実質的支配者（UBO）の特定を取り上げます。判定の順序、間接保有の数え方、外国法人で情報が取れないときの考え方を整理します。 この ...",
+    "url": "https://note.com/amlcftmukudori/n/nf1f7c8491c0e",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "実質的支配者（UBO）とは？確認方法と判断基準、取引先調査の注意点を解説",
-    "url": "https://www.riskeyes.jp/hansha-check-column/347",
+    "quote": "法人KYCと実質的支配者 (UBO)確認の流れ｜ロイのたわ言 Dec 11, 2025 · → 情報の信頼性、本人確認書類の真正性、制裁リストとの照合など。 ③ 法人KYCの情報とUBO情報を合わせて、リスク評価する ここが“AML担当の腕の見せどころ”。 事業内容が妙に複雑じゃない？ 株主が海外のタックスヘイブン？ UBOが何人も入れ替わってる？",
+    "url": "https://note.com/argentroi/n/n20e6a3206229",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "本記事では、実質的支配者の意味や25％・50％の判断基準、確認方法、取引先調査で注意したいポイントをわかりやすく解説します",
-    "url": "https://www.riskeyes.jp/hansha-check-column/347",
+    "quote": "【03顧客管理-完全版#5】法人UBO特定 25%ルールの実務適用と境界線｜A... May 6, 2026 · 最新の改正情報は警察庁・金融庁ホームページ等でご確認ください。 本章の要旨（120〜160字）：法人顧客の実質的支配者（UBO）特定は犯収法施行規則第11条第2項の4パターン（25%超→支配的影響力→収益分配権→代表者フォールバック）で完結します。本章は同条第3項の間接保有合算と、EDD時に ...",
+    "url": "https://note.com/amlcftmukudori/n/n5fc3c39bb120",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "取引先調査における実質的支配者の確認方法と注意点",
-    "url": "https://www.riskeyes.jp/hansha-check-column/347",
+    "quote": "【顧客管理：入門④】 UBO （ 実質 的支配者）とは    法人の「真 ... 【顧客管理：入門④】 UBO （ 実質 的支配者）とは    法人の「真 ... note https://note.com > ビジネス > 法務・コンプライアンス・知財",
+    "url": "https://note.com/amlcftmukudori/n/ne95e558ca244",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "UBOとは？実質的支配者の意味と判定の流れを図解で解説 | 酒井 星輝 実質的支配者（UBO）とは？ 法人の議決権の25%超を持つなど、その法人を実質的に支配している自然人のことです。 該当する人がいない場合は、代表者などが実質的支配者になります。 判定の流れを図解でまとめました。 https://lnkd.in/gDe-6t2k",
+    "url": "https://jp.linkedin.com/posts/ssakai68_uboとは実質的支配者の意味と判定の流れを図解で解説-activity-7524670754525888513-1hmD",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Tracing beneficial ownership with OSINT for financial crime ... For journalists, exposing the Ultimate Beneficial Owner (UBO)—the real person behind the corporate veil—is key to holding power to account.",
+    "url": "https://www.linkedin.com/posts/eurovisionnews-spotlight_osint-financialcrime-investigativejournalism-activity-7404090131718119425-GMNQ",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Derek Bowler – Investigative Journalist | OSINT, Digital ...Due Diligence 201: Practical UBO Tactics for Experts - LinkedInIdentifying Undisclosed Ultimate Beneficial Owners and ...#enhancedduediligence #edd #aml #kyc #osint #merchantrisk # ... I set up and ran a verification service for eyewitness media used by more than 100 public service broadcasters, then founded an OSINT and fact-checking net",
+    "url": "https://ch.linkedin.com/in/bowlerderek",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "デューデリジェンス201:専門家のための実践的なUBO戦術 Jun 30, 2025 · 私は、調査官がケイマン諸島で指名された取締役を数週間かけて追いかけ、実際のUBOが10年前の英国の裁判所提出書類に記載されていたり、2019年のLinkedIn投稿で「コンサルタント」として本物の管理者が登場していたのを見たことがあります。",
+    "url": "https://jp.linkedin.com/pulse/due-diligence-201-practical-ubo-tactics-experts-cynthia-ugwu-fayte?tl=ja",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Due Diligence 201: Practical UBO Tactics for Experts - LinkedIn Jun 30, 2025 · Let's talk about a practical approach to UBO tracing that prioritises efficiency, accuracy, and real-world constraints.",
+    "url": "https://www.linkedin.com/pulse/due-diligence-201-practical-ubo-tactics-experts-cynthia-ugwu-fayte/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Dominance vs. Accumulation: Understanding UBO Identification ... Nov 25, 2024 · Let’s connect and discuss how your organization approaches UBO identification or the challenges you’ve encountered!",
+    "url": "https://www.linkedin.com/pulse/dominance-vs-accumulation-understanding-ubo-methods-sunil-i8nvf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Due Diligence 201: Practical UBO Tactics for Experts - LinkedIn Jun 30, 2025 · In corporate intelligence, tracing Ultimate Beneficial Owners (UBOs) is one of the most fundamental yet often misunderstood steps in due diligence.",
+    "url": "https://www.linkedin.com/pulse/due-diligence-201-practical-ubo-tactics-experts-cynthia-ugwu-fayte/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Exposing UBOs: OSINT Methodology for Investigative ... For journalists, exposing the Ultimate Beneficial Owner (UBO)—the real person behind the corporate veil—is key to holding power to account.",
+    "url": "https://www.linkedin.com/posts/eurovisionnews-spotlight_tracing-beneficial-ownership-with-osint-for-activity-7404090131718119425-v9hK",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Derek Bowler – Investigative Journalist | OSINT, Digital ...Eurovision News Spotlight | LinkedInUBO investigation techniques: Tracing ownership via public ...NOMINEE SHAREHOLDERS AND DIRECTORS IN OFFSHORE AND ONSHORE ... I set up and ran a verification service for eyewitness media used by more than 100 public service broadcasters, then founded an OSINT and fact-checking network of 30 broadcasters ",
+    "url": "https://ch.linkedin.com/in/bowlerderek",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "究極の実質的所有権の未来 - LinkedIn 日本 Jan 27, 2026 · 金融監督の世界は変わりつつあります。今日、世界の権威は一つの主要な目標に注力しています。それは、複雑な企業構造の背後にいる真の人物を特定することです。この概念は「究極の実益的所有権 コアコンセプト:UBOとは誰か? 金融行動タスクフォースによると (FATF)UBOとは「自然人」のこと ...",
+    "url": "https://jp.linkedin.com/pulse/future-ultimate-beneficial-ownership-ubo-kcpdc?tl=ja",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "海外取引では制裁対象者による所有にも注意する",
-    "url": "https://www.riskeyes.jp/hansha-check-column/347",
+    "quote": "UBOsとPSC:企業を規制リスクにさらす見落とされがちな違い May 19, 2025 · 本記事では、UBOとPSCの核心的な違いを探り、企業がしばしばそれらを誤認または省略しがちである理由を検証し、これらのますます複雑化する状況を乗り越えるための実践的なアドバイスを提供します。",
+    "url": "https://jp.linkedin.com/pulse/ubos-vs-pscs-overlooked-distinction-thats-exposing-wilgenhof-plante-ecehe?tl=ja",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "ここで注意したいのは、「25％以上」ではなく「25％を超える」という点です",
-    "url": "https://www.riskeyes.jp/hansha-check-column/347",
+    "quote": "Due Diligence 201: Practical UBO Tactics for Experts - LinkedIn Jun 30, 2025 · In corporate intelligence, tracing Ultimate Beneficial Owners (UBOs) is one of the most fundamental yet often misunderstood steps in due diligence. For experienced investigators, compliance ...",
+    "url": "https://www.linkedin.com/pulse/due-diligence-201-practical-ubo-tactics-experts-cynthia-ugwu-fayte/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "ここで注意したいのは、",
-    "url": "https://www.riskeyes.jp/hansha-check-column/347",
+    "quote": "Understanding the UBO for AML, ABC and sanctions - LinkedIn Mar 29, 2026 · Understanding who the UBO is enables institutions to assess risk more accurately, detect illicit activity, and comply with regulatory obligations related to money laundering, sanctions, and ...",
+    "url": "https://www.linkedin.com/pulse/understanding-ubo-aml-abc-sanctions-mikael-gustafsson-aclkf",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "同じ「50％」という数字が出てきますが、制度の目的や判定方法を混同しないよう注意しましょう",
-    "url": "https://www.riskeyes.jp/hansha-check-column/347",
+    "quote": "Derek Bowler – Investigative Journalist | OSINT, Digital ...Eurovision News Spotlight | LinkedInExposing UBOs: OSINT Methodology for Investigative ...#enhancedduediligence #edd #aml #kyc #osint #merchantrisk # ... As a member of the EBU Academy faculty, Derek developed and delivered digital forensic and OSINT training to thousands of journalists across more than 50 countries. He also contributed t",
+    "url": "https://ch.linkedin.com/in/bowlerderek",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "株主構成や資本関係は変化するため、過去の情報だけで判断せず、情報の最新性にも注意が必要です",
-    "url": "https://www.riskeyes.jp/hansha-check-column/347",
+    "quote": "UBOとは？実質的支配者の意味と判定の流れを図解で解説 | 酒井 星輝 実質的支配者（UBO）とは？ 法人の議決権の25%超を持つなど、その法人を実質的に支配している自然人のことです。 該当する人がいない場合は、代表者などが実質的支配者になります。 判定の流れを図解でまとめました。 https://lnkd.in/gDe-6t2k UBOとは？",
+    "url": "https://jp.linkedin.com/posts/ssakai68_uboとは実質的支配者の意味と判定の流れを図解で解説-activity-7524670754525888513-1hmD",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "資源が豊富な企業であっても、UBOコンプライアンスに取り組む際に同じような罠にはまることがあります",
-    "url": "https://jinjibu.jp/spcl/goglobal/cl/detl/6206/",
+    "quote": "デューデリジェンス201:専門家のための実践的なUBO戦術 Jun 30, 2025 · 企業インテリジェンスにおいて、究極の実質的所有者の追跡 (UBOs 経験豊富な調査官、コンプライアンス担当者、リスクアナリストにとって、これは単なる理論的な作業以上のものです。これは戦術的な挑戦であり、しばしば行き止まりやノミネートされた取締役、そしてオフショアの不透明性 ...",
+    "url": "https://jp.linkedin.com/pulse/due-diligence-201-practical-ubo-tactics-experts-cynthia-ugwu-fayte?tl=ja",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "問題：国ごとに「実質的所有者」の定義が異なるため、誤りが生じやすくなります",
-    "url": "https://jinjibu.jp/spcl/goglobal/cl/detl/6206/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "なぜ重要か：UBO規制は複雑で誤りはコストに直結します",
-    "url": "https://jinjibu.jp/spcl/goglobal/cl/detl/6206/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "【失敗事例から学ぶ】面接代行を入れたのに採用数が伸び悩む要因",
-    "url": "https://jinjibu.jp/spcl/goglobal/cl/detl/6206/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "十分なリソースを持つ企業であっても、UBOコンプライアンスへの対応において同じような落とし穴に陥ることがあります",
-    "url": "https://goglobal.co.jp/news/849/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "2022年以降のロシア関連の制裁執行は、間接的支配や多層中間体の特定失敗を浮き彫りにしている",
-    "url": "https://academy.reevol.com/ja/buyer-supplier-risk/ubo-verification-cross-border/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Algorithmic Bias and False Positives",
-    "url": "https://www.flagright.com/post/the-role-of-ai-in-unmasking-beneficial-ownership-structures",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Machine learning models can develop biases based on training data. If most historical enforcement actions targeted entities from specific countries, models may over-flag entities from those countries while under-weighting genuine risks elsewhere.",
-    "url": "https://www.flagright.com/post/the-role-of-ai-in-unmasking-beneficial-ownership-structures",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Regularly test models for bias across protected categories and jurisdictions. Maintain balanced training datasets. Implement human-in-the-loop review for high-stakes decisions. Monitor false positive rates and continuously retune models.",
-    "url": "https://www.flagright.com/post/the-role-of-ai-in-unmasking-beneficial-ownership-structures",
+    "quote": "Dominance vs. Accumulation: Understanding UBO Identification ... Nov 25, 2024 · Two primary methods are used to identify UBOs: Dominance and Accumulation. Understanding the nuances of these methods is essential for effective AML/KYC compliance.",
+    "url": "https://www.linkedin.com/pulse/dominance-vs-accumulation-understanding-ubo-methods-sunil-i8nvf",
     "pass": 3,
     "first_seen": "2026-11-08"
    }
   ],
   "一次情報の探し方": [
+   {
+    "quote": "また、実質的支配者が変更されても変更登記義務はありません",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "不動産登記には、SPCの名称しか出ない為、背後の投資家の名前を隠すことが可能",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "（例：イギリスでは、法人の実質的支配者が登記事項）",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "英国で、2017年マネロン法の「実質的支配者」の定義と、会社登記との関係での「PSC」の定義は異なります",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "登記制度 あり （PSC Registerなど） なし",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "もっとも、欧州指令では、登記・登録を見るだけでは足りない旨を記載",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ためにどのように登記／登録情報の精度・鮮度を確保するか",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "本人確認の精度をあげる施策を取るか（リスクベースアプローチでの公的個人認",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "登記の一部ではなく、金融機関も、一",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "にならい登記事項とし一般閲覧可とするか （プライバシーは要検討）",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "英国や米国等では、対象会社に、登記義務、変更登記義務",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "私見としては、日本でも、将来的に、登記の一部に組み込む",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "虚偽の登記を発見し、訴追し、是正されるための措置",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "登記・登録簿での実質的支配者の英語表記も含め、グ",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "（c)上記の情報を公的に利用可能にすること",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "抗体医薬特許に関する知財高裁判決から読み解く 日米の記載",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Subject Matter Eligibility （米国特許法101条 ： 特許適格性",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2018年における特許法の裁判例P.26",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "フ ィ リ ピン特許の近年の動向と特許制度の特徴P.35",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ベ トナム特許の近年の動向と特許制度の特徴P.37",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2週間以内 変更登記手続 （新株発行の場合に限る",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ち101社について同期間に採用 し ている （2018年版 株主総会白書 （旬刊商事法務",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "■ 2 変動制の採用",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "率が採用さ れていたが、改正民法では一定期間毎に法定利",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "率を変動さ せる変動利率が採用さ れた（改正民法 404 条 3",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "国土交通省の統計に よれば、近年（平成 27 年度から平",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ナンス / 著作権 / 特許 / 商標 / 不正競争 / 知財 ト ラ ン",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "http://www.mlit.go.jp/common/001179705.pdf",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "カー利用型を採用し て物流シ ェ ア リ ン グビジネスを構築する",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "業界団体等はセーフハーバープロ グラム とい う 自主規制",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
    {
     "quote": "厳格な確認が必要な場合は、株主名簿や有価証券報告書など、議決権の保有状況を示す書類の確認も行います（施行規則の定め）",
     "url": "https://note.com/amlcftmukudori/n/ne95e558ca244",
@@ -1376,239 +1710,97 @@
     "first_seen": "2026-11-08"
    }
   ],
-  "SNS・note（X・検索結果の抜粋）": [
-   {
-    "quote": "小職は前々から繰り返し主張していますが、AML/CFTや経済安保、及び増... 小職は前々から繰り返し主張していますが、AML/CFTや経済安保、及び増加する日中仕手筋によるウルフパックへの対応の観点からも、G7の中で日本だけが導入していない、義務的なUBO（実質的支配者）の登録・開示制度の整備は急務だと思います",
-    "url": "https://x.com/yota1967/status/2062491152008511554",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "太田洋@SPEC on X: \"本日、内閣官房に、「法人等の実質的支配者（BO）... UBOとも呼ばれる）について義務的登録制度が整備されていない我が国において、BOの義務的登録制度を創設するための新法の整備は、AML/CFTや経済安保の観点、さらには消費者保護の観点からも喫緊の課題であり、その観点から新法創設を強く支持する意見を ...",
-    "url": "https://x.com/yota1967/status/2103101232512741821",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "従来から小職が主張してきた法人の実質支配者（UBO）の登録・開示制度... 従来から小職が主張してきた法人の実質支配者（UBO）の登録・開示制度、遂に新法へ。 AML/CFTだけでなく経済安保の観点からも極めて重要であり、早急な新法の整備を強く期待したい！",
-    "url": "https://x.com/yota1967/status/2070384402451034364",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "東南アジアM&A、外資規制を「名義借り（ノミニー構造）」で回避する3... ①税務:登記株主で課税され利益送金が詰む ②銀行:株主記録と実態の不一致で送金ブロック ③UBO:実質支配者の年次開示で名義借りが露見 回避策は名義でなく契約で実質支配を。 踏んだ方は？",
-    "url": "https://x.com/921_kunii/status/2067082965222654002",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "『法人の実質的支配者把握、新法で届け出義務…マネロン対策や経済安保... アクティビストメディア (@actvmda_info). 10 likes. 『法人の実質的支配者把握、新法で届け出義務…マネロン対策や経済安保で未整備はG7で日本のみ』 当方のアカウント名的な文脈で読むと、ウルフパック戦術への対応実務への影響はあるかもしれません BOの奥の奥（UBOや資金提供者）が大事かも ...",
-    "url": "https://x.com/actvmda_info/status/2070493796790624594",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "カンボジア太郎 on X: \"【カンボジアニュース】東京を蝕むプリンスグ... 【カンボジアニュース】東京を蝕むプリンスグループの全貌：多重国籍と不動産に潜む巨額洗浄のスキーム カンボジア拠点の国際犯罪組織プリンスグループ。その「影の司令塔」の変遷と、日本での資産隠匿工作の実態が判明しました。今回の調査で、日本の法制度における実質的支配者（UBO ...",
-    "url": "https://x.com/Cambodiataro/status/2054139329287708908",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "間接保有は「掛け算」ではなく「合算」で判定すること（施行規則の定め）",
-    "url": "https://note.com/amlcftmukudori/n/ne95e558ca244",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "図解5：間接保有の例：掛け算ではなく合算",
-    "url": "https://note.com/amlcftmukudori/n/ne95e558ca244",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "図解6：間接保有の判定（掛け算ではなく合算）",
-    "url": "https://note.com/amlcftmukudori/n/ne95e558ca244",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "掛け算では24%ですが、合算では40%になり、25%超に当たります",
-    "url": "https://note.com/amlcftmukudori/n/ne95e558ca244",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "そのうえで、信頼に足る証跡を求める場合は、必要に応じて複数の資料を検証することが必要としています",
-    "url": "https://note.com/amlcftmukudori/n/ne95e558ca244",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "→ 情報の信頼性、本人確認書類の真正性、制裁リストとの照合など",
-    "url": "https://note.com/argentroi/n/n20e6a3206229",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "実質的支配者を特定する3段階の判定と、間接保有の数え方（掛け算ではなく、施行規則の合算方式）",
-    "url": "https://note.com/amlcftmukudori/n/nf1f7c8491c0e",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "掛け算で28%と出しても、足し算で110%と出しても、規則の方法とは合いません",
-    "url": "https://note.com/amlcftmukudori/n/nf1f7c8491c0e",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "従来の反社会的な勢力との関連性調査は、情報を収集して照合するために多大な時間とリソースを必要としました",
-    "url": "https://www.onamae.com/business/article/242733/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "反社チェックツールは自動化された工程を通じて、データベースや情報源から迅速に情報を収集・照合します",
-    "url": "https://www.onamae.com/business/article/242733/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "アジア言語におけるビジネスIDデータ検証、言語間のヒューリスティック翻字解析、非構造化データのキュレーション、ビジネスから地理のIDデータ検証など、いくつかの分野における特許の共同保有者でもある",
-    "url": "https://c-datalab.com/ja/blog/idr-matching_20240628",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "「役職定年」と「定年」の功罪を、運用する側の論拠から検証する",
-    "url": "https://jinjibu.jp/spcl/goglobal/cl/detl/6206/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "資本関係を何層も遡ってUBOを特定し、反社・制裁リストと照合し、株主や役員の変化を追い続ける",
-    "url": "https://timewell.jp/columns/kyb-antisocial-check-guide",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "法域をまたぐUltimate Beneficial Owner（UBO）検証 | Reevol Academy",
-    "url": "https://academy.reevol.com/ja/buyer-supplier-risk/ubo-verification-cross-border/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "法域をまたぐUBO検証は再現可能なシーケンスに従う",
-    "url": "https://academy.reevol.com/ja/buyer-supplier-risk/ubo-verification-cross-border/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "UBO検証とは何か、なぜ越境輸出企業に重要なのか",
-    "url": "https://academy.reevol.com/ja/buyer-supplier-risk/ubo-verification-cross-border/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "UBO検証は、買い手を所有または支配している者を特定し、その人物や法人について法的リスク、制裁、信用リスクを確認する",
-    "url": "https://academy.reevol.com/ja/buyer-supplier-risk/ubo-verification-cross-border/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "貿易取引における標準KYCとUBO検証は何が違うのか",
-    "url": "https://academy.reevol.com/ja/buyer-supplier-risk/ubo-verification-cross-border/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "UBO検証は25%の所有または支配、もしくは所有関係が不透明な場合の支配的個人（FATF 勧告24、2022年3月改訂）という基準で自然人を特定する",
-    "url": "https://academy.reevol.com/ja/buyer-supplier-risk/ubo-verification-cross-border/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "買い手のUBO検証が不十分であることの実際のコストは",
-    "url": "https://academy.reevol.com/ja/buyer-supplier-risk/ubo-verification-cross-border/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "UNODCとGlobal Financial Integrityは、過少・過大申告などのスキームを通じて毎年数千億が動くと推計しており、不透明な所有構造が多くの活動を可能にしている",
-    "url": "https://academy.reevol.com/ja/buyer-supplier-risk/ubo-verification-cross-border/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "名義株主や無記名株式は検証をどう複雑にするか",
-    "url": "https://academy.reevol.com/ja/buyer-supplier-risk/ubo-verification-cross-border/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "名義委託者（nominator）の本人開示を求め、登記簿の記録や、登記簿に記録がない場合は宣誓供述で検証する",
-    "url": "https://academy.reevol.com/ja/buyer-supplier-risk/ubo-verification-cross-border/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "FATF相互審査は、完全に運用され検証メカニズムを備えた中央BO登記簿を実現している国が少数であることを示している",
-    "url": "https://academy.reevol.com/ja/buyer-supplier-risk/ubo-verification-cross-border/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "PSC記載と買い手の開示を照合し、本人確認ステータスが稼働後は保存し、PSCを制裁リストでスクリーニングする",
-    "url": "https://academy.reevol.com/ja/buyer-supplier-risk/ubo-verification-cross-border/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "UBO提出の受領証を求め、公開情報のあるフリーゾーンでは当該情報で検証する",
-    "url": "https://academy.reevol.com/ja/buyer-supplier-risk/ubo-verification-cross-border/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "UBO検証は貿易信用保険やファクタリングにどう影響するか",
-    "url": "https://academy.reevol.com/ja/buyer-supplier-risk/ubo-verification-cross-border/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "輸出者のための実務的なUBO検証ワークフロー",
-    "url": "https://academy.reevol.com/ja/buyer-supplier-risk/ubo-verification-cross-border/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "The Financial Action Task Force (FATF) estimates that $2 trillion is laundered globally each year, with opaque ownership structures facilitating 70% of these transactions. Traditional investigation methods take 40-60 hours per complex ownership structure, creating bottlenecks that criminals exploit.",
-    "url": "https://www.flagright.com/post/the-role-of-ai-in-unmasking-beneficial-ownership-structures",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "companies. The World Bank has estimated that",
-    "url": "https://www.lexisnexis.com/pdf/The-Hidden-World-of-Beneficial-Ownership.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "reported in 2014 that an estimated 8% – more than",
-    "url": "https://www.lexisnexis.com/pdf/The-Hidden-World-of-Beneficial-Ownership.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "An estimated 8% – more",
-    "url": "https://www.lexisnexis.com/pdf/The-Hidden-World-of-Beneficial-Ownership.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
-  ],
   "手順・やり方": [
+   {
+    "quote": "Wiseが実質的支配者（UBO）を認証する方法 | Wiseヘルプセンター",
+    "url": "https://wise.com/ja/help/articles/5eYfavTeNDAg3mT4xznvau/wise%E3%81%8B%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85ubo%E3%82%92%E8%AA%8D%E8%A8%BC%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Wiseが実質的支配者（UBO）を認証する方法",
+    "url": "https://wise.com/ja/help/articles/5eYfavTeNDAg3mT4xznvau/wise%E3%81%8B%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85ubo%E3%82%92%E8%AA%8D%E8%A8%BC%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "支払いを受け取るためにインドの法人を認証する方法",
+    "url": "https://wise.com/ja/help/articles/5eYfavTeNDAg3mT4xznvau/wise%E3%81%8B%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85ubo%E3%82%92%E8%AA%8D%E8%A8%BC%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "アメリカでWiseデビットカード（Wise Multi-Currency Card）を取得する方法",
+    "url": "https://wise.com/ja/help/articles/5eYfavTeNDAg3mT4xznvau/wise%E3%81%8B%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85ubo%E3%82%92%E8%AA%8D%E8%A8%BC%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "中国の法人に中国・元（CNY）を送金する方法",
+    "url": "https://wise.com/ja/help/articles/5eYfavTeNDAg3mT4xznvau/wise%E3%81%8B%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85ubo%E3%82%92%E8%AA%8D%E8%A8%BC%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "①の実質的支配者の判断方法 （FATF勧告）",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "第２に、上記以外の方法により実質的支配を行っている者",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "なお、この段階的な判断方法を、カスケーディング方式（段階方式）といいます",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "上記以外の方法により実質的支配を行っている者がいないか",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "段階型の欠点： 実質的支配者の判断が難しいこと",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "議決権を通じた影響力を有する者と、それ以外の方法による影響",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "要は、どの類型の実質的支配者に該当するか疑義があるケース",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "等をする際に、顧客の実質的支配者を合理的な方法により",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ない)、又は(b)その他の方法によりパートナーシップの経営を支配している者",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "実質的支配者（／PSC）の定義 並列型の定義",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
    {
     "quote": "STEP4：",
     "url": "https://www.tdb.co.jp/services/lineup/ubo/",
@@ -1981,6 +2173,330 @@
     "pass": 3,
     "first_seen": "2026-11-08"
    }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "LSEG - 効果的な #UBO (実質的支配者）コンプライアンスを行うために... Jul 22, 2024 · のような点を考慮する必要があるのでしょうか。こち らをご覧くだい >> lseg.group/3Wtdisu ＃UBO＃実質的支配者#最終受益者#コンプライアンス",
+    "url": "https://www.facebook.com/LSEGJapan/photos/効果的な-ubo-実質的支配者コンプライアンスを行うためにはどのような点を考慮する必要があるのでしょうかこちらをご覧くだい-lseggroup3wtdisuub/958564096283081/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "【合作前先過照妖鏡？秒懂大公司都在查的「UBO 最終受益所有人」是什... 【合作前先過照妖鏡？秒懂大公司都在查的「UBO 最終受益所有人」是什麼】 在進行商業合作、或與銀行有往來時，有時會看到一個名詞：「UBO（Ultimate Beneficial Owner，即最終受益所有人）」 ── 白話來說，就是要說清楚背後是誰在掌控這家公司，畢竟「公司負責人」可能只是路邊找來簽名的人頭 ...",
+    "url": "https://www.facebook.com/LawMangaShare/videos/合作前先過照妖鏡秒懂大公司都在查的ubo-最終受益所有人是什麼在進行商業合作或與銀行有往來時有時會看到一個名詞uboultimate-beneficial-ow/2037841383490375/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "LSEG - 効果的な #UBO (実質的支配者）コンプライアンスを行うために... Jul 22, 2024 · 効果的な #UBO (実質的支配者）コンプライアンスを行うためには、どのような点を考慮する必要があるのでしょうか。 こちらをご覧くだい >> lseg.group/3Wtdisu ＃UBO ＃実質的支配者 #最終受益者 #コンプライアンス",
+    "url": "https://www.facebook.com/LSEGJapan/photos/効果的な-ubo-実質的支配者コンプライアンスを行うためにはどのような点を考慮する必要があるのでしょうかこちらをご覧くだい-lseggroup3wtdisuub/958564096283081/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "【合作前先過照妖鏡？秒懂大公司都在查的「UBO 最終受益所有人」是什... UBO 審查機制的出現，就是為了確保商場上沒有這些隱藏的 八點檔，讓雙方都能基於真實透明的背景，建立穩穩的 合作信任！ 💬 你是否有聽說過一些不查不知道，一查發現一堆問題的 合作公司、人物呢? 歡迎在留言區分享！",
+    "url": "https://www.facebook.com/LawMangaShare/videos/合作前先過照妖鏡秒懂大公司都在查的ubo-最終受益所有人是什麼在進行商業合作或與銀行有往來時有時會看到一個名詞uboultimate-beneficial-ow/2037841383490375/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "【03顧客管理-完全版#5】法人UBO特定 25%ルールの実務適用と境界線｜A... — May 6, 2026 · 最新の改正情報は警察庁・金融庁ホームページ等でご確認ください。 本章の要旨（120〜160字）：法人顧客の実質的支配者（UBO）特定は犯収法施行規則第11条第2項の4パターン（25%超→支配的影響力→収益分配権→代表者フォールバック）で完結します。",
+    "url": "https://note.com/amlcftmukudori/n/n5fc3c39bb120",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "【顧客管理：実務①】KYB実務ガイド──UBO特定の判断フローと外国法人対... — Apr 4, 2026 · 最新の改正情報は金融庁ホームページ等でご確認ください。 この記事では、法人顧客の確認（KYB）で中心になる実質的支配者（UBO）の特定を取り上げます。 判定の順序、間接保有の数え方、外国法人で情報が取れないときの考え方を整理します。",
+    "url": "https://note.com/amlcftmukudori/n/nf1f7c8491c0e",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "法人KYCと実質的支配者 (UBO)確認の流れ｜ロイのたわ言 — Dec 11, 2025 · 法人のお客さんと取引するときって、個人のKYCよりちょっとややこしいんだよね。 なんでかっていうと、法人そのものの実態と、中の“人”もチェックしないといけないから。 ざっくり流れを話すと、こんな感じ。",
+    "url": "https://note.com/argentroi/n/n20e6a3206229",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "【ベトナム会社法改正】名義貸しスキームは終焉へ──「実質的所有者」... — Jul 11, 2025 · 2025年7月1日、ベトナムで施行された改正企業法（第76/2025/QH15号）は、企業の**「実質的所有者（UBO：Ultimate Beneficial Owner）」** に関する情報の申告・管理を義務化しました。",
+    "url": "https://note.com/vnhr/n/n62aa660f36ef",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "【顧客管理：入門④】UBO（実質的支配者）とは──法人の「真の所有者」... — May 26, 2026 · この記事では、実質的支配者（UBO）の考え方と判定の順序を、犯収法と施行規則の定めに沿って、具体的な場面を交えながら整理します。 KYB（法人の確認）の全体像は、【顧客管理：実務①】KYB実務ガイドもあわせてご覧ください。",
+    "url": "https://note.com/amlcftmukudori/n/ne95e558ca244",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "【03顧客管理-完全版#5】法人UBO特定 25%ルールの実務適用と境界線｜A... — May 6, 2026 · 最新の改正情報は警察庁・金融庁ホームページ等でご確認ください。 本章の要旨（120〜160字）：法人顧客の実質的支配者（UBO）特定は犯収法施行規則第11条第2項の4パターン（25%超→支配的影響力→収益分配権→代表者フォールバック）で完結します。本章は同条第3項の間接保有合算と、EDD時に ...",
+    "url": "https://note.com/amlcftmukudori/n/n5fc3c39bb120",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "法人KYCと実質的支配者 (UBO)確認の流れ｜ロイのたわ言 — Dec 11, 2025 · → 情報の信頼性、本人確認書類の真正性、制裁リストとの照合など。 ③ 法人KYCの情報とUBO情報を合わせて、リスク評価する ここが“AML担当の腕の見せどころ”。 事業内容が妙に複雑じゃない？ 株主が海外のタックスヘイブン？ UBOが何人も入れ替わってる？",
+    "url": "https://note.com/argentroi/n/n20e6a3206229",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "【顧客管理：実務①】KYB実務ガイド──UBO特定の判断フローと外国法人対... — Apr 4, 2026 · 本記事は執筆時点の法令に基づきます。最新の改正情報は金融庁ホームページ等でご確認ください。 この記事では、法人顧客の確認（KYB）で中心になる実質的支配者（UBO）の特定を取り上げます。判定の順序、間接保有の数え方、外国法人で情報が取れないときの考え方を整理します。 この ...",
+    "url": "https://note.com/amlcftmukudori/n/nf1f7c8491c0e",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "UBO の複雑な関係 - コンプライアンス・データラボ — UBO の複雑な関係 - コンプライアンス・データラボ コンプライアンス・データラボ https://c-datalab.com > blog > idr-matching_20240628",
+    "url": "https://c-datalab.com/ja/blog/idr-matching_20240628",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【顧客管理：入門④】UBO（実質的支配者）とは──法人の「真の所有者」を特定する犯収法の判定フロー｜AMLコンプラの人（むくどり）",
+    "url": "https://note.com/amlcftmukudori/n/ne95e558ca244",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "【顧客管理：実務①】KYB実務ガイド──UBO特定の判断フローと外国法人対応｜AMLコンプラの人（むくどり）",
+    "url": "https://note.com/amlcftmukudori/n/nf1f7c8491c0e",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "【顧客管理：完全版 4/8】法人UBO特定 25%ルールの実務適用と境界線｜AMLコンプラの人（むくどり）",
+    "url": "https://note.com/amlcftmukudori/n/n5fc3c39bb120",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "この記事は、顧客管理の完全版（全8回）の第4回です。前の回は第3回「自然人のCDD・EDD・SDD完全判断フロー」、次の回は第5回「継続的顧客管理の義務範囲」です。この完全版は、顧客管理の目線から、制裁・届出・記録・体制との接点まで一続きで見通せる、AML全体の入口となる1作として書いています。それぞれの業務そのものの進め方は、別の章の記事で扱っています。",
+    "url": "https://note.com/amlcftmukudori/n/n5fc3c39bb120",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "本シリーズは全8回で、第7回にチェックリスト50問、第8回に社内書式3種と付録Excel（CDD判定シート）を用意しています。",
+    "url": "https://note.com/amlcftmukudori/n/n5fc3c39bb120",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "【顧客管理：入門④】UBO（実質的支配者）とは──法人の「真の所有者」を特定する犯収法の判定フロー｜むくどり｜AML実務ノート",
+    "url": "https://note.com/amlcftmukudori/n/ne95e558ca244",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "【顧客管理：実務①】KYB実務ガイド──UBO特定の判断フローと外国法人対応｜むくどり｜AML実務ノート",
+    "url": "https://note.com/amlcftmukudori/n/nf1f7c8491c0e",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "【顧客管理：完全版 4/8】法人UBO特定 25%ルールの実務適用と境界線｜むくどり｜AML実務ノート",
+    "url": "https://note.com/amlcftmukudori/n/n5fc3c39bb120",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "【顧客管理：入門④】UBO（実質的支配者）とは──法人の「真の所有者」を特定する犯収法の判定フロー｜AMLコンプラの人[むくどり]",
+    "url": "https://note.com/amlcftmukudori/n/ne95e558ca244",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "【顧客管理：入門④】UBO（実質的支配者）とは──法人の「真の所有者」を特定する犯収法の判定フロー",
+    "url": "https://note.com/amlcftmukudori/n/ne95e558ca244",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "実質的支配者（UBO）は、法人を実質的に支配する自然人のことで、法人顧客の取引時確認で確認します。たとえば、株主が個人3人で出資比率が40%・35%・25%の会社では、代表取締役が実質的支配者とは限りません。",
+    "url": "https://note.com/amlcftmukudori/n/ne95e558ca244",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "この記事では、実質的支配者（UBO）の考え方と判定の順序を、犯収法と施行規則の定めに沿って、具体的な場面を交えながら整理します。KYB（法人の確認）の全体像は、【顧客管理：実務①】KYB実務ガイドもあわせてご覧ください。最後によくある質問にもお答えします。",
+    "url": "https://note.com/amlcftmukudori/n/ne95e558ca244",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "実質的支配者（UBO）とは何か、なぜ法人の取引時確認で確認するのか",
+    "url": "https://note.com/amlcftmukudori/n/ne95e558ca244",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "判定の順序と、議決権の50%超を持つ人がいる場合の例外",
+    "url": "https://note.com/amlcftmukudori/n/ne95e558ca244",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "間接保有は「掛け算」ではなく「合算」で判定すること（施行規則の定め）",
+    "url": "https://note.com/amlcftmukudori/n/ne95e558ca244",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "図解1：実質的支配者の判定の順序（資本多数決法人・それ以外）",
+    "url": "https://note.com/amlcftmukudori/n/ne95e558ca244",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "【顧客管理：実務①】KYB実務ガイド──UBO特定の判断フローと外国法人対応｜AMLコンプラの人[むくどり]",
+    "url": "https://note.com/amlcftmukudori/n/nf1f7c8491c0e",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "【顧客管理：実務①】KYB実務ガイド──UBO特定の判断フローと外国法人対応",
+    "url": "https://note.com/amlcftmukudori/n/nf1f7c8491c0e",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "本記事は執筆時点の法令に基づきます。最新の改正情報は金融庁ホームページ等でご確認ください。",
+    "url": "https://note.com/amlcftmukudori/n/nf1f7c8491c0e",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "この記事では、法人顧客の確認（KYB）で中心になる実質的支配者（UBO）の特定を取り上げます。判定の順序、間接保有の数え方、外国法人で情報が取れないときの考え方を整理します。",
+    "url": "https://note.com/amlcftmukudori/n/nf1f7c8491c0e",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "KYBとは何か、個人の取引時確認（KYC）と何が違うのか",
+    "url": "https://note.com/amlcftmukudori/n/nf1f7c8491c0e",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "実質的支配者を特定する3段階の判定と、間接保有の数え方（掛け算ではなく、施行規則の合算方式）",
+    "url": "https://note.com/amlcftmukudori/n/nf1f7c8491c0e",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "外国法人や多層構造で情報が取れないときの考え方と、実務チェックリスト",
+    "url": "https://note.com/amlcftmukudori/n/nf1f7c8491c0e",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "図解1：KYC（個人）とKYB（法人）の確認項目",
+    "url": "https://note.com/amlcftmukudori/n/nf1f7c8491c0e",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "法人KYCと実質的支配者(UBO)確認の流れ｜ロイのたわ言",
+    "url": "https://note.com/argentroi/n/n20e6a3206229",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "法人KYCと実質的支配者(UBO)確認の流れ",
+    "url": "https://note.com/argentroi/n/n20e6a3206229",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "法人のお客さんと取引するときって、個人のKYCよりちょっとややこしいんだよね。",
+    "url": "https://note.com/argentroi/n/n20e6a3206229",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "なんでかっていうと、法人そのものの実態と、中の“人”もチェックしないといけないから。",
+    "url": "https://note.com/argentroi/n/n20e6a3206229",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "① まず会社そのものを確認する（法人KYC）",
+    "url": "https://note.com/argentroi/n/n20e6a3206229",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "「この会社って、ちゃんと存在してる？」「何やってる会社？」を確認するパート。",
+    "url": "https://note.com/argentroi/n/n20e6a3206229",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "登記事項証明書（履歴事項全部証明書）をもらう",
+    "url": "https://note.com/argentroi/n/n20e6a3206229",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "→ 会社名・所在地・役員・資本金・事業目的が正しいかチェック。",
+    "url": "https://note.com/argentroi/n/n20e6a3206229",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "【顧客管理：完全版 4/8】法人UBO特定 25%ルールの実務適用と境界線｜AMLコンプラの人[むくどり]",
+    "url": "https://note.com/amlcftmukudori/n/n5fc3c39bb120",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "【顧客管理：完全版 4/8】法人UBO特定 25%ルールの実務適用と境界線",
+    "url": "https://note.com/amlcftmukudori/n/n5fc3c39bb120",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "最新の改正情報は警察庁・金融庁ホームページ等でご確認ください。",
+    "url": "https://note.com/amlcftmukudori/n/n5fc3c39bb120",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "この記事は、顧客管理の完全版（全8回）の第4回です。前の回は第3回「個人のお客さまの判断フロー」、次の回は第5回「継続的顧客管理の義務範囲」です。この完全版は、顧客管理の目線から、制裁・届出・記録・体制との接点まで一続きで見通せる、AML全体の入口となる1作として書いています。それぞれの業務そのものの進め方は、別の章の記事で扱っています。",
+    "url": "https://note.com/amlcftmukudori/n/n5fc3c39bb120",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "https://note.com/amlcftmukudori/n/n9e84a1f8164d",
+    "url": "https://note.com/amlcftmukudori/n/n5fc3c39bb120",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "法人顧客の実質的支配者（UBO）は、どこまで遡るか、間接保有をどう数えるかで迷いやすい部分です。この章では、特定のルールを、4つのパターンと25%超の判定（間接保有の合算を含む）を中心に整理します。通常の確認と、厳格な顧客管理（EDD）のときの確認方法の違いまで、順番に見ていきます。",
+    "url": "https://note.com/amlcftmukudori/n/n5fc3c39bb120",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "本シリーズは全8回で、第7回にチェックリスト50問、第8回に社内展開テンプレ3種と付録Excel（CDD判定シート）を用意しています。",
+    "url": "https://note.com/amlcftmukudori/n/n5fc3c39bb120",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "実質的支配者（UBO）の4つのパターンと、当てはめる順番",
+    "url": "https://note.com/amlcftmukudori/n/n5fc3c39bb120",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
   ]
  },
  "figures": {},
@@ -1992,42 +2508,7 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/amlcftmukudori/n/n5fc3c39bb120",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/amlcftmukudori/n/nf1f7c8491c0e",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/argentroi/n/n20e6a3206229",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/vnhr/n/n62aa660f36ef",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/houritsushoku/n/n5521b49c1990",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://www.tsr-net.co.jp/service/detail/ubo.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.onamae.com/business/article/242733/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.riskeyes.jp/hansha-check-column/347",
     "status": "ok",
     "method": "http"
    },
@@ -2037,9 +2518,19 @@
     "method": "http"
    },
    {
-    "url": "https://www.mof.go.jp/policy/international_policy/amlcftcpf/Guidance-Beneficial-Ownership-Legal-Persons-Japanese.pdf",
+    "url": "https://www.riskeyes.jp/hansha-check-column/347",
     "status": "ok",
-    "method": "pdf"
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/amlcftmukudori/n/nf1f7c8491c0e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jinjibu.jp/spcl/goglobal/cl/detl/6206/",
+    "status": "ok",
+    "method": "http"
    },
    {
     "url": "https://www.moj.go.jp/MINJI/minji06_00116.html",
@@ -2057,57 +2548,37 @@
     "method": "http"
    },
    {
-    "url": "https://jinjibu.jp/spcl/goglobal/cl/detl/6206/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://goglobal.co.jp/news/849/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://timewell.jp/columns/kyb-antisocial-check-guide",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://amlnavi.com/glossary/ubo",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.kfs.go.jp/service/MP/03/0102020100.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://ylo-corporatelaw.com/corporate/others/dummystock-01/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://cdn.kyodonewsprwire.jp/prwfile/release/M101737/202403218301/_prw_PR1fl_Zj5pJFzj.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://academy.reevol.com/ja/buyer-supplier-risk/ubo-verification-cross-border/",
+    "url": "https://wise.com/ja/help/articles/5eYfavTeNDAg3mT4xznvau/wise%E3%81%8B%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85ubo%E3%82%92%E8%AA%8D%E8%A8%BC%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.mof.go.jp/policy/international_policy/amlcftcpf/Guidance-Beneficial-Ownership-Transparency-Legal-Arrangements-Japanese.pdf",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://houritsushoku.com/archives/diagram-illustrating-how-to-identify-the-beneficial-owner.html",
-    "status": "ok",
-    "method": "http"
+    "url": "https://member.zeiken.co.jp/Zeiken/Ta_ArticleFrameAction.do?h1ID=TA00039250701&redir=0",
+    "status": "robots_disallowed",
+    "method": ""
    },
    {
-    "url": "https://thedocs.worldbank.org/en/doc/734641611672284678-0090022021/original/BeneficialOwnershipTransparency.pdf",
+    "url": "https://researchmap.jp/tokutsu/presentations/48522953/attachment_file.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://dl1.www.ipros.com/public%2Fnews%2Ffile%2Fac9%2F24145%2FIPROS4588543201517128424.pdf?response-content-disposition=attachment%3B+filename*%3DUTF-8%27%27IPROS4588543201517128424.pdf&Expires=1796146672&Signature=orEqvNG8OihC~hTDksoBiXnTst8ARV~iJ4m5ZclGip5k8hJy-J6klr17opax5FMfeQL-2Vt7RqV0ORlqc8GT-a6gJGRSd8HewgRxWiY5Yoki0Hh4vwjcuB9EGO3D2NhbANivIx~fXgRwYqYDYQQHFksXmwJhcDQIN5FthlNGtJD6tpsZQ-g2CfcU6lNrZIkobLGLFKBA5dXeNB1R7CO-r2H843tsCUS39IwAvbXzIvYDUHSbK6XDv4anwciLBtxNtYfWtFCKlewno7uImCDrfp7r50EWwjchltSNzyse~Fgaidg060PCZSa4jWfJQrF-982B4Pe0YhJPTR9SMUhGyw__&Key-Pair-Id=K15SEJ7KJS1RLU",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
     "status": "ok",
     "method": "pdf"
    },
@@ -2117,7 +2588,12 @@
     "method": "http"
    },
    {
-    "url": "https://www.occrp.org/en/project/beneficial-ownership-data-is-critical-in-the-fight-against-corruption/faq-the-eu-ruling-on-ownership-transparency-and-what-it-means-for-journalists",
+    "url": "https://thedocs.worldbank.org/en/doc/734641611672284678-0090022021/original/BeneficialOwnershipTransparency.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.opengovpartnership.org/open-gov-guide/anti-corruption-company-beneficial-ownership/",
     "status": "ok",
     "method": "http"
    },
@@ -2127,7 +2603,7 @@
     "method": "http"
    },
    {
-    "url": "https://www.opengovpartnership.org/open-gov-guide/anti-corruption-company-beneficial-ownership/",
+    "url": "https://www.occrp.org/en/project/beneficial-ownership-data-is-critical-in-the-fight-against-corruption/faq-the-eu-ruling-on-ownership-transparency-and-what-it-means-for-journalists",
     "status": "ok",
     "method": "http"
    },
@@ -2167,17 +2643,12 @@
     "method": ""
    },
    {
-    "url": "https://x.com/yota1967/status/2062491152008511554",
+    "url": "https://x.com/yota1967/status/2103101232512741821",
     "status": "robots_disallowed",
     "method": ""
    },
    {
     "url": "https://jp.linkedin.com/posts/ssakai68_uboとは実質的支配者の意味と判定の流れを図解で解説-activity-7524670754525888513-1hmD",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://jp.linkedin.com/pulse/due-diligence-201-practical-ubo-tactics-experts-cynthia-ugwu-fayte?tl=ja",
     "status": "robots_disallowed",
     "method": ""
    },
@@ -2192,7 +2663,17 @@
     "method": ""
    },
    {
+    "url": "https://jp.linkedin.com/pulse/ubos-vs-pscs-overlooked-distinction-thats-exposing-wilgenhof-plante-ecehe?tl=ja",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
     "url": "https://www.facebook.com/LSEGJapan/photos/効果的な-ubo-実質的支配者コンプライアンスを行うためにはどのような点を考慮する必要があるのでしょうかこちらをご覧くだい-lseggroup3wtdisuub/958564096283081/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/LawMangaShare/videos/合作前先過照妖鏡秒懂大公司都在查的ubo-最終受益所有人是什麼在進行商業合作或與銀行有往來時有時會看到一個名詞uboultimate-beneficial-ow/2037841383490375/",
     "status": "robots_disallowed",
     "method": ""
    },
@@ -2202,7 +2683,17 @@
     "method": "http"
    },
    {
-    "url": "https://www.linkedin.com/pulse/due-diligence-201-practical-ubo-tactics-experts-cynthia-ugwu-fayte/",
+    "url": "https://note.com/amlcftmukudori/n/nf1f7c8491c0e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/eurovisionnews-spotlight_osint-financialcrime-investigativejournalism-activity-7404090131718119425-GMNQ",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ch.linkedin.com/in/bowlerderek",
     "status": "robots_disallowed",
     "method": ""
    }
@@ -2211,32 +2702,22 @@
  "search_log": [
   {
    "query": "実質の持ち主（UBO）と名義役員・秘匿法域のたどり方（EBU Spotlight・OCCRP の手引き・登記の原本で確かめる・暫定の印） site:note.com",
-   "results": [
-    "https://note.com/amlcftmukudori/n/ne95e558ca244",
-    "https://note.com/amlcftmukudori/n/n5fc3c39bb120",
-    "https://note.com/amlcftmukudori/n/nf1f7c8491c0e",
-    "https://note.com/argentroi/n/n20e6a3206229",
-    "https://note.com/vnhr/n/n62aa660f36ef",
-    "https://note.com/houritsushoku/n/n5521b49c1990",
-    "https://note.com/regal_liger1600/n/nabecabcfefc0"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "実質の持ち主（UBO）と名義役員・秘匿法域のたどり方（EBU Spotlight・OCCRP の手引き・登記の原本で確かめる・暫定の印） note",
    "results": [
     "https://note.com/amlcftmukudori/n/ne95e558ca244",
     "https://www.tsr-net.co.jp/service/detail/ubo.html",
-    "https://www.onamae.com/business/article/242733/",
-    "https://www.riskeyes.jp/hansha-check-column/347",
     "https://c-datalab.com/ja/blog/idr-matching_20240628",
+    "https://www.riskeyes.jp/hansha-check-column/347",
     "https://note.com/amlcftmukudori/n/nf1f7c8491c0e",
+    "https://jinjibu.jp/spcl/goglobal/cl/detl/6206/",
     "https://www.mof.go.jp/policy/international_policy/amlcftcpf/Guidance-Beneficial-Ownership-Legal-Persons-Japanese.pdf",
     "https://www.moj.go.jp/MINJI/minji06_00116.html",
-    "https://jinjibu.jp/spcl/goglobal/cl/detl/6206/"
+    "https://www.tdb.co.jp/services/lineup/ubo/"
    ],
    "engines": [
     "yahoo_jp"
@@ -2247,62 +2728,57 @@
    "query": "実質の持ち主（UBO）と名義役員・秘匿法域のたどり方（EBU Spotlight・OCCRP の手引き・登記の原本で確かめる・暫定の印） やり方",
    "results": [
     "https://www.tsr-net.co.jp/service/detail/ubo.html",
-    "https://www.onamae.com/business/article/242733/",
-    "https://www.moj.go.jp/MINJI/minji06_00116.html",
     "https://c-datalab.com/ja/blog/idr-matching_20240628",
+    "https://www.moj.go.jp/MINJI/minji06_00116.html",
     "https://www.riskeyes.jp/hansha-check-column/347",
     "https://www.bk.mufg.jp/otorihiki_kakunin/pdf/hojin_torihikimokuteki_jissitsu.pdf",
     "https://www.tdb.co.jp/services/lineup/ubo/",
     "https://jinjibu.jp/spcl/goglobal/cl/detl/6206/",
-    "https://goglobal.co.jp/news/849/",
-    "https://timewell.jp/columns/kyb-antisocial-check-guide"
+    "https://cdn.kyodonewsprwire.jp/prwfile/release/M101737/202403218301/_prw_PR1fl_Zj5pJFzj.pdf",
+    "https://wise.com/ja/help/articles/5eYfavTeNDAg3mT4xznvau/wise%E3%81%8B%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85ubo%E3%82%92%E8%AA%8D%E8%A8%BC%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95"
    ],
    "engines": [
-    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 14
+   "n_hits": 9
   },
   {
    "query": "実質の持ち主（UBO）と名義役員・秘匿法域のたどり方（EBU Spotlight・OCCRP の手引き・登記の原本で確かめる・暫定の印） 事例",
    "results": [
-    "https://www.kfs.go.jp/service/MP/03/0102020100.html",
     "https://www.tsr-net.co.jp/service/detail/ubo.html",
-    "https://www.riskeyes.jp/hansha-check-column/347",
     "https://c-datalab.com/ja/blog/idr-matching_20240628",
-    "https://www.moj.go.jp/MINJI/minji06_00116.html",
-    "https://ylo-corporatelaw.com/corporate/others/dummystock-01/",
-    "https://www.onamae.com/business/article/242733/",
-    "https://www.tdb.co.jp/services/lineup/ubo/",
-    "https://cdn.kyodonewsprwire.jp/prwfile/release/M101737/202403218301/_prw_PR1fl_Zj5pJFzj.pdf",
-    "https://note.com/amlcftmukudori/n/ne95e558ca244"
+    "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "https://www.riskeyes.jp/hansha-check-column/347",
+    "https://member.zeiken.co.jp/Zeiken/Ta_ArticleFrameAction.do?h1ID=TA00039250701&redir=0",
+    "https://jinjibu.jp/spcl/goglobal/cl/detl/6206/",
+    "https://researchmap.jp/tokutsu/presentations/48522953/attachment_file.pdf",
+    "https://kensetsu.ipros.jp/news/detail/24145/attachFile/",
+    "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "beneficial ownership tracing nominee directors secrecy jurisdictions OSINT tutorial EBU Spotlight OCCRP",
+   "results": [
+    "https://www.openownership.org/en/publications/implementation-of-cosp-resolution-10-6/tracing-beneficial-ownership-networks-across-borders/",
+    "https://thedocs.worldbank.org/en/doc/734641611672284678-0090022021/original/BeneficialOwnershipTransparency.pdf",
+    "https://www.opengovpartnership.org/open-gov-guide/anti-corruption-company-beneficial-ownership/",
+    "https://taxjustice.net/2022/02/16/addressing-the-secrecy-risks-of-complex-ownership-chains-another-tool-to-improve-beneficial-ownership-verification/",
+    "https://www.occrp.org/en/project/beneficial-ownership-data-is-critical-in-the-fight-against-corruption/faq-the-eu-ruling-on-ownership-transparency-and-what-it-means-for-journalists",
+    "https://www.lexisnexis.com/pdf/The-Hidden-World-of-Beneficial-Ownership.pdf",
+    "https://www.youtube.com/watch?v=btBLs5zB6LY",
+    "https://www.fatf-gafi.org/content/dam/fatf-gafi/guidance/Best-Practices-Beneficial-Ownership-Legal-Persons.pdf",
+    "http://transparency.org.my/filemanager/files/shares/Unmask-the%20Corrupt-Campaign-1/Brief-Policy-Beneficial-Ownership.pdf",
+    "https://www.occrp.org/en/project/beneficial-ownership-data-is-critical-in-the-fight-against-corruption"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 15
-  },
-  {
-   "query": "beneficial ownership tracing nominee directors secrecy jurisdictions OSINT tutorial EBU Spotlight OCCRP",
-   "results": [
-    "https://thedocs.worldbank.org/en/doc/734641611672284678-0090022021/original/BeneficialOwnershipTransparency.pdf",
-    "https://www.openownership.org/en/publications/implementation-of-cosp-resolution-10-6/tracing-beneficial-ownership-networks-across-borders/",
-    "https://www.occrp.org/en/project/beneficial-ownership-data-is-critical-in-the-fight-against-corruption/faq-the-eu-ruling-on-ownership-transparency-and-what-it-means-for-journalists",
-    "https://taxjustice.net/2022/02/16/addressing-the-secrecy-risks-of-complex-ownership-chains-another-tool-to-improve-beneficial-ownership-verification/",
-    "https://www.opengovpartnership.org/open-gov-guide/anti-corruption-company-beneficial-ownership/",
-    "https://www.lexisnexis.com/pdf/The-Hidden-World-of-Beneficial-Ownership.pdf",
-    "https://www.flagright.com/post/the-role-of-ai-in-unmasking-beneficial-ownership-structures",
-    "https://kyc-chain.com/ubo-discovery-explained/",
-    "https://www.fatf-gafi.org/content/dam/fatf/documents/Best-Practices-Beneficial-Ownership-Legal-Persons.pdf",
-    "https://osintbench.com/guides/financial-osint/"
-   ],
-   "engines": [
-    "ddgs:google",
-    "ddgs:yahoo",
-    "yahoo_jp"
-   ],
-   "n_hits": 17
   },
   {
    "query": "site:note.com 実質の持ち主（UBO）と名義役員・秘匿法域のたどり方（EBU Spotlight・OCCRP の手引き・登記の原本で確かめる・暫定の印）",
@@ -2325,14 +2801,14 @@
    "results": [
     "https://x.com/yota1967/status/2070384402451034364",
     "https://x.com/921_kunii/status/2067082965222654002",
-    "https://x.com/yota1967/status/2062491152008511554",
-    "https://x.com/KP_kansahoumu/status/2036748893778493790",
-    "https://x.com/Yomiuri_Online/status/2119600858749124618",
+    "https://x.com/yota1967/status/2103101232512741821",
     "https://x.com/gi26ai/status/2055080545051398606",
+    "https://x.com/kuro_c114/status/2086977782882709813",
+    "https://x.com/KP_kansahoumu/status/2036748893778493790",
     "https://x.com/actvmda_info/status/2070493796790624594"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google"
    ],
    "n_hits": 7
   },
@@ -2340,15 +2816,15 @@
    "query": "site:linkedin.com 実質の持ち主（UBO）と名義役員・秘匿法域のたどり方（EBU Spotlight・OCCRP の手引き・登記の原本で確かめる・暫定の印）",
    "results": [
     "https://jp.linkedin.com/posts/ssakai68_uboとは実質的支配者の意味と判定の流れを図解で解説-activity-7524670754525888513-1hmD",
-    "https://jp.linkedin.com/pulse/due-diligence-201-practical-ubo-tactics-experts-cynthia-ugwu-fayte?tl=ja",
     "https://www.linkedin.com/pulse/due-diligence-201-practical-ubo-tactics-experts-cynthia-ugwu-fayte/",
     "https://www.linkedin.com/pulse/dominance-vs-accumulation-understanding-ubo-methods-sunil-i8nvf",
     "https://jp.linkedin.com/pulse/ubos-vs-pscs-overlooked-distinction-thats-exposing-wilgenhof-plante-ecehe?tl=ja",
     "https://jp.linkedin.com/pulse/future-ultimate-beneficial-ownership-ubo-kcpdc?tl=ja",
+    "https://jp.linkedin.com/pulse/ubo-verification-why-entity-level-screening-isnt-enough-eqs-group-idgje?tl=ja",
     "https://jp.linkedin.com/pulse/future-ultimate-beneficial-owners-ubo-identification-lies-bisht-ruc3c?tl=ja"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google"
    ],
    "n_hits": 7
   },
@@ -2356,12 +2832,12 @@
    "query": "site:facebook.com 実質の持ち主（UBO）と名義役員・秘匿法域のたどり方（EBU Spotlight・OCCRP の手引き・登記の原本で確かめる・暫定の印）",
    "results": [
     "https://www.facebook.com/LSEGJapan/photos/効果的な-ubo-実質的支配者コンプライアンスを行うためにはどのような点を考慮する必要があるのでしょうかこちらをご覧くだい-lseggroup3wtdisuub/958564096283081/",
-    "https://www.facebook.com/BoardsinJapan/posts/2522047364613655/",
-    "https://www.facebook.com/BoardsinJapan/posts/2064152753736454/",
+    "https://www.facebook.com/LawMangaShare/videos/合作前先過照妖鏡秒懂大公司都在查的ubo-最終受益所有人是什麼在進行商業合作或與銀行有往來時有時會看到一個名詞uboultimate-beneficial-ow/2037841383490375/",
+    "https://www.facebook.com/bangkokshuho/photos/タイで事業を展開する日系企業にとって避けては通れない大きな法改正の動きが出てきましたタイ商務省が外国人事業法の全面的な見直しに着手しています今回の主な狙いはタイ/1538023998329061/",
+    "https://gl-es.facebook.com/osohshiki.jp/posts/車や不動産の持ち主が死亡したときに名義変更は必要相続の流れや必要書類を解説車や不動産の所有者が亡くなったときどのように相続の手続きをすればいいのかわからないとい/2761408954076288/",
     "https://www.facebook.com/kitamuratax/posts/使途秘匿金等が生じた場合の課税処理法人税において事業上生じた費用の支出につきその相手先の氏名等を帳簿書類へ記載しなければ損金と認められずその支出に対し課税される/115581600256960/",
-    "https://www.facebook.com/zeiri4com/posts/元国税局職員の芸人による実質経営者vs名義貸しの経営者では税金を納めるのはどっち税理士ドットコムハウツーhttpswwwzeiri4comc_1007h_676/2076985115674408/",
-    "https://www.facebook.com/mizuho.fukushima.35/videos/2026年10月27日参議院外交防衛委員会現地情報隊③情報収集の際に身分を偽ったことはないというしかし身分の秘匿身分を隠しての情報収集については個別具体的状況を/1576668417477301/",
-    "https://www.facebook.com/kaisetujp/photos/事業に関係ない人は役員にしないようにしましょう取締役は株主からの委任を受けて会社を経営する立場にあります株主や会社に対してはもちろん債権者などの第三者に対しても/444817558951218/"
+    "https://www.facebook.com/BoardsinJapan/posts/2064152753736454/",
+    "https://www.facebook.com/mizuho.fukushima.35/videos/2026年10月27日参議院外交防衛委員会現地情報隊③情報収集の際に身分を偽ったことはないというしかし身分の秘匿身分を隠しての情報収集については個別具体的状況を/1576668417477301/"
    ],
    "engines": [
     "ddgs:google"
@@ -2372,49 +2848,44 @@
    "query": "実質の持ち主（UBO）と名義役員・秘匿法域のたどり方（EBU Spotlight・OCCRP の手引き・登記の原本で確かめる・暫定の印） note 社長",
    "results": [
     "https://note.com/amlcftmukudori/n/ne95e558ca244",
-    "https://www.tsr-net.co.jp/service/detail/ubo.html",
-    "https://www.onamae.com/business/article/242733/",
-    "https://www.riskeyes.jp/hansha-check-column/347",
     "https://note.com/amlcftmukudori/n/nf1f7c8491c0e",
-    "https://c-datalab.com/ja/blog/idr-matching_20240628",
-    "https://jinjibu.jp/spcl/goglobal/cl/detl/6206/",
-    "https://www.mof.go.jp/policy/international_policy/amlcftcpf/Guidance-Beneficial-Ownership-Legal-Persons-Japanese.pdf",
-    "https://www.moj.go.jp/MINJI/minji06_00116.html"
+    "https://www.onamae.com/business/article/242733/",
+    "https://corporate.ai-con.lawyer/articles/corporate-legal/8"
    ],
    "engines": [
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 4
   },
   {
    "query": "実質の持ち主（UBO）と名義役員・秘匿法域のたどり方（EBU Spotlight・OCCRP の手引き・登記の原本で確かめる・暫定の印） X 投稿",
    "results": [
     "https://www.tsr-net.co.jp/service/detail/ubo.html",
-    "https://www.riskeyes.jp/hansha-check-column/347",
-    "https://www.onamae.com/business/article/242733/",
-    "https://japan.eb.com/rg/article-04583800",
-    "https://www.tdb.co.jp/services/lineup/ubo/",
     "https://www.moj.go.jp/MINJI/minji06_00116.html",
+    "https://help.x.com/ja/forms/law-enforcement/report-illegal-content/gov-rep",
+    "https://bb.lekumo.jp/t/app/weblog/post?blog_id=416477",
     "https://note.com/amlcftmukudori/n/ne95e558ca244",
+    "https://www.riskeyes.jp/hansha-check-column/347",
     "https://jinjibu.jp/spcl/goglobal/cl/detl/6206/",
-    "https://cdn.kyodonewsprwire.jp/prwfile/release/M101737/202403218301/_prw_PR1fl_Zj5pJFzj.pdf",
-    "https://timewell.jp/columns/kyb-antisocial-check-guide"
+    "https://www.tdb.co.jp/services/lineup/ubo/",
+    "https://c-datalab.com/ja/blog/idr-matching_20240816",
+    "https://note.com/amlcftmukudori/n/nf1f7c8491c0e"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 14
+   "n_hits": 15
   },
   {
    "query": "beneficial ownership tracing nominee directors secrecy jurisdictions OSINT tutorial EBU Spotlight OCCRP site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/pulse/due-diligence-201-practical-ubo-tactics-experts-cynthia-ugwu-fayte/",
+    "https://www.linkedin.com/posts/eurovisionnews-spotlight_osint-financialcrime-investigativejournalism-activity-7404090131718119425-GMNQ",
     "https://www.linkedin.com/pulse/nominee-shareholders-directors-offshore-onshore-jurisdictions-jl7uf",
-    "https://pe.linkedin.com/pulse/beneficial-ownership-transparency-critical-tool-crime-rangan-cams-ztv0c",
     "https://ch.linkedin.com/showcase/eurovisionnews-spotlight/",
-    "https://www.linkedin.com/posts/eurovisionnews-spotlight_tracing-beneficial-ownership-with-osint-for-activity-7404090131718119425-v9hK",
-    "https://www.linkedin.com/learning/mastering-financial-compliance-and-anti-money-laundering/ubo-investigation-techniques-tracing-ownership-via-public-registries-34471133",
+    "https://ch.linkedin.com/in/bowlerderek",
+    "https://www.linkedin.com/pulse/due-diligence-201-practical-ubo-tactics-experts-cynthia-ugwu-fayte/",
+    "https://www.linkedin.com/posts/mark-kyle-892a4916_is-the-subject-an-undisclosed-ultimate-beneficial-activity-7517566945173368832-Xxpb",
     "https://www.linkedin.com/posts/adrian-gieres-cybersecurity_enhancedduediligence-edd-aml-activity-7511336375099482112-gCrx"
    ],
    "engines": [
@@ -2425,69 +2896,539 @@
  ],
  "missing": {},
  "new_this_run": {
-  "SNS・note（note・本文）": [
+  "突き合わせ・推定": [
    {
-    "quote": "【顧客管理：入門④】UBO（実質的支配者）とは──法人の「真の所有者」を特定する犯収法の判定フロー｜むくどり｜AML実務ノート",
-    "url": "https://note.com/amlcftmukudori/n/ne95e558ca244",
+    "quote": "部認め られたが、推定覆滅の主張は認め られなかった",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
     "pass": 3,
-    "first_seen": "2026-11-10"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "【顧客管理：実務①】KYB実務ガイド──UBO特定の判断フローと外国法人対応｜むくどり｜AML実務ノート",
-    "url": "https://note.com/amlcftmukudori/n/nf1f7c8491c0e",
+    "quote": "体制を検証する と と もに、必要に応じ て組織変更や必要な",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
     "pass": 3,
-    "first_seen": "2026-11-10"
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "AI面接のメリットと注意点｜導入前に確認したい5つのポイント",
+    "url": "https://jinjibu.jp/spcl/goglobal/cl/detl/6206/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "【顧客管理：完全版 4/8】法人UBO特定 25%ルールの実務適用と境界線｜むくどり｜AML実務ノート",
-    "url": "https://note.com/amlcftmukudori/n/n5fc3c39bb120",
+    "quote": "日系企業及びその駐在員が注意すべき マ レー シア法務 ・ コ ン プ",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
     "pass": 3,
-    "first_seen": "2026-11-10"
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "（9） 指名委員会等設置会社の場合には、 一部異な る手続があ る点には注意が必要であ る",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "注意が必要である（改正民法 589 条 2 項）",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
    }
   ],
   "実例": [
    {
-    "quote": "When the OECD reviewed 400-plus bribery cases",
-    "url": "https://www.lexisnexis.com/pdf/The-Hidden-World-of-Beneficial-Ownership.pdf",
+    "quote": "25%ルールの当てはめで迷いやすい境界の事例は、【顧客管理：完全版 4/8】にまとめています",
+    "url": "https://note.com/amlcftmukudori/n/ne95e558ca244",
     "pass": 3,
-    "first_seen": "2026-11-10"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "200 cases of grand corruption. The New York Times",
-    "url": "https://www.lexisnexis.com/pdf/The-Hidden-World-of-Beneficial-Ownership.pdf",
+    "quote": "25%ルールの当てはめで迷いやすい境界の事例は、【顧客管理：完全版 4/8】にまとめています",
+    "url": "https://note.com/amlcftmukudori/n/nf1f7c8491c0e",
     "pass": 3,
-    "first_seen": "2026-11-10"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "Below is an example showing how beneficial",
-    "url": "https://www.lexisnexis.com/pdf/The-Hidden-World-of-Beneficial-Ownership.pdf",
+    "quote": "犯罪組織等が、法人を購入し、預金口座も承継し、振込詐欺等に利用するケースが報告されています",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
     "pass": 3,
-    "first_seen": "2026-11-10"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "THE UK – A CASE STUDY OF PROGRESS?",
-    "url": "https://www.lexisnexis.com/pdf/The-Hidden-World-of-Beneficial-Ownership.pdf",
+    "quote": "①は、例えば、法人の支配株主や、陰の支配者です",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
     "pass": 3,
-    "first_seen": "2026-11-10"
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "②は、例えば、名義貸しの場合の名義借人です",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "要は、どの類型の実質的支配者に該当するか疑義があるケース",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "判断が困難なケースもあること（SPC等）",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "例えば、1号実質的支配者か、2号実質的支配者かの疑義",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "支配株主は、例えば、企業の一定の割合（例えば25％）以上を所有してい",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "15 各国は、例えば、以下のメカニズムを1つ以上適用することに",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "から 、例えば、中期経営計画等の期間に合わせた期",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "間（3 ～ 5 年間）に設定するケースのほかに も 、退",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "渡制限期間 と同期間に設定さ れるケース も あれば、",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "譲渡制限期間よ り も短期間に設定さ れるケース も ある",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "載のいずれかの類型に該当するケースが多 く 見受け られる",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "正民法 404 条） 、 例えば、 遅延利息 （改正民法 419 条 1 項） 、",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "をいい、例えば、約定利率の定めのない金銭消費貸借契約",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "が、約定利率を定めない事例はあま り 想定さ れず、後述の",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "こ れに よ り 、 例えば、",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "例えば、2020 年 4 月 1 日から 2023 年 3 月 31 日まで",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "例えば、A 社の従業",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "不足が原因で生じた事故に よ っ て死亡した とい う 事例におい",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "の事例では、不法行為では不法行為時",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "仲裁人報償金は定額化さ れてお り 、例えば、請求金額が",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "その結果、宅配・郵便",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
    }
   ],
-  "SNS・note（X・検索結果の抜粋）": [
+  "SNS・note（note・検索結果の抜粋）": [
    {
-    "quote": "小職は前々から繰り返し主張していますが、AML/CFTや経済安保、及び増... 小職は前々から繰り返し主張していますが、AML/CFTや経済安保、及び増加する日中仕手筋によるウルフパックへの対応の観点からも、G7の中で日本だけが導入していない、義務的なUBO（実質的支配者）の登録・開示制度の整備は急務だと思います",
-    "url": "https://x.com/yota1967/status/2062491152008511554",
+    "quote": "【顧客管理：入門④】 UBO （ 実質 的支配者）とは    法人の「真 ... 【顧客管理：入門④】 UBO （ 実質 的支配者）とは    法人の「真 ... note https://note.com > 政治・経済 > 政策・法律",
+    "url": "https://note.com/amlcftmukudori/n/ne95e558ca244",
     "pass": 3,
-    "first_seen": "2026-11-10"
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "実務①】KYB実務ガイド UBO 特定の判断フローと外国法人対応 実務①】KYB実務ガイド UBO 特定の判断フローと外国法人対応 note https://note.com > ビジネス > 法務・コンプライアンス・知財",
+    "url": "https://note.com/amlcftmukudori/n/nf1f7c8491c0e",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "UBOとは？実質的支配者の意味と判定の流れを図解で解説 | 酒井 星輝 実質的支配者（UBO）とは？ 法人の議決権の25%超を持つなど、その法人を実質的に支配している自然人のことです。 該当する人がいない場合は、代表者などが実質的支配者になります。 判定の流れを図解でまとめました。 https://lnkd.in/gDe-6t2k",
+    "url": "https://jp.linkedin.com/posts/ssakai68_uboとは実質的支配者の意味と判定の流れを図解で解説-activity-7524670754525888513-1hmD",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Tracing beneficial ownership with OSINT for financial crime ... For journalists, exposing the Ultimate Beneficial Owner (UBO)—the real person behind the corporate veil—is key to holding power to account.",
+    "url": "https://www.linkedin.com/posts/eurovisionnews-spotlight_osint-financialcrime-investigativejournalism-activity-7404090131718119425-GMNQ",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Derek Bowler – Investigative Journalist | OSINT, Digital ...Due Diligence 201: Practical UBO Tactics for Experts - LinkedInIdentifying Undisclosed Ultimate Beneficial Owners and ...#enhancedduediligence #edd #aml #kyc #osint #merchantrisk # ... I set up and ran a verification service for eyewitness media used by more than 100 public service broadcasters, then founded an OSINT and fact-checking net",
+    "url": "https://ch.linkedin.com/in/bowlerderek",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "また、実質的支配者が変更されても変更登記義務はありません",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "不動産登記には、SPCの名称しか出ない為、背後の投資家の名前を隠すことが可能",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "（例：イギリスでは、法人の実質的支配者が登記事項）",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "英国で、2017年マネロン法の「実質的支配者」の定義と、会社登記との関係での「PSC」の定義は異なります",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "登記制度 あり （PSC Registerなど） なし",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "もっとも、欧州指令では、登記・登録を見るだけでは足りない旨を記載",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ためにどのように登記／登録情報の精度・鮮度を確保するか",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "本人確認の精度をあげる施策を取るか（リスクベースアプローチでの公的個人認",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "登記の一部ではなく、金融機関も、一",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "にならい登記事項とし一般閲覧可とするか （プライバシーは要検討）",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "英国や米国等では、対象会社に、登記義務、変更登記義務",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "私見としては、日本でも、将来的に、登記の一部に組み込む",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "虚偽の登記を発見し、訴追し、是正されるための措置",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "登記・登録簿での実質的支配者の英語表記も含め、グ",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "（c)上記の情報を公的に利用可能にすること",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "抗体医薬特許に関する知財高裁判決から読み解く 日米の記載",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Subject Matter Eligibility （米国特許法101条 ： 特許適格性",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2018年における特許法の裁判例P.26",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "フ ィ リ ピン特許の近年の動向と特許制度の特徴P.35",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ベ トナム特許の近年の動向と特許制度の特徴P.37",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2週間以内 変更登記手続 （新株発行の場合に限る",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ち101社について同期間に採用 し ている （2018年版 株主総会白書 （旬刊商事法務",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "■ 2 変動制の採用",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "率が採用さ れていたが、改正民法では一定期間毎に法定利",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "率を変動さ せる変動利率が採用さ れた（改正民法 404 条 3",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "国土交通省の統計に よれば、近年（平成 27 年度から平",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ナンス / 著作権 / 特許 / 商標 / 不正競争 / 知財 ト ラ ン",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "http://www.mlit.go.jp/common/001179705.pdf",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "カー利用型を採用し て物流シ ェ ア リ ン グビジネスを構築する",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "業界団体等はセーフハーバープロ グラム とい う 自主規制",
+    "url": "https://www.tmi.gr.jp/uploads/2020/09/23/TMI_vol39.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
    }
   ],
   "手順・やり方": [
    {
-    "quote": "STEP4：",
-    "url": "https://www.tdb.co.jp/services/lineup/ubo/",
+    "quote": "Wiseが実質的支配者（UBO）を認証する方法 | Wiseヘルプセンター",
+    "url": "https://wise.com/ja/help/articles/5eYfavTeNDAg3mT4xznvau/wise%E3%81%8B%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85ubo%E3%82%92%E8%AA%8D%E8%A8%BC%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95",
     "pass": 3,
-    "first_seen": "2026-11-10"
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Wiseが実質的支配者（UBO）を認証する方法",
+    "url": "https://wise.com/ja/help/articles/5eYfavTeNDAg3mT4xznvau/wise%E3%81%8B%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85ubo%E3%82%92%E8%AA%8D%E8%A8%BC%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "支払いを受け取るためにインドの法人を認証する方法",
+    "url": "https://wise.com/ja/help/articles/5eYfavTeNDAg3mT4xznvau/wise%E3%81%8B%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85ubo%E3%82%92%E8%AA%8D%E8%A8%BC%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "アメリカでWiseデビットカード（Wise Multi-Currency Card）を取得する方法",
+    "url": "https://wise.com/ja/help/articles/5eYfavTeNDAg3mT4xznvau/wise%E3%81%8B%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85ubo%E3%82%92%E8%AA%8D%E8%A8%BC%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "中国の法人に中国・元（CNY）を送金する方法",
+    "url": "https://wise.com/ja/help/articles/5eYfavTeNDAg3mT4xznvau/wise%E3%81%8B%E5%AE%9F%E8%B3%AA%E7%9A%84%E6%94%AF%E9%85%8D%E8%80%85ubo%E3%82%92%E8%AA%8D%E8%A8%BC%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "①の実質的支配者の判断方法 （FATF勧告）",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "第２に、上記以外の方法により実質的支配を行っている者",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "なお、この段階的な判断方法を、カスケーディング方式（段階方式）といいます",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "上記以外の方法により実質的支配を行っている者がいないか",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "段階型の欠点： 実質的支配者の判断が難しいこと",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "議決権を通じた影響力を有する者と、それ以外の方法による影響",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "要は、どの類型の実質的支配者に該当するか疑義があるケース",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "等をする際に、顧客の実質的支配者を合理的な方法により",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ない)、又は(b)その他の方法によりパートナーシップの経営を支配している者",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "実質的支配者（／PSC）の定義 並列型の定義",
+    "url": "https://www.nakasaki-law.com/wp-content/211209_bo.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【顧客管理：入門④】UBO（実質的支配者）とは──法人の「真の所有者」を特定する犯収法の判定フロー｜AMLコンプラの人（むくどり）",
+    "url": "https://note.com/amlcftmukudori/n/ne95e558ca244",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "【顧客管理：実務①】KYB実務ガイド──UBO特定の判断フローと外国法人対応｜AMLコンプラの人（むくどり）",
+    "url": "https://note.com/amlcftmukudori/n/nf1f7c8491c0e",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "【顧客管理：完全版 4/8】法人UBO特定 25%ルールの実務適用と境界線｜AMLコンプラの人（むくどり）",
+    "url": "https://note.com/amlcftmukudori/n/n5fc3c39bb120",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "この記事は、顧客管理の完全版（全8回）の第4回です。前の回は第3回「自然人のCDD・EDD・SDD完全判断フロー」、次の回は第5回「継続的顧客管理の義務範囲」です。この完全版は、顧客管理の目線から、制裁・届出・記録・体制との接点まで一続きで見通せる、AML全体の入口となる1作として書いています。それぞれの業務そのものの進め方は、別の章の記事で扱っています。",
+    "url": "https://note.com/amlcftmukudori/n/n5fc3c39bb120",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "本シリーズは全8回で、第7回にチェックリスト50問、第8回に社内書式3種と付録Excel（CDD判定シート）を用意しています。",
+    "url": "https://note.com/amlcftmukudori/n/n5fc3c39bb120",
+    "pass": 3,
+    "first_seen": "2026-12-01"
    }
   ]
  },
- "runs": 4,
+ "runs": 5,
  "first_researched_at": "2026-11-08T13:55:06.018273+00:00"
 }

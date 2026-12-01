@@ -1,0 +1,445 @@
+{
+ "name": "COSEMA INTERNATIONAL",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜AI送信済み",
+ "researched_at": "2026-12-01T17:45:30.893711+00:00",
+ "official_url": "https://www.cosema.cloud/en/",
+ "identified_by": "given",
+ "profile": {
+  "連絡先": [
+   {
+    "label": "E-mail",
+    "value": "info@cosema.cloud",
+    "url": "https://www.cosema.cloud/en/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Richiedi un preventivo",
+    "url": "https://www.cosema.cloud/en/",
+    "pass": 1
+   },
+   {
+    "quote": ", with its almost 40 years of activity, is a leader company in Italy and in the world in the design and production of coolant filtration systems and transport systems and, also, in the treatment of metallic swarf by mechanical machining.",
+    "url": "https://www.cosema.cloud/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Technical storage or access is required for the legitimate purpose of storing preferences that are not required by the subscriber or user.",
+    "url": "https://www.cosema.cloud/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance by your Internet Service Provider, or further registration by a third party, information stored or retrieved for this purpose alone cannot usually be used for identification.",
+    "url": "https://www.cosema.cloud/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Technical storage or access is required to create user profiles to send advertising, or to track the user on a website or on different websites for similar marketing purposes.",
+    "url": "https://www.cosema.cloud/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Presenza Internazionale",
+    "url": "https://www.cosema.it/about/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Centralized plants filtration",
+    "url": "https://www.cosema.cloud/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Swarf/chips for centralized plants",
+    "url": "https://www.cosema.cloud/en/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "E-mail: info@cosema.cloud",
+    "url": "https://www.cosema.cloud/en/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Revenue in 2017 (Million)",
+    "url": "https://www.cosema.it/about/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "About - Cosema — Chi Siamo Chi Siamo Cosema International Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo. Cras ultricies ligula sed magna dictum porta. Curabitur non nulla sit amet nisl tempus convallis quis ac lectus. Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+    "url": "https://www.cosema.it/about/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "COSEMA INTERNATIONAL S.R.L. - LinkedIn Cosema International produce ed installa impianti di filtrazione dei lubrorefrigeranti | LA SOCIETA SVOLGE L ATTIVITA DI: COSTRUZIONI PROGETTAZIONE DI IMPIANTI, COMPRAVENDITA DI IMMOBILI E ...",
+    "url": "https://www.linkedin.com/company/cosema-international-s.r.l./",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Cosema International Srl | Lomagna - FacebookCOSMA - FacebookCosema International poi divenuta Facet italiana dal 1998 ...Cosmapack International srl | Polignano a Mare - FacebookCosma International - FacebookMagna Cosma International - FacebookMagna Cosma International - Facebook Questa è COSEMA: persone prima di tutto, competenze che si uniscono e voglia di crescere insieme. Con soddisfazione pe",
+    "url": "https://www.facebook.com/cosematradingsrl/",
+    "pass": 3
+   },
+   {
+    "quote": "COSMA - FacebookCosema International poi divenuta Facet italiana dal 1998 ...Cosmapack International srl | Polignano a Mare - FacebookCosma International - FacebookMagna Cosma International - FacebookMagna Cosma International - Facebook Jul 14, 2026 · Posts Dear COSMA Members, Greetings from COSMA! We are delighted to invite you to visit the COSMA Stall at Automation Expo 2026, India's premier tra",
+    "url": "https://www.facebook.com/cosmacluster/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.cosema.cloud/en/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.cosema.it/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machinetools.com/ja/brands/cosema",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cosema.it/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jcosmeusa.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://iwasecosfa.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kosecosmeport.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cosema.it/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cosema.it/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cosmo-jpn.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/cosma-international",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/cosma-assembly-technology",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://resources.sw.siemens.com/ja-JP/case-study-cosma-international/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Epicor-Cosma-International-CS-ENS.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://upcloud.com/global/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/cosma-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://leadiq.com/c/cosma-international/5a1dc1b42300005b00c2851a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://acquirezy.com/organization/cosma-international",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.konaequity.com/company/cosma-mpa-international-4864189346/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.linkedin.com/company/cosema-international-s.r.l./",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/cosematradingsrl/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/cosmacluster/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/cosema-international-s.r.l./",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "COSEMA INTERNATIONAL 日本 導入",
+   "results": [
+    "https://www.cosema.it/",
+    "https://www.cosema.cloud/en/",
+    "https://www.cosema.cloud/",
+    "https://www.machinetools.com/ja/brands/cosema",
+    "https://www.hokkaido-np.co.jp/article/1415337/",
+    "https://car.watch.impress.co.jp/docs/news/impression/2157014.html",
+    "https://www.football-zone.net/archives/553307"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "COSEMA INTERNATIONAL 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.cosema.it/",
+    "https://www.jcosmeusa.com/",
+    "https://iwasecosfa.com/",
+    "https://www.kosecosmeport.co.jp/en/",
+    "https://kose.net/",
+    "https://www.magna.com/company/company-information/magna-groups/cosma",
+    "https://koseholdings.co.jp/ja/kose/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "COSEMA INTERNATIONAL Japan",
+   "results": [
+    "https://www.cosema.cloud/en/",
+    "https://www.cosema.it/",
+    "https://www.cosema.it/about/",
+    "https://www.cosmo-jpn.jp/",
+    "https://www.magna.com/ja/会社/会社/マグナグループ/コズマ",
+    "https://www.magna.com/company/company-information/magna-groups/cosma",
+    "https://www.cosmax.com/ja-JP/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "COSEMA INTERNATIONAL manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/customer/cosma-international",
+    "https://www.casestudies.com/customer/cosma-assembly-technology",
+    "https://resources.sw.siemens.com/ja-JP/case-study-cosma-international/",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/Epicor-Cosma-International-CS-ENS.pdf",
+    "https://www.cosma.co.th/en/case-studies/manufacturing-network-integration",
+    "https://becknellindustrial.com/case_study/precision-delivery-for-cosmas-advanced-manufacturing-hub-in-blue-oval-city/",
+    "https://aiformanufacturing.org/case-studies/cosma-brings-the-connected-enterprise-to-life"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "COSEMA INTERNATIONAL white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://upcloud.com/partner-program/",
+    "https://www.seoreseller.com/",
+    "https://www.servicenow.com/partners.html",
+    "https://nextcloud.com/channel-partner-program/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "COSEMA INTERNATIONAL founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/cosma-revenue",
+    "https://leadiq.com/c/cosma-international/5a1dc1b42300005b00c2851a",
+    "https://acquirezy.com/organization/cosma-international",
+    "https://www.konaequity.com/company/cosma-mpa-international-4864189346/",
+    "https://www.crunchbase.com/organization/cosma-international",
+    "https://prospeo.io/c/cosma-consulting-revenue",
+    "https://www.zoominfo.com/c/cosma-international/9683537"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com COSEMA INTERNATIONAL",
+   "results": [
+    "https://note.com/ready_guppy3801",
+    "https://note.com/madayumiko_0516",
+    "https://note.com/kentabright",
+    "https://note.com/dashboard",
+    "https://note.com/adaddition/n/n2a89ffee6a33",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/kouga_yun/n/n73a8360976fc"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com COSEMA INTERNATIONAL",
+   "results": [
+    "https://x.com/hashtag/cosema?f=media",
+    "https://x.com/hashtag/cosema?f=user",
+    "https://x.com/fraksi95",
+    "https://x.com/fraksi95/with_replies",
+    "https://x.com/Kay_Louise1",
+    "https://x.com/AaronGleeman/status/2126765139332415872",
+    "https://x.com/ChassenH"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com COSEMA INTERNATIONAL",
+   "results": [
+    "https://www.linkedin.com/company/cosema-international-s.r.l./",
+    "https://www.linkedin.com/pub/dir/Cosema/+",
+    "https://pe.linkedin.com/company/cosema-s-a-c",
+    "https://br.linkedin.com/company/cosema-consultoria-ambiental",
+    "https://it.linkedin.com/company/cosmapack-international-s-r-l-",
+    "https://mx.linkedin.com/in/cosema-mx-4725213a7",
+    "https://in.linkedin.com/in/cosmaindia"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com COSEMA INTERNATIONAL",
+   "results": [
+    "https://www.facebook.com/cosematradingsrl/",
+    "https://www.facebook.com/cosmacluster/",
+    "https://www.facebook.com/cosmapack/",
+    "https://www.facebook.com/pages/Cosma-International/144204809051431/",
+    "https://www.facebook.com/Magna-Cosma-International-328665330495425/",
+    "https://www.facebook.com/p/Magna-Cosma-International-100066675296318/",
+    "https://www.facebook.com/pages/Cosema+International+poi+divenuta+Facet+italiana+dal+1998+al2003/104697055104966/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "COSEMA INTERNATIONAL note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.cosema.it/about/",
+    "https://www.cosema.cloud/en/",
+    "https://www.linkedin.com/company/cosema-international-s.r.l./",
+    "https://www.cosema.it/",
+    "https://ca.linkedin.com/in/john-o-hara-72ab14204",
+    "https://www.cosema.cloud/en/about-us/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "COSEMA INTERNATIONAL X 投稿",
+   "results": [
+    "https://www.cossma.com/",
+    "https://www.cosema.it/about/",
+    "https://x.com/hashtag/cosema?f=user",
+    "https://www.cosema.it/",
+    "https://x.com/hashtag/cosema?f=media",
+    "https://www.cosema.cloud/en/",
+    "https://cosma.tokyo/zh/legal/community-guidelines"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）"
+ }
+}

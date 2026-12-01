@@ -1,0 +1,676 @@
+{
+ "name": "株式会社モリイ製作所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T17:32:54.663955+00:00",
+ "official_url": "https://moriiss.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒578-0935 大阪府東大阪市若江東町5丁目1番15号",
+    "url": "https://moriiss.com/about/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "森井 慎治",
+    "url": "https://moriiss.com/about/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "17名",
+    "url": "https://moriiss.com/about/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "複合機 / NC旋盤 / マシニングセンターによる精密部品加工",
+    "url": "https://moriiss.com/about/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主な取引先",
+    "value": "大手光学機器メーカー / 原子力関連メーカー 航空機器関連メーカー / 機械・工具メーカー そのほか数十社",
+    "url": "https://moriiss.com/about/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱材料": [
+   {
+    "quote": "光学系・医療系部品の実績が強く、アルミ精密部品からSUSやチタンなどの難削材加工まで幅広く対応",
+    "url": "https://moriiss.com/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミだけでなく、鉄、銅、チタン、その他難削材の加工を、安定した高い品質と高い精度で加工し納品しています",
+    "url": "https://moriiss.com/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミだけでなく、鉄、銅、チタン、",
+    "url": "https://mono.ipros.com/company/detail/2112954/",
+    "pass": 3
+   },
+   {
+    "quote": "鉄・鋳鉄、非鉄金属（アルミ、銅、真鍮など）、高硬度材（チタン、インコネルなど）",
+    "url": "https://enmusubi.genbato.jp/contractor/companies/154",
+    "pass": 3
+   },
+   {
+    "quote": "SUSやチタンなどの難削材加工まで幅広い実績をもっており、",
+    "url": "https://enmusubi.genbato.jp/contractor/companies/154",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "旋盤と複合機によるアルミ精密部品・光学系部品・医療系部品等の薄肉パイプの試作から量産まで、私たちにお任せ下さい",
+    "url": "https://moriiss.com/",
+    "pass": 1
+   },
+   {
+    "quote": "光学機器関連・医療機器関連・通信機器関連・ 航空機器関連などの試作加工、量産加工",
+    "url": "https://moriiss.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "カメラ、プロジェクター等光学関連部品の試作、量産開始",
+    "url": "https://moriiss.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "旋盤と複合機によるアルミ精密部品・光学系部品・医療系部品等の薄肉パイプの試作から量産まで、私たちにお任せ下さい",
+    "url": "https://moriiss.com/2026/11/19/5axis-mu-4000v/",
+    "pass": 1
+   },
+   {
+    "quote": "旋盤と複合機によるアルミ精密部品・光学系部品・医療系部品等の薄肉パイプの試作から量産まで、私たちにお任せ下さい",
+    "url": "https://moriiss.com/2026/11/05/kangyo-osaka2026/",
+    "pass": 1
+   },
+   {
+    "quote": "旋盤と複合機によるアルミ精密部品・光学系部品・医療系部品等の薄肉パイプの試作から量産まで、私たちにお任せ下さい",
+    "url": "https://moriiss.com/works/camshaft/",
+    "pass": 1
+   },
+   {
+    "quote": "旋盤と複合機によるアルミ精密部品・光学系部品・医療系部品等の薄肉パイプの試作から量産まで、私たちにお任せ下さい",
+    "url": "https://moriiss.com/works/mirror-prism-frame/",
+    "pass": 1
+   },
+   {
+    "quote": "旋盤と複合機によるアルミ精密部品・光学系部品・医療系部品等の薄肉パイプの試作から量産まで、私たちにお任せ下さい",
+    "url": "https://moriiss.com/works/projector/",
+    "pass": 1
+   },
+   {
+    "quote": "旋盤と複合機によるアルミ精密部品・光学系部品・医療系部品等の薄肉パイプの試作から量産まで、私たちにお任せ下さい",
+    "url": "https://moriiss.com/works/lens-barrel/",
+    "pass": 1
+   },
+   {
+    "quote": "薄肉パイプの試作から量産までを行っている企業です",
+    "url": "https://mono.ipros.com/company/detail/2112954/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "モリイ製作所 | 大阪でアルミ加工・光学系部品・医療系部品に強い会社",
+    "url": "https://moriiss.com/",
+    "pass": 1
+   },
+   {
+    "quote": "大阪でアルミ加工・光学系部品・医療系部品に強い会社",
+    "url": "https://moriiss.com/",
+    "pass": 1
+   },
+   {
+    "quote": "光学系・医療系部品の実績が強く、アルミ精密部品からSUSやチタンなどの難削材加工まで幅広く対応",
+    "url": "https://moriiss.com/",
+    "pass": 1
+   },
+   {
+    "quote": "旋盤と複合機によるアルミ精密部品・光学系部品・医療系部品等の薄肉パイプの試作から量産まで、私たちにお任せ下さい",
+    "url": "https://moriiss.com/",
+    "pass": 1
+   },
+   {
+    "quote": "大阪でアルミ加工・光学系部品・医療系部品に強い会社",
+    "url": "https://moriiss.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "光学機器関連・医療機器関連・通信機器関連・ 航空機器関連などの試作加工、量産加工",
+    "url": "https://moriiss.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "大手光学機器メーカー / 原子力関連メーカー 航空機器関連メーカー / 機械・工具メーカー そのほか数十社",
+    "url": "https://moriiss.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "航空機、半導体関連部品の製造を開始",
+    "url": "https://moriiss.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "大阪でアルミ加工・光学系部品・医療系部品に強い会社",
+    "url": "https://moriiss.com/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "大阪でアルミ加工・光学系部品・医療系部品に強い会社",
+    "url": "https://moriiss.com/works/",
+    "pass": 1
+   },
+   {
+    "quote": "大阪でアルミ加工・光学系部品・医療系部品に強い会社",
+    "url": "https://moriiss.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "大阪でアルミ加工・光学系部品・医療系部品に強い会社",
+    "url": "https://moriiss.com/wp/works/",
+    "pass": 1
+   },
+   {
+    "quote": "大阪でアルミ加工・光学系部品・医療系部品に強い会社",
+    "url": "https://moriiss.com/2026/11/19/5axis-mu-4000v/",
+    "pass": 1
+   },
+   {
+    "quote": "当社はこれまで、NC旋盤・複合加工機・マシニングセンタを用いて、光学機器・医療機器・通信機器などの精密部品を加工してまいりました",
+    "url": "https://moriiss.com/2026/11/19/5axis-mu-4000v/",
+    "pass": 1
+   },
+   {
+    "quote": "旋盤と複合機によるアルミ精密部品・光学系部品・医療系部品等の薄肉パイプの試作から量産まで、私たちにお任せ下さい",
+    "url": "https://moriiss.com/2026/11/19/5axis-mu-4000v/",
+    "pass": 1
+   },
+   {
+    "quote": "大阪でアルミ加工・光学系部品・医療系部品に強い会社",
+    "url": "https://moriiss.com/2026/11/05/kangyo-osaka2026/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社はこれまで、光学機器・医療機器・通信機器などに使用される精密部品の加工を手がけてまいりました",
+    "url": "https://moriiss.com/2026/11/05/kangyo-osaka2026/",
+    "pass": 1
+   },
+   {
+    "quote": "旋盤と複合機によるアルミ精密部品・光学系部品・医療系部品等の薄肉パイプの試作から量産まで、私たちにお任せ下さい",
+    "url": "https://moriiss.com/2026/11/05/kangyo-osaka2026/",
+    "pass": 1
+   },
+   {
+    "quote": "大阪でアルミ加工・光学系部品・医療系部品に強い会社",
+    "url": "https://moriiss.com/works/camshaft/",
+    "pass": 1
+   },
+   {
+    "quote": "旋盤と複合機によるアルミ精密部品・光学系部品・医療系部品等の薄肉パイプの試作から量産まで、私たちにお任せ下さい",
+    "url": "https://moriiss.com/works/camshaft/",
+    "pass": 1
+   },
+   {
+    "quote": "大阪でアルミ加工・光学系部品・医療系部品に強い会社",
+    "url": "https://moriiss.com/works/mirror-prism-frame/",
+    "pass": 1
+   },
+   {
+    "quote": "旋盤と複合機によるアルミ精密部品・光学系部品・医療系部品等の薄肉パイプの試作から量産まで、私たちにお任せ下さい",
+    "url": "https://moriiss.com/works/mirror-prism-frame/",
+    "pass": 1
+   },
+   {
+    "quote": "大阪でアルミ加工・光学系部品・医療系部品に強い会社",
+    "url": "https://moriiss.com/works/projector/",
+    "pass": 1
+   },
+   {
+    "quote": "旋盤と複合機によるアルミ精密部品・光学系部品・医療系部品等の薄肉パイプの試作から量産まで、私たちにお任せ下さい",
+    "url": "https://moriiss.com/works/projector/",
+    "pass": 1
+   },
+   {
+    "quote": "大阪でアルミ加工・光学系部品・医療系部品に強い会社",
+    "url": "https://moriiss.com/works/lens-barrel/",
+    "pass": 1
+   },
+   {
+    "quote": "旋盤と複合機によるアルミ精密部品・光学系部品・医療系部品等の薄肉パイプの試作から量産まで、私たちにお任せ下さい",
+    "url": "https://moriiss.com/works/lens-barrel/",
+    "pass": 1
+   },
+   {
+    "quote": "大阪でアルミ加工・光学系部品・医療系部品に強い会社です",
+    "url": "https://mono.ipros.com/company/detail/2112954/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、旋盤と複合機によるアルミ精密部品・光学系部品・医療系部品等の",
+    "url": "https://mono.ipros.com/company/detail/2112954/",
+    "pass": 3
+   },
+   {
+    "quote": "航空・宇宙、半導体、医療機器、液晶、電気・電子部品",
+    "url": "https://enmusubi.genbato.jp/contractor/companies/154",
+    "pass": 3
+   },
+   {
+    "quote": "大手光学機器メーカー / 原子力関連メーカー 航空機器関連メーカー / 機械・工具メーカー そのほか数十社",
+    "url": "https://enmusubi.genbato.jp/contractor/companies/154",
+    "pass": 3
+   },
+   {
+    "quote": "旋盤と複合機によるアルミ精密部品・光学系部品・医療系部品が",
+    "url": "https://enmusubi.genbato.jp/contractor/companies/154",
+    "pass": 3
+   },
+   {
+    "quote": "光学系・医療系部品の経験が豊富でアルミ精密部品から",
+    "url": "https://enmusubi.genbato.jp/contractor/companies/154",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "5軸加工対応CAD/CAM",
+    "url": "https://moriiss.com/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "あわせて、5軸加工に対応したCAD/CAMシステム「",
+    "url": "https://moriiss.com/2026/11/19/5axis-mu-4000v/",
+    "pass": 1
+   },
+   {
+    "quote": "CAD/CAMシステム「hyperMILL」で5軸の性能を引き出す",
+    "url": "https://moriiss.com/2026/11/19/5axis-mu-4000v/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、ドイツOPEN MIND Technologies社のCAD/CAMシステム「hyperMILL」を導入しました",
+    "url": "https://moriiss.com/2026/11/19/5axis-mu-4000v/",
+    "pass": 1
+   },
+   {
+    "quote": "■CAD/CAM MastercamX 3次元CAD/3次元加工",
+    "url": "https://enmusubi.genbato.jp/contractor/companies/154",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "今回のボールペンは、そうしたものづくりの現場で培った技術を、より身近な製品を通じて感じていただきたいという思いから製作したものです",
+    "url": "https://moriiss.com/2026/11/05/kangyo-osaka2026/",
+    "pass": 1
+   },
+   {
+    "quote": "なお、本製品については現在、意匠登録を出願中です",
+    "url": "https://moriiss.com/2026/11/05/kangyo-osaka2026/",
+    "pass": 1
+   },
+   {
+    "quote": "普段、弊社が手がける精密部品は、製品内部に組み込まれるものも多く、加工技術を直接ご覧いただく機会は限られています",
+    "url": "https://moriiss.com/2026/11/05/kangyo-osaka2026/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2112954/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/2112954/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "モリイ製作所 | 企業 情報 | イプロスものづくり — モリイ製作所 | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 機械要素・部品",
+    "url": "https://mono.ipros.com/company/detail/2112954/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - モリイ製作所 — 会社概要 - モリイ製作所 モリイ製作所 https://moriiss.com > about",
+    "url": "https://moriiss.com/about/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社モリイ製作所 本社 - 企業詳細 — 株式 会社モリイ製作所 本社 - 企業詳細 ゲンバトエンムスビ https://enmusubi.genbato.jp > contractor > companies",
+    "url": "https://enmusubi.genbato.jp/contractor/companies/154",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社モリイ製作所 （大阪府東大阪市）の企業 情報 — 株式 会社モリイ製作所 （大阪府東大阪市）の企業 情報 企業クリップ https://clip-corporation.com > ... > 企業詳細",
+    "url": "https://clip-corporation.com/company-matching/company-details/?corporate_number=9122001007342&industry_classification_middle_number=25&industry_classification_minor_number=259&industry_classification_sub_number=",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - モリイ製作所 — お問い合わせ - モリイ製作所 モリイ製作所 https://moriiss.com > contact",
+    "url": "https://moriiss.com/contact/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://moriiss.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://moriiss.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://moriiss.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://moriiss.com/facility/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://moriiss.com/facility/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://moriiss.com/works/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://moriiss.com/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://moriiss.com/wp/works/",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://moriiss.com/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://moriiss.com/2026/11/19/5axis-mu-4000v/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://moriiss.com/2026/11/05/kangyo-osaka2026/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://moriiss.com/works/camshaft/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://moriiss.com/works/mirror-prism-frame/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://moriiss.com/works/projector/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://moriiss.com/works/lens-barrel/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/1924/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2112954/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://enmusubi.genbato.jp/contractor/companies/154",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.morii-ss.jp/contact/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.morii-inc.co.jp/contact.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "モリイ製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mfg-hack.com/plastic/1924/",
+    "https://www.watanabe-mfg.co.jp/business/mold/",
+    "https://partners.solize.com/manufacturing/technology/rapid-mold",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://kyoeidesign.co.jp/lot-production/",
+    "https://pr.mono.ipros.com/matsui-ss/product/detail/2000575945/",
+    "https://www.kknaigai.co.jp/column/parts-prototypeproduction-smalllot/",
+    "https://morpha.co.jp/work/precision/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "モリイ製作所 会社概要 事業内容",
+   "results": [
+    "https://mono.ipros.com/company/detail/2112954/",
+    "https://moriiss.com/about/",
+    "https://enmusubi.genbato.jp/contractor/companies/154",
+    "https://clip-corporation.com/company-matching/company-details/?corporate_number=9122001007342&industry_classification_middle_number=25&industry_classification_minor_number=259&industry_classification_sub_number=",
+    "https://www.morii-ss.jp/news.html",
+    "https://doda.jp/DodaFront/View/Company/j_id__10048918561/",
+    "https://strange-brain.co.jp/works/morii-site/",
+    "https://jobtalk.jp/companies/5384656/answers",
+    "https://www.morii-inc.co.jp/profile.html",
+    "https://moriiss.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "モリイ製作所 お問い合わせ メール",
+   "results": [
+    "https://moriiss.com/contact/",
+    "https://www.morii-ss.jp/contact/recruit/",
+    "https://www.morii-inc.co.jp/contact.html",
+    "https://morii-jp.com/pages/contact",
+    "https://www.techplaza.city.higashiosaka.osaka.jp/contact/company/978",
+    "https://www.muranoume.com/contact.html",
+    "https://www.morii-group.co.jp/contact/",
+    "https://www.dmgmori.co.jp/support/service/",
+    "https://moriiss.com/about/",
+    "https://moriiss.com/thanks/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:note.com モリイ製作所",
+   "results": [
+    "https://note.com/akitenpo_ome/n/n4bd84e10853d?hl=en",
+    "https://note.com/teepei/n/n7c104b8ff69a",
+    "https://note.com/tag/%E9%A6%99%E5%8F%96",
+    "https://note.com/clipcorporation/n/n2cbddc784d34",
+    "https://note.com/jamm_/n/n3322cb852151",
+    "https://note.com/studie_morii/n/n948d061d435c",
+    "https://note.com/ably_product",
+    "https://note.com/studie_morii/n/n193f1e45f162",
+    "https://note.com/studie_morii/n/nde82f8c9174d",
+    "https://note.com/morito_official/n/ncbec67191ae8"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "site:x.com モリイ製作所",
+   "results": [
+    "https://x.com/YumaMORII/status/1962521154457092505",
+    "https://x.com/Morii_Ltd_",
+    "https://x.com/89ERS_Official/status/2112771461526294873",
+    "https://x.com/8AndAHalfTails",
+    "https://x.com/KGiEhdMLo3GOs39",
+    "https://x.com/440_yoyomaru_",
+    "https://x.com/_takino",
+    "https://x.com/HP99910",
+    "https://x.com/garygood_rich",
+    "https://jf.x.com/images/media-preview/2123971753341047193"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com モリイ製作所",
+   "results": [
+    "https://www.linkedin.com/in/hideyukimorii/",
+    "https://jp.linkedin.com/in/%EF%BC%88omi%EF%BC%89hideomi-morii-a414117a",
+    "https://jp.linkedin.com/in/toshiaki-tokunaga/ja",
+    "https://www.linkedin.com/pub/dir/Omi/+/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://www.linkedin.com/pub/dir/Saori/Mori",
+    "https://jp.linkedin.com/in/hiroharu-imaeda-261722125",
+    "https://www.linkedin.com/in/leo-yamada-083a311ba/ja",
+    "https://jp.linkedin.com/in/yuta-nakanishi-a1b6a097",
+    "https://jp.linkedin.com/in/%E6%B4%8B%E5%85%A8-%E6%A3%AE%E6%9C%A8-59559a111"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com モリイ製作所",
+   "results": [
+    "https://www.facebook.com/MORII1930/",
+    "https://www.facebook.com/MORII1930/posts/%E5%89%B5%E6%A5%AD100%E5%91%A8%E5%B9%B4%E3%81%AB%E5%90%91%E3%81%91%E3%81%A6vol1%EF%B8%8Fmorii-vision-100%EF%B8%8F%E6%B4%BB%E5%8B%95%E7%A7%81%E3%81%8C%E4%BC%9A%E7%A4%BE%E4%BB%A3%E8%A1%A8%E3%82%92%E5%8B%99%E3%82%81%E3%82%8B%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E6%A3%AE%E4%BA%95%E8%A3%BD%E4%BD%9C%E6%89%80-%E3%81%AF1930%E5%B9%B43%E6%9C%88%E3%81%AB%E7%A7%81%E3%81%AE%E7%A5%96%E7%88%B6-%E8%8B%B1%E4%B8%80-%E3%81%8C%E5%89%B5%E6%A5%AD%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%81%82/1002274808673417/",
+    "https://www.facebook.com/groups/makerslink/posts/26322559627380464/",
+    "https://www.facebook.com/MORII1930/photos/1002274725340092/",
+    "https://www.facebook.com/100009490036379/posts/%E5%8F%A4%E6%B0%91%E5%AE%B6%E3%82%AE%E3%83%A3%E3%83%A9%E3%83%AA%E3%83%BC%E9%87%8E%E7%94%B0%E3%81%AE%E5%AE%B6-%E5%AF%BA%E5%B4%8E%E7%BE%8E%E5%B9%B8%EF%BD%8B%EF%BD%82-live%E5%A4%A7%E5%A5%BD%E3%81%8D%E3%81%AA%E5%A0%B4%E6%89%80%E3%81%A7%E5%A4%A7%E5%A5%BD%E3%81%8D%E3%81%AA%E4%BA%BA%E9%81%94%E3%81%AB%E5%9B%B2%E3%81%BE%E3%82%8C%E3%81%A6%E3%81%AE%E6%99%82%E9%96%93%E6%A5%BD%E3%81%97%E3%81%99%E3%81%8E%E3%81%BE%E3%81%99%E3%82%88%E3%83%BC%E3%83%BC%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%97%E3%81%9F%E9%87%8E%E7%94%B0%E3%81%AE%E5%AE%B6%E3%81%AE%E6%A1%83%E6%B2%A2%E3%81%95%E3%82%93%E3%81%94%E5%A4%AB%E5%A6%BB%E3%81%AB%E3%81%AF%E3%81%93/4886236291702657/",
+    "https://www.facebook.com/nobuyuki.morii.7/",
+    "https://www.facebook.com/100078921276471/posts/programme-de-renforcement-des-comp%C3%A9tences-professionnelles-au-japon-pr%C3%A9sentation/842396755067693/",
+    "https://www.facebook.com/MORII1930/posts/%E6%9C%AC%E6%97%A5%E3%81%AF%E3%83%92%E3%83%88%E3%81%A5%E3%81%8F%E3%82%8A%E4%BA%8B%E6%A5%AD%E9%83%A8%E3%81%AE%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E3%81%A8%E3%81%93%E3%81%A1%E3%82%89%E3%81%AB%E5%8F%82%E5%8A%A0%E3%81%97%E3%81%BE%E3%81%99/1418099920424235/",
+    "https://www.facebook.com/100064038243465/posts/%E4%BB%8A%E5%B9%B4%E3%81%AE2%E6%9C%88%E9%A0%83%E3%81%AB%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%81%97%E3%81%9F%E6%A9%8B%E6%9C%AC%E5%A4%95%E7%B4%80%E5%A4%AB%E6%B0%8F%E3%81%8C%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3%E3%81%97%E3%81%9F%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3-%E6%A9%8B%E6%9C%AC%E5%A4%95%E7%B4%80%E5%A4%AB-%E5%AF%8C%E5%B1%B1-%E3%83%AC%E3%83%B3%E3%82%B8%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB-%E7%B1%B3%E6%BE%A4%E8%A3%BD%E4%BD%9C%E6%89%80/3171555639773089/",
+    "https://www.facebook.com/株式会社モリイ製作所-375693962285687/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "モリイ製作所 note 社長",
+   "results": [
+    "https://moriiss.com/about/",
+    "https://note.com/team_mirai_jp/archives",
+    "https://www.nikkan.co.jp/articles/view/00270834",
+    "https://www.morii-ss.jp/company.html",
+    "https://doda.jp/DodaFront/View/Company/j_id__10048918561/",
+    "https://enmusubi.genbato.jp/contractor/companies/154",
+    "https://strange-brain.co.jp/works/morii-site/",
+    "https://note.com/nifty_chives5720/n/nb9cfe1974ca6",
+    "http://www.e-morii.co.jp/aboutus.html",
+    "https://compalyze.co.jp/company/9122001007342"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "モリイ製作所 X 投稿",
+   "results": [
+    "https://moriiss.com/",
+    "https://www.facebook.com/MORII1930/",
+    "https://www.morii-ss.jp/",
+    "https://strange-brain.co.jp/works/morii-site/",
+    "https://a1-id.com/%E3%83%A2%E3%83%AA%E3%82%A4%E8%A3%BD%E4%BD%9C%E6%89%80/",
+    "https://www.morii-fk.com/",
+    "https://www.bic-akita.or.jp/guide/company/company_list/3384/",
+    "https://syukatsu-kaigi.jp/companies/73939/word_mouths",
+    "https://moriiss.com/about/",
+    "https://moriiss.com/newsblog/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式15頁／PDF・画像0件／外部7頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式15頁／PDF・画像0件／外部7頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式15頁／PDF・画像0件／外部7頁・検索9回）"
+ }
+}

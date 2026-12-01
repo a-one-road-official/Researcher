@@ -1,0 +1,792 @@
+{
+ "name": "DPGホールディングス",
+ "aliases": [],
+ "context": "埼玉県・資本金10000万円・東京都 ものづくり企業データベース",
+ "researched_at": "2026-12-01T17:30:54.602099+00:00",
+ "official_url": "https://www.nippake.com/",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役会長　田口　薫 代表取締役社長　湯本　雄一",
+    "url": "https://www.nippake.com/company/outline/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "〒340-0121\n埼玉県幸手市上吉羽2100-30 TEL. 0480-48-0680 FAX. 0480-48-0626",
+    "url": "https://www.nippake.com/company/outline/",
+    "pass": 1
+   }
+  ],
+  "資本金": [
+   {
+    "label": "資本金",
+    "value": "100百万円",
+    "url": "https://www.nippake.com/company/outline/",
+    "pass": 1
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "設立",
+    "value": "設立：1963(昭和38)年10月",
+    "url": "https://www.nippake.com/company/outline/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "137名（2024(令和6)年1月現在）",
+    "url": "https://www.nippake.com/company/outline/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "売上の柱（何で稼ぐか）": [
+   {
+    "quote": "高度な製造技術により、",
+    "url": "https://www.nippake.com/",
+    "pass": 1
+   },
+   {
+    "quote": "日本パッケージング株式会社は、プラスチックフィルム等の印刷・ラミネート等の加工販売する会社です",
+    "url": "https://www.nippake.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "特殊グラビア印刷、ラミネートの一貫生産体制と高度な製造技術により、多様化する流通業界の包装材料へのニーズに対応しています",
+    "url": "https://www.nippake.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "経営理念、会社概要、沿革を紹介しております",
+    "url": "https://www.nippake.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "日本パッケージング株式会社は、社会の一員として環境の保全が経営の基盤であることを認識し、このことを事業活動のすべてに徹底し、「地球環境を考慮した方法及び材料を用いた、製造・管理できる仕組み作り」の原則のもとに地球環境等に調和した技術・製品を提供し、もって社会の発展に貢献する",
+    "url": "https://www.nippake.com/company/concept/",
+    "pass": 1
+   },
+   {
+    "quote": "(2)製造プロセス等の改善を通じて産業廃棄物排出量の削減を図るとともに、適正な管理と再資源化を推進します",
+    "url": "https://www.nippake.com/company/concept/",
+    "pass": 1
+   },
+   {
+    "quote": "■セロファン、OPP、PET、ナイロン、各種プラスチックフィルム、クラフト紙、上質紙、アート紙、不織布のグラビア印刷および包装の企画・製造・販売",
+    "url": "https://mono.ipros.com/company/detail/2057901/",
+    "pass": 3
+   },
+   {
+    "quote": "製造業向け情報検索サイト イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2057901/",
+    "pass": 3
+   },
+   {
+    "quote": "製造業特化の用途別課題解決 | イプロスものづくり業界別専門サイト",
+    "url": "https://mono.ipros.com/company/detail/2057901/",
+    "pass": 3
+   },
+   {
+    "quote": "売上高100億円実現の目標と課題",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/00815-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "売上高100億円実現に向けた具体的措置",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/00815-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "※本宣言は企業自身がその責任において売上高１００億円を目指して、自社の取組を進める旨を宣言するものです",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/00815-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "2027年度にグループ全体の売上高100億円達成に向け、年",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/00815-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "当社グループはグラビア印刷を中心とした包装資材製造の分野で生産数量・機械台数・機械性能など国内トップレベルの生産体制を構築してまいりました",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/00815-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "これらの取り組みを組織再編と、外部パートナー（建設業者・人材機関・技術教育機関等）との連携によりグループ一体となって戦略的に推進し、売上高100億円を超",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/00815-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "当社代表取締役社長（当時）須田忠雄らが平成18年１月期において、売上高及び営業利益を過大計上したとの告発状が前橋地方検察庁に受理され捜査されていた事案について、当社は、平成22年11月５日付で調査委員会から調査報告書を受領した",
+    "url": "https://www.lexicom.jp/wp/knowledge/2011%E5%B9%B44%E6%9C%88%E5%BA%A6-%E5%A0%B1%E5%91%8A%E6%9B%B8/",
+    "pass": 3
+   },
+   {
+    "quote": "当社の連結子会社である丸善株式会社において、平成22年12月20日にサービス向上及び業務効率化を図ることを目的とし、学術情報ソリューション事業部における書籍販売・物流システムの新システムへの切り替えをしましたところ、新システムへのデータ移行の過程で不具合が生じ、販売・仕入サイクルの業務プロセスにおいて複数の障害が起きる事態となりました",
+    "url": "https://www.lexicom.jp/wp/knowledge/2011%E5%B9%B44%E6%9C%88%E5%BA%A6-%E5%A0%B1%E5%91%8A%E6%9B%B8/",
+    "pass": 3
+   }
+  ],
+  "客の産業（導入事例・取引先）": [
+   {
+    "quote": "軟包装衛生協議会認定工場 資格取得 62号",
+    "url": "https://www.nippake.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "軟包装衛生協議会認定工場 資格取得 24号",
+    "url": "https://www.nippake.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "軟包装衛生協議会正会員 認定工場登録 第62号",
+    "url": "https://www.nippake.com/company/outline/",
+    "pass": 1
+   },
+   {
+    "quote": "グリーンプリンティング認定工場 認定番号 H30045",
+    "url": "https://www.nippake.com/company/outline/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、軟包装材料用プラスチックフィルムの印刷・ラミネートの加工メーカーです",
+    "url": "https://www.nippake.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "グループ経営理念（SCCSに貢献する）のもと、顧客ニーズを最優先に",
+    "url": "https://www.nippake.com/company/concept/",
+    "pass": 1
+   },
+   {
+    "quote": "(1)地球温暖化防止の為に電気、ガス、燃料等の省エネルギー活動に取り組み二酸化炭素（ＣＯ２）の排出削減に努めます",
+    "url": "https://www.nippake.com/company/concept/",
+    "pass": 1
+   },
+   {
+    "quote": "埼玉工場紙用7色機新設（16号機）",
+    "url": "https://www.daipake.co.jp/corporate/history/",
+    "pass": 3
+   },
+   {
+    "quote": "埼玉工場2軸スリッター新設（3号機）",
+    "url": "https://www.daipake.co.jp/corporate/history/",
+    "pass": 3
+   },
+   {
+    "quote": "本社工場フィルム用10色機新設（15号機）",
+    "url": "https://www.daipake.co.jp/corporate/history/",
+    "pass": 3
+   },
+   {
+    "quote": "本社工場フィルム用10色機新設（14号機）",
+    "url": "https://www.daipake.co.jp/corporate/history/",
+    "pass": 3
+   },
+   {
+    "quote": "グリーンプリンティング工場に認定（本社工場・埼玉工場）",
+    "url": "https://www.daipake.co.jp/corporate/history/",
+    "pass": 3
+   },
+   {
+    "quote": "埼玉第2工場",
+    "url": "https://www.daipake.co.jp/corporate/history/",
+    "pass": 3
+   },
+   {
+    "quote": "埼玉第2工場竣工",
+    "url": "https://www.daipake.co.jp/corporate/history/",
+    "pass": 3
+   },
+   {
+    "quote": "（社）日本印刷産業連合会 環境優良工場を受賞",
+    "url": "https://www.daipake.co.jp/corporate/history/",
+    "pass": 3
+   },
+   {
+    "quote": "経済産業省商務情報政策局長賞を受賞（本社工場）",
+    "url": "https://www.daipake.co.jp/corporate/history/",
+    "pass": 3
+   },
+   {
+    "quote": "輪転箔押機2台設置（埼玉工場）",
+    "url": "https://www.daipake.co.jp/corporate/history/",
+    "pass": 3
+   },
+   {
+    "quote": "本社ビル竣工、本社工場を改築し、フィルム用7色機更新（11号機）",
+    "url": "https://www.daipake.co.jp/corporate/history/",
+    "pass": 3
+   },
+   {
+    "quote": "本社工場を改築し、フィルム用7色機更新（10号機）",
+    "url": "https://www.daipake.co.jp/corporate/history/",
+    "pass": 3
+   },
+   {
+    "quote": "埼玉工場を建設し、紙用5色機新設（8号機）、4号機を本社工場から移設",
+    "url": "https://www.daipake.co.jp/corporate/history/",
+    "pass": 3
+   },
+   {
+    "quote": "本社工場を改築し、フィルム用7色機新設（9号機）",
+    "url": "https://www.daipake.co.jp/corporate/history/",
+    "pass": 3
+   },
+   {
+    "quote": "軟包装衛生協議会認定工場第13号取得",
+    "url": "https://www.daipake.co.jp/corporate/history/",
+    "pass": 3
+   },
+   {
+    "quote": "本社第2工場建設",
+    "url": "https://www.daipake.co.jp/corporate/history/",
+    "pass": 3
+   },
+   {
+    "quote": "昭和40 年代後半の足立工場",
+    "url": "https://www.daipake.co.jp/corporate/history/",
+    "pass": 3
+   },
+   {
+    "quote": "大日本パックェージ株式会社 本社、本社工場、埼玉工場",
+    "url": "https://mono.ipros.com/company/detail/2057901/",
+    "pass": 3
+   },
+   {
+    "quote": "食品、医薬、医療、雑貨、電器、建装材、鮮度保持剤、工業用材料の加工などグラビア印刷の極めて高い汎用性により、あらゆる製品に対応してまいりました",
+    "url": "https://mono.ipros.com/company/detail/2057901/",
+    "pass": 3
+   },
+   {
+    "quote": "製造業向け情報検索サイト イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2057901/",
+    "pass": 3
+   },
+   {
+    "quote": "製造業特化の用途別課題解決 | イプロスものづくり業界別専門サイト",
+    "url": "https://mono.ipros.com/company/detail/2057901/",
+    "pass": 3
+   },
+   {
+    "quote": "グループ内事業会社2社、3工場保有",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/00815-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "・生産設備、物流拠点の不足",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/00815-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "・工場、設備の老朽化が進行",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/00815-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "・建設、不動産業者と連携強化",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/00815-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "こうした需要を確実に取り込むため、①日本パッケージング㈱の敷地内に倉庫を増設、②大日本パックェージ㈱埼玉工場隣接地に新物流倉庫の建設を計画",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/00815-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "の集約と工場内物流の効率化、在庫保管力強化を通じて生産性と対応力を高めます",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/00815-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "これらの取り組みを組織再編と、外部パートナー（建設業者・人材機関・技術教育機関等）との連携によりグループ一体となって戦略的に推進し、売上高100億円を超",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/00815-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "事業年度末日までに是正されなかった理由は、少人数かつ業務多忙の中、会計基準等に係る教育及び会計実務等の適切な分担が十分に行えないまま、決算・財務報告プロセスに関する内部統制の運用が実行されたこと、また、決算・財務報告プロセスにおいて十分な検証・承認手続きを実施するための人材を事業年度末日までに補充することができなかったことから、上記不備が事業年度末日以降に実施された監査の過程で識別されたためである",
+    "url": "https://www.lexicom.jp/wp/knowledge/2011%E5%B9%B44%E6%9C%88%E5%BA%A6-%E5%A0%B1%E5%91%8A%E6%9B%B8/",
+    "pass": 3
+   },
+   {
+    "quote": "一方、財務報告に係る内部統制の整備及び運用の重要性は認識しており、決算・財務報告プロセスの見直し、あるいは人材育成のための教育計画及び経理部門への人員配置の充実等の環境を整備し、外部専門家等の活用も含め、相互チェック体制の強化を図ることにより、翌事業年度においては、適切な内部統制を整備・運用する方針である",
+    "url": "https://www.lexicom.jp/wp/knowledge/2011%E5%B9%B44%E6%9C%88%E5%BA%A6-%E5%A0%B1%E5%91%8A%E6%9B%B8/",
+    "pass": 3
+   },
+   {
+    "quote": "また、調査報告書において、指摘のあった平成18年１月期に行われた不動産取引について、関連当事者との取引に該当する事実が判明したため、平成22年11月11日付で第28期及び第29期有価証券報告書の訂正報告書を提出した",
+    "url": "https://www.lexicom.jp/wp/knowledge/2011%E5%B9%B44%E6%9C%88%E5%BA%A6-%E5%A0%B1%E5%91%8A%E6%9B%B8/",
+    "pass": 3
+   },
+   {
+    "quote": "当該過年度の有価証券報告書の訂正は、当該不動産取引が行われた時点において、全社的な内部統制が有効に機能していなかったことに起因するが、取締役会・監査役会の人員の交代等によって、既に統制環境の改善が図られており、全社的な内部統制は有効であると判断した",
+    "url": "https://www.lexicom.jp/wp/knowledge/2011%E5%B9%B44%E6%9C%88%E5%BA%A6-%E5%A0%B1%E5%91%8A%E6%9B%B8/",
+    "pass": 3
+   },
+   {
+    "quote": "当社の連結子会社である丸善株式会社において、平成22年12月20日にサービス向上及び業務効率化を図ることを目的とし、学術情報ソリューション事業部における書籍販売・物流システムの新システムへの切り替えをしましたところ、新システムへのデータ移行の過程で不具合が生じ、販売・仕入サイクルの業務プロセスにおいて複数の障害が起きる事態となりました",
+    "url": "https://www.lexicom.jp/wp/knowledge/2011%E5%B9%B44%E6%9C%88%E5%BA%A6-%E5%A0%B1%E5%91%8A%E6%9B%B8/",
+    "pass": 3
+   },
+   {
+    "quote": "(2) 継続企業の前提に関する事項及び重要な後発事象に記載した事項について、会社法に基づく当事業年度の会計監査において、経営者により具体的な対策が示されず独立監査人による意見表明がされなかったこと、及び金融商品取引法の定める提出期限たる平成23年3月31日までに有価証券報告書及び内部統制報告書を提出できず遅延したことにより、財務報告の信頼性に質的に重要な影響を与えており、全社的な内部統制の整備及び運用が不十分となっています",
+    "url": "https://www.lexicom.jp/wp/knowledge/2011%E5%B9%B44%E6%9C%88%E5%BA%A6-%E5%A0%B1%E5%91%8A%E6%9B%B8/",
+    "pass": 3
+   }
+  ],
+  "表彰・認定の記録": [
+   {
+    "quote": "軟包装衛生協議会認定工場 資格取得 62号",
+    "url": "https://www.nippake.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "軟包装衛生協議会認定工場 資格取得 24号",
+    "url": "https://www.nippake.com/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "軟包装衛生協議会正会員 認定工場登録 第62号",
+    "url": "https://www.nippake.com/company/outline/",
+    "pass": 1
+   },
+   {
+    "quote": "グリーンプリンティング認定工場 認定番号 H30045",
+    "url": "https://www.nippake.com/company/outline/",
+    "pass": 1
+   },
+   {
+    "quote": "グリーンプリンティング工場に認定（本社工場・埼玉工場）",
+    "url": "https://www.daipake.co.jp/corporate/history/",
+    "pass": 3
+   },
+   {
+    "quote": "（社）日本印刷産業連合会 環境優良工場を受賞",
+    "url": "https://www.daipake.co.jp/corporate/history/",
+    "pass": 3
+   },
+   {
+    "quote": "経済産業省商務情報政策局長賞を受賞（本社工場）",
+    "url": "https://www.daipake.co.jp/corporate/history/",
+    "pass": 3
+   },
+   {
+    "quote": "軟包装衛生協議会認定工場第13号取得",
+    "url": "https://www.daipake.co.jp/corporate/history/",
+    "pass": 3
+   }
+  ],
+  "資本金・株主": [
+   {
+    "quote": "資本金を9,400万円に増資",
+    "url": "https://www.daipake.co.jp/corporate/history/",
+    "pass": 3
+   },
+   {
+    "quote": "資本金1,800万円に増資",
+    "url": "https://www.daipake.co.jp/corporate/history/",
+    "pass": 3
+   },
+   {
+    "quote": "当社の連結子会社である丸善株式会社において、平成22年12月20日にサービス向上及び業務効率化を図ることを目的とし、学術情報ソリューション事業部における書籍販売・物流システムの新システムへの切り替えをしましたところ、新システムへのデータ移行の過程で不具合が生じ、販売・仕入サイクルの業務プロセスにおいて複数の障害が起きる事態となりました",
+    "url": "https://www.lexicom.jp/wp/knowledge/2011%E5%B9%B44%E6%9C%88%E5%BA%A6-%E5%A0%B1%E5%91%8A%E6%9B%B8/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、当社の連結子会社である株式会社SPARKSの会計処理に関する修正の可能性が疑われたため、平成23年３月11日に外部の有識者から構成される第三者調査委員会を設置し、調査を委嘱した結果、第12期（平成21年12月期）期末決算、第13期（平成22年12月期）各四半期決算において、不適切な会計処理を起因として、決算訂正を行いました",
+    "url": "https://www.lexicom.jp/wp/knowledge/2011%E5%B9%B44%E6%9C%88%E5%BA%A6-%E5%A0%B1%E5%91%8A%E6%9B%B8/",
+    "pass": 3
+   },
+   {
+    "quote": "不適切な会計処理の概要は、当社の連結子会社である株式会社SPARKSが平成20年９月24日付、株式会社SPARKSと株式会社トラストゲートの事業譲渡契約に係る営業権（のれん）の計上及び平成21年９月23日付、株式会社SPARKSの株主総会決議による増資に係る資本金及び資本準備金の計上に不適切な会計処理が行われていたものであります",
+    "url": "https://www.lexicom.jp/wp/knowledge/2011%E5%B9%B44%E6%9C%88%E5%BA%A6-%E5%A0%B1%E5%91%8A%E6%9B%B8/",
+    "pass": 3
+   },
+   {
+    "quote": "この様な不適切な会計処理は、連結子会社である株式会社SPARKSが当社の連結子会社となる以前の会計処理に起因するものでありますが、株式交換後、当該不適切な会計処理を発見できなかったのは当社グループの経営管理体制（全社的な内部統制）が不全であったことによるものです",
+    "url": "https://www.lexicom.jp/wp/knowledge/2011%E5%B9%B44%E6%9C%88%E5%BA%A6-%E5%A0%B1%E5%91%8A%E6%9B%B8/",
+    "pass": 3
+   },
+   {
+    "quote": "(1) 重要な資産売却及び資金調達にあたり、経営者により当社社内規定等によらない手続きが行われており、全社的内部統制に重要な欠陥があると判断いたしました",
+    "url": "https://www.lexicom.jp/wp/knowledge/2011%E5%B9%B44%E6%9C%88%E5%BA%A6-%E5%A0%B1%E5%91%8A%E6%9B%B8/",
+    "pass": 3
+   },
+   {
+    "quote": "これらが事業年度末までに是正されなかった理由は、取締役の職務執行については取締役会の監督機能の強化等により是正されると判断し、新たに社外取締役を選任することとしたためであり、平成23年3月30日開催の定時株主総会にて社外取締役を選任することとしたためであります",
+    "url": "https://www.lexicom.jp/wp/knowledge/2011%E5%B9%B44%E6%9C%88%E5%BA%A6-%E5%A0%B1%E5%91%8A%E6%9B%B8/",
+    "pass": 3
+   }
+  ],
+  "客は誰か": [
+   {
+    "quote": "BtoB向け | 目的・用途起点で課題解決を支援 | イプロス業界別専門サイト",
+    "url": "https://mono.ipros.com/company/detail/2057901/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "DPGホールディングス 株式 会社設立 のお知らせ — DPGホールディングス 株式 会社設立 のお知らせ 日本パッケージング株式会社 https://www.nippake.com > news > information",
+    "url": "https://www.nippake.com/news/information/110/",
+    "pass": 3
+   },
+   {
+    "quote": "DPGホールディングス 株式 会社 （印刷業） — DPGホールディングス 株式 会社 （印刷業） １００億企業成長ポータル PDF https://growth-100-oku.smrj.go.jp > companies > pdf",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/00815-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "DPGホールディングス 株式会社（印刷業） — DPGホールディングス 株式会社（印刷業） １００億企業成長ポータル PDF https://growth-100-oku.smrj.go.jp > companies > pdf",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/00815-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "DPGホールディングス 株式会社設立のお知らせ — DPGホールディングス 株式会社設立のお知らせ 日本パッケージング株式会社 https://www.nippake.com > news > information",
+    "url": "https://www.nippake.com/news/information/110/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 DPGホールディングス に係る有価証券報告書等の ... — 株式会社 DPGホールディングス に係る有価証券報告書等の ... 金融庁 https://www.fsa.go.jp > sesc > news",
+    "url": "https://www.fsa.go.jp/sesc/news/c_2011/2011/20110527-1.html",
+    "pass": 3
+   },
+   {
+    "quote": "DPGホールディングス (3781) - 新規上場（IPO） - みんかぶ — DPGホールディングス (3781) - 新規上場（IPO） - みんかぶ みんかぶ https://minkabu.jp > stock > ipo",
+    "url": "https://minkabu.jp/stock/3781/ipo",
+    "pass": 3
+   },
+   {
+    "quote": "DPGホールディングス - Wikipedia — DPGホールディングス - Wikipedia Wikipedia https://ja.wikipedia.org > wiki > DPGホールディングス",
+    "url": "https://ja.wikipedia.org/wiki/DPG%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
+    "pass": 3
+   },
+   {
+    "quote": "DPGホールディングス の子会社の営業権・増資・長期未収 ... — DPGホールディングス の子会社の営業権・増資・長期未収 ... NaLaLys https://research.nalalys.com > 案件一覧",
+    "url": "https://research.nalalys.com/cases/2011-03-dpg",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "以下の期間を休業とさせていただきます。 2026年12月25日 ... 以下の期間を休業とさせていただきます。 2026年12月25日 ... Facebook https://www.facebook.com > posts > dpgホールディングス...",
+    "url": "https://www.facebook.com/DaRiBenpakkuejiZhuShiHuiShe/posts/dpg%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97-%E5%B9%B4%E6%9C%AB%E5%B9%B4%E5%A7%8B%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E6%8B%9D%E5%95%93-%E6%99%82%E4%B8%8B%E3%81%BE%E3%81%99%E3%81%BE%E3%81%99%E3%81%94%E6%B8%85%E7%A5%A5%E3%81%AE%E3%81%93%E3%81%A8%E3%81%A8%E3%81%8A%E6%85%B6%E3%81%B3%E7%94%B3%E3%81%97%E4%B8%8A%E3%81%92%E3%81%BE%E3%81%99%E5%B9%B3%E7%B4%A0%E3%81%AF%E6%A0%BC%E5%88%A5%E3%81%AE%E3%81%8A%E5%BC%95%E3%81%8D%E7%AB%8B%E3%81%A6%E3%82%92%E8%B3%9C%E3%82%8A%E5%8E%9A%E3%81%8F%E5%BE%A1%E7%A4%BC%E7%94%B3%E3%81%97%E4%B8%8A%E3%81%92%E3%81%BE%E3%81%99%E8%AA%A0%E3%81%AB%E5%8B%9D%E6%89%8B%E3%81%AA%E3%81%8C/1777104321082339/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.nippake.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nippake.com/company/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nippake.com/company/outline/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nippake.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nippake.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nippake.com/company/concept/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.nippake.com/company/img/btn02.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.nippake.com/img/corporate_btn02.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.daipake.co.jp/corporate/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2057901/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/00815-00.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2057901/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://minkabu.jp/stock/3781/ipo",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.lexicom.jp/wp/knowledge/2011%E5%B9%B44%E6%9C%88%E5%BA%A6-%E5%A0%B1%E5%91%8A%E6%9B%B8/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000036.000094264.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnp.co.jp/biz/case/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/00815-00.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/00815-00.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2057901/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/DaRiBenpakkuejiZhuShiHuiShe/posts/dpg%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97-%E5%B9%B4%E6%9C%AB%E5%B9%B4%E5%A7%8B%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E6%8B%9D%E5%95%93-%E6%99%82%E4%B8%8B%E3%81%BE%E3%81%99%E3%81%BE%E3%81%99%E3%81%94%E6%B8%85%E7%A5%A5%E3%81%AE%E3%81%93%E3%81%A8%E3%81%A8%E3%81%8A%E6%85%B6%E3%81%B3%E7%94%B3%E3%81%97%E4%B8%8A%E3%81%92%E3%81%BE%E3%81%99%E5%B9%B3%E7%B4%A0%E3%81%AF%E6%A0%BC%E5%88%A5%E3%81%AE%E3%81%8A%E5%BC%95%E3%81%8D%E7%AB%8B%E3%81%A6%E3%82%92%E8%B3%9C%E3%82%8A%E5%8E%9A%E3%81%8F%E5%BE%A1%E7%A4%BC%E7%94%B3%E3%81%97%E4%B8%8A%E3%81%92%E3%81%BE%E3%81%99%E8%AA%A0%E3%81%AB%E5%8B%9D%E6%89%8B%E3%81%AA%E3%81%8C/1777104321082339/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "DPGホールディングス 会社概要 資本金 設立",
+   "results": [
+    "https://www.daipake.co.jp/corporate/history/",
+    "https://www.nippake.com/news/information/110/",
+    "https://mono.ipros.com/company/detail/2057901/",
+    "https://growth-100-oku.smrj.go.jp/companies/pdf/00815-00.pdf",
+    "https://www.dnp.co.jp/corporate/overview/index.html",
+    "https://cnavi.g-search.or.jp/detail/2030001164748.html",
+    "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=2030001164748",
+    "https://prtimes.com/finance/6011001091526",
+    "https://www.weblio.jp/content/DPG%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "DPGホールディングス 事業内容 売上",
+   "results": [
+    "https://growth-100-oku.smrj.go.jp/companies/pdf/00815-00.pdf",
+    "https://www.nippake.com/news/information/110/",
+    "https://mono.ipros.com/company/detail/2057901/",
+    "https://www.daipake.co.jp/corporate/history/",
+    "https://www.fsa.go.jp/sesc/news/c_2011/2011/20110527-1.html",
+    "https://metoree.com/companies/40562/",
+    "https://research.nalalys.com/cases/2011-03-dpg",
+    "https://minkabu.jp/stock/3781/ipo",
+    "https://ja.wikipedia.org/wiki/DPG%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "DPGホールディングス 資金調達 株主",
+   "results": [
+    "https://minkabu.jp/stock/3781/ipo",
+    "https://www.lexicom.jp/wp/knowledge/2011%E5%B9%B44%E6%9C%88%E5%BA%A6-%E5%A0%B1%E5%91%8A%E6%9B%B8/",
+    "https://prtimes.jp/main/html/rd/p/000000036.000094264.html",
+    "https://www.daipake.co.jp/corporate/history/",
+    "https://ja.wikipedia.org/wiki/DPG%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
+    "https://www.capitalgroup.com/content/eacg/jp/ja/intermediaries/home/fund-information/gef-d",
+    "https://alt-data.peragaru.net/reports/myde5x_qq",
+    "https://www.jip.co.jp/report/upfiles/pdf/pdf_00027.pdf",
+    "https://www.kadoya.com/ir/system/wp-content/uploads/2026/11/69e951f5a858ddfced9b05429603a26d-1.pdf"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "DPGホールディングス 導入事例",
+   "results": [
+    "https://www.dnp.co.jp/biz/case/index.html",
+    "https://growth-100-oku.smrj.go.jp/companies/pdf/00815-00.pdf",
+    "https://www.nippake.com/news/information/110/",
+    "https://iwasemi.com/case",
+    "https://www.dtc.co.jp/case",
+    "https://www.ntt.com/business/case-studies.html",
+    "https://www.daiko-xtech.co.jp/case/",
+    "https://www.dmps.co.jp/case/",
+    "https://dxport.jp/cases/authlete-00d7774219/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "DPGホールディングス 主要取引先",
+   "results": [
+    "https://www.nippake.com/news/information/110/",
+    "https://growth-100-oku.smrj.go.jp/companies/pdf/00815-00.pdf",
+    "https://mono.ipros.com/company/detail/2057901/",
+    "https://www.daipake.co.jp/corporate/history/",
+    "https://research.nalalys.com/cases/2011-03-dpg",
+    "https://metoree.com/companies/40562/",
+    "https://minkabu.jp/stock/3781/ipo",
+    "https://ja.wikipedia.org/wiki/DPG%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
+    "https://lawplayer.com/jp/company/8010005031379"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com DPGホールディングス",
+   "results": [
+    "https://note.com/li_fe_igaku/n/n871a48d488e7",
+    "https://note.com/clipcorporation/n/n1cddbf8f4dbe",
+    "https://note.com/light_coot554/n/n5894ebe3a9ca"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 3
+  },
+  {
+   "query": "site:x.com DPGホールディングス",
+   "results": [
+    "https://x.com/dadyminds/status/2125643221594485139",
+    "https://x.com/hugo2022v/status/1674651904243302400",
+    "https://x.com/DarrenWelchFCDO",
+    "https://x.com/GlobalDPISummit",
+    "https://x.com/RajNambisan",
+    "https://x.com/JoasNeemwatya",
+    "https://x.com/Wiels_J"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com DPGホールディングス",
+   "results": [
+    "https://uk.linkedin.com/company/dpg-group",
+    "https://www.linkedin.com/company/dpg-investments",
+    "https://fi.linkedin.com/company/dpg-group?trk=public_profile_experience-item_profile-section-card_image-click",
+    "https://lk.linkedin.com/company/david-pieris-group-of-companies",
+    "https://www.linkedin.com/company/dynamic-protection-group",
+    "https://ng.linkedin.com/company/dpg-group-of-companies-limited",
+    "https://www.linkedin.com/company/david-pieris-group",
+    "https://uk.linkedin.com/in/peterborner",
+    "https://www.linkedin.com/in/jerome-joe-joseph-13a78b13"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com DPGホールディングス",
+   "results": [
+    "https://www.facebook.com/DaRiBenpakkuejiZhuShiHuiShe/posts/dpg%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97-%E5%B9%B4%E6%9C%AB%E5%B9%B4%E5%A7%8B%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E6%8B%9D%E5%95%93-%E6%99%82%E4%B8%8B%E3%81%BE%E3%81%99%E3%81%BE%E3%81%99%E3%81%94%E6%B8%85%E7%A5%A5%E3%81%AE%E3%81%93%E3%81%A8%E3%81%A8%E3%81%8A%E6%85%B6%E3%81%B3%E7%94%B3%E3%81%97%E4%B8%8A%E3%81%92%E3%81%BE%E3%81%99%E5%B9%B3%E7%B4%A0%E3%81%AF%E6%A0%BC%E5%88%A5%E3%81%AE%E3%81%8A%E5%BC%95%E3%81%8D%E7%AB%8B%E3%81%A6%E3%82%92%E8%B3%9C%E3%82%8A%E5%8E%9A%E3%81%8F%E5%BE%A1%E7%A4%BC%E7%94%B3%E3%81%97%E4%B8%8A%E3%81%92%E3%81%BE%E3%81%99%E8%AA%A0%E3%81%AB%E5%8B%9D%E6%89%8B%E3%81%AA%E3%81%8C/1777104321082339/",
+    "https://www.facebook.com/DaRiBenpakkuejiZhuShiHuiShe/",
+    "https://www.facebook.com/DaRiBenpakkuejiZhuShiHuiShe/posts/%E3%81%93%E3%81%AE%E5%BA%A6%E5%A4%A7%E6%97%A5%E6%9C%AC%E3%83%91%E3%83%83%E3%82%AF%E3%82%A7%E3%83%BC%E3%82%B8%E3%81%AE%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E3%81%AB%E3%82%AA%E3%83%95%E3%82%A3%E3%82%B7%E3%83%A3%E3%83%AB%E3%83%96%E3%83%AD%E3%82%B0%E3%82%92%E4%BD%9C%E6%88%90%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-%E9%81%8E%E5%8E%BB%E3%81%AE%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E5%90%AB%E3%82%81%E6%9B%B4%E6%96%B0%E3%81%97%E3%81%A6%E8%A1%8C%E3%81%8D%E3%81%BE%E3%81%99%E3%81%AE%E3%81%A7%E5%AE%9C%E3%81%97%E3%81%8F%E3%81%8A%E9%A1%98%E3%81%84%E7%94%B3%E3%81%97%E4%B8%8A%E3%81%92%E3%81%BE%E3%81%99/4184469768243234/",
+    "https://www.facebook.com/DPGConstruction/",
+    "https://www.facebook.com/davidpierisgroup/posts/dpg-wins-mercantile-hockey-sevens-2025-the-david-pieris-group-hockey-team-emerge/1370117361572291/",
+    "https://www.facebook.com/100065670302014/videos/thanks-to-kumul-petroleum-and-dpg-for-making-this-trip-a-memorable-one/1684022359040716/",
+    "https://www.facebook.com/DaRiBenpakkuejiZhuShiHuiShe/photos/492875670736014/",
+    "https://www.facebook.com/100065670302014/posts/thanks-kumul-petroleum-and-dpg-/845638780968458/",
+    "https://www.facebook.com/MoFEthiopia/posts/development-partners-group-dpg-heads-of-agency-hoa-meeting-tuesday-28th-septembe/4338509296224910/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "DPGホールディングス note 社長",
+   "results": [
+    "https://note.com/giftholdings_eg/m/mfc892dd71de2/hashtag/%E7%B5%8C%E5%96%B6%E8%80%85%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC",
+    "https://note.com/giftholdings_ji",
+    "https://www.ga-tech.co.jp/news/t5sp95e9nmw0wj9/",
+    "https://diamond.jp/articles/-/388572",
+    "https://note.jp/n/n51b6ea4b0bd6",
+    "https://biz.note.com/followings",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://www.instagram.com/p/DQq0taMEywh/",
+    "https://www.daipake.co.jp/corporate/history/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "DPGホールディングス X 投稿",
+   "results": [
+    "https://x.com/P5X_Official_JP/photo",
+    "https://minkabu.jp/stock/3781",
+    "https://ja.wikipedia.org/wiki/DPG%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
+    "https://www.youtube.com/watch?v=u2EnenYkekA",
+    "https://www.dnp.co.jp/corporate/pr/social-media/index.html",
+    "https://metoree.com/companies/40562/",
+    "https://x.com/DEJAPAN_Global/status/2000234326668009827",
+    "https://prtimes.com/finance/6011001091526",
+    "https://www.yomiuri.co.jp/economy/20240427-OYT1T50117/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式6頁／PDF・画像2件／外部12頁・検索11回）",
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像2件／外部12頁・検索11回）",
+  "株主": "記載なし（3回確認済み：公式6頁／PDF・画像2件／外部12頁・検索11回）",
+  "主要取引先": "記載なし（3回確認済み：公式6頁／PDF・画像2件／外部12頁・検索11回）"
+ }
+}

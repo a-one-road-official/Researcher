@@ -1,0 +1,535 @@
+{
+ "name": "小林精工株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T17:48:33.297646+00:00",
+ "official_url": "http://kobayashiseikou.web.fc2.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "試作・金型製作・量産加工までをトータルにサポートする、開発・提案型企業です",
+    "url": "https://www.kobayashiseikou.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "多様化するニーズに先進的な技術で応え、小ロット、多品種生産にも対応します",
+    "url": "https://www.kobayashi-seiko.co.jp/products/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "商品開発設計から試作・金型・量産加工までをトータルにサポートする、",
+    "url": "https://mono.ipros.com/company/detail/2066612/category/",
+    "pass": 3
+   },
+   {
+    "quote": "試作、開発、その他（二次加工等）",
+    "url": "https://www.kobayashiseikou.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "試作、開発、2次加工",
+    "url": "https://www.kobayashiseikou.jp/business",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "大阪府大東市の小林精工株式会社 | プレス金型製作・加工",
+    "url": "https://www.kobayashiseikou.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作・金型製作・量産加工までをトータルにサポートする、開発・提案型企業です",
+    "url": "https://www.kobayashiseikou.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "好適生産の為、金型・治工具設計・工程設計・品質管理・物流に至るまで、",
+    "url": "https://mono.ipros.com/company/detail/2066612/category/",
+    "pass": 3
+   },
+   {
+    "quote": "商品開発設計から試作・金型・量産加工までをトータルにサポートする、",
+    "url": "https://mono.ipros.com/company/detail/2066612/category/",
+    "pass": 3
+   },
+   {
+    "quote": "また、金型、治工具設計・工程設計・品質管理・物流にいたるまでの",
+    "url": "https://mono.ipros.com/company/detail/2066612/category/",
+    "pass": 3
+   },
+   {
+    "quote": "モットーとする精密金型、精密部品加工に挑戦し続ける企業です",
+    "url": "https://www.kobayashiseikou.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "1955年 1月 小林金型製作所 設立 金型製作開始",
+    "url": "https://www.kobayashiseikou.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "​事業内容：金型製作、金属プレス加工",
+    "url": "https://www.shigakoba.co.jp/blank-5",
+    "pass": 3
+   },
+   {
+    "quote": "昭和 ３０年 小林金型製作所として金型の製作を開始",
+    "url": "https://www.shigakoba.co.jp/blank-5",
+    "pass": 3
+   },
+   {
+    "quote": "８年 医療用具製造許可取得",
+    "url": "https://www.shigakoba.co.jp/blank-5",
+    "pass": 3
+   },
+   {
+    "quote": "１９年 医療機器製造販売業・製造業許可取得",
+    "url": "https://www.shigakoba.co.jp/blank-5",
+    "pass": 3
+   },
+   {
+    "quote": "最適な生産のための金型、治工具、工程設計、品質管理、物流にいたるまで、その製品に適した、一貫生産体制を確立しています",
+    "url": "https://www.kobayashiseikou.jp/business",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "小林精工の製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2066612/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(2)",
+    "url": "https://mono.ipros.com/company/detail/2066612/category/",
+    "pass": 3
+   },
+   {
+    "quote": "【液晶・車載・建築関連製品事例集】精密プレス加工の一貫生産体制",
+    "url": "https://mono.ipros.com/company/detail/2066612/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品の企画構想段階から納品までお客様に合わせたサービスを提供します",
+    "url": "https://mono.ipros.com/company/detail/2066612/category/",
+    "pass": 3
+   },
+   {
+    "quote": "個々の製品に合わせた一貫生産体制を確立しています",
+    "url": "https://mono.ipros.com/company/detail/2066612/category/",
+    "pass": 3
+   },
+   {
+    "quote": "弊社のサービスで成形された液晶・車載・建築関連製品事例集です",
+    "url": "https://mono.ipros.com/company/detail/2066612/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品の企画構想段階から積極的にお手伝いいたします！",
+    "url": "https://mono.ipros.com/company/detail/2066612/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品の企画構想段階から積極的にお手伝いいたします",
+    "url": "https://mono.ipros.com/company/detail/2066612/category/",
+    "pass": 3
+   },
+   {
+    "quote": "小林精工株式会社は、製品の企画構想段階から積極的にお手伝いします",
+    "url": "https://www.kobayashiseikou.jp/business",
+    "pass": 3
+   },
+   {
+    "quote": "最適な生産のための金型、治工具、工程設計、品質管理、物流にいたるまで、その製品に適した、一貫生産体制を確立しています",
+    "url": "https://www.kobayashiseikou.jp/business",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社小林精工>お問い合わせ>製品・技術情報",
+    "url": "https://www.kobayashi-seiko.co.jp/support/sup_sales.html",
+    "pass": 3
+   },
+   {
+    "quote": "●企業理念： 顧客の要求と期待に応える製品とサービスを提供し、社会に貢献する",
+    "url": "https://note.com/honmotoei/n/n2d41165c632b",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "有限会社小林精工>製品情報 - kobayashi-seiko.co.jp — 多様化するニーズに先進的な技術で応え、小ロット、多品種生産にも対応します。",
+    "url": "https://www.kobayashi-seiko.co.jp/products/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "小林精工の製品・サービス一覧｜イプロスものづくり — Mar 2, 2018 · 小林精工 の製品・サービス一覧です。 精密プレス加工の未来を創造する 小林精工株式会社は、精密金属プレス部品・複合成型加工部品などの 商品開発設計から試作・金型・量産加工までをトータルにサポートする、 開発・提案型企業です。",
+    "url": "https://mono.ipros.com/company/detail/2066612/category/",
+    "pass": 3
+   },
+   {
+    "quote": "大阪府大東市の小林精工株式会社 | プレス金型製作・加工 — お客様のニーズにお応えすべく技術、品質、スピードを高め、ご満足いただける会社づくり、ものづくりを目指しております。 試作から、量産までトータルサポートいたします。 お困り事がございましたら是非一度、お問い合わせください。",
+    "url": "https://www.kobayashiseikou.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "製品紹介 | 滋賀小林精工｜設計、成形、組立 — 製品紹介 成形品 単色成形品 成形部品① 電子機器部品用 成形部品② 歯科材料用の容器類 成形部品③ 電動工具用クリアカバー 成形部品④ 理容機器用の櫛アタッチメント 成形品 2色成形品 2色成形部品① シェーバー等の外観部品 樹脂とエラストマーの2色 ...",
+    "url": "https://www.shigakoba.co.jp/blank-2",
+    "pass": 3
+   },
+   {
+    "quote": "会社情報 | 小林精工株式会社 — 概要 会社名 小林精工株式会社 所在地 〒574-0051 大阪府大東市新田境町8番7号 電話 072-871-4551 FAX 072-871-4555 資本金 9,000万円 代表取締役 小林洋介 従業員数 49名 事業内容 精密金型設計製作 精密板金プレス加工",
+    "url": "https://www.kobayashiseikou.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "滋賀小林精工 | 会社概要｜設計、成形、組立 — 会社概要 所在地：〒574-0051 大阪府大東市新田境町8番7号 TEL 072-871-4551 FAX 072-871-4555 事業内容：金型製作、金属プレス加工",
+    "url": "https://www.shigakoba.co.jp/blank-5",
+    "pass": 3
+   },
+   {
+    "quote": "事業案内 | 大阪 | 小林精工株式会社 — 。 また、グループ会社である滋賀小林精工株式会社では、設計開発、成型加工 組み立てまで行なう事ができ、さらに幅広いニーズに対応可能です。 金型製造課 精密プレス金型の設計・製作 部品製造課",
+    "url": "https://www.kobayashiseikou.jp/business",
+    "pass": 3
+   },
+   {
+    "quote": "滋賀小林精工株式会社｜設計、成形、組立｜滋賀県｜会社案内ホーム — 滋賀小林精工株式会社は、設計・開発から、成形加工、ブロック組立、完成品組立、梱包、出荷まで、自社開発の生産管理システムを用い、一貫生産体制で、Q・C・Dを管理し、トータルでサポートします。",
+    "url": "https://www.shigakoba.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 | 株式会社小林精機有限会社小林精工>会社情報>会社概要会社概要 - コバヤシ精工株式会社 電子部品の成形加工 — その結晶として、お客様から「信頼」を得ることができるのです。 総合力であるこの「新5S」を心に、小林精機は新たな一歩を踏み出し、前進し続けていきます。 株式会社 小林精機 代表取締役会長 小林清之 有限会社小林精工の会社概要ページ。企業情報や事業内容を掲載しています。 会社概要のご案内 コバヤシ精工株式会社の会社概要の情報を掲載しております。",
+    "url": "https://kobayashi-seiki.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 小林精工株式会社 | 大阪府大東市 — 昭和30年創業の小林精工株式会社は、大阪府大東市で金型設計、金型製作、プレス加工を行っております。 お客様のニーズにお応えすべく技術、品質、スピードを高め、ご満足いただける会社づくり、ものづくりを目指しております。",
+    "url": "https://www.kobayashiseikou.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社小林精工>お問い合わせ — 製品・技術に関するお問い合わせ 代表取締役社長 小林泰志 TEL: 0268-27-3210 FAX: 0268-27-7672 sales@kobayashi-seiko.co.jp その他お問い合わせ 総務部 柏木和博 TEL: 0268-27-3210 FAX: 0268-27-7672 info@kobayashi-seiko.co.jp",
+    "url": "https://www.kobayashi-seiko.co.jp/support/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社小林精工>お問い合わせ>製品・技術情報 — 有限会社小林精工>お問い合わせ>製品・技術情報 お問い合わせフォーム",
+    "url": "https://www.kobayashi-seiko.co.jp/support/sup_sales.html",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "滋賀小林精工株式会社で、成型加工（樹脂成型、インサート成型、2色成型）",
+    "url": "https://www.kobayashiseikou.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "1983（昭和 58）年 セラミックボール軸受の研究・開発開始",
+    "url": "https://note.com/honmotoei/n/n2d41165c632b",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ | 小林精工株式会社 | 大阪府大東市",
+    "url": "https://www.kobayashiseikou.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社小林精工>お問い合わせ>製品・技術情報",
+    "url": "https://www.kobayashi-seiko.co.jp/support/sup_sales.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "【馬主】「小林 英一（ニホンピロ）」氏の本業について Nov 12, 2024 · 1950（昭和 25）年 「小林精工株式会社」に社名変更。 ピローブロックの生産に着手。 1953（昭和 28）年 転がり軸受ユニット（ピローブロック）製造、同販売開始。 1957（昭和 32）年 「日本ピローブロック製造株式会社」に社名変更。",
+    "url": "https://note.com/honmotoei/n/n2d41165c632b",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "https://web.archive.org/web/20121205011254/https://www.sponichi.co.jp/gamble/news/2012/12/03/kiji/K20121203004692040.html",
+    "url": "https://note.com/honmotoei/n/n2d41165c632b",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【馬主】「小林 英一（ニホンピロ）」氏の本業について｜honmotoei",
+    "url": "https://note.com/honmotoei/n/n2d41165c632b",
+    "pass": 3
+   },
+   {
+    "quote": "【馬主】「小林 英一（ニホンピロ）」氏の本業について",
+    "url": "https://note.com/honmotoei/n/n2d41165c632b",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.fyh.co.jp/",
+    "url": "https://note.com/honmotoei/n/n2d41165c632b",
+    "pass": 3
+   },
+   {
+    "quote": "※ゴールドシップの北日本精機株式会社 代表取締役会長 小林 英一氏は同姓同名の別人",
+    "url": "https://note.com/honmotoei/n/n2d41165c632b",
+    "pass": 3
+   },
+   {
+    "quote": "●代表挨拶： 現・代表取締役会長兼社長は、小林保一氏（小林保 息子）",
+    "url": "https://note.com/honmotoei/n/n2d41165c632b",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.fyh.co.jp/message/",
+    "url": "https://note.com/honmotoei/n/n2d41165c632b",
+    "pass": 3
+   },
+   {
+    "quote": "https://ja.wikipedia.org/wiki/FYH",
+    "url": "https://note.com/honmotoei/n/n2d41165c632b",
+    "pass": 3
+   },
+   {
+    "quote": "●出身校： 米・メリーマウント・カリフォルニア大学 経営学部",
+    "url": "https://note.com/honmotoei/n/n2d41165c632b",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "有限会社 小林精工 | Kanuma-shi Tochigi - Facebook 有限会社 小林精工, Kanuma-shi. 2 likes. 当社は、マシニングセンターによる精密機械加工を得意としています。 少",
+    "url": "https://www.facebook.com/kobas515/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社小林精工 - Facebook 有限会社小林精工",
+    "url": "https://www.facebook.com/有限会社小林精工-1575338169184875/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.kobayashiseikou.jp/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.kobayashi-seiko.co.jp/products/index.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "http://www.zen.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2066612/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kobayashiseikou.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shigakoba.co.jp/blank-5",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kobayashiseikou.jp/business",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kobayashiseikou.jp/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kobayashi-seiko.co.jp/support/index.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.kobayashi-seiko.co.jp/support/sup_sales.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/honmotoei/n/n2d41165c632b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/kobas515/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/有限会社小林精工-1575338169184875/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "小林精工 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.kobayashi-seiko.co.jp/products/index.html",
+    "http://www.zen.co.jp/",
+    "https://mono.ipros.com/company/detail/2066612/category/",
+    "https://www.kobayashiseikou.jp/",
+    "https://www.shigakoba.co.jp/blank-2",
+    "https://kobayashi-up.co.jp/pages/6/",
+    "https://www.bing.com/aclick?ld=e8k4QxR2tDgeYde22n8JMkVDVUCUzQeO3ktW1x9ZEfsJZLrsfKgPXg7-Yb2TNqxsQxTydzOjfLfvHri0kW4GcuRCK1NusGxUJlj4li1006KK7nf-60tlbv14qEOb0uR1oPU4Ayvv10X-CulmUmTTcCepOMkavt7uJyM22Vnvh-kecSa5h87P7vtcazlFgpIwhxSioN6Q&u=aHR0cHMlM2ElMmYlMmZ3d3cueG9tZXRyeS5jb20lMmYlM2Ztc2Nsa2lkJTNkMzA5Y2MwMjYxZmQ3MWY5MWEzNzhhYjI5MTdhZTgxZjklMjZ1dG1fc291cmNlJTNkYmluZyUyNnV0bV9tZWRpdW0lM2RjcGMlMjZ1dG1fY2FtcGFpZ24lM2RQQiUyNTNBTSUyNTdDTlQlMjUzQVNOJTI1N0NBTiUyNTNBTWFudWZhY3R1cmluZyUyNTdDQ04lMjUzQUJyYW5kZWQlMjZ1dG1fdGVybSUzZHhvbWV0cnklMjZ1dG1fY29udGVudCUzZFBCJTI1M0FNJTI1N0NOVCUyNTNBU04lMjU3Q0FOJTI1M0FNYW51ZmFjdHVyaW5nJTI1N0NDTiUyNTNBQnJhbmRlZCUyNTdDUE4lMjUzQUdlbg&rlid=309cc0261fd71f91a378ab2917ae81f9",
+    "https://www.bing.com/aclick?ld=e8U2oU5U1CRqrq2lAaftV5IjVUCUynsh176uMLNOSK6F73wLY0ZJXe7_S8pDHFIlvdkvUe9EE4UfoG-o-UUBzx0g2svF7mxRWsQy-MPal_2_fKkV7ucViYAJtxrQoQdOlA9FCE7UQqWwOsKgfBWFbR_2TRWZ4VA7DLj9OWD2TNzDz8ygUC-l4u7ChR06lhxsmZoUA87Q&u=aHR0cHMlM2ElMmYlMmZ3d3cuaHVicy5jb20lMmYlM2ZkZXZpY2UlM2RjJTI2dXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkY3BjJTI2dXRtX2NhbXBhaWduJTNkMzc3MzMxMjc0JTI2dXRtX2NvbnRlbnQlM2QxMjUzNDQzNzQ4MDM4ODU4JTI2dXRtX3Rlcm0lM2R4b21ldHJ5JTI2aHNhX2dycCUzZDEyNTM0NDM3NDgwMzg4NTglMjZoc2FfdmVyJTNkMyUyNmhzYV9zcmMlM2RvJTI2aHNhX2t3JTNkeG9tZXRyeSUyNmhzYV9hZCUzZCUyNmhzYV9jYW0lM2QxMDAzNTI1MzM5MiUyNmhzYV9uZXQlM2RhZHdvcmRzJTI2aHNhX210JTNkcCUyNmhzYV9hY2MlM2Q0NTk2NjUxNTk2JTI2aHNhX3RndCUzZGt3ZC03ODM0MDU2NDU4NDQ5OSUzYWxvYy0xOTAlMjZtc2Nsa2lkJTNkNzQyNGE5NDIwMjkyMWFhNGYwOGRjMjRkMGFlYmVmNTY&rlid=7424a94202921aa4f08dc24d0aebef56",
+    "https://www.bing.com/aclick?ld=e8_GutZ-yjeWpn9w6caF5V-zVUCUy6qpWbcOoPkq1ay2PPB14r6DPjzd0iMYAyXbCKFNqchmBBmwGSqngAfoT6n-utc45SG4EyJkynyfxG0TgZo5M6MyKGf6BNrCNefTE7e3Kl1JJvngvUQi8vD-c89la5rhyH8PYQR4vcICi9OZ75ZXaXe3OU63oNxuSdLSAO69ApUQ&u=aHR0cHMlM2ElMmYlMmZ3d3cucHJvdG9sYWJzLmNvbSUyZmFib3V0LXVzJTJmcHJvdG9sYWJzLXZzLXhvbWV0cnklMmYlM2Z1dG1fc291cmNlJTNkYmluZyUyNnV0bV9tZWRpdW0lM2RjcGMlMjZ1dG1fY2FtcGFpZ24lM2RVUy1Db21wZXRpdG9yc19CaW5nX1NFTV9OQl9DYXRjaEFsbF9UcmFkZW1hcmtfRCUyNm1zY2xraWQlM2QzNzNiODczZGJmODUxODliYTVhNGVjMzJiN2ZjNmI1NyUyNnV0bV90ZXJtJTNkeG9tZXRyeSUyNnV0bV9jb250ZW50JTNkWG9tZXRyeQ&rlid=373b873dbf85189ba5a4ec32b7fc6b57",
+    "https://www.bing.com/aclick?ld=e82PWEYeU-bLFR-x6NHsfLVjVUCUw0w4gFF6xDc-HWJcfyV0J-L-4kAlAKFhmBKfP_D_LS56VkCgeAFed4eFXli_TXPWnnJTvY5y7aBkAWDAxsKNJ31C08IHSisCFf3OI9FJcwIIwiw20aFubnsI15yas8Ku2WmQFzRGOCs7qhk_DGtiryFg2Q01TAojOWKdt_t_31fg&u=aHR0cHMlM2ElMmYlMmZ3d3cubXlkc2hlZXRtZXRhbHN0YW1waW5nLmNvbSUyZkFib3V0Lmh0bWwlM2Ztc2Nsa2lkJTNkNGViY2JmY2Y4MzllMWE4ZGU5ZDdkNGMwOGJlNzQ2NDQ&rlid=4ebcbfcf839e1a8de9d7d4c08be74644"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "小林精工 会社概要 事業内容",
+   "results": [
+    "https://www.kobayashiseikou.jp/company",
+    "https://www.shigakoba.co.jp/blank-5",
+    "https://www.kobayashiseikou.jp/business",
+    "https://www.shigakoba.co.jp/",
+    "https://kobayashi-seiki.co.jp/company/",
+    "https://www.kobayashi-seiko.co.jp/companyinfo/profile.html",
+    "http://www.kobayashi-seikou.co.jp/campany-top/outline.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "小林精工 お問い合わせ メール",
+   "results": [
+    "https://www.kobayashiseikou.jp/contact",
+    "https://www.kobayashi-seiko.co.jp/support/index.html",
+    "https://www.kobayashi-seiko.co.jp/support/sup_sales.html",
+    "https://www.kobayashi-seiki.com/contact/",
+    "https://www.kikaiya.co.jp/contact/",
+    "https://www.seiki-g.co.jp/contact-us/",
+    "https://www.kobayashieng.co.jp/contact/contact.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 小林精工",
+   "results": [
+    "https://note.com/kyoei_seiko",
+    "https://note.com/nishiki3/n/nea01db96ce70",
+    "https://note.com/kobayashi__ren",
+    "https://note.com/honmotoei/n/n2d41165c632b",
+    "https://note.com/paul1211/n/nffe9c9af75b7",
+    "https://tales.note.com/tsakanoue2000/wqho6ib1kwk3c",
+    "https://note.com/daikoseiki/n/n09b93c914a5c",
+    "https://www.bing.com/aclick?ld=e82TKC6gxPGmVdhTGLH8ODtTVUCUyIMYqeazgWmMB-3wupbJZzwfxH3jOGzHFqYZp-CT3dJt9ySbWYeTO3jjgmo-gbfEW4PoS78KgWEswyTwtMeWGf0Sv2RGsfHIL14VogMmsy7wlE1w5Q0POcdcmcOAK8akkhNUH8BTze9STUoBPNPznvM8GysY3zuX9nej-3oxv2pQ&u=aHR0cHMlM2ElMmYlMmZ3d3cucHJvdG9sYWJzLmNvbSUyZnNlcnZpY2VzJTJmY25jLW1hY2hpbmluZyUyZiUzZnV0bV9zb3VyY2UlM2RiaW5nJTI2dXRtX21lZGl1bSUzZGNwYyUyNnV0bV9jYW1wYWlnbiUzZFVTLUNOQ19CaW5nX1NFTV9OQl9DTkNfU2VydmljZXNfRCUyNm1zY2xraWQlM2QwZTkyYjBmMjI2MDgxY2NiOGNlM2RiZmQyZWMxMWI1NyUyNnV0bV90ZXJtJTNkbWFjaGluaW5nJTI1MjBzZXJ2aWNlJTI2dXRtX2NvbnRlbnQlM2RDTkNfU2VydmljZXNfTWFjaGluaW5nX1NlcnZpY2VfUGhyYXNl&rlid=0e92b0f226081ccb8ce3dbfd2ec11b57"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:x.com 小林精工",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com 小林精工",
+   "results": [
+    "https://www.bing.com/aclick?ld=e8LKHybS8eKnYAimDFP5iDhjVUCUz1Esx5VHErTnIfQ2gZm0N6Auu5Zk8pB4iU_Uie9hE0QZpiEYC7UpBDj_QUQiAkQ0WDnAGl1RmJ0cPMVn64Ey7XQkUA8uR-GwmFHMfNXZnTa8mX7GPd1nHLQ31TnqKvj5t5VAoojaqtt4sL8QZKPAWUoPPfdH6MAHJoPiyRoiL1bw&u=aHR0cHMlM2ElMmYlMmZ3d3cuaHVicy5jb20lMmZjbmMtbWFjaGluaW5nJTJmJTNmZGV2aWNlJTNkYyUyNnV0bV9zb3VyY2UlM2RiaW5nJTI2dXRtX21lZGl1bSUzZGNwYyUyNnV0bV9jYW1wYWlnbiUzZDM3NzMzMTI3OSUyNnV0bV9jb250ZW50JTNkMTI1MTI0NDg3MTQ2MTgzMiUyNnV0bV90ZXJtJTNkY25jJTI2aHNhX2dycCUzZDEyNTEyNDQ4NzE0NjE4MzIlMjZoc2FfdmVyJTNkMyUyNmhzYV9zcmMlM2RvJTI2aHNhX2t3JTNkY25jJTI2aHNhX2FkJTNkJTI2aHNhX2NhbSUzZDEwMDM1MjUzNDA3JTI2aHNhX25ldCUzZGFkd29yZHMlMjZoc2FfbXQlM2RwJTI2aHNhX2FjYyUzZDQ1OTY2NTE1OTYlMjZoc2FfdGd0JTNka3dkLTc4MjAzMTk3NjI5NjMwJTNhbG9jLTE5MCUyNm1zY2xraWQlM2RiYTlmYzA2ZmY4NmMxMmRhMGIzOWFiNjBmMDllMzcxMg&rlid=ba9fc06ff86c12da0b39ab60f09e3712",
+    "https://www.bing.com/aclick?ld=e8Oy6mdITFXkBzynRpS_EttjVUCUy-aOFF2tC9L0mqRxDheNaDFe3boG2PfRnBIqySsAib3o4IwVcbZsdC-J6SAfYxnccMicAotKm8Y2M7Evm83kxLbgq3cn2VaM8bipV67QgWqX-q9rvuUy3r79ShcG9LxEl6ppVhyxzvAfbneDmCmeR0ZK1jD91TGf3IV75DtTyJAQ&u=aHR0cHMlM2ElMmYlMmZ3d3cucHJvdG9sYWJzLmNvbSUyZnNlcnZpY2VzJTJmY25jLW1hY2hpbmluZyUyZiUzZnV0bV9zb3VyY2UlM2RiaW5nJTI2dXRtX21lZGl1bSUzZGNwYyUyNnV0bV9jYW1wYWlnbiUzZFVTLUNOQ19CaW5nX1NFTV9OQl9DTkNfU2VydmljZXNfRCUyNm1zY2xraWQlM2Q5NzhhMWZmYmYzMDQxZTViMjY4MDc0ZjRmYmY2OGYzMCUyNnV0bV90ZXJtJTNkbWFjaGluaW5nJTI1MjBzZXJ2aWNlJTI2dXRtX2NvbnRlbnQlM2RDTkNfU2VydmljZXNfTWFjaGluaW5nX1NlcnZpY2VfUGhyYXNl&rlid=978a1ffbf3041e5b268074f4fbf68f30",
+    "https://www.bing.com/aclick?ld=e8sujgyYihBzPafdtxWFXPvTVUCUwvhv7prFVNVNXza7guOUFumtk0VTmnznQLy185liCG2OQXjJfgS-ivfbcROs0f-LSa3o5QHdOnskotwqyS3M-BnC3ECUPaTbSIAd16IIkdBF6mN3k2c9G-x3rILgJzsgQJ9Ij-gUOcji1TP_Ks8YYMqDkFHCEq-eEe3hSKo_q98w&u=aHR0cCUzYSUyZiUyZnhvbWV0cnkuY29tJTJmY25jLWxwJTJmJTNmbXNjbGtpZCUzZDc0MDhiNGJmZmY0ZDE2ZDRjNzRkZGZiMGY3YmY1OTM0JTI2dXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkY3BjJTI2dXRtX2NhbXBhaWduJTNkbXNmdF94b20tYnV5ZXJfc2VhcmNoX25vbmJyYW5kX2FsbF9jbmMtbWFjaGluaW5nX2Jyb2FkJTI2dXRtX3Rlcm0lM2RtYWNoaW5pbmclMjUyMHNlcnZpY2UlMjZ1dG1fY29udGVudCUzZG1zZnRfeG9tLWJ1eWVyX3NlYXJjaF9ub25icmFuZF9hbGxfY25jLW1hY2hpbmluZ19icm9hZF9tYWlu&rlid=7408b4bfff4d16d4c74ddfb0f7bf5934"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 3
+  },
+  {
+   "query": "site:facebook.com 小林精工",
+   "results": [
+    "https://www.facebook.com/kobas515/",
+    "https://www.facebook.com/有限会社小林精工-1575338169184875/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/koba4760/",
+    "https://www.facebook.com/滋賀小林精工-271065696357379/",
+    "https://www.facebook.com/KobayashiOptical/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "小林精工 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.com/sadaaki",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://www.kobayashi-seiko.co.jp/companyinfo/msg.html",
+    "https://www.kobayashi-seiko.co.jp/companyinfo/action.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "小林精工 X 投稿",
+   "results": [
+    "https://kobayashi-seiko.co.jp/",
+    "https://x.com/AlexLin16",
+    "https://x.com/SonnyDickson/status/2127602646500724744",
+    "https://www.pixiv.net/artworks/152639808",
+    "https://search.yahoo.co.jp/realtime/search/小林ひとみ/",
+    "https://kyosukekobakoba.fanbox.cc/posts",
+    "https://note.com/mgane/n/n1c0d7384c8a0"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索9回）"
+ }
+}

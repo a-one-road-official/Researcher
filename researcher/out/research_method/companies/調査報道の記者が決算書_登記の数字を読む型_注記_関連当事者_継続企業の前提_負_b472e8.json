@@ -8,16 +8,8 @@
  ],
  "context": "失敗・落とし穴",
  "kind": "market",
- "researched_at": "2026-11-10T20:43:15.672059+00:00",
+ "researched_at": "2026-12-01T17:44:50.234616+00:00",
  "evidence": {
-  "一次情報の探し方": [
-   {
-    "quote": "Centrica accounts (PDF)",
-    "url": "https://onlinejournalismblog.com/2020/03/04/how-to-find-stories-in-company-accounts-and-only-three-of-them-involve-numbers/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
   "手順・やり方": [
    {
     "quote": "how to find stories in company accounts",
@@ -63,6 +55,14 @@
    },
    {
     "quote": "How to: fix spreadsheet dates that are in both US and UK formats",
+    "url": "https://onlinejournalismblog.com/2020/03/04/how-to-find-stories-in-company-accounts-and-only-three-of-them-involve-numbers/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "Centrica accounts (PDF)",
     "url": "https://onlinejournalismblog.com/2020/03/04/how-to-find-stories-in-company-accounts-and-only-three-of-them-involve-numbers/",
     "pass": 3,
     "first_seen": "2026-11-05"
@@ -135,11 +135,6 @@
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/paguinu/n/n668cc7419453",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://note.com/pure_accountant/n/n01a0f6d7715b",
     "status": "ok",
     "method": "http"
@@ -165,109 +160,49 @@
     "method": "http"
    },
    {
-    "url": "https://www.ey.com/ja_jp/technical/corporate-accounting/commentary/other/commentary-other-2013-12-20-01",
+    "url": "https://note.com/hiro____note/n/n060cdc3b29fc",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://kanelab.hatenablog.com/entry/kessan-chuki-yomikata",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://toma.co.jp/blog/overseas/%E3%88%B1%E6%9D%B1%E8%8A%9D%E3%81%AE%E6%B1%BA%E7%AE%97%E3%81%A7%E8%A9%B1%E9%A1%8C%E3%81%A8%E3%81%AA%E3%81%A3%E3%81%9F%E7%B6%99%E7%B6%9A%E4%BC%81%E6%A5%AD%E3%81%AE%E5%89%8D%E6%8F%90%E3%81%A8%E3%81%AF-w/",
+    "url": "https://zeimu.online/dai51-financial-notes/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://jicpa.or.jp/news/information/files/2-8-74-2-20090421_1.pdf",
+    "url": "https://incomeup.co.jp/media/guides/sec-beginners-guide-income-statement/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ir-tracker.com/ja/columns/basic-metrics/financial-statement-notes",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tousan-lab.com/%E6%9C%AA%E5%88%86%E9%A1%9E/financial-statement-notes/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kpmg.com/kpmg-us/content/dam/kpmg/frv/pdf/2025/going-concern.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.tsr-net.co.jp/data/detail/1202922_1527.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.morihamada.com/ja/insights/newsletters/o66093",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.k-larc.jp/terminology/%E5%AF%A9%E6%9F%BB%E9%96%A2%E9%80%A3-%E9%96%8B%E7%A4%BA-j-sox/gc%E6%B3%A8%E8%A8%98/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.asb-j.jp/jp/wp-content/uploads/sites/4/kan_ren0720_2_s_20220701.pdf",
+    "url": "https://kpmg.com/kpmg-us/content/dam/kpmg/frv/pdf/2024/handbook-going-concern.pdf",
     "status": "ok",
     "method": "pdf"
-   },
-   {
-    "url": "https://lab.pasona.co.jp/accounting/word/302/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://it-trend.jp/accounting_software/article/8-0003",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://prime-partners.co.jp/%E9%96%A2%E9%80%A3%E5%BD%93%E4%BA%8B%E8%80%85%E3%81%A8%E3%81%AF%EF%BC%9F%E7%AF%84%E5%9B%B2%E3%82%84%E5%8F%96%E5%BC%95%E3%81%AE%E9%96%8B%E7%A4%BA%E7%BE%A9%E5%8B%99%E3%82%92%E4%BC%9A%E8%A8%88%E5%9F%BA/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.mjs.co.jp/outline/zeikei/activities/works/assets/pdf/monthlyreport24.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://profession-net.com/professionjournal/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.tsr-net.co.jp/data/detail/1190711_1527.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://ipo-method.com/accounting/4011/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.zeiken.co.jp/kaijidb/article/cat/1751.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.asb-j.jp/jp/wp-content/uploads/sites/4/2024-0621.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://ipo-method.com/accounting/3998/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://prime-partners.co.jp/related-party-note-example/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://onlinejournalismblog.com/2020/03/04/how-to-find-stories-in-company-accounts-and-only-three-of-them-involve-numbers/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://tcij.org/wp-content/uploads/2019/07/Guide-to-Company-Accounts.pdf",
-    "status": "http_403",
-    "method": "pdf"
-   },
-   {
-    "url": "https://sao.wa.gov/bars-annual-filing/bars-cash-manual/reporting/notes-financial-statements/note-x-going-concern",
-    "status": "ok",
-    "method": "http"
    },
    {
     "url": "https://viewpoint.pwc.com/dt/us/en/pwc/accounting_guides/financial_statement_/financial_statement___18_US/chapter_24_risks_and_US/245_going_concern_US.html",
@@ -275,14 +210,19 @@
     "method": "http"
    },
    {
-    "url": "https://www.frc.org.uk/library/standards-codes-policy/accounting-and-reporting/annual-corporate-reporting/guidance-on-going-concern-basis/",
+    "url": "https://fedlaws.org/going-concern-disclosure-examples-gaap-rules-and-consequences/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.journalofaccountancy.com/issues/2026/oct/going-concern-what-cpas-in-audit-and-finance-should-know/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://kpmg.com/kpmg-us/content/dam/kpmg/frv/pdf/2024/handbook-going-concern.pdf",
+    "url": "https://www.accaglobal.com/learning-and-events/audit-and-assurance/audit-related-parties-going-concern.html",
     "status": "ok",
-    "method": "pdf"
+    "method": "http"
    }
   ]
  },
@@ -290,111 +230,29 @@
   {
    "query": "調査報道の記者が決算書・登記の数字を読む型（注記・関連当事者・継続企業の前提・負の数字） site:note.com",
    "results": [
-    "https://note.com/paguinu/n/n668cc7419453",
     "https://note.com/pure_accountant/n/n01a0f6d7715b",
     "https://note.com/super_shisetucho/n/n973f90730c06",
     "https://note.com/van_finance9999/n/ned7ee1a74ac1",
     "https://note.com/ledge_globe/n/ne5fc5b799c01",
     "https://note.com/kyo_lowkeylife75/n/n80d6c7978c2a",
-    "https://note.com/haru2006ppe/n/n6ab886dbb003",
-    "https://note.com/finance_clinic/n/n1b223f531d59"
+    "https://note.com/hiro____note/n/n060cdc3b29fc",
+    "https://note.com/enokida_tax/n/n5b43b46f15d0"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 8
+   "n_hits": 7
   },
   {
    "query": "調査報道の記者が決算書・登記の数字を読む型（注記・関連当事者・継続企業の前提・負の数字） note",
    "results": [
-    "https://www.ey.com/ja_jp/technical/corporate-accounting/commentary/other/commentary-other-2013-12-20-01",
-    "https://toma.co.jp/blog/overseas/%E3%88%B1%E6%9D%B1%E8%8A%9D%E3%81%AE%E6%B1%BA%E7%AE%97%E3%81%A7%E8%A9%B1%E9%A1%8C%E3%81%A8%E3%81%AA%E3%81%A3%E3%81%9F%E7%B6%99%E7%B6%9A%E4%BC%81%E6%A5%AD%E3%81%AE%E5%89%8D%E6%8F%90%E3%81%A8%E3%81%AF-w/",
-    "https://jicpa.or.jp/news/information/files/2-8-74-2-20090421_1.pdf",
-    "https://www.tsr-net.co.jp/data/detail/1202922_1527.html",
-    "https://www.morihamada.com/ja/insights/newsletters/o66093",
-    "https://www.k-larc.jp/terminology/%E5%AF%A9%E6%9F%BB%E9%96%A2%E9%80%A3-%E9%96%8B%E7%A4%BA-j-sox/gc%E6%B3%A8%E8%A8%98/",
-    "https://shikiho.toyokeizai.net/news/0/637641",
-    "https://www.active-labo.com/%E4%B8%8E%E4%BF%A1%E7%AE%A1%E7%90%86%E3%82%B3%E3%83%A9%E3%83%A0/%EF%BD%87%EF%BD%83%E6%B3%A8%E8%A8%98%E3%82%92%E3%82%81%E3%81%90%E3%82%8B-%E8%AA%A4%E8%A7%A3/",
-    "https://www.asb-j.jp/jp/wp-content/uploads/sites/4/20250217_05.pdf",
-    "https://prime-partners.co.jp/related-party-note-example/"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "調査報道の記者が決算書・登記の数字を読む型（注記・関連当事者・継続企業の前提・負の数字） やり方",
-   "results": [
-    "https://www.ey.com/ja_jp/technical/corporate-accounting/commentary/other/commentary-other-2013-12-20-01",
-    "https://jicpa.or.jp/news/information/files/2-8-74-2-20090421_1.pdf",
-    "https://www.asb-j.jp/jp/wp-content/uploads/sites/4/kan_ren0720_2_s_20220701.pdf",
-    "https://www.youtube.com/watch?v=DBV1D4GuMXk",
-    "https://lab.pasona.co.jp/accounting/word/302/",
-    "https://it-trend.jp/accounting_software/article/8-0003",
-    "https://prime-partners.co.jp/%E9%96%A2%E9%80%A3%E5%BD%93%E4%BA%8B%E8%80%85%E3%81%A8%E3%81%AF%EF%BC%9F%E7%AF%84%E5%9B%B2%E3%82%84%E5%8F%96%E5%BC%95%E3%81%AE%E9%96%8B%E7%A4%BA%E7%BE%A9%E5%8B%99%E3%82%92%E4%BC%9A%E8%A8%88%E5%9F%BA/",
-    "https://www.mjs.co.jp/outline/zeikei/activities/works/assets/pdf/monthlyreport24.pdf",
-    "https://profession-net.com/professionjournal/",
-    "https://prime-partners.co.jp/related-party-note-example/"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "調査報道の記者が決算書・登記の数字を読む型（注記・関連当事者・継続企業の前提・負の数字） 事例",
-   "results": [
-    "https://www.tsr-net.co.jp/data/detail/1190711_1527.html",
-    "https://www.ey.com/ja_jp/technical/corporate-accounting/commentary/other/commentary-other-2013-12-20-01",
-    "https://jicpa.or.jp/news/information/files/2-8-74-2-20090421_1.pdf",
-    "https://toma.co.jp/blog/overseas/%E3%88%B1%E6%9D%B1%E8%8A%9D%E3%81%AE%E6%B1%BA%E7%AE%97%E3%81%A7%E8%A9%B1%E9%A1%8C%E3%81%A8%E3%81%AA%E3%81%A3%E3%81%9F%E7%B6%99%E7%B6%9A%E4%BC%81%E6%A5%AD%E3%81%AE%E5%89%8D%E6%8F%90%E3%81%A8%E3%81%AF-w/",
-    "https://ipo-method.com/accounting/4011/",
-    "https://www.zeiken.co.jp/kaijidb/article/cat/1751.html",
-    "https://www.morihamada.com/ja/insights/newsletters/o66093",
-    "https://www.k-larc.jp/terminology/%E5%AF%A9%E6%9F%BB%E9%96%A2%E9%80%A3-%E9%96%8B%E7%A4%BA-j-sox/gc%E6%B3%A8%E8%A8%98/",
-    "https://www.asb-j.jp/jp/wp-content/uploads/sites/4/2024-0621.pdf",
-    "https://ipo-method.com/accounting/3998/"
-   ],
-   "engines": [
-    "ddgs:yahoo",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "how journalists read company accounts notes related party going concern",
-   "results": [
-    "https://onlinejournalismblog.com/2020/03/04/how-to-find-stories-in-company-accounts-and-only-three-of-them-involve-numbers/",
-    "https://tcij.org/wp-content/uploads/2019/07/Guide-to-Company-Accounts.pdf",
-    "https://sao.wa.gov/bars-annual-filing/bars-cash-manual/reporting/notes-financial-statements/note-x-going-concern",
-    "https://viewpoint.pwc.com/dt/us/en/pwc/accounting_guides/financial_statement_/financial_statement___18_US/chapter_24_risks_and_US/245_going_concern_US.html",
-    "https://www.frc.org.uk/library/standards-codes-policy/accounting-and-reporting/annual-corporate-reporting/guidance-on-going-concern-basis/",
-    "https://kpmg.com/kpmg-us/content/dam/kpmg/frv/pdf/2024/handbook-going-concern.pdf",
-    "https://cpahalltalk.com/going-concern/",
-    "https://gijn.org/stories/9-ways-to-find-stories-in-company-accounts/",
-    "https://www.investopedia.com/terms/g/goingconcern.asp",
-    "https://kpmg.com/kpmg-us/content/dam/kpmg/frv/pdf/2025/going-concern.pdf"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 14
-  },
-  {
-   "query": "site:note.com 調査報道の記者が決算書・登記の数字を読む型（注記・関連当事者・継続企業の前提・負の数字）",
-   "results": [
-    "https://note.com/pure_accountant/n/n01a0f6d7715b",
     "https://note.com/super_shisetucho/n/n973f90730c06",
-    "https://note.com/ledge_globe/n/ne5fc5b799c01",
-    "https://note.com/kyo_lowkeylife75/n/n80d6c7978c2a",
+    "https://www.youtube.com/watch?v=0g9pm0h3T_I",
     "https://note.com/van_finance9999/n/ned7ee1a74ac1",
-    "https://note.com/finance_clinic/n/n1b223f531d59",
-    "https://note.com/haru2006ppe/n/n6ab886dbb003"
+    "https://kanelab.hatenablog.com/entry/kessan-chuki-yomikata",
+    "https://zeimu.online/dai51-financial-notes/",
+    "https://incomeup.co.jp/media/guides/sec-beginners-guide-income-statement/",
+    "https://www.ir-tracker.com/ja/columns/basic-metrics/financial-statement-notes"
    ],
    "engines": [
     "ddgs:bing"
@@ -402,89 +260,171 @@
    "n_hits": 7
   },
   {
+   "query": "調査報道の記者が決算書・登記の数字を読む型（注記・関連当事者・継続企業の前提・負の数字） やり方",
+   "results": [
+    "https://note.com/super_shisetucho/n/n973f90730c06",
+    "https://www.youtube.com/watch?v=0g9pm0h3T_I",
+    "https://note.com/van_finance9999/n/ned7ee1a74ac1",
+    "https://zeimu.online/dai51-financial-notes/",
+    "https://tousan-lab.com/未分類/financial-statement-notes/",
+    "https://www.ir-tracker.com/ja/columns/basic-metrics/financial-statement-notes",
+    "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "調査報道の記者が決算書・登記の数字を読む型（注記・関連当事者・継続企業の前提・負の数字） 事例",
+   "results": [
+    "https://note.com/super_shisetucho/n/n973f90730c06",
+    "https://www.youtube.com/watch?v=0g9pm0h3T_I",
+    "https://note.com/van_finance9999/n/ned7ee1a74ac1",
+    "https://zeimu.online/dai51-financial-notes/",
+    "https://tousan-lab.com/未分類/financial-statement-notes/",
+    "https://www.ir-tracker.com/ja/columns/basic-metrics/financial-statement-notes",
+    "https://incomeup.co.jp/media/guides/sec-beginners-guide-income-statement/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "how journalists read company accounts notes related party going concern",
+   "results": [
+    "https://kpmg.com/kpmg-us/content/dam/kpmg/frv/pdf/2025/going-concern.pdf",
+    "https://kpmg.com/kpmg-us/content/dam/kpmg/frv/pdf/2024/handbook-going-concern.pdf",
+    "https://viewpoint.pwc.com/dt/us/en/pwc/accounting_guides/financial_statement_/financial_statement___18_US/chapter_24_risks_and_US/245_going_concern_US.html",
+    "https://fedlaws.org/going-concern-disclosure-examples-gaap-rules-and-consequences/",
+    "https://www.journalofaccountancy.com/issues/2026/oct/going-concern-what-cpas-in-audit-and-finance-should-know/",
+    "https://www.accaglobal.com/learning-and-events/audit-and-assurance/audit-related-parties-going-concern.html",
+    "https://fastercapital.com/content/Note-Disclosure--The-Fine-Print--Note-Disclosure-and-the-Going-Concern-Implications.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 調査報道の記者が決算書・登記の数字を読む型（注記・関連当事者・継続企業の前提・負の数字）",
+   "results": [
+    "https://note.com/pure_accountant/n/n01a0f6d7715b",
+    "https://note.com/super_shisetucho/n/n973f90730c06",
+    "https://note.com/kyo_lowkeylife75/n/n80d6c7978c2a",
+    "https://note.com/van_finance9999/n/ned7ee1a74ac1",
+    "https://note.com/ledge_globe/n/ne5fc5b799c01",
+    "https://note.com/finance_clinic/n/n1b223f531d59",
+    "https://note.com/hiro____note/n/n060cdc3b29fc"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
    "query": "site:x.com 調査報道の記者が決算書・登記の数字を読む型（注記・関連当事者・継続企業の前提・負の数字）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://x.com/badtzryo1979/status/2117859386508890489",
+    "https://x.com/yasashii_kaikei/status/2123023930143527381",
+    "https://x.com/boki_accounting/status/2115370753822781748",
+    "https://x.com/kaisha_cfo",
+    "https://x.com/NessaAof4/status/2117537058868846658",
+    "https://x.com/black1mmm/status/2110659258174103580",
+    "https://x.com/nkinvestigation"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
   },
   {
    "query": "site:linkedin.com 調査報道の記者が決算書・登記の数字を読む型（注記・関連当事者・継続企業の前提・負の数字）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://jp.linkedin.com/pulse/決算書重視の信用調査-hiroyuki-nakamura",
+    "https://tw.linkedin.com/in/bookbookjao",
+    "https://jp.linkedin.com/in/naoki-asanuma-a2ba82264",
+    "https://jp.linkedin.com/posts/海地-杉田-053ab0348_aiで決算書の分析ができる時代になりましたが自分で数字を読めない経営者はむしろ-activity-7456998580684369921-0FLa",
+    "https://www.linkedin.com/posts/rokkakuakio_決算書の数字は１００真実ではない六角明雄中小企業診断士経営コンサルタントビジネス-activity-7220050424140058626-inER",
+    "https://www.linkedin.com/posts/kenjiasada_17日土曜日日本記者クラブ土曜記者ゼミ調査報道でジャーナリスト記者向けに-activity-7012433755495694336-Pzqj",
+    "https://tw.linkedin.com/company/taiwan-foreign-correspondents-club-tfcc"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
   },
   {
    "query": "site:facebook.com 調査報道の記者が決算書・登記の数字を読む型（注記・関連当事者・継続企業の前提・負の数字）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.facebook.com/tsrnet/posts/データを読むgc注記重要事象の記載は87社コロナ禍で高止まり続く2021年9月中間決算を発表した上場企業約2380社のうち決算短信で継続企業の前提に関する注記ゴ/4501844329883654/",
+    "https://www.facebook.com/tsrnet/posts/データを読む3月期上場企業-92社が経営悪化のサインを記載2022年3月期決算-上場企業継続企業の前提に関する注記調査2022年3月期決算を発表した上場企業約2/5045304362204312/",
+    "https://www.facebook.com/funda.jp/",
+    "https://www.facebook.com/tsrnet/posts/データを読む2020年3月期決算-gc注記重要事象の記載コロナ要因で前年度比3割増の合計78社2020年3月期決算を発表した上場企業2386社のうち決算短信で継/3014277935306975/",
+    "https://www.facebook.com/smrj.tokyokou/photos/数字に強い管理者へ苦手意識を解消しマネジメントの視座を変える数字の話になるとつい苦手意識が自社の決算書実は読み方がよくわからないそんなモヤモヤを抱えている管理者/1312460440941978/",
+    "https://www.facebook.com/smrjchubu/photos/決算書を読み解く力をつける基本講座のご案内経営活動の成果を表した決算書を的確に読み解く事は財務面から企業経営業務を行う為に重要な第一歩ですこの研修では決算書の仕/1357154476446440/",
+    "https://www.facebook.com/tsrnet/posts/データを読む9月中間決算-上場企業継続企業の前提に関する注記調査gc注記-重要事象-付記企業合計59社-前年度から5社減少上場企業の倒産はリーマンショック時の2/1522637507804366/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
   },
   {
    "query": "調査報道の記者が決算書・登記の数字を読む型（注記・関連当事者・継続企業の前提・負の数字） note 社長",
    "results": [
-    "https://jicpa.or.jp/specialized_field/2-24-570-2-20230112.pdf",
-    "https://www.morihamada.com/ja/insights/newsletters/o66093",
-    "https://www.ey.com/ja_jp/technical/corporate-accounting/commentary/other/commentary-other-2013-12-20-01",
-    "https://www.tsr-net.co.jp/data/detail/1202922_1527.html",
-    "https://www.youtube.com/watch?v=DBV1D4GuMXk",
-    "https://www.asb-j.jp/jp/wp-content/uploads/sites/4/20250217_05.pdf",
-    "https://www.k-larc.jp/terminology/%E5%AF%A9%E6%9F%BB%E9%96%A2%E9%80%A3-%E9%96%8B%E7%A4%BA-j-sox/gc%E6%B3%A8%E8%A8%98/",
-    "https://shikiho.toyokeizai.net/news/0/637641",
-    "https://www.active-labo.com/%E4%B8%8E%E4%BF%A1%E7%AE%A1%E7%90%86%E3%82%B3%E3%83%A9%E3%83%A0/%EF%BD%87%EF%BD%83%E6%B3%A8%E8%A8%98%E3%82%92%E3%82%81%E3%81%90%E3%82%8B-%E8%AA%A4%E8%A7%A3/",
-    "https://prime-partners.co.jp/related-party-note-example/"
+    "https://www.youtube.com/watch?v=0g9pm0h3T_I",
+    "https://note.com/van_finance9999/n/ned7ee1a74ac1",
+    "https://note.com/ledge_globe/n/ne5fc5b799c01",
+    "https://zeimu.online/dai51-financial-notes/",
+    "https://tousan-lab.com/未分類/financial-statement-notes/",
+    "https://incomeup.co.jp/media/guides/sec-beginners-guide-income-statement/",
+    "https://www.ir-tracker.com/ja/columns/basic-metrics/financial-statement-notes"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "調査報道の記者が決算書・登記の数字を読む型（注記・関連当事者・継続企業の前提・負の数字） X 投稿",
    "results": [
-    "https://www.ey.com/ja_jp/technical/corporate-accounting/commentary/other/commentary-other-2013-12-20-01",
-    "https://jicpa.or.jp/specialized_field/2-24-570-2-20191009.pdf",
-    "https://www.morihamada.com/ja/insights/newsletters/o66093",
-    "https://www.k-larc.jp/terminology/%E5%AF%A9%E6%9F%BB%E9%96%A2%E9%80%A3-%E9%96%8B%E7%A4%BA-j-sox/gc%E6%B3%A8%E8%A8%98/",
-    "https://prime-partners.co.jp/related-party-note-example/",
-    "https://www.active-labo.com/%E4%B8%8E%E4%BF%A1%E7%AE%A1%E7%90%86%E3%82%B3%E3%83%A9%E3%83%A0/%EF%BD%87%EF%BD%83%E6%B3%A8%E8%A8%98%E3%82%92%E3%82%81%E3%81%90%E3%82%8B-%E8%AA%A4%E8%A7%A3/",
-    "https://kpmg.com/jp/ja/insights/2024/05/accounting-ppa.html",
-    "https://biz.moneyforward.com/accounting/basic/48476/",
-    "https://www.kel.jp/news_detail/id=12734",
-    "https://ipo-method.com/accounting/3998/"
+    "https://note.com/super_shisetucho/n/n973f90730c06",
+    "https://www.youtube.com/watch?v=0g9pm0h3T_I",
+    "https://note.com/van_finance9999/n/ned7ee1a74ac1",
+    "https://zeimu.online/dai51-financial-notes/",
+    "https://tousan-lab.com/未分類/financial-statement-notes/",
+    "https://incomeup.co.jp/media/guides/sec-beginners-guide-income-statement/",
+    "https://www.ir-tracker.com/ja/columns/basic-metrics/financial-statement-notes"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 15
+   "n_hits": 7
   },
   {
    "query": "how journalists read company accounts notes related party going concern site:linkedin.com",
    "results": [
-    "https://zm.linkedin.com/in/michael-chanda-3b404987",
-    "https://ca.linkedin.com/company/thomson-reuters",
-    "https://www.linkedin.com/in/marc-pentacoff-bb4645a8",
-    "https://news.linkedin.com/media-resources/linkedin-for-journalists",
-    "https://www.linkedin.com/in/francinemckenna",
-    "https://www.linkedin.com/in/jodie-ginsberg-a3095130",
-    "https://ug.linkedin.com/in/hilda-nakawooya-56ab23116",
-    "https://www.linkedin.com/in/vindugoel",
-    "https://www.linkedin.com/in/sethlewis",
-    "https://ca.linkedin.com/in/craigjsilverman"
+    "https://www.linkedin.com/pulse/annual-report-reading-related-party-transactions-when-akanksha-giri-jaulc",
+    "https://www.linkedin.com/pulse/red-flag-nobody-talks-when-related-parties-hide-going-lamya-rahman-lzaxc/",
+    "https://www.linkedin.com/pulse/going-concerna-focus-disclosure-imad-uddin-shaikh-hw92f/",
+    "https://www.linkedin.com/pulse/beware-related-party-transactions-financial-statement-nancy-seiverd",
+    "https://www.linkedin.com/pulse/going-concern-learnings-from-frequent-frc-findings-aparna-sharma-r1xic",
+    "https://www.linkedin.com/pulse/understanding-ias-24-related-party-disclosures-comprehensive-fdiuf",
+    "https://www.linkedin.com/pulse/understanding-ias-24-related-party-disclosures-rashid-mahmood-dwoyf"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 17
+   "n_hits": 7
   }
  ],
  "missing": {
-  "突き合わせ・推定": "記載なし（読んだ30頁・検索12回）",
-  "失敗・落とし穴": "記載なし（読んだ30頁・検索12回）"
+  "突き合わせ・推定": "記載なし（読んだ18頁・検索12回）",
+  "失敗・落とし穴": "記載なし（読んだ18頁・検索12回）"
  },
  "new_this_run": {},
- "runs": 21,
+ "runs": 22,
  "first_researched_at": "2026-11-05T10:44:49.352522+00:00"
 }

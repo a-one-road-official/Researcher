@@ -1,0 +1,978 @@
+{
+ "name": "熊谷精機株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T18:10:19.277515+00:00",
+ "official_url": "http://www.kumagai-seiki.net",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒399-3202　長野県下伊那郡豊丘村神稲9115-1　TEL：0265-34-3440　FAX：0265-35-3463",
+    "url": "https://kumagai-seiki.net/company/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　熊谷 茂",
+    "url": "https://kumagai-seiki.net/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "27名（2021年7月現在）",
+    "url": "https://kumagai-seiki.net/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "金型設計・製造／プレス加工／試作・開発／両面研磨 （自動車・コンピュータ・半導体装置関連） ■自動車関係：70.0％　　■産業機械関係：16.0％　　■家電・PC関係：5.0%　　■その他：9.0%",
+    "url": "https://kumagai-seiki.net/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "ご提案から製品のお届けまで安心してご依頼頂ける企業を目指しています",
+    "url": "https://kumagai-seiki.net/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様が安心して使用頂ける品質の製品を提供する為に、システムの継続的改善に努め、お客様の期待とニーズに応える生産のサポートを実践します",
+    "url": "https://kumagai-seiki.net/company/",
+    "pass": 1
+   },
+   {
+    "quote": "その経験から培ったノウハウ・技術力を生かし、様々な分野で付加価値の高い製品提供を実現します",
+    "url": "https://kumagai-seiki.net/service/",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工などを用いた試作品の場合には、順送型での生産で製品形状が成り立たない場合がございます",
+    "url": "https://kumagai-seiki.net/service/",
+    "pass": 1
+   },
+   {
+    "quote": "量産時と同等の製品試作を行い、御社のお役にたちます",
+    "url": "https://kumagai-seiki.net/service/",
+    "pass": 1
+   },
+   {
+    "quote": "熊谷精機の製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(45)",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "生産途中の製品チェックと、金型メンテナンスは手を抜かず、品質の維持・管理を徹底しています",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "【プレス部品のお悩み解決】海外で生産していた製品を国内生産したい",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "【業界別プレス部品のお悩み解決】製品を薄肉化し軽量化へ繋げたい",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "熊谷精機株式会社では、「ダレを無くすことで、製品を薄肉化し、",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "バリは、“かえり”とも表現され、せん断加工製品の破断面の延長上に、",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "プレス製品の品質は、バリ・カエリがひとつの目安とされる場合が多く、",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "簡易金型のメリット・デメリットや当社が実際に試作加工した製品などをご紹介！",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "金型とは通常、樹脂成形やプレス加工、鍛造、鋳造などで製品を大量生産",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "難易度の高い製品の場合は、量産加工を見据えた金型設計、量産時のトラブルを",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "当社では、材料を必要な形状に潰しながら、尚且つ製品の側面を",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "精密せん断で仕上げるといったような製品が加工可能です",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "当社で生産させて頂いている製品には、図面上に“せん断面”の指示が",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "プレス製品のせん断面を見ると“縦線”が生じていることが確認できます",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "当社でプレス生産している製品の中には、ギヤ形状やカム形状の部品があり、",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "耐摩耗性に優れ静音性に繋がる製品だと言えます",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "こちらの事例における製品について、従来はファインブランキングで",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "世界各地で生産されている製品でしたが、為替レートの変動により価格が大きく影響を",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "こちらの事例における製品について、従来はホブ加工でのギヤ生産を",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "こちらの事例における製品について、従来工法は部品強度が必要なことから、",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、製品重量",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "計3日かかっていた製品を、数時間で製造することが可能となり、",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "こちらの事例における製品について、当初は切削図面で設計されており、",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品加工は外注依頼しているため仕入れ価格を抑えたいというお客様の",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "熊谷精機株式会社 | 金型設計・製造・プレス加工を専門とするお客様支援企業",
+    "url": "https://kumagai-seiki.net/",
+    "pass": 1
+   },
+   {
+    "quote": "金型設計・製造、プレス加工を専門とし",
+    "url": "https://kumagai-seiki.net/",
+    "pass": 1
+   },
+   {
+    "quote": "金型設計・製造／プレス加工／試作・開発／両面研磨 （自動車・コンピュータ・半導体装置関連）",
+    "url": "https://kumagai-seiki.net/company/",
+    "pass": 1
+   },
+   {
+    "quote": "■自動車関係：70.0％ ■産業機械関係：16.0％ ■家電・PC関係：5.0% ■その他：9.0%",
+    "url": "https://kumagai-seiki.net/company/",
+    "pass": 1
+   },
+   {
+    "quote": "[中央自動車道] 松川インターチェンジから約20km",
+    "url": "https://kumagai-seiki.net/company/access/",
+    "pass": 1
+   },
+   {
+    "quote": "[中央自動車道] 飯田インターチェンジから約20Km",
+    "url": "https://kumagai-seiki.net/company/access/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社プレス品の70%は自動車部品です!",
+    "url": "https://kumagai-seiki.net/service/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品の量産に長らく携わることで、品質／コスト／納期への対応力向上に努めてまいりました",
+    "url": "https://kumagai-seiki.net/service/",
+    "pass": 1
+   },
+   {
+    "quote": "1.金型設計／製造・メンテナンス",
+    "url": "https://kumagai-seiki.net/service/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では写真の様な試作専用の金型を設備し、中央に組み込む刃物のみ作成する事でイニシャルコストを抑制可能です",
+    "url": "https://kumagai-seiki.net/service/",
+    "pass": 1
+   },
+   {
+    "quote": "医療費補助、インフルエンザ予防接種補助、人間ドック補助",
+    "url": "https://kumagai-seiki.net/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車・工作機械部品等を製造する工場で、主に目視による部品の外観検査を行うほか、プレス加工の補助業務もお願いします",
+    "url": "https://kumagai-seiki.net/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "普通自動車運転免許 あれば尚可（AT限定可）",
+    "url": "https://kumagai-seiki.net/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社が60年以上培った技術・ノウハウを活かして、金型設計・製作、プレス加工まで一貫対応し、お客様のお困りごとを解決いたします",
+    "url": "https://kumagai-seiki.net/news/%E7%B2%BE%E5%AF%86%E3%81%9B%E3%82%93%E6%96%AD%E3%83%97%E3%83%AC%E3%82%B9%E5%8A%A0%E5%B7%A5-com%E3%80%81%E3%81%A4%E3%81%84%E3%81%AB%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3/",
+    "pass": 1
+   },
+   {
+    "quote": "数量ロットに合わせた、金型方式をご提案させていただきます",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "生産途中の製品チェックと、金型メンテナンスは手を抜かず、品質の維持・管理を徹底しています",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "既存金型の移管から、金型の合理化・更新提案まで対応！検討中の方はぜひご相談ください",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "当社では、「海外で生産していた部品だけど、金型を国内に移管して",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "金型を当社に移管していただく事で、生産することも検討可能です",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "長期間経過している古い金型の場合は、当社からは金型の合理化や、",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■ロット数の少ない加工でも、単発プレス加工により金型コストを抑制",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■既存金型の移管から、金型の合理化・更新提案まで対応",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "単発金型によるプレス加工であれば、金型のイニシャルを抑えて",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■ロット500個程度でも、単発プレス加工により金型コストを抑制",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "主要部品を変更できる「入れ子」形式を採用！コストを抑えて金型を用いた試作プレスが可能",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "当社では、最初から量産用の金型を製造するのではなく、簡易金型での",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "簡易金型では、土台となるダイセット",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "部分は共通部品を使い、製造する部品の形状やサイズに合わせて金型のパンチや",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "これによりコストを抑えて金型を用いた試作プレスをすることができます",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "まず簡易金型による試作をご提案させていただきます",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■量産を考慮して、簡易金型で試作を実施",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "最適な工法を検討している」といった産業機器・ロボット業界の",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "金型を使用したプレス加工であれば、一度金型を製作すれば安定した品質で",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■量産を見据えて、簡易金型で試作評価を実施",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■懸念事項がある場合は、量産を見据えて、簡易金型で試作をして品質評価します",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "順送金型のレイアウトに2つの技術を複合的に配置することで、コスト削減・リードタイム短縮に繋がるご提案！",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車業界におけるプレス部品のお悩みを解決します",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車は生産数量も多く、僅かなコストダウンが大きなメリットに繋がる",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "といった自動車業界におけるプレス部品のお悩みを解決します",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "材質：SCM420 t=4.0",
+    "url": "https://kumagai-seiki.net/products/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：SPH580 t=2.6",
+    "url": "https://kumagai-seiki.net/products/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：N55D t=4.0",
+    "url": "https://kumagai-seiki.net/products/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：SPH270 t=6.0",
+    "url": "https://kumagai-seiki.net/products/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：SPH440 t=4.5",
+    "url": "https://kumagai-seiki.net/products/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：SPC270 t=0.4",
+    "url": "https://kumagai-seiki.net/products/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：SPH270 t=5.0",
+    "url": "https://kumagai-seiki.net/products/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：SPH310 t=5.0",
+    "url": "https://kumagai-seiki.net/products/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：S45C t=4.5",
+    "url": "https://kumagai-seiki.net/products/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：SPH440 t=5.0",
+    "url": "https://kumagai-seiki.net/products/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：SPH780 t=3.2",
+    "url": "https://kumagai-seiki.net/products/",
+    "pass": 1
+   },
+   {
+    "quote": "そのほか、材質変更・工法転換で、40％コストダウンに繋がった事例も",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "金型とは通常、樹脂成形やプレス加工、鍛造、鋳造などで製品を大量生産",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "ハイテン材とは、どのような材質なのか、メリット、デメリットとともに、詳しく解説",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "こちらのコラムでは、ハイテン材とは、どのような材質なのか、メリット、",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "【技術提案事例】“780ハイテン材\"への材質変更により熱処理廃止",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "材質変更することで焼き入れ工程を廃止し、コストダウンを実現！",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■効果：“780ハイテン材\"への材質変更により熱処理廃止で40％コストダウン",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■材質変更による軽量化・機能向上のニーズにお応え",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "金型設計・製造／プレス加工／試作・開発／両面研磨 （自動車・コンピュータ・半導体装置関連）",
+    "url": "https://kumagai-seiki.net/company/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロット～量産加工まで、各種プレス機を用いて生産致します",
+    "url": "https://kumagai-seiki.net/service/",
+    "pass": 1
+   },
+   {
+    "quote": "3.試作／開発",
+    "url": "https://kumagai-seiki.net/service/",
+    "pass": 1
+   },
+   {
+    "quote": "実際に想定するプレス工程を単発に置き換えて試作を加工します",
+    "url": "https://kumagai-seiki.net/service/",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工などを用いた試作品の場合には、順送型での生産で製品形状が成り立たない場合がございます",
+    "url": "https://kumagai-seiki.net/service/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では写真の様な試作専用の金型を設備し、中央に組み込む刃物のみ作成する事でイニシャルコストを抑制可能です",
+    "url": "https://kumagai-seiki.net/service/",
+    "pass": 1
+   },
+   {
+    "quote": "量産時と同等の製品試作を行い、御社のお役にたちます",
+    "url": "https://kumagai-seiki.net/service/",
+    "pass": 1
+   },
+   {
+    "quote": "ロット500個程度の精密部品も小ロットプレス加工でコストダウン！",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロット生産の場合は単発プレス加工での生産をご提案しております",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "主要部品を変更できる「入れ子」形式を採用！コストを抑えて金型を用いた試作プレスが可能",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "これによりコストを抑えて金型を用いた試作プレスをすることができます",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "まず簡易金型による試作をご提案させていただきます",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■量産を考慮して、簡易金型で試作を実施",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■量産を見据えて、簡易金型で試作評価を実施",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■懸念事項がある場合は、量産を見据えて、簡易金型で試作をして品質評価します",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "簡易金型のメリット・デメリットや当社が実際に試作加工した製品などをご紹介！",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "その中でも「簡易金型」は、量産金型の作成前に小ロットでの生産が必要な",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "場合や、形状や機能面を検証するために試作をしたい場合に適した、",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "当社では、小ロットから大量生産まで様々な数量のプレス加工に",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットでは“単発プレス加工\"、ある程度の数量がまとまれば",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "加工可否の判断が難しい形状の場合には量産型作成前、試作による",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "精密せん断プレス加工.comでは、月産100個程度の小ロットから、",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットでは単発プレス加工、ある程度の数量がまとまれば順送プレス加工など",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■量産品はもちろん、小ロット品にも対応",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "3D-CAD/CAM",
+    "url": "https://kumagai-seiki.net/facility/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "詳しくはお問い合わせ、またはカタログをダウンロードしてください",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "熊谷精機の製品・サービス一覧｜イプロスものづくり — Sep 12, 2025 · ロット500個程度の精密部品も小ロットプレス加工でコストダウン！ 当社では、「高プレス加工でロット500個程度の部品を製作することで コストメリットがあるのか」といった農機・建機業のプレス部品の お悩みを解決します。",
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "pass": 3
+   },
+   {
+    "quote": "熊谷精機株式会社 | 金型設計・製造・プレス加工を専門とするお客様支... — 切削品のプレス化・プレス後の2次加工レス化など コスト削減につながる工法を提案いたします ご提案から製品のお届けまで安心してご依頼頂ける企業を目指しています 従来の加工法に促われず 工法転換による 合理化を検討します。",
+    "url": "https://kumagai-seiki.net/",
+    "pass": 3
+   },
+   {
+    "quote": "製品紹介 | 熊谷精機株式会社 — 〒399-3202 長野県下伊那郡豊丘村神稲9115-1 TEL.0265-34-3440 FAX.0265-35-3463",
+    "url": "https://kumagai-seiki.net/products/",
+    "pass": 3
+   },
+   {
+    "quote": "企業情報 | 熊谷精機株式会社熊谷精機株式会社 | 金型設計・製造・プレス加工を専門とするお客様支...熊谷精機株式会社 | 加工会社ナビ株式会社 熊谷精工会社概要 | 企業情報 | 株式会社熊谷組熊谷精機株式会社 事業紹介 熊谷精機 | イプロスものづくり熊谷精機株式会社（長野県下伊那郡豊丘村） 概要 - 企業情報 — モノづくりにおける環境は大きく変化し、グローバルな市場での生き残りをかけた「大競争時代」を迎えました。そこでは従来の考え方にとらわれず、その変化に柔軟に対応する事が求められています。私たちは、この大きな変化「Change」の中に必ず好機「Chance」の芽があり、そこに向かって ... 切削品のプレス化・プレス後の2次加工レス化など コスト削減につながる工法を提案いたします 熊谷精機株式会社の 概要 同社は金型設計・製造、プレス加工、試作・開発、両面研磨を手がけています。",
+    "url": "https://kumagai-seiki.net/company/",
+    "pass": 3
+   },
+   {
+    "quote": "熊谷精機株式会社 | 加工会社ナビ — 熊谷精機株式会社の 概要 同社は金型設計・製造、プレス加工、試作・開発、両面研磨を手がけています。自動車部品の量産を主力とし、産業機械、コンピュータ、半導体装置関連の分野にも対応しています。精密せん断加工や冷間鍛造加工など、多様なプレス加工技術を提供しています。小 ...",
+    "url": "https://eigyo-mfg.com/service/navi/company/4Q3muVJp8c8h",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 企業情報 | 株式会社熊谷組熊谷精機株式会社 事業紹介 熊谷精機 | イプロスものづくり熊谷精機株式会社（長野県下伊那郡豊丘村） 概要 - 企業情報 — 会社概要 ... 事業紹介 熊谷組グループは建設バリューチェーンのすべてのフェーズにおいて、グループ8社の総合力を発揮しています。 経営の核である建設事業の強化を図り、さらなる成長領域として、建設周辺事業を加え、収益の多様化に取り組んでいます。 Jun 30, 2025 · 熊谷精機株式会社は、創業の昭和36年以来、金属部品の金型製作・プレス加工を通じて、お客様に安定した生産活動をして頂く為に、現在まで日々努力を積み重ねてまいりました。 確かな技術と自由な発想で工法転換・歩溜まり改善を提案。 Oct 5, 2015 · 概要 熊谷精機株式会社 （クマガイセイキ）は長野県下伊那郡豊丘村にある企業です。法人番号は31000010",
+    "url": "https://www.kumagaigumi.co.jp/company/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "熊谷精機株式会社 事業紹介 熊谷精機 | イプロスものづくり — Jun 30, 2025 · 熊谷精機株式会社は、創業の昭和36年以来、金属部品の金型製作・プレス加工を通じて、お客様に安定した生産活動をして頂く為に、現在まで日々努力を積み重ねてまいりました。 確かな技術と自由な発想で工法転換・歩溜まり改善を提案。",
+    "url": "https://mono.ipros.com/product/detail/2000235524/",
+    "pass": 3
+   },
+   {
+    "quote": "熊谷精機株式会社（長野県下伊那郡豊丘村） 概要 - 企業情報 — Oct 5, 2015 · 概要 熊谷精機株式会社 （クマガイセイキ）は長野県下伊那郡豊丘村にある企業です。法人番号は3100001023359、住所は長野県下伊那郡豊丘村大字神稲9115番地1です。業種（大分類）は「製造業」に分類されます。この法人は2015年（平成27年）10月5日に法人番号が指定されました。",
+    "url": "https://data-link-plus.com/jp/corporation/3100001023359",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 熊谷精機株式会社 — お問い合わせの際は個人情報保護方針をお読みになり、同意の上ご記入ください。 ご回答までにお時間を頂く場合がございます。お急ぎの方はお電話にてお問い合わせください。 営業目的の内容については大変申し訳ありません。",
+    "url": "https://kumagai-seiki.net/info/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "熊谷精機株式会社 - Facebook熊谷精機株式会社 - Facebook熊谷精機株式会社 - ホームページをリニューアルしました。熊谷精機株式会社 - 熊谷精機株式会社 added a new photo.熊倉精機 - Facebook有限会社オノガワ精機 - FacebookSaitama seiki Co., Ltd.Japan - Facebook Apr 9, 2018 · 熊谷精機株式会社. 51 followers. 弊社は金型設計/製造・プレス加工を専門とし、御社のお困りごとを解決致 熊谷精機株式会社 熊谷精機株式会社 dnorsSeotp00i8210c03l0h1g3u34123,2i3tu1aJ17i15nl18ufg5e6ch · Shared with Public Jan 30, 2018 · 今回で3回目の出展をさせて頂きます。 サンプルの展示と弊社のご紹介",
+    "url": "https://www.facebook.com/kumagaiseiki/",
+    "pass": 3
+   },
+   {
+    "quote": "熊谷精機株式会社 - Facebook 熊谷精機株式会社",
+    "url": "https://www.facebook.com/kumagaiseiki/events/",
+    "pass": 3
+   },
+   {
+    "quote": "熊谷精機株式会社 - ホームページをリニューアルしました。 熊谷精機株式会社 dnorsSeotp00i8210c03l0h1g3u34123,2i3tu1aJ17i15nl18ufg5e6ch · Shared with Public",
+    "url": "https://www.facebook.com/kumagaiseiki/posts/ホームページをリニューアルしました-/349020508497281/",
+    "pass": 3
+   },
+   {
+    "quote": "熊谷精機株式会社 - 熊谷精機株式会社 added a new photo. Jan 30, 2018 · 今回で3回目の出展をさせて頂きます。 サンプルの展示と弊社のご紹介をさせて頂きます。 皆様のご来場を、心よりお待ちしております。 熊谷精機株式会社 Nov 10, 2015",
+    "url": "https://www.facebook.com/kumagaiseiki/photos/d41d8cd9/1549196568479663/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://kumagai-seiki.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kumagai-seiki.net/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kumagai-seiki.net/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kumagai-seiki.net/company/access/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kumagai-seiki.net/info/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kumagai-seiki.net/company/access/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kumagai-seiki.net/service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kumagai-seiki.net/facility/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kumagai-seiki.net/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kumagai-seiki.net/news/%E7%B2%BE%E5%AF%86%E3%81%9B%E3%82%93%E6%96%AD%E3%83%97%E3%83%AC%E3%82%B9%E5%8A%A0%E5%B7%A5-com%E3%80%81%E3%81%A4%E3%81%84%E3%81%AB%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kumagai-seiki.net/images/P_seihin_09_2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://kumagai-seiki.net/images/P_seihin_01_2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kurodaseiki.co.jp/3-3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2049046/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kumagai-seiki.net/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eigyo-mfg.com/service/navi/company/4Q3muVJp8c8h",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.kumagaigumi.co.jp/company/profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kumagai-seiki.net/info/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kumagai-akita.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.saitama-seiki.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/kumagaiseiki/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kumagaiseiki/events/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kumagaiseiki/posts/ホームページをリニューアルしました-/349020508497281/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kumagaiseiki/photos/d41d8cd9/1549196568479663/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "熊谷精機 取扱製品 試作 小ロット",
+   "results": [
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://kurodaseiki.co.jp/3-3",
+    "https://mono.ipros.com/company/detail/2049046/category/",
+    "https://kumagai-seiki.net/",
+    "https://kumagai-seiki.net/products/",
+    "https://www.chikumaseiki.co.jp/business/vapor-deposition",
+    "https://mono.ipros.com/product/detail/2001536833/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "熊谷精機 会社概要 事業内容",
+   "results": [
+    "https://kumagai-seiki.net/company/",
+    "https://eigyo-mfg.com/service/navi/company/4Q3muVJp8c8h",
+    "https://www.kumagaigumi.co.jp/company/profile/",
+    "https://mono.ipros.com/product/detail/2000235524/",
+    "https://data-link-plus.com/jp/corporation/3100001023359",
+    "https://kumagai-seiki.net/",
+    "https://kumagai-akita.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "熊谷精機 お問い合わせ メール",
+   "results": [
+    "https://kumagai-seiki.net/info/",
+    "https://kumagai-akita.com/contact/",
+    "https://www.saitama-seiki.co.jp/contact/",
+    "https://www.os-engines.co.jp/form/support/index.html",
+    "https://kumagai-seiki.net/",
+    "https://www.shigiya.co.jp/contact/",
+    "https://www.kumagai-co.com/contact/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 熊谷精機",
+   "results": [
+    "https://note.com/shoeiseiki",
+    "https://note.com/kumagaitasuku",
+    "https://note.com/nk225option",
+    "https://note.com/yorozuhogushi/n/n0f23e8acf4c4",
+    "https://tales.note.com/",
+    "https://note.com/yorozuhogushi/n/n0b2cccb6aea6",
+    "https://note.com/kusuura/n/nb221be502715"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 熊谷精機",
+   "results": [
+    "https://jf.x.com/images/media-preview/2124819597530652969",
+    "https://jf.x.com/images/media-preview/2124030073296859516",
+    "https://x.com/HowaSeiki/status/2102345007068045720",
+    "https://x.com/HowaSeiki",
+    "https://help.x.com/zh-cn/using-x",
+    "https://x.com/Tokuyosi_Seiki/status/1811572844725436735",
+    "https://x.com/yodo_museum/status/2066786432807801300"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 熊谷精機",
+   "results": [
+    "https://jp.linkedin.com/in/秀太-熊谷-50a3b61b4",
+    "https://www.linkedin.com/in/danielvykhopen",
+    "https://ro.linkedin.com/in/ana-cristina-varga-0376257b",
+    "https://in.linkedin.com/company/linkedin",
+    "https://uk.linkedin.com/in/michael-cole-6b6965369",
+    "https://www.linkedin.com/",
+    "https://jp.linkedin.com/posts/jmag-japan_技術を育て技術を売るという企業理念のもと地域に根を張り成長し創立当初からの-activity-7186861057905233921-lFOy"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 熊谷精機",
+   "results": [
+    "https://www.facebook.com/kumagaiseiki/",
+    "https://www.facebook.com/kumagaiseiki/events/",
+    "https://www.facebook.com/kumagaiseiki/posts/ホームページをリニューアルしました-/349020508497281/",
+    "https://www.facebook.com/kumagaiseiki/photos/d41d8cd9/1549196568479663/",
+    "https://www.facebook.com/p/熊倉精機-100013502350348/",
+    "https://www.facebook.com/saitamaseiki/",
+    "https://www.facebook.com/有限会社オノガワ精機-1744595999086216/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "熊谷精機 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ノート:熊谷征男",
+    "https://kumagai-seiki.net/company/",
+    "https://note.com/tag/熊谷社長",
+    "https://compalyze.co.jp/company/3100001023359",
+    "https://catr.jp/companies/7b6d8/302586",
+    "https://kumagai-seiki.net/",
+    "https://note.com/izzzz/n/n6a5db9aec696"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "熊谷精機 X 投稿",
+   "results": [
+    "https://kumagai-seiki.net/",
+    "https://x.com/kumagayasin/reposts",
+    "https://x.com/kumagayasin",
+    "https://www.itmedia.co.jp/business/articles/2610/29/news066.html",
+    "https://search.yahoo.co.jp/realtime/search/熊谷/",
+    "https://www.j-cast.com/2026/10/29518773.html?p=all",
+    "https://www.sponichi.co.jp/society/news/2026/10/29/articles/20261029s00042000081000c.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部13頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部13頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部13頁・検索9回）"
+ }
+}

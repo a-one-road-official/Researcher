@@ -1,0 +1,660 @@
+{
+ "name": "株式会社サワイ 本社/工場",
+ "aliases": [],
+ "context": "ipros_all:小ロット",
+ "researched_at": "2026-12-01T17:55:42.064260+00:00",
+ "official_url": "http://www.sawainet.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "本社工場 長野県佐久市小田井1077-6 金井工場 長野県佐久市小田井1077-17",
+    "url": "https://sawainet.co.jp/pages/19/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　澤井 孝幸",
+    "url": "https://sawainet.co.jp/pages/19/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "58名　（男性50名　女性8名）",
+    "url": "https://sawainet.co.jp/pages/19/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "工作機械部品、発電機用部品、産業用機械部品、鉄道車両用部品の製造 成形機、機構 その他組立　等",
+    "url": "https://sawainet.co.jp/pages/19/",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "工場規模",
+    "value": "本社工場 土地：6316.8㎡　建物：3134.8㎡ 金井工場 土地：2380.28㎡　建物：620.53㎡",
+    "url": "https://sawainet.co.jp/pages/19/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "県下でも数少ない大型最新設備を保有し、機械加工のスペシャリストとして、技術の躍進に日々努め、お客様の満足する製品を作り続けております",
+    "url": "https://sawainet.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の求めている価値を創造し、期待を一歩超えていく製品を提供してまいります",
+    "url": "https://sawainet.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "潜在的な顧客ニーズを見出し技術と創造力から魅力ある価値と製品を提供する",
+    "url": "https://sawainet.co.jp/pages/19/",
+    "pass": 1
+   },
+   {
+    "quote": "時代の変化に対応し大量生産から多品種少量生産へと移り変わり、昨今では長野県下では希少な大型製品の高精度化の確率を実現致しました",
+    "url": "https://sawainet.co.jp/pages/19/",
+    "pass": 1
+   },
+   {
+    "quote": "国際競争が激化する中、弊社は国内において足元を固め、日本が古くから培ってきたものづくりへの姿勢を守りつつ、最新設備と誇り高い人財が生み出す技術が融合し高付加価値な製品のものづくりをしております",
+    "url": "https://sawainet.co.jp/pages/19/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様ニーズの一歩先を見据えた価値の提案を念頭に、開発設計から携わり高品質な製品の継続的な提供と共に成長し続けて参ります",
+    "url": "https://sawainet.co.jp/pages/19/",
+    "pass": 1
+   },
+   {
+    "quote": "多種多様な設備を保有し、複雑形状や研磨を伴う高精度部品を得意とし、直径1.6mまでの製品は1µm単位での加工が可能です",
+    "url": "https://sawainet.co.jp/pages/66/",
+    "pass": 1
+   },
+   {
+    "quote": "様々なニーズに対応し、高精度な製品と魅力ある価値を提供します",
+    "url": "https://sawainet.co.jp/pages/66/",
+    "pass": 1
+   },
+   {
+    "quote": "▼ 長尺製品（最大5,000mm）",
+    "url": "https://sawainet.co.jp/pages/66/",
+    "pass": 1
+   },
+   {
+    "quote": "品質保証では、三次元測定機をはじめ様々な測定ツールを用い常に高品質の製品をお届けできるよう努めております",
+    "url": "https://sawainet.co.jp/pages/66/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、常にチャレンジ精神を持ち、機械加工のスペシャリストとして、船舶、発電機、産業用機械、食品、建設機械、工作機械、その他分野を問わず、高精度の加工にも対応し、技術の躍進に日々努め、お客様の満足する製品を作り続けています",
+    "url": "https://sawainet.co.jp/pages/54/",
+    "pass": 1
+   },
+   {
+    "quote": "サワイがつくるのは、ただの製品じゃありません",
+    "url": "https://sawainet.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、製品開発に携わるチャンスも",
+    "url": "https://sawainet.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "自分で工作機械の段取りをし、以前より多くの製品に関われるようになったことが楽しいです",
+    "url": "https://sawainet.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "双和電機では「まじめな製品づくり」を経営理念とし、SO9001品質マネジメントシステムに基づいた多くの取り組みを行なっております",
+    "url": "https://www.sowa-denki.co.jp/service/mounting/",
+    "pass": 3
+   },
+   {
+    "quote": "本社工場と隣接する組立専用工場（工場面積約1,000㎡）にて、テーブルサイズまでのユニット製品を中心に、配線・組立から、検査・梱包・出荷まで一貫対応しています",
+    "url": "https://www.sowa-denki.co.jp/service/mounting/",
+    "pass": 3
+   },
+   {
+    "quote": "補材や既製品だけでなく、板金やハーネスなどの加工品調達も可能です",
+    "url": "https://www.sowa-denki.co.jp/service/mounting/",
+    "pass": 3
+   },
+   {
+    "quote": "サワイの製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2027336/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2027336/category/",
+    "pass": 3
+   },
+   {
+    "quote": "国際規格である「ISO9001」、「ISO14001」を取得し製品加工に於ける品質保証体制の構築を行っています",
+    "url": "https://mono.ipros.com/company/detail/2027336/category/",
+    "pass": 3
+   },
+   {
+    "quote": "また、品質保証では三次元測定器を活用し、常に高品質の製品をお届けします",
+    "url": "https://mono.ipros.com/company/detail/2027336/category/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ｜株式会社サワイ（公式ホームページ）",
+    "url": "https://sawainet.co.jp/pages/5/",
+    "pass": 1
+   },
+   {
+    "quote": "下記のフォームにお問い合わせ事項をご記入の上、［確認画面へ］をクリックしてください",
+    "url": "https://sawainet.co.jp/pages/5/",
+    "pass": 1
+   },
+   {
+    "quote": "ご応募はお電話もしくは、お問い合わせフォームにてご連絡ください",
+    "url": "https://sawainet.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "詳しくはお問い合わせ、もしくはカタログをダウンロードしてください",
+    "url": "https://mono.ipros.com/company/detail/2027336/category/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "時代の変化に対応し大量生産から多品種少量生産へと移り変わり、昨今では長野県下では希少な大型製品の高精度化の確率を実現致しました",
+    "url": "https://sawainet.co.jp/pages/19/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、多品種少量から月産数千個までの生産を幅広い分野に提供しています",
+    "url": "https://sawainet.co.jp/pages/66/",
+    "pass": 1
+   },
+   {
+    "quote": "県下でも珍しい大型設備では径1メートルを超える大物加工を可能とし、マシニングセンター、NC旋盤、複合加工機、研磨機を用いての中ロット、多品種少量生産、試作案件、ミクロン単位の高精度加工まで、お客様のニーズに合わせて対応しています",
+    "url": "https://sawainet.co.jp/pages/66/",
+    "pass": 1
+   },
+   {
+    "quote": "基板実装・組立｜小ロット・多品種少量対応｜双和電機株式会社",
+    "url": "https://www.sowa-denki.co.jp/service/mounting/",
+    "pass": 3
+   },
+   {
+    "quote": "双和電機は、小ロット対応を得意とし、中ロット規模までのプリント基板実装、組立サービスを提供しています",
+    "url": "https://www.sowa-denki.co.jp/service/mounting/",
+    "pass": 3
+   },
+   {
+    "quote": "多品種少量生産に特化した体制により、小ロット生産でも生産性と品質の両立を実現しています",
+    "url": "https://www.sowa-denki.co.jp/service/mounting/",
+    "pass": 3
+   },
+   {
+    "quote": "平均ロット20台、年間4,000機種の多品種少量生産現場においてクレーム件数10,000台に1件以下を実現",
+    "url": "https://www.sowa-denki.co.jp/service/mounting/",
+    "pass": 3
+   },
+   {
+    "quote": "双和電機では、試作段階から量産と同じ条件で実装・検査工程を進めることで、量産移行前に課題を洗い出し、お客様へフィードバックすることを重視しています",
+    "url": "https://www.sowa-denki.co.jp/service/mounting/",
+    "pass": 3
+   },
+   {
+    "quote": "工程図や作業手順の作成、外観検査機のプログラム作成まで量産と同様に行うため、一般的な試作より納期はかかりますが、その分、量産時に発生しやすいトラブルを未然に防ぐことができます",
+    "url": "https://www.sowa-denki.co.jp/service/mounting/",
+    "pass": 3
+   },
+   {
+    "quote": "量産品だけでなく、一品物のご依頼にも対応可能です",
+    "url": "https://www.sowa-denki.co.jp/service/mounting/",
+    "pass": 3
+   },
+   {
+    "quote": "試作有無と、量産化時期情報",
+    "url": "https://www.sowa-denki.co.jp/service/mounting/",
+    "pass": 3
+   },
+   {
+    "quote": "「両面表面実装＋挿入品」の基板では、ディップパレットを用いたフローが定番ですが、小ロット生産では治具製作の予算が無いため、手はんだが多く採用されています",
+    "url": "https://www.sowa-denki.co.jp/service/mounting/",
+    "pass": 3
+   },
+   {
+    "quote": "リード付き部品を基板のスルーホールに挿入し、少量生産や特殊な部品に対応",
+    "url": "https://www.sowa-denki.co.jp/service/mounting/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットの場合は手はんだによる作業、大ロットの場合はフローはんだ付けによる自動はんだ付けが行われます",
+    "url": "https://www.sowa-denki.co.jp/service/mounting/",
+    "pass": 3
+   },
+   {
+    "quote": "特に、少量生産において非常に有効な手法です",
+    "url": "https://www.sowa-denki.co.jp/service/mounting/",
+    "pass": 3
+   },
+   {
+    "quote": "少量生産のノウハウも必要なため、双和電機では年間4,000機種の実装を通じて培った豊富なノウハウをもとに、最適な実装方法を提案しています",
+    "url": "https://www.sowa-denki.co.jp/service/mounting/",
+    "pass": 3
+   },
+   {
+    "quote": "試作から製造、検査・品質保証に至るまでのプロセス",
+    "url": "https://www.sowa-denki.co.jp/service/mounting/",
+    "pass": 3
+   },
+   {
+    "quote": "試作段階で課題を洗い出し、量産時のトラブルを未然に防ぎます",
+    "url": "https://www.sowa-denki.co.jp/service/mounting/",
+    "pass": 3
+   },
+   {
+    "quote": "試作検証や実装実験も含め、実現に向け方法を検討いたします",
+    "url": "https://www.sowa-denki.co.jp/service/mounting/",
+    "pass": 3
+   },
+   {
+    "quote": "量産化してから問題が発覚するので、試作時に手を打ちたい",
+    "url": "https://www.sowa-denki.co.jp/service/mounting/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "資本金100万円に増資 自動車向けミッション部品の生産開始",
+    "url": "https://sawainet.co.jp/pages/19/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車整備機器スピードブレーキ複合試験機OEM生産開始",
+    "url": "https://sawainet.co.jp/pages/19/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボット付NC旋盤2台導入",
+    "url": "https://sawainet.co.jp/pages/19/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車・船舶・鉄道・航空機用部品／発電機およびエンジン用部品／産業機械・食品機械・産業機器（射出成形期・製氷機・サーボモータ）／工作機械・半導体関連装置・各種産業用ロボット（マシニングセンタ・サーボプレス・ベンダー・タレットパンチプレスなど）／建設機械・免震装置・静振装置（マインイング・ホイルローダー・超大型ダンプ）／防衛装備品等",
+    "url": "https://sawainet.co.jp/pages/66/",
+    "pass": 1
+   },
+   {
+    "quote": "船舶・鉄道・建設機械・自動車・航空機用部品",
+    "url": "https://sawainet.co.jp/pages/66/",
+    "pass": 1
+   },
+   {
+    "quote": "工作機械・半導体関連装置・各種産業用機械部品",
+    "url": "https://sawainet.co.jp/pages/66/",
+    "pass": 1
+   },
+   {
+    "quote": "対象部品以外を熱負荷から保護する専用治具を作成することで、実装に成功",
+    "url": "https://www.sowa-denki.co.jp/service/mounting/",
+    "pass": 3
+   },
+   {
+    "quote": "LED傾き角度の要求がシビアな基板に対し、傾き防止治具を社内で設計製作",
+    "url": "https://www.sowa-denki.co.jp/service/mounting/",
+    "pass": 3
+   },
+   {
+    "quote": "「両面表面実装＋挿入品」の基板では、ディップパレットを用いたフローが定番ですが、小ロット生産では治具製作の予算が無いため、手はんだが多く採用されています",
+    "url": "https://www.sowa-denki.co.jp/service/mounting/",
+    "pass": 3
+   },
+   {
+    "quote": "当社ではポイント式自動はんだ付け装置「卓ロボ」を用いることで、治具が無くても品質安定と作業コストの低減が実現するよう機械実装化を提案しています",
+    "url": "https://www.sowa-denki.co.jp/service/mounting/",
+    "pass": 3
+   },
+   {
+    "quote": "※ディップパレットとは、フローはんだ時にはんだ付けが必要な部分のみに噴流があたるようにするためのマスク用の治具です",
+    "url": "https://www.sowa-denki.co.jp/service/mounting/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は型締ピストンやスクリュー等の機械加工を中心に自動車・船・建設機械の機械加工工場として、最新設備と特殊技術により２１世紀の先駆者を目指します",
+    "url": "https://mono.ipros.com/company/detail/2027336/category/",
+    "pass": 3
+   },
+   {
+    "quote": "医薬品、医療機器の製造販売および輸出入",
+    "url": "https://www.sawai.co.jp/company/info/",
+    "pass": 3
+   },
+   {
+    "quote": "生活習慣病（高血圧症、脂質異常症、糖尿病等）治療剤、抗がん剤など医療用医薬品約700品目",
+    "url": "https://www.sawai.co.jp/company/info/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "CAD、CAD/CAMによる加工",
+    "url": "https://sawainet.co.jp/pages/66/",
+    "pass": 1
+   },
+   {
+    "quote": "、冶工具、切削工具設備機械の設計製造だけでなく、CAD/CAM による加工プログラム作成にも対応しています",
+    "url": "https://sawainet.co.jp/pages/66/",
+    "pass": 1
+   },
+   {
+    "quote": "環境面においては会社環境を守るための政策のひとつとして、CAD/CAM及びIT推進によるペーパーレスの普及などをすすめています",
+    "url": "https://sawainet.co.jp/pages/66/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社サワイ（公式ホームページ） — Oct 19, 2026 · 自動車・船・建設機械の機械加工工場です。最新設備と特殊技術により21世紀の先駆者を目指すクリエイト集団です。",
+    "url": "https://sawainet.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜企業情報｜沢井製薬株式会社サワイ（公式ホームページ）事業内容｜株式会社サワイ（公式ホームページ）企業情報｜沢井製薬会社概要｜サワイグループホールディングス株式会社サワイグループの事業と体制｜サワイグループホールディングス株式会...会社概要/事業所/沿革｜会社案内｜株式会社 サワヤ — ジェネリック医薬品事業 ジェネリック医薬品ってなに？ 沢井製薬のジェネリック医薬品について 未病予防・新規治療分野 PHR管理アプリ 「SaluDi（サルディ）」事業について サステナビリティ 1.患者さんのために 2.環境のために 3.社会のために Oct 19, 2026 · 自動車・船・建設機械の機械加工工場です。最新設備と特殊技術により21世紀の先駆者を目指すクリエイト集団です。 株式会社サワイの事業内容です そしてより良い人材を育てるために技能検定や教育訓練などを通し能力開発をバックアッ",
+    "url": "https://www.sawai.co.jp/company/info/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜株式会社サワイ（公式ホームページ）サワイグループホールディングスに関するお問い合わせお問い合わせ｜沢井製薬株式会社サワイ（公式ホームページ）お問合せ - sawai-c-jp.prm-ssl.jp沢井製薬に関するお問い合わせ｜沢井製薬 — 0267-67-2405 までお問い合わせ内容をお送りください。 図面などがある場合は一緒にお送りください。 サワイグループホールディングスに関するお問い合わせフォームです。当社に関するお問い合わせは、こちらにご入力の ... 沢井製薬では、お取引先様やその役職員の方々および当社を退職して1年以内の方々にも、当社グループ関係者による不正行為や法令違反等について相談・通報いただけるコンプライアンスに関するご相談・ご通報窓口を設置しています。 Oct 19, 2026 · TEL.0267-67-2251 / FAX.0267-67-2405 ",
+    "url": "https://sawainet.co.jp/pages/5/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社サワイ（公式ホームページ） — Oct 19, 2026 · TEL.0267-67-2251 / FAX.0267-67-2405 (本社工場）〒385-0009 長野県佐久市小田井1077-6 (金井工場）〒385-0009 長野県佐久市小田井1077-17 メールフォームからのお問い合わせ",
+    "url": "https://sawainet.co.jp/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "サワイGHD沢井光郎会長｢新薬メーカーの工場取得検討｣ 後発薬の供給... Mar 16, 2026 · サワイGHD沢井光郎会長｢新薬メーカーの工場取得検討｣ 後発薬の供給力高める nikkei.com/article/DGXZQO… 錠剤など低分子医薬品の製造拠点を念頭に、2031年3月期までの買収を視野に入れます。",
+    "url": "https://x.com/nikkeikansai/status/2033514026609627173",
+    "pass": 3
+   },
+   {
+    "quote": "サワイGHD会長｢新薬メーカーの工場取得検討｣ 後発薬の供給力高める Mar 16, 2026 · サワイGHD沢井光郎会長｢新薬メーカーの工場取得検討｣ 後発薬の供給力高める www.nikkei.com",
+    "url": "https://x.com/nikkei_business/status/2033522562018517055",
+    "pass": 3
+   },
+   {
+    "quote": "サワイGHD会長｢新薬メーカーの工場取得検討｣ 後発薬の供給力高める Mar 16, 2026 · ありゃりゃ (@aryarya). 21 likes. サワイGHD会長｢新薬メーカーの工場取得検討｣ 後発薬の供給力高める",
+    "url": "https://x.com/aryarya/status/2033509106800271840",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://sawainet.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sawainet.co.jp/pages/5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sawainet.co.jp/pages/19/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sawainet.co.jp/pages/66/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sawainet.co.jp/pages/54/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sawainet.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://sawainet.co.jp/files/libs/978/202210111707295672.png?1665475650",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://sawainet.co.jp/files/libs/769/202209161615328934.png?1663312532",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://sawainet.co.jp/pages/19/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sowa-denki.co.jp/service/mounting/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2027336/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sawai.co.jp/company/info/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sawainet.co.jp/pages/66/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sawaigroup.holdings/company/outline/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sawaigroup.holdings/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sawainet.co.jp/pages/5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sawaigroup.holdings/contact/company/index",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/nikkeikansai/status/2033514026609627173",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/nikkei_business/status/2033522562018517055",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/aryarya/status/2033509106800271840",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "サワイ 本社/工場 取扱製品 試作 小ロット",
+   "results": [
+    "https://sawainet.co.jp/pages/19/",
+    "https://www.sowa-denki.co.jp/service/mounting/",
+    "https://mono.ipros.com/company/detail/2027336/category/",
+    "https://mono.ipros.com/company/detail/2027336/catalog/",
+    "https://sawainet.co.jp/",
+    "https://med.sawai.co.jp/productslist.php",
+    "https://seiwa-1.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "サワイ 本社/工場 会社概要 事業内容",
+   "results": [
+    "https://www.sawai.co.jp/company/info/",
+    "https://sawainet.co.jp/pages/66/",
+    "https://www.sawaigroup.holdings/company/outline/",
+    "https://sawainet.co.jp/",
+    "https://www.sawaigroup.holdings/about/overview/",
+    "https://www.308-al.co.jp/company/",
+    "https://www.sawai.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "サワイ 本社/工場 お問い合わせ メール",
+   "results": [
+    "https://www.sawaigroup.holdings/contact/",
+    "https://sawainet.co.jp/pages/5/",
+    "https://www.sawaigroup.holdings/contact/company/index",
+    "https://sawainet.co.jp/",
+    "https://www.sawai.co.jp/info/company/",
+    "https://www.sawai.co.jp/info/",
+    "https://sawai-c-jp.prm-ssl.jp/contact.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com サワイ 本社/工場",
+   "results": [
+    "https://note.com/wanta473/n/nfdc665797328",
+    "https://note.com/fisco_jp/n/n24d376ce8ced",
+    "https://note.com/novel_wolf6399/n/nfc00fa95fd8a",
+    "https://note.com/nifty_agapan1691/n/n848af6a69e9f",
+    "https://note.com/sawaidesign/n/nf0437e9d10dd",
+    "https://note.com/keirimanx/n/n9f61e9cd6639",
+    "https://note.com/shoeiseiki/n/n549dd52ccae4"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com サワイ 本社/工場",
+   "results": [
+    "https://x.com/nikkeikansai/status/2033514026609627173",
+    "https://x.com/nikkei_business/status/2033522562018517055",
+    "https://x.com/listedcorp_inc/status/2088088404596760901",
+    "https://x.com/aryarya/status/2033509106800271840",
+    "https://x.com/sakamichi_SAWAI",
+    "https://x.com/nikkeibusiness/status/2034234770201383057",
+    "https://help.x.com/zh-cn/using-x"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com サワイ 本社/工場",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com サワイ 本社/工場",
+   "results": [
+    "https://www.facebook.com/people/広島沢井薬品-本社/100054623281326/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/100054623281326/",
+    "https://www.facebook.com/pages/沢井製薬本社/279688622068906/",
+    "https://www.facebook.com/沢井製薬株式会社-三田工場-103849165770439/",
+    "https://www.facebook.com/沢井製薬株式会社-関東工場-103921069096314/",
+    "https://www.facebook.com/沢井製薬株式会社-第二九州工場-110355628443484/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "サワイ 本社/工場 note 社長",
+   "results": [
+    "https://www.sawaigroup.holdings/company/officer/",
+    "https://sawainet.co.jp/pages/19/",
+    "https://www.sawai.co.jp/company/info/",
+    "https://www.sawaigroup.holdings/company/",
+    "https://the-shashi.com/tse/4887/executives/ceo/sawai-hiroyuki/",
+    "https://sawainet.co.jp/",
+    "https://www.sawai.co.jp/release/detail/000938.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "サワイ 本社/工場 X 投稿",
+   "results": [
+    "https://sawainet.co.jp/pages/19/",
+    "https://sawainet.co.jp/",
+    "https://www.sawai.co.jp/",
+    "https://med.sawai.co.jp/",
+    "https://x.com/sawarie0804/status/2127775361077567662",
+    "https://x.com/daikichiiiiiiii/status/2127744648542355913",
+    "https://www.sawai.co.jp/info/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像2件／外部12頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式6頁／PDF・画像2件／外部12頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式6頁／PDF・画像2件／外部12頁・検索9回）"
+ }
+}

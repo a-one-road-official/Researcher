@@ -1,0 +1,429 @@
+{
+ "name": "JINSAN TECHWIN",
+ "aliases": [],
+ "context": "旧営業リスト｜Carbon/CNT/Composite｜未接触",
+ "researched_at": "2026-12-01T18:19:21.234772+00:00",
+ "official_url": "http://www.js0316.co.kr/",
+ "identified_by": "search:ddgs:bing:JINSAN TECHWIN",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Jinsan Techwin Company Profile - South Korea | Financials & Key Executives | EMIS",
+    "url": "https://www.emis.com/php/company-profile/KR/Jinsan_Techwin_en_23370601.html",
+    "pass": 3
+   },
+   {
+    "quote": "Computer and Electronic Product Manufacturing",
+    "url": "https://www.emis.com/php/company-profile/KR/Jinsan_Techwin_en_23370601.html",
+    "pass": 3
+   },
+   {
+    "quote": "EMIS company profiles are part of a larger information service which combines company, industry and country data and analysis for over 145 emerging markets.",
+    "url": "https://www.emis.com/php/company-profile/KR/Jinsan_Techwin_en_23370601.html",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Computer and Electronic Product Manufacturing",
+    "url": "https://www.emis.com/php/company-profile/KR/Jinsan_Techwin_en_23370601.html",
+    "pass": 3
+   },
+   {
+    "quote": "Other Electronic Component Manufacturing",
+    "url": "https://www.emis.com/php/company-profile/KR/Jinsan_Techwin_en_23370601.html",
+    "pass": 3
+   },
+   {
+    "quote": "Jinsan Techwin is based in South Korea. The head office is in Iksan. It operates in the Other Electronic Component Manufacturing industry. It was incorporated on 2011. The total number of employees is currently 8 (2023).",
+    "url": "https://www.emis.com/php/company-profile/KR/Jinsan_Techwin_en_23370601.html",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Jinsan Techwin is based in South Korea. The head office is in Iksan. It operates in the Other Electronic Component Manufacturing industry. It was incorporated on 2011. The total number of employees is currently 8 (2023).",
+    "url": "https://www.emis.com/php/company-profile/KR/Jinsan_Techwin_en_23370601.html",
+    "pass": 3
+   },
+   {
+    "quote": "EMIS company profiles are part of a larger information service which combines company, industry and country data and analysis for over 145 emerging markets.",
+    "url": "https://www.emis.com/php/company-profile/KR/Jinsan_Techwin_en_23370601.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Jinsan Techwin Company Profile - South Korea | Financials ... — Oct 19, 2026 · Report with financial data, key executives contacts, ownership details & and more for Jinsan Techwin in South Korea. Report is available for immediate purchase & download from EMIS.",
+    "url": "https://www.emis.com/php/company-profile/KR/Jinsan_Techwin_en_23370601.html",
+    "pass": 3
+   },
+   {
+    "quote": "JINSAN TECHWIN — Jinsan Tech Win Co., Ltd., a firm specialized in power/electrical systems including development, design and manufacture of energy and FA related systems, has carved its way toward customer satisfaction.",
+    "url": "http://www.js0316.co.kr/eng/",
+    "pass": 3
+   },
+   {
+    "quote": "Jinsan Techwin Co.,Ltd. (2026) | Korean Company Credit Report — Company Name : Jinsan Techwin Co.,Ltd. , CEO : Park,Jong Ho , Address : 8, Seonhwa-ro 63-gil Iksan-si Jeonbuk, Industry : Manufacture of Industrial Process Control Equipment",
+    "url": "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=E41499",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Foshan Techwin Glass Technology Co., Ltd - FacebookJin San - FacebookLog Into FacebookTechwin Solutions Limited - FacebookTechwin Limited | Nairobi - FacebookTriowin Intelligent Machinery | Jinshan - FacebookTechwin Sdn Bhd | Shah Alam - Facebook TECHWIN offers complete double edging line including auto loader and unloaders to high speed processing. Please contact if you need such solutions. 🔴 JIN",
+    "url": "https://www.facebook.com/cntechwin/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.js0316.co.kr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.js0316.co.kr/html/sub2/index4.jsp",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://warmcore-tech.com/ja/pages/jinsan-ai-companion-robot",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/KR/Jinsan_Techwin_en_23370601.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://js-techwin.com/_jpn/theme/js_theme/sub/company/company2.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.techwinspd.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.toshin-dental.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jiansan.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/KR/Jinsan_Techwin_en_23370601.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=E41499",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.js-techwin.com/_jpn/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.techwin.co.kr/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/hanwha-techwin",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/KR/Jinsan_Techwin_en_23370601.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://support.spotify.com/us/creators/article/spotify-partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://upcloud.com/global/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autodesk.com/support/partners",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Hanwha_Vision",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/KR/Jinsan_Techwin_en_23370601.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/KR/Techwin_Co_Ltd__Cheongju__en_3555457.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/jinshan/financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/cntechwin/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "JINSAN TECHWIN",
+   "results": [
+    "http://www.js0316.co.kr/eng/",
+    "https://www.emis.com/php/company-profile/KR/Jinsan_Techwin_en_23370601.html",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=E41499",
+    "https://www.js-techwin.com/_eng/",
+    "https://js-techwin.co.kr/",
+    "https://www.emis.com/php/company-profile/KR/Jinsan_Tech_Co_Ltd_en_21677461.html",
+    "http://www.js0316.co.kr/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JINSAN TECHWIN 日本 導入",
+   "results": [
+    "https://warmcore-tech.com/ja/pages/jinsan-ai-companion-robot",
+    "https://www.emis.com/php/company-profile/KR/Jinsan_Techwin_en_23370601.html",
+    "http://www.js0316.co.kr/eng/",
+    "https://js-techwin.com/_jpn/theme/js_theme/sub/company/company2.php",
+    "https://www.js-techwin.com/_jpn/",
+    "https://jp.techwinspd.com/",
+    "https://www.hanwhavision.com/jp"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JINSAN TECHWIN 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.techwinspd.com/",
+    "https://www.toshin-dental.com/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.jiansan.com/",
+    "https://www.yushin.com/",
+    "https://www.qcc.com/firm/ddd74c0eae1b66e5005d3d3fc42ac723.html",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JINSAN TECHWIN Japan",
+   "results": [
+    "https://www.emis.com/php/company-profile/KR/Jinsan_Techwin_en_23370601.html",
+    "http://www.js0316.co.kr/eng/",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=E41499",
+    "https://www.js-techwin.com/_jpn/",
+    "https://www.js-techwin.com/_eng/",
+    "https://xk.kompass.com/c/jinsan-techwin-co-ltd/kr219557/",
+    "https://www.hanwhavision.com/jp"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JINSAN TECHWIN manufacturing customer case study",
+   "results": [
+    "http://www.js0316.co.kr/eng/",
+    "http://www.techwin.co.kr/en/",
+    "https://www.casestudies.com/customer/hanwha-techwin",
+    "https://www.emis.com/php/company-profile/KR/Jinsan_Techwin_en_23370601.html",
+    "https://fstechwin.com/",
+    "https://www.ipi.it/en/news/how-packaging-makes-your-product-stand-out-in-the-beverage-flavor-market-the-jinsan-case-study",
+    "http://www.js0316.co.kr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JINSAN TECHWIN white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://support.spotify.com/us/creators/article/spotify-partner-program/",
+    "https://upcloud.com/partner-program/",
+    "https://www.autodesk.com/support/partners",
+    "https://www.t-mobile.com/business/partner-recruitment",
+    "https://partners.adobe.com/digitalexperience/",
+    "https://www.logicmonitor.com/partners"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JINSAN TECHWIN founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Hanwha_Vision",
+    "https://www.emis.com/php/company-profile/KR/Jinsan_Techwin_en_23370601.html",
+    "https://www.emis.com/php/company-profile/KR/Techwin_Co_Ltd_en_3555457.html",
+    "https://www.cbinsights.com/company/jinshan/financials",
+    "https://cookiedeal.io/en/company-search/3018140239/TECHWIN-CO.,-LTD.",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=E41499",
+    "https://www.crunchbase.com/organization/techwin"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com JINSAN TECHWIN",
+   "results": [
+    "https://note.com/tnnmyc1556/n/n630d10503d8c",
+    "https://note.com/naru797574",
+    "https://note.com/dashboard",
+    "https://note.com/yaandyu0423/n/ncde3ffcb9544",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/haloclinic/n/nb8fbe816b83d",
+    "https://note.com/honmotoei/n/n79ecb50899df"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com JINSAN TECHWIN",
+   "results": [
+    "https://x.com/Jinsan37025915",
+    "https://x.com/hashtag/jinsan",
+    "https://x.com/TechwinIndustry",
+    "https://x.com/1999__jinsan",
+    "https://x.com/jinsan_up",
+    "https://x.com/satoshi_jinsan/status/2126238373937561708",
+    "https://x.com/satoshi_jinsan/status/2125751990160617721"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com JINSAN TECHWIN",
+   "results": [
+    "https://www.linkedin.com/in/jinsan-kim-9463ab13b",
+    "https://hk.linkedin.com/company/jinshan-science-technology",
+    "https://www.linkedin.com/company/tech-win",
+    "https://nl.linkedin.com/company/jinshan-science-technology",
+    "https://in.linkedin.com/in/jinsan-tj",
+    "https://kr.linkedin.com/in/jinsancs/en",
+    "https://in.linkedin.com/company/jinsan-cs-corp"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com JINSAN TECHWIN",
+   "results": [
+    "https://www.facebook.com/cntechwin/",
+    "https://www.facebook.com/JinSanxGG/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/techwinsolutionslimited/",
+    "https://www.facebook.com/TechwinLimited/",
+    "https://www.facebook.com/triowinmachinery/",
+    "https://www.facebook.com/techwinsdnbhd/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JINSAN TECHWIN note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=E41499",
+    "https://www.emis.com/php/company-profile/KR/Jinsan_Techwin_en_23370601.html",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://gr.kompass.com/c/jinsan-techwin-co-ltd/kr219557/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://gb.kompass.com/c/jinsan-techwin-co-ltd/kr219557/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JINSAN TECHWIN X 投稿",
+   "results": [
+    "https://js-techwin.co.kr/",
+    "http://www.js0316.co.kr/eng/",
+    "https://www.emis.com/php/company-profile/KR/Jinsan_Techwin_en_23370601.html",
+    "https://www.js-techwin.com/_eng/",
+    "http://www.js0316.co.kr/",
+    "https://x.com/jinsan_o/status/2116753468727939215",
+    "https://x.com/Jinsan_0520/status/2125982004995150173"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索13回）",
+  "連絡先": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索13回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部22頁・検索13回）"
+ }
+}

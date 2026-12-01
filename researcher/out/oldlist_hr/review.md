@@ -2765,6 +2765,9 @@
 ## AB MACH（https://abmach.it）
 - 「AB Mach has been in the field of numerically controlled work centers for more than 20 years, and is specialized in the servicing, revision, maintenance and re-building of all types of CNCs, with particular regard to the Japanese ones.」（https://www.machinetools.com/en/companies/8418-ab-mach-srl）
 
+## BFT BURZONI（https://bftburzoni.com）
+- 「【世界が驚愕】もう浄化槽はいらない!? 日本の革命的な新技術！」（https://www.youtube.com/watch?v=-zjGYmF95Ro）
+
 ## BIGLIA（https://www.bigliaspa.it/）
 - 「European Dealers Visit Brother’s Kariya Factory in Japan」（https://mtdcnc.com/case-studies/whitehouse-machine-tools/joe-describes-his-biglia-machine-as-a-milling-machine-with-so-much-flexibility/）
 
@@ -2812,6 +2815,11 @@
 
 ## REMA CONTROL（https://remacontrol.com）
 - 「Pillrema is currently available on the App Store and Google Play (Japan only). You can try all features for free for the first 7 days.」（https://note.com/pillrema/n/n3d9fce04d6b5?hl=en）
+
+## RIME（https://rime.it）
+- 「GitHub - gkovacs/rime-japanese: 日语输入法 Input method for typing Japanese with RIME · GitHub」（https://github.com/gkovacs/rime-japanese）
+- 「This is a layout for typing in Japanese 日本語. Supports words in all 3 scripts (Kanji, Hiragana, Katakana).」（https://github.com/gkovacs/rime-japanese）
+- 「日语输入法 Input method for typing Japanese with RIME」（https://github.com/gkovacs/rime-japanese）
 
 ## Abeeway（https://www.abeeway.com/）
 - 「Olympus Corporation, a major Japanese manufacturer of optics and reprography」（https://www.slideshare.net/slideshow/abeeway-use-cases-deck-v1-1-2305843009283790330-1-pdf/274644029）
@@ -2937,9 +2945,24 @@
 ## ThermVac Inc Co., Ltd.（https://thermvac.gobizkorea.com/）
 - 「(株)Thermvac从模仿制造进口真空炉开始进入真空炉产业领域，2007年以针对日本市场实现返销出口梦想为契机，作为真空炉国产开发的先行者，通过政府技术开发项目一直走one-step脱脂烧结炉、气氛压力烧结炉(GPS)、太阳能电池多晶炉、陶瓷气相合成炉(SiC CVD)等生产用真空炉开发之路」（http://thermvac.koreasme.com/c_company01.htm）
 
+## EYESTECH（https://www.eyestech.net/）
+- 「CMO/Country Manager Japan」（https://www.eyestech.net/）
+- 「CMO/Country Manager Japan」（https://www.eyestech.net/home/）
+
+## S Motors（https://ssmotorsonline.com/）
+- 「Japan Used Cars for Bahamas」（https://www.japanesecartrade.com/pmotors/）
+- 「Hundreds of Japan used cars imported in the Bahamas in the last five years.」（https://www.japanesecartrade.com/pmotors/）
+- 「Americas, Europe, China, Middle East, South Korea, Philippines, Japan, Australasia, Africa」（https://en.wikipedia.org/wiki/General_Motors）
+
 ## YULIM（https://yulimkorea.tradekorea.com/）
 - 「Exports to the United States, Brazil, and Japan」（http://www.yulim-mc.com/yurim_eng/contents/introduce/sub01_03.html）
 - 「Exports to Japan and China」（http://www.yulim-mc.com/yurim_eng/contents/introduce/sub01_03.html）
+
+## Jireh Tech（https://www.jirehtech.com/）
+- 「Jireh Technology is a global environmental consulting firm providing optimal solutions based on advanced technology networks across the EU, China, and Japan.」（http://www.jirehtechnology.com/introduce?lang=en）
+
+## JUSUNG（https://www.jusung.com/）
+- 「SEMICON Japan 2026 広告募集」（https://semirai.com/companies/jusung-engineering）
 
 ## Carbon Design（https://www.carbondesignsystem.com/）
 - 「翻訳記事を除くと、英語圏に比べ日本語での「デザインシステム」の記事はまだ多くないですね」（https://qiita.com/nikosun/items/50d73e4439f6492b5f5c）
@@ -2959,6 +2982,23 @@
 ## AMFREE（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
 - 「Stream Japan (Extended Mix) by Amfree | Listen online for free on SoundCloud」（https://soundcloud.com/amfree-official/japan-extended-mix）
 - 「Stream Japan by Amfree | Listen online for free on SoundCloud」（https://soundcloud.com/amfree-official/japan）
+
+## Antonius Köster GmbH & Co. KG（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
+- 「597-0052 OSAKA – Japan」（https://www.wrapstyler.com/contact）
+
+## Cubicure GmbH（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
+- 「Cubicure | 出展者詳細 | TCT Japan| 国内最大級3Dプリンティング&AM技術の総合展」（https://unifiedsearch.jcdbizmatch.jp/nanotech2024/jp/tct/details/t7OhHLBlKK4）
+- 「TCT Japan 2024」（https://unifiedsearch.jcdbizmatch.jp/nanotech2024/jp/tct/details/t7OhHLBlKK4）
+- 「Sales Manager Japan (located in Yokohama, Japan)」（https://unifiedsearch.jcdbizmatch.jp/nanotech2024/jp/tct/details/t7OhHLBlKK4）
+
+## EML (Eloi Materials)（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
+- 「「自治体が危ない」日本PFI・PPP協会会長が危惧する日本の未来とは」（https://note.com/emlabo）
+- 「NASDAQ: EML · Real-Time Price · USD」（https://stockanalysis.com/stocks/eml/financials/）
+
+## Exentis Group AG（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
+- 「 Sintokogio as Exentis’ strategic partner in Japan」（https://www.exentis-group.com/app/uploads/2026/11/Exentis-Investor-Information-22.04.2026-Another-large-Exentis-production-system-launched-in-Japan_1.pdf）
+- 「system into operation in Japan.」（https://www.exentis-group.com/app/uploads/2026/11/Exentis-Investor-Information-22.04.2026-Another-large-Exentis-production-system-launched-in-Japan_1.pdf）
+- 「on the occasion of the successful launch of another large Exentis production system in Japan」（https://www.exentis-group.com/app/uploads/2026/11/Exentis-Investor-Information-22.04.2026-Another-large-Exentis-production-system-launched-in-Japan_1.pdf）
 
 ## Metalpine GmbH（https://www.metalpine.at）
 - 「METALPINE is part of the internationally represented htm Group (hightech metal invest) with locations in Germany, Austria, Bahrain and Japan.」（https://metalpine.at/）

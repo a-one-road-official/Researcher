@@ -1,0 +1,845 @@
+{
+ "name": "株式会社日本メタルワークス",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T18:03:03.645081+00:00",
+ "official_url": "http://www.nmw-j.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役 坂口作弥",
+    "url": "https://www.nmw-j.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "代表者名",
+    "value": "坂口 作弥",
+    "url": "https://www.atengineer.com/pr/nmw-j/company",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒959-1233 新潟県燕市殿島2丁目10番19号",
+    "url": "https://www.nmw-j.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒959-1233 新潟県燕市殿島2-10-19",
+    "url": "https://www.atengineer.com/pr/nmw-j/company",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "20名（正社員） 20名（社内外注、請負、人材派遣、パート）",
+    "url": "https://www.nmw-j.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "国内有数の家電メーカー、住宅メーカーをはじめ主に、関東、関西地方のメーカーおよび地元メーカー、商社など約100社に達しています。",
+    "url": "https://www.nmw-j.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "主要仕入先",
+    "value": "日本製鉄株式会社／日鉄ステンレス株式会社／JFEスチール株式会社／日本冶金株式会社／鈴木住電ステンレス株式会社／日鉄ステンレス鋼管株式会社／山文中川ステンレス株式会社／藤田金属株式会社／明道メタル株式会社",
+    "url": "https://www.nmw-j.co.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "パイプ加工・抗菌ステンレス製品・エコクリーン製品等の企画・開発・試作・量産まで",
+    "url": "https://www.nmw-j.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "特殊な形状や特化した用途の製品・部品でも、お客様が抱いている完成形のイメージを元に",
+    "url": "https://www.nmw-j.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ホテル・レストラン・惣菜売場・セントラルキッチン向けの業務用ステンレス製品を取り揃えています",
+    "url": "https://www.nmw-j.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "日本メタルワークスの製品・技術をご紹介します",
+    "url": "https://www.nmw-j.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介 アーカイブ | 日本メタルワークス",
+    "url": "https://www.nmw-j.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "日本メタルワークスが取り扱う製品カテゴリをご覧いただけます",
+    "url": "https://www.nmw-j.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "用途や素材に合わせて最適な製品をお選びください",
+    "url": "https://www.nmw-j.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "食の安心・安全を支えるステンレス製品のプロフェッショナル",
+    "url": "https://www.nmw-j.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "家庭用、業務用ハウスウェアから医療用精密部品まで幅広い金属製品の加工を行います",
+    "url": "https://www.nmw-j.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "ステンレス製品の事なら、まずはお気軽にご相談下さい！",
+    "url": "https://www.nmw-j.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "私達は昭和34年の創業以来、ステンレス製品を必要とされるユーザー様の良き仲間として歩んでいます",
+    "url": "https://www.nmw-j.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "私達自身、蓄積したアイデア・ノウハウ・技術・製品をユーザー様にお渡しし、喜んでもらえて『一緒にやって良かったなぁ〜』『これからもずっと付き合いたいなぁ〜』と思って下さる事が私達の生きがいであり、誇りです",
+    "url": "https://www.nmw-j.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "国内、輸出向け金属製品および各種パーツの製造販売",
+    "url": "https://www.nmw-j.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "業務用、家庭用ハウスウェア、ディスプレイ什器、製菓器具、医療用品およびパーツ、製缶板金、建築用品、抗菌ステンレスによる各種製品、エコクリーン加工による各種製品、レストラン厨房用品、線材加工品、空調および厨房用フィルター、住宅関連パーツ",
+    "url": "https://www.nmw-j.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "食の安心・安全を支えるステンレス製品のプロフェッショナル",
+    "url": "https://www.nmw-j.co.jp/product-category/wire-basket/",
+    "pass": 1
+   },
+   {
+    "quote": "食の安心・安全を支えるステンレス製品のプロフェッショナル",
+    "url": "https://www.nmw-j.co.jp/product-category/custom-product/",
+    "pass": 1
+   },
+   {
+    "quote": "食の安心・安全を支えるステンレス製品のプロフェッショナル",
+    "url": "https://www.nmw-j.co.jp/product-category/professional-tools/",
+    "pass": 1
+   },
+   {
+    "quote": "食の安心・安全を支えるステンレス製品のプロフェッショナル",
+    "url": "https://www.nmw-j.co.jp/product-category/serving-tool/",
+    "pass": 1
+   },
+   {
+    "quote": "食の安心・安全を支えるステンレス製品のプロフェッショナル",
+    "url": "https://www.nmw-j.co.jp/product-category/table-ware/",
+    "pass": 1
+   },
+   {
+    "quote": "食の安心・安全を支えるステンレス製品のプロフェッショナル",
+    "url": "https://www.nmw-j.co.jp/product-category/baking-dessert/",
+    "pass": 1
+   },
+   {
+    "quote": "エコクリーンシリーズの製品にはこのマークが表示してあります",
+    "url": "https://www.nmw-j.co.jp/eco-clean/",
+    "pass": 1
+   },
+   {
+    "quote": "表面硬度9H（鉛筆硬度）は他のコーティングより硬く、他のコーティング製品よりも長く使用することができます",
+    "url": "https://www.nmw-j.co.jp/eco-clean/",
+    "pass": 1
+   },
+   {
+    "quote": "試験方法：JIS S 2010「アルミニウム板製品器物」に定める試験方法の準用による",
+    "url": "https://www.nmw-j.co.jp/eco-clean/",
+    "pass": 1
+   },
+   {
+    "quote": "本製品を末永くご愛用いただくために以下の点にご注意ください",
+    "url": "https://www.nmw-j.co.jp/eco-clean/",
+    "pass": 1
+   },
+   {
+    "quote": "抗菌ステンレス製品・エコクリーン製品は道具類の表面に付着した細菌を減菌し、衛生的な環境を保ちます",
+    "url": "https://www.nmw-j.co.jp/eco-clean/",
+    "pass": 1
+   },
+   {
+    "quote": "こんな時こそ抗菌ステンレス製品・エコクリーン製品の特長が生かされる場面です",
+    "url": "https://www.nmw-j.co.jp/eco-clean/",
+    "pass": 1
+   },
+   {
+    "quote": "エコクリーン製品は頑固な油汚れもサッパリと水だけで洗い流せるので、環境負荷を削減し経済的負担も軽減できます",
+    "url": "https://www.nmw-j.co.jp/eco-clean/",
+    "pass": 1
+   },
+   {
+    "quote": "エコクリーン加工は、以下の製品カテゴリでご利用いただけます",
+    "url": "https://www.nmw-j.co.jp/eco-clean/",
+    "pass": 1
+   },
+   {
+    "quote": "エコクリーン系の製品は、素材に親水性の無機系塗料焼き付けの為、材料・仕様は、目的（汚れにくさ、清掃性、意匠性など）によって適否が変わります",
+    "url": "https://www.nmw-j.co.jp/eco-clean/",
+    "pass": 1
+   },
+   {
+    "quote": "各種OEM製品・パーツやノベルティーグッズの製作は日本メタルワークスにおまかせください!",
+    "url": "https://www.nmw-j.co.jp/company/oem/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス製品の企画、開発、製造",
+    "url": "https://www.nmw-j.co.jp/company/oem/",
+    "pass": 1
+   },
+   {
+    "quote": "パイプを使用した製品の企画、開発、製造",
+    "url": "https://www.nmw-j.co.jp/company/oem/",
+    "pass": 1
+   },
+   {
+    "quote": "家庭用、業務用ハウスウェアから医療用精密部品まで幅広い金属製品の加工を行います",
+    "url": "https://www.nmw-j.co.jp/company/oem/",
+    "pass": 1
+   },
+   {
+    "quote": "高品質なステンレス製品を生み出す設備を保有しています",
+    "url": "https://www.nmw-j.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "異形絞り加工は金型・治具等のイニシャルコストはかかりますが製品自体のコスト削減が可能です",
+    "url": "https://www.nmw-j.co.jp/order/",
+    "pass": 1
+   },
+   {
+    "quote": "板金加工は1個からの少量生産時に金型・治具等イニシャルコストをかけられない製品及びパーツをレーザー加工・タレットパンチプレス・ベンダー曲げ・溶接・バフ研磨・酸洗・電解研磨等で製作いたします",
+    "url": "https://www.nmw-j.co.jp/order/",
+    "pass": 1
+   },
+   {
+    "quote": "線材加工ではワイヤーを切断・曲げ・溶接・バフ研磨・酸洗・電解研磨等で加工し、医療・サニタリーパーツをはじめ建築構造物など、各種さまざまな分野の製品、パーツを製作しています",
+    "url": "https://www.nmw-j.co.jp/order/",
+    "pass": 1
+   },
+   {
+    "quote": "2タイプの安心・安全な製品",
+    "url": "https://www.nmw-j.co.jp/compare/",
+    "pass": 1
+   },
+   {
+    "quote": "用途やご要望に合わせて、最適な製品をお選びいただけます",
+    "url": "https://www.nmw-j.co.jp/compare/",
+    "pass": 1
+   },
+   {
+    "quote": "注1: エコクリーン製品は、金属表面に付属した面のみ抗菌作用が働きます",
+    "url": "https://www.nmw-j.co.jp/compare/",
+    "pass": 1
+   },
+   {
+    "quote": "素材自身が抗菌ステンレスなので、フッ素、シリコンなどコーティングされた製品に比べ、剥離・磨耗がありません",
+    "url": "https://www.nmw-j.co.jp/compare/",
+    "pass": 1
+   },
+   {
+    "quote": "注1: 抗菌ステンレス製品は、金属表面に付属した菌のみ抗菌作用が働きます",
+    "url": "https://www.nmw-j.co.jp/compare/",
+    "pass": 1
+   },
+   {
+    "quote": "塗装やメッキされた抗菌製品と比べて剥がれることがないので、抗菌効果が低下しません",
+    "url": "https://www.nmw-j.co.jp/compare/",
+    "pass": 1
+   },
+   {
+    "quote": "抗菌ステンレス製品は、銅の持つ自然の力を活用した安全性の高い素材を採用しています",
+    "url": "https://www.nmw-j.co.jp/product/product-198/",
+    "pass": 1
+   },
+   {
+    "quote": "表面コーティングではないため、一般的なフッ素コーティング・シリコンコーティング製品のように剥離や摩耗による性能低下がありません",
+    "url": "https://www.nmw-j.co.jp/product/product-198/",
+    "pass": 1
+   },
+   {
+    "quote": "エコクリーン製品は、親水性の無機系塗料焼付塗装による高い洗浄性を持った環境配慮型トングです",
+    "url": "https://www.nmw-j.co.jp/product/product-198/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社 日本メタルワークスは、金属加工産地として知られる新潟県燕市でステンレス製品を製造しています",
+    "url": "https://www.nmw-j.co.jp/product/product-198/",
+    "pass": 1
+   },
+   {
+    "quote": "業務用厨房用品・衛生用品・ステンレス製品を長年製造してきた経験を活かし、使いやすさと耐久性を重視した製品づくりを行っています",
+    "url": "https://www.nmw-j.co.jp/product/product-198/",
+    "pass": 1
+   },
+   {
+    "quote": "一般的な抗菌製品は表面コーティングにより抗菌性能を付与しています",
+    "url": "https://www.nmw-j.co.jp/product/product-203/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社日本メタルワークスは、金属加工の産地として知られる新潟県燕市で長年にわたり業務用厨房用品やステンレス製品の製造を行っています",
+    "url": "https://www.nmw-j.co.jp/product/product-203/",
+    "pass": 1
+   },
+   {
+    "quote": "現場のニーズを反映した製品づくりを行い、飲食店、ホテル、食品工場など多くのお客様にご採用いただいています",
+    "url": "https://www.nmw-j.co.jp/product/product-203/",
+    "pass": 1
+   },
+   {
+    "quote": "本製品はSUS304（18-8ステンレス）に銅を含有した素材を採用しています",
+    "url": "https://www.nmw-j.co.jp/product/product-204/",
+    "pass": 1
+   },
+   {
+    "quote": "一般的な抗菌コーティング製品とは異なり、表面に抗菌剤を塗布したものではありません",
+    "url": "https://www.nmw-j.co.jp/product/product-204/",
+    "pass": 1
+   },
+   {
+    "quote": "食の安心・安全を支えるステンレス製品のプロフェッショナル",
+    "url": "https://www.nmw-j.co.jp/product/product-214/",
+    "pass": 1
+   },
+   {
+    "quote": "、製品・技術・サービス",
+    "url": "https://www.atengineer.com/pr/nmw-j/company",
+    "pass": 3
+   },
+   {
+    "quote": "家庭用、業務用ハウスウェアから医療用精密部品までの幅広い金属製品の加工を行ないます",
+    "url": "https://www.atengineer.com/pr/nmw-j/company",
+    "pass": 3
+   },
+   {
+    "quote": "また、IKD抗菌ステンレスを用いた各種抗菌製品を開発しています",
+    "url": "https://www.atengineer.com/pr/nmw-j/company",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社日本メタルワークスの製品・技術・サービス",
+    "url": "https://www.atengineer.com/pr/nmw-j/company",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "パイプ加工・抗菌ステンレス製品・エコクリーン製品等の企画・開発・試作・量産まで",
+    "url": "https://www.nmw-j.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "特注品 アーカイブ | 日本メタルワークス",
+    "url": "https://www.nmw-j.co.jp/product-category/custom-product/",
+    "pass": 1
+   },
+   {
+    "quote": "特注ステンレス シンプル角容器｜特注・オーダーメイド対応｜業…",
+    "url": "https://www.nmw-j.co.jp/product-category/custom-product/",
+    "pass": 1
+   },
+   {
+    "quote": "特注ステンレス取手付きシンプル角容器｜高耐久・高衛生・高作業…",
+    "url": "https://www.nmw-j.co.jp/product-category/custom-product/",
+    "pass": 1
+   },
+   {
+    "quote": "ステンレス洗浄カゴ・業務用ステンレス角型バスケット｜特注対応…",
+    "url": "https://www.nmw-j.co.jp/product-category/custom-product/",
+    "pass": 1
+   },
+   {
+    "quote": "特注ステンレス丸型バスケット【特注サイズ対応】業務用・高耐久…",
+    "url": "https://www.nmw-j.co.jp/product-category/custom-product/",
+    "pass": 1
+   },
+   {
+    "quote": "食器汚れの大半を占めているガンコな油汚れも少量の中性洗剤と水で簡単におとせるので、",
+    "url": "https://www.nmw-j.co.jp/eco-clean/",
+    "pass": 1
+   },
+   {
+    "quote": "ユーザー様との開発段階から参加させていただき相談、アドバイス、提案、試作、開発、量産までの一貫した金属加工が強みです",
+    "url": "https://www.nmw-j.co.jp/company/oem/",
+    "pass": 1
+   },
+   {
+    "quote": "また、板金加工やパイプ曲げ加工、溶接、研磨などの技術を有し多品種・小ロットに低価格・高品質・短納期でご提供しております",
+    "url": "https://www.nmw-j.co.jp/company/oem/",
+    "pass": 1
+   },
+   {
+    "quote": "試作から量産まで、お客様のニーズに合わせた最適なご提案をいたします",
+    "url": "https://www.nmw-j.co.jp/order/",
+    "pass": 1
+   },
+   {
+    "quote": "板金加工は1個からの少量生産時に金型・治具等イニシャルコストをかけられない製品及びパーツをレーザー加工・タレットパンチプレス・ベンダー曲げ・溶接・バフ研磨・酸洗・電解研磨等で製作いたします",
+    "url": "https://www.nmw-j.co.jp/order/",
+    "pass": 1
+   },
+   {
+    "quote": "ガンコな油汚れや残滓・残渣も、水と少量の中性洗剤で簡単に洗浄できます",
+    "url": "https://www.nmw-j.co.jp/product/product-198/",
+    "pass": 1
+   },
+   {
+    "quote": "などを少量の中性洗剤で効率よく洗浄できます",
+    "url": "https://www.nmw-j.co.jp/product/product-203/",
+    "pass": 1
+   },
+   {
+    "quote": "頑固な油汚れや食品残渣が付着しにくく、水と少量の中性洗剤で効率よく洗浄できます",
+    "url": "https://www.nmw-j.co.jp/product/product-204/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "家庭用、業務用ハウスウェアから医療用精密部品まで幅広い金属製品の加工を行います",
+    "url": "https://www.nmw-j.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "業務用、家庭用ハウスウェア、ディスプレイ什器、製菓器具、医療用品およびパーツ、製缶板金、建築用品、抗菌ステンレスによる各種製品、エコクリーン加工による各種製品、レストラン厨房用品、線材加工品、空調および厨房用フィルター、住宅関連パーツ",
+    "url": "https://www.nmw-j.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "北陸自動車道 三条・燕ICより車で5分",
+    "url": "https://www.nmw-j.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "衛生管理の面から医療、科学技術をサポートすることで健康で明るい未来を創造します",
+    "url": "https://www.nmw-j.co.jp/eco-clean/",
+    "pass": 1
+   },
+   {
+    "quote": "家庭用、業務用ハウスウェアから医療用精密部品まで幅広い金属製品の加工を行います",
+    "url": "https://www.nmw-j.co.jp/company/oem/",
+    "pass": 1
+   },
+   {
+    "quote": "深絞り加工とは1枚の金属鋼板を金型で挟み込み、圧力をかけながら目的の高さに成型します",
+    "url": "https://www.nmw-j.co.jp/order/",
+    "pass": 1
+   },
+   {
+    "quote": "金属鋼板を金型で挟み込み、圧力をかけながら変形させて目的の形状に成型します",
+    "url": "https://www.nmw-j.co.jp/order/",
+    "pass": 1
+   },
+   {
+    "quote": "異形絞り加工は金型・治具等のイニシャルコストはかかりますが製品自体のコスト削減が可能です",
+    "url": "https://www.nmw-j.co.jp/order/",
+    "pass": 1
+   },
+   {
+    "quote": "金属板を金型で切断・曲げ・穴開け・絞りを経て、目的の形状にします",
+    "url": "https://www.nmw-j.co.jp/order/",
+    "pass": 1
+   },
+   {
+    "quote": "板金加工は1個からの少量生産時に金型・治具等イニシャルコストをかけられない製品及びパーツをレーザー加工・タレットパンチプレス・ベンダー曲げ・溶接・バフ研磨・酸洗・電解研磨等で製作いたします",
+    "url": "https://www.nmw-j.co.jp/order/",
+    "pass": 1
+   },
+   {
+    "quote": "線材加工ではワイヤーを切断・曲げ・溶接・バフ研磨・酸洗・電解研磨等で加工し、医療・サニタリーパーツをはじめ建築構造物など、各種さまざまな分野の製品、パーツを製作しています",
+    "url": "https://www.nmw-j.co.jp/order/",
+    "pass": 1
+   },
+   {
+    "quote": "家庭用、業務用ハウスウェアから医療用精密部品までの幅広い金属製品の加工を行ないます",
+    "url": "https://www.atengineer.com/pr/nmw-j/company",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "試験方法：昭和34年厚生省告示 第370号 食品添加物等の規格基準 第三器具及び容器包装D2合成樹脂製の器具又は容器包装欄に定める試験方法による",
+    "url": "https://www.nmw-j.co.jp/eco-clean/",
+    "pass": 1
+   },
+   {
+    "quote": "水道水に含まれるカルシウム・マグネシウム等（硬度）が60を超えている場合、スケールの付着が起こる場合があります",
+    "url": "https://www.nmw-j.co.jp/eco-clean/",
+    "pass": 1
+   },
+   {
+    "quote": "※スケールとは水中のカルシウムやマグネシウム（いわゆるミネラル分）が析出したもののことです",
+    "url": "https://www.nmw-j.co.jp/eco-clean/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "※詳細は当社の該当ページ・資料をご案内しますので、お問い合わせ時に「エコクリーン希望」とお伝えください",
+    "url": "https://www.nmw-j.co.jp/eco-clean/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "[燕オヤジのよろず相談所](https://monodukuri-tsubame.com/?utm_source=chatgpt.com)",
+    "url": "https://www.nmw-j.co.jp/product/product-198/",
+    "pass": 1
+   },
+   {
+    "quote": "https://monodukuri-tsubame.com/",
+    "url": "https://www.nmw-j.co.jp/product/product-203/",
+    "pass": 1
+   },
+   {
+    "quote": "https://monodukuri-tsubame.com/",
+    "url": "https://www.nmw-j.co.jp/product/product-204/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "OEM事業 | 日本メタルワークス — OEM Business OEM事業 企画・開発・試作・量産まで ステンレス加工のOEM生産は日本メタルワークスにおまかせください!",
+    "url": "https://www.nmw-j.co.jp/company/oem/",
+    "pass": 3
+   },
+   {
+    "quote": "日本メタルワークス | ステンレス食器・OEM加工 — ステンレス食器・OEM加工 Since 1959 Stainless Steel Professional 食の安心・安全を 支えるステンレス製品 抗菌ステンレス・エコクリーン加工・深絞り・異形絞りなど、 業務用ステンレス製品を一貫生産しています。",
+    "url": "https://www.nmw-j.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 | 日本メタルワークス日本メタルワークス | ステンレス食器・OEM加工会社概要 | 日本メタルズ株式会社株式会社日本メタルワークス - 会社概要会社概要｜日本ワークス事業内容 | 株式会社メタルワークスMetalWorks株式会社 — 2002 平成14年5月 厚生労働省より再び快適職場推進事業場の認定を受ける ACCESS アクセス 株式会社 日本メタルワークス 〒959-1233 新潟県燕市殿島2丁目10番19号 0256（63）3611 上越新幹線 燕三条駅より徒歩20分 北陸自動車道 三条・燕ICより車で5分 ステンレス食器・OEM加工 Since 1959 Stainless Steel Professional 食の安心・安全を 支えるステンレス製品 抗菌ステンレス・エコクリーン加工・深絞り・異形絞りなど、 業務用ステンレス製品を一貫生産しています。 Jun 8, ",
+    "url": "https://www.nmw-j.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社日本メタルワークス - 会社概要 — 株式会社日本メタルワークスの事業概要 家庭用、業務用ハウスウェアから医療用精密部品までの幅広い金属製品の加工を行ないます。また、IKD抗菌ステンレスを用いた各種抗菌製品を開発しています。",
+    "url": "https://www.atengineer.com/pr/nmw-j/company",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 日本メタルワークス — CONTACT US お気軽にご相談ください 製品に関するご質問、オーダーメイドのご相談、お見積りなど、お気軽にお問い合わせください。専門スタッフが丁寧にご対応いたします。",
+    "url": "https://www.nmw-j.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "contact-check | 日本メタルワークス — CONTACT US お気軽にご相談ください 製品に関するご質問、オーダーメイドのご相談、お見積りなど、お気軽にお問い合わせください。専門スタッフが丁寧にご対応いたします。",
+    "url": "https://www.nmw-j.co.jp/contact-check/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.nmw-j.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nmw-j.co.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nmw-j.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nmw-j.co.jp/product-category/wire-basket/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nmw-j.co.jp/product-category/custom-product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nmw-j.co.jp/product-category/professional-tools/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nmw-j.co.jp/product-category/serving-tool/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nmw-j.co.jp/product-category/table-ware/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nmw-j.co.jp/product-category/baking-dessert/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nmw-j.co.jp/eco-clean/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nmw-j.co.jp/company/oem/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nmw-j.co.jp/equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nmw-j.co.jp/order/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nmw-j.co.jp/compare/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nmw-j.co.jp/product/product-197/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nmw-j.co.jp/product/product-198/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nmw-j.co.jp/product/product-203/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nmw-j.co.jp/product/product-204/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nmw-j.co.jp/product/product-214/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.nmw-j.co.jp/top/wp-content/themes/nmw-j/img/order/press_img01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.nipponkinzoku.co.jp/prototype",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hata-metal.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.j-metals.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atengineer.com/pr/nmw-j/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.j-metals.co.jp/contact/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "日本メタルワークス 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.nmw-j.co.jp/company/oem/",
+    "https://www.nipponkinzoku.co.jp/prototype",
+    "https://www.hata-metal.co.jp/",
+    "https://www.nmw-j.co.jp/",
+    "https://www.showymetal.com/jp/faq-general/9184.html",
+    "https://norion.tech/",
+    "https://norion.tech/top-3/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "日本メタルワークス 会社概要 事業内容",
+   "results": [
+    "https://www.nmw-j.co.jp/company/",
+    "https://www.j-metals.co.jp/about/",
+    "https://www.atengineer.com/pr/nmw-j/company",
+    "https://www.nworks.co.jp/company",
+    "https://www.nmw-j.co.jp/",
+    "https://www.metalworks-2019.com/business",
+    "https://metal-w.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "日本メタルワークス お問い合わせ メール",
+   "results": [
+    "https://www.nmw-j.co.jp/contact/",
+    "https://www.j-metals.co.jp/contact/",
+    "https://www.nmw-j.co.jp/contact-check/",
+    "https://www.nworks.co.jp/contact/inquiry",
+    "https://nihonmetal.co.jp/contact/",
+    "http://www.metal-works.ecnet.jp/inquiry/",
+    "https://metalworks.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 日本メタルワークス",
+   "results": [
+    "https://note.com/metalworkjunky",
+    "https://note.com/passificbrewing/n/n12dc18d4fa5f",
+    "https://note.com/calm_tucan2717/n/n4492cd5a0fad",
+    "https://note.com/konosuke_money/n/n290cec505bae",
+    "https://note.com/tarkun1260/n/na7e2ded16c71",
+    "https://note.com/dialogjapan/n/n55bdaa65916b",
+    "https://note.com/coretube666/n/na99954acc894"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 日本メタルワークス",
+   "results": [
+    "https://jf.x.com/images/media-preview/2123001181245186273",
+    "https://jf.x.com/images/media-preview/2120080485896622258",
+    "https://x.com/metalworks_2",
+    "https://x.com/bkake2001",
+    "https://x.com/metal_w_puzzle",
+    "https://x.com/NKworks_",
+    "https://x.com/nmh_sns"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 日本メタルワークス",
+   "results": [
+    "https://jp.linkedin.com/company/polyworks-japan",
+    "https://ro.linkedin.com/in/madalina-feraru/en",
+    "https://dk.linkedin.com/in/sunemoldt",
+    "https://www.linkedin.com/in/emiliawinterrowland",
+    "https://jp.linkedin.com/company/（株）日本ワークス",
+    "https://bm.linkedin.com/in/slottimore",
+    "https://www.linkedin.com/posts/noritsukoki_事業紹介-ノーリツ鋼機-activity-7344243167321288704-8pVm"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 日本メタルワークス",
+   "results": [
+    "https://www.facebook.com/metalworks.nakamichi/",
+    "https://www.facebook.com/p/メタル-ワークス-100005912418002/",
+    "https://www.facebook.com/AceMetalWorksJapan/",
+    "https://www.facebook.com/chibametalworks/",
+    "https://www.facebook.com/nihonworks/",
+    "https://www.facebook.com/chibametalworks/services/",
+    "https://www.facebook.com/chibametalworks/posts/2031724240398983/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "日本メタルワークス note 社長",
+   "results": [
+    "https://www.nmw-j.co.jp/company/",
+    "https://webdb.tsjiba.or.jp/main/company/00000125/show",
+    "https://www.nmw-j.co.jp/",
+    "https://note.com/muscat202503koin/n/ned6d7457e9c0",
+    "https://www.h-metalworks.co.jp/company/",
+    "https://www.nworks.co.jp/company",
+    "https://www.mtlo.co.jp/company/officer/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "日本メタルワークス X 投稿",
+   "results": [
+    "https://www.nmw-j.co.jp/",
+    "https://www.nmw-j.co.jp/company/",
+    "https://www.youtube.com/channel/UCm1S8Z5yPGPM7__PqtMrhCw",
+    "https://www.j-metals.co.jp/",
+    "https://metal-w.co.jp/",
+    "http://www.metal-works.ecnet.jp/",
+    "http://woodstock.minibird.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式19頁／PDF・画像1件／外部5頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式19頁／PDF・画像1件／外部5頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式19頁／PDF・画像1件／外部5頁・検索9回）"
+ }
+}

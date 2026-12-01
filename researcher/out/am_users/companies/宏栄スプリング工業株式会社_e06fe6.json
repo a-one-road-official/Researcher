@@ -1,0 +1,609 @@
+{
+ "name": "宏栄スプリング工業株式会社",
+ "aliases": [],
+ "context": "ipros_all:特注",
+ "researched_at": "2026-12-01T18:01:04.295792+00:00",
+ "official_url": "http://www.koei-spr.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒675-0112 加古川市平岡町山之上153 TEL.079-424-6381（代表） FAX.079-424-6638 ▲社屋・工場パノラマ ▲加古川新事務所",
+    "url": "http://www.koei-spr.co.jp/company/about.html",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒675-0112 加古川市平岡町山之上153 TEL.079-424-6381（代表） FAX.079-424-6638",
+    "url": "http://www.koei-spr.co.jp/company/access.html",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒675-0112 加古川市平岡町山之上153 TEL.079-424-6381（代表） FAX.079-424-6638 ▲社屋・工場パノラマ ▲加古川新事務所",
+    "url": "http://koei-spr.co.jp/company/about.html",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "小松 義博",
+    "url": "http://www.koei-spr.co.jp/company/about.html",
+    "pass": 1
+   },
+   {
+    "label": "代表取締役",
+    "value": "小松 義博",
+    "url": "http://koei-spr.co.jp/company/about.html",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "営業品目",
+    "value": "スプリングの設計・製造・販売",
+    "url": "http://www.koei-spr.co.jp/company/about.html",
+    "pass": 1
+   },
+   {
+    "label": "営業品目",
+    "value": "スプリングの設計・製造・販売",
+    "url": "http://koei-spr.co.jp/company/about.html",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "連絡先": [
+   {
+    "quote": "E-mail. info@koei-spr.co.jp",
+    "url": "http://www.koei-spr.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "E-mail. info@koei-spr.co.jp",
+    "url": "http://www.koei-spr.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "E-mail. info@koei-spr.co.jp",
+    "url": "http://www.koei-spr.co.jp/company/access.html",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "主要ISO規格に加えて、航空宇宙において製品およびサービスの安全性・信頼性を向上するためのJIS Q 9100認証を取得しています",
+    "url": "http://www.koei-spr.co.jp/company/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "ばねづくりのプロセス | 製品紹介 | 宏栄スプリング工業株式会社",
+    "url": "http://www.koei-spr.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "材料の選択、予熱時間、巻き数、熱処理、研磨などひとつひとつの工程を追求した加工が重なって、JIS1級を凌駕する製品が生まれる",
+    "url": "http://www.koei-spr.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "１. 私たちは、一般製品から航空・宇宙・防衛製品に至るまで、お客様に満足していただける製品を提供できるよう、技能継承と新技術の習得を積極的に行い、社員一人一人が高い技術力を身に付けられるよう日々努力します",
+    "url": "http://www.koei-spr.co.jp/company/quality.html",
+    "pass": 1
+   },
+   {
+    "quote": "２. 私たちは、物づくり企業人として適用される法令、規制を順守すると共に、生産性向上を推進した事業活動を展開し、より良い製品を提供することで社会に貢献します",
+    "url": "http://www.koei-spr.co.jp/company/quality.html",
+    "pass": 1
+   },
+   {
+    "quote": "３. 私たちは、毎年、品質目標を見直し、設定し、当社製品の品質要求事項について、継続的改善に取り組みます",
+    "url": "http://www.koei-spr.co.jp/company/quality.html",
+    "pass": 1
+   },
+   {
+    "quote": "ばね | 製品紹介 | 宏栄スプリング工業株式会社",
+    "url": "http://www.koei-spr.co.jp/products/spring/",
+    "pass": 1
+   },
+   {
+    "quote": "ひとつひとつの製品が、到達点",
+    "url": "http://www.koei-spr.co.jp/products/spring/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(3)",
+    "url": "https://mono.ipros.com/company/detail/2028508/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "主要ISO規格に加えて、航空宇宙において製品およびサービスの安全性・信頼性を向上するためのJIS Q 9100認証を取得しています",
+    "url": "http://koei-spr.co.jp/company/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(3)",
+    "url": "https://mono.ipros.com/company/detail/2028508/",
+    "pass": 3
+   },
+   {
+    "quote": "多くのばねメーカーが大量生産用の製品を生産しているなか、私たちは「特注ばねの専門メーカー」として、あくまでも信頼できる品質の特注ばねの創造にこだわっています",
+    "url": "https://mono.ipros.com/company/detail/2028508/",
+    "pass": 3
+   },
+   {
+    "quote": "その技術は科学プラント・発電プラントの安全弁ばねや環境プラントの振動ばねといった、私たちにしか出来ない製品をつくりだす他、航空宇宙産業をはじめ幅広い産業分野から注目を浴びています",
+    "url": "https://mono.ipros.com/company/detail/2028508/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (3)",
+    "url": "https://mono.ipros.com/company/detail/2028508/",
+    "pass": 3
+   },
+   {
+    "quote": "製品は線径0.1mmの小型ばねから重量450キログラムの大型ばねまで年間1万種類程度製造する",
+    "url": "https://mono.ipros.com/company/detail/2028508/",
+    "pass": 3
+   },
+   {
+    "quote": "冷間、熱間圧縮コイルばね、拡張コイルばね、ゼンマイ、板ばね、カップリング等、多種多様な製品を製造",
+    "url": "https://mono.ipros.com/company/detail/2028508/",
+    "pass": 3
+   },
+   {
+    "quote": "主にスプリング製品の製造と販売を行っています",
+    "url": "https://salesnow.jp/db/companies/jcbhm42543yp8rj48",
+    "pass": 3
+   },
+   {
+    "quote": "また、製品開発から量産まで一貫したサービスを提供しています",
+    "url": "https://salesnow.jp/db/companies/jcbhm42543yp8rj48",
+    "pass": 3
+   },
+   {
+    "quote": "お客様のニーズに応え、高品質な製品とサービスを提供することを重視しています",
+    "url": "https://salesnow.jp/db/companies/jcbhm42543yp8rj48",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "主要ISO規格に加えて、航空宇宙において製品およびサービスの安全性・信頼性を向上するためのJIS Q 9100認証を取得しています",
+    "url": "http://www.koei-spr.co.jp/company/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "１. 私たちは、一般製品から航空・宇宙・防衛製品に至るまで、お客様に満足していただける製品を提供できるよう、技能継承と新技術の習得を積極的に行い、社員一人一人が高い技術力を身に付けられるよう日々努力します",
+    "url": "http://www.koei-spr.co.jp/company/quality.html",
+    "pass": 1
+   },
+   {
+    "quote": "主要ISO規格に加えて、航空宇宙において製品およびサービスの安全性・信頼性を向上するためのJIS Q 9100認証を取得しています",
+    "url": "http://koei-spr.co.jp/company/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "その技術は科学プラント・発電プラントの安全弁ばねや環境プラントの振動ばねといった、私たちにしか出来ない製品をつくりだす他、航空宇宙産業をはじめ幅広い産業分野から注目を浴びています",
+    "url": "https://mono.ipros.com/company/detail/2028508/",
+    "pass": 3
+   },
+   {
+    "quote": "家電、自動車の汎用品には目もくれず、特注品専門であること、高精度品であることに最高のステータスを持つこだわりのバネ専門メーカー",
+    "url": "https://mono.ipros.com/company/detail/2028508/",
+    "pass": 3
+   },
+   {
+    "quote": "納品先は航空・宇宙分野、石油プラント、建設機械、重電機、車両、船舶、大型橋、養殖用漁具、観客用椅子など多彩",
+    "url": "https://mono.ipros.com/company/detail/2028508/",
+    "pass": 3
+   },
+   {
+    "quote": "航空機分野はこれから伸長分野であり、精密、高性能が求められるなど企業の方向性とも合致している",
+    "url": "https://mono.ipros.com/company/detail/2028508/",
+    "pass": 3
+   },
+   {
+    "quote": "取引先は航空機から造船、ロボットまで700社を超える",
+    "url": "https://mono.ipros.com/company/detail/2028508/",
+    "pass": 3
+   },
+   {
+    "quote": "○高品質、高精度を徹底追及、大阪魂を軸に宇宙まで進出",
+    "url": "https://mono.ipros.com/company/detail/2028508/",
+    "pass": 3
+   },
+   {
+    "quote": "【次世代航空機部品供給ネットワーク正会員】",
+    "url": "https://mono.ipros.com/company/detail/2028508/",
+    "pass": 3
+   },
+   {
+    "quote": "精密なばねを製造し、自動車、家電、産業機械など多岐にわたる分野に提供しています",
+    "url": "https://salesnow.jp/db/companies/jcbhm42543yp8rj48",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "機械まかせで大量に作るのではなく、素材や工程を見つめてベストなタイミングで加工を行っていく特注品ばね",
+    "url": "http://www.koei-spr.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "多くのばねメーカーが大量生産用の製品を生産しているなか、私たちは「特注ばねの専門メーカー」として、あくまでも信頼できる品質の特注ばねの創造にこだわっています",
+    "url": "https://mono.ipros.com/company/detail/2028508/",
+    "pass": 3
+   },
+   {
+    "quote": "家電、自動車の汎用品には目もくれず、特注品専門であること、高精度品であることに最高のステータスを持つこだわりのバネ専門メーカー",
+    "url": "https://mono.ipros.com/company/detail/2028508/",
+    "pass": 3
+   },
+   {
+    "quote": "○工匠の技とノウハウが生むオンリーワンの特注ばね",
+    "url": "https://mono.ipros.com/company/detail/2028508/",
+    "pass": 3
+   },
+   {
+    "quote": "宏栄スプリング工業はハンドメイドの特化した特注ばね専門メーカーである",
+    "url": "https://mono.ipros.com/company/detail/2028508/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "宏栄スプリング工業のカタログ一覧 | イプロスものづくり — Oct 23, 2025 · 宏栄スプリング工業のカタログ一覧です。 無料でダウンロードできます。 宏栄スプリング工業は、高精度ばねのことならお任せ下さい。 さまざまな難題を「極められたプロの技」で解決してきました。",
+    "url": "https://mono.ipros.com/company/detail/2028508/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "宏栄スプリング工業株式会社 — 製品紹介 ばねづくりのプロセス 円筒コイルばね 竹の子ばね 渦巻きばね 皿ばね 薄板ばね 線細工ばね 分野別用途 航空宇宙分野 船舶分野 建設機械分野 車輌分野 プラント機器分野 インフラ分野 重電機分野 ロボット分野 取引実績 人材募集 新着情報 お ...",
+    "url": "http://www.koei-spr.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ばねづくりのプロセス | 製品紹介 | 宏栄スプリング工業株式会社 — 機械まかせで大量に作るのではなく、素材や工程を見つめてベストなタイミングで加工を行っていく特注品ばね。 材料の選択、予熱時間、巻き数、熱処理、研磨などひとつひとつの工程を追求した加工が重なって、JIS1級を凌駕する製品が生まれる。",
+    "url": "http://www.koei-spr.co.jp/products/",
+    "pass": 3
+   },
+   {
+    "quote": "宏栄スプリング工業の製品・サービス一覧｜イプロスものづくり — Oct 23, 2025 · 機械まかせで大量に作るのではなく、素材や工程を見つめてベストな タイミングで加工を行っていく特注品ばね。 材料の選択、予熱時間、巻き数、 熱処理、研磨などひとつひとつの工程を追求した加工が重なって、JIS1級を 凌駕する製品が生まれます。",
+    "url": "https://mono.ipros.com/company/detail/2028508/category/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要・沿革 | 企業情報 | 宏栄スプリング工業株式会社 — 会社概要 ... 沿革 ... 資格 宏栄スプリング工業が保有する資格 主要ISO規格に加えて、航空宇宙において製品およびサービスの安全性・信頼性を向上するためのJIS Q 9100認証を取得しています。 民間団体会員 次世代航空機 部品供給ネットワーク会員 水分科会会員",
+    "url": "http://koei-spr.co.jp/company/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "宏栄スプリング工業 | 企業情報 | イプロスものづくり — Oct 23, 2025 · 宏栄スプリング工業の企業情報や製品・サービス、関連カタログをご紹介。 高精度ばねのことならお任せ下さい。 さまざまな難題を「極められたプロの技」で解決してきました。 イプロスものづくりでは、鉄/非鉄金属など製造業向けの情報を多数掲載。",
+    "url": "https://mono.ipros.com/company/detail/2028508/",
+    "pass": 3
+   },
+   {
+    "quote": "宏栄スプリング工業株式会社の会社概要・求人情報【2026年時点】| Sal... — Oct 15, 2026 · 宏栄スプリング工業株式会社の会社概要・法人情報。 求人情報も確認できます。 所在地は兵庫県加古川市、正社員規模（推定）は約19名。 SalesNow DBで企業データを無料で確認。",
+    "url": "https://salesnow.jp/db/companies/jcbhm42543yp8rj48",
+    "pass": 3
+   },
+   {
+    "quote": "宏栄スプリング工業株式会社の会社概要・製品情報 | Metoree宏栄スプリング工業株式会社の会社概要とプレスリリース宏栄スプリング工業株式会社（法人番号 7120001055198）| 全法人デー... — 会社概要 宏栄スプリング工業株式会社は、スプリングの設計・製造販売を行っている企業です。 1957年に創業し、1964年に工場を新設しています。 その後、営業所の設立や事務所新築、業務提携などを通じて業務の幅を広げてきています。 法人概要 宏栄スプリング工業株式会社（コウエイスプリングコウギョウ）は、2015年設立の兵庫県加古川市平岡町山之上153番地に所在する法人です（法人番号: 7120001055198）。 スプリング製造。 最終登記更新は2020/11/25で、国内所在地の変更を実施しました。 内容は正確性を保証するものではありません。 誤り・更新漏れは こちらから報告 でき",
+    "url": "https://metoree.com/companies/14973/",
+    "pass": 3
+   },
+   {
+    "quote": "宏栄スプリング工業株式会社の会社概要とプレスリリース — 法人概要 宏栄スプリング工業株式会社（コウエイスプリングコウギョウ）は、2015年設立の兵庫県加古川市平岡町山之上153番地に所在する法人です（法人番号: 7120001055198）。 スプリング製造。 最終登記更新は2020/11/25で、国内所在地の変更を実施しました。",
+    "url": "https://companydata.tsujigawa.com/company2/7120001055198/",
+    "pass": 3
+   },
+   {
+    "quote": "宏栄スプリング工業株式会社 — インフラ分野 重電機分野 ロボット分野 取引実績 人材募集 新着情報 お問い合わせ プライバシーポリシー このサイトについて サイトマップ 〒675-0112 加古川市平岡町山之上153 TEL 079 (424)6381（代表） FAX 079 (424)6638 E-mail. info@koei-spr.co.jp ©Koei Spring Industry Co., Ltd.",
+    "url": "http://www.koei-spr.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "このサイトについて | 宏栄スプリング工業株式会社 — 宏栄スプリング工業株式会社 〒675-0112 加古川市平岡町山之上153 Tel：079 (424)6381（代表） Fax：079 (424)6638 メールでのお問い合わせはこちらまで s-tohnai@koei-spr.co.jp",
+    "url": "http://www.koei-spr.co.jp/site/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜宏栄産業株式会社（公式ホームページ）お問い合わせ | 株式会社宏栄精機工業宏栄スプリング工業 | 企業情報 | イプロスものづくり — 回答に時間がかかる場合がありますので、お急ぎの方はお電話にてお問い合わせください。 返信メールをお受け取りいただけるよう、受信設定（迷惑メール設定）等をお確かめください。 個人情報のお取扱いについて 本フォームからお客様が記入・登録された個人情報は、資料送付・電子メール送信・電話連絡などの目的で利用・保管します。 プライバシーポリシーについては こちら をご覧ください。 Oct 23, 2025 · 宏栄スプリング工業の企業情報や製品・サービス、関連カタログをご紹介。 高精度ばねのことならお任せ下さい。 さまざまな難題を「極められたプロの技」で解決してきました。 イプロスものづくりでは、鉄/非鉄金属など製造業向けの情報を多数掲載。",
+    "url": "https://koei-san.co.jp/pages/5/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "【関西・アジア 環境・省エネビジネス交流推進フォーラム（Team E-Kansai）水分科会会員】",
+    "url": "https://mono.ipros.com/company/detail/2028508/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.koei-spr.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.koei-spr.co.jp/company/about.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.koei-spr.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.koei-spr.co.jp/company/access.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.koei-spr.co.jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.koei-spr.co.jp/company/quality.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.koei-spr.co.jp/company/environment.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.koei-spr.co.jp/products/spring/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.koei-spr.co.jp/news/index.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://www.koei-spr.co.jp/products/img/img_product01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.koei-spr.co.jp/products/img/img_product02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.koei-spr.co.jp/products/img/img_product03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.koei-spr.co.jp/products/img/img_product04.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.koei-spr.co.jp/products/img/img_product05.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.koei-spr.co.jp/products/img/img_product06.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.koei-spr.co.jp/products/img/img_product07.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.koei-spr.co.jp/products/img/img_product08.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.koei-spr.co.jp/products/img/img_product09.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.koei-spr.co.jp/products/img/img_product10.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.koei-spr.co.jp/products/img/img_product11.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.koei-spr.co.jp/products/img/img_product12.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2028508/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bane-shisaku.com/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://koei-spr.co.jp/company/about.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2028508/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://salesnow.jp/db/companies/jcbhm42543yp8rj48",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kouei-inds.com/contact/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "宏栄スプリング工業 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/company/detail/2028508/catalog/",
+    "http://www.koei-spr.co.jp/",
+    "https://www.bane-shisaku.com/products/",
+    "http://www.koei-spr.co.jp/products/",
+    "https://mono.ipros.com/company/detail/2028508/category/",
+    "https://www.monotaro.com/s/q-宏栄スプリング工業/",
+    "https://www.kunimitsu.co.jp/trial-production/",
+    "https://www.bing.com/aclick?ld=e8TIA8x8FgvKf_dz11YRgDCjVUCUwEbyDa-zbSNpOdB0BafZ4hBxVii4XocaltagPlnUgqCDknol5_LkMGMqjzdDVmeTRuNDRiJ__kmeYQwC-Q7D5bJdqhYtNbZ5VPQSiuiIIKC60G7SG6qc2VyeH87REkpWl7U59Gz-65bA7G1DNMXye3mJcLszu_jD4v29DVtYi-DA&u=aHR0cHMlM2ElMmYlMmZ3d3cuaHVicy5jb20lMmYlM2ZkZXZpY2UlM2RjJTI2dXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkY3BjJTI2dXRtX2NhbXBhaWduJTNkMzc3MzMxMjc0JTI2dXRtX2NvbnRlbnQlM2QxMjUzNDQzNzQ4MDM4ODU4JTI2dXRtX3Rlcm0lM2R4b21ldHJ5JTI2aHNhX2dycCUzZDEyNTM0NDM3NDgwMzg4NTglMjZoc2FfdmVyJTNkMyUyNmhzYV9zcmMlM2RvJTI2aHNhX2t3JTNkeG9tZXRyeSUyNmhzYV9hZCUzZCUyNmhzYV9jYW0lM2QxMDAzNTI1MzM5MiUyNmhzYV9uZXQlM2RhZHdvcmRzJTI2aHNhX210JTNkcCUyNmhzYV9hY2MlM2Q0NTk2NjUxNTk2JTI2aHNhX3RndCUzZGt3ZC03ODM0MDU2NDU4NDQ5OSUzYWxvYy0xOTAlMjZtc2Nsa2lkJTNkZjNmMGYwZDA5NmRlMWE5MjdkMGE5YmRmOWRhMThhNGQ&rlid=f3f0f0d096de1a927d0a9bdf9da18a4d",
+    "https://www.bing.com/aclick?ld=e84E5ghqLRKKBMLYUsO0pWZzVUCUzDSCywKHLdftyeuTruRJ5ibimE7FMM5b4Q1yRBTJ7OtZti-k3QzMaP-9Kw_yLCR4R4_aazeUacsv84IM5ZGzPnq0UHNuR89dqMgciFVRPPIBaVgxY_d6faISTXvFAR2I1UlnhFg8E6_bNPs49d2d2VPSVkkMbkNxwpjqEkBxZl1Q&u=aHR0cHMlM2ElMmYlMmZ3d3cucHJvdG9sYWJzLmNvbSUyZmFib3V0LXVzJTJmcHJvdG9sYWJzLXZzLXhvbWV0cnklMmYlM2Z1dG1fc291cmNlJTNkYmluZyUyNnV0bV9tZWRpdW0lM2RjcGMlMjZ1dG1fY2FtcGFpZ24lM2RVUy1Db21wZXRpdG9yc19CaW5nX1NFTV9OQl9DYXRjaEFsbF9UcmFkZW1hcmtfRCUyNm1zY2xraWQlM2Q1M2MwZjBhY2UxYjgxMjNlZmNmNzliYTNlYWM3MzM5ZCUyNnV0bV90ZXJtJTNkeG9tZXRyeSUyNnV0bV9jb250ZW50JTNkWG9tZXRyeQ&rlid=53c0f0ace1b8123efcf79ba3eac7339d",
+    "https://www.bing.com/aclick?ld=e8bmMEBHDgp95GHiOmbZcX6TVUCUydMrwPlIUzeTm-lkcsy6DrUVrFAJraaRmv88Zqg7jWynu3rl7YFlyyxP0EmnfOeYOsh2iXZnhcy3BIHecTvXercWRb_BFhOuH2lAAGKO4cUlGicwX7B1tllF0JS3F9jJgt-43tvzjA4smECS205lqPVwecj3cHvrU6Wys9za53Zg&u=aHR0cHMlM2ElMmYlMmZ3d3cueG9tZXRyeS5jb20lMmYlM2Ztc2Nsa2lkJTNkNjM1MzIzODhjZTc2MTQ1MmYxYWM0ODg3YzUwOWY2ZDAlMjZ1dG1fc291cmNlJTNkYmluZyUyNnV0bV9tZWRpdW0lM2RjcGMlMjZ1dG1fY2FtcGFpZ24lM2RQQiUyNTNBTSUyNTdDTlQlMjUzQVNOJTI1N0NBTiUyNTNBTWFudWZhY3R1cmluZyUyNTdDQ04lMjUzQUJyYW5kZWQlMjZ1dG1fdGVybSUzZHhvbWV0cnklMjZ1dG1fY29udGVudCUzZFBCJTI1M0FNJTI1N0NOVCUyNTNBU04lMjU3Q0FOJTI1M0FNYW51ZmFjdHVyaW5nJTI1N0NDTiUyNTNBQnJhbmRlZCUyNTdDUE4lMjUzQUdlbg&rlid=63532388ce761452f1ac4887c509f6d0"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "宏栄スプリング工業 会社概要 事業内容",
+   "results": [
+    "http://koei-spr.co.jp/company/about.html",
+    "https://mono.ipros.com/company/detail/2028508/",
+    "https://salesnow.jp/db/companies/jcbhm42543yp8rj48",
+    "https://metoree.com/companies/14973/",
+    "https://companydata.tsujigawa.com/company2/7120001055198/",
+    "http://www.koei-spr.co.jp/",
+    "https://edinetdb.com/corp/7120001055198"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "宏栄スプリング工業 お問い合わせ メール",
+   "results": [
+    "http://www.koei-spr.co.jp/",
+    "http://www.koei-spr.co.jp/site/",
+    "https://www.kouei-inds.com/contact/",
+    "http://koei.biz/inquiry.html",
+    "https://koei-san.co.jp/pages/5/",
+    "http://koeiseiki.co.jp/contact/",
+    "https://mono.ipros.com/company/detail/2028508/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 宏栄スプリング工業",
+   "results": [
+    "https://note.com/koyo_spring",
+    "https://note.com/koyo_spring/n/n873d9f47bc6c",
+    "https://note.com/koyo_spring/n/n632f4dbad6bb",
+    "https://note.com/koyo_spring/n/nf56cf5ccb650",
+    "https://note.com/koyo_spring/n/n632f4dbad6bb?hl=en",
+    "https://tales.note.com/",
+    "https://note.com/koyo_spring/n/nf39fd83629ea?hl=en"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 宏栄スプリング工業",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com 宏栄スプリング工業",
+   "results": [
+    "https://jp.linkedin.com/in/宏栄-櫻井-454b47216",
+    "https://uk.linkedin.com/in/michael-cole-6b6965369",
+    "https://www.linkedin.com/company/spring-professional",
+    "https://www.linkedin.com/company/peterson-spring",
+    "https://tw.linkedin.com/company/foreshot-industrial-corporation-ltd-",
+    "https://ca.linkedin.com/",
+    "https://jp.linkedin.com/in/koyo-spring-shimizu"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 宏栄スプリング工業",
+   "results": [
+    "https://www.facebook.com/koei.hoken/",
+    "https://secure.facebook.com/login/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/heimahhy/",
+    "https://www.facebook.com/宏栄産業株式会社-1732846760291422/",
+    "https://business.facebook.com/groups/707023927192290/",
+    "https://www.facebook.com/HALsprings/",
+    "https://www.bing.com/aclick?ld=e85rEG36ic1BUUMYN1znoH6TVUCUxnoSoRFIDfHRURit5ABvX_cVSVjTgUnB-suCIyrTcbcLHIwB1OxunGoqytWXW8rTsmX2HYUQNXO2uWS72YGuiPPVpvgRRQT1CFKvcHISCFPRZvnYZ-rMJ54JWJS9jxkBvyouWhsV7nv177n15bETYLFTbvtynQIu9bmSkdB1-bxQ&u=aHR0cHMlM2ElMmYlMmZiaXplZS5jb20lMmZmb3JtJTJmYml6ZWUtNCUzZmhzYV9hY2MlM2Q3NTI1NzYxODc5JTI2aHNhX2NhbSUzZDE0ODgxMTE1NDUlMjZoc2FfZ3JwJTNkMTI3MzIzNTEzMjM3MjE1NiUyNmhzYV9hZCUzZCUyNmhzYV9zcmMlM2RvJTI2aHNhX3RndCUzZGt3ZC03OTU3Nzc2NzYxMTA1MyUzYWxvYy0xOTAlMjZoc2Ffa3clM2RsaW1pdGVkJTI1MjBsaWFiaWxpdHklMjUyMGNvcnBvcmF0aW9ucyUyNmhzYV9tdCUzZHAlMjZoc2FfbmV0JTNkYWR3b3JkcyUyNmhzYV92ZXIlM2QzJTI2bXNjbGtpZCUzZDlkOWM2NmQ3N2MzZjFjYzQwMmZkMGRkODcwMmFkOWI1JTI2dXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkY3BjJTI2dXRtX2NhbXBhaWduJTNkMiUyNTIwTExDJTI2dXRtX3Rlcm0lM2RsaW1pdGVkJTI1MjBsaWFiaWxpdHklMjUyMGNvcnBvcmF0aW9ucyUyNnV0bV9jb250ZW50JTNkMiUyNTIwTExDJTI1MjBORVclMjUyMEJST0FE&rlid=9d9c66d77c3f1cc402fd0dd8702ad9b5"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "宏栄スプリング工業 note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "宏栄スプリング工業 X 投稿",
+   "results": [
+    "http://www.koei-spr.co.jp/news/",
+    "https://www.youtube.com/channel/UCtGOf7GABgPJUo9jxRWxf0Q",
+    "https://mono.ipros.com/en/company/detail/2028508/",
+    "http://www.koei-spr.co.jp/",
+    "https://www.youtube.com/watch?v=iJNMbgXGew0",
+    "https://x.com/syounoyuu/status/2127561960057389564",
+    "http://www.koei.biz/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式9頁／PDF・画像12件／外部6頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式9頁／PDF・画像12件／外部6頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式9頁／PDF・画像12件／外部6頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式9頁／PDF・画像12件／外部6頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式9頁／PDF・画像12件／外部6頁・検索9回）"
+ }
+}

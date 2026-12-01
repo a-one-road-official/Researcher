@@ -1,0 +1,446 @@
+{
+ "name": "Cubic Ink GmbH",
+ "aliases": [],
+ "context": "旧営業リスト｜Polymer materials｜未接触",
+ "researched_at": "2026-12-01T18:13:08.253723+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Cubic Ink® - ALTANA New Technologies GmbH - LinkedIn Cubic Ink® materials are revolutionizing the industrial 3D printing. | As a leading company in material development, ALTANA focuses on industrial application and customer added value.",
+    "url": "https://www.linkedin.com/showcase/cubic-ink/",
+    "pass": 3
+   },
+   {
+    "quote": "Max Röttger – Head of Cubic Ink bei ALTANA AG | LinkedInMarc Moselage – Head of Laboratory & Operations - Cubic Ink ...Cubic Ink® - ALTANA New Technologies GmbH - LinkedInCubic Ink® - ALTANA New Technologies GmbH | 13 likes | LinkedInCubic Ink® - ALTANA New Technologies GmbH - LinkedIn Head of Cubic Ink bei ALTANA AG · Berufserfahrung: ALTANA AG · Ausbildung: ESPCI Paris · Standort: Hannover · 500",
+    "url": "https://de.linkedin.com/in/max-röttger-190849135",
+    "pass": 3
+   },
+   {
+    "quote": "Marc Moselage – Head of Laboratory & Operations - Cubic Ink ...Cubic Ink® - ALTANA New Technologies GmbH - LinkedInCubic Ink® - ALTANA New Technologies GmbH | 13 likes | LinkedInCubic Ink® - ALTANA New Technologies GmbH - LinkedIn Head of Laboratory & Operations - Cubic Ink bei Altana AG · Berufserfahrung: ALTANA AG · Ausbildung: Georg-August-Universität Göttingen · Standort: Hannover · 321 Kontak",
+    "url": "https://de.linkedin.com/in/marc-moselage-058b4214b",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Ink Cubic | Bengbu - FacebookIcon Ink | San Antonio TX - FacebookCubic Studios GmbH - FacebookCubic Studios | Düsseldorf - FacebookSquid Ink Tattoos | San Antonio TX - FacebookNOW - For the next level of 3D printing - FacebookPixel Ink GmbH - Facebook Mar 20, 2023 · It is the first time for Ink Cubic to see so many friends and partners and #retail industry leaders. Listen up to our CEO Mr.Hu about",
+    "url": "https://www.facebook.com/inkcubic/",
+    "pass": 3
+   },
+   {
+    "quote": "Icon Ink | San Antonio TX - FacebookCubic Studios GmbH - FacebookCubic Studios | Düsseldorf - FacebookSquid Ink Tattoos | San Antonio TX - FacebookNOW - For the next level of 3D printing - FacebookPixel Ink GmbH - Facebook Icon Ink, San Antonio. 742 followers · 5 talking about this · 205 were here. Iconic Tattoos with 16 years in the making. *Walk Ins welcome 🙏 *DM us for... Cubic Studios GmbH Sta",
+    "url": "https://www.facebook.com/iconinktx1/",
+    "pass": 3
+   },
+   {
+    "quote": "Cubic Studios | Düsseldorf - FacebookSquid Ink Tattoos | San Antonio TX - FacebookNOW - For the next level of 3D printing - FacebookPixel Ink GmbH - Facebook Statt eines kostenintensiven Anstrich in Chroma Green, stellen euch die Cubic Studios einen Aufbau mit Molton in den max Maßen von 8m b x 3m h x 6m t für euer Projekt zur Verfügung. Rework v.s. Coverup A REWORK is when you take an existing ta",
+    "url": "https://www.facebook.com/cubicstudios/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.altana.com/cubic-ink.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cubic-co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.altana.com/cubic-ink/inks.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3druck.com/ja/3d%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E6%9D%90%E6%96%99/%E9%AB%98%E6%80%A7%E8%83%BD%E6%A8%B9%E8%84%82-cubic-ink-altana-11106721/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B8%E3%83%95%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A3%E3%83%BC_(%E4%BC%81%E6%A5%AD)",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/search-distributor",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.altana.com/cubic-ink.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.altana.com/cubic-ink/about-cubic-ink.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://taica.co.jp/cubic/en/technology/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://taica.co.jp/cubic/en/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.altana.com/cubic-ink.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/showcase/cubic-ink/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://europe.engineersoutlook.com/cubic-ink-accelerates-3d-printing-innovation-with-new-materials-partnerships-and-us-production-expansion",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.altana.com/cubic-ink/about-cubic-ink.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cubic.com/taxonomy/term/91",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/41343-04",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.altana.com/cubic-ink/about-cubic-ink.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.altana.com/cubic-ink.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/showcase/cubic-ink/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/max-röttger-190849135",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/marc-moselage-058b4214b",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/inkcubic/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/iconinktx1/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/cubicstudios/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/showcase/cubic-ink/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/showcase/cubic-ink/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Cubic Ink GmbH 日本 導入",
+   "results": [
+    "https://www.altana.com/cubic-ink.html",
+    "https://cubic-co.jp/",
+    "https://www.altana.com/cubic-ink/inks.html",
+    "https://3druck.com/ja/3dプリント材料/高性能樹脂-cubic-ink-altana-11106721/",
+    "https://taica.co.jp/cubic/en/technology/",
+    "https://www.cubic.com/",
+    "https://3druck.com/ja/産業/キュービックインク、産業用途向けに樹脂ポート-2/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cubic Ink GmbH 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://ja.wikipedia.org/wiki/ジョージフィッシャー_(企業)",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "https://www.atlassian.com/ja/blog/atlassian-japan-launched",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cubic Ink GmbH Japan",
+   "results": [
+    "https://www.altana.com/cubic-ink.html",
+    "https://www.altana.com/cubic-ink/about-cubic-ink.html",
+    "https://taica.co.jp/cubic/en/technology/",
+    "https://taica.co.jp/cubic/en/about/",
+    "https://www.3dnatives.com/en/3d-printing-directory/cubic-ink/",
+    "https://www.linkedin.com/showcase/cubic-ink/",
+    "https://www.dnb.com/business-directory/company-profiles.cubic_corp_inc.5cd4d2c3b35c1c394c87fee75d6d9a37.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cubic Ink GmbH manufacturing customer case study",
+   "results": [
+    "https://www.altana.com/cubic-ink.html",
+    "https://www.linkedin.com/showcase/cubic-ink/",
+    "https://europe.engineersoutlook.com/cubic-ink-accelerates-3d-printing-innovation-with-new-materials-partnerships-and-us-production-expansion",
+    "https://www.altana.com/cubic-ink/about-cubic-ink.html",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://www.cubic.com/transportation/news/success-stories",
+    "https://casbeg.com/case-study/cubic-inch-more-deals-in-3d-printing-industry/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cubic Ink GmbH white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.vizrt.com/partner-program/",
+    "https://mapptrap.com/resources/guides/authorized-reseller-program"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cubic Ink GmbH founded funding employees revenue",
+   "results": [
+    "https://www.cubic.com/taxonomy/term/91",
+    "https://pitchbook.com/profiles/company/41343-04",
+    "https://www.altana.com/cubic-ink/about-cubic-ink.html",
+    "https://www.altana.com/cubic-ink.html",
+    "https://prospeo.io/c/cubic-revenue",
+    "https://tracxn.com/d/companies/cubic/__-_jN0qrk5416_Ba_XE-7Uo1B5KONDT6E36E4pQeLFIY",
+    "https://www.cubic.com/finance-disclosures"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Cubic Ink GmbH",
+   "results": [
+    "https://note.com/ready_guppy3801",
+    "https://note.com/dashboard",
+    "https://note.com/kentabright",
+    "https://note.com/seigo77",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/daikidomon/n/nda4c7c33c74f",
+    "https://note.com/fond_clam2634/n/nc5d92c344f1d"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Cubic Ink GmbH",
+   "results": [
+    "https://x.com/inkcubic",
+    "https://x.com/cubiccorp",
+    "https://x.com/AaronGleeman/status/2126765139332415872",
+    "https://x.com/ChrisBrownBills/status/2121348764166398186",
+    "https://x.com/Ken_Rosenthal/status/2126764516298072350",
+    "https://x.com/CBHeresy/status/2116747378128503093",
+    "https://x.com/emleiker/status/2126036508691800121"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Cubic Ink GmbH",
+   "results": [
+    "https://www.linkedin.com/showcase/cubic-ink/",
+    "https://www.linkedin.com/posts/cubic-ink_we-give-shape-to-ideas-activity-7193897635894706178-Tsh8",
+    "https://de.linkedin.com/in/max-röttger-190849135",
+    "https://de.linkedin.com/in/marc-moselage-058b4214b",
+    "https://www.linkedin.com/posts/cubic-ink_cubic-ink-altana-new-technologies-gmbh-activity-7298287810145406977-klRG",
+    "https://www.linkedin.com/posts/cubic-ink_cubic-ink-altana-new-technologies-gmbh-activity-7288140936511979521-4FuH",
+    "https://www.linkedin.com/posts/cubic-ink_altana-cubicink-formnext-activity-7529498290715983873-6zkI",
+    "https://www.linkedin.com/posts/cubic-ink_cubic-ink-und-die-bedeutung-leistungsfähiger-activity-7057288572470456321-vwfA",
+    "https://www.linkedin.com/posts/cubic-ink_cubic-ink-high-performance-resins-for-activity-7039579209794482179-SHmq"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com Cubic Ink GmbH",
+   "results": [
+    "https://www.facebook.com/inkcubic/",
+    "https://www.facebook.com/iconinktx1/",
+    "https://www.facebook.com/Cubic-Studios-GmbH-314674935686511/",
+    "https://www.facebook.com/cubicstudios/",
+    "https://www.facebook.com/profile.php/?id=61564059261453",
+    "https://www.facebook.com/ALTANAag/videos/now-for-the-next-level-of-3d-printing/1173319970518599/",
+    "https://www.facebook.com/pixelink.muc/about/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cubic Ink GmbH note 社長",
+   "results": [
+    "https://www.altana.com/cubic-ink.html",
+    "https://www.altana.com/cubic-ink/about-cubic-ink.html",
+    "https://www.linkedin.com/showcase/cubic-ink/",
+    "https://de.linkedin.com/in/max-röttger-190849135",
+    "https://www.cubic.com/our-company/people",
+    "https://www.linkedin.com/posts/cubic-ink_we-give-shape-to-ideas-activity-7193897635894706178-Tsh8",
+    "https://de.linkedin.com/in/marc-moselage-058b4214b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Cubic Ink GmbH X 投稿",
+   "results": [
+    "https://www.altana.com/cubic-ink.html",
+    "https://www.altana.com/cubic-ink/about-cubic-ink.html",
+    "https://www.cubic.com/",
+    "https://www.linkedin.com/showcase/cubic-ink/",
+    "https://www.3dnatives.com/en/3d-printing-directory/cubic-ink/",
+    "https://www.3dnatives.com/de/3d-druck-branchenbuch/cubic-ink/",
+    "https://x.com/Marugamesukida/status/2125339800811250092"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部32頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部32頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部32頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部32頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部32頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部32頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部32頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部32頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部32頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部32頁・検索12回）"
+ }
+}

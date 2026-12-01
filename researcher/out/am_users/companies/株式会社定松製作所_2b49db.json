@@ -1,0 +1,934 @@
+{
+ "name": "株式会社定松製作所",
+ "aliases": [],
+ "context": "ipros_all:少量",
+ "researched_at": "2026-12-01T17:39:24.911531+00:00",
+ "official_url": "http://www.titan-kako.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社",
+    "value": "〒537-0001 大阪市東成区深江北3-16-32 電話　06-6974-6933　FAX 06-6974-7172",
+    "url": "https://titan-kako.com/about/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "大阪府大阪市東成区深江北３－１６－３２",
+    "url": "https://proteg.jp/titan-kako/",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "西井 清",
+    "url": "https://titan-kako.com/about/",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "工場設備",
+    "value": "敷地　１００平米 建物　鉄骨建工場　１６０平米",
+    "url": "https://titan-kako.com/about/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "金属加工業 ＜主要分野＞ ●福祉・介護機器製造 ●船舶艤装金物製造",
+    "url": "https://titan-kako.com/about/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "製品の表面仕上げのきれいさには定評があります",
+    "url": "https://titan-kako.com/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は素材から加工・表面処理・アッセンブリーまで一貫して対応し、主に、福祉・医療機器の部品室内高級金属製品を製作しています",
+    "url": "https://titan-kako.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "独創的考案により難度の高い製品を扱っており、品質精度は±0.01mmを、素材は真鍮・アルミ・鉄・ステン・銅・チタン・ニッケルを多種少量(試作)から量産まで対応しています",
+    "url": "https://titan-kako.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "これまでに、弊社ではプレス加工が困難なチタン製品を製作してきました",
+    "url": "https://titan-kako.com/case/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の素材や形状により複数の業者を使い分ける必要はありません",
+    "url": "https://titan-kako.com/weight-reduction/",
+    "pass": 1
+   },
+   {
+    "quote": "中小ロットの加工を得意にしておりますので、試作から量産までスピーディに対応し、製品化まで期間を短縮します",
+    "url": "https://titan-kako.com/weight-reduction/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック成型では、製品を製作するための金型が必要となり、高額な金型費用と期間が必要となります",
+    "url": "https://titan-kako.com/resin-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "３Ｄプリンターでは製品の製作に時間がかかり、数個の試作には対応できても量産には適していませんでした",
+    "url": "https://titan-kako.com/resin-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "１０種類以上の製品製作立ち上げ可能",
+    "url": "https://titan-kako.com/resin-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "単品であれば当社と同じように精密な樹脂切削加工ができる会社もありますが、一度に大量の製品となると人手や加工設備が足らないことで対応が難しくなります",
+    "url": "https://titan-kako.com/resin-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "当社なら複数の加工設備を保有しており、一度に10種類以上の製品立ち上げも可能です",
+    "url": "https://titan-kako.com/resin-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "ただ、軽いだけでなく、比較的強度もあるため、チタンで製品を作成すれば、軽量化できます",
+    "url": "https://titan-kako.com/about-titan/%E3%83%81%E3%82%BF%E3%83%B3%E3%81%AE%E7%89%B9%E5%BE%B4/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の表面仕上げのきれいさには定評があります",
+    "url": "https://titan-kako.com/%E3%83%88%E3%83%83%E3%83%97%E3%83%9A%E3%83%BC%E3%82%B8/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "中小ロットのチタン加工のことなら定松製作所［大阪］",
+    "url": "https://titan-kako.com/",
+    "pass": 1
+   },
+   {
+    "quote": "高性能なチタン加工を得意としており、小ロットの発注から、特注品の製作まで迅速に対応致します",
+    "url": "https://titan-kako.com/",
+    "pass": 1
+   },
+   {
+    "quote": "定松製作所は、これまで福祉・医療分野、船舶・建築、レジャー用品、美容器具に向けた高精度・高機能なチタン加工品を製作してきました",
+    "url": "https://titan-kako.com/",
+    "pass": 1
+   },
+   {
+    "quote": "チタンは、材料代・加工賃とも他金属と比較して高価になりがちです",
+    "url": "https://titan-kako.com/",
+    "pass": 1
+   },
+   {
+    "quote": "チタン加工 | 中小ロットのチタン加工のことなら定松製作所［大阪］",
+    "url": "https://titan-kako.com/service_menu/",
+    "pass": 1
+   },
+   {
+    "quote": "会社案内 | 中小ロットのチタン加工のことなら定松製作所［大阪］",
+    "url": "https://titan-kako.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "独創的考案により難度の高い製品を扱っており、品質精度は±0.01mmを、素材は真鍮・アルミ・鉄・ステン・銅・チタン・ニッケルを多種少量(試作)から量産まで対応しています",
+    "url": "https://titan-kako.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "軽量化切削加工事例紹介 | 中小ロットのチタン加工のことなら定松製作所［大阪］",
+    "url": "https://titan-kako.com/weight-reduction/wr-case/",
+    "pass": 1
+   },
+   {
+    "quote": "これまで定松製作所では、金属・樹脂の切削加工部品を幅広く加工してきました",
+    "url": "https://titan-kako.com/weight-reduction/wr-case/",
+    "pass": 1
+   },
+   {
+    "quote": "事例紹介 | 中小ロットのチタン加工のことなら定松製作所［大阪］",
+    "url": "https://titan-kako.com/case/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：チタン合金（Ｔｉ６Ａｌ[…..]",
+    "url": "https://titan-kako.com/case/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：純チタン（ＴＢ３４０） サイズ：Φ３５×４Ｌ 分野：医療・美容機器",
+    "url": "https://titan-kako.com/case/",
+    "pass": 1
+   },
+   {
+    "quote": "これまでに、弊社では純チタン、チタン合金など材料の品物をＮＣ旋盤やマシニングセンターで多数製作してきました",
+    "url": "https://titan-kako.com/case/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：チタン合金（Ｔｉ６Ａｌ－４Ｖ） 分野：レジャー 特徴：放電ワイヤーカット、刻印 材質：[…..]",
+    "url": "https://titan-kako.com/case/",
+    "pass": 1
+   },
+   {
+    "quote": "これまでに、弊社ではプレス加工が困難なチタン製品を製作してきました",
+    "url": "https://titan-kako.com/case/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：純チタン（ＴＢ３４０） 分野：医療・福祉機器 材質：純チタン（[…..]",
+    "url": "https://titan-kako.com/case/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は、チタン以外にも色々な加工に取り組んでおります",
+    "url": "https://titan-kako.com/case/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：ステンレス（ＳＵＳ３０４） 分野：精密部品 特徴：Φ１．５×３Ｌ",
+    "url": "https://titan-kako.com/case/",
+    "pass": 1
+   },
+   {
+    "quote": "設備紹介 | 中小ロットのチタン加工のことなら定松製作所［大阪］",
+    "url": "https://titan-kako.com/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "軽量化切削加工(チタン チタン合金 アルミニウム テフロン CFRP) | 中小ロットのチタン加工のことなら定松製作所［大阪］",
+    "url": "https://titan-kako.com/weight-reduction/",
+    "pass": 1
+   },
+   {
+    "quote": "チタンやテフロン、ＣＦＲＰなど様々な軽量素材で軽量化に貢献します！",
+    "url": "https://titan-kako.com/weight-reduction/",
+    "pass": 1
+   },
+   {
+    "quote": "これまで定松製作所では、金属・樹脂の切削加工部品を幅広く加工してきました",
+    "url": "https://titan-kako.com/weight-reduction/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミニウムや難削材と言われているチタン、チタン合金などの軽量な金属素材だけでなく、樹脂材料もガラス材料が入った素材やテフロン、ＣＦＲＰの加工が可能です",
+    "url": "https://titan-kako.com/weight-reduction/",
+    "pass": 1
+   },
+   {
+    "quote": "金属、樹脂の様々な素材に対応",
+    "url": "https://titan-kako.com/weight-reduction/",
+    "pass": 1
+   },
+   {
+    "quote": "定松製作所では金属・樹脂に関わらず、加工を行っています",
+    "url": "https://titan-kako.com/weight-reduction/",
+    "pass": 1
+   },
+   {
+    "quote": "軽量化切削加工 対応材質一覧（チタン テフロン CFRPなど) | 中小ロットのチタン加工のことなら定松製作所［大阪］",
+    "url": "https://titan-kako.com/weight-reduction/wr-material/",
+    "pass": 1
+   },
+   {
+    "quote": "チタンやテフロン、ＣＦＲＰなど様々な軽量素材の切削加工に対応しています",
+    "url": "https://titan-kako.com/weight-reduction/wr-material/",
+    "pass": 1
+   },
+   {
+    "quote": "これまで定松製作所では、金属・樹脂の切削加工部品を幅広く加工してきました",
+    "url": "https://titan-kako.com/weight-reduction/wr-material/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミニウムや難削材と言われているチタン、チタン合金などの軽量な金属素材だけでなく、樹脂材料もガラス材料が入った素材やテフロン、ＣＦＲＰの加工が可能です",
+    "url": "https://titan-kako.com/weight-reduction/wr-material/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミニウム、チタン・チタン合金などの難削材",
+    "url": "https://titan-kako.com/weight-reduction/wr-material/",
+    "pass": 1
+   },
+   {
+    "quote": "一般的な樹脂素材、ガラス材料が入った素材、テフロン、ＣＦＲＰなど",
+    "url": "https://titan-kako.com/weight-reduction/wr-material/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂精密切削加工 | 中小ロットのチタン加工のことなら定松製作所［大阪］",
+    "url": "https://titan-kako.com/resin-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂の複雑な形状の部品製作は、これまでプラスチック成型や３Ｄプリンターで対応することがほとんどでした",
+    "url": "https://titan-kako.com/resin-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では複雑形状の樹脂切削加工に対応しております",
+    "url": "https://titan-kako.com/resin-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "数百個のロットでの複雑樹脂形状の製作に応えるため、定松製作所では５軸加工機と３Ｄ／ＣＡＭで切削加工を行い、お客様の中ロットの複雑形状樹脂部品をこれまで数多く提供してきました",
+    "url": "https://titan-kako.com/resin-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "単品であれば当社と同じように精密な樹脂切削加工ができる会社もありますが、一度に大量の製品となると人手や加工設備が足らないことで対応が難しくなります",
+    "url": "https://titan-kako.com/resin-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "チタンとは | 中小ロットのチタン加工のことなら定松製作所［大阪］",
+    "url": "https://titan-kako.com/about-titan/",
+    "pass": 1
+   },
+   {
+    "quote": "チタンは、地球を構成する地殻の成分として９番目に多い元素で、金属系の元素としては鉄に次いで多い元素です",
+    "url": "https://titan-kako.com/about-titan/",
+    "pass": 1
+   },
+   {
+    "quote": "チタンは、空気中では表面がすぐに酸化され、この酸化膜が強い耐食性を持ち、常温で酸や海水などに対して耐食性があります",
+    "url": "https://titan-kako.com/about-titan/",
+    "pass": 1
+   },
+   {
+    "quote": "チタンの流通量と材料価格 | 中小ロットのチタン加工のことなら定松製作所［大阪］",
+    "url": "https://titan-kako.com/about-titan/%E3%83%81%E3%82%BF%E3%83%B3%E3%81%AE%E6%B5%81%E9%80%9A%E9%87%8F%E3%81%A8%E6%9D%90%E6%96%99%E4%BE%A1%E6%A0%BC/",
+    "pass": 1
+   },
+   {
+    "quote": "チタンは、金属として広く使用されるようになったのは比較的最近になってからであり、他の金属と比較",
+    "url": "https://titan-kako.com/about-titan/%E3%83%81%E3%82%BF%E3%83%B3%E3%81%AE%E6%B5%81%E9%80%9A%E9%87%8F%E3%81%A8%E6%9D%90%E6%96%99%E4%BE%A1%E6%A0%BC/",
+    "pass": 1
+   },
+   {
+    "quote": "地球上の金属元素では、チタンは鉄に次いで多いが、製錬の難しさなどから材料価格はかなり高価な",
+    "url": "https://titan-kako.com/about-titan/%E3%83%81%E3%82%BF%E3%83%B3%E3%81%AE%E6%B5%81%E9%80%9A%E9%87%8F%E3%81%A8%E6%9D%90%E6%96%99%E4%BE%A1%E6%A0%BC/",
+    "pass": 1
+   },
+   {
+    "quote": "チタンの特徴 | 中小ロットのチタン加工のことなら定松製作所［大阪］",
+    "url": "https://titan-kako.com/about-titan/%E3%83%81%E3%82%BF%E3%83%B3%E3%81%AE%E7%89%B9%E5%BE%B4/",
+    "pass": 1
+   },
+   {
+    "quote": "チタンは、一般的な金属である鉄と比較して、約６０％の重さで、軽い金属です",
+    "url": "https://titan-kako.com/about-titan/%E3%83%81%E3%82%BF%E3%83%B3%E3%81%AE%E7%89%B9%E5%BE%B4/",
+    "pass": 1
+   },
+   {
+    "quote": "ただ、軽いだけでなく、比較的強度もあるため、チタンで製品を作成すれば、軽量化できます",
+    "url": "https://titan-kako.com/about-titan/%E3%83%81%E3%82%BF%E3%83%B3%E3%81%AE%E7%89%B9%E5%BE%B4/",
+    "pass": 1
+   },
+   {
+    "quote": "純チタンの強度は、鉄と同程度でそれほど硬くないですが、チタン合金はステンレスより強度があり、",
+    "url": "https://titan-kako.com/about-titan/%E3%83%81%E3%82%BF%E3%83%B3%E3%81%AE%E7%89%B9%E5%BE%B4/",
+    "pass": 1
+   },
+   {
+    "quote": "純チタンは、曲げ加工などに適しており、チタン合金は、硬すぎて曲げ加工には適していません",
+    "url": "https://titan-kako.com/about-titan/%E3%83%81%E3%82%BF%E3%83%B3%E3%81%AE%E7%89%B9%E5%BE%B4/",
+    "pass": 1
+   },
+   {
+    "quote": "チタン合金は、ボルトなどの切削加工に適しています",
+    "url": "https://titan-kako.com/about-titan/%E3%83%81%E3%82%BF%E3%83%B3%E3%81%AE%E7%89%B9%E5%BE%B4/",
+    "pass": 1
+   },
+   {
+    "quote": "チタンは、空気に触れると錆びて酸化膜を形成します",
+    "url": "https://titan-kako.com/about-titan/%E3%83%81%E3%82%BF%E3%83%B3%E3%81%AE%E7%89%B9%E5%BE%B4/",
+    "pass": 1
+   },
+   {
+    "quote": "チタンは、熱を伝えにくい金属です",
+    "url": "https://titan-kako.com/about-titan/%E3%83%81%E3%82%BF%E3%83%B3%E3%81%AE%E7%89%B9%E5%BE%B4/",
+    "pass": 1
+   },
+   {
+    "quote": "冷たく感じますが、チタンではそれほど冷たく感じません",
+    "url": "https://titan-kako.com/about-titan/%E3%83%81%E3%82%BF%E3%83%B3%E3%81%AE%E7%89%B9%E5%BE%B4/",
+    "pass": 1
+   },
+   {
+    "quote": "チタンは、生体親和性が高く、金属アレルギーを起こしにくい金属です",
+    "url": "https://titan-kako.com/about-titan/%E3%83%81%E3%82%BF%E3%83%B3%E3%81%AE%E7%89%B9%E5%BE%B4/",
+    "pass": 1
+   },
+   {
+    "quote": "チタンの用途 | 中小ロットのチタン加工のことなら定松製作所［大阪］",
+    "url": "https://titan-kako.com/about-titan/%E3%83%81%E3%82%BF%E3%83%B3%E3%81%AE%E7%94%A8%E9%80%94/",
+    "pass": 1
+   },
+   {
+    "quote": "トップページ | 中小ロットのチタン加工のことなら定松製作所［大阪］",
+    "url": "https://titan-kako.com/%E3%83%88%E3%83%83%E3%83%97%E3%83%9A%E3%83%BC%E3%82%B8/",
+    "pass": 3
+   },
+   {
+    "quote": "高性能なチタン加工を得意としており、小ロットの発注から、特注品の製作まで迅速に対応致します",
+    "url": "https://titan-kako.com/%E3%83%88%E3%83%83%E3%83%97%E3%83%9A%E3%83%BC%E3%82%B8/",
+    "pass": 3
+   },
+   {
+    "quote": "定松製作所は、これまで福祉・医療分野、船舶・建築、レジャー用品、美容器具に向けた高精度・高機能なチタン加工品を製作してきました",
+    "url": "https://titan-kako.com/%E3%83%88%E3%83%83%E3%83%97%E3%83%9A%E3%83%BC%E3%82%B8/",
+    "pass": 3
+   },
+   {
+    "quote": "チタンは、材料代・加工賃とも他金属と比較して高価になりがちです",
+    "url": "https://titan-kako.com/%E3%83%88%E3%83%83%E3%83%97%E3%83%9A%E3%83%BC%E3%82%B8/",
+    "pass": 3
+   },
+   {
+    "quote": "中小ロットのチタン加工なら定松製作所｜大阪市東成区 | プロテグ日本の製造業",
+    "url": "https://proteg.jp/titan-kako/",
+    "pass": 3
+   },
+   {
+    "quote": "中小ロットのチタン加工なら定松製作所｜大阪市東成区",
+    "url": "https://proteg.jp/titan-kako/",
+    "pass": 3
+   },
+   {
+    "quote": "中小ロットのチタン加工のことなら定松製作所 ［大阪］",
+    "url": "https://proteg.jp/titan-kako/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "中小ロットのチタン加工のことなら定松製作所［大阪］",
+    "url": "https://titan-kako.com/",
+    "pass": 1
+   },
+   {
+    "quote": "高性能なチタン加工を得意としており、小ロットの発注から、特注品の製作まで迅速に対応致します",
+    "url": "https://titan-kako.com/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様より量産前の試作（数個）から製作し、量産品の加工も引き続き製作させている実績が多数ございます",
+    "url": "https://titan-kako.com/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロット、量産品のどちらも対応していますのでご相談ください",
+    "url": "https://titan-kako.com/",
+    "pass": 1
+   },
+   {
+    "quote": "チタン加工 | 中小ロットのチタン加工のことなら定松製作所［大阪］",
+    "url": "https://titan-kako.com/service_menu/",
+    "pass": 1
+   },
+   {
+    "quote": "会社案内 | 中小ロットのチタン加工のことなら定松製作所［大阪］",
+    "url": "https://titan-kako.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "独創的考案により難度の高い製品を扱っており、品質精度は±0.01mmを、素材は真鍮・アルミ・鉄・ステン・銅・チタン・ニッケルを多種少量(試作)から量産まで対応しています",
+    "url": "https://titan-kako.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "軽量化切削加工事例紹介 | 中小ロットのチタン加工のことなら定松製作所［大阪］",
+    "url": "https://titan-kako.com/weight-reduction/wr-case/",
+    "pass": 1
+   },
+   {
+    "quote": "事例紹介 | 中小ロットのチタン加工のことなら定松製作所［大阪］",
+    "url": "https://titan-kako.com/case/",
+    "pass": 1
+   },
+   {
+    "quote": "設備紹介 | 中小ロットのチタン加工のことなら定松製作所［大阪］",
+    "url": "https://titan-kako.com/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "軽量化切削加工(チタン チタン合金 アルミニウム テフロン CFRP) | 中小ロットのチタン加工のことなら定松製作所［大阪］",
+    "url": "https://titan-kako.com/weight-reduction/",
+    "pass": 1
+   },
+   {
+    "quote": "中小ロットの加工を得意にしておりますので、試作から量産までスピーディに対応し、製品化まで期間を短縮します",
+    "url": "https://titan-kako.com/weight-reduction/",
+    "pass": 1
+   },
+   {
+    "quote": "軽量化切削加工 対応材質一覧（チタン テフロン CFRPなど) | 中小ロットのチタン加工のことなら定松製作所［大阪］",
+    "url": "https://titan-kako.com/weight-reduction/wr-material/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂精密切削加工 | 中小ロットのチタン加工のことなら定松製作所［大阪］",
+    "url": "https://titan-kako.com/resin-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "３Ｄプリンターでは製品の製作に時間がかかり、数個の試作には対応できても量産には適していませんでした",
+    "url": "https://titan-kako.com/resin-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "単品であれば当社と同じように精密な樹脂切削加工ができる会社もありますが、一度に大量の製品となると人手や加工設備が足らないことで対応が難しくなります",
+    "url": "https://titan-kako.com/resin-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "チタンとは | 中小ロットのチタン加工のことなら定松製作所［大阪］",
+    "url": "https://titan-kako.com/about-titan/",
+    "pass": 1
+   },
+   {
+    "quote": "チタンの流通量と材料価格 | 中小ロットのチタン加工のことなら定松製作所［大阪］",
+    "url": "https://titan-kako.com/about-titan/%E3%83%81%E3%82%BF%E3%83%B3%E3%81%AE%E6%B5%81%E9%80%9A%E9%87%8F%E3%81%A8%E6%9D%90%E6%96%99%E4%BE%A1%E6%A0%BC/",
+    "pass": 1
+   },
+   {
+    "quote": "チタンの特徴 | 中小ロットのチタン加工のことなら定松製作所［大阪］",
+    "url": "https://titan-kako.com/about-titan/%E3%83%81%E3%82%BF%E3%83%B3%E3%81%AE%E7%89%B9%E5%BE%B4/",
+    "pass": 1
+   },
+   {
+    "quote": "チタンの用途 | 中小ロットのチタン加工のことなら定松製作所［大阪］",
+    "url": "https://titan-kako.com/about-titan/%E3%83%81%E3%82%BF%E3%83%B3%E3%81%AE%E7%94%A8%E9%80%94/",
+    "pass": 1
+   },
+   {
+    "quote": "トップページ | 中小ロットのチタン加工のことなら定松製作所［大阪］",
+    "url": "https://titan-kako.com/%E3%83%88%E3%83%83%E3%83%97%E3%83%9A%E3%83%BC%E3%82%B8/",
+    "pass": 3
+   },
+   {
+    "quote": "高性能なチタン加工を得意としており、小ロットの発注から、特注品の製作まで迅速に対応致します",
+    "url": "https://titan-kako.com/%E3%83%88%E3%83%83%E3%83%97%E3%83%9A%E3%83%BC%E3%82%B8/",
+    "pass": 3
+   },
+   {
+    "quote": "お客様より量産前の試作（数個）から製作し、量産品の加工も引き続き製作させている実績が多数ございます",
+    "url": "https://titan-kako.com/%E3%83%88%E3%83%83%E3%83%97%E3%83%9A%E3%83%BC%E3%82%B8/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロット、量産品のどちらも対応していますのでご相談ください",
+    "url": "https://titan-kako.com/%E3%83%88%E3%83%83%E3%83%97%E3%83%9A%E3%83%BC%E3%82%B8/",
+    "pass": 3
+   },
+   {
+    "quote": "中小ロットのチタン加工なら定松製作所｜大阪市東成区 | プロテグ日本の製造業",
+    "url": "https://proteg.jp/titan-kako/",
+    "pass": 3
+   },
+   {
+    "quote": "中小ロットのチタン加工なら定松製作所｜大阪市東成区",
+    "url": "https://proteg.jp/titan-kako/",
+    "pass": 3
+   },
+   {
+    "quote": "中小ロットのチタン加工のことなら定松製作所 ［大阪］",
+    "url": "https://proteg.jp/titan-kako/",
+    "pass": 3
+   },
+   {
+    "quote": "高性能なチタン加工を得意としており、小ロットの発注から、特注品の製作まで迅速に対応致します",
+    "url": "https://proteg.jp/titan-kako/",
+    "pass": 3
+   },
+   {
+    "quote": "お問合せ・見積依頼 | 中小ロットのチタン加工のことなら定松製作所［大阪］",
+    "url": "https://titan-kako.com/otoiawasepage/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "定松製作所は、これまで福祉・医療分野、船舶・建築、レジャー用品、美容器具に向けた高精度・高機能なチタン加工品を製作してきました",
+    "url": "https://titan-kako.com/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は素材から加工・表面処理・アッセンブリーまで一貫して対応し、主に、福祉・医療機器の部品室内高級金属製品を製作しています",
+    "url": "https://titan-kako.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：純チタン（ＴＢ３４０） サイズ：Φ３５×４Ｌ 分野：医療・美容機器",
+    "url": "https://titan-kako.com/case/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：純チタン（ＴＢ３４０） 分野：医療・福祉機器 材質：純チタン（[…..]",
+    "url": "https://titan-kako.com/case/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック成型では、製品を製作するための金型が必要となり、高額な金型費用と期間が必要となります",
+    "url": "https://titan-kako.com/resin-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "複雑な形状部品の加工には、様々な治具を用いて加工を行いますが、治具も社内で製作しておりますので、製作コストの低減や納期短縮にも貢献できます",
+    "url": "https://titan-kako.com/resin-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "当社内で治具製作から加工まで一貫対応しております",
+    "url": "https://titan-kako.com/resin-processing/",
+    "pass": 1
+   },
+   {
+    "quote": "このことから、医療機器、福祉機器、航空機などでよく活用されています",
+    "url": "https://titan-kako.com/about-titan/%E3%83%81%E3%82%BF%E3%83%B3%E3%81%AE%E7%89%B9%E5%BE%B4/",
+    "pass": 1
+   },
+   {
+    "quote": "定松製作所は、これまで福祉・医療分野、船舶・建築、レジャー用品、美容器具に向けた高精度・高機能なチタン加工品を製作してきました",
+    "url": "https://titan-kako.com/%E3%83%88%E3%83%83%E3%83%97%E3%83%9A%E3%83%BC%E3%82%B8/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "中小ロットのチタン加工のことなら定松製作所[大阪] — 株式会社定松製作所は、創業来60年間様々な分野に金属加工部品を作り上げて参りました。 高性能なチタン加工を得意としており、小ロットの発注から、特注品の製作まで迅速に対応致します。 困ったことがあればなんでもご相談ください。",
+    "url": "https://titan-kako.com/",
+    "pass": 3
+   },
+   {
+    "quote": "トップページ | 中小ロットのチタン加工のことなら定松製作所[大阪] — トップページ 株式会社定松製作所は、創業来60年間様々な分野に金属加工部品を作り上げて参りました。 高性能なチタン加工を得意としており、小ロットの発注から、特注品の製作まで迅速に対応致します。 困ったことがあればなんでもご相談ください。",
+    "url": "https://titan-kako.com/トップページ/",
+    "pass": 3
+   },
+   {
+    "quote": "中小ロットのチタン加工なら定松製作所｜大阪市東成区定松製作所の製品・サービス一覧｜イプロスものづくり金属加工・チタン加工・難切削材加工の定松製作所 ホーム製品紹介 | 小ロット量産 | 株式会社トピア「試作」のリーディングカ...金属加工・チタン加工・難切削材加工の定松製作所 事業内容 — 中小ロットのチタン加工のことなら定松製作所 [大阪] 株式会社定松製作所は、創業来57年間様々な分野に金属加工部品を作り上げて参りました。 高性能なチタン加工を得意としており、小ロットの発注から、特注品の製作まで迅速に対応致します。 Sep 13, 2019 · 当社は、高性能なチタン加工を得意としており、 小ロットの発注から、特注品の製作まで迅速に対応致します。 これまで福祉・医療分野、船舶・建築、レジャー用品、美容器具に向けた 高精度・高機能なチタン加工品を製作してきました。 福祉・医療機器の部品、",
+    "url": "https://proteg.jp/titan-kako/",
+    "pass": 3
+   },
+   {
+    "quote": "定松製作所の製品・サービス一覧｜イプロスものづくり — Sep 13, 2019 · 当社は、高性能なチタン加工を得意としており、 小ロットの発注から、特注品の製作まで迅速に対応致します。 これまで福祉・医療分野、船舶・建築、レジャー用品、美容器具に向けた 高精度・高機能なチタン加工品を製作してきました。",
+    "url": "https://mono.ipros.com/company/detail/2082169/category/",
+    "pass": 3
+   },
+   {
+    "quote": "金属加工・チタン加工・難切削材加工の定松製作所 ホーム — 福祉・医療機器の部品、室内高級金属製品を製作 独創的考案により難度の高い製品を扱っており、品質精度は±0.01 素材は真鍮・アルミ・鉄・チタン・ステンレス・銅・ニッケル・その他難切削材でもOK 多種少量 (試作)から量産まで対応",
+    "url": "https://www.eonet.ne.jp/~sadamatsu-ss/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 | 中小ロットのチタン加工のことなら定松製作所[大阪]中小ロットのチタン加工のことなら定松製作所[大阪]会社概要 - 明治43年創業・青果のプロ「築地定松」株式会社定松製作所（大阪府）の会社概要・役員 | Compalyze会社概要 企業情報｜株式会社 重松製作所金属加工・チタン加工・難切削材加工の定松製作所 事業内容会社概要 | タムラ製作所 — 会社案内 ごあいさつ 定松製作所は、創業61年、信用と信頼で実績を上げて参りました。 当社は素材から加工・表面処理・アッセンブリーまで一貫して対応し、主に、福祉・医療機器の部品室内高級金属製品を製作しています。 株式会社定松製作所は、創業来60年間様々な分野に金属加工部品を作り上げて参りました。 高性能なチタン加工を得意としており、小ロットの発注から、特注品の製作まで迅速に対応致します。 困ったことがあればなんでもご相談ください。 商",
+    "url": "https://titan-kako.com/about/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 明治43年創業・青果のプロ「築地定松」株式会社定松製作所（大阪府）の会社概要・役員 | Compalyze会社概要 企業情報｜株式会社 重松製作所金属加工・チタン加工・難切削材加工の定松製作所 事業内容会社概要 | タムラ製作所 — 商品を通じてお客様に満足を提供し続けられる会社になることを目指しています。 「信頼される商品」は社員の手を通じお客様に届けられます。 お客様に満足していただくには社員全員が信頼される人になることが大切と考えています。 Jul 27, 2026 · 〒537-0001 大阪府大阪市東成区に本社を置く株式会社定松製作所の企業情報。 株式会社定松製作所は、金属加工業を営み、福祉・介護機器向け部品と船舶艤装金物の製造を主要事業とする。 MFG (MFG-05)、社会保険被保険者数3名。 代表者 西井清。 役員1名。 会社概要を掲載しています。 シゲマツは",
+    "url": "https://www.sadamatu.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社定松製作所（大阪府）の会社概要・役員 | Compalyze — Jul 27, 2026 · 〒537-0001 大阪府大阪市東成区に本社を置く株式会社定松製作所の企業情報。 株式会社定松製作所は、金属加工業を営み、福祉・介護機器向け部品と船舶艤装金物の製造を主要事業とする。 MFG (MFG-05)、社会保険被保険者数3名。 代表者 西井清。 役員1名。",
+    "url": "https://compalyze.co.jp/company/9120001126864",
+    "pass": 3
+   },
+   {
+    "quote": "お問合せ・見積依頼 | 中小ロットのチタン加工のことなら定松製作所[... — お電話でのお問合せはこちら 06-6974-6933 FAXでのお問合せはこちら 06-6974-7172 お問合せフォームはこちら お問合せフォーム 株式会社定松製作所 〒537-0001 大阪市東成区深江北3-16-32",
+    "url": "https://titan-kako.com/otoiawasepage/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://titan-kako.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://titan-kako.com/service_menu/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://titan-kako.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://titan-kako.com/weight-reduction/wr-case/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://titan-kako.com/case/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://titan-kako.com/equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://titan-kako.com/weight-reduction/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://titan-kako.com/weight-reduction/wr-material/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://titan-kako.com/resin-processing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://titan-kako.com/about-titan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://titan-kako.com/about-titan/%E3%83%81%E3%82%BF%E3%83%B3%E3%81%AE%E6%B5%81%E9%80%9A%E9%87%8F%E3%81%A8%E6%9D%90%E6%96%99%E4%BE%A1%E6%A0%BC/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://titan-kako.com/about-titan/%E3%83%81%E3%82%BF%E3%83%B3%E3%81%AE%E7%89%B9%E5%BE%B4/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://titan-kako.com/about-titan/%E3%83%81%E3%82%BF%E3%83%B3%E3%81%AE%E7%94%A8%E9%80%94/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://titan-kako.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://titan-kako.com/%E3%83%88%E3%83%83%E3%83%97%E3%83%9A%E3%83%BC%E3%82%B8/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://proteg.jp/titan-kako/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://titan-kako.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://titan-kako.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sadamatu.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://titan-kako.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://titan-kako.com/otoiawasepage/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sts-japan.com/inquiry/confirm.php",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "定松製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://titan-kako.com/",
+    "https://titan-kako.com/トップページ/",
+    "https://proteg.jp/titan-kako/",
+    "https://mono.ipros.com/company/detail/2082169/category/",
+    "https://www.eonet.ne.jp/~sadamatsu-ss/index.html",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://www.eonet.ne.jp/~sadamatsu-ss/blank003.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "定松製作所 会社概要 事業内容",
+   "results": [
+    "https://titan-kako.com/about/",
+    "https://titan-kako.com/",
+    "https://www.sadamatu.co.jp/company/",
+    "https://compalyze.co.jp/company/9120001126864",
+    "https://www.sts-japan.com/company/profile/",
+    "https://www.tamuracorp.com/corporate/outline.html",
+    "https://www.eonet.ne.jp/~sadamatsu-ss/blank003.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "定松製作所 お問い合わせ メール",
+   "results": [
+    "https://titan-kako.com/",
+    "https://titan-kako.com/otoiawasepage/",
+    "https://www.sts-japan.com/inquiry/confirm.php",
+    "https://shigematsu-tech.com/category2/entry9.html",
+    "https://sigematu.jp/contact/",
+    "https://kmt.jp/contact/",
+    "https://www.eonet.ne.jp/~sadamatsu-ss/blank.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 定松製作所",
+   "results": [
+    "https://www.bing.com/aclick?ld=e8eYBd1YOURrx95YjJgXip0zVUCUy35ho9E8fz7n0NGJ8ADlnD94GbKxqr0X6rgGKZMpKFsGp5hRCGmUxbWR0UPNoi60F9voofdkslNT-Itcaaxikz3aNJj10NNUkrO87S8QcGwzyqfmTAYdiyNkfp79dpPrNliJvR1RWYzRounef8jxBNmGRj6KqAFeaJ-y3Bx1CHIg&u=aHR0cHMlM2ElMmYlMmZ3d3cuaHVicy5jb20lMmZjbmMtbWFjaGluaW5nJTJmJTNmZGV2aWNlJTNkYyUyNnV0bV9zb3VyY2UlM2RiaW5nJTI2dXRtX21lZGl1bSUzZGNwYyUyNnV0bV9jYW1wYWlnbiUzZDM3NzMzMTI3OSUyNnV0bV9jb250ZW50JTNkMTI1MTI0NDg3MTQ2MTgzMiUyNnV0bV90ZXJtJTNkY25jJTI2aHNhX2dycCUzZDEyNTEyNDQ4NzE0NjE4MzIlMjZoc2FfdmVyJTNkMyUyNmhzYV9zcmMlM2RvJTI2aHNhX2t3JTNkY25jJTI2aHNhX2FkJTNkJTI2aHNhX2NhbSUzZDEwMDM1MjUzNDA3JTI2aHNhX25ldCUzZGFkd29yZHMlMjZoc2FfbXQlM2RwJTI2aHNhX2FjYyUzZDQ1OTY2NTE1OTYlMjZoc2FfdGd0JTNka3dkLTc4MjAzMTk3NjI5NjMwJTNhbG9jLTE5MCUyNm1zY2xraWQlM2RmY2EyMWJiYWM3ZTExYzQwNjMyYjcwYjVjMTUzODQyOQ&rlid=fca21bbac7e11c40632b70b5c1538429",
+    "https://note.com/nishimatsu_mfg/n/n3e14baa81f5d",
+    "https://note.com/boat_report/n/n7efd3e29d190",
+    "https://note.com/wachiwachiko12/n/nf7f1df514f04",
+    "https://note.com/fuku_gyo/n/nef6c0fb6795a",
+    "https://note.com/manshukiwami346/n/n40076fe8784f",
+    "https://note.com/bortracelabo/n/n05bf12f6d402",
+    "https://note.com/happy_roses884/n/n10ce7d13ca7d"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:x.com 定松製作所",
+   "results": [
+    "https://x.com/KomathuSS",
+    "https://x.com/sadamatsusensei",
+    "https://x.com/sada_5121",
+    "https://x.com/_sy117",
+    "https://x.com/boatrace_karaat/status/2111736102155346169",
+    "https://x.com/sada_5121/status/2098317055678374140",
+    "https://x.com/Lets_BOATRACE/status/2035114157058486555"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 定松製作所",
+   "results": [
+    "https://jp.linkedin.com/in/孝行-定松-73a466312",
+    "https://www.linkedin.com/company/komatsu",
+    "https://www.linkedin.com/pub/dir/定松/周",
+    "https://jp.linkedin.com/company/松定プレシジョン（株）",
+    "https://sg.linkedin.com/in/ding-song-shi-99a30a40/zh-cn",
+    "https://www.bing.com/aclick?ld=e819amrmWBFZ-RWtRZOmqOHjVUCUyan4eUs3SweAlAy52FFbrcOG6zMeWI8hZkHpczzBK0d2uDyGB2WMVrNaiaUPeUaXzYJzr7HpAuNlcgcKeBahq75X3czrqB28eduszBoX-HLEbWFQUZqBKJwdk1btJLQkdzQBAb-Q8yYBDuZBJyO4xCuLMuuRVaj1iBxenQDu_URA&u=aHR0cHMlM2ElMmYlMmZhZC5kb3VibGVjbGljay5uZXQlMmZzZWFyY2hhZHMlMmZsaW5rJTJmY2xpY2slM2ZsaWQlM2Q0MzcwMDA4NDEyODE5MjkxNCUyNmRzX3Nfa3dnaWQlM2Q1ODcwMDAwODAzMDQwNzkwNSUyNmRzX2FfY2lkJTNkODg5MjIwMjg2JTI2ZHNfYV9jYWlkJTNkMTgzNTYxNTQ2NDYlMjZkc19hX2FnaWQlM2QxNDM5MDY2NTAyMDAlMjZkc19hX2xpZCUzZGt3ZC0zMDg3MzgwNzU2OTUlMjYlMjZkc19lX2FkaWQlM2Q3NzY1MzIwODE1MjU0MiUyNmRzX2VfdGFyZ2V0X2lkJTNka3dkLTc3NjUzNTAzMjkyMDQwJTNhbG9jLTE5MCUyNiUyNmRzX2VfbmV0d29yayUzZG8lMjZkc191cmxfdiUzZDIlMjZkc19kZXN0X3VybCUzZGh0dHBzJTNhJTJmJTJmd3d3LmRuYi5jb20lMmZlbi11cyUyZnByb2R1Y3RzJTJmdHJ5JTJmZG5iLWhvb3ZlcnMtZnJlZS10cmlhbC1pbmR1c3RyeS1pbnNpZ2h0cy5odG1sJTNmdXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkY3BjJTI2dXRtX2NhbXBhaWduJTNkU01TX1NlYXJjaF9BTUVSX1VTX01pY3Jvc29mdF9TTVNfTkJfWF9MZWFkLUdlbl9UZXh0JTI2dXRtX2NvbnRlbnQlM2RIb292ZXJzJTJiJTI1N0MlMmJJTlNJR0hUUyUyNnV0bV90ZXJtJTNkbGlzdCUyNTIwb2YlMjUyMGNvbXBhbmllcyUyNTIwaW4lMjUyMHVzYSUyNm53JTNkbyUyNm10JTNkcCUyNmNhbXBhaWduaWQlM2Q0NDQwNDcyNjYlMjZhZGdyb3VwaWQlM2QxMjQyNDQ4NzcxNjU2Mzg0JTI2Y3JlYXRpdmVpZCUzZCUyNmdjbGlkJTNkNTEwNzgyNGQxYzBkMTJlNmVhMGZlOTQyMWFjM2U4YjUlMjZnY2xzcmMlM2QzcC5kcyUyNiUyNm1zY2xraWQlM2Q1MTA3ODI0ZDFjMGQxMmU2ZWEwZmU5NDIxYWMzZThiNSUyNnV0bV9zb3VyY2UlM2RiaW5nJTI2dXRtX21lZGl1bSUzZGNwYyUyNnV0bV9jYW1wYWlnbiUzZFNNU19TZWFyY2hfQU1FUl9VU19NaWNyb3NvZnRfU01TX05CX1hfTGVhZC1HZW5fVGV4dCUyNnV0bV90ZXJtJTNkbGlzdCUyNTIwb2YlMjUyMGNvbXBhbmllcyUyNTIwaW4lMjUyMHVzYSUyNnV0bV9jb250ZW50JTNkSG9vdmVycyUyNTIwJTI1N0MlMjUyMElOU0lHSFRT&rlid=5107824d1c0d12e6ea0fe9421ac3e8b5",
+    "https://www.bing.com/aclick?ld=e8qU94HRDI7PqDk7c4gx0YejVUCUz72XPHZ4RRU8nCQn7kOsVcHBOp-KgW2MytlvmdCTc5MpVD1NWhB53ZscVUSaUbpBj69e2IqE_-UsdYN-82f0X54Ce2iSypuTyHC1LXKDQlrm3KiJR_6yf1_w8-FqXtsTV96zGihWNdjPP0tZSXKmIMaIXMLqUHMJQ26abIdZiLxQ&u=aHR0cHMlM2ElMmYlMmZ3d3cuaHVicy5jb20lMmZjbmMtbWFjaGluaW5nJTJmJTNmZGV2aWNlJTNkYyUyNnV0bV9zb3VyY2UlM2RiaW5nJTI2dXRtX21lZGl1bSUzZGNwYyUyNnV0bV9jYW1wYWlnbiUzZDM3NzMzMTI3OSUyNnV0bV9jb250ZW50JTNkMTI1MTI0NDg3MTQ2MTgzMiUyNnV0bV90ZXJtJTNkY25jJTI2aHNhX2dycCUzZDEyNTEyNDQ4NzE0NjE4MzIlMjZoc2FfdmVyJTNkMyUyNmhzYV9zcmMlM2RvJTI2aHNhX2t3JTNkY25jJTI2aHNhX2FkJTNkJTI2aHNhX2NhbSUzZDEwMDM1MjUzNDA3JTI2aHNhX25ldCUzZGFkd29yZHMlMjZoc2FfbXQlM2RwJTI2aHNhX2FjYyUzZDQ1OTY2NTE1OTYlMjZoc2FfdGd0JTNka3dkLTc4MjAzMTk3NjI5NjMwJTNhbG9jLTE5MCUyNm1zY2xraWQlM2Q2OTI1Zjk1OGU3MzYxM2E0YzQ4NDkyNTdlMWY4MjEyNQ&rlid=6925f958e73613a4c4849257e1f82125",
+    "https://cn.linkedin.com/in/定松-郑-0a6250183",
+    "https://cn.linkedin.com/in/定松-叶-418124108"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com 定松製作所",
+   "results": [
+    "https://www.facebook.com/sadamatu110/",
+    "https://secure.facebook.com/",
+    "https://business.facebook.com/groups/472023959530385/",
+    "https://business.facebook.com/groups/1753090884915679/",
+    "https://www.facebook.com/people/築地定松/100054306049541/",
+    "https://www.facebook.com/p/築地定松-100054306049541/",
+    "https://www.bing.com/aclick?ld=e8PP6Tp-db2mYV48QK0UxOdTVUCUwToZiPmN9kH_F8uNl08Sf-WDYVCbsGDIkpA3f253CEPqpt6VvWFQAjxw9ZyX6K6LBxU1EDQaXdIPLhp93NfP7bctKCrQ_EUMKwrJWbsETs0Opqv9xj4R8cP2uprj1L6DmcEq27AN1xBhW9ChNT7eQQ1kKU7-oQ7svrLHYucjZHNw&u=aHR0cHMlM2ElMmYlMmZhZC5kb3VibGVjbGljay5uZXQlMmZzZWFyY2hhZHMlMmZsaW5rJTJmY2xpY2slM2ZsaWQlM2Q0MzcwMDA4NDEyODE5MjkwOCUyNmRzX3Nfa3dnaWQlM2Q1ODcwMDAwODAzMDQwNzkwNSUyNmRzX2FfY2lkJTNkODg5MjIwMjg2JTI2ZHNfYV9jYWlkJTNkMTgzNTYxNTQ2NDYlMjZkc19hX2FnaWQlM2QxNDM5MDY2NTAyMDAlMjZkc19hX2xpZCUzZGt3ZC0xNzUxODQ4OTYlMjYlMjZkc19lX2FkaWQlM2Q3NzY1MzIwODE1MjU0MiUyNmRzX2VfdGFyZ2V0X2lkJTNka3dkLTc3NjUzNTAzMjkyMDM4JTNhbG9jLTE5MCUyNiUyNmRzX2VfbmV0d29yayUzZG8lMjZkc191cmxfdiUzZDIlMjZkc19kZXN0X3VybCUzZGh0dHBzJTNhJTJmJTJmd3d3LmRuYi5jb20lMmZlbi11cyUyZnByb2R1Y3RzJTJmdHJ5JTJmZG5iLWhvb3ZlcnMtZnJlZS10cmlhbC1pbmR1c3RyeS1pbnNpZ2h0cy5odG1sJTNmdXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkY3BjJTI2dXRtX2NhbXBhaWduJTNkU01TX1NlYXJjaF9BTUVSX1VTX01pY3Jvc29mdF9TTVNfTkJfWF9MZWFkLUdlbl9UZXh0JTI2dXRtX2NvbnRlbnQlM2RIb292ZXJzJTJiJTI1N0MlMmJJTlNJR0hUUyUyNnV0bV90ZXJtJTNkY29ycG9yYXRlJTI1MjBpbmZvcm1hdGlvbiUyNm53JTNkbyUyNm10JTNkcCUyNmNhbXBhaWduaWQlM2Q0NDQwNDcyNjYlMjZhZGdyb3VwaWQlM2QxMjQyNDQ4NzcxNjU2Mzg0JTI2Y3JlYXRpdmVpZCUzZCUyNmdjbGlkJTNkYmZmMWZiODgzODk2MThkZTMzOWQ5MDg3M2U3MzJhNTglMjZnY2xzcmMlM2QzcC5kcyUyNiUyNm1zY2xraWQlM2RiZmYxZmI4ODM4OTYxOGRlMzM5ZDkwODczZTczMmE1OCUyNnV0bV9zb3VyY2UlM2RiaW5nJTI2dXRtX21lZGl1bSUzZGNwYyUyNnV0bV9jYW1wYWlnbiUzZFNNU19TZWFyY2hfQU1FUl9VU19NaWNyb3NvZnRfU01TX05CX1hfTGVhZC1HZW5fVGV4dCUyNnV0bV90ZXJtJTNkY29ycG9yYXRlJTI1MjBpbmZvcm1hdGlvbiUyNnV0bV9jb250ZW50JTNkSG9vdmVycyUyNTIwJTI1N0MlMjUyMElOU0lHSFRT&rlid=bff1fb88389618de339d90873e732a58",
+    "https://www.facebook.com/OMCD.JP/posts/5409307289113197/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "定松製作所 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/joe_sadamatsu",
+    "https://titan-kako.com/about/",
+    "https://compalyze.co.jp/company/9120001126864",
+    "https://note.jp/n/neb4da3c9a8b5"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "定松製作所 X 投稿",
+   "results": [
+    "https://titan-kako.com/",
+    "https://titan-kako.com/service_menu/",
+    "https://www.eonet.ne.jp/~sadamatsu-ss/index.html",
+    "https://www.eonet.ne.jp/~sadamatsu-ss/blank002.html",
+    "https://x.com/hashtag/定松勇樹",
+    "https://x.com/sada_5121/status/2098317055678374140",
+    "https://www.instagram.com/p/DdI50LLj2Ii/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部9頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部9頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部9頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部9頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部9頁・検索9回）"
+ }
+}

@@ -1,0 +1,424 @@
+{
+ "name": "Human Composites Co., Ltd.",
+ "aliases": [],
+ "context": "旧営業リスト｜Carbon/CNT/Composite｜未接触",
+ "researched_at": "2026-12-01T18:03:05.932619+00:00",
+ "official_url": "http://www.humancomposites.com/",
+ "identified_by": "search:ddgs:google:Human Composites",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "World Class Composite Provider",
+    "url": "http://www.humancomposites.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Human Composites Company Profile - South Korea | Financials & Key Executives | EMIS",
+    "url": "https://www.emis.com/php/company-profile/KR/Human_Composites_en_13803665.html",
+    "pass": 3
+   },
+   {
+    "quote": "EMIS company profiles are part of a larger information service which combines company, industry and country data and analysis for over 145 emerging markets.",
+    "url": "https://www.emis.com/php/company-profile/KR/Human_Composites_en_13803665.html",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Wind Turbine Blade GREEN-Composites Wind Blade, Automotive, Green ship parts",
+    "url": "http://www.humancomposites.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Electrical Equipment, Appliance, and Component Manufacturing",
+    "url": "https://www.emis.com/php/company-profile/KR/Human_Composites_en_13803665.html",
+    "pass": 3
+   },
+   {
+    "quote": "Motor and Generator Manufacturing",
+    "url": "https://www.emis.com/php/company-profile/KR/Human_Composites_en_13803665.html",
+    "pass": 3
+   },
+   {
+    "quote": "Human Composites is a company based in South Korea, with its head office in Gunsan. It operates in the Motor and Generator Manufacturing industry. It was incorporated on 2012. It currently has a total number of 58 (estimated) employees.",
+    "url": "https://www.emis.com/php/company-profile/KR/Human_Composites_en_13803665.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Human Composites Co.,Ltd — Human Composites Co.,Ltd is aiming at \"Green-Composites\" that think environment and people first. We have focused on wind blades and automotive lightweight parts.",
+    "url": "http://www.humancomposites.com/ENG/",
+    "pass": 3
+   },
+   {
+    "quote": "Human Composites - 휴먼컴퍼지트 — 휴먼컴퍼지트는 복합재료 제품 분야의세계적인 전문기업 composite provider Wind Turbine Blade GREEN-Composites Wind Blade, Automotive, Green ship parts Human Composites Co., Ltd. BRAND STORY",
+    "url": "https://www.humancomposites.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Human Composites Company Profile - South Korea | Financials ... — Oct 19, 2026 · Report with financial data, key executives contacts, ownership details & and more for Human Composites in South Korea. Report is available for immediate purchase & download from EMIS.",
+    "url": "https://www.emis.com/php/company-profile/KR/Human_Composites_en_13803665.html",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Human Composites is a company based in South Korea, with its head office in Gunsan. It operates in the Motor and Generator Manufacturing industry. It was incorporated on 2012. It currently has a total number of 58 (estimated) employees.",
+    "url": "https://www.emis.com/php/company-profile/KR/Human_Composites_en_13803665.html",
+    "pass": 3
+   },
+   {
+    "quote": "EMIS company profiles are part of a larger information service which combines company, industry and country data and analysis for over 145 emerging markets.",
+    "url": "https://www.emis.com/php/company-profile/KR/Human_Composites_en_13803665.html",
+    "pass": 3
+   },
+   {
+    "quote": "Total Operating Revenue",
+    "url": "https://www.emis.com/php/company-profile/KR/Human_Composites_en_13803665.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "I’ve seen this Proto-Elamite comparison image circulating a ... I’ve seen this Proto-Elamite comparison image circulating a lot. But when you actually compare the figures, the differences are pretty obvious. Most Proto-Elamite parallels are dynamic hybrid animal-human composites, not meditative yogic figures: Advaitic OnenessAdvaiticOneness May 27",
+    "url": "https://x.com/AdvaiticOneness/status/2060024990570094651",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.humancomposites.com/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://humansx.co.jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://physical-ai-hojokin.jp/articles/humanoid-robot-hojokin-dounyuu-guide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.war.gov/UFO/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%AB%E3%83%A1%E3%83%83%E3%83%88",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%90%E3%83%BC%E3%82%AC%E3%83%BC%E3%83%BB%E3%83%90%E3%83%BC%E3%83%9E%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/0632117D:KS",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fujikuracomposites.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/KR/Human_Composites_en_13803665.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.easycomposites.us/project-gallery",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.researchgate.net/publication/349908717_Composites_for_Life_A_Case_Study",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.princeton.edu/~ota/disk2/1990/9025/902507.PDF",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.salesforce.com/partners/become-a-partner/?bc=OTH",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://business.google.com/us/support/become-a-partner/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/human-composite/financial_details",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/human-composite",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/KR/Human_Composites_en_13803665.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/workhuman",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/AdvaiticOneness/status/2060024990570094651",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Human Composites",
+   "results": [
+    "https://en.wikipedia.org/wiki/Composition_of_the_human_body",
+    "http://www.humancomposites.com/ENG/",
+    "https://recompose.life/",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=I73080",
+    "https://philosophy.institute/ancient-medieval/aquinas-philosophy-human-person/",
+    "https://kor.bizdirlib.com/node/403645",
+    "https://www.webmd.com/balance/what-is-human-composting"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Human Composites 日本 導入",
+   "results": [
+    "http://www.humancomposites.com/ENG/",
+    "https://humansx.co.jp/products/",
+    "https://physical-ai-hojokin.jp/articles/humanoid-robot-hojokin-dounyuu-guide/",
+    "https://www.war.gov/UFO/",
+    "https://aifriends.jp/highlanders-mitsubishi-japanese-humanoid-mass-production-2026/",
+    "https://humanoidrobot-world.com/japan.html",
+    "https://www.j-comp.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Human Composites 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/バルメット",
+    "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "https://ja.wikipedia.org/wiki/ニューバーガー・バーマン",
+    "https://www.humancomposites.com/",
+    "https://www.athuman.com/en/",
+    "https://www.anthropic.com/news/opening-our-tokyo-office",
+    "https://www.humaneyes.co.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Human Composites Japan",
+   "results": [
+    "http://www.humancomposites.com/ENG/",
+    "https://www.bloomberg.com/profile/company/0632117D:KS",
+    "https://www.fujikuracomposites.jp/en/",
+    "https://www.emis.com/php/company-profile/KR/Human_Composites_en_13803665.html",
+    "https://www.j-comp.co.jp/en/",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=I73080",
+    "https://www.j-comp.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Human Composites manufacturing customer case study",
+   "results": [
+    "https://www.easycomposites.us/project-gallery",
+    "https://www.researchgate.net/publication/349908717_Composites_for_Life_A_Case_Study",
+    "https://www.princeton.edu/~ota/disk2/1990/9025/902507.PDF",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://currentcomposites.com/case-studies/",
+    "https://www.ejco.com/am/en/resource-center/case-studies/composite-case-study",
+    "https://www.researchgate.net/publication/384876445_Recent_developments_in_the_synthesis_of_composite_materials_for_aerospace_case_study"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Human Composites white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.salesforce.com/partners/become-a-partner/",
+    "https://business.google.com/us/support/become-a-partner/",
+    "https://www.logicmonitor.com/partners",
+    "https://www.vizrt.com/partner-program/",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Human Composites founded funding employees revenue",
+   "results": [
+    "https://www.crunchbase.com/organization/human-composite/financial_details",
+    "https://www.crunchbase.com/organization/human-composite",
+    "https://www.emis.com/php/company-profile/KR/Human_Composites_en_13803665.html",
+    "https://getlatka.com/companies/workhuman",
+    "https://tracxn.com/d/companies/human/__Z-yoThCAmoVu3zavg8IPBKAgSK08MN_uKtvkbR_g-cU",
+    "https://www.sec.gov/Archives/edgar/data/76605/000007660526000036/patrick2025annualreport.pdf",
+    "https://www.bls.gov/oes/tables.htm"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Human Composites",
+   "results": [
+    "https://note.com/earth_commons/n/n2129d5609a12?hl=en",
+    "https://note.com/earth_commons/n/n358834225c6d?hl=en",
+    "https://note.com/fantasyworld_lab/n/nfca334ded176?hl=en",
+    "https://note.com/fumiaki2026/n/na3968055a191?hl=en",
+    "https://note.com/fab_kanano",
+    "https://note.com/royal_vole835",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Human Composites",
+   "results": [
+    "https://x.com/supercomposite",
+    "https://x.com/AdvaiticOneness/status/2060024990570094651",
+    "https://x.com/palpableproject/status/2079288785892753521",
+    "https://x.com/EchoCast_/status/2118436552263008760",
+    "https://x.com/kaiarhodes/status/2074167485490700697",
+    "https://x.com/Kael_Hasturn/status/2114941116047052855",
+    "https://x.com/tar7517x/status/2064506045578305812"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Human Composites",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Human Composites",
+   "results": [
+    "https://www.facebook.com/p/Shanghai-Human-Composite-Materials-CoLtd-100071181473453/",
+    "https://www.facebook.com/people/The-Composite-Human/61563203173695/",
+    "https://business.facebook.com/groups/delphimvcframework/",
+    "https://developers.facebook.com/documentation/business-messaging/instagram-messaging/overview.md/",
+    "https://developers.facebook.com/documentation/business-messaging/messenger-platform/introduction/general-best-practices/",
+    "https://tech.facebook.com/artificial-intelligence/2020/3/one-track-minds-using-ai-for-music-source-separation/",
+    "https://developers.secure.facebook.com/documentation/business-messaging/messenger-platform/reference/page-status-api"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Human Composites note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=I73080",
+    "http://www.humancomposites.com/ENG/",
+    "https://www.saramin.co.kr/zf_user/company-info/view/csn/ZW10RWFKNGhEdnVicTVRNVRXTm9JZz09/company_nm/(주)휴먼컴퍼지트",
+    "https://www.gov.uk/government/publications/composite-products-for-human-consumption-import-information-notes",
+    "https://ca.kompass.com/c/human-composite-co-ltd/krn002460/",
+    "https://developer.apple.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Human Composites X 投稿",
+   "results": [
+    "http://www.humancomposites.com/ENG/",
+    "https://www.mdpi.com/journal/jcs/instructions",
+    "https://www.elsevier.support/publishing",
+    "https://www.mdpi.com/journal/applsci",
+    "https://www.microsoft.com/en-us",
+    "https://developer.apple.com/",
+    "https://www.medicare.gov/care-compare/?redirect=true&providerType=NursingHome"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索13回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索13回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索13回）"
+ }
+}

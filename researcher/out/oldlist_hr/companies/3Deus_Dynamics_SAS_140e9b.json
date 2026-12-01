@@ -1,0 +1,448 @@
+{
+ "name": "3Deus Dynamics SAS",
+ "aliases": [],
+ "context": "旧営業リスト｜Polymer/Ceramic AM｜未接触",
+ "researched_at": "2026-12-01T17:34:00.866571+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   },
+   {
+    "quote": "Developed of a novel 3D printing process, dynamic moulding, the company mainly focuses on silicone 3D printing, offering tailored solutions and manufacturing expertise for industries like healthcare, aerospace, and defense.",
+    "url": "https://eic.ec.europa.eu/eic-fund/eic-fund-portfolio/3deus-dynamics-sas_en",
+    "pass": 3
+   },
+   {
+    "quote": "Advanced Manufacturing & Advanced Materials",
+    "url": "https://eic.ec.europa.eu/eic-fund/eic-fund-portfolio/3deus-dynamics-sas_en",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "Developed of a novel 3D printing process, dynamic moulding, the company mainly focuses on silicone 3D printing, offering tailored solutions and manufacturing expertise for industries like healthcare, aerospace, and defense.",
+    "url": "https://eic.ec.europa.eu/eic-fund/eic-fund-portfolio/3deus-dynamics-sas_en",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "3DEUS DYNAMICS SAS - European Innovation Council — 3DEUS DYNAMICS SAS - European Innovation Council European Innovation Council https://eic.ec.europa.eu > eic-fund > 3...",
+    "url": "https://eic.ec.europa.eu/eic-fund/eic-fund-portfolio/3deus-dynamics-sas_en",
+    "pass": 3
+   },
+   {
+    "quote": "Julien Barthès - 3Deus Dynamics SAS — Julien Barthès - 3Deus Dynamics SAS Open Access Government https://www.openaccessgovernment.org > ...",
+    "url": "https://www.openaccessgovernment.org/contributor_profile/dr-julien-barthes-3deus-dynamics-sas/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Julien BARTHES - CEO & Co-Founder 3Deus Dynamics | LinkedIn3Deus Dynamics - LinkedInDr Julien Barthès – 3Deus Dynamics SAS | Open Access Government3Deus Dynamics CEO, Founder, Key Executive Team, Board of ...3DEUS DYNAMICS Company Profile | RILLIEUX-LA-PAPE, AUVERGNE ... 3Deus Dynamics is a startup that develops a new additive manufacturing process called \"Dynamic Molding\". Our proprietary technol",
+    "url": "https://fr.linkedin.com/in/julien-barthes-00b20682",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://3deusdynamics.com/en/home/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eic.ec.europa.eu/eic-fund/eic-fund-portfolio/3deus-dynamics-sas_en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gifas.fr/en/membre/3deus-dynamics",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/3deus-dynamics_lynxter-france2030-siliconeadditivemanufacturing-activity-7397212120515452928-MwkQ",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://3deusdynamics.com/en/home/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3deusdynamics.com/en/our-company/our-team/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000187.000140772.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cadjapan.com/news/2025/d20250114_03.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3deusdynamics.com/en/home/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eic.ec.europa.eu/eic-fund/eic-fund-portfolio/3deus-dynamics-sas_en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gifas.fr/en/membre/3deus-dynamics",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aerocontact.com/en/aerospace-company/company-3deus-dynamics-5039/presentation",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://3deusdynamics.com/en/home/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963WQMID4-DhCQHnAiH4zgffaCll66ib9hJ22FJ0ktuhcCBr9Trx",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eic.ec.europa.eu/eic-fund/eic-fund-portfolio/3deus-dynamics-sas_en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stratasys.com/en/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3deusdynamics.com/en/home/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eic.ec.europa.eu/eic-fund/eic-fund-portfolio/3deus-dynamics-sas_en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gifas.fr/en/membre/3deus-dynamics",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/3deus-dynamics_lynxter-france2030-siliconeadditivemanufacturing-activity-7397212120515452928-MwkQ",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://3deusdynamics.com/en/3deus-dynamics-secures-e10m-to-revolutionize-silicone-3d-printing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eic.ec.europa.eu/eic-fund/eic-fund-portfolio/3deus-dynamics-sas_en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gifas.fr/en/membre/3deus-dynamics",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/3deus-dynamics-profile_b42af10dfe0199ca",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://fr.linkedin.com/in/julien-barthes-00b20682",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "3Deus Dynamics SAS 日本 導入",
+   "results": [
+    "https://3deusdynamics.com/en/home/",
+    "https://eic.ec.europa.eu/eic-fund/eic-fund-portfolio/3deus-dynamics-sas_en",
+    "https://www.gifas.fr/en/membre/3deus-dynamics",
+    "https://www.linkedin.com/posts/3deus-dynamics_lynxter-france2030-siliconeadditivemanufacturing-activity-7397212120515452928-MwkQ",
+    "https://www.openaccessgovernment.org/contributor_profile/dr-julien-barthes-3deus-dynamics-sas/",
+    "https://formnext.mesago.com/frankfurt/de/ausstellersuche.detail.html/3deus-dynamics-sas.html",
+    "https://3deusdynamics.com/en/3deus-dynamics-secures-e10m-to-revolutionize-silicone-3d-printing/",
+    "https://sparthamedical.eu/project-launch-4d-easlee/",
+    "https://prtimes.jp/main/html/rd/p/000000187.000140772.html",
+    "https://3deusdynamics.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "3Deus Dynamics SAS 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://3deusdynamics.com/en/home/",
+    "https://3deusdynamics.com/en/our-company/our-team/",
+    "https://prtimes.jp/main/html/rd/p/000000187.000140772.html",
+    "https://www.cadjapan.com/news/2025/d20250114_03.html",
+    "https://www.3dsystems.com/",
+    "https://3deusdynamics.com/en/our-applications/healthcare/",
+    "https://www.prusa3d.com/ja/resellers/",
+    "https://simuarts.co.jp/software",
+    "https://www.materialise.com/ja/industrial/software/partnerships/oem",
+    "https://www.linkedin.com/company/3deus-dynamics"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "3Deus Dynamics SAS Japan",
+   "results": [
+    "https://3deusdynamics.com/en/home/",
+    "https://eic.ec.europa.eu/eic-fund/eic-fund-portfolio/3deus-dynamics-sas_en",
+    "https://www.gifas.fr/en/membre/3deus-dynamics",
+    "https://www.aerocontact.com/en/aerospace-company/company-3deus-dynamics-5039/presentation",
+    "https://www.youtube.com/watch?v=wVzh9kUeqyQ",
+    "https://3dprintingindustry.com/news/3deus-dynamics-obtains-en-9100-entering-aerospace-and-defense-supply-chain-250135/",
+    "https://3deusdynamics.com/en/5-years-of-3deus-dynamics/",
+    "https://fr.linkedin.com/in/julien-barthes-00b20682",
+    "https://www.voxelmatters.directory/company/3deus-dynamics/",
+    "https://3deusdynamics.com/en/our-company/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "3Deus Dynamics SAS manufacturing customer case study",
+   "results": [
+    "https://3deusdynamics.com/en/home/",
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963WQMID4-DhCQHnAiH4zgffaCll66ib9hJ22FJ0ktuhcCBr9Trx",
+    "https://eic.ec.europa.eu/eic-fund/eic-fund-portfolio/3deus-dynamics-sas_en",
+    "https://www.stratasys.com/en/resources/case-studies/",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://www.3deo.co/metal-3d-printing-applications-customer-case-studies/",
+    "https://prototypingsolutions.com/case-studies/",
+    "https://markforged.com/resources/case-studies",
+    "https://thevirtualfoundry.com/manufacturing-using-3d-printing/",
+    "https://www.sas.com/en_us/customers.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "3Deus Dynamics SAS white label OR reseller OR partner program",
+   "results": [
+    "https://3deusdynamics.com/en/home/",
+    "https://eic.ec.europa.eu/eic-fund/eic-fund-portfolio/3deus-dynamics-sas_en",
+    "https://www.gifas.fr/en/membre/3deus-dynamics",
+    "https://www.linkedin.com/posts/3deus-dynamics_lynxter-france2030-siliconeadditivemanufacturing-activity-7397212120515452928-MwkQ",
+    "https://3dprintingindustry.com/news/3deus-dynamics-obtains-en-9100-entering-aerospace-and-defense-supply-chain-250135/",
+    "https://3deusdynamics.com/en/3deus-dynamics-secures-e10m-to-revolutionize-silicone-3d-printing/",
+    "https://www.voxelmatters.directory/company/3deus-dynamics/",
+    "https://www.openaccessgovernment.org/contributor_profile/dr-julien-barthes-3deus-dynamics-sas/",
+    "https://formnext.mesago.com/frankfurt/de/ausstellersuche.detail.html/3deus-dynamics-sas.html",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "3Deus Dynamics SAS founded funding employees revenue",
+   "results": [
+    "https://3deusdynamics.com/en/3deus-dynamics-secures-e10m-to-revolutionize-silicone-3d-printing/",
+    "https://eic.ec.europa.eu/eic-fund/eic-fund-portfolio/3deus-dynamics-sas_en",
+    "https://www.gifas.fr/en/membre/3deus-dynamics",
+    "https://rocketreach.co/3deus-dynamics-profile_b42af10dfe0199ca",
+    "https://www.premieralts.com/companies/3deus-dynamics",
+    "https://www.aerocontact.com/en/aerospace-company/company-3deus-dynamics-5039/presentation",
+    "https://www.voxelmatters.directory/company/3deus-dynamics/",
+    "https://3dprintingindustry.com/news/3deus-dynamics-obtains-en-9100-entering-aerospace-and-defense-supply-chain-250135/",
+    "https://www.youtube.com/watch?v=JLXVhYw8npE",
+    "https://prospeo.io/c/3deus-dynamics-revenue"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com 3Deus Dynamics SAS",
+   "results": [
+    "https://note.com/dashboard",
+    "https://note.com/seigo77",
+    "https://note.com/hirokimiyano",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/hayakawagomi/n/n682bacc31330",
+    "https://note.com/taida_reizi/n/nce434b91bd49",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 3Deus Dynamics SAS",
+   "results": [
+    "https://x.com/GifasOfficiel",
+    "https://x.com/3DeusDynamics",
+    "https://x.com/3deus",
+    "https://x.com/3deus/with_replies",
+    "https://x.com/hashtag/3deus",
+    "https://x.com/ReseauSATT",
+    "https://x.com/3Dnatives_FR",
+    "https://x.com/Marcel_LJ/status/2120570568160506320"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:linkedin.com 3Deus Dynamics SAS",
+   "results": [
+    "https://fr.linkedin.com/company/3deus-dynamics",
+    "https://www.linkedin.com/posts/3deus-dynamics_lynxter-france2030-siliconeadditivemanufacturing-activity-7397212120515452928-MwkQ",
+    "https://fr.linkedin.com/in/julien-barthes-00b20682",
+    "https://www.linkedin.com/posts/stockwell-elastomerics_thank-you-for-the-invitation-to-the-lynxter-activity-7510356904703848451-NHyc",
+    "https://www.linkedin.com/company/pivot-am-service",
+    "https://fr.linkedin.com/in/antonin-petit-brisson",
+    "https://fr.linkedin.com/company/synthene",
+    "https://www.linkedin.com/company/aceo-3d",
+    "https://fr.linkedin.com/company/lynxter",
+    "https://www.linkedin.com/company/justway"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com 3Deus Dynamics SAS",
+   "results": [
+    "https://www.facebook.com/lynxter.sas/",
+    "https://www.facebook.com/forumlabo/posts/forum-labo-lyon-2026-cest-parti-apr%C3%A8s-une-%C3%A9dition-parisienne-2025-couronn%C3%A9e-de-s/1018863310403283/",
+    "https://www.facebook.com/3DComponents/posts/3deus-dynamics-to-advance-custom-anatomical-models-with-dynamic-molding3deus-dyn/2352923344848656/",
+    "https://www.facebook.com/3dPrintingIndustry/posts/3deus-dynamics-secures-37-million-under-france-2030-3deus-dynamics-a-deeptech-co/1273624028131180/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/G3DynamicsLLC/",
+    "https://www.facebook.com/3dPrintingIndustry/posts/3deus-dynamics-obtains-en-9100-entering-aerospace-and-defense-supply-chain-deept/1351451933681722/",
+    "https://www.facebook.com/VoxelMatters/posts/lynxter-sas-and-3deus-dynamics-have-partnered-to-push-the-boundaries-of-additive/1134771221987258/",
+    "https://www.facebook.com/3Dnativesfr/videos/la-minute-startup-de-3deus-dynamics/551461332691909/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "3Deus Dynamics SAS note 社長",
+   "results": [
+    "https://3deusdynamics.com/en/our-company/our-team/",
+    "https://3deusdynamics.com/en/home/",
+    "https://3deusdynamics.com/",
+    "https://fr.linkedin.com/in/julien-barthes-00b20682",
+    "https://www.linkedin.com/company/3deus-dynamics",
+    "https://www.openaccessgovernment.org/contributor_profile/dr-julien-barthes-3deus-dynamics-sas/",
+    "https://www.cbinsights.com/company/3deus-dynamics/people",
+    "https://www.dnb.com/business-directory/company-profiles.3deus_dynamics.14366380aa2576ebbba3d7a7ccdbd669.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "3Deus Dynamics SAS X 投稿",
+   "results": [
+    "https://3deusdynamics.com/en/home/",
+    "https://eic.ec.europa.eu/eic-fund/eic-fund-portfolio/3deus-dynamics-sas_en",
+    "https://www.youtube.com/watch?v=sss_L-k1Td0",
+    "https://3dprintingindustry.com/news/3deus-dynamics-obtains-en-9100-entering-aerospace-and-defense-supply-chain-250135/",
+    "https://3deusdynamics.com/en/webinar-next-gen-functional-silicone-soft-seals-for-aerospace-defense/",
+    "https://globalamhubssummit.eu/spotlights/68c802aecc2c2752078e70ce",
+    "https://www.3dsystems.com/",
+    "https://x.com/Dassault3DS",
+    "https://x.com/3DeusDynamics",
+    "https://3deusdynamics.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部25頁・検索12回）"
+ }
+}

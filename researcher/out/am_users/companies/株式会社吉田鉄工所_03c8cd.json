@@ -1,0 +1,661 @@
+{
+ "name": "株式会社吉田鉄工所",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T17:53:00.236528+00:00",
+ "official_url": "http://www.yoshida-iw.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "新潟県柏崎市田塚3-3-33（柏崎機械金属工業団地内）",
+    "url": "http://www.yoshida-iw.co.jp/about/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役 吉田 真大",
+    "url": "http://www.yoshida-iw.co.jp/about/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "社員数",
+    "value": "10名",
+    "url": "http://www.yoshida-iw.co.jp/about/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "ユキワ精工（株）／ 藤村ヒューム管（株）／トーホーテック（株）／ 日本ドレッサー（株）／ 三星工業（株）／（株）丸互 ／ インターバルブテクノロジー（株）／ Jマテカッパープロダクツ（株）／ （株）リケン ／ 日本メッキ工業（株）",
+    "url": "http://www.yoshida-iw.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "label": "取引先金融機関",
+    "value": "第四銀行 柏崎南支店 柏崎信用金庫 四谷支店",
+    "url": "http://www.yoshida-iw.co.jp/about/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱材料": [
+   {
+    "quote": "株式会社吉田鉄工所 – チタン・鋳物・難削材の切削加工・丸物加工",
+    "url": "http://www.yoshida-iw.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "NC旋盤、マシニングセンタ、汎用機械等を操作して、工作機械や産業機械の部品、バルブ部品、チタン部品等の金属の切削加工を行います",
+    "url": "http://www.yoshida-iw.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "部品サイズは概ねφ50～φ600程度まで、様々な形状および様々な材質の製品があります",
+    "url": "http://www.yoshida-iw.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では特にチタン材の部品加工を得意としており、多くの加工実績があります",
+    "url": "http://www.yoshida-iw.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "近年では、チタン加工や難削材と呼ばれる、加工の難しい材料にも果敢にチャレンジし、多くの加工実績をあげ、",
+    "url": "http://www.yoshida-iw.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、超硬や鉄などの金属材料だけではなく、樹脂やセラミック・非鉄など材質を問わず対応可能ですので、多様なニーズに応じたご提案が可能です",
+    "url": "https://yoshidasteel.co.jp/parts",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "NC複合旋盤（森精機）SL25 Mロボット付き",
+    "url": "http://www.yoshida-iw.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "・主な業務は、加工図面の読取り、機械の加工プログラム作成、加工用工具や治具等のセッティング作業、加工品の脱着作業、計測・検査作業、仕上作業、納品・梱包作業、その他付随する作業を行います",
+    "url": "http://www.yoshida-iw.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロット（１点から）から大量生産まで柔軟な対応で、治具・１点物の多品種少量生産が可能",
+    "url": "https://www.yoshida-iron.com/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車部品・産業機械用部品・エレベータキャブなどの製造",
+    "url": "https://www.techroad.co.jp/company/outline/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "部品サイズは概ねφ50～φ600程度まで、様々な形状および様々な材質の製品があります",
+    "url": "http://www.yoshida-iw.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "当社の仕事は、各機械メーカーやバルブメーカーからの受注生産のため、一般の方には中々わかりづらい製品を製造していますが、日本のモノづくりを縁の下から支える仕事をしています",
+    "url": "http://www.yoshida-iw.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "・入社後は、先輩社員とチームを組んで、製品脱着等の補助作業を行いながら、様々な機械の操作方法を一から習得していきます",
+    "url": "http://www.yoshida-iw.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "将来的には、一人で機械を操作し製品を完成させていきます",
+    "url": "http://www.yoshida-iw.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "工場内は明るく、毎日様々な製品が作り上げられていますので、是非職場の雰囲気を見に来てください",
+    "url": "http://www.yoshida-iw.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "海外から部品を調達することで、高品質な製品を低コストで生産できるので、ビジネス強化にも繋がります",
+    "url": "https://yoshidasteel.co.jp/parts",
+    "pass": 3
+   },
+   {
+    "quote": "高品質な製品と安定した供給体制を兼ね備えた信頼性の高いパートナーです",
+    "url": "https://yoshidasteel.co.jp/parts",
+    "pass": 3
+   },
+   {
+    "quote": "鉄骨加工用定規作成装置（製品名「鉄骨くん｣）",
+    "url": "https://www.techroad.co.jp/company/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "仕事への情熱と培った技術が一つ一つの製品を生み出す",
+    "url": "http://yoshidatekkosyo.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "製品づくりを支えるメンバー達は、たゆまぬ努力と集中力、チームワークで切磋琢磨しています",
+    "url": "http://yoshidatekkosyo.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "製品作りを通して、感じていただけるでしょう",
+    "url": "http://yoshidatekkosyo.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "良い製品をお客様に提供する為に継続的に改善していく",
+    "url": "http://yoshidatekkosyo.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "立体駐車場昇降旋回装置（極超低床型）で、石川ブランド優秀新製品部門銀賞授賞",
+    "url": "http://yoshidatekkosyo.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "希望に沿った製品を作るために、",
+    "url": "https://note.com/dgnfj/n/n838ef0287b15",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "当社の仕事は、各機械メーカーやバルブメーカーからの受注生産のため、一般の方には中々わかりづらい製品を製造していますが、日本のモノづくりを縁の下から支える仕事をしています",
+    "url": "http://www.yoshida-iw.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロット（１点から）から大量生産まで柔軟な対応で、治具・１点物の多品種少量生産が可能",
+    "url": "https://www.yoshida-iron.com/",
+    "pass": 3
+   },
+   {
+    "quote": "「一貫生産」と「多品種少量生産」で製造業ニーズに応える吉田鉄工所の技術は、時代のニーズにマッチした次代の体制で製造業を支えます",
+    "url": "https://www.yoshida-iron.com/",
+    "pass": 3
+   },
+   {
+    "quote": "長年培った吉田鉄工所の他品種少量生産の技術でお客様のニーズにマッチしたまさに「かゆい所に手が届く」柔軟な機械加工をワンストップでお届けします",
+    "url": "https://www.yoshida-iron.com/",
+    "pass": 3
+   },
+   {
+    "quote": "柔軟な生産体制で、小ロット・短納期での対応が可能",
+    "url": "https://yoshidasteel.co.jp/parts",
+    "pass": 3
+   },
+   {
+    "quote": "細部までこだわり抜いたオーダーメイド品を作り上げているんだ(*‘ω‘ *)",
+    "url": "https://note.com/dgnfj/n/n838ef0287b15",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "ご利用いただけるお客様 １．保証期間中のお客様 ２．サービスパック１にご加入のお客様 ３．リモートサポートプランにご加入のお客様このリンク(https://get.teamviewer.com/yoshi...",
+    "url": "https://www.techroad.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターで",
+    "url": "https://yoshidasteel.co.jp/parts",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "夏季休業期間 2026.8.8(土) ～ 2026.8.16(日)休業期間中にいただいたお問い合わせにつきましては、営業開始日以降順次対応させて頂きます",
+    "url": "https://www.techroad.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "・メールアドレス、電話番号、住所等連絡先に関する情報",
+    "url": "https://yoshidasteel.co.jp/parts",
+    "pass": 3
+   },
+   {
+    "quote": "(4) 本サービスに関するご案内、お問い合わせ等への対応のため",
+    "url": "https://yoshidasteel.co.jp/parts",
+    "pass": 3
+   },
+   {
+    "quote": "8.お問い合わせ窓口",
+    "url": "https://yoshidasteel.co.jp/parts",
+    "pass": 3
+   },
+   {
+    "quote": "ご意見、ご質問、苦情のお申出その他利用者情報の取扱いに関するお問い合わせは、下記の窓口までお願いいたします",
+    "url": "https://yoshidasteel.co.jp/parts",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせメールフォーム | お問い合わせ | 株式会社 吉田鉄工所",
+    "url": "https://www.techroad.co.jp/inquiry/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "各部へ直接お問い合わせいただく際は、",
+    "url": "https://www.techroad.co.jp/inquiry/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社 吉田鉄工所 — 我が社は、他者に負けないコア技術に挑戦する。 また自動車・鉄骨・建設・エレベータ・通信など各業界にまたがる事業を有し、吉田鉄工所ならではの総合力を発揮して、価値ある製品をつくり提供しています。",
+    "url": "https://www.techroad.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "機械の総合パートナー 有限会社吉田鉄工所 — 小ロット（1点から）から大量生産まで柔軟な対応で、治具・1点物の多品種少量生産が可能。 「一貫生産」と「多品種少量生産」で製造業ニーズに応える吉田鉄工所の技術は、時代のニーズにマッチした次代の体制で製造業を支えます。",
+    "url": "https://www.yoshida-iron.com/",
+    "pass": 3
+   },
+   {
+    "quote": "部品製造｜株式会社吉田鉄工所 — 企画から納品までワンストップ！ 迅速な対応で、高品質・低価格な製品をご提供します。 ロットは1個から対応可能！ 柔軟な生産体制でお客様のニーズに合わせたご提案します。",
+    "url": "https://yoshidasteel.co.jp/parts",
+    "pass": 3
+   },
+   {
+    "quote": "製品紹介｜株式会社吉田鉄工所 — CONTACT お問い合わせ 製造に関するご相談・ご質問は、 お電話または問い合わせフォームより お気軽にお問い合わせください。",
+    "url": "https://yoshidasteel.co.jp/product",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 会社情報 | 株式会社 吉田鉄工所会社概要 | 株式会社 吉田鉄工所株式会社 吉田鉄工所吉田鉄工所 - yoshida-design-steel.com株式会社吉田鉄工所｜大阪｜生産ラインの治具、精密部品の設計・組立...企業概要 吉田鋼業株式会社 - yoshidakougyou.com会社概要｜株式会社吉田鉄工所 — 社 名 株式会社吉田鉄工所 所在地 本 社 : 〒371-0815 群馬県前橋市下佐鳥町1001-1 泉沢工場 : 〒379-2102 会社概要 ... 沿革 ... アクセスマップ 株式会社吉田鉄工所 〒923-0075 石川県小松市原町160番地 EL：0761-47-4018 FAX：0761-47-1422 アクセスの詳細はこちら 我が社は、他者に負けないコア技術に挑戦する。 また自動車・鉄骨・建設・エレベータ・通信など各業界にまたがる事業を有し、吉",
+    "url": "https://www.techroad.co.jp/company/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 株式会社 吉田鉄工所株式会社 吉田鉄工所吉田鉄工所 - yoshida-design-steel.com株式会社吉田鉄工所｜大阪｜生産ラインの治具、精密部品の設計・組立...企業概要 吉田鋼業株式会社 - yoshidakougyou.com会社概要｜株式会社吉田鉄工所 — 会社概要 ... 沿革 ... アクセスマップ 株式会社吉田鉄工所 〒923-0075 石川県小松市原町160番地 EL：0761-47-4018 FAX：0761-47-1422 アクセスの詳細はこちら 我が社は、他者に負けないコア技術に挑戦する。 また自動車・鉄骨・建設・エレベータ・通信など各業界にまたがる事業を有し、吉田鉄工所ならではの総合力を発揮して、価値ある製品をつくり提供しています。 会社概要 ... 揖斐郡池田町にある吉田鉄工所では昭和63年設立以来、主に様々な産業機械の部品の製造をしていま",
+    "url": "http://yoshidatekkosyo.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "吉田鉄工所 - yoshida-design-steel.com株式会社吉田鉄工所｜大阪｜生産ラインの治具、精密部品の設計・組立...企業概要 吉田鋼業株式会社 - yoshidakougyou.com会社概要｜株式会社吉田鉄工所 — 会社概要 ... 揖斐郡池田町にある吉田鉄工所では昭和63年設立以来、主に様々な産業機械の部品の製造をしています。 一般企業様はもちろん、自動車修理工場からバイク修理工場等からのご依頼もあり、 株式会社吉田鉄工所は、幅広いネットワークを活かし、お客様のニーズに合わせた最適なソリューションをご提案します。 成長を共に支えるパートナーとして、信頼性の高いサービスを提供し続けます。 「鋼材仕入→加工販売→鉄骨製品製作」という建築鋼材一連のフローの中で求められる技術やノウハウが蓄積され、今日では関西トップクラスとなる事業へ成長を遂げています。 株式会社 吉田鉄工所 ",
+    "url": "http://yoshida-design-steel.com/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社吉田鉄工所｜大阪｜生産ラインの治具、精密部品の設計・組立... — 株式会社吉田鉄工所は、幅広いネットワークを活かし、お客様のニーズに合わせた最適なソリューションをご提案します。 成長を共に支えるパートナーとして、信頼性の高いサービスを提供し続けます。",
+    "url": "https://yoshidasteel.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせメールフォーム | お問い合わせ | 株式会社 吉田鉄工所 — 株式会社 吉田鉄工所 本 社 〒371-0815 群馬県前橋市下佐鳥町1001-1 泉沢工場 〒379-2102 群馬県前橋市泉沢町1250-12 会社情報 ごあいさつ 会社概要・事業案内 ISO認証取得 各種活動 沿革 機械部 機械部の強み 製品紹介 品質管理 設備紹介 機械部ニュース お ...",
+    "url": "https://www.techroad.co.jp/inquiry/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社 吉田鉄工所 — 株式会社 吉田鉄工所 本 社 〒371-0815 群馬県前橋市下佐鳥町1001-1 泉沢工場 〒379-2102 群馬県前橋市泉沢町1250-12 会社情報 ごあいさつ 会社概要・事業案内 ISO認証取得 各種活動 沿革 機械部 機械部の強み 製品紹介 品質管理 設備紹介 機械部ニュース お ...",
+    "url": "https://www.techroad.co.jp/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜株式会社吉田鉄工所 — Eメールでのお問合せ info yoshida-iw.co.jp ※スパム防止のため、@を省いておりますので、メール送信の際は@を入力して送信してください。 1営業日以内にご返信致します。",
+    "url": "http://www.yoshida-iw.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社 吉田鉄工所 — 機械 板金（溶接） 組立 塗装 ブログ ニュース お問い合わせ プライバシーポリシー 〒923-0075 石川県小松市原町160番地 TEL: 0761-47-4018 FAX:0761-47-1422 Copyright © 株式会社 吉田鉄工所. All rights reserved.",
+    "url": "http://yoshidatekkosyo.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 吉田鉄工所 — 営業時間 8:00～17:00 TEL:0771-20-8356 FAX:0771-20-8357 E-mail:yoshida-ironworks@hera.eonet.ne.jp ご希望のご予算、納期、製作数などお気軽にお問い合わせください。 お問い合わせ頂いたお客様の個人情報及びその他すべての情報は 「機密扱い」とし、弊社にて厳重に取り扱い ...",
+    "url": "http://yoshida-ironworks.com/page6",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "ものづくりのプロ｜dgnfj - note（ノート） Nov 15, 2023 · 「有限会社 吉田鉄工所」へ相談してみて！ 技術を磨き続けている熟練の職人が、 細部までこだわり抜いたオーダーメイド品を作り上げているんだ (*‘ω‘ *) 希望に沿った製品を作るために、 打ち合わせにも力を入れているよ ( *´艸`) 気になる方は、",
+    "url": "https://note.com/dgnfj/n/n838ef0287b15",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "細部までこだわり抜いたオーダーメイド品を作り上げているんだ(*‘ω‘ *)",
+    "url": "https://note.com/dgnfj/n/n838ef0287b15",
+    "pass": 3
+   },
+   {
+    "quote": "打ち合わせにも力を入れているよ( *´艸｀)",
+    "url": "https://note.com/dgnfj/n/n838ef0287b15",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 吉田鉄工所 (@yoshidatekkosyo) / X Mention Follow Posts Posts RepliesReplies RepostsReposts MediaMedia 株式会社 吉田鉄工所 @yoshidatekkosyo Dec 23, 2022",
+    "url": "https://x.com/yoshidatekkosyo",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社吉田鉄工所 (@ydsm5586) / Posts / X 以前にも色々やらせて頂いてるお客様からゴールデンウィークにイベント行くからそれまでに完成させて欲しいとのご依頼頂き何とか間に合いましたステンレスのウロコ板を製作して取付けしました♪ #鉄工所 #岐阜県 #池田町 #トラックカスタム #デコトラ ...",
+    "url": "https://x.com/ydsm5586",
+    "pass": 3
+   },
+   {
+    "quote": "【公式】株式会社タンガロイ（Tungaloy Corporation） on X: \"株式会... 株式会社吉田鉄工所様にご来訪いただき工場をご案内しました👀 吉田鉄工所様は自動車部品・産業機械用部品・エレベータキャブなどの製造、自社製品の開発・製造・販売、鉄骨素材の製造や総合建設事業もされていらっしゃいます techroad.co.jp ご来訪誠に ...",
+    "url": "https://x.com/TungaloyJapan/status/2092847280969671021",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 吉田鉄工所 (@yoshidatekkosyo) / X Sep 16, 2018 · Mention Follow Posts Posts RepliesReplies RepostsReposts MediaMedia 株式会社 吉田鉄工所 @yoshidatekkosyo Dec 23, 2022",
+    "url": "https://x.com/yoshidatekkosyo",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 吉田鉄工所 | Komatsu-shi Ishikawa - Facebook Dec 29, 2021 · 吉田鉄工所の2021年の営業日カレンダーをお知ら... 平素は格別のご高配を賜り、厚く御礼申し上げます。 誠に勝手ではございますが下記の期間中、年末年始の ため業務を休ませて頂きます。",
+    "url": "https://www.facebook.com/people/株式会社-吉田鉄工所/100054395296275/",
+    "pass": 3
+   },
+   {
+    "quote": "やあ！吉田鉄工所の社長の吉田だ！ 吉田鉄工所のコマが、2027年モデル... 🎪 デュエルコマand柏崎ガチャ（株式会社AKKプラス） 📅 10月25日（日）10:00〜15:00 📍 柏崎市役所・文化会館アルフォーレ周辺 吉田鉄工所の2027年モデル、絶対ゲットしてくれよな！",
+    "url": "https://www.facebook.com/kashiwazakiyellmeshi/videos/やあ吉田鉄工所の社長の吉田だ吉田鉄工所のコマが2027年モデルになって登場今年は軸を3ミリ延長して圧倒的な回しやすさにパワーアップ職人がミリ単位でこだわった柏崎/1588768259112235/",
+    "pass": 3
+   },
+   {
+    "quote": "吉田実 - Facebook Aug 29, 2025 · 吉田実 Aug 29, 2025 積載車のラダー部分の真ん中に追加で骨組みとエキス パンドメタルを追加させて頂きました‼️ これで3輪車でもバイクでも積載しやすくなりました 👍🏻 ありがとうございます‼️#鉄工所#有限会社吉田鉄工所 #溶接男子 #岐阜 ...",
+    "url": "https://www.facebook.com/吉田実-1382840888510342/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.yoshida-iw.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.yoshida-iw.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.yoshida-iw.co.jp/work/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "http://www.yoshida-iw.co.jp/equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.yoshida-iw.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://www.yoshida-iw.co.jp/wp/wp-content/uploads/2019/10/product-1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.yoshida-iw.co.jp/wp/wp-content/uploads/2019/10/product-3.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.yoshida-iw.co.jp/wp/wp-content/uploads/2019/11/product-15.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.yoshida-iw.co.jp/wp/wp-content/uploads/2019/10/product-12.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.yoshida-iw.co.jp/wp/wp-content/uploads/2019/10/product-2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.techroad.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yoshida-iron.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yoshidasteel.co.jp/parts",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.techroad.co.jp/company/outline/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://yoshidatekkosyo.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.techroad.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.techroad.co.jp/inquiry/inquiry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.techroad.co.jp/inquiry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/dgnfj/n/n838ef0287b15",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/yoshidatekkosyo",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ydsm5586",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/TungaloyJapan/status/2092847280969671021",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/people/株式会社-吉田鉄工所/100054395296275/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kashiwazakiyellmeshi/videos/やあ吉田鉄工所の社長の吉田だ吉田鉄工所のコマが2027年モデルになって登場今年は軸を3ミリ延長して圧倒的な回しやすさにパワーアップ職人がミリ単位でこだわった柏崎/1588768259112235/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/吉田実-1382840888510342/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/yoshidatekkosyo",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "吉田鉄工所 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.techroad.co.jp/",
+    "https://www.yoshida-iron.com/",
+    "https://yoshidasteel.co.jp/parts",
+    "https://yoshidasteel.co.jp/product",
+    "https://yoshidanet.com/product/",
+    "https://www.yoshida-mfg.co.jp/pc/index.html",
+    "https://yoshida-ss.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "吉田鉄工所 会社概要 事業内容",
+   "results": [
+    "https://www.techroad.co.jp/company/outline/",
+    "http://yoshidatekkosyo.jp/about/",
+    "https://www.techroad.co.jp/",
+    "http://yoshida-design-steel.com/company.html",
+    "https://yoshidasteel.co.jp/",
+    "http://www.yoshida-iw.co.jp/about/",
+    "https://yoshidakougyou.com/company"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "吉田鉄工所 お問い合わせ メール",
+   "results": [
+    "https://www.techroad.co.jp/inquiry/inquiry/",
+    "https://www.techroad.co.jp/inquiry/",
+    "http://www.yoshida-iw.co.jp/contact/",
+    "http://yoshidatekkosyo.jp/contact/",
+    "http://yoshida-ironworks.com/page6",
+    "http://www.yoshida-tk.com/inquiry/",
+    "https://ysd-hagata.com/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 吉田鉄工所",
+   "results": [
+    "https://note.com/dgnfj/n/n838ef0287b15",
+    "https://note.com/fair_quince122/n/n08c55e30c5ee",
+    "https://note.com/tetsutaro0726",
+    "https://note.com/hiroro571/n/n8bd5856fe23b",
+    "https://note.com/kusuura/n/nb221be502715",
+    "https://note.com/machineoffice_k/n/ncfdf075652e4",
+    "https://note.com/charlie_244/n/ne1173360568e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 吉田鉄工所",
+   "results": [
+    "https://x.com/yoshidatekkosyo",
+    "https://x.com/ydsm5586",
+    "https://x.com/netatank",
+    "https://x.com/TungaloyJapan/status/2092847280969671021",
+    "https://x.com/LtdYoshida",
+    "https://x.com/ikeda_iron/status/1390444783655538690",
+    "https://x.com/yosshy1_okamoto/status/2039618670465552508"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 吉田鉄工所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 吉田鉄工所",
+   "results": [
+    "https://www.facebook.com/people/株式会社-吉田鉄工所/100054395296275/",
+    "https://www.facebook.com/kashiwazakiyellmeshi/videos/やあ吉田鉄工所の社長の吉田だ吉田鉄工所のコマが2027年モデルになって登場今年は軸を3ミリ延長して圧倒的な回しやすさにパワーアップ職人がミリ単位でこだわった柏崎/1588768259112235/",
+    "https://www.facebook.com/profile.php/?id=100010695548583",
+    "https://www.facebook.com/吉田実-1382840888510342/",
+    "https://www.facebook.com/public/吉田-鉄工/",
+    "https://www.facebook.com/kozo.yoshida.161/",
+    "https://www.facebook.com/YoshidaIndustries/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "吉田鉄工所 note 社長",
+   "results": [
+    "http://yoshidatekkosyo.jp/about/",
+    "https://www.nikkan.co.jp/articles/view/679150",
+    "https://www.techroad.co.jp/company/outline/",
+    "https://compalyze.co.jp/company/8070001003401",
+    "http://yoshidatekkosyo.jp/news/代表取締役社長就任のご挨拶/",
+    "https://www.techroad.co.jp/company/greeting/",
+    "https://www.yoshida-iron.com/greeting.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "吉田鉄工所 X 投稿",
+   "results": [
+    "https://x.com/yoshidatekkosyo",
+    "https://www.techroad.co.jp/",
+    "https://techroad-construction.blogspot.com/",
+    "https://bakusai.com/thr_res_show/acode=15/ctgid=126/bid=152/tid=4949459/rid=351799784/word=吉田鉄工所/",
+    "https://ameblo.jp/yds-blog/",
+    "https://x.com/ydsm5586",
+    "https://search.yahoo.co.jp/realtime/search/＃吉田製作所/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式5頁／PDF・画像5件／外部16頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像5件／外部16頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式5頁／PDF・画像5件／外部16頁・検索9回）"
+ }
+}

@@ -1,0 +1,246 @@
+{
+ "name": "株式会社シノダツール 本社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T17:43:38.260164+00:00",
+ "official_url": "http://www.craft-shinoda.com",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "篠田 康子",
+    "url": "http://www.craft-shinoda.com/company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒901-2131 沖縄県浦添市牧港5丁目7-7-1201 TEL：098-988-3378 FAX：098-988-3378",
+    "url": "http://www.craft-shinoda.com/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "シノダツールの製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/386331/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(2)",
+    "url": "https://mono.ipros.com/company/detail/386331/category/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "研究室や実験室・作業所でガラスの穴あけやセラミックへの穴あけ加工に適しています",
+    "url": "https://mono.ipros.com/company/detail/386331/category/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.craft-shinoda.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.craft-shinoda.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.craft-shinoda.com/craftmaster/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.craft-shinoda.com/craftmaster/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/386331/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/10085/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compalyze.co.jp/company/9010001151386",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinoda-co.jp/fcontact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://smd.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "シノダツール 本社 取扱製品 試作 小ロット",
+   "results": [
+    "http://www.craft-shinoda.com/home/",
+    "http://www.craft-shinoda.com/company/",
+    "https://mono.ipros.com/company/detail/386331/category/",
+    "https://mono.ipros.com/company/detail/386331/catalog/",
+    "https://www.shinoda-co.jp/",
+    "https://www.shinoda-co.jp/products/tools",
+    "https://www.j-shinoda.com/?page_id=15"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "シノダツール 本社 会社概要 事業内容",
+   "results": [
+    "http://www.craft-shinoda.com/company/",
+    "https://metoree.com/companies/10085/",
+    "https://compalyze.co.jp/company/9010001151386",
+    "http://www.craft-shinoda.com/home/",
+    "https://houjin.goo.to/corporations/9010001151386",
+    "https://www.shinoda-co.jp/company",
+    "https://www.shinoda-co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "シノダツール 本社 お問い合わせ メール",
+   "results": [
+    "http://www.craft-shinoda.com/contact/",
+    "https://www.shinoda-co.jp/fcontact",
+    "https://smd.co.jp/contact/",
+    "https://www.suntool.co.jp/contact/",
+    "https://www.j-shinoda.com/?page_id=43",
+    "https://sinano.co.jp/customer_support/form.php",
+    "https://tsunoda-japan.com/contact.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com シノダツール 本社",
+   "results": [
+    "https://note.com/shinodaaa",
+    "https://note.com/shinoda_",
+    "https://note.com/shinoda1",
+    "https://note.com/shinoda1/all",
+    "https://note.com/snd_vs_snd/n/n61a845f05ee8",
+    "https://note.com/shinoda1/n/ne2faeedd5d66",
+    "https://tales.note.com/office_strategy/ww9pjjqosw0b3"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com シノダツール 本社",
+   "results": [
+    "https://x.com/",
+    "https://x.com/shinodacIT",
+    "https://x.com/masaiwata",
+    "https://help.x.com/zh-cn/using-x",
+    "https://x.com/IWATATOOL",
+    "https://x.com/imafuku1029/status/2127548081868812504",
+    "https://x.com/NY1/status/2117830065245278636"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com シノダツール 本社",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com シノダツール 本社",
+   "results": [
+    "https://www.facebook.com/shinoda.no9/",
+    "https://www.facebook.com/tent.shinodac/",
+    "https://secure.facebook.com/login/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/thornvilleumc/",
+    "https://www.facebook.com/jotulgroupjapan/",
+    "https://www.facebook.com/shinodakacho/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "シノダツール 本社 note 社長",
+   "results": [
+    "http://www.craft-shinoda.com/company/",
+    "https://houjin.goo.to/corporations/9010001151386",
+    "https://note.com/shinoda1",
+    "https://www.shinoda-co.jp/company/top-message",
+    "https://www.j-shinoda.com/?page_id=15",
+    "https://www.shinoda-co.jp/company",
+    "https://www.kkshinoda.co.jp/outline/outline.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "シノダツール 本社 X 投稿",
+   "results": [
+    "http://www.craft-shinoda.com/company/",
+    "http://www.craft-shinoda.com/",
+    "https://x.com/shinnakanodream/status/2126998727986692235",
+    "https://x.com/sho_do_teki",
+    "https://www.shinoda-co.jp/",
+    "https://www.shinoda-co.jp/company/profile",
+    "https://www.itmedia.co.jp/news/article/2608/06/2000000428/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部5頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部5頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部5頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部5頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部5頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部5頁・検索9回）",
+  "製品分野": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部5頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部5頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部5頁・検索9回）"
+ }
+}

@@ -1,0 +1,1035 @@
+{
+ "name": "有限会社井上木型製作所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T17:42:33.167509+00:00",
+ "official_url": "http://www.inoue-wm.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表取締役社長",
+    "value": "代表取締役社長 井上 雅博",
+    "url": "https://inoue-wm.jp/about/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒800-0211 福岡県北九州市小倉南区新曽根6番17号",
+    "url": "https://inoue-wm.jp/about/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "営業品目",
+    "value": "各種鋳造用および試作モデルなど・木型・EPS発泡スチロール型・ウレタンフォーム型・樹脂型などの製作",
+    "url": "https://inoue-wm.jp/about/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "16名",
+    "url": "https://inoue-wm.jp/about/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱材料": [
+   {
+    "quote": "各種鋳造用および試作モデルなど・木型・EPS発泡スチロール型・ウレタンフォーム型・樹脂型などの製作",
+    "url": "https://inoue-wm.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "古くは木を用いていたことから、その名残りで「木型」と呼ばれていますが、現在でも木で製作することはあるものの、発泡スチロールや混合樹脂など、その他の素材でつくられることも多くなってきました",
+    "url": "https://inoue-wm.jp/business3/",
+    "pass": 1
+   },
+   {
+    "quote": "手作業による木型製作と違い、集成木材や樹脂を使用した合成木材、発泡スチロールやウレタンフォームなどの特殊な素材を使い、NCマシニングセンターによって、よりスピーディーで精密な加工を行っています",
+    "url": "https://inoue-wm.jp/business7/",
+    "pass": 1
+   },
+   {
+    "quote": "他材質にも対応可能ですので、ご相談いただければと思います",
+    "url": "https://inoue-wm.jp/business2/",
+    "pass": 1
+   },
+   {
+    "quote": "図面化の場合、材質・粗度・公差など、計測から得られない情報はインプットいただく必要があります",
+    "url": "https://inoue-wm.jp/business6/",
+    "pass": 1
+   },
+   {
+    "quote": "北九州～全国まで対応！鋳造用木型・発泡スチロール型・樹脂型・各種治具制作",
+    "url": "https://mono.ipros.com/product/detail/2000366356/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社井上木型製作所では、鋳造用木型・発泡スチロール型・樹脂型・",
+    "url": "https://mono.ipros.com/product/detail/2000366356/",
+    "pass": 3
+   },
+   {
+    "quote": "【事業内容】木型・EPS発泡スチロール型・ウレタンフォーム型・樹脂型などの製作",
+    "url": "https://note.com/xborder/n/n0efdf948d1ad",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "各種鋳造用および試作モデルなど・木型・EPS発泡スチロール型・ウレタンフォーム型・樹脂型などの製作",
+    "url": "https://inoue-wm.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "治具には様々な種類があり、その製造工程に合わせてオーダーメイドでつくられます",
+    "url": "https://inoue-wm.jp/business2/",
+    "pass": 1
+   },
+   {
+    "quote": "モックやモックアップなどと呼ばれることもあり、試作品の模型を意味する試作モデルを製作することで、実際に使用する素材やサイズ感などで製作するよりもコストを抑えながら、より完成形に近い状態を確認することができます",
+    "url": "https://inoue-wm.jp/business4/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様が思い描いた理想の現実のために、より精度の高い試作モデル製作を行います",
+    "url": "https://inoue-wm.jp/business4/",
+    "pass": 1
+   },
+   {
+    "quote": "商品になる前のモノを取り扱うことが多く、あまり製作実績をご紹介できないのが残念ですが、これまでに様々な試作モデル製作に携わらせていただきました",
+    "url": "https://inoue-wm.jp/business4/",
+    "pass": 1
+   },
+   {
+    "quote": "当然のことではありますが、試作品といえども、より高いクオリティで製作しなければ試作の意味を成さないと考えています",
+    "url": "https://inoue-wm.jp/business4/",
+    "pass": 1
+   },
+   {
+    "quote": "展示会用の試作モデルをつくる際も同じように、本製品と見間違うほどのクオリティを実現します",
+    "url": "https://inoue-wm.jp/business4/",
+    "pass": 1
+   },
+   {
+    "quote": "試作モデルとは、試作用の模型のことです",
+    "url": "https://inoue-wm.jp/business4/",
+    "pass": 1
+   },
+   {
+    "quote": "なので、できるだけ安価な素材で試作品をつくり、最小限の費用で試行錯誤を繰り返しながら、つくりたいモノの理想形を目指していく過程が必要な場合が多いです",
+    "url": "https://inoue-wm.jp/business4/",
+    "pass": 1
+   },
+   {
+    "quote": "試作を繰り返し、設計の不備がないかを確認し、改良を重ねていく",
+    "url": "https://inoue-wm.jp/business4/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では主に、3DプリンターやNCマシニングシステムを用いて試作モデルを製作しています",
+    "url": "https://inoue-wm.jp/business4/",
+    "pass": 1
+   },
+   {
+    "quote": "また、試作品だけではなく、ディスプレイ用に試作モデルをつくりたいというご要望もございます",
+    "url": "https://inoue-wm.jp/business4/",
+    "pass": 1
+   },
+   {
+    "quote": "試作モデル製作は、まだこの世にない夢物語を実現させる第一歩なので、私たちとしてもワクワクするお仕事のひとつです",
+    "url": "https://inoue-wm.jp/business4/",
+    "pass": 1
+   },
+   {
+    "quote": "木型費で断られた試作鋳物を1個から｜オイルフィルター事例",
+    "url": "https://mono.ipros.com/product/detail/2000366356/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "商社 / 鋳物 / 自動車 / 製鉄 / 船舶 / 産業機械 / 電機 / 住宅設備 等(順不同)",
+    "url": "https://inoue-wm.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "治具や手作業により、適材適所で対応させていただきます",
+    "url": "https://inoue-wm.jp/business7/",
+    "pass": 1
+   },
+   {
+    "quote": "自動でさまざまな工程をこなす産業用ロボット",
+    "url": "https://inoue-wm.jp/business7/",
+    "pass": 1
+   },
+   {
+    "quote": "近年の製造現場では、業務効率化や事故防止のために産業用ロボットの導入が進んでおり、暮らしのさまざまな部分で、私たちも知らないうちにその恩恵を受けていると思います",
+    "url": "https://inoue-wm.jp/business7/",
+    "pass": 1
+   },
+   {
+    "quote": "NCマシニングセンターも、数ある産業用ロボットの中の1つです",
+    "url": "https://inoue-wm.jp/business7/",
+    "pass": 1
+   },
+   {
+    "quote": "このように、自動でさまざまな加工をこなす産業用ロボットのことを、NCマシニングセンターと呼びます",
+    "url": "https://inoue-wm.jp/business7/",
+    "pass": 1
+   },
+   {
+    "quote": "モノづくりの様々な場面で、作業をサポートしてくれる治具",
+    "url": "https://inoue-wm.jp/business2/",
+    "pass": 1
+   },
+   {
+    "quote": "製造ラインに合わせた治具が必要なため、寸分の狂いもない品質が求められます",
+    "url": "https://inoue-wm.jp/business2/",
+    "pass": 1
+   },
+   {
+    "quote": "検査治具や、組み立て治具など、お客様のご要望通りに様々な治具を製作しています",
+    "url": "https://inoue-wm.jp/business2/",
+    "pass": 1
+   },
+   {
+    "quote": "それによって、より使いやすい治具をお届けします",
+    "url": "https://inoue-wm.jp/business2/",
+    "pass": 1
+   },
+   {
+    "quote": "治具において重要なことは、なんと言っても精度だと思います",
+    "url": "https://inoue-wm.jp/business2/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車関連CADデータを作成しているところです",
+    "url": "https://inoue-wm.jp/business2/",
+    "pass": 1
+   },
+   {
+    "quote": "治具(じぐ)とは、製造過程において作業をサポートする役割を果たす道具のことです",
+    "url": "https://inoue-wm.jp/business2/",
+    "pass": 1
+   },
+   {
+    "quote": "そこで、底の曲面状に合わせて、凸凹関係になった治具を製作します",
+    "url": "https://inoue-wm.jp/business2/",
+    "pass": 1
+   },
+   {
+    "quote": "用意した治具に作業したいモノをはめて固定させることで、簡単にそして安全にネジ止めを行うことができるようになります",
+    "url": "https://inoue-wm.jp/business2/",
+    "pass": 1
+   },
+   {
+    "quote": "治具を用いることで、作業が早くできるようになるだけでなく、品質を安定させる効果もあるんです",
+    "url": "https://inoue-wm.jp/business2/",
+    "pass": 1
+   },
+   {
+    "quote": "治具には様々な種類があり、その製造工程に合わせてオーダーメイドでつくられます",
+    "url": "https://inoue-wm.jp/business2/",
+    "pass": 1
+   },
+   {
+    "quote": "先ほどあげたようなネジ止めの際に用いる治具もあれば、ある部品と部品を組み合わせて接着剤をつけて圧着する際に、ミスなく正確に組み合わせることをサポートする治具や、素材を決まった大きさに切断するときのガイドの役割としての治具や、塗装する際に、塗装しない部分を保護するための治具など、活躍する場面は多岐にわたります",
+    "url": "https://inoue-wm.jp/business2/",
+    "pass": 1
+   },
+   {
+    "quote": "製造するモノに合わせて治具を製作しなくてはならないため、しっかりとモノを固定させるときなどには特に、その精度が重要になってきます",
+    "url": "https://inoue-wm.jp/business2/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の製造過程を支える道具として、作業をする人のことをいちばんに考え、高精度の治具づくりを続けてまいります",
+    "url": "https://inoue-wm.jp/business2/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車１台分ほどのサイズまでの測定を可能にする、ハンディ型の3Dスキャナーです",
+    "url": "https://inoue-wm.jp/business5/",
+    "pass": 1
+   },
+   {
+    "quote": "北九州～全国まで対応！鋳造用木型・発泡スチロール型・樹脂型・各種治具制作",
+    "url": "https://mono.ipros.com/product/detail/2000366356/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社井上木型製作所は、創業以来、鋳造用木型や各種治具を",
+    "url": "https://mono.ipros.com/product/detail/2000366356/",
+    "pass": 3
+   },
+   {
+    "quote": "ケミカルウッドの製作をはじめとし、充実した設備による自動車のランプ、",
+    "url": "https://mono.ipros.com/product/detail/2000366356/",
+    "pass": 3
+   },
+   {
+    "quote": "ドアミラー等の各種治具製作、キャティアの読み取り等も対応しております",
+    "url": "https://mono.ipros.com/product/detail/2000366356/",
+    "pass": 3
+   },
+   {
+    "quote": "砂型アルミ鋳物 ブラケット｜1個から月産30個まで 木型から一貫",
+    "url": "https://mono.ipros.com/product/detail/2000366356/",
+    "pass": 3
+   },
+   {
+    "quote": "アルミ金型鋳物｜砂型では多くダイカストでは少ない数量に",
+    "url": "https://mono.ipros.com/product/detail/2000366356/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "現場作業の見積に関してや製品の問い合わせを担当しています…",
+    "url": "https://inoue-wm.jp/business3/",
+    "pass": 1
+   },
+   {
+    "quote": "鋳造とは、つくりたいモノと同じカタチの空洞を持つ型に、溶かした金属を流し込み、それを冷やし固めて製品をつくる方法のことです",
+    "url": "https://inoue-wm.jp/business3/",
+    "pass": 1
+   },
+   {
+    "quote": "このように、溶かした金属を型に流し込み、冷やし固める方法でつくられた金属製の製品のことを、鋳物（いもの）と呼びます",
+    "url": "https://inoue-wm.jp/business3/",
+    "pass": 1
+   },
+   {
+    "quote": "木型とは、鋳型(=砂型)をつくるときに用いる製品模型のことです",
+    "url": "https://inoue-wm.jp/business3/",
+    "pass": 1
+   },
+   {
+    "quote": "設計図の状態から、製品模型である木型をつくり、そこから砂型をつくり、その砂型に金属を流し込んでできたものが、鋳物と呼ばれるものです",
+    "url": "https://inoue-wm.jp/business3/",
+    "pass": 1
+   },
+   {
+    "quote": "マシンを用いる事による効率化も重要ですが、お客様の理想通りのモノづくりに貢献するために、木型職人とマシンの共存をはかりながら、完璧な製品をお届けし続けていきます",
+    "url": "https://inoue-wm.jp/business3/",
+    "pass": 1
+   },
+   {
+    "quote": "高精度を実現するためには、データ設計だけではなく、マシンのメンテナンスなども重要な要素であると考えているため、ひとつひとつの工程において細部まで手を抜かず、よりきれいな製品になるように心がけています",
+    "url": "https://inoue-wm.jp/business7/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちの仕事は、製品をつくれば終わりという訳ではありません",
+    "url": "https://inoue-wm.jp/business7/",
+    "pass": 1
+   },
+   {
+    "quote": "例えば、底が曲面状になっているモノ（例えばクルマのヘッドライトなど）にネジ止めをしようとすると、そのままではグラついてしまい、うまくネジ止めができず最悪の場合、製品を傷つけかねません",
+    "url": "https://inoue-wm.jp/business2/",
+    "pass": 1
+   },
+   {
+    "quote": "CADデータや、同じ形状の製品同士での形状比較を簡単に行うことができます",
+    "url": "https://inoue-wm.jp/business5/",
+    "pass": 1
+   },
+   {
+    "quote": "展示会用の試作モデルをつくる際も同じように、本製品と見間違うほどのクオリティを実現します",
+    "url": "https://inoue-wm.jp/business4/",
+    "pass": 1
+   },
+   {
+    "quote": "製品によっては、3Dプリンターで製作することや、NCマシニングセンターで製作することもあります",
+    "url": "https://inoue-wm.jp/business4/",
+    "pass": 1
+   },
+   {
+    "quote": "現場作業の見積に関してや製品の問い合わせを担当しています…",
+    "url": "https://inoue-wm.jp/business4/",
+    "pass": 1
+   },
+   {
+    "quote": "木型の会社では北九州市内でトップクラスの広さを持った工場でNCマシニングと職人の技術で精度の高い製品を製作しています",
+    "url": "https://inoue-wm.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "図面から製品を作り出すモノ作りのワクワクを一緒に共有しましょう！基本土日休み・大型連休あり・残業なしで定時に帰宅できるところもおススメポイントです！HPを見て少しでも興味を持たれた方、採用に関してのご質問などお気軽にご連絡ください",
+    "url": "https://inoue-wm.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "製品に木のぬくもりがあり、木の取り扱いが好き",
+    "url": "https://inoue-wm.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "現場作業の見積に関してや製品の問い合わせを担当しています…",
+    "url": "https://inoue-wm.jp/products-list/",
+    "pass": 1
+   },
+   {
+    "quote": "現場作業の見積に関してや製品の問い合わせを担当しています",
+    "url": "https://inoue-wm.jp/%E7%A9%8D%E7%AE%97%E9%83%A8%E9%95%B7%E3%80%80%E4%BA%95%E4%B8%8A%E7%90%86%E8%B2%B4/",
+    "pass": 1
+   },
+   {
+    "quote": "1つ1つ丁寧な作業をこころがけ、精密で綺麗な製品制作を行っています",
+    "url": "https://inoue-wm.jp/%E6%89%8B%E4%BD%9C%E6%A5%AD%E3%81%AB%E3%82%88%E3%82%8B%E6%9C%A8%E5%9E%8B%E5%88%B6%E4%BD%9C5/",
+    "pass": 1
+   },
+   {
+    "quote": "現場作業の見積に関してや製品の問い合わせを担当しています…",
+    "url": "https://inoue-wm.jp/category/mock/",
+    "pass": 3
+   },
+   {
+    "quote": "精度の高い製品作成を社員一同心がけております",
+    "url": "https://inoue-wm.jp/category/mock/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス一覧 (1)",
+    "url": "https://mono.ipros.com/product/detail/2000366356/",
+    "pass": 3
+   },
+   {
+    "quote": "平面の図面から丸みのある立体の製品を作る過程は、それぞれの個性が出るんですよ",
+    "url": "https://note.com/xborder/n/n0efdf948d1ad",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "今回ご紹介するのは、九州にある大型施設のリニューアルに伴って製作した、大型造形物用の発泡ス…",
+    "url": "https://inoue-wm.jp/business3/",
+    "pass": 1
+   },
+   {
+    "quote": "3D CAD/CAMのデータ設計",
+    "url": "https://inoue-wm.jp/business7/",
+    "pass": 1
+   },
+   {
+    "quote": "今回ご紹介するのは、九州にある大型施設のリニューアルに伴って製作した、大型造形物用の発泡ス…",
+    "url": "https://inoue-wm.jp/business7/",
+    "pass": 1
+   },
+   {
+    "quote": "製品によっては、3Dプリンターで製作することや、NCマシニングセンターで製作することもあります",
+    "url": "https://inoue-wm.jp/business4/",
+    "pass": 1
+   },
+   {
+    "quote": "今回ご紹介するのは、九州にある大型施設のリニューアルに伴って製作した、大型造形物用の発泡ス…",
+    "url": "https://inoue-wm.jp/business4/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では主に、3DプリンターやNCマシニングシステムを用いて試作モデルを製作しています",
+    "url": "https://inoue-wm.jp/business4/",
+    "pass": 1
+   },
+   {
+    "quote": "今回ご紹介するのは、九州にある大型施設のリニューアルに伴って製作した、大型造形物用の発泡ス…",
+    "url": "https://inoue-wm.jp/products-list/",
+    "pass": 1
+   },
+   {
+    "quote": "今回ご紹介するのは、九州にある大型施設のリニューアルに伴って製作した、大型造形物用の発泡ス…",
+    "url": "https://inoue-wm.jp/category/mock/",
+    "pass": 3
+   },
+   {
+    "quote": "X-BORDERではInstagramのアカウントも展開しています",
+    "url": "https://note.com/xborder/n/n0efdf948d1ad",
+    "pass": 3
+   },
+   {
+    "quote": "【Instagramアカウントはコチラ！】",
+    "url": "https://note.com/xborder/n/n0efdf948d1ad",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.instagram.com/xborder_workstyle/",
+    "url": "https://note.com/xborder/n/n0efdf948d1ad",
+    "pass": 3
+   },
+   {
+    "quote": "View this post on Instagram",
+    "url": "https://note.com/xborder/n/n0efdf948d1ad",
+    "pass": 3
+   },
+   {
+    "quote": "noteやInstagramの更新情報はTwitterで発信してます",
+    "url": "https://note.com/xborder/n/n0efdf948d1ad",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "メールやFAXで図面を送っていただき、お見積もりさせていただきます",
+    "url": "https://inoue-wm.jp/business3/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "井上木型製作所 — 井上木型製作所は、1927年から代々続く木型製作の知見を活かし、さまざまなモノづくりに取り組んでいます。今日も、お客様と真摯に向き合いながら、まっすぐな仕事を心がけて参りますので、ご縁があれば幸いです。あなたの理想を、ものづくりで実現したい。",
+    "url": "https://inoue-wm.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "試作モデル - 井上木型製作所 — 会社概要 Q&Aまとめ 事業内容 手作業による木型製作 NCによる木型製作 試作モデル 各種治具製作 3Dスキャン 形状検査 リバースエンジニアリング インテリアブランド 特徴 大型 曲面・螺旋 精度 事例紹介 採用情報 〒800-0211 北九州市小倉南区新曽根6-17 TEL 093-471 ...",
+    "url": "https://inoue-wm.jp/category/mock/",
+    "pass": 3
+   },
+   {
+    "quote": "井上木型製作所 — 会社概要 Q&Aまとめ 事業内容 手作業による木型製作 NCによる木型製作 試作モデル 各種治具製作 3Dスキャン 形状検査 リバースエンジニアリング インテリアブランド 特徴 大型 曲面・螺旋 精度 事例紹介 採用情報 〒800-0211 北九州市小倉南区新曽根6-17 TEL 093-471 ...",
+    "url": "https://inoue-wm.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "インテリアブランド - 井上木型製作所 — 会社概要 Q&Aまとめ 事業内容 手作業による木型製作 NCによる木型製作 試作モデル 各種治具製作 3Dスキャン 形状検査 リバースエンジニアリング インテリアブランド 特徴 大型 曲面・螺旋 精度 事例紹介 採用情報 〒800-0211 北九州市小倉南区新曽根6-17 TEL 093-471 ...",
+    "url": "https://inoue-wm.jp/business8/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社井上木型製作所 事業紹介 | イプロスものづくり — Jun 20, 2024 · 有限会社井上木型製作所は、創業以来、鋳造用木型や各種治具を はじめとする“モノづくり”を行ってきました。 3D CAD・CAM、NCマシニングセンターなど、常に最新鋭の設備・ノウハウ を取り入れており、お客様の様々なニーズにお応えすることができます。",
+    "url": "https://mono.ipros.com/product/detail/2000366356/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社井上木型製作所 | 加工会社ナビ — 有限会社井上木型製作所の 事業内容 木型製作,各種治具製作,3Dスキャンサービス,形状検査サービス,試作モデル製作,リバースエンジニアリングサービス",
+    "url": "https://eigyo-mfg.com/service/navi/company/CC55Cb0i2iB4",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社井上木型製作所の会社概要とプレスリリース — 有限会社井上木型製作所の登記簿謄本 有限会社井上木型製作所の法人登記簿（全部事項）を請求（仮登録企業） 税込670円で最新の登記簿謄本（全部事項）PDFを取得できます。",
+    "url": "https://companydata.tsujigawa.com/company2/5080102013350/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 井上木型製作所 — Contact お問い合わせ お気軽にご相談ください 会社名 〈必須〉 部署名 お名前 〈必須〉 フリガナ 〈必須〉 メールアドレス 〈必須〉 メールアドレス（確認） 〈必須〉 郵便番号 〈必須〉 住所 〈必須〉 電話番号 〈必須〉 お問い合わせ内容 〈必須〉",
+    "url": "https://inoue-wm.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社 井上製作所お問い合わせ｜株式会社井上製作所井上木型製作所常に新しい技術に挑戦し、付加価値の高い金型作りお問い合わせ - 株式会社井上製作所お問い合わせ | 井上製作所 — 電話番号 例）0283-22-2866 メールアドレス 例）sample@inoue-seisakusho.com お問い合わせ内容 « 会社案内 | トップ | 金属部品加工 » 弊社へのご質問やお見積もり依頼等は以下まで、 お気軽にご連絡ください お問い合わせされる前に、 こちらをご覧ください。 株式会社井上製作所は攪拌機・分散機・ビーズミル・混練機・混合機・3本ロールミルのパイオニアです。100年以上の経験と知識でご要望に合わせたご提案をさせていただきます。当社へのご依頼やご相談はこちらのフォームよりお問い合わせください。 井上木型製作所は、1927年から代々続く木型製作の知見を活かし、",
+    "url": "https://www.inoue-seisakusho.com/inquiry",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "「まだまだ1人前じゃない」木型職人を支える唯一無二の丸かんなに込め... Jun 21, 2023 · 高校卒業後、1989年に（有）井上木型製作所に入社。 その後木型職人として腕を磨き続け、工場長を務めた時期もある。 現在も現場で木型制作に打ち込み、第一線で活躍を続ける。 趣味は家族とともに高校野球の観戦に足を運ぶこと。",
+    "url": "https://note.com/xborder/n/n0efdf948d1ad",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "「まだまだ1人前じゃない」木型職人を支える唯一無二の丸かんなに込められた想い｜X-BORDER（クロスボーダー）",
+    "url": "https://note.com/xborder/n/n0efdf948d1ad",
+    "pass": 3
+   },
+   {
+    "quote": "「まだまだ1人前じゃない」木型職人を支える唯一無二の丸かんなに込められた想い",
+    "url": "https://note.com/xborder/n/n0efdf948d1ad",
+    "pass": 3
+   },
+   {
+    "quote": "働く人にとって、日々扱う道具は「相棒」と言っても過言ではありません。",
+    "url": "https://note.com/xborder/n/n0efdf948d1ad",
+    "pass": 3
+   },
+   {
+    "quote": "相棒とどのように出会い、どんな思い出を刻んできたのか。",
+    "url": "https://note.com/xborder/n/n0efdf948d1ad",
+    "pass": 3
+   },
+   {
+    "quote": "長らく使ってきた道具に焦点を当てると、その人の個性やこだわりが滲み出てきます。",
+    "url": "https://note.com/xborder/n/n0efdf948d1ad",
+    "pass": 3
+   },
+   {
+    "quote": "今回の「相棒」は、（有）井上木型製作所の神崎富喜さんが愛用する丸かんな。",
+    "url": "https://note.com/xborder/n/n0efdf948d1ad",
+    "pass": 3
+   },
+   {
+    "quote": "木型作りならではの道具には、神崎さんの職人としてのこだわりや想いが染み込まれています。",
+    "url": "https://note.com/xborder/n/n0efdf948d1ad",
+    "pass": 3
+   },
+   {
+    "quote": "《プロフィール》神崎富喜（こうざき・とみよし）",
+    "url": "https://note.com/xborder/n/n0efdf948d1ad",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "井上木型製作所さんへ訪問 木型屋さんの可能性がぎっちり詰まった企業... 大野精工マキさん@製造業の広報 (@Ohnoseiko_pr). 13 likes 157 views. 井上木型製作所さんへ訪問💨 木型屋さんの可能性がぎっちり詰まった企業さんでした。 「伝える」事がモチベーションになるって意外と難しいと思うのに、体現できているのは「信用」があるから。 ものすごく良いお手本を見させ ...",
+    "url": "https://x.com/Ohnoseiko_pr/status/2028733728873427317",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "井上木型製作所 | Fuji-shi Shizuoka - Facebook 井上木型製作所, Fuji-shi. 9 likes · 2 were here. Business service",
+    "url": "https://www.facebook.com/people/井上木型製作所/100045575573136/",
+    "pass": 3
+   },
+   {
+    "quote": "Profile for （有）井上木型製作所 （有）井上木型製作所 is on Facebook. Join Facebook to connect with （有）井上木型製作所 and others you may know. Facebook gives people the power to share and makes the world more open and connected.",
+    "url": "https://www.facebook.com/youjingshangmuxingzhizuosuo/",
+    "pass": 3
+   },
+   {
+    "quote": "井上木型製作所 井上木型製作所 is on Facebook. Join Facebook to connect with 井上木型製作所 and others you may know. Facebook gives people the power to share and makes the world more open and connected.",
+    "url": "https://www.facebook.com/people/井上木型製作所/100062663859520/",
+    "pass": 3
+   },
+   {
+    "quote": "(有)井上木型製作所 (有)井上木型製作所",
+    "url": "https://www.facebook.com/有井上木型製作所-147546198643882/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://inoue-wm.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inoue-wm.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inoue-wm.jp/business3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inoue-wm.jp/business7/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inoue-wm.jp/business2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inoue-wm.jp/business5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inoue-wm.jp/business6/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inoue-wm.jp/business4/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inoue-wm.jp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inoue-wm.jp/business8/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inoue-wm.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inoue-wm.jp/products-list/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inoue-wm.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inoue-wm.jp/%E7%A9%8D%E7%AE%97%E9%83%A8%E9%95%B7%E3%80%80%E4%BA%95%E4%B8%8A%E7%90%86%E8%B2%B4/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inoue-wm.jp/business3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inoue-wm.jp/business7/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inoue-wm.jp/business2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inoue-wm.jp/%E5%90%84%E7%A8%AE%E6%B2%BB%E5%85%B7%E5%88%B6%E4%BD%9C3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inoue-wm.jp/business5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inoue-wm.jp/business6/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inoue-wm.jp/business4/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inoue-wm.jp/%E6%89%8B%E4%BD%9C%E6%A5%AD%E3%81%AB%E3%82%88%E3%82%8B%E6%9C%A8%E5%9E%8B%E5%88%B6%E4%BD%9C5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inoue-wm.jp/business8/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inoue-wm.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inoue-wm.jp/products-list/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inoue-wm.jp/%E7%A9%8D%E7%AE%97%E9%83%A8%E9%95%B7%E3%80%80%E4%BA%95%E4%B8%8A%E7%90%86%E8%B2%B4/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inoue-wm.jp/%E5%90%84%E7%A8%AE%E6%B2%BB%E5%85%B7%E5%88%B6%E4%BD%9C3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inoue-wm.jp/%E6%89%8B%E4%BD%9C%E6%A5%AD%E3%81%AB%E3%82%88%E3%82%8B%E6%9C%A8%E5%9E%8B%E5%88%B6%E4%BD%9C5/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://inoue-wm.jp/wp-content/themes/inoue_ver1/images/products/8_img047.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://inoue-wm.jp/wp-content/themes/inoue_ver1/images/products/9_img054.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://inoue-wm.jp/wp-content/themes/inoue_ver1/images/products/10_DSCF0003.JPG",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://inoue-wm.jp/wp-content/themes/inoue_ver1/images/products/11_IMG_9351.JPG",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://inoue-wm.jp/wp-content/themes/inoue_ver1/images/products/12_DSC03375.JPG",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://inoue-wm.jp/wp-content/themes/inoue_ver1/images/products/13_DSC04246.JPG",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://inoue-wm.jp/wp-content/themes/inoue_ver1/images/products/23_image.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://inoue-wm.jp/wp-content/themes/inoue_ver1/images/products/24_image.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://inoue-wm.jp/wp-content/themes/inoue_ver1/images/products/49_DSC00187.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://inoue-wm.jp/wp-content/themes/inoue_ver1/images/products/29_DSC05788.JPG",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://inoue-wm.jp/wp-content/themes/inoue_ver1/images/products/30_DSC05813.JPG",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://inoue-wm.jp/wp-content/themes/inoue_ver1/images/products/31_DSC05794.JPG",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://inoue-wm.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inoue-wm.jp/category/mock/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inoue-wm.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inoue-wm.jp/business8/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/product/detail/2000366356/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inoue-wm.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.inoue-seisakusho.com/inquiry",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.inouemfg.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/xborder/n/n0efdf948d1ad",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Ohnoseiko_pr/status/2028733728873427317",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/people/井上木型製作所/100045575573136/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/youjingshangmuxingzhizuosuo/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/people/井上木型製作所/100062663859520/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/有井上木型製作所-147546198643882/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "井上木型製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://inoue-wm.jp/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://inoue-wm.jp/category/mock/",
+    "https://mono.ipros.com/cg1/木型/試作/",
+    "https://www.inouetimber.co.jp/service/material/",
+    "https://inoue-seisakusyo.com/",
+    "https://inouemokei.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "井上木型製作所 会社概要 事業内容",
+   "results": [
+    "https://inoue-wm.jp/",
+    "https://inoue-wm.jp/business8/",
+    "https://mono.ipros.com/product/detail/2000366356/",
+    "https://eigyo-mfg.com/service/navi/company/CC55Cb0i2iB4",
+    "https://companydata.tsujigawa.com/company2/5080102013350/",
+    "https://www.inouemfg.com/outline/",
+    "https://www.inouemfg.com/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "井上木型製作所 お問い合わせ メール",
+   "results": [
+    "https://inoue-wm.jp/contact/",
+    "https://www.inoue-seisakusho.com/inquiry",
+    "https://www.inouemfg.com/contact/",
+    "https://inoue-wm.jp/",
+    "https://www.inoue-ss.com/contact",
+    "https://inoue-ss.co.jp/contact/",
+    "https://www.inouess.info/index/contact/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 井上木型製作所",
+   "results": [
+    "https://note.com/ohtsuka_wmw/n/n8907bc5d9c78",
+    "https://note.com/ohtsuka_wmw",
+    "https://note.com/xborder/n/n0efdf948d1ad",
+    "https://note.com/ohtsuka_wmw/n/n287f596dd182",
+    "https://note.com/ohtsuka_wmw/n/n11768e2fee13",
+    "https://note.com/ohtsuka_wmw/n/n54e22aba76f5",
+    "https://note.com/ohtsuka_wmw/n/n8798acb4416f"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 井上木型製作所",
+   "results": [
+    "https://x.com/Ohnoseiko_pr/status/2028733728873427317",
+    "https://x.com/UenoKigataM",
+    "https://x.com/ainamaopapa",
+    "https://x.com/MEDAKA_INOUE",
+    "https://x.com/MurataKigata",
+    "https://x.com/naotaku_mg",
+    "https://x.com/inouesonokodesu/status/2046111250510430677"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 井上木型製作所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 井上木型製作所",
+   "results": [
+    "https://www.facebook.com/people/井上木型製作所/100045575573136/",
+    "https://www.facebook.com/youjingshangmuxingzhizuosuo/",
+    "https://www.facebook.com/people/井上木型製作所/100062663859520/",
+    "https://www.facebook.com/有井上木型製作所-147546198643882/",
+    "https://www.facebook.com/inoueworks916/",
+    "https://www.facebook.com/permalink.php/?story_fbid=928104402052070&id=100045575573136",
+    "https://www.facebook.com/井上木型製作所-1122755654503297/videos/434294498214124/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "井上木型製作所 note 社長",
+   "results": [
+    "https://inoue-wm.jp/about/",
+    "https://inoue-wm.jp/",
+    "https://compalyze.co.jp/company/9290802000689",
+    "https://www.inoue-seisakusho.com/aboutus/message",
+    "https://gijutsu-hyakka.com/companies/inoue-wm/",
+    "http://inoue-kigata.com/",
+    "https://note.com/xborder/n/n0efdf948d1ad"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "井上木型製作所 X 投稿",
+   "results": [
+    "https://inoue-wm.jp/",
+    "https://www.instagram.com/inouewoodworks/",
+    "https://www.instagram.com/inoue_kigata/",
+    "https://inoue-wm.jp/鋳造用砂型を作るための木型製作/",
+    "http://inoue-kigata.com/",
+    "https://www.youtube.com/@井上木型製作所",
+    "https://www.inoikigata.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式28頁／PDF・画像12件／外部15頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式28頁／PDF・画像12件／外部15頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式28頁／PDF・画像12件／外部15頁・検索9回）"
+ }
+}

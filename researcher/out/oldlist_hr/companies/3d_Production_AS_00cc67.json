@@ -1,0 +1,447 @@
+{
+ "name": "3d Production AS",
+ "aliases": [],
+ "context": "旧営業リスト｜AM service｜未接触",
+ "researched_at": "2026-12-01T17:37:03.950828+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Didrik Sørlie - 3d production AS - LinkedIn Norge Didrik Sørlie - 3d production AS - LinkedIn Norge LinkedIn Norge https://no.linkedin.com > ...",
+    "url": "https://no.linkedin.com/in/didrik-s%C3%B8rlie-27774b258",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "3D Productions - Washington, DC - Facebook 3D Productions - Washington, DC - Facebook Facebook https://www.facebook.com > ... > Arts & entertainment",
+    "url": "https://www.facebook.com/3DProductionsDC/",
+    "pass": 3
+   },
+   {
+    "quote": "Using 3d printers as tools for production - Facebook Using 3d printers as tools for production - Facebook Facebook https://www.facebook.com > groups > posts",
+    "url": "https://www.facebook.com/groups/575732029944050/posts/2119705698880001/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.youtube.com/watch?v=ULo_dNEHg4w&vl=ja",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.stratasys.co.jp/resources/case-studies/origin-one-steers-nismo-racing-towards-production-3d-printing-solutions/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shining3d.com/ja/mitsukoshi-accelerates-the-production-efficiency-through-3d-scanning",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3dprinter.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.intamsys.jp/become-a-reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=5222",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.prusa3d.com/ja/resellers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.solize.com/3dp-sales/3dsystems",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ricoh.com/news/stories/articles/changing-the-face-of-japanese-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.marketsandmarkets.com/Market-Reports/geography/3d-printing-market/Japan",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tctjapan.jp/outline_en.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.farsoon-gl.com/news/press-release-farsoon-expands-into-japan-by-partnering-with-japan-3d-printer-co-ltd/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://thevirtualfoundry.com/manufacturing-using-3d-printing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3deo.co/metal-3d-printing-applications-customer-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452?srsltid=AY6E960sqF6CgTxdcXRMzTd7UcruYf_epQsWFqzyJGKOI9Y7yUEar8SE",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.whitelabeliq.com/design/3d-rendering/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kosmocgi.com/journal/white-label-3d-production-for-agencies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bigrep.com/become-a-reseller/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/3D_Systems",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.trueup.io/co/3d-systems",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3dsystems.com/press-releases/3d-systems-reports-fourth-quarter-and-full-year-2025-financial-results",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/divergent3d.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://no.linkedin.com/in/didrik-s%C3%B8rlie-27774b258",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/3DProductionsDC/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/575732029944050/posts/2119705698880001/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "3d Production AS 日本 導入",
+   "results": [
+    "https://www.youtube.com/watch?v=ULo_dNEHg4w&vl=ja",
+    "https://www.stratasys.co.jp/resources/case-studies/origin-one-steers-nismo-racing-towards-production-3d-printing-solutions/",
+    "https://www.shining3d.com/ja/mitsukoshi-accelerates-the-production-efficiency-through-3d-scanning",
+    "https://3dprinter.co.jp/",
+    "https://www.manufacturing-world.jp/hub/ja-jp/about/am.html",
+    "https://ja.3dsystems.com/press-releases/3d-systems-accelerates-production-scale-additive-manufacturing",
+    "https://www.nttdata-xam.com/blog/development/article_9277/",
+    "https://3druck.com/ja/%E3%82%B5%E3%83%97%E3%83%A9%E3%82%A4%E3%83%A4%E3%83%BC-%E3%83%87%E3%82%A3%E3%82%B9%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%BF%E3%83%BC/%E3%82%B7%E3%82%A7%E3%82%A4%E3%83%97%E3%82%A6%E3%82%A7%E3%82%A4%E3%82%BA%E3%80%81%E3%83%91%E3%82%A4%E3%83%AD%E3%83%83%E3%83%88%E3%83%BB%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%AE-2/",
+    "https://3dlab.jp/blog/metal-3d-printer-mass-production-japan-2026",
+    "https://www.raise3d.jp/case"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "3d Production AS 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.intamsys.jp/become-a-reseller",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=5222",
+    "https://www.prusa3d.com/ja/resellers/",
+    "https://partners.solize.com/3dp-sales/3dsystems",
+    "https://www.3d-inc.co.jp/doc/partner.html",
+    "https://news.sharelab.jp/3dp-news/others/additive-manufacturing-technologies/",
+    "https://phrozen3d.com/ja-jp/pages/find-a-reseller",
+    "https://www.reddit.com/r/advertising/comments/1ltanep/starting_a_3d_animationfocused_ad_agency_looking/?tl=ja",
+    "https://metoree.com/companies/14612/distributors/",
+    "https://www.raise3d.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "3d Production AS Japan",
+   "results": [
+    "https://www.ricoh.com/news/stories/articles/changing-the-face-of-japanese-manufacturing",
+    "https://www.marketsandmarkets.com/Market-Reports/geography/3d-printing-market/Japan",
+    "https://www.tctjapan.jp/outline_en.html",
+    "https://www.farsoon-gl.com/news/press-release-farsoon-expands-into-japan-by-partnering-with-japan-3d-printer-co-ltd/",
+    "https://revenuebase.ai/companies/stereoscopic-3d-production-companies/japan",
+    "https://blog.prusa3d.com/a-journey-through-craftsmanship-and-design-led-by-open-source-3d-printers_104681/",
+    "https://www.fortunebusinessinsights.com/japan-3d-printing-market-114804",
+    "https://www.youtube.com/watch?v=0JASG1YIHPI",
+    "https://www.marketsandmarkets.com/Market-Reports/geography/3d-printing-market/japan",
+    "https://www.marketsandmarkets.com/ResearchInsight/japan-3d-printing-market.asp"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "3d Production AS manufacturing customer case study",
+   "results": [
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://thevirtualfoundry.com/manufacturing-using-3d-printing/",
+    "https://www.3deo.co/metal-3d-printing-applications-customer-case-studies/",
+    "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452?srsltid=AY6E960sqF6CgTxdcXRMzTd7UcruYf_epQsWFqzyJGKOI9Y7yUEar8SE",
+    "https://proto3000.com/resources/case_studies/",
+    "https://support.stratasys.com/en/Resources/Case-Studies",
+    "https://www.youtube.com/watch?v=IR0WLnQLZxE",
+    "https://www.sciencedirect.com/science/article/pii/S2212827126011613",
+    "https://markforged.com/resources/case-studies",
+    "https://www.wellpcb.com/blog/3d-printing/3d-printing-case-studies-business-innovation/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "3d Production AS white label OR reseller OR partner program",
+   "results": [
+    "https://www.whitelabeliq.com/design/3d-rendering/",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://www.kosmocgi.com/journal/white-label-3d-production-for-agencies",
+    "https://bigrep.com/become-a-reseller/",
+    "https://maverickframe.com/solutions/marketing-agencies/",
+    "https://www.360space.in/blog/white-label-3d-rendering-for-agencies",
+    "https://makr3d.app/packaging-white-label",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://resources.rework.com/libraries/partnership-management/white-label-partnership",
+    "https://www.vizrt.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "3d Production AS founded funding employees revenue",
+   "results": [
+    "https://growjo.com/company/3D_Systems",
+    "https://www.trueup.io/co/3d-systems",
+    "https://www.3dsystems.com/press-releases/3d-systems-reports-fourth-quarter-and-full-year-2025-financial-results",
+    "https://getlatka.com/companies/divergent3d.com",
+    "https://www.nanalyze.com/2023/04/3d-printing-startups-disrupt-industry/",
+    "https://www.youtube.com/watch?v=b85kIuNkgk4",
+    "https://6figr.com/company/3d-systems",
+    "https://www.ibisworld.com/united-states/industry/3d-printer-manufacturing/4428/",
+    "https://www.facebook.com/upflipofficial/videos/this-3d-printing-business-generates-over-500000-per-month-after-starting-with-a/4510486345887871/",
+    "https://prospeo.io/c/3d-robotics-revenue"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com 3d Production AS",
+   "results": [
+    "https://note.com/tk_ax/n/n7aeaceef969a?hl=en",
+    "https://note.com/tomo1230ee/n/nb3b75cba19cd?hl=en",
+    "https://note.com/npaka/n/n13f5c4f54754?hl=en",
+    "https://note.com/kenhfp/n/n152e9b1e9cae?hl=en",
+    "https://note.com/digi_cra/n/nc8ec1374249a?hl=en",
+    "https://note.com/teruemon/n/n231d061a6300?hl=en",
+    "https://note.com/taka_ai_notes/n/n21b849f90132?hl=en",
+    "https://note.com/0x__tom/n/n3706321715ef?hl=en",
+    "https://note.com/purqlecleir/n/n0243dc910719?hl=en",
+    "https://note.com/npaka/n/n398211e6dba2?hl=en"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com 3d Production AS",
+   "results": [
+    "https://x.com/DataChaz/status/2116318684893663241",
+    "https://x.com/TriverseAI/status/2118255192206721478",
+    "https://x.com/oliviscusAI/status/2127677576415977571",
+    "https://x.com/VISVISEvisvise/status/2029837078578745407",
+    "https://x.com/TencentHunyuan/status/2031933607254901084",
+    "https://x.com/Stratasys/with_replies",
+    "https://x.com/EOS3DPrinting",
+    "https://x.com/AddMfgMedia",
+    "https://x.com/novatechnet/status/992408098689241088",
+    "https://x.com/3DPrint_com"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com 3d Production AS",
+   "results": [
+    "https://uk.linkedin.com/company/3d-productions-ltd",
+    "https://no.linkedin.com/in/didrik-s%C3%B8rlie-27774b258",
+    "https://zw.linkedin.com/company/3d-productions-zw",
+    "https://www.linkedin.com/products/spatial-media-3d-renders-and-modelling/",
+    "https://www.linkedin.com/learning/3d-printing-short-run-production",
+    "https://www.linkedin.com/posts/devang-agrawaltech_ai-generativeai-3d-activity-7492270350064541697-FUB1",
+    "https://in.linkedin.com/jobs/production-manager-3d-jobs",
+    "https://www.linkedin.com/company/out-of-the-box-llc-3d-productions",
+    "https://www.linkedin.com/company/3d-systems",
+    "https://www.linkedin.com/company/3d-components"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com 3d Production AS",
+   "results": [
+    "https://www.facebook.com/WevolverApp/videos/3d-printing-is-an-additive-manufacturing-process-that-builds-objects-layer-by-la/1502841178049243/",
+    "https://www.facebook.com/3DProductionsDC/",
+    "https://www.facebook.com/groups/9780043225391725/posts/9899873666742013/",
+    "https://www.facebook.com/groups/575732029944050/posts/2119705698880001/",
+    "https://www.facebook.com/nikirotoraviation/videos/one-of-the-key-processes-in-our-company-is-3d-printing-technology-which-plays-a/878855051928690/",
+    "https://www.facebook.com/3Dnatives/videos/hp-automated-the-hardest-part-of-industrial-3d-printing/1564478048699456/",
+    "https://www.facebook.com/61568897001820/videos/start-your-own-3d-filament-production-looking-to-produce-your-own-3d-printing-fi/2190745358489499/",
+    "https://www.facebook.com/BoschGlobal/videos/3d-metal-printing/1397874721230240/",
+    "https://www.facebook.com/groups/375475485819269/posts/6470955636271193/",
+    "https://www.facebook.com/3dproductions.co.uk/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "3d Production AS note 社長",
+   "results": [
+    "https://www.gnomon.edu/areas-of-study/3d-generalist/",
+    "https://www.youtube.com/watch?v=pGs8sX5RVcI&vl=ja",
+    "https://note.com/spookygraphic/n/n53ca5936fa60",
+    "https://en.wikipedia.org/wiki/3D_printing",
+    "https://note.com/funtech_tokyo/n/n2020cd5a1b31",
+    "https://note.com/okara3d/n/n3e30b9fd83ce?hl=en",
+    "https://www.raise3d.com/news/interview-with-raise3d-ceo-edward-feng-raising-the-bar-for-3d-printing-technology-technologybar/",
+    "https://www.instagram.com/reel/C8O-CEcSLJA/",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "3d Production AS X 投稿",
+   "results": [
+    "https://x.com/01Nebula/status/2127212288084193553",
+    "https://library.libecity.com/articles/01M1R963FHJG0RBJMVD19D9SCK",
+    "https://x.com/xikhar/status/2117776295534997818",
+    "https://3d.nicovideo.jp/search.php",
+    "https://www.pixiv.help/hc/zh-tw/articles/235646307-可以投稿3D作品嗎",
+    "https://note.com/9percent/n/nf6b69b34e4bc",
+    "https://note.com/texture_lora_lab/n/ndb6699fb9c5c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部27頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部27頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部27頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部27頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部27頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部27頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部27頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部27頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部27頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部27頁・検索12回）"
+ }
+}

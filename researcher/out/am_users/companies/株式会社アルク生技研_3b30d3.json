@@ -1,0 +1,508 @@
+{
+ "name": "株式会社アルク生技研",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T18:02:38.633301+00:00",
+ "official_url": "http://www.alc-seigiken.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒581-0039 大阪府八尾市太田新町1丁目271番地 TEL 072-920-6667（代） FAX 072-920-6668",
+    "url": "http://www.alc-seigiken.co.jp/company/cp01.html",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒581-0039 大阪府八尾市太田新町1丁目271番地 TEL 072-920-6667（代） FAX 072-920-6668",
+    "url": "http://alc-seigiken.co.jp/company/cp01.html",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "取締役会長        松本 正一 代表取締役社長  藤林 建吉 代表取締役専務  松本 陽平",
+    "url": "http://www.alc-seigiken.co.jp/company/cp01.html",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "取締役会長        松本 正一 代表取締役社長  藤林 建吉 代表取締役専務  松本 陽平",
+    "url": "http://alc-seigiken.co.jp/company/cp01.html",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "男子：24名    女子：2名",
+    "url": "http://www.alc-seigiken.co.jp/company/cp01.html",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "男子：24名    女子：2名",
+    "url": "http://alc-seigiken.co.jp/company/cp01.html",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "業務内容",
+    "value": "マシニングセンター用高精度治具の設計製作 航空機エンジン部品用治具の設計製作 NC旋盤用治具およびコレット治具の設計製作 門型マシニングセンター用治具の設計製作 ターニングセンター用治具の設計製作 油圧クランプ、空圧クランプ、手締治具の設計製作 精密測定機器およびゲージ類の設計製作 あらゆる業界の加工用治具の一括発注にお応えします。 部品加工は1個から承ります。 図面のない部品、試作品の加工も承ります。 自社開発品ソケットツール、ワークサポートの製作販売",
+    "url": "http://www.alc-seigiken.co.jp/company/cp01.html",
+    "pass": 1
+   },
+   {
+    "label": "業務内容",
+    "value": "マシニングセンター用高精度治具の設計製作 航空機エンジン部品用治具の設計製作 NC旋盤用治具およびコレット治具の設計製作 門型マシニングセンター用治具の設計製作 ターニングセンター用治具の設計製作 油圧クランプ、空圧クランプ、手締治具の設計製作 精密測定機器およびゲージ類の設計製作 あらゆる業界の加工用治具の一括発注にお応えします。 部品加工は1個から承ります。 図面のない部品、試作品の加工も承ります。 自社開発品ソケットツール、ワークサポートの製作販売",
+    "url": "http://alc-seigiken.co.jp/company/cp01.html",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "ソケットツール本体、カッターほか関連製品の価格を2022年11月1日受注分より変更いたします",
+    "url": "http://www.alc-seigiken.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "新製品 JPサポート、DNサポートのご案内",
+    "url": "http://www.alc-seigiken.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "つきましては誠に不本意ではございますが、製品価格の改定を実施させていただくに至りました",
+    "url": "http://www.alc-seigiken.co.jp/images/press2022_09.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "1、 対象製品 ソケットツール本体、カッターほか関連製品",
+    "url": "http://www.alc-seigiken.co.jp/images/press2022_09.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ソケットツールの加正実演、 ラテルク製品 の使用方法や性能試験を",
+    "url": "http://www.alc-seigiken.co.jp/images/slide/top_slide_youtube.jpg",
+    "pass": 2
+   },
+   {
+    "quote": "ソケットツール本体、カッターほか関連製品の価格を2022年11月1日受注分より変更いたします",
+    "url": "http://alc-seigiken.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "新製品 JPサポート、DNサポートのご案内",
+    "url": "http://alc-seigiken.co.jp/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "株式会社アルク生技研 (高精度機械加工用治具の設計製作)",
+    "url": "http://www.alc-seigiken.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "アルク生技研はマシニングセンター用高精度治具を核に、航空機エンジン部品用治具、NC旋盤用治具、精密測定器・ゲージ類の設計製作を行いお客様の量産機械加工を支えます",
+    "url": "http://www.alc-seigiken.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "高精度治具、精密測定器及びゲージ類 設計製作",
+    "url": "http://www.alc-seigiken.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "NC旋盤用治具およびコレット治具の設計製作",
+    "url": "http://www.alc-seigiken.co.jp/company/cp01.html",
+    "pass": 1
+   },
+   {
+    "quote": "油圧クランプ、空圧クランプ、手締治具の設計製作",
+    "url": "http://www.alc-seigiken.co.jp/company/cp01.html",
+    "pass": 1
+   },
+   {
+    "quote": "あらゆる業界の加工用治具の一括発注にお応えします",
+    "url": "http://www.alc-seigiken.co.jp/company/cp01.html",
+    "pass": 1
+   },
+   {
+    "quote": "ジェットエンジン部品の治具及び検査治具を受注",
+    "url": "http://www.alc-seigiken.co.jp/company/cp01.html",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社アルク生技研 (高精度機械加工用治具の設計製作)",
+    "url": "http://alc-seigiken.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "アルク生技研はマシニングセンター用高精度治具を核に、航空機エンジン部品用治具、NC旋盤用治具、精密測定器・ゲージ類の設計製作を行いお客様の量産機械加工を支えます",
+    "url": "http://alc-seigiken.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "高精度治具、精密測定器及びゲージ類 設計製作",
+    "url": "http://alc-seigiken.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "NC旋盤用治具およびコレット治具の設計製作",
+    "url": "http://alc-seigiken.co.jp/company/cp01.html",
+    "pass": 3
+   },
+   {
+    "quote": "油圧クランプ、空圧クランプ、手締治具の設計製作",
+    "url": "http://alc-seigiken.co.jp/company/cp01.html",
+    "pass": 3
+   },
+   {
+    "quote": "あらゆる業界の加工用治具の一括発注にお応えします",
+    "url": "http://alc-seigiken.co.jp/company/cp01.html",
+    "pass": 3
+   },
+   {
+    "quote": "ジェットエンジン部品の治具及び検査治具を受注",
+    "url": "http://alc-seigiken.co.jp/company/cp01.html",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "図面のない部品、試作品の加工も承ります",
+    "url": "http://www.alc-seigiken.co.jp/company/cp01.html",
+    "pass": 1
+   },
+   {
+    "quote": "図面のない部品、試作品の加工も承ります",
+    "url": "http://alc-seigiken.co.jp/company/cp01.html",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "EOI ARE RSH | HIE ARO GnO | AMIE ORIN AL | BATU! Poe",
+    "url": "http://www.alc-seigiken.co.jp/images/press2026_06.pdf",
+    "pass": 2
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社アルク生技研 (高精度機械加工用治具の設計製作) — アルク生技研はマシニングセンター用高精度治具を核に、航空機エンジン部品用治具、NC旋盤用治具、精密測定器・ゲージ類の設計製作を行いお客様の量産機械加工を支えます。 また1個から100個以上の精密部品加工、その他組立・検査まで一括で承ります。",
+    "url": "http://alc-seigiken.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "角穴加工専用工具ソケットツール | 株式会社アルク生技研 — 加工方法 1. 指定する径のドリルで下穴をあけます。 2. ソケットツールで角穴加工をします。 3. 角穴加工後、機械の回転を ...",
+    "url": "http://alc-seigiken.co.jp/socket/p01.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 株式会社アルク生技研株式会社アルク生技研 (高精度機械加工用治具の設計製作)株式会社アルク生技研（大阪府八尾市） 概要 - 企業情報株式会社アルク生技研（大阪府）の会社概要 | Compalyze株式会社アルク生技研 | 加工会社ナビ会社案内 - 株式会社アルクアルク生技研 | 企業情報 | イプロスものづくり — 株式会社アルク生技研の会社概要ページです。高精度治具設計製作や精密部品加工を行う企業の情報をご覧いただけます。 アルク生技研はマシニングセンター用高精度治具を核に、航空機エンジン部品用治具、NC旋盤用治具、精密測定器・ゲージ類の設計製作を行いお客様の量産機械加工を支えます。 また1個から100個以上の精密部品加工、その他組立・検査まで一括で承ります。 Oct 5, 2015 · 株式会社アルク生技研 （アルクセイギケン）は大阪府八尾市の企業です。法人番号は5122",
+    "url": "http://alc-seigiken.co.jp/company/cp01.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社アルク生技研（大阪府八尾市） 概要 - 企業情報 — Oct 5, 2015 · 株式会社アルク生技研 （アルクセイギケン）は大阪府八尾市の企業です。法人番号は5122001022106、住所は大阪府八尾市太田新町1丁目271番地です。",
+    "url": "https://data-link-plus.com/jp/corporation/5122001022106",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社アルク生技研（大阪府）の会社概要 | Compalyze — 〒581-0039 大阪府八尾市に本社を置く株式会社アルク生技研の企業情報。株式会社アルク生技研は、高精度な機械加工用治具、精密測定器、およびゲージ類の設計製作を中核事業として展開しています。MFG (MFG-06)、1973年設立、従業員（被保険者）19名。",
+    "url": "https://compalyze.co.jp/company/5122001022106",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社アルク生技研 | 加工会社ナビ — 株式会社アルク生技研の 概要 主にマシニングセンター用高精度治具、航空機エンジン部品用治具、NC旋盤用治具、精密測定器・ゲージ類の設計製作を手がけています。工具、自動車、航空機部品など幅広い分野の治具や測定器を提供し、顧客の量産機械加工を支援しています。1個から100個以上 ...",
+    "url": "https://eigyo-mfg.com/service/navi/company/q1mj16d1Fx9a",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "アルク生技研/本社工場拡張 精密治具の生産・検査集約... - モノづく... アルク生技研/本社工場拡張 精密治具の生産・検査集約 (11/28・中小面） http://nikkan-higashi.chew.jp/news11.html",
+    "url": "https://www.facebook.com/monodzukuri/posts/アルク生技研本社工場拡張-精密治具の生産検査集約1128中小面httpnikkan-higashichewjpnews11html/1517725594972713/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "（株）アルク生技研の広報？シンJ.N (@ALC_seigiken) / X お世話になっております。大阪府八尾市にある精密治具の会社アルク生技研のJNのアカウントになります！六角穴が掘れるソケットツールもよろしくお願いします！ ほぼ個人的な呟きですが、よかったらフォローして下さいね😉YouTubeもやってます！本垢が凍結しましたので帰って来ました🥹",
+    "url": "https://x.com/ALC_seigiken",
+    "pass": 3
+   },
+   {
+    "quote": "（株）アルク生技研の広報？シンJ.N on X: \"およ？\" / X Feb 22, 2023 · （株）アルク生技研の広報？シンJ.N@ALC_seigikenFollow お世話になっております。大阪府八尾市にある精密治具の会社アルク生技研のJNのアカウントになります！六角穴が掘れるソケットツールもよろしくお願いします！ ほぼ ...",
+    "url": "https://x.com/ALC_seigiken/status/1628254616432570368",
+    "pass": 3
+   },
+   {
+    "quote": "（株）アルク生技研の広報？シンJ.N on X: \"おはようございます！ 図... Mar 15, 2023 · （株）アルク生技研の広報？シンJ.N on X: \"おはようございます！ 図面を見ていると、たまに手書きの図面があるのですが、今回の図面、作成が平成7年！ 自分が公園でダンゴムシを集めてた時には既にこの会社があって、今の自分と同じ事してた人がいたんだと思うとなんだか面白いですね😄 ...",
+    "url": "https://x.com/ALC_seigiken/status/1635800064424833024",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.alc-seigiken.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.alc-seigiken.co.jp/company/cp03.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.alc-seigiken.co.jp/company/cp01.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.alc-seigiken.co.jp/company/cp02.html",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://www.alc-seigiken.co.jp/images/press2026_06.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "http://www.alc-seigiken.co.jp/images/press2022_09.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "http://www.alc-seigiken.co.jp/company/img/sub/cp_sub01.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.alc-seigiken.co.jp/company/img/title_c01.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.alc-seigiken.co.jp/company/img/sub/cp_sub01_on.gif",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.alc-seigiken.co.jp/images/slide/top_slide_youtube.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.alc-seigiken.co.jp/images/nav_hs02_products.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.alc-seigiken.co.jp/images/icon_products.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "http://alc-seigiken.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://a-giken.jp/prototype-page-up/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arknw.co.jp/%E7%A9%BA%E8%8A%AF%E3%82%B3%E3%82%A4%E3%83%AB%E8%A9%A6%E4%BD%9C%E3%83%BB%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E8%A3%BD%E4%BD%9C%EF%BC%88%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%A0%E5%AF%BE%E5%BF%9C%EF%BC%89/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://alc-seigiken.co.jp/company/cp01.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://alc-seigiken.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://data-link-plus.com/jp/corporation/5122001022106",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://e-alc.co.jp/contact",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.alc.co.jp/inquiry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.alq.co.jp/contact/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/monodzukuri/posts/アルク生技研本社工場拡張-精密治具の生産検査集約1128中小面httpnikkan-higashichewjpnews11html/1517725594972713/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ALC_seigiken",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ALC_seigiken/status/1628254616432570368",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ALC_seigiken/status/1635800064424833024",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "アルク生技研 取扱製品 試作 小ロット",
+   "results": [
+    "http://alc-seigiken.co.jp/",
+    "https://a-giken.jp/prototype-page-up/",
+    "https://arknw.co.jp/空芯コイル試作・小ロット製作（カスタム対応）/",
+    "https://a-giken.jp/prototype/",
+    "http://alc-seigiken.co.jp/socket/p01.html",
+    "https://jp.arrk.com/",
+    "https://www.acr-ltd.jp/service/test-e/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アルク生技研 会社概要 事業内容",
+   "results": [
+    "http://alc-seigiken.co.jp/company/cp01.html",
+    "http://alc-seigiken.co.jp/",
+    "https://data-link-plus.com/jp/corporation/5122001022106",
+    "https://compalyze.co.jp/company/5122001022106",
+    "https://eigyo-mfg.com/service/navi/company/q1mj16d1Fx9a",
+    "https://mono.ipros.com/company/detail/2058855/",
+    "https://www.alq.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アルク生技研 お問い合わせ メール",
+   "results": [
+    "https://e-alc.co.jp/contact",
+    "https://www.alc.co.jp/inquiry/",
+    "https://www.alq.co.jp/contact/",
+    "https://a-look.co.jp/toiawase/",
+    "https://a-ru-ku.co.jp/contact2/",
+    "https://aruku-ad.com/contact/",
+    "http://alc-as.jp/contact"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com アルク生技研",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com アルク生技研",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com アルク生技研",
+   "results": [
+    "https://jp.linkedin.com/company/アルク（株）",
+    "https://www.linkedin.com/company/alc-education-inc",
+    "https://ro.linkedin.com/in/madalina-feraru/en",
+    "https://nl.linkedin.com/in/lance39",
+    "https://jp.linkedin.com/company/（株）アルク",
+    "https://www.linkedin.com/",
+    "https://hu.linkedin.com/in/judit-csenge-vizi"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com アルク生技研",
+   "results": [
+    "https://www.facebook.com/monodzukuri/posts/アルク生技研本社工場拡張-精密治具の生産検査集約1128中小面httpnikkan-higashichewjpnews11html/1517725594972713/",
+    "https://www.facebook.com/AlcPressInc/",
+    "https://www.facebook.com/alook.ark/",
+    "https://www.facebook.com/p/ARK-Ltdアルク-100092346799126/",
+    "https://www.facebook.com/people/株式会社-アルファ技研/100035320221488/",
+    "https://www.facebook.com/alc.med/posts/新商品のご紹介リハビリ機器のメーカーのog技研様より有酸素トレーニング機器be-wellシリーズ-we-100クロスステップ-we-110リカンベントバイクが新/2728173360552192/",
+    "https://www.facebook.com/alc.med/posts/新商品のご紹介og技研株式会社様よりオゾン水生成機オゾクレンズ-oz-100が新登場しましたオゾンは自然に存在する物質酸素によって構成されており除菌消臭カビ防止/3428321207204067/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アルク生技研 note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "アルク生技研 X 投稿",
+   "results": [
+    "https://x.com/ALC_seigiken",
+    "https://x.com/ALC_seigiken/status/1628254616432570368",
+    "https://x.com/ALC_seigiken/status/1635800064424833024",
+    "http://alc-seigiken.co.jp/",
+    "https://twitter.com/ALCseigiken",
+    "https://x.com/arukuhennyu",
+    "https://x.com/alc_press/status/2121739960260637087"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像8件／外部13頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式4頁／PDF・画像8件／外部13頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式4頁／PDF・画像8件／外部13頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式4頁／PDF・画像8件／外部13頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式4頁／PDF・画像8件／外部13頁・検索9回）"
+ }
+}

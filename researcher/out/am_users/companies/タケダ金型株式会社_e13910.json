@@ -1,0 +1,852 @@
+{
+ "name": "タケダ金型株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T17:59:53.773666+00:00",
+ "official_url": "http://www.takedamold.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役社長　竹田 篤司",
+    "url": "https://www.takedamold.co.jp/companyinfo/index.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "関西第1工場 〒570-0032　大阪府守口市菊水通4-14-5 TEL：06‐6998‐6845　FAX：06‐6998-4645 関西第2工場 〒570-0032　大阪府守口市菊水通4-11-12 TEL/FAX　06‐6998‐6846 経理事務所 〒575-0036 大阪府四條畷市雁屋南町12-22 TEL/FAX　072-877-6454 中部工場 〒497-0030　愛知県海部郡蟹江町宝1-593、476 TEL：0567-69-4190　FAX：0567-69-4191",
+    "url": "https://www.takedamold.co.jp/companyinfo/index.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "ブロー金型の設計及び製作、検査治具・治工具・加工機の製作、3D測定、2D及び3Dデータ作成、部品加工、成形請負",
+    "url": "https://www.takedamold.co.jp/companyinfo/index.html",
+    "pass": 1
+   },
+   {
+    "label": "事業計画名",
+    "value": "新設備導入による金型の高付加価値化、コスト削減による競争力の強化",
+    "url": "https://www.takedamold.co.jp/aboutus/index.html",
+    "pass": 1
+   },
+   {
+    "label": "事業計画名",
+    "value": "細穴加工の自動化",
+    "url": "https://www.takedamold.co.jp/aboutus/index.html",
+    "pass": 1
+   },
+   {
+    "label": "事業計画名",
+    "value": "金属造形設備導入による高度金型、試作品、部品展開事業",
+    "url": "https://www.takedamold.co.jp/aboutus/index.html",
+    "pass": 1
+   },
+   {
+    "label": "事業計画名",
+    "value": "高精度3Dスキャンによる更新金型製造サービスの開始と金型製造プロセスの高度化事業",
+    "url": "https://www.takedamold.co.jp/aboutus/index.html",
+    "pass": 1
+   },
+   {
+    "label": "事業計画名",
+    "value": "高精度NC機の導入による技術継承の推進及び新市場対応力強化事業",
+    "url": "https://www.takedamold.co.jp/aboutus/index.html",
+    "pass": 1
+   },
+   {
+    "label": "！ＳＵＮ共同事業体は",
+    "value": "高品質・短納期・低コストの提供・如何なる、物作り開発にも対応します！",
+    "url": "https://www.takedamold.co.jp/pdf/SUN.pdf",
+    "pass": 2
+   }
+  ],
+  "拠点": [
+   {
+    "label": "海外グループ会社",
+    "value": "SHENZHEN TAKEDA MOLD TECHNOLOGY CO., LTD. 【深川竹田摸具技術有限公司】",
+    "url": "https://www.takedamold.co.jp/companyinfo/index.html",
+    "pass": 1
+   },
+   {
+    "label": "2.0ｔ 走行クレーン（第1工場）",
+    "value": "2",
+    "url": "https://www.takedamold.co.jp/facility/index.html",
+    "pass": 1
+   },
+   {
+    "label": "2.8ｔ 走行クレーン（第1工場）",
+    "value": "1",
+    "url": "https://www.takedamold.co.jp/facility/index.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "主に自動車、建機・農機・重機、建材、保安、介護、工業、日用など様々な製品の設計から金型及び加工機製造まで手掛けております",
+    "url": "https://www.takedamold.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "デザイン、製品構造、ブロー解析も手掛け検査治具、成形まで一貫性で対応させて頂いております",
+    "url": "https://www.takedamold.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "CHINAではBLOW,INJ、DC、ゴムの金型や製品まで対応可能です",
+    "url": "https://www.takedamold.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では様々な分野、自動車部品（内外装部品）・建機・重機・弱電製品から日用品・食品など広い分野で対応できる金型製作が可能です",
+    "url": "https://www.takedamold.co.jp/aboutus/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では金型製作のみならず、製品設計、加工機、検査治具、成形、仕上げ・納品まで一貫生産体制で承ることが可能です",
+    "url": "https://www.takedamold.co.jp/aboutus/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品設計、金型製作、加工機製作、検査治具製作、成形など一貫で受注対応",
+    "url": "https://www.takedamold.co.jp/aboutus/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型の製作のみならず製品設計、ブロー解析なども社内で対応しております",
+    "url": "https://www.takedamold.co.jp/aboutus/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品においてはブロー成形特有の問題点も加味して設計を致しますので安心です",
+    "url": "https://www.takedamold.co.jp/aboutus/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品設計～金型製作、成形品、検査治具、加工機など一貫で受注対応",
+    "url": "https://www.takedamold.co.jp/aboutus/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "機械、外装、製品設計 腅腀轚雬郝豶躖隱辊腀腀腀腀腀腀腀腀₁�腀 腩轚雬ₗ厓�軐銷腪",
+    "url": "https://www.takedamold.co.jp/pdf/SUN.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品・サービス(3)",
+    "url": "https://mono.ipros.com/company/detail/2080759/catalog/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "BLOW金型・金属造形の事なら弊社にお任せ下さい|タケダ金型株式会社",
+    "url": "https://www.takedamold.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "主に自動車、建機・農機・重機、建材、保安、介護、工業、日用など様々な製品の設計から金型及び加工機製造まで手掛けております",
+    "url": "https://www.takedamold.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "豊富な経験と実績、そして新しい機械、技術を活かし今まで以上の金型作りに挑戦しています",
+    "url": "https://www.takedamold.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "デザイン、製品構造、ブロー解析も手掛け検査治具、成形まで一貫性で対応させて頂いております",
+    "url": "https://www.takedamold.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "海外での需要に対応すべくCHINAでもBLOW金型を製作しております",
+    "url": "https://www.takedamold.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "CHINAではBLOW,INJ、DC、ゴムの金型や製品まで対応可能です",
+    "url": "https://www.takedamold.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様から喜ばれる会社にするべく、新しい金型作り、高品質、短納期、低コストに貢献出来るように設備、技術、環境、育成に日々努力させて頂いております",
+    "url": "https://www.takedamold.co.jp/companyinfo/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "ブロー金型の設計及び製作、検査治具・治工具・加工機の製作、3D測定、2D及び3Dデータ作成、部品加工、成形請負",
+    "url": "https://www.takedamold.co.jp/companyinfo/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "機械増設、大物金型多様化により工場拡張",
+    "url": "https://www.takedamold.co.jp/companyinfo/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "タイに金型事業としてT.A.G MOLDING CO.,LTD.を設立",
+    "url": "https://www.takedamold.co.jp/companyinfo/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "パリプレス金型特許取得(特許番号4822907号)",
+    "url": "https://www.takedamold.co.jp/companyinfo/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "グローバルに対応出来るように日本、中国での金型受注・製作の環境を作っています",
+    "url": "https://www.takedamold.co.jp/companyinfo/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "●名神高速道路 吹田I.C→近畿自動車道 門真I.C→約5分→所在地",
+    "url": "https://www.takedamold.co.jp/companyinfo/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "●西名阪道or阪和道→近畿自動車道 大東鶴見I.C→約5分→所在地",
+    "url": "https://www.takedamold.co.jp/companyinfo/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "●東名阪自動車道 蟹江I.C→約10分→所在地",
+    "url": "https://www.takedamold.co.jp/companyinfo/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "ブロー成型金型・金属造形機等で製作した事例を掲載しております",
+    "url": "https://www.takedamold.co.jp/companyinfo/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型及び加工機の設計・製作から成型品のデザインまで",
+    "url": "https://www.takedamold.co.jp/aboutus/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では様々な分野、自動車部品（内外装部品）・建機・重機・弱電製品から日用品・食品など広い分野で対応できる金型製作が可能です",
+    "url": "https://www.takedamold.co.jp/aboutus/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "また、豊富な実績・技術力を活かしお客様のニーズにお答えできるよう日々社内で新たな金型製作に挑戦しております",
+    "url": "https://www.takedamold.co.jp/aboutus/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では金型製作のみならず、製品設計、加工機、検査治具、成形、仕上げ・納品まで一貫生産体制で承ることが可能です",
+    "url": "https://www.takedamold.co.jp/aboutus/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "海外はブロー金型製作のみならず、その他金型の製作や加工機の製作依頼も承っております",
+    "url": "https://www.takedamold.co.jp/aboutus/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "例3）最大ベースワークサイズ（X2000xY1600xZ1380）による大物金型対応",
+    "url": "https://www.takedamold.co.jp/aboutus/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "例5）4軸、5軸対応のアンギュラーツール、治具の設備",
+    "url": "https://www.takedamold.co.jp/aboutus/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "例6）3Dスキャニングにて古い金型の再現化",
+    "url": "https://www.takedamold.co.jp/aboutus/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "●自動車部品 空調ダクト、吸気ダクト、リザーブタンク、ウォッシャータンク、スポイラー、保安部品、etc",
+    "url": "https://www.takedamold.co.jp/aboutus/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "、トイレ部品、医療トレーニング部品、湯たんぽ、テーブル、容器、ボトル、etc",
+    "url": "https://www.takedamold.co.jp/aboutus/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品設計、金型製作、加工機製作、検査治具製作、成形など一貫で受注対応",
+    "url": "https://www.takedamold.co.jp/aboutus/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型の製作のみならず製品設計、ブロー解析なども社内で対応しております",
+    "url": "https://www.takedamold.co.jp/aboutus/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "また、試作、量産、検査治具などもネットワークを使い対応させて頂いておりますので手間が省け、お客様には喜んで頂いております",
+    "url": "https://www.takedamold.co.jp/aboutus/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "また金型材質やコスト等で悩んでおられる方のご相談もさせて頂きます",
+    "url": "https://www.takedamold.co.jp/aboutus/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型及び加工機製作は一点ごとに責任者を集め社内着工会を開き構造、精度など、良い方向性を決めています",
+    "url": "https://www.takedamold.co.jp/aboutus/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "事業計画名：新設備導入による金型の高付加価値化、コスト削減による競争力の強化",
+    "url": "https://www.takedamold.co.jp/aboutus/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "事業計画名:金属造形設備導入による高度金型、試作品、部品展開事業",
+    "url": "https://www.takedamold.co.jp/aboutus/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "事業計画名:高精度3Dスキャンによる更新金型製造サービスの開始と金型製造プロセスの高度化事業",
+    "url": "https://www.takedamold.co.jp/aboutus/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品設計～金型製作、成形品、検査治具、加工機など一貫で受注対応",
+    "url": "https://www.takedamold.co.jp/aboutus/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "ブロー成型金型・金属造形機等で製作した事例を掲載しております",
+    "url": "https://www.takedamold.co.jp/aboutus/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "ブロー成型金型・金属造形機等で製作した事例を掲載しております",
+    "url": "https://www.takedamold.co.jp/facility/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "展示会用資料について（PDF）｜タケダ金型株式会社",
+    "url": "https://www.takedamold.co.jp/takeda-pdf.html",
+    "pass": 1
+   },
+   {
+    "quote": "ブロー成型金型・金属造形機等で製作した事例を掲載しております",
+    "url": "https://www.takedamold.co.jp/takeda-pdf.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社では様々な商品の金型製作を行っております",
+    "url": "https://www.takedamold.co.jp/case/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "ブロー成型金型・金属造形機等で製作した事例を掲載しております",
+    "url": "https://www.takedamold.co.jp/case/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "製 作 ●試作品製作（各種全般）●金型製作 ●板金製作 ●樹脂成形 ●ダイキャスト成形 ●塗装全般",
+    "url": "https://www.takedamold.co.jp/pdf/SUN.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "金型設計製作 腅腀螊腀裤鍣诠豞 腩裤鍣腀賷腀軐銷腪",
+    "url": "https://www.takedamold.co.jp/pdf/SUN.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ブロー成型・金型 試作／量産 腅腀荞荐荟诠豞腀螊腀腀腀腀腀腀腀腀腀腀腀 腩鉼鍣ₓ쒎榁�軐銷腪",
+    "url": "https://www.takedamold.co.jp/pdf/SUN.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "医療機器全般 徳島大学産学共同体 腅腀螊腀荵莉荦荂荖莅腀腀腀腀腀腀腀腀腀 腩郎郬ₗ�赎腀軐銷腪",
+    "url": "https://www.takedamold.co.jp/pdf/SUN.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "中国／成形金型設計製作 全般 腅腀鏺陻荶莌荖莃荘腀螊腀₁�腀腀腀腀腀腀腀 腩陸鏠₋놗颁�軐銷腪",
+    "url": "https://www.takedamold.co.jp/pdf/SUN.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "中国／成形金型設計製作 全般 腅腀銆趑鎌諎閁鞧规蹺邸隧雌误靌賀賶釤顰腁荃莓荨荬荖荁",
+    "url": "https://www.takedamold.co.jp/pdf/SUN.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "タケダ金型のカタログ一覧 | イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2080759/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "お問合わせ・ご相談フォーム｜タケダ金型株式会社",
+    "url": "https://takedamold.co.jp/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "金型に関するお問合せ・ご相談お気軽にご連絡ください",
+    "url": "https://takedamold.co.jp/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "ブロー成型金型・金属造形機等で製作した事例を掲載しております",
+    "url": "https://takedamold.co.jp/inquiry/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "BLOW金型・金属造形の事なら弊社にお任せ下さい|タケダ金型株式会社",
+    "url": "https://www.takedamold.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "CAD/CAM，マシニングセンター導入",
+    "url": "https://www.takedamold.co.jp/companyinfo/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "CAM、高速マシニングセンター増設",
+    "url": "https://www.takedamold.co.jp/companyinfo/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "中部工場開設により5軸CAM、5軸制御立型マシニングセンター、大型立型マシニングセンター増設",
+    "url": "https://www.takedamold.co.jp/companyinfo/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "ブロー成型金型・金属造形機等で製作した事例を掲載しております",
+    "url": "https://www.takedamold.co.jp/companyinfo/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "事業計画名:金属造形設備導入による高度金型、試作品、部品展開事業",
+    "url": "https://www.takedamold.co.jp/aboutus/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "ブロー成型金型・金属造形機等で製作した事例を掲載しております",
+    "url": "https://www.takedamold.co.jp/aboutus/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "造形材料 マルエージングⅡ（HRC36 〔HRC53〕）、ステンレス603（HRC32〔HRC42〕）",
+    "url": "https://www.takedamold.co.jp/facility/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "ブロー成型金型・金属造形機等で製作した事例を掲載しております",
+    "url": "https://www.takedamold.co.jp/facility/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "ブロー成型金型・金属造形機等で製作した事例を掲載しております",
+    "url": "https://www.takedamold.co.jp/takeda-pdf.html",
+    "pass": 1
+   },
+   {
+    "quote": "ブロー成型金型・金属造形機等で製作した事例を掲載しております",
+    "url": "https://www.takedamold.co.jp/case/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "E－mail gnu-hamaguchi@dab.hi-ho.ne.jp",
+    "url": "https://www.takedamold.co.jp/pdf/SUN.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "E－mail suyama@nikko-kk.net",
+    "url": "https://www.takedamold.co.jp/pdf/SUN.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ブロー成型金型・金属造形機等で製作した事例を掲載しております",
+    "url": "https://takedamold.co.jp/inquiry/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "また金型材質やコスト等で悩んでおられる方のご相談もさせて頂きます",
+    "url": "https://www.takedamold.co.jp/aboutus/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "製 作 ●試作品製作（各種全般）●金型製作 ●板金製作 ●樹脂成形 ●ダイキャスト成形 ●塗装全般",
+    "url": "https://www.takedamold.co.jp/pdf/SUN.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "樹脂成形全般 腅腀荞荣荾覻邬腀螊腀腀腀腀₁䂁䂁䂁䂁䂁䂁� 腩迣襨₈�邳腀閔銷腪",
+    "url": "https://www.takedamold.co.jp/pdf/SUN.pdf",
+    "pass": 2
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "また、試作、量産、検査治具などもネットワークを使い対応させて頂いておりますので手間が省け、お客様には喜んで頂いております",
+    "url": "https://www.takedamold.co.jp/aboutus/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "事業計画名:金属造形設備導入による高度金型、試作品、部品展開事業",
+    "url": "https://www.takedamold.co.jp/aboutus/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "製 作 ●試作品製作（各種全般）●金型製作 ●板金製作 ●樹脂成形 ●ダイキャスト成形 ●塗装全般",
+    "url": "https://www.takedamold.co.jp/pdf/SUN.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "設計／試作／模型 全般 腅腀鏺讻邸譀腀螊 腩鍣詏ₖ䶒檁�郪隱腪",
+    "url": "https://www.takedamold.co.jp/pdf/SUN.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ブロー成型・金型 試作／量産 腅腀荞荐荟诠豞腀螊腀腀腀腀腀腀腀腀腀腀腀 腩鉼鍣ₓ쒎榁�軐銷腪",
+    "url": "https://www.takedamold.co.jp/pdf/SUN.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "電気、電子、制御、回路設計試作 腅腀荥荎荪荊莋荖荘荥莀釥跣腀腀腀腀腀腀腀 腩覡蹒ₗ皁�軐銷腪",
+    "url": "https://www.takedamold.co.jp/pdf/SUN.pdf",
+    "pass": 2
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "E－mail gnu-hamaguchi@dab.hi-ho.ne.jp",
+    "url": "https://www.takedamold.co.jp/pdf/SUN.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "E－mail tasoto@nikko-kk.net",
+    "url": "https://www.takedamold.co.jp/pdf/SUN.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "E－mail suyama@nikko-kk.net",
+    "url": "https://www.takedamold.co.jp/pdf/SUN.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "お問い合わせの際はお手数ですがご入力ください",
+    "url": "https://takedamold.co.jp/inquiry/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "タケダ金型のカタログ一覧 | イプロスものづくり — Jul 8, 2019 · タケダ金型のカタログ一覧です。無料でダウンロードできます。タケダ金型は、BLOW金型・金属造形の事なら当社にお任せ下さい！当社は、ブロー製品専門の金型メーカーです。 主に自動車、建機・農機・重機、建材、保安、介護、工業、日用など 様々な製品の設計から金型までを手掛けており ...",
+    "url": "https://mono.ipros.com/company/detail/2080759/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "BLOW金型・金属造形の事なら弊社にお任せ下さい|タケダ金型株式会社 — デザイン、製品構造、ブロー解析も手掛け検査治具、成形まで一貫性で対応させて頂いております。 海外での需要に対応すべくCHINAでもBLOW金型を製作しております。 CHINAではBLOW,INJ、DC、ゴムの金型や製品まで対応可能です。",
+    "url": "https://www.takedamold.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内｜タケダ金型株式会社会社概要 - 株式会社タケダ当社について｜タケダ金型株式会社会社概要 | 株式会社タケダ | 埼玉県八潮市を拠点にプラスチック・ダ...会社案内 株式会社タケダ 愛知県の金型設計・プレス加工・組立はお任...株式会社タケダ | 新潟県燕三条にある金属加工メーカータケダは加工部...株式会社タケダ 愛知県の金型設計・プレス加工・組立はお任せください — ブロー金型の設計及び製作、検査治具・治工具・加工機の製作、3D測定、2D及び3Dデータ作成、部品加工、成形請負 ブロー成型・金属造形の事ならタケダ金型株式会社にお任せください。 お客様第一主義へ徹し、積極的な技術開発･効率的な生産･きめ細かいサービス等の事業活動を展開し、高度で多様化する時代により良い製品をお客様に提供し社会に貢献して行く所存です。 コスト、短納期に対応する為の環境作りとして増設、新機種などを毎年導",
+    "url": "https://www.takedamold.co.jp/companyinfo/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 株式会社タケダ当社について｜タケダ金型株式会社会社概要 | 株式会社タケダ | 埼玉県八潮市を拠点にプラスチック・ダ...会社案内 株式会社タケダ 愛知県の金型設計・プレス加工・組立はお任...株式会社タケダ | 新潟県燕三条にある金属加工メーカータケダは加工部...株式会社タケダ 愛知県の金型設計・プレス加工・組立はお任せください — お客様第一主義へ徹し、積極的な技術開発･効率的な生産･きめ細かいサービス等の事業活動を展開し、高度で多様化する時代により良い製品をお客様に提供し社会に貢献して行く所存です。 コスト、短納期に対応する為の環境作りとして増設、新機種などを毎年導入しています。 また、大型に対応出来る機械設備も導入しています。 例1）2機同時MC加工での短納期対応 例2）2次加工の無人化により納期短縮 例3）最大ベースワークサイズ（X2000xY1600xZ1380",
+    "url": "https://www.kk-takeda.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "当社について｜タケダ金型株式会社 — コスト、短納期に対応する為の環境作りとして増設、新機種などを毎年導入しています。 また、大型に対応出来る機械設備も導入しています。 例1）2機同時MC加工での短納期対応 例2）2次加工の無人化により納期短縮 例3）最大ベースワークサイズ（X2000xY1600xZ1380）による大物金型対応 例4）大型 ...",
+    "url": "https://takedamold.co.jp/aboutus/",
+    "pass": 3
+   },
+   {
+    "quote": "お問合わせ・ご相談フォーム｜タケダ金型株式会社 — 金型に関するお問合せ・ご相談お気軽にご連絡ください。 お問合せ、ご相談は下記フォームからご連絡頂くか、お電話でお気軽にご連絡下さい。 弊社スタッフが即時対応させて頂きます。 ※は入力必須項目になります。お問い合わせの際はお手数ですがご入力ください。 お問合わせ入力フォーム",
+    "url": "https://takedamold.co.jp/inquiry/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "1,000+ タケダ金型株式会社 求人 Jobs in United States Today's top 1,000+ タケダ金型株式会社 求人 jobs in United States. Leverage your professional network, and get hired. New タケダ金型株式会社 求人 jobs added daily.",
+    "url": "https://www.linkedin.com/jobs/タケダ金型株式会社-求人-jobs?countryRedirected=1",
+    "pass": 3
+   },
+   {
+    "quote": "武田 修美 - 株式会社MGNET - 代表取締役 | LinkedIn武田 泰法 - 代表取締役 at 株式会社タケダ | LinkedIn47タケダ金型 求人 Jobs in Zambia - zm.linkedin.comSergio Lottimore CPCU - Senior Vice President, Head of ...Michael Cole - -- | LinkedIn 株式会社MGNET - 代表取締役 · 新潟県燕市出身。2005年、家業である武田金型製作所にて新規事業部及び自社製品ブランドを設立。独学でWEBサイトの構築とマーケティングを学ぶ。2011年、事業部売上の拡大を受け「株式会社マグネット」を設立。ものづくりの町 燕三条を拠点とするソーシャル ... 代表取締役 at 株式会社タケダ · 職歴: 株式会社タケダ · 場所: 日本 · LinkedI",
+    "url": "https://jp.linkedin.com/in/osamitakeda",
+    "pass": 3
+   },
+   {
+    "quote": "武田 泰法 - 代表取締役 at 株式会社タケダ | LinkedIn47タケダ金型 求人 Jobs in Zambia - zm.linkedin.comSergio Lottimore CPCU - Senior Vice President, Head of ...Michael Cole - -- | LinkedIn 代表取締役 at 株式会社タケダ · 職歴: 株式会社タケダ · 場所: 日本 · LinkedInのつながり3人。10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで武田 泰法さんのプロフィールを閲覧しましょう。 Today’s top 24 タケダ金型 求人 jobs in Zambia. Leverage your professional network, and get hired. New タケダ金型 求人 jobs adde",
+    "url": "https://jp.linkedin.com/in/泰法-武田-11627859",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.takedamold.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takedamold.co.jp/companyinfo/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takedamold.co.jp/aboutus/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takedamold.co.jp/facility/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takedamold.co.jp/takeda-pdf.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takedamold.co.jp/case/index.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.takedamold.co.jp/pdf/SUN.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.takedamold.co.jp/images/header/hd_case.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.protech-japan.jp/products/casting/mould.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2080759/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kk-takeda.co.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.takeda-kanagata.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://takedamold.co.jp/inquiry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kk-takeda.co.jp/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takedak.com/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/タケダ金型株式会社-求人-jobs?countryRedirected=1",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/osamitakeda",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/泰法-武田-11627859",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "タケダ金型 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.protech-japan.jp/products/casting/mould.html",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://mono.ipros.com/company/detail/2080759/catalog/",
+    "https://www.takedamold.co.jp/",
+    "https://www.protech-japan.jp/",
+    "https://partners.solize.com/manufacturing/technology/rapid-mold",
+    "https://www.takeda-mc.co.jp/product-information/kanagata/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "タケダ金型 会社概要 事業内容",
+   "results": [
+    "https://www.takedamold.co.jp/companyinfo/",
+    "https://www.kk-takeda.co.jp/company",
+    "http://www.takeda-kanagata.co.jp/company/",
+    "https://takedamold.co.jp/aboutus/",
+    "https://www.takeda-co.com/company/",
+    "https://www.kk-takeda.co.jp/",
+    "https://www.takeda-co.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "タケダ金型 お問い合わせ メール",
+   "results": [
+    "https://takedamold.co.jp/inquiry/",
+    "https://www.kk-takeda.co.jp/contact",
+    "https://www.takedak.com/contact",
+    "https://tkd.co.jp/contact-form.html",
+    "https://takeda-hh.co.jp/inquiry/",
+    "http://www.takeda-kanagata.co.jp/contact/",
+    "http://www.1964takeda.jp/page05.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com タケダ金型",
+   "results": [
+    "https://note.com/user230154/n/n86f6c222b14e",
+    "https://note.com/user230154/n/n74f7081a204b",
+    "https://note.com/_mamamaru/n/n3a9bf8d28839",
+    "https://note.com/osamitakeda/n/n6be5fdd97a36",
+    "https://note.com/osamitakeda/n/n14cf4a177744",
+    "https://note.com/yucky_39/n/n93507c1e3026",
+    "https://note.com/monojirei/n/n0a1bddfd5e93"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com タケダ金型",
+   "results": [
+    "https://x.com/tkdcojp_corone",
+    "https://x.com/takeda_dp",
+    "https://x.com/tkdcojp_corone/status/1790919026472030259",
+    "https://x.com/tkdcoltd/status/1164785236128829441",
+    "https://x.com/TTC47869189",
+    "https://x.com/tkdcoltd/status/1714805174890615278",
+    "https://x.com/dareda_takeda"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com タケダ金型",
+   "results": [
+    "https://www.linkedin.com/company/takeda-pharmaceuticals",
+    "https://www.linkedin.com/jobs/タケダ金型株式会社-求人-jobs?countryRedirected=1",
+    "https://jp.linkedin.com/in/osamitakeda",
+    "https://jp.linkedin.com/in/泰法-武田-11627859",
+    "https://zm.linkedin.com/jobs/タケダ金型-求人-jobs?countryRedirected=1",
+    "https://uk.linkedin.com/in/michael-cole-6b6965369",
+    "https://bm.linkedin.com/in/slottimore"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com タケダ金型",
+   "results": [
+    "https://www.facebook.com/TAKEDAKANAGATA/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/TAKEDAKANAGATA/posts/金型ギャラリー更新いたしましたhttpwwwtkd-mgncomcontentsgalleryhtml/413570121992584/",
+    "https://www.facebook.com/TAKEDAKANAGATA/posts/創立1978年5月15日本日で武田金型製作所は40周年を迎えました創業者の武田修一現社長は立ち上げの前から金型製作に励み武田金型製作所を立ち上げ後もたくさんの苦/1836556713054456/",
+    "https://www.facebook.com/TAKEDAKANAGATA/posts/燕三条-工場の祭典-2026参加決定今年も10月1日木2日金の2日間参加させて頂きます色々詳細決まり次第またお知らせいたしますのでよろしくお願いしますﾉたくさん/1804332327814168/",
+    "https://www.facebook.com/TAKEDAKANAGATA/posts/おはようございます燕三条工場の祭典-2026-開催しました武田金型は今日101日と明日102日と2日間オープンファクトリーワークショップで皆様のお越しをお待ちし/1824307339150000/",
+    "https://www.facebook.com/TAKEDAKANAGATA/photos/a.614390675271072/1522786574431473/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "タケダ金型 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.takedamold.co.jp/companyinfo/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/sadaaki",
+    "https://ameblo.jp/tkd-corone/",
+    "https://www.takeda.com/jp/newsroom/media-resources/meet-julie-kim/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "タケダ金型 X 投稿",
+   "results": [
+    "https://x.com/takeda_dp",
+    "https://x.com/takedakennkyuu",
+    "https://x.com/naru_takky/status/2127400371970842905",
+    "https://x.com/takedakennkyuu/status/2122259292183236700",
+    "https://x.com/tkdcojp_corone",
+    "https://x.com/Takedakun_model",
+    "https://x.com/love_rings/status/2125540147127271881"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式6頁／PDF・画像2件／外部11頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像2件／外部11頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式6頁／PDF・画像2件／外部11頁・検索9回）"
+ }
+}

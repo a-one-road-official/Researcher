@@ -1,0 +1,1494 @@
+{
+ "name": "RIME",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜未接触",
+ "researched_at": "2026-12-01T18:13:09.194116+00:00",
+ "official_url": "https://rime.it",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "GitHub - gkovacs/rime-japanese: 日语输入法 Input method for typing Japanese with RIME · GitHub",
+    "url": "https://github.com/gkovacs/rime-japanese",
+    "pass": 3
+   },
+   {
+    "quote": "japanese.jmdict.dict.yaml",
+    "url": "https://github.com/gkovacs/rime-japanese",
+    "pass": 3
+   },
+   {
+    "quote": "japanese.kana.dict.yaml",
+    "url": "https://github.com/gkovacs/rime-japanese",
+    "pass": 3
+   },
+   {
+    "quote": "japanese.mozc.dict.yaml",
+    "url": "https://github.com/gkovacs/rime-japanese",
+    "pass": 3
+   },
+   {
+    "quote": "This is a layout for typing in Japanese 日本語. Supports words in all 3 scripts (Kanji, Hiragana, Katakana).",
+    "url": "https://github.com/gkovacs/rime-japanese",
+    "pass": 3
+   },
+   {
+    "quote": "gkovacs/rime-japanese",
+    "url": "https://github.com/gkovacs/rime-japanese",
+    "pass": 3
+   },
+   {
+    "quote": "bash rime-install gkovacs/rime-japanese",
+    "url": "https://github.com/gkovacs/rime-japanese",
+    "pass": 3
+   },
+   {
+    "quote": "日语输入法 Input method for typing Japanese with RIME",
+    "url": "https://github.com/gkovacs/rime-japanese",
+    "pass": 3
+   },
+   {
+    "quote": "GitHub - DreamAfar/Rime-Japanese: Rime Japanese Input Method Solution",
+    "url": "https://github.com/DreamAfar/Rime-Japanese",
+    "pass": 3
+   },
+   {
+    "quote": "一个使用Rime的日本語入力 · GitHub",
+    "url": "https://github.com/DreamAfar/Rime-Japanese",
+    "pass": 3
+   },
+   {
+    "quote": "japanese.jmdict.dict.yaml",
+    "url": "https://github.com/DreamAfar/Rime-Japanese",
+    "pass": 3
+   },
+   {
+    "quote": "japanese.kana.dict.yaml",
+    "url": "https://github.com/DreamAfar/Rime-Japanese",
+    "pass": 3
+   },
+   {
+    "quote": "japanese.kanji.dict.yaml",
+    "url": "https://github.com/DreamAfar/Rime-Japanese",
+    "pass": 3
+   },
+   {
+    "quote": "japanese.mozc.dict.yaml",
+    "url": "https://github.com/DreamAfar/Rime-Japanese",
+    "pass": 3
+   },
+   {
+    "quote": "Rime Japanese Input Method Solution",
+    "url": "https://github.com/DreamAfar/Rime-Japanese",
+    "pass": 3
+   },
+   {
+    "quote": "https://github.com/gkovacs/rime-japanese",
+    "url": "https://github.com/DreamAfar/Rime-Japanese",
+    "pass": 3
+   },
+   {
+    "quote": "c. 安装特定插件：通过bash执行下载的安装脚本，指定要安装的日语输入法插件（gkovacs/rime-japanese）",
+    "url": "https://wenku.csdn.net/doc/34mg6aaapx",
+    "pass": 3
+   },
+   {
+    "quote": "c. 在schema_list中添加japanese项，确保格式正确",
+    "url": "https://wenku.csdn.net/doc/34mg6aaapx",
+    "pass": 3
+   },
+   {
+    "quote": "8. 社区驱动的开发模式：RIME的插件或方案往往由社区成员开发维护，gkovacs/rime-japanese就是社区贡献的一个日语输入方案",
+    "url": "https://wenku.csdn.net/doc/34mg6aaapx",
+    "pass": 3
+   },
+   {
+    "quote": "9. 版本管理：示例中提到的“rime-japanese-master”是一个版本控制系统中的主分支名称，表示用户获取的是该插件的最新版本",
+    "url": "https://wenku.csdn.net/doc/34mg6aaapx",
+    "pass": 3
+   },
+   {
+    "quote": "通过上述内容的详细解释，我们可以了解到RIME输入法以及rime-japanese插件的安装和配置过程，同时也展示了RIME输入法的灵活性和强大的社区支持",
+    "url": "https://wenku.csdn.net/doc/34mg6aaapx",
+    "pass": 3
+   },
+   {
+    "quote": "japanese.mozc.dict.yaml",
+    "url": "https://wenku.csdn.net/doc/34mg6aaapx",
+    "pass": 3
+   },
+   {
+    "quote": "japanese.kana.dict.yaml",
+    "url": "https://wenku.csdn.net/doc/34mg6aaapx",
+    "pass": 3
+   },
+   {
+    "quote": "japanese.jmdict.dict.yaml",
+    "url": "https://wenku.csdn.net/doc/34mg6aaapx",
+    "pass": 3
+   },
+   {
+    "quote": "用 jni c编写的字典库，日本 开发的输入 法 值得参考",
+    "url": "https://wenku.csdn.net/doc/34mg6aaapx",
+    "pass": 3
+   },
+   {
+    "quote": "2023/06/15 (公財) 日本適合性認定協会の試験所認定更新実地審査を受審しました",
+    "url": "https://www.rime.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Prime Minister of Japan - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "Prime Minister of Japan",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "List of prime ministers of Japan",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "Emblem of the prime minister of Japan",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "Standard of the prime minister of Japan",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "Executive branch of the Japanese government",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "Constitution of Japan",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "Constitution of Japan (1947–present)",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "List of districts of the House of Representatives of Japan",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "List of districts of the Senate of Japan",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese Senate national proportional representation block",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese general elections",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese Senate elections",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "prime minister of Japan",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese pronunciation:",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "Japan Self Defence Forces",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "Chiyoda, Tokyo",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": ", Japan had in practice no written",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "(Department of State), the highest organ of Japan's pre-modern Imperial government during the",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "In Japanese, due to the special nature of the work of the head of government, the prime minister's titles vary depending on context, sometimes demonstrating their role. Since the inception of the",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "system, the prime minister is known in Japanese as",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "List of prime ministers of Japan by time in office",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": ", the first Prime Minister of Japan",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "Tokyo Imperial Palace",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": ". (This implies a minimum age of 25 and a Japanese nationality requirement.)",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "在当前可读取的目录中，可见属性表（.dbf）、投影说明文件（.prj）、Shapefile 主文件（.shp）、Shapefile 索引（.shx）",
+    "url": "https://wenku.csdn.net/doc/34mg6aaapx",
+    "pass": 3
+   },
+   {
+    "quote": "Prime Minister of Japan - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "Toggle the table of contents",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "Prime Minister of Japan",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "List of prime ministers of Japan",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "Emblem of the prime minister of Japan",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "Standard of the prime minister of Japan",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "Office of the Prime Minister",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "House of Representatives",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "Deputy Prime Minister",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "40,490,000 (equivalent to approximately US$260,000) annually",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "Constitution of Japan (1947–present)",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "Justices of the Supreme Court",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "Intellectual Property High Court",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "List of districts of the House of Representatives of Japan",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese Senate national proportional representation block",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "prime minister of Japan",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese pronunciation:",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "and has the ability to select and dismiss its ministers of state. The prime minister also serves as the",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "and both houses nominate the prime minister from among their members (typically from among the members of the",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "system, though the nominee of the House of Representatives prevails if the two houses disagree on the nomination. They are then formally appointed by the",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "(Prime Minister's Official Residence) in",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": ", Japan had in practice no written",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "(Department of State), the highest organ of Japan's pre-modern Imperial government during the",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "and until briefly under the Meiji Constitution. The office was replaced with the office of prime minister on 22 December 1885 with the appointment of",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "to the new position. The Meiji Constitution was adopted in 1890, which gave the emperor the powers to appoint and dismiss the prime minister and cabinet members. During this period, the Prime Minister and his",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "Anthropic’s IPO and your benchmarks: what changes, when, and how to prepare",
+    "url": "https://www.rimes.com/category/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "enterprise data management",
+    "url": "https://www.rimes.com/category/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "ESG and Responsible Investment metrics arrived from a third-party process with no visibility into how they were calculated",
+    "url": "https://www.rimes.com/category/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Securities, issuer, entity, ESG and pricing data from multiple sources needed validating and approving, with fragmented processes slowing delivery to downstream teams",
+    "url": "https://www.rimes.com/category/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "solutions gave the firm a single governed foundation for its investment data, deployed for both operational data management and data warehouse use. Rimes took on the infrastructure, application and data delivery layers, while the firm retained control of data policies, governance and change approvals.",
+    "url": "https://www.rimes.com/category/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Multi-source data was validated, mastered and approved through governed workflows, with second-person approval on every change and exceptions handled centrally. Trusted data reached reporting and analytics via structured files and direct integration with existing tooling, using APIs, single sign-on and UK cloud hosting.",
+    "url": "https://www.rimes.com/category/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "ESG reporting changed most. Metrics were built within the platform rather than received as finished numbers, giving the firm evidence for every data point and four-level visibility into underlying holdings, twice the previous depth. Moving security-level performance calculations on-platform also cut third-party licensing costs.",
+    "url": "https://www.rimes.com/category/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Rimes’ investment intelligence solutions gave the firm one governed, scalable foundation for its investment data, bringing validation, approvals, exception handling and reporting into a single platform.",
+    "url": "https://www.rimes.com/category/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Securities, issuer, entity, ESG and pricing data was checked, cleaned and approved before it reached the teams and systems that use it",
+    "url": "https://www.rimes.com/category/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Approvals and exceptions in one place",
+    "url": "https://www.rimes.com/category/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Four levels deep into 20,000 underlying positions, twice the depth of the previous process",
+    "url": "https://www.rimes.com/category/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Privacy & Confidentiality",
+    "url": "https://www.rimes.com/category/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "R.I.M.E. is a management consultancy specialising in improving manufacturing operations since 1999.",
+    "url": "https://www.operationsassessment.com/case-studies/rime",
+    "pass": 3
+   },
+   {
+    "quote": "They utilise OAG assessments as part of their improvement process. They were called in to evaluate",
+    "url": "https://www.operationsassessment.com/case-studies/rime",
+    "pass": 3
+   },
+   {
+    "quote": "Their client, Whiteleaf, had recently expanded their product portfolio, adding innovative designs in",
+    "url": "https://www.operationsassessment.com/case-studies/rime",
+    "pass": 3
+   },
+   {
+    "quote": "attempt to break into new and niche markets. Traditionally, they produced high volume, low",
+    "url": "https://www.operationsassessment.com/case-studies/rime",
+    "pass": 3
+   },
+   {
+    "quote": "repeat order products. The expansion into low volume, bespoke products put pressure on the existing",
+    "url": "https://www.operationsassessment.com/case-studies/rime",
+    "pass": 3
+   },
+   {
+    "quote": "volume-oriented processes. It also demanded greater skills and flexibility from the workforce. As a",
+    "url": "https://www.operationsassessment.com/case-studies/rime",
+    "pass": 3
+   },
+   {
+    "quote": "throughput was adversely affected as equipment efficiency and labour productivity reduced. New and",
+    "url": "https://www.operationsassessment.com/case-studies/rime",
+    "pass": 3
+   },
+   {
+    "quote": "old customers alike found lead-times lengthening and delivery promises not being met. Operating",
+    "url": "https://www.operationsassessment.com/case-studies/rime",
+    "pass": 3
+   },
+   {
+    "quote": "costs increased significantly as quality and productivity fell. Raw material stocks increased as the",
+    "url": "https://www.operationsassessment.com/case-studies/rime",
+    "pass": 3
+   },
+   {
+    "quote": "throughput rate declined putting pressure on cash flow.",
+    "url": "https://www.operationsassessment.com/case-studies/rime",
+    "pass": 3
+   },
+   {
+    "quote": "set by their client. The assessment exposed the gap and provided an action plan to achieve these",
+    "url": "https://www.operationsassessment.com/case-studies/rime",
+    "pass": 3
+   },
+   {
+    "quote": "As part of the assessment process, R.I.M.E. interviewed key people from several functions to gather",
+    "url": "https://www.operationsassessment.com/case-studies/rime",
+    "pass": 3
+   },
+   {
+    "quote": "questionnaire. The Finance Director provided gross margin data to enable the financial benefits of",
+    "url": "https://www.operationsassessment.com/case-studies/rime",
+    "pass": 3
+   },
+   {
+    "quote": "closing the gap to be calculated. R.I.M.E. presented their findings to the MD and his senior team",
+    "url": "https://www.operationsassessment.com/case-studies/rime",
+    "pass": 3
+   },
+   {
+    "quote": "finalising the result and preparing the reports.",
+    "url": "https://www.operationsassessment.com/case-studies/rime",
+    "pass": 3
+   },
+   {
+    "quote": "processes required for a sustainable manufacturing operation do not exist or are failing to perform",
+    "url": "https://www.operationsassessment.com/case-studies/rime",
+    "pass": 3
+   },
+   {
+    "quote": "at an acceptable level. Of the seven components assessed, five were in the Red Zone representing a",
+    "url": "https://www.operationsassessment.com/case-studies/rime",
+    "pass": 3
+   },
+   {
+    "quote": "delivering the necessary improvements. The report concluded that strengthening the leadership team",
+    "url": "https://www.operationsassessment.com/case-studies/rime",
+    "pass": 3
+   },
+   {
+    "quote": "The HSE process was in the Red Zone. This indicates that neither employees nor managers feel",
+    "url": "https://www.operationsassessment.com/case-studies/rime",
+    "pass": 3
+   },
+   {
+    "quote": "adverse effect on productivity, demotivated employees, caused absence and overtime, and reduced the",
+    "url": "https://www.operationsassessment.com/case-studies/rime",
+    "pass": 3
+   },
+   {
+    "quote": "Quality in the Red Zone indicates that the processes and systems for managing quality are not",
+    "url": "https://www.operationsassessment.com/case-studies/rime",
+    "pass": 3
+   },
+   {
+    "quote": "performing to a standard that can consistently protect the customer nor contain costs. The report",
+    "url": "https://www.operationsassessment.com/case-studies/rime",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "GitHub - gkovacs/rime-japanese: 日语输入法 Input method for typin... — 日语输入法 Input method for typing Japanese with RIME. Contribute to gkovacs/rime-japanese development by creating an account on GitHub.",
+    "url": "https://github.com/gkovacs/rime-japanese",
+    "pass": 3
+   },
+   {
+    "quote": "GitHub - DreamAfar/Rime-Japanese: Rime Japanese Input Method ... — 小写 小写的输入，在前面加上 x 或 l 即可 输入字母 l 或 x +a、i、u、e、o，输入 la 得到ぁ，输入 xa 也得到ぁ，输入 li 得到ぃ。 或者在 Rime 的日文方案里面，比如日语的派对（party） ... 可以直接输入 pa-thi-",
+    "url": "https://github.com/DreamAfar/Rime-Japanese",
+    "pass": 3
+   },
+   {
+    "quote": "使用RIME实现日语输入：支持汉字、平假名和片假名 - CSDN文库 — Dec 11, 2024 · 通过上述内容的详细解释，我们可以了解到RIME输入法以及rime-japanese插件的安装和配置过程，同时也展示了RIME输入法的灵活性和强大的社区支持。 这对于希望在电脑上使用日语输入的用户来说，是一个非常有用的工具。",
+    "url": "https://wenku.csdn.net/doc/34mg6aaapx",
+    "pass": 3
+   },
+   {
+    "quote": "rime输入法日语 - 库库 - kuku.baidu.com — 3 days ago · 六、总结 RIME输入法为日语用户提供了一种高效、灵活且可定制的输入体验。 通过本文的介绍和指导，您可以轻松掌握RIME日语输入法的基本操作和高级功能，并在日常使用中不断提高输入效率。 希望这份指南对您有所帮助！",
+    "url": "https://kuku.baidu.com/landing/tscp_doc/d5d2d58b123da9b2acb18847ed4b23b2",
+    "pass": 3
+   },
+   {
+    "quote": "日语输入法相关及 Rime 下输入日语 | Verne in GitHub — Oct 20, 2022 · 这里就记录一下我使用 Rime 来输入日语的过程。 输入法选择 日语输入法有很多的选择，可以选择系统自带的，比如 Windows 和 macOS 都有不错的日语输入法，也可以选择收费的 ATOK 一个月需要花费几百日元，不过好处可能是可以在电脑和手机端保持一致的使用体验。",
+    "url": "https://blog.einverne.info/post/2022/10/japanese-input-method-macos-rime.html",
+    "pass": 3
+   },
+   {
+    "quote": "Home :: RIME Web Site — 一般社団法人日本船舶品質管理協会 製品安全評価センター Research Institute of Marine Engineering 〒189-0024 東京都東村山市富士見町1-5-12 TEL: 042-400-3000 (代表) FAX: 042-400-3020 E-mail: center-info@rime.jp",
+    "url": "https://www.rime.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Prime Minister of Japan - Wikipedia — The prime minister of Japan (内閣 総理大臣, Naikaku Sōri Daijin; Japanese pronunciation: [naꜜi.ka.kɯ | soː.ɾʲi daꜜi.dʑiɴ])[2] is the head of government of Japan. The prime minister chairs the Cabinet of Japan and has the ability to select and dismiss its ministers of state.",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "Rim (singer) - Wikipedia — Rim (理芽, Rime, born 2001 or 2002), stylized in all caps, is a Japanese singer and virtual YouTuber represented by Kamitsubaki Studio. She uploads original songs as well as covers in both Japanese, English, and Korean.",
+    "url": "https://en.wikipedia.org/wiki/Rim_(singer)",
+    "pass": 3
+   },
+   {
+    "quote": "GitHub - gkovacs/rime-japanese: 日语输入法 Input method for typin... — rime-japanese About This is a layout for typing in Japanese 日本語. Supports words in all 3 scripts (Kanji, Hiragana, Katakana).",
+    "url": "https://github.com/gkovacs/rime-japanese",
+    "pass": 3
+   },
+   {
+    "quote": "Home :: RIME Web Site — 〔旧名称：船舶艤装品研究所〕 一般社団法人日本船舶品質管理協会 製品安全評価センター Research Institute of Marine Engineering 〒189-0024 東京都東村山市富士見町1-5-12 TEL: 042-400-3000 (代表) FAX: 042-400-3020 E-mail: center-info@rime.jp トピックス ご利用案内 試験業務 試験設備 ...",
+    "url": "https://www.rime.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "GitHub - DreamAfar/Rime-Japanese: Rime Japanese Input Method ... — 输入字母 l 或 x +a、i、u、e、o，输入 la 得到ぁ，输入 xa 也得到ぁ，输入 li 得到ぃ。 或者在 Rime 的日文方案里面，比如日语的派对（party） 可以直接输入 pa-thi- 在一些日语单词中会出现连续的两个小写字母，比如. ファックス 传真. 这个时候输入的时候 fakkusu。 促音的输入是和后面的音多输入一次 k。 古语假名ゐ和ゑ的输入. ゐ输入 wi. ゑ输入 we. Rime Japanese Input Method Solution。 一个使用Rime的日本語入力 - DreamAfar/Rime-Japanese.",
+    "url": "https://github.com/DreamAfar/Rime-Japanese",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study Archives - Rimes — © 2026 Rimes Technologies Corporation. All rights reserved.",
+    "url": "https://www.rimes.com/category/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Case study rime - operations assessment — “We asked R.I.M.E. to conduct an onsite assessment of our manufacturing operation and make recommendations to help us turn around its performance. The detailed analysis and information generated from their assessment model gave us the basis of a recovery plan.”",
+    "url": "https://www.operationsassessment.com/case-studies/rime",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies: How Rime Uses Software & Services — Explore case studies featuring Rime as the customer — learn how vendors and partners helped Rime solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/rime",
+    "pass": 3
+   },
+   {
+    "quote": "Rime – Downhole Technologies — We built our reputation engineering the “brains” and “muscle” behind the industry’s top fleets. Now we have evolved. From high-spec components to the fully integrated Locus MWD System, Rime delivers “space flight” readiness on every run.",
+    "url": "https://www.rime.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Rime builds the world’s most realistic text-to ... — The solution resulted in Arcana, the world's most realistic spoken language model, which now powers over 100 million phone calls per month for major enterprise customers and has contributed to Rime recently doubling its customer base. View this case study…",
+    "url": "https://www.casestudies.com/company/weights-biases/case-study/rime-powers-100-million-phone-calls-with-weights-biases",
+    "pass": 3
+   },
+   {
+    "quote": "Rime – Revenue Estimate & Market Landscape – 2026 — Discover Rime's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/rime",
+    "pass": 3
+   },
+   {
+    "quote": "Rime 2026 Company Profile: Valuation, Funding & Investors ... — Information on valuation, funding, cap tables, investors, and executives for Rime. Use the PitchBook Platform to explore the full profile.",
+    "url": "https://pitchbook.com/profiles/company/742321-45",
+    "pass": 3
+   },
+   {
+    "quote": "Rime Funding, Revenue & Investors — $29.5M Raised (2026 ... — Rime is developed by Rime, headquartered in San Francisco, United States. Who founded Rime? Rime was founded by Lily Clifford, Brooke Larson and Ares Geovanos in 2022. How much funding has Rime raised? Rime has raised $29.5M and is at the Series A stage. Investors include M13 Ventures, Twilio Ventures, Corazon Capital, Unusual Ventures.",
+    "url": "https://www.tooljunction.io/ai-tools/rime/company",
+    "pass": 3
+   },
+   {
+    "quote": "Rime Labs 2026 Company Profile: Valuation, Funding ...Rime - 2026 Company Profile, Team, Funding & Competitors - TracxnRime: funding rounds, valuation, investors and revenueRime Stock Price, Funding, Valuation, Revenue & Financial ... — Information on valuation, funding, cap tables, investors, and executives for Rime Labs. Use the PitchBook Platform to explore the full profile. Mar 4, 2026 · Rime ",
+    "url": "https://pitchbook.com/profiles/company/528897-34",
+    "pass": 3
+   },
+   {
+    "quote": "Rime - 2026 Company Profile, Team, Funding & Competitors - Tracxn — Mar 4, 2026 · Rime is a seed company based in San Francisco (United States), founded in 2020 by Lily Clifford. It operates as a Developer of text-to-speech platform providing customizable, realistic, and fast voice generation. Rime has raised $8.59M in funding from Unusual Ventures.",
+    "url": "https://tracxn.com/d/companies/rime/__qK5utQN4vOGPpgPbQYXPoBWHE1tpYdt7e8PwSaXh0oc",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "is the crest used by the Prime Minister",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "Emblem occasionally used by the Prime Minister",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "Second emblem occasionally used by the Prime Minister",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": ", which served as the prime minister's official car from 2008 to 2019, became a spare/alternative vehicle used by the Prime Minister.",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "also in 2019. The aircraft is also used by the",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "on behalf of the Japan Professional Sports Association and the Monodzukuri Nippon award on behalf of the Japanese Manufacturing Association.",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study Archives - Rimes",
+    "url": "https://www.rimes.com/category/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "solutions gave the firm a single governed foundation for its investment data, deployed for both operational data management and data warehouse use. Rimes took on the infrastructure, application and data delivery layers, while the firm retained control of data policies, governance and change approvals.",
+    "url": "https://www.rimes.com/category/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "R.I.M.E. is a management consultancy specialising in improving manufacturing operations since 1999.",
+    "url": "https://www.operationsassessment.com/case-studies/rime",
+    "pass": 3
+   },
+   {
+    "quote": "turn around the performance of the manufacturing operation.",
+    "url": "https://www.operationsassessment.com/case-studies/rime",
+    "pass": 3
+   },
+   {
+    "quote": "processes required for a sustainable manufacturing operation do not exist or are failing to perform",
+    "url": "https://www.operationsassessment.com/case-studies/rime",
+    "pass": 3
+   },
+   {
+    "quote": "“We asked R.I.M.E. to conduct an onsite assessment of our manufacturing operation and",
+    "url": "https://www.operationsassessment.com/case-studies/rime",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Incorporated administrative agencies",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "This article is part of",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": ", who intermarried with the",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "(until 2003 a special higher class of the Order of the Rising Sun), depending on tenure and eminence; however, honours may be withheld due to misconduct or refusal on the part of the prime minister (for example,",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "Anthropic’s IPO and your benchmarks: what changes, when, and how to prepare",
+    "url": "https://www.rimes.com/category/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "ESG and Responsible Investment metrics arrived from a third-party process with no visibility into how they were calculated",
+    "url": "https://www.rimes.com/category/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "They utilise OAG assessments as part of their improvement process. They were called in to evaluate",
+    "url": "https://www.operationsassessment.com/case-studies/rime",
+    "pass": 3
+   },
+   {
+    "quote": "As part of the assessment process, R.I.M.E. interviewed key people from several functions to gather",
+    "url": "https://www.operationsassessment.com/case-studies/rime",
+    "pass": 3
+   },
+   {
+    "quote": "The HSE process was in the Red Zone. This indicates that neither employees nor managers feel",
+    "url": "https://www.operationsassessment.com/case-studies/rime",
+    "pass": 3
+   },
+   {
+    "quote": "adverse effect on productivity, demotivated employees, caused absence and overtime, and reduced the",
+    "url": "https://www.operationsassessment.com/case-studies/rime",
+    "pass": 3
+   },
+   {
+    "quote": "quality of employees attracted to the business.",
+    "url": "https://www.operationsassessment.com/case-studies/rime",
+    "pass": 3
+   },
+   {
+    "quote": "Developer of a centralized & automated monitoring system designed to streamline in-store operations, and enhance customer experience. The company offers camera integration, chat assistance, task verification, automated task generation, reports, and real-time tracking, enabling businesses to reduce operational costs and adapt to evolving market demands while driving revenue growth.",
+    "url": "https://pitchbook.com/profiles/company/742321-45",
+    "pass": 3
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/742321-45",
+    "pass": 3
+   },
+   {
+    "quote": "RIME has 22 total employees.",
+    "url": "https://pitchbook.com/profiles/company/742321-45",
+    "pass": 3
+   },
+   {
+    "quote": "What is RIME’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/742321-45",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for RIME is",
+    "url": "https://pitchbook.com/profiles/company/742321-45",
+    "pass": 3
+   },
+   {
+    "quote": "Rime Funding, Revenue & Investors — $29.5M Raised (2026) | ToolJunction",
+    "url": "https://www.tooljunction.io/ai-tools/rime/company",
+    "pass": 3
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/528897-34",
+    "pass": 3
+   },
+   {
+    "quote": "Rime Labs has 41 total employees.",
+    "url": "https://pitchbook.com/profiles/company/528897-34",
+    "pass": 3
+   },
+   {
+    "quote": "What is Rime Labs’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/528897-34",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Rime Labs is",
+    "url": "https://pitchbook.com/profiles/company/528897-34",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/742321-45",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/528897-34",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "A Quick Tip for Photographing Rime Ice — Capturing White ... This is rime ice, formed when fog droplets freeze onto the branches. Unlike snow, this soft, white, fur-like ice coats the branches, looking breathtakingly beautiful when set against a clear blue sky. Today's quick tip is all about capturing the whiteness of rime ice so that it stands out brilliantly against a blue sky. #冬 #自然写真",
+    "url": "https://note.com/g1rakuno/n/ne8b8ee7ca9e8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "木更津高専専攻科 合格体験記｜Rime Jun 17, 2024 · はじめまして！ Rimeです。 noteを始めたばかりなので優しい目で見てください (アドバイスなど頂けると飛んで喜びます)。 私は、令和7年度の木更津工業高等専門学校専攻科の環境建設工学専攻に推薦入試で合格しました。",
+    "url": "https://note.com/rime04/n/nd5387339260d",
+    "pass": 3
+   },
+   {
+    "quote": "Home Phonics 2 | Let's Rhyme!｜ロイド英会話 Word Family Read words by connecting them to rimes. A rime means that words rhyme and share the same ending sound. For example: -at Examples: hat, rat, fat, etc. The method is simple.",
+    "url": "https://note.com/lloyd_eikaiwa/n/n551a39e2a756?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "A Quick Tip for Photographing Rime Ice — Capturing White Branches Strikingly Against a Blue Sky｜自然写真家",
+    "url": "https://note.com/g1rakuno/n/ne8b8ee7ca9e8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "A Quick Tip for Photographing Rime Ice — Capturing White Branches Strikingly Against a Blue Sky",
+    "url": "https://note.com/g1rakuno/n/ne8b8ee7ca9e8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "On winter mornings, there are days when the trees in the mountains and highlands turn completely white. This is rime ice, formed when fog droplets freeze onto the branches. Unlike snow, this soft, white, fur-like ice coats the branches, looking breathtakingly beautiful when set against a clear blue sky. Today's quick tip is all about capturing the whiteness of rime ice so that it stands out brilli",
+    "url": "https://note.com/g1rakuno/n/ne8b8ee7ca9e8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "自然写真家始めませんか。撮影のワンポイントアドバイスを行います。",
+    "url": "https://note.com/g1rakuno/n/ne8b8ee7ca9e8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "About this membership",
+    "url": "https://note.com/g1rakuno/n/ne8b8ee7ca9e8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "a chance to win a full refund",
+    "url": "https://note.com/g1rakuno/n/ne8b8ee7ca9e8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "ネイチャー向きのフォトグラファープランです。",
+    "url": "https://note.com/g1rakuno/n/ne8b8ee7ca9e8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "ネイチャー向けのフォトグラファーマガジンです。野外撮影のワンポイントアドバイス。さあレッスンを始めましょう。",
+    "url": "https://note.com/g1rakuno/n/ne8b8ee7ca9e8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "はじめまして！ Rimeです。noteを始めたばかりなので優しい目で見てください(アドバイスなど頂けると飛んで喜びます)。",
+    "url": "https://note.com/rime04/n/nd5387339260d",
+    "pass": 3
+   },
+   {
+    "quote": "私は、令和7年度の木更津工業高等専門学校専攻科の環境建設工学専攻に推薦入試で合格しました。",
+    "url": "https://note.com/rime04/n/nd5387339260d",
+    "pass": 3
+   },
+   {
+    "quote": "受験背景や面接で聞かれたこと, 私の代から推薦入試に英語(TOEIC)の点数が加味されるようになったので、それら話をしたいと思います。",
+    "url": "https://note.com/rime04/n/nd5387339260d",
+    "pass": 3
+   },
+   {
+    "quote": "本題に行く前に、13年分の数学の解答例と解説をこちらで扱っています。良ければ覗いて行ってください。",
+    "url": "https://note.com/rime04/n/nd5387339260d",
+    "pass": 3
+   },
+   {
+    "quote": "私は、高専に入学してから4年生の最初の方まで「とりあえず大学に編入しよう」というモチベで勉強をコツコツしてきました。",
+    "url": "https://note.com/rime04/n/nd5387339260d",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、大学を志望する理由は次のような不純なものばかりでした。（笑）",
+    "url": "https://note.com/rime04/n/nd5387339260d",
+    "pass": 3
+   },
+   {
+    "quote": "こんな理由で、大学編入を考えていたわけなので当然のように、行きたい大学も特になければ、やりたいことも特にありませんでした。。。",
+    "url": "https://note.com/rime04/n/nd5387339260d",
+    "pass": 3
+   },
+   {
+    "quote": "私がやりたい事を見つけられたのは、4年生のときのインターンシップでした。私は、大学と企業にそれぞれ1つずつ行きました（具体的な情報は控えさせていただきます）。",
+    "url": "https://note.com/rime04/n/nd5387339260d",
+    "pass": 3
+   },
+   {
+    "quote": "Home Phonics 2 | Let's Rhyme!｜ロイド英会話",
+    "url": "https://note.com/lloyd_eikaiwa/n/n551a39e2a756?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Home Phonics 2 | Let's Rhyme!",
+    "url": "https://note.com/lloyd_eikaiwa/n/n551a39e2a756?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Once you've learned the basic sounds of the alphabet and can read CVC words a little, the next step is to read letters that follow the same pattern. If you haven't mastered the alphabet sounds yet, take a look at the section below!",
+    "url": "https://note.com/lloyd_eikaiwa/n/n551a39e2a756?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Connect with rimes to read words.",
+    "url": "https://note.com/lloyd_eikaiwa/n/n551a39e2a756?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "A \"rime\" means that the ends of rhyming words have the same sound.",
+    "url": "https://note.com/lloyd_eikaiwa/n/n551a39e2a756?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Examples: hat, rat, fat, etc.",
+    "url": "https://note.com/lloyd_eikaiwa/n/n551a39e2a756?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The method is simple.",
+    "url": "https://note.com/lloyd_eikaiwa/n/n551a39e2a756?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "First, teach the \"at\" sound. Connect \"a\" and \"t\" to make \"at\".",
+    "url": "https://note.com/lloyd_eikaiwa/n/n551a39e2a756?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Rime (@rimelabs) / X At Rime, we believe that voice AI should sound like real people and that realism converts! If you're a frontend engineer, product engineer, or designer who cares about building AI that you'd actually be happy talking to, we want to talk!",
+    "url": "https://x.com/rimelabs",
+    "pass": 3
+   },
+   {
+    "quote": "Rime on X: \"Today we announced our $24M Series A, led by ... Jul 15, 2026 · Congrats to the @rime_labs team. “Better conversations start with better models” is exactly it. Voice AI is moving past just sounding natural. The next layer is understanding what the voice carries: emotion, intent, hesitation, urgency, confidence, and how something was said. Exciting time to build in voice.",
+    "url": "https://x.com/rimelabs/status/2077395939195490392",
+    "pass": 3
+   },
+   {
+    "quote": "RIME (@RIME_NYC) / Posts / X Mar 14, 2009 · @RIME_NYC is hosting a model casting call for shoes and apparel. If you or someone you know is interested, please send headshots to info@rimenyc.com for waiver application!",
+    "url": "https://x.com/RIME_NYC",
+    "pass": 3
+   },
+   {
+    "quote": "Rime, Director of Embellishment Office (@GreatBroRime) / X Hater: You suck Rime: Ok Hater: Your stupid Rime: Ok Hater: Your broke and gay and your office is mid Rime: You're mom Hater: 💀 *W RIME* Edit: Omg thanks for likes",
+    "url": "https://x.com/GreatBroRime",
+    "pass": 3
+   },
+   {
+    "quote": "Rime (@Rimenull) / Posts / X Jun 27, 2026 · Rime (@Rimenull) - Posts - ciallo㌥ (ง ˙˘˙ )ว こちらは小兵（波浪線）です。 みつどもえ工房の二次創作を投稿する専用アカウントです。 | X (formerly Twitter)",
+    "url": "https://x.com/Rimenull",
+    "pass": 3
+   },
+   {
+    "quote": "ライム ° (@rime_syure) / X 私事ですが本日お誕生日を迎えました🎂 ️ なかなか多忙で投稿できていませんがフォローし続けて下さっている皆様、本当にありがとうございます。 これからも沢山のクリエイティブ活動を通して成長していきたいです！ どうぞよろしくお願いします！",
+    "url": "https://x.com/rime_syure",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Rime - LinkedIn At Rime, we're on a mission to make voice AI feel more human. We bring deep linguistic and machine learning expertise to the problem of bridging the gap between humans and machines.",
+    "url": "https://www.linkedin.com/company/rime-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Rime Group - LinkedIn About us Rime is a dynamic and innovative company that specializes in providing cutting-edge refrigeration solutions for commercial and industrial applications.",
+    "url": "https://www.linkedin.com/company/rimegroupmea",
+    "pass": 3
+   },
+   {
+    "quote": "Rime Information Bureau Limited | LinkedIn Rime Information Bureau Limited is a trusted provider of business intelligence and credit risk solutions across the Mediterranean, Middle East, and North Africa.",
+    "url": "https://in.linkedin.com/company/rime-information-bureau",
+    "pass": 3
+   },
+   {
+    "quote": "Rime - LinkedIn At RIME, we honor that legacy by treating every drop with the scientific precision and care it deserves. We believe water shouldn’t just quench your thirst; it should restore your body.",
+    "url": "https://pk.linkedin.com/company/rime-pk",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "RIME \"Royal Institute of Management & Engineering\" | Harare Oct 29, 2026 · Like bamboo building its roots, your learning, discipline and preparation may not produce immediate results- but they are building the foundation for what comes next. 𝗞𝗲𝗲𝗽 𝗴𝗼𝗶𝗻𝗴. 𝗞𝗲𝗲𝗽 𝗽𝗿𝗲𝗽𝗮𝗿𝗶𝗻𝗴. 𝗬𝗼𝘂𝗿 𝗼𝗽𝗽𝗼𝗿𝘁𝘂𝗻𝗶𝘁𝘆 𝘄𝗶𝗹𝗹 𝗺𝗲𝗲𝘁 𝘆𝗼𝘂𝗿 𝗽𝗿𝗲𝗽𝗮𝗿𝗮𝘁𝗶𝗼𝗻. 💡 At RIME, we believe progress is built one chapter, one skill and one determined ste",
+    "url": "https://www.facebook.com/rimezw/",
+    "pass": 3
+   },
+   {
+    "quote": "Royal Institute of Management & Engineering-ZAMBIA | LusakaRime Roofing & Exteriors - FacebookFacebookRime Buddhist Center & Institute of Tibetan Studies - FacebookRIME | New York NY - FacebookRiME - Facebook Jan 9, 2024 · No matter who you are or where you've been, remember that greatness is within reach. Enroll with RIME and unleash your potential! 💫 #RIME #UnleashYourPotential Royal Institute o",
+    "url": "https://www.facebook.com/rimezambia/",
+    "pass": 3
+   },
+   {
+    "quote": "Rime Roofing & Exteriors - Facebook With Rime, you'll never be left in the dark. We guarantee full transparency on your entire roofing project, and we're always ready to answer your questions and give you the peace of mind you deserve.",
+    "url": "https://www.facebook.com/61567533271985/",
+    "pass": 3
+   },
+   {
+    "quote": "FacebookRime Buddhist Center & Institute of Tibetan Studies - FacebookRIME | New York NY - FacebookRiME - Facebook When this happens, it's usually because the owner only shared it with a small group of people, changed who can see it or it's been deleted. 6 days ago · New Beginnings Welcome to the Rime Buddhist Center’s Dharma Talk Series! In this talk, Nicole Esquibel reflects on the significance ",
+    "url": "https://www.facebook.com/onlineRIME/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://rime.it",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://github.com/gkovacs/rime-japanese",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://github.com/DreamAfar/Rime-Japanese",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wenku.csdn.net/doc/34mg6aaapx",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://kuku.baidu.com/app#/?md5=d5d2d58b123da9b2acb18847ed4b23b2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rime.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nokia.com/ja_jp/about-us/data/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/ncc92bffa3f69",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Rim_(singer)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://github.com/gkovacs/rime-japanese",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rime.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rimes.com/category/case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.operationsassessment.com/case-studies/rime",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/rime",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.rime.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.whitelabelcomm.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/rime",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/742321-45",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.tooljunction.io/ai-tools/rime/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/528897-34",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/g1rakuno/n/ne8b8ee7ca9e8?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/rime04/n/nd5387339260d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/lloyd_eikaiwa/n/n551a39e2a756?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/rimelabs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/rimelabs/status/2077395939195490392",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/RIME_NYC",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/GreatBroRime",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/rime-ai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/rimegroupmea",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/rime-information-bureau",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pk.linkedin.com/company/rime-pk",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/rimezw/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/rimezambia/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/61567533271985/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/onlineRIME/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Rimenull",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/rime_syure",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "RIME 日本 導入",
+   "results": [
+    "https://github.com/gkovacs/rime-japanese",
+    "https://github.com/DreamAfar/Rime-Japanese",
+    "https://wenku.csdn.net/doc/34mg6aaapx",
+    "https://kuku.baidu.com/landing/tscp_doc/d5d2d58b123da9b2acb18847ed4b23b2",
+    "https://blog.einverne.info/post/2022/10/japanese-input-method-macos-rime.html",
+    "https://reporank.net/ja/repo/swiftol-rime-config.html",
+    "https://prtimes.jp/main/html/rd/p/000000042.000147507.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "RIME 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.rime.jp/",
+    "https://www.nokia.com/ja_jp/about-us/data/",
+    "https://note.com/yamamoto_ec/n/ncc92bffa3f69",
+    "https://note.com/yamamoto_ec/n/nd3b3890ee728",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://mono.ipros.com/company/detail/247150/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "RIME Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Prime_Minister_of_Japan",
+    "https://en.wikipedia.org/wiki/Rim_(singer)",
+    "https://github.com/gkovacs/rime-japanese",
+    "https://www.rime.jp/",
+    "https://github.com/DreamAfar/Rime-Japanese",
+    "https://time.is/Japan",
+    "https://www.rhymezone.com/r/rhyme.cgi?Word=japan&typeofrhyme=perfect"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "RIME manufacturing customer case study",
+   "results": [
+    "https://www.rimes.com/category/case-study/",
+    "https://www.operationsassessment.com/case-studies/rime",
+    "https://www.casestudies.com/customer/rime",
+    "https://www.rime.com/",
+    "https://www.casestudies.com/company/weights-biases/case-study/rime-powers-100-million-phone-calls-with-weights-biases",
+    "https://rimegroup.com/company/",
+    "https://rimegroup.com/company/factory-manufacturing/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "RIME white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://www.whitelabelcomm.com/",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://www.seoreseller.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "RIME founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/rime",
+    "https://pitchbook.com/profiles/company/742321-45",
+    "https://www.tooljunction.io/ai-tools/rime/company",
+    "https://pitchbook.com/profiles/company/528897-34",
+    "https://tracxn.com/d/companies/rime/__qK5utQN4vOGPpgPbQYXPoBWHE1tpYdt7e8PwSaXh0oc",
+    "https://ai.lounge.ai/companies/rime",
+    "https://www.cbinsights.com/company/rime/financials"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com RIME",
+   "results": [
+    "https://note.com/g1rakuno/n/ne8b8ee7ca9e8?hl=en",
+    "https://note.com/rime04/n/nd5387339260d",
+    "https://note.com/koves",
+    "https://note.com/lloyd_eikaiwa/n/n551a39e2a756?hl=en",
+    "https://note.com/fdgs_jpcawakate/n/n232783d80bbc",
+    "https://note.com/momo_note715/n/n31861c94e67c?hl=en",
+    "https://note.com/me9rime9ru/n/n644c11706574"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com RIME",
+   "results": [
+    "https://x.com/rimelabs",
+    "https://x.com/rimelabs/status/2077395939195490392",
+    "https://x.com/RIME_NYC",
+    "https://x.com/GreatBroRime",
+    "https://x.com/rime1x",
+    "https://x.com/rimeval_",
+    "https://x.com/rime_cloud/status/2108926603136999506"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com RIME",
+   "results": [
+    "https://www.linkedin.com/company/rime-ai",
+    "https://www.linkedin.com/company/rimegroupmea",
+    "https://in.linkedin.com/company/rime-information-bureau",
+    "https://pk.linkedin.com/company/rime-pk",
+    "https://br.linkedin.com/company/rime-tecnologia",
+    "https://in.linkedin.com/in/rime-research-and-innovation-in-materials-engineering-8ab5ab235",
+    "https://zw.linkedin.com/company/rimeinstitute"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com RIME",
+   "results": [
+    "https://www.facebook.com/rimezw/",
+    "https://www.facebook.com/rimezambia/",
+    "https://www.facebook.com/61567533271985/",
+    "https://www.facebook.com/onlineRIME/",
+    "https://www.facebook.com/rimecenter/",
+    "https://www.facebook.com/rimebkyln/",
+    "https://www.facebook.com/rimegame/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "RIME note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://shachojp.com/p/note/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/sadaaki",
+    "https://business.nikkei.com/atcl/gen/19/00298/063000015/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "RIME X 投稿",
+   "results": [
+    "https://x.com/Rimenull",
+    "https://iiasa.ac.at/models-tools-data/rime-rime-x",
+    "https://www.instagram.com/rime_.x/",
+    "https://x.com/rime_syure",
+    "https://www.instagram.com/rime_x_/",
+    "https://fantia.jp/fanclubs/75198/posts",
+    "https://kamitsubaki.jp/artist/rim/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部41頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部41頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部41頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部41頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部41頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部41頁・検索12回）"
+ }
+}

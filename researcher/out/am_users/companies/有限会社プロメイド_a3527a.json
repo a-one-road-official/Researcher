@@ -1,0 +1,624 @@
+{
+ "name": "有限会社プロメイド",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T17:42:44.059912+00:00",
+ "official_url": "http://promade-big.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒570-0044\n大阪府守口市南寺方南通1丁目5番20号\nTEL. 06-6998-4901\nFAX. 06-6992-0850",
+    "url": "https://promade-big.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "中島　淳",
+    "url": "https://promade-big.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "4名",
+    "url": "https://promade-big.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "マシニングセンタ、フライス盤、ワイヤカット、研磨機などの複合加工\n試作品加工、精密部品加工、小中量製品量産加工等 各種プレス金型の設計、製作及びメンテナンス\n金属順送プレス型、極薄フィルムパンチング型、印刷機向けパンチング型、\n食品昆布形状打抜き型システム等 各種治工具の設計、製作及びメンテナンス\n省力化製造治具、合否判定検査治具、生産用自動機等 新商品の開発計画、企画、立案の受託\nデザイン、機能設計、及びプロトタイプ製作",
+    "url": "https://promade-big.co.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "3Dモデルのみで、図面がない製品でも加工が可能です",
+    "url": "https://promade-big.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の角にRが必要かどうかで、加工時間が2〜3時間変わる場合もあります",
+    "url": "https://promade-big.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "有限会社プロメイドは様々な分野において、お客様にとって小回りが良く、便利に、そして最新の技術を生かしたサービス及び製品を提供しております",
+    "url": "https://promade-big.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品加工、精密部品加工、小中量製品量産加工等",
+    "url": "https://promade-big.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "ビデオ等、家電の普及に伴い電化製品の内装品等の薄物樹脂の打抜きや曲げ等のプレス金型に参入",
+    "url": "https://promade-big.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dモデルのみで、図面がない製品でも加工が可能です",
+    "url": "https://promade-big.co.jp/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の角にRが必要かどうかで、加工時間が2〜3時間変わる場合もあります",
+    "url": "https://promade-big.co.jp/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・研究開発（建築・土木・プラント・設備）",
+    "url": "https://ja.nc-net.or.jp/company/98671/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "また、すべての単品試作の工程を1社で行うことにより、大幅なコストダウンにもつながります",
+    "url": "https://promade-big.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "創業以来、基業である各種のプレス金型設計製造をはじめ、マシニングセンタによる金属部品の切削加工、ワイヤ放電加工機による放電加工、研磨機等の設備を利用した金属試作部品加工、金属精密部品加工、長年培った設計技術を生かした生産、検査などの治具の設計製作、自動化設備設計製作などものづくりに関するあらゆる事を業務としております",
+    "url": "https://promade-big.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品加工、精密部品加工、小中量製品量産加工等",
+    "url": "https://promade-big.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミやステンレスの試作、削り出し部品の受注が増加",
+    "url": "https://promade-big.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "また、すべての単品試作の工程を1社で行うことにより、大幅なコストダウンにもつながります",
+    "url": "https://promade-big.co.jp/processing/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "有限会社プロメイド 有限会社プロメイド | 精密部品加工、精密金型、治工具のプロメイド",
+    "url": "https://promade-big.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "プロメイドは精密部品、精密金型を作成するために必要な、マシニングセンター、放電加工機、プレス機器、研削機器を取り揃えています",
+    "url": "https://promade-big.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "S50Cの治具加工",
+    "url": "https://promade-big.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "板金部品の歪み矯正、および検査治具",
+    "url": "https://promade-big.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "歪みのある板金部品を矯正し、そのまま検査可能な治具、",
+    "url": "https://promade-big.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "250×500のバイスで掴める貼り付け治具を製作しました",
+    "url": "https://promade-big.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "創業以来、基業である各種のプレス金型設計製造をはじめ、マシニングセンタによる金属部品の切削加工、ワイヤ放電加工機による放電加工、研磨機等の設備を利用した金属試作部品加工、金属精密部品加工、長年培った設計技術を生かした生産、検査などの治具の設計製作、自動化設備設計製作などものづくりに関するあらゆる事を業務としております",
+    "url": "https://promade-big.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "各種プレス金型の設計、製作及びメンテナンス",
+    "url": "https://promade-big.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "省力化製造治具、合否判定検査治具、生産用自動機等",
+    "url": "https://promade-big.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "電機、デバイス、半導体、カーエレクトロニクス、バイオテクノロジー",
+    "url": "https://promade-big.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "医療、食品、印刷、オーディオ、美術工芸、民芸品、玩具",
+    "url": "https://promade-big.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "中島勉が守口市寺方東通に主に建築金物等のプレス金型を製作する",
+    "url": "https://promade-big.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "ビデオ等、家電の普及に伴い電化製品の内装品等の薄物樹脂の打抜きや曲げ等のプレス金型に参入",
+    "url": "https://promade-big.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "スピーカー等のプレス成形金型等、音響関連分野に参入",
+    "url": "https://promade-big.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "この頃より、プレス金型だけでは無く、設備を生かした様々な分野の加工を開始する",
+    "url": "https://promade-big.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "デバイス業界向けの研究、製造治具部品の受注が増加",
+    "url": "https://promade-big.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "社内で設計から製造までを行なう検査、生産治具の受注が増加",
+    "url": "https://promade-big.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "プロメイドは精密部品、精密金型を作成するために必要な、マシニングセンター、放電加工機、プレス機器、研削機器を取り揃えています",
+    "url": "https://promade-big.co.jp/processing/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "3Dプリンター",
+    "url": "https://promade-big.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "2D CAD CAM導入",
+    "url": "https://promade-big.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "3D CAD CAM導入、以降、3D設計、3D加工が可能になる",
+    "url": "https://promade-big.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "モック、部品などの製作のため、3Dプリンター導入",
+    "url": "https://promade-big.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンター 熱融解方式",
+    "url": "https://promade-big.co.jp/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "CAM CORE 2.5D",
+    "url": "https://promade-big.co.jp/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "CAM CORE EX 2.5D",
+    "url": "https://promade-big.co.jp/facility/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "図面をFAX・メールで送っていただければすぐに御見積します！",
+    "url": "https://promade-big.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "図面をFAX・メールで送っていただければすぐに御見積します！",
+    "url": "https://promade-big.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "図面をFAX・メールで送っていただければすぐに御見積します！",
+    "url": "https://promade-big.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "図面をFAX・メールで送っていただければすぐに御見積します！",
+    "url": "https://promade-big.co.jp/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "図面をFAX・メールで送っていただければすぐに御見積します！",
+    "url": "https://promade-big.co.jp/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "図面をFAX・メールで送っていただければすぐに御見積します！",
+    "url": "https://promade-big.co.jp/%E6%9C%AA%E5%88%86%E9%A1%9E/%E9%9D%9E%E9%89%84%E9%87%91%E5%B1%9E%E3%81%A8%E9%87%91%E5%B1%9E%E3%81%AE%E9%83%A8%E5%93%81%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ - 有限会社 プロメイド 大阪府 守口市",
+    "url": "https://ja.nc-net.or.jp/company/98671/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社からの連絡に必要な電子メールアドレスを用意してそのアドレスを当社に対して登録すること",
+    "url": "https://ja.nc-net.or.jp/company/98671/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、会員に対し、会員が登録情報として提供した電子メールアドレス宛に電子メールにより随時必要な事項の通知または連絡を行うものとします",
+    "url": "https://ja.nc-net.or.jp/company/98671/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "かかる連絡は、通常電子メールが到達する期間が経過した時に会員に到達したものとします",
+    "url": "https://ja.nc-net.or.jp/company/98671/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "対応材質もアルミ、鉄、ステンレス、工具鋼等、多岐に及びます",
+    "url": "https://promade-big.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "ビデオ等、家電の普及に伴い電化製品の内装品等の薄物樹脂の打抜きや曲げ等のプレス金型に参入",
+    "url": "https://promade-big.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "対応材質はアルミA5052等、鉄S50C等、ステンレスSUS304等、ダイス鋼SKD等",
+    "url": "https://promade-big.co.jp/processing/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "有限会社プロメイド 有限会社プロメイド | 精密部品加工、精密金型、... — プロメイドは精密部品、精密金型を作成するために必要な、マシニングセンター、放電加工機、プレス機器、研削機器を取り揃えています。 そのため、仕様変更やオプション設定の際に、何社もの加工業者に個々に発注する管理コストがかかりません。 また、すべての単品試作の工程を1社で ...",
+    "url": "http://promade-big.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "加工内容 | 有限会社プロメイド — Processing 加工内容 ここが違うプロメイドの金属部品加工 あらゆる金属部品加工をワンストップで！ プロメイドは精密部品、精密金型を作成するために必要な、マシニングセンター、放電加工機、プレス機器、研削機器を取り揃えています。",
+    "url": "https://promade-big.co.jp/processing/",
+    "pass": 3
+   },
+   {
+    "quote": "プロメイドの製品・サービス一覧｜イプロスものづくり — マシニングセンタ3台、ワイヤー放電加工機1台、研磨機1台の充実した設備で、「試作1個」から「小ロット多品種」まで柔軟に加工します。 さらに3次元計測器を完備し、高精度な品質保証とともに、日本全国のお客様へ確かな製品をお届けします。",
+    "url": "https://mono.ipros.com/company/detail/2101376/category/",
+    "pass": 3
+   },
+   {
+    "quote": "プロメイドのカタログ一覧 | イプロスものづくり — マシニングセンタ3台、ワイヤー放電加工機1台、研磨機1台の充実した設備で、「試作1個」から「小ロット多品種」まで柔軟に加工します。 さらに3次元計測器を完備し、高精度な品質保証とともに、日本全国のお客様へ確かな製品をお届けします。",
+    "url": "https://mono.ipros.com/company/detail/2101376/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 - 株式会社プロメード｜賃貸住宅のリノベーション・原状回復...株式会社プロメド会社概要｜株式会社プロレド・パートナーズ事業内容 – 株式会社プロメイク会社案内 | PROMATE.株式会社｜東京と大阪を拠点としたシステム開発株式会社プロメイドの会社概要【2026年最新】| SalesNow DB — プロメードは、賃貸物件の原状回復とリノベーション・リフォームに特化したリフォーム会社です。ハウスクリーニングをはじめ、クロスの貼り替え、クッションフロアやフローリングなどの床材貼り替え、さらに電気工事・水道工事など、原状回復や賃貸物件にまつわるリノベーション ... 事業内容 事業1 事業2 サービス内容 会社概要を見る その後、不動産運用 (REIT)会社であるジャパン・リート・アドバイザーズ株式会社にて、住宅、オフィス、商業ホテル、倉庫物件などの取得・運用業務に従事した後、20",
+    "url": "https://promade.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社プロメイドの会社概要【2026年最新】| SalesNow DB — May 31, 2024 · 株式会社プロメイドの会社概要・事業内容。1979-09設立、未上場。SalesNow DBで最新の企業データを無料で確認。",
+    "url": "https://salesnow.jp/db/companies/jcbvrmsa5xa6j79t",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 有限会社プロメイド 大阪府 守口市南寺方南通 — 有限会社プロメイドは様々な分野において、お客様にとって小回りが良く、便利に、そして最新の技術を生かしたサービス及び製品を提供しております。創業以来、基業である各種のプレス金型設計製造をはじめ、MC,ワイヤカット等の設備を利用した試作品加工、精密部品加",
+    "url": "https://ja.nc-net.or.jp/company/98671/inquiry/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "《メイド喫茶ソドム》へようこそ──禁欲と癒やしのあいだで揺れる、二... Jan 25, 2026 · 《メイド喫茶ソドム》の特徴 ① 二名体制の“プロメイド” あなたが設定した ・名前 ・性格 ・口調 ・役職（正／専属／秘書／クラシカル etc） をもとに、 二人のメイドがあなた専属として登場します。 それぞれが個性を保ちながらも、 掛け合いや対照的なリアクションを見せてくれるため ...",
+    "url": "https://note.com/kurato_roppa/n/n75d10fc25cec",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "《メイド喫茶ソドム》へようこそ──禁欲と癒やしのあいだで揺れる、二名制プロメイド体験｜kurato",
+    "url": "https://note.com/kurato_roppa/n/n75d10fc25cec",
+    "pass": 3
+   },
+   {
+    "quote": "《メイド喫茶ソドム》へようこそ──禁欲と癒やしのあいだで揺れる、二名制プロメイド体験",
+    "url": "https://note.com/kurato_roppa/n/n75d10fc25cec",
+    "pass": 3
+   },
+   {
+    "quote": "にぎやかで甘々な世界を思い浮かべる人が多いかもしれません。",
+    "url": "https://note.com/kurato_roppa/n/n75d10fc25cec",
+    "pass": 3
+   },
+   {
+    "quote": "あなたのために仕える二名のメイドは常に全身全霊。",
+    "url": "https://note.com/kurato_roppa/n/n75d10fc25cec",
+    "pass": 3
+   },
+   {
+    "quote": "《演出の一部》として成立するように設計されています。",
+    "url": "https://note.com/kurato_roppa/n/n75d10fc25cec",
+    "pass": 3
+   },
+   {
+    "quote": "・役職（正／専属／秘書／クラシカル etc）",
+    "url": "https://note.com/kurato_roppa/n/n75d10fc25cec",
+    "pass": 3
+   },
+   {
+    "quote": "二人のメイドがあなた専属として登場します。",
+    "url": "https://note.com/kurato_roppa/n/n75d10fc25cec",
+    "pass": 3
+   },
+   {
+    "quote": "掛け合いや対照的なリアクションを見せてくれるため、",
+    "url": "https://note.com/kurato_roppa/n/n75d10fc25cec",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://promade-big.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://promade-big.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://promade-big.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://promade-big.co.jp/facility/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://promade-big.co.jp/processing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://promade-big.co.jp/%E6%9C%AA%E5%88%86%E9%A1%9E/%E9%9D%9E%E9%89%84%E9%87%91%E5%B1%9E%E3%81%A8%E9%87%91%E5%B1%9E%E3%81%AE%E9%83%A8%E5%93%81%E5%8A%A0%E5%B7%A5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://promade-big.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.protech-japan.jp/products/casting/mould.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://promade.co.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://salesnow.jp/db/companies/jcbvrmsa5xa6j79t",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.prored-p.com/about/overview/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/98671/inquiry/input/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blog.form-mailer.jp/useful/howto_write_inquirymail/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digi-mado.jp/articles/24f42f68-7229-4888-a415-5b5ac0370840/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kurato_roppa/n/n75d10fc25cec",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "プロメイド 取扱製品 試作 小ロット",
+   "results": [
+    "http://promade-big.co.jp/",
+    "https://promade-big.co.jp/processing/",
+    "https://www.protech-japan.jp/products/casting/mould.html",
+    "https://mono.ipros.com/company/detail/2101376/category/",
+    "https://mono.ipros.com/company/detail/2101376/catalog/",
+    "https://www.protech-japan.jp/",
+    "https://www.miyamaseiki.co.jp/lot/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "プロメイド 会社概要 事業内容",
+   "results": [
+    "https://promade.co.jp/company",
+    "https://salesnow.jp/db/companies/jcbvrmsa5xa6j79t",
+    "https://www.prored-p.com/about/overview/",
+    "https://promake.co.jp/事業内容/",
+    "https://promed.co.jp/index.html",
+    "https://www.pro-mate.co.jp/about/",
+    "https://promade.co.jp/business"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "プロメイド お問い合わせ メール",
+   "results": [
+    "https://ja.nc-net.or.jp/company/98671/inquiry/",
+    "https://blog.form-mailer.jp/useful/howto_write_inquirymail/",
+    "https://digi-mado.jp/articles/24f42f68-7229-4888-a415-5b5ac0370840/",
+    "https://www.mtg.gr.jp/feedback/",
+    "https://www.stardust.co.jp/contact/",
+    "https://promade-big.co.jp/thanks/",
+    "https://promedia.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com プロメイド",
+   "results": [
+    "https://note.com/",
+    "https://note.com/kurato_roppa/n/n75d10fc25cec",
+    "https://note.com/hiroko_malaysia/n/n865763573ba4",
+    "https://tales.note.com/",
+    "https://tales.note.com/8cardboard8",
+    "https://note.com/bloom_cyrene07/n/n2c0cbb8cffe4",
+    "https://note.com/shina_note417/n/n3ff2a872a1fb"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com プロメイド",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com プロメイド",
+   "results": [
+    "https://www.linkedin.com/company/promadehomes",
+    "https://ca.linkedin.com/company/promadeinnovation",
+    "https://gu.linkedin.com/company/procogia",
+    "https://in.linkedin.com/company/prosculpt",
+    "https://jp.linkedin.com/company/prometech-software-inc-",
+    "https://www.linkedin.com/company/cuisineproofficial",
+    "https://cn.linkedin.com/company/promadesanitaryware"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com プロメイド",
+   "results": [
+    "https://www.facebook.com/promadehomes/",
+    "https://l.facebook.com/",
+    "https://business.facebook.com/",
+    "https://www.facebook.com/promadehomesllc/",
+    "https://www.facebook.com/sublimemaidpro/",
+    "https://developers.facebook.com/devpolicy/",
+    "https://www.facebook.com/propacind/videos/plasmacutter-propac-made-inbeauce/1145322571289771/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "プロメイド note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.com/sadaaki",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://business.nikkei.com/atcl/gen/19/00298/063000015/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://x.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "プロメイド X 投稿",
+   "results": [
+    "https://x.com/enako_cos",
+    "https://x.com/hari_idlem/status/2125885294822277429",
+    "https://www.xvideos.com/?k=素人　ベトナム",
+    "https://note.com/orenomusumetachi/n/n4ad0de7a563b",
+    "https://help.x.com/ja",
+    "https://help.x.com/ja/using-x/edit-post",
+    "https://www.xvideos.com/tags/素人-投稿",
+    "https://x.com/SideM_official/status/2110249492931047728",
+    "https://note.com/orenomusumetachi/n/ne356abcef173",
+    "https://myfans.jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部8頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部8頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部8頁・検索9回）"
+ }
+}

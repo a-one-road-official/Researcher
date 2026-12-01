@@ -1,0 +1,342 @@
+{
+ "name": "AM Solutions - Rösler Oberflächentechnik GmbH",
+ "aliases": [],
+ "context": "旧営業リスト｜Post-processing｜未接触",
+ "researched_at": "2026-12-01T17:56:43.032697+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.solutions-for-am.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rosler.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.solutions-for-am.com/en/about-us/worldwide-footprint",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.am-msp.com/en/about-us/am-solutions-worldwide",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rosler.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/am-solutions-3d-post-processing-technology",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://references.siemens.com/en/reference/roesler?id=RMW35ceca6d-06ed-43ef-8f48-93194da83d7d_1701707333526",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.solutions-for-am.com/de",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.solutions-for-am.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.solutions-for-am.com/de",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rosler.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rosler.com/en/news/detail/am-solutions-advances-automated-post-processing-with-innovations-and-strategic-partnerships",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rosler.com/fileadmin/user_upload/am-pp/pdf/roesler/EN_S1_Case_Study_EN.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.solutions-for-am.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rosler.com/en/news/detail/am-solutions-advances-automated-post-processing-with-innovations-and-strategic-partnerships",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://references.siemens.com/en/reference/roesler?id=MRMW35ceca6d-06ed-43ef-8f48-93194da83d7d_1701707333526",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.ampulse.online/company/am-solutions-rsler-oberflchentechnik-gmbh",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/119689-84",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.am-msp.com/en/about-us/history",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/rosler-profile_b446a057faead0a2",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "AM Solutions - Rösler Oberflächentechnik GmbH 日本 導入",
+   "results": [
+    "https://www.solutions-for-am.com/",
+    "https://www.rosler.com/",
+    "https://www.solutions-for-am.com/en/about-us/worldwide-footprint",
+    "https://www.am-msp.com/en/about-us/am-solutions-worldwide",
+    "https://www.am-msp.com/en/about-us/history",
+    "https://www.linkedin.com/company/am-solutions-3d-post-processing-technology",
+    "https://3dprintingindustry.com/news/interview-rosler-and-am-solutions-on-3d-post-processing-technology-226868/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AM Solutions - Rösler Oberflächentechnik GmbH 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.rosler.com/",
+    "https://www.linkedin.com/company/am-solutions-3d-post-processing-technology",
+    "https://references.siemens.com/en/reference/roesler?id=RMW35ceca6d-06ed-43ef-8f48-93194da83d7d_1701707333526",
+    "https://www.solutions-for-am.com/de",
+    "https://www.solutions-for-am.com/en/your-partner/academy",
+    "https://3dprintingindustry.com/news/interview-rosler-and-am-solutions-on-3d-post-processing-technology-226868/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AM Solutions - Rösler Oberflächentechnik GmbH Japan",
+   "results": [
+    "https://www.solutions-for-am.com/",
+    "https://www.solutions-for-am.com/de",
+    "https://www.rosler.com/",
+    "https://www.rosler.com/en/news/detail/am-solutions-advances-automated-post-processing-with-innovations-and-strategic-partnerships",
+    "https://www.am-msp.com/en/about-us/am-solutions-worldwide",
+    "https://www.am-msp.com/en/about-us/history",
+    "https://www.linkedin.com/company/am-solutions-3d-post-processing-technology"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AM Solutions - Rösler Oberflächentechnik GmbH manufacturing customer case study",
+   "results": [
+    "https://www.rosler.com/fileadmin/user_upload/am-pp/pdf/roesler/EN_S1_Case_Study_EN.pdf",
+    "https://www.solutions-for-am.com/",
+    "https://www.rosler.com/en/news/detail/am-solutions-advances-automated-post-processing-with-innovations-and-strategic-partnerships",
+    "https://references.siemens.com/en/reference/roesler?id=MRMW35ceca6d-06ed-43ef-8f48-93194da83d7d_1701707333526",
+    "https://www.additive-fertigung.com/bericht/reinigung/oechsler_investiert_in_nachbearbeitungsloesung_s1_von_am_solutions_3d_post_processing_technology-2021-03-11",
+    "https://references.siemens.com/en/reference/roesler?id=RMW35ceca6d-06ed-43ef-8f48-93194da83d7d_1701707333526",
+    "https://www.metal-am.com/autosmooth-project-achieves-full-feedstock-reuse-in-coldmetalfusion/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AM Solutions - Rösler Oberflächentechnik GmbH white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://partner.vw.com/partner",
+    "https://www.teachable.com/partners",
+    "https://www.superantispyware.com/reseller-program",
+    "https://creators.riotgames.com/en-us"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AM Solutions - Rösler Oberflächentechnik GmbH founded funding employees revenue",
+   "results": [
+    "https://www.ampulse.online/company/am-solutions-rsler-oberflchentechnik-gmbh",
+    "https://pitchbook.com/profiles/company/119689-84",
+    "https://www.am-msp.com/en/about-us/history",
+    "https://rocketreach.co/rosler-profile_b446a057faead0a2",
+    "https://www.ampulse.online/company/rosler-am-solutions",
+    "https://www.thecompanycheck.com/company/b/am-solutions/s4fr2syr9q5t65tg2",
+    "https://www.rosler.com/en/about-us/milestones"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com AM Solutions - Rösler Oberflächentechnik GmbH",
+   "results": [
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/hokaisei_lab/n/nf4c7552ee41b",
+    "https://note.com/shinsuke510/n/n383a2d993990",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/taida_reizi/n/ncf7255a9db72",
+    "https://note.com/tiyu/n/nf9fff74208ab"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com AM Solutions - Rösler Oberflächentechnik GmbH",
+   "results": [
+    "https://x.com/AMSolutionsNV",
+    "https://jf.x.com/images/media-preview/2121928766679355523",
+    "https://x.com/",
+    "https://x.com/roeslpa",
+    "https://x.com/andreasroesler",
+    "https://x.com/RoslerUsa",
+    "https://help.x.com/en/using-x/download-the-x-app"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com AM Solutions - Rösler Oberflächentechnik GmbH",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com AM Solutions - Rösler Oberflächentechnik GmbH",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "AM Solutions - Rösler Oberflächentechnik GmbH note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "AM Solutions - Rösler Oberflächentechnik GmbH X 投稿",
+   "results": [
+    "https://www.solutions-for-am.com/de",
+    "https://www.solutions-for-am.com/en",
+    "https://www.rosler.com/de/news/detail/am-solutions-treibt-das-automatisierte-post-processing-mit-innovationen-und-partnerschaften-voran",
+    "https://www.rosler.com/de/news/detail/roesler-marke-am-solutions-3d-post-processing-technology-mit-neuem-technologiezentrum",
+    "https://www.am-msp.com/en/about-us/am-solutions-worldwide",
+    "https://www.linkedin.com/company/am-solutions-3d-post-processing-technology",
+    "https://www.additive-fertigung.com/bericht/reinigung/am-solutions-treibt-das-automatisierte-postprocessing-mit-innovationen-und-partnerschaften-voran_2025-03-11",
+    "https://www.solutions-for-am.com/",
+    "https://www.rosler.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 9
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）"
+ }
+}

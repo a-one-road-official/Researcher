@@ -1,4 +1,4 @@
-# 一都三県 表彰・認定リスト起点の芋づる式リスト（資本金1億円以上・自動車除く）— 事業内容・資本金・設立・株主・取引先（事実のみ・75社）
+# 一都三県 表彰・認定リスト起点の芋づる式リスト（資本金1億円以上・自動車除く）— 事業内容・資本金・設立・株主・取引先（事実のみ・79社）
 
 ## Ashirase
 - 公式URL：https://www.ashirase.com/（given）
@@ -253,6 +253,74 @@ SF内神田ビル６階（https://prtimes.jp/main/html/rd/p/000000001.000080967.
 - 売上高：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索11回）
 - 主要取引先：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索11回）
 - 表彰・認定の記録：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索11回）
+
+## DPGホールディングス
+- 公式URL：https://www.nippake.com/（given）
+- 資本金：100百万円（https://www.nippake.com/company/outline/・1回目）
+- 創業年度：設立：1963(昭和38)年10月（https://www.nippake.com/company/outline/・1回目）
+- 従業員数：137名（2024(令和6)年1月現在）（https://www.nippake.com/company/outline/・1回目）
+- 所在地：〒340-0121
+埼玉県幸手市上吉羽2100-30 TEL. 0480-48-0680 FAX. 0480-48-0626（https://www.nippake.com/company/outline/・1回目）
+- 代表者：代表取締役会長　田口　薫 代表取締役社長　湯本　雄一（https://www.nippake.com/company/outline/・1回目）
+- 売上の柱（何で稼ぐか）：
+  - 「高度な製造技術により、」（https://www.nippake.com/・1回目）
+  - 「日本パッケージング株式会社は、プラスチックフィルム等の印刷・ラミネート等の加工販売する会社です」（https://www.nippake.com/about/・1回目）
+  - 「特殊グラビア印刷、ラミネートの一貫生産体制と高度な製造技術により、多様化する流通業界の包装材料へのニーズに対応しています」（https://www.nippake.com/about/・1回目）
+  - 「経営理念、会社概要、沿革を紹介しております」（https://www.nippake.com/company/・1回目）
+  - 「日本パッケージング株式会社は、社会の一員として環境の保全が経営の基盤であることを認識し、このことを事業活動のすべてに徹底し、「地球環境を考慮した方法及び材料を用いた、製造・管理できる仕組み作り」の原則のもとに地球環境等に調和した技術・製品を提供し、もって社会の発展に貢献する」（https://www.nippake.com/company/concept/・1回目）
+  - 「(2)製造プロセス等の改善を通じて産業廃棄物排出量の削減を図るとともに、適正な管理と再資源化を推進します」（https://www.nippake.com/company/concept/・1回目）
+  - 「■セロファン、OPP、PET、ナイロン、各種プラスチックフィルム、クラフト紙、上質紙、アート紙、不織布のグラビア印刷および包装の企画・製造・販売」（https://mono.ipros.com/company/detail/2057901/・3回目）
+  - 「製造業向け情報検索サイト イプロスものづくり」（https://mono.ipros.com/company/detail/2057901/・3回目）
+  - 「製造業特化の用途別課題解決 | イプロスものづくり業界別専門サイト」（https://mono.ipros.com/company/detail/2057901/・3回目）
+  - 「売上高100億円実現の目標と課題」（https://growth-100-oku.smrj.go.jp/companies/pdf/00815-00.pdf・3回目）
+  - 「売上高100億円実現に向けた具体的措置」（https://growth-100-oku.smrj.go.jp/companies/pdf/00815-00.pdf・3回目）
+  - 「※本宣言は企業自身がその責任において売上高１００億円を目指して、自社の取組を進める旨を宣言するものです」（https://growth-100-oku.smrj.go.jp/companies/pdf/00815-00.pdf・3回目）
+- 客は誰か：
+  - 「BtoB向け | 目的・用途起点で課題解決を支援 | イプロス業界別専門サイト」（https://mono.ipros.com/company/detail/2057901/・3回目）
+- 客の産業（導入事例・取引先）：
+  - 「軟包装衛生協議会認定工場 資格取得 62号」（https://www.nippake.com/company/history/・1回目）
+  - 「軟包装衛生協議会認定工場 資格取得 24号」（https://www.nippake.com/company/history/・1回目）
+  - 「軟包装衛生協議会正会員 認定工場登録 第62号」（https://www.nippake.com/company/outline/・1回目）
+  - 「グリーンプリンティング認定工場 認定番号 H30045」（https://www.nippake.com/company/outline/・1回目）
+  - 「当社は、軟包装材料用プラスチックフィルムの印刷・ラミネートの加工メーカーです」（https://www.nippake.com/about/・1回目）
+  - 「グループ経営理念（SCCSに貢献する）のもと、顧客ニーズを最優先に」（https://www.nippake.com/company/concept/・1回目）
+  - 「(1)地球温暖化防止の為に電気、ガス、燃料等の省エネルギー活動に取り組み二酸化炭素（ＣＯ２）の排出削減に努めます」（https://www.nippake.com/company/concept/・1回目）
+  - 「埼玉工場紙用7色機新設（16号機）」（https://www.daipake.co.jp/corporate/history/・3回目）
+  - 「埼玉工場2軸スリッター新設（3号機）」（https://www.daipake.co.jp/corporate/history/・3回目）
+  - 「本社工場フィルム用10色機新設（15号機）」（https://www.daipake.co.jp/corporate/history/・3回目）
+  - 「本社工場フィルム用10色機新設（14号機）」（https://www.daipake.co.jp/corporate/history/・3回目）
+  - 「グリーンプリンティング工場に認定（本社工場・埼玉工場）」（https://www.daipake.co.jp/corporate/history/・3回目）
+- 資本金・株主：
+  - 「資本金を9,400万円に増資」（https://www.daipake.co.jp/corporate/history/・3回目）
+  - 「資本金1,800万円に増資」（https://www.daipake.co.jp/corporate/history/・3回目）
+  - 「当社の連結子会社である丸善株式会社において、平成22年12月20日にサービス向上及び業務効率化を図ることを目的とし、学術情報ソリューション事業部における書籍販売・物流システムの新システムへの切り替えをしましたところ、新システムへのデータ移行の過程で不具合が生じ、販売・仕入サイクルの業務プロセスにおいて複数の障害が起きる事態となりました」（https://www.lexicom.jp/wp/knowledge/2011%E5%B9%B44%E6%9C%88%E5%BA%A6-%E5%A0%B1%E5%91%8A%E6%9B%B8/・3回目）
+  - 「当社は、当社の連結子会社である株式会社SPARKSの会計処理に関する修正の可能性が疑われたため、平成23年３月11日に外部の有識者から構成される第三者調査委員会を設置し、調査を委嘱した結果、第12期（平成21年12月期）期末決算、第13期（平成22年12月期）各四半期決算において、不適切な会計処理を起因として、決算訂正を行いました」（https://www.lexicom.jp/wp/knowledge/2011%E5%B9%B44%E6%9C%88%E5%BA%A6-%E5%A0%B1%E5%91%8A%E6%9B%B8/・3回目）
+  - 「不適切な会計処理の概要は、当社の連結子会社である株式会社SPARKSが平成20年９月24日付、株式会社SPARKSと株式会社トラストゲートの事業譲渡契約に係る営業権（のれん）の計上及び平成21年９月23日付、株式会社SPARKSの株主総会決議による増資に係る資本金及び資本準備金の計上に不適切な会計処理が行われていたものであります」（https://www.lexicom.jp/wp/knowledge/2011%E5%B9%B44%E6%9C%88%E5%BA%A6-%E5%A0%B1%E5%91%8A%E6%9B%B8/・3回目）
+  - 「この様な不適切な会計処理は、連結子会社である株式会社SPARKSが当社の連結子会社となる以前の会計処理に起因するものでありますが、株式交換後、当該不適切な会計処理を発見できなかったのは当社グループの経営管理体制（全社的な内部統制）が不全であったことによるものです」（https://www.lexicom.jp/wp/knowledge/2011%E5%B9%B44%E6%9C%88%E5%BA%A6-%E5%A0%B1%E5%91%8A%E6%9B%B8/・3回目）
+  - 「(1) 重要な資産売却及び資金調達にあたり、経営者により当社社内規定等によらない手続きが行われており、全社的内部統制に重要な欠陥があると判断いたしました」（https://www.lexicom.jp/wp/knowledge/2011%E5%B9%B44%E6%9C%88%E5%BA%A6-%E5%A0%B1%E5%91%8A%E6%9B%B8/・3回目）
+  - 「これらが事業年度末までに是正されなかった理由は、取締役の職務執行については取締役会の監督機能の強化等により是正されると判断し、新たに社外取締役を選任することとしたためであり、平成23年3月30日開催の定時株主総会にて社外取締役を選任することとしたためであります」（https://www.lexicom.jp/wp/knowledge/2011%E5%B9%B44%E6%9C%88%E5%BA%A6-%E5%A0%B1%E5%91%8A%E6%9B%B8/・3回目）
+- 表彰・認定の記録：
+  - 「軟包装衛生協議会認定工場 資格取得 62号」（https://www.nippake.com/company/history/・1回目）
+  - 「軟包装衛生協議会認定工場 資格取得 24号」（https://www.nippake.com/company/history/・1回目）
+  - 「軟包装衛生協議会正会員 認定工場登録 第62号」（https://www.nippake.com/company/outline/・1回目）
+  - 「グリーンプリンティング認定工場 認定番号 H30045」（https://www.nippake.com/company/outline/・1回目）
+  - 「グリーンプリンティング工場に認定（本社工場・埼玉工場）」（https://www.daipake.co.jp/corporate/history/・3回目）
+  - 「（社）日本印刷産業連合会 環境優良工場を受賞」（https://www.daipake.co.jp/corporate/history/・3回目）
+  - 「経済産業省商務情報政策局長賞を受賞（本社工場）」（https://www.daipake.co.jp/corporate/history/・3回目）
+  - 「軟包装衛生協議会認定工場第13号取得」（https://www.daipake.co.jp/corporate/history/・3回目）
+- 検索結果の抜粋：
+  - 「DPGホールディングス 株式 会社設立 のお知らせ — DPGホールディングス 株式 会社設立 のお知らせ 日本パッケージング株式会社 https://www.nippake.com > news > information」（https://www.nippake.com/news/information/110/・3回目）
+  - 「DPGホールディングス 株式 会社 （印刷業） — DPGホールディングス 株式 会社 （印刷業） １００億企業成長ポータル PDF https://growth-100-oku.smrj.go.jp > companies > pdf」（https://growth-100-oku.smrj.go.jp/companies/pdf/00815-00.pdf・3回目）
+  - 「DPGホールディングス 株式会社（印刷業） — DPGホールディングス 株式会社（印刷業） １００億企業成長ポータル PDF https://growth-100-oku.smrj.go.jp > companies > pdf」（https://growth-100-oku.smrj.go.jp/companies/pdf/00815-00.pdf・3回目）
+  - 「DPGホールディングス 株式会社設立のお知らせ — DPGホールディングス 株式会社設立のお知らせ 日本パッケージング株式会社 https://www.nippake.com > news > information」（https://www.nippake.com/news/information/110/・3回目）
+  - 「株式会社 DPGホールディングス に係る有価証券報告書等の ... — 株式会社 DPGホールディングス に係る有価証券報告書等の ... 金融庁 https://www.fsa.go.jp > sesc > news」（https://www.fsa.go.jp/sesc/news/c_2011/2011/20110527-1.html・3回目）
+  - 「DPGホールディングス (3781) - 新規上場（IPO） - みんかぶ — DPGホールディングス (3781) - 新規上場（IPO） - みんかぶ みんかぶ https://minkabu.jp > stock > ipo」（https://minkabu.jp/stock/3781/ipo・3回目）
+  - 「DPGホールディングス - Wikipedia — DPGホールディングス - Wikipedia Wikipedia https://ja.wikipedia.org > wiki > DPGホールディングス」（https://ja.wikipedia.org/wiki/DPG%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9・3回目）
+  - 「DPGホールディングス の子会社の営業権・増資・長期未収 ... — DPGホールディングス の子会社の営業権・増資・長期未収 ... NaLaLys https://research.nalalys.com > 案件一覧」（https://research.nalalys.com/cases/2011-03-dpg・3回目）
+- 事業内容：記載なし（3回確認済み：公式6頁／PDF・画像2件／外部12頁・検索11回）
+- 売上高：記載なし（3回確認済み：公式6頁／PDF・画像2件／外部12頁・検索11回）
+- 株主：記載なし（3回確認済み：公式6頁／PDF・画像2件／外部12頁・検索11回）
+- 主要取引先：記載なし（3回確認済み：公式6頁／PDF・画像2件／外部12頁・検索11回）
 
 ## DRAFT
 - 公式URL：https://draft.co.jp/（given）
@@ -3404,6 +3472,94 @@ NTTエレクトロニクステクノ株式会社
 - 株主：記載なし（3回確認済み：公式12頁／PDF・画像0件／外部5頁・検索11回）
 - 主要取引先：記載なし（3回確認済み：公式12頁／PDF・画像0件／外部5頁・検索11回）
 
+## テクノステート
+- 公式URL：https://www.techno-state.co.jp/（given）
+- 事業内容：自動車・宇宙航空部品の開発・設計・製造・販売（https://www.techno-state.co.jp/NEWrecruit.html・1回目）
+- 事業内容：・金属プレス製造による自動車部品の製造、販売、輸出 ・高精度・高精密部品による提案営業 ・次世代新素材での新工法の開発（https://job.career-tasu.jp/corp/00111507/detail-uc/・3回目）
+- 事業内容：自動車用パワートレイン部品専（https://growth-100-oku.smrj.go.jp/companies/pdf/04238-00.pdf・3回目）
+- 資本金：３億5000万円（https://www.techno-state.co.jp/concept.html・1回目）
+- 資本金：3億5,000万円（https://www.techno-state.co.jp/NEWrecruit.html・1回目）
+- 資本金：3億5,000万円（https://job.career-tasu.jp/corp/00111507/detail-uc/・3回目）
+- 創業年度：創業：1923年5月（大正12年）（https://www.techno-state.co.jp/concept.html・1回目）
+- 創業年度：設立：1948年12月（昭和23年）（https://www.techno-state.co.jp/concept.html・1回目）
+- 創業年度：創業：1923年5月（大正12年）（https://www.techno-state.co.jp/NEWrecruit.html・1回目）
+- 従業員数：123名（2026年4月時点）（https://www.techno-state.co.jp/NEWrecruit.html・1回目）
+- 従業員数：123名（2025年2月現在）（正社員、契約社員、パート含む）（https://job.career-tasu.jp/corp/00111507/detail-uc/・3回目）
+- 従業員数：128名（https://growth-100-oku.smrj.go.jp/companies/pdf/04238-00.pdf・3回目）
+- 売上高：45億8,790万円（2022年3月期）（https://job.career-tasu.jp/corp/00111507/detail-uc/・3回目）
+- 売上高：46億円（https://growth-100-oku.smrj.go.jp/companies/pdf/04238-00.pdf・3回目）
+- 所在地：〒252-0822 神奈川県藤沢市葛原1716番地 → アクセス TEL. 0466-48-1111 FAX. 0466-48-8626 敷地面積　　16,600�u（5,000坪） 建屋総面積　 9,937�u（3,011坪） → 主要設備一覧はこちら → 事業所画像はこちら（https://www.techno-state.co.jp/concept.html・1回目）
+- 所在地：252-0822　神奈川県藤沢市葛原1716（https://www.techno-state.co.jp/NEWrecruit.html・1回目）
+- 所在地：神奈川県藤沢市葛原１７１６（https://job.career-tasu.jp/corp/00111507/detail-uc/・3回目）
+- 代表者：代表取締役　植原　正光（https://www.techno-state.co.jp/concept.html・1回目）
+- 代表者：代表取締役会長兼CEO　植原正光（https://www.techno-state.co.jp/NEWrecruit.html・1回目）
+- 代表者：代表取締役　植原　正光（https://job.career-tasu.jp/corp/00111507/detail-uc/・3回目）
+- 主要取引先：日産自動車株式会社 三菱自動車工業株式会社 三菱ふそうトラック・バス株式会社 いすゞ自動車株式会社 ダイハツ工業株式会社 UDトラックス株式会社 三菱重工業株式会社 Astemo株式会社 ジヤトコ株式会社（https://www.techno-state.co.jp/concept.html・1回目）
+- 主要取引先：いすゞ自動車/日産自動車/ジヤトコ/ 三菱重工エンジン＆ターボチャージャ/ IHIターボ/ 三菱ふそうトラック・バス/FTS/ 三菱自動車工業/Astemo/ダイハツ工業/ トーヨーエイテック/UDトラックス（https://www.techno-state.co.jp/NEWrecruit.html・1回目）
+- 主要取引先：日産自動車㈱、三菱自動車工業㈱、いすゞ自動車㈱（https://www.joho-fukuoka.or.jp/k-car-supplierpark/pdf/tekunosuteto.pdf・3回目）
+- 売上の柱（何で稼ぐか）：
+  - 「(5)大手企業への人材派遣」（https://www.techno-state.co.jp/CSR.html・1回目）
+  - 「地域近隣の大手企業へ人材派遣し、人事交流を行い従業員のスキル向上を図っていきます」（https://www.techno-state.co.jp/CSR.html・1回目）
+  - 「常に、部品製造工程における合理性の追求に取り組んでいます」（https://www.techno-state.co.jp/concept.html・1回目）
+  - 「小物精密金属プレス部品の製造・販売を通じて、お客様・社会へ価値を提供し続ける」（https://www.techno-state.co.jp/concept.html・1回目）
+  - 「とは、独自のプレス加工工法の開発進化と金型製造技術の開発進化により、お客様のニーズを具現」（https://www.techno-state.co.jp/concept.html・1回目）
+  - 「・「ムリ」「ムダ」「ムラ」の排除で仕事の効率を上げ、収益に貢献しよう！」（https://www.techno-state.co.jp/concept.html・1回目）
+  - 「金属プレス導入、石綿煙突金具の製造販売を開始」（https://www.techno-state.co.jp/concept.html・1回目）
+  - 「藤沢市で鋼板プレス製造業を、100年以上行っている老舗メーカーです」（https://www.techno-state.co.jp/NEWrecruit.html・1回目）
+  - 「自動車・宇宙航空部品の開発・設計・製造・販売」（https://www.techno-state.co.jp/NEWrecruit.html・1回目）
+  - 「私は、ものづくりを行うための製造工程における技術的な管理とDX/GXといった新しい試みに伴った改善業務を担っています」（https://www.techno-state.co.jp/NEWrecruit.html・1回目）
+  - 「他には給与、経費計上、売上、仕入の仕訳もしています」（https://www.techno-state.co.jp/NEWrecruit.html・1回目）
+  - 「採用活動、新入社員研修、社内行事運営管理、給与計算、福利厚生・社会保険に関する業務等」（https://www.techno-state.co.jp/NEWrecruit.html・1回目）
+- 客は誰か：
+  - 「「中小企業 新ものづくり・新サービス展」に出展します」（https://www.techno-state.co.jp/・1回目）
+  - 「「はばたく中小企業小規模事業者300社」に選定されました」（https://www.techno-state.co.jp/・1回目）
+  - 「(5)大手企業への人材派遣」（https://www.techno-state.co.jp/CSR.html・1回目）
+  - 「地域近隣の大手企業へ人材派遣し、人事交流を行い従業員のスキル向上を図っていきます」（https://www.techno-state.co.jp/CSR.html・1回目）
+  - 「中小企業庁選定「はばたく中小企業・小規模事業者300社」受賞」（https://www.techno-state.co.jp/concept.html・1回目）
+  - 「大手企業からベンチャーまで、掲載社数25,000社以上！」（https://job.career-tasu.jp/corp/00111507/detail-uc/・3回目）
+- 客の産業（導入事例・取引先）：
+  - 「健康保険組合連合会神奈川連合会「健康優良企業」認定」（https://www.techno-state.co.jp/・1回目）
+  - 「タイ ピントン工業団地３「タイ工場」設立」（https://www.techno-state.co.jp/・1回目）
+  - 「また、安全衛生委員会を設置し、工場内の安全確保の対する改善提案、実行を図っています」（https://www.techno-state.co.jp/CSR.html・1回目）
+  - 「コンプライアンス順守のための行動模範を整備し、実施していくとともに、従業員教育も強化していきます」（https://www.techno-state.co.jp/CSR.html・1回目）
+  - 「(6)つながる工場」（https://www.techno-state.co.jp/CSR.html・1回目）
+  - 「工場内の生産工程をデジタル化し、ムダを排除するとともに生産効率を高め、デジタル化を促進し将来のIoT、AIの導入へ挑戦していきます」（https://www.techno-state.co.jp/CSR.html・1回目）
+  - 「将来的には、スマート工場化を目指し、従業員に優しい労働環境の維持、発展に努めていきます」（https://www.techno-state.co.jp/CSR.html・1回目）
+  - 「(4)エネルギー消費削減」（https://www.techno-state.co.jp/CSR.html・1回目）
+  - 「CO2の低減のためエネルギーの有効活用に取り組むとともにEV化、自動化、及び水素エンジンへの周辺部品供給を行っていきます」（https://www.techno-state.co.jp/CSR.html・1回目）
+  - 「地球環境のために、クリーンエネルギー革新(水素、光)や、素材革新(環境汚染のない素材開発)にも挑戦していきます」（https://www.techno-state.co.jp/CSR.html・1回目）
+  - 「地域学校からの受け入れや学費、生活支援」（https://www.techno-state.co.jp/CSR.html・1回目）
+  - 「(3)中学校の職場体験」（https://www.techno-state.co.jp/CSR.html・1回目）
+- 資本金・株主：
+  - 「株式会社テクノステートの100％出資子会社」（https://www.techno-state.co.jp/technostate.group.html・1回目）
+- 表彰・認定の記録：
+  - 「DX(Digital Transformation)認定を更新しました」（https://www.techno-state.co.jp/・1回目）
+  - 「がん対策推進企業アクション「がん対策推進優良企業」5年連続表彰」（https://www.techno-state.co.jp/・1回目）
+  - 「経済産業省「健康経営優良法人2026(中小規模法人部門)ブライト500」6年連続認定」（https://www.techno-state.co.jp/・1回目）
+  - 「日本経済新聞 健康経営優良法人2026＜中小規模法人部門（ブライト500)＞認定法人一覧に掲載されました」（https://www.techno-state.co.jp/・1回目）
+  - 「スポーツ庁「スポーツエールカンパニー2026」3年連続認定」（https://www.techno-state.co.jp/・1回目）
+  - 「自転車通勤推進企業宣言プロジェクト 宣言企業に認定されました」（https://www.techno-state.co.jp/・1回目）
+  - 「日本経済新聞 健康経営優良法人2025＜中小規模法人部門（ブライト500)＞認定法人一覧に掲載されました」（https://www.techno-state.co.jp/・1回目）
+  - 「経済産業省「健康経営優良法人2025(中小規模法人部門)ブライト500」5年連続認定」（https://www.techno-state.co.jp/・1回目）
+  - 「がん対策推進企業アクション「がん対策推進優良企業」4年連続表彰」（https://www.techno-state.co.jp/・1回目）
+  - 「第4回ふじさわ歩くPJトクトク歩数チャレンジ グループ歩数チャレンジ」事業所部門準優勝表彰」（https://www.techno-state.co.jp/・1回目）
+  - 「スポーツ庁「スポーツエールカンパニー2025」2年連続認定」（https://www.techno-state.co.jp/・1回目）
+  - 「日本経済新聞 健康経営優良法人2024(中小規模法人部門(ブライト500))認定法人一覧に掲載されました」（https://www.techno-state.co.jp/・1回目）
+- 検索結果の抜粋：
+  - 「会社 方針 - 株式 会社テクノステート — 会社 方針 - 株式 会社テクノステート 株式会社テクノステート https://www.techno-state.co.jp > concept」（https://www.techno-state.co.jp/concept.html・3回目）
+  - 「企 業 概 要 株式 会社テクノステート — 企 業 概 要 株式 会社テクノステート 福岡県中小企業振興センター PDF https://www.joho-fukuoka.or.jp > pdf > tekunosuteto」（https://www.joho-fukuoka.or.jp/k-car-supplierpark/pdf/tekunosuteto.pdf・3回目）
+  - 「株式 会社テクノステート の企業情報 - キャリタス就活 — 株式 会社テクノステート の企業情報 - キャリタス就活 キャリタス就活 https://job.career-tasu.jp > corp > detail-uc」（https://job.career-tasu.jp/corp/00111507/detail-uc/・3回目）
+  - 「株式 会社 テクノステート ｜加盟企業 - パーツネット北九州 — 株式 会社 テクノステート ｜加盟企業 - パーツネット北九州 パーツネット北九州 https://parts-net-kitakyushu.jp > accession」（https://parts-net-kitakyushu.jp/accession/?_type=entry&_id=59・3回目）
+  - 「株式 会社テクノステート | 5020001045632 | Gビズインフォ — 株式 会社テクノステート | 5020001045632 | Gビズインフォ info.gbiz.go.jp https://info.gbiz.go.jp > hojin > ichiran」（https://info.gbiz.go.jp/hojin/ichiran?hojinBango=5020001045632・3回目）
+  - 「株式会社 テクノステート （輸送用機器製造業） — 株式会社 テクノステート （輸送用機器製造業） １００億企業成長ポータル PDF https://growth-100-oku.smrj.go.jp > companies > pdf」（https://growth-100-oku.smrj.go.jp/companies/pdf/04238-00.pdf・3回目）
+  - 「株式会社 テクノステート の企業情報 - キャリタス就活 — 株式会社 テクノステート の企業情報 - キャリタス就活 キャリタス就活 https://job.career-tasu.jp > corp > detail-uc」（https://job.career-tasu.jp/corp/00111507/detail-uc/・3回目）
+  - 「採用情報 - 株式会社 テクノステート — 採用情報 - 株式会社 テクノステート 株式会社テクノステート https://www.techno-state.co.jp > NEWrecruit」（https://www.techno-state.co.jp/NEWrecruit.html・3回目）
+  - 「株式会社 テクノステート の企業情報 | バフェット・コード — 株式会社 テクノステート の企業情報 | バフェット・コード バフェット・コード https://www.buffett-code.com > company」（https://www.buffett-code.com/company/7v4x3h3fgc/・3回目）
+  - 「株式会社 テクノステート ｜加盟企業 - パーツネット北九州 — 株式会社 テクノステート ｜加盟企業 - パーツネット北九州 パーツネット北九州 https://parts-net-kitakyushu.jp > accession」（https://parts-net-kitakyushu.jp/accession/?_type=entry&_id=59・3回目）
+  - 「交換≫ 株式会社 テクノステート 様 - プロライト株式会社 — 交換≫ 株式会社 テクノステート 様 - プロライト株式会社 プロライト株式会社 https://www.prolight.co.jp > 導入事例一覧」（https://www.prolight.co.jp/case_detail.php?no=75・3回目）
+  - 「企 業 概 要 株式会社 テクノステート — 企 業 概 要 株式会社 テクノステート 福岡県中小企業振興センター PDF https://www.joho-fukuoka.or.jp > pdf > tekunosuteto」（https://www.joho-fukuoka.or.jp/k-car-supplierpark/pdf/tekunosuteto.pdf・3回目）
+- 株主：記載なし（3回確認済み：公式8頁／PDF・画像2件／外部14頁・検索11回）
+
 ## テックタッチ
 - 公式URL：https://techtouch.jp/（given）
 - 事業内容：デジタルアダプションプラットフォーム「テックタッチ」およびVoC分析AIエージェント「AI Central Voice」の開発・提供（https://techtouch.jp/company・1回目）
@@ -5030,6 +5186,77 @@ NTTエレクトロニクステクノ株式会社
 - 事業内容：記載なし（3回確認済み：公式11頁／PDF・画像0件／外部14頁・検索11回）
 - 株主：記載なし（3回確認済み：公式11頁／PDF・画像0件／外部14頁・検索11回）
 
+## 日本パッケージング
+- 公式URL：https://www.nippake.com/（given）
+- 事業内容：販売・接客・ホールサービス,店長・店長候補,調理・料理長,スーパーバイザー・エリアマネージャ,店舗開発,その他飲食・フード系関連職、販売スタッフ,店長・店長候補,スーパーバイザー・エリアマネージャ,店舗開発,生産管理・品質管理,マーチャンダイザー・バイヤー,ファッションデザイナー,その他の小売・ファッション関連職、美容師・理容師,スタイリスト・ヘアメイク,エステティシャン,ネイリスト,マッサージ関連職,その他ビューティー系関連職、運輸関連,ドライバー・配送関連,倉庫関連,その他運輸・配送・倉庫関連職、警備・守衛,清掃スタッフ,ビル施設管理,その他警備・清掃・設備管理関連職、アミューズメント関連職,旅行サービス関連職,ホテル・宿泊施設サービス関連職,ブライダルサービス関連職,その他のサービス関連職（https://jobtalk.jp/companies/1153593/answers/3550690・3回目）
+- 資本金：100百万円（https://www.nippake.com/company/outline/・1回目）
+- 資本金：100,000,000円（https://jobtalk.jp/companies/1153593/answers/3550690・3回目）
+- 創業年度：設立：1963(昭和38)年10月（https://www.nippake.com/company/outline/・1回目）
+- 創業年度：設立年月：1963年10月（https://jobtalk.jp/companies/1153593/answers/3550690・3回目）
+- 従業員数：137名（2024(令和6)年1月現在）（https://www.nippake.com/company/outline/・1回目）
+- 従業員数：103人（https://jobtalk.jp/companies/1153593/answers/3550690・3回目）
+- 所在地：〒340-0121
+埼玉県幸手市上吉羽2100-30 TEL. 0480-48-0680 FAX. 0480-48-0626（https://www.nippake.com/company/outline/・1回目）
+- 所在地：埼玉県幸手市大字上吉羽字堤外２１００番３０（https://jobtalk.jp/companies/1153593/answers/3550690・3回目）
+- 代表者：代表取締役会長　田口　薫 代表取締役社長　湯本　雄一（https://www.nippake.com/company/outline/・1回目）
+- 代表者：湯本雄一（https://jobtalk.jp/companies/1153593/answers/3550690・3回目）
+- 売上の柱（何で稼ぐか）：
+  - 「高度な製造技術により、」（https://www.nippake.com/・1回目）
+  - 「日本パッケージング株式会社は、プラスチックフィルム等の印刷・ラミネート等の加工販売する会社です」（https://www.nippake.com/about/・1回目）
+  - 「特殊グラビア印刷、ラミネートの一貫生産体制と高度な製造技術により、多様化する流通業界の包装材料へのニーズに対応しています」（https://www.nippake.com/about/・1回目）
+  - 「経営理念、会社概要、沿革を紹介しております」（https://www.nippake.com/company/・1回目）
+  - 「日本パッケージング株式会社は、社会の一員として環境の保全が経営の基盤であることを認識し、このことを事業活動のすべてに徹底し、「地球環境を考慮した方法及び材料を用いた、製造・管理できる仕組み作り」の原則のもとに地球環境等に調和した技術・製品を提供し、もって社会の発展に貢献する」（https://www.nippake.com/company/concept/・1回目）
+  - 「(2)製造プロセス等の改善を通じて産業廃棄物排出量の削減を図るとともに、適正な管理と再資源化を推進します」（https://www.nippake.com/company/concept/・1回目）
+  - 「日本パッケージングの業績/売上/事業の将来性と成長性(全2件)「【気になること・改善したほうがいい点】親会社が変わりV字回復が3年続いて去年は大赤字売り上げは上がってるのに赤字経営陣も、何が原因かが特定しきれてない為今後の経営戦...」【転職会議】」（https://jobtalk.jp/companies/1153593/answers/3550690・3回目）
+  - 「法人営業,個人営業,内勤営業,ルートセールス・代理店営業,MR・MS,海外営業,営業マネージャー・管理職,テレマーケティング,コールセンター運営・管理,その他営業関連職、キャリアカウンセラー,派遣コーディネーター,その他人材関連職」（https://jobtalk.jp/companies/1153593/answers/3550690・3回目）
+  - 「販売・接客・ホールサービス,店長・店長候補,調理・料理長,スーパーバイザー・エリアマネージャ,店舗開発,その他飲食・フード系関連職、販売スタッフ,店長・店長候補,スーパーバイザー・エリアマネージャ,店舗開発,生産管理・品質管理,マーチャンダイザー・バイヤー,ファッションデザイナー,その他の小売・ファッション関連職、美容師・理容師,スタイリスト・ヘアメイク,エステティシャン,ネイリスト,マッサージ関連職,その他ビューティー系関連職、運輸関連,ドライバー・配送関連,倉庫関連,その他運輸・配送・倉庫関連職、警備・守衛,清掃スタッフ,ビル施設管理,その他警備・清掃・設備管理関連職、アミューズメント関連職,旅行サービス関連職,ホテル・宿泊施設サービス関連職,ブライダルサービス関連職,その他のサービス関連職」（https://jobtalk.jp/companies/1153593/answers/3550690・3回目）
+  - 「【事例紹介〈白ハト食品工業様〉】お客様のアイデアに、販売現場を見据えた提案を ―大阪・関西万博で実現したワンハンドパッケージ―」（https://www.thepack.co.jp/products/case.html・3回目）
+  - 「【事例紹介〈レガリーノ様〉】パッケージに「気が利いている、もう一味」を ―クリスマスの高揚感を届ける「浮遊包装」―」（https://www.thepack.co.jp/products/case.html・3回目）
+  - 「2026日本パッケージングコンテスト 受賞パッケージ4作品のご紹介」（https://www.thepack.co.jp/products/case.html・3回目）
+- 客の産業（導入事例・取引先）：
+  - 「軟包装衛生協議会認定工場 資格取得 62号」（https://www.nippake.com/company/history/・1回目）
+  - 「軟包装衛生協議会認定工場 資格取得 24号」（https://www.nippake.com/company/history/・1回目）
+  - 「軟包装衛生協議会正会員 認定工場登録 第62号」（https://www.nippake.com/company/outline/・1回目）
+  - 「グリーンプリンティング認定工場 認定番号 H30045」（https://www.nippake.com/company/outline/・1回目）
+  - 「当社は、軟包装材料用プラスチックフィルムの印刷・ラミネートの加工メーカーです」（https://www.nippake.com/about/・1回目）
+  - 「グループ経営理念（SCCSに貢献する）のもと、顧客ニーズを最優先に」（https://www.nippake.com/company/concept/・1回目）
+  - 「(1)地球温暖化防止の為に電気、ガス、燃料等の省エネルギー活動に取り組み二酸化炭素（ＣＯ２）の排出削減に努めます」（https://www.nippake.com/company/concept/・1回目）
+  - 「一般事務,受付,秘書,営業アシスタント,カスタマーサポート,貿易、国際業務,物流、購買、資材調達,その他の事務関連職、経理,財務,人事,総務,法務,知的財産・特許,広報,IR,情報セキュリティ,内部統制,その他の経営管理系関連職」（https://jobtalk.jp/companies/1153593/answers/3550690・3回目）
+  - 「販売・接客・ホールサービス,店長・店長候補,調理・料理長,スーパーバイザー・エリアマネージャ,店舗開発,その他飲食・フード系関連職、販売スタッフ,店長・店長候補,スーパーバイザー・エリアマネージャ,店舗開発,生産管理・品質管理,マーチャンダイザー・バイヤー,ファッションデザイナー,その他の小売・ファッション関連職、美容師・理容師,スタイリスト・ヘアメイク,エステティシャン,ネイリスト,マッサージ関連職,その他ビューティー系関連職、運輸関連,ドライバー・配送関連,倉庫関連,その他運輸・配送・倉庫関連職、警備・守衛,清掃スタッフ,ビル施設管理,その他警備・清掃・設備管理関連職、アミューズメント関連職,旅行サービス関連職,ホテル・宿泊施設サービス関連職,ブライダルサービス関連職,その他のサービス関連職」（https://jobtalk.jp/companies/1153593/answers/3550690・3回目）
+  - 「研究・開発（医薬）,臨床開発(CRA・DM・PMS等),生産技術（医薬）,薬事申請,生産管理・品質管理(医薬),テクニカルサポート（医薬）,その他の医薬・医療機器関連職、基礎・応用研究(食品・化粧品),製品開発(食品・化粧品),生産技術・生産管理（食品・化粧品）,品質管理・品質保証（食品・化粧品）,研究開発（食品・化粧品）,セールスエンジニア・テクニカルサポート（食品・化粧品）,その他の食品・化粧品関連職、基礎・応用研究（素材・化成品）,製品開発（素材・化成品）,生産技術・生産管理（素材・化成品）,品質管理・品質保証（素材・化成品）,セールスエンジニア・テクニカルサポート（素材・化成品）,その他の素材・化成品関連職」（https://jobtalk.jp/companies/1153593/answers/3550690・3回目）
+  - 「医師,看護師・准看護師・看護助手,医療事務,助産師,保健師,薬剤師,臨床検査技師,歯科助手・歯科衛生士,歯科技工士,カウンセラー・臨床心理士,作業療法士(OT),理学療法士(PT),その他の医療サービス関連職、ヘルパー,介護福祉士,社会福祉士,生活相談員,サービス提供責任者(福祉),ケアマネージャ,その他の福祉関連職、保育士,幼稚園教諭,ベビーシッター,その他の保育関連職」（https://jobtalk.jp/companies/1153593/answers/3550690・3回目）
+  - 「専門職(コンサルタント・法律・金融・不動産)」（https://jobtalk.jp/companies/1153593/answers/3550690・3回目）
+- 表彰・認定の記録：
+  - 「軟包装衛生協議会認定工場 資格取得 62号」（https://www.nippake.com/company/history/・1回目）
+  - 「軟包装衛生協議会認定工場 資格取得 24号」（https://www.nippake.com/company/history/・1回目）
+  - 「軟包装衛生協議会正会員 認定工場登録 第62号」（https://www.nippake.com/company/outline/・1回目）
+  - 「グリーンプリンティング認定工場 認定番号 H30045」（https://www.nippake.com/company/outline/・1回目）
+  - 「2026日本パッケージングコンテスト 受賞パッケージ4作品のご紹介」（https://www.thepack.co.jp/products/case.html・3回目）
+  - 「〈後編〉【事例紹介〈元祖博多めんたい重様〉】お客様の想いをかたちにした、思い出をつなぐパッケージ ―2025日本パッケージングコンテスト受賞―」（https://www.thepack.co.jp/products/case.html・3回目）
+  - 「〈前編〉【事例紹介〈元祖博多めんたい重様〉】お客様の想いをかたちにした、思い出をつなぐパッケージ ―2025日本パッケージングコンテスト受賞―」（https://www.thepack.co.jp/products/case.html・3回目）
+  - 「ボトルセットパッケージの紙化 ―2023日本パッケージングコンテスト受賞報告―」（https://www.thepack.co.jp/products/case.html・3回目）
+  - 「2022日本パッケージングコンテスト 受賞について」（https://www.thepack.co.jp/products/case.html・3回目）
+  - 「2021日本パッケージングコンテスト 受賞について」（https://www.thepack.co.jp/products/case.html・3回目）
+  - 「紙製パッケージでは、質感や強度、印刷適性に応じた用紙の選定や、森林認証紙など環境に配慮した素材のご提案も可能です」（https://www.thepack.co.jp/products/case.html・3回目）
+  - 「商品特性や使用シーン、ご予算に応じて、最適な素材を選定し、目的に合ったパッケージづくりを実現します」（https://www.thepack.co.jp/products/case.html・3回目）
+- 検索結果の抜粋：
+  - 「Outline 会社概要 ・アクセス - 日本パッケージング株式会社 — Outline 会社概要 ・アクセス - 日本パッケージング株式会社 日本パッケージング株式会社 https://www.nippake.com > company > outline」（https://www.nippake.com/company/outline/・3回目）
+  - 「日本パッケージング 株式 会社 | 加工 会社 ナビ - 営業製作所 — 日本パッケージング 株式 会社 | 加工 会社 ナビ - 営業製作所 営業製作所株式会社 https://eigyo-mfg.com > TOP > 埼玉県の加工会社」（https://eigyo-mfg.com/service/navi/company/LrV4lghyBZEU・3回目）
+  - 「日本パッケージング 株式会社（埼玉県）の 会社概要 ・役員 — 日本パッケージング 株式会社（埼玉県）の 会社概要 ・役員 Compalyze https://compalyze.co.jp > 企業検索 > 木材・紙・印刷」（https://compalyze.co.jp/company/7030001031506・3回目）
+  - 「日本パッケージング 株式会社（埼玉県幸手市）の企業情報 — 日本パッケージング 株式会社（埼玉県幸手市）の企業情報 企業クリップ https://clip-corporation.com > ... > 企業詳細」（https://clip-corporation.com/company-matching/company-details/?corporate_number=7030001031506・3回目）
+  - 「日本パッケージング の業績/ 売上 / 事業 の将来性と成長性(全2件 ... — 日本パッケージング の業績/ 売上 / 事業 の将来性と成長性(全2件 ... 転職会議 https://jobtalk.jp > companies > answers」（https://jobtalk.jp/companies/1153593/answers/3550690・3回目）
+  - 「About 日本パッケージング とは — About 日本パッケージング とは 日本パッケージング株式会社 https://www.nippake.com > about」（https://www.nippake.com/about/・3回目）
+  - 「2025 日本パッケージング コンテストで受賞 ～紙パッケージ ... — 2025 日本パッケージング コンテストで受賞 ～紙パッケージ ... 王子ホールディングス https://www.ojiholdings.co.jp > ニュース」（https://www.ojiholdings.co.jp/news/detail_002333.html・3回目）
+  - 「日本パッケージング 株式会社 — 日本パッケージング 株式会社 日本パッケージング株式会社 https://www.nippake.com」（https://www.nippake.com/・3回目）
+  - 「日本パッケージング コンテスト | 公益社団法人 日本包装技術協会 — 日本パッケージング コンテスト | 公益社団法人 日本包装技術協会 公益社団法人 日本包装技術協会 https://www.jpi.or.jp > saiji > jpc > jpc_index」（https://www.jpi.or.jp/saiji/jpc/jpc_index.html・3回目）
+  - 「「ecoポン」が「2026 日本パッケージング コンテスト」にて ... — 「ecoポン」が「2026 日本パッケージング コンテスト」にて ... k2-st.co.jp https://k2-st.co.jp > ニュースリリース > その他」（https://k2-st.co.jp/release/etc/2891/・3回目）
+  - 「2026 日本パッケージング コンテスト 王子グループ入賞作品の ... — 2026 日本パッケージング コンテスト 王子グループ入賞作品の ... 王子ホールディングス https://www.ojiholdings.co.jp > ニュース」（https://www.ojiholdings.co.jp/news/detail_002640.html・3回目）
+- 売上高：記載なし（3回確認済み：公式6頁／PDF・画像2件／外部17頁・検索11回）
+- 株主：記載なし（3回確認済み：公式6頁／PDF・画像2件／外部17頁・検索11回）
+- 主要取引先：記載なし（3回確認済み：公式6頁／PDF・画像2件／外部17頁・検索11回）
+- 客は誰か：記載なし（3回確認済み：公式6頁／PDF・画像2件／外部17頁・検索11回）
+- 資本金・株主：記載なし（3回確認済み：公式6頁／PDF・画像2件／外部17頁・検索11回）
+
 ## 日本空港ビルデング
 - 公式URL：https://www.tokyo-airport-bldg.co.jp/（given）
 - 事業内容：【東京国際空港（羽田）における事業】 国内線旅客ターミナルビル等の建設・管理運営 航空会社および空港構内営業者等に対する事務室、店舗等の賃貸および駐車場の管理運営 物品販売（国内線売店および国際線（ロビー売店等）売店） 案内業務、貸ホール・貸会議室、旅行傷害保険代理業、ホテルあっせん、海外・国内旅行の販売、各種乗車券の販売、各種催事チケットの販売、羽田空港船着場の管理運営等 国際線旅客ターミナルビルにおける業務受託（施設維持管理、免税店運営、旅客サービス等） 【成田国際空港、関西国際空港および中部国際空港等における事業】 物品販売（免税売店等）、販売業務受託（免税売店等）、免税品の卸売等 【海外における事業】 中国国内空港における卸売事業（https://www.tokyo-airport-bldg.co.jp/corporate_profile/profile.html・1回目）
@@ -5549,6 +5776,96 @@ NTTエレクトロニクステクノ株式会社
 - 事業内容：記載なし（3回確認済み：公式6頁／PDF・画像0件／外部18頁・検索11回）
 - 売上高：記載なし（3回確認済み：公式6頁／PDF・画像0件／外部18頁・検索11回）
 - 客は誰か：記載なし（3回確認済み：公式6頁／PDF・画像0件／外部18頁・検索11回）
+
+## 東洋電装
+- 公式URL：https://www.toyo-denso.co.jp/（given）
+- 事業内容：自動車・オートバイ・汎用製品の研究・開発・製造・販売（https://www.toyo-denso.co.jp/corporate/profile.html・1回目）
+- 事業内容：自動運転を始め、電子制御化が進む自動車技術開発において、電装品の重要性は年々高まっています。特にヒューマンマシーンインターフェースは、ナビ・シート・エンジンスタート・パワーウインドウなど、人がクルマを運転する上で欠かせない多種多様な機能と直結する為、「安心・快適に運転できる操作・制御は何か？」を常に考える「BtoCの視点」が不可欠です。狙いとする心地良いフィーリングや空間を演出する照明など、感覚に訴える要素を定量化してカタチにし、ワクワクする制御機能と共に創り上げた製品は、やがて世界中のドライバーが見て触れることになります。 革新技術で人と車両を優しくつなぐ新製品を提案し続けます。（https://job.mynavi.jp/28/pc/search/corp74008/outline.html・3回目）
+- 事業内容：自動運転を始め、電子制御化が進む自動車技術開発において、電装品の重要性は年々高まっています。特にヒューマンマシーンインターフェースは、ナビ・シート・エンジンスタート・パワーウインドウなど、人がクルマを運転する上で欠かせない多種多様な機能と直結する為、「安心・快適に運転できる操作・制御は何か？」を常に考える「BtoCの視点」が不可欠です。狙いとする心地良いフィーリングや空間を演出する照明など、感覚に訴える要素を定量化してカタチにし、ワクワクする制御機能と共に創り上げた製品は、やがて世界中のドライバーが見て触れることになります。 革新技術で人と車両を優しくつなぐ新製品を提案し続けます。（https://job.mynavi.jp/27/pc/search/corp74008/outline.html・3回目）
+- 資本金：596百万円（https://www.toyo-denso.co.jp/corporate/profile.html・1回目）
+- 資本金：596百万円（https://job.mynavi.jp/28/pc/search/corp74008/outline.html・3回目）
+- 資本金：596百万円（https://job.mynavi.jp/27/pc/search/corp74008/outline.html・3回目）
+- 創業年度：設立：昭和35年11月1日（https://www.toyo-denso.co.jp/corporate/profile.html・1回目）
+- 創業年度：設立：1947年4月1日（https://job.mynavi.jp/28/pc/search/corp74008/outline.html・3回目）
+- 創業年度：設立：1947年4月1日（https://job.mynavi.jp/27/pc/search/corp74008/outline.html・3回目）
+- 従業員数：921名(男性従業員：763名、女性従業員：158名)(2026年3月末現在)（https://www.toyo-denso.co.jp/corporate/profile.html・1回目）
+- 従業員数：8,143名（2026年3月末現在）（https://www.toyo-denso.co.jp/corporate/profile.html・1回目）
+- 従業員数：763名、女性従業員：158名)(2026年3月末現在)（https://www.toyo-denso.co.jp/corporate/profile.html・1回目）
+- 売上高：103,115百万円 （2026年3月実績）（https://www.toyo-denso.co.jp/corporate/profile.html・1回目）
+- 売上高：103,115百万円（2026年3月実績）（https://job.mynavi.jp/28/pc/search/corp74008/outline.html・3回目）
+- 売上高：103,115百万円（2026年3月実績）（https://job.mynavi.jp/27/pc/search/corp74008/outline.html・3回目）
+- 所在地：〒 100-0011 東京都千代田区内幸町１丁目 3 番３号　内幸町ダイビル 8F TEL 03-3502-0151(代表)（https://www.toyo-denso.co.jp/corporate/profile.html・1回目）
+- 所在地：100-0011（https://job.mynavi.jp/28/pc/search/corp74008/outline.html・3回目）
+- 所在地：東京都千代田区内幸町1丁目3番3号　内幸町ダイビル8F（https://job.mynavi.jp/28/pc/search/corp74008/outline.html・3回目）
+- 代表者：宮原　豊（https://www.toyo-denso.co.jp/corporate/profile.html・1回目）
+- 代表者：宮原 豊（https://www.toyo-denso.co.jp/corporate/profile.html・1回目）
+- 代表者：代表取締役社長　宮原　豊（みやはら　ゆたか）（https://job.mynavi.jp/28/pc/search/corp74008/outline.html・3回目）
+- 主要取引先：本田技研工業 トヨタ自動車 いすゞ自動車 ダイハツ工業 川崎重工業 ヤマハ発動機 スズキ VOLKSWAGEN MAN 広汽三菱汽車 上汽GM汽車 Triumph KOHLER（https://www.toyo-denso.co.jp/corporate/profile.html・1回目）
+- 主要取引先：本田技研工業（株） ，トヨタ自動車（株）,いすゞ自動車（株）,ダイハツ工業（株） ，川崎重工業（株） ，ヤマハ発動機（株） ，スズキ（株） ，VOLKSWAGEN ，MAN ，広汽三菱汽車 ，上汽GM汽車 ，Triumph ，KOHLER（https://job.mynavi.jp/28/pc/search/corp74008/outline.html・3回目）
+- 主要取引先：本田技研工業（株） ，トヨタ自動車（株）,いすゞ自動車（株）,ダイハツ工業（株） ，川崎重工業（株） ，ヤマハ発動機（株） ，スズキ（株） ，VOLKSWAGEN ，MAN ，広汽三菱汽車 ，上汽GM汽車 ，Triumph ，KOHLER（https://job.mynavi.jp/27/pc/search/corp74008/outline.html・3回目）
+- 売上の柱（何で稼ぐか）：
+  - 「東洋電装｜自動車、二輪車、パワープロダクツ向けの各種スイッチやシステムの設計・製造」（https://www.toyo-denso.co.jp/・1回目）
+  - 「東洋電装の基本情報のご案内と、役員情報、組織体制についてご紹介します」（https://www.toyo-denso.co.jp/corporate.html・1回目）
+  - 「自動車・オートバイ・汎用製品の研究・開発・製造・販売」（https://www.toyo-denso.co.jp/corporate/profile.html・1回目）
+  - 「東洋電装｜自動車、二輪車、パワープロダクツ向けの各種スイッチやシステムの設計・製造」（https://www.toyo-denso.co.jp/corporate/sponsorship.html・1回目）
+  - 「イグニッションコイルや自動車、オートバイ用スイッチを製造」（https://www.toyo-denso.co.jp/corporate/history.html・1回目）
+  - 「発電機やジェットパージ、ディストリビューターなどを製造」（https://www.toyo-denso.co.jp/corporate/history.html・1回目）
+  - 「イグニッションコイルやディストリビューター等を製造」（https://www.toyo-denso.co.jp/corporate/history.html・1回目）
+  - 「自動車の普及に一役かうために、東洋ホンダ販売株式会社を系列子会社として埼玉県に設立」（https://www.toyo-denso.co.jp/corporate/history.html・1回目）
+  - 「インドネシア西ジャワ州に自動車・オートバイ製品の生産・販売の拡大を目的に系列子会社として設立」（https://www.toyo-denso.co.jp/corporate/history.html・1回目）
+  - 「自動車・オートバイ・パワープロダクツ製品という3つのカテゴリで、約4，000種類の電装品を開発・製造」（https://job.mynavi.jp/28/pc/search/corp74008/outline.html・3回目）
+  - 「私たち東洋電装株式会社は、自動車・オートバイ・パワープロダクツ（汎用）製品の電装品を研究・開発・製造・販売しているグローバルメーカーです」（https://job.mynavi.jp/28/pc/search/corp74008/outline.html・3回目）
+  - 「それは売上/利益の補完による安定性のメリットだけでなく、あるカテゴリで培った技術をほかのカテゴリに横展開することで相乗効果が生まれ、付加価値の高い製品を作ることができるのです」（https://job.mynavi.jp/28/pc/search/corp74008/outline.html・3回目）
+- 客は誰か：
+  - 「特にヒューマンマシーンインターフェースは、ナビ・シート・エンジンスタート・パワーウインドウなど、人がクルマを運転する上で欠かせない多種多様な機能と直結する為、「安心・快適に運転できる操作・制御は何か？」を常に考える「BtoCの視点」が不可欠です」（https://job.mynavi.jp/28/pc/search/corp74008/outline.html・3回目）
+  - 「本田向け自動車のコンビネーションスイッチやバイクのハンドルスイッチは世界シェアトップ！ 人が自動車を運転する上で多種多様な機能と直結する為、「安心・快適に運転できる操作・制御は何か」を考え「BtoCの視点」で心地良いフィーリングや照明など、感覚に訴える要素を定量化し、制御機能と共に製品開発をしてます」（https://job.mynavi.jp/27/pc/search/corp74008/outline.html・3回目）
+  - 「特にヒューマンマシーンインターフェースは、ナビ・シート・エンジンスタート・パワーウインドウなど、人がクルマを運転する上で欠かせない多種多様な機能と直結する為、「安心・快適に運転できる操作・制御は何か？」を常に考える「BtoCの視点」が不可欠です」（https://job.mynavi.jp/27/pc/search/corp74008/outline.html・3回目）
+  - 「FRICS Fabは株式会社TD Holdingsの中小企業のDXを推進する事業です」（https://note.com/td_group_pr・3回目）
+  - 「中小企業オーナーへのメッセージ——「売り時」は自分で決められる」（https://note.com/ma_mado/n/n302df4f53cf9・3回目）
+  - 「東洋電装のケースは、中小企業オーナーにとって重要な示唆を持っています」（https://note.com/ma_mado/n/n302df4f53cf9・3回目）
+  - 「中小企業においても、「メイン取引先1社への依存」「後継者不在」「業界のデジタル化による事業モデルの変質」——この3つが重なった時、M&Aは廃業でなく「最善の選択」になります」（https://note.com/ma_mado/n/n302df4f53cf9・3回目）
+- 客の産業（導入事例・取引先）：
+  - 「三菱UFJ銀行 みずほ銀行 三菱UFJ信託銀行」（https://www.toyo-denso.co.jp/corporate/profile.html・1回目）
+  - 「世界中に生産・開発・営業拠点のネットワークを設け、広く海外の顧客にも製品を提供しています」（https://www.toyo-denso.co.jp/corporate/offices.html・1回目）
+  - 「王子工場、赤羽工場を統合し、埼玉県鶴ヶ島町（当時）に総合移転」（https://www.toyo-denso.co.jp/corporate/history.html・1回目）
+  - 「経済、金融、ビジネスの中心である新橋に自社ビルを建設」（https://www.toyo-denso.co.jp/corporate/history.html・1回目）
+  - 「熊本県の中学校跡地を再利用し、九州東洋（現熊本工場）を系列子会社として設立」（https://www.toyo-denso.co.jp/corporate/history.html・1回目）
+  - 「九州東洋株式会社を吸収合併し、東洋電装株式会社熊本工場に名称変更」（https://www.toyo-denso.co.jp/corporate/history.html・1回目）
+  - 「タイのバンコクに、アジア拠点をつなげるハブ工場としてThai Toyodenso Co.,Ltd.を系列子会社として設立」（https://www.toyo-denso.co.jp/corporate/history.html・1回目）
+  - 「イギリス スウィンドンに物流拠点として設立」（https://www.toyo-denso.co.jp/corporate/history.html・1回目）
+  - 「間接部門を集約し、グローバル化に対応するため鶴ヶ島工場を総改築してテクニカルセンターとして設置」（https://www.toyo-denso.co.jp/corporate/history.html・1回目）
+  - 「P.T. Toyodenso Indonesia に第二工場建設」（https://www.toyo-denso.co.jp/corporate/history.html・1回目）
+  - 「Thai Toyodensoに第二工場建設」（https://www.toyo-denso.co.jp/corporate/history.html・1回目）
+  - 「第一工場を発電機の生産工場とし、第二工場を成型工場として建設、稼働」（https://www.toyo-denso.co.jp/corporate/history.html・1回目）
+- 資本金・株主：
+  - 「熊本県の中学校跡地を再利用し、九州東洋（現熊本工場）を系列子会社として設立」（https://www.toyo-denso.co.jp/corporate/history.html・1回目）
+  - 「東洋電工株式会社（埼玉県）を系列子会社として設立」（https://www.toyo-denso.co.jp/corporate/history.html・1回目）
+  - 「アメリカオハイオ州に北米の活動拠点としてWeastec,Inc.を系列子会社として設立」（https://www.toyo-denso.co.jp/corporate/history.html・1回目）
+  - 「自動車の普及に一役かうために、東洋ホンダ販売株式会社を系列子会社として埼玉県に設立」（https://www.toyo-denso.co.jp/corporate/history.html・1回目）
+  - 「中国上海市に生産拠点として上海東洋電装有限公司を系列子会社として設立」（https://www.toyo-denso.co.jp/corporate/history.html・1回目）
+  - 「タイのバンコクに、アジア拠点をつなげるハブ工場としてThai Toyodenso Co.,Ltd.を系列子会社として設立」（https://www.toyo-denso.co.jp/corporate/history.html・1回目）
+  - 「インドネシア西ジャワ州に自動車・オートバイ製品の生産・販売の拡大を目的に系列子会社として設立」（https://www.toyo-denso.co.jp/corporate/history.html・1回目）
+  - 「上海におけるソフトウェア研究強化のため上海弘遥電子研究開発有限公司を系列子会社として設立」（https://www.toyo-denso.co.jp/corporate/history.html・1回目）
+  - 「電源開発(株)【J-POWER】【東証プライム市場上場】」（https://job.mynavi.jp/28/pc/search/corp74008/outline.html・3回目）
+  - 「東洋電装株式会社の株式取得（子会社化）についての株式譲渡契約締結に関するお知らせ」（https://www.nippon-seiki.co.jp/wp-content/uploads/ir_20260420.pdf・3回目）
+  - 「)の発行済株式の全部を取得し、東洋電装を完全子会社化すること（以下「本株式取得」といいま」（https://www.nippon-seiki.co.jp/wp-content/uploads/ir_20260420.pdf・3回目）
+  - 「２．異動する子会社（東洋電装株式会社）の概要」（https://www.nippon-seiki.co.jp/wp-content/uploads/ir_20260420.pdf・3回目）
+- 表彰・認定の記録：
+  - 「２週間のレースを走り抜き、Rally２クラスのルーキー、ベントゥラとキャンベルがともに初参戦で表彰台を獲得」（https://www.toyo-denso.co.jp/corporate/sponsorship.html・1回目）
+- 検索結果の抜粋：
+  - 「会社概要 ｜ 東洋電装 株式会社 — 会社概要 ｜ 東洋電装 株式会社 東洋電装 https://www.toyo-denso.co.jp > 企業情報」（https://www.toyo-denso.co.jp/corporate/profile.html・3回目）
+  - 「企業 情報 ｜ 東洋電装 株式 会社 — 企業 情報 ｜ 東洋電装 株式 会社 東洋電装 https://www.toyo-denso.co.jp > corporate」（https://www.toyo-denso.co.jp/corporate.html・3回目）
+  - 「東洋電装 (株)の 会社概要 | マイナビ2028 — 東洋電装 (株)の 会社概要 | マイナビ2028 マイナビ https://job.mynavi.jp > search > corp74008 > outline」（https://job.mynavi.jp/28/pc/search/corp74008/outline.html・3回目）
+  - 「会社情報 - 東洋電装株式会社 — 会社情報 - 東洋電装株式会社 t-denso.com https://t-denso.com > 私たちについて」（https://t-denso.com/company/about/・3回目）
+  - 「ブランドストーリー｜ 東洋電装 株式 会社 — ブランドストーリー｜ 東洋電装 株式 会社 東洋電装 https://www.toyo-denso.co.jp > 企業情報」（https://www.toyo-denso.co.jp/corporate/history.html・3回目）
+  - 「会社概要｜ 東洋電装 株式会社 — 会社概要｜ 東洋電装 株式会社 東洋電装 https://www.toyo-denso.co.jp > 企業情報」（https://www.toyo-denso.co.jp/corporate/profile.html・3回目）
+  - 「3分で分かる 東洋電装 — 3分で分かる 東洋電装 東洋電装 https://recruit.toyo-denso.co.jp > 会社を知る」（https://recruit.toyo-denso.co.jp/company/minutes.html・3回目）
+  - 「東洋電装 (株)の新卒採用・会社概要 | マイナビ2027 — 東洋電装 (株)の新卒採用・会社概要 | マイナビ2027 マイナビ https://job.mynavi.jp > search > corp74008 > outline」（https://job.mynavi.jp/27/pc/search/corp74008/outline.html・3回目）
+  - 「採用情報 - 東洋電装 株式会社 — 採用情報 - 東洋電装 株式会社 toyodenso.co.jp https://toyodenso.co.jp > recruit」（https://toyodenso.co.jp/recruit/・3回目）
+  - 「東洋電装 株式会社（東京都）の会社概要・ 売上 ・役員 — 東洋電装 株式会社（東京都）の会社概要・ 売上 ・役員 Compalyze https://compalyze.co.jp > 企業検索 > 自動車・輸送機器」（https://compalyze.co.jp/company/9010401020356・3回目）
+  - 「東洋電装 株式会社の株式取得（子会社化）についての株式譲渡 ... — 東洋電装 株式会社の株式取得（子会社化）についての株式譲渡 ... 日本精機株式会社 PDF https://www.nippon-seiki.co.jp > uploads」（https://www.nippon-seiki.co.jp/wp-content/uploads/ir_20260420.pdf・3回目）
+  - 「購買 調達 ｜ 東洋電装 株式会社 — 購買 調達 ｜ 東洋電装 株式会社 東洋電装 https://www.toyo-denso.co.jp > サステナビリティ」（https://www.toyo-denso.co.jp/sustainability/purchase.html・3回目）
+- 株主：記載なし（3回確認済み：公式8頁／PDF・画像2件／外部24頁・検索11回）
 
 ## 東特塗料
 - 公式URL：https://www.totoku-toryo.co.jp/（given）

@@ -1,0 +1,721 @@
+{
+ "name": "株式会社長津製作所 美豆工場",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T17:53:40.459635+00:00",
+ "official_url": "http://www.nagatsu-g.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "〒613-0916 京都府京都市伏見区淀美豆町384",
+    "url": "https://www.nagatsu-g.co.jp/company/about/",
+    "pass": 1
+   },
+   {
+    "label": "本社所在地",
+    "value": "〒613-0916 京都府京都市伏見区淀美豆町383-11",
+    "url": "https://www.nagatsu-g.co.jp/company/about/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役会長　津田 繁男 代表取締役社長　津田 靖明",
+    "url": "https://www.nagatsu-g.co.jp/company/about/",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "代表取締役社長　津田 繁男",
+    "url": "https://www.nagatsu-g.co.jp/company/about/",
+    "pass": 1
+   }
+  ],
+  "売上高": [
+   {
+    "label": "売上高",
+    "value": "249億円（2026年4月期）",
+    "url": "https://www.nagatsu-g.co.jp/company/about/",
+    "pass": 1
+   },
+   {
+    "label": "売上高",
+    "value": "6億円（2026年1月期）",
+    "url": "https://www.nagatsu-g.co.jp/company/about/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "460名（2026年4月末日現在）",
+    "url": "https://www.nagatsu-g.co.jp/company/about/",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "37名（2026年1月末日現在）",
+    "url": "https://www.nagatsu-g.co.jp/company/about/",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "20名",
+    "url": "https://mono.ipros.com/company/detail/2051634/",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "主な事業",
+    "value": "建設・鉱山機械、フォークリフト、産業機械、半導体製造装置などの部品製造 ブルドーザー、油圧ショベルなどの足回り部品（履帯）、ホイールローダー・フォークリフトの変速機、 油機部品、センサー、エキシマレーザー用部品、エレベーター/エスカレーター用部品、各種機械加工部品など。",
+    "url": "https://www.nagatsu-g.co.jp/company/about/",
+    "pass": 1
+   },
+   {
+    "label": "主な事業",
+    "value": "半導体製造装置、建設機械、産業機械、ポンプなどの部品製造 エキシマレーザー用部品、ハイブリッド建機用アルミパーツ、油圧・水圧ポンプ組立、各種機械加工部品など。",
+    "url": "https://www.nagatsu-g.co.jp/company/about/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "コマツおよびコマツグループ企業 （株）ＩＳＳリアライズ （株）エクセディ鋳造 DMG森精機（株） ナブテスコ（株） （株）日立ビルシステム （順不同）",
+    "url": "https://www.nagatsu-g.co.jp/company/about/",
+    "pass": 1
+   },
+   {
+    "label": "主要取引先",
+    "value": "(株)小松製作所\nギガフォトン(株)\nムラテックメカトロニクス(株)\n日新イオン機器(株)\n長津工業(株)\n(株)リベックス (順不同・敬称略)",
+    "url": "https://mono.ipros.com/company/detail/2051634/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "多様な材質を用いた複雑形状の製品を高精度・高能率に加工する技術を有しています",
+    "url": "https://www.nagatsu-g.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "NAGATSUで製作している製品をご紹介します",
+    "url": "https://www.nagatsu-g.co.jp/products-facilities/",
+    "pass": 1
+   },
+   {
+    "quote": "優れた製品を生み出す設備、システム、製造ラインをご紹介致します",
+    "url": "https://www.nagatsu-g.co.jp/products-facilities/",
+    "pass": 1
+   },
+   {
+    "quote": "トップページ ＞ 製品・設備 ＞ 主要設備",
+    "url": "https://www.nagatsu-g.co.jp/%E3%80%8C%E5%90%84%E5%B7%A5%E5%A0%B4%E3%81%AE%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7%EF%BC%88pdf%EF%BC%89%E3%80%8D%E3%82%92%E6%9B%B4%E6%96%B0%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82-5/",
+    "pass": 1
+   },
+   {
+    "quote": "巨大な5面加工門形マシニングセンタの導入により、大きな製品も高精度な加工が可能となり、5軸マシニングセンタにより3軸では難しかった形状の製品も切削可能となりました",
+    "url": "https://www.nagatsu-g.co.jp/products-facilities/facilities/",
+    "pass": 1
+   },
+   {
+    "quote": "1960年の創業以来、脈々と受け継がれてきた技能・技術があり、NAGATSUの高品質な製品を生み出しています",
+    "url": "https://www.nagatsu-g.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "長津製作所の製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2051634/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(4)",
+    "url": "https://mono.ipros.com/company/detail/2051634/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(4)",
+    "url": "https://mono.ipros.com/company/detail/2051634/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (4)",
+    "url": "https://mono.ipros.com/company/detail/2051634/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "多様な材質を用いた複雑形状の製品を高精度・高能率に加工する技術を有しています",
+    "url": "https://www.nagatsu-g.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：A5052",
+    "url": "https://www.nagatsu-g.co.jp/products-facilities/products/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：A5052、SUS304",
+    "url": "https://www.nagatsu-g.co.jp/products-facilities/products/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：SUS630 H900",
+    "url": "https://www.nagatsu-g.co.jp/products-facilities/products/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：SS400",
+    "url": "https://www.nagatsu-g.co.jp/products-facilities/products/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：FCV420",
+    "url": "https://www.nagatsu-g.co.jp/products-facilities/products/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：SUS303",
+    "url": "https://www.nagatsu-g.co.jp/products-facilities/products/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：FCV410",
+    "url": "https://www.nagatsu-g.co.jp/products-facilities/products/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：FC300",
+    "url": "https://www.nagatsu-g.co.jp/products-facilities/products/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：FCV350",
+    "url": "https://www.nagatsu-g.co.jp/products-facilities/products/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：SBMA880",
+    "url": "https://www.nagatsu-g.co.jp/products-facilities/products/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：SBMA640",
+    "url": "https://www.nagatsu-g.co.jp/products-facilities/products/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：FCD450",
+    "url": "https://www.nagatsu-g.co.jp/products-facilities/products/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：A2017、ダイキャスト",
+    "url": "https://www.nagatsu-g.co.jp/products-facilities/products/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：FC250",
+    "url": "https://www.nagatsu-g.co.jp/products-facilities/products/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：S45C",
+    "url": "https://www.nagatsu-g.co.jp/products-facilities/products/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：S25C",
+    "url": "https://www.nagatsu-g.co.jp/products-facilities/products/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：S10C",
+    "url": "https://www.nagatsu-g.co.jp/products-facilities/products/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：FC200",
+    "url": "https://www.nagatsu-g.co.jp/products-facilities/products/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：SCM、超硬ビット",
+    "url": "https://www.nagatsu-g.co.jp/products-facilities/products/",
+    "pass": 1
+   },
+   {
+    "quote": "3DCAD/CAM、シミュレーションソフトと5面加工門形マシニングセンタ・5軸マシニングセンタといった先端機械加工設備を駆使し、様々な材質・形状の加工が可能です",
+    "url": "https://www.nagatsu-g.co.jp/products-facilities/facilities/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "3D-CAD/CAMをはじめとした先進的な技術の活用により小ロット品を短納期でお届けします",
+    "url": "https://www.nagatsu-g.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "多品種少量品、",
+    "url": "https://www.nagatsu-g.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "小物部品から大物部品、試作品・小ロット品から量産品まで幅広く扱っております",
+    "url": "https://www.nagatsu-g.co.jp/products-facilities/",
+    "pass": 1
+   },
+   {
+    "quote": "多品種少量品、小ロット品",
+    "url": "https://www.nagatsu-g.co.jp/products-facilities/products/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "3D-CAD/CAMをはじめとした先進的な技術の活用により小ロット品を短納期でお届けします",
+    "url": "https://www.nagatsu-g.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "長津ベトナム / NAGATSU VIETNAM COMPANY LTD.",
+    "url": "https://www.nagatsu-g.co.jp/company/access/",
+    "pass": 1
+   },
+   {
+    "quote": "Plot N4-N5 Thang Long Industrial Park, Thien Loc Commune, Hanoi City, Vietnam",
+    "url": "https://www.nagatsu-g.co.jp/company/access/",
+    "pass": 1
+   },
+   {
+    "quote": "700/823 Moo 6 , Amata City Chonburi Industrial Estate,T.Nongtamlueng , A.Panthong , Chonburi 20160 Thailand",
+    "url": "https://www.nagatsu-g.co.jp/company/access/",
+    "pass": 1
+   },
+   {
+    "quote": "3DCAD/CAM、シミュレーションソフトと5面加工門形マシニングセンタ・5軸マシニングセンタといった先端機械加工設備を駆使し、様々な材質・形状の加工が可能です",
+    "url": "https://www.nagatsu-g.co.jp/products-facilities/facilities/",
+    "pass": 1
+   },
+   {
+    "quote": "JBM Mastercam 4",
+    "url": "https://www.nagatsu-g.co.jp/wp/wp-content/uploads/2026/04/2026.04%E3%80%80%E5%85%A8%E7%A4%BE%E4%B8%BB%E8%A6%81%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7%E8%A1%A8.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "コダマコーポレーション TOP cam 5",
+    "url": "https://www.nagatsu-g.co.jp/wp/wp-content/uploads/2026/04/2026.04%E3%80%80%E5%85%A8%E7%A4%BE%E4%B8%BB%E8%A6%81%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7%E8%A1%A8.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "焼きばめ機 HAIMER POWER CLAMP ECONOMIC PLUS NG 1",
+    "url": "https://www.nagatsu-g.co.jp/wp/wp-content/uploads/2026/04/2026.04%E3%80%80%E5%85%A8%E7%A4%BE%E4%B8%BB%E8%A6%81%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7%E8%A1%A8.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "3D CAM JBM Mastercam 1",
+    "url": "https://www.nagatsu-g.co.jp/wp/wp-content/uploads/2026/04/2026.04%E3%80%80%E5%85%A8%E7%A4%BE%E4%B8%BB%E8%A6%81%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7%E8%A1%A8.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "五軸制御立形ﾏｼﾆﾝｸﾞｾﾝﾀ 松浦機械製作所 MAM72-35V 1 ｽﾄﾛｰｸ範囲：X550ｘY440ｘZ580 B：+65°～-125°C:360 20,000min-1",
+    "url": "https://www.nagatsu-g.co.jp/wp/wp-content/uploads/2026/04/2026.04%E3%80%80%E5%85%A8%E7%A4%BE%E4%B8%BB%E8%A6%81%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7%E8%A1%A8.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "3D CAM 松浦機械製作所 3D Gibbs CAM 3",
+    "url": "https://www.nagatsu-g.co.jp/wp/wp-content/uploads/2026/04/2026.04%E3%80%80%E5%85%A8%E7%A4%BE%E4%B8%BB%E8%A6%81%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7%E8%A1%A8.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "JBM 5軸 MasterCam 2",
+    "url": "https://www.nagatsu-g.co.jp/wp/wp-content/uploads/2026/04/2026.04%E3%80%80%E5%85%A8%E7%A4%BE%E4%B8%BB%E8%A6%81%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7%E8%A1%A8.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "帯鋸盤 AMADA HA250W 1",
+    "url": "https://www.nagatsu-g.co.jp/wp/wp-content/uploads/2026/04/2026.04%E3%80%80%E5%85%A8%E7%A4%BE%E4%B8%BB%E8%A6%81%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7%E8%A1%A8.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "塗装ﾌﾞｰｽ VINAMECA - 1 ｴｱｰ回転ﾃｰﾌﾞﾙ：φ300",
+    "url": "https://www.nagatsu-g.co.jp/wp/wp-content/uploads/2026/04/2026.04%E3%80%80%E5%85%A8%E7%A4%BE%E4%B8%BB%E8%A6%81%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7%E8%A1%A8.pdf",
+    "pass": 2
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "建設・鉱山機械、フォークリフト、産業機械、半導体製造装置などの部品製造",
+    "url": "https://www.nagatsu-g.co.jp/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製造装置、建設機械、産業機械、ポンプなどの部品製造",
+    "url": "https://www.nagatsu-g.co.jp/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "京都市伏見区淀本町に島津製作所航空機器の部品加工専属の精密機器工場を新設",
+    "url": "https://www.nagatsu-g.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "履帯組立用ロボット溶接機 コマツ産機 NX100/RAL06-4 1",
+    "url": "https://www.nagatsu-g.co.jp/wp/wp-content/uploads/2026/04/2026.04%E3%80%80%E5%85%A8%E7%A4%BE%E4%B8%BB%E8%A6%81%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7%E8%A1%A8.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "溶接ロボット 安川ｴﾝｼﾞﾆｱﾘﾝｸﾞ MA1440 DX200 1",
+    "url": "https://www.nagatsu-g.co.jp/wp/wp-content/uploads/2026/04/2026.04%E3%80%80%E5%85%A8%E7%A4%BE%E4%B8%BB%E8%A6%81%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7%E8%A1%A8.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "建設機械をはじめ産業用機械から半導体製造装置まで幅広い分野において、",
+    "url": "https://mono.ipros.com/company/detail/2051634/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■建設・鉱山機械、フォークリフト、産業機械、半導体製造装置などの部品製造",
+    "url": "https://mono.ipros.com/company/detail/2051634/category/",
+    "pass": 3
+   },
+   {
+    "quote": "部品製造 建設機械、フォークリフト、産業機械、半導体製造装置まで",
+    "url": "https://mono.ipros.com/company/detail/2051634/category/",
+    "pass": 3
+   },
+   {
+    "quote": "半導体製造装置、建設機械、産業機械、ポンプなどの部品製造",
+    "url": "https://mono.ipros.com/company/detail/2051634/",
+    "pass": 3
+   },
+   {
+    "quote": "部品製造 建設機械、フォークリフト、産業機械、半導体製造装置まで",
+    "url": "https://mono.ipros.com/company/detail/2051634/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "※詳細はお問い合わせ、もしくはカタログをご覧下さい",
+    "url": "https://mono.ipros.com/company/detail/2051634/category/",
+    "pass": 3
+   },
+   {
+    "quote": "◯詳細はお問い合わせ、もしくはカタログをご覧下さい",
+    "url": "https://mono.ipros.com/company/detail/2051634/category/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.nagatsu-g.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nagatsu-g.co.jp/products-facilities/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nagatsu-g.co.jp/products-facilities/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nagatsu-g.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nagatsu-g.co.jp/company/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nagatsu-g.co.jp/company/access/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nagatsu-g.co.jp/%E3%80%8C%E5%90%84%E5%B7%A5%E5%A0%B4%E3%81%AE%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7%EF%BC%88pdf%EF%BC%89%E3%80%8D%E3%82%92%E6%9B%B4%E6%96%B0%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E3%80%82-5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nagatsu-g.co.jp/products-facilities/facilities/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nagatsu-g.co.jp/company/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nagatsu-g.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nagatsu-g.co.jp/products-facilities/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nagatsu-g.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nagatsu-g.co.jp/products-facilities/facilities/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.nagatsu-g.co.jp/wp/wp-content/uploads/2026/04/2026.04%E3%80%80%E5%85%A8%E7%A4%BE%E4%B8%BB%E8%A6%81%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7%E8%A1%A8.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.nagatsu-g.co.jp/wp/wp-content/themes/theme_nagatsu_2019/images/products-facilities/index/img_products.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.nagatsu-g.co.jp/wp/wp-content/themes/theme_nagatsu_2019/images/products-facilities/index/img_facilities.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.nagatsu-g.co.jp/wp/wp-content/themes/theme_nagatsu_2019/images/company/index/img_about.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.nagatsu-g.co.jp/wp/wp-content/themes/theme_nagatsu_2019/images/top/title-products.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.nagatsu-g.co.jp/wp/wp-content/themes/theme_nagatsu_2019/images/top/img_product-01.png?v=1576137077",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.nagatsu-g.co.jp/wp/wp-content/themes/theme_nagatsu_2019/images/top/img_product-02.png?v=1578562929",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.nagatsu-g.co.jp/wp/wp-content/themes/theme_nagatsu_2019/images/top/img_product-03.png?v=1576137077",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.nagatsu-g.co.jp/wp/wp-content/themes/theme_nagatsu_2019/images/top/img_product-04.png?v=1576137078",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.nagatsu-g.co.jp/wp/wp-content/themes/theme_nagatsu_2019/images/top/img_product-05.png?v=1578562929",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.nagatsu-g.co.jp/wp/wp-content/themes/theme_nagatsu_2019/images/top/img_product-06.png?v=1578562930",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2051634/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nagatsu.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nagatsu.co.jp/business/#trial",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nagatsu.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2051634/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nagatsu.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2051634/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "長津製作所 美豆工場 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/company/detail/2051634/category/",
+    "https://nagatsu.co.jp/",
+    "https://nagatsu.co.jp/outline/outline02/",
+    "https://mono.ipros.com/company/detail/2051634/catalog/",
+    "https://www.jab.or.jp/compatible_organizations/148854",
+    "https://www.nagatsu-g.co.jp/products-facilities/",
+    "https://www.nagatsu-g.co.jp/company/access/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "長津製作所 美豆工場 会社概要 事業内容",
+   "results": [
+    "https://www.nagatsu-g.co.jp/company/about/",
+    "https://nagatsu.co.jp/company/",
+    "https://mono.ipros.com/company/detail/2051634/",
+    "https://nagatsu.co.jp/",
+    "https://data-link-plus.com/jp/corporation/1130001015248",
+    "https://mono.ipros.com/company/detail/2051634/category/",
+    "https://www.nagatsu-g.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "長津製作所 美豆工場 お問い合わせ メール",
+   "results": [
+    "https://www.nagatsu-g.co.jp/contact/",
+    "https://nagatsu.co.jp/contact/confirm/",
+    "https://mono.ipros.com/company/detail/2051634/",
+    "https://baseconnect.in/branch_offices/f3717083-9631-409d-99d8-d0af835224e6",
+    "https://ja.nc-net.or.jp/company/29122/inquiry/input/",
+    "https://nagatsu.co.jp/",
+    "https://www.nagatsu-g.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 長津製作所 美豆工場",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/cyunnubo/n/nd000e533f425",
+    "https://note.com/itqst/n/n5767a1287b5c",
+    "https://note.com/unpetitpas/n/ndfd919eb9148",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/hirokazu66/n/n272611a6d922",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 長津製作所 美豆工場",
+   "results": [
+    "https://x.com/bisai_matsuura",
+    "https://x.com/mizumomoka_",
+    "https://x.com/Nagatsu_Lab",
+    "https://x.com/matudoramen/status/2122822986357215644",
+    "https://x.com/TheArchivistLC/status/2124685679187939650",
+    "https://x.com/netflix/status/2125982919294398833",
+    "https://x.com/AureaLibe/status/2112468461586952296"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 長津製作所 美豆工場",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 長津製作所 美豆工場",
+   "results": [
+    "https://www.facebook.com/nagatsu.g/",
+    "https://www.facebook.com/長津製作所-101296655942972/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/thornvilleumc/",
+    "https://www.facebook.com/nagatsu.g/posts/長津twitterサイトオープンしていますhttpstwittercomnagatsu_group/218731255140656/",
+    "https://www.facebook.com/INTERMOLD/posts/出展者名-株式会社長津製作所英文社名-nagatsu-precision-mold-coltd小間番号-601-61住所-211-0012-神奈川県川崎市中原区/1438744496170411/",
+    "https://www.facebook.com/nagatsu.g/posts/管理者よりご連絡いつも当facebookページへのご訪問ありがとうございますさて今までご訪問いただいた方からのコメントにつきましては一部制限が付いており各種情報/315093138837800/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "長津製作所 美豆工場 note 社長",
+   "results": [
+    "https://nagatsu.co.jp/company/",
+    "https://compalyze.co.jp/company/1130001015248",
+    "https://mono.ipros.com/company/detail/2051634/",
+    "https://www.kyokogyo.or.jp/member_detail.php?id=170",
+    "https://nagatsu.co.jp/",
+    "https://www.nagatsu-g.co.jp/company/about/",
+    "https://www.nagatsu-g.co.jp/company/greeting/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "長津製作所 美豆工場 X 投稿",
+   "results": [
+    "https://ja.wikipedia.org/wiki/XVideos",
+    "https://www.instagram.com/nagatsu_ken/",
+    "https://map.yahoo.co.jp/v3/place/T0e9SQkPhYs",
+    "https://nagatsu.co.jp/company/",
+    "https://nagatsu.co.jp/",
+    "http://www.nagatsu-g.co.jp/blog/category/mizu/",
+    "https://www.nagatsu-g.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "拠点": "記載なし（3回確認済み：公式13頁／PDF・画像11件／外部7頁・検索9回）"
+ }
+}

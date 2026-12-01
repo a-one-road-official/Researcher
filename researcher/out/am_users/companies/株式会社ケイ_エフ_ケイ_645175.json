@@ -1,0 +1,606 @@
+{
+ "name": "株式会社ケイ・エフ・ケイ",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T18:08:21.875743+00:00",
+ "official_url": "https://www.kfk.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　榎田 文雄",
+    "url": "https://www.kfk.co.jp/yatsushiro/company/",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "代表取締役　榎田 文雄",
+    "url": "https://www.kfk.co.jp/ogawa/company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒869-4611 熊本県八代市岡町小路635番地",
+    "url": "https://www.kfk.co.jp/yatsushiro/company/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒869-0612 熊本県宇城市小川町南海東1961番地",
+    "url": "https://www.kfk.co.jp/ogawa/company/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒869-4611 熊本県八代市岡町小路635番地",
+    "url": "https://www.kfk.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒869-0612 熊本県宇城市小川町南海東1961番地",
+    "url": "https://www.kfk.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "中国大連市開発区鉄山中路51号",
+    "url": "https://www.kfk.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "静岡県　浜松市",
+    "url": "https://www.kfk.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒869-0612 熊本県宇城市小川町南海東1961番地",
+    "url": "https://ja.nc-net.or.jp/company/79668/product/detail/249892/",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "41名(うち女性 5名)",
+    "url": "https://www.kfk.co.jp/yatsushiro/company/",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "74名(うち女性17名)",
+    "url": "https://www.kfk.co.jp/ogawa/company/",
+    "pass": 1
+   },
+   {
+    "label": "社員数",
+    "value": "87人 担当者 川畑　太朗",
+    "url": "https://ja.nc-net.or.jp/company/79668/product/detail/249892/",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "精密治具・金型製品、装置部品製作 各種治具・検具、専用機及び装置の設計・組立 生産設備の自動化・省人化の機械・ソフト改造工事 各種試作関係 各種工作機械・切削工具・産業機器類の販売",
+    "url": "https://www.kfk.co.jp/yatsushiro/company/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "自動二輪・四輪ミッションギヤ製造 減速機部品製造 半導体製造装置部品製造",
+    "url": "https://www.kfk.co.jp/ogawa/company/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "九州武蔵精密株式会社 様 本田技研工業株式会社　熊本製作所 様 京セラ株式会社　国分工場 様 冨士ダイス株式会社 様 旭国際テクネイオン株式会社 様 株式会社九州エフ・シー・シー 様 日立Astemo宇城株式会社 様 ヤマハマリン株式会社 様 日本製紙株式会社　八代工場 様 冨士精工株式会社 様 エイティー九州株式会社 様 合志技研工業株式会社 様 株式会社豊通マシナリー　九州営業所 様 豊和工業株式会社 様 (順不同)",
+    "url": "https://www.kfk.co.jp/yatsushiro/company/",
+    "pass": 1
+   },
+   {
+    "label": "主要取引先",
+    "value": "九州武蔵精密株式会社様 株式会社九州柴田フォージング様 京セラ株式会社　国分工場様 株式会社カネヒロ様 日立Astemo 宇城株式会社様 新興製機株式会社様 (順不同)",
+    "url": "https://www.kfk.co.jp/ogawa/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "製品提供後のケアや改善等にも取り組み、新しいステージへ進み続ける世界技術とともに進み続けていきます",
+    "url": "https://www.kfk.co.jp/yatsushiro/company/",
+    "pass": 1
+   },
+   {
+    "quote": "精密治具・金型製品、装置部品製作",
+    "url": "https://www.kfk.co.jp/yatsushiro/company/",
+    "pass": 1
+   },
+   {
+    "quote": "生産補助・管理業務：生産された製品の検査・運搬",
+    "url": "https://www.kfk.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "“自分たちが製作した製品がどういった活用、活躍をしているのか”",
+    "url": "https://www.kfk.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "“自分たちが製作した製品はバイクやロボットの一部であり生活には欠かせない物になっている”",
+    "url": "https://www.kfk.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "技術・製品情報(8)",
+    "url": "https://ja.nc-net.or.jp/company/79668/product/detail/249892/",
+    "pass": 3
+   },
+   {
+    "quote": "日々の製品開発や部品調達において、「もっとこんな加工ができないか…」「小ロットだけど、どこに頼めば…」「安定した量産体制を築きたい！」など、様々な課題やお悩みを抱えていらっしゃいませんか？",
+    "url": "https://ja.nc-net.or.jp/company/79668/product/detail/249892/",
+    "pass": 3
+   },
+   {
+    "quote": "近年、製品のライフサイクル短期化や多品種少量生産の増加、一方で安定した量産体制の確保といった、相反するようなニーズが同時に求められる時代です",
+    "url": "https://ja.nc-net.or.jp/company/79668/product/detail/249892/",
+    "pass": 3
+   },
+   {
+    "quote": "東京精密製の三次元測定機（3台）や真円度・円筒形状測定機、キーエンス製の画像測定機などを完備し、製品の精度を徹底的に保証します",
+    "url": "https://ja.nc-net.or.jp/company/79668/product/detail/249892/",
+    "pass": 3
+   },
+   {
+    "quote": "* **開発期間の短縮**：試作から量産までワンストップで対応し、スムーズな製品化をサポート",
+    "url": "https://ja.nc-net.or.jp/company/79668/product/detail/249892/",
+    "pass": 3
+   },
+   {
+    "quote": "ダウンロードいただいた資料は、ぜひ貴社の設計担当者様、購買担当者様、そして製品開発のキーマンとなる方々にもご共有ください",
+    "url": "https://ja.nc-net.or.jp/company/79668/product/detail/249892/",
+    "pass": 3
+   },
+   {
+    "quote": "私たちは、お客様の「困ったときの相談相手」として、製品設計段階からの技術相談、既存製品の改良など、どんなご要望にもお応えし、お客様の「想像」を「創造」へと変えるお手伝いをさせていただきます",
+    "url": "https://ja.nc-net.or.jp/company/79668/product/detail/249892/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "当社は材質、形状問わず、旋削、切削、研削を駆使し、お客様の声にお応えしています",
+    "url": "https://www.kfk.co.jp/yatsushiro/company/",
+    "pass": 1
+   },
+   {
+    "quote": "※材質、ワークサイズにより多少変動致します",
+    "url": "https://www.kfk.co.jp/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "※材質、ワークサイズにより多少変動致します",
+    "url": "https://www.kfk.co.jp/facility/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "「この材質、加工できるかな？」",
+    "url": "https://ja.nc-net.or.jp/company/79668/product/detail/249892/",
+    "pass": 3
+   },
+   {
+    "quote": "・セラミック材（アルミナ、窒化珪素）※第3工場で専門対応",
+    "url": "https://ja.nc-net.or.jp/company/79668/product/detail/249892/",
+    "pass": 3
+   },
+   {
+    "quote": "これら以外にも、様々な材質の加工実績がございますので、お気軽にご相談ください",
+    "url": "https://ja.nc-net.or.jp/company/79668/product/detail/249892/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "株式会社ケイ・エフ・ケイ｜自動車部品製造・工作機械・切削工具・産業機器類など",
+    "url": "https://www.kfk.co.jp/yatsushiro/company/",
+    "pass": 1
+   },
+   {
+    "quote": "精密治具・金型製品、装置部品製作",
+    "url": "https://www.kfk.co.jp/yatsushiro/company/",
+    "pass": 1
+   },
+   {
+    "quote": "各種治具・検具、専用機及び装置の設計・組立",
+    "url": "https://www.kfk.co.jp/yatsushiro/company/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社ケイ・エフ・ケイ小川｜自動二輪四輪ミッションギヤ製造・減速機部品製造・半導体製造装置部品製造",
+    "url": "https://www.kfk.co.jp/ogawa/company/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は自動車部品加工をはじめ、様々な量産加工に取り組み、お客様の声にお応えしています",
+    "url": "https://www.kfk.co.jp/ogawa/company/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、”治工具・金型・自動車部品の製造” ”工作機械・切削工具・生産機器類の販売”を主とし、「お客様の希望をカタチに」を掲げお客様の声にお応えしてまいりました",
+    "url": "https://www.kfk.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "“自分たちが製作した製品はバイクやロボットの一部であり生活には欠かせない物になっている”",
+    "url": "https://www.kfk.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちケイ・エフ・ケイ小川は、1997年の創業以来、自動車産業を中心とした精密部品加工のスペシャリストとして、多くのお客様の課題解決に貢献してきました",
+    "url": "https://ja.nc-net.or.jp/company/79668/product/detail/249892/",
+    "pass": 3
+   },
+   {
+    "quote": "オークマ製LB3000EXⅡはロボットラインを構築し、効率的な量産体制を整えています",
+    "url": "https://ja.nc-net.or.jp/company/79668/product/detail/249892/",
+    "pass": 3
+   },
+   {
+    "quote": "そして、月産1000個を超える【量産】にも、第1工場（主力生産ライン）、第2工場（高精度加工ライン）、そしてロボットシステムやIoTを活用したスマート工場化の推進により、安定した品質と供給力を実現しています",
+    "url": "https://ja.nc-net.or.jp/company/79668/product/detail/249892/",
+    "pass": 3
+   },
+   {
+    "quote": "治具作成から量産まで一貫して対応できるのも、私たちの大きな強みです",
+    "url": "https://ja.nc-net.or.jp/company/79668/product/detail/249892/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "高精度旋盤加工とマシニング加工！小ロットから量産まで対応 - 株式会社 ケイ・エフ・ケイ小川",
+    "url": "https://ja.nc-net.or.jp/company/79668/product/detail/249892/",
+    "pass": 3
+   },
+   {
+    "quote": "高精度旋盤加工とマシニング加工！小ロットから量産まで対応",
+    "url": "https://ja.nc-net.or.jp/company/79668/product/detail/249892/",
+    "pass": 3
+   },
+   {
+    "quote": "日々の製品開発や部品調達において、「もっとこんな加工ができないか…」「小ロットだけど、どこに頼めば…」「安定した量産体制を築きたい！」など、様々な課題やお悩みを抱えていらっしゃいませんか？",
+    "url": "https://ja.nc-net.or.jp/company/79668/product/detail/249892/",
+    "pass": 3
+   },
+   {
+    "quote": "* 「試作品を作りたいけど、小ロットだと断られてしまう…」",
+    "url": "https://ja.nc-net.or.jp/company/79668/product/detail/249892/",
+    "pass": 3
+   },
+   {
+    "quote": "近年、製品のライフサイクル短期化や多品種少量生産の増加、一方で安定した量産体制の確保といった、相反するようなニーズが同時に求められる時代です",
+    "url": "https://ja.nc-net.or.jp/company/79668/product/detail/249892/",
+    "pass": 3
+   },
+   {
+    "quote": "「試作で1個だけお願いしたいんだけど…」",
+    "url": "https://ja.nc-net.or.jp/company/79668/product/detail/249892/",
+    "pass": 3
+   },
+   {
+    "quote": "✔ **【小ロット】から【量産】まで、フレキシブルに対応！**",
+    "url": "https://ja.nc-net.or.jp/company/79668/product/detail/249892/",
+    "pass": 3
+   },
+   {
+    "quote": "私たちは、1個からの試作にも喜んで対応いたします",
+    "url": "https://ja.nc-net.or.jp/company/79668/product/detail/249892/",
+    "pass": 3
+   },
+   {
+    "quote": "* **開発期間の短縮**：試作から量産までワンストップで対応し、スムーズな製品化をサポート",
+    "url": "https://ja.nc-net.or.jp/company/79668/product/detail/249892/",
+    "pass": 3
+   },
+   {
+    "quote": "* **サプライチェーンの安定化**：【小ロット】から【量産】まで柔軟に対応し、お客様の生産計画をサポート",
+    "url": "https://ja.nc-net.or.jp/company/79668/product/detail/249892/",
+    "pass": 3
+   },
+   {
+    "quote": "私たちの【旋盤加工】や【マシニング加工】の技術、そして【小ロット】から【量産】までの対応力について、もっと詳しく知りたいと思いませんか？",
+    "url": "https://ja.nc-net.or.jp/company/79668/product/detail/249892/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "KFK Group｜NC旋盤加工・産業機器類の販売 — 2026.11.2 株式会社ケイ・エフ・ケイ小川 【復旧のあゆみ】干上がった小川の復活と、不思議なご縁の魚たち 2026.10.5 株式会社ケイ・エフ・ケイ小川 小さな一歩もみんなで重ねれば大きな前進！ グラウンドゴルフの再開に元気をもらいました☀️",
+    "url": "https://www.kfk.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 - 社員食堂、福祉施設の給食サービスならケイ・エフ・ケイKFK Group｜NC旋盤加工・産業機器類の販売事業内容 | 株式会社ケイ・エフ・サービス ～ コントラクトフードサー...会社概要 | 企業情報 | 株式会社ケー・エフ・シー株式会社ケイ・エフ・ケイ - 会社概要会社概要 | 生命保険・損害保険総代理店 株式会社エフケイ（FK） — 概要 会社名 株式会社ケイ・エフ・ケイ 所在地 本社： 神奈川県藤沢市南藤沢5-9 朝日生命藤沢ビル3階 電話 0466-26-1711（代表） 2026.11.2 株式会社ケイ・エフ・ケイ小川 【復旧のあゆみ】干上がった小川の復活と、不思議なご縁の魚たち 2026.10.5 株式会社ケイ・エフ・ケイ小川 小さな一歩もみんなで重ねれば大きな前進！ グラウンドゴルフの再開に元気をもらいました☀️ 株式会社ケイ・エフ・サービス ケイ・エフ・サービ",
+    "url": "https://kfk-net.co.jp/corporation/about/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 企業情報 | 株式会社ケー・エフ・シー株式会社ケイ・エフ・ケイ - 会社概要会社概要 | 生命保険・損害保険総代理店 株式会社エフケイ（FK） — 商号: 株式会社ケー・エフ・シー: 本店所在地 〒530-0047 大阪市北区西天満3丁目2番17号 TEL 06-6363-4188: 東京本社 所在地 〒105-0011 東京都24 株式会社ケイ・エフ・ケイ 事業概要 設備紹介 熊本県にある 株式会社ケイ・エフ・ケイ の会社情報です。 事業概要 、製品・技術・サービス 、設備紹介 などを掲載しています。 会社概要 | 損害保険も生命保険も、30年・10万契約の実績を持つ総合保険代理店株式会社エフケイ（FK）へ。 個人の方も、法人の方もお客様目線にて最適なプランをご提案いたします。",
+    "url": "https://www.kfc-net.co.jp/company/profile",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ケイ・エフ・ケイ - 会社概要 — 株式会社ケイ・エフ・ケイ 事業概要 設備紹介 熊本県にある 株式会社ケイ・エフ・ケイ の会社情報です。 事業概要 、製品・技術・サービス 、設備紹介 などを掲載しています。",
+    "url": "https://www.atengineer.com/pr/kfk/company",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 有限会社ケイ・エフ・ケイ — 有限会社ケイ・エフ・ケイ バラストタンクの点検・補修工事 TEL: 089-952-9336 メインメニュー コンテンツへ移動 ホーム バラストタンク施工事例 アクセス お問い合わせ",
+    "url": "https://www.kfk-barasuto.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "食堂改革.com (@syokudokaikaku) / Posts / X 食堂改革.com (@syokudokaikaku) - Posts - 神奈川県を中心に活動している委託給食会社、株式会社ケイ・エフ・ケイが提供しているサービスを紹介するサイトです。 | X (formerly Twitter)",
+    "url": "https://x.com/syokudokaikaku",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社ケイ・エフ・ジー - Facebookケイ・エフ・ケイ - FacebookFacebook - log in or sign upLog Into Facebook株式会社オー・エフ・ケイ - Facebookケイエフ - Facebookケイエフ - Facebook Aug 9, 2026 · ⚾️全国大会、真っ最中⚾️ 夢に向かって全力で挑戦する選手たちへエールを 純天然のアルカリイオン水「金城の華」を通して、 株式会社ケイ・エフ・ジーは地元の少年野球チーム 「浜田ボーイズ」を応援しています。 ケイ・エフ・ケイ Connect with friends and the world around you on Facebook. Log into Facebook to start sharing and connecting with your friends, famil",
+    "url": "https://www.facebook.com/kfg.kabushikikaisya/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.kfk.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kfk.co.jp/yatsushiro/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kfk.co.jp/ogawa/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kfk.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kfk.co.jp/facility/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kfk.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kfk.co.jp/facility/index.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.nc-net.or.jp/company/79668/product/detail/249892/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bankin-kf.com/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kfk-net.co.jp/corporation/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kfc-net.co.jp/company/profile",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.efu-kei.co.jp/overview/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kfc-k.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bankin-kf.com/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kfc-net.co.jp/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/syokudokaikaku",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kfg.kabushikikaisya/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ケイ・エフ・ケイ 取扱製品 試作 小ロット",
+   "results": [
+    "https://ja.nc-net.or.jp/company/79668/product/detail/249892/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://www.bankin-kf.com/index.html",
+    "https://www.kfk.co.jp/",
+    "https://ja.nc-net.or.jp/company/102540/product/detail/265899/",
+    "https://mono.ipros.com/company/detail/2001764/catalog/",
+    "https://www.norimen.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ケイ・エフ・ケイ 会社概要 事業内容",
+   "results": [
+    "https://kfk-net.co.jp/corporation/about/",
+    "https://www.kfc-net.co.jp/company/profile",
+    "https://www.efu-kei.co.jp/overview/",
+    "https://www.kk-kfs.jp/business/index.html",
+    "https://www.atengineer.com/pr/kfk/company",
+    "https://kfk-net.co.jp/",
+    "https://www.kfk.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ケイ・エフ・ケイ お問い合わせ メール",
+   "results": [
+    "https://www.kfc-k.com/contact/",
+    "https://www.bankin-kf.com/contact.html",
+    "https://www.kfc-net.co.jp/contact",
+    "https://www.kfk-barasuto.jp/contact/",
+    "https://fk-drug-ace.co.jp/contact/",
+    "https://kfk-net.co.jp/contact/",
+    "https://norimen.com/script/mailform/otoiawase/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ケイ・エフ・ケイ",
+   "results": [
+    "https://money.note.com/rankings/ホテル業/market_cap_desc",
+    "https://money.note.com/rankings/飲食業/market_cap_desc",
+    "https://note.com/keisyunews",
+    "https://note.com/sankituushin/n/n245926916cbd",
+    "https://note.com/bms_/n/n370a065852f8",
+    "https://tales.note.com/minato_funazu/wxbcdany64h42/episodes/ekqkvsryg4w0o",
+    "https://tales.note.com/grand_hyena7705"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ケイ・エフ・ケイ",
+   "results": [
+    "https://x.com/syokudokaikaku",
+    "https://x.com/deepworld0912",
+    "https://x.com/JKKF00",
+    "https://x.com/FKofficial_212",
+    "https://x.com/kfplanning",
+    "https://x.com/FK_Shimbashi",
+    "https://x.com/AnEra_spa"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ケイ・エフ・ケイ",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com ケイ・エフ・ケイ",
+   "results": [
+    "https://www.facebook.com/kfg.kabushikikaisya/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/p/ケイエフ-100066666004033/",
+    "https://www.facebook.com/pages/ケイエフ/157354010972488/",
+    "https://www.facebook.com/pages/ケイ・エフ・ケイ/487530497927972/",
+    "https://www.facebook.com/p/株式会社オーエフケイ-100082017700802/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ケイ・エフ・ケイ note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://kfk-net.co.jp/",
+    "https://kfk-net.co.jp/corporation/greeting/",
+    "https://kfk-factory.com/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ケイ・エフ・ケイ X 投稿",
+   "results": [
+    "https://x.com/deepworld0912",
+    "https://x.com/deepworld0912/status/2127417934108905831",
+    "https://kfk-net.co.jp/",
+    "https://www.kfk.co.jp/ogawa/",
+    "https://html.fanbox.cc/posts",
+    "https://www.instagram.com/kfgwater/",
+    "https://search.yahoo.co.jp/realtime/search/ケイくん/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部11頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部11頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部11頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部11頁・検索9回）"
+ }
+}

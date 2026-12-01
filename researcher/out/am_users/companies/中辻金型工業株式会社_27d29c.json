@@ -1,0 +1,1028 @@
+{
+ "name": "中辻金型工業株式会社",
+ "aliases": [],
+ "context": "ipros_all:小ロット",
+ "researched_at": "2026-12-01T17:37:16.915239+00:00",
+ "official_url": "http://www.nkk-24.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "中辻　隆",
+    "url": "https://www.nkk-24.co.jp/pages/index1.html",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "代表取締役社長　中辻　隆",
+    "url": "https://www.jdmia.or.jp/srvchg/search/member.php?C_ID=500",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "本　社　　〒577-0016　東大阪市長田西4丁目1-16　（ MAP ) 生産工場　〒577-0016　東大阪市長田西6丁目1-23　（ MAP )",
+    "url": "https://www.nkk-24.co.jp/pages/index1.html",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "本社 〒577-0016 東大阪市長田西4丁目1-16",
+    "url": "https://smepprd-kansai-meti-gov.note.jp/n/n3563903e6e87?gs=117622bda96dce2ee9790e86fe514654",
+    "pass": 3
+   },
+   {
+    "label": "所在地/連絡先",
+    "value": "（本社） 〒577-0016 大阪府大阪市長田西4-1-16 TEL：06-6746-0056 FAX：06-6746-0039 （生産工場） 〒577-0016 大阪府東大阪市長田西6-1-23",
+    "url": "https://www.jdmia.or.jp/srvchg/search/member.php?C_ID=500",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "20名",
+    "url": "https://www.nkk-24.co.jp/pages/index1.html",
+    "pass": 1
+   },
+   {
+    "label": "社員数",
+    "value": "20人 担当者 中辻　隆",
+    "url": "https://ja.nc-net.or.jp/company/76483/product/detail/80607/",
+    "pass": 3
+   },
+   {
+    "label": "従業員数",
+    "value": "20名",
+    "url": "https://smepprd-kansai-meti-gov.note.jp/n/n3563903e6e87?gs=117622bda96dce2ee9790e86fe514654",
+    "pass": 3
+   },
+   {
+    "label": "従業員数",
+    "value": "17名",
+    "url": "https://www.jdmia.or.jp/srvchg/search/member.php?C_ID=500",
+    "pass": 3
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "健康用品メーカー 自動車メーカー・農機具関連メーカー 建築金物メーカー・産業機器メーカー 電子部品メーカー 照明機器メーカー",
+    "url": "https://ja.nc-net.or.jp/company/76483/product/detail/80607/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "を念頭にプレス金型をはじめ様々な製品を送り出して参りました",
+    "url": "https://www.nkk-24.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "打抜き、カギ取り、穴あけ、曲げ、絞り、カム加工、複合加工など1サイクルで加工出来る製品を製作可能です",
+    "url": "https://www.nkk-24.co.jp/pages/index38.html",
+    "pass": 1
+   },
+   {
+    "quote": "品質システムにはISO9001を取得しており安定した品質の製品をご提供致します",
+    "url": "https://www.nkk-24.co.jp/pages/index38.html",
+    "pass": 1
+   },
+   {
+    "quote": "200tプレスでは板厚6mmの材料をレベラーに可能で厚板の製品も生産可能です",
+    "url": "https://www.nkk-24.co.jp/pages/index38.html",
+    "pass": 1
+   },
+   {
+    "quote": "で行いますので、金型製作時と同じ品質の製品を継続して生産致します",
+    "url": "https://www.nkk-24.co.jp/pages/index38.html",
+    "pass": 1
+   },
+   {
+    "quote": "順送プレスでの生産では数千個の製品より対応しています",
+    "url": "https://www.nkk-24.co.jp/pages/index38.html",
+    "pass": 1
+   },
+   {
+    "quote": "創業より「人に喜ばれるものづくり」を念頭にさまざまな製品を作って参りました",
+    "url": "https://www.nkk-24.co.jp/pages/index1.html",
+    "pass": 1
+   },
+   {
+    "quote": "金属加工のプロフェッショナルである当社の職人たちがお客様の「形にしたい！」「欲しい！」を実現するべく日々、改善・改を考えより良い製品をご提供いたしております",
+    "url": "https://www.nkk-24.co.jp/pages/index1.html",
+    "pass": 1
+   },
+   {
+    "quote": "1度発注した後に同じ製品をもう一度発注することは可能ですか？",
+    "url": "https://www.nkk-24.co.jp/pages/index58.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品図面より加工検討、見積もりをおねがいできますか？",
+    "url": "https://www.nkk-24.co.jp/pages/index58.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社は「DX、標準」の分野で、「質の高い製品を作れる工場のDX化」として紹介されています",
+    "url": "https://www.nkk-24.co.jp/pages/index100.html",
+    "pass": 1
+   },
+   {
+    "quote": "今後も「お客様第一」の製品づくりのために、デジタル技術と職人の技術を組み合わせた工場づくりに取り組んでまいります",
+    "url": "https://www.nkk-24.co.jp/pages/index100.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品図面より加工検討、見積もりをおねがいできますか？｜機械加工Q&A｜中辻金型工業",
+    "url": "https://www.nkk-24.co.jp/pages/index84.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品図面より加工検討、見積もりをおねがいできますか？",
+    "url": "https://www.nkk-24.co.jp/pages/index84.html",
+    "pass": 1
+   },
+   {
+    "quote": "1度発注した後に同じ製品をもう一度発注することは可能ですか？｜機械加工Q&A｜中辻金型工業",
+    "url": "https://www.nkk-24.co.jp/pages/index91.html",
+    "pass": 1
+   },
+   {
+    "quote": "1度発注した後に同じ製品をもう一度発注することは可能ですか？",
+    "url": "https://www.nkk-24.co.jp/pages/index91.html",
+    "pass": 1
+   },
+   {
+    "quote": "技術・製品情報(23)",
+    "url": "https://ja.nc-net.or.jp/company/76483/product/detail/80607/",
+    "pass": 3
+   },
+   {
+    "quote": "誰でも簡単に、質の高い製品を提供し、金型の未来を切り拓く！（中辻金型工業.株式会社）｜経済産業省近畿経済産業局（公式）",
+    "url": "https://smepprd-kansai-meti-gov.note.jp/n/n3563903e6e87?gs=117622bda96dce2ee9790e86fe514654",
+    "pass": 3
+   },
+   {
+    "quote": "誰でも簡単に、質の高い製品を提供し、金型の未来を切り拓く！（中辻金型工業.株式会社）",
+    "url": "https://smepprd-kansai-meti-gov.note.jp/n/n3563903e6e87?gs=117622bda96dce2ee9790e86fe514654",
+    "pass": 3
+   },
+   {
+    "quote": "中辻金型工業.株式会社は金型の設計から加工、梱包までの全工程からの発注に対応し、製品を提供し続けている金型メーカーです",
+    "url": "https://smepprd-kansai-meti-gov.note.jp/n/n3563903e6e87?gs=117622bda96dce2ee9790e86fe514654",
+    "pass": 3
+   },
+   {
+    "quote": "戦後の高度成長期には、大量生産されるプラスチック製品や消費財の“生みの親”である金型の重要性が高まり、飛躍的に成長を遂げてきました",
+    "url": "https://smepprd-kansai-meti-gov.note.jp/n/n3563903e6e87?gs=117622bda96dce2ee9790e86fe514654",
+    "pass": 3
+   },
+   {
+    "quote": "金型の設計、製作、加工、溶接、表面処理、梱包までの製品化に係る全工程を一元管理し、どの工程からの発注にも対応できます",
+    "url": "https://smepprd-kansai-meti-gov.note.jp/n/n3563903e6e87?gs=117622bda96dce2ee9790e86fe514654",
+    "pass": 3
+   },
+   {
+    "quote": "金型業界に限らず、中小企業においては他社との差別化として、ひとつひとつの製品の質を追求し、多くの時間を費やして唯一無二の商品の製作に注力することが多く見受けられます",
+    "url": "https://smepprd-kansai-meti-gov.note.jp/n/n3563903e6e87?gs=117622bda96dce2ee9790e86fe514654",
+    "pass": 3
+   },
+   {
+    "quote": "しかしながら、同社では質へのこだわりは必要ではあるものの、お客さんが求めているのは過程ではなく、出来上がった製品の完成度や使いやすさであるとの原点に立ち返り、",
+    "url": "https://smepprd-kansai-meti-gov.note.jp/n/n3563903e6e87?gs=117622bda96dce2ee9790e86fe514654",
+    "pass": 3
+   },
+   {
+    "quote": "機械の導入により、人とロボットの作業分担が明確になり、安さと高い品質を維持した製品の迅速な提供に繋げることができています",
+    "url": "https://smepprd-kansai-meti-gov.note.jp/n/n3563903e6e87?gs=117622bda96dce2ee9790e86fe514654",
+    "pass": 3
+   },
+   {
+    "quote": "の積み重ねにより、製作者に左右されることのない高品質な「中辻金型工業.株式会社の製品」が生み出されています",
+    "url": "https://smepprd-kansai-meti-gov.note.jp/n/n3563903e6e87?gs=117622bda96dce2ee9790e86fe514654",
+    "pass": 3
+   },
+   {
+    "quote": "生産現場では、1つの部署で仕事が完結するわけではなく、異なる部署の複数の工程を通じて、初めて製品が完成するので、社内のコミュニケーションの風通しを良くして、チームで働きやすい環境を整えることが重要になります",
+    "url": "https://smepprd-kansai-meti-gov.note.jp/n/n3563903e6e87?gs=117622bda96dce2ee9790e86fe514654",
+    "pass": 3
+   },
+   {
+    "quote": "簡易型作成による試作も行っており、金型屋だからこそできる試作対応で精度維持した製品を提供いたしております",
+    "url": "https://www.jdmia.or.jp/srvchg/search/member.php?C_ID=500",
+    "pass": 3
+   },
+   {
+    "quote": "製品・研究開発（建築・土木・プラント・設備）",
+    "url": "https://ja.nc-net.or.jp/company/76483/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "が開発した3Dプリント樹脂型を用いてABS、PS、POM、PPなどの熱可塑性樹脂樹脂を射出成形する最新技術です",
+    "url": "https://www.nkk-24.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ステンレス、鉄などの別材質の溶接も可能です",
+    "url": "https://www.nkk-24.co.jp/pages/index39.html",
+    "pass": 1
+   },
+   {
+    "quote": "デジタルモールド®は、有限会社スワニーが開発した3Dプリント樹脂型を用いてABS、PS、POM、PPなどの熱可塑性樹脂樹脂を射出成形する最新技術です",
+    "url": "https://ja.nc-net.or.jp/company/76483/product/detail/80607/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "また、メタルインジェクションモールドやプレスにより金属部品の試作製造にも対応し、迅速で安価に量産材料で試作部品や小ロット部品を製造することが可能になりました",
+    "url": "https://www.nkk-24.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロット生産品から大ロット生産品まで対応できるのでお客様へ最適な生産プロセスをご提案致します",
+    "url": "https://www.nkk-24.co.jp/pages/index38.html",
+    "pass": 1
+   },
+   {
+    "quote": "小ロット生産品から大ロット生産品まで対応できるのでお客様へ最適な生産プロセスをご提案致します",
+    "url": "https://www.nkk-24.co.jp/pages/index39.html",
+    "pass": 1
+   },
+   {
+    "quote": "また、メタルインジェクションモールドやプレスにより金属部品の試作製造にも対応し、迅速で安価に量産材料で試作部品や小ロット部品を製造することが可能になりました",
+    "url": "https://ja.nc-net.or.jp/company/76483/product/detail/80607/",
+    "pass": 3
+   },
+   {
+    "quote": "試作から金型製造、量産加工まで一貫して受注が可能です",
+    "url": "https://www.jdmia.or.jp/srvchg/search/member.php?C_ID=500",
+    "pass": 3
+   },
+   {
+    "quote": "簡易型作成による試作も行っており、金型屋だからこそできる試作対応で精度維持した製品を提供いたしております",
+    "url": "https://www.jdmia.or.jp/srvchg/search/member.php?C_ID=500",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "東大阪のプレス金型設計・製作とプレス・板金加工｜中辻金型工業株式会社",
+    "url": "https://www.nkk-24.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "を念頭にプレス金型をはじめ様々な製品を送り出して参りました",
+    "url": "https://www.nkk-24.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "これまでの金型工法・加工方法にとらわれず、お客様の商品において【最適な工法】をご提案",
+    "url": "https://www.nkk-24.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金属部品・金型部品の機械加工｜中辻金型工業",
+    "url": "https://www.nkk-24.co.jp/pages/index5.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社は「プレス金型のスピードレスキュー隊」として金型製作をする傍ら部品加工でのサポートも行っております",
+    "url": "https://www.nkk-24.co.jp/pages/index5.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型製作で培った加工技術で難削材の加工や超短納期製作を実現します",
+    "url": "https://www.nkk-24.co.jp/pages/index5.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型部品でお困りの方は一度お問合せください",
+    "url": "https://www.nkk-24.co.jp/pages/index5.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型業界ではなじみの少ないHARDOX（ハルドックス）の加工にも取り組んでいます",
+    "url": "https://www.nkk-24.co.jp/pages/index5.html",
+    "pass": 1
+   },
+   {
+    "quote": "プレス量産加工（順送・単発）｜中辻金型工業",
+    "url": "https://www.nkk-24.co.jp/pages/index38.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型製作で培ったノウハウを量産に生かし、万が一の量産時の金型トラブルにも迅速な対応でカバーいたします",
+    "url": "https://www.nkk-24.co.jp/pages/index38.html",
+    "pass": 1
+   },
+   {
+    "quote": "で行いますので、金型製作時と同じ品質の製品を継続して生産致します",
+    "url": "https://www.nkk-24.co.jp/pages/index38.html",
+    "pass": 1
+   },
+   {
+    "quote": "破損や摩耗によって修理が必要になった金型の状態を診断し、",
+    "url": "https://www.nkk-24.co.jp/pages/index38.html",
+    "pass": 1
+   },
+   {
+    "quote": "板金量産加工・溶接・二次加工｜中辻金型工業",
+    "url": "https://www.nkk-24.co.jp/pages/index39.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型製作で培ったノウハウを溶接加工にも生かし、高品質な溶接部品をご提供致します",
+    "url": "https://www.nkk-24.co.jp/pages/index39.html",
+    "pass": 1
+   },
+   {
+    "quote": "3台のロボット溶接機",
+    "url": "https://www.nkk-24.co.jp/pages/index39.html",
+    "pass": 1
+   },
+   {
+    "quote": "2台はPanasonic製の溶接電源融合型ロボット”",
+    "url": "https://www.nkk-24.co.jp/pages/index39.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型補修などにも対応し、焼入れ材の溶接が出来る事により、突発的な金型トラブルにも対応しています",
+    "url": "https://www.nkk-24.co.jp/pages/index39.html",
+    "pass": 1
+   },
+   {
+    "quote": "表面処理・二次加工の製作事例｜中辻金型工業",
+    "url": "https://www.nkk-24.co.jp/pages/index42.html",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要｜中辻金型工業株式会社（大阪府東大阪市）",
+    "url": "https://www.nkk-24.co.jp/pages/index1.html",
+    "pass": 1
+   },
+   {
+    "quote": "設備一覧（金型・プレス・機械加工・測定）｜中辻金型工業",
+    "url": "https://www.nkk-24.co.jp/pages/index2.html",
+    "pass": 1
+   },
+   {
+    "quote": "・ DAIHEN ロボット溶接機 Almega AX-V6",
+    "url": "https://www.nkk-24.co.jp/pages/index2.html",
+    "pass": 1
+   },
+   {
+    "quote": "機械加工に関するよくある質問｜中辻金型工業",
+    "url": "https://www.nkk-24.co.jp/pages/index58.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型部品以外の機械加工も対応可能でしょうか？",
+    "url": "https://www.nkk-24.co.jp/pages/index58.html",
+    "pass": 1
+   },
+   {
+    "quote": "経済産業省「素形材産業ビジョン」企業事例に掲載されました｜お知らせ｜中辻金型工業",
+    "url": "https://www.nkk-24.co.jp/pages/index100.html",
+    "pass": 1
+   },
+   {
+    "quote": "・3Dプリンタやロボットの活用による、職人依存からの脱却と高品質・短納期の両立",
+    "url": "https://www.nkk-24.co.jp/pages/index100.html",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社テクノア様のユーザー事例に弊社が取り上げて頂きました｜お知らせ｜中辻金型工業",
+    "url": "https://www.nkk-24.co.jp/pages/index77.html",
+    "pass": 1
+   },
+   {
+    "quote": "焼入れ品（HRC45〜60）への切削タップ加工｜中辻金型工業",
+    "url": "https://www.nkk-24.co.jp/pages/index34.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品図面より加工検討、見積もりをおねがいできますか？｜機械加工Q&A｜中辻金型工業",
+    "url": "https://www.nkk-24.co.jp/pages/index84.html",
+    "pass": 1
+   },
+   {
+    "quote": "1度発注した後に同じ製品をもう一度発注することは可能ですか？｜機械加工Q&A｜中辻金型工業",
+    "url": "https://www.nkk-24.co.jp/pages/index91.html",
+    "pass": 1
+   },
+   {
+    "quote": "デジタルモールド・プレス - 中辻金型工業 株式会社",
+    "url": "https://ja.nc-net.or.jp/company/76483/product/detail/80607/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタルモールド・プレスでは、複雑な曲面や金型加工に時間がかかる凸凹文字刻印などの絞りや曲げ加工もスピーディーにに低コストで部品製作に利用できます",
+    "url": "https://ja.nc-net.or.jp/company/76483/product/detail/80607/",
+    "pass": 3
+   },
+   {
+    "quote": "誰でも簡単に、質の高い製品を提供し、金型の未来を切り拓く！（中辻金型工業.株式会社）｜経済産業省近畿経済産業局（公式）",
+    "url": "https://smepprd-kansai-meti-gov.note.jp/n/n3563903e6e87?gs=117622bda96dce2ee9790e86fe514654",
+    "pass": 3
+   },
+   {
+    "quote": "誰でも簡単に、質の高い製品を提供し、金型の未来を切り拓く！（中辻金型工業.株式会社）",
+    "url": "https://smepprd-kansai-meti-gov.note.jp/n/n3563903e6e87?gs=117622bda96dce2ee9790e86fe514654",
+    "pass": 3
+   },
+   {
+    "quote": "中辻金型工業.株式会社は金型の設計から加工、梱包までの全工程からの発注に対応し、製品を提供し続けている金型メーカーです",
+    "url": "https://smepprd-kansai-meti-gov.note.jp/n/n3563903e6e87?gs=117622bda96dce2ee9790e86fe514654",
+    "pass": 3
+   },
+   {
+    "quote": "金型とは、金属素材を用いて作った型枠の総称です",
+    "url": "https://smepprd-kansai-meti-gov.note.jp/n/n3563903e6e87?gs=117622bda96dce2ee9790e86fe514654",
+    "pass": 3
+   },
+   {
+    "quote": "身近にある多くのものは金型から作られています",
+    "url": "https://smepprd-kansai-meti-gov.note.jp/n/n3563903e6e87?gs=117622bda96dce2ee9790e86fe514654",
+    "pass": 3
+   },
+   {
+    "quote": "自動車や電機業界の動向に左右されやすい金型業界ですが、その歴史は長く、明治時代から始まったとされています",
+    "url": "https://smepprd-kansai-meti-gov.note.jp/n/n3563903e6e87?gs=117622bda96dce2ee9790e86fe514654",
+    "pass": 3
+   },
+   {
+    "quote": "戦後の高度成長期には、大量生産されるプラスチック製品や消費財の“生みの親”である金型の重要性が高まり、飛躍的に成長を遂げてきました",
+    "url": "https://smepprd-kansai-meti-gov.note.jp/n/n3563903e6e87?gs=117622bda96dce2ee9790e86fe514654",
+    "pass": 3
+   },
+   {
+    "quote": "同地域内に３つの製造工場を持つ中辻金型工業.",
+    "url": "https://smepprd-kansai-meti-gov.note.jp/n/n3563903e6e87?gs=117622bda96dce2ee9790e86fe514654",
+    "pass": 3
+   },
+   {
+    "quote": "金型の設計、製作、加工、溶接、表面処理、梱包までの製品化に係る全工程を一元管理し、どの工程からの発注にも対応できます",
+    "url": "https://smepprd-kansai-meti-gov.note.jp/n/n3563903e6e87?gs=117622bda96dce2ee9790e86fe514654",
+    "pass": 3
+   },
+   {
+    "quote": "また、最新の３Dプリント技術を用いて、複雑な凹凸がある表面への加工にも対応できるなど、創業から現在まであらゆる金型への注文に対応してきました",
+    "url": "https://smepprd-kansai-meti-gov.note.jp/n/n3563903e6e87?gs=117622bda96dce2ee9790e86fe514654",
+    "pass": 3
+   },
+   {
+    "quote": "金型業界に限らず、中小企業においては他社との差別化として、ひとつひとつの製品の質を追求し、多くの時間を費やして唯一無二の商品の製作に注力することが多く見受けられます",
+    "url": "https://smepprd-kansai-meti-gov.note.jp/n/n3563903e6e87?gs=117622bda96dce2ee9790e86fe514654",
+    "pass": 3
+   },
+   {
+    "quote": "一般的に金型業界は職人の世界と言われ、複雑な作業工程に対応するために必要な知識や経験は、先輩の真似をしながら徐々に身につけていく慣習があります",
+    "url": "https://smepprd-kansai-meti-gov.note.jp/n/n3563903e6e87?gs=117622bda96dce2ee9790e86fe514654",
+    "pass": 3
+   },
+   {
+    "quote": "その結果、近年では新卒採用や異業種からの転職も積極的に受け入れることができ、金型に関する知識がない人でもすぐに他の従業員と同じレベルの仕事を行えるようになっています",
+    "url": "https://smepprd-kansai-meti-gov.note.jp/n/n3563903e6e87?gs=117622bda96dce2ee9790e86fe514654",
+    "pass": 3
+   },
+   {
+    "quote": "業務の機械化として作業用ロボットの導入を早期から行い、同社オリジナルのベースプログラムを活用",
+    "url": "https://smepprd-kansai-meti-gov.note.jp/n/n3563903e6e87?gs=117622bda96dce2ee9790e86fe514654",
+    "pass": 3
+   },
+   {
+    "quote": "機械の導入により、人とロボットの作業分担が明確になり、安さと高い品質を維持した製品の迅速な提供に繋げることができています",
+    "url": "https://smepprd-kansai-meti-gov.note.jp/n/n3563903e6e87?gs=117622bda96dce2ee9790e86fe514654",
+    "pass": 3
+   },
+   {
+    "quote": "製造現場ではロボットも従業員の１人のように溶接作業を実施",
+    "url": "https://smepprd-kansai-meti-gov.note.jp/n/n3563903e6e87?gs=117622bda96dce2ee9790e86fe514654",
+    "pass": 3
+   },
+   {
+    "quote": "の積み重ねにより、製作者に左右されることのない高品質な「中辻金型工業.株式会社の製品」が生み出されています",
+    "url": "https://smepprd-kansai-meti-gov.note.jp/n/n3563903e6e87?gs=117622bda96dce2ee9790e86fe514654",
+    "pass": 3
+   },
+   {
+    "quote": "一般的に金型業界では１人前になるには10年かかると言われています",
+    "url": "https://smepprd-kansai-meti-gov.note.jp/n/n3563903e6e87?gs=117622bda96dce2ee9790e86fe514654",
+    "pass": 3
+   },
+   {
+    "quote": "その思いは、製造工程の見直しからAIの活用、自律した従業員が活躍する企業づくりに至る、中辻金型工業.の様々な挑戦から見て取れます",
+    "url": "https://smepprd-kansai-meti-gov.note.jp/n/n3563903e6e87?gs=117622bda96dce2ee9790e86fe514654",
+    "pass": 3
+   },
+   {
+    "quote": "同社はHP上で「プレス加工のパイオニア」と掲げていますが、金型業界、製造業、ひいては",
+    "url": "https://smepprd-kansai-meti-gov.note.jp/n/n3563903e6e87?gs=117622bda96dce2ee9790e86fe514654",
+    "pass": 3
+   },
+   {
+    "quote": "中辻金型工業.株式会社の勢いは止まる気配も ありません",
+    "url": "https://smepprd-kansai-meti-gov.note.jp/n/n3563903e6e87?gs=117622bda96dce2ee9790e86fe514654",
+    "pass": 3
+   },
+   {
+    "quote": "中辻金型工業.株式会社 日本金型工業会 会員情報",
+    "url": "https://www.jdmia.or.jp/srvchg/search/member.php?C_ID=500",
+    "pass": 3
+   },
+   {
+    "quote": "ダイヘン ロボット溶接機 1台",
+    "url": "https://www.jdmia.or.jp/srvchg/search/member.php?C_ID=500",
+    "pass": 3
+   },
+   {
+    "quote": "Panasonicロボット溶接機 1台",
+    "url": "https://www.jdmia.or.jp/srvchg/search/member.php?C_ID=500",
+    "pass": 3
+   },
+   {
+    "quote": "試作から金型製造、量産加工まで一貫して受注が可能です",
+    "url": "https://www.jdmia.or.jp/srvchg/search/member.php?C_ID=500",
+    "pass": 3
+   },
+   {
+    "quote": "簡易型作成による試作も行っており、金型屋だからこそできる試作対応で精度維持した製品を提供いたしております",
+    "url": "https://www.jdmia.or.jp/srvchg/search/member.php?C_ID=500",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - プレス金型・板金加工・金属加工は東大阪の町工場、中辻金型工業株式会社へ",
+    "url": "https://ja.nc-net.or.jp/company/76483/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "蓄積したCAD・CAMや金属加工機のノウハウを合わせることで次世代の技術を展開し、ご提案しています",
+    "url": "https://www.nkk-24.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "KITAMLIRA BRIDGEcenter-6G",
+    "url": "https://www.nkk-24.co.jp/pages/index2.html",
+    "pass": 1
+   },
+   {
+    "quote": "・3Dプリンタやロボットの活用による、職人依存からの脱却と高品質・短納期の両立",
+    "url": "https://www.nkk-24.co.jp/pages/index100.html",
+    "pass": 1
+   },
+   {
+    "quote": "アンドール CAMCORE EX 4台",
+    "url": "https://www.jdmia.or.jp/srvchg/search/member.php?C_ID=500",
+    "pass": 3
+   },
+   {
+    "quote": "C&Gシステムズ CAMTOOL 1台",
+    "url": "https://www.jdmia.or.jp/srvchg/search/member.php?C_ID=500",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "金属部品の 試作 製作 - 中辻金型工業 — 金属部品の 試作 製作 - 中辻金型工業 中辻金型工業 https://www.nkk-24.co.jp > pages > index44",
+    "url": "https://www.nkk-24.co.jp/pages/index44.html",
+    "pass": 3
+   },
+   {
+    "quote": "中辻金型工業 — 中辻金型工業 中辻金型工業 https://www.nkk-24.co.jp",
+    "url": "https://www.nkk-24.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタルモールド・プレス - 中辻金型工業 株式会社 — デジタルモールド・プレス - 中辻金型工業 株式会社 エミダス https://ja.nc-net.or.jp > company > product > detail",
+    "url": "https://ja.nc-net.or.jp/company/76483/product/detail/80607/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 ｜ 中辻金型工業 株式会社（大阪府東大阪市） — 会社概要 ｜ 中辻金型工業 株式会社（大阪府東大阪市） 中辻金型工業 https://www.nkk-24.co.jp > pages > index1",
+    "url": "https://www.nkk-24.co.jp/pages/index1.html",
+    "pass": 3
+   },
+   {
+    "quote": "中辻金型工業 .株式会社の 会社概要 ・製品情報 - Metoree — 中辻金型工業 .株式会社の 会社概要 ・製品情報 - Metoree Metoree https://metoree.com > 会社一覧",
+    "url": "https://metoree.com/companies/46188/",
+    "pass": 3
+   },
+   {
+    "quote": "中辻金型工業 ．株式会社（大阪府）の 会社概要 ・役員 — 中辻金型工業 ．株式会社（大阪府）の 会社概要 ・役員 Compalyze https://compalyze.co.jp > 企業検索 > 鉄鋼・金属",
+    "url": "https://compalyze.co.jp/company/8122001005537",
+    "pass": 3
+   },
+   {
+    "quote": "中辻金型工業 | 企業 情報 | イプロスものづくり — 中辻金型工業 | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2045394/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 中辻金型工業.株式会社 — お問い合わせ - 中辻金型工業.株式会社 中辻金型工業.株式会社 http://www.nkk-24.co.jp > contact",
+    "url": "http://www.nkk-24.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "中辻金型工業 .株式会社 — 中辻金型工業 .株式会社 金型工業会 https://www.jdmia.or.jp > srvchg > search > member",
+    "url": "https://www.jdmia.or.jp/srvchg/search/member.php?C_ID=500",
+    "pass": 3
+   },
+   {
+    "quote": "中辻金型工業 株式会社への お問い合わせ - NCネットワーク — 中辻金型工業 株式会社への お問い合わせ - NCネットワーク エミダス https://ja.nc-net.or.jp > company > inquiry > input",
+    "url": "https://ja.nc-net.or.jp/company/76483/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "「金属加工のことならお任せ下さい！」ﾌﾟﾚｽ 金型 製作により ... — 「金属加工のことならお任せ下さい！」ﾌﾟﾚｽ 金型 製作により ... 製造業応援サイトCCNET https://ccnet21.ne.jp > ... > 中辻金型工業株式会社",
+    "url": "https://ccnet21.ne.jp/company/3799",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜ 中辻金型工業 株式会社（大阪府東大阪市） — 会社概要｜ 中辻金型工業 株式会社（大阪府東大阪市） 中辻金型工業 https://www.nkk-24.co.jp > pages > index1",
+    "url": "https://www.nkk-24.co.jp/pages/index1.html",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ - プレス金型・板金加工・金属加工は東大阪の町工場、中辻金型工業株式会社へ",
+    "url": "https://ja.nc-net.or.jp/company/76483/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社からの連絡に必要な電子メールアドレスを用意してそのアドレスを当社に対して登録すること",
+    "url": "https://ja.nc-net.or.jp/company/76483/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、会員に対し、会員が登録情報として提供した電子メールアドレス宛に電子メールにより随時必要な事項の通知または連絡を行うものとします",
+    "url": "https://ja.nc-net.or.jp/company/76483/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "かかる連絡は、通常電子メールが到達する期間が経過した時に会員に到達したものとします",
+    "url": "https://ja.nc-net.or.jp/company/76483/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "中辻金型工業 (@nkkmold24) / X 中辻金型工業 (@nkkmold24) / X X https://x.com > nkkmold24",
+    "url": "https://x.com/nkkmold24",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "金属プレスのトータルサポーター 中辻金型工業 .株式会社 金属プレスのトータルサポーター 中辻金型工業 .株式会社 Facebook https://www.facebook.com > ... > Industrial Company",
+    "url": "https://www.facebook.com/nkkmold/",
+    "pass": 3
+   },
+   {
+    "quote": "中辻金型工業 株式会社 - Home - Facebook 中辻金型工業 株式会社 - Home - Facebook Facebook https://www.facebook.com > 中辻金型工業株式会社",
+    "url": "https://www.facebook.com/pages/%E4%B8%AD%E8%BE%BB%E9%87%91%E5%9E%8B%E5%B7%A5%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/186939978008985",
+    "pass": 3
+   },
+   {
+    "quote": "中辻金型工業 株式会社 - होम पेज | Facebook 中辻金型工業 株式会社 - होम पेज | Facebook Facebook https://hi-in.facebook.com > 中辻金型工業株式会社",
+    "url": "https://hi-in.facebook.com/pages/%E4%B8%AD%E8%BE%BB%E9%87%91%E5%9E%8B%E5%B7%A5%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/186939978008985",
+    "pass": 3
+   },
+   {
+    "quote": "中辻金型工業 株式会社 - Ana Sayfa - Facebook 中辻金型工業 株式会社 - Ana Sayfa - Facebook Facebook https://tr-tr.facebook.com > pages > 中辻金型工業株式会社",
+    "url": "https://tr-tr.facebook.com/pages/%E4%B8%AD%E8%BE%BB%E9%87%91%E5%9E%8B%E5%B7%A5%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/186939978008985",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.nkk-24.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nkk-24.co.jp/pages/index5.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nkk-24.co.jp/pages/index38.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nkk-24.co.jp/pages/index39.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nkk-24.co.jp/pages/index40.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nkk-24.co.jp/pages/index42.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nkk-24.co.jp/pages/index1.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nkk-24.co.jp/pages/index2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nkk-24.co.jp/pages/index58.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nkk-24.co.jp/pages/index100.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nkk-24.co.jp/pages/index77.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nkk-24.co.jp/pages/index34.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nkk-24.co.jp/pages/index84.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nkk-24.co.jp/pages/index91.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.nc-net.or.jp/company/76483/product/detail/80607/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://smepprd-kansai-meti-gov.note.jp/n/n3563903e6e87?gs=117622bda96dce2ee9790e86fe514654",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/46188/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.jdmia.or.jp/srvchg/search/member.php?C_ID=500",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/76483/inquiry/input/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/nkkmold24",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/nkkmold/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/%E4%B8%AD%E8%BE%BB%E9%87%91%E5%9E%8B%E5%B7%A5%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/186939978008985",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://hi-in.facebook.com/pages/%E4%B8%AD%E8%BE%BB%E9%87%91%E5%9E%8B%E5%B7%A5%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/186939978008985",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://tr-tr.facebook.com/pages/%E4%B8%AD%E8%BE%BB%E9%87%91%E5%9E%8B%E5%B7%A5%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/186939978008985",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/nkkmold24",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "中辻金型工業 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.nkk-24.co.jp/pages/index44.html",
+    "https://www.nkk-24.co.jp/",
+    "https://ja.nc-net.or.jp/company/76483/product/detail/80607/",
+    "https://kanto-seisakusyo.jp/en/information/%E3%80%90youtube%E6%9B%B4%E6%96%B0%E3%80%91%E3%80%8C%E7%B7%8F%E9%9B%86%E7%B7%A8%EF%BC%9A%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E3%81%AE%E6%88%90%E5%BD%A2%E4%B8%8D%E8%89%AF%E3%80%8D.html",
+    "https://injection-fuchu.com/column/1203/",
+    "https://www.kknaigai.co.jp/column/parts-prototypeproduction-smalllot/",
+    "https://www.nkk-24.co.jp/pages/index38.html",
+    "https://smepprd-kansai-meti-gov.note.jp/n/n3563903e6e87",
+    "http://nkk-24.co.jp/",
+    "http://nkk-24.co.jp/pages/index44.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "中辻金型工業 会社概要 事業内容",
+   "results": [
+    "https://www.nkk-24.co.jp/pages/index1.html",
+    "https://smepprd-kansai-meti-gov.note.jp/n/n3563903e6e87",
+    "https://metoree.com/companies/46188/",
+    "https://compalyze.co.jp/company/8122001005537",
+    "https://mono.ipros.com/company/detail/2045394/",
+    "https://kanagata-shimbun.com/%E3%80%90%E7%89%B9%E9%9B%86%E3%80%91%E9%87%91%E5%9E%8B%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%95%E3%83%AD%E3%83%B3%E3%83%86%E3%82%A3%E3%82%A2%E4%B8%AD%E8%BE%BB%E9%87%91%E5%9E%8B%E5%B7%A5%E6%A5%AD-%E5%88%87/",
+    "https://www.jdmia.or.jp/srvchg/search/member.php?C_ID=500",
+    "https://ja.nc-net.or.jp/company/76483/",
+    "https://www.nkk-24.co.jp/pages/index21.html",
+    "https://nkk-24.co.jp/pages/index1.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "中辻金型工業 お問い合わせ メール",
+   "results": [
+    "http://www.nkk-24.co.jp/contact/",
+    "https://www.jdmia.or.jp/srvchg/search/member.php?C_ID=500",
+    "https://ja.nc-net.or.jp/company/76483/inquiry/input/",
+    "https://ccnet21.ne.jp/company/3799",
+    "https://www.nkk-24.co.jp/pages/index1.html",
+    "https://tsujinoka.com/contact_form/",
+    "https://www.instagram.com/p/CgTmmu6O411/",
+    "https://ja.nc-net.or.jp/company/76483/",
+    "https://www.osakachaos.com/m-nkk",
+    "https://nkk-24.co.jp/contact/index.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com 中辻金型工業",
+   "results": [
+    "https://note.com/zenschool/n/nf0ea53915b1b",
+    "https://note.com/selvanakayama/n/n2534ccf1de34",
+    "https://note.com/selvanakayama/n/n1ae262df798a",
+    "https://note.com/mobio_osaka/n/n4381e77b6482",
+    "https://note.com/nicimurayuko/n/n6ed81883fd6d",
+    "https://note.com/fc_osaka/n/n3c001b570dfe",
+    "https://note.com/akaruinews/n/n7b6716046594",
+    "https://note.com/ehonrinko/n/n1b04a33f90c7",
+    "https://note.com/fc_osaka/n/nda7e55310fcf",
+    "https://note.com/naka_cpa"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:x.com 中辻金型工業",
+   "results": [
+    "https://x.com/nkkmold24",
+    "https://x.com/rina_ishizuka07/reposts",
+    "https://x.com/BAINANxBLUM",
+    "https://x.com/FCosakaOfficial/status/2088892511024763108",
+    "https://x.com/OZCaF2025",
+    "https://x.com/ted_yamamoto",
+    "https://x.com/hashtag/%E3%81%BF%E3%82%93%E3%81%AA%E9%9B%BB%E5%8A%9B",
+    "https://x.com/100tenbbs",
+    "https://x.com/portiofutsal/status/2076504350114111929",
+    "https://www.bing.com/aclick?ld=e8PzQ9_F8k4HfFB389k6aCDjVUCUwvsBpBZ6vq36lyfLAnc1xM0hkA0dnuBoc-wpGYIiiMViwk81ds7VWF729_QXH9dZPPsIfbKi4tpRZLn1NpWcQBXKBTvddMGSDcMiqf7PFqco0f95RiYeKSIgbDyPvfkhp6YldObWq9nBnNT49Rq0af7kYCU4cl1O5XhVTqSUxg-w&u=aHR0cHMlM2ElMmYlMmZ3d3cuaHVicy5jb20lMmZjbmMtbWFjaGluaW5nJTJmJTNmZGV2aWNlJTNkYyUyNnV0bV9zb3VyY2UlM2RiaW5nJTI2dXRtX21lZGl1bSUzZGNwYyUyNnV0bV9jYW1wYWlnbiUzZDM3NzMzMTI3OSUyNnV0bV9jb250ZW50JTNkMTI0NTc0NzE2NjgyNjQ4MyUyNnV0bV90ZXJtJTNkY25jJTI1MjBwcm9kdWN0aW9uJTI2aHNhX2dycCUzZDEyNDU3NDcxNjY4MjY0ODMlMjZoc2FfdmVyJTNkMyUyNmhzYV9zcmMlM2RvJTI2aHNhX2t3JTNkY25jJTI1MjBwcm9kdWN0aW9uJTI2aHNhX2FkJTNkJTI2aHNhX2NhbSUzZDEwMDM1MjUzNDA3JTI2aHNhX25ldCUzZGFkd29yZHMlMjZoc2FfbXQlM2RwJTI2aHNhX2FjYyUzZDQ1OTY2NTE1OTYlMjZoc2FfdGd0JTNka3dkLTc3ODU5NTI3NTc1NDIzJTNhbG9jLTE5MCUyNm1zY2xraWQlM2RjYjg1YmJhN2M0M2IxMjE3NWU0ZmQwYThjMjNkZTJiOA&rlid=cb85bba7c43b12175e4fd0a8c23de2b8"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com 中辻金型工業",
+   "results": [
+    "https://jp.linkedin.com/in/%E7%9F%A5%E4%B9%9F-%E5%B2%A1%E7%94%B0-636a3ba8",
+    "https://jp.linkedin.com/in/弘史-中辻-533366194",
+    "https://jp.linkedin.com/in/kei-nakatsuji-8b702a78",
+    "https://www.linkedin.com/pub/dir/まさひろ/中辻",
+    "https://www.linkedin.com/pub/dir/博/中辻",
+    "https://ph.linkedin.com/in/mediazofiacanlas",
+    "https://es.linkedin.com/in/aristide-andrea-d-b03228102",
+    "https://ch.linkedin.com/in/dr-stefan-m-toth-2520481ba",
+    "https://www.bing.com/aclick?ld=e8PoKxvh56kwl1yG35Tx-AezVUCUyO4ElqlUYUFBdJ8DnEzRhN-vMub-aQRzdVhXnHzZ6XuI8jZtizXBZllHhU2jupehMGPK9zK2cAfiACTCj7eG91TvZjeKciBXBsFqxWf6b5ocx4Hsg8G5QIuX671GKCv677BaLKyJZKDe6YT8xne9J2dNGrvL-oZH6QmrL71usNYg&u=aHR0cHMlM2ElMmYlMmZ3d3cuaHVicy5jb20lMmZjbmMtbWFjaGluaW5nJTJmbWV0YWwlMmYlM2ZkZXZpY2UlM2RjJTI2dXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkY3BjJTI2dXRtX2NhbXBhaWduJTNkMzc3MzMxMzAxJTI2dXRtX2NvbnRlbnQlM2QxMjUxMjQ0NzI0NzE3MjI0JTI2dXRtX3Rlcm0lM2RtYWNoaW5pbmclMjUyMG1ldGFsJTI2aHNhX2dycCUzZDEyNTEyNDQ3MjQ3MTcyMjQlMjZoc2FfdmVyJTNkMyUyNmhzYV9zcmMlM2RvJTI2aHNhX2t3JTNkbWFjaGluaW5nJTI1MjBtZXRhbCUyNmhzYV9hZCUzZCUyNmhzYV9jYW0lM2QxMDAzNTI1MzU5MyUyNmhzYV9uZXQlM2RhZHdvcmRzJTI2aHNhX210JTNkcCUyNmhzYV9hY2MlM2Q0NTk2NjUxNTk2JTI2aHNhX3RndCUzZGt3ZC03ODIwMzEwNDUxNTE5OSUzYWxvYy0xOTAlMjZtc2Nsa2lkJTNkYWJhY2ZhOGQyNDkzMWU3ZDE2NjE5MTgyMjI5ZTQ4ZTA&rlid=abacfa8d24931e7d16619182229e48e0"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com 中辻金型工業",
+   "results": [
+    "https://www.facebook.com/nkkmold/",
+    "https://www.facebook.com/pages/%E4%B8%AD%E8%BE%BB%E9%87%91%E5%9E%8B%E5%B7%A5%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/186939978008985",
+    "https://hi-in.facebook.com/pages/%E4%B8%AD%E8%BE%BB%E9%87%91%E5%9E%8B%E5%B7%A5%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/186939978008985",
+    "https://tr-tr.facebook.com/pages/%E4%B8%AD%E8%BE%BB%E9%87%91%E5%9E%8B%E5%B7%A5%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/186939978008985",
+    "https://www.facebook.com/nkkmold/posts/%E9%A0%86%E9%80%81%E3%83%97%E3%83%AC%E3%82%B9%E5%BE%8C%E3%81%AE%E5%8D%98%E7%99%BA%E5%9E%8B%E3%81%A7%E3%81%99-45t%E3%83%97%E3%83%AC%E3%82%B9%E3%81%A7%E3%82%AB%E3%83%83%E3%83%88%E3%81%99%E3%82%8B%E5%B7%A5%E7%A8%8B%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%99-%E9%87%91%E5%9E%8B%E8%A3%BD%E4%BD%9C%E3%81%A0%E3%81%91%E3%81%98%E3%82%83%E3%81%AA%E3%81%8F%E8%A3%BD%E5%93%81%E9%87%8F%E7%94%A3%E3%82%82%E6%89%8B%E6%8E%9B%E3%81%91%E3%81%A6%E3%81%BE%E3%81%99-%E3%83%97%E3%83%AC%E3%82%B9%E9%87%91%E5%9E%8B-%E9%87%8F%E7%94%A3%E3%82%82%E3%82%84%E3%81%A3%E3%81%A6%E3%81%BE%E3%81%99-%E4%B8%AD%E8%BE%BB%E9%87%91%E5%9E%8B/676596291123294/",
+    "https://m.facebook.com/nkkmold/photos/%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%A2%E3%83%BC%E3%83%AB%E3%83%892023-%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%A2%E3%83%BC%E3%83%AB%E3%83%89-%E6%9D%B1%E4%BA%AC%E3%83%93%E3%83%83%E3%82%AF%E3%82%B5%E3%82%A4%E3%83%88-%E9%87%91%E5%9E%8B%E3%83%97%E3%83%AC%E3%82%B9-%E9%87%91%E5%9E%8B-%E3%83%97%E3%83%AC%E3%82%B9-%E5%A4%A7%E9%98%AA-%E5%B1%95%E7%A4%BA%E4%BC%9A-%E5%87%BA%E5%B1%95-%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88-%E7%9A%86%E3%81%95%E3%82%93%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E6%9C%AC%E6%97%A5%E3%81%8B%E3%82%89%E9%96%8B%E5%82%AC%E3%81%95%E3%82%8C%E3%81%BE%E3%81%99%E3%82%A4%E3%83%B3%E3%82%BF/557820883000836/",
+    "https://www.facebook.com/nkkmold/videos/%E8%A5%BF%E9%83%A8%E9%9B%BB%E6%A9%9F%E3%81%AE%E3%82%B3%E3%82%A2%E3%82%B9%E3%83%86%E3%83%83%E3%83%81%E3%82%B3%E3%82%A2%E3%82%AD%E3%83%A3%E3%83%83%E3%83%81%E3%81%AE%E5%8B%95%E7%94%BB%E3%81%A7%E3%81%99-%E4%B8%AD%E5%AD%90%E3%82%92%E6%BA%B6%E7%9D%80%E3%81%95%E3%81%9B%E3%81%A6%E3%81%8F%E3%81%A3%E3%81%A4%E3%81%91%E3%81%A6%E4%BF%9D%E6%8C%81%E3%81%97%E3%81%A6%E3%81%9D%E3%82%8C%E3%82%92%E3%83%8F%E3%83%B3%E3%83%9E%E3%83%BC%E3%81%A7%E5%8F%A9%E3%81%8D%E8%90%BD%E3%81%99-%E8%90%BD%E3%81%A8%E3%81%97%E3%81%9F%E3%82%AB%E3%82%B9%E3%81%AF%E8%87%AA%E5%8B%95%E3%81%A7%E6%8D%A8%E3%81%A6%E3%81%AB%E8%A1%8C%E3%81%8F-%E3%81%BE%E3%81%A0%E8%A9%A6%E9%81%8B%E8%BB%A2%E4%B8%AD%E3%81%A7%E3%81%99%E3%81%8C%E6%9C%AC%E6%A0%BC/2463213077296956/",
+    "https://www.facebook.com/nkkmold/posts/%E7%B5%8C%E6%B8%88%E7%94%A3%E6%A5%AD%E7%9C%81%E3%81%AE%E5%89%8D%E5%90%91%E3%81%8D%E3%81%AA%E6%8C%91%E6%88%A6%E3%82%92%E8%A1%8C%E3%81%86%E7%B4%A0%E5%BD%A2%E6%9D%90%E4%BC%81%E6%A5%AD%E4%BA%8B%E4%BE%8B%E3%81%AB%E5%BD%93%E7%A4%BE%E3%81%AE%E5%8F%96%E3%82%8A%E7%B5%84%E3%81%BF%E3%82%92%E6%8E%B2%E8%BC%89%E3%81%97%E3%81%A6%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%E3%83%86%E3%83%BC%E3%83%9E%E3%81%AF%E8%B3%AA%E3%81%AE%E9%AB%98%E3%81%84%E8%A3%BD%E5%93%81%E3%82%92%E4%BD%9C%E3%82%8C%E3%82%8B%E5%B7%A5%E5%A0%B4%E3%81%AEdx%E5%8C%96%E5%8A%B9%E7%8E%87%E5%8C%96%E6%A8%99%E6%BA%96%E5%8C%96%E6%A9%9F%E6%A2%B0%E5%8C%96%E3%82%92%E9%80%B2%E3%82%81%E3%81%A6%E8%81%B7%E4%BA%BA%E3%81%AE%E5%8B%98%E3%81%A0/1417758423673740/",
+    "https://www.facebook.com/nkkmold/videos/%E9%87%8D%E9%87%8F%E5%B1%8B%E3%81%95%E3%82%93%E3%81%AF%E5%87%84%E3%81%84%E3%81%A7%E3%81%99%E3%81%AD10t%E4%BB%A5%E4%B8%8A%E3%81%82%E3%82%8B%E6%A9%9F%E6%A2%B0%E3%82%92%E4%B8%81%E5%AF%A7%E3%81%AB%E6%89%8B%E9%9A%9B%E3%82%88%E3%81%8F%E6%90%AC%E5%85%A5%E3%81%97%E3%81%A6%E3%81%8F%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F_%E6%96%B0%E5%9E%8B%E3%83%9E%E3%82%B7%E3%83%8B%E3%83%B3%E3%82%B0%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E3%81%AE%E6%90%AC%E5%85%A5%E3%81%A7%E3%81%97%E3%81%9F%E3%81%8C%E7%84%A1%E4%BA%8B%E6%8D%AE%E4%BB%98%E5%AE%8C%E4%BA%86%E3%81%A7%E3%81%99%E5%A4%A7%E5%9E%8B%E3%81%AE%E6%A9%9F%E6%A2%B0%E3%81%AA%E3%81%AE%E3%81%AB%E4%B8%BB%E8%BB%B8%E3%81%AF12000/4179597398740316/",
+    "https://www.facebook.com/pages/中辻金型工業株式会社/186939978008985/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "中辻金型工業 note 社長",
+   "results": [
+    "https://note.com/zenschool/n/nf0ea53915b1b",
+    "https://www.projectdesign.jp/articles/news/146599f9-7701-4325-8026-b9f76a57be03",
+    "https://xtech.nikkei.com/dm/article/HONSHI/20130729/295007/",
+    "https://syukatsu-kaigi.jp/companies/45673/post_items/7/word_mouths",
+    "https://syukatsu-kaigi.jp/companies/45673/word_mouths",
+    "https://syukatsu-kaigi.jp/companies/45673/word_mouths/employee/sex/female",
+    "http://nkk-24.co.jp/pages/index1.html",
+    "https://compalyze.co.jp/company/8122001005537",
+    "https://nkk-24.co.jp/",
+    "https://aokisym.tech/中辻金型工業株式会社中辻隆社長/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "中辻金型工業 X 投稿",
+   "results": [
+    "https://x.com/nkkmold24",
+    "https://syukatsu-kaigi.jp/companies/45673/word_mouths",
+    "https://www.instagram.com/p/CgTmmu6O411/",
+    "https://times.abema.tv/articles/-/10091616",
+    "https://www.sbbit.jp/article/cont1/32380",
+    "https://ameblo.jp/t-nk-nattu/",
+    "https://x.com/kanzentaicell/status/1812084073537351973",
+    "https://syukatsu-kaigi.jp/companies/45673/post_items/7/word_mouths",
+    "https://www.instagram.com/nkkpressmold/",
+    "https://en-hyouban.com/company/10208676775/user_kuchikomi/9873147/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式14頁／PDF・画像0件／外部11頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式14頁／PDF・画像0件／外部11頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式14頁／PDF・画像0件／外部11頁・検索9回）"
+ }
+}

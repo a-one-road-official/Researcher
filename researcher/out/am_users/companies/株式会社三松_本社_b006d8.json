@@ -1,0 +1,313 @@
+{
+ "name": "株式会社三松 本社",
+ "aliases": [],
+ "context": "ipros_all:小ロット",
+ "researched_at": "2026-12-01T17:46:35.376754+00:00",
+ "official_url": "https://www.sanmatsu.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "三松の製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2059429/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(2)",
+    "url": "https://mono.ipros.com/company/detail/2059429/category/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "小ロット製造代行サービスで、安心・安全な「モノづくり」を推進！",
+    "url": "https://mono.ipros.com/company/detail/2059429/category/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "半導体製造装置から微細な電子部品に至る金属部品だけでなく、",
+    "url": "https://mono.ipros.com/company/detail/2059429/category/",
+    "pass": 3
+   },
+   {
+    "quote": "開発設計、ロボット制御、ソフト開発、加工技術、外注購買、アッセンブリ、",
+    "url": "https://mono.ipros.com/company/detail/2059429/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■デザイン・設計・加工サービス/医療・食品分野",
+    "url": "https://mono.ipros.com/company/detail/2059429/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■モノづくり開発支援/ロボット・サイネージ分野",
+    "url": "https://mono.ipros.com/company/detail/2059429/category/",
+    "pass": 3
+   },
+   {
+    "quote": "省人化・自動化、ロボット産業機器/搬送＋切削加工+カメラ検査+搬送",
+    "url": "https://mono.ipros.com/company/detail/2059429/category/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "製品・サービス一覧 | 株式会社三松 本社 | イプロスものづくり — Sep 6, 2022 · 株式会社三松 本社の製品・サービス一覧です。 「小ロット製造代行サービス」で、安心・安全な「モノづくり」を推進！ 株式会社三松（さんまつ）は、小ロット製造代行サービスを行う会社です。",
+    "url": "https://www.ipros.jp/company/detail/2059429/category/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "金属王 (@kinzokuoh) / Posts / X Apr 23, 2010 · 三松本社・SIDセンターにて会社説明会実施中！ 本日は特別バージョン！ 田名部社長による会社説明です！ 次回は4/17に行います！ 予約はリクナビにて受付中！ #新卒 #大学生 #就職活動 …",
+    "url": "https://x.com/kinzokuoh",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社sanmatsu-旧三松 | Chikushino-shi Fukuoka株式会社 三松 本社工場 - FacebookLog Into Facebook三松 本社工場 - Facebook株式会社sanmatsu-旧三松 - 本社・本社工場南東方向より空撮してもら...Toshihisa Mimatsu - Facebook三松貿易株式会社 - Facebook Oct 27, 2026 · 来る6/6 (金)～6/7 (土) に三松工場見学会＆セミナー開催いたします！ 「三松スマート・ファクトリーDXからGXへ」をテー マに10社の皆様との共催でデジタル化スマート化によ るカーボンニュートラルへの取組を皆様の未来として 体感していただきます。 株式会社 三松 本社工場 Log into Facebook to start sharing and connecting with ",
+    "url": "https://www.facebook.com/sanmatsu/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 三松 本社工場 - Facebook 株式会社 三松 本社工場",
+    "url": "https://www.facebook.com/株式会社-三松-本社工場-288600274526547/",
+    "pass": 3
+   },
+   {
+    "quote": "三松 本社工場 - Facebook 三松 本社工場",
+    "url": "https://www.facebook.com/三松-本社工場-225405244188550/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.sanmatsu.com",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.nc-net.or.jp/company/5215/product/detail/60943/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2059429/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2059429/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mgos.jp/shop/pages/company.aspx",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mimatsu-group.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mi-matsu.com/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sanmatu.co.jp/contact-8",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/kinzokuoh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/sanmatsu/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/株式会社-三松-本社工場-288600274526547/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/三松-本社工場-225405244188550/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "三松 本社 取扱製品 試作 小ロット",
+   "results": [
+    "https://ja.nc-net.or.jp/company/5215/product/detail/60943/",
+    "https://mono.ipros.com/company/detail/2059429/category/",
+    "https://www.ipros.jp/company/detail/2059429/category/",
+    "https://www.ipros.com/company/detail/2059429/category/",
+    "https://mono.ipros.com/company/detail/2059429/catalog/",
+    "https://sanmatsu.co.jp/",
+    "https://www.sanmatsu.com/corporate/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三松 本社 会社概要 事業内容",
+   "results": [
+    "https://www.sanmatsu.com/corporate/",
+    "https://mgos.jp/shop/pages/company.aspx",
+    "https://www.mimatsu-group.co.jp/company/",
+    "https://www.mi-matsu.com/company",
+    "https://www.mimatsu-group.co.jp/",
+    "https://www.sanmatu.co.jp/",
+    "https://www.sanmatsu.com/business/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三松 本社 お問い合わせ メール",
+   "results": [
+    "https://www.mi-matsu.com/contact",
+    "https://www.sanmatsu.com/contact/",
+    "https://www.sanmatu.co.jp/contact-8",
+    "https://www.mimatuseisakusyo.com/inquiry/",
+    "https://sanmatsu.co.jp/contact/",
+    "https://sanmatsu.jp/contact/",
+    "http://mimatsu-group.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 三松 本社",
+   "results": [
+    "https://note.com/mimatsu_gyouza/n/n6ed703cd9565",
+    "https://note.com/iizukayasuyuki/n/nae9b1c044a1a",
+    "https://note.com/fufunaka/n/nba8805fe8785",
+    "https://note.com/handoutainews/n/n9659b9733ac6",
+    "https://note.com/semicontimes/n/n0ec8962447d2",
+    "https://note.com/tosaka50/n/n39116a51e1d9",
+    "https://note.com/daikidomon/n/n238268ba8967"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 三松 本社",
+   "results": [
+    "https://x.com/mimatsu_group",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/kinzokuoh",
+    "https://x.com/info_mimatsu",
+    "https://help.x.com/zh-cn/using-x",
+    "https://x.com/TMimatsu",
+    "https://x.com/sanma2san"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 三松 本社",
+   "results": [
+    "https://jp.linkedin.com/in/motoi-mimatsu",
+    "https://www.linkedin.com/company/komatsu",
+    "https://za.linkedin.com/in/nadine-meintjes-467047160",
+    "https://uk.linkedin.com/in/michael-cole-6b6965369",
+    "https://jp.linkedin.com/",
+    "https://www.linkedin.com/",
+    "https://hu.linkedin.com/in/judit-csenge-vizi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 三松 本社",
+   "results": [
+    "https://www.facebook.com/sanmatsu/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/株式会社-三松-本社工場-288600274526547/",
+    "https://www.facebook.com/三松-本社工場-225405244188550/",
+    "https://www.facebook.com/toshi.mimatsu/",
+    "https://www.facebook.com/mimatsu.co/",
+    "https://www.facebook.com/sanmatsu/photos/本社本社工場南東方向より空撮してもらいました奥の右手の頂きが菅原道真が都に帰りたいとお祈りしたという天拝山/1357143151011581/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三松 本社 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://ja.wikipedia.org/wiki/三松_(福岡県)",
+    "https://www.mimatsu-group.co.jp/recruit/message/",
+    "https://www.mimatsu-group.co.jp/company/",
+    "https://www.sanmatsu.com/corporate/",
+    "https://ameblo.jp/sanmatsu/",
+    "https://www.sanmatsu.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "三松 本社 X 投稿",
+   "results": [
+    "https://geitopi.com/アイドル/松村沙友理のスタッフ公式x「ldh終わったな」と誤/",
+    "https://mainichi.jp/articles/20261115/spp/sp0/006/154000c",
+    "https://x.com/hashtag/三松",
+    "https://yorozoonews.jp/article/17052196",
+    "https://x.com/12VWihheq531864/status/2126231140541592044",
+    "https://www.sanspo.com/article/20261115-6EFD4UALF5CHBHJUOHKALV7CAQ/",
+    "https://news.livedoor.com/article/detail/32822562/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索9回）"
+ }
+}

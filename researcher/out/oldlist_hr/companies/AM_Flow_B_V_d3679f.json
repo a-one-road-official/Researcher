@@ -1,0 +1,339 @@
+{
+ "name": "AM-Flow B.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜AM automation｜未接触",
+ "researched_at": "2026-12-01T17:50:38.049255+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://am-flow.com/",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://amflowjapan.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://am-flow.com/contact/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.amflowbikes.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smith-nephew.com/ja-JP/contact-us/CompanyInfo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thermofisher.com/jp/ja/home/about-us/profile.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://armweston.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://am-flow.com/",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://am-flow.com/about-us/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.amflowbikes.com/brand-story",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/1839599D:NA",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.witzgroup.com/2026/07/30/marketplace-brand-partner-vs-authorized-reseller/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mycompanyworks.com/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.honeyflow.com/can-i-become-a-flow-distributor/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aws.amazon.com/jp/partners/programs/distribution-resellers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/am-flow-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/am-flow",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/442703-44",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/amflow/__RPkVwtz2n4FwL6G7HMhOZc4hP9YjD3agTnyH6ONf4G0",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "AM-Flow B.V. 日本 導入",
+   "results": [
+    "https://am-flow.com/",
+    "https://amflowjapan.com/",
+    "https://am-flow.com/contact/",
+    "https://www.amflowbikes.com/",
+    "https://jp.linkedin.com/company/am-flow",
+    "https://www.amflowbikes.com/global/brand-story",
+    "https://www.bloomberg.com/profile/company/1839599D:NA"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AM-Flow B.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.smith-nephew.com/ja-JP/contact-us/CompanyInfo",
+    "https://www.thermofisher.com/jp/ja/home/about-us/profile.html",
+    "https://armweston.com/",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.trade.gov/buyusa-japan-find-us-products-and-services",
+    "https://www.danfoss.com/ja-jp/about-danfoss/company-profile/",
+    "https://www.bms.com/jp/about-us/key-facts.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AM-Flow B.V. Japan",
+   "results": [
+    "https://am-flow.com/",
+    "https://am-flow.com/about-us/",
+    "https://www.amflowbikes.com/global/brand-story",
+    "https://www.bloomberg.com/profile/company/1839599D:NA",
+    "https://www.amflowbikes.com/",
+    "https://en.industryarena.com/am-flow",
+    "https://amflowjapan.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AM-Flow B.V. manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "AM-Flow B.V. white label OR reseller OR partner program",
+   "results": [
+    "https://www.witzgroup.com/2026/07/30/marketplace-brand-partner-vs-authorized-reseller/",
+    "https://www.mycompanyworks.com/reseller",
+    "https://support.honeyflow.com/can-i-become-a-flow-distributor/",
+    "https://aws.amazon.com/partners/programs/distribution-resellers/",
+    "https://suitedash.com/reseller-program/",
+    "https://www.amplitude.com/partners",
+    "https://partners.cloud.google.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AM-Flow B.V. founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/am-flow-revenue",
+    "https://compworth.com/company/am-flow",
+    "https://pitchbook.com/profiles/company/442703-44",
+    "https://tracxn.com/d/companies/amflow/__RPkVwtz2n4FwL6G7HMhOZc4hP9YjD3agTnyH6ONf4G0",
+    "https://www.zoominfo.com/c/am-flow/462250167",
+    "https://tracxn.com/d/companies/am-flow/__RPkVwtz2n4FwL6G7HMhOZc4hP9YjD3agTnyH6ONf4G0",
+    "https://growjo.com/company/AM_Flow"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com AM-Flow B.V.",
+   "results": [
+    "https://note.com/getgadgetgot/n/n470a8d98514e",
+    "https://note.com/can_ada/n/ne29f53634df0",
+    "https://note.com/suzuken0331/n/n6ff5e74e0346",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/hatomuneotoko/n/naa4bf911c77e",
+    "https://note.com/quirky_hosta1908/n/nd6d649b7840e",
+    "https://note.com/fps_ai/n/n1245218f85f9"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com AM-Flow B.V.",
+   "results": [
+    "https://x.com/Iamfloww_",
+    "https://about.x.com/en",
+    "https://jf.x.com/images/media-preview/2120778156756107426",
+    "https://x.com/solarflowbv",
+    "https://x.com/mm2_flow",
+    "https://x.com/AM_bv_",
+    "https://x.com/calvinwatkins/status/2122107467010036165"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com AM-Flow B.V.",
+   "results": [
+    "https://nl.linkedin.com/company/am-flow",
+    "https://www.linkedin.com/company/amflow-bicycles-co-ltd",
+    "https://www.linkedin.com/company/amflow-inc-",
+    "https://nl.linkedin.com/in/stefanrink",
+    "https://ae.linkedin.com/products/flow3d-flow3d-am/",
+    "https://www.linkedin.com/company/axflow-bv",
+    "https://nl.linkedin.com/in/sebastiën-boutard-88657b41"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com AM-Flow B.V.",
+   "results": [
+    "https://www.facebook.com/amflowbikes/",
+    "https://www.facebook.com/amflowmusic/",
+    "https://www.facebook.com/groups/495669046143603/",
+    "https://www.facebook.com/groups/amflowownersusa/",
+    "https://www.facebook.com/amflowbikes/videos/precision-in-every-detail-adventure-by-designthe-amflow-tl-brings-full-suspensio/2613795735799968/",
+    "https://www.facebook.com/amflowbikes/videos/unboxing-the-amflow-tl-carbon-a-closer-look-at-the-details-design-and-everything/2566275233854873/",
+    "https://www.facebook.com/amflowbikes/videos/cuz-your-passion-for-the-trail-deserves-to-lit-we-extend-our-engineering-princip/790570693807930/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AM-Flow B.V. note 社長",
+   "results": [
+    "https://am-flow.com/",
+    "https://am-flow.com/about-us/",
+    "https://www.bloomberg.com/profile/company/1839599D:NA",
+    "https://www.bloomberg.com/profile/person/25707321",
+    "https://www.cbinsights.com/company/am-flow/people",
+    "https://www.datocapital.nl/companies/Am_Flow-Bv.html",
+    "https://www.pappers.be/nl/company/am-flow-0801618490"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AM-Flow B.V. X 投稿",
+   "results": [
+    "https://am-flow.com/",
+    "https://www.amflowbikes.com/",
+    "https://www.bloomberg.com/profile/company/1839599D:NA",
+    "https://www.instagram.com/amflowbikes/",
+    "https://amdm.net/property/am-flow-bv.html",
+    "https://github.com/am-flow",
+    "https://am-flow.com/products/am-quality/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部20頁・検索12回）"
+ }
+}

@@ -1,0 +1,2259 @@
+{
+ "name": "株式会社Ring",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T17:30:51.416728+00:00",
+ "official_url": "https://ring-gr.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者名",
+    "value": "籾山 典保",
+    "url": "https://ring-gr.jp/company2.html",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "代表取締役　籾山　典保",
+    "url": "https://www.yao-mono.jp/company/company-300466/",
+    "pass": 3
+   }
+  ],
+  "拠点": [
+   {
+    "label": "**グローバルな生産拠点**",
+    "value": "日本（本社、熊本工場）、中国（深セン工場、掲陽工場、韶関工場）、ASEAN（カンボジア工場、フィリピン工場）、香港事務所に拠点を展開し、安定した供給体制を構築しています。特に掲陽工場は小型スピーカー部品/ユニットの開発・製造に特化した主要拠点です。カンボジア工場ではコネクタ、スイッチなどのアッセンブリーを行っており、今後スピーカー生産も予定しています。掲揚工場と同等のラインを増設し生産スタートする計画で、リスク分散と供給能力強化を図ります。複合的なものづくり対応が可能なグローバルな拠点展開です。",
+    "url": "https://ring-gr.jp/speaker.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒581-0076　大阪府八尾市南久宝寺1丁目26番地",
+    "url": "https://www.yao-mono.jp/company/company-300466/",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "100 人",
+    "url": "https://www.yao-mono.jp/company/company-300466/",
+    "pass": 3
+   },
+   {
+    "label": "従業員数",
+    "value": "100名",
+    "url": "https://mono.ipros.com/company/detail/2064443/",
+    "pass": 3
+   },
+   {
+    "label": "従業員数",
+    "value": "国内100名（グループ全体1,500名）",
+    "url": "https://mono.ipros.com/company/detail/2064443/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "■関西万博・大阪ヘルスケアパビリオンで弊社製品の展示をしています",
+    "url": "https://ring-gr.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "一元化管理体制：金属プレス製品・プラスチック成形製品 生産｜Ring",
+    "url": "https://ring-gr.jp/business/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "金属プレス製品・プラスチック成形製品 生産",
+    "url": "https://ring-gr.jp/business/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "金属順送プレス金型製品及び成形金型製品（自動インサート含む）を同工場内にて製造しております",
+    "url": "https://ring-gr.jp/business/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品のダウンサイジング化による、各部品の軽量小型化・高性能・高機能化のご提案",
+    "url": "https://ring-gr.jp/business/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "金属プレス金型製品、プラスチック射出成形品以外にも、お客様のご要望に応えるため、様々な製品を取り扱っております",
+    "url": "https://ring-gr.jp/business/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "同一金型でも様々な肉厚の製品を成形可能で、強度が高く強靭な成形品が得られます",
+    "url": "https://ring-gr.jp/business/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型代が安く、大型製品・少数ロット製品の製造に向いております",
+    "url": "https://ring-gr.jp/business/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "搬送用トイレ等の産業資材製品から一般的なパッケージまで対応可能です",
+    "url": "https://ring-gr.jp/business/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "異なった性質の金属プレス金型とプラスチック成形金型の同工場内での設計し、試作から製品製作・組立まで、ワンストップで対応",
+    "url": "https://ring-gr.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "ご依頼製品の生産を効率よく一貫して請け負い、安価で迅速な対応をさせていただきます",
+    "url": "https://ring-gr.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "安心、安全、高機能及び高品質な製品",
+    "url": "https://ring-gr.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "製品用途(顧客要望)に応じ、プレス加工品・インサート加工品の量産設備体制 実績のご紹介",
+    "url": "https://ring-gr.jp/business/automation.html",
+    "pass": 1
+   },
+   {
+    "quote": "設備仕様:画像検査、短冊分断、製品搬送、トレイ整列",
+    "url": "https://ring-gr.jp/business/automation.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品搬送後、検査結果により自動識別",
+    "url": "https://ring-gr.jp/business/automation.html",
+    "pass": 1
+   },
+   {
+    "quote": "設備仕様:画像検査、製品搬送、トレイ詰整列",
+    "url": "https://ring-gr.jp/business/automation.html",
+    "pass": 1
+   },
+   {
+    "quote": "目的改善(顧客要望)に応じ、各種生産効率改善の製品販売 実績のご紹介",
+    "url": "https://ring-gr.jp/business/automation.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品をより効果的に生産する工程を設備設計から対応しており、自社生産品の活用以外に、 顧客生産時でも対応し立上げまでサポートさせていただきます",
+    "url": "https://ring-gr.jp/business/automation.html",
+    "pass": 1
+   },
+   {
+    "quote": "Ringグループは、\"複合的なものづくり\"対応のため、国内外に拠点を展開し、それぞれの利点を生かした\"日本品質を重視した生産体制\"を構築し、試作から製品製作・組立まで、\"一貫生産対応\"にて、満足・安心・信頼ある製品・技術・サービスを提供できる企業です",
+    "url": "https://ring-gr.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "2）金属プレス加工・精密プラスチック成形加工・インサート成形加工(各製品の受託生産）",
+    "url": "https://ring-gr.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "グループ全体の管理を担い、案件に対し設計・開発・製作の流れから量産前製品評価まで対応を行っております",
+    "url": "https://ring-gr.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "金属・樹脂製品の量産試作を行い、品質管理課での測定を実施しております",
+    "url": "https://ring-gr.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "お客様に満足・安心の製品を提供すべく、真摯な姿勢と個人の能力を結集し「Ring...輪・チーム」の力で生産とサービスに取り組んで参ります",
+    "url": "https://ring-gr.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "設計開発支援：製品設計段階からのVA/VE提案｜Ring",
+    "url": "https://ring-gr.jp/business/moldel.html",
+    "pass": 1
+   },
+   {
+    "quote": "お客様(開発者様)と共に、製品化を実現した経験と実績をご提供いたします",
+    "url": "https://ring-gr.jp/business/moldel.html",
+    "pass": 1
+   },
+   {
+    "quote": "既存製品の改良等による形状変更 量産を見据えたご提案(リバースエンジニアリング)",
+    "url": "https://ring-gr.jp/business/moldel.html",
+    "pass": 1
+   },
+   {
+    "quote": "新規製品の設計提案・解析・試作・検証と、部品の金型設計から量産までの効率化の追求・素材、精度、工法等の適正化 ・顧客満足度の向上と必要コストの低減",
+    "url": "https://ring-gr.jp/business/moldel.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作段階から単品、小・中ロット対応により、お客様と共に製品を作り上げ、量産製品化 を見据えた一貫した対応が可能です",
+    "url": "https://ring-gr.jp/business/moldel.html",
+    "pass": 1
+   },
+   {
+    "quote": "プレス金型･成形金型の設計を同時対応可能なため、プレス加工からインサート成形・成形後曲げ・分断と最終製品までの複合ライン全てにフレキシブルに対応いたします",
+    "url": "https://ring-gr.jp/business/design.html",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の製品図面を基に最適なレイアウトを検討し、提案いたします",
+    "url": "https://ring-gr.jp/business/design.html",
+    "pass": 1
+   },
+   {
+    "quote": "大中小のカセット型があり、製品のサイズ別にご対応",
+    "url": "https://ring-gr.jp/business/design.html",
+    "pass": 1
+   },
+   {
+    "quote": "インサート成形後の製品分断にほぼ100％展開",
+    "url": "https://ring-gr.jp/business/design.html",
+    "pass": 1
+   },
+   {
+    "quote": "金属プレス金型、プラスチック射出成形金型以外にも、お客様のご要望に応えるため、様々な製品の設計、製作をいたします",
+    "url": "https://ring-gr.jp/business/design.html",
+    "pass": 1
+   },
+   {
+    "quote": "各種 金属・樹脂製品の自動・半自動・汎用組立のご対応",
+    "url": "https://ring-gr.jp/business/assembly.html",
+    "pass": 1
+   },
+   {
+    "quote": "個品・フープ(連続製品)製品を、ニーズ(企画数)に応じて、グループ全体で 開発・設計・製造の対応が可能です",
+    "url": "https://ring-gr.jp/business/assembly.html",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットで製品を取り出し、シリンダーによるアッセンブリー対応",
+    "url": "https://ring-gr.jp/business/assembly.html",
+    "pass": 1
+   },
+   {
+    "quote": "良品納入の要となる製品検査を重要視して、各グループで日本基準での対応を実施してお ります",
+    "url": "https://ring-gr.jp/business/assembly.html",
+    "pass": 1
+   },
+   {
+    "quote": "フープインサート製品の外観・寸法を全数検査を実施し、連続製品を分割せず納入を行う事が可能です",
+    "url": "https://ring-gr.jp/business/assembly.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品・企画用途に合わせ、トレイ・エンボス資材への梱包作業を実施しております",
+    "url": "https://ring-gr.jp/business/assembly.html",
+    "pass": 1
+   },
+   {
+    "quote": "金属・樹脂製品の外観・規定寸法の測定を行い、無人化設備での梱包作業となります",
+    "url": "https://ring-gr.jp/business/assembly.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品仕様に応じて、複数箇所の形状及び寸法を検査確認し、企画数に応じて、汎用作業にて梱包を行っております",
+    "url": "https://ring-gr.jp/business/assembly.html",
+    "pass": 1
+   },
+   {
+    "quote": "アルミニウムや亜鉛、マグネシウムなどの材料に適用され、複雑で精密な形状の製品を効率良く大量生産することが可能です",
+    "url": "https://ring-gr.jp/business/diecast.html",
+    "pass": 1
+   },
+   {
+    "quote": "アルミダイカスト製品の８０％以上が",
+    "url": "https://ring-gr.jp/business/diecast.html",
+    "pass": 1
+   },
+   {
+    "quote": "これらの点は、特に自動車や家電製品の部品製造において重要な要素となります",
+    "url": "https://ring-gr.jp/business/diecast.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品、家電製品、オフィス機器から、おもちゃ、アート作品まで、多岐にわたる製品で利用されています",
+    "url": "https://ring-gr.jp/business/diecast.html",
+    "pass": 1
+   },
+   {
+    "quote": "冷蔵庫や洗濯機、掃除機などの家電製品の部品製造にもダイキャストが活用されており、高い寸法精度と質感が求められる部分に使用されています",
+    "url": "https://ring-gr.jp/business/diecast.html",
+    "pass": 1
+   },
+   {
+    "quote": "カメラの機器やファスナーなど、日常生活で使用される多くの製品にダイキャスト技術が応用されています",
+    "url": "https://ring-gr.jp/business/diecast.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品は滑らかな表面を持ち、追加の加工を必要としない場合が多いです",
+    "url": "https://ring-gr.jp/business/diecast.html",
+    "pass": 1
+   },
+   {
+    "quote": "ダイキャスト製品は優れた機械的特性を持ち、強度と耐久性が求められる用途に適しています",
+    "url": "https://ring-gr.jp/business/diecast.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社の高付加価値の一貫生産サービスは、試作の対応は勿論のこと、性質の異なった精密プレス金型と樹脂成形金型を同工場内で設計・製作し、国内外の各拠点に於いて、同じ機械・同じ技能を用いて、同工場ライン内にて製品を作製することで、製作・判断の時短・管理の集約（各拠点で責任をもって対応も可能）・対応の迅速化等のサービスが提供可能な一貫生産を実現させました",
+    "url": "https://ring-gr.jp/process.html",
+    "pass": 1
+   },
+   {
+    "quote": "有害物資が部品や製品に含まれているか否かを調べるために、含有元素を調べますＲｏＨＳ，ＷEＥＥ，ＥＬＶに適合しています",
+    "url": "https://ring-gr.jp/branch/appointments.html",
+    "pass": 1
+   },
+   {
+    "quote": "●Ring蓄光商品は、防災・減災をモットーとするため、高輝度蓄光製品を作成しております",
+    "url": "https://ring-gr.jp/lumine/",
+    "pass": 1
+   },
+   {
+    "quote": "ローリータンクは、高密度ポリエチレンを使用した回転成形製品です",
+    "url": "https://ring-gr.jp/container/tank.html",
+    "pass": 1
+   },
+   {
+    "quote": "2.同一金型でも様々な肉厚の製品を成形できます",
+    "url": "https://ring-gr.jp/container/tank.html",
+    "pass": 1
+   },
+   {
+    "quote": "5.大型製品の製造も可能です",
+    "url": "https://ring-gr.jp/container/tank.html",
+    "pass": 1
+   },
+   {
+    "quote": "粉末ポリエチレンを金型に充填し、金型を一軸で回転させると同時に回転軸を中心に上下に揺動させながら金型を加熱し、所定の厚みまで樹脂を融着させたのち冷却固化させて製品を得る方法です",
+    "url": "https://ring-gr.jp/container/tank.html",
+    "pass": 1
+   },
+   {
+    "quote": "Ringグループと提携・協力企業の製品を、液体用樹脂容器や産業用機能性メッシュをはじめ、特殊素材・高機能商品・OEM加工と数多く取り扱っております",
+    "url": "https://ring-gr.jp/relatedfields/material.html",
+    "pass": 1
+   },
+   {
+    "quote": "小型の医療用容器（10ml）から、大型の運搬用保管用容器（1,000kg以上）まで、液体用の樹脂容器を中心にあらゆる用途の製品を取り扱いしております",
+    "url": "https://ring-gr.jp/relatedfields/material.html",
+    "pass": 1
+   },
+   {
+    "quote": "蓄光・高輝度蓄光製品、くっつかない加工、粘着性の強い金属、フッ素関連商品、エンジニアリングプラスチック等、各種特殊な機能素材を取り扱っております",
+    "url": "https://ring-gr.jp/relatedfields/material.html",
+    "pass": 1
+   },
+   {
+    "quote": "貴社製品に最適なスピーカー部品/ユニットを、企画・設計から製造まで一貫して提供します",
+    "url": "https://ring-gr.jp/speaker.html",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "■2025年大阪・関西万博用 メイン動画「Joinと考える環境樹脂」＜こちらからご確認ください＞",
+    "url": "https://ring-gr.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "真鍮・銅・アルミ・リン青銅・ＳＵＳ・鉄・チタン銅・ニッケル材",
+    "url": "https://ring-gr.jp/business/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "素材：組立品 スーパーエンプラ+リン青銅メッキ材",
+    "url": "https://ring-gr.jp/business/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "精密な金属プレス、樹脂成形の一貫製作生産｜Ring事業内容",
+    "url": "https://ring-gr.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス部品、樹脂成形部品、組立完成",
+    "url": "https://ring-gr.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "金属・樹脂製品の量産試作を行い、品質管理課での測定を実施しております",
+    "url": "https://ring-gr.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "流動解析ソフトにより、金型製作前に樹脂充填状態の確認や、ソリ・変形等の問題点を予測・検証いたします",
+    "url": "https://ring-gr.jp/business/design.html",
+    "pass": 1
+   },
+   {
+    "quote": "各種 金属・樹脂製品の自動・半自動・汎用組立のご対応",
+    "url": "https://ring-gr.jp/business/assembly.html",
+    "pass": 1
+   },
+   {
+    "quote": "金属・樹脂製品の外観・規定寸法の測定を行い、無人化設備での梱包作業となります",
+    "url": "https://ring-gr.jp/business/assembly.html",
+    "pass": 1
+   },
+   {
+    "quote": "アルミニウムや亜鉛、マグネシウムなどの材料に適用され、複雑で精密な形状の製品を効率良く大量生産することが可能です",
+    "url": "https://ring-gr.jp/business/diecast.html",
+    "pass": 1
+   },
+   {
+    "quote": "材質：ADC-12、ADC-6、HT-1、DM-2",
+    "url": "https://ring-gr.jp/business/diecast.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社の高付加価値の一貫生産サービスは、試作の対応は勿論のこと、性質の異なった精密プレス金型と樹脂成形金型を同工場内で設計・製作し、国内外の各拠点に於いて、同じ機械・同じ技能を用いて、同工場ライン内にて製品を作製することで、製作・判断の時短・管理の集約（各拠点で責任をもって対応も可能）・対応の迅速化等のサービスが提供可能な一貫生産を実現させました",
+    "url": "https://ring-gr.jp/process.html",
+    "pass": 1
+   },
+   {
+    "quote": "フレーム等の樹脂の一部を溶かしヨークなどを固定します",
+    "url": "https://ring-gr.jp/branch/appointments.html",
+    "pass": 1
+   },
+   {
+    "quote": "容器の肉厚があり、他の樹脂容器に比べ堅牢のため、屋外でよくご使用頂いております",
+    "url": "https://ring-gr.jp/container/tank.html",
+    "pass": 1
+   },
+   {
+    "quote": "粉末ポリエチレンを金型に充填し、金型を一軸で回転させると同時に回転軸を中心に上下に揺動させながら金型を加熱し、所定の厚みまで樹脂を融着させたのち冷却固化させて製品を得る方法です",
+    "url": "https://ring-gr.jp/container/tank.html",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂の厚みを自在に変更でき、また異なる材料を多層に成形も可能です",
+    "url": "https://ring-gr.jp/container/tank.html",
+    "pass": 1
+   },
+   {
+    "quote": "保温や桟橋等の浮力付加のため、樹脂内部に発泡剤等の充填も対応可能です",
+    "url": "https://ring-gr.jp/container/tank.html",
+    "pass": 1
+   },
+   {
+    "quote": "Ringグループと提携・協力企業の製品を、液体用樹脂容器や産業用機能性メッシュをはじめ、特殊素材・高機能商品・OEM加工と数多く取り扱っております",
+    "url": "https://ring-gr.jp/relatedfields/material.html",
+    "pass": 1
+   },
+   {
+    "quote": "小型の医療用容器（10ml）から、大型の運搬用保管用容器（1,000kg以上）まで、液体用の樹脂容器を中心にあらゆる用途の製品を取り扱いしております",
+    "url": "https://ring-gr.jp/relatedfields/material.html",
+    "pass": 1
+   },
+   {
+    "quote": "IBC1tタンク、コンテナ、樹脂ドラム、小型容器(医療、食料、化粧)、 リターナブルコンテナ、ローリータンク、バックインボックス、ペール 缶、UN 缶、食料品用容器、関連備品関連(ホース、バルブ、キャリア ー、ポンプ)、複合コンテナ、ステンレスコンテナ、パレット、工薬缶、フレキシブルコンテナ、中古容器回収、中古容器販売、洗 浄・充填システム、強化ダンボール、保冷タンク、サイロ、鋼管、灯油 缶、攪拌機、スタンディングパウチ etc",
+    "url": "https://ring-gr.jp/relatedfields/material.html",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂メッシュ、金属メッシュ、精密多孔板、焼結金網、産業資材関連メッシュ、農業資材関連メッシュ、工業資材関連フィルター、建築資材関連メッシュ、食料関連メッシュ、ターポリン、交点溶着メッシュ、機能性不織布、エアフィルター、回転押出し成形メッシュ、マルチフィラメント、モノフィラメント、デミスター、金属多孔板、ロックウール、 精密パンチング、テフロンメッシュ、高分子PE焼結フィルター etc",
+    "url": "https://ring-gr.jp/relatedfields/material.html",
+    "pass": 1
+   },
+   {
+    "quote": "蓄光商品(誘導標識・避難設備用品、蓄光石・蓄光玉石、蓄光塗料、住居用蓄光商品)、特殊表面処理、非粘着金属加工、樹脂接着鋼板、フッ素樹脂商品、フッ素コーティング、エンジニアリングプラスチック、炭素繊維(B 品、リユース)、石英、光学フィルター、ポリシリコン、各種溶着(超音波、熱、振動)、各種トムソン抜き、ガラスコーティング、パーカー処理、遮熱剤、 断熱剤、各種洗浄剤、尿素水、忌避剤(ヒトデパウダー)、セラミック、 3D レーザー加工、アクリル板加工、スパッタ加工、ブラスト加工 etc",
+    "url": "https://ring-gr.jp/relatedfields/material.html",
+    "pass": 1
+   },
+   {
+    "quote": "伝統的に紙（パルプ）が使われるほか、ポリプロピレンなどの樹脂、アルミニウム、チタン、マグネシウム、炭素繊維、あるいは竹 のような天然素材を加工したものなど、多岐にわたります",
+    "url": "https://ring-gr.jp/speaker.html",
+    "pass": 1
+   },
+   {
+    "quote": "独自の混練技術や成形技術により特殊な樹脂振動板を開発する例もあります",
+    "url": "https://ring-gr.jp/speaker.html",
+    "pass": 1
+   },
+   {
+    "quote": "マグネシウムなどの素材では、薄板圧延技術や防錆処理技術といった高度な加工技術が用いられることもあります",
+    "url": "https://ring-gr.jp/speaker.html",
+    "pass": 1
+   },
+   {
+    "quote": "ボビン（コイルの巻枠）には、耐熱性や非磁性、軽量性が求められ、紙、アルミニウム、グラスファイバー、ポリイミド樹脂などが用いられます",
+    "url": "https://ring-gr.jp/speaker.html",
+    "pass": 1
+   },
+   {
+    "quote": "耐熱性や音質向上のため、セラミック素材を用いたボイスコイルや、特殊な樹脂を用いた融着層で導線を固定する技術なども開発されています",
+    "url": "https://ring-gr.jp/speaker.html",
+    "pass": 1
+   },
+   {
+    "quote": "磁性材料の工夫により歪みを低減する技術（例えば、磁気特性に優れた複合材コンパウンドの使用など）も開発されています",
+    "url": "https://ring-gr.jp/speaker.html",
+    "pass": 1
+   },
+   {
+    "quote": "主に布製（木綿、ポリエステルなど）で、コルゲーション（波形）を付けて成形され、フェノール樹脂などで硬化させることが多いです",
+    "url": "https://ring-gr.jp/speaker.html",
+    "pass": 1
+   },
+   {
+    "quote": "コルゲーションの形状や数、材質の硬さ、通気性などが直線性とコンプライアンス（動きやすさ）に影響します",
+    "url": "https://ring-gr.jp/speaker.html",
+    "pass": 1
+   },
+   {
+    "quote": "エンクロージャーの材質は、剛性、質量、内部損失（振動減衰特性）によって音質に大きく影響します",
+    "url": "https://ring-gr.jp/speaker.html",
+    "pass": 1
+   },
+   {
+    "quote": "• その他： アルミニウムなどの金属（高剛性、共振しにくいが、特有の響きを持つ）、樹脂、複合素材なども",
+    "url": "https://ring-gr.jp/speaker.html",
+    "pass": 1
+   },
+   {
+    "quote": "コーン型、ドーム型、平面型など様々な形状があり、材質も紙、樹脂、金属、複合材など多岐にわたります",
+    "url": "https://ring-gr.jp/speaker.html",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では、次のタイプの樹脂を使用した蓄光塗料を製造しております",
+    "url": "https://ring-gr.jp/lumine/others.html",
+    "pass": 1
+   },
+   {
+    "quote": "２液タイプの変性ウレタン樹脂塗料",
+    "url": "https://ring-gr.jp/lumine/others.html",
+    "pass": 1
+   },
+   {
+    "quote": "天然の鉱物を主原料としているので樹脂系骨材として経時変化はありません",
+    "url": "https://ring-gr.jp/lumine/others.html",
+    "pass": 1
+   },
+   {
+    "quote": "蓄光材とアクリル樹脂（ＰＭＭＡ）に無機フィラーが添加して製造しています",
+    "url": "https://ring-gr.jp/lumine/others.html",
+    "pass": 1
+   },
+   {
+    "quote": "蓄光材と樹脂ポリエステルに無機フィラーが（ＰＭＭＡ）添加して製造しています",
+    "url": "https://ring-gr.jp/lumine/others.html",
+    "pass": 1
+   },
+   {
+    "quote": "候流動解析ソフトにより、 金型製作前に樹脂充填状態の確認や、ソリ・変形等の問",
+    "url": "https://ring-gr.jp/data/profile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "金属樹脂製品の外観・規定寸法の測定を行い、無人化設備での梱包作業と 複数箇所の形状及び寸法を検査確",
+    "url": "https://ring-gr.jp/data/profile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "形金型に自動装填し、樹脂材料を流し込むことで三種一体の複合",
+    "url": "https://ring-gr.jp/data/profile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "樹此メッシュインサート成形品 金属メッシュ加工品 樹脂メッシュ溶着品",
+    "url": "https://ring-gr.jp/data/profile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ug で、液体用の樹脂容器を中心にあらゆる用途の製品を取り扱っつております",
+    "url": "https://ring-gr.jp/data/profile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "主力製品／ インサート成形部品、 樹脂成形部品、",
+    "url": "https://ring-gr.jp/data/h26-27_monodukuri.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "カテーテル用樹脂部品やステンレス製クリップなど",
+    "url": "https://ring-gr.jp/data/h26-27_monodukuri.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "プレス金型の製造から始めて十数年の間に、プレス加工、樹脂成形、射出",
+    "url": "https://ring-gr.jp/data/h26-27_monodukuri.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "はプレスと樹脂の両方を手がけるほか、試作と量産の両方に使えるカセッ ト",
+    "url": "https://ring-gr.jp/data/h26-27_monodukuri.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "金属製作から部品量産までの一貫生産体制を整えており、金属と樹脂双方の加工に精通しているのが強みです",
+    "url": "https://www.yao-mono.jp/company/company-300466/",
+    "pass": 3
+   },
+   {
+    "quote": "カテーテル用樹樹脂部品や内視鏡検査用の微細なクリップなどを製造しております",
+    "url": "https://www.yao-mono.jp/company/company-300466/",
+    "pass": 3
+   },
+   {
+    "quote": "0.001単位の超精密部品加工を得意とし、その技術を応用した金属・樹脂成形金型の設計・製作を行い、",
+    "url": "https://www.yao-mono.jp/company/company-300466/",
+    "pass": 3
+   },
+   {
+    "quote": "金属：真鍮・銅・アルミ・リン青銅・ＳＵＳ・鉄・チタン銅・ニッケル材・モリブデン",
+    "url": "https://www.yao-mono.jp/company/company-300466/",
+    "pass": 3
+   },
+   {
+    "quote": "樹脂：PE・PET・PP・ABS・PC・PS・PA・LCP・POM・PBT・PEEK・PTFE",
+    "url": "https://www.yao-mono.jp/company/company-300466/",
+    "pass": 3
+   },
+   {
+    "quote": "20t 日精樹脂工業",
+    "url": "https://www.yao-mono.jp/company/company-300466/",
+    "pass": 3
+   },
+   {
+    "quote": "：国内関連会社 （熊本県）→精密プレス・インサート成形・樹脂成形・自動・半自動アッセンブリー",
+    "url": "https://mono.ipros.com/company/detail/2064443/",
+    "pass": 3
+   },
+   {
+    "quote": "：海外関連工場 （中国 深セン） → 精密プレス・樹脂成形・インサート成形部品・半自動アッセンブリー",
+    "url": "https://mono.ipros.com/company/detail/2064443/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "株式会社Ring｜精密な電子、防災、医療部品の試作・金型設計から量産まで対応",
+    "url": "https://ring-gr.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様のニーズに沿った試作から量産まで、柔軟に対応いたします",
+    "url": "https://ring-gr.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "異なった性質の金属プレス金型とプラスチック成形金型の同工場内での設計し、試作から製品製作・組立まで、ワンストップで対応",
+    "url": "https://ring-gr.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "し、試作から量産までの対応が可能で",
+    "url": "https://ring-gr.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "Ringグループは、\"複合的なものづくり\"対応のため、国内外に拠点を展開し、それぞれの利点を生かした\"日本品質を重視した生産体制\"を構築し、試作から製品製作・組立まで、\"一貫生産対応\"にて、満足・安心・信頼ある製品・技術・サービスを提供できる企業です",
+    "url": "https://ring-gr.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "SDE1120 試作用プレス機",
+    "url": "https://ring-gr.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "金属・樹脂製品の量産試作を行い、品質管理課での測定を実施しております",
+    "url": "https://ring-gr.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "新規製品の設計提案・解析・試作・検証と、部品の金型設計から量産までの効率化の追求・素材、精度、工法等の適正化 ・顧客満足度の向上と必要コストの低減",
+    "url": "https://ring-gr.jp/business/moldel.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作段階から単品、小・中ロット対応により、お客様と共に製品を作り上げ、量産製品化 を見据えた一貫した対応が可能です",
+    "url": "https://ring-gr.jp/business/moldel.html",
+    "pass": 1
+   },
+   {
+    "quote": "外観検査、寸法検査を試作段階からの徹底した品質管理を実現しております",
+    "url": "https://ring-gr.jp/business/moldel.html",
+    "pass": 1
+   },
+   {
+    "quote": "ハンドプレスやエキセン型を用いた試作ジグ等に関しましても対応できます",
+    "url": "https://ring-gr.jp/business/design.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社設備のカセット型により、少量多品種の案件にも、スピーディーに対応できます",
+    "url": "https://ring-gr.jp/business/design.html",
+    "pass": 1
+   },
+   {
+    "quote": "型替え時間の短縮となり、小ロット、多品種対応の効果",
+    "url": "https://ring-gr.jp/business/design.html",
+    "pass": 1
+   },
+   {
+    "quote": "縦型成形機・横型成形機に展開可能......フープ成形～単品成形",
+    "url": "https://ring-gr.jp/business/design.html",
+    "pass": 1
+   },
+   {
+    "quote": "高品質・高効率生産が可能な金型と生産工法を同時にご提案し、設計・試作から量産まで対応可能な、完全一貫生産システム",
+    "url": "https://ring-gr.jp/process.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社の高付加価値の一貫生産サービスは、試作の対応は勿論のこと、性質の異なった精密プレス金型と樹脂成形金型を同工場内で設計・製作し、国内外の各拠点に於いて、同じ機械・同じ技能を用いて、同工場ライン内にて製品を作製することで、製作・判断の時短・管理の集約（各拠点で責任をもって対応も可能）・対応の迅速化等のサービスが提供可能な一貫生産を実現させました",
+    "url": "https://ring-gr.jp/process.html",
+    "pass": 1
+   },
+   {
+    "quote": "●小ロットOEM生産可能 ●肉厚変更 ●色替えが容易",
+    "url": "https://ring-gr.jp/container/tank.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型交換が容易で小ロットからでも作成が可能です",
+    "url": "https://ring-gr.jp/container/tank.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作から量産まで、少量多品種にも柔軟に対応可能です",
+    "url": "https://ring-gr.jp/speaker.html",
+    "pass": 1
+   },
+   {
+    "quote": "同時にご提案し、設計・試作から量産まで対応可能な=",
+    "url": "https://ring-gr.jp/data/profile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "介ハンドブプレスやエキセン型を用いた試作ジグ等にも対応",
+    "url": "https://ring-gr.jp/data/profile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "條弊社設備のカセット型により、少量多品種の案件にも、スピーディーに対応できます",
+    "url": "https://ring-gr.jp/data/profile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "究開発段階から必要な研究用器具の製作、開発器具の試作・小",
+    "url": "https://ring-gr.jp/data/profile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "はプレスと樹脂の両方を手がけるほか、試作と量産の両方に使えるカセッ ト",
+    "url": "https://ring-gr.jp/data/h26-27_monodukuri.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "短納期 企画力 小 ロットOK オンリーワン技術 量産OK 海外対応 試作OK 連携力",
+    "url": "https://ring-gr.jp/data/h26-27_monodukuri.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "精密な電子、防災、医療部品など、高品質なプレスと成形の金型設計～試作や量産まで対応可能です",
+    "url": "https://www.yao-mono.jp/company/company-300466/",
+    "pass": 3
+   },
+   {
+    "quote": "プレス金型・プラスチック金型共に「カセット型」を使用し、短納期・低コストでの試作型対応も可能です",
+    "url": "https://www.yao-mono.jp/company/company-300466/",
+    "pass": 3
+   },
+   {
+    "quote": "カセット金型による 短納期・低コストでの試作・少ロット生産対応可能",
+    "url": "https://www.yao-mono.jp/company/company-300466/",
+    "pass": 3
+   },
+   {
+    "quote": "お客様のニーズに沿った試作から量産まで、柔軟に対応致しますので、ご要望の際はお気軽にご相談ください",
+    "url": "https://mono.ipros.com/company/detail/2064443/",
+    "pass": 3
+   },
+   {
+    "quote": "異なった性質の金属プレス金型とプラスチック成形金型の同工場内での設計し、試作から製品製作・組立まで、ワンストップで対応",
+    "url": "https://mono.ipros.com/company/detail/2064443/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "株式会社Ring｜精密な電子、防災、医療部品の試作・金型設計から量産まで対応",
+    "url": "https://ring-gr.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ISO13485(医療機器)【熊本工場】",
+    "url": "https://ring-gr.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "IATF16949(自動車産業)【深セン工場】",
+    "url": "https://ring-gr.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金属順送プレス金型製品及び成形金型製品（自動インサート含む）を同工場内にて製造しております",
+    "url": "https://ring-gr.jp/business/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "金属プレス金型とインサート成形金型を同工場内で設計要望し、製作まで対応しているため、迅速で詳細な品質確認が可能です",
+    "url": "https://ring-gr.jp/business/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "リキッドクリスタルポリマー（LCP）：高温耐性と機械的強度があり、電子部品や医療機器に使用されます",
+    "url": "https://ring-gr.jp/business/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "ポリアミド/ナイロン（PA）：耐久性と柔軟性があり、自動車部品に使用されます",
+    "url": "https://ring-gr.jp/business/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "ポリブチレンテレフタレート（PBT）：耐熱性と耐薬品性があり、電気部品や自動車部品に適しています",
+    "url": "https://ring-gr.jp/business/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "業界：自動車電装品、電子部品、医療機器",
+    "url": "https://ring-gr.jp/business/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "金属プレス金型製品、プラスチック射出成形品以外にも、お客様のご要望に応えるため、様々な製品を取り扱っております",
+    "url": "https://ring-gr.jp/business/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "用途:車載、電子、家電、医療部品",
+    "url": "https://ring-gr.jp/business/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品（ダクトやタンク・レゾネーターなどの吸気系）などのプラスチック素材も取り扱い対応可能です",
+    "url": "https://ring-gr.jp/business/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "同一金型でも様々な肉厚の製品を成形可能で、強度が高く強靭な成形品が得られます",
+    "url": "https://ring-gr.jp/business/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型代が安く、大型製品・少数ロット製品の製造に向いております",
+    "url": "https://ring-gr.jp/business/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "こちらも設計から、金型作成、成形、加工まで一貫対応可能です",
+    "url": "https://ring-gr.jp/business/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "異なった性質の金属プレス金型とプラスチック成形金型の同工場内での設計し、試作から製品製作・組立まで、ワンストップで対応",
+    "url": "https://ring-gr.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "その冷風を利用し高温な金型を含めた様々な分野で、スポット冷却を手軽に行う事ができる商品です",
+    "url": "https://ring-gr.jp/business/automation.html",
+    "pass": 1
+   },
+   {
+    "quote": "縦型ロータリー成形機と多関節ロボットの連動",
+    "url": "https://ring-gr.jp/business/automation.html",
+    "pass": 1
+   },
+   {
+    "quote": "そこで、金型の凹型を2つ配置して交互に入れ替えられる回転式テーブルを備えたロータリー成形機で対応し、部品を成形する間に、もう一方の凹型に多関節ロボットを連動させて金属メッシュをセットする方法で、連続加工精度とスピードを飛躍的に向上させました",
+    "url": "https://ring-gr.jp/business/automation.html",
+    "pass": 1
+   },
+   {
+    "quote": "1）金属プレス金型、プラスチック成形金型 設計・製造・販売",
+    "url": "https://ring-gr.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "高速マシニング・ワイヤー・放電・プロファイル・平面研磨機の設備より、自社製作金型部品全般の加工を担っております",
+    "url": "https://ring-gr.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社 康永精密（プレス金型製造・販売）」創業開始",
+    "url": "https://ring-gr.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "成形金型（複合インサート金型、成形）事業の内製化開始",
+    "url": "https://ring-gr.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "ISO13485(医療機器)",
+    "url": "https://ring-gr.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "新規製品の設計提案・解析・試作・検証と、部品の金型設計から量産までの効率化の追求・素材、精度、工法等の適正化 ・顧客満足度の向上と必要コストの低減",
+    "url": "https://ring-gr.jp/business/moldel.html",
+    "pass": 1
+   },
+   {
+    "quote": "精密金型 設計・製作：プレス金型･成形金型の設計を同時対応可能｜Ring",
+    "url": "https://ring-gr.jp/business/design.html",
+    "pass": 1
+   },
+   {
+    "quote": "プレス金型･成形金型の設計を同時対応可能なため、プレス加工からインサート成形・成形後曲げ・分断と最終製品までの複合ライン全てにフレキシブルに対応いたします",
+    "url": "https://ring-gr.jp/business/design.html",
+    "pass": 1
+   },
+   {
+    "quote": "プレス金型・成形金型共に海外(中国)での設計・製作対応も可能です",
+    "url": "https://ring-gr.jp/business/design.html",
+    "pass": 1
+   },
+   {
+    "quote": "弱電コネクタから、医療関係部品まで、多様な案件ご要望に対応可能です",
+    "url": "https://ring-gr.jp/business/design.html",
+    "pass": 1
+   },
+   {
+    "quote": "流動解析ソフトにより、金型製作前に樹脂充填状態の確認や、ソリ・変形等の問題点を予測・検証いたします",
+    "url": "https://ring-gr.jp/business/design.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型構造の全てに対応可能な「カセット金型」",
+    "url": "https://ring-gr.jp/business/design.html",
+    "pass": 1
+   },
+   {
+    "quote": "設備導入時に金型搭載、品種交換時は中身のみ",
+    "url": "https://ring-gr.jp/business/design.html",
+    "pass": 1
+   },
+   {
+    "quote": "プレス用小型カセット型 (インサート成形後 分断金型)順送プレスにも展開可能",
+    "url": "https://ring-gr.jp/business/design.html",
+    "pass": 1
+   },
+   {
+    "quote": "金属プレス金型、プラスチック射出成形金型以外にも、お客様のご要望に応えるため、様々な製品の設計、製作をいたします",
+    "url": "https://ring-gr.jp/business/design.html",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットで製品を取り出し、シリンダーによるアッセンブリー対応",
+    "url": "https://ring-gr.jp/business/assembly.html",
+    "pass": 1
+   },
+   {
+    "quote": "①ガイドレール ②金型 ③送り装置部品の入れ替えにより機種変更に対応",
+    "url": "https://ring-gr.jp/business/assembly.html",
+    "pass": 1
+   },
+   {
+    "quote": "非鉄金属の合金を高温で溶かし、高速・高圧で金型に流し込んで成形する鋳造法でのご対応",
+    "url": "https://ring-gr.jp/business/diecast.html",
+    "pass": 1
+   },
+   {
+    "quote": "これらの点は、特に自動車や家電製品の部品製造において重要な要素となります",
+    "url": "https://ring-gr.jp/business/diecast.html",
+    "pass": 1
+   },
+   {
+    "quote": "ハウジング、ブラケット",
+    "url": "https://ring-gr.jp/business/diecast.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品、家電製品、オフィス機器から、おもちゃ、アート作品まで、多岐にわたる製品で利用されています",
+    "url": "https://ring-gr.jp/business/diecast.html",
+    "pass": 1
+   },
+   {
+    "quote": "1. **自動車部品**",
+    "url": "https://ring-gr.jp/business/diecast.html",
+    "pass": 1
+   },
+   {
+    "quote": "ダイキャストは自動車産業において広く利用されており、エンジンの部品やトランスミッション、ボディパーツなど、精密で耐久性が求められる部分に特に重宝されています",
+    "url": "https://ring-gr.jp/business/diecast.html",
+    "pass": 1
+   },
+   {
+    "quote": "高付加価値の一貫生産サービス：金型と生産工法を同時にご提案｜Ring",
+    "url": "https://ring-gr.jp/process.html",
+    "pass": 1
+   },
+   {
+    "quote": "高品質・高効率生産が可能な金型と生産工法を同時にご提案し、設計・試作から量産まで対応可能な、完全一貫生産システム",
+    "url": "https://ring-gr.jp/process.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社の高付加価値の一貫生産サービスは、試作の対応は勿論のこと、性質の異なった精密プレス金型と樹脂成形金型を同工場内で設計・製作し、国内外の各拠点に於いて、同じ機械・同じ技能を用いて、同工場ライン内にて製品を作製することで、製作・判断の時短・管理の集約（各拠点で責任をもって対応も可能）・対応の迅速化等のサービスが提供可能な一貫生産を実現させました",
+    "url": "https://ring-gr.jp/process.html",
+    "pass": 1
+   },
+   {
+    "quote": "2.同一金型でも様々な肉厚の製品を成形できます",
+    "url": "https://ring-gr.jp/container/tank.html",
+    "pass": 1
+   },
+   {
+    "quote": "6.金型は、製作工数も短く安価ですので、OEM対応が",
+    "url": "https://ring-gr.jp/container/tank.html",
+    "pass": 1
+   },
+   {
+    "quote": "粉末ポリエチレンを金型に充填し、金型を一軸で回転させると同時に回転軸を中心に上下に揺動させながら金型を加熱し、所定の厚みまで樹脂を融着させたのち冷却固化させて製品を得る方法です",
+    "url": "https://ring-gr.jp/container/tank.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型代がブロー成形に含めて非常に安価でOEM生産がしやすい",
+    "url": "https://ring-gr.jp/container/tank.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型交換が容易で小ロットからでも作成が可能です",
+    "url": "https://ring-gr.jp/container/tank.html",
+    "pass": 1
+   },
+   {
+    "quote": "小型の医療用容器（10ml）から、大型の運搬用保管用容器（1,000kg以上）まで、液体用の樹脂容器を中心にあらゆる用途の製品を取り扱いしております",
+    "url": "https://ring-gr.jp/relatedfields/material.html",
+    "pass": 1
+   },
+   {
+    "quote": "IBC1tタンク、コンテナ、樹脂ドラム、小型容器(医療、食料、化粧)、 リターナブルコンテナ、ローリータンク、バックインボックス、ペール 缶、UN 缶、食料品用容器、関連備品関連(ホース、バルブ、キャリア ー、ポンプ)、複合コンテナ、ステンレスコンテナ、パレット、工薬缶、フレキシブルコンテナ、中古容器回収、中古容器販売、洗 浄・充填システム、強化ダンボール、保冷タンク、サイロ、鋼管、灯油 缶、攪拌機、スタンディングパウチ etc",
+    "url": "https://ring-gr.jp/relatedfields/material.html",
+    "pass": 1
+   },
+   {
+    "quote": "工場設備に使用する副資材以外にも、小売商品から産業用トレイ、医療用パッケージに至るまで対応可能です",
+    "url": "https://ring-gr.jp/relatedfields/material.html",
+    "pass": 1
+   },
+   {
+    "quote": "スピーカー部品/ユニットの設計・製造プロセスにおいて、企画・開発、設計、金型製作、部品製造、組み立て、品質管理、最終検査まで、全てのプロセスを自社で完結できる体制を構築しています",
+    "url": "https://ring-gr.jp/speaker.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車、セキュリティー、家電、アミューズメント、メディカルなど幅広い分野で使用される製品向けのスピーカー部品/ユニットの製造実績があります",
+    "url": "https://ring-gr.jp/speaker.html",
+    "pass": 1
+   },
+   {
+    "quote": "Ringの技術は、皆さまの身近にある様々なモノに活かされており、自動車分野、セキュリティー分野、家電・アミューズメント分野、メディカル分野といった幅広い分野での採用実績があります",
+    "url": "https://ring-gr.jp/speaker.html",
+    "pass": 1
+   },
+   {
+    "quote": "具体的には、ガス警報器、火災警報器、医療機器、産業機器などに使用される重要部品であるスピーカーを、大手メーカー様のニーズに合わせてカスタム設計し、生産・納入しています",
+    "url": "https://ring-gr.jp/speaker.html",
+    "pass": 1
+   },
+   {
+    "quote": "家電製品、情報機器、ゲーム機、車載用、防災・セキュリティー機器、医療機器、産業機器など、幅広い用途に対応可能です",
+    "url": "https://ring-gr.jp/speaker.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車の警笛（前方2m）、リベット打ち",
+    "url": "https://ring-gr.jp/speaker.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型作成は必要ですが、さまざまな形状でのオリジナルな蓄光商品の作成も可能です",
+    "url": "https://ring-gr.jp/lumine/others.html",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "カンボジア工場 (Ring Cambodia)",
+    "url": "https://ring-gr.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "広東省掲陽市「DIAMOND ELECTRONICS」と業務資本提携",
+    "url": "https://ring-gr.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "・3Dプリンター",
+    "url": "https://ring-gr.jp/process.html",
+    "pass": 1
+   },
+   {
+    "quote": "38MP FHD Camera V6",
+    "url": "https://ring-gr.jp/branch/appointments.html",
+    "pass": 1
+   },
+   {
+    "quote": "粉末ポリエチレンを金型に充填し、金型を一軸で回転させると同時に回転軸を中心に上下に揺動させながら金型を加熱し、所定の厚みまで樹脂を融着させたのち冷却固化させて製品を得る方法です",
+    "url": "https://ring-gr.jp/container/tank.html",
+    "pass": 1
+   },
+   {
+    "quote": "2004年 3月 広東省提陽市[DIAMOND ELECTRONICS」と業務資本提携",
+    "url": "https://ring-gr.jp/data/profile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "= Sasi /— AMI / 検査 /” ECUNRRN RMB L/ h34 /G",
+    "url": "https://ring-gr.jp/data/profile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "| amzv2 / 2次加エ /a",
+    "url": "https://ring-gr.jp/data/profile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "SS | MRED 250,000 個 大時容器コンテナ・タンク SEEKS Ls eee A “ RAMU",
+    "url": "https://ring-gr.jp/data/profile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "110t AMADA",
+    "url": "https://www.yao-mono.jp/company/company-300466/",
+    "pass": 3
+   },
+   {
+    "quote": "As the name suggests, it is a ring made from a coin.",
+    "url": "https://note.com/mediabound/n/n262f5fbb1a6f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "For example, it is generally said that a ring on the thumb symbolizes willpower and goals, the index finger symbolizes leadership and ambition, the middle finger symbolizes intuition and balance, the ring finger symbolizes love, and the pinky finger symbolizes opportunities and wishes.",
+    "url": "https://note.com/mediabound/n/n262f5fbb1a6f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Different countries have different people, animals, plants, and characters depicted on them, and even among Japanese coins, the designs vary greatly depending on the era they were made.",
+    "url": "https://note.com/mediabound/n/n262f5fbb1a6f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Japan has a law called the \"Act on Control of Damage to Currency,\" which prohibits the intentional damaging or melting down of coins.",
+    "url": "https://note.com/mediabound/n/n262f5fbb1a6f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Meiji Era | From the age of the samurai to a modern nation.",
+    "url": "https://note.com/mediabound/n/n262f5fbb1a6f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In 1872, Japan's first railway opened between Shimbashi and Yokohama. Western technology and culture were adopted, and the streets and people's lives changed.",
+    "url": "https://note.com/mediabound/n/n262f5fbb1a6f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In 1964, the Tokyo Olympics were held, and the Tokaido Shinkansen also opened that same year.",
+    "url": "https://note.com/mediabound/n/n262f5fbb1a6f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Metals can become hard when bent or hammered. This is called \"work hardening.\"",
+    "url": "https://note.com/mediabound/n/n262f5fbb1a6f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "By this point, it finally takes on the familiar shape of a ring.",
+    "url": "https://note.com/mediabound/n/n262f5fbb1a6f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "For example, there is \"mirror polish\" to create a glossy finish.",
+    "url": "https://note.com/mediabound/n/n262f5fbb1a6f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "If you add a name or an anniversary, it becomes an even more special ring.",
+    "url": "https://note.com/mediabound/n/n262f5fbb1a6f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Thinking that both were born from the same coin makes it feel somehow special.",
+    "url": "https://note.com/mediabound/n/n262f5fbb1a6f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In fact, the culture of wearing coins as ornaments dates back to ancient times.",
+    "url": "https://note.com/mediabound/n/n262f5fbb1a6f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In the era of Ancient Rome, there are known examples of currency being processed into ornaments like pendants.",
+    "url": "https://note.com/mediabound/n/n262f5fbb1a6f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "However, ancient coin jewelry and modern coin rings, which are formed by punching a hole in the center, are not necessarily the same thing.",
+    "url": "https://note.com/mediabound/n/n262f5fbb1a6f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In the end, I started taking the ring off every time I washed my hands to wipe the inside of the ring and my finger, and I also started taking it off beforehand when using soap or washing rice... Even though it is a device that is supposed to allow for \"24-hour health management,\" it became truly burdensome to repeat putting it on and taking it off multiple times a day.",
+    "url": "https://note.com/wsts_9623/n/naa3968f6c3c9?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The data measured by the SOXAI RING 2 itself was detailed, and I think it was able to acquire sleep stages and stress scores with high accuracy. However, the specification that \"data is not automatically synced unless you actively launch the smartphone app\" did not suit me, as I am a bit lazy.",
+    "url": "https://note.com/wsts_9623/n/naa3968f6c3c9?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Achieves a width of 5.19mm, among the smallest in the world. Evolved into a more refined curved shape",
+    "url": "https://note.com/wsts_9623/n/naa3968f6c3c9?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "However, for someone like me who cannot tolerate the 'contact sensation caused by thickness' or the 'stuffiness around water,' my honest assessment is that it has not yet reached a fundamental solution.",
+    "url": "https://note.com/wsts_9623/n/naa3968f6c3c9?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The greatest strength of a smart ring lies in the fact that by wearing it 24 hours a day, vast amounts of biometric data are collected, and the individual's biorhythm becomes more personalized the more you use it.",
+    "url": "https://note.com/wsts_9623/n/naa3968f6c3c9?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "After letting go of the SOXAI RING 2, I am currently using a wrist-worn device (Google Fitbit), and I was overwhelmed by the difference in the 'AI integration' experience.",
+    "url": "https://note.com/wsts_9623/n/naa3968f6c3c9?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Smart rings have gained significant popularity recently, and among them, the",
+    "url": "https://note.com/tatu1014/n/na630f47da439?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Also, I was surprisingly impressed that they include color samples. (In addition to the existing Future Silver, Royal Gold, and Matte Black, Brushed Silver and Brushed Rose Gold have been newly added.)",
+    "url": "https://note.com/tatu1014/n/na630f47da439?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Since this is just as difficult a decision as the size, I am grateful to be able to compare them at home to my heart's content.",
+    "url": "https://note.com/tatu1014/n/na630f47da439?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I am always impressed that such a tiny space is packed with technology, including an “optical heart rate sensor,” “skin temperature sensor,” “3D accelerometer,” and “blood oxygen sensor.”",
+    "url": "https://note.com/tatu1014/n/na630f47da439?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "First, the fundamental benefit of a smart ring is that",
+    "url": "https://note.com/tatu1014/n/na630f47da439?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "You've gone through the trouble of changing into comfortable pajamas, thinking, 'Alright, time to get a good night's sleep to recover from the day,' and yet your wrist is still being constricted by a watch—it's no wonder you might feel it's hard to sleep sometimes.",
+    "url": "https://note.com/tatu1014/n/na630f47da439?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "For example, with a well-known brand like Oura Ring, you have to keep paying 980 yen per month to use the dedicated app (there is a free version, but you can't see the essential sleep analysis or scores).",
+    "url": "https://note.com/tatu1014/n/na630f47da439?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Durability and stamina that allow you to “wear it all the time”",
+    "url": "https://note.com/tatu1014/n/na630f47da439?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "There are no seams on the body, so there's no need to worry about water collecting in gaps, and",
+    "url": "https://note.com/tatu1014/n/na630f47da439?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "⑤ Since my partner likes simple designs and I like glamorous ones, our preferences differed, so we eventually started thinking,",
+    "url": "https://note.com/milk2nd/n/nc60028acadab?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "⑥ I like yellow gold ⑦ I like diamonds that sparkle",
+    "url": "https://note.com/milk2nd/n/nc60028acadab?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Beloved, I love the name too♡",
+    "url": "https://note.com/milk2nd/n/nc60028acadab?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The balance between the gold and diamonds is great, and it was so much to my taste that I went to see it three times. lol",
+    "url": "https://note.com/milk2nd/n/nc60028acadab?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Boucheron is generally high-priced; for example, this ring costs",
+    "url": "https://note.com/milk2nd/n/nc60028acadab?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Chaumet's diamonds had outstanding clarity...!",
+    "url": "https://note.com/milk2nd/n/nc60028acadab?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "It has just the right amount of impact even on its own♡",
+    "url": "https://note.com/milk2nd/n/nc60028acadab?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I visited several stores, but I couldn't find anything I liked... but the last shop I entered right by the station was amazing. The price was low, yet it was so cute! And sparkly!",
+    "url": "https://note.com/milk2nd/n/nc60028acadab?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Chopard is a brand from Switzerland famous for its watches. I wasn't originally that interested, and I just went in thinking I'd take a look, but it was a ring that unexpectedly moved my heart, making me think, 'Wait, this is cute...!?'",
+    "url": "https://note.com/milk2nd/n/nc60028acadab?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "There is a single diamond version, and although I didn't see it in the store,",
+    "url": "https://note.com/milk2nd/n/nc60028acadab?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "there is also a full diamond version.",
+    "url": "https://note.com/milk2nd/n/nc60028acadab?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "He ended up buying a different series from the same brand, but since it's still being manufactured in Switzerland, I'll add an update later! lol",
+    "url": "https://note.com/milk2nd/n/nc60028acadab?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": ". It was an amount that balanced our desire for high-quality items with the fact that we couldn't spend that much money right now.",
+    "url": "https://note.com/milk2nd/n/nc60028acadab?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "As for the question of \"whether to buy one in the first place,\" I honestly am attracted to large diamonds. The one I tried stacking at Chaumet was super cute too...!",
+    "url": "https://note.com/milk2nd/n/nc60028acadab?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\"Large diamonds of XX carats are something you almost never get to wear in your life unless you are gifted an engagement ring.\"",
+    "url": "https://note.com/milk2nd/n/nc60028acadab?hl=en",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Mail : info@ring-gr.jp",
+    "url": "https://ring-gr.jp/company2.html",
+    "pass": 1
+   },
+   {
+    "quote": "E-Mail:info@ring-gr.jp",
+    "url": "https://ring-gr.jp/data/profile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Ringカスタマーサポートは、月曜日から日曜日の午前10時から午後7時まで、チャットでのお問い合わせを受け付けています",
+    "url": "https://ring.com/jp/ja/support/articles/mrc44/Ring?srsltid=AY6E960YU9KzZJ9mPZlmiWwASxfgQY6SZHQm3iEbG8K5-2tJNJiUkLOA",
+    "pass": 3
+   },
+   {
+    "quote": "よくあるお問い合わせ内容を選択するか、ご自身でメッセージまたは質問を入力します",
+    "url": "https://ring.com/jp/ja/support/articles/mrc44/Ring?srsltid=AY6E960YU9KzZJ9mPZlmiWwASxfgQY6SZHQm3iEbG8K5-2tJNJiUkLOA",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ内容に応じて、操作手順や関連するRingのヘルプ記事が表示されます",
+    "url": "https://ring.com/jp/ja/support/articles/mrc44/Ring?srsltid=AY6E960YU9KzZJ9mPZlmiWwASxfgQY6SZHQm3iEbG8K5-2tJNJiUkLOA",
+    "pass": 3
+   },
+   {
+    "quote": "提案された記事で問題が解決できない場合は、Ringカスタマーサポートにお問い合わせする方法をご案内します",
+    "url": "https://ring.com/jp/ja/support/articles/mrc44/Ring?srsltid=AY6E960YU9KzZJ9mPZlmiWwASxfgQY6SZHQm3iEbG8K5-2tJNJiUkLOA",
+    "pass": 3
+   },
+   {
+    "quote": "Eメールアドレスを入力して、一覧からお問い合わせ内容を選択します",
+    "url": "https://ring.com/jp/ja/support/articles/mrc44/Ring?srsltid=AY6E960YU9KzZJ9mPZlmiWwASxfgQY6SZHQm3iEbG8K5-2tJNJiUkLOA",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ内容をご自身で入力する場合は、",
+    "url": "https://ring.com/jp/ja/support/articles/mrc44/Ring?srsltid=AY6E960YU9KzZJ9mPZlmiWwASxfgQY6SZHQm3iEbG8K5-2tJNJiUkLOA",
+    "pass": 3
+   },
+   {
+    "quote": "Every time I held something, there was a hard \"click\" contact sensation from the ring, and the discomfort of having something stuck between my fingers was always present. Unless this physical thickness is solved from the ground up, I feel I will hesitate to purchase any smart rings that appear in the future.",
+    "url": "https://note.com/wsts_9623/n/naa3968f6c3c9?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Although companies are shaving it down as much as possible, it is still nearly twice as thick as a standard ring (about 1mm to 1.5mm). I feel that the \"clinking\" contact sensation when gripping objects is highly likely to remain even in the latest model.",
+    "url": "https://note.com/wsts_9623/n/naa3968f6c3c9?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "However, for someone like me who cannot tolerate the 'contact sensation caused by thickness' or the 'stuffiness around water,' my honest assessment is that it has not yet reached a fundamental solution.",
+    "url": "https://note.com/wsts_9623/n/naa3968f6c3c9?hl=en",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "よくある質問と答え｜大阪のプラスチック加工 納期・透明 ... — よくある質問と答え｜大阪のプラスチック加工 納期・透明 ... rings.jp https://www.rings.jp > faq",
+    "url": "https://www.rings.jp/faq.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 Ring ｜精密な電子、防災、医療部品の 試作 ・金型設計 ... — 株式会社 Ring ｜精密な電子、防災、医療部品の 試作 ・金型設計 ... 株式会社Ring https://ring-gr.jp",
+    "url": "https://ring-gr.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 Ring - 八尾ものづくりネット — 株式会社 Ring - 八尾ものづくりネット 八尾ものづくりネット https://www.yao-mono.jp > company > company-300466",
+    "url": "https://www.yao-mono.jp/company/company-300466/",
+    "pass": 3
+   },
+   {
+    "quote": "精密金型 設計・製作 - 株式会社Ring — 精密金型 設計・製作 - 株式会社Ring 株式会社Ring https://ring-gr.jp > business > design",
+    "url": "https://ring-gr.jp/business/design.html",
+    "pass": 3
+   },
+   {
+    "quote": "医療機器製作｜大阪のプラスチック加工 納期・透明処理で ... — 医療機器製作｜大阪のプラスチック加工 納期・透明処理で ... rings.jp https://www.rings.jp > service > medical",
+    "url": "https://www.rings.jp/service/medical.html",
+    "pass": 3
+   },
+   {
+    "quote": "Ring について — Ring について Ring https://ring.com > about",
+    "url": "https://ring.com/jp/ja/about?srsltid=AY6E9629-TSM4nYMIQbL95-5hp4k_Z-nn_Qm_91Po28RjBZsPSl7gJsn",
+    "pass": 3
+   },
+   {
+    "quote": "金属プレス加工・精密プラスチック成形加工品受諾生産 — 金属プレス加工・精密プラスチック成形加工品受諾生産 株式会社Ring https://ring-gr.jp > company",
+    "url": "https://ring-gr.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "Ring | 企業 情報 | イプロスものづくり — Ring | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 機械要素・部品",
+    "url": "https://mono.ipros.com/company/detail/2064443/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 Ring の 会社概要 ・製品情報 - Metoree — 株式会社 Ring の 会社概要 ・製品情報 - Metoree Metoree https://metoree.com > 会社一覧",
+    "url": "https://metoree.com/companies/15513/",
+    "pass": 3
+   },
+   {
+    "quote": "精密な金属プレス、樹脂成形の一貫製作生産｜ Ring事業内容 — 精密な金属プレス、樹脂成形の一貫製作生産｜ Ring事業内容 株式会社Ring https://ring-gr.jp > business",
+    "url": "https://ring-gr.jp/business/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - Ring — お問い合わせ - Ring Ring https://ring.com > support > contact-us",
+    "url": "https://ring.com/jp/ja/support/contact-us?srsltid=AY6E960y290CAIZO6dt3DRD5o6082UkL_MDJwkwf_QHEm1TV9R_AVrP0",
+    "pass": 3
+   },
+   {
+    "quote": "Ring カスタマーサポートに チャット で問い合わせる方法 — Ring カスタマーサポートに チャット で問い合わせる方法 Ring https://ring.com > support > articles > mrc44 > Ring",
+    "url": "https://ring.com/jp/ja/support/articles/mrc44/Ring?srsltid=AY6E960YU9KzZJ9mPZlmiWwASxfgQY6SZHQm3iEbG8K5-2tJNJiUkLOA",
+    "pass": 3
+   },
+   {
+    "quote": "Ring ヘルプへようこそ！ — Ring ヘルプへようこそ！ Ring https://ring.com > support",
+    "url": "https://ring.com/jp/ja/support?srsltid=AY6E960auhVfx8Y0MlC31Cp9nXoHjqHpvfpLRWgBOB0OMqd12-seqMya",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - Oura Member Care — お問い合わせ - Oura Member Care Oura Member Care https://support.ouraring.com > ... > アプリ",
+    "url": "https://support.ouraring.com/hc/ja/articles/360047222554",
+    "pass": 3
+   },
+   {
+    "quote": "Ring のプライバシー保護に関する取り組み — Ring のプライバシー保護に関する取り組み Ring https://ring.com > privacy",
+    "url": "https://ring.com/jp/ja/privacy?srsltid=AY6E9628mvTXNtYXjzvjhcV6mAWxdeKipjhznEhzUoy___qdR3-dgeFr",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "From a single coin to a one-of-a-kind ring . Experience making ... From a single coin to a one-of-a-kind ring . Experience making ... note https://note.com > DIY > 板金・溶接",
+    "url": "https://note.com/mediabound/n/n262f5fbb1a6f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[Honest Review] Why I sold my SOXAI RING 2. The \"thickness ... [Honest Review] Why I sold my SOXAI RING 2. The \"thickness ... note https://note.com > wsts_9623",
+    "url": "https://note.com/wsts_9623/n/naa3968f6c3c9?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Review of the “Best Non-Subscription” Smart Ring : RingConn ... Review of the “Best Non-Subscription” Smart Ring : RingConn ... note https://note.com > tatu1014",
+    "url": "https://note.com/tatu1014/n/na630f47da439?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[Wedding Ring Search Report] Why I chose 'Chopard' after ... [Wedding Ring Search Report] Why I chose 'Chopard' after ... note https://note.com > ... > 商品レビュー",
+    "url": "https://note.com/milk2nd/n/nc60028acadab?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "From a single coin to a one-of-a-kind ring. Experience making a coin ring at ENNE Ring｜Mediabound 株式会社",
+    "url": "https://note.com/mediabound/n/n262f5fbb1a6f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "From a single coin to a one-of-a-kind ring. Experience making a coin ring at ENNE Ring",
+    "url": "https://note.com/mediabound/n/n262f5fbb1a6f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "To start off, do you know what a \"coin ring\" is?",
+    "url": "https://note.com/mediabound/n/n262f5fbb1a6f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "As the name suggests, it is a ring made from a coin.",
+    "url": "https://note.com/mediabound/n/n262f5fbb1a6f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In fact, even the coins you see every day can be transformed into a one-of-a-kind ring by punching a hole in them, heating them, and shaping them.",
+    "url": "https://note.com/mediabound/n/n262f5fbb1a6f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Moreover, you aren't using brand-new metal.",
+    "url": "https://note.com/mediabound/n/n262f5fbb1a6f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Coins from all over the world, as well as old Japanese coins from the Meiji, Taisho, and Showa eras—some made decades or even over 100 years ago—take on a new role as accessories.",
+    "url": "https://note.com/mediabound/n/n262f5fbb1a6f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Here, you can choose your favorite coin and actually make a coin ring with your own hands.",
+    "url": "https://note.com/mediabound/n/n262f5fbb1a6f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[Honest Review] Why I sold my SOXAI RING 2. The \"thickness\" and \"breathability\" that smart ring companies really need to solve, and the future hurdles for AI utilization｜TAKO日記",
+    "url": "https://note.com/wsts_9623/n/naa3968f6c3c9?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[Honest Review] Why I sold my SOXAI RING 2. The \"thickness\" and \"breathability\" that smart ring companies really need to solve, and the future hurdles for AI utilization",
+    "url": "https://note.com/wsts_9623/n/naa3968f6c3c9?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In a previous article",
+    "url": "https://note.com/wsts_9623/n/naa3968f6c3c9?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": ", I reported on purchasing the \"SOXAI RING 2\" smart ring, but after wearing it thoroughly in my daily life for several months, I decided to let it go (sell it) in August 2026.",
+    "url": "https://note.com/wsts_9623/n/naa3968f6c3c9?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The SOXAI RING 2 unit and its outer box",
+    "url": "https://note.com/wsts_9623/n/naa3968f6c3c9?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I still feel a strong appeal to the concept of being able to measure vitals and sleep at my fingertips. However, because it is a device worn 24 hours a day, the \"small discomforts of daily life\" that are not visible from the spec sheet alone accumulated, and I ultimately reached the decision to stop using it.",
+    "url": "https://note.com/wsts_9623/n/naa3968f6c3c9?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This time, I will write down my honest thoughts on the real frustrations I felt after using it for several months, a comparison with the latest models, and the \"AI integration wall\" that smart ring companies will face in the future.",
+    "url": "https://note.com/wsts_9623/n/naa3968f6c3c9?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "3 reasons why I felt the limits after actually using it",
+    "url": "https://note.com/wsts_9623/n/naa3968f6c3c9?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Review of the “Best Non-Subscription” Smart Ring: RingConn Gen 3｜ロピログ",
+    "url": "https://note.com/tatu1014/n/na630f47da439?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Review of the “Best Non-Subscription” Smart Ring: RingConn Gen 3",
+    "url": "https://note.com/tatu1014/n/na630f47da439?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "For those who want to track their daily activity and sleep but have given up on the idea because wearing a smartwatch to bed doesn't seem sustainable for them, a ring-type smart ring can solve that problem.",
+    "url": "https://note.com/tatu1014/n/na630f47da439?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Smart rings have gained significant popularity recently, and among them, the",
+    "url": "https://note.com/tatu1014/n/na630f47da439?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "thinnest, lightest, and “subscription-free”",
+    "url": "https://note.com/tatu1014/n/na630f47da439?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "smart ring available is the “",
+    "url": "https://note.com/tatu1014/n/na630f47da439?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I spent about a week wearing it as my primary tracking device, so I would like to share my experience with this latest, highly anticipated smart ring.",
+    "url": "https://note.com/tatu1014/n/na630f47da439?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This article was created with a product provided by RingConn.",
+    "url": "https://note.com/tatu1014/n/na630f47da439?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[Wedding Ring Search Report] Why I chose 'Chopard' after thoroughly checking out shops of interest over 5 visits｜yui",
+    "url": "https://note.com/milk2nd/n/nc60028acadab?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[Wedding Ring Search Report] Why I chose 'Chopard' after thoroughly checking out shops of interest over 5 visits",
+    "url": "https://note.com/milk2nd/n/nc60028acadab?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I got married recently. I still feel a bit restless with the ring on my ring finger.",
+    "url": "https://note.com/milk2nd/n/nc60028acadab?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I visited shops five times in total and, after careful consideration, decided on my wedding ring. I've summarized my decision-making process and what you should do when searching, in the hope that it will be helpful for those who are about to make a purchase.",
+    "url": "https://note.com/milk2nd/n/nc60028acadab?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I had many specific requirements, so this ended up being over 6,000 characters lol, but please feel free to read just the parts that interest you.",
+    "url": "https://note.com/milk2nd/n/nc60028acadab?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Things I thought about in advance when choosing a wedding ring",
+    "url": "https://note.com/milk2nd/n/nc60028acadab?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The main premise was that since a wedding ring is used for a long time, I wanted to",
+    "url": "https://note.com/milk2nd/n/nc60028acadab?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "buy something I truly love without any compromises.",
+    "url": "https://note.com/milk2nd/n/nc60028acadab?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Ring - X Ring - X X https://x.com > ring",
+    "url": "https://x.com/ring",
+    "pass": 3
+   },
+   {
+    "quote": "Ring Magazine (@ringmagazine) / X Ring Magazine (@ringmagazine) / X X https://x.com > ringmagazine",
+    "url": "https://x.com/ringmagazine",
+    "pass": 3
+   },
+   {
+    "quote": "Tim Ring (@timringTV) / X Tim Ring (@timringTV) / X X https://x.com > timringTV",
+    "url": "https://x.com/timringTV",
+    "pass": 3
+   },
+   {
+    "quote": "Replies by Ring (@ ring ) / X Replies by Ring (@ ring ) / X X https://x.com > ring > with_replies",
+    "url": "https://x.com/ring/with_replies",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Ring - LinkedIn Ring - LinkedIn LinkedIn https://www.linkedin.com > ring-labs",
+    "url": "https://www.linkedin.com/company/ring-labs",
+    "pass": 3
+   },
+   {
+    "quote": "Ring : Culture | LinkedIn Ring : Culture | LinkedIn LinkedIn https://www.linkedin.com > life",
+    "url": "https://www.linkedin.com/company/ring-labs/life",
+    "pass": 3
+   },
+   {
+    "quote": "Ring Capital | LinkedIn Ring Capital | LinkedIn LinkedIn https://www.linkedin.com > ring-cp",
+    "url": "https://www.linkedin.com/company/ring-cp/",
+    "pass": 3
+   },
+   {
+    "quote": "Ring Concierge - LinkedIn Ring Concierge - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/ring-concierge",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Ring - Facebook Ring - Facebook Facebook https://www.facebook.com > ... > Home Security Company",
+    "url": "https://www.facebook.com/ring/",
+    "pass": 3
+   },
+   {
+    "quote": "Ring Doorbell Users Group | Facebook Ring Doorbell Users Group | Facebook Facebook https://www.facebook.com > Facebook Groups",
+    "url": "https://www.facebook.com/groups/ringdoorbellusersgroup/",
+    "pass": 3
+   },
+   {
+    "quote": "Ring (@RingUK) - Facebook Ring (@RingUK) - Facebook Facebook https://www.facebook.com > ... > Home Security Company",
+    "url": "https://www.facebook.com/RingUK/",
+    "pass": 3
+   },
+   {
+    "quote": "High School Ring Lost and Found | Facebook High School Ring Lost and Found | Facebook Facebook https://www.facebook.com > Facebook Groups",
+    "url": "https://www.facebook.com/groups/3923298121070201/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://ring-gr.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ring-gr.jp/business/product.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ring-gr.jp/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ring-gr.jp/business/automation.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ring-gr.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ring-gr.jp/business/moldel.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ring-gr.jp/business/design.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ring-gr.jp/business/assembly.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ring-gr.jp/business/diecast.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ring-gr.jp/process.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ring-gr.jp/branch/appointments.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ring-gr.jp/company2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ring-gr.jp/lumine/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ring-gr.jp/container/tank.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ring-gr.jp/relatedfields/material.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ring-gr.jp/speaker.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ring-gr.jp/lumine/evacuationoutdoor.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ring-gr.jp/lumine/firefighting.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ring-gr.jp/lumine/safetylight.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ring-gr.jp/lumine/description.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ring-gr.jp/lumine/evacuationindoor.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ring-gr.jp/lumine/safetyindoor.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ring-gr.jp/lumine/others.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://ring-gr.jp/data/profile.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://ring-gr.jp/data/profile_speaker.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://ring-gr.jp/data/h26-27_monodukuri.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://ring-gr.jp/img/arrow-c2.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://ring-gr.jp/img/photo/23-11.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://ring-gr.jp/img/photo/23-13.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://ring-gr.jp/img/photo/23-14.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://ring-gr.jp/img/photo/23-15.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://ring-gr.jp/img/photo/23-16.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://ring-gr.jp/img/photo/22-11.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://ring-gr.jp/img/photo/diecast_030.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://ring-gr.jp/img/photo/diecast_033.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://ring-gr.jp/img/photo/diecast_035.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://ring-gr.jp/img/arrow-c1.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://ring-gr.jp/img/outline.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.rings.jp/faq.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yao-mono.jp/company/company-300466/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ring.com/jp/ja/about?srsltid=AY6E9629-TSM4nYMIQbL95-5hp4k_Z-nn_Qm_91Po28RjBZsPSl7gJsn",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2064443/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ring.com/jp/ja/support/contact-us?srsltid=AY6E960y290CAIZO6dt3DRD5o6082UkL_MDJwkwf_QHEm1TV9R_AVrP0",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ring.com/jp/ja/support/articles/mrc44/Ring?srsltid=AY6E960YU9KzZJ9mPZlmiWwASxfgQY6SZHQm3iEbG8K5-2tJNJiUkLOA",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ring.com/jp/ja/support?srsltid=AY6E960auhVfx8Y0MlC31Cp9nXoHjqHpvfpLRWgBOB0OMqd12-seqMya",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/mediabound/n/n262f5fbb1a6f?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/wsts_9623/n/naa3968f6c3c9?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tatu1014/n/na630f47da439?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/milk2nd/n/nc60028acadab?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/ring",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ringmagazine",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/timringTV",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ring/with_replies",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/ring-labs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/ring-labs/life",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/ring-cp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/ring-concierge",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ring/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/ringdoorbellusersgroup/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/RingUK/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/3923298121070201/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ring",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Ring 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.rings.jp/faq.html",
+    "https://ring-gr.jp/",
+    "https://www.yao-mono.jp/company/company-300466/",
+    "https://ring-gr.jp/business/design.html",
+    "https://www.rings.jp/service/medical.html",
+    "https://transmoko.com/accessory-oem/",
+    "https://en-code.jp/silver-ring-oem-small-lot-production/",
+    "https://opula.co.jp/surgicalstainlessaccessories/",
+    "https://oem-hikaku.com/accessories/",
+    "https://www.ipros.com/cg1/成形/小ロット/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Ring 会社概要 事業内容",
+   "results": [
+    "https://ring.com/jp/ja/about?srsltid=AY6E9629-TSM4nYMIQbL95-5hp4k_Z-nn_Qm_91Po28RjBZsPSl7gJsn",
+    "https://ring-gr.jp/company.html",
+    "https://mono.ipros.com/company/detail/2064443/",
+    "https://metoree.com/companies/15513/",
+    "https://ring-gr.jp/business/",
+    "https://ring-jp.com/company",
+    "https://ring.com/about?srsltid=AY6E962w-gkdu6skLPsud23Az_zyThaFBIYsQnrx9UdmamYpn1Hl7y9P",
+    "https://compalyze.co.jp/company/6122001022039",
+    "https://ja.wikipedia.org/wiki/Ring_(%E4%BC%81%E6%A5%AD)",
+    "https://ring-official.jp/pages/company"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Ring お問い合わせ メール",
+   "results": [
+    "https://ring.com/jp/ja/support/contact-us?srsltid=AY6E960y290CAIZO6dt3DRD5o6082UkL_MDJwkwf_QHEm1TV9R_AVrP0",
+    "https://ring.com/jp/ja/support/articles/mrc44/Ring?srsltid=AY6E960YU9KzZJ9mPZlmiWwASxfgQY6SZHQm3iEbG8K5-2tJNJiUkLOA",
+    "https://ring.com/jp/ja/support?srsltid=AY6E960auhVfx8Y0MlC31Cp9nXoHjqHpvfpLRWgBOB0OMqd12-seqMya",
+    "https://support.ouraring.com/hc/ja/articles/360047222554",
+    "https://ring.com/jp/ja/privacy?srsltid=AY6E9628mvTXNtYXjzvjhcV6mAWxdeKipjhznEhzUoy___qdR3-dgeFr",
+    "https://ringconn.jp/pages/contact?srsltid=AY6E9630QXyrJzucoDgfdyN3nMOPMiish-gLmn-E-eDGIcrYB7JPd-U5",
+    "https://bring-jp.com/pages/support?srsltid=AY6E960GhN_u4xyMnM-wxwaHK8gKOtwLXc8TcHvb3iNNQjMgQdiMQkx_",
+    "https://ring.com/jp/ja/specified-commercial-transactions-act?srsltid=AY6E961xQ7RnhFy0OUOYbjlqcDFiHcTjgSKmbQBQO4uZcXjqiSs_0-mL",
+    "https://www.ring-inc.jp/contact",
+    "https://ring.com/jp/ja/support/contact-us"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com Ring",
+   "results": [
+    "https://note.com/mediabound/n/n262f5fbb1a6f?hl=en",
+    "https://note.com/wsts_9623/n/naa3968f6c3c9?hl=en",
+    "https://note.com/tatu1014/n/na630f47da439?hl=en",
+    "https://note.com/milk2nd/n/nc60028acadab?hl=en",
+    "https://note.com/f_museumbu/n/n9a838283cfd3?hl=en",
+    "https://note.com/hiroshima_sb/m/m70c1bc82cdd7",
+    "https://note.com/kamen_a/n/n8925051c7aa4?hl=en",
+    "https://note.com/hendigi_lab/n/n0488ae73f10a?hl=en",
+    "https://note.com/photoshingo/n/n154643a0b2c1?hl=en",
+    "https://note.com/jaga_farm/n/nb6cf9d69a697?hl=en"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com Ring",
+   "results": [
+    "https://x.com/ring",
+    "https://x.com/ringmagazine",
+    "https://x.com/timringTV",
+    "https://x.com/ring/with_replies",
+    "https://x.com/ajassy/status/2020525250937827766",
+    "https://x.com/ringthebelleds",
+    "https://x.com/PaywithRing",
+    "https://x.com/aaronmring",
+    "https://x.com/ringofhonor"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:linkedin.com Ring",
+   "results": [
+    "https://www.linkedin.com/company/ring-labs",
+    "https://www.linkedin.com/company/ring-labs/life",
+    "https://www.linkedin.com/company/ring-cp/",
+    "https://www.linkedin.com/company/ring-concierge",
+    "https://www.linkedin.com/company/ring-therapeutics",
+    "https://www.linkedin.com/news/story/amazons-ring-debuts-flying-home-security-drone-7773012/",
+    "https://www.linkedin.com/pulse/apple-takes-amazons-echo-ring-new-smart-home-lineup-geekwire-yecyc",
+    "https://www.linkedin.com/news/story/amazons-ring-cancels-flock-deal-after-super-bowl-backlash-7001100/",
+    "https://www.linkedin.com/pulse/rings-first-smart-lock-has-dial-dead-batteries-geekwire-4vdhc",
+    "https://www.linkedin.com/company/ring-labs/jobs"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com Ring",
+   "results": [
+    "https://www.facebook.com/ring/",
+    "https://www.facebook.com/groups/ringdoorbellusersgroup/",
+    "https://www.facebook.com/RingUK/",
+    "https://www.facebook.com/groups/3923298121070201/",
+    "https://www.facebook.com/WTHR13/videos/rings-doorbells-implementing-facial-recognition-technology/24736698782607122/",
+    "https://www.facebook.com/NBCNews/posts/amazons-ring-has-launched-an-indoor-security-drone-the-company-says-offering-hom/1533048975353629/",
+    "https://www.facebook.com/groups/1953149424990254/",
+    "https://www.facebook.com/groups/ringdoorbellusersgroup/posts/2527231397628582/",
+    "https://l.facebook.com/marketplace/phoenix/ring-alarm-systems/",
+    "https://l.facebook.com/marketplace/item/28030115403265192/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Ring note 社長",
+   "results": [
+    "https://recruit-holdings.com/ja/blog/post_20211015_0001/",
+    "https://note.com/shacho_homon/m/m1bd972cc202e",
+    "https://x.com/sadaaki",
+    "https://www.recruit.co.jp/entrepreneurship/",
+    "https://note.com/coleyo/n/nc40307389a2e",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://kitaishihon.com/company/5243/board-of-director",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/executives/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Ring X 投稿",
+   "results": [
+    "https://x.com/ring",
+    "https://ring.com/support/verified-help/articles/1mxkx/Connect-Your-X-Formally-Twitter-Account?redirect=true&srsltid=AY6E962J9dThhLpTPBaX5I-0m2Sg_O_3Az_5ifeKizdtBx5b3_mwEsfE",
+    "https://coinmarketcap.com/currencies/ring-x-platform/",
+    "https://www.stfx.ca/alumni/x-ring",
+    "https://www.youtube.com/watch?v=Be2DEmXKHek",
+    "https://www.youtube.com/c/XRING",
+    "https://ringx.com/",
+    "https://softdev-learn.cc/soxai-ring-x/",
+    "https://smartring-kyokasho.com/posts/soxai-ring-x",
+    "https://smartring-note.com/model/ring-x.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式23頁／PDF・画像15件／外部24頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式23頁／PDF・画像15件／外部24頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式23頁／PDF・画像15件／外部24頁・検索9回）"
+ }
+}

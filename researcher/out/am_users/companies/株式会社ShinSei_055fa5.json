@@ -1,0 +1,1010 @@
+{
+ "name": "株式会社ShinSei",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T17:49:43.172341+00:00",
+ "official_url": "https://www.mold-shinsei.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "芦田　竜太郎",
+    "url": "https://mold-shinsei.co.jp/pages/company.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "医療・電化関連の開発／試作、プラスチック金型の設計／製作販売、射出成形加工（試作／量産）",
+    "url": "https://mold-shinsei.co.jp/pages/company.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒611-0033　京都府宇治市大久保町平盛83-1",
+    "url": "https://mold-shinsei.co.jp/pages/company.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "製品分野": [
+   {
+    "quote": "精密部品加工・金型製作・射出成形 | 株式会社ShinSei",
+    "url": "https://mold-shinsei.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "京都・宇治を拠点に、精密部品加工、金型製作、",
+    "url": "https://mold-shinsei.co.jp/pages/home.html",
+    "pass": 1
+   },
+   {
+    "quote": "02 — 金型製作",
+    "url": "https://mold-shinsei.co.jp/pages/home.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品図面をもとに、形状や要求精度に応じたプラスチック金型を設計・製作します",
+    "url": "https://mold-shinsei.co.jp/pages/home.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作成形による品質確認と金型の調整まで一貫して対応しています",
+    "url": "https://mold-shinsei.co.jp/pages/home.html",
+    "pass": 1
+   },
+   {
+    "quote": "２０１２年から精密加工技術を活かして金型事業を展開",
+    "url": "https://mold-shinsei.co.jp/pages/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "創業より培ってきた、精密加工技術を強みとし精密金型技術・精密部品加工技術を基軸とし社会に貢献します",
+    "url": "https://mold-shinsei.co.jp/pages/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "医療・電化関連の開発／試作、プラスチック金型の設計／製作販売、射出成形加工（試作／量産）",
+    "url": "https://mold-shinsei.co.jp/pages/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "中国 大連工場に試作・金型部品加工事業開始（加工設備移管）",
+    "url": "https://mold-shinsei.co.jp/pages/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "第二種医療機器製造販売業、医療機器製造業 認可取得",
+    "url": "https://mold-shinsei.co.jp/pages/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "公式の採用サイトでは、設計、金属部品加工、金型組立、成形、品質管理、検査・計量・梱包・出荷、営業技術の仕事を紹介しています",
+    "url": "https://mold-shinsei.co.jp/pages/careers.html",
+    "pass": 1
+   },
+   {
+    "quote": "設計、金属部品加工、金型組立、成形、品質管理、検査・計量・梱包・出荷、営業技術の仕事を紹介しています",
+    "url": "https://mold-shinsei.co.jp/pages/careers.html",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "製品図面をもとに、形状や要求精度に応じたプラスチック金型を設計・製作します",
+    "url": "https://mold-shinsei.co.jp/pages/home.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品の形状や樹脂の特性、要求精度に応じた射出成形を行います",
+    "url": "https://mold-shinsei.co.jp/pages/home.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作成形から品質確認、成形条件の調整まで一貫して対応し、安定した品質の製品づくりを目指します",
+    "url": "https://mold-shinsei.co.jp/pages/home.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品の仕様や要求精度に応じた部品の組み立てを行います",
+    "url": "https://mold-shinsei.co.jp/pages/home.html",
+    "pass": 1
+   },
+   {
+    "quote": "組立後は、各部の組付け状態や外観を検査し、製品の品質を確認します",
+    "url": "https://mold-shinsei.co.jp/pages/home.html",
+    "pass": 1
+   },
+   {
+    "quote": "会社従業員の特性・個性を活かし、未来創造として、研究開発・新製品開発にも取り組んで参ります",
+    "url": "https://mold-shinsei.co.jp/pages/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "加工完了後は、図面の要求事項に基づいて寸法や外観を検査し、製品の品質を確認します",
+    "url": "https://mold-shinsei.co.jp/pages/machining.html",
+    "pass": 1
+   },
+   {
+    "quote": "SHINSEIは、確かな技術と品質で、お客様の製品づくりを支え続けています",
+    "url": "https://www.shinsei.tech/",
+    "pass": 3
+   },
+   {
+    "quote": "1973年に電気製品の加工を始め、",
+    "url": "https://www.shinsei.tech/",
+    "pass": 3
+   },
+   {
+    "quote": "時代とともにさまざまな製品づくりに携わってきました",
+    "url": "https://www.shinsei.tech/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社新生は電子部品及びプリント配線板組立、及びその他の製品の組立加工の製造に係る全ての活動、製品及びサービスの環境影響を改善するために、環境マネジメント活動を推進して地球環境との調和を目指します",
+    "url": "https://www.shinsei.tech/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "材質や形状、要求精度に応じた加工方法を選定し、精密部品の加工から仕上げ、検査まで一貫して対応しています",
+    "url": "https://mold-shinsei.co.jp/pages/home.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品の形状や樹脂の特性、要求精度に応じた射出成形を行います",
+    "url": "https://mold-shinsei.co.jp/pages/home.html",
+    "pass": 1
+   },
+   {
+    "quote": "図面・材質・数量・希望納期をお知らせください",
+    "url": "https://mold-shinsei.co.jp/pages/home.html",
+    "pass": 1
+   },
+   {
+    "quote": "図面から部品の形状や寸法精度、組み付け条件を把握し、材質や加工内容に応じた最適な加工方法を検討します",
+    "url": "https://mold-shinsei.co.jp/pages/machining.html",
+    "pass": 1
+   },
+   {
+    "quote": "タングステンやチタンなどの難削材についても、豊富な加工技術を活かして対応します",
+    "url": "https://mold-shinsei.co.jp/pages/machining.html",
+    "pass": 1
+   },
+   {
+    "quote": "材質や形状、要求精度に応じて、切削・研削・放電加工・ワイヤーカットなどの加工方法を選定します",
+    "url": "https://mold-shinsei.co.jp/pages/machining.html",
+    "pass": 1
+   },
+   {
+    "quote": "材質、形状、数量、検査のご希望を確認し、加工から仕上げまでを検討します",
+    "url": "https://mold-shinsei.co.jp/pages/machining.html",
+    "pass": 1
+   },
+   {
+    "quote": "材質、熱処理・表面処理、支給材の有無",
+    "url": "https://mold-shinsei.co.jp/pages/machining.html",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "試作成形による品質確認と金型の調整まで一貫して対応しています",
+    "url": "https://mold-shinsei.co.jp/pages/home.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作成形から品質確認、成形条件の調整まで一貫して対応し、安定した品質の製品づくりを目指します",
+    "url": "https://mold-shinsei.co.jp/pages/home.html",
+    "pass": 1
+   },
+   {
+    "quote": "そして、射出成形事業にも取り組み、「試作から量産まで、お客様の多様なご要望にお応えできる」ＳｈｉｎＳｅｉの大きな強みとなりました",
+    "url": "https://mold-shinsei.co.jp/pages/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "医療・電化関連の開発／試作、プラスチック金型の設計／製作販売、射出成形加工（試作／量産）",
+    "url": "https://mold-shinsei.co.jp/pages/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "中国 大連工場に試作・金型部品加工事業開始（加工設備移管）",
+    "url": "https://mold-shinsei.co.jp/pages/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作や継続生産、工程の見直しなど、目的と図面の条件をお知らせください",
+    "url": "https://mold-shinsei.co.jp/pages/machining.html",
+    "pass": 1
+   },
+   {
+    "quote": "会社の強み｜はんだ付け・検査・小ロット対応｜株式会社 新生",
+    "url": "https://pal-shinsei.co.jp/%E4%BC%9A%E7%A4%BE%E3%81%AE%E5%BC%B7%E3%81%BF/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "自社商品の製造・販売開始（Steam REVO）",
+    "url": "https://mold-shinsei.co.jp/pages/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "関西ものづくり新撰2019選定（Steam REVO）",
+    "url": "https://mold-shinsei.co.jp/pages/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "Production and sales of sesame products and instant food products",
+    "url": "https://www.shinsei-ip.ne.jp/en/company/",
+    "pass": 3
+   },
+   {
+    "quote": "F2, Champia Akihabara Building, 2-8-1 Kanda Sakuma-cho, Chiyoda-ku, Tokyo 101-0025",
+    "url": "https://www.shinsei-ip.ne.jp/en/company/",
+    "pass": 3
+   },
+   {
+    "quote": "2-1-1 Omoto, Kita-ku, Okayama-shi, Okayama 700-0924",
+    "url": "https://www.shinsei-ip.ne.jp/en/company/",
+    "pass": 3
+   },
+   {
+    "quote": "2-20-40 Uchihashinishi, Kasuyamachi, Kasuya-gun, Fukuoka 811-2321",
+    "url": "https://www.shinsei-ip.ne.jp/en/company/",
+    "pass": 3
+   },
+   {
+    "quote": "Special Corporate Sales Team",
+    "url": "https://www.shinsei-ip.ne.jp/en/company/",
+    "pass": 3
+   },
+   {
+    "quote": "1565-10 Sekigaharacho Tama, Fuwa-gun, Gifu 503-1545",
+    "url": "https://www.shinsei-ip.ne.jp/en/company/",
+    "pass": 3
+   },
+   {
+    "quote": "1668-10 Sekigaharacho Tama, Fuwa-gun, Gifu 503-1545",
+    "url": "https://www.shinsei-ip.ne.jp/en/company/",
+    "pass": 3
+   },
+   {
+    "quote": "Text by Kenji Katayama (Assistant Director and Group Leader, Upland Crop Breeding Group, Upland Agriculture Research Division, NARO Hokkaido Agricultural Research Center)",
+    "url": "https://note.com/potato_culture/n/n32e7131060c8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I work in real estate. I am not an engineer.",
+    "url": "https://note.com/shinsei99/n/neeabacbf122b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Once, it posted the same reply twice.",
+    "url": "https://note.com/shinsei99/n/neeabacbf122b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The cause was not an AI judgment error. The program was simply running twice. Two instances were watching the same conversation simultaneously and each replied. That was all it was.",
+    "url": "https://note.com/shinsei99/n/neeabacbf122b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This became a catalyst for changing my way of thinking. When incorporating AI into business, I believe what is scary is not whether the AI is smart, but whether the systems surrounding it are sloppy.",
+    "url": "https://note.com/shinsei99/n/neeabacbf122b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Computers restart, and programs crash. When that happens, if 'items in the middle of processing' are left in limbo, they will either never be processed or, conversely, be processed twice.",
+    "url": "https://note.com/shinsei99/n/neeabacbf122b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "As a countermeasure, I stopped keeping any in-progress state inside the program and instead placed everything on the recording side. If it crashes, upon startup, it returns 'items left in a processing state' to unprocessed and tries again.",
+    "url": "https://note.com/shinsei99/n/neeabacbf122b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "There were two reasons. Japanese word segmentation and variations in notation (such as half-width vs. full-width katakana). Both are things humans understand as the same, but to a machine, they looked like different things.",
+    "url": "https://note.com/shinsei99/n/neeabacbf122b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I am compiling a record of having built business applications using AI. I am also disclosing the actual instructions I sent and where else I stumbled.",
+    "url": "https://note.com/shinsei99/n/neeabacbf122b?hl=en",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "図面や加工内容のご相談は、お問い合わせフォームまたはお電話でお気軽にご相談ください",
+    "url": "https://mold-shinsei.co.jp/pages/machining.html",
+    "pass": 1
+   },
+   {
+    "quote": "E-mail pal@pal-shinsei.co.jp",
+    "url": "https://www.shinsei.tech/",
+    "pass": 3
+   },
+   {
+    "quote": "E-mail pal@pal-shinsei.co.jp",
+    "url": "https://pal-shinsei.co.jp/%E4%BC%9A%E7%A4%BE%E3%81%AE%E5%BC%B7%E3%81%BF/",
+    "pass": 3
+   },
+   {
+    "quote": "弊社へのお問い合わせは、お電話、もしくは下記のフォームから送信してください",
+    "url": "https://shinsei-ne.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "※誤入力防止のため、同じメールアドレスを2回ご入力ください",
+    "url": "https://www.k-shinsei.co.jp/contact.php",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "SHINSEI TECH（シンセイ テック） — 技術をつなぐ。 ものづくりを支える。 電子機器の受託製造 基板実装・手はんだ・組立・検査。 試作・小ロットから量産まで対応します。 SHINSEIは、確かな技術と品質で、お客様の製品づくりを支え続けています。",
+    "url": "https://www.shinsei.tech/",
+    "pass": 3
+   },
+   {
+    "quote": "商品・サービス - 晨星 - shinsei.store — 取扱製品について 当社では、韓国メーカーと直接連携し、 日本市場向けに生活用品および医療・ヘルスケア関連製品の 輸入・販売を行っております。 品質・安全性・安定供給を重視し、 小ロットから法人取引まで柔軟に対応しております。 主な取扱製品",
+    "url": "https://shinsei.store/商品・サービス/",
+    "pass": 3
+   },
+   {
+    "quote": "会社の強み｜はんだ付け・検査・小ロット対応｜株式会社 新生 — 認証・受賞・選出実績 所在地 大阪市東住吉区住道矢田7丁目4－8 電話 06-6797-8871 E-mail pal@pal-shinsei.co.jp 品質方針 お客様の信頼と満足が得られるように、品質最優先で行動する 環境宣言",
+    "url": "https://pal-shinsei.co.jp/会社の強み/",
+    "pass": 3
+   },
+   {
+    "quote": "Company Profile - Shinsei English site会社概要 - SHINSEI株式会社会社概要 - 株式会社シンセイコーポレーション企業情報 | 株式会社ShinSei会社概要 | 株式会社SHINSEI企業情報 - 新生化学工業株式会社 — Company Profile.The Delicious and Safe Sesame of Shinsei.Our mission is to deliver the true flavor and nutritional values of sesame to every household. 会社名 SHINSEI株式会社 代表者名 長尾美由紀 本社 所在地：〒981-1212 宮城県名取市小塚原字東遠泉91 電話番号：022-797-8911 FAX：022-797-8917 中部支店 所在地：〒470-0162",
+    "url": "https://www.shinsei-ip.ne.jp/en/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - SHINSEI株式会社 — 会社名 SHINSEI株式会社 代表者名 長尾美由紀 本社 所在地：〒981-1212 宮城県名取市小塚原字東遠泉91 電話番号：022-797-8911 FAX：022-797-8917 中部支店 所在地：〒470-0162 愛知県愛知郡東郷町大字春木字桝池62番 電話番号：0561-42-8770 FAX：0561-42-8775 神奈川事業所 所在地：〒210-0847 神奈川県川崎市川崎区浅田 ...",
+    "url": "https://shinsei-constr.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "企業情報 | 株式会社ShinSei — ShinSeiは、2004年の創業以来、お客様の求める精密部品を作り続け、弊社の礎となる精密加工技術を培って参りました。2012年から精密加工技術を活かして金型事業を展開。そして、射出成形事業にも取り組み、「試作から量産まで、お客様の多様なご要望にお応えできる」ShinSeiの大きな強みと ...",
+    "url": "https://www.mold-shinsei.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 株式会社SHINSEI — SHINSEIとは、「新誠」「人誠」「信誠」「心誠」「真誠」の、5つの漢字の意味を持っております。 `新` な時の気持ち（初 心）を忘れず `一人`一人が仕事に愛を持ち 仲間を `信` じ`心` で繋がり `真` っ直ぐ `誠` 意をもって 仕事に取り組む こうした細かな一つ一つの思いやりが、 ‘プロとしての ...",
+    "url": "https://shinsei-05.com/会社概要/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社SHINSEI — 株式会社SHINSEI様のコーポレートサイトです。 弊社へのお問い合わせは、お電話、もしくは下記のフォームから送信して ...",
+    "url": "https://shinsei-ne.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社シンセイ | お問い合わせお問い合わせ - 注文住宅のSHINSEI：上越市 妙 ...お問い合わせ | 株式会社SHINSEI株式会社 SHINSEI – お問い合わせお問い合わせ - shinsei0610.com — 株式会社シンセイ 企業紹介 メールからのお問い合わせはこちら お問合わせの際は、お手数ですが下記フォームに必要事項をご記入の上、送信ボタンを押してください。 ＊は必須項目になります。 メールアドレス （必須） ※スマートフォン、メール登録のお客様へ 弊社からのメールが受信できるよう、 「shinsei@fancy.ocn.ne.jp」のドメイン指定を お願い致します。 電話番号 （必須） SHINSEIを知ってから、お問い合わせまでの経緯を教えてください ... お電話・FAXの場合は下記までご連絡ください。 06-6770-5578 受付時間 8:30～17:",
+    "url": "https://www.k-shinsei.co.jp/contact.php",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 注文住宅のSHINSEI：上越市 妙 ... — メールアドレス （必須） ※スマートフォン、メール登録のお客様へ 弊社からのメールが受信できるよう、 「shinsei@fancy.ocn.ne.jp」のドメイン指定を お願い致します。 電話番号 （必須） SHINSEIを知ってから、お問い合わせまでの経緯を教えてください ...",
+    "url": "https://www.shinsei-h.biz/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社SHINSEI株式会社 SHINSEI – お問い合わせお問い合わせ - shinsei0610.com — お電話・FAXの場合は下記までご連絡ください。 06-6770-5578 受付時間 8:30～17:30（月曜日～土曜日） 06-6770-5597 24時間受付（年中無休） お問い合わせ 個人情報の保護について当ウェブサイトの「お問い合わ Dec 26, 2023 · お問い合わせ 氏名 メールアドレス 題名 メッセージ本文 (任意) © 2023 株式会社 SHINSEI. お名前 / 企業名 必須 メールアドレス 必須 メールアドレス（確認用） 必須 お問い合わせ項目 必須 ご相談 お問い合わせ 求人 その他 お問い合わせ内容 必須 入力は2000文字以内で日本語を含んだ文章でお願いいたします。",
+    "url": "https://shinsei-05.com/お問い合わせ/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Shinsei: A Long-Term Storable Potato Variety for Chip ... Mar 17, 2026 · Shinsei, a potato variety for chip processing with excellent long-term storage suitability, is resistant to potato cyst nematodes and had its application for variety registration published in 2020. It was selected from a cross made in 2005 between two lines (mother: \"98009-8\" × father: \"00045-4\") that both possess potato cyst",
+    "url": "https://note.com/potato_culture/n/n32e7131060c8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Welcome to the Farmer's Wife's World of Potato Varieties: Shinsei This issue's variety: Shinsei This variety was selected from a population crossed in 2005 by the NARO Hokkaido Agricultural Research Center, using \"98009-8\" as the mother and \"00045-4\" as the father, with the goal of developing a potato chip variety that is resistant to potato cyst nematodes and capable of long-term storage.",
+    "url": "https://note.com/potato_culture/n/n55c706241793?hl=en-US",
+    "pass": 3
+   },
+   {
+    "quote": "SBI Shinsei Bank—An Anatomy of a 'Reconstructed Bank' That ... Jul 24, 2026 · SBI Shinsei's record-high net profit of 113.4 billion yen is inflated by one-time factors such as deferred tax assets and negative goodwill on top of core business improvement (core business net profit +20%). Is the bank's profit growth a continuing core business or a one-time factor?",
+    "url": "https://note.com/riku_shutten/n/n1e9d7a865abc?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The Story of Having AI Monitor Internal Chat 24/7｜shinsei Aug 19, 2026 · Most internal communication happens via chat. It is convenient, but a long-standing problem has been that requests like \"Hey, could you take care of that?\" get buried and disappear.",
+    "url": "https://note.com/shinsei99/n/neeabacbf122b?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "Shinsei: A Long-Term Storable Potato Variety for Chip Processing｜ポテカル",
+    "url": "https://note.com/potato_culture/n/n32e7131060c8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Shinsei: A Long-Term Storable Potato Variety for Chip Processing",
+    "url": "https://note.com/potato_culture/n/n32e7131060c8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Reprinted from \"Potecal\" August 2022 issue (No. 142)",
+    "url": "https://note.com/potato_culture/n/n32e7131060c8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Text by Kenji Katayama (Assistant Director and Group Leader, Upland Crop Breeding Group, Upland Agriculture Research Division, NARO Hokkaido Agricultural Research Center)",
+    "url": "https://note.com/potato_culture/n/n32e7131060c8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Shinsei, a potato variety for chip processing with excellent long-term storage suitability, is resistant to potato cyst nematodes and had its application for variety registration published in 2020. It was selected from a cross made in 2005 between two lines (mother: \"98009-8\" × father: \"00045-4\") that both possess potato cyst nematode resistance and chip processing suitability. This development wa",
+    "url": "https://note.com/potato_culture/n/n32e7131060c8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Its main features are:",
+    "url": "https://note.com/potato_culture/n/n32e7131060c8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "1. Excellent chip color even after long-term storage",
+    "url": "https://note.com/potato_culture/n/n32e7131060c8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "2. Resistance to potato cyst nematodes",
+    "url": "https://note.com/potato_culture/n/n32e7131060c8?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Welcome to the Farmer's Wife's World of Potato Varieties: Shinsei｜ポテカル",
+    "url": "https://note.com/potato_culture/n/n55c706241793?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Welcome to the Farmer's Wife's World of Potato Varieties: Shinsei",
+    "url": "https://note.com/potato_culture/n/n55c706241793?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Reprinted from \"Potecal\" June 2023 issue (No. 147)",
+    "url": "https://note.com/potato_culture/n/n55c706241793?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This issue's variety: Shinsei",
+    "url": "https://note.com/potato_culture/n/n55c706241793?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This variety was selected from a population crossed in 2005 by the NARO Hokkaido Agricultural Research Center, using \"98009-8\" as the mother and \"00045-4\" as the father, with the goal of developing a potato chip variety that is resistant to potato cyst nematodes and capable of long-term storage. Both parents are lines that are resistant to potato cyst nematodes and suitable for chip processing. It",
+    "url": "https://note.com/potato_culture/n/n55c706241793?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The specifications are as follows:",
+    "url": "https://note.com/potato_culture/n/n55c706241793?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "・Maturity: Medium-early",
+    "url": "https://note.com/potato_culture/n/n55c706241793?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "・Dormancy: Slightly long",
+    "url": "https://note.com/potato_culture/n/n55c706241793?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The Story of Having AI Monitor Internal Chat 24/7｜shinsei",
+    "url": "https://note.com/shinsei99/n/neeabacbf122b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The Story of Having AI Monitor Internal Chat 24/7",
+    "url": "https://note.com/shinsei99/n/neeabacbf122b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I work in real estate. I am not an engineer.",
+    "url": "https://note.com/shinsei99/n/neeabacbf122b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Most internal communication happens via chat. It is convenient, but a long-standing problem has been that requests like \"Hey, could you take care of that?\" get buried and disappear.",
+    "url": "https://note.com/shinsei99/n/neeabacbf122b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The person who said it forgets. The person who was asked misses it. A few days later, someone asks, \"What happened with that?\" and that is when we realize no one did it.",
+    "url": "https://note.com/shinsei99/n/neeabacbf122b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "So, I decided to set up an AI to watch the chat all the time.",
+    "url": "https://note.com/shinsei99/n/neeabacbf122b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Identify \"requests\" in conversations and add them to a to-do list",
+    "url": "https://note.com/shinsei99/n/neeabacbf122b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Record who asked whom, the deadline, and which conversation the request originated from",
+    "url": "https://note.com/shinsei99/n/neeabacbf122b?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "shinsei (@nise_shi) / X 9 831 shinsei @nise_shi Dec 18, 2024 got absolutely brain blasted by a generation gap moment after watching a (very thoroughly researched!) video where the presenter who seems just a few years younger than me offhandedly mentions buying a new watch despite not knowing how to read a clock",
+    "url": "https://x.com/nise_shi",
+    "pass": 3
+   },
+   {
+    "quote": "Shinsei (@Shinsei_OW_) / X Shinsei @Shinsei_OW_ Jun 24, 2023 LFT T3/Contenders (May as well go for it) Currently #126 Peak #77 Been in collegiate for 2 years now and improving every year, outside teams as well, have vouches if needed, DM me on twitter or discord @ Shinsei for more resume or if you're interested 1 4 12",
+    "url": "https://x.com/Shinsei_OW_",
+    "pass": 3
+   },
+   {
+    "quote": "SHINSEI (@mapplethope) / X Mention Follow PostsPosts RepliesReplies RepostsReposts MediaMedia SHINSEI @mapplethope Nov 7",
+    "url": "https://x.com/mapplethope",
+    "pass": 3
+   },
+   {
+    "quote": "残機1 (@shinsei_893) / X 267 followers · 286 following. Joined Mar 2022. See the latest conversations with @shinsei_893",
+    "url": "https://x.com/shinsei_893",
+    "pass": 3
+   },
+   {
+    "quote": "shinsei on X: \"面白い投稿だけどパクツイだったのね>RP\" / X Conversation shinsei @shinsei333 Fan account Show translation 面白い投稿だけどパクツイだったのね>RP 1:02 PM · Nov 5, 2026 · 25 Views 1",
+    "url": "https://x.com/shinsei333/status/2118328072084832341",
+    "pass": 3
+   },
+   {
+    "quote": "Submission Dom (@shinsei_MS09) / X Submission Dom @shinsei_MS09 Show translation 地下プロレス女子×フェティッシュ創作（予定） #格闘少女 #技フェチ #オリプロ #M格闘 Joined November 2025",
+    "url": "https://x.com/shinsei_MS09",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Shinsei - LinkedIn Shinsei Manufacturing Mumbai, Maharashtra 277 followers Quality toys for all About us Manufacturer of pull back toys since 1985.",
+    "url": "https://www.linkedin.com/company/shinseitoys",
+    "pass": 3
+   },
+   {
+    "quote": "Shinsei Technology - LinkedIn Shinsei Technology combines autonomous drones, intelligent docking stations, multispectral imaging and AI to detect crop problems early and turn field data into actionable recommendations.",
+    "url": "https://www.linkedin.com/company/shinsei-tech",
+    "pass": 3
+   },
+   {
+    "quote": "Shinsei AMC | LinkedIn Shinsei AMC is a part of the Shinsei Bank Group, Japan and has been registered by the Securities and Exchange Board of India. Shinsei AMC has been sponsored by Shinsei Bank, Limited (“Shinsei Bank” or “Bank”) which is a leading diversified Japanese financial institution providing a full range of products and services to both institutional and individual customers. It has a t",
+    "url": "https://in.linkedin.com/company/shinsei-amc",
+    "pass": 3
+   },
+   {
+    "quote": "Shinsei Technology India Private Limited - LinkedIn Shinsei Technology designs and builds custom machine vision inspection systems and special-purpose automation machines for manufacturers in electronics, connectors, automotive, semiconductors and industrial OEMs, in India and worldwide. Since 2011 we have taken machines from concept to factory acceptance under one roof: mechanical design, electri",
+    "url": "https://in.linkedin.com/company/shinsei-technology-india",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Shinsei | Dallas TX - FacebookShinsei Industries Philippines Inc. | Cabuyao - FacebookShinsei - FacebookShinsei Martial Arts & Fitness Center | Saint Augustine FLShinsei Store - FacebookShinsei TCG - FacebookShinsei Corporation | Peachtree City GA - Facebook Nov 3, 2026 · Shinsei, Dallas. 5,763 followers · 24 talking about this · 23,012 were here. Shinsei is the concept of Tracy Rathbun & Lynae Fe",
+    "url": "https://www.facebook.com/ShinseiRestaurant/",
+    "pass": 3
+   },
+   {
+    "quote": "Shinsei Industries Philippines Inc. | Cabuyao - FacebookShinsei - FacebookShinsei Martial Arts & Fitness Center | Saint Augustine FLShinsei Store - FacebookShinsei TCG - FacebookShinsei Corporation | Peachtree City GA - Facebook Nov 19, 2026 · Shinsei Industries Philippines Inc., Cabuyao. 3,196 followers · 1 talking about this · 266 were here. Assembly of Hand Labellers (Price Marker), Label... Ma",
+    "url": "https://www.facebook.com/shinseiphil/",
+    "pass": 3
+   },
+   {
+    "quote": "Shinsei - FacebookShinsei Martial Arts & Fitness Center | Saint Augustine FLShinsei Store - FacebookShinsei TCG - FacebookShinsei Corporation | Peachtree City GA - Facebook Mar 21, 2023 · Shinsei stories from behind the scenes: ... Kids India 2022, an amazing expo for Toys, Games & Sports. With over 5000 visitors, 140 participants, 50 plus international visitors from 19+ countries and 3 days of me",
+    "url": "https://www.facebook.com/shinseitoy/",
+    "pass": 3
+   },
+   {
+    "quote": "Shinsei Martial Arts & Fitness Center | Saint Augustine FLShinsei Store - FacebookShinsei TCG - FacebookShinsei Corporation | Peachtree City GA - Facebook Shinsei family, let us know if you or a member of your family happen to be a veteran in the comments. May God bless our veterans, their families, and the United States of America! 🇺🇸 🥋 SHINSEI STRONG! 💪 Shinsei Martial Arts & Fitness Center crea",
+    "url": "https://www.facebook.com/shinseiwgv/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://mold-shinsei.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mold-shinsei.co.jp/pages/home.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mold-shinsei.co.jp/pages/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mold-shinsei.co.jp/pages/machining.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mold-shinsei.co.jp/pages/company-account.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mold-shinsei.co.jp/pages/careers.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mold-shinsei.co.jp/pages/works.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://mold-shinsei.co.jp/products/home-worlds/series-diptych-atmosphere.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://mold-shinsei.co.jp/products/images/mimikaki-02.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://mold-shinsei.co.jp/products/home-worlds/gosori-use.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://mold-shinsei.co.jp/products/images/mimikaki-06.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://mold-shinsei.co.jp/products/originals/gosori.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://mold-shinsei.co.jp/products/home-worlds/gosori-character.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://mold-shinsei.co.jp/products/home-worlds/betori-use.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://mold-shinsei.co.jp/products/images/betori-07.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://mold-shinsei.co.jp/products/home-worlds/cho-atmosphere.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://mold-shinsei.co.jp/products/home-worlds/cho-gosori-cutout.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.shinsei.tech/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shinsei.store/%E5%95%86%E5%93%81%E3%83%BB%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pal-shinsei.co.jp/%E4%BC%9A%E7%A4%BE%E3%81%AE%E5%BC%B7%E3%81%BF/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinsei-ip.ne.jp/en/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shinsei-constr.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinseicorp.com/profile",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shinsei-ne.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinsei-mf.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.k-shinsei.co.jp/contact.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/potato_culture/n/n32e7131060c8?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/potato_culture/n/n55c706241793?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/riku_shutten/n/n1e9d7a865abc?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/shinsei99/n/neeabacbf122b?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/nise_shi",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Shinsei_OW_",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/mapplethope",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/shinsei_893",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/shinseitoys",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/shinsei-tech",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/shinsei-amc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/shinsei-technology-india",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ShinseiRestaurant/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/shinseiphil/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/shinseitoy/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/shinseiwgv/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/shinsei333/status/2118328072084832341",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/shinsei_MS09",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ShinSei 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.shinsei.tech/",
+    "https://shinsei.store/商品・サービス/",
+    "https://pal-shinsei.co.jp/会社の強み/",
+    "https://www.sinsei-k.com/production/",
+    "http://www.zen.co.jp/",
+    "https://silicon-labox.com/shisaku/",
+    "https://www.sinnsei.co.jp/precision/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ShinSei 会社概要 事業内容",
+   "results": [
+    "https://www.shinsei-ip.ne.jp/en/company/",
+    "https://shinsei-constr.com/company/",
+    "https://www.shinseicorp.com/profile",
+    "https://www.mold-shinsei.co.jp/company",
+    "https://shinsei-05.com/会社概要/",
+    "https://shinseijapan.co.jp/",
+    "https://shinsei-shiga.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ShinSei お問い合わせ メール",
+   "results": [
+    "https://shinsei-ne.jp/contact/",
+    "https://www.shinsei-mf.co.jp/contact/",
+    "https://www.k-shinsei.co.jp/contact.php",
+    "https://www.shinsei-h.biz/contact/",
+    "https://shinsei-05.com/お問い合わせ/",
+    "http://shinsei0820.com/お問い合わせ/",
+    "https://shinsei0610.com/contact"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ShinSei",
+   "results": [
+    "https://note.com/potato_culture/n/n32e7131060c8?hl=en",
+    "https://note.com/potato_culture/n/n55c706241793?hl=en-US",
+    "https://note.com/riku_shutten/n/n1e9d7a865abc?hl=en",
+    "https://note.com/shinsei99/n/neeabacbf122b?hl=en",
+    "https://note.com/heidenrich",
+    "https://note.com/shinsei_nagao/n/nee54a19ff758?hl=en",
+    "https://note.com/awaodori/n/nc1279edbcb80?hl=en"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ShinSei",
+   "results": [
+    "https://x.com/nise_shi",
+    "https://x.com/Shinsei_OW_",
+    "https://x.com/mapplethope",
+    "https://x.com/shinsei_893",
+    "https://x.com/mold_shinsei",
+    "https://x.com/shinsei_04510",
+    "https://x.com/ShinseiMasunaga"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ShinSei",
+   "results": [
+    "https://www.linkedin.com/company/shinseitoys",
+    "https://www.linkedin.com/company/shinsei-tech",
+    "https://in.linkedin.com/company/shinsei-amc",
+    "https://in.linkedin.com/company/shinsei-technology-india",
+    "https://br.linkedin.com/company/shinsei-cosm-ticos",
+    "https://jp.linkedin.com/showcase/shinsei-cultural-program/",
+    "https://jp.linkedin.com/in/tsukasa-makizumi-2a686925"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ShinSei",
+   "results": [
+    "https://www.facebook.com/ShinseiRestaurant/",
+    "https://www.facebook.com/shinseiphil/",
+    "https://www.facebook.com/shinseitoy/",
+    "https://www.facebook.com/shinseiwgv/",
+    "https://www.facebook.com/ShinseiStore/",
+    "https://www.facebook.com/p/Shinsei-TCG-100088131027722/",
+    "https://www.facebook.com/shinseiusa/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ShinSei note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://shachojp.com/p/note/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.com/sadaaki",
+    "https://note.com/shinsei4qar"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ShinSei X 投稿",
+   "results": [
+    "https://x.com/shinsei333/status/2118328072084832341",
+    "https://x.com/shinsei_MS09",
+    "https://www.shinsei-h.biz/",
+    "https://seisei.me/",
+    "https://l5shinsei.fanbox.cc/posts",
+    "https://jp.xhamster.com/search/japanese+素人+投稿",
+    "https://l5shinsei.fanbox.cc/posts?page=2&sort=newest"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式7頁／PDF・画像10件／外部27頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式7頁／PDF・画像10件／外部27頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式7頁／PDF・画像10件／外部27頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式7頁／PDF・画像10件／外部27頁・検索9回）"
+ }
+}

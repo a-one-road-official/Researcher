@@ -1,0 +1,414 @@
+{
+ "name": "株式会社末吉精密工業",
+ "aliases": [],
+ "context": "ipros_all:単品",
+ "researched_at": "2026-12-01T17:46:06.346553+00:00",
+ "official_url": "https://sueyoshi-seimitsu.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "住所",
+    "value": "〒",
+    "url": "https://sueyoshi-seimitsu.jp/publics/index/5/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒899-8604　鹿児島県曽於市末吉町諏訪方7900-1",
+    "url": "https://sueyoshi-seimitsu.jp/publics/index/3/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　神部剛治",
+    "url": "https://sueyoshi-seimitsu.jp/publics/index/3/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "業務内容",
+    "value": "ゲージ・治具製作",
+    "url": "https://sueyoshi-seimitsu.jp/publics/index/3/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "製品は一品一様であり、単品加工から承っております",
+    "url": "https://sueyoshi-seimitsu.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "長年培ってきた熟練の技術で高精度の製品をお届けさせて頂きます",
+    "url": "https://sueyoshi-seimitsu.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2105453/catalog/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "製品は一品一様であり、単品加工から承っております",
+    "url": "https://sueyoshi-seimitsu.jp/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "ゲージ/精密治具メーカー (株)末吉精密工業",
+    "url": "https://sueyoshi-seimitsu.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は1986年に株式会社溝口挟範製作所の鹿児島工場として設立致しましたゲージ・治具メーカーです",
+    "url": "https://sueyoshi-seimitsu.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "治具も加工や検査をする上で欠かせないものです",
+    "url": "https://sueyoshi-seimitsu.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "検査治具は検査時間の短縮化と誰にでも取り扱える容易さがメリットです",
+    "url": "https://sueyoshi-seimitsu.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "治具の精度が高い程ワークの仕上がり精度も上がります",
+    "url": "https://sueyoshi-seimitsu.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ｜ゲージ/精密治具メーカー (株)末吉精密工業",
+    "url": "https://sueyoshi-seimitsu.jp/publics/index/5/",
+    "pass": 1
+   },
+   {
+    "quote": "1.ゲージ・治具製作",
+    "url": "https://sueyoshi-seimitsu.jp/publics/index/5/",
+    "pass": 1
+   },
+   {
+    "quote": "企業情報｜ゲージ/精密治具メーカー (株)末吉精密工業",
+    "url": "https://sueyoshi-seimitsu.jp/publics/index/3/",
+    "pass": 1
+   },
+   {
+    "quote": "1.ゲージ・治具製作",
+    "url": "https://sueyoshi-seimitsu.jp/publics/index/3/",
+    "pass": 1
+   },
+   {
+    "quote": "精密加工治具｜ゲージ/精密治具メーカー (株)末吉精密工業",
+    "url": "https://sueyoshi-seimitsu.jp/publics/index/36/",
+    "pass": 1
+   },
+   {
+    "quote": "治具の精度が高いと品質も上がり、不良品も減らせます",
+    "url": "https://sueyoshi-seimitsu.jp/publics/index/36/",
+    "pass": 1
+   },
+   {
+    "quote": "１.精密加工治具",
+    "url": "https://sueyoshi-seimitsu.jp/publics/index/36/",
+    "pass": 1
+   },
+   {
+    "quote": "２.精密加工治具",
+    "url": "https://sueyoshi-seimitsu.jp/publics/index/36/",
+    "pass": 1
+   },
+   {
+    "quote": "3.精密加工治具",
+    "url": "https://sueyoshi-seimitsu.jp/publics/index/36/",
+    "pass": 1
+   },
+   {
+    "quote": "1.ゲージ・治具製作",
+    "url": "https://sueyoshi-seimitsu.jp/publics/index/36/",
+    "pass": 1
+   },
+   {
+    "quote": "交通アクセス｜ゲージ/精密治具メーカー (株)末吉精密工業",
+    "url": "https://sueyoshi-seimitsu.jp/publics/index/4/",
+    "pass": 1
+   },
+   {
+    "quote": "1.ゲージ・治具製作",
+    "url": "https://sueyoshi-seimitsu.jp/publics/index/4/",
+    "pass": 1
+   },
+   {
+    "quote": "保有設備｜ゲージ/精密治具メーカー (株)末吉精密工業",
+    "url": "https://sueyoshi-seimitsu.jp/publics/index/29/",
+    "pass": 1
+   },
+   {
+    "quote": "1.ゲージ・治具製作",
+    "url": "https://sueyoshi-seimitsu.jp/publics/index/29/",
+    "pass": 1
+   },
+   {
+    "quote": "採用情報｜ゲージ/精密治具メーカー (株)末吉精密工業",
+    "url": "https://sueyoshi-seimitsu.jp/publics/index/6/",
+    "pass": 1
+   },
+   {
+    "quote": "1.ゲージ・治具製作",
+    "url": "https://sueyoshi-seimitsu.jp/publics/index/6/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ｜ゲージ/精密治具メーカー (株)末吉精密工業",
+    "url": "https://sueyoshi-seimitsu.jp/publics/index/5/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "精密検査治具｜ゲージ/精密治具メーカー (株)末吉精密工業精密試作板金は時吉工業株式会社におまかせください。末吉工業株式会社 | 確かな技術と実績で、信頼に応える末吉精密工業のカタログ一覧 | イプロスものづくり小ロット対応｜株式会社FEW精密部品 | 微細| 試作| 押出成形機 | 金属部品| 多品種小ロット | MO... — ゲージ/精密治具メーカー (株)末吉精密工業 株式会社末吉精密工業 SUEYOSHI SEIMITSU KOGYO お問い合わせはこちら TEL.0986-76-7160 企業情報 営業品目 技術で⽇本の 未来を創る Creating the future of Japan with technology. 時吉⼯業株式会社では、弱電関連部品を中⼼とした精密板⾦を⼿掛けております。 熟練の板⾦職⼈による曲げ精度、⼩型部品の加⼯品質は、お客様より高い評価をいただい",
+    "url": "https://sueyoshi-seimitsu.jp/publics/index/34/",
+    "pass": 3
+   },
+   {
+    "quote": "末吉精密工業のカタログ一覧 | イプロスものづくり — Nov 24, 2022 · 末吉精密工業のカタログ一覧です。無料でダウンロードできます。末吉精密工業は、ゲージ・治具製作は当社におまかせください当社は、1986年に株式会社溝口挟範製作所の鹿児島工場として設立した ゲージ・治具メーカーです。その後1993年に独立し今に至っております。 製品は一品一様で ...",
+    "url": "https://mono.ipros.com/company/detail/2105453/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "ゲージ/精密治具メーカー (株)末吉精密工業 — 当社は1986年に株式会社溝口挟範製作所の鹿児島工場として設立致しましたゲージ・治具メーカーです。その後1993年に独立し今に至っております。製品は一品一様であり、単品加工から承っております。長年培ってきた熟練の技術で高精度の製品をお届けさせて頂きます。",
+    "url": "https://sueyoshi-seimitsu.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "企業情報｜ゲージ/精密治具メーカー (株)末吉精密工業末吉工業株式会社 | 確かな技術と実績で、信頼に応える株式会社末吉精密工業（鹿児島県曽於市） 概要 - 企業情報末吉 | 金型販売 機械器具販売 | 会社概要末吉 | 金型販売 機械器具販売 | 事業内容株式会社末吉精密工業の会社概要・製品情報 | Metoree — Apr 1, 1993 · ゲージ/精密治具メーカー (株)末吉精密工業 株式会社末吉精密工業 SUEYOSHI SEIMITSU KOGYO お問い合わせはこちら TEL.0986-76-7160 Jul 15, 2026 · 末吉工業株式会社は、1952年の創業以来、建設機械用部品を中心に確かな技術と実績で信頼に応え続けています。溶接・塗装・組立の一貫生産体制で高品質な製品をお届けします。 概要 株式会社末吉精密工業 （スエヨシセイミツコウギョウ）は鹿児島県曽於市にあ",
+    "url": "https://sueyoshi-seimitsu.jp/publics/index/3",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社末吉精密工業（鹿児島県曽於市） 概要 - 企業情報 — 概要 株式会社末吉精密工業 （スエヨシセイミツコウギョウ）は鹿児島県曽於市にある企業です。法人番号は8340001015146、住所は鹿児島県曽於市末吉町諏訪方7900番地1です。この法人は2015年（平成27年）10月5日に法人番号が指定されました。",
+    "url": "https://data-link-plus.com/jp/corporation/8340001015146",
+    "pass": 3
+   },
+   {
+    "quote": "末吉 | 金型販売 機械器具販売 | 会社概要末吉 | 金型販売 機械器具販売 | 事業内容株式会社末吉精密工業の会社概要・製品情報 | Metoree — 自動車部品の金型製作機械器具の販売、油圧機械販売、付属機器販売、紡績用機械販売、化粧品販売、不動産管理 事業内容 半導体事業 L/C金型 (トリミングに使用される金型) L/C装置 (ガルウィングのQFP・TSOPをトレイに収納する装置) 金型に使用される超精密仕上げのパーツ エンボスキャリアテープ 株式会社末吉精密工業は1993年に設立された鹿児島県曽於市末吉町諏訪方7900-1に本社が所在する会社です。ハサミゲージ、加工治具、限界ゲージ、テーパーゲージ、リングゲージ、ゲージ等を取り扱っています。株式会社末吉精密工業の基本情報や取り扱い製品などの情報を掲載中です",
+    "url": "http://www.sue-yoshi.co.jp/about/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社末吉精密工業の会社概要・製品情報 | Metoree — 株式会社末吉精密工業は1993年に設立された鹿児島県曽於市末吉町諏訪方7900-1に本社が所在する会社です。ハサミゲージ、加工治具、限界ゲージ、テーパーゲージ、リングゲージ、ゲージ等を取り扱っています。株式会社末吉精密工業の基本情報や取り扱い製品などの情報を掲載中です",
+    "url": "https://metoree.com/companies/20034/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://sueyoshi-seimitsu.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sueyoshi-seimitsu.jp/publics/index/5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sueyoshi-seimitsu.jp/publics/index/3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sueyoshi-seimitsu.jp/publics/index/36/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sueyoshi-seimitsu.jp/publics/index/4/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sueyoshi-seimitsu.jp/publics/index/29/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sueyoshi-seimitsu.jp/publics/index/6/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://sueyoshi-seimitsu.jp/files/libs/285/201902191440025923.png?1550554802",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://sueyoshi-seimitsu.jp/files/libs/290/201902191440034108.png?1550554804",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2105453/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.few.co.jp/small-lot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://data-link-plus.com/jp/corporation/8340001015146",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.sue-yoshi.co.jp/about/index.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "末吉精密工業 取扱製品 試作 小ロット",
+   "results": [
+    "https://sueyoshi-seimitsu.jp/publics/index/34/",
+    "https://mono.ipros.com/company/detail/2105453/catalog/",
+    "https://www.few.co.jp/small-lot/",
+    "https://morpha.co.jp/work/precision/",
+    "https://sueyoshi-seimitsu.jp/",
+    "https://www.tokiyoshi.jp/",
+    "https://sueyoshi-kogyo.co.jp/index.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "末吉精密工業 会社概要 事業内容",
+   "results": [
+    "https://sueyoshi-seimitsu.jp/publics/index/3",
+    "https://data-link-plus.com/jp/corporation/8340001015146",
+    "http://www.sue-yoshi.co.jp/about/index.html",
+    "http://www.sue-yoshi.co.jp/business/index.html",
+    "https://metoree.com/companies/20034/",
+    "https://sueyoshi-seimitsu.jp/",
+    "https://sueyoshi-kogyo.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "末吉精密工業 お問い合わせ メール",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com 末吉精密工業",
+   "results": [
+    "https://note.com/suekichi_1010",
+    "https://note.com/sunnymiki",
+    "https://note.com/sueyoshitakaaki",
+    "https://note.com/aisueyoshi888",
+    "https://note.com/mixtape",
+    "https://note.com/hunter_5160/n/n4cb471478b9d",
+    "https://tales.note.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 末吉精密工業",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com 末吉精密工業",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 末吉精密工業",
+   "results": [
+    "https://www.facebook.com/末吉工業-108461591979200/",
+    "https://www.facebook.com/kobayashiseimitu/",
+    "https://www.facebook.com/SueyoshiNamePlateSeisakusho/",
+    "https://www.facebook.com/hashtag/末吉工業/",
+    "https://www.facebook.com/p/有限会社-末吉設備工業-100064133018254/",
+    "https://www.facebook.com/有限会社末吉設備工業-1527035307581769/",
+    "https://www.facebook.com/musashiseimitsuindustry/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "末吉精密工業 note 社長",
+   "results": [
+    "https://sueyoshi-seimitsu.jp/publics/index/3",
+    "https://compalyze.co.jp/company/8340001015146",
+    "https://sueyoshi-seimitsu.jp/",
+    "https://note.com/suekichi_1010",
+    "https://www.kago-match.com/sueyoshiseimitsu/",
+    "https://note.com/sueyoshitakaaki",
+    "https://sueyoshi-kogyo.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "末吉精密工業 X 投稿",
+   "results": [
+    "https://sueyoshi-seimitsu.jp/publics/index/34/",
+    "https://sueyoshi-seimitsu.jp/",
+    "https://x.com/sueyoshi_cos/status/2127222960360693771",
+    "https://x.com/Tamago_Sueyoshi",
+    "https://sueyoshi-kogyo.co.jp/",
+    "https://wolf-fun.secret.jp/?cmd=stock_detail&code=7220",
+    "https://www.jspe.or.jp/publication/sub_jspe/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式7頁／PDF・画像2件／外部4頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式7頁／PDF・画像2件／外部4頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式7頁／PDF・画像2件／外部4頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式7頁／PDF・画像2件／外部4頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式7頁／PDF・画像2件／外部4頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式7頁／PDF・画像2件／外部4頁・検索9回）"
+ }
+}

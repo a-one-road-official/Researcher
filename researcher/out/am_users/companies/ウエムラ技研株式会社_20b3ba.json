@@ -1,0 +1,528 @@
+{
+ "name": "ウエムラ技研株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T17:31:29.055725+00:00",
+ "official_url": "http://www.uk-kk.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "本社・加古川工場 〒675-0104 兵庫県加古川市平岡町土山753番地の8 TEL：(079)454-6250 FAX：(079)454-6251 西神戸工場 〒651-2228 兵庫県神戸市西区見津が丘5-3-1 TEL：(078)995-7571 FAX：(078)995-7572",
+    "url": "https://uk-kk.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役社長　上村義太郎",
+    "url": "https://uk-kk.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "航空機用及び船舶用エンジン部品の製造請負、修理請負並びに販売 産業用ガスタービンエンジンの部品製造",
+    "url": "https://uk-kk.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "正社員：253名　派遣社員：40名 2024年4月現在",
+    "url": "https://uk-kk.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "川崎重工業株式会社 三菱重工航空エンジン株式会社 巻幡軽合金株式会社 株式会社神戸製鋼所 三菱重工業株式会社",
+    "url": "https://uk-kk.co.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "上村航機は、陸・海・空用ガスタービンエンジン部品のサプライヤーとして、時代の変化に柔軟に対応し、成長するための確固たる生産基盤を構築して高品質の製品をお届けしております",
+    "url": "https://uk-kk.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の設計や材料の選定、製造プロセスの最適化などによって、顧客のニーズに合った最良の製品を提供いたします",
+    "url": "https://uk-kk.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "熟練したスタッフが製品の製造から検査までを行い、お客様に信頼性の高い製品を提供しています",
+    "url": "https://uk-kk.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "上村航機株式会社は、1987年に有限会社上村製作所のガスタービン製品製造部門が独立し、設立されました",
+    "url": "https://uk-kk.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2095798/",
+    "pass": 3
+   },
+   {
+    "quote": "ウエムラ技研では、航空用、艦艇用、産業用ガスタービンエンジンの燃料ノズルを中心とした製品の開発、製造及び修理ならびに防衛装備品の精密機械加工を行っております",
+    "url": "https://mono.ipros.com/company/detail/2095798/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/2095798/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "航空エンジン部品の製造は高度な技術と品質管理が必要です",
+    "url": "https://uk-kk.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "航空安全規制に適合し、高い信頼性と耐久性を持つ部品を製造するために、製造工程全体で厳格な品質管理を行っております",
+    "url": "https://uk-kk.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "PW1100G-JMは、A320neo 型機搭載エンジンの一つに選定され、アメリカのプラット・アンド・ホイットニー社、一般財団法人日本航空機エンジン協会（JAEC）、MTU Aero Engines AG（ドイツ：MTU. 社）の3社が本エンジンの国際共同開発し、川崎重工業株式会社の依頼により加工しています",
+    "url": "https://uk-kk.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "TS1は、防衛省がOH-1観測ヘリコプタ用として国産開発した900馬力クラスのターボシャフトエンジンで三菱重工業名古屋誘導推進システム製作所の依頼により加工しています",
+    "url": "https://uk-kk.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "PW4000は、アメリカのプラット・アンド・ホイットニー社の大型エンジンで、三菱重工航空エンジン株式会社の依頼により加工しています",
+    "url": "https://uk-kk.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "ロールス・ロイス社製（KHI社ライセンス生産）防衛省向けガスタービンエンジン主要部品",
+    "url": "https://uk-kk.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "1990年に5カ国共同開発のV2500ターボファンエンジンの部品加工を開始して以来、米P&W社、英ロールスロイス社のターボエンジン部品加工（指定工場認定済）、米ライカミング社のガスタービンエンジン部品加工などを行い、2005年からはTRENT1000（航空用ジェットエンジン）部品を中心とした航空用ガスタービン部品加工を、川崎重工業株式会社からの受注により開始いたしました",
+    "url": "https://uk-kk.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "航空機用及び船舶用エンジン部品の製造請負、修理請負並びに販売",
+    "url": "https://uk-kk.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "航空用及び産業用エンジンのインペラー、ブレード、ノズルのライン加工開始",
+    "url": "https://uk-kk.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "航空用、舶用及び産業ガスタービン燃料ノズル設計、製造、試験開始",
+    "url": "https://uk-kk.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社日本政策投資銀行様が開発された独自の評価システムにより、「防災及び事業継続への取組」を評価して頂き、航空機部品メーカーで初めて取得しました",
+    "url": "https://uk-kk.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "先端技術を導入した燃料ノズルと防衛装備品での顧客満足を目指して",
+    "url": "https://mono.ipros.com/company/detail/2095798/",
+    "pass": 3
+   },
+   {
+    "quote": "ウエムラ技研では、航空用、艦艇用、産業用ガスタービンエンジンの燃料ノズルを中心とした製品の開発、製造及び修理ならびに防衛装備品の精密機械加工を行っております",
+    "url": "https://mono.ipros.com/company/detail/2095798/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は燃料ノズルおよび防衛装備品の製造とサービスにおいて、研究開発および試作段階における時間と費用の節約に対して多大な貢献と御支援を提案します",
+    "url": "https://mono.ipros.com/company/detail/2095798/",
+    "pass": 3
+   },
+   {
+    "quote": "■航空機及び舶用エンジン燃料ノズルの製造及び修理（JIS Q9100 登録範囲）",
+    "url": "https://mono.ipros.com/company/detail/2095798/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ウエムラ技研 株式会社｜ 製品 紹介 - 上村航機 — ウエムラ技研 株式会社｜ 製品 紹介 - 上村航機 上村航機 https://www.uk-kk.co.jp > product",
+    "url": "https://www.uk-kk.co.jp/ug/product.html",
+    "pass": 3
+   },
+   {
+    "quote": "ウエムラ技研 株式会社 - 上村航機 — ウエムラ技研 株式会社 - 上村航機 上村航機株式会社 https://www.uk-kk.co.jp > ...",
+    "url": "https://www.uk-kk.co.jp/ug/",
+    "pass": 3
+   },
+   {
+    "quote": "ウエムラ技研 株式会社｜会社概要/組織図 - 上村航機 — ウエムラ技研 株式会社｜会社概要/組織図 - 上村航機 上村航機株式会社 https://www.uk-kk.co.jp > company",
+    "url": "https://www.uk-kk.co.jp/ug/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "ウエムラ技研株式会社 — ウエムラ技研は燃料ノズルの製造とサービスにおいて、研究開発および試作段階における時間と費用の節約に対して多大な貢献と御支援を提案します。 専門的技術能力と先端の3Dプリンター造形技術を通した革新的プロセスの追求を継続しております。",
+    "url": "http://www.uk-kk.co.jp/ug/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "ウエムラ技研 株式会社｜ 会社概要 /組織図 - 上村航機 — ウエムラ技研 株式会社｜ 会社概要 /組織図 - 上村航機 上村航機株式会社 https://www.uk-kk.co.jp > company",
+    "url": "https://www.uk-kk.co.jp/ug/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "ウエムラ技研 株式会社（兵庫県）の 会社概要 ・役員 | Compalyze — ウエムラ技研 株式会社（兵庫県）の 会社概要 ・役員 | Compalyze Compalyze https://compalyze.co.jp > 企業検索 > 機械・設備",
+    "url": "https://compalyze.co.jp/company/7140001036980",
+    "pass": 3
+   },
+   {
+    "quote": "ウエムラ技研 | 企業 情報 | イプロスものづくり — ウエムラ技研 | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > その他製造",
+    "url": "https://mono.ipros.com/company/detail/2095798/",
+    "pass": 3
+   },
+   {
+    "quote": "ウエムラ技研 株式 会社 - 上村航機 — ウエムラ技研 株式 会社 - 上村航機 上村航機株式会社 https://www.uk-kk.co.jp > ...",
+    "url": "https://www.uk-kk.co.jp/ug/",
+    "pass": 3
+   },
+   {
+    "quote": "ウエムラ技研 株式会社の 会社概要 ・製品情報 | Metoree — ウエムラ技研 株式会社の 会社概要 ・製品情報 | Metoree Metoree https://metoree.com > 会社一覧",
+    "url": "https://metoree.com/companies/47195/",
+    "pass": 3
+   },
+   {
+    "quote": "ウエムラ技研 株式会社 - 兵庫県・機械業界の企業情報 — ウエムラ技研 株式会社 - 兵庫県・機械業界の企業情報 Baseconnect https://baseconnect.in > companies",
+    "url": "https://baseconnect.in/companies/3fbad655-a604-4154-84bd-cb217c17428e",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "当社は燃料ノズルおよび防衛装備品の製造とサービスにおいて、研究開発および試作段階における時間と費用の節約に対して多大な貢献と御支援を提案します",
+    "url": "https://mono.ipros.com/company/detail/2095798/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "AMS、MSRRおよびASTM等の難削材の加工に関しても経験豊富です",
+    "url": "https://mono.ipros.com/company/detail/2095798/",
+    "pass": 3
+   },
+   {
+    "quote": "専門的技術能力と先端の3Dプリンター造形技術を通した革新的プロセスの追求を継続しております",
+    "url": "https://mono.ipros.com/company/detail/2095798/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://uk-kk.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://uk-kk.co.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://uk-kk.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://uk-kk.co.jp/uk-wp/wp-content/themes/uemurakouki/images/product/hero.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://uk-kk.co.jp/uk-wp/wp-content/themes/uemurakouki/images/product/aircraft-1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://uk-kk.co.jp/uk-wp/wp-content/themes/uemurakouki/images/product/aircraft-2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://uk-kk.co.jp/uk-wp/wp-content/themes/uemurakouki/images/product/aircraft-3.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://uk-kk.co.jp/uk-wp/wp-content/themes/uemurakouki/images/product/aircraft-4.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://uk-kk.co.jp/uk-wp/wp-content/themes/uemurakouki/images/product/aircraft-5.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://uk-kk.co.jp/uk-wp/wp-content/themes/uemurakouki/images/product/aircraft-6.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://uk-kk.co.jp/uk-wp/wp-content/themes/uemurakouki/images/product/aircraft-7.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://uk-kk.co.jp/uk-wp/wp-content/themes/uemurakouki/images/product/naval-1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://uk-kk.co.jp/uk-wp/wp-content/themes/uemurakouki/images/product/naval-2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://uk-kk.co.jp/uk-wp/wp-content/themes/uemurakouki/images/product/industrial-1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://uk-kk.co.jp/uk-wp/wp-content/themes/uemurakouki/images/product/industrial-2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://compalyze.co.jp/company/7140001036980",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2095798/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.uemuragiken.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kamimuragiken.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ウエムラ技研 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.uk-kk.co.jp/ug/product.html",
+    "https://www.uk-kk.co.jp/ug/",
+    "https://www.uk-kk.co.jp/ug/company.html",
+    "https://www.ipfjapan.jp/download/2020/pdf/IPF2020v_promising.pdf?210311",
+    "http://www.uk-kk.co.jp/ug/index.html",
+    "http://www.uk-kk.co.jp/ug/product.html",
+    "https://morpha.co.jp/work/precision/",
+    "https://a-giken.jp/prototype/",
+    "https://moldgiken.co.jp/service/",
+    "https://mono.ipros.com/company/detail/2095798/category/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "ウエムラ技研 会社概要 事業内容",
+   "results": [
+    "https://www.uk-kk.co.jp/ug/company.html",
+    "https://compalyze.co.jp/company/7140001036980",
+    "https://mono.ipros.com/company/detail/2095798/",
+    "https://www.uk-kk.co.jp/ug/",
+    "https://metoree.com/companies/47195/",
+    "https://www.buffett-code.com/company/3rcywxhsph/",
+    "https://baseconnect.in/companies/3fbad655-a604-4154-84bd-cb217c17428e",
+    "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=201805016803845642",
+    "https://jp.indeed.com/viewjob?jk=9630975cc39f82e5",
+    "http://www.uk-kk.co.jp/ug/company.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ウエムラ技研 お問い合わせ メール",
+   "results": [
+    "http://www.uemuragiken.co.jp/contact/",
+    "https://www.uk-kk.co.jp/ug/company.html",
+    "https://www.kamimuragiken.jp/recruit/",
+    "https://www.open-shield.com/introduction/",
+    "https://baseconnect.in/companies/3fbad655-a604-4154-84bd-cb217c17428e",
+    "https://www.kamimuragiken.jp/pv/",
+    "https://uwtultra.com/form_support.php",
+    "https://www.goshigiken.com/event/%E3%82%A6%E3%82%A8%E3%83%A0%E3%83%A9%E3%83%86%E3%83%83%E3%82%AF-2023%E5%B9%B4%E5%BA%A6-%E5%85%A5%E7%A4%BE%E5%BC%8F/",
+    "https://umr-sys.co.jp/pages/5/",
+    "https://www.go-1.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com ウエムラ技研",
+   "results": [
+    "https://note.com/sgbc_3588/n/n6e01143c3e1d",
+    "https://note.com/tatsuya_sabato/n/n0b438b4488db?hl=en",
+    "https://note.com/tag/%E7%A4%BE%E9%95%B7%E4%BA%A4%E4%BB%A3",
+    "https://note.com/borderless_japan/n/nb6b3e2623894",
+    "https://note.com/ajidai_sidefire/n/na9200cd60dd5",
+    "https://note.com/tokyo_pt/n/n5c78540facf3",
+    "https://note.com/innoecho/n/ndb8fa40610ee",
+    "https://note.com/zz08/n/n56451de1bbef",
+    "https://note.com/mahjong_lab/n/nb59f163b5d5c",
+    "https://note.com/kumamotoreport/n/n7f68fc07ea07"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com ウエムラ技研",
+   "results": [
+    "https://x.com/ue_energy",
+    "https://x.com/mininobu",
+    "https://x.com/take_btc",
+    "https://x.com/avantia_recruit/all",
+    "https://x.com/GOROman?lang=cs",
+    "https://x.com/a2see",
+    "https://x.com/hogecats2",
+    "https://x.com/onsenradio/status/2052946663766176044",
+    "https://x.com/D1LIGHTS",
+    "https://x.com/UemuraCycle"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "site:linkedin.com ウエムラ技研",
+   "results": [
+    "https://jp.linkedin.com/in/takeshi-oue-5a067712a/en",
+    "https://jp.linkedin.com/in/kotaro-uemura-32a62b9b",
+    "https://jp.linkedin.com/in/tsevelmaa-batnasan",
+    "https://jp.linkedin.com/in/junichiro-uemura-13a274a",
+    "https://jp.linkedin.com/in/yoshimi-nakajima",
+    "https://jp.linkedin.com/in/atsunori-uemura-41614536",
+    "https://jp.linkedin.com/in/isamu-kageyama-487a12ba",
+    "https://www.linkedin.com/in/shotasaiki",
+    "https://jp.linkedin.com/in/itsuki-shibahara-38b1631b0"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com ウエムラ技研",
+   "results": [
+    "https://www.facebook.com/GoshiJP/posts/%E3%82%A6%E3%82%A8%E3%83%A0%E3%83%A9%E3%83%86%E3%83%83%E3%82%AF-2022%E5%B9%B4%E5%BA%A6-%E5%85%A5%E7%A4%BE%E5%BC%8F-%E5%BD%93%E7%A4%BE%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E4%BC%9A%E7%A4%BE%E3%81%AE%E3%82%A6%E3%82%A8%E3%83%A0%E3%83%A9%E3%83%86%E3%83%83%E3%82%AF%E3%82%88%E3%82%8A%E5%85%A5%E7%A4%BE%E5%BC%8F%E3%81%AE%E6%A7%98%E5%AD%90%E3%81%8C%E5%B1%8A%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%E3%81%AE%E3%81%A7%E3%81%94%E7%B4%B9%E4%BB%8B%E3%81%97%E3%81%BE%E3%81%99-%E3%82%A6%E3%82%A8%E3%83%A0%E3%83%A9%E3%83%86%E3%83%83%E3%82%AF%E3%82%88%E3%82%8A-4%E6%9C%881%E6%97%A5%E6%98%A5%E9%A2%A8%E3%81%8C%E5%BF%83%E5%9C%B0%E3%81%84%E3%81%84%E4%B8%AD/1725072971021091/",
+    "https://www.facebook.com/GoshiJP/posts/%E3%82%A6%E3%82%A8%E3%83%A0%E3%83%A9%E3%83%86%E3%83%83%E3%82%AF-%E5%90%8C%E5%A5%BD%E4%BC%9A%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A%E4%BA%BA%E5%90%89%E3%81%AB%E3%81%82%E3%82%8B%E5%BD%93%E7%A4%BE%E3%81%AE%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E4%BC%9A%E7%A4%BE%E3%82%A6%E3%82%A8%E3%83%A0%E3%83%A9%E3%83%86%E3%83%83%E3%82%AF%E3%81%AE%E3%83%A9%E3%83%B3%E3%83%8B%E3%83%B3%E3%82%B0%E5%90%8C%E5%A5%BD%E4%BC%9A%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E3%81%8C12%E6%9C%8819%E6%97%A5%E6%97%A5%E3%81%AB%E9%96%8B%E5%82%AC%E3%81%95%E3%82%8C%E3%81%9F%E7%AC%AC69%E5%9B%9E%E7%90%83%E7%A3%A8%E4%B8%80%E5%91%A8%E9%A7%85%E4%BC%9D%E5%A4%A7%E4%BC%9A%E3%81%AB%E5%87%BA%E5%A0%B4%E3%81%84%E3%81%9F/1653337608194628/",
+    "https://www.facebook.com/GoshiJP/posts/%E3%82%A6%E3%82%A8%E3%83%A0%E3%83%A9%E3%83%86%E3%83%83%E3%82%AF-%E5%90%8C%E5%A5%BD%E4%BC%9A%E6%B4%BB%E5%8B%95%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E7%90%83%E7%A3%A8%E9%83%A1%E3%81%82%E3%81%95%E3%81%8E%E3%82%8A%E7%94%BA%E3%81%AB%E3%81%82%E3%82%8B%E5%BD%93%E7%A4%BE%E3%81%AE%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E4%BC%9A%E7%A4%BE%E3%82%A6%E3%82%A8%E3%83%A0%E3%83%A9%E3%83%86%E3%83%83%E3%82%AF%E3%81%AE%E3%83%A9%E3%83%B3%E3%83%8B%E3%83%B3%E3%82%B0%E5%90%8C%E5%A5%BD%E4%BC%9A%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E3%81%8C3%E6%9C%8820%E6%97%A5%E6%97%A5%E3%81%AB%E9%96%8B%E5%82%AC%E3%81%95%E3%82%8C%E3%81%9F%E7%AC%AC67%E5%9B%9E%E7%86%8A%E6%97%A5%E8%8F%8A%E6%B1%A0%E6%A1%9C%E3%83%9E/1724400147755040/",
+    "https://www.facebook.com/gikenfukui/",
+    "https://www.facebook.com/GoshiJP/posts/%E3%81%82%E3%81%95%E3%81%8E%E3%82%8A%E5%B7%A5%E5%A0%B4%E3%81%AB%E3%81%A6%E5%B7%A5%E5%A0%B4%E8%A6%8B%E5%AD%A6%E4%BC%9A%E3%82%92%E9%96%8B%E5%82%AC%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F9%E6%9C%8823%E6%97%A5%E7%81%AB%E5%BC%8A%E7%A4%BE%E3%81%82%E3%81%95%E3%81%8E%E3%82%8A%E5%B7%A5%E5%A0%B4%E3%81%AB%E3%81%A6%E4%B8%8B%E6%B0%B8%E9%87%8C%E5%9C%B0%E5%8C%BA%E3%81%AE%E8%80%81%E4%BA%BA%E4%BC%9A%E5%8F%8A%E3%81%B3%E5%AD%90%E3%81%A9%E3%82%82%E4%BC%9A%E3%81%AE%E7%9A%86%E6%A7%98%E3%82%92%E3%81%8A%E8%BF%8E%E3%81%88%E3%81%97%E5%B7%A5%E5%A0%B4%E8%A6%8B%E5%AD%A6%E4%BC%9A%E3%82%92%E9%96%8B%E5%82%AC%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E5%BD%93%E6%97%A5%E3%81%AF%E3%81%BE%E3%81%9A%E6%98%A0%E5%83%8F%E3%81%AB%E3%82%88/1397473692383402/",
+    "https://www.facebook.com/GoshiJP/posts/%E7%AC%AC2%E5%9B%9E-goshi%E3%82%82%E3%81%AE%E3%81%A5%E3%81%8F%E3%82%8A%E5%9B%BD%E5%86%85%E7%99%BA%E8%A1%A8%E4%BC%9A%E3%82%92%E9%96%8B%E5%82%AC2024%E5%B9%B412%E6%9C%8813%E6%97%A5%E9%87%91%E4%BB%8A%E6%9C%9F2%E5%9B%9E%E7%9B%AE%E3%81%A8%E3%81%AA%E3%82%8Bgoshi%E3%82%82%E3%81%AE%E3%81%A5%E3%81%8F%E3%82%8A%E5%9B%BD%E5%86%85%E7%99%BA%E8%A1%A8%E4%BC%9A%E3%81%8C%E9%96%8B%E5%82%AC%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9Fgoshi%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E3%81%A7%E3%81%AF%E7%94%9F%E7%94%A3%E3%82%84%E6%8A%80/1149250517205722/",
+    "https://www.facebook.com/takahiro.uemura.3/",
+    "https://www.facebook.com/GoshiJP/posts/%E9%A3%9F%E5%A0%82%E9%81%8B%E5%96%B6%E5%A7%94%E5%93%A1%E4%BC%9A-%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E9%A3%9F%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%82%B1%E3%83%BC%E3%82%AD%E3%82%92%E6%8F%90%E4%BE%9B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-2024%E5%B9%B412%E6%9C%8824%E6%97%A5%E7%81%AB%E3%81%AB%E5%BD%93%E7%A4%BE%E9%A3%9F%E5%A0%82%E3%81%AB%E3%81%A6%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E9%A3%9F%E3%81%8C%E6%8F%90%E4%BE%9B%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F%E3%81%AE%E3%81%A7%E3%81%9D%E3%81%AE%E6%A7%98%E5%AD%90%E3%82%92%E3%81%94%E7%B4%B9%E4%BB%8B%E3%81%97%E3%81%BE%E3%81%99-%E9%A3%9F%E5%A0%82%E9%81%8B%E5%96%B6%E5%A7%94/1155696516561122/",
+    "https://www.facebook.com/gikenfukui/posts/jimtof2026-%E5%87%BA%E5%B1%95%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B-%E3%81%93%E3%81%AE%E3%81%9F%E3%81%B3jimtof2026%E7%AC%AC33%E5%9B%9E-%E6%97%A5%E6%9C%AC%E5%9B%BD%E9%9A%9B%E5%B7%A5%E4%BD%9C%E6%A9%9F%E6%A2%B0%E8%A6%8B%E6%9C%AC%E5%B8%82-%E3%81%AB%E3%81%A6%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%A4%E3%83%AF%E3%82%BF%E3%83%84%E3%83%BC%E3%83%AB%E6%A7%98%E3%81%A8%E5%85%B1%E5%90%8C%E5%B1%95%E7%A4%BA%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%99-%E4%BC%9A%E5%A0%B4%E3%81%A7%E3%81%AF%E6%9C%80%E6%96%B0/1768789215249701/",
+    "https://www.facebook.com/ウエムラ技研-1555913481305453/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "ウエムラ技研 note 社長",
+   "results": [
+    "https://note.com/sgbc_3588/n/n6e01143c3e1d",
+    "https://note.com/kabutabi2000/n/n05d4c5e87818",
+    "https://kamimura-giken.blogspot.com/2021/03/3.html",
+    "https://www.softbankhawks.co.jp/sponsor/officialsponsorlist.html",
+    "http://www.uk-kk.co.jp/ug/company.html",
+    "http://www.uk-kk.co.jp/ug/index.html",
+    "https://burcase.com/ウエムラ技研株式会社-ウエムラ技研-社長/",
+    "https://compalyze.co.jp/company/7140001036980",
+    "https://note.com/alps_giken/n/nbb2b968f26f2",
+    "https://note.com/go_1/n/nb760f42b6efe"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "ウエムラ技研 X 投稿",
+   "results": [
+    "https://x.com/uezochan/status/2127051703006679314",
+    "https://x.com/ueue_sakuhinyou/status/2059564184602575080/photo/1",
+    "https://x.com/uezochan/status/2126923827930382716?lang=ar",
+    "https://x.com/uemura_HR/status/2124029425515716677/photo/1",
+    "https://www.uemuragiken.co.jp/",
+    "https://www.nmri.go.jp/cgi-bin/nmri_news/topics.cgi",
+    "https://x.com/sho__show/status/2121875369825546337",
+    "https://x.com/uezochan/status/2125728271690301927",
+    "https://x.com/uezochan/status/2123711148549874125/photo/2",
+    "http://www.uk-kk.co.jp/ug/index.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像12件／外部4頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式3頁／PDF・画像12件／外部4頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式3頁／PDF・画像12件／外部4頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式3頁／PDF・画像12件／外部4頁・検索9回）"
+ }
+}

@@ -1,0 +1,611 @@
+{
+ "name": "株式会社マサル商会",
+ "aliases": [],
+ "context": "ipros_all:オーダーメイド",
+ "researched_at": "2026-12-01T17:57:04.690234+00:00",
+ "official_url": "http://www.masaru-s.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "7名",
+    "url": "https://www.masaru-s.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "マサルは創業以来、約半世紀に亘り工業用ブラシの専門メーカーとして広く市場ニーズに応じた製品を提供してまいりましたが、昨今の半導体生産に始り、高度の技術革新が行われ、それに伴う精密ブラシの開発にも一段と拍車がかかって参りました",
+    "url": "https://www.masaru-s.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "マサルは創業以来、約半世紀に亘り工業用ブラシの専門メーカーとして広く市場ニーズに応じた製品を提供してまいりましたが、昨今の半導体生産に始り、高度の技術革新が行われ、それに伴う精密ブラシの開発にも一段と拍車がかかって参りました",
+    "url": "https://www.masaru-s.co.jp/%E8%A3%BD%E5%93%81%E6%A1%88%E5%86%85/",
+    "pass": 1
+   },
+   {
+    "quote": "マサル商会の製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/241399/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(16)",
+    "url": "https://mono.ipros.com/company/detail/241399/category/",
+    "pass": 3
+   },
+   {
+    "quote": "モノづくりに欠かせない複雑・高精度な技術を用いた製品をご提供",
+    "url": "https://mono.ipros.com/company/detail/241399/category/",
+    "pass": 3
+   },
+   {
+    "quote": "はじめとした各種精密機械によるモノづくりに欠かす事のできない製品",
+    "url": "https://mono.ipros.com/company/detail/241399/category/",
+    "pass": 3
+   },
+   {
+    "quote": "高密度の製品加工を行うのに不可欠であり、他にあまり類を見ない",
+    "url": "https://mono.ipros.com/company/detail/241399/category/",
+    "pass": 3
+   },
+   {
+    "quote": "また、滑るような手ざわりで、高級感をもつ製品です",
+    "url": "https://mono.ipros.com/company/detail/241399/category/",
+    "pass": 3
+   },
+   {
+    "quote": "特にスピンドル関係のカエリ除去には最適な製品です",
+    "url": "https://mono.ipros.com/company/detail/241399/category/",
+    "pass": 3
+   },
+   {
+    "quote": "多様なニーズにもフレキシブルに対応できるよう、製品を",
+    "url": "https://mono.ipros.com/company/detail/241399/category/",
+    "pass": 3
+   },
+   {
+    "quote": "工業用ブラシの専門メーカーである株式会社マサル商会の製品カタログです",
+    "url": "https://mono.ipros.com/company/detail/241399/category/",
+    "pass": 3
+   },
+   {
+    "quote": "や機械装置・機器用ブラシ等を取り扱っている株式会社マサル商会の製品",
+    "url": "https://mono.ipros.com/company/detail/241399/category/",
+    "pass": 3
+   },
+   {
+    "quote": "ブラシ（植込み式）」など、様々な製品を掲載しております",
+    "url": "https://mono.ipros.com/company/detail/241399/category/",
+    "pass": 3
+   },
+   {
+    "quote": "半導体製造工場における清浄用、清掃用として高密度の製品加工を行うのに不可欠なブラシとして他にあまり類を見ないものです",
+    "url": "https://mono.ipros.com/company/detail/241399/category/",
+    "pass": 3
+   },
+   {
+    "quote": "即ち国際規格による品質管理・品質保証システムの出現は、あらゆる企業に大きく影響を与えていますが、弊社に要求されるさまざまな高度のテクニックを必要とする製品の受注は、すべてこのレベルのものであり、充分にご満足いただけるブラシをご提供いたしております",
+    "url": "https://mono.ipros.com/company/detail/241399/category/",
+    "pass": 3
+   },
+   {
+    "quote": "近年このような工業用ブラシの需要が増加し、複雑・高精度の技術を誇る弊社の製品は、これ等の要求を満たしています",
+    "url": "https://mono.ipros.com/company/detail/241399/category/",
+    "pass": 3
+   },
+   {
+    "quote": "工業用ブラシの専門メーカーである株式会社マサル商会の製品カタログです",
+    "url": "https://mono.ipros.com/product/detail/2000285521/",
+    "pass": 3
+   },
+   {
+    "quote": "や機械装置・機器用ブラシ等を取り扱っている株式会社マサル商会の製品",
+    "url": "https://mono.ipros.com/product/detail/2000285521/",
+    "pass": 3
+   },
+   {
+    "quote": "ブラシ（植込み式）」など、様々な製品を掲載しております",
+    "url": "https://mono.ipros.com/product/detail/2000285521/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス一覧 (16)",
+    "url": "https://mono.ipros.com/product/detail/2000285521/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://www.ipros.com/company/detail/241399/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "、製品・技術・サービス",
+    "url": "https://www.atengineer.com/pr/masaru-s/company",
+    "pass": 3
+   },
+   {
+    "quote": "製品・修理・レンタルのご相談など、下のフォームからお気軽にお送りください",
+    "url": "https://www.kagomma.com/masaru/contact.html",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "株式会社マサル商会 – 各種ブラシの受注生産とコンサルタント",
+    "url": "https://www.masaru-s.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "大阪市の各種ブラシの受注生産とコンサルタント「 マサル商会 」",
+    "url": "https://www.masaru-s.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "■付属・切削・洗浄・シール等ブラシの受注生産とコンサルタント",
+    "url": "https://www.masaru-s.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/",
+    "pass": 1
+   },
+   {
+    "quote": "また、付属・切削・洗浄・シール等ブラシの受注生産とコンサルタント",
+    "url": "https://www.atengineer.com/pr/masaru-s/company",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "マサルは創業以来、約半世紀に亘り工業用ブラシの専門メーカーとして広く市場ニーズに応じた製品を提供してまいりましたが、昨今の半導体生産に始り、高度の技術革新が行われ、それに伴う精密ブラシの開発にも一段と拍車がかかって参りました",
+    "url": "https://www.masaru-s.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "その他の自動化機械・装置と周辺機器、洗浄機器、食器機械装置、理化医療機器",
+    "url": "https://www.masaru-s.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/",
+    "pass": 1
+   },
+   {
+    "quote": "マサルは創業以来、約半世紀に亘り工業用ブラシの専門メーカーとして広く市場ニーズに応じた製品を提供してまいりましたが、昨今の半導体生産に始り、高度の技術革新が行われ、それに伴う精密ブラシの開発にも一段と拍車がかかって参りました",
+    "url": "https://www.masaru-s.co.jp/%E8%A3%BD%E5%93%81%E6%A1%88%E5%86%85/",
+    "pass": 1
+   },
+   {
+    "quote": "『洗浄・清掃用ディスクブラシ』は、半導体製造工場での",
+    "url": "https://mono.ipros.com/company/detail/241399/category/",
+    "pass": 3
+   },
+   {
+    "quote": "『洗浄用高級ロールブラシ（植込み式）』は、主に半導体や",
+    "url": "https://mono.ipros.com/company/detail/241399/category/",
+    "pass": 3
+   },
+   {
+    "quote": "半導体や鏡面クリーニングなど広範囲に使用される「洗浄用高級ロール",
+    "url": "https://mono.ipros.com/company/detail/241399/category/",
+    "pass": 3
+   },
+   {
+    "quote": "半導体製造工場における清浄用、清掃用に最適なロールブラシです",
+    "url": "https://mono.ipros.com/company/detail/241399/category/",
+    "pass": 3
+   },
+   {
+    "quote": "ブラシロールは半導体をはじめ、製鉄等基板研磨、鏡面クリーニングに広範囲に使用され、動物、植物性化学繊維、金属線等各種ベースに植付けてあります",
+    "url": "https://mono.ipros.com/company/detail/241399/category/",
+    "pass": 3
+   },
+   {
+    "quote": "半導体製造工場における清浄用、清掃用として高密度の製品加工を行うのに不可欠なブラシとして他にあまり類を見ないものです",
+    "url": "https://mono.ipros.com/company/detail/241399/category/",
+    "pass": 3
+   },
+   {
+    "quote": "半導体製造工場などで設置されるクリーンルームで、厳しいチェックの行われるチリの進入を極力防ぐなど、密閉度の高い場所に不可欠のシール用高級ブラシが要求されています",
+    "url": "https://mono.ipros.com/company/detail/241399/category/",
+    "pass": 3
+   },
+   {
+    "quote": "半導体や鏡面クリーニングなど広範囲に使用される「洗浄用高級ロール",
+    "url": "https://mono.ipros.com/product/detail/2000285521/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "材質には鋼線、真楡線、鉄線、ピアノ線など、様々なものを",
+    "url": "https://mono.ipros.com/company/detail/241399/category/",
+    "pass": 3
+   },
+   {
+    "quote": "フッ素樹脂（PFA・FEP）の特徴を活かしました",
+    "url": "https://mono.ipros.com/company/detail/241399/category/",
+    "pass": 3
+   },
+   {
+    "quote": "『PFAブラシ』は、材質にフッ素系樹脂PFAを使用した",
+    "url": "https://mono.ipros.com/company/detail/241399/category/",
+    "pass": 3
+   },
+   {
+    "quote": "材質の特長を100％生かすため、金属類や化学繊維などは使用して",
+    "url": "https://mono.ipros.com/company/detail/241399/category/",
+    "pass": 3
+   },
+   {
+    "quote": "フッ素樹脂(PFA/FEP)の特徴を、100％生かしました",
+    "url": "https://mono.ipros.com/company/detail/241399/category/",
+    "pass": 3
+   },
+   {
+    "quote": "マサルのPFAブラシの材質は、すべてフッ素系樹脂PFAを使用しています",
+    "url": "https://mono.ipros.com/company/detail/241399/category/",
+    "pass": 3
+   },
+   {
+    "quote": "フッ素系樹脂(PFA/FEP)の特徴を100％生かすため、金属類・化学繊維などは一切使用しておりません",
+    "url": "https://mono.ipros.com/company/detail/241399/category/",
+    "pass": 3
+   },
+   {
+    "quote": "ワイヤーホイルブラシは主として研磨用として用いられ、その材質も仕上面の品質により、それぞれ異なり、鋼線、真鍮線、鉄線、ピアノ線、ステンレス線、化学繊維、植物性などを使用しております",
+    "url": "https://mono.ipros.com/company/detail/241399/category/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "マサル商会の製品・サービス一覧｜イプロスものづくり — Feb 18, 2020 · 工業用ブラシの専門メーカーである株式会社マサル商会の製品カタログです 『INDUSTRIAL BRUSHES カタログ』は、主に電気・電子機器用ブラシ や機械装置・機器用ブラシ等を取り扱っている株式会社マサル商会の製品 カタログです。",
+    "url": "https://mono.ipros.com/company/detail/241399/category/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社マサル商会 INDUSTRIAL BRUSHESカタログ マサル商会 | イプロ... — 工業用ブラシの専門メーカーである株式会社マサル商会の製品カタログです 『INDUSTRIAL BRUSHES カタログ』は、主に電気・電子機器用ブラシ や機械装置・機器用ブラシ等を取り扱っている株式会社マサル商会の製品 カタログです。 用途により9種類の鋼材からお選び頂ける「洗浄・清掃用ブラシ ...",
+    "url": "https://mono.ipros.com/product/detail/2000285521/",
+    "pass": 3
+   },
+   {
+    "quote": "マサル商会のカタログ一覧 | イプロス — マサル商会は、工業用ブラシをオーダーメイド！ この工程にこんなブラシがあれば・・・とお考えの方に。 短い納期でオーダーメイドあなたのニーズに合ったベストなブラシを制作いたします。 イプロスでは、その他なBtoB向けの情報を多数掲載。",
+    "url": "https://www.ipros.com/company/detail/241399/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "マサル商会の製品・サービス一覧｜イプロス — 工業用ブラシの専門メーカーである株式会社マサル商会の製品カタログです 『INDUSTRIAL BRUSHES カタログ』は、主に電気・電子機器用ブラシ や機械装置・機器用ブラシ等を取り扱っている株式会社マサル商会の製品 カタログです。 用途により9種類の鋼材からお選び頂ける「洗浄・清掃用ブラシ ...",
+    "url": "https://www.ipros.com/company/detail/241399/category/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社マサル商会 – 各種ブラシの受注生産とコンサルタント — マサルは創業以来、約半世紀に亘り工業用ブラシの専門メーカーとして広く市場ニーズに応じた製品を提供してまいりましたが、昨今の半導体生産に始り、高度の技術革新が行われ、それに伴う精密ブラシの開発にも一段と拍車がかかって参りました。 21世紀の日本社会は情報通信、地球環境 ...",
+    "url": "https://www.masaru-s.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜株式会社マサル - masaru-co.jp株式会社マサル商会 – 各種ブラシの受注生産とコンサルタント株式会社マサル商会 - 会社概要株式会社マサル商会（大阪府）の会社概要・役員 | Compalyze会社概要 | マサル工業株式会社株式会社 マサル商会 - sun-inet.or.jp — 全国防水工事業協会 ダイフレックス防水工事業協同組合 日本シーリング工事業協同組合連合会 日本セリノール防水事業協同組合 東日本シーリング工事業協同組合 東京都防水工事業協会 全国ビルリフォーム工事業協同組合 コンクリート打継部処理施工研究会 マンションリフォーム技術協会 ... マサルは創業以来、約半世紀に亘り工業用ブラシの専門メーカーとして広く市場ニーズに応じた製品を提供してまいりましたが、昨今の半導体生産に始り、高度の技術革新が行われ、それに伴う精密ブラシの開発にも一段と拍車がかかっ",
+    "url": "https://www.masaru-co.jp/outline/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社マサル商会 - 会社概要 — 企業プロフィール 企業名 株式会社マサル商会 企業名かな まさるしょうかい 住所 〒534-0027 大阪府大阪市都島区中野町1-6-1 代表者名 生悦住勝美 ホームページ 株式会社マサル商会のホームページ",
+    "url": "https://www.atengineer.com/pr/masaru-s/company",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社マサル商会（大阪府）の会社概要・役員 | Compalyze — 〒534-0027 大阪府大阪市都島区に本社を置く株式会社マサル商会の企業情報。株式会社マサル商会は、電気・電子機器用ブラシを中心に、機械装置・機器用、油圧・空圧機器用、熱管理装置用。製造業 (機械・設備)、1986年設立、社会保険被保険者数3名。代表者 生悦住良衞。役員1名・登記1件。",
+    "url": "https://compalyze.co.jp/company/5120001008637",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 マサル商会 - sun-inet.or.jp — 株式会社 マサル商会 代表取締役 生悦住勝美 TEL.06-6352-4706 FAX.06-6352-4720 〒534-0027 大阪市都島区中野町1-6-1",
+    "url": "https://www.sun-inet.or.jp/usr/kkmasaru/public_html/Hpage1.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 – 株式会社マサル商会 — 会社案内 ... 電気・電子機器用ブラシ コンピュータ周辺・端末機器 オプトエレクトロニクスと通信装置・機器 小型モーターと周辺機器 半導体プリント基板製造装置と周辺機器 自動はんだ付装置と周辺機器・材料 その他の電気・電子部品・機器",
+    "url": "https://www.masaru-s.co.jp/会社案内/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 有限会社 マサル商会 — お急ぎの場合は、お電話が確実です。 機械の故障など、現場でお困りの際もまずはお電話ください。 お電話でのお問い合わせ 0994-43-1230 お名前 必須 会社名・団体名 任意 電話番号 任意 折り返しのお電話を希望される場合はご記入ください。",
+    "url": "https://www.kagomma.com/masaru/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "資料請求・お問合せ – 株式会社マサル商会 — 資料請求・お問合せ お名前： 年齢: 性別： 男性 女性 メールアドレス： 会社名・学校名： 部署名： 役職： 会社規模： 100人以下 101～500人 501～1000人 1001～5000人 5001～10000人 10001人以上 ご住所は資料請求の送付先をチェックの上ご記入ください。 ご住所 ...",
+    "url": "https://www.masaru-s.co.jp/お問合せ/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "返信先のメールアドレスを正しく入力してください",
+    "url": "https://www.kagomma.com/masaru/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "ご記入いただいた個人情報は、お問い合わせへの回答とご連絡のためにのみ使用し、それ以外の目的には使用いたしません",
+    "url": "https://www.kagomma.com/masaru/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "送信内容はマサル商会の担当窓口へメールで届きます",
+    "url": "https://www.kagomma.com/masaru/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "下のボタンから、お使いのメールソフトでそのまま送信できます（入力内容が自動で入ります）",
+    "url": "https://www.kagomma.com/masaru/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "メールソフトが開かない場合は、お電話（",
+    "url": "https://www.kagomma.com/masaru/contact.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "有限会社 マサル商会 | Kanoya-shi Kagoshima - Facebookマサル商会 - Facebook有限会社マサル商会 - Facebook有限会社 マサル商会 on Reels - Facebook有限会社 マサル商会 on Reels - Facebook有限会社 マサル商会 on Reels - Facebook有限会社 マサル商会 on Reels | Facebook 有限会社 マサル商会, Kanoya-shi. 234 followers. バロネス芝刈機・草刈機を中心に各社製品の販売・修理 また、使わなくなった芝刈機の下取り・買取も実施しております。 Facebook is showing information to help you better understand the purpose of a Page. See actions taken ",
+    "url": "https://www.facebook.com/baroness.masaru/",
+    "pass": 3
+   },
+   {
+    "quote": "マサル商会 - Facebook Facebook is showing information to help you better understand the purpose of a Page. See actions taken by the people who manage and post content.",
+    "url": "https://www.facebook.com/マサル商会-150895111665491/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社マサル商会 - Facebook 有限会社マサル商会",
+    "url": "https://www.facebook.com/pages/有限会社マサル商会/224340700917368/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社 マサル商会 on Reels - Facebook Nov 19, 2025 · Video 有限会社 マサル商会 Nov 19, 2025· Last viewed on: Aug 7, 2026",
+    "url": "https://www.facebook.com/baroness.masaru/videos/1169073101983014/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.masaru-s.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.masaru-s.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.masaru-s.co.jp/%E8%A3%BD%E5%93%81%E6%A1%88%E5%86%85/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.masaru-s.co.jp/%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/241399/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/product/detail/2000285521/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipros.com/company/detail/241399/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.masaru-co.jp/outline/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atengineer.com/pr/masaru-s/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compalyze.co.jp/company/5120001008637",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.masaru-co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kagomma.com/masaru/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/baroness.masaru/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/マサル商会-150895111665491/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/有限会社マサル商会/224340700917368/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/baroness.masaru/videos/1169073101983014/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "マサル商会 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/company/detail/241399/category/",
+    "https://mono.ipros.com/product/detail/2000285521/",
+    "https://www.ipros.com/company/detail/241399/catalog/",
+    "https://www.ipros.com/company/detail/241399/category/",
+    "https://www.masaru-s.co.jp/",
+    "https://www.masaru-s.co.jp/製品案内/",
+    "http://masaru-sangyo.co.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "マサル商会 会社概要 事業内容",
+   "results": [
+    "https://www.masaru-co.jp/outline/company.html",
+    "https://www.atengineer.com/pr/masaru-s/company",
+    "https://compalyze.co.jp/company/5120001008637",
+    "https://www.sun-inet.or.jp/usr/kkmasaru/public_html/Hpage1.html",
+    "https://www.masaru-s.co.jp/会社案内/",
+    "https://www.masaru-s.co.jp/",
+    "https://masarukk.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "マサル商会 お問い合わせ メール",
+   "results": [
+    "https://www.masaru-co.jp/contact/",
+    "https://www.kagomma.com/masaru/contact.html",
+    "https://www.masaru-s.co.jp/お問合せ/",
+    "https://masarukk.co.jp/contact/",
+    "https://www.mkgr.jp/contact/",
+    "https://www.masaru-s.co.jp/",
+    "https://ec-masarukk.jp/shop/contact/contact.aspx"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com マサル商会",
+   "results": [
+    "https://note.com/masaru12",
+    "https://note.com/itomasaru",
+    "https://note.com/siro_masaru",
+    "https://note.com/brazil_masaru",
+    "https://note.com/masaru_business/n/n145e77c82915",
+    "https://tales.note.com/",
+    "https://note.com/masaru_business"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com マサル商会",
+   "results": [
+    "https://x.com/masarudottocom",
+    "https://x.com/musashino_c_w",
+    "https://x.com/masarumans",
+    "https://x.com/IxVkBK9A2ONwgyX",
+    "https://x.com/masaru4080",
+    "https://x.com/D96Ud",
+    "https://x.com/orewamasaru"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com マサル商会",
+   "results": [
+    "https://jp.linkedin.com/in/masaru-takahata-83962060",
+    "https://www.linkedin.com/pub/dir/Masaru/Taniguchi",
+    "https://www.linkedin.com/in/masaru-onoda",
+    "https://jp.linkedin.com/in/masaru-uemura-3375513a5",
+    "https://sg.linkedin.com/in/masaru-saito",
+    "https://sg.linkedin.com/in/masaru-y-1390a771",
+    "https://de.linkedin.com/in/masrikd"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com マサル商会",
+   "results": [
+    "https://www.facebook.com/baroness.masaru/",
+    "https://www.facebook.com/マサル商会-150895111665491/",
+    "https://www.facebook.com/pages/有限会社マサル商会/224340700917368/",
+    "https://www.facebook.com/baroness.masaru/videos/1169073101983014/",
+    "https://www.facebook.com/baroness.masaru/videos/1149636987041194/",
+    "https://www.facebook.com/baroness.masaru/videos/970307082789038/",
+    "https://www.facebook.com/baroness.masaru/videos/1569069290911316/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "マサル商会 note 社長",
+   "results": [
+    "https://note.com/masaboss/all",
+    "https://note.com/itomasaru",
+    "https://www.masaru-s.co.jp/会社案内/",
+    "https://www.masaru-s.co.jp/",
+    "https://shachojp.com/p/masaru",
+    "https://www.masaru-co.jp/outline/message.html",
+    "http://masarufs.co.jp/company/index.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "マサル商会 X 投稿",
+   "results": [
+    "https://www.masaru-s.co.jp/",
+    "https://x.com/MAAR_sha/status/2127259983117181378",
+    "https://x.com/sugo1yo_masaru",
+    "https://x.com/masarumoritsuki",
+    "https://x.com/Ma_saru1024/status/2099126487505113495",
+    "https://x.com/IxVkBK9A2ONwgyX/status/2105415081148436780",
+    "https://x.com/sionXchannel/status/2127723635330924898"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部12頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部12頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部12頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部12頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部12頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部12頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部12頁・検索9回）"
+ }
+}

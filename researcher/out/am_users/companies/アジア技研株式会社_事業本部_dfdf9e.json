@@ -1,0 +1,521 @@
+{
+ "name": "アジア技研株式会社 事業本部",
+ "aliases": [],
+ "context": "ipros_all:オーダーメイド",
+ "researched_at": "2026-12-01T17:46:53.106878+00:00",
+ "official_url": "https://www.asiagiken.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "事業内容": [
+   {
+    "label": "事業本部",
+    "value": "福岡県北九州市小倉北区西港町72-39",
+    "url": "https://www.asiagiken.co.jp/company.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "私たちは環境と産業を両立し、お客様と同じ価値観のもと、より良い製品を提供するスタッド業界のリーディングカンパニーを目指します",
+    "url": "https://www.asiagiken.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちの製品を通じて新たな挑戦ができる環境",
+    "url": "https://www.asiagiken.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介｜スタッド溶接機・スタッド・工業用ファスナーの総合メーカー｜アジア技研株式会社",
+    "url": "https://www.asiagiken.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは環境と産業を両立し、お客様と同じ価値観のもとより良い、製品を提供するスタッド業界のリーディングカンパニーを目指します",
+    "url": "https://www.asiagiken.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "当カタログに記載されている内容は、製品改良等のため予告なしに変更するととがあります",
+    "url": "https://www.asiagiken.co.jp/image/pdf/stud-welding/cd-400i.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "当カタログに記載されている内容は、製品改良等のため予告なしに変更することがあります",
+    "url": "https://www.asiagiken.co.jp/image/pdf/stud-welding/cd-1000r.pdf",
+    "pass": 2
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "CDスタッド溶接機・CDスタッド溶接ガン・CDスタッド溶接ロボット",
+    "url": "https://www.asiagiken.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "CDスタッド溶接ロボット ASRシリーズ発売開始",
+    "url": "https://www.asiagiken.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "卓上型CDスタッド溶接ロボット「ATR-0404C」を発売開始",
+    "url": "https://www.asiagiken.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "スタッド溶接機・スタッド溶接ガン・スタッド溶接ロボット｜スタッド溶接機・スタッド・工業用ファスナーの総合メーカー｜アジア技研株式会社",
+    "url": "https://www.asiagiken.co.jp/products/product02.html",
+    "pass": 1
+   },
+   {
+    "quote": "スタッド溶接ロボットは、弊社CDスタッド溶接機をベースとした専用溶接システムです",
+    "url": "https://www.asiagiken.co.jp/products/product02.html",
+    "pass": 1
+   },
+   {
+    "quote": "溶接ロボット専用 コレットチャック[ARGC型]へ接続します",
+    "url": "https://www.asiagiken.co.jp/products/product04.html",
+    "pass": 1
+   },
+   {
+    "quote": "溶接ガンのレグベースを取り外した後 位置決治具を取り付けます",
+    "url": "https://www.asiagiken.co.jp/products/product04.html",
+    "pass": 1
+   },
+   {
+    "quote": "スタッド溶接ロボット、SRWシリーズに標準使用可",
+    "url": "https://www.asiagiken.co.jp/image/pdf/stud-welding/cd-1000r.pdf",
+    "pass": 2
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "溶接するスタッドのサイズ・材質など、お客様の使用条件に的確に対応する生産性・信頼性の高い機種をそろえております",
+    "url": "https://www.asiagiken.co.jp/products/product02.html",
+    "pass": 1
+   },
+   {
+    "quote": "溶接ガンはスタッドの材質・溶接方式などによって分けられ、標準仕様として以下の機種をご用意しております",
+    "url": "https://www.asiagiken.co.jp/products/product02.html",
+    "pass": 1
+   },
+   {
+    "quote": "セルフクリンチングブローチングスペーサー（樹脂用）寸法表",
+    "url": "https://www.asiagiken.co.jp/products/product03.html",
+    "pass": 1
+   },
+   {
+    "quote": "セルフクリンチングブローチングナット（樹脂用）寸法表",
+    "url": "https://www.asiagiken.co.jp/products/product03.html",
+    "pass": 1
+   },
+   {
+    "quote": "verte _ A-300ガン接続でアルミニウム・チタン",
+    "url": "https://www.asiagiken.co.jp/image/pdf/stud-welding/cd-400i.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "溶接適合材質 軟鋼・ステンレス鋼・黄銅・銅プアルミニウム・チタン",
+    "url": "https://www.asiagiken.co.jp/image/pdf/stud-welding/cd-400i.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "CD Stud Welding 溶接適合スタッド アルミ・チタン: 1.6M5",
+    "url": "https://www.asiagiken.co.jp/image/pdf/stud-welding/cd-400i.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "純チタン 2種 ©)",
+    "url": "https://www.asiagiken.co.jp/image/pdf/stud-welding/cd-400i.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "軟鋼・ステンレス鋼・黄銅・銅／アルミニウム・チタン",
+    "url": "https://www.asiagiken.co.jp/image/pdf/stud-welding/cd-1000r.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "アルミ・チタン ： Ｍ３～Ｍ６ （めねじスタッド溶接部 ～φ６）",
+    "url": "https://www.asiagiken.co.jp/image/pdf/stud-welding/cd-1000r.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "軟鋼 ステンレス鋼 黄銅 銅 アルミニウム チタン",
+    "url": "https://www.asiagiken.co.jp/image/pdf/stud-welding/cd-1000r.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "純チタン ２種",
+    "url": "https://www.asiagiken.co.jp/image/pdf/stud-welding/cd-1000r.pdf",
+    "pass": 2
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "お客様のワークサイズに応じたオーダーメイド実績も多数あります",
+    "url": "https://www.asiagiken.co.jp/products/product02.html",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "AMN-M2-1",
+    "url": "https://www.asiagiken.co.jp/products/product03.html",
+    "pass": 1
+   },
+   {
+    "quote": "AMN-M2-2",
+    "url": "https://www.asiagiken.co.jp/products/product03.html",
+    "pass": 1
+   },
+   {
+    "quote": "AMN-M2.5-1",
+    "url": "https://www.asiagiken.co.jp/products/product03.html",
+    "pass": 1
+   },
+   {
+    "quote": "AMN-M2.5-2",
+    "url": "https://www.asiagiken.co.jp/products/product03.html",
+    "pass": 1
+   },
+   {
+    "quote": "AMN-M3-1",
+    "url": "https://www.asiagiken.co.jp/products/product03.html",
+    "pass": 1
+   },
+   {
+    "quote": "AMN-M3-2",
+    "url": "https://www.asiagiken.co.jp/products/product03.html",
+    "pass": 1
+   },
+   {
+    "quote": "AMN-M4-1",
+    "url": "https://www.asiagiken.co.jp/products/product03.html",
+    "pass": 1
+   },
+   {
+    "quote": "AMN-M4-2",
+    "url": "https://www.asiagiken.co.jp/products/product03.html",
+    "pass": 1
+   },
+   {
+    "quote": "am |(2q | am | CUR | ey",
+    "url": "https://www.asiagiken.co.jp/image/pdf/stud-welding/cd-400i.pdf",
+    "pass": 2
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "@ご用命、お問い合わせはこちらまで i RIBS RF le LERIT AS BALD",
+    "url": "https://www.asiagiken.co.jp/image/pdf/stud-welding/cd-400i.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "E-mail：info@asiagiken.co.jp",
+    "url": "https://www.asiagiken.co.jp/image/pdf/stud-welding/cd-1000r.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "●ご用命、お問い合わせはこちらまで http://www.asiagiken.co.jp",
+    "url": "https://www.asiagiken.co.jp/image/pdf/stud-welding/cd-1000r.pdf",
+    "pass": 2
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.asiagiken.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asiagiken.co.jp/products.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asiagiken.co.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asiagiken.co.jp/products/product01.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asiagiken.co.jp/products/product02.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asiagiken.co.jp/products/product03.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asiagiken.co.jp/products/product04.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.asiagiken.co.jp/image/pdf/stud-welding/cd-400i.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.asiagiken.co.jp/image/pdf/stud-welding/cd-800r.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.asiagiken.co.jp/image/pdf/stud-welding/cd-1000r.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.asiagiken.co.jp/image/pdf/stud-welding_robot/asr.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.asiagiken.co.jp/image/product-top/stud_top.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.asiagiken.co.jp/image/product-top/welding_top.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.asiagiken.co.jp/image/product-top/clinching_top.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.asiagiken.co.jp/image/product-top/expendables_top.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.asiagiken.co.jp/image/products/cd-1000r.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.asiagiken.co.jp/image/products/male-st.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.asiagiken.co.jp/image/products/male-fa.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.asiagiken.co.jp/image/products/female.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.asiagiken.co.jp/image/products/box_red.jpeg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.asiagiken.co.jp/image/products/box_silver.jpeg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.asiagiken.co.jp/image/products/box_yellow.jpeg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.asiagiken.co.jp/image/products/male-st_figure.svg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://a-giken.jp/prototype-page-up/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.giken.com/en/?s=%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%80%80%E3%82%A2%E3%82%B8%E3%82%A2%E6%8A%80%E7%A0%94",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asia-gkn.jp/business.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asia-gkn.jp/contact.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atengineer.com/pr/asia-gkn/inquiry",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "アジア技研 事業本部 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.asiagiken.co.jp/",
+    "https://a-giken.jp/prototype-page-up/",
+    "https://www.asiagiken.co.jp/products.html",
+    "https://mono.ipros.com/company/detail/1441/category/000000/",
+    "https://mono.ipros.com/company/detail/1441/category/21282/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://a-giken.jp/prototype/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アジア技研 事業本部 会社概要 事業内容",
+   "results": [
+    "https://www.asiagiken.co.jp/company.html",
+    "https://www.giken.com/en/?s=株式会社　アジア技研",
+    "https://www.asia-gkn.jp/business.php",
+    "https://www.asiagiken.co.jp/",
+    "https://metoree.com/companies/15053/",
+    "https://www.asia-gkn.jp/",
+    "https://www.asiakouken.co.jp/overview.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アジア技研 事業本部 お問い合わせ メール",
+   "results": [
+    "https://www.asia-gkn.jp/contact.php",
+    "https://www.atengineer.com/pr/asia-gkn/inquiry",
+    "https://www.asiagiken.co.jp/",
+    "https://www.asahi-pump.jp/contact.html",
+    "https://ja.nc-net.or.jp/company/76381/inquiry/",
+    "https://asahigiken.me/contact/",
+    "https://www.asiagiken.co.jp/contact.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com アジア技研 事業本部",
+   "results": [
+    "https://note.com/t_net_japan/n/nea4dc5de72a5",
+    "https://note.com/cyberagent_ai/n/nac75a99646c4",
+    "https://note.com/trans_di/n/n8531d1029216",
+    "https://note.com/takumigiken/n/n1a9f3886cd5e",
+    "https://note.com/ripe_shark9240/n/nafda829df81d",
+    "https://note.com/alps_giken/n/n9868ffab1dba",
+    "https://note.com/bostonmio/n/n7b6c30bc2962"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com アジア技研 事業本部",
+   "results": [
+    "https://x.com/cyberagent_ai",
+    "https://x.com/metaltechjapan",
+    "https://x.com/savergiken",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://about.x.com/ja",
+    "https://x.com/kobekatsu_info/status/1602225223604277250",
+    "https://x.com/GIKEN_1967/status/2077305562954600688"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com アジア技研 事業本部",
+   "results": [
+    "https://www.linkedin.com/company/株式会社アジア戦略本部",
+    "https://jp.linkedin.com/in/akihito-tanaka-89a491170",
+    "https://jp.linkedin.com/in/秋人-田中-991370337",
+    "https://www.linkedin.com/in/誉之-小木-7a07019b",
+    "https://bm.linkedin.com/in/slottimore",
+    "https://de.linkedin.com/posts/longevity-partners-japan_longevity-partnersアジア統括本部を東京に開設-activity-6972909874997252096-w4x3",
+    "https://uk.linkedin.com/?do=register"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com アジア技研 事業本部",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "アジア技研 事業本部 note 社長",
+   "results": [
+    "https://www.asiagiken.co.jp/company.html",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://www.asiagiken.co.jp/",
+    "https://www.giken.com/en/?s=株式会社　アジア技研",
+    "https://baseconnect.in/companies/238def37-4466-406a-b012-fa8788919734",
+    "http://www.asia-gkn.co.jp/gaiyou.htm",
+    "https://www.wantedly.com/companies/company_1284824/members"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "アジア技研 事業本部 X 投稿",
+   "results": [
+    "https://www.asiagiken.co.jp/",
+    "https://mono.ipros.com/en/company/detail/1441/",
+    "https://www.giken.com/en/?s=株式会社　アジア技研",
+    "https://www.asiagiken.co.jp/company.html",
+    "https://www.asia-gkn.jp/",
+    "https://x.com/nhk_giken/status/2127335582699503885",
+    "https://x.com/GIKEN_1967"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式7頁／PDF・画像16件／外部5頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式7頁／PDF・画像16件／外部5頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式7頁／PDF・画像16件／外部5頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式7頁／PDF・画像16件／外部5頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式7頁／PDF・画像16件／外部5頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式7頁／PDF・画像16件／外部5頁・検索9回）"
+ }
+}

@@ -1,0 +1,893 @@
+{
+ "name": "平和金属工業株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T17:34:05.522607+00:00",
+ "official_url": "https://www.h-k-k.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役社長　木田和伸",
+    "url": "https://www.h-k-k.co.jp/profile/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "本社 〒537-0021　大阪府大阪市東成区東中本3-12-14 TEL：06-6976-2661　FAX：06-6981-3825 兵庫事業所 [PDF] 〒673-1423　兵庫県加東市東古瀬824-1 TEL：0795-42-1116　FAX：0795-42-5221 島根事業所 〒697-0121　島根県浜田市金城町下来原1078-20 TEL：0855-42-3222　FAX：0855-42-3223",
+    "url": "https://www.h-k-k.co.jp/profile/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "58名（2021年3月現在）",
+    "url": "https://www.h-k-k.co.jp/profile/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "金属プレス部品の製造、販売および金型製作 アウトソーシング事業（半導体製品の組立、検査） 装置の開発、製造、販売　[PDF]",
+    "url": "https://www.h-k-k.co.jp/profile/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "パワー半導体製品をはじめあらゆる金属加工に関し、",
+    "url": "https://www.h-k-k.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "バスバーなどEV関連製品の精密加工、プレス加工ならお任せください",
+    "url": "https://www.h-k-k.co.jp/manufacturing_case/",
+    "pass": 1
+   },
+   {
+    "quote": "新しい価値のある製品への創造と事業の開拓をすることを目的として、その実践に誇りと喜びを持ち、",
+    "url": "https://www.h-k-k.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "アウトソーシング事業（半導体製品の組立、検査）",
+    "url": "https://www.h-k-k.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "製品精度、大きさにもよりますが、可能であればブランク(製品＋スクラップ)を最小限に抑制するレイアウト（取り方）を提案します",
+    "url": "https://www.h-k-k.co.jp/precision_work/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の大きさ・精度・お客様からのご要望等により、めっき方法(つり、フープ・バレル等)を選定いたします",
+    "url": "https://www.h-k-k.co.jp/precision_work/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の仕様によっては、2種類のめっき、部分めっきも対応いたします",
+    "url": "https://www.h-k-k.co.jp/precision_work/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の仕様（レジスト位置・範囲等）により対応可否を検討いたします",
+    "url": "https://www.h-k-k.co.jp/precision_work/",
+    "pass": 1
+   },
+   {
+    "quote": "受け取り予定の製品を一時預かってもらう事はできますか？",
+    "url": "https://www.h-k-k.co.jp/precision_work/",
+    "pass": 1
+   },
+   {
+    "quote": "複雑な製品だからこそ丁寧なものづくりを心掛けています",
+    "url": "https://www.h-k-k.co.jp/manufacturing_assembly/",
+    "pass": 1
+   },
+   {
+    "quote": "バスバーなどEV関連製品の精密加工、プレス加工ならお任せください",
+    "url": "https://www.h-k-k.co.jp/solution_list/",
+    "pass": 1
+   },
+   {
+    "quote": "受け取り予定の製品を一時預かってもらう事はできますか？ | 精密加工の平和金属工業",
+    "url": "https://www.h-k-k.co.jp/qa/q13/",
+    "pass": 1
+   },
+   {
+    "quote": "受け取り予定の製品を一時預かってもらう事はできますか？",
+    "url": "https://www.h-k-k.co.jp/qa/q13/",
+    "pass": 1
+   },
+   {
+    "quote": "リードフレーム（半導体製品） | 精密加工の平和金属工業",
+    "url": "https://www.h-k-k.co.jp/case/case6/",
+    "pass": 1
+   },
+   {
+    "quote": "バスバーなどEV関連製品の精密加工、プレス加工ならお任せください",
+    "url": "https://www.h-k-k.co.jp/case/case6/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製品で20年以上の長寿製品であり、",
+    "url": "https://www.h-k-k.co.jp/case/case6/",
+    "pass": 1
+   },
+   {
+    "quote": "バスバーなどEV関連製品の精密加工、プレス加工ならお任せください",
+    "url": "https://www.h-k-k.co.jp/solutioncase/press/",
+    "pass": 1
+   },
+   {
+    "quote": "バスバーなどEV関連製品の精密加工、プレス加工ならお任せください",
+    "url": "https://www.h-k-k.co.jp/solutioncase/bari/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の完成度向上にも繫がり不良率を押さえる事も可能です",
+    "url": "https://www.h-k-k.co.jp/solutioncase/tsuraichi/",
+    "pass": 1
+   },
+   {
+    "quote": "受け取り予定の製品を一時預かってもらう事はできますか？",
+    "url": "https://www.h-k-k.co.jp/qa_type/precision_qa/",
+    "pass": 1
+   },
+   {
+    "quote": "バスバーなどEV関連製品の精密加工、プレス加工ならお任せください",
+    "url": "https://www.h-k-k.co.jp/solution_type/cate01/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(12)",
+    "url": "https://mono.ipros.com/company/detail/2084720/",
+    "pass": 3
+   },
+   {
+    "quote": "プレス加工事業の主な製品としましては、家電・ハイブリッド自動車・電気自動車（ＥＶ）の心臓部ともいえるパワーモジュールや、大電力デバイス向けをはじめ風力発電・太陽光発電など産業機械の環境系インバーター部品などを高品質・高精度で実現しております",
+    "url": "https://mono.ipros.com/company/detail/2084720/",
+    "pass": 3
+   },
+   {
+    "quote": "試作品製作事業では協力会社と連携して、自動車向け（EV,HV）のパワーモジュール部品、産業機器向けの半導体製品などを製作しております",
+    "url": "https://mono.ipros.com/company/detail/2084720/",
+    "pass": 3
+   },
+   {
+    "quote": "■アウトソーシング事業(半導体製品の組立、検査)",
+    "url": "https://mono.ipros.com/company/detail/2084720/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (12)",
+    "url": "https://mono.ipros.com/company/detail/2084720/",
+    "pass": 3
+   },
+   {
+    "quote": "え！この製品が銅のプレス加工でできるの！加工事例集進呈中",
+    "url": "https://mono.ipros.com/company/detail/2084720/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "鉄、ステンレス、アルミニウム、樹脂、ゴム等の材料を用い、研削、板金、溶接、放電加工をいたします",
+    "url": "https://www.h-k-k.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "また板厚と加工方法(精度の高さ)等にもよりますが、生産数が少ない場合、安価な金型材質を提案し、金型コストの抑制を計ります",
+    "url": "https://www.h-k-k.co.jp/precision_work/",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、不燃性、低毒性、速乾燥性等の特徴を有していますので、金属加工部品、電子部品、精密部品及びセラミック・ガラス等の脱脂洗浄が、安全に効率良くできます",
+    "url": "https://www.h-k-k.co.jp/precision_work/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "試作段階から量産を見据えた品質維持を心がけ、PDCAが効率的に機能する体制を維持しています",
+    "url": "https://www.h-k-k.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作金型・切削等の手段により試作を行います",
+    "url": "https://www.h-k-k.co.jp/precision_work/",
+    "pass": 1
+   },
+   {
+    "quote": "試作の場合、ロットが少量であれば手付けもあります",
+    "url": "https://www.h-k-k.co.jp/precision_work/",
+    "pass": 1
+   },
+   {
+    "quote": "数量はどれくらいから対応可能ですか？少量の発注になりそうですが、対応してもらえますか？",
+    "url": "https://www.h-k-k.co.jp/precision_work/",
+    "pass": 1
+   },
+   {
+    "quote": "数量はどれくらいから対応可能ですか？少量の発注になりそうですが、対応してもらえますか？",
+    "url": "https://www.h-k-k.co.jp/qa/q13/",
+    "pass": 1
+   },
+   {
+    "quote": "将来的には量産を考えているのですが、まずは少量での相談になると思います",
+    "url": "https://www.h-k-k.co.jp/qa/q13/",
+    "pass": 1
+   },
+   {
+    "quote": "数量はどれくらいから対応可能ですか？少量の発注になりそうですが、対応してもらえますか？",
+    "url": "https://www.h-k-k.co.jp/qa/q5/",
+    "pass": 1
+   },
+   {
+    "quote": "将来的には量産を考えているのですが、まずは少量での相談になると思います",
+    "url": "https://www.h-k-k.co.jp/qa/q5/",
+    "pass": 1
+   },
+   {
+    "quote": "将来的には量産を考えているのですが、まずは少量での相談になると思います",
+    "url": "https://www.h-k-k.co.jp/qa_type/precision_qa/",
+    "pass": 1
+   },
+   {
+    "quote": "数量はどれくらいから対応可能ですか？少量の発注になりそうですが、対応してもらえますか？",
+    "url": "https://www.h-k-k.co.jp/qa_type/precision_qa/",
+    "pass": 1
+   },
+   {
+    "quote": "「試作について」に関するよくいただくご質問・ご相談一覧 | 平和金属工業",
+    "url": "https://www.h-k-k.co.jp/qa_type/trial_production_qa/",
+    "pass": 1
+   },
+   {
+    "quote": "将来的には量産を考えているのですが、まずは少量での相談になると思います",
+    "url": "https://www.h-k-k.co.jp/qa_type/trial_production_qa/",
+    "pass": 1
+   },
+   {
+    "quote": "数量はどれくらいから対応可能ですか？少量の発注になりそうですが、対応してもらえますか？",
+    "url": "https://www.h-k-k.co.jp/qa_type/trial_production_qa/",
+    "pass": 1
+   },
+   {
+    "quote": "試作（1pc）から量産案件までお手伝いします！",
+    "url": "https://mono.ipros.com/company/detail/2084720/",
+    "pass": 3
+   },
+   {
+    "quote": "また大阪の本社では試作品製作事業も行っており、金属加工全てにご対応しております",
+    "url": "https://mono.ipros.com/company/detail/2084720/",
+    "pass": 3
+   },
+   {
+    "quote": "試作品製作事業では協力会社と連携して、自動車向け（EV,HV）のパワーモジュール部品、産業機器向けの半導体製品などを製作しております",
+    "url": "https://mono.ipros.com/company/detail/2084720/",
+    "pass": 3
+   },
+   {
+    "quote": "【パワーデバイス】【バスバー】【モジュール】【銅加工】【高品質】【短納期】【試作品】【量産品】【半導体】",
+    "url": "https://mono.ipros.com/company/detail/2084720/",
+    "pass": 3
+   },
+   {
+    "quote": "材料の調達から加工まで、短納期・小ロット対応可！『試作依頼』",
+    "url": "https://mono.ipros.com/company/detail/2084720/",
+    "pass": 3
+   },
+   {
+    "quote": "バスバー（ブスバー）をお探しの方へ！試作・量産対応可能です",
+    "url": "https://mono.ipros.com/company/detail/2084720/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "提案力、コスト力を武器に、パワー半導体部品に関し、ワンストップで対応致します",
+    "url": "https://www.h-k-k.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちはHV・EV自動車(車載）用、産業用パワー半導体用金属部品の金型製作及びプレス加工を主な業務としておりますが、プレス品以外の金属加工についても切削加工・レーザー加工をはじめあらゆる加工手段を駆使し、要件に応じた精密加工に対応致します",
+    "url": "https://www.h-k-k.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "HV／EV自動車（車載）の心臓部ともいえるパワー半導体や、大電力デバイス向けをはじめ風力発電・太陽光発電など産業機械の環境系インバーター部品向けやAI搭載家電・携帯電話から衛星通信まで幅広い分野において精密加工を行っております",
+    "url": "https://www.h-k-k.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "パワー半導体製品をはじめあらゆる金属加工に関し、",
+    "url": "https://www.h-k-k.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "パレタイジングラインロボットのハンドリングユニット / 特殊コンベアー / ディスペンサー / リフトアップ / 俯仰コンベアー / プレス / プッシャー…など",
+    "url": "https://www.h-k-k.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "設立より半世紀以上に渡って半導体製造で培った品質管理体制、先進技術力、コスト力、人材教育、考え方等、私たちの全ての基本はここにあります",
+    "url": "https://www.h-k-k.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体生産現場で培った精密加工技術と、常に現状に満足しない向上心を大切にしております",
+    "url": "https://www.h-k-k.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金属プレス部品の製造、販売および金型製作",
+    "url": "https://www.h-k-k.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "アウトソーシング事業（半導体製品の組立、検査）",
+    "url": "https://www.h-k-k.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "兵庫事業所にて半導体素子組立を開始(兵庫県)",
+    "url": "https://www.h-k-k.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "島根事業所にて半導体素子組立を開始(島根県)",
+    "url": "https://www.h-k-k.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体・電子デバイス用部品の品質安定をご提案いたします",
+    "url": "https://www.h-k-k.co.jp/precision_work/",
+    "pass": 1
+   },
+   {
+    "quote": "試作金型・切削等の手段により試作を行います",
+    "url": "https://www.h-k-k.co.jp/precision_work/",
+    "pass": 1
+   },
+   {
+    "quote": "加工方法が複雑化すると金型費がアップする為、お客様と協議し、加工方法を間引き、金型コスト抑制を行ないます",
+    "url": "https://www.h-k-k.co.jp/precision_work/",
+    "pass": 1
+   },
+   {
+    "quote": "また板厚と加工方法(精度の高さ)等にもよりますが、生産数が少ない場合、安価な金型材質を提案し、金型コストの抑制を計ります",
+    "url": "https://www.h-k-k.co.jp/precision_work/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体ICで培った目、管理方法で流出を防止するだけでなく、前工程へフィードバックする事により発生対策を行ないます",
+    "url": "https://www.h-k-k.co.jp/precision_work/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、長年にわたり半導体の生産現場で培った生産技術をさらに進化させ、",
+    "url": "https://www.h-k-k.co.jp/manufacturing_assembly/",
+    "pass": 1
+   },
+   {
+    "quote": "パレッタイジングロボットや、ロボットハンド、物流関連装置など、様々な装置の製作や組立を行ってまいりました",
+    "url": "https://www.h-k-k.co.jp/manufacturing_assembly/",
+    "pass": 1
+   },
+   {
+    "quote": "その他の製作実績：省力化装置・各種コンベアー・ロボットハンドリングユニット・搬送物成形装置",
+    "url": "https://www.h-k-k.co.jp/manufacturing_assembly/",
+    "pass": 1
+   },
+   {
+    "quote": "搬送装置に使用される省人省力化装置、各種ロボット、それらの周辺装置の加工や組立を数多く実施してきました",
+    "url": "https://www.h-k-k.co.jp/manufacturing_assembly/",
+    "pass": 1
+   },
+   {
+    "quote": "リードフレーム（半導体製品） | 精密加工の平和金属工業",
+    "url": "https://www.h-k-k.co.jp/case/case6/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製品で20年以上の長寿製品であり、",
+    "url": "https://www.h-k-k.co.jp/case/case6/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、長年にわたり半導体の生産現場で培った生産技術",
+    "url": "https://www.h-k-k.co.jp/wordpress/wp-content/themes/heiwakinzoku/pdf/equipment_development.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "島根県の生産工場にて半導体生産現場で培った微細加工技術、管理技術を武器に、電子精密用金属部品のプレス加工を主な業務としております",
+    "url": "https://mono.ipros.com/company/detail/2084720/",
+    "pass": 3
+   },
+   {
+    "quote": "プレス加工事業の主な製品としましては、家電・ハイブリッド自動車・電気自動車（ＥＶ）の心臓部ともいえるパワーモジュールや、大電力デバイス向けをはじめ風力発電・太陽光発電など産業機械の環境系インバーター部品などを高品質・高精度で実現しております",
+    "url": "https://mono.ipros.com/company/detail/2084720/",
+    "pass": 3
+   },
+   {
+    "quote": "試作品製作事業では協力会社と連携して、自動車向け（EV,HV）のパワーモジュール部品、産業機器向けの半導体製品などを製作しております",
+    "url": "https://mono.ipros.com/company/detail/2084720/",
+    "pass": 3
+   },
+   {
+    "quote": "【パワーデバイス】【バスバー】【モジュール】【銅加工】【高品質】【短納期】【試作品】【量産品】【半導体】",
+    "url": "https://mono.ipros.com/company/detail/2084720/",
+    "pass": 3
+   },
+   {
+    "quote": "■金属プレス部品の製造、販売および金型製作",
+    "url": "https://mono.ipros.com/company/detail/2084720/",
+    "pass": 3
+   },
+   {
+    "quote": "■アウトソーシング事業(半導体製品の組立、検査)",
+    "url": "https://mono.ipros.com/company/detail/2084720/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "3Dプリンターでの",
+    "url": "https://www.h-k-k.co.jp/manufacturing_case/",
+    "pass": 1
+   },
+   {
+    "quote": "銅（C1020R・C1100R・TAMAC2 1/2H・TCUP1/4等）",
+    "url": "https://www.h-k-k.co.jp/precision_work/",
+    "pass": 1
+   },
+   {
+    "quote": "Duramax 500",
+    "url": "https://www.h-k-k.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンターでの",
+    "url": "https://www.h-k-k.co.jp/solution_list/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンターでの",
+    "url": "https://www.h-k-k.co.jp/case/case6/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンターでの",
+    "url": "https://www.h-k-k.co.jp/solutioncase/press/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンターでの",
+    "url": "https://www.h-k-k.co.jp/solutioncase/bari/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンターでの",
+    "url": "https://www.h-k-k.co.jp/solution_type/cate01/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "営業時間外のお問い合わせは、フォームよりご連絡ください",
+    "url": "https://www.h-k-k.co.jp/manufacturing_case/",
+    "pass": 1
+   },
+   {
+    "quote": "営業時間外のお問い合わせは、フォームよりご連絡ください",
+    "url": "https://www.h-k-k.co.jp/solution_list/",
+    "pass": 1
+   },
+   {
+    "quote": "営業時間外のお問い合わせは、フォームよりご連絡ください",
+    "url": "https://www.h-k-k.co.jp/case/case6/",
+    "pass": 1
+   },
+   {
+    "quote": "営業時間外のお問い合わせは、フォームよりご連絡ください",
+    "url": "https://www.h-k-k.co.jp/solutioncase/press/",
+    "pass": 1
+   },
+   {
+    "quote": "営業時間外のお問い合わせは、フォームよりご連絡ください",
+    "url": "https://www.h-k-k.co.jp/solutioncase/bari/",
+    "pass": 1
+   },
+   {
+    "quote": "営業時間外のお問い合わせは、フォームよりご連絡ください",
+    "url": "https://www.h-k-k.co.jp/solution_type/cate01/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "試作品のご依頼 - 精密加工の平和金属工業 — 試作品のご依頼 - 精密加工の平和金属工業 平和金属工業株式会社 https://www.h-k-k.co.jp > prototype",
+    "url": "https://www.h-k-k.co.jp/prototype/",
+    "pass": 3
+   },
+   {
+    "quote": "平和金属工業 | 企業情報 | イプロスものづくり — 平和金属工業 | 企業情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2084720/",
+    "pass": 3
+   },
+   {
+    "quote": "精密加工の 平和金属工業 — 精密加工の 平和金属工業 平和金属工業株式会社 https://www.h-k-k.co.jp",
+    "url": "https://www.h-k-k.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 精密加工の平和金属工業 — 会社概要 - 精密加工の平和金属工業 平和金属工業株式会社 https://www.h-k-k.co.jp > profile",
+    "url": "https://www.h-k-k.co.jp/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "平和金属工業 | 企業 情報 | イプロスものづくり — 平和金属工業 | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2084720/",
+    "pass": 3
+   },
+   {
+    "quote": "平和金属工業 株式会社の 会社概要 ・製品情報 | Metoree — 平和金属工業 株式会社の 会社概要 ・製品情報 | Metoree Metoree https://metoree.com > 会社一覧",
+    "url": "https://metoree.com/companies/44821/",
+    "pass": 3
+   },
+   {
+    "quote": "平和金属工業 株式 会社 が浜田市内で工場を増設 - 島根県 — 平和金属工業 株式 会社 が浜田市内で工場を増設 - 島根県 島根県 https://www.pref.shimane.lg.jp > heiwakinzokukougyou",
+    "url": "https://www.pref.shimane.lg.jp/industry/enterprise/richi/nintei/heiwakinzokukougyou.html",
+    "pass": 3
+   },
+   {
+    "quote": "平和金属工業 株式会社（大阪府）の 会社概要 ・役員 | Compalyze — 平和金属工業 株式会社（大阪府）の 会社概要 ・役員 | Compalyze Compalyze https://compalyze.co.jp > 企業検索 > 鉄鋼・金属",
+    "url": "https://compalyze.co.jp/company/8120001013543",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 精密加工の平和金属工業 — お問い合わせ - 精密加工の平和金属工業 平和金属工業株式会社 https://www.h-k-k.co.jp > contact",
+    "url": "https://www.h-k-k.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "平和金属工業 株式会社の会社概要・製品情報 | Metoree — 平和金属工業 株式会社の会社概要・製品情報 | Metoree Metoree https://metoree.com > 会社一覧",
+    "url": "https://metoree.com/companies/44821/",
+    "pass": 3
+   },
+   {
+    "quote": "平和金属工業 株式会社 - NCネットワーク — 平和金属工業 株式会社 - NCネットワーク エミダス https://ja.nc-net.or.jp > company",
+    "url": "https://ja.nc-net.or.jp/company/106118",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.h-k-k.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.h-k-k.co.jp/manufacturing_case/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.h-k-k.co.jp/profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.h-k-k.co.jp/precision_work/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.h-k-k.co.jp/manufacturing_assembly/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.h-k-k.co.jp/equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.h-k-k.co.jp/case_list/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.h-k-k.co.jp/solution_list/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.h-k-k.co.jp/qa/q13/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.h-k-k.co.jp/case/case6/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.h-k-k.co.jp/solutioncase/press/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.h-k-k.co.jp/solutioncase/bari/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.h-k-k.co.jp/solutioncase/tsuraichi/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.h-k-k.co.jp/qa/q5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.h-k-k.co.jp/qa_type/precision_qa/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.h-k-k.co.jp/qa_type/trial_production_qa/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.h-k-k.co.jp/solution_type/cate01/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.h-k-k.co.jp/wordpress/wp-content/themes/heiwakinzoku/pdf/equipment_development.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.h-k-k.co.jp/wordpress/wp-content/uploads/2018/01/case6-178x118.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.h-k-k.co.jp/wordpress/wp-content/uploads/2018/01/case6.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2084720/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2084720/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/44821/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.heiwakogyo.com/otoiawase/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2084720/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "平和金属工業 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.h-k-k.co.jp/prototype/",
+    "https://mono.ipros.com/company/detail/2084720/",
+    "https://www.h-k-k.co.jp/",
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://www.hiratsukametalmfg.com/news/%E8%A9%A6%E4%BD%9C%E5%93%81%E3%80%81%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E3%81%AB%E3%82%82%E6%9F%94%E8%BB%9F%E3%81%AB%E3%81%94%E5%AF%BE%E5%BF%9C%E3%81%A7%E3%81%8D%E3%82%8B%E4%BD%93%E5%88%B6%E3%82%92/",
+    "https://www.zen.co.jp/",
+    "https://www.yasuhisa.co.jp/metal_processing_prototype/",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.h-k-k.co.jp/small_lot/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "平和金属工業 会社概要 事業内容",
+   "results": [
+    "https://www.h-k-k.co.jp/profile/",
+    "https://mono.ipros.com/company/detail/2084720/",
+    "https://metoree.com/companies/44821/",
+    "https://www.pref.shimane.lg.jp/industry/enterprise/richi/nintei/heiwakinzokukougyou.html",
+    "https://compalyze.co.jp/company/8120001013543",
+    "https://www.atengineer.com/pr/h-k-k/company",
+    "https://www.heiwa-web.co.jp/company/company.html",
+    "https://www.kurashimanet.jp/job/company/22592",
+    "https://eigyo-mfg.com/service/navi/company/I4l025fWHJYx",
+    "https://www.h-k-k.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "平和金属工業 お問い合わせ メール",
+   "results": [
+    "https://www.h-k-k.co.jp/contact/",
+    "https://www.heiwakogyo.com/otoiawase/",
+    "https://mono.ipros.com/company/detail/2084720/",
+    "https://metoree.com/companies/44821/",
+    "https://ja.nc-net.or.jp/company/106118",
+    "https://www.pref.shimane.lg.jp/industry/enterprise/richi/nintei/heiwakinzokukougyou.html",
+    "https://www.asahi-mal.co.jp/inquiry/",
+    "https://www.senju.com/ja/contact/index.php",
+    "https://www.h-k-k.co.jp/",
+    "https://www.heiwa-web.co.jp/inquiry/index.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com 平和金属工業",
+   "results": [
+    "https://note.com/irii_japan/n/nb8db1e395c0a",
+    "https://note.com/makuake_note/n/ndd4bbf9fa924",
+    "https://note.com/tsukamoto/n/n3f75b7fdd07d",
+    "https://note.com/sensou188/n/n32c95cf6d0a2",
+    "https://note.com/taisho2020note/n/n9cc8c691eb97",
+    "https://note.com/mx9n_myzk/n/nb75198022847",
+    "https://note.com/nakanoam/n/n4dfb9589c216",
+    "https://note.com/taberutimes/n/nc9c1567cc8af",
+    "https://note.com/makuake_note/n/n23749c2e4d79",
+    "https://note.com/moriagetai/n/n36a1103f1119"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com 平和金属工業",
+   "results": [
+    "https://x.com/pachiohden/status/2121074013376323693",
+    "https://x.com/y_to_bi_/status/1974071843947761948",
+    "https://x.com/toyo_stainless",
+    "https://x.com/quickdisclosure/status/2120486885420380391",
+    "https://x.com/shigemoribankin",
+    "https://x.com/shakunone/status/2036237431310262749",
+    "https://x.com/koji_gp/status/2100190624402297318",
+    "https://x.com/study_just2020/status/2116744356313096214",
+    "https://x.com/financial_lens/status/2120974367295504846",
+    "https://x.com/kenlife202010/status/1777086819689230787"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com 平和金属工業",
+   "results": [
+    "https://www.linkedin.com/company/peacelonjp",
+    "https://jp.linkedin.com/company/peacelonjp",
+    "https://es.linkedin.com/company/sekisui-chemical-co.-ltd.?trk=similar-companies_org_image",
+    "https://www.linkedin.com/in/ikoutsar/ja",
+    "https://www.linkedin.com/in/mwschem/ja",
+    "https://jp.linkedin.com/pub/dir/%E8%99%8E/%E9%87%91/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://jp.linkedin.com/directory/companies/g",
+    "https://jp.linkedin.com/pulse/smart-cities-vs-air-pollution-leading-charge-cleaner-agxqf?tl=ja",
+    "https://jp.linkedin.com/in/takuya-k-547384aa",
+    "https://jp.linkedin.com/in/%E9%9A%86%E5%B9%B8-%E7%94%B0%E4%B8%AD-581a34273"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:facebook.com 平和金属工業",
+   "results": [
+    "https://www.facebook.com/heiwakikai/photos/1645482860192297/",
+    "https://www.facebook.com/takeocity/posts/%E3%81%9D%E3%81%84%E3%81%8E%E6%AD%A6%E9%9B%84%E3%81%A7%E5%83%8D%E3%81%93%E3%81%86%E6%AD%A6%E9%9B%84%E5%B8%82%E5%86%85%E4%BC%81%E6%A5%AD%E5%90%88%E5%90%8C%E6%B1%82%E4%BA%BA%E8%AA%AC%E6%98%8E%E4%BC%9A%E6%AD%A6%E9%9B%84%E5%B8%82%E3%81%A8%E3%83%8F%E3%83%AD%E3%83%BC%E3%83%AF%E3%83%BC%E3%82%AF%E3%81%8C%E5%85%B1%E5%90%8C%E3%81%A7%E6%AD%A6%E9%9B%84%E5%B8%82%E5%86%85%E3%81%AB%E3%81%82%E3%82%8B%E4%BC%81%E6%A5%AD%E3%81%AE%E5%90%88%E5%90%8C%E6%B1%82%E4%BA%BA%E8%AA%AC%E6%98%8E%E4%BC%9A%E3%82%92%E9%96%8B%E5%82%AC%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%99%E6%B1%82%E8%81%B7%E8%80%85%E5%AD%A6%E7%94%9F%E8%BB%A2%E8%81%B7%E5%B8%8C%E6%9C%9B%E8%80%85uij%E3%82%BF%E3%83%BC%E3%83%B3%E5%B8%8C%E6%9C%9B%E8%80%85/2583131308379591/",
+    "https://www.facebook.com/61568503006791/posts/%E3%81%8A%E8%A6%8B%E7%A9%8D%E3%82%8A%E3%81%AE%E3%81%94%E7%9B%B8%E8%AB%87%E3%81%AFdm%E3%82%82%E3%81%97%E3%81%8F%E3%81%AF%E3%83%A1%E3%83%BC%E3%83%AB%E3%81%BE%E3%81%A7%EF%B8%8F-eiwakogyo20202%E6%B0%B8%E5%92%8C%E5%B7%A5%E6%A5%AD%E3%81%AF%E6%97%8B%E7%9B%A4%E3%82%92%E4%B8%AD%E5%BF%83%E3%81%A8%E3%81%97%E3%81%9F%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%92%E8%A1%8C%E3%81%A3%E3%81%A6%E3%81%8A%E3%82%8A%E7%94%A3%E6%A5%AD%E3%83%9D%E3%83%B3%E3%83%97%E9%83%A8%E5%93%81%E3%82%84%E4%BC%B8%E7%B8%AE%E7%AE%A1%E3%82%92%E4%B8%AD%E5%BF%83%E3%81%A8%E3%81%97%E3%81%9F%E7%B2%BE%E5%AF%86%E9%87%91%E5%B1%9E/122191718024616766/",
+    "https://www.facebook.com/heiwakikai/?locale=ja_JP",
+    "https://www.facebook.com/teraenergy.oteranodenki/posts/users-voice-%E6%9B%B4%E6%96%B0%E6%83%85%E5%A0%B1-%E5%89%B5%E6%A5%AD100%E5%B9%B4%E3%82%92%E8%B6%85%E3%81%88%E3%82%8B%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC%E4%B8%AD%E8%A5%BF%E9%87%91%E5%B1%9E%E5%B7%A5%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%81%AE%E9%95%B7%E5%B3%B6%E5%8F%B2%E5%A8%81%E3%81%95%E3%82%93%E3%81%AB%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC-%E3%83%86%E3%83%BC%E3%83%9E%E3%81%AF-%E7%A4%BE%E4%BC%9A%E6%80%A7%E3%81%A8%E7%B5%8C%E6%B8%88%E6%80%A7%E3%81%AE%E3%82%86%E3%82%8B%E3%82%84%E3%81%8B%E3%81%AA%E6%8E%A5%E7%B6%9A-%E7%A4%BE%E5%93%A1%E3%81%8C/1429660058960913/",
+    "https://www.facebook.com/kazuhiko.shigetoku/posts/%E6%98%8E%E6%97%A51113%E9%87%91%E3%81%AE%E8%A1%86%E8%AD%B0%E9%99%A2-%E6%94%BF%E6%B2%BB%E6%94%B9%E9%9D%A9%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E7%89%B9%E5%88%A5%E5%A7%94%E5%93%A1%E4%BC%9A%E3%81%AB%E3%81%8A%E3%81%84%E3%81%A6%E9%87%8D%E5%BE%B3%E3%81%8C%E8%B3%AA%E7%96%91%E3%82%92%E8%A1%8C%E3%81%84%E3%81%BE%E3%81%99-%E6%97%A5%E6%99%8211%E6%9C%8813%E6%97%A5%E9%87%9113401400%E3%81%94%E3%82%8D-%E5%AF%A9%E8%AD%B0%E7%8A%B6%E6%B3%81%E3%81%AB%E3%82%88%E3%82%8A%E6%99%82%E9%96%93%E3%81%8C%E5%89%8D%E5%BE%8C%E3%81%99%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE/29045197781817147/",
+    "https://www.facebook.com/kazuhiko.shigetoku/posts/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%BA%A6%E8%A5%BF%E5%B0%BE%E5%B8%82%E5%86%85%E9%96%A3%E5%BA%9C-%E5%9C%B0%E9%9C%87%E6%B4%A5%E6%B3%A2%E9%98%B2%E7%81%BD%E8%A8%93%E7%B7%B4%E3%81%B8%E5%8F%82%E5%8A%A0%E3%81%97%E3%81%A6%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F11%E6%9C%88%E3%81%8B%E3%82%89%E5%86%85%E9%96%A3%E5%BA%9C%E9%98%B2%E7%81%BD%E5%BA%81%E3%81%8C%E5%A7%8B%E5%8B%95%E3%81%A7%E3%81%99%E5%9C%9F%E6%9B%9C%E6%B7%B1%E5%A4%9C%E3%81%AE%E5%9C%B0%E9%9C%87%E7%9A%86%E6%A7%98%E8%A2%AB%E5%AE%B3%E3%81%AF%E5%A4%A7%E4%B8%88%E5%A4%AB%E3%81%A7%E3%81%97%E3%81%9F%E3%81%A7%E3%81%97%E3%82%87%E3%81%86%E3%81%8B%E6%84%9B%E7%9F%A5%E7%9C%8C%E3%81%A7%E9%9C%87%E5%BA%A65%E5%BC%B7%E3%82%92%E8%A6%B3%E6%B8%AC%E3%81%97/29029830093353916/",
+    "https://www.facebook.com/meti.chugoku/posts/%E4%B8%AD%E5%9B%BD%E5%9C%B0%E5%9F%9F%E3%81%AE%E9%89%B1%E5%B7%A5%E6%A5%AD%E7%94%9F%E7%94%A3%E5%8B%95%E5%90%912025%E5%B9%B45%E6%9C%88%E9%80%9F%E5%A0%B1%E3%82%92%E6%8E%B2%E8%BC%89%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F2025%E5%B9%B45%E6%9C%88%E3%81%AE%E9%89%B1%E5%B7%A5%E6%A5%AD%E7%94%9F%E7%94%A3%E6%8C%87%E6%95%B0%E3%81%AF1054%E5%89%8D%E6%9C%88%E6%AF%9454%E3%81%AE%E4%B8%8A%E6%98%87%E3%81%A8%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F/1151734933660091/",
+    "https://www.facebook.com/kumiai.chemical/posts/%E3%82%AF%E3%83%9F%E3%82%AB%E3%81%8B%E3%82%89317%E7%81%AB%E3%82%88%E3%82%8A%E8%B2%A9%E5%A3%B2%E3%81%95%E3%82%8C%E3%82%8B%E6%96%B0%E3%81%9F%E3%81%AA%E8%A3%BD%E5%93%81%E3%83%97%E3%83%AD%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E6%B6%B2%E5%89%A4%E3%81%AE%E3%81%94%E7%B4%B9%E4%BB%8B%E3%81%A7%E3%81%99%E3%83%97%E3%83%AD%E3%83%96%E3%83%A9%E3%83%83%E3%83%89%E6%B6%B2%E5%89%A4%E3%81%AF%E7%99%BA%E8%8A%BD%E3%82%B9%E3%82%A4%E3%83%BC%E3%83%88%E3%83%AB%E3%83%BC%E3%83%94%E3%83%B3%E6%8A%BD%E5%87%BA%E3%81%9F%E3%82%93%E3%81%B1%E3%81%8F%E8%B3%AA%E8%8B%B1%E8%AA%9E%E8%A1%A8%E8%A8%98blad%E3%82%92%E6%9C%89%E5%8A%B9%E6%88%90%E5%88%86%E3%81%A8%E3%81%99%E3%82%8B%E6%AE%BA%E8%8F%8C%E5%89%A4/915314144582906/",
+    "https://www.facebook.com/ShimodateShisuiRotaryClub/posts/%E7%AC%AC1771%E5%9B%9E%E4%BE%8B%E4%BC%9A-%E6%9C%AC%E6%97%A5%E3%81%AE%E4%BE%8B%E4%BC%9A%E3%81%A7%E3%81%AF-%E6%96%B0%E5%85%A5%E4%BC%9A%E5%93%A1%E3%81%A7%E3%81%82%E3%82%8B%E6%9C%AB%E6%9D%BE%E3%81%95%E3%82%93%E3%81%AB%E3%82%88%E3%82%8B%E5%8D%93%E8%A9%B1%E3%81%8C%E8%A1%8C%E3%82%8F%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F-%E6%97%A5%E6%9C%AC%E3%82%92%E4%BB%A3%E8%A1%A8%E3%81%99%E3%82%8B%E9%9B%BB%E5%8A%9B%E4%BC%9A%E7%A4%BE%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E3%81%A7%E5%83%8D%E3%81%84%E3%81%A6%E3%81%8D%E3%81%9F%E3%81%94%E8%87%AA%E8%BA%AB%E3%81%AE%E3%81%93%E3%82%8C%E3%81%BE%E3%81%A7%E3%81%AE%E7%B5%8C%E9%A8%93%E3%82%84%E6%83%B3%E3%81%84%E3%82%92%E8%AA%9E%E3%81%A3%E3%81%A6/1386115970217994/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "平和金属工業 note 社長",
+   "results": [
+    "https://www.h-k-k.co.jp/profile/",
+    "https://www.kurashimanet.jp/job/company/22592",
+    "https://www.atengineer.com/pr/h-k-k/company",
+    "https://note.com/keiwacampus/n/nd02f7920b875",
+    "https://www.instagram.com/bridge_tex_improvement/p/DaNcmHvhnJZ/?__d=11%252F",
+    "https://note.com/nakanoam/n/n4dfb9589c216",
+    "https://www.nikkan.co.jp/articles/view/535331",
+    "https://note.com/kabuberry_/n/n405319eaed0c",
+    "https://jp.linkedin.com/in/未来-道-6754a6137",
+    "https://www.heiwa-web.co.jp/company/company.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "平和金属工業 X 投稿",
+   "results": [
+    "https://www.h-k-k.co.jp/",
+    "https://mono.ipros.com/company/detail/2084720/",
+    "https://metoree.com/companies/44821/",
+    "https://www.pref.shimane.lg.jp/industry/enterprise/richi/nintei/heiwakinzokukougyou.html",
+    "https://ja.nc-net.or.jp/company/106118",
+    "https://x.com/asahitools",
+    "https://www.kurashimanet.jp/job/company/22592",
+    "https://www.atengineer.com/pr/h-k-k/company",
+    "http://www.h-k-k.co.jp/",
+    "https://www.h-k-k.co.jp/profile/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式17頁／PDF・画像3件／外部5頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式17頁／PDF・画像3件／外部5頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式17頁／PDF・画像3件／外部5頁・検索9回）"
+ }
+}

@@ -1,0 +1,779 @@
+{
+ "name": "株式会社新井製作所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T17:58:50.302506+00:00",
+ "official_url": "https://www.arai-s.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "新井達也",
+    "url": "https://www.arai-s.jp/about/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "【本社/工場】 長野県須坂市大字塩野御林跡1119-2-19（塩野工業団地） TEL:026-246-9547 FAX:026-248-2427 【第3工場】 長野県須坂市大字塩野御林跡1119-2-21（塩野工業団地）",
+    "url": "https://www.arai-s.jp/about/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "30名（2020年1月現在）",
+    "url": "https://www.arai-s.jp/about/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "CO2の排出をできるだけ出さない製品づくり",
+    "url": "https://www.arai-s.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "最新の設備導入により、最大サイズ2500×4000まで幅広い製品づくりに対応しています",
+    "url": "https://www.arai-s.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "発泡スチロール金型、成形付帯設備、真空成形・回転成形、発泡樹脂製品、フッ素樹脂コーティング加工、プラスチックリサイクルなど様々な製品を製造しています",
+    "url": "https://www.arai-s.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "熟練の技と新しい技術を融合し、企画設計から製品化、メンテナンスまでを一貫した管理体制のもと、スピーディに対応しております",
+    "url": "https://www.arai-s.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "発泡製品であるが故に物流における部品の保護にも役立ちます",
+    "url": "https://www.arai-s.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "製品4種類によって組立後は1つの製品となります",
+    "url": "https://www.arai-s.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "発泡樹脂+ABS樹脂+金属による一体成型品の精密製品です",
+    "url": "https://www.arai-s.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "企画設計から製品化、メンテナンスまでを",
+    "url": "https://www.arai-s.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "良い金型とは、「図面の要求事項を満たしトラブルの無い成型ができてなおかつ、製品の品質が安定している」ものだと思います",
+    "url": "https://www.arai-s.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "もちろんできた製品には設計者の「意図」が反映されて無ければなりません",
+    "url": "https://www.arai-s.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "量産での安定した製品を供給することを第一に考え、問題点の解決にあたっております",
+    "url": "https://www.arai-s.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "製品全てにおいてのキーは、“金型の良し悪し” にかかっているといっても過言ではございません！",
+    "url": "https://www.arai-s.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "CO2の排出をできるだけ出さない製品づくり",
+    "url": "https://www.arai-s.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "新井製作所では、持ち前の金型技術を生かしたメンテナンス性の良い水車製品の開発をし、自然エネルギーを生かした地域創生に役立てています",
+    "url": "https://www.arai-s.jp/suiryoku/",
+    "pass": 1
+   },
+   {
+    "quote": "・高度成長期によるプラスチック製品への需要拡大",
+    "url": "https://www.arai-s.jp/suiryoku/",
+    "pass": 1
+   },
+   {
+    "quote": "2021年須坂市新技術新製品開発補助金（試作）",
+    "url": "https://www.arai-s.jp/suiryoku/",
+    "pass": 1
+   },
+   {
+    "quote": "製品についてのお問い合せ・購入に関するお問い合わせは下記よりお選び下さい",
+    "url": "https://www.ami-inc.jp/support/index.html",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "発泡スチロール金型、成形付帯設備、真空成形・回転成形、発泡樹脂製品、フッ素樹脂コーティング加工、プラスチックリサイクルなど様々な製品を製造しています",
+    "url": "https://www.arai-s.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "発泡スチロール（はっぽうスチロール、foamed styrol）は、合成樹脂素材の一種で気泡を含ませたポリスチレンです（発泡プラスチックの一種）",
+    "url": "https://www.arai-s.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "発泡スチロール・発泡樹脂に関することなら、どのようなことでもお気軽にご相談ください",
+    "url": "https://www.arai-s.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "発泡樹脂とABS樹脂との一体成型する事により、隙間なく密着し、断熱性能が向上します",
+    "url": "https://www.arai-s.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "発泡樹脂+ABS樹脂+金属による一体成型品の精密製品です",
+    "url": "https://www.arai-s.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "耐衝撃性に強く、軽量的にも優位な発泡樹脂が採用されています",
+    "url": "https://www.arai-s.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "発泡樹脂成型機オーダー部材、成型機器改造",
+    "url": "https://www.arai-s.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂試作品（3Dプリンター、3D切削加工）",
+    "url": "https://www.arai-s.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP(炭素繊維強化プラスチック)金型及び関連加工も承ります",
+    "url": "https://www.arai-s.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "業態を変化させ、現在は生産用機械器具である発泡スチロール金型を主力、関連の成型付帯設備、その他、真空成型・回転成 形・CFRP成型などのアルミニウム金型を製造、そしてグループ会社カンエツと共にプラスチックリサイクルまでの技術を確立しました",
+    "url": "https://www.arai-s.jp/about/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "発泡スチロール金型、成形付帯設備、真空成形・回転成形、発泡樹脂製品、フッ素樹脂コーティング加工、プラスチックリサイクルなど様々な製品を製造しています",
+    "url": "https://www.arai-s.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車業界をはじめ、建築・土木・食品・物流と様々な分野で弊社の金型を納入させていただいております",
+    "url": "https://www.arai-s.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "高品質な金型をお届けできる体制を社内で整えております",
+    "url": "https://www.arai-s.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金型で培った技術を生かして、小水力発電用水車の製作にも力を入れ、これからの地方創生を考えます",
+    "url": "https://www.arai-s.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "発泡倍率30倍相当品用金型",
+    "url": "https://www.arai-s.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "発泡倍率20倍相当品用金型",
+    "url": "https://www.arai-s.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "発泡倍率3倍相当品用金型",
+    "url": "https://www.arai-s.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "発泡倍率15倍相当金型",
+    "url": "https://www.arai-s.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "370Ｌ用薬品タンク金型",
+    "url": "https://www.arai-s.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "金型による大量生産も可能な一方、優れた加工性で単品の製作もしやすいのが発泡スチロールという素材の魅力です",
+    "url": "https://www.arai-s.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "良い金型とは、「図面の要求事項を満たしトラブルの無い成型ができてなおかつ、製品の品質が安定している」ものだと思います",
+    "url": "https://www.arai-s.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "そこで弊社では、金型製作前に設計者の方と充分な打ち合わせを実施します",
+    "url": "https://www.arai-s.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "製品全てにおいてのキーは、“金型の良し悪し” にかかっているといっても過言ではございません！",
+    "url": "https://www.arai-s.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "工作機械による加工で大物金型、3D形状も難なく切削することができます",
+    "url": "https://www.arai-s.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "A5052機械加工金型",
+    "url": "https://www.arai-s.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "AC4A機械加工金型",
+    "url": "https://www.arai-s.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "摩擦抵抗や粘着性対策としても効果があるため、金型以外の用途でもご相談ください",
+    "url": "https://www.arai-s.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "CFRP(炭素繊維強化プラスチック)金型及び関連加工も承ります",
+    "url": "https://www.arai-s.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "各種、発泡スチロール金型の開発",
+    "url": "https://www.arai-s.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "“金型修理・改造・メンテナンス” は、何よりも経験、ノウハウが必要です",
+    "url": "https://www.arai-s.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "図面が無い金型に対して、見た目の確認だけで、お客様で使用されていた状況を想像し、それを踏まえて元の形状を予測して修理します",
+    "url": "https://www.arai-s.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "業態を変化させ、現在は生産用機械器具である発泡スチロール金型を主力、関連の成型付帯設備、その他、真空成型・回転成 形・CFRP成型などのアルミニウム金型を製造、そしてグループ会社カンエツと共にプラスチックリサイクルまでの技術を確立しました",
+    "url": "https://www.arai-s.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "過去は発泡スチロールと言えば梱包資材が中心ではありましたが現在では機能部品としての需要が伸び自動車業界をはじめ、建築・土木・食品・物流と様々な分野で弊社の金型を納入させていただいております",
+    "url": "https://www.arai-s.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "発泡スチロール金型製作を主体とするため称号を(有)新井製作所に変更",
+    "url": "https://www.arai-s.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "新井製作所では、持ち前の金型技術を生かしたメンテナンス性の良い水車製品の開発をし、自然エネルギーを生かした地域創生に役立てています",
+    "url": "https://www.arai-s.jp/suiryoku/",
+    "pass": 1
+   },
+   {
+    "quote": "（受注生産によるスチロール用アルミニウム金型、小水力発電用水車の設計製造",
+    "url": "https://www.arai-s.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "年齢不問、要普通自動車免許",
+    "url": "https://www.arai-s.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "予約日前日に原料や梱包資材、副資材、金型を弊社に持ち込んで下さい",
+    "url": "https://arai-seisakusyo.com/product-service/prototype/",
+    "pass": 3
+   },
+   {
+    "quote": "生産終了後に持ち込んで頂いた金型、副資材、成形品をお持ち帰り頂きます",
+    "url": "https://arai-seisakusyo.com/product-service/prototype/",
+    "pass": 3
+   },
+   {
+    "quote": "尚、金型保管を希望されるお客様には下記料金表の金型保管料の金額で1か月単位でお預かり致します",
+    "url": "https://arai-seisakusyo.com/product-service/prototype/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "金型による大量生産も可能な一方、優れた加工性で単品の製作もしやすいのが発泡スチロールという素材の魅力です",
+    "url": "https://www.arai-s.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミニウム部材、試作品",
+    "url": "https://www.arai-s.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂試作品（3Dプリンター、3D切削加工）",
+    "url": "https://www.arai-s.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "（用役カスタム可）大型小型問わず、単品でも製作可能です",
+    "url": "https://www.arai-s.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "（１/10試作型 完成テスト）",
+    "url": "https://www.arai-s.jp/suiryoku/",
+    "pass": 1
+   },
+   {
+    "quote": "2021年須坂市新技術新製品開発補助金（試作）",
+    "url": "https://www.arai-s.jp/suiryoku/",
+    "pass": 1
+   },
+   {
+    "quote": "（受注生産によるスチロール用アルミニウム金型、小水力発電用水車の設計製造",
+    "url": "https://www.arai-s.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "量産終了後の補用品やサービスパーツの少数受注、新型試作や不定期ロット等の生産も承ります",
+    "url": "https://arai-seisakusyo.com/product-service/prototype/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "発泡スチロール（はっぽうスチロール、foamed styrol）は、合成樹脂素材の一種で気泡を含ませたポリスチレンです（発泡プラスチックの一種）",
+    "url": "https://www.arai-s.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "各種加工を施す造形や加工屋様の造形サポート、もちろんスチロールブロックの販売も行っております",
+    "url": "https://www.arai-s.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂試作品（3Dプリンター、3D切削加工）",
+    "url": "https://www.arai-s.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "3D金属積層造形（３D金属プリント）関連開発（信州AM研究会/長野県工業技術総合センター）",
+    "url": "https://www.arai-s.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "長野県工業技術総合センター提案・開発力強化共同研究（金属積層造形による機能性工具の開発）",
+    "url": "https://www.arai-s.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "CAD・CAMマシニング、フライス、焼付塗装、手加工仕上げ作業）",
+    "url": "https://www.arai-s.jp/recruit/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "3か月前から1週間前までにメールにて予約日と希望開始時間の事前予約を行って下さい",
+    "url": "https://arai-seisakusyo.com/product-service/prototype/",
+    "pass": 3
+   },
+   {
+    "quote": "受注確認後に受注確定メールをお送り致しますので、初めてのお客様は会員料金として",
+    "url": "https://arai-seisakusyo.com/product-service/prototype/",
+    "pass": 3
+   },
+   {
+    "quote": "＊脱会を希望されるお客様には脱会の旨をメールして頂ければ当月末までに指定口座に返金致します（2度目の会員登録には手数料が20,000円掛かります）",
+    "url": "https://arai-seisakusyo.com/product-service/prototype/",
+    "pass": 3
+   },
+   {
+    "quote": "メールアドレスやお電話番号等が不正確である場合、お返事を差し上げられない場合があります",
+    "url": "https://arai-seisakusyo.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "営業時間外にいただいたお問い合わせは、翌営業日以降の対応となります",
+    "url": "https://arai-seisakusyo.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ内容により、お電話にてご返答する場合がございます",
+    "url": "https://arai-seisakusyo.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "製品についてのお問い合せ・購入に関するお問い合わせは下記よりお選び下さい",
+    "url": "https://www.ami-inc.jp/support/index.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "試作専門部門 - 新井製作所 — 私たちは新たなサービスをはじめます！ 量産終了後の補用品やサービスパーツの少数受注、新型試作や不定期ロット等の生産も承ります。 受注の流れ 弊社では下記料金にて1個からでも成形を承ります。",
+    "url": "https://arai-seisakusyo.com/product-service/prototype/",
+    "pass": 3
+   },
+   {
+    "quote": "新井製作所 | 金属加工・板金・溶接・組立 一貫対応 — 「とりあえず1個だけ作りたい」「図面はあるが試作を急ぎで頼みたい」という依頼にも対応しています。 小規模な会社だからこそ、優先順位の調整がしやすく、急な依頼にも動けます。",
+    "url": "https://araiss-kyoto.com/",
+    "pass": 3
+   },
+   {
+    "quote": "㈱新井製作所 | 群馬県前橋市 — 私たちは、金型製造から樹脂成形及び組立まで一貫生産体制を提供しております。 また、新たなサービスとして量産終了後の補用品やサービスパーツの少数受注、新型試作や不定期ロット等の生産も承ります！",
+    "url": "https://arai-seisakusyo.com/",
+    "pass": 3
+   },
+   {
+    "quote": "新井製作所 - Wikipedia — 会社概要 工業用ポンプの研究者である小新井義明が1930年に大阪市内に工場を開いたのが始まりであり、創業当初から特殊品の設計も手掛け、造船業界などからの評価が高かった [1][2]。",
+    "url": "https://ja.wikipedia.org/wiki/新井製作所",
+    "pass": 3
+   },
+   {
+    "quote": "新井製作所 ｜ 企業情報 会社概要 - Arai Pump — 新井製作所では各種ポンプ及びその他回転機械の研究、開発、設計、試験・解析、製造、販売、保守点検をしております。",
+    "url": "http://www.araipump.com/japanese/aboutus/data.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 新井製作所新井製作所会社案内 - 新井製作所新井製作所 - Wikipedia新井製作所 | 金属加工・板金・溶接・組立 一貫対応株式会社 新井製作所 WEBサイト — 業態を変化させ、現在は生産用機械器具である発泡スチロール金型を主力、関連の成型付帯設備、その他、真空成型・回転成 形・CFRP成型などのアルミニウム金型を製造、そしてグループ会社カンエツと共にプラスチックリサイクルまでの技術を確立しました。 本社工場 〒382-0024 長野県須坂市大字塩野御林跡1119-2-19 事業所一覧 TEL：026-246-9547 事業内容 製品事例 小水力発電事業 求人情報 会社概要 お問い合わせ プライバシーポリシー サイトマップ 会社概要 会社名 株式会社新井製作所役員代表取締役社長 新井 博幸取締役専務 新井 幸好所在地群馬県前橋市中内町266番地3TEL 027-266",
+    "url": "https://www.arai-s.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "新井製作所 — 本社工場 〒382-0024 長野県須坂市大字塩野御林跡1119-2-19 事業所一覧 TEL：026-246-9547 事業内容 製品事例 小水力発電事業 求人情報 会社概要 お問い合わせ プライバシーポリシー サイトマップ",
+    "url": "https://www.arai-s.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 - 新井製作所新井製作所 - Wikipedia新井製作所 | 金属加工・板金・溶接・組立 一貫対応株式会社 新井製作所 WEBサイト — 会社概要 会社名 株式会社新井製作所役員代表取締役社長 新井 博幸取締役専務 新井 幸好所在地群馬県前橋市中内町266番地3TEL 027-266-0185FAX027-266-6971設立年月日1979年1月5日 従業員数 30名 事 会社概要 工業用ポンプの研究者である小新井義明が1930年に大阪市内に工場を開いたのが始まりであり、創業当初から特殊品の設計も手掛け、造船業界などからの評価が高かった [1][2]。 昭和61年に法人登記し、それ以前からの事業を含めると40年以上の実績があります。 プレス・金型から始まり、自動車部品、繊維機械、陶芸窯と、時代に合わせて技術領域を広げてきました。 モータの鉄心・ダイキャスト・小型モータ・搬送用ロ",
+    "url": "https://arai-seisakusyo.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 新井製作所 — お急ぎの方はお電話にてお問い合わせくださいますようお願い申し上げます。 メールアドレスやお電話番号等が不正確である場合、お返事を差し上げられない場合があります。 営業時間外にいただいたお問い合わせは、翌営業日以降の対応となります。",
+    "url": "https://arai-seisakusyo.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 新井製作所 — 新井製作所のお問い合わせページです。 機械やメンテナンス、修理に関するお問い合わせなど、こちらより承ります。 その他、お困りごと相談などお気軽にお問い合わせください。",
+    "url": "https://www.arai-s.jp/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "（株）新井製作所 - お問い合わせ — 製品についてのお問い合せ・購入に関するお問い合わせは下記よりお選び下さい。",
+    "url": "https://www.ami-inc.jp/support/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "（株）新井製作所 - お問い合わせフォーム — メールでのお問合せは、下のフォームに必要事項をご記入の上、送信してください。 折り返しのご連絡の為、 「お名前」と「メールアドレス」は必須となります。",
+    "url": "https://ami-inc.jp/support/tmpl/postmail.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社新井製作所 | 家具製造 システム収納・特注家... — 株式会社 新井製作所は、医療施設・教育機関・個人邸を中心に、快適な空間づくりをサポートするオーダーメイド家具を製作しています。 家具の制作だけではなく、施工図の作図から施工管理まで一貫してサポートさせて頂きます。",
+    "url": "https://araiss.com/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "〈新井製作所〉 国産の上質な いちょうや柳を使用したまな板をご紹介... 〈新井製作所〉 国産の上質な いちょうや柳を使用したまな板をご紹介！ さまざまなサイズ・形をご用意しており、会期中、サイズオーダーも承ります！ 本館5階キッチン雑貨にて、7月17日（火）まで開催中です！",
+    "url": "https://x.com/mitsukoshi_nh/status/1017597033321058305",
+    "pass": 3
+   },
+   {
+    "quote": "新井達也（Tatsuya Arai） (@TatsuyaArai4) / X 株式会社新井製作所/代表取締役 アルミニウム系金型製造/小水力発電装置ユニット、クロスフロー水車製造/再生可能エネルギー 政治、地域、ラーメンネタが好きです/座右の銘:不易流行 最近BMXにハマるオジサン",
+    "url": "https://x.com/TatsuyaArai4",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 新井製作所新井製作所株式会社新井製作所新井製作所Syunsuke Arai - Facebook株式会社 新井製作所 - 恵比寿の賃貸住宅。 トール収納。 | Facebook新井鋼鉄製作所 Oct 25, 2019 · 株式会社 新井製作所. 19 followers. 公共施設から個人宅まで、多種多様な特注家具の製造を行っています。 新井製作所 is on Facebook. Join Facebook to connect with 新井製作所 and others you may know. Facebook gives people the power to share and makes the world more open... Apr 23, 2024 · 株式会社新井製作所. 17 likes. Local business 新井製作所 ... 新井製作所 S",
+    "url": "https://www.facebook.com/AraiWoodWorks/",
+    "pass": 3
+   },
+   {
+    "quote": "新井製作所 新井製作所 is on Facebook. Join Facebook to connect with 新井製作所 and others you may know. Facebook gives people the power to share and makes the world more open...",
+    "url": "https://www.facebook.com/p/新井製作所-100050544824993/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社新井製作所 Apr 23, 2024 · 株式会社新井製作所. 17 likes. Local business",
+    "url": "https://www.facebook.com/p/株式会社新井製作所-100063748581433/",
+    "pass": 3
+   },
+   {
+    "quote": "新井製作所 新井製作所 ... 新井製作所",
+    "url": "https://www.facebook.com/pages/新井製作所/120221264722365/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.arai-s.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arai-s.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arai-s.jp/service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arai-s.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arai-s.jp/suiryoku/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arai-s.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.arai-s.jp/wp-content/uploads/2023/08/dummy_product2.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.arai-s.jp/wp-content/uploads/2023/04/top_btn_contents_03_product.png?1",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.arai-s.jp/wp-content/uploads/2023/04/top_btn_contents_06_company.png?1",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.few.co.jp/small-lot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arai-seisakusyo.com/product-service/prototype/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E4%BA%95%E8%A3%BD%E4%BD%9C%E6%89%80",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "http://www.araipump.com/japanese/aboutus/data.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arai-seisakusyo.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ami-inc.jp/support/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/mitsukoshi_nh/status/1017597033321058305",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/TatsuyaArai4",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/AraiWoodWorks/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/新井製作所-100050544824993/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/株式会社新井製作所-100063748581433/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/新井製作所/120221264722365/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "新井製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://www.few.co.jp/small-lot/",
+    "https://arai-seisakusyo.com/product-service/prototype/",
+    "https://araiss-kyoto.com/",
+    "https://arai-seisakusyo.com/",
+    "http://www.araipres.co.jp/",
+    "https://www.arai-s.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "新井製作所 会社概要 事業内容",
+   "results": [
+    "https://ja.wikipedia.org/wiki/新井製作所",
+    "http://www.araipump.com/japanese/aboutus/data.html",
+    "https://www.arai-s.jp/about/",
+    "https://www.arai-s.jp/",
+    "https://arai-seisakusyo.com/company/",
+    "https://araiss-kyoto.com/",
+    "http://www.araipres.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "新井製作所 お問い合わせ メール",
+   "results": [
+    "https://arai-seisakusyo.com/contact/",
+    "https://www.arai-s.jp/inquiry/",
+    "https://www.ami-inc.jp/support/index.html",
+    "https://ami-inc.jp/support/tmpl/postmail.html",
+    "https://araiss.com/contact/",
+    "https://araiseisakusho.jp/contact/",
+    "http://www.araipres.co.jp/mail.htm"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 新井製作所",
+   "results": [
+    "https://note.com/na1130",
+    "https://note.com/okashi_np/n/na29a7bd31206",
+    "https://note.com/motherhouse/n/nc64760ce7bbe",
+    "https://note.com/cafe183/n/n7e1d36f46d13",
+    "https://note.com/cafe183/n/n4735ad42e099",
+    "https://note.com/cafe183/n/nbfb7498488a7",
+    "https://note.com/cafe183/n/n6831841cde4e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 新井製作所",
+   "results": [
+    "https://x.com/mitsukoshi_nh/status/1017597033321058305",
+    "https://x.com/TatsuyaArai4",
+    "https://x.com/arai4x4lab",
+    "https://x.com/ShoArai",
+    "https://x.com/yoshieda1394/status/2122652362670329999",
+    "https://x.com/agu_knzm",
+    "https://x.com/AshunRAI"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 新井製作所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 新井製作所",
+   "results": [
+    "https://www.facebook.com/AraiWoodWorks/",
+    "https://www.facebook.com/p/新井製作所-100050544824993/",
+    "https://www.facebook.com/p/株式会社新井製作所-100063748581433/",
+    "https://www.facebook.com/pages/新井製作所/120221264722365/",
+    "https://www.facebook.com/syunsuke.arai/",
+    "https://www.facebook.com/AraiWoodWorks/photos/恵比寿の賃貸住宅トール収納/1004334226426224/",
+    "https://www.facebook.com/pages/新井鋼鉄製作所/835448246481758/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "新井製作所 note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "新井製作所 X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式6頁／PDF・画像3件／外部13頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像3件／外部13頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式6頁／PDF・画像3件／外部13頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式6頁／PDF・画像3件／外部13頁・検索9回）"
+ }
+}

@@ -1,0 +1,354 @@
+{
+ "name": "株式会社中尾精機",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T17:40:19.431990+00:00",
+ "official_url": "http://www.nakaoseiki.co.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2008223/",
+    "pass": 3
+   },
+   {
+    "quote": "各種製品に関することはお気軽に弊社までご連絡下さい",
+    "url": "https://mono.ipros.com/company/detail/2008223/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/2008223/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "新工場も出来てこれから試作用の成型機を新しく設置します",
+    "url": "https://mono.ipros.com/company/detail/2008223/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "プラスチック用金型製作、各種金型考案設計製作は弊社へご相談ください！",
+    "url": "https://mono.ipros.com/company/detail/2008223/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車向けの金型を20年以上の実績があります",
+    "url": "https://mono.ipros.com/company/detail/2008223/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "中尾精機 | 企業 情報 | イプロスものづくり — 中尾精機 | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > その他製造",
+    "url": "https://mono.ipros.com/company/detail/2008223/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社 中尾精機 ｜加盟企業 - パーツネット北九州 — 株式 会社 中尾精機 ｜加盟企業 - パーツネット北九州 パーツネット北九州 https://parts-net-kitakyushu.jp > accession",
+    "url": "https://parts-net-kitakyushu.jp/accession/?_type=entry&_id=45",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社中尾精機 - 小平ものづくりnet — 株式 会社中尾精機 - 小平ものづくりnet 小平商工会 https://www.kodaira.or.jp > kogyo > nakaoseiki",
+    "url": "https://www.kodaira.or.jp/kogyo/c/nakaoseiki/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社中尾精機 - 福岡県 - SalesNow — 株式 会社中尾精機 - 福岡県 - SalesNow SalesNow https://salesnow.jp > トップ > 都道府県 > 福岡県",
+    "url": "https://salesnow.jp/db/companies/jcbxw0bmphtx9fun",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社中尾精機 - 金型製造業界の 会社 の企業 情報 — 株式 会社中尾精機 - 金型製造業界の 会社 の企業 情報 Baseconnect https://new.baseconnect.in > 株式会社中尾精機",
+    "url": "https://new.baseconnect.in/companies/4af70088-8afe-45ab-8a92-c5c9da135841",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 中尾精機 ｜加盟企業 - パーツネット北九州 — 株式会社 中尾精機 ｜加盟企業 - パーツネット北九州 パーツネット北九州 https://parts-net-kitakyushu.jp > accession",
+    "url": "https://parts-net-kitakyushu.jp/accession/?_type=entry&_id=45",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 中尾精機 - 小平ものづくりnet — 株式会社 中尾精機 - 小平ものづくりnet 小平商工会 https://www.kodaira.or.jp > kogyo > nakaoseiki",
+    "url": "https://www.kodaira.or.jp/kogyo/c/nakaoseiki/",
+    "pass": 3
+   },
+   {
+    "quote": "中尾精機 | 企業情報 | イプロスものづくり — 中尾精機 | 企業情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > その他製造",
+    "url": "https://mono.ipros.com/company/detail/2008223/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "中尾精機 (@nakaoseiki) / X 中尾精機 (@nakaoseiki) / X X https://x.com > nakaoseiki",
+    "url": "https://x.com/nakaoseiki",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.nakaoseiki.co.jp",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/10134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2008223/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://parts-net-kitakyushu.jp/accession/?_type=entry&_id=45",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.kodaira.or.jp/kogyo/c/nakaoseiki/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://parts-net-kitakyushu.jp/accession/?_type=entry&_id=45",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.kodaira.or.jp/kogyo/c/nakaoseiki/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2008223/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/nakaoseiki",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/nakaoseiki",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "中尾精機 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://kanto-seisakusyo.jp/en/information/%E3%80%90youtube%E6%9B%B4%E6%96%B0%E3%80%91%E3%80%8C%E7%B7%8F%E9%9B%86%E7%B7%A8%EF%BC%9A%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E3%81%AE%E6%88%90%E5%BD%A2%E4%B8%8D%E8%89%AF%E3%80%8D.html",
+    "https://www.daytech.co.jp/reason/prototype-mold",
+    "https://yumoparts.com/resources/blog/high-mix-low-volume-machining",
+    "https://www.xeffect.com/small/",
+    "https://mono.ipros.com/cg2/%E8%A9%A6%E4%BD%9C%E9%87%91%E5%9E%8B/",
+    "https://www.rd-stuff.com/injectionmolding-lp/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "中尾精機 会社概要 事業内容",
+   "results": [
+    "https://mono.ipros.com/company/detail/2008223/",
+    "https://parts-net-kitakyushu.jp/accession/?_type=entry&_id=45",
+    "https://www.kodaira.or.jp/kogyo/c/nakaoseiki/",
+    "https://salesnow.jp/db/companies/jcbxw0bmphtx9fun",
+    "https://new.baseconnect.in/companies/4af70088-8afe-45ab-8a92-c5c9da135841",
+    "https://companydata.tsujigawa.com/company2/8012701000749/",
+    "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=8012701000749",
+    "https://at-make.com/company/156877",
+    "https://lawplayer.com/jp/company/2290801007270",
+    "https://data-link-plus.com/jp/corporation/5120901024923"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "中尾精機 お問い合わせ メール",
+   "results": [
+    "https://parts-net-kitakyushu.jp/accession/?_type=entry&_id=45",
+    "https://www.kodaira.or.jp/kogyo/c/nakaoseiki/",
+    "https://mono.ipros.com/company/detail/2008223/",
+    "https://www.nakaokogyo.jp/mail.html",
+    "https://www.nakaseiki.co.jp/contact/",
+    "https://www.nippon-seiki.co.jp/contact/",
+    "https://www.maboroshi.co.jp/contact/",
+    "https://www.shinkumi.jp/ssl/24421s/inquiry_mo/mailform.php",
+    "https://www.chuoseiki.co.jp/company/contact.html",
+    "https://ja.nc-net.or.jp/company/60067/inquiry/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com 中尾精機",
+   "results": [
+    "https://note.com/osschina/n/n2e58d3d176e7",
+    "https://note.com/osschina/n/nef6dde053174",
+    "https://note.com/osschina/n/nac159c6a5b49",
+    "https://note.com/osschina/n/n8a48ef13be30",
+    "https://note.com/osschina/n/nd2995706dd62",
+    "https://note.com/gensen_radio229/n/nc6450ec33fd8",
+    "https://note.com/osschina/n/ncb0e33d153d6",
+    "https://note.com/nakaomi/n/n57756520ce32",
+    "https://note.com/nakaomi/n/n7459130b3622",
+    "https://note.com/osschina/n/n8219ae2b2e64"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com 中尾精機",
+   "results": [
+    "https://x.com/nakaoseiki",
+    "https://x.com/KeitoNakao",
+    "https://x.com/dmgmorijapan/status/2123748333428851013",
+    "https://x.com/i/trending/2116787553194127422?lang=bg",
+    "https://x.com/hidekuni_takagi",
+    "https://x.com/holstein_nex",
+    "https://x.com/hardlistening",
+    "https://x.com/tkenshiro",
+    "https://x.com/flomyoyoyo",
+    "https://x.com/holstein_nex/status/2086955598147686579"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com 中尾精機",
+   "results": [
+    "https://jp.linkedin.com/in/tadashinakao",
+    "https://jp.linkedin.com/in/itaru-enomoto-b537a013b",
+    "https://jp.linkedin.com/pub/dir/Youichi/+/jp-7645-%E7%A6%8F%E5%B2%A1%E9%83%BD%E5%B8%82%E5%9C%8F",
+    "https://jp.linkedin.com/in/%E6%85%B6%E6%B5%A9-%E4%BC%8A%E4%BD%90%E5%B2%A1-17441680",
+    "https://jp.linkedin.com/pub/dir/%E6%AD%A3%E6%96%87/+/jp-7687-%E5%BA%83%E5%9F%9F%E6%9D%B1%E4%BA%AC%E3%82%A8%E3%83%AA%E3%82%A2",
+    "https://jp.linkedin.com/in/junichi-nishiki-a7a13b1a4",
+    "https://jp.linkedin.com/in/ryo-ishii-807231150",
+    "https://jp.linkedin.com/in/cathy-wu-8707a8a3",
+    "https://jp.linkedin.com/directory/posts/g"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com 中尾精機",
+   "results": [
+    "https://www.facebook.com/p/%E4%B8%AD%E5%B0%BE%E6%AD%A3%E5%BF%97-100004842394104/",
+    "https://www.facebook.com/hanzakiyoshiko/posts/m%E3%82%BD%E3%83%B3%E3%82%B0%E3%82%92%E6%9B%B8%E3%81%8B%E3%81%9B%E3%81%A6%E3%81%84%E3%81%9F%E3%81%A0%E3%81%84%E3%81%9F%E4%B8%89%E5%8D%94%E7%B2%BE%E6%A9%9F%E5%B7%A5%E6%A5%AD%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E3%81%AE%E7%9A%86%E3%81%95%E3%81%BE%E3%81%8C%E5%B1%95%E9%96%8B%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E5%A3%AB%E5%88%A5%E3%83%90%E3%83%BC%E3%83%99%E3%82%AD%E3%83%A5%E3%83%BC%E3%81%A7%E4%B8%A1%E8%A6%AA%E3%81%A8%E7%BE%8E%E5%91%B3%E3%81%97%E3%81%8F%E6%A5%BD%E3%81%97%E3%81%84%E3%81%B2%E3%81%A8%E3%81%A8%E3%81%8D%E3%81%A7%E3%81%97%E3%81%9F-%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%BC%E3%83%88%E3%81%A7%E3%81%8A%E5%AE%A2%E3%81%95%E3%81%BE%E3%81%8B%E3%82%89%E3%81%84%E3%81%9F%E3%81%A0%E3%81%84%E3%81%9F%E5%AE%B6/1617243373537678/",
+    "https://www.facebook.com/TSUKUBACONNECT/posts/%E5%AE%87%E5%AE%99%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%81%AE%E6%9C%80%E5%89%8D%E7%B7%9A%E3%81%93%E3%82%93%E3%81%B0%E3%82%93%E3%81%AFoperation-lead%E3%81%AE%E3%81%95%E3%81%8D%E3%81%A7%E3%81%99%E4%BB%8A%E9%80%B1%E6%9C%AB620%E9%87%911730%E3%82%88%E3%82%8Atsukuba-conn%C3%A9ct-77-lift-off-cross/1117925753688808/",
+    "https://www.facebook.com/stlmyn/posts/%E3%83%88%E3%83%A8%E3%82%BF%E8%87%AA%E5%8B%95%E8%BB%8A%E5%8A%B4%E5%83%8D%E7%B5%84%E5%90%88%E4%B8%8A%E9%83%B7%E6%94%AF%E9%83%A8%E3%81%AE%E7%9A%86%E3%81%95%E3%82%93%E3%81%8C%E8%B1%8A%E7%94%B0%E5%B8%82%E3%81%AE%E6%9C%AA%E6%9D%A5%E3%82%92%E8%AA%9E%E3%82%8B%E4%BC%9A%E3%82%92%E9%96%8B%E5%82%AC%E3%81%97%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%81%BE%E3%81%97%E3%81%9F%E4%B8%AD%E5%B0%BE%E3%81%A8%E3%81%97%E3%81%8B%E3%81%9A%E8%B1%8A%E7%94%B0%E5%B8%82%E8%AD%B0%E4%B8%B9%E9%87%8E%E3%81%BF%E3%81%A9%E3%82%8A%E8%A1%86%E8%AD%B0%E9%99%A2%E8%AD%B0%E5%93%A1%E3%81%A8%E3%81%A8%E3%82%82%E3%81%AB%E8%B1%8A%E7%94%B0%E5%B8%82%E3%81%AE%E3%82%88%E3%82%8A%E8%89%AF%E3%81%84%E6%9C%AA%E6%9D%A5%E3%82%84%E5%AE%89%E5%BF%83%E5%AE%89%E5%85%A8/3344755889056937/",
+    "https://www.facebook.com/DMGMORI.CO/posts/mx-magazine-exploring-the-future-of-manufacturing-%E8%A3%BD%E9%80%A0%E6%A5%AD%E3%81%AE%E6%9C%AA%E6%9D%A5%E3%82%92%E3%81%A8%E3%82%82%E3%81%AB%E8%80%83%E3%81%88%E3%82%8B-%E5%BD%93%E7%A4%BE%E3%81%A7%E3%81%AF%E6%96%B0%E3%81%97%E3%81%84%E5%BA%83%E5%A0%B1%E8%AA%8Cmx%E3%83%9E%E3%82%AC%E3%82%B8%E3%83%B3/1730283272438836/",
+    "https://www.facebook.com/DMGMORI.CO/albums/466083792192130/",
+    "https://www.facebook.com/civicpower.inc/posts/%E6%98%8E%E6%97%A5%E3%81%AFtc%E5%AE%87%E5%AE%99%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%81%AB%E8%BF%AB%E3%82%8B%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E3%81%95%E3%81%8D%E3%81%A7%E3%81%99%E6%98%8E%E6%97%A5620%E9%87%911730%E3%81%8B%E3%82%89%E3%82%B9%E3%82%BF%E3%83%91%E3%81%AB%E3%81%A6tsukuba-conn%C3%A9ct-77-lift-off-crossing/1269687135159170/",
+    "https://www.facebook.com/ryusuke.komura/posts/%E6%AF%8E%E6%9C%88%E7%AC%AC%E4%B8%89%E9%87%91%E6%9B%9C%E6%97%A5%E3%81%AFtskuba-con%C3%A9ct%E4%BB%8A%E5%9B%9E%E3%81%AE%E3%83%86%E3%83%BC%E3%83%9E%E3%81%AF%E3%82%BA%E3%83%90%E3%83%AA%E6%AF%8E%E5%B9%B4%E5%A4%A7%E5%A5%BD%E8%A9%95%E3%81%AE%E5%AE%87%E5%AE%99%E4%BB%8A%E5%B9%B4%E3%82%82spacetide%E3%81%A8%E9%80%A3%E6%90%BA%E3%81%97%E3%81%A6%E5%AE%9F%E6%96%BD%E3%82%92%E3%81%97%E3%81%BE%E3%81%99-%E5%AE%87%E5%AE%99%E3%82%92%E3%82%81%E3%81%90%E3%82%8B%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%81%AF%E4%BB%8A%E6%96%B0%E3%81%9F%E3%81%AA%E5%BA%83%E3%81%8C/10165326597344428/",
+    "https://www.facebook.com/DMGMORI.CO/posts/productsmx-productivity-improvement-through-thorough-coolant-managementmx%E3%82%AF%E3%83%BC%E3%83%A9%E3%83%B3%E3%83%88%E3%81%AE%E5%BE%B9/1202252621908573/",
+    "https://www.facebook.com/株式会社中尾精機-136027636744003/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "中尾精機 note 社長",
+   "results": [
+    "https://note.com/deepcore_kernel/n/n3d15dc691bf5",
+    "https://note.com/osschina/n/ncb0e33d153d6",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://x.com/KeitoNakao",
+    "https://note.com/gensen_radio229/n/nc6450ec33fd8",
+    "https://cnavi.g-search.or.jp/detail/2290801007270.html",
+    "https://note.com/osschina/n/n8a48ef13be30",
+    "https://note.com/osschina/n/nef6dde053174",
+    "https://ja.wikipedia.org/wiki/中尾哲雄",
+    "https://parts-net-kitakyushu.jp/accession/?_type=entry&_id=45"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "中尾精機 X 投稿",
+   "results": [
+    "https://x.com/nakaoseiki",
+    "http://nakaoseiki.jp/",
+    "https://twitter.com/k0hei_nakamura/status/1615496807790022657",
+    "https://www.nakagawa-seiki.com/am-voice",
+    "https://www.instagram.com/reel/CxtoIkLJQTd/",
+    "https://chukoh-seiki.com/category/%EF%BC%A0yasuko_jack/page/10/",
+    "https://x.com/NakagawaSeiki",
+    "https://www.facebook.com/NakaoKeito/?locale=ja_JP",
+    "https://x.com/nagatuki_92/status/2118562079405982001",
+    "https://x.com/nusi19611113"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索9回）"
+ }
+}

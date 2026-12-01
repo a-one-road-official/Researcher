@@ -1,0 +1,897 @@
+{
+ "name": "株式会社ニッセイ機工",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T17:57:33.852806+00:00",
+ "official_url": "http://www.nkw.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役 藤本 茂",
+    "url": "https://nkw.co.jp/aboutus/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "社員数",
+    "value": "従業員10名(溶接技術者)、役員3名",
+    "url": "https://nkw.co.jp/aboutus/company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒658-0044 兵庫県神戸市東灘区御影塚町3-6-10 NKビル3階 電話 078-851-6680　FAX 078-851-6681",
+    "url": "https://nkw.co.jp/aboutus/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "適格請求書発行事業者",
+    "value": "登録番号：T 3 – 1400 – 0100 – 2202",
+    "url": "https://nkw.co.jp/aboutus/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱材料": [
+   {
+    "quote": "ステンレス以外にもチタン、ハステロイ、インコネルなど2.0ミリ以下の突合せでの溶接パイプの製作から真空装置、半導体製造装置、極低温装置、分析機器部品、医療装置部品など精密機器部品の溶接から組立まで受託加工を行なっております",
+    "url": "https://nkw.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "J-PARC加速器チタン製ベローズチャンバー組立溶接受注",
+    "url": "https://nkw.co.jp/aboutus/company/",
+    "pass": 1
+   },
+   {
+    "quote": "加工材質もステンレスの他、チタン各種、ニッケル、インバー、高耐食合金、金、プラチナ、銅等に対応しております",
+    "url": "https://nkw.co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "パイプ 材質：SUS304 BA 板厚：t0.2 外径：φ17 全長：45L 特徴 展開切断・ロール成形・突合せ溶接・仕上げ加工の工程で小径溶接パイプを製作しました",
+    "url": "https://nkw.co.jp/results/",
+    "pass": 1
+   },
+   {
+    "quote": "仕様 材質：C1020、板厚：0.3ミリ、外径：φ17、全長：23Ｌ 特徴 C1020(無酸素銅)シート材を展開切断・ロール成形・突合せ溶接・仕上げ加工の工程で小径溶接パイプを製作しました",
+    "url": "https://nkw.co.jp/results/",
+    "pass": 1
+   },
+   {
+    "quote": "チタン64合金 溶接パイプ 板厚0.5ミリ",
+    "url": "https://nkw.co.jp/results/",
+    "pass": 1
+   },
+   {
+    "quote": "チタン合金の1種類、チタン64合金板を成形溶接した溶接パイプとなります",
+    "url": "https://nkw.co.jp/results/",
+    "pass": 1
+   },
+   {
+    "quote": "62)6-4チタン",
+    "url": "https://nkw.co.jp/results/",
+    "pass": 1
+   },
+   {
+    "quote": "ステンレスを中心にチタン、ニッケル基合金、レアメタルなど特殊材の薄板・箔材を数多く溶接してきました",
+    "url": "https://nkw.co.jp/process/",
+    "pass": 1
+   },
+   {
+    "quote": "純チタン各種(1種・2種・3種)を中心に6-4チタンなど一部チタン合金の溶接を行っております",
+    "url": "https://nkw.co.jp/process/",
+    "pass": 1
+   },
+   {
+    "quote": "TP270（チタン１種）",
+    "url": "https://nkw.co.jp/process/",
+    "pass": 1
+   },
+   {
+    "quote": "TP340（チタン２種）",
+    "url": "https://nkw.co.jp/process/",
+    "pass": 1
+   },
+   {
+    "quote": "TP480（チタン３種）",
+    "url": "https://nkw.co.jp/process/",
+    "pass": 1
+   },
+   {
+    "quote": "インバータ制御とウレタン硬度の異なる特注ロールで材質・板厚・径・長さに適切に応じたセッティングを可能しています",
+    "url": "https://nkw.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "62)6-4チタン",
+    "url": "https://nkw.co.jp/results/sus631-steelbelt/",
+    "pass": 1
+   },
+   {
+    "quote": "62)6-4チタン",
+    "url": "https://nkw.co.jp/results/weldpipe-sus304-0-3mm-%CF%8632-l40/",
+    "pass": 1
+   },
+   {
+    "quote": "仕様：材質：SUS316、板厚：t1.0、外径：φ10、全長：180L 特徴：パイプをプラグに差し込み、全周溶接を行っております",
+    "url": "https://nkw.co.jp/results-cat/single-item-processing-example/",
+    "pass": 1
+   },
+   {
+    "quote": "仕様：材質 ： SUS304 ｔ0.5×φ25 用途：真空用 特徴：同じサイズのパイプを直列で突き合わせ溶接を行い、底板を溶接した上で、るつぼ形状にしております",
+    "url": "https://nkw.co.jp/results-cat/single-item-processing-example/",
+    "pass": 1
+   },
+   {
+    "quote": "62)6-4チタン",
+    "url": "https://nkw.co.jp/results-cat/single-item-processing-example/",
+    "pass": 1
+   },
+   {
+    "quote": "62)6-4チタン",
+    "url": "https://nkw.co.jp/results/kf100flange-weld/",
+    "pass": 1
+   },
+   {
+    "quote": "仕様：材質 ： SUS304 ｔ0.5×φ25",
+    "url": "https://nkw.co.jp/results/pipe-series-butt-welding/",
+    "pass": 1
+   },
+   {
+    "quote": "62)6-4チタン",
+    "url": "https://nkw.co.jp/results/pipe-series-butt-welding/",
+    "pass": 1
+   },
+   {
+    "quote": "・チタン、ハステロイ、インコネルなどは成形性が変わりますので",
+    "url": "https://nkw.co.jp/web/wp-content/uploads/pipequickreference.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "～300L ～700L ・チタン、ハステロイ、インコネルなどは成形性が変わりますので",
+    "url": "https://nkw.co.jp/web/wp-content/uploads/2005293895664f01c0b223338650266e.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ステンレス以外にもチタン、ハステロイ、インコネルなど1.0ミリ以下の突合せでの溶接パイプの製作から真空装置、半導体製造装置、極低温装置、燃料電池、原子力関連部品など精密機器部品の溶接から組立まで受託加工を行なっております",
+    "url": "https://mono.ipros.com/product/detail/2000201666/",
+    "pass": 3
+   },
+   {
+    "quote": "ステンレス以外にもチタン、ハステロイ、インコネルなど1.0ミリ以下の突合せでの溶接パイプの製作から真空装置、半導体製造装置、極低温装置、燃料電池、原子力関連部品など精密機器部品の溶接から組立まで受託加工を行なっております",
+    "url": "https://mono.ipros.com/product/detail/2000201651/",
+    "pass": 3
+   },
+   {
+    "quote": "汎用樹脂の切削加工・射出成形・押出成形・溶接加工",
+    "url": "https://mono.ipros.com/product/detail/2000201651/",
+    "pass": 3
+   },
+   {
+    "quote": "ＳＵＳを中心にチタン、ニッケル合金、タンタル、ニオブ等特殊材料溶接、またこれらの０．０３ｔからの極薄材料の溶接加工を行っております",
+    "url": "https://www.atengineer.com/pr/nkw/company",
+    "pass": 3
+   },
+   {
+    "quote": "チタン、コバールを使った医療器具の溶接",
+    "url": "https://www.atengineer.com/pr/nkw/company",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "精密溶接(箔溶接)-溶接加工の試作・製作はニッセイ機工",
+    "url": "https://nkw.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作開発品等の試作１個から数100個のロット生産まで、 町工場ならではの軽快さで精密・正確・誠実にお役立ちいたします",
+    "url": "https://nkw.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要・沿革・地図 | 精密溶接(箔溶接)-溶接加工の試作・製作はニッセイ機工",
+    "url": "https://nkw.co.jp/aboutus/company/",
+    "pass": 1
+   },
+   {
+    "quote": "多品種少量の応用品目が多く、加工技術の習熟から外注加工依頼が多くニッセイ機工を創業する",
+    "url": "https://nkw.co.jp/aboutus/company/",
+    "pass": 1
+   },
+   {
+    "quote": "会社案内 | 精密溶接(箔溶接)-溶接加工の試作・製作はニッセイ機工",
+    "url": "https://nkw.co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "精密溶接加工実績 | 精密溶接(箔溶接)-溶接加工の試作・製作はニッセイ機工",
+    "url": "https://nkw.co.jp/results/",
+    "pass": 1
+   },
+   {
+    "quote": "溶接加工材料一覧 | 精密溶接(箔溶接)-溶接加工の試作・製作はニッセイ機工",
+    "url": "https://nkw.co.jp/process/",
+    "pass": 1
+   },
+   {
+    "quote": "耐食・耐熱合金、低膨張合金など幅広い機能性材料であり、開発材料の試作溶接も行っております",
+    "url": "https://nkw.co.jp/process/",
+    "pass": 1
+   },
+   {
+    "quote": "上記に掲載していない特殊な材料でありましても、試作を前提にチャレンジいたします",
+    "url": "https://nkw.co.jp/process/",
+    "pass": 1
+   },
+   {
+    "quote": "設備一覧 | 精密溶接(箔溶接)-溶接加工の試作・製作はニッセイ機工",
+    "url": "https://nkw.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "インバータ制御とウレタン硬度の異なる特注ロールで材質・板厚・径・長さに適切に応じたセッティングを可能しています",
+    "url": "https://nkw.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "採用情報 | 精密溶接(箔溶接)-溶接加工の試作・製作はニッセイ機工",
+    "url": "https://nkw.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "箔のような薄い材料の溶接に驚異的な能力を有するマイクロプラズマ溶接機をスイスから日本に紹介し、溶接機のセールスをする途上でサンプル製作や試作を行い続け、独立したのが当社誕生のいきさつです",
+    "url": "https://nkw.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "創業以来、お客様の試作や開発に溶接でお応えしてきました",
+    "url": "https://nkw.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "SUS631 3/4H 板厚0.15mm エンドレスベルト溶接事例 | 精密溶接(箔溶接)-溶接加工の試作・製作はニッセイ機工",
+    "url": "https://nkw.co.jp/results/sus631-steelbelt/",
+    "pass": 1
+   },
+   {
+    "quote": "薄肉パイプ溶接事例 SUS304 板厚0.3mm x 外径Φ32 x 40L シール用スリーブ | 精密溶接(箔溶接)-溶接加工の試作・製作はニッセイ機工",
+    "url": "https://nkw.co.jp/results/weldpipe-sus304-0-3mm-%CF%8632-l40/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社標準板巻パイプのサイズ外ですが、真円不問の条件で試作しました",
+    "url": "https://nkw.co.jp/results/weldpipe-sus304-0-3mm-%CF%8632-l40/",
+    "pass": 1
+   },
+   {
+    "quote": "単品加工 | 精密溶接(箔溶接)-溶接加工の試作・製作はニッセイ機工",
+    "url": "https://nkw.co.jp/results-cat/single-item-processing-example/",
+    "pass": 1
+   },
+   {
+    "quote": "100AエルボパイプとNW100フランジの溶接事例 | 精密溶接(箔溶接)-溶接加工の試作・製作はニッセイ機工",
+    "url": "https://nkw.co.jp/results/kf100flange-weld/",
+    "pass": 1
+   },
+   {
+    "quote": "パイプ直列突き合わせ溶接事例 SUS304 t0.5 | 精密溶接(箔溶接)-溶接加工の試作・製作はニッセイ機工",
+    "url": "https://nkw.co.jp/results/pipe-series-butt-welding/",
+    "pass": 1
+   },
+   {
+    "quote": "精密溶接加工【1個～小ロット対応いたします】 ニッセイ機工 | イプロスものづくり",
+    "url": "https://mono.ipros.com/product/detail/2000201666/",
+    "pass": 3
+   },
+   {
+    "quote": "精密溶接加工【1個～小ロット対応いたします】",
+    "url": "https://mono.ipros.com/product/detail/2000201666/",
+    "pass": 3
+   },
+   {
+    "quote": "1個～小ロット対応いたします",
+    "url": "https://mono.ipros.com/product/detail/2000201666/",
+    "pass": 3
+   },
+   {
+    "quote": "1個だけでも構いません！小ロットで丁寧な仕事が強みです！",
+    "url": "https://mono.ipros.com/product/detail/2000201666/",
+    "pass": 3
+   },
+   {
+    "quote": "1個から数100個の小ロット生産がメイン！",
+    "url": "https://mono.ipros.com/product/detail/2000201666/",
+    "pass": 3
+   },
+   {
+    "quote": "→マンガ絵を元に打合せを始め、試作製品を作成",
+    "url": "https://mono.ipros.com/product/detail/2000201666/",
+    "pass": 3
+   },
+   {
+    "quote": "試作開発品等の試作１個から数100個のロット生産まで、町工場ならではの軽快さで精密・正確・誠実にお役立ちいたします",
+    "url": "https://mono.ipros.com/product/detail/2000201666/",
+    "pass": 3
+   },
+   {
+    "quote": "木型費で断られた試作鋳物を1個から｜オイルフィルター事例",
+    "url": "https://mono.ipros.com/product/detail/2000201666/",
+    "pass": 3
+   },
+   {
+    "quote": "持込の場合は中2日納品もOK！構想から試作～製品化まで技術者が直接対応！ベストな提案で短納期を実現",
+    "url": "https://mono.ipros.com/product/detail/2000201651/",
+    "pass": 3
+   },
+   {
+    "quote": "【ポイント1】構想から試作～製品化まで技術者が直接対応",
+    "url": "https://mono.ipros.com/product/detail/2000201651/",
+    "pass": 3
+   },
+   {
+    "quote": "精密溶接加工【1個～小ロット対応いたします】",
+    "url": "https://mono.ipros.com/product/detail/2000201651/",
+    "pass": 3
+   },
+   {
+    "quote": "試作開発品等の試作１個から数100個のロット生産まで、町工場ならではの軽快さで精密・正確・誠実にお役立ちいたします",
+    "url": "https://mono.ipros.com/product/detail/2000201651/",
+    "pass": 3
+   },
+   {
+    "quote": "木型費で断られた試作鋳物を1個から｜オイルフィルター事例",
+    "url": "https://mono.ipros.com/product/detail/2000201651/",
+    "pass": 3
+   },
+   {
+    "quote": "医療器具、ＯＡ機器、燃料電池部品、半導体製造装置部品等幅広い分野の研究開発品、試作開発品などで自動機械では対応できない職人仕事的な溶接を得意にしております",
+    "url": "https://www.atengineer.com/pr/nkw/company",
+    "pass": 3
+   },
+   {
+    "quote": "０．０３ｔからの極薄材料のスチールベルト製作、溶接パイプ製作を仕様、設計に応じ受注生産にて１本から製作しております",
+    "url": "https://www.atengineer.com/pr/nkw/company",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "ステンレス以外にもチタン、ハステロイ、インコネルなど2.0ミリ以下の突合せでの溶接パイプの製作から真空装置、半導体製造装置、極低温装置、分析機器部品、医療装置部品など精密機器部品の溶接から組立まで受託加工を行なっております",
+    "url": "https://nkw.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "第3回[九州]半導体産業展に出展します",
+    "url": "https://nkw.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製造装置、OA機器駆動などの用途に好評を得る",
+    "url": "https://nkw.co.jp/aboutus/company/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製造装置、真空装置向けＡＳＳＹ溶接品の品質確認向上を目指し、Ｈｅリークディテクタによる検査を開始",
+    "url": "https://nkw.co.jp/aboutus/company/",
+    "pass": 1
+   },
+   {
+    "quote": "真空部品・医療器具部品・エネルギー機器部品の溶接作業環境清浄化に対応すべくクリーンブースを導入",
+    "url": "https://nkw.co.jp/aboutus/company/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器や超高真空部品の溶接作業に使用しています",
+    "url": "https://nkw.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "ステンレス以外にもチタン、ハステロイ、インコネルなど1.0ミリ以下の突合せでの溶接パイプの製作から真空装置、半導体製造装置、極低温装置、燃料電池、原子力関連部品など精密機器部品の溶接から組立まで受託加工を行なっております",
+    "url": "https://mono.ipros.com/product/detail/2000201666/",
+    "pass": 3
+   },
+   {
+    "quote": "砂型アルミ鋳物 ブラケット｜1個から月産30個まで 木型から一貫",
+    "url": "https://mono.ipros.com/product/detail/2000201666/",
+    "pass": 3
+   },
+   {
+    "quote": "アルミ金型鋳物｜砂型では多くダイカストでは少ない数量に",
+    "url": "https://mono.ipros.com/product/detail/2000201666/",
+    "pass": 3
+   },
+   {
+    "quote": "ステンレス以外にもチタン、ハステロイ、インコネルなど1.0ミリ以下の突合せでの溶接パイプの製作から真空装置、半導体製造装置、極低温装置、燃料電池、原子力関連部品など精密機器部品の溶接から組立まで受託加工を行なっております",
+    "url": "https://mono.ipros.com/product/detail/2000201651/",
+    "pass": 3
+   },
+   {
+    "quote": "砂型アルミ鋳物 ブラケット｜1個から月産30個まで 木型から一貫",
+    "url": "https://mono.ipros.com/product/detail/2000201651/",
+    "pass": 3
+   },
+   {
+    "quote": "アルミ金型鋳物｜砂型では多くダイカストでは少ない数量に",
+    "url": "https://mono.ipros.com/product/detail/2000201651/",
+    "pass": 3
+   },
+   {
+    "quote": "医療器具、ＯＡ機器、燃料電池部品、半導体製造装置部品等幅広い分野の研究開発品、試作開発品などで自動機械では対応できない職人仕事的な溶接を得意にしております",
+    "url": "https://www.atengineer.com/pr/nkw/company",
+    "pass": 3
+   },
+   {
+    "quote": "チタン、コバールを使った医療器具の溶接",
+    "url": "https://www.atengineer.com/pr/nkw/company",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "炊飯装置用コンベヤベルトなどの長尺製品を受託",
+    "url": "https://nkw.co.jp/aboutus/company/",
+    "pass": 1
+   },
+   {
+    "quote": "溶接製品に見合った冶具の設計製作を行うのみならず、溶接工程を考慮した機械仕上、溶接強度を考慮した材料選択の提案は、製品の信頼性を増す為にも重要な「技術」の１つです",
+    "url": "https://nkw.co.jp/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "本製品は、市販の300wコイル材をスリット加工して、ご要望の幅に切断し、周長をシャーリング切断、突合せ溶接を行いました",
+    "url": "https://nkw.co.jp/results/",
+    "pass": 1
+   },
+   {
+    "quote": "キャスターで簡単に移動できるので、製品に応じたレイアウト変更できます",
+    "url": "https://nkw.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "溶接前処理として製品脱脂、完成後の洗浄に使用しています",
+    "url": "https://nkw.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "ベローズ原管や分析装置など真空用途の板巻溶接パイプのような長尺製品の浸漬に対応できる洗浄槽が特徴です",
+    "url": "https://nkw.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "本製品は、市販の300wコイル材をスリット加工して、ご要望の幅に切断し、周長をシャーリング切断、突合せ溶接を行いました",
+    "url": "https://nkw.co.jp/results/sus631-steelbelt/",
+    "pass": 1
+   },
+   {
+    "quote": "本製品は、市販の300wコイル材をスリット加工して、ご要望の幅に切断し、周長をシャーリング切断、突合せ溶接を行いました",
+    "url": "https://nkw.co.jp/results-cat/single-item-processing-example/",
+    "pass": 1
+   },
+   {
+    "quote": "円筒脱水機用途でパンチングスクリーンを突合せ溶接で円筒化した製品になります",
+    "url": "https://nkw.co.jp/results-cat/single-item-processing-example/",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、「部品も作って製品にして欲しい」というご要望にもお答えします！",
+    "url": "https://mono.ipros.com/product/detail/2000201666/",
+    "pass": 3
+   },
+   {
+    "quote": "→マンガ絵を元に打合せを始め、試作製品を作成",
+    "url": "https://mono.ipros.com/product/detail/2000201666/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス一覧 (16)",
+    "url": "https://mono.ipros.com/product/detail/2000201666/",
+    "pass": 3
+   },
+   {
+    "quote": "持込の場合は中2日納品もOK！構想から試作～製品化まで技術者が直接対応！ベストな提案で短納期を実現",
+    "url": "https://mono.ipros.com/product/detail/2000201651/",
+    "pass": 3
+   },
+   {
+    "quote": "【ポイント1】構想から試作～製品化まで技術者が直接対応",
+    "url": "https://mono.ipros.com/product/detail/2000201651/",
+    "pass": 3
+   },
+   {
+    "quote": "難加工製品の溶接歓迎主義を自負した創業者の社風に育った技術者がベストな提案と施工を直接対応いたします",
+    "url": "https://mono.ipros.com/product/detail/2000201651/",
+    "pass": 3
+   },
+   {
+    "quote": "リピート製品では徹底した工程分析を行い、ムダを排除しリードタイムの短縮と品質確保の向上に取り組んでおります",
+    "url": "https://mono.ipros.com/product/detail/2000201651/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス一覧 (16)",
+    "url": "https://mono.ipros.com/product/detail/2000201651/",
+    "pass": 3
+   },
+   {
+    "quote": "、製品・技術・サービス",
+    "url": "https://www.atengineer.com/pr/nkw/company",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ニッセイ機工の製品・技術・サービス",
+    "url": "https://www.atengineer.com/pr/nkw/company",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "精密溶接 (箔溶接)-溶接加工の試作・製作はニッセイ機工 — 株式会社ニッセイ機工の強み 最薄 0.03 ミリの突合せ溶接技術 Advantage 1 マイクロプラズマ溶接と自社開発した冶具により、0.03ミリから2.0ミリまでの突合せ溶接で、高い寸法精度と歪みが少ない平坦な仕上りを実現しています。 詳しくはこちら",
+    "url": "https://nkw.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "精密溶接加工【1個～小ロット対応いたします】 ニッセイ機工 | イプロ... — 株式会社ニッセイ機工は、創業者が0.05ミリ箔の突合せ溶接と出会って40年、精密溶接のパイオニアをモットーにステンレス箔材料 (極薄材料)を中心に精密溶接加工を営んでおります。",
+    "url": "https://mono.ipros.com/product/detail/2000201666/",
+    "pass": 3
+   },
+   {
+    "quote": "精密溶接加工【即対応・短納期 技術者が直接対応】 ニッセイ機工 | イ... — ニッセイ機工の精密溶接加工【即対応・短納期 技術者が直接対応】の技術や価格情報などをご紹介。 持込の場合は中2日納品もOK！ 構想から試作～製品化まで技術者が直接対応！",
+    "url": "https://mono.ipros.com/product/detail/2000201651/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要・沿革・地図 | 精密溶接 (箔溶接)-溶接加工の試作・製作はニ...精密溶接 (箔溶接)-溶接加工の試作・製作はニッセイ機工株式会社ニッセイ機工 - 会社概要ニッセイについて - 株式会社ニッセイ会社情報｜ニッセイコム高剛性歯車やギアモータ・減速機などの動力・伝導機器の製造・販売の...会社案内｜日神機工株式会社 — 会社概要 ... 沿革 ... 地図 〒658-0044 兵庫県神戸市東灘区御影塚町3-6-10 電話 078-851-6680 FAX 078-851-6681 カーナビ用電話番号 078-851-6680 車でご来社の場合 大阪方面より 阪神高速神戸線「魚崎」出口下車,国道43号線を西向に約4km。 「東明」交差点の西、100mとなります。 株式会社ニッセイ機工の強み 最薄 0.03 ミリの突合せ溶接技術 Advantage 1 マイクロプラズマ溶接と自社開発し",
+    "url": "https://nkw.co.jp/aboutus/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ニッセイ機工 - 会社概要 — 株式会社ニッセイ機工の事業概要 SUSを中心にチタン、ニッケル合金、タンタル、ニオブ等特殊材料溶接、またこれらの0．03tからの極薄材料の溶接加工を行っております。",
+    "url": "https://www.atengineer.com/pr/nkw/company",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜株式会社ニッセイ（公式ホームページ）精密溶接 (箔溶接)-溶接加工の試作・製作はニッセイ機工お問い合わせ - 株式会社 NISSEIホームページについてのお問い合わせ - 株式会社ニッセイ — 回答に時間がかかる場合がありますので、お急ぎの方はお電話にてお問い合わせください。 返信メールをお受け取りいただけるよう、受信設定（迷惑メール設定）等をお確かめください。 お電話でのお問合せはこちら 078-851-6680 FAXでのお問合せはこちら 078-851-6681 お問合せフォームはこちら お問合せフォーム 株式会社ニッセイ機工 お問い合わせは、下記のフォームにご記入のうえ送信ください。 必須項目は必ずご入力をお願いいたします。 ※返信までに2、3日いただく場合がございますので、ご了承ください。 ※マークは必須項目です お問い合わせ入力 各項目を入力し、「入力内容を確認」",
+    "url": "https://nissay-2020.co.jp/pages/5/",
+    "pass": 3
+   },
+   {
+    "quote": "精密溶接 (箔溶接)-溶接加工の試作・製作はニッセイ機工 — お電話でのお問合せはこちら 078-851-6680 FAXでのお問合せはこちら 078-851-6681 お問合せフォームはこちら お問合せフォーム 株式会社ニッセイ機工",
+    "url": "https://nkw.co.jp/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社ニッセイ機工 - Facebook Oct 23, 2025 · 株式会社ニッセイ機工 Oct 18, 2023 極低温機器で使用される液体窒素断熱配管の溶接組立 を行いました。 写真は板厚0.5ミリの溶接パイプと端部フランジをイン ロー継ぎして溶接した箇所となります。 溶接パイプ板厚が薄く、強度計算されているとは ...",
+    "url": "https://www.facebook.com/profile.php/?id=100057232998811",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ニッセイ機工 - 極低温機器で使用される液体窒素断熱配管の溶... Oct 18, 2023 · 株式会社ニッセイ機工 浜野 太郎 さん、本当です。 インロー継ぎと言い がちですが、漢字で書くと印籠継ぎで す。 水戸黄門さんが、ロキソニン入れ て旅していた容器です。 ロキソニンは冗談です。",
+    "url": "https://www.facebook.com/100057232998811/posts/極低温機器で使用される液体窒素断熱配管の溶接組立を行いました写真は板厚05ミリの溶接パイプと端部フランジをインロー継ぎして溶接した箇所となります溶接パイプ板厚が/824609622790130/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ニッセイ機工 - 仕入れた材料のミルシートがロシア製でした。... Dec 24, 2023 · Recent Posts 株式会社ニッセイ機工 Sep 17, 2024 明日から真空展2024に出展します。 会期：2024年9月18日 (水)～20日 (金)、10時～17時 会場：東京ビッグサイト、東5ホール、小間番号V-58 https://biz.nikkan.co.jp/eve/vacuum/ 耐真空溶接事例を展示しています。",
+    "url": "https://www.facebook.com/100057232998811/posts/仕入れた材料のミルシートがロシア製でしたやっぱりチタン合金は彼の国が強いんだなと実感64チタン合金チタン合金溶接/861570722427353/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ニッセイ機工 - ベローズ組立溶接を立て続けに、お請けしまし... Nov 15, 2023 · ベローズ組立溶接を立て続けに、お請けしました。 大きい方：SUS316L φ300 フランジを介して、板厚0.5ミリ溶接パイプと溶接 小さい方：チタンTP270+TP340のベローズとフランジの溶接。 どちらもヘリウムリーク検査は1.0x10Pa‐10乗で合格です。 #ニッセイ機工...",
+    "url": "https://www.facebook.com/100057232998811/posts/ベローズ組立溶接を立て続けにお請けしました大きい方sus316l-φ300-フランジを介して板厚05ミリ溶接パイプと溶接小さい方チタンtp270tp340のベロ/839768174607608/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ニッセイ機工 - Facebook Oct 23, 2025 · SUS304 t1 x OD46 x 80L 溶接パイプ 板厚が厚く (世間的には充分薄いかもしれませんが)、 小径は3本ロールでの成形が難しく、円筒度が問題に なる事が多いです。 成形条件を工夫して、ご要望の円筒度を満たした試作 が出来ました。 株式会社テラダ and 5 others 6",
+    "url": "https://www.facebook.com/profile.php/?id=100057232998811",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://nkw.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nkw.co.jp/aboutus/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nkw.co.jp/aboutus/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nkw.co.jp/results/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nkw.co.jp/process/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nkw.co.jp/equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nkw.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nkw.co.jp/results/sus631-steelbelt/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nkw.co.jp/results/weldpipe-sus304-0-3mm-%CF%8632-l40/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nkw.co.jp/results-cat/single-item-processing-example/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nkw.co.jp/results/kf100flange-weld/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nkw.co.jp/results/pipe-series-butt-welding/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://nkw.co.jp/web/wp-content/uploads/pipequickreference.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://nkw.co.jp/web/wp-content/uploads/2005293895664f01c0b223338650266e.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://nkw.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/product/detail/2000201666/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/product/detail/2000201651/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nkw.co.jp/aboutus/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nkw.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atengineer.com/pr/nkw/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nissei-gtr.co.jp/corporate/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nissay-2020.co.jp/pages/5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nkw.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/profile.php/?id=100057232998811",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/100057232998811/posts/極低温機器で使用される液体窒素断熱配管の溶接組立を行いました写真は板厚05ミリの溶接パイプと端部フランジをインロー継ぎして溶接した箇所となります溶接パイプ板厚が/824609622790130/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/100057232998811/posts/仕入れた材料のミルシートがロシア製でしたやっぱりチタン合金は彼の国が強いんだなと実感64チタン合金チタン合金溶接/861570722427353/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/100057232998811/posts/ベローズ組立溶接を立て続けにお請けしました大きい方sus316l-φ300-フランジを介して板厚05ミリ溶接パイプと溶接小さい方チタンtp270tp340のベロ/839768174607608/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/profile.php/?id=100057232998811",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ニッセイ機工 取扱製品 試作 小ロット",
+   "results": [
+    "https://nkw.co.jp/",
+    "https://mono.ipros.com/product/detail/2000201666/",
+    "https://mono.ipros.com/product/detail/2000201651/",
+    "https://www.nitto-mfg.com/me_jp/",
+    "https://www.nissey-sabae.co.jp/small-sales/",
+    "https://www.nisseieco.co.jp/works/eco-sisaku/",
+    "https://nkw.co.jp/proposal/proposal02/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ニッセイ機工 会社概要 事業内容",
+   "results": [
+    "https://nkw.co.jp/aboutus/company/",
+    "https://nkw.co.jp/",
+    "https://www.atengineer.com/pr/nkw/company",
+    "https://www.nisseicom.co.jp/company/",
+    "https://nissinkiko.co.jp/company/",
+    "https://www.nissei-gtr.co.jp/corporate/",
+    "https://www.nissei-gtr.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ニッセイ機工 お問い合わせ メール",
+   "results": [
+    "https://www.nissei-gtr.co.jp/corporate/contact/",
+    "https://nissay-2020.co.jp/pages/5/",
+    "https://nkw.co.jp/",
+    "https://www.c-nissei.co.jp/contact/",
+    "https://www.nissei-gtr.co.jp/gtr/contactus/hp/",
+    "https://www.atengineer.com/pr/nkw/inquiry",
+    "https://nkw.co.jp/otoiawasepage/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ニッセイ機工",
+   "results": [
+    "https://note.com/yucky_39/n/n93507c1e3026",
+    "https://note.com/kfh_since2025/n/ne5ed6dc2486c",
+    "https://tales.note.com/nikkin4691/wslre0zb5unsv",
+    "https://tales.note.com/orange2036/w89qogo2lbyyi",
+    "https://note.com/daikidomon/n/n238268ba8967",
+    "https://note.com/sankituushin/n/n538a2b969af2",
+    "https://note.com/safe_gibbon6757/n/nbae88d331617"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ニッセイ機工",
+   "results": [
+    "https://jf.x.com/images/media-preview/2124819597530652969",
+    "https://www.bing.com/aclick?ld=e8faiUxKSZGimutLwZPMD0ITVUCUxoVbkglpcFVyJtNKMDJoCBbPer9fUtFJ8LHTaSO_kh-28KxqO04HpjtGLEwbVPCL-5qpZSc8hctqP30a8EJzcrksjl4kyl7wBmBfcIeaZpwZW9o4ZMpsCnxPf3SV7QDdQJTo68D3C6ZUQeuewP9qMWJ_ADBkqvwdvEk9b4nNkjsw&u=aHR0cHMlM2ElMmYlMmZocm1vcy5jbyUyZmxhbmRpbmclMmZhdHMlMmYwN19iaXouaHRtbCUzZnV0bV9zb3VyY2UlM2RiaW5nJTI2dXRtX21lZGl1bSUzZGNwYyUyNnRyY2QlM2Q3TUFCUjAwMDAwMDdfUENfJTI2bXNjbGtpZCUzZGYzN2QyOTRiNjM5NzE2MjU3YjliNDI0NDY4OTBmMmQy&rlid=f37d294b639716257b9b42446890f2d2",
+    "https://www.bing.com/aclick?ld=e8O-kDEtJSa9A5u6OswKEc2TVUCUxrHY9pUcwn7sy0WiOK29uas75U2C0dsOqVaIBEj0KCTX17Ie6agONOoIQHzfB7V0FdaYdRAYwUB4-cHlbnni-YHDqKqlMf72g_Dvp49cALVbZrnRqMBpceIrpyT9e-4_aFdFYykqKmL5HXH8zBx-tCLWFqfLikXppHuUtMeVwIew&u=aHR0cHMlM2ElMmYlMmZ3d3cuaHVicy5jb20lMmZjbmMtbWFjaGluaW5nJTJmJTNmZGV2aWNlJTNkYyUyNnV0bV9zb3VyY2UlM2RiaW5nJTI2dXRtX21lZGl1bSUzZGNwYyUyNnV0bV9jYW1wYWlnbiUzZDM3NzMzMTI3OSUyNnV0bV9jb250ZW50JTNkMTI1MTI0NDg3MTQ2MTgzMiUyNnV0bV90ZXJtJTNkY25jJTI2aHNhX2dycCUzZDEyNTEyNDQ4NzE0NjE4MzIlMjZoc2FfdmVyJTNkMyUyNmhzYV9zcmMlM2RvJTI2aHNhX2t3JTNkY25jJTI2aHNhX2FkJTNkJTI2aHNhX2NhbSUzZDEwMDM1MjUzNDA3JTI2aHNhX25ldCUzZGFkd29yZHMlMjZoc2FfbXQlM2RwJTI2aHNhX2FjYyUzZDQ1OTY2NTE1OTYlMjZoc2FfdGd0JTNka3dkLTc4MjAzMTk3NjI5NjMwJTNhbG9jLTE5MCUyNm1zY2xraWQlM2RmODA2N2I3ZTRmN2ExMjk4NDc1MTEwNzE0NDdkMjFhNw&rlid=f8067b7e4f7a129847511071447d21a7",
+    "https://x.com/nisseigtrinfo",
+    "https://x.com/nisseigtrinfo/status/2117016789435679208",
+    "https://x.com/Dainisay",
+    "https://x.com/Nikko6306",
+    "https://x.com/nisseieco",
+    "https://x.com/ayasekiko",
+    "https://www.bing.com/aclick?ld=e8xK56Q1KOpuzwdiuU5sOHWTVUCUz_fEGFmhDbMKlXvK3p37aqdFtU1JFsXi7mE9tFmtEg29S16fDq9Gkwi-vrd50aNIFcNvWmY6vx0mH3kbLfF0JBuX1eZTrGydQy9OqlMDDmcFbA9pxvWQGJ1bCkbU2Ggp0ufk10igq27SPYOpohXkf4DDCY9NECViT1yEUuHsKOjg&u=aHR0cHMlM2ElMmYlMmZ3d3cuaHVicy5jb20lMmZjbmMtbWFjaGluaW5nJTJmJTNmZGV2aWNlJTNkYyUyNnV0bV9zb3VyY2UlM2RiaW5nJTI2dXRtX21lZGl1bSUzZGNwYyUyNnV0bV9jYW1wYWlnbiUzZDM3NzMzMTI3OSUyNnV0bV9jb250ZW50JTNkMTI0Nzk0NjE4OTc3NTA2MSUyNnV0bV90ZXJtJTNkbWFjaGluZSUyNTIwc2hvcCUyNmhzYV9ncnAlM2QxMjQ3OTQ2MTg5Nzc1MDYxJTI2aHNhX3ZlciUzZDMlMjZoc2Ffc3JjJTNkbyUyNmhzYV9rdyUzZG1hY2hpbmUlMjUyMHNob3AlMjZoc2FfYWQlM2QlMjZoc2FfY2FtJTNkMTAwMzUyNTM0MDclMjZoc2FfbmV0JTNkYWR3b3JkcyUyNmhzYV9tdCUzZHAlMjZoc2FfYWNjJTNkNDU5NjY1MTU5NiUyNmhzYV90Z3QlM2Rrd2QtNzc5OTcwMDY1MDY5ODclM2Fsb2MtMTkwJTI2bXNjbGtpZCUzZDQ3NTE3YmM0NTY5NTE0M2FkMjVkMTBjYjVkOWRlMjBl&rlid=47517bc45695143ad25d10cb5d9de20e"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com ニッセイ機工",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com ニッセイ機工",
+   "results": [
+    "https://www.facebook.com/profile.php/?id=100057232998811",
+    "https://www.facebook.com/100057232998811/posts/極低温機器で使用される液体窒素断熱配管の溶接組立を行いました写真は板厚05ミリの溶接パイプと端部フランジをインロー継ぎして溶接した箇所となります溶接パイプ板厚が/824609622790130/",
+    "https://www.facebook.com/100057232998811/posts/仕入れた材料のミルシートがロシア製でしたやっぱりチタン合金は彼の国が強いんだなと実感64チタン合金チタン合金溶接/861570722427353/",
+    "https://www.facebook.com/100057232998811/posts/ベローズ組立溶接を立て続けにお請けしました大きい方sus316l-φ300-フランジを介して板厚05ミリ溶接パイプと溶接小さい方チタンtp270tp340のベロ/839768174607608/",
+    "https://www.facebook.com/p/忍機工株式会社-100021087860587/",
+    "https://www.facebook.com/100057232998811/posts/当社のヘリウムリーク試験装置エリアです真空部品の溶接では漏れが合っては重大事故につながるため気密が重要な要求事項になります溶接後にヘリウムリーク検査を行い気密を/801600108424415/",
+    "https://www.bing.com/aclick?ld=e8RDBNB2wFjUyeAfy-WHQwJTVUCUyIZQvd01pcrR1fPlyj4ifCPIhtwhUt08TB6W0SrT5mlQRwLhHTfcnD5Xl8U0LgTPVpPtn_klCtTUALC6rl_IJw5aAX9M3wMj-YVAk2kRdwaTaTAi6HRssiTaaduNARAVHT5FTqYL6pyYUmKRqIHnBziMODiTVOwvmqngnJV7RSSg&u=aHR0cHMlM2ElMmYlMmZ3d3cuaHVicy5jb20lMmZjbmMtbWFjaGluaW5nJTJmJTNmZGV2aWNlJTNkYyUyNnV0bV9zb3VyY2UlM2RiaW5nJTI2dXRtX21lZGl1bSUzZGNwYyUyNnV0bV9jYW1wYWlnbiUzZDM3NzMzMTI3OSUyNnV0bV9jb250ZW50JTNkMTI1MTI0NDg3MTQ2MTgzMiUyNnV0bV90ZXJtJTNkY25jJTI2aHNhX2dycCUzZDEyNTEyNDQ4NzE0NjE4MzIlMjZoc2FfdmVyJTNkMyUyNmhzYV9zcmMlM2RvJTI2aHNhX2t3JTNkY25jJTI2aHNhX2FkJTNkJTI2aHNhX2NhbSUzZDEwMDM1MjUzNDA3JTI2aHNhX25ldCUzZGFkd29yZHMlMjZoc2FfbXQlM2RwJTI2aHNhX2FjYyUzZDQ1OTY2NTE1OTYlMjZoc2FfdGd0JTNka3dkLTc4MjAzMTk3NjI5NjMwJTNhbG9jLTE5MCUyNm1zY2xraWQlM2RmMmVmOWQ2YmQ4MmQxNGE2NTg0Y2Y2NjRkMzFlYTZmOQ&rlid=f2ef9d6bd82d14a6584cf664d31ea6f9",
+    "https://www.facebook.com/misiokikou/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "ニッセイ機工 note 社長",
+   "results": [
+    "https://nkw.co.jp/aboutus/",
+    "https://nkw.co.jp/",
+    "https://compalyze.co.jp/company/3140001002202",
+    "https://www.youtube.com/watch?v=UpQrksIh9jM",
+    "https://www.nissei-gtr.co.jp/corporate/message/",
+    "https://nissinkiko.com/info/important-notice/",
+    "https://www.nisseicom.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ニッセイ機工 X 投稿",
+   "results": [
+    "https://nkw.co.jp/",
+    "https://gijutsu-hyakka.com/companies/nkw/",
+    "https://www.facebook.com/profile.php/?id=100057232998811",
+    "https://x.com/nisseigtrinfo",
+    "https://x.com/Dainisay/status/2069199715313619337",
+    "https://nkw.co.jp/weld-blog/",
+    "https://nissei-kouki.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式12頁／PDF・画像2件／外部14頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式12頁／PDF・画像2件／外部14頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式12頁／PDF・画像2件／外部14頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式12頁／PDF・画像2件／外部14頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式12頁／PDF・画像2件／外部14頁・検索9回）"
+ }
+}

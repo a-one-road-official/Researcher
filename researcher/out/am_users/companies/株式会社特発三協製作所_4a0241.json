@@ -1,0 +1,979 @@
+{
+ "name": "株式会社特発三協製作所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T17:31:07.445716+00:00",
+ "official_url": "http://www.tokuhatsu-sankyo.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社・工場",
+    "value": "〒661-0975 兵庫県尼崎市下坂部3-6-1 MAP",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役社長 片谷 勉",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "売上高": [
+   {
+    "label": "年商",
+    "value": "6億円 / 2021年3月期（令和4年3月）",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "44名",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "50名",
+    "url": "https://mono.ipros.com/company/detail/319820/",
+    "pass": 3
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "・自動車業界\n・家電業界\n・医療機器業界\n・レジャー業界\n・給湯器業界 (順不同・敬称略)",
+    "url": "https://mono.ipros.com/company/detail/319820/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "ご相談に応じた形状の製品を試作提案しております",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様が一度お作りになった製品のリピート製作にもご対応が可能です",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "おのおの技術者が一級金属プレス技能士、一級金属ばね製造技能士などの国家資格を取得し高付加価値製品のモノづくりを進めています",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "多くの製品が、製品巾のまま加工する事が可能な為、材料ロスを軽減させる事ができます",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/mass_production_processing/",
+    "pass": 1
+   },
+   {
+    "quote": "材料で製品をつなぎながら横流しをするので、材料ロスがかかります",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/mass_production_processing/",
+    "pass": 1
+   },
+   {
+    "quote": "ネジ止めや複雑な組み立てが必要な製品も、当社の長年の経験とノウハウを活かし、板バネを使った作業効率の向上、製造コストの削減など、様々な形でご提案します",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/integrated_production/",
+    "pass": 1
+   },
+   {
+    "quote": "同じ形状で荷重違い・寸法違いの製品を複数のパターンでご提供可能です",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/integrated_production/",
+    "pass": 1
+   },
+   {
+    "quote": "創業当時から続く金型製作から量産までの一貫生産によって蓄積されたノウハウで、より安定した品質の製品を生産できる金型をつくることができます",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/mold_production/",
+    "pass": 1
+   },
+   {
+    "quote": "製品形状によって加工に最適な機械を選定し、金型を設計致します",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/mold_production/",
+    "pass": 1
+   },
+   {
+    "quote": "それぞれの材料や後処理のくせや性質を理解していなければ、狙った形の製品を生産することはできません",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/mold_production/",
+    "pass": 1
+   },
+   {
+    "quote": "中には業界の8割を占めるトップシェアを誇る製品もあり、業界の多くのお客様からお選びいただいています",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/mold_production/",
+    "pass": 1
+   },
+   {
+    "quote": "精密薄板ばねは、電池の接点や、携帯電話のヒンジ、自動車部品など、様々な製品に組み込まれ、適度なテンションを掛けて、変形によるエネルギーで製品を固定・反発させることで、ゆるみやニゲを防止する役割を果たしています",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/thin_spring_manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車、パソコン、給湯器、携帯電話、TV、DVDレコーダー、MDプレーヤー、自転車、家電製品、蛍光灯部品",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/thin_spring_manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社特発三協製作所の会社概要・製品情報 | Metoree",
+    "url": "https://metoree.com/companies/5621/",
+    "pass": 3
+   },
+   {
+    "quote": "製品情報は、株式会社特発三協製作所によって登録されています",
+    "url": "https://metoree.com/companies/5621/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社特発三協製作所の製品が5件登録されています",
+    "url": "https://metoree.com/companies/5621/",
+    "pass": 3
+   },
+   {
+    "quote": "また、製品はMetoreeに登録されているもののみが表示されています",
+    "url": "https://metoree.com/companies/5621/",
+    "pass": 3
+   },
+   {
+    "quote": "メトリーは産業用製品の選定・取引をよりスムーズにするためのサービスです",
+    "url": "https://metoree.com/companies/5621/",
+    "pass": 3
+   },
+   {
+    "quote": "多くの企業にご賛同いただき、10,000社以上のメーカー・代理店がメトリーに製品登録しています",
+    "url": "https://metoree.com/companies/5621/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(12)",
+    "url": "https://mono.ipros.com/company/detail/319820/",
+    "pass": 3
+   },
+   {
+    "quote": "様々な製品の中に組み込まれ、内部から「精密部品」としての",
+    "url": "https://mono.ipros.com/company/detail/319820/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (12)",
+    "url": "https://mono.ipros.com/company/detail/319820/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "単品試作から100万個オーダーの量産まで対応",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロット、中ロット承ります",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "特発三協では、量産加工前に試作を行います",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ご相談に応じた形状の製品を試作提案しております",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "オーダーメイドで試作品製作・金型製作・量産までプロセスに沿って柔軟に対応",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "単品の試作から100万個オーダーの量産まで、一貫して最適なものづくりをご提案致します",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ワンストップで試作から量産まで一貫した対応が可能です",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金属バネ製造:板バネ、皿バネ、ウェーブワッシャー、金型製作、試作",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "ご新規の方・試作品発注後のご新規の方・リピート注文の方によって流れが異なります",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/mass_production_processing/",
+    "pass": 1
+   },
+   {
+    "quote": "長年のノウハウを活かし設計のお手伝いから試作、量産まで",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/integrated_production/",
+    "pass": 1
+   },
+   {
+    "quote": "特発三協では、設計・試作・量産と一貫生産を行っています",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/integrated_production/",
+    "pass": 1
+   },
+   {
+    "quote": "一貫生産により、試作製作会社から量産会社へシフトする手間を省けます",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/integrated_production/",
+    "pass": 1
+   },
+   {
+    "quote": "試作作成時から量産を視野に入れた現実的な設計が可能です",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/integrated_production/",
+    "pass": 1
+   },
+   {
+    "quote": "試作製作済みの場合、より量産に適した仕様をご提案致します",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/integrated_production/",
+    "pass": 1
+   },
+   {
+    "quote": "金型を製作しての量産のみでなく、小ロットでの量産などお客様のニーズに合わせて金型レスでの生産も承っております",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/integrated_production/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品からの変更点や改良も承り、すばやく対応致します",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/mold_production/",
+    "pass": 1
+   },
+   {
+    "quote": "試作：1週間～ 金型納期：1か月",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/thin_spring_manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "試作：1個～ 金型レス：1個～ 量産：10個～",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/thin_spring_manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "特発三協製作所は、薄板精密加工のスペシャリストとして、マルチフォーミング加工、精密プレス加工を中心に、精密薄板ばねのオーダーメイドでお客様のニーズに合わせた、最適なソリューションをご提供しています",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/thin_spring_manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "皿ばねにおいては規格の皿ばねの販売はもちろん、お客様の必要とされる「皿ばね」をオーダーメイドにて加工させていただいております",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/thin_spring_manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "お問合せ・試作依頼・ご質問 | ウェーブワッシャー 株式会社特発三協製作所",
+    "url": "https://www.wavewasher.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問合せ・試作依頼・ご質問は下記フォームをご利用ください",
+    "url": "https://www.wavewasher.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "板ばね、皿ばね、ウェーブワッシャー、金型製作、試作",
+    "url": "https://metoree.com/companies/5621/",
+    "pass": 3
+   },
+   {
+    "quote": "精密薄板ばね・ウェーブワッシャーのオーダーメイド加工メーカー",
+    "url": "https://mono.ipros.com/company/detail/319820/",
+    "pass": 3
+   },
+   {
+    "quote": "特発三協製作所では、試作、量産品はもちろんのこと、",
+    "url": "https://mono.ipros.com/company/detail/319820/",
+    "pass": 3
+   },
+   {
+    "quote": "荷重計算、設計提案、金型製作、試作",
+    "url": "https://mono.ipros.com/company/detail/319820/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "ご注文数に応じて金型をつくるかどうか判断致します",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "オーダーメイドで試作品製作・金型製作・量産までプロセスに沿って柔軟に対応",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金属バネ製造:板バネ、皿バネ、ウェーブワッシャー、金型製作、試作",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "尼崎市三反田町2丁目6-20に工場新設移転し金型生産設備及び、自動プレスの充実、連続式熱処理炉の新設等を行い薄板ばねの一貫生産体制を整える",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "金型加工設備、放電加工機を導入",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "金型レスでの生産も、金型製作にしての生産も、安定供給できるように最適なプロセスを設計いたします",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/mass_production_processing/",
+    "pass": 1
+   },
+   {
+    "quote": "プレスに比べ部品点数が少なくなる為、金型作成費用が安く抑えられます｡",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/mass_production_processing/",
+    "pass": 1
+   },
+   {
+    "quote": "部品点数が多い為、金型作成費用が多く掛かります",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/mass_production_processing/",
+    "pass": 1
+   },
+   {
+    "quote": "また金型を変更修正する場合も非常にコストが掛かります｡",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/mass_production_processing/",
+    "pass": 1
+   },
+   {
+    "quote": "量産を行う場合、必要に応じて金型を製作致します",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/integrated_production/",
+    "pass": 1
+   },
+   {
+    "quote": "形状、必要数量、ご予算に合わせて加工方法（プレス加工、マルチフォーミング加工、金型レス加工）をご提案致します",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/integrated_production/",
+    "pass": 1
+   },
+   {
+    "quote": "必要に応じて金型を製作し、安定した品質での大量生産を行います",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/integrated_production/",
+    "pass": 1
+   },
+   {
+    "quote": "当社ではマルチフォーミング、順送プレス、簡易治具による単発での生産を行っております",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/integrated_production/",
+    "pass": 1
+   },
+   {
+    "quote": "金型を製作しての量産のみでなく、小ロットでの量産などお客様のニーズに合わせて金型レスでの生産も承っております",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/integrated_production/",
+    "pass": 1
+   },
+   {
+    "quote": "特発三協の金型は、全て自社製作です",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/mold_production/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様のご要望に最適な金型設計を行い、製作致します",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/mold_production/",
+    "pass": 1
+   },
+   {
+    "quote": "創業当時から続く金型製作から量産までの一貫生産によって蓄積されたノウハウで、より安定した品質の製品を生産できる金型をつくることができます",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/mold_production/",
+    "pass": 1
+   },
+   {
+    "quote": "製品形状によって加工に最適な機械を選定し、金型を設計致します",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/mold_production/",
+    "pass": 1
+   },
+   {
+    "quote": "当社の所有する生産機械のなかでもマルチフォーミング機用の金型を製作できる金型製作会社はなく、同業他社様から「加工が難しいため特発三協で作ることはできないか？とお声掛けをいただくこともございます",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/mold_production/",
+    "pass": 1
+   },
+   {
+    "quote": "特発三協のばねは、品質管理の厳しい自動車業界でも",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/mold_production/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車業界の厳しい品質規定をクリアした高い品質の板ばねをご提供しています",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/mold_production/",
+    "pass": 1
+   },
+   {
+    "quote": "試作：1週間～ 金型納期：1か月",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/thin_spring_manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "試作：1個～ 金型レス：1個～ 量産：10個～",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/thin_spring_manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "車載、住宅設備機器（給湯器）、生産用機器（ロボット）、家電機器（ヒーター部品等）、エネルギー関連",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/thin_spring_manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "シートベルト、サイドブレーキ、シートリフター、給湯器、ロボットアーム",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/thin_spring_manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "精密薄板ばねは、電池の接点や、携帯電話のヒンジ、自動車部品など、様々な製品に組み込まれ、適度なテンションを掛けて、変形によるエネルギーで製品を固定・反発させることで、ゆるみやニゲを防止する役割を果たしています",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/thin_spring_manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車、パソコン、給湯器、携帯電話、TV、DVDレコーダー、MDプレーヤー、自転車、家電製品、蛍光灯部品",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/thin_spring_manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "一般社団法人日本ばね工業会に加盟し、金属ばねの製造及び販売を主な事業とするほか、金型製作も事業内容としており、国際品質規格であるISO9001を取得し、高い品質管理体制を敷いています",
+    "url": "https://metoree.com/companies/5621/",
+    "pass": 3
+   },
+   {
+    "quote": "板ばね、皿ばね、ウェーブワッシャー、金型製作、試作",
+    "url": "https://metoree.com/companies/5621/",
+    "pass": 3
+   },
+   {
+    "quote": "尼崎市三反田町2丁目6-20に工場新設移転し金型生産設備及び、自動プレスの充実、連続式熱処理炉の新設等を行い薄板ばねの一貫生産体制を整える",
+    "url": "https://metoree.com/companies/5621/",
+    "pass": 3
+   },
+   {
+    "quote": "金型加工設備、放電加工機を導入",
+    "url": "https://metoree.com/companies/5621/",
+    "pass": 3
+   },
+   {
+    "quote": "荷重計算、設計提案、金型製作、試作",
+    "url": "https://mono.ipros.com/company/detail/319820/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "材質：SUS301 1/2H",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：SUS301 3/4H",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：SK5",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：C5210 1/2H",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：SUS304 1/2H",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：C1720 1/2H",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：DP2",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：H1770",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：C5210H",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：SUS304 3/4H",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：1060A",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/product/",
+    "pass": 1
+   },
+   {
+    "quote": "留めておく、押さえておく、抜けなくする、引っかけておく、スペースに制限がある等のお客様のご希望から実現可能な形状・材質・板厚をご提案致します",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/integrated_production/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ後、工程設計・お見積りをいたします",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/mass_production_processing/",
+    "pass": 1
+   },
+   {
+    "quote": "特発三協へのお問い合わせに関しましては、下記フォームよりお問い合わせいただけます",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/contpage/",
+    "pass": 1
+   },
+   {
+    "quote": "ご希望の際はお問い合わせフォームまたはお電話・FAXにてご相談ください",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/contpage/",
+    "pass": 1
+   },
+   {
+    "quote": "万が一ご連絡がない場合は、お問い合わせができていない可能性がございます",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/contpage/",
+    "pass": 1
+   },
+   {
+    "quote": "その際は、再度フォームよりお問い合わせいただくか下記連絡先までご連絡ください",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/contpage/",
+    "pass": 1
+   },
+   {
+    "quote": "メーカーの対応が遅い場合、メトリーがお客様に代わって催促のメール・電話を実施します",
+    "url": "https://metoree.com/companies/5621/",
+    "pass": 3
+   },
+   {
+    "quote": "お客様にメーカーからメールにて回答が届き、お客様とメーカーで直接やり取りを行います",
+    "url": "https://metoree.com/companies/5621/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "3D CAD/CAM",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/equipments/",
+    "pass": 1
+   },
+   {
+    "quote": "2D CAD/CAM",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/equipments/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社 特発三協製作所 — 株式会社 特発三協製作所 株式会社 特発三協製作所 https://www.tokuhatsu-sankyo.co.jp",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "試作製品 - 株式会社 特発三協製作所 — 試作製品 - 株式会社 特発三協製作所 株式会社 特発三協製作所 https://www.tokuhatsu-sankyo.co.jp > prototype_product",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/prototype_product/",
+    "pass": 3
+   },
+   {
+    "quote": "試作 開発 - 株式会社 特発三協製作所 — 試作 開発 - 株式会社 特発三協製作所 株式会社 特発三協製作所 https://www.tokuhatsu-sankyo.co.jp > prototype_develop...",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/prototype_development/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 株式会社 特発三協製作所 — 会社概要 - 株式会社 特発三協製作所 株式会社 特発三協製作所 https://www.tokuhatsu-sankyo.co.jp > company",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 特発三協製作所 の 会社概要 ・製品情報 | Metoree — 株式会社 特発三協製作所 の 会社概要 ・製品情報 | Metoree Metoree https://metoree.com > 会社一覧",
+    "url": "https://metoree.com/companies/5621/",
+    "pass": 3
+   },
+   {
+    "quote": "特発三協製作所 | 企業 情報 | イプロスものづくり — 特発三協製作所 | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 機械要素・部品",
+    "url": "https://mono.ipros.com/company/detail/319820/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社特発三協製作所 導入事例 - 大塚商会 — 株式 会社特発三協製作所 導入事例 - 大塚商会 大塚商会 https://www.otsuka-shokai.co.jp > ... > 導入事例",
+    "url": "https://www.otsuka-shokai.co.jp/products/case/tokuhatsu-sankyo-dx.html",
+    "pass": 3
+   },
+   {
+    "quote": "兵庫県尼崎市 » 株式 会社 特発三協製作所 - 尼崎工業会 — 兵庫県尼崎市 » 株式 会社 特発三協製作所 - 尼崎工業会 協同組合尼崎工業会 https://www.aia-net.or.jp > 株式会社　特発三協製作所",
+    "url": "https://www.aia-net.or.jp/member/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%80%80%E7%89%B9%E7%99%BA%E4%B8%89%E5%8D%94%E8%A3%BD%E4%BD%9C%E6%89%80/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社 特発三協製作所 — お問い合わせ - 株式会社 特発三協製作所 株式会社 特発三協製作所 https://www.tokuhatsu-sankyo.co.jp > contpage",
+    "url": "https://www.tokuhatsu-sankyo.co.jp/contpage/",
+    "pass": 3
+   },
+   {
+    "quote": "特発三協製作所 | 企業情報 | イプロスものづくり — 特発三協製作所 | 企業情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 機械要素・部品",
+    "url": "https://mono.ipros.com/company/detail/319820/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "薄板ばね・ウェーブワッシャー 株式会社 特発三協製作所 薄板ばね・ウェーブワッシャー 株式会社 特発三協製作所 Facebook https://www.facebook.com > tokuhatsusankyo",
+    "url": "https://www.facebook.com/tokuhatsusankyo/?locale=ja_JP",
+    "pass": 3
+   },
+   {
+    "quote": "特発三協製作所 - Home - Facebook 特発三協製作所 - Home - Facebook Facebook https://www.facebook.com > ...",
+    "url": "https://www.facebook.com/1337374256346738",
+    "pass": 3
+   },
+   {
+    "quote": "お客様の声＠薄板金属（打ち抜き・曲げ）加工の 特発三協製作所 お客様の声＠薄板金属（打ち抜き・曲げ）加工の 特発三協製作所 Facebook https://www.facebook.com > customer.requirements",
+    "url": "https://www.facebook.com/customer.requirements/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.tokuhatsu-sankyo.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokuhatsu-sankyo.co.jp/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokuhatsu-sankyo.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokuhatsu-sankyo.co.jp/mass_production_processing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokuhatsu-sankyo.co.jp/prototype_product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokuhatsu-sankyo.co.jp/contpage/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokuhatsu-sankyo.co.jp/recruitment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokuhatsu-sankyo.co.jp/equipments/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokuhatsu-sankyo.co.jp/integrated_production/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokuhatsu-sankyo.co.jp/mold_production/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokuhatsu-sankyo.co.jp/thin_spring_manufacturing/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.tokuhatsu-sankyo.co.jp/images/product_img001.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tokuhatsu-sankyo.co.jp/images/product_img001.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tokuhatsu-sankyo.co.jp/images/product_img002.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tokuhatsu-sankyo.co.jp/images/product_img003.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tokuhatsu-sankyo.co.jp/images/product_img004.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tokuhatsu-sankyo.co.jp/images/product_img005.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tokuhatsu-sankyo.co.jp/images/product_img006.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tokuhatsu-sankyo.co.jp/images/product_img007.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tokuhatsu-sankyo.co.jp/images/product_img008.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tokuhatsu-sankyo.co.jp/images/product_img009.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tokuhatsu-sankyo.co.jp/images/product_img010.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tokuhatsu-sankyo.co.jp/images/product_img011.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.wavewasher.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/5621/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/319820/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sankyo-s-s.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/319820/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/tokuhatsusankyo/?locale=ja_JP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/1337374256346738",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/customer.requirements/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "特発三協製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.tokuhatsu-sankyo.co.jp/",
+    "https://www.tokuhatsu-sankyo.co.jp/prototype_product/",
+    "https://www.wavewasher.jp/contact/",
+    "https://ja.nc-net.or.jp/company/75706/",
+    "https://www.tokuhatsu-sankyo.co.jp/prototype_development/",
+    "https://mono.ipros.com/company/detail/319820/catalog/",
+    "https://eigyo-mfg.com/service/navi/company/K96Kg5F2cOB6",
+    "https://ja.nc-net.or.jp/company/75706/product/detail/80461/",
+    "https://spring.or.jp/members/tokuhatsu-sankyo-manufacturing-co-ltd/",
+    "https://www.tokuhatsu-sankyo.co.jp/index.php"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "特発三協製作所 会社概要 事業内容",
+   "results": [
+    "https://www.tokuhatsu-sankyo.co.jp/company/",
+    "https://metoree.com/companies/5621/",
+    "https://mono.ipros.com/company/detail/319820/",
+    "https://www.otsuka-shokai.co.jp/products/case/tokuhatsu-sankyo-dx.html",
+    "https://www.aia-net.or.jp/member/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%80%80%E7%89%B9%E7%99%BA%E4%B8%89%E5%8D%94%E8%A3%BD%E4%BD%9C%E6%89%80/",
+    "https://clip-corporation.com/company-matching/company-details/?corporate_number=9140001050229",
+    "https://syukatsu-kaigi.jp/companies/3660",
+    "https://www.atengineer.com/pr/tokuhatsu-sankyo/company",
+    "https://www.tokuhatsu-sankyo.co.jp/",
+    "https://www.sankyo-ss.co.jp/company/outline.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "特発三協製作所 お問い合わせ メール",
+   "results": [
+    "https://www.tokuhatsu-sankyo.co.jp/contpage/",
+    "https://www.sankyo-s-s.co.jp/contact/",
+    "https://mono.ipros.com/company/detail/319820/",
+    "https://www.wavewasher.jp/contact/",
+    "https://www.sankyo-cf.co.jp/contact/",
+    "https://www.tokuhatsu-sankyo.co.jp/privacy/",
+    "https://www.aia-net.or.jp/member/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%80%80%E7%89%B9%E7%99%BA%E4%B8%89%E5%8D%94%E8%A3%BD%E4%BD%9C%E6%89%80/",
+    "https://ja.nc-net.or.jp/company/75706/",
+    "https://sankyo-e.com/contact/",
+    "https://www.tokuhatsu-sankyo.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:note.com 特発三協製作所",
+   "results": [
+    "https://note.com/tomoro_ak/n/nff677b7c60cc",
+    "https://note.com/3n7no_tech_pr/n/n8cf1b4b05e6f",
+    "https://note.com/yaoyao8080/n/n57a3b4147fb1",
+    "https://note.com/clipcorporation/n/nd98b7a21782b",
+    "https://note.com/sankyokosan",
+    "https://note.com/kk_sankyo/n/nb5553ceb2627",
+    "https://note.com/sankyokosan/n/ne883602c2fe2",
+    "https://note.com/project_backlash/n/n18d257c4046e",
+    "https://tales.note.com/",
+    "https://note.com/sankyokosan/n/ne0b0b6bc0a0d"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "site:x.com 特発三協製作所",
+   "results": [
+    "https://x.com/ama_kyoudou",
+    "https://x.com/occhantoobachan",
+    "https://x.com/naokobai/status/2112338294960963695",
+    "https://x.com/midi_o",
+    "https://x.com/tokuhatsusankyo",
+    "https://x.com/hashtag/特発三協製作所",
+    "https://x.com/meisterfuruta/status/20779119187",
+    "https://x.com/meisterfuruta/status/15311830889",
+    "https://x.com/i/status/20685946950",
+    "https://x.com/sankyo33"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "site:linkedin.com 特発三協製作所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 特発三協製作所",
+   "results": [
+    "https://www.facebook.com/tokuhatsusankyo/?locale=ja_JP",
+    "https://www.facebook.com/metal.mold/",
+    "https://www.facebook.com/1337374256346738",
+    "https://www.facebook.com/customer.requirements/",
+    "https://www.facebook.com/wavewasher/",
+    "https://www.facebook.com/tokuhatsusankyo/posts/220-%E5%B0%BC%E5%B4%8E%E5%B8%82%E3%81%AE%E5%B8%82%E9%95%B7%E3%81%95%E3%82%93%E3%81%9F%E3%81%A1%E3%81%8C%E6%9D%A5%E7%A4%BE%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F%E5%B8%82%E9%95%B7%E3%81%95%E3%82%93%E3%81%BB%E3%81%8B%EF%BC%96%E5%90%8D%E3%81%AE%E6%96%B9%E3%80%85%E3%81%AB%E3%81%94%E6%9D%A5%E7%A4%BE%E3%81%84%E3%81%9F%E3%81%A0%E3%81%84%E3%81%BE%E3%81%97%E3%81%9F%E5%B7%A5%E5%A0%B4%E8%A6%8B%E5%AD%A6%E3%82%92%E3%81%97%E3%81%A6%E3%81%84%E3%81%9F%E3%81%A0%E3%81%84%E3%81%A6%E3%81%8B%E3%82%89%E7%A4%BE%E9%95%B7%E3%81%A8%E3%81%8A%E8%A9%B1%E3%82%92%E3%81%95%E3%82%8C%E3%81%9F%E3%82%88%E3%81%86%E3%81%A7%E3%81%99%E3%81%84%E3%82%8D%E3%82%93%E3%81%AA%E7%B4%A0%E6%95%B5%E3%81%AA%E4%BC%9A%E7%A4%BE/929876122471946/",
+    "https://www.facebook.com/question.and.answer/",
+    "https://da-dk.facebook.com/pages/%E3%83%A2%E3%83%8E%E3%81%A5%E3%81%8F%E3%82%8A%E3%81%B8%E3%81%AE%E9%9A%8E%E6%AE%B5%E7%89%B9%E7%99%BA%E4%B8%89%E5%8D%94%E8%A3%BD%E4%BD%9C%E6%89%80/468003789925858",
+    "https://www.facebook.com/tokuhatsusankyo/photos/2051935378162756/",
+    "https://www.facebook.com/tokuhatsusankyo/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "特発三協製作所 note 社長",
+   "results": [
+    "https://www.tokuhatsu-sankyo.co.jp/message/",
+    "https://bloom820.jp/press/2054/",
+    "https://www.otsuka-shokai.co.jp/products/case/tokuhatsu-sankyo-dx.html",
+    "https://goomee.jp/2024/09/18/%E3%80%90%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%80%80%E7%89%B9%E7%99%BA%E4%B8%89%E5%8D%94%E8%A3%BD%E4%BD%9C%E6%89%80%E3%80%91%E4%BA%BA%E3%81%8C%E6%88%90%E9%95%B7%E3%81%A7%E3%81%8D%E3%82%8B%E4%BC%9A/",
+    "https://www.youtube.com/@tokuhatsusankyo",
+    "https://syukatsu-kaigi.jp/companies/3660",
+    "https://www.aia-net.or.jp/member/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%80%80%E7%89%B9%E7%99%BA%E4%B8%89%E5%8D%94%E8%A3%BD%E4%BD%9C%E6%89%80/",
+    "https://mono.ipros.com/company/detail/319820/",
+    "https://www.tokuhatsu-sankyo.co.jp/company/",
+    "https://thefocus-on.com/kataya_tsutomu/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "特発三協製作所 X 投稿",
+   "results": [
+    "https://www.youtube.com/@tokuhatsusankyo",
+    "https://www.aia-net.or.jp/member/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%80%80%E7%89%B9%E7%99%BA%E4%B8%89%E5%8D%94%E8%A3%BD%E4%BD%9C%E6%89%80/",
+    "https://www.otsuka-shokai.co.jp/erpnavi/movie/tokuhatsu-sankyo/",
+    "https://ja.nc-net.or.jp/company/75706/",
+    "https://www.instagram.com/tokuhatsusankyo/",
+    "https://www.facebook.com/tokuhatsusankyo/?locale=ja_JP",
+    "https://goomee.jp/2024/09/18/%E3%80%90%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%80%80%E7%89%B9%E7%99%BA%E4%B8%89%E5%8D%94%E8%A3%BD%E4%BD%9C%E6%89%80%E3%80%91%E4%BA%BA%E3%81%8C%E6%88%90%E9%95%B7%E3%81%A7%E3%81%8D%E3%82%8B%E4%BC%9A/",
+    "https://mono.ipros.com/company/detail/319820/",
+    "https://x.com/tokuhatsusankyo",
+    "https://x.com/hashtag/特発三協製作所"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式11頁／PDF・画像12件／外部8頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式11頁／PDF・画像12件／外部8頁・検索9回）"
+ }
+}

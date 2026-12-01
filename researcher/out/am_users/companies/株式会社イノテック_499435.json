@@ -1,0 +1,975 @@
+{
+ "name": "株式会社イノテック",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T17:39:20.179263+00:00",
+ "official_url": "http://www.inot.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒666-0233　兵庫県川辺郡猪名川町紫合字神子ケ谷11-1 猪名川本社工場 TEL：072-765-3588　　FAX：072-765-3587　　E-mail：web@inot.co.jp",
+    "url": "http://www.inot.co.jp/company/index.html",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "井上 敏明",
+    "url": "http://www.inot.co.jp/company/index.html",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "三菱電機株式会社　通信機製作所 三菱電機株式会社　コミュニケーション・ネットワーク製作所 三菱電機トレーディング株式会社 三菱電機特機システム株式会社 古野電気株式会社",
+    "url": "http://www.inot.co.jp/company/index.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "衛星通信部品、航空宇宙部品加工のノウハウを全ての製品へ活かし、",
+    "url": "http://www.inot.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "コストダウンはしたいが製品品質は落としたくない",
+    "url": "http://www.inot.co.jp/reason/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "既存の取引先から納品された製品の精度に満足できない",
+    "url": "http://www.inot.co.jp/reason/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "完成品は3次元測定器による高精度測定を実施し、製品品質を担保しています",
+    "url": "http://www.inot.co.jp/reason/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "AS9100（JISQ9100）は、米国・英国・日本など8カ国のワーキンググループによって開発された航空宇宙業界のサプライチェーンにおける製品品質を確保するためのマネジメントシステム規格です",
+    "url": "http://www.inot.co.jp/reason/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "仕上がりの速さだけでなく、品質管理にも力を入れており、製品の最終確認は全て国内で行っております",
+    "url": "http://www.inot.co.jp/reason/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "傷やへこみなどの確認はもちろん、はめ合い公差まで細かく確認しておりますので、製品がお手元に届いたのに組み合わないといった不具合の心配がありません",
+    "url": "http://www.inot.co.jp/reason/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "品質に優れた製品がトラブルなくお手元に届くよう、お届けにあたっても細心の注意を払っております",
+    "url": "http://www.inot.co.jp/reason/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "弊社ではミルシートの発行にも自社で対応ができ、製品と一緒に送付することができます",
+    "url": "http://www.inot.co.jp/reason/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "ケイデンス製品をご利用のお客様にあわせた、トレーニングコースのご案内です",
+    "url": "https://www.innotech.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "OrCAD製品ユーザー様向けサポートサイトです",
+    "url": "https://www.innotech.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "イノテックは、お客様に寄り添った製品づくりを大切にしています",
+    "url": "https://www.inotech.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "FCBGAのような半導体基板製品は、非常に厳しい微細化工程が要求されるため、わずかな異物も品質に問題が生じる可能性がある",
+    "url": "https://note.com/semiconnavi/n/n68f3031cb277",
+    "pass": 3
+   },
+   {
+    "quote": "そのため、生産時には製品への人の接触を最小限に抑えることが極めて重要",
+    "url": "https://note.com/semiconnavi/n/n68f3031cb277",
+    "pass": 3
+   },
+   {
+    "quote": "原材料のバーコードが機械によって検出されると、レシピ管理システム（RMS）を通じて、製品仕様に応じた工程レシピが設備に自動的に設定される",
+    "url": "https://note.com/semiconnavi/n/n68f3031cb277",
+    "pass": 3
+   },
+   {
+    "quote": "その後、製品加工が開始される",
+    "url": "https://note.com/semiconnavi/n/n68f3031cb277",
+    "pass": 3
+   },
+   {
+    "quote": "さらにAIディープラーニング・ビジョン検査システムを、製品の良否に関わる重要な工程である自動光学検査（AOI）工程に適用",
+    "url": "https://note.com/semiconnavi/n/n68f3031cb277",
+    "pass": 3
+   },
+   {
+    "quote": "そうした戦略に基づき、塵埃の発生を遮断する「エッジコーティング」など、サーバー用FCBGA製品の製造に不可欠な設備導入も進めている",
+    "url": "https://note.com/semiconnavi/n/n68f3031cb277",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "高い「品質力」と「技術力」、更に「試作品のご提案」から「多品種・単品加工」の出荷まで、自社一括対応いたします",
+    "url": "http://www.inot.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "精密加工品の試作から中量品までのプロセスを安定した品質と納期、",
+    "url": "http://www.inot.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作品など1個からでも引き受けてくれる請負先を探している",
+    "url": "http://www.inot.co.jp/reason/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "「精密加工の試作」から「多品種・中ロット」まで",
+    "url": "http://www.inot.co.jp/reason/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "試作部品から中小ロット、量産まで",
+    "url": "http://www.inot.co.jp/reason/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では小ロットからでも対応するとともに、大量のご依頼にも短納期でスピーディーに納品することをモットーとしております",
+    "url": "http://www.inot.co.jp/reason/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "試験品や小ロット発注の場合なら、最短で翌日に納品することも可能です",
+    "url": "http://www.inot.co.jp/reason/index.html",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "\"精密加工部品・衛星部品・航空宇宙部品加工｜株式会社イノテック\"",
+    "url": "http://www.inot.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "衛星通信部品、航空宇宙部品加工のノウハウを全ての製品へ活かし、",
+    "url": "http://www.inot.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "衛星通信部品、航空宇宙部品加工のイノテック",
+    "url": "http://www.inot.co.jp/products/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "航空宇宙部品を時代のニーズに対応した精密加工と品質保証により、",
+    "url": "http://www.inot.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "また、自社で治具の設計・製作を行うことで、要求精度を確保しつつ、工程数や段取り替え作業の時間を削減し、量産のコストを抑えます",
+    "url": "http://www.inot.co.jp/reason/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "AS9100（JISQ9100／航空宇宙産業向け品質マネジメントシステム）の認証取得",
+    "url": "http://www.inot.co.jp/reason/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "AS9100（JISQ9100）は、米国・英国・日本など8カ国のワーキンググループによって開発された航空宇宙業界のサプライチェーンにおける製品品質を確保するためのマネジメントシステム規格です",
+    "url": "http://www.inot.co.jp/reason/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "ISO9001をベースに、「形態管理」などの航空宇宙産業固有の要求事項が追加されています",
+    "url": "http://www.inot.co.jp/reason/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "物流倉庫・工場ロボットオートメーションサービス",
+    "url": "https://www.innotech.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "物流倉庫・工場ロボットオートメーションサービス",
+    "url": "https://www.innotech.co.jp/corporate/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "・半導体設計用 (EDA)ソフトウェアの販売",
+    "url": "https://www.innotech.co.jp/corporate/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "物流倉庫・工場ロボットオートメーションサービス",
+    "url": "https://www.innotech.co.jp/corporate/",
+    "pass": 3
+   },
+   {
+    "quote": "イノテックは、産業から医療・ライフサイエンスまで、幅広い分野において、長年培ってきた画像処理技術を用いた検査システムを数多く提供してきました",
+    "url": "https://www.inotech.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "┗EDAツール（Electronic Design Automationツール）とは、半導体や電子デバイスの設計作業を自動化し、効率化するためのソフトウェア群",
+    "url": "https://note.com/fond_ferret685/n/n570e74991f9b",
+    "pass": 3
+   },
+   {
+    "quote": "・物流倉庫・工場ロボットオートメーションサービス",
+    "url": "https://note.com/fond_ferret685/n/n570e74991f9b",
+    "pass": 3
+   },
+   {
+    "quote": "・半導体テスト用のプローブカードなどの自社生産",
+    "url": "https://note.com/fond_ferret685/n/n570e74991f9b",
+    "pass": 3
+   },
+   {
+    "quote": "・自動車業界 (ガイオ・テクノロジーを通じて)",
+    "url": "https://note.com/fond_ferret685/n/n570e74991f9b",
+    "pass": 3
+   },
+   {
+    "quote": "・電子部品メーカーや半導体設計会社 (EDA事業)",
+    "url": "https://note.com/fond_ferret685/n/n570e74991f9b",
+    "pass": 3
+   },
+   {
+    "quote": "システム・サービス事業、半導体設計関連事業",
+    "url": "https://note.com/fond_ferret685/n/n570e74991f9b",
+    "pass": 3
+   },
+   {
+    "quote": "最新の半導体パッケージング基板工場 LGイノテック亀尾工場｜半導体ナビ",
+    "url": "https://note.com/semiconnavi/n/n68f3031cb277",
+    "pass": 3
+   },
+   {
+    "quote": "最新の半導体パッケージング基板工場 LGイノテック亀尾工場",
+    "url": "https://note.com/semiconnavi/n/n68f3031cb277",
+    "pass": 3
+   },
+   {
+    "quote": "普及拡大するAI（人工知能）がけん引役となり、半導体の高度化が進んでいる",
+    "url": "https://note.com/semiconnavi/n/n68f3031cb277",
+    "pass": 3
+   },
+   {
+    "quote": "回路線幅の微細化や三次元積層化など半導体チップの進化とともに、さまざまなパッケージング技術も開発されてきた",
+    "url": "https://note.com/semiconnavi/n/n68f3031cb277",
+    "pass": 3
+   },
+   {
+    "quote": "パッケージ（封止材）は半導体の性能を引き出す重要な部材のひとつ",
+    "url": "https://note.com/semiconnavi/n/n68f3031cb277",
+    "pass": 3
+   },
+   {
+    "quote": "中でもFCBGA（Flip Chip Ball Grid Array）は高集積化した半導体向けに開発され、チップの動作を支える基板として高速化・多機能化を実現してきた",
+    "url": "https://note.com/semiconnavi/n/n68f3031cb277",
+    "pass": 3
+   },
+   {
+    "quote": "LGイノテックは各種ディスプレイやカメラモジュール、車載向けセンサー、半導体パッケージ基板などを供給するＬＧ電子のグループ企業",
+    "url": "https://note.com/semiconnavi/n/n68f3031cb277",
+    "pass": 3
+   },
+   {
+    "quote": "FCBGAは、CPUやGPU、AIチップなど、さまざまな演算処理を行う半導体チップを実装するパッケージ基板",
+    "url": "https://note.com/semiconnavi/n/n68f3031cb277",
+    "pass": 3
+   },
+   {
+    "quote": "データスループットの向上、演算処理速度の高速化、低消費電力化などにより半導体は高機能化しており、FCBGAは従来のパッケージ基板よりも大面積で多層となっている",
+    "url": "https://note.com/semiconnavi/n/n68f3031cb277",
+    "pass": 3
+   },
+   {
+    "quote": "FCBGAのような半導体基板製品は、非常に厳しい微細化工程が要求されるため、わずかな異物も品質に問題が生じる可能性がある",
+    "url": "https://note.com/semiconnavi/n/n68f3031cb277",
+    "pass": 3
+   },
+   {
+    "quote": "何十台もの自律移動ロボット（AMR）が生産ライン内で自律的に原材料を加工設備まで運ぶ",
+    "url": "https://note.com/semiconnavi/n/n68f3031cb277",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、パネルから保護フィルムを剥がす作業もロボットに置き換えられる",
+    "url": "https://note.com/semiconnavi/n/n68f3031cb277",
+    "pass": 3
+   },
+   {
+    "quote": "全工程に協働ロボットなどを導入したノンタッチ生産設備を構築することで、作業者による誤操作を大幅に削減した",
+    "url": "https://note.com/semiconnavi/n/n68f3031cb277",
+    "pass": 3
+   },
+   {
+    "quote": "同社は過去50年にわたり、高付加価値半導体基板の技術を蓄積してきた",
+    "url": "https://note.com/semiconnavi/n/n68f3031cb277",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "TEL：072-765-3588 FAX：072-765-3587 E-mail：web@inot.co.jp",
+    "url": "http://www.inot.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社従業員を装った迷惑メールに関するお知らせ",
+    "url": "https://www.inotech.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "このたび、弊社の従業員を装った不審なメールが一部のお客様に届いた可能性が...",
+    "url": "https://www.inotech.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせやご依頼は、お気軽に以下のフォームからご連絡ください",
+    "url": "https://www.inotech.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "（当該商品・サービスに関するご相談、お問い合わせ、お申し出に係る情報に限ります）",
+    "url": "https://www.innotech.co.jp/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "●メールでのお問い合わせにあたっては下記の内容をご理解頂いた上で、ページ下部のお問い合わせフォームにご記入下さい",
+    "url": "https://inot.co.jp/contact/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "●ご質問内容、お見積図面、諸条件を当社からメール、TELにてご確認の後、ご回答いたします",
+    "url": "https://inot.co.jp/contact/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "●お問い合わせ内容によっては、お時間を頂く場合やお答えできない場合がございますので、あらかじめご了承下さい",
+    "url": "https://inot.co.jp/contact/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "●弊社からお客様に回答致しましたメールは、お客様個人にあてたものです",
+    "url": "https://inot.co.jp/contact/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "メールの一部または全部を転用すること、また、二次利用することはご遠慮下さい",
+    "url": "https://inot.co.jp/contact/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "またお問い合わせの際には、電話番号をお間違いにならないようご注意ください",
+    "url": "https://inotech620.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "鉄、アルミ、ステンレス、樹脂、鋳物の加工に対応し、素材の特性や形状に合わせて最適な加工方法を決定します",
+    "url": "http://www.inot.co.jp/reason/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "チタン・ニッケル・ハステロイなどの難削材にも対応ができますので、お困りの際はどうぞ弊社へご相談ください",
+    "url": "http://www.inot.co.jp/reason/index.html",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "コーポレートサイト｜イノテック株式会社 — ケイデンス製品をご利用のお客様にあわせた、トレーニングコースのご案内です。 OrCAD®は、世界中の設計者を支援するツールを提供しています。 OrCAD製品ユーザー様向けサポートサイトです。",
+    "url": "https://www.innotech.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス｜イノテック株式会社 — メーカー別 で 製品を探す 産業用ボード/組込みシステム 耐環境ボード/システム CPUボード BOX PC/Server Networkボード/BOX Panel PC/Display OEM EDAソフトウェア Cadence SKILLCAD Perforce Veriserve MoDeCH OrCADソフトウェア ノイズ解析ソリューション 解析技術とコンサルティング ...",
+    "url": "https://www.innotech.co.jp/products/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜イノテック株式会社 - innotech.co.jp — イノテックの会社概要を紹介するページです。",
+    "url": "https://www.innotech.co.jp/corporate/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "企業情報｜イノテック株式会社 - innotech.co.jp — 会社概要 当社の基本情報を紹介します。 沿革 1987年から現在までの当社の歩みや主な出来事を 紹介します。 グループ企業 国内・海外のイノテックグループ企業の情報を 紹介します。 コーポレート・ ガバナンス 当社が行っている各施策を紹介します。",
+    "url": "https://www.innotech.co.jp/corporate/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社イノテック - Empower your workflow — 画像処理を極めて、 ものづくり現場の支援を。 イノテックは、産業から医療・ライフサイエンスまで、幅広い分野において、長年培ってきた画像処理技術を用いた検査システムを数多く提供してきました。",
+    "url": "https://www.inotech.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "\"会社概要｜株式会社イノテック\"事業内容 | 株式会社イノテックAbout us - 株式会社イノテック会社概要 | イノテック株式会社 — 会社概要 company ご挨拶 精密加工品の試作から中量品までのプロセスを安定した品質と納期、 そして適正価格で提供できる事を常に取り組んでまいりました。 最高レベルの精度と品質が要求される情報通信関連部品や あらゆる機械設備工事について設計から設備の診断、施工内容の提案、施工中のチェック、また完工後の1年おきでのアフターフォローなどをすべて手掛けます。 1社で施工が完結するので、コストを削減しながら品質も高められるのが魅力です。 イノテックは、これまで長年培ってきた独自の技術を活かして、研究開発から技術検証まで、ものづくりの現場の様々な課題を効率的に解決し、支援していきたいと考えています。 イノテック株式会社は、東京都渋谷区代々木に本社を構え、不",
+    "url": "http://inot.co.jp/company/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "About us - 株式会社イノテック — イノテックは、これまで長年培ってきた独自の技術を活かして、研究開発から技術検証まで、ものづくりの現場の様々な課題を効率的に解決し、支援していきたいと考えています。",
+    "url": "https://www.inotech.co.jp/about_us",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜イノテック株式会社 — なお、イノテック株式会社、イノテックグループ会社、およびイノテックグループが 取り扱う商品・サービスに関係する仕入先企業、代理店等のパートナー （当該商品・サービスに関するご相談、お問い合わせ、お申し出に係る情報に限ります） と当該 ...",
+    "url": "https://www.innotech.co.jp/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜株式会社イノテック — メールでのお問い合わせ メールでのお問い合わせにあたっては下記の内容をご理解頂いた上で、ページ下部のお問い合わせフォームにご記入下さい。 ご質問内容、お見積図面、諸条件を当社からメール、TELにてご確認の後、ご回答いたします。",
+    "url": "https://inot.co.jp/contact/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社イノテック — メールフォーム 以下の必須項目にご記入の上、 個人情報の取り扱いについて ご一読いただき、同意するにチェックを入れ送信を押してください。 備考・質問を詳しくご入力お願いいたします。",
+    "url": "https://inotech620.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "神奈川の会社を知る｜イノテック株式会社｜櫻井卓哉｜(株)アトラクト... Apr 7, 2025 · ・有限責任監査法人トーマツによる期中レビューの結果、中間連結財務諸表は、 一般に公正妥当と認められる企業会計の基準に準拠 して、イノテック株式会社及び連結子会社の財政状態、経営成績及びキャッシュ・フローの状況を 適正に表示している と ...",
+    "url": "https://note.com/fond_ferret685/n/n570e74991f9b",
+    "pass": 3
+   },
+   {
+    "quote": "イノテック（9880） ★3.3 半導体テストの成長力と利益の実像 Oct 11, 2026 · イノテックの強みは、EDAの販売・設計受託・自社製テスター・産業システムまで顧客工程を幅広く支援できる点です。 大型専業メーカーと比べると規模の利益や研究開発投資力は限られます。",
+    "url": "https://note.com/pocoa_420/n/nb4eeb4c30e0f",
+    "pass": 3
+   },
+   {
+    "quote": "最新の半導体パッケージング基板工場 LGイノテック亀尾工場 May 19, 2025 · LGイノテックは各種ディスプレイやカメラモジュール、車載向けセンサー、半導体パッケージ基板などを供給するLG電子のグループ企業。 近年はFCBGA事業への取り組みを強化しており、2030年までにFCBGA事業を7億米ドルの事業にすることを目指している。",
+    "url": "https://note.com/semiconnavi/n/n68f3031cb277",
+    "pass": 3
+   },
+   {
+    "quote": "Innotech Japan｜note イノテックジャパン株式会社は、銀行や金融機関に大規模なソフトウェアサービスを提供するために、高品質のサービスに焦点を当てたソフトウェアアウトソーシング企業です。",
+    "url": "https://note.com/innotechjapan",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "神奈川の会社を知る｜イノテック株式会社｜櫻井卓哉｜(株)アトラクト代表｜CFOに特化した人材紹介事業",
+    "url": "https://note.com/fond_ferret685/n/n570e74991f9b",
+    "pass": 3
+   },
+   {
+    "quote": "櫻井卓哉｜(株)アトラクト代表｜CFOに特化した人材紹介事業",
+    "url": "https://note.com/fond_ferret685/n/n570e74991f9b",
+    "pass": 3
+   },
+   {
+    "quote": "┗EDAツール（Electronic Design Automationツール）とは、半導体や電子デバイスの設計作業を自動化し、効率化するためのソフトウェア群",
+    "url": "https://note.com/fond_ferret685/n/n570e74991f9b",
+    "pass": 3
+   },
+   {
+    "quote": "・デジタルメディア解析・検査・監視・自動化ソリューション",
+    "url": "https://note.com/fond_ferret685/n/n570e74991f9b",
+    "pass": 3
+   },
+   {
+    "quote": "・物流倉庫・工場ロボットオートメーションサービス",
+    "url": "https://note.com/fond_ferret685/n/n570e74991f9b",
+    "pass": 3
+   },
+   {
+    "quote": "・自社製テストシステム、組込みボードの開発、販売",
+    "url": "https://note.com/fond_ferret685/n/n570e74991f9b",
+    "pass": 3
+   },
+   {
+    "quote": "・メディアワークフロー向け品質検証ソフトウェア、ストレージの販売",
+    "url": "https://note.com/fond_ferret685/n/n570e74991f9b",
+    "pass": 3
+   },
+   {
+    "quote": "・ノイズ解析、モデルベース開発のコンサルティング",
+    "url": "https://note.com/fond_ferret685/n/n570e74991f9b",
+    "pass": 3
+   },
+   {
+    "quote": "最新の半導体パッケージング基板工場 LGイノテック亀尾工場｜半導体ナビ",
+    "url": "https://note.com/semiconnavi/n/n68f3031cb277",
+    "pass": 3
+   },
+   {
+    "quote": "最新の半導体パッケージング基板工場 LGイノテック亀尾工場",
+    "url": "https://note.com/semiconnavi/n/n68f3031cb277",
+    "pass": 3
+   },
+   {
+    "quote": "普及拡大するAI（人工知能）がけん引役となり、半導体の高度化が進んでいる。回路線幅の微細化や三次元積層化など半導体チップの進化とともに、さまざまなパッケージング技術も開発されてきた。パッケージ（封止材）は半導体の性能を引き出す重要な部材のひとつ。中でもFCBGA（Flip Chip Ball Grid Array）は高集積化した半導体向けに開発され、チップの動作を支える基板として高速化・多機能化を実現してきた。近年、AIや5Gなど用途の拡大により、需要が急速に拡大している。富士キメラ総研によると、FCBGAの世界市場規模は、2022年の80億米ドルから2030年には164億米ドルに倍増すると予想されている。",
+    "url": "https://note.com/semiconnavi/n/n68f3031cb277",
+    "pass": 3
+   },
+   {
+    "quote": "韓LGイノテックはこのほど、慶尚北道および亀尾市と6000億ウォン規模の投資に関するMOUを締結した。今回の投資はFCBGA量産ラインの拡大を中心とする新規設備の導入などに活用される見込み。投資期間は2026年12月までとなる。",
+    "url": "https://note.com/semiconnavi/n/n68f3031cb277",
+    "pass": 3
+   },
+   {
+    "quote": "LGイノテックは各種ディスプレイやカメラモジュール、車載向けセンサー、半導体パッケージ基板などを供給するＬＧ電子のグループ企業。近年はFCBGA事業への取り組みを強化しており、2030年までにFCBGA事業を7億米ドルの事業にすることを目指している。同社は今回の投資計画に先立ち、2022年にLG電子から韓国・亀尾市の工場を買収。「ドリームファクトリー」と呼ぶ最新鋭のFCBGA新工場を建設し、昨年2月から本格的な量産を開始した。",
+    "url": "https://note.com/semiconnavi/n/n68f3031cb277",
+    "pass": 3
+   },
+   {
+    "quote": "FCBGAは、CPUやGPU、AIチップなど、さまざまな演算処理を行う半導体チップを実装するパッケージ基板。データスループットの向上、演算処理速度の高速化、低消費電力化などにより半導体は高機能化しており、FCBGAは従来のパッケージ基板よりも大面積で多層となっている。また、生産には高い技術力を必要とするため、市場参入障壁が高いとも言われている。",
+    "url": "https://note.com/semiconnavi/n/n68f3031cb277",
+    "pass": 3
+   },
+   {
+    "quote": "LGイノテックのドリームファクトリーは総面積26,000平方メートルに及ぶ業界でも最先端の工場のひとつ。AI、ディープラーニング、ロボティクス技術、デジタルツイン技術など、最新のデジタル技術を導入している。自動化、情報化、知能化技術を全工程に適用することで、生産競争力を損なう4大要因として知られるヒューマンエラー、故障コスト、保守のロス、事故を排除する最先端の生産インフラを確立している。",
+    "url": "https://note.com/semiconnavi/n/n68f3031cb277",
+    "pass": 3
+   },
+   {
+    "quote": "FCBGAのような半導体基板製品は、非常に厳しい微細化工程が要求されるため、わずかな異物も品質に問題が生じる可能性がある。そのため、生産時には製品への人の接触を最小限に抑えることが極めて重要。このため、同社では完全自動化された物流システムを導入し、人の介入を最小限に抑えている。実際、FCBGAの生産と物流の10工程はすべて、人の介在なしに運営されている。",
+    "url": "https://note.com/semiconnavi/n/n68f3031cb277",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "何十台もの自律移動ロボット（AMR）が生産ライン内で自律的に原材料を加工設備まで運ぶ",
+    "url": "https://note.com/semiconnavi/n/n68f3031cb277",
+    "pass": 3
+   },
+   {
+    "quote": "AMRは、完成品をストッカーに戻す作業も担当する",
+    "url": "https://note.com/semiconnavi/n/n68f3031cb277",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "株式会社イノテック (@INNOTECH_JP) / X Follow Posts Posts RepliesReplies RepostsReposts MediaMedia 株式会社イノテック @INNOTECH_JP Jul 23, 2013",
+    "url": "https://x.com/INNOTECH_JP",
+    "pass": 3
+   },
+   {
+    "quote": "Lifeinnotech（ライフイノテック）【公式】｜保護フィルム・ガジェッ... 保護フィルム販売実績1000万枚👑｜タブレット・PC・モニター用の保護フィルム等を発売しているLifeinnotech（ライフイノテック）の公式アカウント｜覗き見防止フィルター等法人向け商品も販売しております｜プレゼントキャンペーン定期的に開催中🎁 ...",
+    "url": "https://x.com/lifeinnotech",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社イノテック (@INNOTECH_JP) / X Jul 17, 2010 · Follow Posts Posts RepliesReplies RepostsReposts MediaMedia 株式会社イノテック @INNOTECH_JP Jul 23, 2013",
+    "url": "https://x.com/INNOTECH_JP",
+    "pass": 3
+   },
+   {
+    "quote": "Lifeinnotech（ライフイノテック）【公式】｜保護フィルム・ガジェッ... Oct 24, 2023 · Lifeinnotech（ライフイノテック）【公式】｜保護フィルム・ガジェットアクセサリーの会社💻 lifeinnotech Nov 7 この度はキャンペーンにご参加いただきありがとうございます🙏 今後ともLifeinnotechをよろしくお願いいたします🙇♂️ #プレゼントキャンペーン ...",
+    "url": "https://x.com/lifeinnotech",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "イノテック（株） | LinkedIn イノテック（株） 卸売業 横浜市 港北区、神奈川県 15人のフォロワー 概要 ウェブサイト http://www.innotech.co.jp 業種 卸売業 会社規模 社員 51 - 200名 本社 横浜市 港北区、神奈川県",
+    "url": "https://jp.linkedin.com/company/イノテック（株）",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Innotech - FacebookInnotech Digital - FacebookInnotech - Innovative Technologies | Amaroúsion - FacebookInnotech | Mandaue City - FacebookInnoTech - Facebook株式会社 イノテック | Sakura-shi Chiba - FacebookInnotech - Phites Embedded R&D | Manila - Facebook Apr 6, 2023 · Join our talent network at Innotech! = SCRUM MASTER = If you have an outstanding knowledge of the Scrum framework and you’re a strong comm",
+    "url": "https://www.facebook.com/innotechps/",
+    "pass": 3
+   },
+   {
+    "quote": "Innotech Digital - FacebookInnotech - Innovative Technologies | Amaroúsion - FacebookInnotech | Mandaue City - FacebookInnoTech - Facebook株式会社 イノテック | Sakura-shi Chiba - FacebookInnotech - Phites Embedded R&D | Manila - Facebook 6 days ago · 10 years of Kev! 🎉 A huge congratulations to Kevin on reaching a decade with Team Innotech. 🙌 Ten years of hard work, reliability and good humour, and we’re s",
+    "url": "https://www.facebook.com/InnotechDigital/",
+    "pass": 3
+   },
+   {
+    "quote": "InnoTech - Facebook株式会社 イノテック | Sakura-shi Chiba - FacebookInnotech - Phites Embedded R&D | Manila - Facebook We can't wait to see you on March 27, 2025 in Austin! 20th annual InnoTech Austin is in the books and what a special week. So many friends and a standing room keynote of 400 to start the day. Thanks to everyone for the support and attendance over the years. Jun 30, 2020 · 株式会社 イノテック, Sakur",
+    "url": "https://www.facebook.com/innotechconferences/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 イノテック | Sakura-shi Chiba - Facebook Jun 30, 2020 · 株式会社 イノテック, Sakura-shi. 6 likes. 株式会社イノテックは、東京都内を中心に埼玉や茨城、千葉などで建物の機械設備工事を展開しています。 長年の経験で培ったスキルとノウハウを生かした施工が強みです。",
+    "url": "https://www.facebook.com/people/株式会社-イノテック/100072079562445/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.inot.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.inot.co.jp/products/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.inot.co.jp/company/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.inot.co.jp/equipment/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.inot.co.jp/reason/index.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://www.inot.co.jp/products/img/product_img_001.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.inot.co.jp/products/img/product_img_002.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.inot.co.jp/products/img/product_img_003.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.inot.co.jp/products/img/product_img_004.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.inot.co.jp/products/img/product_img_005.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.inot.co.jp/products/img/product_img_006.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.inot.co.jp/products/img/product_img_007.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.inot.co.jp/products/img/product_img_008.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.inot.co.jp/img/index/product_img_001.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.inot.co.jp/img/index/product_img_002.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.inot.co.jp/img/index/product_img_003.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.inot.co.jp/img/index/product_img_004.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://ja.nc-net.or.jp/company/75090/product/detail/52529/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.innotech-creative.cloud/products.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.innotech.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.innotech.co.jp/corporate/profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.innotech.co.jp/corporate/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.inotech.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.innotech.co.jp/inquiry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inot.co.jp/contact/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inotech620.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/fond_ferret685/n/n570e74991f9b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/pocoa_420/n/nb4eeb4c30e0f",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/semiconnavi/n/n68f3031cb277",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/innotechjapan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/INNOTECH_JP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/lifeinnotech",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/イノテック（株）",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/innotechps/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/InnotechDigital/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/innotechconferences/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/people/株式会社-イノテック/100072079562445/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/INNOTECH_JP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/lifeinnotech",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "イノテック 取扱製品 試作 小ロット",
+   "results": [
+    "https://ja.nc-net.or.jp/company/75090/product/detail/52529/",
+    "https://www.innotech-creative.cloud/products.html",
+    "https://www.innotech.co.jp/",
+    "https://www.tritek.co.jp/service_category/small-lot/",
+    "https://www.innotech.co.jp/products/",
+    "https://www.inatec-corp.com/tech/trial/",
+    "https://www.inatec-corp.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "イノテック 会社概要 事業内容",
+   "results": [
+    "https://www.innotech.co.jp/corporate/profile/",
+    "https://www.innotech.co.jp/corporate/",
+    "https://www.inotech.co.jp/",
+    "http://inot.co.jp/company/index.html",
+    "https://www.inotech.co.jp/about_us",
+    "https://ino-tech.co.jp/company/",
+    "https://inotech620.jp/business/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "イノテック お問い合わせ メール",
+   "results": [
+    "https://www.innotech.co.jp/inquiry/",
+    "https://inot.co.jp/contact/index.html",
+    "https://inotech620.jp/contact/",
+    "https://www.ino-tec.co.jp/contact/",
+    "https://myinnotech.jp/ja-jp/pages/contact",
+    "https://ino-tech.co.jp/contact/",
+    "https://www.inotech-1.com/contact"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com イノテック",
+   "results": [
+    "https://note.com/fond_ferret685/n/n570e74991f9b",
+    "https://note.com/pocoa_420/n/nb4eeb4c30e0f",
+    "https://note.com/semiconnavi/n/n68f3031cb277",
+    "https://note.com/innotechjapan",
+    "https://note.com/famous_daisy3271/n/n3eb6dffa5506",
+    "https://note.com/tag/vm/investment_money/company-9880",
+    "https://note.com/tag/イノテック"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com イノテック",
+   "results": [
+    "https://x.com/INNOTECH_JP",
+    "https://x.com/lifeinnotech",
+    "https://x.com/innotechllc",
+    "https://x.com/Innotech_D",
+    "https://help.x.com/en/using-x/create-x-account",
+    "https://x.com/inatec_corp_pr",
+    "https://x.com/InnotechAmerica"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com イノテック",
+   "results": [
+    "https://www.linkedin.com/company/innotech-corporation/",
+    "https://jp.linkedin.com/company/イノテック（株）",
+    "https://www.linkedin.com/company/innotechco",
+    "https://jp.linkedin.com/company/lg-innotek",
+    "https://ps.linkedin.com/company/innotech-for-programming-and-technology",
+    "https://in.linkedin.com/company/innotech.linkdin",
+    "https://cn.linkedin.com/company/innotech-co-ltd"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com イノテック",
+   "results": [
+    "https://www.facebook.com/innotechps/",
+    "https://www.facebook.com/InnotechDigital/",
+    "https://www.facebook.com/innotechconferences/",
+    "https://www.facebook.com/people/株式会社-イノテック/100072079562445/",
+    "https://www.facebook.com/innotechgr/",
+    "https://www.facebook.com/innotechofficialph/",
+    "https://www.facebook.com/ITESPH/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "イノテック note 社長",
+   "results": [
+    "https://kigyo-scope.jp/company/9880/ceo/",
+    "https://shachojp.com/p/innotech",
+    "https://www.innotech.co.jp/corporate/message/",
+    "https://www.weekly-economist.com/interview/otsuka_bobuyuki/",
+    "https://www.innotech.co.jp/corporate/",
+    "https://donburi.accountant/history/?ds=109336&do=0",
+    "https://the-shashi.com/tse/9880/ceo/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "イノテック X 投稿",
+   "results": [
+    "https://x.com/INNOTECH_JP",
+    "https://x.com/lifeinnotech",
+    "http://www.inno-tech.jp/",
+    "https://takachin-oji.net/x-post-limit-50-2026/",
+    "https://help.x.com/ja/using-x/how-to-post",
+    "https://addness.co.jp/media/x-publishing-post/",
+    "https://note.com/mgane/n/n1c0d7384c8a0"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式5頁／PDF・画像12件／外部22頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像12件／外部22頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像12件／外部22頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式5頁／PDF・画像12件／外部22頁・検索9回）"
+ }
+}

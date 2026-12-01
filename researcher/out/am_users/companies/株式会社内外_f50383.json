@@ -1,0 +1,1791 @@
+{
+ "name": "株式会社内外",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T17:54:33.141807+00:00",
+ "official_url": "http://www.kknaigai.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "住所",
+    "value": "〒578-0935 大阪府東大阪市若江東町3-2-18",
+    "url": "https://www.kknaigai.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "高橋智章",
+    "url": "https://www.kknaigai.co.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "当社では、工業製品のプロダクトデザインから設計、3Dプリンターによるモデル製作、高精度機械加工設備を駆使した検証用試作品製作、射出成形金型製作、樹脂射出成形加工、精密鈑金加工など幅広い業務に対応しています",
+    "url": "https://www.kknaigai.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ものづくりに関する豆知識や、加工方法・素材選びのポイント、試作から量産までの進め方など、製品開発に役立つ情報をお届けします",
+    "url": "https://www.kknaigai.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の機能性・安全性・生産性と美しさを両立させ、使いやすい製品を設計いたします",
+    "url": "https://www.kknaigai.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "ものづくりに関する豆知識や、加工方法・素材選びのポイント、試作から量産までの進め方など、製品開発に役立つ情報をお届けします",
+    "url": "https://www.kknaigai.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "ロゴや製品名、操作表示、目盛りなどを量産品に近い品質で再現し、製品開発段階におけるデザイン評価や視認性・操作性の確認をサポートします",
+    "url": "https://www.kknaigai.co.jp/service/other/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の形状や用途に応じて、シルク印刷やタンポ印刷など最適な印刷方法をご提案いたします",
+    "url": "https://www.kknaigai.co.jp/service/other/",
+    "pass": 1
+   },
+   {
+    "quote": "製品仕様や用途に合わせて高精度な部品を製作し、試作品の機能評価や組立確認、展示会用サンプルなど幅広い用途にご活用いただけます",
+    "url": "https://www.kknaigai.co.jp/service/other/",
+    "pass": 1
+   },
+   {
+    "quote": "ものづくりに関する豆知識や、加工方法・素材選びのポイント、試作から量産までの進め方など、製品開発に役立つ情報をお届けします",
+    "url": "https://www.kknaigai.co.jp/service/other/",
+    "pass": 1
+   },
+   {
+    "quote": "ものづくりに関する豆知識や、加工方法・素材選びのポイント、試作から量産までの進め方など、製品開発に役立つ情報をお届けします",
+    "url": "https://www.kknaigai.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社 内外では、1965年3月の創業以来、長年にわたり培った技術とノウハウを基に、お客様がご満足いただける製品を常にご提供してまいりました",
+    "url": "https://www.kknaigai.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の機能性・安全性・生産性と美しさを両立させ、使いやすい製品を設計いたします",
+    "url": "https://www.kknaigai.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "「お客様の満足と信頼される製品で、お客様と共生を図る」、それが当社の企業理念です",
+    "url": "https://www.kknaigai.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様のニーズを的確に把握し、お客様が満足される製品を提供します",
+    "url": "https://www.kknaigai.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、工業製品のデザインモデル並びに樹脂製・金属製試作品の製作について、ISO9001：2015の認証を取得・維持しています",
+    "url": "https://www.kknaigai.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "「お客様の満足と信頼される製品で、お客様と共生をはかる」という経営理念に基づき、品質方針を定めて活動しています",
+    "url": "https://www.kknaigai.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社 内外では、工業製品のデザインモデル並びに樹脂製・金属製試作品の製作について、2002年にISO9001の認証を取得し、現在はISO9001:2015の認証を維持し続けています",
+    "url": "https://www.kknaigai.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "その要求事項のひとつである「顧客重視」と、当社の企業理念である「お客様の満足と信頼される製品で、お客様と共生を図る」を目指す取り組みとして、当社では次の品質方針を定めて活動しています",
+    "url": "https://www.kknaigai.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様のニーズを的確に把握し、お客様が満足される製品を提供する",
+    "url": "https://www.kknaigai.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "ものづくりに関する豆知識や、加工方法・素材選びのポイント、試作から量産までの進め方など、製品開発に役立つ情報をお届けします",
+    "url": "https://www.kknaigai.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "用途や使用環境に合わせた最適な材料選定はもちろん、試作から量産までを見据えた設計を行うことで、無駄のない効率的な製品開発を実現します",
+    "url": "https://www.kknaigai.co.jp/service/design/",
+    "pass": 1
+   },
+   {
+    "quote": "また、デザイン・設計した製品は、当社内でデザインモデルやワーキングモデルとして迅速に製作し、実際に形状や機能を確認することが可能です",
+    "url": "https://www.kknaigai.co.jp/service/design/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、デザイン設計開発から製品作成までを一貫してサポートいたします",
+    "url": "https://www.kknaigai.co.jp/service/design/",
+    "pass": 1
+   },
+   {
+    "quote": "電気製品や医療機器をはじめ、雑貨、化粧品容器、自動車関連製品などの設計を積み重ねてきた実績がありますので、お気軽にご相談ください",
+    "url": "https://www.kknaigai.co.jp/service/design/",
+    "pass": 1
+   },
+   {
+    "quote": "ものづくりに関する豆知識や、加工方法・素材選びのポイント、試作から量産までの進め方など、製品開発に役立つ情報をお届けします",
+    "url": "https://www.kknaigai.co.jp/service/design/",
+    "pass": 1
+   },
+   {
+    "quote": "「アイデアを形にしたい」「試作品で機能や品質を確認したい」「量産を見据えた試作を行いたい」など、製品開発に関するさまざまなご要望にお応えします",
+    "url": "https://www.kknaigai.co.jp/service/prototype/",
+    "pass": 1
+   },
+   {
+    "quote": "ものづくりに関する豆知識や、加工方法・素材選びのポイント、試作から量産までの進め方など、製品開発に役立つ情報をお届けします",
+    "url": "https://www.kknaigai.co.jp/service/prototype/",
+    "pass": 1
+   },
+   {
+    "quote": "量産と同じ材料を使用した製品評価が可能なため、形状や組立性、機能性、耐久性などを事前に確認し、開発リスクの低減につながります",
+    "url": "https://www.kknaigai.co.jp/service/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "各工程が社内で連携しているため、品質・納期・コストを総合的に管理し、お客様の製品開発を効率的にサポートします",
+    "url": "https://www.kknaigai.co.jp/service/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "ものづくりに関する豆知識や、加工方法・素材選びのポイント、試作から量産までの進め方など、製品開発に役立つ情報をお届けします",
+    "url": "https://www.kknaigai.co.jp/service/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロット生産とロット生産の違いとは｜株式会社内外の新製品開発戦略",
+    "url": "https://www.kknaigai.co.jp/service/small-lot/",
+    "pass": 1
+   },
+   {
+    "quote": "複雑な形状や細かなディテールの再現性に優れており、デザイン確認や構造検証、組立評価など、製品開発のさまざまな場面でご活用いただけます",
+    "url": "https://www.kknaigai.co.jp/service/small-lot/",
+    "pass": 1
+   },
+   {
+    "quote": "ものづくりに関する豆知識や、加工方法・素材選びのポイント、試作から量産までの進め方など、製品開発に役立つ情報をお届けします",
+    "url": "https://www.kknaigai.co.jp/service/small-lot/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品に塗装を施すことで、製品開発段階における外観・色味・質感を量産品に近い状態で確認することができます",
+    "url": "https://www.kknaigai.co.jp/service/painting/",
+    "pass": 1
+   },
+   {
+    "quote": "ものづくりに関する豆知識や、加工方法・素材選びのポイント、試作から量産までの進め方など、製品開発に役立つ情報をお届けします",
+    "url": "https://www.kknaigai.co.jp/service/painting/",
+    "pass": 1
+   },
+   {
+    "quote": "ものづくりに関する豆知識や、加工方法・素材選びのポイント、試作から量産までの進め方など、製品開発に役立つ情報をお届けします",
+    "url": "https://www.kknaigai.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "ものづくりに関する豆知識や、加工方法・素材選びのポイント、試作から量産までの進め方など、製品開発に役立つ情報をお届けします",
+    "url": "https://www.kknaigai.co.jp/column/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "精密加工が求められるのは、部品のわずかな寸法差が製品の性能や安全性に直結する分野です",
+    "url": "https://www.kknaigai.co.jp/column/precision-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "ものづくりに関する豆知識や、加工方法・素材選びのポイント、試作から量産までの進め方など、製品開発に役立つ情報をお届けします",
+    "url": "https://www.kknaigai.co.jp/column/precision-machining/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "当社では、工業製品のプロダクトデザインから設計、3Dプリンターによるモデル製作、高精度機械加工設備を駆使した検証用試作品製作、射出成形金型製作、樹脂射出成形加工、精密鈑金加工など幅広い業務に対応しています",
+    "url": "https://www.kknaigai.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "機械加工の基本がわかる｜加工方法の種類と樹脂加工への活用",
+    "url": "https://www.kknaigai.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "精密加工を樹脂部品で頼む前に｜加工方法・材質・試作相談の基礎知識",
+    "url": "https://www.kknaigai.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "汎用樹脂、汎用エンプラ、ガラス入り樹脂…など",
+    "url": "https://www.kknaigai.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "精密塗装、樹脂メッキ、金属メッキ、アルマイト、シルク印刷",
+    "url": "https://www.kknaigai.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "機械加工の基本がわかる｜加工方法の種類と樹脂加工への活用",
+    "url": "https://www.kknaigai.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "精密加工を樹脂部品で頼む前に｜加工方法・材質・試作相談の基礎知識",
+    "url": "https://www.kknaigai.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂へのメッキ加工を施すことで、金属のような高級感のある外観と質感を再現できます",
+    "url": "https://www.kknaigai.co.jp/service/other/",
+    "pass": 1
+   },
+   {
+    "quote": "機械加工の基本がわかる｜加工方法の種類と樹脂加工への活用",
+    "url": "https://www.kknaigai.co.jp/service/other/",
+    "pass": 1
+   },
+   {
+    "quote": "精密加工を樹脂部品で頼む前に｜加工方法・材質・試作相談の基礎知識",
+    "url": "https://www.kknaigai.co.jp/service/other/",
+    "pass": 1
+   },
+   {
+    "quote": "機械加工の基本がわかる｜加工方法の種類と樹脂加工への活用",
+    "url": "https://www.kknaigai.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "精密加工を樹脂部品で頼む前に｜加工方法・材質・試作相談の基礎知識",
+    "url": "https://www.kknaigai.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、工業製品のデザインモデル並びに樹脂製・金属製試作品の製作について、ISO9001：2015の認証を取得・維持しています",
+    "url": "https://www.kknaigai.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社 内外では、工業製品のデザインモデル並びに樹脂製・金属製試作品の製作について、2002年にISO9001の認証を取得し、現在はISO9001:2015の認証を維持し続けています",
+    "url": "https://www.kknaigai.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "機械加工の基本がわかる｜加工方法の種類と樹脂加工への活用",
+    "url": "https://www.kknaigai.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "精密加工を樹脂部品で頼む前に｜加工方法・材質・試作相談の基礎知識",
+    "url": "https://www.kknaigai.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "機械加工の基本がわかる｜加工方法の種類と樹脂加工への活用",
+    "url": "https://www.kknaigai.co.jp/service/design/",
+    "pass": 1
+   },
+   {
+    "quote": "精密加工を樹脂部品で頼む前に｜加工方法・材質・試作相談の基礎知識",
+    "url": "https://www.kknaigai.co.jp/service/design/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品は、形状や大きさ、材質に機能性などを事前に確認するための重要な工程です",
+    "url": "https://www.kknaigai.co.jp/service/prototype/",
+    "pass": 1
+   },
+   {
+    "quote": "様々な加工方法や材質からお客様のご要望によりフィットした方法を選定し、開発期間やコストを考慮した施策をご提案いたします",
+    "url": "https://www.kknaigai.co.jp/service/prototype/",
+    "pass": 1
+   },
+   {
+    "quote": "機械加工の基本がわかる｜加工方法の種類と樹脂加工への活用",
+    "url": "https://www.kknaigai.co.jp/service/prototype/",
+    "pass": 1
+   },
+   {
+    "quote": "精密加工を樹脂部品で頼む前に｜加工方法・材質・試作相談の基礎知識",
+    "url": "https://www.kknaigai.co.jp/service/prototype/",
+    "pass": 1
+   },
+   {
+    "quote": "金型製作・樹脂成形｜簡易金型で試作品・小ロット生産を短納期に｜株式会社内外（大阪）",
+    "url": "https://www.kknaigai.co.jp/service/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、簡易金型の設計・製作から樹脂成型まで一貫して対応し、試作から少量生産まで幅広いニーズにお応えしています",
+    "url": "https://www.kknaigai.co.jp/service/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂材料の特性や成形条件を踏まえた最適なご提案を行い、高品質な成形品をご提供します",
+    "url": "https://www.kknaigai.co.jp/service/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、工業デザイン・設計、試作品製作、簡易金型、樹脂成型、量産までをワンストップで対応しています",
+    "url": "https://www.kknaigai.co.jp/service/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "機械加工の基本がわかる｜加工方法の種類と樹脂加工への活用",
+    "url": "https://www.kknaigai.co.jp/service/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "精密加工を樹脂部品で頼む前に｜加工方法・材質・試作相談の基礎知識",
+    "url": "https://www.kknaigai.co.jp/service/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "マスターモデルをもとにシリコーン型を製作し、真空状態で樹脂を注入・硬化させる工法です",
+    "url": "https://www.kknaigai.co.jp/service/small-lot/",
+    "pass": 1
+   },
+   {
+    "quote": "機械加工の基本がわかる｜加工方法の種類と樹脂加工への活用",
+    "url": "https://www.kknaigai.co.jp/service/small-lot/",
+    "pass": 1
+   },
+   {
+    "quote": "精密加工を樹脂部品で頼む前に｜加工方法・材質・試作相談の基礎知識",
+    "url": "https://www.kknaigai.co.jp/service/small-lot/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、製作したデザインモデルやワーキングモデル、樹脂成型品への塗装を承っております",
+    "url": "https://www.kknaigai.co.jp/service/painting/",
+    "pass": 1
+   },
+   {
+    "quote": "機械加工の基本がわかる｜加工方法の種類と樹脂加工への活用",
+    "url": "https://www.kknaigai.co.jp/service/painting/",
+    "pass": 1
+   },
+   {
+    "quote": "精密加工を樹脂部品で頼む前に｜加工方法・材質・試作相談の基礎知識",
+    "url": "https://www.kknaigai.co.jp/service/painting/",
+    "pass": 1
+   },
+   {
+    "quote": "機械加工の基本がわかる｜加工方法の種類と樹脂加工への活用",
+    "url": "https://www.kknaigai.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "精密加工を樹脂部品で頼む前に｜加工方法・材質・試作相談の基礎知識",
+    "url": "https://www.kknaigai.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "機械加工の基本がわかる｜加工方法の種類と樹脂加工への活用｜株式会社内外（大阪）",
+    "url": "https://www.kknaigai.co.jp/column/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "機械加工の基本がわかる｜加工方法の種類と樹脂加工への活用",
+    "url": "https://www.kknaigai.co.jp/column/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "「樹脂部品を少量だけ作りたいが、機械加工で対応できるのだろうか」",
+    "url": "https://www.kknaigai.co.jp/column/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "機械加工は金属だけでなく、樹脂部品の製作でも広く使われている加工です",
+    "url": "https://www.kknaigai.co.jp/column/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "本記事では、機械加工の定義と種類、樹脂部品での活用と射出成形との使い分け、図面なしで依頼する方法を整理します",
+    "url": "https://www.kknaigai.co.jp/column/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "機械加工とは、工作機械や工具を使い、金属や樹脂などの材料を目的の形状と寸法に仕上げる加工全般を指します",
+    "url": "https://www.kknaigai.co.jp/column/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "機械加工の解説では金属の例が多く登場しますが、加工の原理は樹脂でも同じです",
+    "url": "https://www.kknaigai.co.jp/column/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂のブロックや丸棒を工作機械に固定し、刃物で削って形を出す点は金属と変わりません",
+    "url": "https://www.kknaigai.co.jp/column/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "ただし樹脂は金属より柔らかく熱に弱いため、刃物の選び方や削る速度は材質に合わせた調整が必要です",
+    "url": "https://www.kknaigai.co.jp/column/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "装置のカバーや治具、機構部品といった樹脂部品での活用は、後半で詳しく取り上げます",
+    "url": "https://www.kknaigai.co.jp/column/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂部品の切削でも中心となる設備で、試作や小ロットの削り出しに広く使われています",
+    "url": "https://www.kknaigai.co.jp/column/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "ただし対象は電気を通す材料に限られ、樹脂には使えません",
+    "url": "https://www.kknaigai.co.jp/column/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "機械部品や治具に使われる樹脂は、ほとんどが切削で加工できます",
+    "url": "https://www.kknaigai.co.jp/column/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "ABSやアクリルといった汎用樹脂は装置のカバーや透明な窓に用いられ、エンプラ（エンジニアリングプラスチック）に分類されるポリカーボネートも透明で衝撃に強いため同様の用途に向く材料です",
+    "url": "https://www.kknaigai.co.jp/column/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、耐熱性や耐薬品性が必要な部品には、PEEKやフッ素樹脂などのスーパーエンプラが選ばれます",
+    "url": "https://www.kknaigai.co.jp/column/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "これらの樹脂を丸棒や板材から削り出せば、装置部品・試作品・治具を1個単位で製作可能です",
+    "url": "https://www.kknaigai.co.jp/column/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形は、金型を作って溶けた樹脂を流し込む加工方法で、同じ形状を短い時間で大量に複製できます",
+    "url": "https://www.kknaigai.co.jp/column/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂は熱に弱く、刃物との摩擦熱で溶けたり、加工後に反りが出たりしやすい材料です",
+    "url": "https://www.kknaigai.co.jp/column/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "切削の速度や刃物の形状を樹脂に合わせ、エアブローや切削油で熱を逃がしながら削るのが基本です",
+    "url": "https://www.kknaigai.co.jp/column/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "また樹脂は柔らかいため角にバリが残りやすく、バリ取りの丁寧さが組み立て性や外観を左右します",
+    "url": "https://www.kknaigai.co.jp/column/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "こうした条件は材質ごとに異なるため、樹脂の切削経験がある加工先を選ぶと仕上がりが安定します",
+    "url": "https://www.kknaigai.co.jp/column/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "たとえば、設備の樹脂部品が摩耗したのに図面が残っていない場合や、メーカー廃番で入手できなくなった部品です",
+    "url": "https://www.kknaigai.co.jp/column/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "材質の希望：使いたい樹脂名、または使用環境（耐熱・耐薬品・摺動など）",
+    "url": "https://www.kknaigai.co.jp/column/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "材質は樹脂名がわからなくても、使用環境を伝えれば候補を提案してもらえます",
+    "url": "https://www.kknaigai.co.jp/column/machining/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "簡易金型・試作品・小ロット生産を一貫サポート | 株式会社内外（大阪）",
+    "url": "https://www.kknaigai.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "デザイン・設計から試作、小ロット生産、",
+    "url": "https://www.kknaigai.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "デザイン・設計のご相談から、データや図面の製作、試作、小ロット生産、量産までを一貫してお手伝いさせて頂きます",
+    "url": "https://www.kknaigai.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、工業製品のプロダクトデザインから設計、3Dプリンターによるモデル製作、高精度機械加工設備を駆使した検証用試作品製作、射出成形金型製作、樹脂射出成形加工、精密鈑金加工など幅広い業務に対応しています",
+    "url": "https://www.kknaigai.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ものづくりに関する豆知識や、加工方法・素材選びのポイント、試作から量産までの進め方など、製品開発に役立つ情報をお届けします",
+    "url": "https://www.kknaigai.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "精密加工を樹脂部品で頼む前に｜加工方法・材質・試作相談の基礎知識",
+    "url": "https://www.kknaigai.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "デザイン・試作品・金型製作・小ロット生産までの株式会社内外の提供サービス一覧",
+    "url": "https://www.kknaigai.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "試作や小ロットを得意としている金型になります",
+    "url": "https://www.kknaigai.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "ものづくりに関する豆知識や、加工方法・素材選びのポイント、試作から量産までの進め方など、製品開発に役立つ情報をお届けします",
+    "url": "https://www.kknaigai.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "精密加工を樹脂部品で頼む前に｜加工方法・材質・試作相談の基礎知識",
+    "url": "https://www.kknaigai.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "デザイン評価や外観確認をはじめ、展示会用サンプルや営業用モデルなど、量産品を想定した試作品製作に最適です",
+    "url": "https://www.kknaigai.co.jp/service/other/",
+    "pass": 1
+   },
+   {
+    "quote": "平面はもちろん、曲面や凹凸のある形状への印刷にも対応し、一品から小ロットまで柔軟に対応可能です",
+    "url": "https://www.kknaigai.co.jp/service/other/",
+    "pass": 1
+   },
+   {
+    "quote": "製品仕様や用途に合わせて高精度な部品を製作し、試作品の機能評価や組立確認、展示会用サンプルなど幅広い用途にご活用いただけます",
+    "url": "https://www.kknaigai.co.jp/service/other/",
+    "pass": 1
+   },
+   {
+    "quote": "ものづくりに関する豆知識や、加工方法・素材選びのポイント、試作から量産までの進め方など、製品開発に役立つ情報をお届けします",
+    "url": "https://www.kknaigai.co.jp/service/other/",
+    "pass": 1
+   },
+   {
+    "quote": "精密加工を樹脂部品で頼む前に｜加工方法・材質・試作相談の基礎知識",
+    "url": "https://www.kknaigai.co.jp/service/other/",
+    "pass": 1
+   },
+   {
+    "quote": "ものづくりに関する豆知識や、加工方法・素材選びのポイント、試作から量産までの進め方など、製品開発に役立つ情報をお届けします",
+    "url": "https://www.kknaigai.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "精密加工を樹脂部品で頼む前に｜加工方法・材質・試作相談の基礎知識",
+    "url": "https://www.kknaigai.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "会社案内｜金型製作・試作品から成形までの一貫サービス｜株式会社内外（大阪）",
+    "url": "https://www.kknaigai.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "当社が、どのようにしてお客様のニーズに合った試作品製作・微量品生産・少ロット生産に対応しているのかを、どうぞご覧ください",
+    "url": "https://www.kknaigai.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "試作や小ロットを得意としている金型になります",
+    "url": "https://www.kknaigai.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、工業製品のデザインモデル並びに樹脂製・金属製試作品の製作について、ISO9001：2015の認証を取得・維持しています",
+    "url": "https://www.kknaigai.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "<a href=\"https://www.kknaigai.co.jp/\"> <img src=\"https://www.kknaigai.co.jp/kng_bn.gif\" alt=\"試作品製作・少ロット品生産の「内外（ないがい）」\" border=\"0\"></a>",
+    "url": "https://www.kknaigai.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "<a href=\"https://www.kknaigai.co.jp/\"><strong>試作品製作・少ロット品生産の「内外（ないがい）」</strong></a>",
+    "url": "https://www.kknaigai.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品製作・少ロット品生産の「内外（ないがい）」",
+    "url": "https://www.kknaigai.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社 内外では、工業製品のデザインモデル並びに樹脂製・金属製試作品の製作について、2002年にISO9001の認証を取得し、現在はISO9001:2015の認証を維持し続けています",
+    "url": "https://www.kknaigai.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "ものづくりに関する豆知識や、加工方法・素材選びのポイント、試作から量産までの進め方など、製品開発に役立つ情報をお届けします",
+    "url": "https://www.kknaigai.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "精密加工を樹脂部品で頼む前に｜加工方法・材質・試作相談の基礎知識",
+    "url": "https://www.kknaigai.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "用途や使用環境に合わせた最適な材料選定はもちろん、試作から量産までを見据えた設計を行うことで、無駄のない効率的な製品開発を実現します",
+    "url": "https://www.kknaigai.co.jp/service/design/",
+    "pass": 1
+   },
+   {
+    "quote": "市場ニーズや製造方法を踏まえ、アイデアの立案から形状設計、試作、量産化までを一貫してサポートすることは、ものづくりにおける重要な第一歩です",
+    "url": "https://www.kknaigai.co.jp/service/design/",
+    "pass": 1
+   },
+   {
+    "quote": "ものづくりに関する豆知識や、加工方法・素材選びのポイント、試作から量産までの進め方など、製品開発に役立つ情報をお届けします",
+    "url": "https://www.kknaigai.co.jp/service/design/",
+    "pass": 1
+   },
+   {
+    "quote": "精密加工を樹脂部品で頼む前に｜加工方法・材質・試作相談の基礎知識",
+    "url": "https://www.kknaigai.co.jp/service/design/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品製作における3D-CAD/CAM活用と手作り試作の最適選択｜株式会社内外（大阪）",
+    "url": "https://www.kknaigai.co.jp/service/prototype/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、お客様のアイデアや設計データを基に、用途や目的に合わせた試作品を作成いたします",
+    "url": "https://www.kknaigai.co.jp/service/prototype/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品は、形状や大きさ、材質に機能性などを事前に確認するための重要な工程です",
+    "url": "https://www.kknaigai.co.jp/service/prototype/",
+    "pass": 1
+   },
+   {
+    "quote": "まで幅広く対応し、試作結果を設計へフィードバックすることで、品質向上とスムーズな量産化をサポートします",
+    "url": "https://www.kknaigai.co.jp/service/prototype/",
+    "pass": 1
+   },
+   {
+    "quote": "また、設計から試作、量産までを一貫してサポートできる体制を整えているため、試作段階で得られた課題を迅速に設計へ反映し、品質向上と開発期間の短縮につなげます",
+    "url": "https://www.kknaigai.co.jp/service/prototype/",
+    "pass": 1
+   },
+   {
+    "quote": "「アイデアを形にしたい」「試作品で機能や品質を確認したい」「量産を見据えた試作を行いたい」など、製品開発に関するさまざまなご要望にお応えします",
+    "url": "https://www.kknaigai.co.jp/service/prototype/",
+    "pass": 1
+   },
+   {
+    "quote": "ものづくりに関する豆知識や、加工方法・素材選びのポイント、試作から量産までの進め方など、製品開発に役立つ情報をお届けします",
+    "url": "https://www.kknaigai.co.jp/service/prototype/",
+    "pass": 1
+   },
+   {
+    "quote": "精密加工を樹脂部品で頼む前に｜加工方法・材質・試作相談の基礎知識",
+    "url": "https://www.kknaigai.co.jp/service/prototype/",
+    "pass": 1
+   },
+   {
+    "quote": "金型製作・樹脂成形｜簡易金型で試作品・小ロット生産を短納期に｜株式会社内外（大阪）",
+    "url": "https://www.kknaigai.co.jp/service/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、簡易金型の設計・製作から樹脂成型まで一貫して対応し、試作から少量生産まで幅広いニーズにお応えしています",
+    "url": "https://www.kknaigai.co.jp/service/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "簡易金型は、量産用金型に比べて短納期・低コストで製作できるため、試作品では確認できない実際の成形品による評価や、小ロット生産に最適です",
+    "url": "https://www.kknaigai.co.jp/service/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、工業デザイン・設計、試作品製作、簡易金型、樹脂成型、量産までをワンストップで対応しています",
+    "url": "https://www.kknaigai.co.jp/service/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "「量産前に実際の成形品で評価したい」「少量だけ成形品を製作したい」「開発期間を短縮したい」といったご要望がございましたら、ぜひお気軽にご相談ください",
+    "url": "https://www.kknaigai.co.jp/service/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "ものづくりに関する豆知識や、加工方法・素材選びのポイント、試作から量産までの進め方など、製品開発に役立つ情報をお届けします",
+    "url": "https://www.kknaigai.co.jp/service/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "精密加工を樹脂部品で頼む前に｜加工方法・材質・試作相談の基礎知識",
+    "url": "https://www.kknaigai.co.jp/service/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロット生産とロット生産の違いとは｜株式会社内外の新製品開発戦略",
+    "url": "https://www.kknaigai.co.jp/service/small-lot/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、簡易金型よりも手軽な小ロットにも対応しています",
+    "url": "https://www.kknaigai.co.jp/service/small-lot/",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形品に近い外観や精度を短納期・低コストで再現できるため、試作品や少量生産に最適です",
+    "url": "https://www.kknaigai.co.jp/service/small-lot/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dデータから直接造形を行うため、金型を必要とせず、短期間で試作品を製作することが可能です",
+    "url": "https://www.kknaigai.co.jp/service/small-lot/",
+    "pass": 1
+   },
+   {
+    "quote": "ものづくりに関する豆知識や、加工方法・素材選びのポイント、試作から量産までの進め方など、製品開発に役立つ情報をお届けします",
+    "url": "https://www.kknaigai.co.jp/service/small-lot/",
+    "pass": 1
+   },
+   {
+    "quote": "精密加工を樹脂部品で頼む前に｜加工方法・材質・試作相談の基礎知識",
+    "url": "https://www.kknaigai.co.jp/service/small-lot/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品に塗装を施すことで、製品開発段階における外観・色味・質感を量産品に近い状態で確認することができます",
+    "url": "https://www.kknaigai.co.jp/service/painting/",
+    "pass": 1
+   },
+   {
+    "quote": "ものづくりに関する豆知識や、加工方法・素材選びのポイント、試作から量産までの進め方など、製品開発に役立つ情報をお届けします",
+    "url": "https://www.kknaigai.co.jp/service/painting/",
+    "pass": 1
+   },
+   {
+    "quote": "精密加工を樹脂部品で頼む前に｜加工方法・材質・試作相談の基礎知識",
+    "url": "https://www.kknaigai.co.jp/service/painting/",
+    "pass": 1
+   },
+   {
+    "quote": "ものづくりに関する豆知識や、加工方法・素材選びのポイント、試作から量産までの進め方など、製品開発に役立つ情報をお届けします",
+    "url": "https://www.kknaigai.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "精密加工を樹脂部品で頼む前に｜加工方法・材質・試作相談の基礎知識",
+    "url": "https://www.kknaigai.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "「樹脂部品を少量だけ作りたいが、機械加工で対応できるのだろうか」",
+    "url": "https://www.kknaigai.co.jp/column/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "基礎を押さえておけば、試作や小ロットの部品づくりで、数量や形状に合った加工方法を選びやすくなります",
+    "url": "https://www.kknaigai.co.jp/column/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂部品の切削でも中心となる設備で、試作や小ロットの削り出しに広く使われています",
+    "url": "https://www.kknaigai.co.jp/column/machining/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "簡易金型・試作品・小ロット生産を一貫サポート | 株式会社内外（大阪）",
+    "url": "https://www.kknaigai.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、工業製品のプロダクトデザインから設計、3Dプリンターによるモデル製作、高精度機械加工設備を駆使した検証用試作品製作、射出成形金型製作、樹脂射出成形加工、精密鈑金加工など幅広い業務に対応しています",
+    "url": "https://www.kknaigai.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形のヒケ対策がわかる｜設計・金型・成形条件の原因と改善策",
+    "url": "https://www.kknaigai.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "デザイン・試作品・金型製作・小ロット生産までの株式会社内外の提供サービス一覧",
+    "url": "https://www.kknaigai.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "試作や小ロットを得意としている金型になります",
+    "url": "https://www.kknaigai.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "金型を作成する前の確認用などに用いられます",
+    "url": "https://www.kknaigai.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "マシニングセンタ、フライス、旋盤、簡易金型、光造形、粉体造形、真空注型、板金加工",
+    "url": "https://www.kknaigai.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形のヒケ対策がわかる｜設計・金型・成形条件の原因と改善策",
+    "url": "https://www.kknaigai.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形のヒケ対策がわかる｜設計・金型・成形条件の原因と改善策",
+    "url": "https://www.kknaigai.co.jp/service/other/",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形のヒケ対策がわかる｜設計・金型・成形条件の原因と改善策",
+    "url": "https://www.kknaigai.co.jp/case/",
+    "pass": 1
+   },
+   {
+    "quote": "会社案内｜金型製作・試作品から成形までの一貫サービス｜株式会社内外（大阪）",
+    "url": "https://www.kknaigai.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "試作や小ロットを得意としている金型になります",
+    "url": "https://www.kknaigai.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "金型を作成する前の確認用などに用いられます",
+    "url": "https://www.kknaigai.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形のヒケ対策がわかる｜設計・金型・成形条件の原因と改善策",
+    "url": "https://www.kknaigai.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "電気製品や医療機器をはじめ、雑貨、化粧品容器、自動車関連製品などの設計を積み重ねてきた実績がありますので、お気軽にご相談ください",
+    "url": "https://www.kknaigai.co.jp/service/design/",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形のヒケ対策がわかる｜設計・金型・成形条件の原因と改善策",
+    "url": "https://www.kknaigai.co.jp/service/design/",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形のヒケ対策がわかる｜設計・金型・成形条件の原因と改善策",
+    "url": "https://www.kknaigai.co.jp/service/prototype/",
+    "pass": 1
+   },
+   {
+    "quote": "金型製作・樹脂成形｜簡易金型で試作品・小ロット生産を短納期に｜株式会社内外（大阪）",
+    "url": "https://www.kknaigai.co.jp/service/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、簡易金型の設計・製作から樹脂成型まで一貫して対応し、試作から少量生産まで幅広いニーズにお応えしています",
+    "url": "https://www.kknaigai.co.jp/service/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "簡易金型は、量産用金型に比べて短納期・低コストで製作できるため、試作品では確認できない実際の成形品による評価や、小ロット生産に最適です",
+    "url": "https://www.kknaigai.co.jp/service/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "また、金型設計の段階から成形性や量産性を考慮することで、量産用金型へのスムーズな移行を実現します",
+    "url": "https://www.kknaigai.co.jp/service/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、工業デザイン・設計、試作品製作、簡易金型、樹脂成型、量産までをワンストップで対応しています",
+    "url": "https://www.kknaigai.co.jp/service/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形のヒケ対策がわかる｜設計・金型・成形条件の原因と改善策",
+    "url": "https://www.kknaigai.co.jp/service/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、簡易金型よりも手軽な小ロットにも対応しています",
+    "url": "https://www.kknaigai.co.jp/service/small-lot/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dデータから直接造形を行うため、金型を必要とせず、短期間で試作品を製作することが可能です",
+    "url": "https://www.kknaigai.co.jp/service/small-lot/",
+    "pass": 1
+   },
+   {
+    "quote": "「金型を製作するほどの数量は必要ない」「いきなり量産用金型を製作するのはリスクがある」といった場合にも、最適な工法をご提案いたします",
+    "url": "https://www.kknaigai.co.jp/service/small-lot/",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形のヒケ対策がわかる｜設計・金型・成形条件の原因と改善策",
+    "url": "https://www.kknaigai.co.jp/service/small-lot/",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形のヒケ対策がわかる｜設計・金型・成形条件の原因と改善策",
+    "url": "https://www.kknaigai.co.jp/service/painting/",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形のヒケ対策がわかる｜設計・金型・成形条件の原因と改善策",
+    "url": "https://www.kknaigai.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "装置のカバーや治具、機構部品といった樹脂部品での活用は、後半で詳しく取り上げます",
+    "url": "https://www.kknaigai.co.jp/column/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "型彫り放電加工とワイヤ放電加工があり、金型の製作で多く使われています",
+    "url": "https://www.kknaigai.co.jp/column/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "機械部品や治具に使われる樹脂は、ほとんどが切削で加工できます",
+    "url": "https://www.kknaigai.co.jp/column/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "これらの樹脂を丸棒や板材から削り出せば、装置部品・試作品・治具を1個単位で製作可能です",
+    "url": "https://www.kknaigai.co.jp/column/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形は、金型を作って溶けた樹脂を流し込む加工方法で、同じ形状を短い時間で大量に複製できます",
+    "url": "https://www.kknaigai.co.jp/column/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "ただし金型の製作には費用と数週間から数カ月の期間がかかり、形状を変えるには金型の修正が必要です",
+    "url": "https://www.kknaigai.co.jp/column/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "切削は金型を必要とせず、材料と加工データがあれば1個から作れ、設計変更が入っても修正するのは加工データだけで済みます",
+    "url": "https://www.kknaigai.co.jp/column/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂部品も同じ原理で加工でき、金型を作らずに1個から作れる切削は試作や小ロットに向いています",
+    "url": "https://www.kknaigai.co.jp/column/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形のヒケ対策がわかる｜設計・金型・成形条件の原因と改善策",
+    "url": "https://www.kknaigai.co.jp/column/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体製造装置ではウエハを扱う部品に、医療機器では内視鏡や分析装置の部品に、ミクロン単位の精度が要求されます",
+    "url": "https://www.kknaigai.co.jp/column/precision-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車の燃料噴射装置や変速機、産業機械の位置決め部品や治具、光学機器やロボットの関節部も同様です",
+    "url": "https://www.kknaigai.co.jp/column/precision-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "金型が要らず、図面か3Dデータがあれば1点から製作できるため、切削は樹脂の精密加工の中心になっています",
+    "url": "https://www.kknaigai.co.jp/column/precision-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "段差の多い立体形状：複数の面に穴や座面が付く筐体やブラケット",
+    "url": "https://www.kknaigai.co.jp/column/precision-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "高温や薬品にさらされる半導体製造装置や化学装置の部品に使われる",
+    "url": "https://www.kknaigai.co.jp/column/precision-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工は金型を使わないため、設計段階でも1点から製作できます",
+    "url": "https://www.kknaigai.co.jp/column/precision-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "候補の材質で評価用のサンプルを1点から削り出せるのも、金型が要らない切削の利点です",
+    "url": "https://www.kknaigai.co.jp/column/precision-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "材質を変えて同じ形状を数点作り比べても、金型代のような大きな初期費用はかかりません",
+    "url": "https://www.kknaigai.co.jp/column/precision-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "切削は金型が要らないため、設計が固まる前から形状・材質・精度を1点の試作で確かめられます",
+    "url": "https://www.kknaigai.co.jp/column/precision-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形のヒケ対策がわかる｜設計・金型・成形条件の原因と改善策",
+    "url": "https://www.kknaigai.co.jp/column/precision-machining/",
+    "pass": 1
+   },
+   {
+    "quote": "医療用専用機、金属表面処理装等の設計・製作・販売",
+    "url": "https://naigaicorp-co-jp.prm-ssl.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "医療用ガイドワイヤー、金属、プラスチック類の極細線受託加工販売",
+    "url": "https://naigaicorp-co-jp.prm-ssl.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "趣味別会員経済圏：釣り、バイク、自動車などの専門コミュニティ",
+    "url": "https://note.com/2ch3ch/n/neeccab4fa817",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "当社では、工業製品のプロダクトデザインから設計、3Dプリンターによるモデル製作、高精度機械加工設備を駆使した検証用試作品製作、射出成形金型製作、樹脂射出成形加工、精密鈑金加工など幅広い業務に対応しています",
+    "url": "https://www.kknaigai.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "主に光造形・3Dプリンタなどの造形加工、シリコンゴムを用いた真空注型などがあります",
+    "url": "https://www.kknaigai.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "マシニングセンタ、フライス、旋盤、簡易金型、光造形、粉体造形、真空注型、板金加工",
+    "url": "https://www.kknaigai.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "主に光造形・3Dプリンタなどの造形加工、シリコンゴムを用いた真空注型などがあります",
+    "url": "https://www.kknaigai.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品製作における3D-CAD/CAM活用と手作り試作の最適選択｜株式会社内外（大阪）",
+    "url": "https://www.kknaigai.co.jp/service/prototype/",
+    "pass": 1
+   },
+   {
+    "quote": "シリコーンゴムを用いた真空注型、光造形や3Dプリンタなどの造形加工が主な手段として用いられます",
+    "url": "https://www.kknaigai.co.jp/service/small-lot/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタ",
+    "url": "https://www.kknaigai.co.jp/service/small-lot/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dデータから直接造形を行うため、金型を必要とせず、短期間で試作品を製作することが可能です",
+    "url": "https://www.kknaigai.co.jp/service/small-lot/",
+    "pass": 1
+   },
+   {
+    "quote": "3D CADのデータからCAMで工具の動きを作れば、曲面や複雑な立体形状の加工も可能です",
+    "url": "https://www.kknaigai.co.jp/column/machining/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お見積りは問い合わせフォームかお電話・FAXにてご連絡をお願いいたします",
+    "url": "https://www.kknaigai.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "お見積りは問い合わせフォームかお電話・FAXにてご連絡をお願いいたします",
+    "url": "https://www.kknaigai.co.jp/service/other/",
+    "pass": 1
+   },
+   {
+    "quote": "お見積りは問い合わせフォームかお電話・FAXにてご連絡をお願いいたします",
+    "url": "https://www.kknaigai.co.jp/service/design/",
+    "pass": 1
+   },
+   {
+    "quote": "お見積りは問い合わせフォームかお電話・FAXにてご連絡をお願いいたします",
+    "url": "https://www.kknaigai.co.jp/service/prototype/",
+    "pass": 1
+   },
+   {
+    "quote": "お見積りは問い合わせフォームかお電話・FAXにてご連絡をお願いいたします",
+    "url": "https://www.kknaigai.co.jp/service/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "お見積りは問い合わせフォームかお電話・FAXにてご連絡をお願いいたします",
+    "url": "https://www.kknaigai.co.jp/service/small-lot/",
+    "pass": 1
+   },
+   {
+    "quote": "お見積りは問い合わせフォームかお電話・FAXにてご連絡をお願いいたします",
+    "url": "https://www.kknaigai.co.jp/service/painting/",
+    "pass": 1
+   },
+   {
+    "quote": "当社の求人にご興味をお持ちの方は、以下の募集要項をご覧いただき、電話連絡、または、お問い合わせフォームより連絡の上、当社宛に履歴書（写真貼）をお送りください",
+    "url": "https://www.kknaigai.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "当社へのご意見・ご質問などお問い合わせは、以下よりお問い合わせ種別を選択いただきメールにてご連絡ください",
+    "url": "https://www.naigaitec.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "なお、商品・事業に関するお問い合わせにつきましては、",
+    "url": "https://www.naigaitec.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "取扱商品やその保守・メンテナンス、事業に関するお問い合わせはこちらよりご連絡ください",
+    "url": "https://www.naigaitec.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "当社のIR情報に関するお問い合わせはこちらよりご連絡ください",
+    "url": "https://www.naigaitec.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "当社の新卒採用・キャリア採用に関するお問い合わせはこちらよりご連絡ください",
+    "url": "https://www.naigaitec.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "商品・事業、IR、採用のどの種別にも当てはまらないお問い合わせはこちらよりご連絡ください",
+    "url": "https://www.naigaitec.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お電話でお問い合わせいただく場合は、",
+    "url": "https://www.naigaitec.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "各種お問い合わせ種別に対し、平日9:00から17:00まで対応しております",
+    "url": "https://www.naigaitec.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "□学研HD：委託先メール配信サービスへの不正アクセスによる個人情報漏えいに関するお知らせとお詫び（第１報）",
+    "url": "https://note.com/mizuho_furu/n/nb60742a9a4b0",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "簡易金型・試作品・小ロット生産を一貫サポート | 株式会社内外（大阪... — 大阪で簡易金型製作・試作品製作・小ロット生産なら内外へ。 工業デザインから射出成形、精密塗装まで自社一貫体制で新商品開発を支援します。 ISO9001取得の確かな品質と、簡易金型による短納期・コスト削減提案で開発担当者様のお悩みを解決。",
+    "url": "https://www.kknaigai.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "試作品製作 内外 | イプロスものづくり — 金型も製作しており、樹脂成形用簡易金型・精密板金用金型で 小ロット生産でのご依頼も問題ありません。 これまでに多くの企業様からご依頼を受けて、試作品製作に 携わってきた経験を活かし、お客様のご要望にお応えいたします。",
+    "url": "https://mono.ipros.com/product/detail/111514005/",
+    "pass": 3
+   },
+   {
+    "quote": "1965年の創業から培った高度な試作金型技術を【試作金型】 内外 | イ... — 内外の1965年の創業から培った高度な試作金型技術を【試作金型】の技術や価格情報などをご紹介。 樹脂成形用簡易金型・精密板金用金型で小ロット生産でのご依頼も問題ありません。 これまでの経験を活かし、お客様のご要望にお応え！",
+    "url": "https://mono.ipros.com/product/detail/111514006/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 内外エンジニアリング株式会社会社概要/会社沿革 - naigaicorp-co-jp.prm-ssl.jp内外テック株式会社 | 会社概要 - NaigaiTEC会社情報｜株式会社 内外内外産業株式会社会社概要 | 内外ゴム株式会社会社案内 | 株式会社内外 — 基本情報 ... 事業登録 ... 加盟団体 (五十音順) NPO法人 あすの夢土木 環境技術学会 環境経済・政策学会 （一社）管路診断コンサルタント協会 （一社）京都府測量設計業協会 （一社）建設コンサルタンツ協会 （公社）地盤工学会 水文・水資源学会 全国簡易 ... 内外コーポレーションの会社概要と会社沿革です。 内外テック株式会社の会社概要をご紹介します。 会社概要 商 号 株式会社 内外 所在地 〒544-0001（本社） 大阪市生野区新今里1丁目5番13号 電話番号 06-6751-3571（代表） 創 ",
+    "url": "https://www.naigai-eng.co.jp/company/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要/会社沿革 - naigaicorp-co-jp.prm-ssl.jp内外テック株式会社 | 会社概要 - NaigaiTEC会社情報｜株式会社 内外内外産業株式会社会社概要 | 内外ゴム株式会社会社案内 | 株式会社内外 — 内外コーポレーションの会社概要と会社沿革です。 内外テック株式会社の会社概要をご紹介します。 会社概要 商 号 株式会社 内外 所在地 〒544-0001（本社） 大阪市生野区新今里1丁目5番13号 電話番号 06-6751-3571（代表） 創 業 明治35年 設 立 昭和36年 1月 資本金 2000万円 代表者 代表取締役社長 南浦 陽一 事業内容 インテリア部品の製造販売 内外産業グループは、パッキン・ガスケット事業、樹脂素材事業、ゴム素材事業、非鉄金属材料事業、金属製缶事業、不動産オーナー事業、スタートアップ支援事業を行っています。 内外ゴムは高度",
+    "url": "https://naigaicorp-co-jp.prm-ssl.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "内外テック株式会社 | 会社概要 - NaigaiTEC — 内外テック株式会社の会社概要をご紹介します。",
+    "url": "https://www.naigaitec.co.jp/company/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 内外ゴム株式会社 — 内外ゴムは高度な市場要求に対応出来るよう確かな製品をご提供します。ボール、履物、地震センサーもお任せ下さい。",
+    "url": "https://www.naigai-rubber.co.jp/about/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社情報｜株式会社 内外 — 会社概要 商 号 株式会社 内外 所在地 〒544-0001（本社） 大阪市生野区新今里1丁目5番13号 電話番号 06-6751-3571（代表） 創 業 明治35年 設 立 昭和36年 1月 資本金 2000万円 代表者 代表取締役社長 南浦 陽一 事業内容 インテリア部品の製造販売",
+    "url": "https://www.oj-naigai.co.jp/corporate/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 内外トランスライン株式会社 — 下記のフォームにご登録頂いたメールアドレスをご記入して頂き、「確認する」ボタンを押して進んで下さい。 送付して頂いたメールアドレスが、ご登録情報と一致した場合には、ご登録頂いているメールアドレス宛に連絡させて頂きます｡",
+    "url": "https://www.ntl-naigai.co.jp/guest/profile/inquiry/input.html",
+    "pass": 3
+   },
+   {
+    "quote": "内外テック株式会社 | お問い合わせ - NaigaiTEC — 当社へのご意見・ご質問などお問い合わせは、以下よりお問い合わせ種別を選択いただきメールにてご連絡ください。 なお、商品・事業に関するお問い合わせにつきましては、 よくあるご質問（FAQ） ページもご活用ください。",
+    "url": "https://www.naigaitec.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "輸送・サービスに関するお問い合わせ - 内外トランスライン株式会社 — 輸出スケジュール （北米・中南米FCL） サレンダー/SEA WAYBILL発行依頼・入金連絡 お問い合わせ（サービスについて） お問い合わせ (一般のお客様) お問い合わせ (株主様・投資家様専用) FAQ よくあるご質問 サイトのご利用について サイトマップ",
+    "url": "https://www.ntl-naigai.co.jp/guest/servicecontact/confirm.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 内外ゴム株式会社 — お問い合わせ (工業) 工業製品に関するお問い合わせは、下記フォームにご入力のうえ、確認ボタンを押してください。 ※当社の個人情報保護方針にご同意のうえ送信願います。 ※ は入力必須項目となります。",
+    "url": "https://www.naigai-rubber.co.jp/product/indust/indust_contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせフォーム｜内外日東株式会社 — 輸出入貨物の海上運送、航空運送を柱として、通関、梱包、保管、国内運送 危険物の取扱い、物流管理、システム開発など、その周辺業務を幅広く取り扱っています お問い合わせフォーム Contact Form お問合せ先 【国内営業窓口】",
+    "url": "https://www.nnt.co.jp/aboutus/inquiry_b.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "見落としがちな落とし穴！海外取引の消費税「内外判定」を徹底 Dec 6, 2025 · しかし、一歩海外に踏み出すと、日本の消費税のルールが途端に複雑になります。 特に難しいのが、「その取引が日本の消費税の課税対象（国内取引）になるのか、それとも対象外（国外取引・不課税）になるのか」を判断する『内外判定』です。",
+    "url": "https://note.com/unique_macaw1498/n/neb42680cacaa",
+    "pass": 3
+   },
+   {
+    "quote": "【内外出版社破産】創業67年、売上高58億円の老舗出版社を襲った出版... Nov 5, 2026 · 内外出版社が失ったのは、雑誌の売上だけではない。 読者の時間を独占できる時代、専門知識にお金を払ってもらえる時代、出版社が情報流通の主導権を握れる時代だったのではないか。",
+    "url": "https://note.com/2ch3ch/n/neeccab4fa817",
+    "pass": 3
+   },
+   {
+    "quote": "内外出版社が事業停止、印刷用紙は15％値上がり｜出版業界ニュースま... Nov 6, 2026 · 出版社・経営・決算 内外出版社が事業停止、東京地裁へ破産申請 「ヤングマシン」「ルアマガ」刊行の老舗 印刷用紙が15%値上がり 中東発のコスト高転嫁、出版物に波及も 日本製紙、被災の熊本・八代工場の生産再開断念 新事業で拠点は維持",
+    "url": "https://note.com/mizuho_furu/n/nb60742a9a4b0",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "見落としがちな落とし穴！海外取引の消費税「内外判定」を徹底｜M&A税務のﾀﾝｼﾞﾛｰ",
+    "url": "https://note.com/unique_macaw1498/n/neb42680cacaa",
+    "pass": 3
+   },
+   {
+    "quote": "見落としがちな落とし穴！海外取引の消費税「内外判定」を徹底",
+    "url": "https://note.com/unique_macaw1498/n/neb42680cacaa",
+    "pass": 3
+   },
+   {
+    "quote": "プロローグ：あなたの会社の海外取引、本当に合っていますか？",
+    "url": "https://note.com/unique_macaw1498/n/neb42680cacaa",
+    "pass": 3
+   },
+   {
+    "quote": "グローバル化が進む現代、中小企業でも海外との取引は日常茶飯事になりました。商品を輸出し、海外からサービスを受け、現地の会社と協力してプロジェクトを進める――。",
+    "url": "https://note.com/unique_macaw1498/n/neb42680cacaa",
+    "pass": 3
+   },
+   {
+    "quote": "のルールが途端に複雑になります。特に難しいのが、「その取引が日本の消費税の課税対象（国内取引）",
+    "url": "https://note.com/unique_macaw1498/n/neb42680cacaa",
+    "pass": 3
+   },
+   {
+    "quote": "対象外（国外取引・不課税）になるのか」を判断する『",
+    "url": "https://note.com/unique_macaw1498/n/neb42680cacaa",
+    "pass": 3
+   },
+   {
+    "quote": "「輸出だから免税になるだろう」「海外の取引だから関係ないだろう」と安易に考えていると、思わぬ",
+    "url": "https://note.com/unique_macaw1498/n/neb42680cacaa",
+    "pass": 3
+   },
+   {
+    "quote": "を受け、数百万円単位で納税額が変わってしまうこともあります。",
+    "url": "https://note.com/unique_macaw1498/n/neb42680cacaa",
+    "pass": 3
+   },
+   {
+    "quote": "【内外出版社破産】創業67年、売上高58億円の老舗出版社を襲った出版不況とスマホ革命、雑誌離れ、YouTube、デジタル化の罠。専門性とブランド力だけでは生き残れない時代、企業経営の成功体験はなぜ最大の｜AIちゃんねる_トレンド研究所",
+    "url": "https://note.com/2ch3ch/n/neeccab4fa817",
+    "pass": 3
+   },
+   {
+    "quote": "【内外出版社破産】創業67年、売上高58億円の老舗出版社を襲った出版不況とスマホ革命、雑誌離れ、YouTube、デジタル化の罠。専門性とブランド力だけでは生き残れない時代、企業経営の成功体験はなぜ最大の倒産リスクになるのか？「会社を守る」ことと「事業を残す」ことは同じなのか？",
+    "url": "https://note.com/2ch3ch/n/neeccab4fa817",
+    "pass": 3
+   },
+   {
+    "quote": "内外出版社の破産が突きつける残酷な現実。「良い雑誌を作れば売れる」は、なぜ通用しなくなったのか？ 58億円企業を追い詰めた出版不況、スマホ、無料情報、広告モデル、デジタル化の罠",
+    "url": "https://note.com/2ch3ch/n/neeccab4fa817",
+    "pass": 3
+   },
+   {
+    "quote": "本音で言おう。内外出版社が失ったのは、雑誌の売上だけではない。読者の時間を独占できる時代、専門知識にお金を払ってもらえる時代、出版社が情報流通の主導権を握れる時代だったのではないか。",
+    "url": "https://note.com/2ch3ch/n/neeccab4fa817",
+    "pass": 3
+   },
+   {
+    "quote": "ただし、これは単純な「紙媒体の敗北」ではない。",
+    "url": "https://note.com/2ch3ch/n/neeccab4fa817",
+    "pass": 3
+   },
+   {
+    "quote": "58億円を売り上げた出版社が、なぜ時代の変化に合わせて生き残る収益構造を作れなかったのか？",
+    "url": "https://note.com/2ch3ch/n/neeccab4fa817",
+    "pass": 3
+   },
+   {
+    "quote": "1. まず、この倒産ニュースの重大ポイント",
+    "url": "https://note.com/2ch3ch/n/neeccab4fa817",
+    "pass": 3
+   },
+   {
+    "quote": "1995年4月期の売上高は約58億3,300万円。",
+    "url": "https://note.com/2ch3ch/n/neeccab4fa817",
+    "pass": 3
+   },
+   {
+    "quote": "内外出版社が事業停止、印刷用紙は15％値上がり｜出版業界ニュースまとめ#2732（2026/11/06）｜mizuho furuhata",
+    "url": "https://note.com/mizuho_furu/n/nb60742a9a4b0",
+    "pass": 3
+   },
+   {
+    "quote": "内外出版社が事業停止、印刷用紙は15％値上がり｜出版業界ニュースまとめ#2732（2026/11/06）",
+    "url": "https://note.com/mizuho_furu/n/nb60742a9a4b0",
+    "pass": 3
+   },
+   {
+    "quote": "■本屋の「文教堂書店」が黒字化を達成 収益を改善させた“改革”とは",
+    "url": "https://note.com/mizuho_furu/n/nb60742a9a4b0",
+    "pass": 3
+   },
+   {
+    "quote": "■福岡で高まる読書熱、ジュンク堂6年ぶり天神回帰 個性競う書店各社",
+    "url": "https://note.com/mizuho_furu/n/nb60742a9a4b0",
+    "pass": 3
+   },
+   {
+    "quote": "■イタリア・韓国・フランス／家賃値上げ→書店撤退どう防ぐ？ 支援成功例はパリ市の政策",
+    "url": "https://note.com/mizuho_furu/n/nb60742a9a4b0",
+    "pass": 3
+   },
+   {
+    "quote": "■【苫小牧市】老舗本屋さんがまたひとつ。。。新富町の「しんどう書店 」が11月30日(月)で閉店します。",
+    "url": "https://note.com/mizuho_furu/n/nb60742a9a4b0",
+    "pass": 3
+   },
+   {
+    "quote": "■ゆったり本に浸って おごと温泉・旅館などに書籍 県書店組合 大津",
+    "url": "https://note.com/mizuho_furu/n/nb60742a9a4b0",
+    "pass": 3
+   },
+   {
+    "quote": "■有隣堂が文具・雑貨専門の「Penno Penna」 鎌倉市大船に",
+    "url": "https://note.com/mizuho_furu/n/nb60742a9a4b0",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "内外タイムス 報じ続けて、80年。 (@naigaitimes_com) / X 内外タイムス naigaitimes.com 公式アカウントです。 政治・司法・皇室・社会など公共性の高い分野を中心に、経済・国際・文化・科学・スポーツまで幅広く網羅。 各界の著名人による寄稿とともに、社会に資する良質な報道を発信する総合ニュースサイト。",
+    "url": "https://x.com/naigaitimes_com",
+    "pass": 3
+   },
+   {
+    "quote": "内外 on X / X - x.com Jul 31, 2026 · 内外 (@6Zt7UZmepka7IPn) on X X labeled this post as containing Adult Content.",
+    "url": "https://x.com/i/status/2083368363540299817",
+    "pass": 3
+   },
+   {
+    "quote": "内外 on X / X - x.com Jul 31, 2026 · 内外 (@6Zt7UZmepka7IPn) on X Continue with phone Continue with Apple Continue with Google",
+    "url": "https://x.com/6Zt7UZmepka7IPn/status/2083363875328790987",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "丹羽 絢也 - 内外電機株式会社のDX推進本部長 | LinkedIn常多 晃 - 内外トランスライン株式会社 - 代表取締役社長 | LinkedIn毛分忠 - -- | 领英 - 领英 (中国)Melissa Mulholland – HSO | LinkedInYusen QIN - Robotics engineer | 领英 - 领英 (中国) 内外電機株式会社のDX推進本部長 · Founder of TRIE Marketing, Inc. Mainly focused in web marketing, web media/service development, advertising business. 1,500,000 UU at 2020/11-2021/11. 内外トランスライン株式会社 - 代表取締役社長 · 職歴: 内外トランスライン株式会社 · 場所: 日",
+    "url": "https://jp.linkedin.com/in/niwajun",
+    "pass": 3
+   },
+   {
+    "quote": "常多 晃 - 内外トランスライン株式会社 - 代表取締役社長 | LinkedIn毛分忠 - -- | 领英 - 领英 (中国)Melissa Mulholland – HSO | LinkedInYusen QIN - Robotics engineer | 领英 - 领英 (中国) 内外トランスライン株式会社 - 代表取締役社長 · 職歴: 内外トランスライン株式会社 · 場所: 日本 · LinkedInのつながり7人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで常多 晃さんのプロフィールを閲覧しましょう。 关于 15年企业信息化建设规划实施和交付，主要针对生产智能化以及两化融合的实践 2年大型制造企业（上市公司）信息化团队建设和管理以及企业信息化推进 为人随和，易沟通，具有内外部讲师经验，能在压力下提升 Melissa Mulholland b",
+    "url": "https://jp.linkedin.com/in/晃-常多-bb101183",
+    "pass": 3
+   },
+   {
+    "quote": "毛分忠 - -- | 领英 - 领英 (中国)Melissa Mulholland – HSO | LinkedInYusen QIN - Robotics engineer | 领英 - 领英 (中国) 关于 15年企业信息化建设规划实施和交付，主要针对生产智能化以及两化融合的实践 2年大型制造企业（上市公司）信息化团队建设和管理以及企业信息化推进 为人随和，易沟通，具有内外部讲师经验，能在压力下提升 Melissa Mulholland believes the most powerful innovations are those that help people… · Berufserfahrung: HSO · Ausbildung: University of Portland · Ort: Zürich · 500+ Kontakte auf LinkedIn. Sehen ",
+    "url": "https://cn.linkedin.com/in/分忠-毛-69612a142",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "内外タイムス公式 | Shibuya-ku Tokyo - Facebook Nov 6, 2026 · 内外タイムス公式, Shibuya-ku. 890 followers · 42 talking about this. 株式会社アンカードは、総合ニュースメディア『内外タイムス』を運営しています。 ...",
+    "url": "https://www.facebook.com/naigaitimes/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 内外 | Osakasayama-shi Osaka - Facebook May 11, 2022 · 東京展示ブースのリニューアル報告。 先週、出展の建 築建材展の流れで、新宿御苑前の403ギャラリー内、 内外展示ブースのリニューアルが完了しました。 お家 時間が長くなった昨今、自宅での暮らしを豊かにする 建材、商材を提案してます。",
+    "url": "https://www.facebook.com/naigai.osaka/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.kknaigai.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kknaigai.co.jp/service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kknaigai.co.jp/service/other/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kknaigai.co.jp/case/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kknaigai.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kknaigai.co.jp/service/design/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kknaigai.co.jp/service/prototype/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kknaigai.co.jp/service/mold/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kknaigai.co.jp/service/small-lot/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kknaigai.co.jp/service/painting/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kknaigai.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kknaigai.co.jp/column/machining/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kknaigai.co.jp/column/precision-machining/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.zen.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.naigai-eng.co.jp/company/profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://naigaicorp-co-jp.prm-ssl.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.naigaitec.co.jp/company/outline/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ntl-naigai.co.jp/guest/error/maintenance.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.naigaitec.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ntl-naigai.co.jp/guest/error/maintenance.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/unique_macaw1498/n/neb42680cacaa",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/2ch3ch/n/neeccab4fa817",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/mizuho_furu/n/nb60742a9a4b0",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/naigaitimes_com",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/niwajun",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/晃-常多-bb101183",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://cn.linkedin.com/in/分忠-毛-69612a142",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/naigaitimes/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/naigai.osaka/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/i/status/2083368363540299817",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/6Zt7UZmepka7IPn/status/2083363875328790987",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "内外 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.kknaigai.co.jp/",
+    "https://www.zen.co.jp/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://mono.ipros.com/product/detail/111514005/",
+    "https://mono.ipros.com/product/detail/111514006/",
+    "https://www.bing.com/aclick?ld=e8mNhQGgbeNk6nsFB6rdE5nzVUCUy_FvUyna8PCRaEns7FwbQumGB6OexFJYPmiuluR_0mx7RQqjhHdz_tI4d08tkB_8XQH4KYb6z_zktNTd-9Je881ASNcpYUK-gbrB7eJ3SNCzTGtMls7a0UExAxjdtgyG0cxCQDerE7a2B-Q7b4Ig9YdTxdvqOJlMoV7RDuUZtJEQ&u=aHR0cHMlM2ElMmYlMmZhZC5kb3VibGVjbGljay5uZXQlMmZzZWFyY2hhZHMlMmZsaW5rJTJmY2xpY2slM2ZsaWQlM2Q0MzcwMDA4NDU3MTEwMjM3NyUyNmRzX3Nfa3dnaWQlM2Q1ODcwMDAwOTE1MjE1OTM0MyUyNmRzX2FfY2lkJTNkODY1MDUzNzU2NyUyNmRzX2FfY2FpZCUzZDI0NDQwMjI2MjI2JTI2ZHNfYV9hZ2lkJTNkMTk5NjA3MjgwNjU3JTI2ZHNfYV9saWQlM2Rrd2QtMzE4NjIzODgyMDg5JTI2JTI2ZHNfZV9hZGlkJTNkNzY2MjI0Njk1NDMzNzMlMjZkc19lX3RhcmdldF9pZCUzZGt3ZC03NjYyMzIzMTcwMzU1OCUzYWxvYy0xOTAlMjYlMjZkc19lX25ldHdvcmslM2RvJTI2ZHNfdXJsX3YlM2QyJTI2ZHNfZGVzdF91cmwlM2RodHRwcyUzYSUyZiUyZnd3dy5pbWZpbnppLmNvbSUyZiUzZnNvdXJjZSUzZGltel9jX2NfODQxOF9xNDI2JTI2dW1lZGl1bSUzZGNwYyUyNnVhZHB1YiUzZGJpbmclMjZ1Y2FtcGFpZ24lM2RjbmR0Y2J1YmNpbWliY2ltZmF6Y29uZGl0aW9ubWliYyUyNnVjcmVhdGl2ZSUzZG1pYmNjb25kaXRpb250eHRuYXRpb25hbGElM2ExODFwaCUyNnVwbGFjZSUzZG1pYmMlMjZvdXRjb21lJTNkZHRjJTI2Y21waWQlM2QxJTI2Z2NsaWQlM2RhYzJmYTMzNzEyOTExZjNjMWQzNmM4MzgxYjZiYTg4ZCUyNmdjbHNyYyUzZDNwLmRzJTI2Z2FkX3NvdXJjZSUzZDclMjZnYWRfY2FtcGFpZ25pZCUzZDI0NDQwMjI2MjI2JTI2JTI2bXNjbGtpZCUzZGFjMmZhMzM3MTI5MTFmM2MxZDM2YzgzODFiNmJhODhk&rlid=ac2fa33712911f3c1d36c8381b6ba88d",
+    "https://www.bing.com/aclick?ld=e8KQM_HArzjkYn2mft6RlDRjVUCUz2Ez_e6pWVoCdOXJXpbckg9jRj7I8y2i2724zDYpFfEeQYetO-VLmnFpPOiiGBVj0zWdZvQdiRWAdqPrM0fxwqOfzNZmrh2OSvgxibKOF7HBAwwEC_2F57i1CiYOBI468KLfYe5pEKDmfKAqETOugn4KYp_i7Uo_mQYu_8hgFIqA&u=aHR0cHMlM2ElMmYlMmZ3d3cueG9tZXRyeS5jb20lMmYlM2Ztc2Nsa2lkJTNkMDI5MDg4MmY1N2U5MTg2NTgwZjNlMzIwNWUxMzA1ZTAlMjZ1dG1fc291cmNlJTNkYmluZyUyNnV0bV9tZWRpdW0lM2RjcGMlMjZ1dG1fY2FtcGFpZ24lM2RQQiUyNTNBTSUyNTdDTlQlMjUzQVNOJTI1N0NBTiUyNTNBTWFudWZhY3R1cmluZyUyNTdDQ04lMjUzQUJyYW5kZWQlMjZ1dG1fdGVybSUzZHhvbWV0cnklMjZ1dG1fY29udGVudCUzZFBCJTI1M0FNJTI1N0NOVCUyNTNBU04lMjU3Q0FOJTI1M0FNYW51ZmFjdHVyaW5nJTI1N0NDTiUyNTNBQnJhbmRlZCUyNTdDUE4lMjUzQUdlbg&rlid=0290882f57e9186580f3e3205e1305e0",
+    "https://www.kknaigai.co.jp/sp/b_production/",
+    "https://clover-1950.co.jp/column/oem-faq/",
+    "https://www.bing.com/aclick?ld=e8Ybr5mCkh2HEkWRLTW7Un-DVUCUy56hRUUsCY5R3wSoKHT1kw9tK75rbsG57icxAnoze6sZRf4k2Od-g5srWiJw52wWEXerzeNlmTbPf1q8wNiCM0-rRfzmv7gSeuYZ0uR0C1lUr0VbL4anY9IwWX-zJmFblF04gp2tKXlFm1gyUuHh8Lg3XA2arK8yomDhSjw6oWig&u=aHR0cHMlM2ElMmYlMmZhZC5kb3VibGVjbGljay5uZXQlMmZzZWFyY2hhZHMlMmZsaW5rJTJmY2xpY2slM2ZsaWQlM2Q0MzcwMDA4NDU3MTEwMjM3NyUyNmRzX3Nfa3dnaWQlM2Q1ODcwMDAwOTE1MjE1OTM0MyUyNmRzX2FfY2lkJTNkODY1MDUzNzU2NyUyNmRzX2FfY2FpZCUzZDI0NDQwMjI2MjI2JTI2ZHNfYV9hZ2lkJTNkMTk5NjA3MjgwNjU3JTI2ZHNfYV9saWQlM2Rrd2QtMzE4NjIzODgyMDg5JTI2JTI2ZHNfZV9hZGlkJTNkNzY2MjI0Njk1NDMzNzMlMjZkc19lX3RhcmdldF9pZCUzZGt3ZC03NjYyMzIzMTcwMzU1OCUzYWxvYy0xOTAlMjYlMjZkc19lX25ldHdvcmslM2RvJTI2ZHNfdXJsX3YlM2QyJTI2ZHNfZGVzdF91cmwlM2RodHRwcyUzYSUyZiUyZnd3dy5pbWZpbnppLmNvbSUyZiUzZnNvdXJjZSUzZGltel9jX2NfODQxOF9xNDI2JTI2dW1lZGl1bSUzZGNwYyUyNnVhZHB1YiUzZGJpbmclMjZ1Y2FtcGFpZ24lM2RjbmR0Y2J1YmNpbWliY2ltZmF6Y29uZGl0aW9ubWliYyUyNnVjcmVhdGl2ZSUzZG1pYmNjb25kaXRpb250eHRuYXRpb25hbGElM2ExODFwaCUyNnVwbGFjZSUzZG1pYmMlMjZvdXRjb21lJTNkZHRjJTI2Y21waWQlM2QxJTI2Z2NsaWQlM2QxNGU4ZGIxNjlmYTYxYjU4YjAxZWIwMTk5NWE3ZWVlMSUyNmdjbHNyYyUzZDNwLmRzJTI2Z2FkX3NvdXJjZSUzZDclMjZnYWRfY2FtcGFpZ25pZCUzZDI0NDQwMjI2MjI2JTI2JTI2bXNjbGtpZCUzZDE0ZThkYjE2OWZhNjFiNThiMDFlYjAxOTk1YTdlZWUx&rlid=14e8db169fa61b58b01eb01995a7eee1"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "内外 会社概要 事業内容",
+   "results": [
+    "https://www.naigai-eng.co.jp/company/profile/",
+    "https://naigaicorp-co-jp.prm-ssl.jp/company.html",
+    "https://www.naigaitec.co.jp/company/outline/",
+    "https://www.naigai-rubber.co.jp/about/company.html",
+    "https://www.oj-naigai.co.jp/corporate/outline.html",
+    "https://www.naigaisangyo.co.jp/",
+    "https://www.naigai.biz/about/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "内外 お問い合わせ メール",
+   "results": [
+    "https://www.ntl-naigai.co.jp/guest/profile/inquiry/input.html",
+    "https://www.naigaitec.co.jp/contact/",
+    "https://www.ntl-naigai.co.jp/guest/servicecontact/confirm.html",
+    "https://www.naigai-rubber.co.jp/product/indust/indust_contact.html",
+    "https://www.nnt.co.jp/aboutus/inquiry_b.html",
+    "https://www.naigai-eng.co.jp/contact/",
+    "https://www.oj-naigai.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 内外",
+   "results": [
+    "https://note.com/unique_macaw1498/n/neb42680cacaa",
+    "https://note.com/2ch3ch/n/neeccab4fa817",
+    "https://tales.note.com/",
+    "https://note.com/mizuho_furu/n/nb60742a9a4b0",
+    "https://note.com/hippo1/n/n542d677015a4",
+    "https://note.com/keisuke_nakajima/n/n9b5ae5873038",
+    "https://note.com/kaisyakachitrend/n/n8c64a19cb06a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 内外",
+   "results": [
+    "https://x.com/naigaitimes_com",
+    "https://about.x.com/en",
+    "https://help.x.com/en",
+    "https://help.x.com/en/using-x/about-grok",
+    "https://x.com/naigai_syuzai",
+    "https://x.com/i/trending/2118285375995347024",
+    "https://x.com/naigai_p"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 内外",
+   "results": [
+    "https://jp.linkedin.com/in/niwajun",
+    "https://jp.linkedin.com/in/晃-常多-bb101183",
+    "https://cn.linkedin.com/in/分忠-毛-69612a142",
+    "https://ch.linkedin.com/in/melissa-mulholland",
+    "https://www.linkedin.com/",
+    "https://www.linkedin.com/pulse/learn-chinese-内外-around-min-cao",
+    "https://cn.linkedin.com/in/yusen-qin-5b23345b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 内外",
+   "results": [
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/naigaitimes/",
+    "https://www.facebook.com/naigai.osaka/",
+    "https://business.facebook.com/groups/wushumalaysia/",
+    "https://www.facebook.com/p/内外教育ウェブ-61579929791362/",
+    "https://www.facebook.com/naigaipc/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "内外 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.com/ine_pr/m/m9f603fabbde1",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/yoheionishi_ine",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://www.oj-naigai.co.jp/corporate/message.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "内外 X 投稿",
+   "results": [
+    "https://x.com/i/status/2083368363540299817",
+    "https://x.com/6Zt7UZmepka7IPn/status/2083363875328790987",
+    "https://www.yomiuri.co.jp/national/incident/20261110-GYT1T00360/",
+    "https://naigaitimes.com/politics/586578/",
+    "http://www.ktnw.cn/",
+    "https://www.sohu.com/a/986102699_121498621",
+    "https://www.xvideos.com/?k=野外調教"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部19頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部19頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部19頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部19頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部19頁・検索9回）"
+ }
+}

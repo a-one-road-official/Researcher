@@ -1,0 +1,504 @@
+{
+ "name": "株式会社双英理研",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T17:35:46.486227+00:00",
+ "official_url": "http://www.soueiriken.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "工業用石英ガラスの製造・修理・販売 セラミックスを主体とした難削系材料の受託加工 理化学機器・設備などの販売",
+    "url": "https://tenshoku.mynavi.jp/company/365915/",
+    "pass": 3
+   },
+   {
+    "label": "事業内容",
+    "value": "【事業内容】石英ガラス・セラミックス加工・理化学用品販売\n【販売先】パナソニック・神戸製鉄所・コベルコ科研・他",
+    "url": "https://www.r-agent.com/company/e9175/",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役社長　川嶋 幹生",
+    "url": "https://tenshoku.mynavi.jp/company/365915/",
+    "pass": 3
+   },
+   {
+    "label": "代表者",
+    "value": "川嶋　幹生",
+    "url": "https://www.r-agent.com/company/e9175/",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "兵庫県尼崎市三反田町2-7-37",
+    "url": "https://tenshoku.mynavi.jp/company/365915/",
+    "pass": 3
+   },
+   {
+    "label": "本社所在地",
+    "value": "661-0024兵庫県尼崎市三反田町２丁目７番３７号",
+    "url": "https://www.r-agent.com/company/e9175/",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "25名",
+    "url": "https://tenshoku.mynavi.jp/company/365915/",
+    "pass": 3
+   },
+   {
+    "label": "従業員数",
+    "value": "25人",
+    "url": "https://www.r-agent.com/company/e9175/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱材料": [
+   {
+    "quote": "硝子・石英ガラス・セラミックス加工と理化学商材の総合パートナー",
+    "url": "https://www.soueiriken.co.jp:443/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、硝子（ガラス）・石英ガラス・セラミックス（アルミナ）の精密加工を専門とするメーカーとして、創業50年以上にわたり研究開発から産業用カスタム部品まで、幅広い分野を支えてきました",
+    "url": "https://www.soueiriken.co.jp:443/",
+    "pass": 1
+   },
+   {
+    "quote": "耐熱・絶縁・耐薬品性に優れるセラミックス（アルミナ）は、精密機器・電子部品・産業装置など、多岐にわたり使用されています",
+    "url": "https://www.soueiriken.co.jp:443/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では各種セラミックス素材を加工し、単品試作から量産まで カスタムで製作可能です",
+    "url": "https://www.soueiriken.co.jp:443/",
+    "pass": 1
+   },
+   {
+    "quote": "創業から55年、硝子・石英ガラス・セラミックスの精密加工を中心に、",
+    "url": "https://www.soueiriken.co.jp:443/",
+    "pass": 1
+   },
+   {
+    "quote": "硝子加工・石英ガラス加工・セラミックス加工・理化学商材についてのご質問だけでも歓迎いたします",
+    "url": "https://www.soueiriken.co.jp:443/",
+    "pass": 1
+   },
+   {
+    "quote": "耐熱・絶縁・耐薬品性に優れるセラミックス（アルミナ）は、精密機器・電子部品・産業装置など、多岐にわたり使用されています",
+    "url": "https://www.soueiriken.co.jp:443/service",
+    "pass": 1
+   },
+   {
+    "quote": "当社では各種セラミックス素材を加工し、単品試作から量産まで カスタムで製作可能です",
+    "url": "https://www.soueiriken.co.jp:443/service",
+    "pass": 1
+   },
+   {
+    "quote": "石英硝子の関連部材、セラミックス関連部材も承っております",
+    "url": "https://www.soueiriken.co.jp:443/service",
+    "pass": 1
+   },
+   {
+    "quote": "石英ガラスやセラミックスの関連部材も取り扱いがございます",
+    "url": "https://www.soueiriken.co.jp:443/service",
+    "pass": 1
+   },
+   {
+    "quote": "お客様によっては一部可視化するために金属性の加工品を石英硝子やセラミックスに素材を変え加工依頼のご希望をいただくケースもございます",
+    "url": "https://www.soueiriken.co.jp:443/service",
+    "pass": 1
+   },
+   {
+    "quote": "ガラス製実験器具からセラミックス部品まで、自社工場ならではの確かな仕上がりで、研究効率と再現性向上に貢献します",
+    "url": "https://www.soueiriken.co.jp:443/service",
+    "pass": 1
+   },
+   {
+    "quote": "測定・分析装置に欠かせないガラス部品・セラミックス部品を、長年の加工技術で高精度に製作します",
+    "url": "https://www.soueiriken.co.jp:443/service",
+    "pass": 1
+   },
+   {
+    "quote": "セラミックスを主体とした難削系材料の受託加工",
+    "url": "https://tenshoku.mynavi.jp/company/365915/",
+    "pass": 3
+   },
+   {
+    "quote": "【事業内容】石英ガラス・セラミックス加工・理化学用品販売",
+    "url": "https://www.r-agent.com/company/e9175/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "小ロット試作・特殊形状・短納期対応 を得意とし、中ロット生産にも対応いたします",
+    "url": "https://www.soueiriken.co.jp:443/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では各種セラミックス素材を加工し、単品試作から量産まで カスタムで製作可能です",
+    "url": "https://www.soueiriken.co.jp:443/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では各種セラミックス素材を加工し、単品試作から量産まで カスタムで製作可能です",
+    "url": "https://www.soueiriken.co.jp:443/service",
+    "pass": 1
+   },
+   {
+    "quote": "＜加工内容＞切削加工／研磨／平面加工／溝加工／穴加工／特殊形状試作",
+    "url": "https://www.soueiriken.co.jp:443/service",
+    "pass": 1
+   },
+   {
+    "quote": "小ロットや特殊仕様にも柔軟に対応し、研究現場の「欲しい」を形にします",
+    "url": "https://www.soueiriken.co.jp:443/service",
+    "pass": 1
+   },
+   {
+    "quote": "試作から改良、代替部品の製作まで、メーカーとして最適な加工をご提案します",
+    "url": "https://www.soueiriken.co.jp:443/service",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "サービスに関するお問い合わせ、お見積もりのご依頼はこちらから承っております",
+    "url": "https://www.soueiriken.co.jp:443/",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "日々経営改革と技術革新を推進し、顧客満足を第一に考え、お客様のニーズに応じた製品・商品を提供致します",
+    "url": "https://www.soueiriken.co.jp:443/company",
+    "pass": 1
+   },
+   {
+    "quote": "ガラス器具は耐熱性・透明性に優れ、研究・実験や産業分野で精密用途に使用される加工製品です",
+    "url": "https://www.soueiriken.co.jp:443/service",
+    "pass": 1
+   },
+   {
+    "quote": "理化学機器・石英ガラス製品の【法人営業】◆残業平均20h以内",
+    "url": "https://tenshoku.mynavi.jp/company/365915/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社 双英理研 ／  未経験可【兵庫/尼崎】製造 ... - doda — 株式会社 双英理研 ／  未経験可【兵庫/尼崎】製造 ... - doda doda https://doda.jp > ... > 株式会社双英理研の求人情報",
+    "url": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3015991660/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 双英理研 の 会社概要 - マイナビ転職 — 株式会社 双英理研 の 会社概要 - マイナビ転職 マイナビ転職 https://tenshoku.mynavi.jp > company",
+    "url": "https://tenshoku.mynavi.jp/company/365915/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社双英理研 - メトリー — 株式 会社双英理研 - メトリー Metoree https://metoree.com > 会社一覧",
+    "url": "https://metoree.com/companies/1052774/",
+    "pass": 3
+   },
+   {
+    "quote": "SOUEIRKEN | COMPANY - 双英理研 — SOUEIRKEN | COMPANY - 双英理研 soueiriken.co.jp https://www.soueiriken.co.jp > company",
+    "url": "https://www.soueiriken.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社双英理研 の求人・中途採用情報 - doda — 株式 会社双英理研 の求人・中途採用情報 - doda doda https://doda.jp > CompanyJobs > j_id__10012587718",
+    "url": "https://doda.jp/DodaFront/View/CompanyJobs/j_id__10012587718/",
+    "pass": 3
+   },
+   {
+    "quote": "111_株式 会社双英理研 | 阪神南リーディングテクノロジー実用 ... — 111_株式 会社双英理研 | 阪神南リーディングテクノロジー実用 ... lt.ampi.or.jp https://lt.ampi.or.jp > leading",
+    "url": "https://lt.ampi.or.jp/leading/111/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 双英理研 - メトリー — 株式会社 双英理研 - メトリー Metoree https://metoree.com > 会社一覧",
+    "url": "https://metoree.com/companies/1052774/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 双英理研 の中途採用・転職・求人情報 — 株式会社 双英理研 の中途採用・転職・求人情報 リクルートエージェント https://www.r-agent.com > company",
+    "url": "https://www.r-agent.com/company/e9175/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 双英理研 の会社概要 - マイナビ転職 — 株式会社 双英理研 の会社概要 - マイナビ転職 マイナビ転職 https://tenshoku.mynavi.jp > company",
+    "url": "https://tenshoku.mynavi.jp/company/365915/",
+    "pass": 3
+   },
+   {
+    "quote": "111_株式会社 双英理研 | 阪神南リーディングテクノロジー実用 ... — 111_株式会社 双英理研 | 阪神南リーディングテクノロジー実用 ... lt.ampi.or.jp https://lt.ampi.or.jp > leading",
+    "url": "https://lt.ampi.or.jp/leading/111/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "理化学・半導体分野を支える【営業職】◆既存顧客中心",
+    "url": "https://tenshoku.mynavi.jp/company/365915/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.soueiriken.co.jp:443/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.soueiriken.co.jp:443/company",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.soueiriken.co.jp:443/service",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/download/1955-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/10134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tenshoku.mynavi.jp/company/365915/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/1052774/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://metoree.com/companies/1052774/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.r-agent.com/company/e9175/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tenshoku.mynavi.jp/company/365915/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "双英理研 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/download/1955-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3015991660/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://www.xeffect.com/small/",
+    "https://www.zen.co.jp/",
+    "https://kakounosusume.com/product/epomold/",
+    "https://partners.solize.com/manufacturing/technology/rapid-mold",
+    "https://www.ipros.jp/product/detail/2000290745/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "双英理研 会社概要 事業内容",
+   "results": [
+    "https://tenshoku.mynavi.jp/company/365915/",
+    "https://metoree.com/companies/1052774/",
+    "https://www.soueiriken.co.jp/company",
+    "https://doda.jp/DodaFront/View/CompanyJobs/j_id__10012587718/",
+    "https://lt.ampi.or.jp/leading/111/",
+    "https://www.r-agent.com/company/e9175/",
+    "https://www.sia-osaka.gr.jp/member/view.cgi?id=114",
+    "https://clip-corporation.com/company-matching/company-details/?corporate_number=1140001049518",
+    "https://arwrk.net/recruit/iva97m0dneqg0xp/",
+    "https://www.atengineer.com/pr/soueiriken/company"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "双英理研 お問い合わせ メール",
+   "results": [
+    "https://metoree.com/companies/1052774/",
+    "https://www.r-agent.com/company/e9175/",
+    "https://tenshoku.mynavi.jp/company/365915/",
+    "https://lt.ampi.or.jp/leading/111/",
+    "https://www.soueiriken.co.jp/company",
+    "https://doda.jp/DodaFront/View/CompanyJobs/j_id__10012587718/",
+    "https://en-hyouban.com/company/10105611011/",
+    "https://next.rikunabi.com/company/628122858/",
+    "https://www.sia-osaka.gr.jp/member/view.cgi?id=114",
+    "https://souei-d.jp/contact/form.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com 双英理研",
+   "results": [
+    "https://note.com/clipcorporation/n/nd98b7a21782b",
+    "https://note.com/kagawatomo/n/nec02a950e382",
+    "https://note.com/medielite/n/n75e39d0371f1",
+    "https://note.com/clipcorporation/n/ndf38f2b2fb8e",
+    "https://note.com/clipcorporation/n/na10fa0c54203",
+    "https://note.com/clipcorporation/n/nd76fc846b538",
+    "https://note.com/keity717/n/n3ac06b11a820",
+    "https://note.com/makuranikinoko/n/n44527a248df7",
+    "https://note.com/clipcorporation/n/n92cd9d904ce4",
+    "https://note.com/clipcorporation/n/n3336bdecce49"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com 双英理研",
+   "results": [
+    "https://x.com/jiaao_wu/status/2121664550768669098",
+    "https://x.com/Shuangfuriji/status/2121404032598356000",
+    "https://x.com/Emzyl_/status/2119735910480613715",
+    "https://x.com/Vickyvwmo/status/2127478358527414672",
+    "https://x.com/RIKEN_JP",
+    "https://x.com/rhm88b/status/2127588653988012517",
+    "https://x.com/paygoddesslilly/status/2115668034924781701"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 双英理研",
+   "results": [
+    "https://hk.linkedin.com/in/lizitian/zh-cn",
+    "https://cn.linkedin.com/in/liang-zhao-072616ba",
+    "https://my.linkedin.com/in/anchew/zh-cn",
+    "https://cn.linkedin.com/in/shiyu-zhao-ab425638",
+    "https://cn.linkedin.com/in/weijie-chen-956b231a9",
+    "https://cn.linkedin.com/in/qianying-liu-a55345173/zh-cn",
+    "https://www.linkedin.com/pub/dir/Taoli/+",
+    "https://cn.linkedin.com/in/zhongqing-wang-643b4337",
+    "https://www.linkedin.com/pub/dir/双英/+",
+    "https://mz.linkedin.com/jobs/株式会社双英理研-vagas"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com 双英理研",
+   "results": [
+    "https://www.facebook.com/groups/553536513754963/posts/1081336584308284/",
+    "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E7%9F%B3%E5%B7%9D%E3%82%A8%E3%83%8A%E3%82%B8%E3%83%BC%E3%83%AA%E3%82%B5%E3%83%BC%E3%83%81Ishikawa-Energy-Research-Co-Ltd--100054510698761/",
+    "https://www.facebook.com/100067348081944",
+    "https://www.facebook.com/groups/317184584041114/posts/1082712427488322/",
+    "https://www.facebook.com/groups/505164603257241/posts/2457321418041540/",
+    "https://www.facebook.com/100063938082657/posts/4q%E4%BA%B2%E5%AD%90%E6%88%90%E9%95%BF%E8%90%A5%E5%BC%80%E5%A7%8B%E6%8A%A5%E5%90%8D-22082026%E6%98%9F%E6%9C%9F%E5%85%AD-%E6%B4%BB%E5%8A%A8%E4%BA%AE%E7%82%B9-%E5%AD%A6%E4%B9%A0-eq%E6%83%85%E7%BB%AA%E5%95%86%E6%95%B0-%E5%A5%BD%E6%80%A7%E6%A0%BC%E4%B8%8D%E7%94%9F%E6%B0%94-%E6%87%82%E6%83%85%E7%BB%AA%E6%98%AF%E7%88%B1%E8%87%AA%E5%B7%B1%E7%9A%84%E5%BC%80%E5%A7%8B-%E4%BC%9A%E8%BD%AC%E5%BF%B5%E6%98%AF%E6%88%90%E9%95%BF%E7%9A%84%E5%BC%80%E5%A7%8B-%E5%AE%B6%E5%BA%AD%E6%98%AF%E6%83%85%E7%BB%AA%E7%BB%83%E4%B9%A0%E6%9C%80%E5%A5%BD%E7%9A%84%E5%9C%BA%E5%9F%9F/1539548518186403/",
+    "https://www.facebook.com/groups/1729174340640303/posts/5571815193042846/",
+    "https://www.facebook.com/tdmchinesenews/videos/%E7%8F%A0%E6%BE%B3%E7%90%B4%E8%81%B7%E6%A5%AD%E6%8A%80%E8%83%BD%E5%A4%A7%E8%B3%BD%E6%9A%A8%E6%B7%B1%E5%90%88%E6%9D%AF%E9%96%89%E5%B9%95/892945026396136/",
+    "https://www.facebook.com/wzryds/videos/%E6%8A%9B%E5%BF%83%E5%8D%8E%E5%B1%B1%E8%AE%BA%E5%89%91%E5%8A%9B%E5%8E%8B%E5%B0%8F%E8%83%96%E9%B9%A4%E6%AD%A2%E5%A4%BA%E5%BE%97%E5%86%A0%E5%86%9B%E5%A4%A7%E5%A5%96%E9%9D%A0%E5%AE%9E%E5%8A%9B%E6%89%93%E7%A0%B4%E8%B4%A8%E7%96%91/1196215369041612/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "双英理研 note 社長",
+   "results": [
+    "https://doda.jp/DodaFront/View/CompanyJobs/j_id__10012587718/",
+    "https://www.instagram.com/p/Df9CIzcz6VR/",
+    "https://www.atengineer.com/pr/soueiriken/company",
+    "https://www.buffett-code.com/company/b1oidqytt2/",
+    "https://note.com/nihon_rikagaku/n/n48acd9915740",
+    "https://note.com/soramichicoltd/m/m58bf1b7d4aae",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/nec_iise/n/ncdd72d6ca1cc",
+    "https://note.com/shacho_homon",
+    "https://the-shashi.com/tse/5243/executives/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "双英理研 X 投稿",
+   "results": [
+    "https://lt.ampi.or.jp/leading/111/",
+    "https://metoree.com/categories/9029/",
+    "https://x.com/RIKEN_JP",
+    "https://www.riken.jp/pr/closeup/2024/20240716_1/index.html",
+    "http://jglobal.jst.go.jp/public/20090422/200902042264123581",
+    "https://www.riken.jp/press/2022/20221012_2/index.html",
+    "https://www8.cao.go.jp/cstp//////siryo/haihui075/sanko3.pdf",
+    "https://x.com/RIKEN_JP/status/2127193335614067013",
+    "https://www.instagram.com/p/DXI7EfSE9Mt/",
+    "https://www.instagram.com/p/Da1RwBtTmxE/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部8頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部8頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部8頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部8頁・検索9回）"
+ }
+}
