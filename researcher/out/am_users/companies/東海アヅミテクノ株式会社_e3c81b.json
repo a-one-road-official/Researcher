@@ -1,0 +1,902 @@
+{
+ "name": "東海アヅミテクノ株式会社",
+ "aliases": [],
+ "context": "ipros_all:特注",
+ "researched_at": "2026-12-01T13:24:01.746499+00:00",
+ "official_url": "https://www.tokai-azumi.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "住所",
+    "value": "日本 三重県 津市 [地図を見る] 担当者 笠原　美奈子",
+    "url": "https://ja.nc-net.or.jp/company/46623/",
+    "pass": 3
+   },
+   {
+    "label": "本社所在地:",
+    "value": "〒514-1256 三重県津市中村町578",
+    "url": "https://www.oshigoto.pref.mie.lg.jp/kigyonavi/3875",
+    "pass": 3
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "通信機器関連 ITデジタル機器関連 OA機器関連 医療機器関連",
+    "url": "https://ja.nc-net.or.jp/company/46623/",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容:",
+    "value": "精密金型パーツ、装置部品および治工具等の製造",
+    "url": "https://www.oshigoto.pref.mie.lg.jp/kigyonavi/3875",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数:",
+    "value": "23名 （男性13名、女性10名、うち正規社員21名）",
+    "url": "https://www.oshigoto.pref.mie.lg.jp/kigyonavi/3875",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "売上高:",
+    "value": "2億3,400万円",
+    "url": "https://www.oshigoto.pref.mie.lg.jp/kigyonavi/3875",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "AM関連": [
+   {
+    "quote": "We manufacture highly precise mold components for a wide variety of articles such as digital cameras, communication equipment, digital devices, OA equipment and also medical devices.",
+    "url": "https://www.tokai-azumi.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "578 Nakamura-Cho, Tsu, Mie 514-1256, Japan",
+    "url": "https://www.tokai-azumi.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "también: conector de fibra óptica, moldes de componentes de ultra precisión, como enlaces de datos ópticos",
+    "url": "https://www.tokai-azumi.co.jp/es/services",
+    "pass": 1
+   },
+   {
+    "quote": "Tamaño máximo de trabajo",
+    "url": "https://www.tokai-azumi.co.jp/es/services",
+    "pass": 1
+   },
+   {
+    "quote": "578 Nakamura-Cho, Tsu, Mie 514-1256, Japan",
+    "url": "https://www.tokai-azumi.co.jp/es/services",
+    "pass": 1
+   },
+   {
+    "quote": "578 Nakamura-Cho, Tsu, Mie 514-1256, Japan",
+    "url": "https://www.tokai-azumi.co.jp/fr/services",
+    "pass": 1
+   },
+   {
+    "quote": "■ Präzisionswerkzeugkomponenten fuer digitale Geräte, Werkzeugkomponenten für Objektivtubusse von Digitalkameras, Werkzeugkomponenten von Tintenstrahldruckerköpfen sowie Werkzeugkomponenten für Smartphones und Tablets.",
+    "url": "https://www.tokai-azumi.co.jp/de/services",
+    "pass": 1
+   },
+   {
+    "quote": "578 Nakamura-Cho, Tsu, Mie 514-1256, Japan",
+    "url": "https://www.tokai-azumi.co.jp/de/services",
+    "pass": 1
+   },
+   {
+    "quote": "Tokai Azumi Techno Co., Ltd. trata continuamente de mejorar mediante un enriquecimiento aún mayor del entorno de trabajo y tecnologías avanzadas.",
+    "url": "https://www.tokai-azumi.co.jp/es/about",
+    "pass": 1
+   },
+   {
+    "quote": "Siempre estamos en proceso de evolución.",
+    "url": "https://www.tokai-azumi.co.jp/es/about",
+    "pass": 1
+   },
+   {
+    "quote": "578 Nakamura-Cho, Tsu-shi",
+    "url": "https://www.tokai-azumi.co.jp/es/about",
+    "pass": 1
+   },
+   {
+    "quote": "amount of capital increased to 30,000,000￥",
+    "url": "https://www.tokai-azumi.co.jp/es/about",
+    "pass": 1
+   },
+   {
+    "quote": "578 Nakamura-Cho, Tsu, Mie 514-1256, Japan",
+    "url": "https://www.tokai-azumi.co.jp/es/about",
+    "pass": 1
+   },
+   {
+    "quote": "CAM導入 完全３次元化とする",
+    "url": "https://www.tokai-azumi.co.jp/jp/about",
+    "pass": 1
+   },
+   {
+    "quote": "職務内容はCAD／CAMや高精度機械を扱う技術者と、経理事務を中心とした事務職です",
+    "url": "https://www.tokai-azumi.co.jp/jp/career",
+    "pass": 1
+   },
+   {
+    "quote": "私たちが開発する高品質な精密金型製品は、CAD/CAMや高精度な工作機械から生まれます",
+    "url": "https://www.tokai-azumi.co.jp/jp/career",
+    "pass": 1
+   },
+   {
+    "quote": "Tokai Azumi Techno Co., Ltd. essaie continuellement de s'améliorer grâce à un enrichissement encore plus grand de l'environnement de travail et des technologies de pointe.",
+    "url": "https://www.tokai-azumi.co.jp/fr/about",
+    "pass": 1
+   },
+   {
+    "quote": "578 Nakamura-Cho, Tsu-shi",
+    "url": "https://www.tokai-azumi.co.jp/fr/about",
+    "pass": 1
+   },
+   {
+    "quote": "amount of capital increased to 30,000,000￥",
+    "url": "https://www.tokai-azumi.co.jp/fr/about",
+    "pass": 1
+   },
+   {
+    "quote": "578 Nakamura-Cho, Tsu, Mie 514-1256, Japan",
+    "url": "https://www.tokai-azumi.co.jp/fr/about",
+    "pass": 1
+   },
+   {
+    "quote": "578 Nakamura-Cho, Tsu-shi",
+    "url": "https://www.tokai-azumi.co.jp/de/about",
+    "pass": 1
+   },
+   {
+    "quote": "amount of capital increased to 30,000,000￥",
+    "url": "https://www.tokai-azumi.co.jp/de/about",
+    "pass": 1
+   },
+   {
+    "quote": "578 Nakamura-Cho, Tsu, Mie 514-1256, Japan",
+    "url": "https://www.tokai-azumi.co.jp/de/about",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "材質： SKD11",
+    "url": "https://www.tokai-azumi.co.jp/jp/services",
+    "pass": 1
+   },
+   {
+    "quote": "材質：HAP40",
+    "url": "https://www.tokai-azumi.co.jp/jp/services",
+    "pass": 1
+   },
+   {
+    "quote": "材質：ばね鋼（SUP10）",
+    "url": "https://www.tokai-azumi.co.jp/jp/services",
+    "pass": 1
+   },
+   {
+    "quote": "材質： PD613",
+    "url": "https://www.tokai-azumi.co.jp/jp/services",
+    "pass": 1
+   },
+   {
+    "quote": "材質: ASP23 材質: Ａ7075",
+    "url": "https://www.tokai-azumi.co.jp/jp/services",
+    "pass": 1
+   },
+   {
+    "quote": "材質：SUS316",
+    "url": "https://www.tokai-azumi.co.jp/jp/services",
+    "pass": 1
+   },
+   {
+    "quote": "丸形状・角形状が混在した複雑形状品や鋼からステンレス・チタンなどの難加工材にも対応し、自動車用電装品、ITデジタル機器、医療機器関連の精密金型部品、精密部品加工をミクロンレベルの精度保証で加工します",
+    "url": "https://ja.nc-net.or.jp/company/46623/",
+    "pass": 3
+   },
+   {
+    "quote": "当社では、丸形状・角形状が混在した複雑形状品や鋼からステンレス・チタンなどの難加工材などの複雑・難加工品にも積極的に取り組んでいます",
+    "url": "https://ja.nc-net.or.jp/company/46623/",
+    "pass": 3
+   },
+   {
+    "quote": "医療分野では、チタンなどの難削材の高精度加工を自社技術で実現しています",
+    "url": "https://www.oshigoto.pref.mie.lg.jp/kigyonavi/3875",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "競技用メタルヨーヨー、特注こま製作",
+    "url": "https://www.tokai-azumi.co.jp/jp/services",
+    "pass": 1
+   },
+   {
+    "quote": "事業紹介 精密金型及び装置の特注部品製作他",
+    "url": "https://mono.ipros.com/company/detail/2001794/category/",
+    "pass": 3
+   },
+   {
+    "quote": "東海アヅミテクノ株式会社 は、精密金型及び装置の特注部品製作、金型・治具の設計・製作、３Dモデリング及びNCデータ製作を行っており、主要製品として高精度プラ型部品、超精密型・装置部品等があります",
+    "url": "https://mono.ipros.com/company/detail/2001794/category/",
+    "pass": 3
+   },
+   {
+    "quote": "（ 試作開発・少量生産 / ＮＣ機械加工 ）",
+    "url": "https://ja.nc-net.or.jp/company/46623/",
+    "pass": 3
+   },
+   {
+    "quote": "機械加工／小ロット（1個から）対応",
+    "url": "https://ja.nc-net.or.jp/company/46623/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "デジタルカメラ用鏡筒金型部品、インクジェットプリンターヘッド周辺金型部品",
+    "url": "https://www.tokai-azumi.co.jp/jp/services",
+    "pass": 1
+   },
+   {
+    "quote": "及び、携帯電話・タブレット用金型部品",
+    "url": "https://www.tokai-azumi.co.jp/jp/services",
+    "pass": 1
+   },
+   {
+    "quote": "コネクター他電装品用精密金型部品、燃料ポンプなどの精密金型部品",
+    "url": "https://www.tokai-azumi.co.jp/jp/services",
+    "pass": 1
+   },
+   {
+    "quote": "半導体（ＬＥＤ、ＬＳＩ、ＩＣ、トランジスタ、ダイオード）封止用金型部品",
+    "url": "https://www.tokai-azumi.co.jp/jp/services",
+    "pass": 1
+   },
+   {
+    "quote": "及び、光ファイバー用コネクタ、光データリンク等の超精密金型部品",
+    "url": "https://www.tokai-azumi.co.jp/jp/services",
+    "pass": 1
+   },
+   {
+    "quote": "輸液官用精密金型部品、医療用マイクロニードル用型部品",
+    "url": "https://www.tokai-azumi.co.jp/jp/services",
+    "pass": 1
+   },
+   {
+    "quote": "医療関係（耐熱性、耐薬品性に優れる）",
+    "url": "https://www.tokai-azumi.co.jp/jp/services",
+    "pass": 1
+   },
+   {
+    "quote": "医薬品、医療機器",
+    "url": "https://www.tokai-azumi.co.jp/jp/services",
+    "pass": 1
+   },
+   {
+    "quote": "東海アヅミテクノ株式会社では、高度な生産管理体制の元、高品質の精密金型部品を製作しています",
+    "url": "https://www.tokai-azumi.co.jp/jp/about",
+    "pass": 1
+   },
+   {
+    "quote": "これらの金型部品は、半導体、光ファイバ、インクジェッ トプリンタ、携帯電話、各種コネクタなどの精密金型として、各メーカー国内工場はもとより多くの海外工場において活躍しています",
+    "url": "https://www.tokai-azumi.co.jp/jp/about",
+    "pass": 1
+   },
+   {
+    "quote": "高品質の金型部品の需要が高まっている現在、弊社は設備やスタッフの充実とともに、さらなる高品質なものづくりに挑戦していきます",
+    "url": "https://www.tokai-azumi.co.jp/jp/about",
+    "pass": 1
+   },
+   {
+    "quote": "精密金型パーツ製造・装置部品冶工具設計製造 3Dマシニングデータ製作",
+    "url": "https://www.tokai-azumi.co.jp/jp/about",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック金型用部品メーカーとして操業開始する",
+    "url": "https://www.tokai-azumi.co.jp/jp/about",
+    "pass": 1
+   },
+   {
+    "quote": "伊勢自動車道 久居（ひさい）インターチェンジを出て右方向「青山方面」へ",
+    "url": "https://www.tokai-azumi.co.jp/jp/access",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは、大手メーカーの自動車用電装品やインクジェットプリンター等の精密機器、医療機器・医薬品などを製造するための精密金型部品を製造しています",
+    "url": "https://www.tokai-azumi.co.jp/jp/career",
+    "pass": 1
+   },
+   {
+    "quote": "私たちが開発する高品質な精密金型製品は、CAD/CAMや高精度な工作機械から生まれます",
+    "url": "https://www.tokai-azumi.co.jp/jp/career",
+    "pass": 1
+   },
+   {
+    "quote": "東海アヅミテクノの「超微細加工技術」は医療分野等にも利用されている、超精密・微細技術です",
+    "url": "https://mono.ipros.com/company/detail/2001794/category/",
+    "pass": 3
+   },
+   {
+    "quote": "東海アヅミテクノでは、マイクロニードル用金型部品の加工を行っています",
+    "url": "https://mono.ipros.com/company/detail/2001794/category/",
+    "pass": 3
+   },
+   {
+    "quote": "医療機器・医薬品用金型部品なら東海アヅミテクノにおまかせ！",
+    "url": "https://mono.ipros.com/company/detail/2001794/category/",
+    "pass": 3
+   },
+   {
+    "quote": "事業紹介 精密金型及び装置の特注部品製作他",
+    "url": "https://mono.ipros.com/company/detail/2001794/category/",
+    "pass": 3
+   },
+   {
+    "quote": "東海アヅミテクノ株式会社 は、精密金型及び装置の特注部品製作、金型・治具の設計・製作、３Dモデリング及びNCデータ製作を行っており、主要製品として高精度プラ型部品、超精密型・装置部品等があります",
+    "url": "https://mono.ipros.com/company/detail/2001794/category/",
+    "pass": 3
+   },
+   {
+    "quote": "また3D、CADデータによる精密金型部品の製作も行い、MCでφ0.1のエンドミル加工、φ0.03のワイヤー放電加工といった微細かつ高精度な加工を得意としています",
+    "url": "https://mono.ipros.com/company/detail/2001794/category/",
+    "pass": 3
+   },
+   {
+    "quote": "半導体（LED,LSI,IC,トランジスタ,ダイオード）封止用金型部品",
+    "url": "https://mono.ipros.com/company/detail/2001794/category/",
+    "pass": 3
+   },
+   {
+    "quote": "光ファイバー用コネクタ、光データリンク等の超精密金型部品",
+    "url": "https://mono.ipros.com/company/detail/2001794/category/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車用コネクター、通信機器用コネクター、電装品用金型部品",
+    "url": "https://mono.ipros.com/company/detail/2001794/category/",
+    "pass": 3
+   },
+   {
+    "quote": "丸形状・角形状が混在した複雑形状品や鋼からステンレス・チタンなどの難加工材にも対応し、自動車用電装品、ITデジタル機器、医療機器関連の精密金型部品、精密部品加工をミクロンレベルの精度保証で加工します",
+    "url": "https://ja.nc-net.or.jp/company/46623/",
+    "pass": 3
+   },
+   {
+    "quote": "異形リング 医療機器 金型部品 切削 異形状 スウェーデン鋼",
+    "url": "https://ja.nc-net.or.jp/company/46623/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車用電装品、ITデジタル機器、医療機器関連など、精密金型部品、精密部品加工をミクロンレベルの精度保証で加工を行っており、寸法公差：±0.001mm～±0.005mm での対応実績が多数あります",
+    "url": "https://ja.nc-net.or.jp/company/46623/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は通信機器、ITデジタル機器、医療機器関連など、幅広い分野における精密金型部品の製造を行っています",
+    "url": "https://www.oshigoto.pref.mie.lg.jp/kigyonavi/3875",
+    "pass": 3
+   },
+   {
+    "quote": "医療分野では、チタンなどの難削材の高精度加工を自社技術で実現しています",
+    "url": "https://www.oshigoto.pref.mie.lg.jp/kigyonavi/3875",
+    "pass": 3
+   },
+   {
+    "quote": "これら精密金型部品の製造では、高精度・高品質はもちろんのこと正確な納期管理が必要とされます",
+    "url": "https://www.oshigoto.pref.mie.lg.jp/kigyonavi/3875",
+    "pass": 3
+   },
+   {
+    "quote": "精密金型パーツ、装置部品および治工具等の製造",
+    "url": "https://www.oshigoto.pref.mie.lg.jp/kigyonavi/3875",
+    "pass": 3
+   },
+   {
+    "quote": "伊勢自動車道久居ICより、車で約10分",
+    "url": "https://www.oshigoto.pref.mie.lg.jp/kigyonavi/3875",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "東海アヅミテクノは、常にお客様が求める最高水準の製品とサービスを提供し、信頼を得ることができるよう、最善を尽くしています",
+    "url": "https://www.tokai-azumi.co.jp/jp/about",
+    "pass": 1
+   },
+   {
+    "quote": "グローバルレベルで通用する高度な技術と高精度で高品質な製品により、日本の産業の根幹を担う製造業を支えていきたいと考えています",
+    "url": "https://www.tokai-azumi.co.jp/jp/about",
+    "pass": 1
+   },
+   {
+    "quote": "当社のミクロン(µm)単位の高精度や微細で複雑な形状の加工技術は、日本国内は勿論、海外からも高い評価を得ており、製品の50％以上は海外に輸出しています",
+    "url": "https://www.tokai-azumi.co.jp/jp/career",
+    "pass": 1
+   },
+   {
+    "quote": "私たちが開発する高品質な精密金型製品は、CAD/CAMや高精度な工作機械から生まれます",
+    "url": "https://www.tokai-azumi.co.jp/jp/career",
+    "pass": 1
+   },
+   {
+    "quote": "しかし、それらのテクノロジーを駆使してどのように 製品を創りだすかは「人」にかかっています",
+    "url": "https://www.tokai-azumi.co.jp/jp/career",
+    "pass": 1
+   },
+   {
+    "quote": "特に女性の採用に取り組んでおり、ものづくり現場には小さく軽い製品が大部分で女性の繊細な感覚が必要な仕事です",
+    "url": "https://www.tokai-azumi.co.jp/jp/career",
+    "pass": 1
+   },
+   {
+    "quote": "東海アヅミテクノ株式会社の製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2001794/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(8)",
+    "url": "https://mono.ipros.com/company/detail/2001794/category/",
+    "pass": 3
+   },
+   {
+    "quote": "東海アヅミテクノ株式会社の製品ラインアップ",
+    "url": "https://mono.ipros.com/company/detail/2001794/category/",
+    "pass": 3
+   },
+   {
+    "quote": "東海アヅミテクノ株式会社 は、精密金型及び装置の特注部品製作、金型・治具の設計・製作、３Dモデリング及びNCデータ製作を行っており、主要製品として高精度プラ型部品、超精密型・装置部品等があります",
+    "url": "https://mono.ipros.com/company/detail/2001794/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(8)",
+    "url": "https://mono.ipros.com/company/detail/2001794/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "自分の作ったプログラムがすべてのスタートラインになるので不安やプレッシャーもありますが、上手くプログラムが組めて製品が完成したときに感じる『達成感と感動』がやりがいです",
+    "url": "https://www.oshigoto.pref.mie.lg.jp/kigyonavi/3875",
+    "pass": 3
+   },
+   {
+    "quote": "弊社の製品は『今、世の中にないものを作るためのスタートライン』です",
+    "url": "https://www.oshigoto.pref.mie.lg.jp/kigyonavi/3875",
+    "pass": 3
+   },
+   {
+    "quote": "今後も時代の変化を捉えた技術向上でグローバル展開も含めた製品づくりを行っていきます",
+    "url": "https://www.oshigoto.pref.mie.lg.jp/kigyonavi/3875",
+    "pass": 3
+   },
+   {
+    "quote": "当社製品は国内だけでなく多くの海外でも活躍しています",
+    "url": "https://www.oshigoto.pref.mie.lg.jp/kigyonavi/3875",
+    "pass": 3
+   },
+   {
+    "quote": "製品・研究開発（建築・土木・プラント・設備）",
+    "url": "https://ja.nc-net.or.jp/company/46623/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "応募希望者の方は、電話またはメール（下段参照）にてご連絡ください",
+    "url": "https://www.tokai-azumi.co.jp/jp/career",
+    "pass": 1
+   },
+   {
+    "quote": "詳しくはお問い合わせ、もしくはカタログをダウンロードしてください",
+    "url": "https://mono.ipros.com/company/detail/2001794/category/",
+    "pass": 3
+   },
+   {
+    "quote": "●詳しくはお問い合わせ、またはカタログをご覧ください",
+    "url": "https://mono.ipros.com/company/detail/2001794/category/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 高精度・微細加工の東海アヅミテクノ株式会社 三重県津市",
+    "url": "https://ja.nc-net.or.jp/company/46623/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社からの連絡に必要な電子メールアドレスを用意してそのアドレスを当社に対して登録すること",
+    "url": "https://ja.nc-net.or.jp/company/46623/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、会員に対し、会員が登録情報として提供した電子メールアドレス宛に電子メールにより随時必要な事項の通知または連絡を行うものとします",
+    "url": "https://ja.nc-net.or.jp/company/46623/inquiry/input/",
+    "pass": 3
+   },
+   {
+    "quote": "かかる連絡は、通常電子メールが到達する期間が経過した時に会員に到達したものとします",
+    "url": "https://ja.nc-net.or.jp/company/46623/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "東海アヅミテクノ株式会社の製品・サービス一覧｜イプロスものづくり — 東海アヅミテクノ株式会社 の製品・サービス一覧です。 お客様の困りごとをミクロン（㎛）単位の高精度・微細加工で解決します！ 金型部品や装置部品などの特注製作部品を製作しています。",
+    "url": "https://mono.ipros.com/company/detail/2001794/category/",
+    "pass": 3
+   },
+   {
+    "quote": "東海アヅミテクノ株式会社のカタログ一覧 | イプロスものづくり — 東海アヅミテクノ株式会社のカタログ一覧です。 無料でダウンロードできます。 東海アヅミテクノ株式会社は、お客様の困りごとをミクロン（㎛）単位の高精度・微細加工で解決します！ 金型部品や装置部品などの特注製作部品を製作しています。",
+    "url": "https://mono.ipros.com/company/detail/2001794/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "高精度・微細加工の東海アヅミテクノ株式会社 三重県津市 — PRコメント 当社では、丸形状・角形状が混在した複雑形状品や鋼からステンレス・チタンなどの難加工材などの複雑・難加工品にも積極的に取り組んでいます。 自動車用電装品、ITデジタル機器、医療機器関連など、精密金型部品、精密部品加工をミクロンレベルの精度保証で加工を行っており ...",
+    "url": "https://ja.nc-net.or.jp/company/46623/",
+    "pass": 3
+   },
+   {
+    "quote": "ローレット 綾目 アルミ 旋盤 試作 量産 - 東海アヅミテクノ株式会社 — φ31.8×78mm 【ロット】 1～100個/月 【精度】 0.1～1/100mm 【加工方法】 旋盤 【リードタイム】 約2週間 ※状況や数量により異なります。 【特徴】 アルミ（A2017）材を旋盤にて加工し、 ローレット加工（綾目）も施しました。 設計・試作も承ります。 【ロー ...",
+    "url": "https://ja.nc-net.or.jp/company/46623/product/detail/95381/",
+    "pass": 3
+   },
+   {
+    "quote": "東海アヅミテクノ株式会社 – みえの企業まるわかりNAVI東海アヅミテクノ株式会社 | 加工会社ナビ東海アヅミテクノ株式会社（三重県）の会社概要・役員 | Compalyze会社概要 | 株式会社東海テクノ — 東海アヅミテクノ株式会社 当社は通信機器、ITデジタル機器、医療機器関連など、幅広い分野における精密金型部品の製造を行っています。 医療分野では、チタンなどの難削材の高精度加工を自社技術で実現しています。 東海アヅミテクノ株式会社の 概要 同社は、通信機器、ITデジタル機器、OA機器、デジタルカメラ、医療機器関連向けの精密金型部品および精密部品加工を手がけています。 〒514-1256 三重県津市に本社を置く東海アヅミテクノ株式会社の企業情報。 東海アヅミテクノ株式会社は、精密金型パーツ製造、装置部品および冶工具の設計製造。 製造業 (精密機器・光学)、1988年設立、社会保険被保",
+    "url": "https://www.oshigoto.pref.mie.lg.jp/kigyonavi/3875",
+    "pass": 3
+   },
+   {
+    "quote": "東海アヅミテクノ株式会社 | 加工会社ナビ — 東海アヅミテクノ株式会社の 概要 同社は、通信機器、ITデジタル機器、OA機器、デジタルカメラ、医療機器関連向けの精密金型部品および精密部品加工を手がけています。",
+    "url": "https://eigyo-mfg.com/service/navi/company/Y5i07iQjzBUG",
+    "pass": 3
+   },
+   {
+    "quote": "東海アヅミテクノ株式会社（三重県）の会社概要・役員 | Compalyze — 〒514-1256 三重県津市に本社を置く東海アヅミテクノ株式会社の企業情報。 東海アヅミテクノ株式会社は、精密金型パーツ製造、装置部品および冶工具の設計製造。 製造業 (精密機器・光学)、1988年設立、社会保険被保険者数18名。 代表者 笠原美奈子。",
+    "url": "https://compalyze.co.jp/company/5190001001346",
+    "pass": 3
+   },
+   {
+    "quote": "高精度・微細加工の東海アヅミテクノ株式会社 三重県津市 — 電話番号： 059-252-1100 FAX： 059-252-1178 ホームページ 基本情報 設 備 技術・製品 動画 沿革・理念・品質規格 EMIDASBLOG 地図・拠点 技術・製品情報 会社情報 加工分類情報",
+    "url": "https://ja.nc-net.or.jp/company/46623/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ — Azumi Techno — 本社工場 東海アヅミテクノ株式会社 本社工場 三重県津市中村町578番地 電話でお問い合わせ TEL： 059-252-1100 FAX：059-252-1178 メールでお問い合わせ フォームに必要事項をご記入の上、送信してください。 （データの添付などは事前に下記フォームにてご連絡を ...",
+    "url": "http://www.tokai-azumi.co.jp/jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 高精度・微細加工の東海アヅミテクノ株式会社 三重県... — 東海アヅミテクノ株式会社 電話番号： 059-252-1100 FAX： 059-252-1178 ホームページ 基本情報 設 備 技術・製品 動画 沿革・理念・品質規格 EMIDASBLOG 地図・拠点",
+    "url": "https://ja.nc-net.or.jp/company/46623/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Azumi Techno 東海アヅミテクノ 株式会社 | Tsu-shi MieAzumi Techno 東海アヅミテクノ 株式会社 - FacebookAzumi Techno 東海アヅミテクノ 株式会社 - Facebook微細加工工業会入会... - Azumi Techno 東海アヅミテクノ 株式会社 | ...Azumi Techno 東海アヅミテクノ 株式会社 - #POM #ジュラコン #polyox...#シャフト加工 #長いシャフト #longshaft... - Azumi Techno 東海アヅ...Azumi Techno 東海アヅミテクノ 株式会社 - 7月10日、多摩大学（東京... Jul 19, 2024 · Azumi Techno 東海アヅミテクノ 株式会社, Tsu-shi. 20 followers · 20 were here. This is t",
+    "url": "https://www.facebook.com/azumitechno/",
+    "pass": 3
+   },
+   {
+    "quote": "Azumi Techno 東海アヅミテクノ 株式会社 - Facebook Azumi Techno 東海アヅミテクノ 株式会社 nooeStrpsd4851ttfglyl5u3t16g657u00u3mlff84804fu3J84u9f62ga0 ·",
+    "url": "https://www.facebook.com/azumitechno/photos/ソディックのワイヤーカット放電加工機aln400gを導入しました東海アヅミテクノものづくり微細加工三重県津市/1213267653164281/",
+    "pass": 3
+   },
+   {
+    "quote": "Azumi Techno 東海アヅミテクノ 株式会社 - Facebook Sep 27, 2020 · We devised the opening and closing mechanism of forceps.#金型#機械加工#NC機械加工#フライス加工#旋盤加工#複合旋盤#研削#マシニング加工#放電加工#ワイヤー加工#東海アヅミテクノ#三重県#津市#azumitechno Florian Sommer 1",
+    "url": "https://www.facebook.com/azumitechno/posts/鉗子-forceps医療機器-medicalequipment-試作-prototypematerial-sus304size10154full-length3/2170277813115967/",
+    "pass": 3
+   },
+   {
+    "quote": "微細加工工業会入会... - Azumi Techno 東海アヅミテクノ 株式会社 | ... Nov 17, 2018 · 微細加工工業会入会... - Azumi Techno 東海アヅミテクノ 株式会社 | Facebook Azumi Techno 東海アヅミテクノ 株式会社 Nov 17, 2018 微細加工工業会入会 新たに設立された微細加工工業会に入会し、今後も微 細・高精度加工を追及し、お客様のイノベーション・",
+    "url": "https://www.facebook.com/azumitechno/posts/微細加工工業会入会新たに設立された微細加工工業会に入会し今後も微細高精度加工を追及しお客様のイノベーション差別化に貢献いたします/1492638957546526/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.tokai-azumi.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokai-azumi.co.jp/jp/services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokai-azumi.co.jp/es/services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokai-azumi.co.jp/fr/services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokai-azumi.co.jp/de/services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokai-azumi.co.jp/jp/facilities",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokai-azumi.co.jp/es/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokai-azumi.co.jp/jp/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokai-azumi.co.jp/jp/access",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokai-azumi.co.jp/jp/career",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokai-azumi.co.jp/fr/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokai-azumi.co.jp/de/about",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://images.squarespace-cdn.com/content/v1/5808c5dce6f2e1a9caed855a/1609226322744-SMQXHXO41DWL342X5UAE/800x600_product_%25E3%2583%2598%25E3%2582%2599%25E3%2583%25AA%25E9%258A%2585.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://images.squarespace-cdn.com/content/v1/5808c5dce6f2e1a9caed855a/1609226322744-SMQXHXO41DWL342X5UAE/800x600_product_%25E3%2583%2598%25E3%2582%2599%25E3%2583%25AA%25E9%258A%2585.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://images.squarespace-cdn.com/content/v1/5808c5dce6f2e1a9caed855a/1490604707440-0VF2TZ27QNVHVY7NOQ3X/image-asset.jpeg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://images.squarespace-cdn.com/content/v1/5808c5dce6f2e1a9caed855a/1609226322744-SMQXHXO41DWL342X5UAE/800x600_product_%25E3%2583%2598%25E3%2582%2599%25E3%2583%25AA%25E9%258A%2585.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://images.squarespace-cdn.com/content/v1/5808c5dce6f2e1a9caed855a/1490604707440-0VF2TZ27QNVHVY7NOQ3X/image-asset.jpeg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2001794/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2001794/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/46623/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oshigoto.pref.mie.lg.jp/kigyonavi/3875",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eigyo-mfg.com/service/navi/company/Y5i07iQjzBUG",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://compalyze.co.jp/company/5190001001346",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/46623/inquiry/input/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://azumi-system.com/hp/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/azumitechno/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/azumitechno/photos/ソディックのワイヤーカット放電加工機aln400gを導入しました東海アヅミテクノものづくり微細加工三重県津市/1213267653164281/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/azumitechno/posts/鉗子-forceps医療機器-medicalequipment-試作-prototypematerial-sus304size10154full-length3/2170277813115967/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/azumitechno/posts/微細加工工業会入会新たに設立された微細加工工業会に入会し今後も微細高精度加工を追及しお客様のイノベーション差別化に貢献いたします/1492638957546526/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "東海アヅミテクノ 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/company/detail/2001794/category/",
+    "https://mono.ipros.com/company/detail/2001794/catalog/",
+    "https://ja.nc-net.or.jp/company/46623/",
+    "https://ja.nc-net.or.jp/company/46623/product/detail/95381/",
+    "http://www.tokai-azumi.co.jp/jp/home",
+    "http://www.tokai-azumi.co.jp/jp/services",
+    "https://en.nc-net.com/company/46623/product/detail/93423/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "東海アヅミテクノ 会社概要 事業内容",
+   "results": [
+    "https://www.oshigoto.pref.mie.lg.jp/kigyonavi/3875",
+    "https://eigyo-mfg.com/service/navi/company/Y5i07iQjzBUG",
+    "https://compalyze.co.jp/company/5190001001346",
+    "https://ja.nc-net.or.jp/company/46623/",
+    "https://www.tokai-techno.co.jp/company-infor/profile/",
+    "http://www.tokai-azumi.co.jp/jp/about",
+    "http://www.tokai-azumi.co.jp/jp/home"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "東海アヅミテクノ お問い合わせ メール",
+   "results": [
+    "http://www.tokai-azumi.co.jp/jp/contact",
+    "https://ja.nc-net.or.jp/company/46623/inquiry/input/",
+    "https://azumi-system.com/hp/contact.html",
+    "http://www.toukai-techno.com/inquiry.html",
+    "https://www.tokai-techno.co.jp/inquiry/",
+    "https://azumatec.co.jp/contact/",
+    "http://www.tokai-azumi.co.jp/jp/home"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 東海アヅミテクノ",
+   "results": [
+    "https://note.com/dgkskin/all",
+    "https://note.com/shizuoka_pr/n/nde5d5fe0cd38",
+    "https://note.com/clipcorporation/n/nfe827c7ec6a7",
+    "https://note.com/yachiyo4797/n/nf31bbe702603",
+    "https://note.com/ma_strategynews/n/ndc1b4bc07ead",
+    "https://note.com/good_abelia4787/n/n8accc69946a8",
+    "https://note.com/daikidomon/n/n238268ba8967"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 東海アヅミテクノ",
+   "results": [
+    "https://x.com/quanon_jp/status/1826893129666232791",
+    "https://x.com/azumatechnos_jp",
+    "https://x.com/hashtag/ベアリングリムーバー",
+    "https://x.com/tokai_techno",
+    "https://x.com/TTC_shizuoka",
+    "https://x.com/io_hsk44/status/2117244286182015018",
+    "https://x.com/azumi00100282"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 東海アヅミテクノ",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 東海アヅミテクノ",
+   "results": [
+    "https://www.facebook.com/azumitechno/",
+    "https://www.facebook.com/azumitechno/photos/ソディックのワイヤーカット放電加工機aln400gを導入しました東海アヅミテクノものづくり微細加工三重県津市/1213267653164281/",
+    "https://www.facebook.com/azumitechno/posts/鉗子-forceps医療機器-medicalequipment-試作-prototypematerial-sus304size10154full-length3/2170277813115967/",
+    "https://www.facebook.com/azumitechno/posts/微細加工工業会入会新たに設立された微細加工工業会に入会し今後も微細高精度加工を追及しお客様のイノベーション差別化に貢献いたします/1492638957546526/",
+    "https://www.facebook.com/azumitechno/photos/pom-ジュラコンpolyoxymethylene-ポリアセタールコポリマー-量産部品金型-機械加工-nc機械加工-フライス加工-旋盤加工-複合旋盤-研削-マシ/1836311816512570/",
+    "https://www.facebook.com/azumitechno/photos/７月１０日多摩大学東京と帝塚山大学奈良からアクティブラーニングとして中小企業の海外への取り組みを調査のため-学生２４名ほか合計３１名の来社があり当社の海外取引輸/1153149068162185/",
+    "https://www.facebook.com/azumitechno/posts/シャフト加工-長いシャフトlongshaft-lathe治具-ジグ-治具製作jig-bearing-ベアリングsizeφ11210端材でジグ製作しましたフレがな/2165742226902859/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "東海アヅミテクノ note 社長",
+   "results": [
+    "https://compalyze.co.jp/company/5190001001346",
+    "https://www.onecareer.jp/experiences/companies/66204/middle_categories/interview",
+    "https://jobtalk.jp/companies/34501/answers/2255347",
+    "https://takumi.mono-box.jp/partner/tokai-azumi/",
+    "http://www.tokai-azumi.co.jp/jp/contact",
+    "http://www.tokai-azumi.co.jp/jp/home",
+    "https://www.tokai-techno.co.jp/topics/info/8295/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "東海アヅミテクノ X 投稿",
+   "results": [
+    "https://www.instagram.com/azumi_techno/",
+    "https://ja.nc-net.or.jp/company/46623/product/detail/95849/",
+    "https://ja.nc-net.or.jp/company/46623/equipment/",
+    "http://www.tokai-azumi.co.jp/jp/home",
+    "https://diabolo.shop-pro.jp/?pid=93164491",
+    "https://www.tokai-azumi.co.jp/",
+    "https://x.com/quanon_jp/status/1826893129666232791"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "代表者": "記載なし（3回確認済み：公式12頁／PDF・画像5件／外部12頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式12頁／PDF・画像5件／外部12頁・検索9回）"
+ }
+}

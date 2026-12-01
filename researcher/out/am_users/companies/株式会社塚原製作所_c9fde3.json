@@ -1,0 +1,1069 @@
+{
+ "name": "株式会社塚原製作所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T13:43:04.558509+00:00",
+ "official_url": "https://www.tukahara-ss.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒502-0815 岐阜県岐阜市福光南町2-4",
+    "url": "https://www.tukahara-ss.co.jp/about/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　 塚原嘉住夫",
+    "url": "https://www.tukahara-ss.co.jp/about/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "社員数",
+    "value": "9名（役員含む）",
+    "url": "https://www.tukahara-ss.co.jp/about/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "機械部品及び治工具の製造 実験機器の設計及び製造 印刷機械部品のオーバーホール・修理",
+    "url": "https://www.tukahara-ss.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "label": "適格請求書発行事業者",
+    "value": "T8-2000-0100-3429",
+    "url": "https://www.tukahara-ss.co.jp/about/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "取引先",
+    "value": "リョービMHIグラフィックテクノロジー株式会社 株式会社IAC ウイングフィールド株式会社 三和製作株式会社 岐阜大学・名古屋大学・筑波大学・東京大学・京都大学・九州大学・東京農工大学　他",
+    "url": "https://www.tukahara-ss.co.jp/about/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱材料": [
+   {
+    "quote": "塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工事例 | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/machining_example/",
+    "pass": 1
+   },
+   {
+    "quote": "企業理念・品質方針 | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ 鉄 ステンレス 樹脂 ハイス インコネル ステンレスシム 粉末焼結合金 他",
+    "url": "https://www.tukahara-ss.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "A7075切削加工｜5軸加工＋レイデント処理事例 | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/blog/case26-2/",
+    "pass": 1
+   },
+   {
+    "quote": "SS400切削加工｜輪郭加工＋黒染の事例 | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/blog/case25/",
+    "pass": 1
+   },
+   {
+    "quote": "SS400切削加工｜五軸マシニングセンタによる加工事例 | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/blog/case23/",
+    "pass": 1
+   },
+   {
+    "quote": "A5052切削加工｜輪郭加工の事例 | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/blog/case24/",
+    "pass": 1
+   },
+   {
+    "quote": "SUS304切削加工｜スレッドミルによるネジ加工事例 | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/blog/case22/",
+    "pass": 1
+   },
+   {
+    "quote": "A5056切削加工｜旋盤による長尺部品の加工事例 | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/blog/case19/",
+    "pass": 1
+   },
+   {
+    "quote": "切削事業TOP | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/machining-industry/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ 鉄 ステンレス 樹脂 ハイス インコネル ステンレスシム 粉末焼結合金 他",
+    "url": "https://www.tukahara-ss.co.jp/machining-industry/",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工よくあるご質問 | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/machining_qa/",
+    "pass": 1
+   },
+   {
+    "quote": "実験機器・器具事業TOP | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/lab-equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "実験機器・器具製作の事例一覧 | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/equipment_example-all/",
+    "pass": 1
+   },
+   {
+    "quote": "設備一覧 | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "沿革 | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "採用情報 | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "切削事業 | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/p_cate/%E5%88%87%E5%89%8A%E4%BA%8B%E6%A5%AD-%E4%BA%8B%E4%BE%8B%E3%82%BF%E3%82%A4%E3%83%97/",
+    "pass": 1
+   },
+   {
+    "quote": "三次元加工 | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/p_cate/%E4%B8%89%E6%AC%A1%E5%85%83%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "ポケット加工 | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/p_cate/%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "タップ加工 | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/p_cate/%E3%82%BF%E3%83%83%E3%83%97%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "5軸加工 | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/p_cate/5%E8%BB%B8%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工 | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/p_cate/%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "深穴加工 | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/p_cate/%E6%B7%B1%E7%A9%B4%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "高精度加工 | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/p_cate/%E9%AB%98%E7%B2%BE%E5%BA%A6%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "薄肉加工 | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/p_cate/%E8%96%84%E8%82%89%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "曲面加工 | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/p_cate/%E6%9B%B2%E9%9D%A2%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "SS400切削加工｜バネ結合形状部品の加工事例 | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/blog/case18/",
+    "pass": 1
+   },
+   {
+    "quote": "A6063切削加工｜治具を用いた多数個取り加工事例 | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/blog/case17/",
+    "pass": 1
+   },
+   {
+    "quote": "実験機器事業 | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/p_cate/%E5%AE%9F%E9%A8%93%E6%A9%9F%E5%99%A8%E4%BA%8B%E6%A5%AD/",
+    "pass": 1
+   },
+   {
+    "quote": "───・ 金属から、樹脂材料まで様々な素材を取り扱います",
+    "url": "https://www.tsukaharass.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "金属では、アルミ・鉄・ステンレス・チタンなど様々な材料を加工します",
+    "url": "https://www.tsukaharass.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "樹脂材料では、PVC、PP、PSF、PEEK等当社では金属から樹脂材料まで、様々な素材についての加工の経験があります",
+    "url": "https://www.tsukaharass.jp/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工事例 | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/machining_example/",
+    "pass": 1
+   },
+   {
+    "quote": "企業理念・品質方針 | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "A7075切削加工｜5軸加工＋レイデント処理事例 | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/blog/case26-2/",
+    "pass": 1
+   },
+   {
+    "quote": "SS400切削加工｜輪郭加工＋黒染の事例 | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/blog/case25/",
+    "pass": 1
+   },
+   {
+    "quote": "SS400切削加工｜五軸マシニングセンタによる加工事例 | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/blog/case23/",
+    "pass": 1
+   },
+   {
+    "quote": "A5052切削加工｜輪郭加工の事例 | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/blog/case24/",
+    "pass": 1
+   },
+   {
+    "quote": "SUS304切削加工｜スレッドミルによるネジ加工事例 | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/blog/case22/",
+    "pass": 1
+   },
+   {
+    "quote": "A5056切削加工｜旋盤による長尺部品の加工事例 | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/blog/case19/",
+    "pass": 1
+   },
+   {
+    "quote": "切削事業TOP | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/machining-industry/",
+    "pass": 1
+   },
+   {
+    "quote": "試作から量産まで、製造上コストカットできる設計提案をしながら製造します",
+    "url": "https://www.tukahara-ss.co.jp/machining-industry/",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工よくあるご質問 | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/machining_qa/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロット試作や単品加工、複雑形状の加工まで幅広く対応可能です",
+    "url": "https://www.tukahara-ss.co.jp/machining_qa/",
+    "pass": 1
+   },
+   {
+    "quote": "試作段階や検証用の少量生産も喜んで承ります",
+    "url": "https://www.tukahara-ss.co.jp/machining_qa/",
+    "pass": 1
+   },
+   {
+    "quote": "実験機器・器具事業TOP | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/lab-equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "実験機器・器具製作の事例一覧 | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/equipment_example-all/",
+    "pass": 1
+   },
+   {
+    "quote": "設備一覧 | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "沿革 | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/history/",
+    "pass": 1
+   },
+   {
+    "quote": "採用情報 | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "切削事業 | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/p_cate/%E5%88%87%E5%89%8A%E4%BA%8B%E6%A5%AD-%E4%BA%8B%E4%BE%8B%E3%82%BF%E3%82%A4%E3%83%97/",
+    "pass": 1
+   },
+   {
+    "quote": "「うちでは難しい」と言われた時に見直したい、難加工・試作依頼のヒント",
+    "url": "https://www.tukahara-ss.co.jp/p_cate/%E5%88%87%E5%89%8A%E4%BA%8B%E6%A5%AD-%E4%BA%8B%E4%BE%8B%E3%82%BF%E3%82%A4%E3%83%97/",
+    "pass": 1
+   },
+   {
+    "quote": "三次元加工 | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/p_cate/%E4%B8%89%E6%AC%A1%E5%85%83%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "ポケット加工 | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/p_cate/%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "タップ加工 | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/p_cate/%E3%82%BF%E3%83%83%E3%83%97%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "5軸加工 | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/p_cate/5%E8%BB%B8%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工 | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/p_cate/%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "深穴加工 | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/p_cate/%E6%B7%B1%E7%A9%B4%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "高精度加工 | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/p_cate/%E9%AB%98%E7%B2%BE%E5%BA%A6%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "薄肉加工 | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/p_cate/%E8%96%84%E8%82%89%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "曲面加工 | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/p_cate/%E6%9B%B2%E9%9D%A2%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "SS400切削加工｜バネ結合形状部品の加工事例 | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/blog/case18/",
+    "pass": 1
+   },
+   {
+    "quote": "A6063切削加工｜治具を用いた多数個取り加工事例 | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/blog/case17/",
+    "pass": 1
+   },
+   {
+    "quote": "実験機器事業 | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/p_cate/%E5%AE%9F%E9%A8%93%E6%A9%9F%E5%99%A8%E4%BA%8B%E6%A5%AD/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "【課題解決事例】工程改善用の治具製作サポート",
+    "url": "https://www.tukahara-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "【課題解決事例】工程改善用の治具製作サポート",
+    "url": "https://www.tukahara-ss.co.jp/machining_example/",
+    "pass": 1
+   },
+   {
+    "quote": "A6063切削加工｜治具を用いた多数個取り加工事例",
+    "url": "https://www.tukahara-ss.co.jp/machining_example/",
+    "pass": 1
+   },
+   {
+    "quote": "【課題解決事例】工程改善用の治具製作サポート",
+    "url": "https://www.tukahara-ss.co.jp/blog/case26-2/",
+    "pass": 1
+   },
+   {
+    "quote": "【課題解決事例】工程改善用の治具製作サポート",
+    "url": "https://www.tukahara-ss.co.jp/blog/case25/",
+    "pass": 1
+   },
+   {
+    "quote": "【課題解決事例】工程改善用の治具製作サポート",
+    "url": "https://www.tukahara-ss.co.jp/blog/case23/",
+    "pass": 1
+   },
+   {
+    "quote": "【課題解決事例】工程改善用の治具製作サポート",
+    "url": "https://www.tukahara-ss.co.jp/blog/case24/",
+    "pass": 1
+   },
+   {
+    "quote": "【課題解決事例】工程改善用の治具製作サポート",
+    "url": "https://www.tukahara-ss.co.jp/blog/case22/",
+    "pass": 1
+   },
+   {
+    "quote": "【課題解決事例】工程改善用の治具製作サポート",
+    "url": "https://www.tukahara-ss.co.jp/blog/case19/",
+    "pass": 1
+   },
+   {
+    "quote": "時間のかかる製品を、多数個取り治具を使用して想定単価内で製造します",
+    "url": "https://www.tukahara-ss.co.jp/machining-industry/",
+    "pass": 1
+   },
+   {
+    "quote": "航空機・印刷機械・工作機械・各種機械・船舶・電車・建機・産業用刃物 他",
+    "url": "https://www.tukahara-ss.co.jp/machining-industry/",
+    "pass": 1
+   },
+   {
+    "quote": "・脱着が簡易な治具を製作し、ワークの交換を短時間にします",
+    "url": "https://www.tukahara-ss.co.jp/machining-industry/",
+    "pass": 1
+   },
+   {
+    "quote": "【課題解決事例】工程改善用の治具製作サポート",
+    "url": "https://www.tukahara-ss.co.jp/blog/case18/",
+    "pass": 1
+   },
+   {
+    "quote": "A6063切削加工｜治具を用いた多数個取り加工事例 | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納期・高精度・少量・量産対応 | 高精度な金属・樹脂対応 複雑形状切削加工",
+    "url": "https://www.tukahara-ss.co.jp/blog/case17/",
+    "pass": 1
+   },
+   {
+    "quote": "A6063切削加工｜治具を用いた多数個取り加工事例",
+    "url": "https://www.tukahara-ss.co.jp/blog/case17/",
+    "pass": 1
+   },
+   {
+    "quote": "L250程度のバー材から多数個取りし、1工程で完成させる専用治具を作り製作しています",
+    "url": "https://www.tukahara-ss.co.jp/blog/case17/",
+    "pass": 1
+   },
+   {
+    "quote": "小さな部品は専用治具とパレットチェンジャーで1000個単位でも効率的に生産できます",
+    "url": "https://www.tukahara-ss.co.jp/blog/case17/",
+    "pass": 1
+   },
+   {
+    "quote": "【課題解決事例】工程改善用の治具製作サポート",
+    "url": "https://www.tukahara-ss.co.jp/blog/case17/",
+    "pass": 1
+   },
+   {
+    "quote": "同じ目標に向かっているので、高精度な金型や精密部品の設計・製作を、短納期で行えます",
+    "url": "https://www.tsukahara-ss.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "高精度・精密なプラスチック金型やロストワックス金型",
+    "url": "https://www.tsukahara-ss.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "金型や精密部品の設計・製作のことは、お気軽にご相談ください",
+    "url": "https://www.tsukahara-ss.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "医療・電子・精密機器分野の金型や精密部品に、この加工をご提案します",
+    "url": "https://www.tsukahara-ss.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "精密電子部品のプラスチック金型、メタルインジェクション金型、ロストワックス金型をはじめ、微細品や高精度部品、3Dモデリングまで対応しています",
+    "url": "https://www.tsukahara-ss.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "当社が主に手掛けるのはコンデンサ用アルミ箔製造装置の部品加工や、半導体製造装置の部品加工、生産用機械の部品加工など",
+    "url": "https://www.tsukaharass.jp/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "LABORATRY EQUIPMENT EXAMPLE",
+    "url": "https://www.tukahara-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "【課題解決事例】粉末焼結ハイスの多面加工 納期達成率100％で安定生産",
+    "url": "https://www.tukahara-ss.co.jp/machining_example/",
+    "pass": 1
+   },
+   {
+    "quote": "CADCAM-GibbsCAM(3次元加工対応)･2台",
+    "url": "https://www.tukahara-ss.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ 鉄 ステンレス 樹脂 ハイス インコネル ステンレスシム 粉末焼結合金 他",
+    "url": "https://www.tukahara-ss.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ 鉄 ステンレス 樹脂 ハイス インコネル ステンレスシム 粉末焼結合金 他",
+    "url": "https://www.tukahara-ss.co.jp/machining-industry/",
+    "pass": 1
+   },
+   {
+    "quote": "ステンレス、ハイス鋼、粉末焼結ハイスなどの難削材についても加工実績がございます",
+    "url": "https://www.tukahara-ss.co.jp/machining_qa/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ（A5052、A7075など）、ステンレス（SUS304、SUS316）、ハイス、粉末焼結ハイスなどを中心に加工しております",
+    "url": "https://www.tukahara-ss.co.jp/machining_qa/",
+    "pass": 1
+   },
+   {
+    "quote": "MAM72-35V",
+    "url": "https://www.tukahara-ss.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "AM-1100",
+    "url": "https://www.tukahara-ss.co.jp/equipment/",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "【課題解決事例】納期遅れ製品を納期達成率100%へ改善",
+    "url": "https://www.tukahara-ss.co.jp/machining_example/",
+    "pass": 1
+   },
+   {
+    "quote": "時間のかかる製品を、多数個取り治具を使用して想定単価内で製造します",
+    "url": "https://www.tukahara-ss.co.jp/machining-industry/",
+    "pass": 1
+   },
+   {
+    "quote": "直接お届けできない地方の場合、製品は運送会社による配達にてお届けします",
+    "url": "https://www.tukahara-ss.co.jp/machining-industry/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dスキャナ型三次元測定機（キーエンス VL）…製品をスキャンし3Dデータ化、モデルデータとの比較で自由曲面を良否判定",
+    "url": "https://www.tukahara-ss.co.jp/machining_qa/",
+    "pass": 1
+   },
+   {
+    "quote": "過去に製作した実験機器のうち、ご依頼が多い製品を標準品として販売しております",
+    "url": "https://www.tukahara-ss.co.jp/lab-equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "・残念ながら弊社で対応できない製品は、できる限り対応できる業者を紹介します",
+    "url": "https://www.tukahara-ss.co.jp/lab-equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "【課題解決事例】納期遅れ製品を納期達成率100%へ改善",
+    "url": "https://www.tukahara-ss.co.jp/p_cate/5%E8%BB%B8%E5%8A%A0%E5%B7%A5/",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工と溶接を一貫し、同一工場内で生産を行うことで、より精度の高い製品を作り出すことができるのが、当社の特長です",
+    "url": "https://www.tsukaharass.jp/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "社内で完結する見積・お問い合わせには原則、翌営業日以内に回答します",
+    "url": "https://www.tukahara-ss.co.jp/machining-industry/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせフォームまたはメールにて、図面（PDFやDXF、STEPなど）とご希望の数量・納期をお送りください",
+    "url": "https://www.tukahara-ss.co.jp/machining_qa/",
+    "pass": 1
+   },
+   {
+    "quote": "直接当社へお問い合わせいただく場合は、お問い合わせフォームよりご連絡ください",
+    "url": "https://www.tukahara-ss.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "図面や3Dデータ（STEP、Parasolid、IGES、PDFなど）は、メールに添付してお送りください",
+    "url": "https://www.tsukahara-ss.co.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "メールを受け取りましたら、2営業日以内に受付のご連絡をします",
+    "url": "https://www.tsukahara-ss.co.jp/contact",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "塚原製作所 岐阜県 切削加工 | CNC切削加工（3軸・5軸）、試作・短納... — 岐阜県 塚原製作所 | 切削加工なら経験豊富な技術力で安心受注。 材質問わず、複雑形状・高精度加工から短納期・少量対応まで、試作から量産までワンストップ対応します。",
+    "url": "https://www.tukahara-ss.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "HOME - 有限会社 塚原製作所 — Jul 6, 2016 · 福島県西会津町の塚原製作所。 ロストワックス・プラスチック金型の設計製作と精密部品の加工を行っています。 小径工具による直彫りと同時5軸加工で放電加工・磨きの工程を減らし、高精度な金型・部品を短納期でお届けします。",
+    "url": "https://www.tsukahara-ss.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "山梨県南アルプス市の金属加工・生産用機械部品製作｜有限会社塚原製...実験機器・器具製作の事例一覧 | 塚原製作所 岐阜県 切削加工 | CNC切...株式会社 塚原製作所 岐阜県 岐阜市 - NCNetwork精密部品 | 微細| 試作| 押出成形機 | 金属部品| 多品種小ロット | MO... — 山梨県南アルプス市で金属加工・生産用機械部品製作を行う【有限会社塚原製作所】のホームページです。 金属の切削加工だけでなく、溶接・組み立てまで一貫生産の体制を整え、お客様のニーズにお応えしております。 岐阜県 塚原製作所 | 切削加工なら経験豊富な技術力で安心受注。 材質問わず、複雑形状・高精度加工から短納期・少量対応まで、試作から量産までワンストップ対応します。 Nov 14, 2023 · 【製品名】 航空宇宙関係部品 【材料】 A7075 【サイズ】 90×90×90程度 【数量】 ",
+    "url": "https://www.tsukaharass.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "実験機器・器具製作の事例一覧 | 塚原製作所 岐阜県 切削加工 | CNC切... — 岐阜県 塚原製作所 | 切削加工なら経験豊富な技術力で安心受注。 材質問わず、複雑形状・高精度加工から短納期・少量対応まで、試作から量産までワンストップ対応します。",
+    "url": "https://www.tukahara-ss.co.jp/equipment_example-all/",
+    "pass": 3
+   },
+   {
+    "quote": "製品紹介 - 有限会社 塚原製作所 — 製品紹介 当社で設計・製作した金型と部品の一部をご紹介します。 プラスチック金型、MIM金型、ロストワックス金型のほか、金型部品や精密部品の加工も行っています。 最近の加工例：放射歯リング STAVAX (45.5×92×92mm) / 精度20μm以内 / 最小R0.2ボール ...",
+    "url": "https://www.tsukahara-ss.co.jp/content2",
+    "pass": 3
+   },
+   {
+    "quote": "山梨県南アルプス市の金属加工・生産用機械部品製作｜有限会社塚原製...事業内容 | 山梨県南アルプス市の金属加工・生産用機械部品製作｜有限...企業理念・品質方針 | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3...有限会社塚原製作所 - 会社概要 — 山梨県南アルプス市で金属加工・生産用機械部品製作を行う【有限会社塚原製作所】のホームページです。 金属の切削加工だけでなく、溶接・組み立てまで一貫生産の体制を整え、お客様のニーズにお応えしております。 山梨県南アルプス市で金属加工・生産用機械部品製作を行う【有限会社塚原製作所】のホームページです。 金属の切削加工だけでなく、溶接・組み立てまで一貫生産の体制を整え、お客様のニーズにお応えしております。 岐阜県 塚原製作所 | 切削加工なら経験豊富な技術力で安心受注。 材質問わず、複雑形状・高精度加工から短納期・少量対応まで、試作から",
+    "url": "https://www.tsukaharass.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容 | 山梨県南アルプス市の金属加工・生産用機械部品製作｜有限... — 山梨県南アルプス市で金属加工・生産用機械部品製作を行う【有限会社塚原製作所】のホームページです。 金属の切削加工だけでなく、溶接・組み立てまで一貫生産の体制を整え、お客様のニーズにお応えしております。",
+    "url": "https://www.tsukaharass.jp/business",
+    "pass": 3
+   },
+   {
+    "quote": "企業理念・品質方針 | 塚原製作所 岐阜県 切削加工 | CNC切削加工（3... — 岐阜県 塚原製作所 | 切削加工なら経験豊富な技術力で安心受注。 材質問わず、複雑形状・高精度加工から短納期・少量対応まで、試作から量産までワンストップ対応します。",
+    "url": "https://www.tukahara-ss.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 有限会社 塚原製作所 — 有限会社塚原製作所へのお問い合わせ。 金型・精密部品の加工や、設計段階からのご相談をお電話・メールで承ります。 電話受付時間は平日8:00〜17:00。 形状や材料が決まっていなくてもお気軽にご相談ください。",
+    "url": "https://www.tsukahara-ss.co.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせフォーム | 塚原製作所 岐阜県 切削加工 | CNC切削加工（... — 3軸・5軸加工機完備、品質保証の検査体制も整えており、コスト削減や納期短縮を実現。 まずは図面データや仕様をご提示いただくだけでお見積り無料。 金属加工のプロフェッショナルにお任せください！",
+    "url": "https://www.tukahara-ss.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "黒佐 on X: \"好きなんだ、カオス振り子の動き https://t.co/SRL7A98Rx... ずっと見てられると話題の3重振り子を作ってみました。 不規則な動きに癒されますね。 A2017プレートにベアリングを圧入して製作しています。 【切削加工】と【実験器具製造】の株式会社塚原製作所 http://www.tukahara-ss.co.jp/ 3:55 PM · Sep 22, 2026 · 8 Views 1",
+    "url": "https://x.com/_kurosukent/status/2102426561886752958",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "塚原製作所 塚原製作所 ... 塚原製作所",
+    "url": "https://www.facebook.com/塚原製作所-191996264176199/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.tukahara-ss.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tukahara-ss.co.jp/machining_example/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tukahara-ss.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tukahara-ss.co.jp/blog/case26-2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tukahara-ss.co.jp/blog/case25/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tukahara-ss.co.jp/blog/case23/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tukahara-ss.co.jp/blog/case24/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tukahara-ss.co.jp/blog/case22/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tukahara-ss.co.jp/blog/case19/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tukahara-ss.co.jp/machining-industry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tukahara-ss.co.jp/machining_qa/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tukahara-ss.co.jp/lab-equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tukahara-ss.co.jp/equipment_example-all/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tukahara-ss.co.jp/equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tukahara-ss.co.jp/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tukahara-ss.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tukahara-ss.co.jp/p_cate/%E5%88%87%E5%89%8A%E4%BA%8B%E6%A5%AD-%E4%BA%8B%E4%BE%8B%E3%82%BF%E3%82%A4%E3%83%97/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tukahara-ss.co.jp/p_cate/%E4%B8%89%E6%AC%A1%E5%85%83%E5%8A%A0%E5%B7%A5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tukahara-ss.co.jp/p_cate/%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E5%8A%A0%E5%B7%A5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tukahara-ss.co.jp/p_cate/%E3%82%BF%E3%83%83%E3%83%97%E5%8A%A0%E5%B7%A5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tukahara-ss.co.jp/p_cate/5%E8%BB%B8%E5%8A%A0%E5%B7%A5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tukahara-ss.co.jp/p_cate/%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tukahara-ss.co.jp/p_cate/%E6%B7%B1%E7%A9%B4%E5%8A%A0%E5%B7%A5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tukahara-ss.co.jp/p_cate/%E9%AB%98%E7%B2%BE%E5%BA%A6%E5%8A%A0%E5%B7%A5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tukahara-ss.co.jp/p_cate/%E8%96%84%E8%82%89%E5%8A%A0%E5%B7%A5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tukahara-ss.co.jp/p_cate/%E6%9B%B2%E9%9D%A2%E5%8A%A0%E5%B7%A5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tukahara-ss.co.jp/blog/case18/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tukahara-ss.co.jp/blog/case17/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tukahara-ss.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tukahara-ss.co.jp/p_cate/%E5%AE%9F%E9%A8%93%E6%A9%9F%E5%99%A8%E4%BA%8B%E6%A5%AD/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.tukahara-ss.co.jp/cms/wp-content/uploads/2025/06/8c43b0c61066263a78ec50aee237e31d-scaled-1-768x1024.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tukahara-ss.co.jp/cms/wp-content/uploads/2025/06/8c43b0c61066263a78ec50aee237e31d-scaled-1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tukahara-ss.co.jp/cms/wp-content/plugins/instagram-feed/img/placeholder.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tukahara-ss.co.jp/cms/wp-content/plugins/instagram-feed/img/placeholder.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tukahara-ss.co.jp/cms/wp-content/plugins/instagram-feed/img/placeholder.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.tsukahara-ss.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsukaharass.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsukahara-ss.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsukaharass.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsukahara-ss.co.jp/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tsukakiso.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nakahara-factory.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/_kurosukent/status/2102426561886752958",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/塚原製作所-191996264176199/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "塚原製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.tukahara-ss.co.jp/",
+    "https://www.tsukahara-ss.co.jp/",
+    "https://www.tsukaharass.jp/",
+    "https://www.tukahara-ss.co.jp/equipment_example-all/",
+    "https://www.tsukahara-ss.co.jp/content2",
+    "https://ja.nc-net.or.jp/company/74488/",
+    "https://morpha.co.jp/work/precision/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "塚原製作所 会社概要 事業内容",
+   "results": [
+    "https://www.tsukahara-ss.co.jp/",
+    "https://www.tukahara-ss.co.jp/",
+    "https://www.tsukaharass.jp/",
+    "https://www.tsukaharass.jp/business",
+    "https://www.tukahara-ss.co.jp/about/",
+    "https://www.atengineer.com/pr/t-s-s/company",
+    "https://www.tsukahara-ss.co.jp/content1"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "塚原製作所 お問い合わせ メール",
+   "results": [
+    "https://www.tsukahara-ss.co.jp/contact",
+    "https://tsukakiso.co.jp/contact/",
+    "https://nakahara-factory.com/contact/",
+    "https://tsukahara-s.com/tsuka_form7/",
+    "https://www.tukahara-ss.co.jp/contact/",
+    "https://www.tsukahara-tx.co.jp/contact/",
+    "https://www.tukahara-ss.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 塚原製作所",
+   "results": [
+    "https://note.com/tsukatetsu/magazines",
+    "https://note.com/tsukatetsu",
+    "https://note.com/tsukatetsu/n/n56bca1ea96bd",
+    "https://tales.note.com/",
+    "https://note.com/tsukatetsu/n/n7e2b008306d0",
+    "https://note.com/tsukatetsu/n/n5ded0d2a0559",
+    "https://note.com/tsukatetsu/n/n3e0a752e5214"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 塚原製作所",
+   "results": [
+    "https://x.com/_kurosukent/status/2102426561886752958",
+    "https://x.com/moriaokaeru",
+    "https://x.com/tsukahara_hdd",
+    "https://help.x.com/zh-cn/using-x",
+    "https://x.com/tsukahara_kei",
+    "https://x.com/knj0302",
+    "https://x.com/makikocafe"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 塚原製作所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 塚原製作所",
+   "results": [
+    "https://www.facebook.com/塚原製作所-191996264176199/",
+    "https://www.facebook.com/campooparts/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/people/坂本浩一/100006796219054/",
+    "https://www.facebook.com/satoshi.tsukahara.3/",
+    "https://www.facebook.com/satoshi.tsukahara/",
+    "https://www.facebook.com/Nana.S204/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "塚原製作所 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.tsukahara-ss.co.jp/company",
+    "https://www.tukahara-ss.co.jp/",
+    "https://compalyze.co.jp/company/6090002007483",
+    "https://www.tsukahara-ss.co.jp/",
+    "https://note.com/tsukatetsu",
+    "https://note.com/atsushi_key"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "塚原製作所 X 投稿",
+   "results": [
+    "https://x.com/tsukahara_taro",
+    "https://x.com/tsukahara_taro/reposts",
+    "https://x.com/tsukahara_taro/status/1994570592553693602",
+    "https://x.com/tsukahara_taro/status/2074185663243817392",
+    "https://x.com/moriaokaeru",
+    "https://search.yahoo.co.jp/realtime/search/＃塚原/",
+    "https://x.com/iyasakado/status/2105294605650649580"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式30頁／PDF・画像5件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式30頁／PDF・画像5件／外部9頁・検索9回）"
+ }
+}

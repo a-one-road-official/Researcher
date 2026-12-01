@@ -1,0 +1,674 @@
+{
+ "name": "株式会社遠州クロム",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T13:32:54.918510+00:00",
+ "official_url": "http://www.enkuro.net",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者氏名",
+    "value": "代表取締役社長　杉本 直弥",
+    "url": "https://www.enkuro.net/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "12名（非正規社員含む）",
+    "url": "https://www.enkuro.net/company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社／工場",
+    "value": "〒435-0047 静岡県浜松市中央区原島町518-1 TEL (053)-461-2705 FAX (053)-465-3044 E-mail info@en-kuro.com",
+    "url": "https://www.enkuro.net/company/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒 （所在地自動入力）",
+    "url": "https://enkuro.net/inquiry/",
+    "pass": 3
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先 （50音順）",
+    "value": "（株）小楠金属工業所、（株）協和アルテック、古山精機（株）、（株）ジャパンミヤキ、新日本ホイール工業（株）、浜松鉄工（株）、（株）富士部品製作所、千曲精密工業（株）、ヤマハ発動機（株）、ヤマハモーター精密部品製造（株）、（株）ユニバンス、リョービ（株） 他",
+    "url": "https://www.enkuro.net/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "営業品目",
+    "value": "硬質クロムめっき(ハードクロムめっき) ・自動車、オートバイ用部品 ・治具、工具、他 無電解ニッケルめっき(カニゼンめっき) ・自動車、オートバイ用部品 ・電子基盤部品、他 ニッケルクロムめっき ・アルミ素地部品(量産実績有) 一品物、試作部品、他",
+    "url": "https://www.enkuro.net/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "製品の機能面に必要とする耐摩耗性、防食性につきましては、",
+    "url": "https://www.enkuro.net/",
+    "pass": 1
+   },
+   {
+    "quote": "安定した品質と納期、更には低価格製品をご提供できるよう心掛けております",
+    "url": "https://www.enkuro.net/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では鉄、ステンレス、真鍮のみならず軽量素材のアルミに硬質クロムめっきを施すことにより軽量且つ高硬度、耐摩耗性に優れた製品のご提案が可能です",
+    "url": "https://www.enkuro.net/",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ素地に硬質クロムめっきを施すことにより、軽量且つ高硬度性、耐摩耗性を有した製品とする表面処理加工が可能となります",
+    "url": "https://www.enkuro.net/products/",
+    "pass": 1
+   },
+   {
+    "quote": "生産品目としては、自動車及びモーターサイクル用機能部品における鉄、アルミ素地製品に対し硬質クロムめっき、無電解ニッケルめっきを行っており、自動車関連のお客様を通し厳しい品質管理要求に対応しております",
+    "url": "https://www.enkuro.net/company/",
+    "pass": 1
+   },
+   {
+    "quote": "現在当社が生産しております製品は、自動車及びモーターサイクルが中心となっておりますが、今後の環境変化によりお客様より求められるニーズは大きく変化していくと考えられます",
+    "url": "https://www.enkuro.net/company/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、顧客ニーズ、期待を明確にし、顧客の要求事項に応えるよう、常に高い品質の製品の提供を行う",
+    "url": "https://www.enkuro.net/company/",
+    "pass": 1
+   },
+   {
+    "quote": "顧客の要求に応えるべく、高い品質の製品を提供する",
+    "url": "https://www.enkuro.net/company/",
+    "pass": 1
+   },
+   {
+    "quote": "顧客の要求に応えるべく、製品の安定した供給を行う",
+    "url": "https://www.enkuro.net/company/",
+    "pass": 1
+   },
+   {
+    "quote": "硬質クロムめっきのみならず電気めっき全般に言えますが、本事例のような平板状の表面性が大きい製品は中心部にめっきが着きづらい特徴があります",
+    "url": "https://www.enkuro.net/achievement/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(21)",
+    "url": "https://mono.ipros.com/company/detail/2075973/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "遠州クロムの製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2075973/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(21)",
+    "url": "https://mono.ipros.com/company/detail/2075973/category/",
+    "pass": 3
+   },
+   {
+    "quote": "耐摩耗性を有した製品とする表面処理加工が可能",
+    "url": "https://mono.ipros.com/company/detail/2075973/category/",
+    "pass": 3
+   },
+   {
+    "quote": "施すことにより軽量且つ高硬度、耐摩耗性に優れた製品のご提案が可能です",
+    "url": "https://mono.ipros.com/company/detail/2075973/category/",
+    "pass": 3
+   },
+   {
+    "quote": "還元反応とは、陰極(めっきしようとする製品)の表面で、めっき液中の",
+    "url": "https://mono.ipros.com/company/detail/2075973/category/",
+    "pass": 3
+   },
+   {
+    "quote": "しかしめっきそのものは双方とも金属であるニッケルが製品の表面に",
+    "url": "https://mono.ipros.com/company/detail/2075973/category/",
+    "pass": 3
+   },
+   {
+    "quote": "被めっき物(製品)である場合、六価クロムを使用した溶液が付着し残留する",
+    "url": "https://mono.ipros.com/company/detail/2075973/category/",
+    "pass": 3
+   },
+   {
+    "quote": "その条件は両社間で取り決めるとなっておりますが、その製品の使用方法や",
+    "url": "https://mono.ipros.com/company/detail/2075973/category/",
+    "pass": 3
+   },
+   {
+    "quote": "軽量且つ高硬度性、耐摩耗性を有した製品とする表面処理加工が可能",
+    "url": "https://mono.ipros.com/company/detail/2075973/category/",
+    "pass": 3
+   },
+   {
+    "quote": "優れた耐食性と耐熱性！軽量且つ高硬度、耐摩耗性に優れた製品のご提案が可能",
+    "url": "https://mono.ipros.com/company/detail/2075973/category/",
+    "pass": 3
+   },
+   {
+    "quote": "施すことにより軽量且つ高硬度、耐摩耗性に優れた製品のご提案が可能",
+    "url": "https://mono.ipros.com/company/detail/2075973/category/",
+    "pass": 3
+   },
+   {
+    "quote": "アルミ素地に硬質クロムめっきを施すことにより、軽量且つ高硬度性、耐摩耗性を有した製品とする表面処理加工が可能となります",
+    "url": "https://enkuro.net/products/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "現行加工品、またこれまでご依頼いただきました一品物、",
+    "url": "https://www.enkuro.net/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品、異形材、大小さまざまな部品、全面・部分めっき等を一部ご紹介しております",
+    "url": "https://www.enkuro.net/",
+    "pass": 1
+   },
+   {
+    "quote": "一品物、試作部品、他",
+    "url": "https://www.enkuro.net/company/",
+    "pass": 1
+   },
+   {
+    "quote": "現行加工品、またこれまでご依頼いただきました一品物、試作品、異形材、大小さまざまな部品、全面・部分めっき等を一部ご紹介しております",
+    "url": "https://www.enkuro.net/achievement/",
+    "pass": 1
+   },
+   {
+    "quote": "そのため大小・異形状部品への部分めっきを得意とし、一品物から生産性を考慮した量産まで対応が可能です",
+    "url": "https://www.enkuro.net/achievement/",
+    "pass": 1
+   },
+   {
+    "quote": "試作・単品・非量産品のご対応を可能とするめっき槽を完備しております",
+    "url": "https://mono.ipros.com/company/detail/2075973/category/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "自動車・オートバイ・楽器等、工業生産の盛んな静岡県浜松市にあり、",
+    "url": "https://www.enkuro.net/",
+    "pass": 1
+   },
+   {
+    "quote": "生産品目としては、自動車及びモーターサイクル用機能部品における鉄、アルミ素地製品に対し硬質クロムめっき、無電解ニッケルめっきを行っており、自動車関連のお客様を通し厳しい品質管理要求に対応しております",
+    "url": "https://www.enkuro.net/company/",
+    "pass": 1
+   },
+   {
+    "quote": "現在当社が生産しております製品は、自動車及びモーターサイクルが中心となっておりますが、今後の環境変化によりお客様より求められるニーズは大きく変化していくと考えられます",
+    "url": "https://www.enkuro.net/company/",
+    "pass": 1
+   },
+   {
+    "quote": "・自動車、オートバイ用部品",
+    "url": "https://www.enkuro.net/company/",
+    "pass": 1
+   },
+   {
+    "quote": "・治具、工具、他",
+    "url": "https://www.enkuro.net/company/",
+    "pass": 1
+   },
+   {
+    "quote": "大手自動車メーカー様から車体塗装用治具への硬質クロムめっき処理のご依頼をいただいた事例です",
+    "url": "https://www.enkuro.net/achievement/",
+    "pass": 1
+   },
+   {
+    "quote": "お困り事としては治具に付着した塗装が不具合を発生させるため定期的に剥離を行わなければならないので、その剥離時間を短縮するために硬質クロムめっき処理を施したいとのご要望でした",
+    "url": "https://www.enkuro.net/achievement/",
+    "pass": 1
+   },
+   {
+    "quote": "・自動車、オートバイ用ミッション部品",
+    "url": "https://mono.ipros.com/company/detail/2075973/category/",
+    "pass": 3
+   },
+   {
+    "quote": "・治具、工具、他",
+    "url": "https://mono.ipros.com/company/detail/2075973/category/",
+    "pass": 3
+   },
+   {
+    "quote": "・自動車用デフ部品、オートバイ用部品",
+    "url": "https://mono.ipros.com/company/detail/2075973/category/",
+    "pass": 3
+   },
+   {
+    "quote": "■東証スタンダー市場上場の自動車部品メーカー、",
+    "url": "https://note.com/like_kalmia1752/n/nea3a5306c641",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "第18回 ビジネスマッチングフェア in Hamamatsu 2025に出展いたします",
+    "url": "https://www.enkuro.net/",
+    "pass": 1
+   },
+   {
+    "quote": "高い耐久性と現代的な造形美を実現した意欲的な作品です",
+    "url": "https://www.enkuro.net/news/detail/52",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "E-mail info@en-kuro.com",
+    "url": "https://www.enkuro.net/company/",
+    "pass": 1
+   },
+   {
+    "quote": "法人のお客様からのめっきに関するご質問や見積り依頼等を、下記フォーム、電話番号、FAX、メールにてお問い合わせを承っております",
+    "url": "https://enkuro.net/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "お客様からお預かりした個人情報は、当社からのご連絡や業務のご案内やご質問に対する回答として、電子メールや資料のご送付に利用いたします",
+    "url": "https://enkuro.net/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "E-mail：info@en-kuro.com",
+    "url": "https://enkuro.net/inquiry/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "遠州クロムのカタログ一覧 | イプロスものづくり — Dec 19, 2018 · 遠州クロムのカタログ一覧です。 無料でダウンロードできます。 遠州クロムは、量産品から多品種小ロット品まで対応いたします！ 株式会社遠州クロムは、硬質クロムメッキを軸とした工業用メッキ専門会社です。",
+    "url": "https://mono.ipros.com/company/detail/2075973/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "遠州クロムの製品・サービス一覧｜イプロスものづくり — Dec 19, 2018 · 遠州クロム の製品・サービス一覧です。 量産品から多品種小ロット品まで対応いたします！ 株式会社遠州クロムは、硬質クロムメッキを軸とした工業用メッキ専門 会社です。",
+    "url": "https://mono.ipros.com/company/detail/2075973/category/",
+    "pass": 3
+   },
+   {
+    "quote": "取扱い品目 - 株式会社遠州クロム — アルミ素地に硬質クロムめっきを施すことにより、軽量且つ高硬度性、耐摩耗性を有した製品とする表面処理加工が可能となります。 当社ではアルミ専用ラインを完備しております。 アルミ素地への硬質クロムめっきの詳細を見る",
+    "url": "https://enkuro.net/products/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 株式会社遠州クロム — （株）遠州クロムは、（株）ユニバンスグループの一員として、硬質クロムめっき、無電解ニッケルめっきを扱う工業用機能めっき専門メーカーです。 創業より50年の経験と実績をもとに、お客様からの様々なご要求に対応させて頂きご愛顧を頂いており ...",
+    "url": "https://www.enkuro.net/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社遠州クロム（静岡県）の会社概要・役員 | Compalyze — 〒435-0047 静岡県浜松市中央区に本社を置く株式会社遠州クロムの企業情報。 株式会社遠州クロムは、静岡県浜松市を拠点に、硬質クロムめっきを主軸とした工業用めっき加工を専門とする企業です。 製造業 (鉄鋼・金属)、社会保険被保険者数11名。",
+    "url": "https://compalyze.co.jp/company/5080401000685",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 | 株式会社遠州（静岡県磐田市） | スプリングをはじめ、プ...株式会社遠州クロムの会社概要・製品情報 | Metoree株式会社遠州クロム | 加工会社ナビ — 株式会社遠州 (静岡県磐田市)では、創業時より手がけるスプリングをはじめ、プレス・熱処理・バレル研磨・鍍金・インサート成形等、シートベルト部品の一貫生産加工を行っています。 会社概要 株式会社遠州クロムは、1970年に設立された自動車、オートバイ向けの部品に利用される硬質クロムめっき、無電解ニッケルめっき、ニッケルクロムめっき等を取り扱う専門メーカーです。 株式会社遠州クロムの 概要 同社は工業用機能めっき専門メーカーとして、硬質クロムめっき、無電解ニッケルめっき、ニッケルクロムめっきを提供しています。 自動車やオートバイ用部品、電子基盤部品、治具、工具など幅広い製品に対応可能です。",
+    "url": "https://www.enshu.org/outline/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社遠州クロムの会社概要・製品情報 | Metoree — 会社概要 株式会社遠州クロムは、1970年に設立された自動車、オートバイ向けの部品に利用される硬質クロムめっき、無電解ニッケルめっき、ニッケルクロムめっき等を取り扱う専門メーカーです。",
+    "url": "https://metoree.com/companies/47397/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社遠州クロム — 法人のお客様からのめっきに関するご質問や見積り依頼等を、下記フォーム、電話番号、FAX、メールにてお問い合わせを承っております。 みなさまからの暖かいお声もお待ちしております。 現在、新規のご依頼およびお取引の受付を停止しております。",
+    "url": "https://enkuro.net/inquiry/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "2025年5月23日（金）のガバナンス、コンプラ、サステナ情報 May 23, 2025 · 東証スタンダー市場上場の自動車部品メーカー、 ユニバンス （静岡県湖西市）は23日、子会社の遠州クロム工場の敷地で発覚した土壌と地下水の汚染について、工場移転を伴う全面掘削に着手することを決めた。",
+    "url": "https://note.com/like_kalmia1752/n/nea3a5306c641",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "２０２５年５月２３日（金）のガバナンス、コンプラ、サステナ情報｜加藤裕則",
+    "url": "https://note.com/like_kalmia1752/n/nea3a5306c641",
+    "pass": 3
+   },
+   {
+    "quote": "２０２５年５月２３日（金）のガバナンス、コンプラ、サステナ情報",
+    "url": "https://note.com/like_kalmia1752/n/nea3a5306c641",
+    "pass": 3
+   },
+   {
+    "quote": "■株主総会などの支援にあたるコンサルタント、",
+    "url": "https://note.com/like_kalmia1752/n/nea3a5306c641",
+    "pass": 3
+   },
+   {
+    "quote": "（東京・霞ヶ関）は２３日、証券取引等監視委員会が同社の子会社の社員に対し、インサイダー取引の疑いで調査を行っているという報道を認めた。「現在、当社子会社の社員が",
+    "url": "https://note.com/like_kalmia1752/n/nea3a5306c641",
+    "pass": 3
+   },
+   {
+    "quote": "の調査を受けていることは事実であり、当社グル ープといたしましては、調査に全面的に協力してまいります」と説明し、「お客さまをはじめ関係者の方々にご心配、ご迷惑をおかけしておりますことを心よりお詫び申し上げます」と陳謝した。",
+    "url": "https://note.com/like_kalmia1752/n/nea3a5306c641",
+    "pass": 3
+   },
+   {
+    "quote": "各紙の報道によると、監視委員会は２２日、金融商品取引法違反容疑の関係先として本社を強制調査した。",
+    "url": "https://note.com/like_kalmia1752/n/nea3a5306c641",
+    "pass": 3
+   },
+   {
+    "quote": "アイ・アールジャパンHDでは、元首脳が未公開情報などから知人に株の売却を勧めたとして２０２３年６月に金商法違反の罪で摘発されていた。",
+    "url": "https://note.com/like_kalmia1752/n/nea3a5306c641",
+    "pass": 3
+   },
+   {
+    "quote": "■東証スタンダー市場上場の自動車部品メーカー、",
+    "url": "https://note.com/like_kalmia1752/n/nea3a5306c641",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "メッキ会社の井戸から基準値28倍の六価クロム…浜松市が近隣住民に井戸... メッキ会社の井戸から基準値28倍の六価クロム…浜松市が近隣住民に井戸水を飲まないよう呼びかけ (読売新聞オンライン) #Yahooニュース https://t.co/xyiXVUX0L2 浜松市東区原島町のメッキ加工会社「遠州クロム」の井戸から基準値を超える有害物質「六価クロム ...",
+    "url": "https://x.com/JSB81_/status/1731316739848421719",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 遠州クロム - Facebook 株式会社 遠州クロム",
+    "url": "https://www.facebook.com/株式会社-遠州クロム-103367028532665/",
+    "pass": 3
+   },
+   {
+    "quote": "静岡新聞 - めっき加工の遠州クロム（浜松市東区）敷地内の井戸から地... Dec 27, 2023 · at-s.com 有害「六価クロム」、工場敷地に残留か 浜松市が水質異常原因推測｜あなたの静岡新聞 All reactions: 1 Like Comment Share Facebook Facebook Facebook Facebook Facebook Facebook Facebook Facebook Facebook Facebook Facebook",
+    "url": "https://www.facebook.com/shizushinnews/posts/めっき加工の遠州クロム浜松市東区敷地内の井戸から地下水の環境基準を超える有害物質六価クロムが検出された問題で浜松市は２７日会-️/781691203973812/",
+    "pass": 3
+   },
+   {
+    "quote": "めっき加工の遠州クロム（浜松市東区）の敷地内の井戸から地下水の環... めっき加工の遠州クロム（浜松市東区）の敷地内の井戸から地下水の環境基準を超... - あなたの静岡新聞【team NEXT】 Facebook Facebook Facebook Facebook Facebook Facebook Facebook Facebook Facebook Facebook Facebook Facebook Facebook Facebook Facebook Facebook Facebook Facebook Facebook Facebook Facebook ...",
+    "url": "https://www.facebook.com/shizushinnews/posts/めっき加工の遠州クロム浜松市東区の敷地内の井戸から地下水の環境基準を超える有害物質六価クロムが検出された問題で同社は１３日まで/772640634878869/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "杉本 直弥 - 株式会社遠州クロムの代表取締役社長 | LinkedIn株式会社遠州クロム（静岡県）の会社概要・役員 | Compalyze株式会社遠州クロム (静岡県浜松市東区)の企業詳細 - 全国法人リスト会社案内 | 株式会社遠州（静岡県磐田市） | スプリングをはじめ、プ...クロム｜note静岡県で硬質クロムめっき、無電解ニッケルめっきのことなら｜株式会... 株式会社遠州クロムの代表取締役社長 · 職歴: 株式会社遠州クロム · 場所: 4600001。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで杉本 直弥さんのプロフィールを閲覧しましょう。 〒435-0047 静岡県浜松市中央区に本社を置く株式会社遠州クロムの企業情報。 株式会社遠州クロムは、静岡県浜松市を拠点に、硬質クロムめっきを主軸とした工業用めっき加工を専門とする企業です。 製造業",
+    "url": "https://jp.linkedin.com/in/直弥-杉本-8144a6288",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.enkuro.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.enkuro.net/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.enkuro.net/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.enkuro.net/achievement/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.enkuro.net/facility/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.enkuro.net/news/detail/52",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.enkuro.net/images/products/products01_bg_smp.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.enkuro.net/images/products/products02_bg_smp.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.enkuro.net/images/products/products03_bg_smp.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2075973/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2075973/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://enkuro.net/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.enshu.co.jp/ja/profile/corporate/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compalyze.co.jp/company/5080401000685",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://enkuro.net/inquiry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://enshukonpou.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cr24.jp/contact-page/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/like_kalmia1752/n/nea3a5306c641",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/JSB81_/status/1731316739848421719",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/株式会社-遠州クロム-103367028532665/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/shizushinnews/posts/めっき加工の遠州クロム浜松市東区敷地内の井戸から地下水の環境基準を超える有害物質六価クロムが検出された問題で浜松市は２７日会-️/781691203973812/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/shizushinnews/posts/めっき加工の遠州クロム浜松市東区の敷地内の井戸から地下水の環境基準を超える有害物質六価クロムが検出された問題で同社は１３日まで/772640634878869/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/直弥-杉本-8144a6288",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "遠州クロム 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/company/detail/2075973/catalog/",
+    "https://mono.ipros.com/company/detail/2075973/category/",
+    "https://enkuro.net/products/",
+    "https://www.goto-riken.co.jp/",
+    "http://www.zen.co.jp/",
+    "https://enshucreate.jp/products/products/",
+    "https://enkuro.net/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "遠州クロム 会社概要 事業内容",
+   "results": [
+    "https://www.enkuro.net/company/",
+    "https://www.enshu.co.jp/ja/profile/corporate/",
+    "https://compalyze.co.jp/company/5080401000685",
+    "https://www.enshu.org/outline/index.html",
+    "https://metoree.com/companies/47397/",
+    "https://eigyo-mfg.com/service/navi/company/05CKz2HhfXY0",
+    "https://enkuro.net/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "遠州クロム お問い合わせ メール",
+   "results": [
+    "https://enkuro.net/inquiry/",
+    "https://enshukonpou.jp/contact/",
+    "https://cr24.jp/contact-page/",
+    "https://1-huis.com/contact/",
+    "https://www.incrom.com/contact/",
+    "https://req.qubo.jp/contact/form/enshu",
+    "https://enkuro.net/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 遠州クロム",
+   "results": [
+    "https://note.com/like_kalmia1752/n/nea3a5306c641",
+    "https://note.com/china_case/n/n61d7fff22bbb",
+    "https://note.com/clever_hyssop454/n/n19d472ac2820",
+    "https://note.com/brainy_iguana485/n/n8a0575c5f05f",
+    "https://note.com/hamamatsu_chusen/n/n7f17c7bbcda8",
+    "https://note.com/easy_snipe4578/n/n817c53dc1f4d",
+    "https://note.com/delchemia_japan/n/nc6c26229d515"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 遠州クロム",
+   "results": [
+    "https://x.com/JSB81_/status/1731316739848421719",
+    "https://x.com/ChromSilver",
+    "https://x.com/GINBIS2000",
+    "https://x.com/genso_kuromu",
+    "https://x.com/Chromestation",
+    "https://x.com/Kuromu1937",
+    "https://x.com/63KUROM"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 遠州クロム",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 遠州クロム",
+   "results": [
+    "https://www.facebook.com/株式会社-遠州クロム-103367028532665/",
+    "https://www.facebook.com/shizushinnews/posts/めっき加工の遠州クロム浜松市東区敷地内の井戸から地下水の環境基準を超える有害物質六価クロムが検出された問題で浜松市は２７日会-️/781691203973812/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/shizushinnews/posts/めっき加工の遠州クロム浜松市東区の敷地内の井戸から地下水の環境基準を超える有害物質六価クロムが検出された問題で同社は１３日まで/772640634878869/",
+    "https://www.facebook.com/pages/クロム/789834151040226/",
+    "https://www.facebook.com/huisenshu/",
+    "https://www.facebook.com/nukumorikoubou/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "遠州クロム note 社長",
+   "results": [
+    "https://www.enkuro.net/company/",
+    "https://jp.linkedin.com/in/直弥-杉本-8144a6288",
+    "https://compalyze.co.jp/company/5080401000685",
+    "https://houjin.jp/c/5080401000685",
+    "https://www.enshu.org/outline/index.html",
+    "https://note.com/puyochrom",
+    "https://enkuro.net/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "遠州クロム X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像3件／外部14頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式6頁／PDF・画像3件／外部14頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式6頁／PDF・画像3件／外部14頁・検索9回）"
+ }
+}

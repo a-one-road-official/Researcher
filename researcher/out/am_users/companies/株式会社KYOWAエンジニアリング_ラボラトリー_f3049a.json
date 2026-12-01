@@ -1,0 +1,1331 @@
+{
+ "name": "株式会社KYOWAエンジニアリング・ラボラトリー",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T13:52:36.903765+00:00",
+ "official_url": "https://www.kywo.co.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "株式会社KYOWAエンジニアリング・ラボラトリー 静岡県静岡市 ｜ 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発",
+    "url": "https://www.kywo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "車載用インテリア製品や自動車エクステリア製品の製作、樹脂や金属による部品製作など、主に自動車関連の業務を行います",
+    "url": "https://www.kywo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "3D造形サービス | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/products/service/3d.html",
+    "pass": 1
+   },
+   {
+    "quote": "IoT開発事例 詳細 | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/products/iot/summary.html",
+    "pass": 1
+   },
+   {
+    "quote": "NeU-DRIVE | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/products/service/neudrive.html",
+    "pass": 1
+   },
+   {
+    "quote": "自社製品案内 | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/products/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "車載用製品や自動車運転に関連する製品、シミュレーターなどの開発を行っています",
+    "url": "https://www.kywo.co.jp/products/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "スマートフォンアプリケーション | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/products/app/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "事業案内 | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/industries/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "車載用インテリア製品や自動車エクステリア製品の製作、樹脂や金属による部品製作など、主に自動車関連の業務を行います",
+    "url": "https://www.kywo.co.jp/industries/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "令和8年度「静岡市多様な人材の活躍応援事業所表彰」にて特別賞を受賞しました | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/past/2026/1026.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品開発・設計・試作・製作 | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/industries/sekkei/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "医薬事業 | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/industries/nostrum/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "スマホ連動型テレメトリーシステム with HealthCare Device | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/products/development/telemetrysystem.html",
+    "pass": 1
+   },
+   {
+    "quote": "クラウドアドバイザー with HealthData | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/products/development/cloudadviser.html",
+    "pass": 1
+   },
+   {
+    "quote": "車載用スマートフォン冷却装置 | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/products/development/coolingsystem.html",
+    "pass": 1
+   },
+   {
+    "quote": "車載用Bluetooth連携システム | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/products/development/bluetooth.html",
+    "pass": 1
+   },
+   {
+    "quote": "グラフィックシステム | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/products/development/graphicsystem.html",
+    "pass": 1
+   },
+   {
+    "quote": "よって将来にわたって継続的に利用することが可能、過去の製品の保守に関しても同様の継続性を提供します",
+    "url": "https://www.kywo.co.jp/products/development/graphicsystem.html",
+    "pass": 1
+   },
+   {
+    "quote": "シミュレーター | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/products/development/simulator.html",
+    "pass": 1
+   },
+   {
+    "quote": "マイコン製品の評価に必要な各種入力を備えたスイッチボックスです",
+    "url": "https://www.kywo.co.jp/products/development/simulator.html",
+    "pass": 1
+   },
+   {
+    "quote": "ModiSign | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/products/software/modisign.html",
+    "pass": 1
+   },
+   {
+    "quote": "そのため、製品の早期量産化が可能になります",
+    "url": "https://www.kywo.co.jp/products/software/modisign.html",
+    "pass": 1
+   },
+   {
+    "quote": "企業情報 | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "採用情報 | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/recruit/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "軽音楽部 | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/company/recreation/lightmusicclub.html",
+    "pass": 1
+   },
+   {
+    "quote": "サービス | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/products/service/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "IoT開発事例 | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/products/iot/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "開発品 | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/products/development/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "マイコン製品の評価に必要な各種入力を備えたスイッチボックスです",
+    "url": "https://www.kywo.co.jp/products/development/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "商品企画・デザイン | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/industries/design/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "保有設備・技術 | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/industries/equipment/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "ふじのくに健康づくり推進ブロンズ事業所に認定されました | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/past/2025/0725.html",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要 | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発",
+    "url": "https://www.kywo.co.jp/company/infomation/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "企業理念 | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/company/philosophy/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "最高の製品を提供し、顧客の満足に応えます",
+    "url": "https://www.kywo.co.jp/company/philosophy/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "公的制度認定事業・知的所有権情報 | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/company/public/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "採用実績校 | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/recruit/school.html",
+    "pass": 1
+   },
+   {
+    "quote": "KYOWAエンジニアリング・ラボラトリーの製品・サービス一覧｜イプロス",
+    "url": "https://www.ipros.com/company/detail/2030032/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(17)",
+    "url": "https://www.ipros.com/company/detail/2030032/category/",
+    "pass": 3
+   },
+   {
+    "quote": "KYOWAエンジニアリング・ラボラトリーの製品・サービス一覧",
+    "url": "https://www.ipros.com/company/detail/2030032/category/",
+    "pass": 3
+   },
+   {
+    "quote": "キャリアカー(浜名ワークス様製品)車両の積み込み・積み降ろしの",
+    "url": "https://www.ipros.com/company/detail/2030032/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(17)",
+    "url": "https://www.ipros.com/company/detail/2030032/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(26)",
+    "url": "https://mono.ipros.com/company/detail/2030032/",
+    "pass": 3
+   },
+   {
+    "quote": "未知の世界へ挑戦し高度な技術の創出！社員の想像力を活かし独創的な製品の創出！",
+    "url": "https://mono.ipros.com/company/detail/2030032/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (26)",
+    "url": "https://mono.ipros.com/company/detail/2030032/",
+    "pass": 3
+   },
+   {
+    "quote": "市場ニーズに適応した、かつ信頼性の高いプロの技術集団として、最高の製品を提供し、顧客の満足に応えます",
+    "url": "https://mono.ipros.com/product/detail/2000111076/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス一覧 (26)",
+    "url": "https://mono.ipros.com/product/detail/2000111076/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "車載用インテリア製品や自動車エクステリア製品の製作、樹脂や金属による部品製作など、主に自動車関連の業務を行います",
+    "url": "https://www.kywo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "車載用インテリア製品や自動車エクステリア製品の製作、樹脂や金属による部品製作など、主に自動車関連の業務を行います",
+    "url": "https://www.kywo.co.jp/industries/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "→自動車部品、家電部品、産業機器及び金型・治工具各種、樹脂加工品、",
+    "url": "https://mono.ipros.com/product/detail/2000111076/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "株式会社KYOWAエンジニアリング・ラボラトリー 静岡県静岡市 ｜ 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発",
+    "url": "https://www.kywo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "3D造形サービス | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/products/service/3d.html",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタ・3Dスキャナを活用して、試作・モックアップ製作のお手伝いを致します",
+    "url": "https://www.kywo.co.jp/products/service/3d.html",
+    "pass": 1
+   },
+   {
+    "quote": "注型用マスターモデルとしても使える為、少量生産のベースとしても使用する事が出来ます",
+    "url": "https://www.kywo.co.jp/products/service/3d.html",
+    "pass": 1
+   },
+   {
+    "quote": "個人のお客様はもちろんの事、企業で試作製作を行う場合にも活用することが出来ます",
+    "url": "https://www.kywo.co.jp/products/service/3d.html",
+    "pass": 1
+   },
+   {
+    "quote": "IoT開発事例 詳細 | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/products/iot/summary.html",
+    "pass": 1
+   },
+   {
+    "quote": "・Bluetooth内蔵型スマートロック(試作)",
+    "url": "https://www.kywo.co.jp/products/iot/summary.html",
+    "pass": 1
+   },
+   {
+    "quote": "NeU-DRIVE | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/products/service/neudrive.html",
+    "pass": 1
+   },
+   {
+    "quote": "自社製品案内 | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/products/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "スマートフォンアプリケーション | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/products/app/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "事業案内 | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/industries/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "令和8年度「静岡市多様な人材の活躍応援事業所表彰」にて特別賞を受賞しました | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/past/2026/1026.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品開発・設計・試作・製作 | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/industries/sekkei/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "真空注型、射出成形での試作、量産品製作",
+    "url": "https://www.kywo.co.jp/industries/sekkei/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "各種CAD及び解析ソフトウェアを使用し光学、応力解析を踏まえた設計検討から試作まで一貫して対応致します",
+    "url": "https://www.kywo.co.jp/industries/sekkei/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "医薬事業 | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/industries/nostrum/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "スマホ連動型テレメトリーシステム with HealthCare Device | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/products/development/telemetrysystem.html",
+    "pass": 1
+   },
+   {
+    "quote": "クラウドアドバイザー with HealthData | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/products/development/cloudadviser.html",
+    "pass": 1
+   },
+   {
+    "quote": "車載用スマートフォン冷却装置 | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/products/development/coolingsystem.html",
+    "pass": 1
+   },
+   {
+    "quote": "車載用Bluetooth連携システム | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/products/development/bluetooth.html",
+    "pass": 1
+   },
+   {
+    "quote": "グラフィックシステム | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/products/development/graphicsystem.html",
+    "pass": 1
+   },
+   {
+    "quote": "特同一車種でもグレードが違う場合に、意匠の色等を変更するだけで対応ができるので、多品種への展開が安価で容易です",
+    "url": "https://www.kywo.co.jp/products/development/graphicsystem.html",
+    "pass": 1
+   },
+   {
+    "quote": "シミュレーター | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/products/development/simulator.html",
+    "pass": 1
+   },
+   {
+    "quote": "ModiSign | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/products/software/modisign.html",
+    "pass": 1
+   },
+   {
+    "quote": "企業情報 | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/company/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "採用情報 | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/recruit/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "軽音楽部 | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/company/recreation/lightmusicclub.html",
+    "pass": 1
+   },
+   {
+    "quote": "サービス | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/products/service/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "IoT開発事例 | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/products/iot/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "開発品 | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/products/development/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "商品企画・デザイン | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/industries/design/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "保有設備・技術 | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/industries/equipment/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "ふじのくに健康づくり推進ブロンズ事業所に認定されました | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/past/2025/0725.html",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要 | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発",
+    "url": "https://www.kywo.co.jp/company/infomation/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "企業理念 | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/company/philosophy/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "公的制度認定事業・知的所有権情報 | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/company/public/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "ものづくり中小企業・小規模事業者試作開発等支援補助金(試作開発等支援事業)による無線接続カメラによる車載映像システムの開発」",
+    "url": "https://www.kywo.co.jp/company/public/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "採用実績校 | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/recruit/school.html",
+    "pass": 1
+   },
+   {
+    "quote": "木型費で断られた試作鋳物を1個から｜オイルフィルター事例",
+    "url": "https://mono.ipros.com/product/detail/2000111076/",
+    "pass": 3
+   },
+   {
+    "quote": "清水試作株式会社 ｜ 静岡県浜松市中央区住吉２丁目２４番１４号",
+    "url": "https://note.com/clipcorporation/n/nea4f930ea70f",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "車載用インテリア製品や自動車エクステリア製品の製作、樹脂や金属による部品製作など、主に自動車関連の業務を行います",
+    "url": "https://www.kywo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品・家電・医療機器等のデザイン、スマートフォンアプリデザイン、Webデザインなど、企画提案を行います",
+    "url": "https://www.kywo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "車載用製品や自動車運転に関連する製品、シミュレーターなどの開発を行っています",
+    "url": "https://www.kywo.co.jp/products/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "車載用インテリア製品や自動車エクステリア製品の製作、樹脂や金属による部品製作など、主に自動車関連の業務を行います",
+    "url": "https://www.kywo.co.jp/industries/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品・家電・医療機器等のデザイン、スマートフォンアプリデザイン、Webデザインなど、企画提案を行います",
+    "url": "https://www.kywo.co.jp/industries/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車用部品、家電用部品、産業機器などのモックアップの製作、及び真空注型で使用されるマスターモデルの製作",
+    "url": "https://www.kywo.co.jp/industries/sekkei/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "金型の製作(高圧成形型、射出成形型、精密プレス型)",
+    "url": "https://www.kywo.co.jp/industries/sekkei/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "検査治具、検査装置",
+    "url": "https://www.kywo.co.jp/industries/sekkei/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "厚生労働省（MHLW)もしくは医薬品医療機器総合機構(PMDA)からの照会事項への対応",
+    "url": "https://www.kywo.co.jp/industries/nostrum/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車用電装部品に様々な情報を提供する「グラフィックシステム」の搭載車が増えています",
+    "url": "https://www.kywo.co.jp/products/development/graphicsystem.html",
+    "pass": 1
+   },
+   {
+    "quote": "本システムは自動車用の計器やコンソールで必要とされる機能に絞り込んであり、一般的なグラフィックチップと異なる回路方式で実現しています",
+    "url": "https://www.kywo.co.jp/products/development/graphicsystem.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車用計器への利用を目的として、以下のアナログ式のメーター表示を実現しています",
+    "url": "https://www.kywo.co.jp/products/development/graphicsystem.html",
+    "pass": 1
+   },
+   {
+    "quote": "国際二次電池展にて弊社開発のグラフィックシステムが搭載された、超小型電気自動車「Miluira(ミルイラ)」が展示されました",
+    "url": "https://www.kywo.co.jp/products/development/graphicsystem.html",
+    "pass": 1
+   },
+   {
+    "quote": "国内・海外自動車部品メーカー/家電部品メーカー/印刷関連会社/携帯電話部品メーカー",
+    "url": "https://www.kywo.co.jp/products/software/modisign.html",
+    "pass": 1
+   },
+   {
+    "quote": "中小企業新事業活動促進法による経営改革計画「3次元加工が可能なELシートによる自動車内装用の各種証明機器への展開」承認",
+    "url": "https://www.kywo.co.jp/company/public/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "事業内容には、企画・デザイン、設計・開発・製作、部品製作、金型設計・製作、機械加工、3次元業務、解析・シミュレーション、マルチメディア・コンテンツ企画・製作、ソフトプログラム開発、電子回路設計・基板製作、人材派遣、医薬事業などを行っております",
+    "url": "https://mono.ipros.com/product/detail/2000111076/",
+    "pass": 3
+   },
+   {
+    "quote": "→自動車部品、家電部品、医療機器のデザイン及びモックアップの製作",
+    "url": "https://mono.ipros.com/product/detail/2000111076/",
+    "pass": 3
+   },
+   {
+    "quote": "→自動車部品、家電部品、産業機器及び金型・治工具各種、樹脂加工品、",
+    "url": "https://mono.ipros.com/product/detail/2000111076/",
+    "pass": 3
+   },
+   {
+    "quote": "→自動車部品、各種電子機器",
+    "url": "https://mono.ipros.com/product/detail/2000111076/",
+    "pass": 3
+   },
+   {
+    "quote": "砂型アルミ鋳物 ブラケット｜1個から月産30個まで 木型から一貫",
+    "url": "https://mono.ipros.com/product/detail/2000111076/",
+    "pass": 3
+   },
+   {
+    "quote": "アルミ金型鋳物｜砂型では多くダイカストでは少ない数量に",
+    "url": "https://mono.ipros.com/product/detail/2000111076/",
+    "pass": 3
+   },
+   {
+    "quote": "天竜自動車運送株式会社 ｜ 静岡県浜松市浜名区中瀬７１３５番地の６４",
+    "url": "https://note.com/clipcorporation/n/nea4f930ea70f",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社遠鉄自動車学校 ｜ 静岡県浜松市中央区小池町１５５２番地",
+    "url": "https://note.com/clipcorporation/n/nea4f930ea70f",
+    "pass": 3
+   },
+   {
+    "quote": "中駿自動車運送株式会社 ｜ 静岡県裾野市佐野１０３６番地",
+    "url": "https://note.com/clipcorporation/n/nea4f930ea70f",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "3D造形サービスを見る",
+    "url": "https://www.kywo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "3D造形サービス",
+    "url": "https://www.kywo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンターを用いた三次元",
+    "url": "https://www.kywo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "3D造形サービス | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子回路設計・IoT開発の株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/products/service/3d.html",
+    "pass": 1
+   },
+   {
+    "quote": "3D造形サービス",
+    "url": "https://www.kywo.co.jp/products/service/3d.html",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタ・3Dスキャナを活用して、試作・モックアップ製作のお手伝いを致します",
+    "url": "https://www.kywo.co.jp/products/service/3d.html",
+    "pass": 1
+   },
+   {
+    "quote": "で元となる造形を読み込み、データ化することができます",
+    "url": "https://www.kywo.co.jp/products/service/3d.html",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタ",
+    "url": "https://www.kywo.co.jp/products/service/3d.html",
+    "pass": 1
+   },
+   {
+    "quote": "※上記を超えるサイズは2分割で造形後、貼り合わせることで対応可能です",
+    "url": "https://www.kywo.co.jp/products/service/3d.html",
+    "pass": 1
+   },
+   {
+    "quote": "※3Dスキャナでの計測の際は、3Dプリンタでの製作とは別途料金を頂きます",
+    "url": "https://www.kywo.co.jp/products/service/3d.html",
+    "pass": 1
+   },
+   {
+    "quote": "3D造形サービス",
+    "url": "https://www.kywo.co.jp/products/service/neudrive.html",
+    "pass": 1
+   },
+   {
+    "quote": "脳活動計測とドライブレコーダー連動のソリューション「NeU−DRIVE」や3Dプリンターを用いた三次元オリジナル立体物作成サービス「3D造形サービス」があります",
+    "url": "https://www.kywo.co.jp/products/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "3D造形サービス",
+    "url": "https://www.kywo.co.jp/products/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "3D造形サービス",
+    "url": "https://www.kywo.co.jp/products/service/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンターを用いた三次元オリジナル立体物作成サービス",
+    "url": "https://www.kywo.co.jp/products/service/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "3D CAM",
+    "url": "https://www.kywo.co.jp/industries/equipment/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "2D CAM",
+    "url": "https://www.kywo.co.jp/industries/equipment/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンター Stratasys F370",
+    "url": "https://www.kywo.co.jp/industries/equipment/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンター Form2",
+    "url": "https://www.kywo.co.jp/industries/equipment/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "平成29年度補正ものづくり・商業・サービス経営力向上支援補助金「システム開発の納期短縮及びコスト削減のための造形機活用」",
+    "url": "https://www.kywo.co.jp/company/public/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "サービス 「3次元測定／3次元光造形(高解像度・微細造型)」",
+    "url": "https://www.ipros.com/company/detail/2030032/catalog/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "検索した住所や読み取ったQRコードの位置情報を、メールで送信したりMapなどの外部アプリケーションに転送し、利用する事が出来ます",
+    "url": "https://www.kywo.co.jp/products/app/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "ソフト本体、サービス、トライアルに関するお問い合わせは、以下よりお願い致します",
+    "url": "https://www.kywo.co.jp/products/software/modisign.html",
+    "pass": 1
+   },
+   {
+    "quote": "ご応募・お問い合わせもこちらからお願いします",
+    "url": "https://www.kywo.co.jp/recruit/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "詳しくはお問い合わせ、もしくはカタログをご覧ください",
+    "url": "https://mono.ipros.com/product/detail/2000111076/",
+    "pass": 3
+   },
+   {
+    "quote": "●詳しくはお問い合わせ、もしくはカタログをご覧ください",
+    "url": "https://mono.ipros.com/product/detail/2000111076/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "KYOWAエンジニアリング・ラボラトリーの製品・サービス一覧｜イプロス — Jan 21, 2025 · 基板・ソフトウェア開発を社内で一貫して対応！ IoT開発はKYOWAエンジニアリング・ラボラトリーにご相談下さい。 KYOWAエンジニアリング・ラボラトリーでは、 「制御基板」と「スマートフォンアプリ」の連携による、機器のIoT化を実現します。",
+    "url": "https://www.ipros.com/company/detail/2030032/category/",
+    "pass": 3
+   },
+   {
+    "quote": "KYOWAエンジニアリング・ラボラトリーのカタログ一覧 | イプロス — KYOWAエンジニアリング・ラボラトリーのカタログ一覧です。 無料でダウンロードできます。 KYOWAエンジニアリング・ラボラトリーは、未知の世界へ挑戦し高度な技術の創出！ 社員の想像力を活かし独創的な製品の創出！",
+    "url": "https://www.ipros.com/company/detail/2030032/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社KYOWAエンジニアリング・ラボラトリー 静岡県静岡市 ｜ 車載... — 製品開発・設計・試作・製作 車載用インテリア製品や自動車エクステリア製品の製作、樹脂や金属による部品製作など、主に自動車関連の業務を行います。 解析・シミュレーション 光学解析、構造解析、伝熱解析、光路解析、輝度照度解析などを提供し ...",
+    "url": "https://www.kywo.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "KYOWAエンジニアリング・ラボラトリーの製品・サービス一覧｜イプロス... — 当社は、『モックアップ・試作品の受託製作』を手掛けています。 基板設計、製品試作、ソフトウェア設計・開発、システムテストまで対応可能で 「搭載機能の相談」や「素材の選定」のほか、 通信機能を組み込んだモックアップの作成などもOK。",
+    "url": "https://mono.ipros.com/company/detail/2030032/category/",
+    "pass": 3
+   },
+   {
+    "quote": "KYOWAエンジニアリング・ラボラトリー | 企業情報 | イプロスものづく...株式会社KYOWAエンジニアリング・ラボラトリー 『事業紹介』株式会社KYOWAエンジニアリング・ラボラトリー（静岡県静岡市駿河区）...株式会社KYOWAエンジニアリング・ラボラトリーの会社概要・製品情報 |...株式会社KYOWAエンジニアリング・ラボラトリー — KYOWAエンジニアリング・ラボラトリーの企業情報や製品・サービス、関連カタログをご紹介。 未知の世界へ挑戦し高度な技術の創出！ 社員の想像力を活かし独創的な製品の創出！ イプロスものづくりでは、自動車・輸送機器など製造業向けの情報を多数掲載。 Feb 13, 2020 · 株式会社KYOWAエンジニアリング・ラボラトリーは、21世紀の社会を見つめ、常に新しい発想で新しい技術に挑戦します。 市場ニーズに適応した、かつ信頼性の高いプロの技術集団と",
+    "url": "https://mono.ipros.com/company/detail/2030032/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社KYOWAエンジニアリング・ラボラトリー 『事業紹介』 — Feb 13, 2020 · 株式会社KYOWAエンジニアリング・ラボラトリーは、21世紀の社会を見つめ、常に新しい発想で新しい技術に挑戦します。 市場ニーズに適応した、かつ信頼性の高いプロの技術集団として、最高の製品を提供し、顧客の満足に応えます。",
+    "url": "https://mono.ipros.com/product/detail/2000111076/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社KYOWAエンジニアリング・ラボラトリー（静岡県静岡市駿河区）... — Oct 5, 2015 · KYOWA Engineering Laboratory, Inc (株式会社KYOWAエンジニアリング・ラボラトリー) is a joint-stock company (kabushiki gaisha) with its head office in Suruga-Ku, Shizuoka City, Shizuoka Prefecture, Japan.",
+    "url": "https://data-link-plus.com/jp/corporation/2080001001211",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社KYOWAエンジニアリング・ラボラトリーの会社概要・製品情報 |... — 株式会社KYOWAエンジニアリング・ラボラトリーは1992年に設立された静岡県静岡市駿河区国吉田6-5-14に本社が所在する会社です。 パッド印刷機、電子冷却装置、スイッチボックス、配送管理システム、冷却機器等を取り扱っています。",
+    "url": "https://metoree.com/companies/11455/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社KYOWAエンジニアリング・ラボラトリー 静岡県静岡市 ｜ 車載... — 従業員の健康づくりへの取り組みをおこなっています。 「ふじのくに健康づくり推進ブロンズ事業所」として認定されました。 産業技術分野の発展や働く人の環境整備などに関する方針を掲げ、 持続可能な社会の実現に向けて取り組んでいます。",
+    "url": "https://www.kywo.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせフォーム | 車載部品設計・試作製品設計・アプリ開発・試... — オンラインでの お問い合わせ お問い合わせフォーム お電話での お問い合わせ 054-265-1783 9:00~18:00 (土日祝日を除く) 株式会社KYOWAエンジニアリング・ラボラトリー",
+    "url": "https://www.kywo.co.jp/inquiry/form.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "静岡県の主要な職業紹介・労働者派遣業関連企業一覧 Jun 15, 2025 · 株式会社KYOWAエンジニアリング・ラボラトリー ｜ 静岡県静岡市駿河区国吉田6丁目5番14号 株式会社キャリーメイト ｜ 静岡県静岡市駿河区曲金5丁目16番19号 株式会社セリオ ｜ 静岡県静岡市葵区追手町9番22号",
+    "url": "https://note.com/clipcorporation/n/nea4f930ea70f",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "静岡県の主要な職業紹介・労働者派遣業関連企業一覧｜企業クリップ",
+    "url": "https://note.com/clipcorporation/n/nea4f930ea70f",
+    "pass": 3
+   },
+   {
+    "quote": "静岡県の主要な職業紹介・労働者派遣業関連企業一覧",
+    "url": "https://note.com/clipcorporation/n/nea4f930ea70f",
+    "pass": 3
+   },
+   {
+    "quote": "宇式エンジニアリング株式会社 ｜ 静岡県静岡市駿河区国吉田１丁目６番３３号",
+    "url": "https://note.com/clipcorporation/n/nea4f930ea70f",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社サン ｜ 静岡県静岡市駿河区森下町１番３５号",
+    "url": "https://note.com/clipcorporation/n/nea4f930ea70f",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社就職情報センター ｜ 静岡県静岡市駿河区中野新田５７番地の４３",
+    "url": "https://note.com/clipcorporation/n/nea4f930ea70f",
+    "pass": 3
+   },
+   {
+    "quote": "せいしんビジネス株式会社 ｜ 静岡県静岡市駿河区八幡１丁目４番１６号",
+    "url": "https://note.com/clipcorporation/n/nea4f930ea70f",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社中央コンタクト ｜ 静岡県静岡市葵区伝馬町３番地の１深尾ビル３階",
+    "url": "https://note.com/clipcorporation/n/nea4f930ea70f",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社富士テレネット ｜ 静岡県静岡市駿河区栗原１８番６５号",
+    "url": "https://note.com/clipcorporation/n/nea4f930ea70f",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Kyohei OTA - KYOWA Engineering Laboratory, Inc | LinkedInKyowa Electronic Instruments Co. Ltd. | LinkedInNoriaki Ota on LinkedIn: http://www.kywo.co.jpKYOWA CO.,LTD. | LinkedInSimon Dawson - Kyowa Kirin Co., Ltd. | LinkedInKYOWA SINGAPORE PTE. LTD. - LinkedIn大場 茂樹 - 株式会社KYOWAエンジニアリング・ラボラトリー - 常務取... KYOWA Engineering Laboratory, Inc · 職歴: KYOWA Engineering Laboratory, Inc · 学歴: 東北大学 / Tohoku Unive",
+    "url": "https://jp.linkedin.com/in/kyohei-ota-7bb81b49",
+    "pass": 3
+   },
+   {
+    "quote": "Noriaki Ota on LinkedIn: http://www.kywo.co.jp http://www.kywo.co.jp 株式会社KYOWAエンジニアリング・ラボラトリー 静岡県静岡市 ｜ 企画・デザイン・設計・開発・試作製作 ...",
+    "url": "https://www.linkedin.com/posts/noriaki-ota-5b96a5a2_株式会社kyowaエンジニアリングラボラトリー-静岡県静岡市-企画デザイン-activity-6688726563288182784-v42x",
+    "pass": 3
+   },
+   {
+    "quote": "Simon Dawson - Kyowa Kirin Co., Ltd. | LinkedInKYOWA SINGAPORE PTE. LTD. - LinkedIn大場 茂樹 - 株式会社KYOWAエンジニアリング・ラボラトリー - 常務取... I am a senior pharmaceutical and biotechnology executive with a track record of building… · Experience: Kyowa Kirin Co., Ltd. · Location: Sydney · 500+ connections on LinkedIn. View Simon... KYOWA SINGAPORE PTE. LTD. | 64 followers on LinkedIn. We provide mold design, inject",
+    "url": "https://au.linkedin.com/in/simonjamesdawson",
+    "pass": 3
+   },
+   {
+    "quote": "Kyohei OTA - KYOWA Engineering Laboratory, Inc | LinkedIn企業情報 | 車載部品設計・試作製品設計・アプリ開発・試作製作・電子...Kyohei Ota - Facebook株式会社KYOWAエンジニアリング・ラボラトリー（静岡県）の会社概要・...株式会社KYOWAエンジニアリング・ラボラトリー (静岡県静岡市駿河区)...株式会社KYOWAエンジニアリング・ラボラトリー | 健康経営アクサ式 - ... KYOWA Engineering Laboratory, Inc · 職歴: KYOWA Engineering Laboratory, Inc · 学歴: 東北大学 / Tohoku University · 場所: 静岡 · LinkedInのつながり57人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるL",
+    "url": "https://jp.linkedin.com/in/kyohei-ota-7bb81b49",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 KYOWA エンジニアリング・ラボラトリー | Shizuoka-shi Shiz...株式会社Kyowaエンジニアリング・ラボラトリーKyohei Ota - Facebook株式会社 KYOWA エンジニアリング・ラボラトリー | FacebookKYOWA Engineering Co.,Ltd. - Facebook弊社のホームページがリニューアルされました。是非一度ご覧くだ... -...株式会社 KYOWA エンジニアリング・ラボラトリー May 31, 2020 · 株式会社 KYOWA エンジニアリング・ラボラトリー 東京女神コレクション ガールズハッピースタイル 番組公式サイト :: マルチドライブレコーダー 株式会社 KYOWA エンジニアリング・ラボラトリー LINE - Fehler 株式会社Kyowaエンジニアリング・ラボラトリー KYOWA EL CE",
+    "url": "https://www.facebook.com/KYOWAEL/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社Kyowaエンジニアリング・ラボラトリー 株式会社Kyowaエンジニアリング・ラボラトリー",
+    "url": "https://www.facebook.com/株式会社Kyowaエンジニアリングラボラトリー-107280533992833/",
+    "pass": 3
+   },
+   {
+    "quote": "Kyohei Ota - Facebook KYOWA EL CEO # ForzaJapan Digital creator · Shizuoka-shi, Shizuoka · 株式会社 KYOWA エンジニアリング・ラボラトリー · 静岡学園高校 · 信州大学 Follow All Reels Photos",
+    "url": "https://www.facebook.com/kyoheialfaromeo2010/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 KYOWA エンジニアリング・ラボラトリー 株式会社 KYOWA エンジニアリング・ラボラトリー · eoSdnsotrpua8r82F2r7,hg1i4i4mueh1u30m6c92141u0ytb750athmm6 · Shared with Public 5BDUIjf8j.com Timeline photos",
+    "url": "https://www.facebook.com/KYOWAEL/posts/906005976183436/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.kywo.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kywo.co.jp/products/service/3d.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kywo.co.jp/products/iot/summary.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kywo.co.jp/products/service/neudrive.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kywo.co.jp/products/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kywo.co.jp/products/app/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kywo.co.jp/industries/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kywo.co.jp/past/2026/1026.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kywo.co.jp/industries/sekkei/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kywo.co.jp/industries/nostrum/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kywo.co.jp/products/development/telemetrysystem.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kywo.co.jp/products/development/cloudadviser.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kywo.co.jp/products/development/coolingsystem.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kywo.co.jp/products/development/bluetooth.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kywo.co.jp/products/development/graphicsystem.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kywo.co.jp/products/development/simulator.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kywo.co.jp/products/software/modisign.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kywo.co.jp/company/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kywo.co.jp/recruit/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kywo.co.jp/company/recreation/lightmusicclub.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kywo.co.jp/products/service/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kywo.co.jp/products/iot/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kywo.co.jp/products/development/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kywo.co.jp/industries/design/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kywo.co.jp/industries/equipment/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kywo.co.jp/past/2025/0725.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kywo.co.jp/company/infomation/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kywo.co.jp/company/philosophy/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kywo.co.jp/company/public/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kywo.co.jp/recruit/school.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.kywo.co.jp/images/sub/industries/haken_margin.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.kywo.co.jp/images/pamphelet/telemetrysystem/telemetrysystem_pam.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.kywo.co.jp/images/pamphelet/cloud-adviser/171219_cloudadviser.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.kywo.co.jp/images/pamphelet/graphicsystem/120601ev.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.kywo.co.jp/images/sub/products/service/3d/top.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kywo.co.jp/images/sub/products/service/3d/equip-printa.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kywo.co.jp/images/sub/products/service/3d/stratasys_f370.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kywo.co.jp/images/sub/products/service/3d/form2.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kywo.co.jp/images/sub/products/service/3d/scoovo_x9h.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kywo.co.jp/images/sub/products/service/3d/equip-scana.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kywo.co.jp/images/sub/products/service/3d/example-gear.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kywo.co.jp/images/sub/products/service/3d/example-lizard.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kywo.co.jp/images/sub/products/service/3d/example-astronaut.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kywo.co.jp/images/sub/products/service/3d/example-hero.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kywo.co.jp/images/sub/products/iot/summary/top.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kywo.co.jp/images/sub/products/iot/summary/jirei-1.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.ipros.com/company/detail/2030032/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipros.com/company/detail/2030032/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2030032/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/product/detail/2000111076/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://data-link-plus.com/jp/corporation/2080001001211",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eng-lab.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/clipcorporation/n/nea4f930ea70f",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/in/kyohei-ota-7bb81b49",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/noriaki-ota-5b96a5a2_株式会社kyowaエンジニアリングラボラトリー-静岡県静岡市-企画デザイン-activity-6688726563288182784-v42x",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://au.linkedin.com/in/simonjamesdawson",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/KYOWAEL/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/株式会社Kyowaエンジニアリングラボラトリー-107280533992833/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kyoheialfaromeo2010/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/KYOWAEL/posts/906005976183436/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/kyohei-ota-7bb81b49",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "KYOWAエンジニアリング・ラボラトリー 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.ipros.com/company/detail/2030032/category/",
+    "https://www.ipros.com/company/detail/2030032/catalog/",
+    "https://www.kywo.co.jp/",
+    "https://mono.ipros.com/company/detail/2030032/category/",
+    "https://mono.ipros.com/product/detail/2000407780/",
+    "https://mono-os.jp/companies/kywo-co-jp-7ern",
+    "https://www.kywo.co.jp/products/index.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KYOWAエンジニアリング・ラボラトリー 会社概要 事業内容",
+   "results": [
+    "https://mono.ipros.com/company/detail/2030032/",
+    "https://mono.ipros.com/product/detail/2000111076/",
+    "https://data-link-plus.com/jp/corporation/2080001001211",
+    "https://metoree.com/companies/11455/",
+    "https://www.kywo.co.jp/",
+    "https://www.b-mall.ne.jp/CompanyDetail-FZbqCQjtFQkr.html",
+    "https://www.kywo.co.jp/company/index.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KYOWAエンジニアリング・ラボラトリー お問い合わせ メール",
+   "results": [
+    "https://www.kywo.co.jp/inquiry/index.html",
+    "https://www.kywo.co.jp/inquiry/form.html",
+    "https://eng-lab.co.jp/contact/",
+    "https://www.kyowa-engineering.com/contact.html",
+    "https://www.kyowaeng-net.co.jp/contact/",
+    "https://www.kyowaeng.co.jp/contact",
+    "https://www.kyowa-mfg.com/contact"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com KYOWAエンジニアリング・ラボラトリー",
+   "results": [
+    "https://note.com/kyowa_ei/n/nb5195aeb0483",
+    "https://note.com/kyowa_ei/n/nb5195aeb0483?hl=en",
+    "https://note.com/clipcorporation/n/nea4f930ea70f",
+    "https://note.com/kyowa_heat1961/n/n8db8691b1ea3",
+    "https://note.com/kyowa_ei/n/n12f665d6a3c8",
+    "https://note.com/wakulabo_/n/n7775ca20e3ed?hl=en",
+    "https://note.com/eimi238/n/nc6828fc90046"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com KYOWAエンジニアリング・ラボラトリー",
+   "results": [
+    "https://x.com/tkyowa",
+    "https://x.com/KyowaKirin_US",
+    "https://x.com/KyowaJapan",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://x.com/facekyowa",
+    "https://x.com/facekyowa/status/2072968604132524061",
+    "https://x.com/kyowa_kiko"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com KYOWAエンジニアリング・ラボラトリー",
+   "results": [
+    "https://jp.linkedin.com/in/kyohei-ota-7bb81b49",
+    "https://www.linkedin.com/posts/noriaki-ota-5b96a5a2_株式会社kyowaエンジニアリングラボラトリー-静岡県静岡市-企画デザイン-activity-6688726563288182784-v42x",
+    "https://www.linkedin.com/company/kyowa-co-ltd",
+    "https://au.linkedin.com/in/simonjamesdawson",
+    "https://sg.linkedin.com/company/kyowa-singapore-pte-ltd-",
+    "https://jp.linkedin.com/in/茂樹-大場-4150b0171",
+    "https://jp.linkedin.com/company/kyowa-electronic-instruments-co-ltd"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com KYOWAエンジニアリング・ラボラトリー",
+   "results": [
+    "https://www.facebook.com/KYOWAEL/",
+    "https://www.facebook.com/株式会社Kyowaエンジニアリングラボラトリー-107280533992833/",
+    "https://www.facebook.com/kyoheialfaromeo2010/",
+    "https://www.facebook.com/KYOWAEL/posts/906005976183436/",
+    "https://www.facebook.com/KYOWAEL/posts/423117271138978/",
+    "https://www.facebook.com/p/KYOWA-Engineering-CoLtd-100053403777076/",
+    "https://www.facebook.com/KYOWAEL/posts/弊社のホームページがリニューアルされました是非一度ご覧ください-kyowahttpwwwkywocojp/432571736860198/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KYOWAエンジニアリング・ラボラトリー note 社長",
+   "results": [
+    "https://www.kywo.co.jp/",
+    "https://jp.linkedin.com/in/kyohei-ota-7bb81b49",
+    "https://compalyze.co.jp/company/2080001001211",
+    "https://houjin.jp/c/2080001001211",
+    "https://www.voice-report.jp/report/2026_2080001001211/",
+    "https://www.kywo.co.jp/company/",
+    "https://www.facebook.com/kyoheialfaromeo2010/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KYOWAエンジニアリング・ラボラトリー X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式30頁／PDF・画像16件／外部15頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式30頁／PDF・画像16件／外部15頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式30頁／PDF・画像16件／外部15頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式30頁／PDF・画像16件／外部15頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式30頁／PDF・画像16件／外部15頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式30頁／PDF・画像16件／外部15頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式30頁／PDF・画像16件／外部15頁・検索9回）"
+ }
+}

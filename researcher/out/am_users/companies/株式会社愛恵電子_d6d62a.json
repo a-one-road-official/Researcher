@@ -1,0 +1,497 @@
+{
+ "name": "株式会社愛恵電子",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T13:21:38.037272+00:00",
+ "official_url": "https://aikei-denshi.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒441-1341 愛知県新城市杉山字久保１３番地３",
+    "url": "https://aikei-denshi.com/index.php?%E4%BC%9A%E7%A4%BE",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "日本 愛知県 新城市 [地図を見る] 担当者 尾崎高史",
+    "url": "https://ja.nc-net.or.jp/company/94987/",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者 代表取締役",
+    "value": "今川 裕司",
+    "url": "https://aikei-denshi.com/index.php?%E4%BC%9A%E7%A4%BE",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "１８名",
+    "url": "https://aikei-denshi.com/index.php?%E4%BC%9A%E7%A4%BE",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "医療機/EV・車載/住宅設備/情報通信用電源メーカー様 センサシステムメーカー様 レーザー光源メーカー様 アミューズ総合メーカー様",
+    "url": "https://ja.nc-net.or.jp/company/94987/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "・お客様が製品を手にした時（特に外装品など）の見た目が悪い…",
+    "url": "https://aikei-denshi.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ハイブリッドIC,磁気センサー,マリン製品,超音波加工機製品,パルスレーザー機器,医療機器関連他",
+    "url": "https://aikei-denshi.com/index.php?%E4%BC%9A%E7%A4%BE",
+    "pass": 1
+   },
+   {
+    "quote": "その中でも「ハンダ付け」においてはエレクトロニクス製品を稼働させる為に今も昔も必要不可欠な技術であり、当社もエレクトロニクスの進化と共に今後も更なる技術の進歩に向け創意工夫を凝らし社会に貢献できるよう取り組んでまいります",
+    "url": "https://aikei-denshi.com/index.php?%E4%BC%9A%E7%A4%BE",
+    "pass": 1
+   },
+   {
+    "quote": "品質や技術の向上を常に目指し、お客様にとって付加価値の高い製品を安定して供給します",
+    "url": "https://aikei-denshi.com/index.php?%E4%BC%9A%E7%A4%BE",
+    "pass": 1
+   },
+   {
+    "quote": "「顧客第一」を品質理念とし安定して高品質な製品を",
+    "url": "https://aikei-denshi.com/index.php?%E4%BC%9A%E7%A4%BE",
+    "pass": 1
+   },
+   {
+    "quote": "要求される品質規格を誰もが正確に理解できる体制を整え常に高品質な製品を提供する",
+    "url": "https://aikei-denshi.com/index.php?%E4%BC%9A%E7%A4%BE",
+    "pass": 1
+   },
+   {
+    "quote": "顧客のニーズに合わせた工程設計・管理を見直しムダなく満足される製品を提供する",
+    "url": "https://aikei-denshi.com/index.php?%E4%BC%9A%E7%A4%BE",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(10)",
+    "url": "https://mono.ipros.com/company/detail/2091731/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (10)",
+    "url": "https://mono.ipros.com/company/detail/2091731/",
+    "pass": 3
+   },
+   {
+    "quote": "・お客様が製品を手にした時（特に外装品など）の見た目が悪い",
+    "url": "https://ja.nc-net.or.jp/company/94987/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "基板実装（多品種小ロット試作～量産）｜愛知｜基板実装の愛恵電子",
+    "url": "https://aikei-denshi.com/",
+    "pass": 1
+   },
+   {
+    "quote": "基板実装や基板洗浄（多品種小ロット試作～量産）なら愛恵電子にお任せ",
+    "url": "https://aikei-denshi.com/",
+    "pass": 1
+   },
+   {
+    "quote": "基板実装について短納期のご依頼、試作、基板洗浄、スポット業務など",
+    "url": "https://aikei-denshi.com/",
+    "pass": 1
+   },
+   {
+    "quote": "１台からの試作案件",
+    "url": "https://aikei-denshi.com/",
+    "pass": 1
+   },
+   {
+    "quote": "…小型制御BOXやOA機器部品などの試作板金プレス加工および金型・治工具製作",
+    "url": "https://aikei-denshi.com/",
+    "pass": 1
+   },
+   {
+    "quote": "当社の基板実装は試作から量産において１台からお応えしており、スポットのみの作業も承っております",
+    "url": "https://aikei-denshi.com/index.php?%E4%BC%9A%E7%A4%BE",
+    "pass": 1
+   },
+   {
+    "quote": "当社の基板実装は試作から量産において1台からお応えしており、スポットのみの作業も承っております",
+    "url": "https://mono.ipros.com/company/detail/2091731/",
+    "pass": 3
+   },
+   {
+    "quote": "量産への移行も試作より培った柔軟な生産体制と確かな技術力により、スピーディーに移行できます",
+    "url": "https://mono.ipros.com/company/detail/2091731/",
+    "pass": 3
+   },
+   {
+    "quote": "基板実装について短納期試作、量産、基板洗浄、部品交換、基板実装以外の面倒なスポット業務、急な増産応援等のご要望にも器用で丁寧なスタッフが中心とした技術力/品質管理体制にてお客様に安心していただいてます",
+    "url": "https://ja.nc-net.or.jp/company/94987/",
+    "pass": 3
+   },
+   {
+    "quote": "基板実装、DIP部品後付け（小ロット短納期試作～量産対応）",
+    "url": "https://ja.nc-net.or.jp/company/94987/",
+    "pass": 3
+   },
+   {
+    "quote": "試作実装・基板実装について短納期対応、特急対応が弊社のこだわりであり強みです",
+    "url": "https://ja.nc-net.or.jp/company/94987/",
+    "pass": 3
+   },
+   {
+    "quote": "試作の基板実装は、納期までの時間が無いなかで短納期が求められます",
+    "url": "https://ja.nc-net.or.jp/company/94987/",
+    "pass": 3
+   },
+   {
+    "quote": "弊社は数多くの試作基板実装の実績により、実装から出荷まで最短即日対応も実現しております",
+    "url": "https://ja.nc-net.or.jp/company/94987/",
+    "pass": 3
+   },
+   {
+    "quote": "量産への移行も試作より培った柔軟な生産体制と確かな技術力により、スピーディーに移行できます",
+    "url": "https://ja.nc-net.or.jp/company/94987/",
+    "pass": 3
+   },
+   {
+    "quote": "ご依頼に関しましては小ロットでの量産はもちろんのこと、試作や部品交換などのスポット作業も1台から対応いたします",
+    "url": "https://ja.nc-net.or.jp/company/94987/",
+    "pass": 3
+   },
+   {
+    "quote": "③パレット等を特に必要としないので小ロットの生産でも対応可能",
+    "url": "https://ja.nc-net.or.jp/company/94987/",
+    "pass": 3
+   },
+   {
+    "quote": "※ 無料テスト洗浄は少量でのご注文の場合は有償となる場合がございますので、先ずはご相談ください",
+    "url": "https://ja.nc-net.or.jp/company/94987/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は数々の試作実装や量産実装の基板洗浄を行っておりますので豊富な経験もあり、たいへん多くのお客様からのご好評を頂いております",
+    "url": "https://ja.nc-net.or.jp/company/94987/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "SMT実装後のDIPハンダは通常はフロー実装にて行いますが、パレット治具やマスキング貼付が必要となります",
+    "url": "https://aikei-denshi.com/",
+    "pass": 1
+   },
+   {
+    "quote": "…小型制御BOXやOA機器部品などの試作板金プレス加工および金型・治工具製作",
+    "url": "https://aikei-denshi.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ハイブリッドIC,磁気センサー,マリン製品,超音波加工機製品,パルスレーザー機器,医療機器関連他",
+    "url": "https://aikei-denshi.com/index.php?%E4%BC%9A%E7%A4%BE",
+    "pass": 1
+   },
+   {
+    "quote": "医療機/EV・車載/住宅設備/情報通信用電源メーカー様",
+    "url": "https://ja.nc-net.or.jp/company/94987/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "基板実装（多品種 小ロット試作 ～量産）｜愛知｜基板実装の ... — 基板実装（多品種 小ロット試作 ～量産）｜愛知｜基板実装の ... 株式会社愛恵電子 https://aikei-denshi.com",
+    "url": "https://aikei-denshi.com/",
+    "pass": 3
+   },
+   {
+    "quote": "基板実装（多品種 小ロット試作 ～量産）｜愛知 — 基板実装（多品種 小ロット試作 ～量産）｜愛知 株式会社愛恵電子 https://aikei-denshi.com > QBlog",
+    "url": "https://aikei-denshi.com/index.php?QBlog",
+    "pass": 3
+   },
+   {
+    "quote": "よくあるご質問 - 基板実装（多品種 小ロット試作 ～量産）｜愛知 — よくあるご質問 - 基板実装（多品種 小ロット試作 ～量産）｜愛知 株式会社愛恵電子 https://aikei-denshi.com > よくあるご質問",
+    "url": "https://aikei-denshi.com/index.php?%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E3%81%94%E8%B3%AA%E5%95%8F",
+    "pass": 3
+   },
+   {
+    "quote": "短納期の基板実装ならお任せください | 株式会社 愛恵電子 — 短納期の基板実装ならお任せください | 株式会社 愛恵電子 Wix.com https://aikeidenshi.wixsite.com > mysite",
+    "url": "https://aikeidenshi.wixsite.com/mysite",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 株式会社 愛恵電子 — 会社概要 | 株式会社 愛恵電子 株式会社愛恵電子 https://aikei-denshi.com > 会社",
+    "url": "https://aikei-denshi.com/index.php?%E4%BC%9A%E7%A4%BE",
+    "pass": 3
+   },
+   {
+    "quote": "愛恵電子 | 企業 情報 | イプロスものづくり — 愛恵電子 | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 電子部品・半導体",
+    "url": "https://mono.ipros.com/company/detail/2091731/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社 愛恵電子 愛知県 新城市 - NCネットワーク — 株式 会社 愛恵電子 愛知県 新城市 - NCネットワーク エミダス https://ja.nc-net.or.jp > company",
+    "url": "https://ja.nc-net.or.jp/company/94987/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 愛恵電子 の 会社概要 ・製品情報 | Metoree — 株式会社 愛恵電子 の 会社概要 ・製品情報 | Metoree Metoree https://metoree.com > 会社一覧",
+    "url": "https://metoree.com/companies/64556/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社愛恵電子 - あいち健康経営ネット - 愛知県 — 株式 会社愛恵電子 - あいち健康経営ネット - 愛知県 あいち健康経営ネット https://www.kenko-keiei.pref.aichi.jp > company > detail",
+    "url": "https://www.kenko-keiei.pref.aichi.jp/company/detail/575",
+    "pass": 3
+   },
+   {
+    "quote": "お問合せ - 基板実装の愛恵電子 — お問合せ - 基板実装の愛恵電子 株式会社愛恵電子 https://aikei-denshi.com > 問合せ",
+    "url": "https://aikei-denshi.com/index.php?%E5%95%8F%E5%90%88%E3%81%9B",
+    "pass": 3
+   },
+   {
+    "quote": "納品までの流れ - 基板実装の愛恵電子 — 納品までの流れ - 基板実装の愛恵電子 株式会社愛恵電子 https://aikei-denshi.com > flow",
+    "url": "https://aikei-denshi.com/index.php?flow",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "・モールドなどの樹脂封止において、その密着性を阻害してしまう恐れがある",
+    "url": "https://ja.nc-net.or.jp/company/94987/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://aikei-denshi.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aikei-denshi.com/index.php?%E8%A8%AD%E5%82%99",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aikei-denshi.com/index.php?%E4%BC%9A%E7%A4%BE",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2091731/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/94987/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://customer-support.aje.com/portal/ja/home",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "愛恵電子 取扱製品 試作 小ロット",
+   "results": [
+    "https://aikei-denshi.com/",
+    "https://aikei-denshi.com/index.php?QBlog",
+    "https://aikei-denshi.com/index.php?%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E3%81%94%E8%B3%AA%E5%95%8F",
+    "https://ja.nc-net.or.jp/company/94987/product/detail/99945/",
+    "https://aikeidenshi.wixsite.com/mysite",
+    "https://metoree.com/categories/11144/",
+    "https://mono.ipros.com/product/detail/2000579360/",
+    "https://ja.nc-net.or.jp/company/94987/",
+    "https://aikei-denshi.com/index.php?よくあるご質問",
+    "https://mono.ipros.com/product/detail/2000585214/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "愛恵電子 会社概要 事業内容",
+   "results": [
+    "https://aikei-denshi.com/index.php?%E4%BC%9A%E7%A4%BE",
+    "https://mono.ipros.com/company/detail/2091731/",
+    "https://ja.nc-net.or.jp/company/94987/",
+    "https://metoree.com/companies/64556/",
+    "https://www.kenko-keiei.pref.aichi.jp/company/detail/575",
+    "https://www.buffett-code.com/company/8c1zdykquc/",
+    "https://aikei-denshi.com/",
+    "https://aikeidenshi.wixsite.com/mysite",
+    "https://jgoodtech.smrj.go.jp/corp/info/JC0000000032580?preview=false&createdLocale=ja_JP&tabSelected=appeal",
+    "https://aikei-denshi.com/index.php?会社"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "愛恵電子 お問い合わせ メール",
+   "results": [
+    "https://aikei-denshi.com/index.php?%E5%95%8F%E5%90%88%E3%81%9B",
+    "https://aikei-denshi.com/index.php?%E4%BC%9A%E7%A4%BE",
+    "https://customer-support.aje.com/portal/ja/home",
+    "https://aikeidenshi.wixsite.com/mysite",
+    "https://aikei-denshi.com/index.php?flow",
+    "https://ja.nc-net.or.jp/company/94987/",
+    "https://metoree.com/companies/64556/",
+    "https://www.iaee.or.jp/2009/mail.html",
+    "https://aikei-denshi.com/index.php?QBlog",
+    "https://aikei-denshi.com/index.php?問合せ"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com 愛恵電子",
+   "results": [
+    "https://note.com/businesssha/n/nacbd32530be2",
+    "https://note.com/aifieldnotes/n/n10064aa2ff33",
+    "https://note.com/segawa_taisuke/n/n3a5d0085e40a",
+    "https://note.com/kita_no_stellar/n/n0b152a145714",
+    "https://note.com/moritani_drum/n/n54f09d00e183",
+    "https://note.com/_kaidandeikigire/n/n1dccbffedc5f",
+    "https://money.note.com/",
+    "https://note.com/i__mnm/all",
+    "https://note.com/i__mnm",
+    "https://note.com/uranai_aikei"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:x.com 愛恵電子",
+   "results": [
+    "https://x.com/idolzj/status/2018244320814673981",
+    "https://x.com/48timesJP/status/1917852365413310467",
+    "https://x.com/miuchibell",
+    "https://x.com/ku_aikeikai",
+    "https://x.com/furunagi/with_replies",
+    "https://x.com/48timesJP/status/1918184750344487415",
+    "https://x.com/CHOJUDAI_JAPAN/with_replies",
+    "https://x.com/gekidankaisosha",
+    "https://x.com/I_NEXT2023",
+    "https://x.com/ma_na_e1"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com 愛恵電子",
+   "results": [
+    "https://jp.linkedin.com/in/%E5%92%8C%E7%94%9F-%E6%B1%A0%E7%94%B0-57bb9925",
+    "https://jp.linkedin.com/pub/dir/+/%E7%B1%B3%E7%94%B0/jp-7672-%E5%BA%83%E5%9F%9F%E6%9D%B1%E4%BA%AC%E3%82%A8%E3%83%AA%E3%82%A2"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 2
+  },
+  {
+   "query": "site:facebook.com 愛恵電子",
+   "results": [
+    "https://www.facebook.com/fukuoka.kyousei/",
+    "https://www.facebook.com/parkcentral.hk/posts/%E5%B0%87%E4%B8%AD%E7%86%B1%E8%A9%B1-%E5%91%A8%E5%A4%A7%E7%A6%8Fthe-point%E6%9C%83%E5%93%A1%E5%B0%88%E5%B1%AC%E7%A6%AE%E9%81%87%E7%94%B12026-%E5%B9%B4-9-%E6%9C%88-25-%E6%97%A5%E8%87%B3-10-%E6%9C%88-31-%E6%97%A5%E6%96%BC%E6%96%B0%E9%B4%BB%E5%9F%BA%E5%95%86%E5%A0%B4%E7%9A%84%E5%91%A8%E5%A4%A7%E7%A6%8F%E6%86%91-the-point-app-%E5%BE%AE%E4%BF%A1%E5%B0%8F%E7%A8%8B/1516978120467899/",
+    "https://www.facebook.com/kota.kikuchi.921/videos/%E9%95%B7%E5%B4%8E%E7%9C%8C%E3%81%AB%E3%81%AF%E4%BA%BA%E3%81%8C%E4%BD%8F%E3%82%93%E3%81%A7%E3%81%84%E3%82%8B%E9%9B%A2%E5%B3%B6%E3%81%8C51%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%81%9D%E3%81%AE%E3%81%86%E3%81%A1%E3%81%AE%E5%AF%BE%E9%A6%AC%E5%B8%82%E4%BA%94%E5%B3%B6%E5%B8%82%E6%96%B0%E4%B8%8A%E4%BA%94%E5%B3%B6%E7%94%BA%E3%81%AE%E8%AD%B0%E5%93%A1%E3%81%8C%E5%A3%B1%E5%B2%90%E3%81%AB%E6%9D%A5%E3%81%A6%E3%81%8F%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F%E4%BB%8A%E5%9B%9E%E3%81%AE%E3%83%86%E3%83%BC%E3%83%9E%E3%81%AF%E9%9B%87%E7%94%A8%E6%A9%9F%E4%BC%9A%E6%8B%A1%E5%85%85%E4%BA%8B%E6%A5%AD%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%81%A9%E3%81%93%E3%81%AE%E5%B3%B6%E3%82%82%E4%BC%BC%E3%81%9F%E3%82%88%E3%81%86%E3%81%AA/1845190859858132/",
+    "https://www.facebook.com/100068024229574/videos/%E3%81%8A%E3%81%8B%E3%82%84%E3%81%BE%E3%81%90%E3%82%89%E3%81%97%E7%9B%B8%E8%AB%87%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BChttpsokayama-gurashijp-%E3%81%8A%E7%94%B3%E3%81%97%E8%BE%BC%E3%81%BF%E3%81%AA%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E3%81%8B%E3%82%89%E3%81%BE%E3%81%9F%E3%81%AF%E3%81%8A%E9%9B%BB%E8%A9%B1%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E6%9D%B1%E4%BA%AC%E3%82%AA%E3%83%95%E3%82%A3%E3%82%B90120-936-751%E5%A4%A7%E9%98%AA/2326956261483952/",
+    "https://www.facebook.com/akitanst/",
+    "https://www.facebook.com/cchantv/videos/%E7%B0%A1%E5%8D%98%E7%84%BC%E3%81%8B%E3%81%AA%E3%81%84%E3%83%81%E3%83%A7%E3%82%B3%E3%83%81%E3%83%BC%E3%82%BA%E3%82%B1%E3%83%BC%E3%82%AD%E3%83%81%E3%83%A7%E3%82%B3%E3%81%8C%E3%81%8A%E5%A5%BD%E3%81%8D%E3%81%AA%E3%82%89%E3%81%93%E3%82%93%E3%81%AA%E3%82%B1%E3%83%BC%E3%82%AD%E3%81%AF%E3%81%84%E3%81%8B%E3%81%8C%E3%81%A7%E3%81%99%E3%81%8B%E7%84%BC%E3%81%8B%E3%81%AA%E3%81%84%E3%83%81%E3%83%A7%E3%82%B3%E3%83%81%E3%83%BC%E3%82%BA%E3%82%B1%E3%83%BC%E3%82%ADdelish-kitchen%E6%9D%90%E6%96%99%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%A0%E3%83%81%E3%83%BC%E3%82%BA100g%E3%82%B3%E3%82%B3%E3%82%A2/654939587942921/",
+    "https://www.facebook.com/tokachimainichinewspaper/videos/%E3%82%B3%E3%83%B3%E3%83%88%E3%83%A9%E3%83%90%E3%82%B9%E5%A5%8F%E8%80%85%E3%81%AE%E9%AB%98%E6%A9%8B%E5%A4%A7%E8%BC%94%E3%81%95%E3%82%93%E9%9F%B3%E6%9B%B4%E5%8D%81%E5%8B%9D%E6%AF%8E%E6%97%A5%E6%96%B0%E8%81%9E-%E6%96%B0%E5%B9%B4%E5%8F%B7-%E5%8C%97%E6%B5%B7%E9%81%93-%E9%9F%B3%E6%9B%B4%E7%94%BA-%E6%A5%BD%E5%99%A8-%E3%82%B3%E3%83%B3%E3%83%88%E3%83%A9%E3%83%90%E3%82%B9-%E5%8D%81%E5%8B%9D-%E5%8D%81%E5%8B%9D%E6%AF%8E%E6%97%A5%E6%96%B0%E8%81%9E%E9%9B%BB%E5%AD%90%E7%89%88%E3%81%AF2026%E5%B9%B41%E6%9C%881%E6%97%A5%E4%BB%98%E3%81%A7%E7%99%BA%E8%A1%8C%E3%81%99%E3%82%8B%E7%89%B9%E5%88%A5%E7%B4%99%E9%9D%A2%E6%96%B0%E5%B9%B4/1185177000428181/",
+    "https://www.facebook.com/100063701096439/?locale=et_EE",
+    "https://www.facebook.com/61576210071237/videos/%E3%83%88%E3%82%AD%E3%82%B9%E3%82%BF%E3%83%83%E3%83%95%E5%8B%9F%E9%9B%86%E4%B8%AD%E3%81%A7%E3%81%99%E3%83%9D%E3%83%BC%E3%82%BA%E3%81%8C%E6%80%9D%E3%81%84%E3%81%A4%E3%81%8B%E3%81%9A%E3%81%AA%E3%81%9C%E3%81%8B%E3%81%99%E3%81%96%E3%82%93%E3%81%BE%E3%81%84%E3%81%AE%E3%83%9D%E3%83%BC%E3%82%BA%E3%82%92%E3%81%97%E3%81%A6%E3%81%97%E3%81%BE%E3%81%86%E3%81%99%E3%81%93%E3%81%97%E6%A7%98%E5%AD%90%E3%81%AE%E3%81%8A%E3%81%8B%E3%81%97%E3%81%84%E4%BA%8B%E5%8B%99%E5%B1%80%E3%81%8C%E7%9A%86%E6%A7%98%E3%81%AE%E5%BF%9C%E5%8B%9F%E3%82%92%E3%81%8A%E5%BE%85%E3%81%A1%E3%81%97%E3%81%A6%E3%81%8A%E3%82%8A%E3%81%BE%E3%81%99%E6%B0%97%E3%81%AB%E3%81%AA%E3%82%8B%E6%96%B9%E3%81%AF%E3%81%8A%E6%B0%97%E8%BB%BD%E3%81%ABdm%E3%81%8F/1595001205246463/",
+    "https://www.facebook.com/matsushin1001/?locale=ja_JP"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "愛恵電子 note 社長",
+   "results": [
+    "https://aikei-denshi.com/index.php?%E4%BC%9A%E7%A4%BE",
+    "https://note.com/elith/n/n1b24527fd31d",
+    "https://aikei-denshi.com/index.php?%E5%95%8F%E5%90%88%E3%81%9B",
+    "https://note.com/tebaichiro/n/ncc76e95aac52",
+    "https://www.pref.tottori.lg.jp/secure/1174858/program6.pdf",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://aikei-denshi.com/index.php?会社",
+    "https://aikeidenshi.wixsite.com/mysite/blank",
+    "https://aikei-denshi.com/index.php?問合せ",
+    "https://the-shashi.com/tse/5243/executives/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "愛恵電子 X 投稿",
+   "results": [
+    "https://x.com/eaericke",
+    "https://metoree.com/categories/11144/",
+    "https://jpcb.jp/",
+    "https://x.com/dockeikei/status/1920859174201647354",
+    "https://x.com/aiheiwaheiwa",
+    "https://aikei-denshi.com/index.php?会社",
+    "https://aikei-denshi.com/",
+    "https://aikei-denshi.com/index.php?よくあるご質問",
+    "https://x.com/hashtag/愛恵",
+    "https://x.com/ma_na_e1/status/2126573083121369334"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部3頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部3頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部3頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部3頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部3頁・検索9回）"
+ }
+}

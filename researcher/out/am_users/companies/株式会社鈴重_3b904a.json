@@ -1,0 +1,666 @@
+{
+ "name": "株式会社鈴重",
+ "aliases": [],
+ "context": "ipros_all:単品",
+ "researched_at": "2026-12-01T13:18:39.692505+00:00",
+ "official_url": "http://www.suzushige.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "【1. 開発スピードの加速】製品開発期間を短縮",
+    "url": "https://www.suzushige.com/",
+    "pass": 1
+   },
+   {
+    "quote": "可能な限り高品質な製品を世に送り出すとともに、次代を担う若手従業員の育成にも積極的に取り組んでいます",
+    "url": "https://www.suzushige.com/",
+    "pass": 1
+   },
+   {
+    "quote": "受注から、進捗管理、製品マスター管理、出荷までの総合管理システム",
+    "url": "https://www.suzushige.com/machine",
+    "pass": 1
+   },
+   {
+    "quote": "​サイクルローダー、長時間自動運転が可能な材料供給・製品集積システム",
+    "url": "https://www.suzushige.com/machine",
+    "pass": 1
+   },
+   {
+    "quote": "立体的な製品の加工が出来るようにと立型マシニングセンタを導入",
+    "url": "https://www.suzushige.com/machine",
+    "pass": 1
+   },
+   {
+    "quote": "長年の経験と技術を活かし、安定した品質の製品を提供しています",
+    "url": "https://seizogyo-channel.com/seizogyo/suzushige-s-com/",
+    "pass": 3
+   },
+   {
+    "quote": "プレス加工からメッキ処理まで一貫して対応することで、製品の仕上げまでスムーズに対応可能です",
+    "url": "https://seizogyo-channel.com/seizogyo/suzushige-s-com/",
+    "pass": 3
+   },
+   {
+    "quote": "製品形状や用途に合わせて最適な金型を設計し、安定した品質と効率的な生産を実現しています",
+    "url": "https://seizogyo-channel.com/seizogyo/suzushige-s-com/",
+    "pass": 3
+   },
+   {
+    "quote": "試作段階から量産まで対応可能で、製品仕様やロットに合わせた最適な金型をご提案いたします",
+    "url": "https://seizogyo-channel.com/seizogyo/suzushige-s-com/",
+    "pass": 3
+   },
+   {
+    "quote": "プレス加工後に発生するバリやエッジを除去し、製品表面を滑らかに整えることで品質の安定を図っています",
+    "url": "https://seizogyo-channel.com/seizogyo/suzushige-s-com/",
+    "pass": 3
+   },
+   {
+    "quote": "寸法測定だけでなく、製品の外観についても細かく確認し、図面仕様に適合した製品のみを出荷しています",
+    "url": "https://seizogyo-channel.com/seizogyo/suzushige-s-com/",
+    "pass": 3
+   },
+   {
+    "quote": "製品仕様や用途に合わせた金型の製作を行い、安定した品質のプレス加工を実現しています",
+    "url": "https://seizogyo-channel.com/seizogyo/suzushige-s-com/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(8)",
+    "url": "https://mono.ipros.com/company/detail/2008268/",
+    "pass": 3
+   },
+   {
+    "quote": "製品は数多くのチェックをクリアして出荷されますのでお客様の信頼を得ております",
+    "url": "https://mono.ipros.com/company/detail/2008268/",
+    "pass": 3
+   },
+   {
+    "quote": "○加工技術 ： 3D CAD/CAMシステム、ACツインドライブパンチプレス、新型レーザー加工機、アーク溶接ロボットを駆使して様々なお客様のニーズに対応し、安定した品質の製品を提供致します",
+    "url": "https://mono.ipros.com/company/detail/2008268/",
+    "pass": 3
+   },
+   {
+    "quote": "○製品 ： 大小様々なサイズの仕上げをはじめ、NC切断加工、複雑な曲げ加工、精度を要求される薄板から厚板まで幅広く対応できる溶接加工、大量生産から単品生産まで、現在の技術力は私たちが考えるほとんどのことを、形として表現できます",
+    "url": "https://mono.ipros.com/company/detail/2008268/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (8)",
+    "url": "https://mono.ipros.com/company/detail/2008268/",
+    "pass": 3
+   },
+   {
+    "quote": "私共が作り出す製品は金属製であり、傍から見れば冷たくて無機質なものに映ります",
+    "url": "https://www.suzujyu.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "しかしながら、その製品の内側には熱い思いを注いでおります",
+    "url": "https://www.suzujyu.co.jp/about/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "・小ロット・1点モノに対応してくれる会社がない！",
+    "url": "https://www.suzushige.com/",
+    "pass": 1
+   },
+   {
+    "quote": "​当社は一品物から量産物まで、最新の設備や長年蓄積された知識と技術により超短納期加工を実現し、即納体制で製造することができます",
+    "url": "https://www.suzushige.com/",
+    "pass": 1
+   },
+   {
+    "quote": "大小様々なサイズの仕上げをはじめ、NC切断加工、複雑な曲げ加工、精度を要求される薄板から厚板まで幅広く対応できる溶接加工、大量生産から単品生産まで、現在の技術力は私たちが考えるほとんどのことを、形として表現できます",
+    "url": "https://www.suzushige.com/product",
+    "pass": 1
+   },
+   {
+    "quote": "試作から量産まで柔軟に対応しており、小ロット案件や追加ロット、継続生産などお客様のご要望に合わせた加工が可能です",
+    "url": "https://seizogyo-channel.com/seizogyo/suzushige-s-com/",
+    "pass": 3
+   },
+   {
+    "quote": "「小ロットだけどお願いしたい」「継続して任せられる加工先を探している」など、さまざまなご相談に対応いたします",
+    "url": "https://seizogyo-channel.com/seizogyo/suzushige-s-com/",
+    "pass": 3
+   },
+   {
+    "quote": "試作段階から量産まで対応可能で、製品仕様やロットに合わせた最適な金型をご提案いたします",
+    "url": "https://seizogyo-channel.com/seizogyo/suzushige-s-com/",
+    "pass": 3
+   },
+   {
+    "quote": "金型製作から製造、検査、納品まで一貫対応 小ロット～",
+    "url": "https://seizogyo-channel.com/seizogyo/suzushige-s-com/",
+    "pass": 3
+   },
+   {
+    "quote": "また、小ロットから量産まで柔軟に対応しており、試作や追加ロットなどのご相談にも対応可能です",
+    "url": "https://seizogyo-channel.com/seizogyo/suzushige-s-com/",
+    "pass": 3
+   },
+   {
+    "quote": "板金加工は鈴重まで レーザー加工・タレパン加工・溶接加工・試作加工",
+    "url": "https://mono.ipros.com/company/detail/2008268/",
+    "pass": 3
+   },
+   {
+    "quote": "○機械設備 ： 最新のACサーボダイレクト・ツインドライブ搭載（EM)、NCレーザー加工機を保有し、単品加工からロット量生産加工までお客様のニーズに合わせ、柔軟に対応いたします",
+    "url": "https://mono.ipros.com/company/detail/2008268/",
+    "pass": 3
+   },
+   {
+    "quote": "○製品 ： 大小様々なサイズの仕上げをはじめ、NC切断加工、複雑な曲げ加工、精度を要求される薄板から厚板まで幅広く対応できる溶接加工、大量生産から単品生産まで、現在の技術力は私たちが考えるほとんどのことを、形として表現できます",
+    "url": "https://mono.ipros.com/company/detail/2008268/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "パナソニック 溶接ロボット（TAWERS）の導入",
+    "url": "https://www.suzushige.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "ファイバーレーザー溶接、半自動溶接、TIG溶接、スポット溶接、スタッド溶接、Co2/TIGロボット溶接、テーブルスポット溶接",
+    "url": "https://www.suzushige.com/machine",
+    "pass": 1
+   },
+   {
+    "quote": "当社では金属プレス加工に必要な金型の設計・製作にも対応しています",
+    "url": "https://seizogyo-channel.com/seizogyo/suzushige-s-com/",
+    "pass": 3
+   },
+   {
+    "quote": "製品形状や用途に合わせて最適な金型を設計し、安定した品質と効率的な生産を実現しています",
+    "url": "https://seizogyo-channel.com/seizogyo/suzushige-s-com/",
+    "pass": 3
+   },
+   {
+    "quote": "ワッシャーやスペーサーなどの小物プレス部品を中心に、長年の経験を活かした金型づくりを行っています",
+    "url": "https://seizogyo-channel.com/seizogyo/suzushige-s-com/",
+    "pass": 3
+   },
+   {
+    "quote": "試作段階から量産まで対応可能で、製品仕様やロットに合わせた最適な金型をご提案いたします",
+    "url": "https://seizogyo-channel.com/seizogyo/suzushige-s-com/",
+    "pass": 3
+   },
+   {
+    "quote": "また、既存金型の修理や調整にも対応し、安定した生産をサポートいたします",
+    "url": "https://seizogyo-channel.com/seizogyo/suzushige-s-com/",
+    "pass": 3
+   },
+   {
+    "quote": "金型製作から製造、検査、納品まで一貫対応 小ロット～",
+    "url": "https://seizogyo-channel.com/seizogyo/suzushige-s-com/",
+    "pass": 3
+   },
+   {
+    "quote": "当社では、金型製作からプレス加工、検査、納品までの工程を一貫して対応しています",
+    "url": "https://seizogyo-channel.com/seizogyo/suzushige-s-com/",
+    "pass": 3
+   },
+   {
+    "quote": "製品仕様や用途に合わせた金型の製作を行い、安定した品質のプレス加工を実現しています",
+    "url": "https://seizogyo-channel.com/seizogyo/suzushige-s-com/",
+    "pass": 3
+   },
+   {
+    "quote": "○加工技術 ： 3D CAD/CAMシステム、ACツインドライブパンチプレス、新型レーザー加工機、アーク溶接ロボットを駆使して様々なお客様のニーズに対応し、安定した品質の製品を提供致します",
+    "url": "https://mono.ipros.com/company/detail/2008268/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "AMNC搭載 ネットワーク対応型スポット溶接機",
+    "url": "https://www.suzushige.com/machine",
+    "pass": 1
+   },
+   {
+    "quote": "3次元板金 CAD/CAM",
+    "url": "https://www.suzushige.com/machine",
+    "pass": 1
+   },
+   {
+    "quote": "3D CAD/CAM",
+    "url": "https://www.suzushige.com/machine",
+    "pass": 1
+   },
+   {
+    "quote": "2次元板金CAD/CAM",
+    "url": "https://www.suzushige.com/machine",
+    "pass": 1
+   },
+   {
+    "quote": "2D CAD/CAM",
+    "url": "https://www.suzushige.com/machine",
+    "pass": 1
+   },
+   {
+    "quote": "○加工技術 ： 3D CAD/CAMシステム、ACツインドライブパンチプレス、新型レーザー加工機、アーク溶接ロボットを駆使して様々なお客様のニーズに対応し、安定した品質の製品を提供致します",
+    "url": "https://mono.ipros.com/company/detail/2008268/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "suzushige.sato@gmail.com",
+    "url": "https://seizogyo-channel.com/seizogyo/suzushige-s-com/",
+    "pass": 3
+   },
+   {
+    "quote": "鈴重工業株式会社へのご相談・採用などのお問い合わせは、下記お問い合わせフォームより、必須項目を入力の上、確認・送信をお願いいたします",
+    "url": "https://www.suzujyu.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "・本サービスに関するご案内・お問い合わせへの対応",
+    "url": "https://www.suzujyu.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "６．お問い合わせ",
+    "url": "https://www.suzujyu.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "MAIL：contact@suzujyu.co.jp",
+    "url": "https://www.suzujyu.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "ご質問などありましたら、お問い合わせフォームにて",
+    "url": "https://www.suzujyu.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "ご質問などありましたら、お問い合わせフォームにて",
+    "url": "https://www.suzujyu.co.jp/about/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "有限会社 鈴重 製作所 - 製造業チャンネル — 有限会社 鈴重 製作所 - 製造業チャンネル 製造業チャンネルポータルサイト https://seizogyo-channel.com > seizogyo > suzushige-s-com",
+    "url": "https://seizogyo-channel.com/seizogyo/suzushige-s-com/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社 鈴重製作所製品紹介 | 小ロット量産 | 株式会社トピア「試作」のリーディングカ...鈴重工業株式会社有限会社鈴重製作所｜製造業チャンネルポータルサイト｜製造業 製造業... — 有限会社鈴重製作所は昭和36年8月に創業以来かわらず、荒川区で鉄板打抜加工によりワッシャー製造をしています。 社内での仕上げ作業、検品まで行い、ムダを省いて効率よく、必要とされる部品を正しく素早くお届けするを目標に日々製作しています。 試作会社だからこそ出来る、数量に応じたツール選定でイニシャルコストを抑えた提案が可能。 もちろんあらゆる品質要求にも対応します。 試作から少量ロット量産への一貫生産も対応。 治工具、検査冶具も要求に合わせた設計生産を自社で対応できます。 01 スチール・ステンレス・ アルミ関連製品 スチール、ステンレス、アルミ関連製品の板金加工を中心に、金属製品の製作や部材の調達を請負い",
+    "url": "https://suzushige-s.com/",
+    "pass": 3
+   },
+   {
+    "quote": "板金加工 | 株式会社鈴重、製造業、愛知県稲沢市 — 小ロットの溶接は機械制御ではなく手作業が中心で、R曲げが入る工作機械等のカバー類やホッパー、シューター、ダクトや、1mmの薄板加工やステンレスの加工～9mmまでの厚板溶接にも幅広く対応しております。",
+    "url": "https://www.suzushige.com/",
+    "pass": 3
+   },
+   {
+    "quote": "会社 案内 | 株式 会社 鈴重 — 会社 案内 | 株式 会社 鈴重 株式会社鈴重 https://www.suzushige.com > company",
+    "url": "https://www.suzushige.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社鈴重 | 企業 情報 | イプロスものづくり — 株式 会社鈴重 | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 鉄/非鉄金属",
+    "url": "https://mono.ipros.com/company/detail/2008268/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社鈴重 | 加工 会社 ナビ - 営業製作所 — 株式 会社鈴重 | 加工 会社 ナビ - 営業製作所 営業製作所株式会社 https://eigyo-mfg.com > TOP > 愛知県の加工会社",
+    "url": "https://eigyo-mfg.com/service/navi/company/1LmckBkjlUeC",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 鈴重 の 会社概要 ・製品情報 - Metoree — 株式会社 鈴重 の 会社概要 ・製品情報 - Metoree Metoree https://metoree.com > 会社一覧",
+    "url": "https://metoree.com/companies/46512/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 鈴重工業株式会社 — 会社概要 - 鈴重工業株式会社 鈴重工業株式会社 https://www.suzujyu.co.jp > about",
+    "url": "https://www.suzujyu.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社 鈴重 — お問い合わせ | 株式会社 鈴重 株式会社鈴重 https://www.suzushige.com > contact",
+    "url": "https://www.suzushige.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 鈴重工業株式会社 — お問い合わせ - 鈴重工業株式会社 鈴重工業株式会社 https://www.suzujyu.co.jp > contact",
+    "url": "https://www.suzujyu.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "プライバシーポリシー | 株式会社 鈴重 — プライバシーポリシー | 株式会社 鈴重 株式会社鈴重 https://www.suzushige.com > privacypolicy",
+    "url": "https://www.suzushige.com/privacypolicy",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "林檎 on X: \" 鈴重 零司役の冬美旬  \" 林檎 on X: \" 鈴重 零司役の冬美旬  \" X https://x.com > @1O2p_q",
+    "url": "https://x.com/1O2p_q/status/1617086992260673536",
+    "pass": 3
+   },
+   {
+    "quote": "PRSニコ生ありがとうございました！ 冬美旬と 鈴重 零司 - X PRSニコ生ありがとうございました！ 冬美旬と 鈴重 零司 - X X https://x.com > @takumanagatsuka",
+    "url": "https://x.com/takumanagatsuka/status/1603349561472618496",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Toyota Alphard 大卡鉗配上五爪 鈴重 有套包圍  無得輸睇岩顏色 ... Toyota Alphard 大卡鉗配上五爪 鈴重 有套包圍  無得輸睇岩顏色 ... Facebook https://www.facebook.com > posts > toyota-alphard-大卡...",
+    "url": "https://www.facebook.com/ManLeeHangTyreBatteryCo/posts/toyota-alphard-%E5%A4%A7%E5%8D%A1%E9%89%97%E9%85%8D%E4%B8%8A%E4%BA%94%E7%88%AA%E9%88%B4%E9%87%8D%E6%9C%89%E5%A5%97%E5%8C%85%E5%9C%8D%E7%84%A1%E5%BE%97%E8%BC%B8%E7%9D%87%E5%B2%A9%E9%A1%8F%E8%89%B2%E6%95%B8%E6%93%9A%E4%BA%A4%E6%AF%94%E6%88%91%E6%97%A5%E6%9C%AC%E7%9B%B4%E9%80%812%E5%80%8B%E6%9C%88%E5%87%BA%E8%B2%A8%E5%AE%89%E8%A3%9D%E5%AF%A6%E4%BE%8Badvan-gt-19-inch-rsm-racing/1097361019067294/",
+    "pass": 3
+   },
+   {
+    "quote": "#歡迎報名#NEW #草屯中心#槓鈴重訓力量訓練想變強？從正確 ... #歡迎報名#NEW #草屯中心#槓鈴重訓力量訓練想變強？從正確 ... Facebook https://www.facebook.com > ntcyc > posts > 歡迎報名-ne...",
+    "url": "https://www.facebook.com/ntcyc/posts/%E6%AD%A1%E8%BF%8E%E5%A0%B1%E5%90%8D-new%E8%8D%89%E5%B1%AF%E4%B8%AD%E5%BF%83-%E6%A7%93%E9%88%B4%E9%87%8D%E8%A8%93%E5%8A%9B%E9%87%8F%E8%A8%93%E7%B7%B4%E6%83%B3%E8%AE%8A%E5%BC%B7%E5%BE%9E%E6%AD%A3%E7%A2%BA%E8%A8%93%E7%B7%B4%E9%96%8B%E5%A7%8B%E6%B7%B1%E8%B9%B2%E8%87%A5%E6%8E%A8%E5%88%92%E8%88%B9%E4%B8%80%E6%AC%A1%E5%AD%B8%E6%9C%83-%E5%BB%BA%E7%AB%8B%E5%8A%9B%E9%87%8F%E8%88%87%E8%82%8C%E8%80%90%E5%8A%9B-%E9%9B%95%E5%A1%91%E9%AB%94%E6%85%8B%E6%8F%90%E5%8D%87%E7%B7%9A%E6%A2%9D-%E5%BC%B7%E5%8C%96%E6%A0%B8%E5%BF%83%E8%88%87%E5%85%A8%E8%BA%AB%E7%A9%A9%E5%AE%9A%E5%8B%95%E8%B5%B7%E4%BE%86%E7%B7%B4%E5%87%BA%E6%9B%B4%E5%BC%B7%E7%9A%84%E8%87%AA%E5%B7%B1%E7%8F%BE/1417821140369310/",
+    "pass": 3
+   },
+   {
+    "quote": "意外奪命！館長遭積 鈴重 壓倒地，送醫後仍宣告不治 - Facebook 意外奪命！館長遭積 鈴重 壓倒地，送醫後仍宣告不治 - Facebook Facebook https://www.facebook.com > posts > 意外奪命館長遭積鈴...",
+    "url": "https://www.facebook.com/mm8988/posts/%E6%84%8F%E5%A4%96%E5%A5%AA%E5%91%BD%E9%A4%A8%E9%95%B7%E9%81%AD%E7%A9%8D%E9%88%B4%E9%87%8D%E5%A3%93%E5%80%92%E5%9C%B0%E9%80%81%E9%86%AB%E5%BE%8C%E4%BB%8D%E5%AE%A3%E5%91%8A%E4%B8%8D%E6%B2%BB/1083889904138157/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.suzushige.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.suzushige.com/product",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.suzushige.com/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.suzushige.com/machine",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.suzushige.com/recruit",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.suzushige.com/_files/ugd/40e603_ff1a6324c74f4500a0c5a8fb209b94ea.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://seizogyo-channel.com/seizogyo/suzushige-s-com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://column.sko.co.jp/prototype-to-mass-production.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suzushige-s.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2008268/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eigyo-mfg.com/service/navi/company/1LmckBkjlUeC",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.suzujyu.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.suzujyu.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/1O2p_q/status/1617086992260673536",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/takumanagatsuka/status/1603349561472618496",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ManLeeHangTyreBatteryCo/posts/toyota-alphard-%E5%A4%A7%E5%8D%A1%E9%89%97%E9%85%8D%E4%B8%8A%E4%BA%94%E7%88%AA%E9%88%B4%E9%87%8D%E6%9C%89%E5%A5%97%E5%8C%85%E5%9C%8D%E7%84%A1%E5%BE%97%E8%BC%B8%E7%9D%87%E5%B2%A9%E9%A1%8F%E8%89%B2%E6%95%B8%E6%93%9A%E4%BA%A4%E6%AF%94%E6%88%91%E6%97%A5%E6%9C%AC%E7%9B%B4%E9%80%812%E5%80%8B%E6%9C%88%E5%87%BA%E8%B2%A8%E5%AE%89%E8%A3%9D%E5%AF%A6%E4%BE%8Badvan-gt-19-inch-rsm-racing/1097361019067294/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ntcyc/posts/%E6%AD%A1%E8%BF%8E%E5%A0%B1%E5%90%8D-new%E8%8D%89%E5%B1%AF%E4%B8%AD%E5%BF%83-%E6%A7%93%E9%88%B4%E9%87%8D%E8%A8%93%E5%8A%9B%E9%87%8F%E8%A8%93%E7%B7%B4%E6%83%B3%E8%AE%8A%E5%BC%B7%E5%BE%9E%E6%AD%A3%E7%A2%BA%E8%A8%93%E7%B7%B4%E9%96%8B%E5%A7%8B%E6%B7%B1%E8%B9%B2%E8%87%A5%E6%8E%A8%E5%88%92%E8%88%B9%E4%B8%80%E6%AC%A1%E5%AD%B8%E6%9C%83-%E5%BB%BA%E7%AB%8B%E5%8A%9B%E9%87%8F%E8%88%87%E8%82%8C%E8%80%90%E5%8A%9B-%E9%9B%95%E5%A1%91%E9%AB%94%E6%85%8B%E6%8F%90%E5%8D%87%E7%B7%9A%E6%A2%9D-%E5%BC%B7%E5%8C%96%E6%A0%B8%E5%BF%83%E8%88%87%E5%85%A8%E8%BA%AB%E7%A9%A9%E5%AE%9A%E5%8B%95%E8%B5%B7%E4%BE%86%E7%B7%B4%E5%87%BA%E6%9B%B4%E5%BC%B7%E7%9A%84%E8%87%AA%E5%B7%B1%E7%8F%BE/1417821140369310/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/mm8988/posts/%E6%84%8F%E5%A4%96%E5%A5%AA%E5%91%BD%E9%A4%A8%E9%95%B7%E9%81%AD%E7%A9%8D%E9%88%B4%E9%87%8D%E5%A3%93%E5%80%92%E5%9C%B0%E9%80%81%E9%86%AB%E5%BE%8C%E4%BB%8D%E5%AE%A3%E5%91%8A%E4%B8%8D%E6%B2%BB/1083889904138157/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "鈴重 取扱製品 試作 小ロット",
+   "results": [
+    "https://seizogyo-channel.com/seizogyo/suzushige-s-com/",
+    "https://column.sko.co.jp/prototype-to-mass-production.html",
+    "https://suzushige-s.com/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://www.suzushige.com/",
+    "https://www.suzujyu.co.jp/",
+    "https://www.suzushige.com/product",
+    "https://www.suzuseiki.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "鈴重 会社概要 事業内容",
+   "results": [
+    "https://www.suzushige.com/company",
+    "https://mono.ipros.com/company/detail/2008268/",
+    "https://eigyo-mfg.com/service/navi/company/1LmckBkjlUeC",
+    "https://metoree.com/companies/46512/",
+    "https://www.suzujyu.co.jp/about/",
+    "https://www.machinist.co.jp/2025/02/21762/",
+    "https://tenshoku.mynavi.jp/company/482552/",
+    "https://www.suzushige.com/",
+    "https://compalyze.co.jp/company/3180001054669",
+    "https://www.bizreach.jp/companies/47436/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "鈴重 お問い合わせ メール",
+   "results": [
+    "https://www.suzushige.com/contact",
+    "https://www.suzujyu.co.jp/contact/",
+    "https://www.suzujyu.co.jp/about/",
+    "https://www.suzushige.com/privacypolicy",
+    "https://www.suzushige-stainless.com/contact",
+    "https://eigyo-mfg.com/service/navi/company/1LmckBkjlUeC",
+    "https://ja.nc-net.or.jp/company/78330/",
+    "https://metoree.com/companies/46512/",
+    "https://suzushige-s.com/",
+    "https://ja.nc-net.or.jp/company/79470/inquiry/input/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com 鈴重",
+   "results": [
+    "https://note.com/okumansama_2023/n/n43abec0eca69",
+    "https://note.com/mirai_as/n/n3483c18b12eb",
+    "https://note.com/okmt_6519/n/ncf8180ef2bd7",
+    "https://note.com/siseru/n/n115daa75f9f7",
+    "https://note.com/robomdeia/n/n70f08b2e3ef7",
+    "https://note.com/spica_works/n/n65543e1ae0b0",
+    "https://note.com/robomdeia/n/n2aa25e337ea0",
+    "https://note.com/suzushige_asr/n/n1eee09a6a667",
+    "https://note.com/suzusupi/n/nf94299caad7a",
+    "https://note.com/rinn_s/all"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com 鈴重",
+   "results": [
+    "https://x.com/suzume_tjpw",
+    "https://x.com/1O2p_q/status/1617086992260673536",
+    "https://x.com/takumanagatsuka/status/1603349561472618496",
+    "https://x.com/suzuki_1231su/status/1679103320915591168",
+    "https://x.com/suzume_tjpw/status/2064120003474112954",
+    "https://x.com/szno9",
+    "https://x.com/suzuhirahiro666",
+    "https://x.com/suzuki_1231su/status/1508073154228678658?ref_src=twsrc%5Etfw",
+    "https://x.com/hkt48_official_/status/813713567719440386?lang=bg",
+    "https://x.com/suzuen0331"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com 鈴重",
+   "results": [
+    "https://jp.linkedin.com/in/zordius",
+    "https://jp.linkedin.com/in/harukumagai",
+    "https://jp.linkedin.com/in/suzu-shimizu-a4bb88235",
+    "https://www.linkedin.com/in/tamami-shirai-ms-phd-ba5a3712",
+    "https://tw.linkedin.com/in/yilun-chuang-a41bb119",
+    "https://www.linkedin.com/in/sawaguchi-taro",
+    "https://jp.linkedin.com/in/kazutoshiosakabe",
+    "https://tw.linkedin.com/in/johnson-chiang-336a7877",
+    "https://sg.linkedin.com/in/changtelee-growthpmm",
+    "https://www.linkedin.com/pub/dir/Shigeki/Suzuki"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:facebook.com 鈴重",
+   "results": [
+    "https://www.facebook.com/suzukimotor/posts/%E7%9B%B4%E6%93%8A%E5%B7%A5%E5%BB%A0%E5%8F%B0%E9%88%B4%E5%93%A1%E5%B7%A5%E5%85%AC%E8%B2%BB%E6%89%93%E9%99%80%E8%9E%BA%E9%82%84%E6%9C%89%E7%B4%85%E5%8C%85%E9%A0%98-1117%E5%8F%B0%E9%88%B4%E5%B9%B3%E9%8E%AE%E5%B7%A5%E5%BB%A0%E5%8C%96%E8%BA%AB%E8%90%AC%E8%BD%89%E7%88%AD%E9%8B%92%E7%9A%84%E9%99%80%E8%9E%BA%E7%AB%B6%E6%8A%80%E5%A0%B4-%E7%94%B1-829%E8%B3%BD%E4%BA%8B%E7%9A%84%E4%BA%9E%E8%BB%8D%E5%8D%A1%E5%88%A9%E5%A4%9Avs-%E5%AD%A3%E8%BB%8D%E5%86%A0%E5%86%A0%E4%B8%80%E6%88%B0%E5%AE%9A%E5%8B%9D%E8%B2%A0-%E6%9C%80%E7%B5%82%E7%94%B1%E5%86%A0%E5%86%A0%E5%8F%96%E5%BE%97%E5%8B%9D%E5%88%A9%E6%88%90%E5%8A%9F%E6%8A%8A/1561989475966864/",
+    "https://www.facebook.com/ManLeeHangTyreBatteryCo/posts/toyota-alphard-%E5%A4%A7%E5%8D%A1%E9%89%97%E9%85%8D%E4%B8%8A%E4%BA%94%E7%88%AA%E9%88%B4%E9%87%8D%E6%9C%89%E5%A5%97%E5%8C%85%E5%9C%8D%E7%84%A1%E5%BE%97%E8%BC%B8%E7%9D%87%E5%B2%A9%E9%A1%8F%E8%89%B2%E6%95%B8%E6%93%9A%E4%BA%A4%E6%AF%94%E6%88%91%E6%97%A5%E6%9C%AC%E7%9B%B4%E9%80%812%E5%80%8B%E6%9C%88%E5%87%BA%E8%B2%A8%E5%AE%89%E8%A3%9D%E5%AF%A6%E4%BE%8Badvan-gt-19-inch-rsm-racing/1097361019067294/",
+    "https://www.facebook.com/ntcyc/posts/%E6%AD%A1%E8%BF%8E%E5%A0%B1%E5%90%8D-new%E8%8D%89%E5%B1%AF%E4%B8%AD%E5%BF%83-%E6%A7%93%E9%88%B4%E9%87%8D%E8%A8%93%E5%8A%9B%E9%87%8F%E8%A8%93%E7%B7%B4%E6%83%B3%E8%AE%8A%E5%BC%B7%E5%BE%9E%E6%AD%A3%E7%A2%BA%E8%A8%93%E7%B7%B4%E9%96%8B%E5%A7%8B%E6%B7%B1%E8%B9%B2%E8%87%A5%E6%8E%A8%E5%88%92%E8%88%B9%E4%B8%80%E6%AC%A1%E5%AD%B8%E6%9C%83-%E5%BB%BA%E7%AB%8B%E5%8A%9B%E9%87%8F%E8%88%87%E8%82%8C%E8%80%90%E5%8A%9B-%E9%9B%95%E5%A1%91%E9%AB%94%E6%85%8B%E6%8F%90%E5%8D%87%E7%B7%9A%E6%A2%9D-%E5%BC%B7%E5%8C%96%E6%A0%B8%E5%BF%83%E8%88%87%E5%85%A8%E8%BA%AB%E7%A9%A9%E5%AE%9A%E5%8B%95%E8%B5%B7%E4%BE%86%E7%B7%B4%E5%87%BA%E6%9B%B4%E5%BC%B7%E7%9A%84%E8%87%AA%E5%B7%B1%E7%8F%BE/1417821140369310/",
+    "https://www.facebook.com/mm8988/posts/%E6%84%8F%E5%A4%96%E5%A5%AA%E5%91%BD%E9%A4%A8%E9%95%B7%E9%81%AD%E7%A9%8D%E9%88%B4%E9%87%8D%E5%A3%93%E5%80%92%E5%9C%B0%E9%80%81%E9%86%AB%E5%BE%8C%E4%BB%8D%E5%AE%A3%E5%91%8A%E4%B8%8D%E6%B2%BB/1083889904138157/",
+    "https://www.facebook.com/QuiqueOrtizAndres/videos/%E7%AC%AC36%E5%9B%9E%E5%85%A8%E6%97%A5%E6%9C%AC%E5%89%A3%E9%81%93%E6%BC%94%E6%AD%A6%E5%A4%A7%E4%BC%9A-%E6%98%AD%E5%92%8C63%E5%B9%B45%E6%9C%88-%E5%89%A3%E9%81%93%E7%AF%84%E5%A3%AB%E3%81%AE%E9%83%A8-%E5%89%A3%E9%81%93%E7%AF%84%E5%A3%AB%E7%94%B2%E6%96%90%E5%88%A9%E4%B8%80-%E5%89%A3%E9%81%93%E7%AF%84%E5%A3%AB%E5%85%90%E5%B6%8B%E5%85%8B/1636091304687429/",
+    "https://www.facebook.com/100038300212138/posts/%E3%81%93%E3%81%AE%E3%81%9F%E3%81%B3%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BEcgs%E3%82%B3%E3%83%BC%E3%83%9D%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E6%96%B0tvcm%E3%81%AE%E6%94%BE%E9%80%81%E3%82%92%E9%96%8B%E5%A7%8B%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-%E6%9C%ACcm%E3%81%AB%E3%81%AF%E5%BD%93%E7%A4%BE%E3%81%8C%E3%82%B9%E3%83%9D%E3%83%B3%E3%82%B5%E3%83%BC%E5%A5%91%E7%B4%84%E3%82%92%E7%B5%90%E3%82%93%E3%81%A7%E3%81%84%E3%82%8B%E3%83%90%E3%83%AC%E3%82%A8%E3%83%80%E3%83%B3%E3%82%B5%E3%83%BC%E8%BF%91%E9%87%8D%E9%88%B4%E7%BE%BD%E3%81%95%E3%82%93%E3%81%A8iba%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC/1880889719864350/",
+    "https://www.facebook.com/EverydayFitnessStudio195/videos/%E9%87%8D%E9%87%8F%E5%86%B7%E7%9F%A5%E8%AD%98-%E4%BD%A0%E7%9F%A5%E9%81%93%E4%B8%80%E7%99%BE%E8%90%AC-%E5%B9%BE%E5%85%AC%E6%96%A4%E5%97%8E-a%E4%B8%80%E7%99%BE%E8%90%AC%E5%8D%83%E9%88%94-167kg-%E4%B8%80%E8%88%AC%E5%B8%B8%E8%A6%8B%E7%9A%848%E5%85%AC%E6%96%A4%E5%A3%BA%E9%88%B4-479%E8%90%AC-%E9%9B%99%E6%89%8B%E8%B2%A0%E9%87%8D%E8%BE%B2%E5%A4%AB%E8%B5%B0%E5%B0%B1%E6%98%AF958%E8%90%AC-%E5%81%87%E8%A8%AD-%E5%9C%A8%E4%B8%80%E5%80%8B%E9%A2%A8%E5%85%89%E6%98%8E%E5%AA%9A%E7%9A%84%E6%97%A9%E6%99%A8-%E7%AA%81%E7%84%B6%E7%9C%8B%E5%88%B0%E8%B7%AF/655914249564981/",
+    "https://www.facebook.com/TMSAservice/posts/%E6%9B%B8%E7%B1%8D%E5%88%86%E4%BA%AB%E5%A3%BA%E9%88%B4%E9%87%8D%E8%A8%93%E8%A7%A3%E5%89%96%E5%85%A8%E6%9B%B8%E6%96%87%E5%B0%8F%E6%B3%A1%E6%95%99%E7%B7%B4-%E5%A3%BA%E9%88%B4%E6%98%AF%E4%BB%80%E9%BA%BC-%E5%A3%BA%E9%88%B4kettlebell%E9%95%B7%E5%BE%97%E5%83%8F%E6%98%AF%E4%B8%80%E9%A1%86%E8%A3%9D%E4%BA%86%E6%8F%90%E6%8A%8A%E7%9A%84%E9%90%B5%E7%90%83%E5%85%B6%E5%AF%A6%E5%AE%83%E5%9C%A818%E4%B8%96%E7%B4%80%E7%9A%84%E4%BF%84%E7%BE%85%E6%96%AF%E5%B0%B1%E5%87%BA%E7%8F%BE%E4%BA%86%E4%B8%80%E9%96%8B%E5%A7%8B%E6%98%AF%E7%A7%A4%E9%87%8D%E7%94%A8%E7%9A%84%E5%B7%A5%E5%85%B7%E5%BE%8C%E4%BE%86%E8%A2%AB%E6%8B%BF%E4%BE%86/653683310370194/",
+    "https://www.facebook.com/suzukimotor/posts/%E5%8F%B0%E9%88%B4%E9%87%8D%E8%BB%8A-suzuki-%E9%AB%98%E9%9B%84%E6%96%B0%E9%A4%A8%E5%A4%A9%E4%B9%8B%E9%81%93%E9%87%8D%E8%BB%8A%E6%93%B4%E5%A4%A7%E9%96%8B%E5%B9%95-%E5%9C%A8%E9%AB%98%E9%9B%84%E5%9C%B0%E5%8D%80%E6%B7%B1%E8%80%95%E9%87%8D%E8%BB%8A%E7%94%A2%E6%A5%AD%E5%8D%81%E9%A4%98%E5%B9%B4%E7%9A%84%E5%A4%A9%E4%B9%8B%E9%81%93%E9%87%8D%E8%BB%8A%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8-%E9%9A%A8%E8%91%97%E5%8D%97%E9%83%A8%E5%96%9C%E6%84%9Bsuzuki%E9%87%8D%E6%A9%9F%E7%9A%84%E6%9C%8B%E5%8F%8B%E6%97%A5%E6%BC%B8%E5%A2%9E%E5%A4%9A%E7%82%BA%E6%9C%8D%E5%8B%99%E5%8D%97%E9%83%A8%E5%9C%B0%E5%8D%80%E5%BB%A3/709104842460336/",
+    "https://www.facebook.com/suzuka2002/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "鈴重 note 社長",
+   "results": [
+    "https://note.com/tatsuya_sabato/n/nae79ee16715d",
+    "https://note.com/suzukishacho/n/nd07f29518f0a",
+    "https://note.com/tag/vm/investment_money/company-6405",
+    "https://note.com/legit_sorrel1078/n/na5c83a6cf19b",
+    "https://note.com/suzukishacho",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.com/suzukiyusuke",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://www.suzushige.com/company"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "鈴重 X 投稿",
+   "results": [
+    "https://x.com/szno9",
+    "https://x.com/suzuen0331",
+    "https://www.tiktok.com/@tanakakasumi4468/video/7524700197365091602",
+    "https://www.reddit.com/r/WeirdWings/comments/1nwrhpc/short_history_of_the_bell_yfm1_airacuda_heavy/?tl=ja",
+    "https://www.youtube.com/watch?v=qJh1Q0zshBs",
+    "https://x.com/Chill_Suzume/status/2127398218178957822",
+    "https://www.youtube.com/watch?v=n2r14CmgrBk",
+    "https://x.com/suzu_kiri_n/status/2127377122377527698",
+    "https://x.com/suzuo_osuzu/status/2101327317754851769",
+    "https://www.pixiv.net/artworks/152597135"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部12頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部12頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部12頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部12頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部12頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部12頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部12頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式5頁／PDF・画像1件／外部12頁・検索9回）"
+ }
+}

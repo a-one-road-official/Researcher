@@ -1,0 +1,517 @@
+{
+ "name": "Vent Air Company",
+ "aliases": [],
+ "context": "旧営業リスト｜Carbon/CNT/Composite｜未接触",
+ "researched_at": "2026-12-01T14:00:13.264478+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Ventair | LinkedIn Website http://ventairindia.com/ Industry Manufacturing Company size 201-500 employees Headquarters Kolkata, West Bengal Type Privately Held Founded 1999",
+    "url": "https://in.linkedin.com/company/ventair19",
+    "pass": 3
+   },
+   {
+    "quote": "Ventair India | LinkedIn India’s leading home and kitchen appliance brand, Ventair, established in 1999, is one of the largest BIS certified manufacturing company of Kitchen Chimneys in India.",
+    "url": "https://in.linkedin.com/company/ventair-india",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Vent Products Co., Inc. | Chicago IL - FacebookVENT AIR INC. Heating & Cooling - FacebookAir Vent | Dallas TXAir Vent - FacebookVent Heating & Cooling Service | La Grange Park IL - FacebookVentair - The Air Movement Specialists | Carrum Downs VICVentair Cooling Ltd - Facebook Jan 20, 2018 · Vent Products TM specializes in energy-saving air- control products and accessories designed to suit your ap",
+    "url": "https://www.facebook.com/VentProducts/",
+    "pass": 3
+   },
+   {
+    "quote": "Air Vent | Dallas TXAir Vent - FacebookVent Heating & Cooling Service | La Grange Park IL - FacebookVentair - The Air Movement Specialists | Carrum Downs VICVentair Cooling Ltd - Facebook Oct 16, 2026 · Pick the most suitable TYPE of attic exhaust for the roof (wind turbines or power fans or gable vents or box vents/off-ridge vents or power fans) and run with it. Nov 8, 2025 · Besides delivering a",
+    "url": "https://www.facebook.com/AirVentInc/",
+    "pass": 3
+   },
+   {
+    "quote": "Air Vent - FacebookVent Heating & Cooling Service | La Grange Park IL - FacebookVentair - The Air Movement Specialists | Carrum Downs VICVentair Cooling Ltd - Facebook Nov 8, 2025 · Besides delivering an unrivalled natural ventilation system which simultaneously flushes rainwater and protects you from bugs and dust, Air Vent also offers tailor-made services to meet and exceed your satisfaction. Ju",
+    "url": "https://www.facebook.com/freecooling/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.venta-air.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rakuten.co.jp/ventajapan/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://n-seikei.jp/2026/11/ventil-shizuoka-vieer-hasan-2026.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://topheat.jp/sekou/vent/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ventiairproducts.net/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.airproducts.co.jp/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jinair.com/global/ja_JP/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.airtech.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.npsjapan.com/air-vent/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.venta-air.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.venta-air.com/en_us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en-1483.site-translation.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.supplychainschool.co.uk/wp-content/uploads/2025/11/Vent-Axia.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://damassets.autodesk.net/content/dam/autodesk/www/products/autodesk-inventor-family/fy18/case-studies/pdf/vent-a-hood-customer-story-en.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.johnsoncontrols.com/customer-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ventrase.com/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arista.com/en/partner/partner-program",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://compworth.com/company/air-vent",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/352174-78",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/135815-77",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/vent-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://in.linkedin.com/company/ventair19",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/ventair-india",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/VentProducts/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/AirVentInc/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/freecooling/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Vent Air Company",
+   "results": [
+    "https://ventproducts.com/",
+    "https://ventproducts.com/contact",
+    "https://www.srsdistribution.com/en/products/key-suppliers/air-vent-inc/",
+    "https://www.dandb.com/businessdirectory/ventureair-chicago-il-1459521.html",
+    "https://gibraltarbuildingproducts.com/ventilation-category/",
+    "https://ventiairproducts.net/",
+    "https://www.ventiair.com/en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社Vent Air Company",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Vent Air Company 株式会社",
+   "results": [
+    "https://ventusinc.jp/corporate/",
+    "https://www.ventiair.com/en",
+    "https://vent.co.jp/",
+    "https://vent.co.jp/company/",
+    "https://www.vento-hd.co.jp/company/",
+    "https://data-link-plus.com/jp/corporation/9011001110084",
+    "https://ventair.ca/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ｖｅｎｔ　Ａｉｒ　Ｃｏｍｐａｎｙ",
+   "results": [
+    "https://ventiairproducts.net/",
+    "https://ventproducts.com/",
+    "https://www.srsdistribution.com/en/products/key-suppliers/air-vent-inc/",
+    "https://www.ventlyair.com/",
+    "https://gibraltarbuildingproducts.com/store-locator/air-vent-inc/",
+    "https://www.ventusa.com/",
+    "https://airvent-eg.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VentAirCompany",
+   "results": [
+    "https://www.ventaire.com/",
+    "https://ventairecorp.com/",
+    "https://www.ventaire.com/about-us",
+    "https://www.ventairindia.com/",
+    "https://virtair.com/",
+    "https://ventiairproducts.net/",
+    "https://www.venta-air.com/en_us/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Vent Air Company Japan",
+   "results": [
+    "https://en.npsjapan.com/air-vent/",
+    "https://www.venta-air.jp/",
+    "https://www.venta-air.com/en_us/",
+    "https://en-1483.site-translation.com/",
+    "https://rise-corp.tokyo/pages/house-ventilation-systems",
+    "https://www.airtech.co.jp/en/",
+    "http://vent-tokyo.net/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Vent Air Company 日本",
+   "results": [
+    "https://www.venta-air.jp/",
+    "https://en.ventair.com.tw/about-us.html",
+    "https://en.npsjapan.com/air-vent/",
+    "https://www.venta-air.com/en_us/",
+    "https://www.rakuten.co.jp/ventajapan/",
+    "https://ventiairproducts.net/",
+    "https://www.venn.co.jp/products/air_vent"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Vent Air Company K.K.",
+   "results": [
+    "https://kkcleanair.com/",
+    "https://kkcleanair.com/about-us/",
+    "https://ventproducts.com/",
+    "https://ventproducts.com/contact",
+    "https://ventair.ca/",
+    "https://ventakiln.com/",
+    "https://in.linkedin.com/company/ventair19"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Vent Air Company 日本 導入",
+   "results": [
+    "https://www.venta-air.jp/",
+    "https://www.rakuten.co.jp/ventajapan/",
+    "https://n-seikei.jp/2026/11/ventil-shizuoka-vieer-hasan-2026.html",
+    "https://topheat.jp/sekou/vent/",
+    "https://www.venta-air.jp/products/",
+    "https://www.sanwaventi.co.jp/",
+    "https://vesync.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Vent Air Company 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ventiairproducts.net/",
+    "https://www.airproducts.co.jp/",
+    "https://www.jinair.com/global/ja_JP/",
+    "https://www.airtech.co.jp/en/",
+    "https://sunairproducts.com/",
+    "https://www.worldcompass.co.jp/services/airline-gsa/",
+    "https://www.smith-nephew.com/contact-us/companyinfo"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Vent Air Company Japan",
+   "results": [
+    "https://en.npsjapan.com/air-vent/",
+    "https://www.venta-air.jp/",
+    "https://www.venta-air.com/en_us/",
+    "https://en-1483.site-translation.com/",
+    "https://rise-corp.tokyo/pages/house-ventilation-systems",
+    "https://www.airtech.co.jp/en/",
+    "http://vent-tokyo.net/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Vent Air Company manufacturing customer case study",
+   "results": [
+    "https://www.supplychainschool.co.uk/wp-content/uploads/2025/11/Vent-Axia.pdf",
+    "https://damassets.autodesk.net/content/dam/autodesk/www/products/autodesk-inventor-family/fy18/case-studies/pdf/vent-a-hood-customer-story-en.pdf",
+    "https://www.johnsoncontrols.com/customer-stories",
+    "https://ventrase.com/resources/case-studies/",
+    "https://airsolcan.com/resources/case-studies/fourmark-manufacturing/",
+    "https://airventtechnology.co.uk/case-studies/",
+    "https://www.qbuildsoftware.com/success-stories/vent-rite/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Vent Air Company white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.arista.com/en/partner/partner-program",
+    "https://partner.vw.com/partner",
+    "https://www.seoreseller.com/",
+    "https://www.vizrt.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Vent Air Company founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/air-vent",
+    "https://pitchbook.com/profiles/company/352174-78",
+    "https://pitchbook.com/profiles/company/135815-77",
+    "https://prospeo.io/c/vent-revenue",
+    "https://prospeo.io/c/ventsense-revenue",
+    "https://rocketreach.co/the-vent-a-hood-company-profile_b5e4de08f42e667a",
+    "https://www.crunchbase.com/organization/air-vent"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Vent Air Company",
+   "results": [
+    "https://note.com/hashtag/ギャンブル依存症",
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/hirokimiyano",
+    "https://note.com/maxmatsuura",
+    "https://note.com/arafune/n/n6d730f4b90f7"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Vent Air Company",
+   "results": [
+    "https://x.com/mikekraus/status/740972702723235844",
+    "https://blog.x.com/en/product/introducing-a-new-twitter-dot-com",
+    "https://x.com/chapmanvent",
+    "https://x.com/goodman_mfg",
+    "https://x.com/fittesco",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/bbrrookester"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Vent Air Company",
+   "results": [
+    "https://www.linkedin.com/company/airventinc/",
+    "https://in.linkedin.com/company/ventair19",
+    "https://www.linkedin.com/company/vent-products-co-inc-/",
+    "https://in.linkedin.com/company/ventair-india",
+    "https://uk.linkedin.com/company/air-vent-technology-limited",
+    "https://na.linkedin.com/company/vents-us",
+    "https://uk.linkedin.com/company/ventair-cooling-ltd"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Vent Air Company",
+   "results": [
+    "https://www.facebook.com/VentProducts/",
+    "https://www.facebook.com/people/VENT-AIR-INC-Heating-Cooling/100054363948167/",
+    "https://www.facebook.com/AirVentInc/",
+    "https://www.facebook.com/freecooling/",
+    "https://www.facebook.com/VentHeatingAndCooling/",
+    "https://www.facebook.com/ventairfans/",
+    "https://www.facebook.com/p/Ventair-Cooling-Ltd-61586946694663/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Vent Air Company note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://www.cbinsights.com/company/ventair/people",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.com/sadaaki",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.com/kenta2025"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Vent Air Company X 投稿",
+   "results": [
+    "https://x.com/Ventsen/",
+    "https://ventiairproducts.net/",
+    "https://ventair.com.au/about",
+    "https://www.instagram.com/ventcompany/",
+    "https://www.ventaire.com/",
+    "https://www.xventbox.com/",
+    "https://x.com/512Air/status/2126903557203149197"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）"
+ }
+}

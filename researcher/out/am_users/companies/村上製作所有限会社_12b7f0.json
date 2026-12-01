@@ -1,0 +1,767 @@
+{
+ "name": "村上製作所有限会社",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T13:29:36.556806+00:00",
+ "official_url": "http://www.murakami-seisaku.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表",
+    "value": "村上 徹治",
+    "url": "http://www.murakami-seisaku.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒509-0313　岐阜県加茂郡川辺町下飯田330-1",
+    "url": "http://www.murakami-seisaku.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "20名",
+    "url": "http://www.murakami-seisaku.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "営業品目",
+    "value": "金属部品加工 ■加工内容 NC旋盤加工(加工可能ワークサイズφ10～200程度) マシニング加工(加工可能ワークサイズ500×500×1500以内、丸物・角物OK) 旋盤加工 ■製造部品 空調関連部品製造 FA、金型関連部品製造 工作機械関連部品製造 試作品製造",
+    "url": "http://www.murakami-seisaku.co.jp/company.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "ハブ・フランジ・ボス製の加工を主力としていますが、様々な形状の製品の加工にも対応可能です",
+    "url": "http://www.murakami-seisaku.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "機械加工の村上製作所 岐阜県加茂郡 | 製品紹介",
+    "url": "http://www.murakami-seisaku.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "創業以来、特殊車両部品や空調関連部品など機械切削加工の事業で「お客様がもらってうれしい製品をつくる」を合言葉に社員一同努めてまいりました",
+    "url": "http://www.murakami-seisaku.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "素材調達、機械加工、熱処理、表面処理といった工程の分析など金属部品製造プロセスの構築や、品質の維持、製品外観を保つため丁寧な仕事に心掛けており、ご希望に沿うべく諦めず作業に向かう社員の姿勢と、いままで積み重ねてきた加工技術は、わが社の資産であり支えであります",
+    "url": "http://www.murakami-seisaku.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "実績のない加工・製品でも、積極的にご相談",
+    "url": "http://www.murakami-seisaku.co.jp/proposal.html",
+    "pass": 1
+   },
+   {
+    "quote": "例えば下記のような珍しい加工製品等も対応して参りました",
+    "url": "http://www.murakami-seisaku.co.jp/proposal.html",
+    "pass": 1
+   },
+   {
+    "quote": "シャフトやハブ等の製品・部品によって規格はございますが、下記のワークサイズにて承っています",
+    "url": "http://www.murakami-seisaku.co.jp/grooving.html",
+    "pass": 1
+   },
+   {
+    "quote": "機械加工の製品紹介 | 村上製作所の信頼されるものづくり",
+    "url": "http://www.murakami-seisaku.co.jp/processing.html",
+    "pass": 1
+   },
+   {
+    "quote": "高品質な製品を生み出す為に、積極的に設備を導入し、マシニングセンターやNC旋盤等、ワークサイズやロット数により使い分ける為、設備を豊富に取り揃えています",
+    "url": "http://www.murakami-seisaku.co.jp/processing.html",
+    "pass": 1
+   },
+   {
+    "quote": "ご依頼を頂く度に、新たな製品形状にチャレンジし、着々と実績を積み重ねています",
+    "url": "http://www.murakami-seisaku.co.jp/processing.html",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では、豊富なマシニングセンター・NC旋盤・キーシーター等を有し、アルミ鋳物・鉄鋳物・アルミ・ステンレスの部品・製品製作を手掛けています",
+    "url": "http://www.murakami-seisaku.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "quote": "また、取引のある業者との連携で、熱処理・メッキ処理等、製品仕様に応じた対応を実現しています",
+    "url": "http://www.murakami-seisaku.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "quote": "多品種小ロット製品から量産製品まで、幅広く対応致します",
+    "url": "http://www.murakami-ss.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "主に、エンジン用すべり軸受け製品の製造販売をしており、製品は自動車、二輪車、建機、農機、船舶、工業用コンプレッサなど、様々な完成品メーカーに使用いただいています",
+    "url": "https://www.murakami-seisakusho.co.jp/service/",
+    "pass": 3
+   },
+   {
+    "quote": "量産ノウハウや、様々な加工経験から、小ロット品や他分野製品への応用も取り組んでいます",
+    "url": "https://www.murakami-seisakusho.co.jp/service/",
+    "pass": 3
+   },
+   {
+    "quote": "最適な材料と工程選定により、品質・価格の最適製品をご提案いたします",
+    "url": "https://www.murakami-seisakusho.co.jp/service/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社村上製作所は、1948年ミシン部品メーカーとして創業をはじめ、その後自動車エンジン等の各種精密すべり軸受製品を、素材製造から加工、仕上げ、検査までを行う一貫生産体制を構築し、自動車産業の発展とともに成長してまいりました",
+    "url": "https://www.murakami-seisakusho.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "お客様を大切にし、すぐれた製品をもって信頼に応えましょう",
+    "url": "https://www.murakami-seisakusho.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "1.当社は、高品質な製品の供給を通して、顧客の信頼を勝ち取ることにより激動の時代を生き抜くそのために",
+    "url": "https://www.murakami-seisakusho.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "標準作業を明確にし日々改善を進めることにより、安定した品質の製品を顧客に提供する",
+    "url": "https://www.murakami-seisakusho.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "精密測定室を設け、製品の高精度化に対応",
+    "url": "https://www.murakami-seisakusho.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "製品、素材に関するお問合せ",
+    "url": "https://www.murakami-seisakusho.co.jp/inquiry/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "一貫生産、多品種や一点物の加工・試作品加工を初め、鉄、ステンレス、アルミ、鋳物、チタン、真鍮と材料にも幅広く対応しているのも、お客様のご要望にお応えしたいと思っているからこそ",
+    "url": "http://www.murakami-seisaku.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "日本特殊陶業株式会社セラミックセンサ株式会社株式会社 テックコーポレーションエコーテック株式会社",
+    "url": "http://www.murakami-ss.jp/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "一貫生産、多品種や一点物の加工・試作品加工を初め、鉄、ステンレス、アルミ、鋳物、チタン、真鍮と材料にも幅広く対応しているのも、お客様のご要望にお応えしたいと思っているからこそ",
+    "url": "http://www.murakami-seisaku.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "機械加工の村上製作所 岐阜県加茂郡 | 提案・試作事例",
+    "url": "http://www.murakami-seisaku.co.jp/proposal.html",
+    "pass": 1
+   },
+   {
+    "quote": "その後、試作を経て完成致しました",
+    "url": "http://www.murakami-seisaku.co.jp/proposal.html",
+    "pass": 1
+   },
+   {
+    "quote": "解決ファイル４：「試作や一点物なども対応頂けますか？」",
+    "url": "http://www.murakami-seisaku.co.jp/proposal.html",
+    "pass": 1
+   },
+   {
+    "quote": "マシニング加工、NC旋盤加工での1個からの小ロット～2000個の量産までの部品加工を得意としています",
+    "url": "http://www.murakami-seisaku.co.jp/processing.html",
+    "pass": 1
+   },
+   {
+    "quote": "多品種小ロット製品から量産製品まで、幅広く対応致します",
+    "url": "http://www.murakami-ss.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "量産ノウハウや、様々な加工経験から、小ロット品や他分野製品への応用も取り組んでいます",
+    "url": "https://www.murakami-seisakusho.co.jp/service/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "FA、金型関連部品製造",
+    "url": "http://www.murakami-seisaku.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社村上製作所七宝第一工場を自動車用センサ関係の工場として設立",
+    "url": "http://www.murakami-ss.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車用制御センサーの組立・検査・包装を主とし、リード線 Assy 加工、TIG 溶接、接着、 ハンダ 付け等の付随作業をおこなっております",
+    "url": "http://www.murakami-ss.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "主に、エンジン用すべり軸受け製品の製造販売をしており、製品は自動車、二輪車、建機、農機、船舶、工業用コンプレッサなど、様々な完成品メーカーに使用いただいています",
+    "url": "https://www.murakami-seisakusho.co.jp/service/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社村上製作所は、1948年ミシン部品メーカーとして創業をはじめ、その後自動車エンジン等の各種精密すべり軸受製品を、素材製造から加工、仕上げ、検査までを行う一貫生産体制を構築し、自動車産業の発展とともに成長してまいりました",
+    "url": "https://www.murakami-seisakusho.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜株式会社村上製作所｜医療機器、FA機器などの製造・組立・表面処理",
+    "url": "https://www.murakami-assy.com/contact.html",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "http://www.murakami-seisaku.co.jp",
+    "url": "http://www.murakami-seisaku.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社 村上製作所（Murakami Manufacturing Co.,Ltd.）",
+    "url": "https://ms-machining.co.jp/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Murakami Manufacturing Co.,Ltd.",
+    "url": "https://ms-machining.co.jp/about-us/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "機械加工の村上製作所 岐阜県加茂郡 | よくある質問 — 1個からの小ロットや試作に関しましては、注文から4～7日にて対応しています。 量産品につきましては、お客様とお打ち合わせを行った上で、納期の設定をしています。 見積もりはどのくらいの期間で回答をもらえますか？",
+    "url": "http://www.murakami-seisaku.co.jp/faq.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社村上製作所 — マイクロフォーカスX線透視装置 (CT機能付き)により、非破壊検査も可能となりました。 多品種小ロット製品から量産製品まで、幅広く対応致します。 小回りを利かせた素早い対応でお客様の要望にお応えいたします。",
+    "url": "http://www.murakami-ss.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "機械加工の村上製作所 岐阜県加茂郡 | 精密機械加工 — 高品質な製品を生み出す為に、積極的に設備を導入し、マシニングセンターやNC旋盤等、ワークサイズやロット数により使い分ける為、設備を豊富に取り揃えています。 また、三次元測定機にて検査し、検査成績書の提出も行っています。",
+    "url": "http://www.murakami-seisaku.co.jp/processing.html",
+    "pass": 3
+   },
+   {
+    "quote": "埼玉県｜有限会社 村上製作所 | （有）村上製作所 — 「高品質」「低価格」「納期厳守」をモットーに、少ロットから量産まで対応致します｡ 徹底した品質管理と低コストを実現させ、お客様のご要望に必ずお答します。 お気軽にご相談ください。",
+    "url": "http://murakami-ss.com/",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容 | 株式会社村上製作所 — 01 / 村上製作所の事業内容 弊社は、量産を得意とする精密部品メーカーです。 主に、エンジン用すべり軸受け製品の製造販売をしており、製品は自動車、二輪車、建機、農機、船舶、工業用コンプレッサなど、様々な完成品メーカーに使用いただいています。",
+    "url": "https://www.murakami-seisakusho.co.jp/service/",
+    "pass": 3
+   },
+   {
+    "quote": "企業情報 | 株式会社村上製作所会社概要 | 株式会社村上製作所会社情報|村上製作所-コンタミ解析サービス、CAD/CAM設計・加工・組立...会社案内 - 村上製作所株式会社村上製作所事業内容｜株式会社村上製作所｜医療機器、FA機器などの製造・組立・... — 株式会社村上製作所は、1948年ミシン部品メーカーとして創業をはじめ、その後自動車エンジン等の各種精密すべり軸受製品を、素材製造から加工、仕上げ、検査までを行う一貫生産体制を構築し、自動車産業の発展とともに成長してまいりました。 会社概要 企業理念 金属加工を、未来に残したい。 金属は私たちの生活に欠かせない素材です。 特に乗り物やインフラ関係においてはどんなに素材や技術が進歩しても金属は使われるでしょうし、部品単位でみても代替のきかない商品は残り続けるでしょう。 モノづくりの分野において急成長を続ける中国や東南アジア諸国の中で、",
+    "url": "https://www.murakami-seisakusho.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 株式会社村上製作所会社情報|村上製作所-コンタミ解析サービス、CAD/CAM設計・加工・組立...会社案内 - 村上製作所株式会社村上製作所事業内容｜株式会社村上製作所｜医療機器、FA機器などの製造・組立・... — 会社概要 企業理念 金属加工を、未来に残したい。 金属は私たちの生活に欠かせない素材です。 特に乗り物やインフラ関係においてはどんなに素材や技術が進歩しても金属は使われるでしょうし、部品単位でみても代替のきかない商品は残り続けるでしょう。 モノづくりの分野において急成長を続ける中国や東南アジア諸国の中で、日本がこれからもモノづくり大国であり続けるためには、我々日本の機械加工メーカーのさらなる技術革新が不可欠です。 私たち村上製作所は、1956年の創業以来、機械加工の分野で先進の技術フィールドに果敢に挑戦し ... 会社案内 試運転盤 6600V×50KVA 1台",
+    "url": "https://ms-machining.co.jp/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "会社情報|村上製作所-コンタミ解析サービス、CAD/CAM設計・加工・組立... — モノづくりの分野において急成長を続ける中国や東南アジア諸国の中で、日本がこれからもモノづくり大国であり続けるためには、我々日本の機械加工メーカーのさらなる技術革新が不可欠です。 私たち村上製作所は、1956年の創業以来、機械加工の分野で先進の技術フィールドに果敢に挑戦し ...",
+    "url": "https://www.murakami-mfg.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社村上製作所 — 株式会社 村上製作所は製造部と環境事業部があり、製造部では自動車用制御センサーの組立・検査・包装を主とし、リード線 Assy 加工、TIG 溶接、接着、 ハンダ 付け等の付随作業をおこなっております。",
+    "url": "http://www.murakami-ss.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社村上製作所 — なお、E-mailでご連絡いただいてから返信まで、数日かかる場合もございます。 お急ぎの方は、お電話でのご連絡をお願いいたします。 お問い合わせの際は個人情報保護方針をお読みになり、同意のうえご記入ください。",
+    "url": "https://www.murakami-seisakusho.co.jp/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 村上製作所 — 〒105-0003 東京都港区西新橋1丁目6番13号 柏屋ビル7階 TEL:03-4335-9561 FAX:03-4335-9565 Copyright © 2026 MURAKAMI MFG. CO.,LTD. All Rights Reserved. トップページ 会社案内 送風機事業部 産業機械事業部 カタログダウンロード 社員募集 お問い合わせ プライバシーポリシー サイト ...",
+    "url": "https://www.mrkm-mfg.co.jp/inquiry.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜株式会社村上製作所｜医療機器、FA機器などの製造・組... — メールでのお問い合わせ 内容を確認次第、担当者よりご連絡させていただきます。 尚、メールフォームからのお問い合わせの場合、お客さまからいただいたメールアドレスが違っていたり、システム障害などによりお返事できない場合がございます。",
+    "url": "https://www.murakami-assy.com/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社村上製作所 — お問い合わせ CONTACT US ※現在このフォームでの応答は停止しています。 直接メールにて、お問い合わせ下さい。 info2@zentech.co.jp ご意見、ご質問は下記のフォームからお願いします。 必要事項をご記入いただき、”送信”ボタンを押してください。",
+    "url": "http://www.zentech.co.jp/contact_c.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ|村上製作所-コンタミ解析サービス、CAD/CAM設計・加工・... — ご入力いただいた内容及び個人情報は、お問い合わせ内容への対応のみに利用し、弊社にて適切に管理いたします。 入力していただいた個人情報をご本人様の同意なしに提供することはありません。",
+    "url": "https://www.murakami-mfg.co.jp/contact.html",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "下記は、E-mailでのお問合せフォームとなっております",
+    "url": "https://www.murakami-seisakusho.co.jp/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "なお、E-mailでご連絡いただいてから返信まで、数日かかる場合もございます",
+    "url": "https://www.murakami-seisakusho.co.jp/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせの際は個人情報保護方針をお読みになり、同意のうえご記入ください",
+    "url": "https://www.murakami-seisakusho.co.jp/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "・お客様からのお問い合わせまたはご依頼等への対応をさせて頂く場合",
+    "url": "https://www.murakami-seisakusho.co.jp/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜株式会社村上製作所｜医療機器、FA機器などの製造・組立・表面処理",
+    "url": "https://www.murakami-assy.com/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "尚、メールフォームからのお問い合わせの場合、お客さまからいただいたメールアドレスが違っていたり、システム障害などによりお返事できない場合がございます",
+    "url": "https://www.murakami-assy.com/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ内容は、フォームにご記入頂きましたメールアドレス宛にも自動返送されます",
+    "url": "https://www.murakami-assy.com/contact.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "アッシュ・スミス 【忘却タウンガイド】【忘却レコードショップ】 Jul 17, 2023 · サッシの入り口とこの店名なので、一見飲食店には見えない（のを狙った）店でした。 私が行ったのは2度ほど。 こちらに外観写真あります。 【中目黒】村上製作所（閉店してしまいました） | 暮らしの美 店名 村上製作所 エリア 恵比寿・代",
+    "url": "https://note.com/oblivion_town/n/n4fcc0897e38d",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【中目黒】村上製作所｜アッシュ・スミス 【忘却タウンガイド】【忘却レコードショップ】",
+    "url": "https://note.com/oblivion_town/n/n4fcc0897e38d",
+    "pass": 3
+   },
+   {
+    "quote": "アッシュ・スミス 【忘却タウンガイド】【忘却レコードショップ】",
+    "url": "https://note.com/oblivion_town/n/n4fcc0897e38d",
+    "pass": 3
+   },
+   {
+    "quote": "こちらは検索がいくつかヒットするんですけど、人気店だったでしょうか。",
+    "url": "https://note.com/oblivion_town/n/n4fcc0897e38d",
+    "pass": 3
+   },
+   {
+    "quote": "サッシの入り口とこの店名なので、一見飲食店には見えない（のを狙った）店でした。",
+    "url": "https://note.com/oblivion_town/n/n4fcc0897e38d",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "(株)村上製作所 (@5hIWYWDmjVRSp5h) / X Follow Posts Posts RepliesReplies RepostsReposts MediaMedia Pinned (株)村上製作所 @5hIWYWDmjVRSp5h Jul 20, 2022",
+    "url": "https://x.com/5hIWYWDmjVRSp5h",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社村上製作所 (@murakamiss6100) / Posts / X 各種産業機器、環境設備の 開発・設計・製造・組立・メンテナンスまで一貫生産 社名 株式会社 村上製作所 所在地 本社/高松工場 香川県高松市新田町甲297－1 TEL 087-841-4181 鉄構営業部 FAX 087-841-4186 機器営業部 FAX 087-841-4210 長尾工場 香川県さぬき市造田野間田 ...",
+    "url": "https://x.com/murakamiss6100",
+    "pass": 3
+   },
+   {
+    "quote": "\"#村上製作所\" - Results on X | Live Posts & Updates May 21 先日の『ことでん電車プロレス』の模様を冠スポンサーである『村上製作所』様がYouTubeチャンネルにてUPして頂きました‼️『村上製作所』は地元企業です☆♪是非チャンネル登録よろしくお願いします‼️ #UDONプロレス #ことでんに乗ろう #村上製作所",
+    "url": "https://x.com/hashtag/村上製作所",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社 村上製作所 (@OSi8lLBYFGxDmiM) / X こんにちは！ 千葉県野田市で製造業をしています。 日々のお仕事や日常を投稿していきますので、よろしくお願いいたし ...",
+    "url": "https://x.com/OSi8lLBYFGxDmiM",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社村上製作所 (@murakamiss6100) / Posts / X Jun 25, 2021 · 株式会社村上製作所 (@murakamiss6100) - Posts - 香川県にある製造業の会社です！ 会社のことを知ってもらえたら嬉しいです（^ν^） | X (formerly Twitter)",
+    "url": "https://x.com/murakamiss6100",
+    "pass": 3
+   },
+   {
+    "quote": "\"#村上製作所\" - Results on X | Live Posts & Updates Results for \"#村上製作所\" on X (Twitter). Find the latest posts, discussions, and updates about #村上製作所. 15 results found.",
+    "url": "https://x.com/hashtag/村上製作所",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Murakami Manufacturing Company 株式会社 村上製作所有限会社村上製作所村上製作所 | Tomioka-shi Gunma - Facebook株式会社村上製作所 | Onomichi-shi Hiroshima - Facebook村上製作所村田製作所 | Nagaokakyo-shi Kyoto - FacebookMurakami... - Murakami Manufacturing Company 株式会社 村上製作所 Oct 17, 2026 · ⭐️ 8月22日から23日にかけて寒川にて行われた、24時間 チャリティーバレーボール大会に村上製作所バレー部 が参加しました！ ！ 🙌 団扇にも名前を記載していただきました！ ！！ 😊👍 #製造業 #香川県 #製造業をもっと盛り上げたい #バレーボール Jul 22, 2023 · 村上製作所㊗創業20周",
+    "url": "https://www.facebook.com/murakamiss/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社村上製作所村上製作所 | Tomioka-shi Gunma - Facebook株式会社村上製作所 | Onomichi-shi Hiroshima - Facebook村上製作所村田製作所 | Nagaokakyo-shi Kyoto - FacebookMurakami... - Murakami Manufacturing Company 株式会社 村上製作所 Jul 22, 2023 · 村上製作所㊗創業20周年 2003年7月23日、秋元社長ご夫妻により創業してから 20年という節目を迎え、本日は祝賀会を開催しました 今後も更なる10年を目標に、従業員の皆さんと一緒に 次世代へつなげて行ける企業を目指します☝ Aug 28, 2019 · 村上製作所, Tomioka, Fukushima. 5 likes. Industrial Company May 23, 202",
+    "url": "https://www.facebook.com/murakami.factory/",
+    "pass": 3
+   },
+   {
+    "quote": "村上製作所 | Tomioka-shi Gunma - Facebook株式会社村上製作所 | Onomichi-shi Hiroshima - Facebook村上製作所村田製作所 | Nagaokakyo-shi Kyoto - FacebookMurakami... - Murakami Manufacturing Company 株式会社 村上製作所 Aug 28, 2019 · 村上製作所, Tomioka, Fukushima. 5 likes. Industrial Company May 23, 2021 · 株式会社村上製作所 Nov 27, 2019 https://otasuke-kukai.com/鋼材屋さんターゲットで、丸鋼材に穴加工するだけの 仕事を受注するサイトを立ち上げました。 いまの時代、当社のような小規模な金属加工会社は、 以下のような仕事の受注方法・人",
+    "url": "https://www.facebook.com/murakami.mfg/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社村上製作所 | Onomichi-shi Hiroshima - Facebook May 23, 2021 · 株式会社村上製作所 Nov 27, 2019 https://otasuke-kukai.com/鋼材屋さんターゲットで、丸鋼材に穴加工するだけの 仕事を受注するサイトを立ち上げました。 いまの時代、当社のような小規模な金属加工会社は、 以下のような仕事の受注方法・人財育成に ...",
+    "url": "https://www.facebook.com/村上製作所-198897616881189/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "村上 幸平 - 株式会社村上製作所 - 代表取締役 | LinkedIn加藤貞顕 - Wikipedia経営チーム｜note株式会社公式note | メディア | ブランド | 村田製作所会社概要・沿革 | 株式会社村上製作所| 油圧・水門・一般産業機器| 香...『ビジネス香川』に弊社社長インタビューを掲載頂きました | 株式会社...note 社長｜加藤貞顕氏と歴代社長の一覧 株式会社村上製作所 - 代表取締役 · 職歴: 株式会社村上製作所 · 場所: 香川県 · LinkedInのつながり1人。10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで村上 幸平さんのプロフィールを閲覧しましょう。 加藤貞顕 加藤 貞顕 （かとう さだあき、 1973年 6月11日 [1] - ）は、日本の 編集者 、 実業家。 note株式会社 代表取締役CEO。 （2020",
+    "url": "https://jp.linkedin.com/in/幸平-村上-b4168641",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.murakami-seisaku.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.murakami-seisaku.co.jp/products.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.murakami-seisaku.co.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.murakami-seisaku.co.jp/proposal.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.murakami-seisaku.co.jp/grooving.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.murakami-seisaku.co.jp/processing.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.murakami-seisaku.co.jp/equipment.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://www.murakami-seisaku.co.jp/img/bt_products.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.murakami-seisaku.co.jp/img/bt_company.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.murakami-seisaku.co.jp/img/p_products.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.murakami-seisaku.co.jp/img/p_company.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.murakami-seisaku.co.jp/img/proposal_06.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.murakami-seisaku.co.jp/img/mbt_company.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.murakami-seisaku.co.jp/img/mbt_products.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "http://www.murakami-ss.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.murakami-seisakusho.co.jp/service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.murakami-seisakusho.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ms-machining.co.jp/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.murakami-seisakusho.co.jp/inquiry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mrkm-mfg.co.jp/inquiry.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.murakami-assy.com/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/oblivion_town/n/n4fcc0897e38d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/5hIWYWDmjVRSp5h",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/murakamiss6100",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/村上製作所",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/OSi8lLBYFGxDmiM",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/murakamiss/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/murakami.factory/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/murakami.mfg/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/村上製作所-198897616881189/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/幸平-村上-b4168641",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/murakamiss6100",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/村上製作所",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "村上製作所 取扱製品 試作 小ロット",
+   "results": [
+    "http://www.murakami-seisaku.co.jp/faq.html",
+    "http://www.murakami-ss.jp/",
+    "http://www.murakami-seisaku.co.jp/processing.html",
+    "https://morpha.co.jp/work/precision/",
+    "http://murakami-ss.com/",
+    "https://murone.co.jp/business/parts/",
+    "https://www.murakami-elec.co.jp/order/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "村上製作所 会社概要 事業内容",
+   "results": [
+    "https://www.murakami-seisakusho.co.jp/service/",
+    "https://www.murakami-seisakusho.co.jp/company/",
+    "https://ms-machining.co.jp/about-us/",
+    "https://www.murakami-mfg.co.jp/company.html",
+    "http://www.murakami-ss.jp/",
+    "https://www.mrkm-mfg.co.jp/company.html",
+    "https://www.murakami-assy.com/business.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "村上製作所 お問い合わせ メール",
+   "results": [
+    "https://www.murakami-seisakusho.co.jp/inquiry/",
+    "https://www.mrkm-mfg.co.jp/inquiry.html",
+    "https://www.murakami-assy.com/contact.html",
+    "http://www.zentech.co.jp/contact_c.html",
+    "https://www.murakami-mfg.co.jp/contact.html",
+    "https://www.murakamiss.co.jp/contact/",
+    "http://www.zentech.co.jp/contact.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 村上製作所",
+   "results": [
+    "https://note.com/murata_pr",
+    "https://note.com/murata_pr/all",
+    "https://note.com/oblivion_town/n/n4fcc0897e38d",
+    "https://note.com/murata_pr/n/n654ef39cd8e3",
+    "https://note.com/murata_pr/n/n986508bb4760",
+    "https://note.com/daiyan_voice6223/n/n3da7599731fd",
+    "https://note.com/murata_pr/n/ncdec6ed7eb32"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 村上製作所",
+   "results": [
+    "https://x.com/5hIWYWDmjVRSp5h",
+    "https://x.com/murakamiss6100",
+    "https://x.com/hashtag/村上製作所",
+    "https://x.com/OSi8lLBYFGxDmiM",
+    "https://x.com/murakami3903/status/2096402921890156811",
+    "https://x.com/murakami3903/status/2099299874147856576",
+    "https://x.com/murata_pr"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 村上製作所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 村上製作所",
+   "results": [
+    "https://www.facebook.com/murakamiss/",
+    "https://www.facebook.com/murakami.factory/",
+    "https://www.facebook.com/murakami.mfg/",
+    "https://www.facebook.com/村上製作所-198897616881189/",
+    "https://www.facebook.com/people/村上製作所/100052395406228/",
+    "https://www.facebook.com/murakamiss/photos/1218502446942935/",
+    "https://www.facebook.com/MurataManufacturing/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "村上製作所 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://jp.linkedin.com/in/幸平-村上-b4168641",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://corporate.murata.com/ja-jp/company/brand/media/note",
+    "https://www.murakamiss.co.jp/company/history/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://www.murakamiss.co.jp/news/142.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "村上製作所 X 投稿",
+   "results": [
+    "https://x.com/murakamiss6100",
+    "https://x.com/hashtag/村上製作所",
+    "https://www.instagram.com/popular/村上製作所/",
+    "https://bakusai.com/sch_all/acode=2/word=村上製作所/",
+    "https://www.murakamiss.co.jp/",
+    "https://www.murakami-seisakusho.co.jp/",
+    "https://search.yahoo.co.jp/realtime/search/村上宗隆/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式7頁／PDF・画像7件／外部19頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式7頁／PDF・画像7件／外部19頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式7頁／PDF・画像7件／外部19頁・検索9回）"
+ }
+}

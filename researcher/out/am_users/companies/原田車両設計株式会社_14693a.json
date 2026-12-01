@@ -1,0 +1,1819 @@
+{
+ "name": "原田車両設計株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T13:30:08.370682+00:00",
+ "official_url": "http://www.hvd.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "従業員数": [
+   {
+    "label": "社員数",
+    "value": "102名（2025年6月）",
+    "url": "https://www.hvd.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "原田 久光 （はらだ ひさみつ） 1993年 原田車両設計を個人創業 1998年 原田車両設計有限会社設立　代表取締役 2006年 原田車両設計株式会社　代表取締役",
+    "url": "https://www.hvd.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "●代表者",
+    "value": "代表取締役 原田 久光",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/pressrelease_AMQ-A.pdf",
+    "pass": 2
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "制御開発（ソフトウェア）／設計・開発（自動車部品、航空機、福祉医療機 器）／設計請負（開発委託）／物づくり（試作・量産・品質管理）／労働者派遣事業（派23-302423）",
+    "url": "https://www.hvd.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "●事業内容",
+    "value": "開発請負（自動車部品、航空機、福祉医療機器、パーソナルモビリティ、他）、試作・量産、ソフトウェア開発",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/pressrelease_AMQ-A.pdf",
+    "pass": 2
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社",
+    "value": "〒470-0224 愛知県みよし市三好町中島24 中島ビル TEL 0561-34-6538 / FAX 0561-34-6545",
+    "url": "https://www.hvd.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "●本社",
+    "value": "〒470-0224 愛知県みよし市三好町中島 24 中島ビル",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/pressrelease_AMQ-A.pdf",
+    "pass": 2
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "トヨタ自動車株式会社 トヨタ車体株式会社 トヨタ紡織株式会社 トヨタテクニカルディベロップメント株式会社 株式会社豊田自動織機 株式会社アイシン パナソニック株式会社 小島プレス工業株式会社 日本発条株式会社 ヤマハ発動機株式会社 株式会社本田技術研究所 株式会社マツダE＆T 株式会社SUBARU ピジョン株式会社 アロン化成株式会社 三精テクノロジーズ株式会社 JAXA宇宙航空研究開発機構 ソニー株式会社 株式会社ティアフォー 株式会社共栄社 ※順不同",
+    "url": "https://www.hvd.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "●支店",
+    "value": "・広島支店 〒739-0046 広島県東広島市鏡山町 3-13-26 広島テクノプラザ内 232 号室",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/pressrelease_AMQ-A.pdf",
+    "pass": 2
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "設計段階から成形性、組付性など、あらゆる角度から製品の形状、仕様の検討を重ね試作から量産を見据えたモノづくりを行っています",
+    "url": "https://www.hvd.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタで製品ができるまで（番外編）～3Dプリンタ製品設計時に気を付けるべき製造要件～",
+    "url": "https://www.hvd.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "設計・開発から製品化まで、全てのプロセスを一貫して担う",
+    "url": "https://www.hvd.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "設計段階から成形性、組付性など、あらゆる角度から製品の形状、仕様の検討を重ね試作から量産を見据えたモノづくりを行っています",
+    "url": "https://www.hvd.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "原田車両設計では、金属造形、樹脂造形を用いて幅広い分野・製品に対応可能な3Dプリンタを保有し、お客様のご要望に合わせてさまざまなご提案が可能です",
+    "url": "https://www.hvd.co.jp/service/3d-printer/",
+    "pass": 1
+   },
+   {
+    "quote": "最新設備と高品質の造形技術により、高精度の試作・量産に適した製品を短納期かつ低コストでご提供いたします",
+    "url": "https://www.hvd.co.jp/service/3d-printer/",
+    "pass": 1
+   },
+   {
+    "quote": "短納期、低コストで製品をつくりたい",
+    "url": "https://www.hvd.co.jp/service/3d-printer/",
+    "pass": 1
+   },
+   {
+    "quote": "金型を起こさず、小ロットの量産や、1個から製品が欲しい",
+    "url": "https://www.hvd.co.jp/service/3d-printer/",
+    "pass": 1
+   },
+   {
+    "quote": "航空宇宙、医療・福祉など幅広い分野において活用でき、試作品だけに留まらず最終製品としての造形も可能です",
+    "url": "https://www.hvd.co.jp/service/3d-printer/",
+    "pass": 1
+   },
+   {
+    "quote": "最終製品同等スペックのPP、PA12、PA12ガラス入り材料で製作可能です",
+    "url": "https://www.hvd.co.jp/service/3d-printer/",
+    "pass": 1
+   },
+   {
+    "quote": "よって、品質の高い製品を提供することが認められました",
+    "url": "https://www.hvd.co.jp/service/3d-printer/",
+    "pass": 1
+   },
+   {
+    "quote": "企画・アイデアはあるが製品化する手段がない",
+    "url": "https://www.hvd.co.jp/service/engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "原田車両設計では設計段階から生産性、組付性など、あらゆる角度から製品の形状、仕様の検討を重ね試作から量産を見据えたモノづくりを行っています",
+    "url": "https://www.hvd.co.jp/service/trial-and-mass/",
+    "pass": 1
+   },
+   {
+    "quote": "原田車両設計では製品を「高品質」「短納期」「低コスト」でつくるだけでなく、試作段階から量産工程を考慮したモノづくりを重視しています",
+    "url": "https://www.hvd.co.jp/service/trial-and-mass/",
+    "pass": 1
+   },
+   {
+    "quote": "設計から試作、量産までを一貫して行うことによって、様々な角度から製品化までのプロセスを支援することで総合的なご提案が可能です",
+    "url": "https://www.hvd.co.jp/service/trial-and-mass/",
+    "pass": 1
+   },
+   {
+    "quote": "ラピッドプロトタイピングされた製品をシリコン型に反転する為、精度が良く少数試作に適しています",
+    "url": "https://www.hvd.co.jp/service/trial-and-mass/",
+    "pass": 1
+   },
+   {
+    "quote": "インサート成形型は大きさにもよりますが、今までの実績で２週間程度で製品まで納めることが出来ます",
+    "url": "https://www.hvd.co.jp/service/trial-and-mass/",
+    "pass": 1
+   },
+   {
+    "quote": "インサート成形型は大きさにもよりますが今までの実績で２週間程度で製品まで納めることが出来ます",
+    "url": "https://www.hvd.co.jp/service/trial-and-mass/",
+    "pass": 1
+   },
+   {
+    "quote": "当社の自動車開発で培ってきた技術力と多彩なネットワーク・調達力で、必ず製品化いたします",
+    "url": "https://www.hvd.co.jp/service/trial-and-mass/",
+    "pass": 1
+   },
+   {
+    "quote": "モーターショー向け特殊車両、展示会向け製品、パーソナルモビリティーなど幅広いコンセプトモデルの開発をワンストップで対応可能な体制を整えています",
+    "url": "https://www.hvd.co.jp/service/concept-model/",
+    "pass": 1
+   },
+   {
+    "quote": "製品イメージやデザインは決まっているが、仕様決定ができない",
+    "url": "https://www.hvd.co.jp/service/concept-model/",
+    "pass": 1
+   },
+   {
+    "quote": "・３Dプリンター製品製作時に発生する廃棄粉末材料の95％",
+    "url": "https://www.hvd.co.jp/pdf/sdgs.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "・自社取扱製品の外部給電システム（ライフプラグ）による",
+    "url": "https://www.hvd.co.jp/pdf/sdgs.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "小ロットの機能確認試作部品や最終製品（補給部品）への適用が可能",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/3Dprinter_J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "従来の形状確認用試作部品や模型などに加え、小ロットの機能確認試作部品や最終製品（補給部品）",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/3Dprinter_J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "また、本資料に記載された情報、用途例は、お客様製品の品質や安全性を保証するものではありません",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/3Dprinter_J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品情報製品情報 製品情報製品情報 EOSINT P/ PA2200",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/pa2200.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Page 2 製品情報 EOSINTP/PA2200",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/pa2200.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Page 3 製品情報 EOSINTP/PA2200",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/pa2200.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Page 4 製品情報 EOSINTP/PA2200",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/pa2200.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Page 5 製品情報 EOSINTP/PA2200",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/pa2200.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Page 6 製品情報 EOSINTP/PA2200",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/pa2200.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Page 7 製品情報 EOSINTP/PA2200",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/pa2200.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Page 8 製品情報 EOSINTP/PA2200",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/pa2200.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Page 9 製品情報 EOSINTP/PA2200",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/pa2200.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Page 10 製品情報 EOSINTP/PA2200",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/pa2200.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Page 11 製品情報 EOSINTP/PA2200",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/pa2200.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Page 12 製品情報 EOSINTP/PA2200",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/pa2200.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "利用範囲が幅広く、自動車部品、医療用途、家電製品、日用品、食品容器など、多くの製品に使用できます",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/Asphia_PP.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "原田車両設計ではより品質の高い製品作りに貢献していきます",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/pressrelease_AMQ-A.pdf",
+    "pass": 2
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "設計段階から成形性、組付性など、あらゆる角度から製品の形状、仕様の検討を重ね試作から量産を見据えたモノづくりを行っています",
+    "url": "https://www.hvd.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタを活用した高精度な試作・量産に適したプロダクトを、短納期かつ低コストを実現します",
+    "url": "https://www.hvd.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、試作から量産体制へつなげるご提案など、",
+    "url": "https://www.hvd.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "設計段階から成形性、組付性など、あらゆる角度から製品の形状、仕様の検討を重ね試作から量産を見据えたモノづくりを行っています",
+    "url": "https://www.hvd.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "金属造形、樹脂造形など幅広く対応可能な3Dプリンタを保有し、高精度の試作・量産に適したプロダクツを短納期かつ低コストでご提供いたします",
+    "url": "https://www.hvd.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "最新設備と高品質の造形技術により、高精度の試作・量産に適した製品を短納期かつ低コストでご提供いたします",
+    "url": "https://www.hvd.co.jp/service/3d-printer/",
+    "pass": 1
+   },
+   {
+    "quote": "金型を起こさず、小ロットの量産や、1個から製品が欲しい",
+    "url": "https://www.hvd.co.jp/service/3d-printer/",
+    "pass": 1
+   },
+   {
+    "quote": "試作・量産の視点からさまざまな造形材質の中から、お客様のご要望に応じて最適なモノづくりをご提案いたします",
+    "url": "https://www.hvd.co.jp/service/3d-printer/",
+    "pass": 1
+   },
+   {
+    "quote": "航空宇宙、医療・福祉など幅広い分野において活用でき、試作品だけに留まらず最終製品としての造形も可能です",
+    "url": "https://www.hvd.co.jp/service/3d-printer/",
+    "pass": 1
+   },
+   {
+    "quote": "各種モックアップ、自動車の試作に多く使われます",
+    "url": "https://www.hvd.co.jp/service/3d-printer/",
+    "pass": 1
+   },
+   {
+    "quote": "器）／設計請負（開発委託）／物づくり（試作・量産・品質管理）／労働者派遣事業（派23-302423）",
+    "url": "https://www.hvd.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "設計開発期間の短縮と多品種少量生産の体制を実現",
+    "url": "https://www.hvd.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "原田車両設計の高い技術力は、ワイヤハーネスの設計から始まり、内外装樹脂部品、シート部品、機能部品、モータ、試作製造など自動車開発に関する豊富なノウハウを持ったエンジニアが支えています",
+    "url": "https://www.hvd.co.jp/service/engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "原田車両設計では設計段階から生産性、組付性など、あらゆる角度から製品の形状、仕様の検討を重ね試作から量産を見据えたモノづくりを行っています",
+    "url": "https://www.hvd.co.jp/service/trial-and-mass/",
+    "pass": 1
+   },
+   {
+    "quote": "試作はあくまでも通過点という認識で、量産体制時に安定した品質・精度を実現できるよう各工程での改善・検証を繰り返していくことで、お客様により良いご提案を実現しています",
+    "url": "https://www.hvd.co.jp/service/trial-and-mass/",
+    "pass": 1
+   },
+   {
+    "quote": "試作・設計・開発段階から量産を意識した提案が欲しい",
+    "url": "https://www.hvd.co.jp/service/trial-and-mass/",
+    "pass": 1
+   },
+   {
+    "quote": "原田車両設計では製品を「高品質」「短納期」「低コスト」でつくるだけでなく、試作段階から量産工程を考慮したモノづくりを重視しています",
+    "url": "https://www.hvd.co.jp/service/trial-and-mass/",
+    "pass": 1
+   },
+   {
+    "quote": "設計から試作、量産までを一貫して行うことによって、様々な角度から製品化までのプロセスを支援することで総合的なご提案が可能です",
+    "url": "https://www.hvd.co.jp/service/trial-and-mass/",
+    "pass": 1
+   },
+   {
+    "quote": "ラピッドプロトタイピングされた製品をシリコン型に反転する為、精度が良く少数試作に適しています",
+    "url": "https://www.hvd.co.jp/service/trial-and-mass/",
+    "pass": 1
+   },
+   {
+    "quote": "用途：20個程度の試作対応",
+    "url": "https://www.hvd.co.jp/service/trial-and-mass/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車エンジンワイヤー、FA機器、信号ケーブルなど試作から量産まで対応可能です",
+    "url": "https://www.hvd.co.jp/service/trial-and-mass/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタならではの試作・量産に対応するモノづくりで、新しいビジネスモデルをご提案いたします",
+    "url": "https://www.hvd.co.jp/service/trial-and-mass/",
+    "pass": 1
+   },
+   {
+    "quote": "企画・デザインから試作品として形にするまでのプロセスを一貫して担うことができ、各分野の協力会社様とのネットワークを活かしながら、どんなご要望にもお応えします",
+    "url": "https://www.hvd.co.jp/service/trial-and-mass/",
+    "pass": 1
+   },
+   {
+    "quote": "原田車両設計は創業以来、自動車開発に数多く携わりソフト設計、ハード設計、試作、塗装や組付けまで車両1台すべてを社内で完結できるノウハウを持っています",
+    "url": "https://www.hvd.co.jp/service/concept-model/",
+    "pass": 1
+   },
+   {
+    "quote": "その結果、ワイヤーハーネスの設計から始まり、内外装樹脂部品、シート設計、機能部品、試作製造、パーソナルモビリティー開発、組込み制御開発、樹脂造型（3Dプリンター）、量産製造、大学との産学連携、航空機シートの量産など幅広い分野において信頼と実績を積み重ね、様々な業界から必要とされる企業に成長することができました",
+    "url": "https://www.hvd.co.jp/company/greeting/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロットの機能確認試作部品や最終製品（補給部品）への適用が可能",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/3Dprinter_J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "従来の形状確認用試作部品や模型などに加え、小ロットの機能確認試作部品や最終製品（補給部品）",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/3Dprinter_J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "AMは、①開発期間の短縮、②金型レス、③複雑部品形状の造形が可能であり、形状確認用試作部品や工具・治具、模型",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/3Dprinter_J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "等に留まらず、昨今は、性能確認用試作部品や樹脂型、最終部品への適用が進んでいます",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/3Dprinter_J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ａ．お客様の狙い︓従来、射出成形（金型）前の機能性試作ではPPS切削を使用し、高温環境下",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/3Dprinter_J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "試作では、性能確認（角度検証、絶縁性）を",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/3Dprinter_J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "試作では、性能確認（絶縁性）を実施していた",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/3Dprinter_J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ａ．お客様の狙い︓試作ではPPS切削や射出成形品を活用し、電気特性などを確認していた",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/3Dprinter_J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ａ．お客様の狙い︓試作ではPPS切削や射出成形品を活用し、水素透過性や電気特性などを確",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/3Dprinter_J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ａ．お客様の狙い︓試作ではPPS切削や金属切削＋溶接品を活用し、新規形状のインペラ回転に",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/3Dprinter_J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ａ．お客様の狙い︓従来の機能性試作ではＰＡ１２造形物を使用されており、気密性を上げる",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/3Dprinter_J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "装時の乾燥工程にも耐える事ができ、より試作の幅が広がった",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/3Dprinter_J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "●事業内容：開発請負（自動車部品、航空機、福祉医療機器、パーソナルモビリティ、他）、試作・量産、ソフトウェア開発",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/pressrelease_AMQ-A.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "２．コンセプトモデル開発：次世代モビリティや自動運転車両、ロボット等の仕様検討から試作・完成品納品",
+    "url": "https://job.mynavi.jp/28/pc/search/corp295316/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "３．モノづくり：３Ｄプリンターを活用した試作・小ロット量産、ＡＭＲ（搬送ロボット）の販売・保守",
+    "url": "https://job.mynavi.jp/28/pc/search/corp295316/outline.html",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "提案型モノづくり企業 原田車両設計（設計・開発・3Dプリンタ等）",
+    "url": "https://www.hvd.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "3D造形サービス",
+    "url": "https://www.hvd.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタを活用した高精度な試作・量産に適したプロダクトを、短納期かつ低コストを実現します",
+    "url": "https://www.hvd.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンター",
+    "url": "https://www.hvd.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "3倍速くなった！？ Form3とForm4の造形スピードと造形サイズの差がここまで進化",
+    "url": "https://www.hvd.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタで製品ができるまで（番外編）～3Dプリンタ製品設計時に気を付けるべき製造要件～",
+    "url": "https://www.hvd.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタ",
+    "url": "https://www.hvd.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "金属造形、樹脂造形など幅広く対応可能な3Dプリンタを保有し、高精度の試作・量産に適したプロダクツを短納期かつ低コストでご提供いたします",
+    "url": "https://www.hvd.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタ｜原田車両設計",
+    "url": "https://www.hvd.co.jp/service/3d-printer/",
+    "pass": 1
+   },
+   {
+    "quote": "3D造形サービス",
+    "url": "https://www.hvd.co.jp/service/3d-printer/",
+    "pass": 1
+   },
+   {
+    "quote": "原田車両設計では、金属造形、樹脂造形を用いて幅広い分野・製品に対応可能な3Dプリンタを保有し、お客様のご要望に合わせてさまざまなご提案が可能です",
+    "url": "https://www.hvd.co.jp/service/3d-printer/",
+    "pass": 1
+   },
+   {
+    "quote": "最新設備と高品質の造形技術により、高精度の試作・量産に適した製品を短納期かつ低コストでご提供いたします",
+    "url": "https://www.hvd.co.jp/service/3d-printer/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタの特徴",
+    "url": "https://www.hvd.co.jp/service/3d-printer/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dデータから高精度な造形を実現する3Dプリンタを3台保有",
+    "url": "https://www.hvd.co.jp/service/3d-printer/",
+    "pass": 1
+   },
+   {
+    "quote": "試作・量産の視点からさまざまな造形材質の中から、お客様のご要望に応じて最適なモノづくりをご提案いたします",
+    "url": "https://www.hvd.co.jp/service/3d-printer/",
+    "pass": 1
+   },
+   {
+    "quote": "航空宇宙、医療・福祉など幅広い分野において活用でき、試作品だけに留まらず最終製品としての造形も可能です",
+    "url": "https://www.hvd.co.jp/service/3d-printer/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂3Dプリンタ",
+    "url": "https://www.hvd.co.jp/service/3d-printer/",
+    "pass": 1
+   },
+   {
+    "quote": "造形領域：340×340×600mm",
+    "url": "https://www.hvd.co.jp/service/3d-printer/",
+    "pass": 1
+   },
+   {
+    "quote": "造形領域：550×550×500mm",
+    "url": "https://www.hvd.co.jp/service/3d-printer/",
+    "pass": 1
+   },
+   {
+    "quote": "複数パーツを同時造形することで、材料リサイクル率を高め、低コストにてご提供しております",
+    "url": "https://www.hvd.co.jp/service/3d-printer/",
+    "pass": 1
+   },
+   {
+    "quote": "ナイロンの粉末材料はガラス入りも対応します",
+    "url": "https://www.hvd.co.jp/service/3d-printer/",
+    "pass": 1
+   },
+   {
+    "quote": "造形エリアより大きな物は、分割出力して溶接加工します",
+    "url": "https://www.hvd.co.jp/service/3d-printer/",
+    "pass": 1
+   },
+   {
+    "quote": "最大の特徴は大きなワークサイズで、大型部品を分割せずに一体造形できます",
+    "url": "https://www.hvd.co.jp/service/3d-printer/",
+    "pass": 1
+   },
+   {
+    "quote": "また、3Dデータにおける改善案のご提案も含め3Dプリンタでの造形に関わる工程をワンストップで対応可能",
+    "url": "https://www.hvd.co.jp/service/3d-printer/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタを用いたモノづくりから、量産に移行する為の提案",
+    "url": "https://www.hvd.co.jp/service/3d-printer/",
+    "pass": 1
+   },
+   {
+    "quote": "2018年8月、品質管理システムであるAMQ(additive manufacturing：積層造形)の認証を授与しました",
+    "url": "https://www.hvd.co.jp/service/3d-printer/",
+    "pass": 1
+   },
+   {
+    "quote": "本認定を受けることにより、金属および樹脂の両システムに関する製造フロー管理プロセスが、世界的なアディティブ・マニュファクチャリング（AM）サービス業者の基準を満たしていることが保証されます",
+    "url": "https://www.hvd.co.jp/service/3d-printer/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタの事例紹介",
+    "url": "https://www.hvd.co.jp/service/3d-printer/",
+    "pass": 1
+   },
+   {
+    "quote": "・3Dプリンターによる航空宇宙用樹脂部品の製造",
+    "url": "https://www.hvd.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "・樹脂造形機（ナイロン）：EOSINT P396（1台）",
+    "url": "https://www.hvd.co.jp/company/facilities/",
+    "pass": 1
+   },
+   {
+    "quote": "・樹脂造形機（ポリプロピレン）：RaFaElⅡ550（2台）",
+    "url": "https://www.hvd.co.jp/company/facilities/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタ用ソフトウェア",
+    "url": "https://www.hvd.co.jp/company/facilities/",
+    "pass": 1
+   },
+   {
+    "quote": "・ 3Dプリンタを導入（粉末造形）",
+    "url": "https://www.hvd.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "・ Formlabs社製 3Dプリンタ販売開始（日本正規代理店）",
+    "url": "https://www.hvd.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "製造現場で培った知見を活かし、3Dプリンタの普及と新たな事業の柱づくりを推進",
+    "url": "https://www.hvd.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "電子機器の交換作業をシミュレーションするための設備を3Dプリンターで製作した結果、お客様から「本物以上に精密」「今まで見たことがないほどのリアルさ」といった評価の声が寄せられました",
+    "url": "https://www.hvd.co.jp/service/engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタ",
+    "url": "https://www.hvd.co.jp/service/engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "各種モックアップにも使用されますが、樹脂造形やABS造形に比べ剛性が無い為、割れる恐れがある",
+    "url": "https://www.hvd.co.jp/service/trial-and-mass/",
+    "pass": 1
+   },
+   {
+    "quote": "造形エリアより大きな物は分割して溶着加工いたします",
+    "url": "https://www.hvd.co.jp/service/trial-and-mass/",
+    "pass": 1
+   },
+   {
+    "quote": "造形サイズ：600×500×600",
+    "url": "https://www.hvd.co.jp/service/trial-and-mass/",
+    "pass": 1
+   },
+   {
+    "quote": "造形サイズ：1000×1000×500",
+    "url": "https://www.hvd.co.jp/service/trial-and-mass/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタの活用で、",
+    "url": "https://www.hvd.co.jp/service/trial-and-mass/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタならではの試作・量産に対応するモノづくりで、新しいビジネスモデルをご提案いたします",
+    "url": "https://www.hvd.co.jp/service/trial-and-mass/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタ",
+    "url": "https://www.hvd.co.jp/service/trial-and-mass/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタ",
+    "url": "https://www.hvd.co.jp/service/concept-model/",
+    "pass": 1
+   },
+   {
+    "quote": "その結果、ワイヤーハーネスの設計から始まり、内外装樹脂部品、シート設計、機能部品、試作製造、パーソナルモビリティー開発、組込み制御開発、樹脂造型（3Dプリンター）、量産製造、大学との産学連携、航空機シートの量産など幅広い分野において信頼と実績を積み重ね、様々な業界から必要とされる企業に成長することができました",
+    "url": "https://www.hvd.co.jp/company/greeting/",
+    "pass": 1
+   },
+   {
+    "quote": "3D造形サービス",
+    "url": "https://www.hvd.co.jp/news/p3546/",
+    "pass": 1
+   },
+   {
+    "quote": "粉体造形製作時に発生する廃棄粉末材料の95％以上をリサイクル実施",
+    "url": "https://www.hvd.co.jp/company/contribution/",
+    "pass": 1
+   },
+   {
+    "quote": "提案型モノづくり企業 原田車両設計（設計・開発・3Dプリンタ等）",
+    "url": "https://www.hvd.co.jp/service/trial-product/",
+    "pass": 1
+   },
+   {
+    "quote": "3D造形サービス",
+    "url": "https://www.hvd.co.jp/service/trial-product/",
+    "pass": 1
+   },
+   {
+    "quote": "・３Dプリンター製品製作時に発生する廃棄粉末材料の95％",
+    "url": "https://www.hvd.co.jp/pdf/sdgs.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "産業機器用途向け3Dプリンタ用 PPS、PA6 造形物",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/3Dprinter_J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Additive Manufacturing（3D プリンティング、以下、AMと表記）は、複雑形状やカスタム部品が",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/3Dprinter_J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "容易に造形出来る事に加え、従来工法に比べ短納期、低コスト化出来る画期的な工法であり、",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/3Dprinter_J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "PPS、PA6に着目し、3D 造形物を自動車（xEV、FCV、ICE）、航空宇宙、産業機器用途などに展開",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/3Dprinter_J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "更に、3D 造形物の後加工を実施する事で、お客様の要求に応えて参りました",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/3Dprinter_J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "今回は採用事例を中心に、最先端の AM 材料と技術のコラボレーションをご紹介します",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/3Dprinter_J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "東レのAM素材（PPS、PA6）",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/3Dprinter_J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "AMは、①開発期間の短縮、②金型レス、③複雑部品形状の造形が可能であり、形状確認用試作部品や工具・治具、模型",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/3Dprinter_J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "使用されているPowder Bed Fusion(PBF)方式は、460mm×460mm×490mmの造形エリアを備え、①形状を保持す",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/3Dprinter_J.pdf",
+    "pass": 2
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "金属造形、樹脂造形など幅広く対応可能な3Dプリンタを保有し、高精度の試作・量産に適したプロダクツを短納期かつ低コストでご提供いたします",
+    "url": "https://www.hvd.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "原田車両設計では、金属造形、樹脂造形を用いて幅広い分野・製品に対応可能な3Dプリンタを保有し、お客様のご要望に合わせてさまざまなご提案が可能です",
+    "url": "https://www.hvd.co.jp/service/3d-printer/",
+    "pass": 1
+   },
+   {
+    "quote": "試作・量産の視点からさまざまな造形材質の中から、お客様のご要望に応じて最適なモノづくりをご提案いたします",
+    "url": "https://www.hvd.co.jp/service/3d-printer/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂3Dプリンタ",
+    "url": "https://www.hvd.co.jp/service/3d-printer/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂_ナイロンPA2200物性表",
+    "url": "https://www.hvd.co.jp/service/3d-printer/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂-PPS.PA6物性表（採用事例など）",
+    "url": "https://www.hvd.co.jp/service/3d-printer/",
+    "pass": 1
+   },
+   {
+    "quote": "本認定を受けることにより、金属および樹脂の両システムに関する製造フロー管理プロセスが、世界的なアディティブ・マニュファクチャリング（AM）サービス業者の基準を満たしていることが保証されます",
+    "url": "https://www.hvd.co.jp/service/3d-printer/",
+    "pass": 1
+   },
+   {
+    "quote": "金属や樹脂用のインダストリアル3Dプリンティング分野において世界をリードするドイツの企業",
+    "url": "https://www.hvd.co.jp/service/3d-printer/",
+    "pass": 1
+   },
+   {
+    "quote": "・射出成形及び真空成形による航空機用樹脂部品の製造",
+    "url": "https://www.hvd.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "・3Dプリンターによる航空宇宙用樹脂部品の製造",
+    "url": "https://www.hvd.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "・樹脂造形機（ナイロン）：EOSINT P396（1台）",
+    "url": "https://www.hvd.co.jp/company/facilities/",
+    "pass": 1
+   },
+   {
+    "quote": "・樹脂造形機（ポリプロピレン）：RaFaElⅡ550（2台）",
+    "url": "https://www.hvd.co.jp/company/facilities/",
+    "pass": 1
+   },
+   {
+    "quote": "原田車両設計の高い技術力は、ワイヤハーネスの設計から始まり、内外装樹脂部品、シート部品、機能部品、モータ、試作製造など自動車開発に関する豊富なノウハウを持ったエンジニアが支えています",
+    "url": "https://www.hvd.co.jp/service/engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "設計、工法、材質等において品質、納期、コストのバランスがとれているかを常に意識しています",
+    "url": "https://www.hvd.co.jp/service/trial-and-mass/",
+    "pass": 1
+   },
+   {
+    "quote": "各種モックアップにも使用されますが、樹脂造形やABS造形に比べ剛性が無い為、割れる恐れがある",
+    "url": "https://www.hvd.co.jp/service/trial-and-mass/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：P.Pライク、ABSライク、耐熱材",
+    "url": "https://www.hvd.co.jp/service/trial-and-mass/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：ウレタン系樹脂、ナイロン、拡散材",
+    "url": "https://www.hvd.co.jp/service/trial-and-mass/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂の場合100分の1単位で形状を変化させ異音や強度、勘合部の評価に使用した実績があります",
+    "url": "https://www.hvd.co.jp/service/trial-and-mass/",
+    "pass": 1
+   },
+   {
+    "quote": "対応材料：各種樹脂、各種ゴム、各種金属",
+    "url": "https://www.hvd.co.jp/service/trial-and-mass/",
+    "pass": 1
+   },
+   {
+    "quote": "用途：量産と同じ材質での強度評価、精度確認対応",
+    "url": "https://www.hvd.co.jp/service/trial-and-mass/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：鉄、アルミ、SUSなど",
+    "url": "https://www.hvd.co.jp/service/trial-and-mass/",
+    "pass": 1
+   },
+   {
+    "quote": "図面に示された寸法や形状、材質などを検査するほか、塗装の美しさやキズの有無、見栄えなど総合的な視点や三次元測定器を用いて、お客様に求められる品質がクリアされていることを確認します",
+    "url": "https://www.hvd.co.jp/service/trial-and-mass/",
+    "pass": 1
+   },
+   {
+    "quote": "材質：P.Pライク、ABSライク",
+    "url": "https://www.hvd.co.jp/service/trial-and-mass/",
+    "pass": 1
+   },
+   {
+    "quote": "その結果、ワイヤーハーネスの設計から始まり、内外装樹脂部品、シート設計、機能部品、試作製造、パーソナルモビリティー開発、組込み制御開発、樹脂造型（3Dプリンター）、量産製造、大学との産学連携、航空機シートの量産など幅広い分野において信頼と実績を積み重ね、様々な業界から必要とされる企業に成長することができました",
+    "url": "https://www.hvd.co.jp/company/greeting/",
+    "pass": 1
+   },
+   {
+    "quote": "【樹脂設計】量産車両～次世代モビリティ／AGVの開発エンジニア",
+    "url": "https://www.recruit.hvd.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "等に留まらず、昨今は、性能確認用試作部品や樹脂型、最終部品への適用が進んでいます",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/3Dprinter_J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "できるなど、より生産性の高い工法として活用が進んでおり、耐熱・耐薬品性などを有する高機能樹脂である東レPPSや",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/3Dprinter_J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ｃ．結果︓機械特性も問題なく、軽量化出来、従来のCFRPからの切り替えを実現",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/3Dprinter_J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "原田車両設計は 2007 年よりサービスプロバイダーとして、樹脂（ナイロン 12、ポリプロピレン）、金属の造形サービス事業を行い、自動",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/pressrelease_AMQ-A.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "金属及び樹脂用のインダストリアル 3D プリンティング分野において世界をリードするメーカーであり、3D プリ",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/pressrelease_AMQ-A.pdf",
+    "pass": 2
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "原田車両設計は、自動車丸ごと1台を作り上げることができる技術と知識を有した「",
+    "url": "https://www.hvd.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車、航空、福祉・医療、雑貨など幅広い分野において、",
+    "url": "https://www.hvd.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "金型を起こさず、小ロットの量産や、1個から製品が欲しい",
+    "url": "https://www.hvd.co.jp/service/3d-printer/",
+    "pass": 1
+   },
+   {
+    "quote": "航空宇宙、医療・福祉など幅広い分野において活用でき、試作品だけに留まらず最終製品としての造形も可能です",
+    "url": "https://www.hvd.co.jp/service/3d-printer/",
+    "pass": 1
+   },
+   {
+    "quote": "各種モックアップ、自動車の試作に多く使われます",
+    "url": "https://www.hvd.co.jp/service/3d-printer/",
+    "pass": 1
+   },
+   {
+    "quote": "制御開発（ソフトウェア）／設計・開発（自動車部品、航空機、福祉医療機",
+    "url": "https://www.hvd.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "・射出成形及び真空成形による航空機用樹脂部品の製造",
+    "url": "https://www.hvd.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "・3Dプリンターによる航空宇宙用樹脂部品の製造",
+    "url": "https://www.hvd.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車用ワイヤハーネス部品の設計業務を開始",
+    "url": "https://www.hvd.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "・ トヨタ自動車㈱様の統合CADのライセンス承認",
+    "url": "https://www.hvd.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "・ 名古屋大学医学部との医療プロジェクト発足",
+    "url": "https://www.hvd.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "リーマンショックを契機に自動車分野にとどまらず、設計技術の多分野展開に着手",
+    "url": "https://www.hvd.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "・ JIS Q 9100：2016 認証取得（航空宇宙）",
+    "url": "https://www.hvd.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "航空宇宙分野への本格展開に向け、設計品質と体制を国際基準へ強化",
+    "url": "https://www.hvd.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "原田車両設計の高い技術力は、ワイヤハーネスの設計から始まり、内外装樹脂部品、シート部品、機能部品、モータ、試作製造など自動車開発に関する豊富なノウハウを持ったエンジニアが支えています",
+    "url": "https://www.hvd.co.jp/service/engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "当社が自動車業界で培ってきた「設計・開発＋ものづくり」の技術を活かし、お客様の多様な要望にお応えしています",
+    "url": "https://www.hvd.co.jp/service/engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "2013年に手がけたのが、航空機のコックピットのトレーニング用の設備",
+    "url": "https://www.hvd.co.jp/service/engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "特に短納期の部品対応が多く、850ｔクラスの金型も含め1ヶ月以内で15型完納致しました",
+    "url": "https://www.hvd.co.jp/service/trial-and-mass/",
+    "pass": 1
+   },
+   {
+    "quote": "型種類：金型、アルミ型、ＺＡＳ型",
+    "url": "https://www.hvd.co.jp/service/trial-and-mass/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車エンジンワイヤー、FA機器、信号ケーブルなど試作から量産まで対応可能です",
+    "url": "https://www.hvd.co.jp/service/trial-and-mass/",
+    "pass": 1
+   },
+   {
+    "quote": "特に短納期の部品対応が多く850ｔクラスの金型も含め１ヶ月以内で15型完納致しました",
+    "url": "https://www.hvd.co.jp/service/trial-and-mass/",
+    "pass": 1
+   },
+   {
+    "quote": "また、本来高額な金型を必要とする場合も1個から対応可能です",
+    "url": "https://www.hvd.co.jp/service/trial-and-mass/",
+    "pass": 1
+   },
+   {
+    "quote": "当社の自動車開発で培ってきた技術力と多彩なネットワーク・調達力で、必ず製品化いたします",
+    "url": "https://www.hvd.co.jp/service/trial-and-mass/",
+    "pass": 1
+   },
+   {
+    "quote": "ANA B787-9 航空機シート サイドパネル製造委託（就航日：2021年12月9日）",
+    "url": "https://www.hvd.co.jp/service/trial-and-mass/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車の開発を丸ごと請け負うことができる高い技術力と、数多くのコンセプトモデルの開発に取り組んできた豊富な経験により、これまでに様々なプロジェクトを成功させてきた実績があります",
+    "url": "https://www.hvd.co.jp/service/concept-model/",
+    "pass": 1
+   },
+   {
+    "quote": "原田車両設計は創業以来、自動車開発に数多く携わりソフト設計、ハード設計、試作、塗装や組付けまで車両1台すべてを社内で完結できるノウハウを持っています",
+    "url": "https://www.hvd.co.jp/service/concept-model/",
+    "pass": 1
+   },
+   {
+    "quote": "原田車両設計では、これまでに自動車メーカー様をはじめ、さまざまな新規開発のご相談をいただき開発に取り組んできた実績があります",
+    "url": "https://www.hvd.co.jp/service/concept-model/",
+    "pass": 1
+   },
+   {
+    "quote": "ANA B787-9 航空機シート サイドパネル製造委託（就航日：2021年12月9日）",
+    "url": "https://www.hvd.co.jp/works/",
+    "pass": 1
+   },
+   {
+    "quote": "1993年の創業以来、原田車両設計は顧客満足度向上を第一に自動車開発及びモノづくりに携わり、「狭く深く」を掲げ、技術の深化を追求し、モノづくりの現場の最前線を歩んで参りました",
+    "url": "https://www.hvd.co.jp/company/greeting/",
+    "pass": 1
+   },
+   {
+    "quote": "その結果、ワイヤーハーネスの設計から始まり、内外装樹脂部品、シート設計、機能部品、試作製造、パーソナルモビリティー開発、組込み制御開発、樹脂造型（3Dプリンター）、量産製造、大学との産学連携、航空機シートの量産など幅広い分野において信頼と実績を積み重ね、様々な業界から必要とされる企業に成長することができました",
+    "url": "https://www.hvd.co.jp/company/greeting/",
+    "pass": 1
+   },
+   {
+    "quote": "現在、自動車業界は「大変革の時代」を迎えています",
+    "url": "https://www.hvd.co.jp/company/greeting/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車業界のキーワードである 「CASE（ケース）」 Connected：連結/Autonomous：自動運転/Shared：共有化/Electric：電動化の波が押し寄せ、車に対する価値観や概念が大きく変わろうとしています",
+    "url": "https://www.hvd.co.jp/company/greeting/",
+    "pass": 1
+   },
+   {
+    "quote": "今では自動車部品の開発を軸に、",
+    "url": "https://www.recruit.hvd.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車（xEV、FCV、ICE）、航空宇宙、",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/3Dprinter_J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "PPS、PA6に着目し、3D 造形物を自動車（xEV、FCV、ICE）、航空宇宙、産業機器用途などに展開",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/3Dprinter_J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "AMは、①開発期間の短縮、②金型レス、③複雑部品形状の造形が可能であり、形状確認用試作部品や工具・治具、模型",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/3Dprinter_J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "1.自動車（ｘＥＶ）",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/3Dprinter_J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ａ．お客様の狙い︓従来、射出成形（金型）前の機能性試作ではPPS切削を使用し、高温環境下",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/3Dprinter_J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "２．自動車（ＦＣＶ、水素関連部品）",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/3Dprinter_J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "３．自動車（ICE）",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/3Dprinter_J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "４．自動車（モータースポーツ）",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/3Dprinter_J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "５．航空宇宙・防衛",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/3Dprinter_J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ａ．お客様の狙い︓生産数10台/lotの為、アルミ切削や、射出金型をおこすコストや設計に掛か",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/3Dprinter_J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "また、事前に難燃性、アウトガス試験などは宇宙空間で使用出来る事を確認頂",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/3Dprinter_J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "１．自動車（ICE）",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/3Dprinter_J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ａ．お客様の狙い︓形状が複雑で金型をおこす前に機能性を確認したいが、形状が複雑で、従来",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/3Dprinter_J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ａ． お客様の狙い︓形状が複雑で金型をおこす前に機能性を確認したいが、形状が複雑で、従",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/3Dprinter_J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "利用範囲が幅広く、自動車部品、医療用途、家電製品、日用品、食品容器など、多くの製品に使用できます",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/Asphia_PP.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "＜実用例＞ 自動車内のピラーやドアパネルなどインテリア部品、バンパー、エアスポイラーなど外装品",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/Asphia_PP.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "自動車部品メーカーの原田車両設計は、日本で初となるAM（additive manufacturing：積層造形法）の品質管理システムであ",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/pressrelease_AMQ-A.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "現在では、量産部品としても活用 されるようになり、航空宇宙や医療分野での活用が注目されていま",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/pressrelease_AMQ-A.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "車分野、航空宇宙分野、医療分野での実績を積み、2015 年には、JISQ9100 の認証の取得をし、幅広い分野で AM を活用していま",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/pressrelease_AMQ-A.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "さらに品質管理システムが持続可能で再現性があることを保証するために、航空宇宙や医療などの規制の厳しい業界の顧客にとっ",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/pressrelease_AMQ-A.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "●事業内容：開発請負（自動車部品、航空機、福祉医療機器、パーソナルモビリティ、他）、試作・量産、ソフトウェア開発",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/pressrelease_AMQ-A.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "自動車を主軸に次世代モビリティの開発実績も多数/文理問わず挑戦できる充実の育成環境/愛知勤務/職種別採用/フルフレックス/有給取得率80％/育休取得男女100％/社内託児",
+    "url": "https://job.mynavi.jp/28/pc/search/corp295316/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "自動車、宇宙、ロボットなど幅広い分野でアイディアをカタチに！",
+    "url": "https://job.mynavi.jp/28/pc/search/corp295316/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "トヨタ自動車やJAXAといったパートナーとの信頼関係を基盤に、自社商材を持つメーカーへの進化も加速中！",
+    "url": "https://job.mynavi.jp/28/pc/search/corp295316/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "１．エンジニアリング：自動車部品、航空機、農機具の設計開発",
+    "url": "https://job.mynavi.jp/28/pc/search/corp295316/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "２．コンセプトモデル開発：次世代モビリティや自動運転車両、ロボット等の仕様検討から試作・完成品納品",
+    "url": "https://job.mynavi.jp/28/pc/search/corp295316/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "３．モノづくり：３Ｄプリンターを活用した試作・小ロット量産、ＡＭＲ（搬送ロボット）の販売・保守",
+    "url": "https://job.mynavi.jp/28/pc/search/corp295316/outline.html",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "TEL : 0 3 -3 2 4 5 -56 9 3 E-mail :",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/3Dprinter_J.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "E-mail：shisaku@hvd.co.jp",
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/pressrelease_AMQ-A.pdf",
+    "pass": 2
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "提案型モノづくり企業 原田車両設計（設計・開発・3Dプリンタ等） — 会社概要 代表あいさつ 経営理念 設備紹介 沿革 社会貢献活動 採用情報 働き方紹介 数字で見る 原田車両設計 社員インタビュー 募集要項 サイトマップ プライバシーポリシー 原田車両設計株式会社 本社 〒470-0224 愛知県みよし市三好町中島24 TEL：0561-34-6538 ...",
+    "url": "http://hvd.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜原田車両設計 - hvd.co.jp — 会社概要 COMPANY PROFILE ... アクセス ACCESS 住所 〒470-0224 愛知県みよし市三好町中島24 お問い合わせ TEL：0561-34-6538 FAX：0561-34-6545 アクセス 地下鉄鶴舞線赤池駅より名鉄バス（豊田市行き新屋経由）にて停留所：陣取住宅前より徒歩1分",
+    "url": "https://www.hvd.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "原田車両設計 (株)の会社概要 | マイナビ2028 — 4 days ago · 派遣エンジニアだった代表・原田のそんな想いから、原田車両設計が生まれました。 その想いは今も変わらず、安定した環境で腰を据えてモノづくりに没頭できるのが、当社の大きな特徴です。 文系・理系問わずモノづくりのプロへ",
+    "url": "https://job.mynavi.jp/28/pc/search/corp295316/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "原田車両設計株式会社 - 会社概要 — 原田車両設計株式会社の事業概要 自動車部品を中心として、製品企画から設計・試作まで トータルソリューションとしてお客様へご提供いたします。 他業種様からも設計開発のご依頼を頂いております。 詳しくは弊社ホームページをご覧下さい。",
+    "url": "https://www.atengineer.com/pr/hvd/company",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ見積り依頼｜原田車両設計 — 原田車両設計へのお問合せ・見積り依頼はこちらから。 設計開発・技術支援について、試作・量産・3Dプリンタについて、部給電システム (ライフプラグ)・トレーラーハウスについてなどお気軽にご相談・お問い合わせください。",
+    "url": "https://www.hvd.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "提案型モノづくり企業 原田車両設計（設計・開発・3Dプリンタ等） — 各プロセスで試行錯誤しながら、 モノづくりと真剣に向き合い、そして楽しんでいます。 自動車設計で培ったノウハウで 「こんなものあったらいいな」をカタチにする。 それが、私たち原田車両設計です。 提供できる価値",
+    "url": "http://hvd.co.jp/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "なぜ中小企業は「年収」だけでは新卒を口説けないのか －原田車両・エ... Sep 1, 2026 · 愛知県の自動車部品会社・原田車両設計は、スカウト型の採用支援サービスを使い、望む学生に直接アプローチする。 浜松のエリジオンは、東京大学出身者の争奪戦を勝ち抜くため、平均年収2035万円という、キーエンス並みの待遇を用意する。",
+    "url": "https://note.com/forte_advisory/n/ne91899c4a8cd",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "なぜ中小企業は「年収」だけでは新卒を口説けないのか －原田車両・エリジオンに学ぶ、社長の「本気」という差別化｜新美 力（フォルテ・アドバイザリー／代表）",
+    "url": "https://note.com/forte_advisory/n/ne91899c4a8cd",
+    "pass": 3
+   },
+   {
+    "quote": "なぜ中小企業は「年収」だけでは新卒を口説けないのか －原田車両・エリジオンに学ぶ、社長の「本気」という差別化",
+    "url": "https://note.com/forte_advisory/n/ne91899c4a8cd",
+    "pass": 3
+   },
+   {
+    "quote": "新美 力（フォルテ・アドバイザリー／代表）",
+    "url": "https://note.com/forte_advisory/n/ne91899c4a8cd",
+    "pass": 3
+   },
+   {
+    "quote": "以前の日本経済新聞に、こんな見出しの特集がありました。",
+    "url": "https://note.com/forte_advisory/n/ne91899c4a8cd",
+    "pass": 3
+   },
+   {
+    "quote": "〈小さくても勝てる〉スカウト型求人、大手に先手",
+    "url": "https://note.com/forte_advisory/n/ne91899c4a8cd",
+    "pass": 3
+   },
+   {
+    "quote": "少子化と都市部への人口流出が進むなか、地方の中小企業がスカウト型採用や高待遇によって新卒採用に工夫を凝らしているという内容です。",
+    "url": "https://note.com/forte_advisory/n/ne91899c4a8cd",
+    "pass": 3
+   },
+   {
+    "quote": "愛知県の自動車部品会社・原田車両設計は、スカウト型の採用支援サービスを使い、望む学生に直接アプローチする。",
+    "url": "https://note.com/forte_advisory/n/ne91899c4a8cd",
+    "pass": 3
+   },
+   {
+    "quote": "浜松のエリジオンは、東京大学出身者の争奪戦を勝ち抜くため、平均年収2035万円という、キーエンス並みの待遇を用意する。",
+    "url": "https://note.com/forte_advisory/n/ne91899c4a8cd",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "日経 スタートアップ on X: \"原田車両設計、27年に新工場 3Dプリンタ... 車部品設計などを手掛ける原田車両設計（愛知県みよし市）は生産体制を再編する。 本社から製造・試作機能を分離した新工場を2027年6月までに同市内に設けて、3Dプリンターを増設する。 自動車業界は変革期を迎え、先行きが読みにくい。",
+    "url": "https://x.com/nikkei_startup/status/2074825558152941976",
+    "pass": 3
+   },
+   {
+    "quote": "トヨタ村の民俗学 on X: \"トヨタ「i-ROAD」のシャシーを開発した会社... 原田車両設計は、 実証実験用車両の開発に参加し、シャシー開発を支援しています。 しかも仕事は設計だけではない。 ・自動車部品の設計・開発 ・試作、量産 ・3Dプリンタ ・組込み制御 ・コンセプトモデル ・展示会向け特殊車両 など、かなり幅広い。",
+    "url": "https://x.com/toyotamura_/status/2085638345640772040",
+    "pass": 3
+   },
+   {
+    "quote": "【メディア掲載】TBS ふるさとの未来 Lean Mobility株式会社の特集に ... 【メディア掲載】TBS ふるさとの未来 Lean Mobility株式会社の特集に 当社開発プロジェクトメンバーが 紹介されました。 ｜ 原田車両設計 都市型小型EV 『Lean3』開発",
+    "url": "https://x.com/kumamoon_55/status/2070523325177381196",
+    "pass": 3
+   },
+   {
+    "quote": "Formlabs Japan on X: \"今週、東京ビッグサイトにて実施されているも... 今週、東京ビッグサイトにて実施されているものづくりワールドの次世代3Dプリンター展では、Formlabsがエフアイティ様、デザインファクトリー様、原田車両設計様、そしてYOKOITO様にご協賛いただき、新製品 Fuse X1 発表後で初めてのブース出展を実施して ...",
+    "url": "https://x.com/Formlabs_Japan/status/2072609525178511842",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "原田車両設計（株） | LinkedIn 概要 ウェブサイト http://www.hvd.co.jp 原田車両設計（株）の外部リンク 業種 デザインサービス 会社規模 社員 51 - 200名 本社 みよし市、愛知県 創立 1998",
+    "url": "https://jp.linkedin.com/company/原田車両設計（株）",
+    "pass": 3
+   },
+   {
+    "quote": "久光 原田 - 原田車両設計株式会社 - 代表取締役 | LinkedIn原田車両設計株式会社 hiring 電機エンジニア in Toyota, Aichi, Japa...原田隼 - 株式会社plum | LinkedIn許競文 - 原田國際好設計 | LinkedInhisamitsu harada - -- | LinkedIn新垣 龍太郎 - 原田車両設計株式会社 | LinkedIn 原田車両設計株式会社 - 代表取締役 · 職歴: 原田車両設計株式会社 · 場所: 愛知県 · LinkedInのつながり3人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで久光 原田さんのプロフィールを閲覧しましょう。 Posted 1:04:01 AM. Capitalというワイヤハーネスの経験者を募集します。 トヨタGRの車両開発です。 See this ",
+    "url": "https://jp.linkedin.com/in/原田-久光-72096b73",
+    "pass": 3
+   },
+   {
+    "quote": "原田車両設計株式会社 hiring 電機エンジニア in Toyota, Aichi, Japa... Posted 1:04:01 AM. Capitalというワイヤハーネスの経験者を募集します。 トヨタGRの車両開発です。 See this and similar jobs on LinkedIn.",
+    "url": "https://www.linkedin.com/jobs/view/4416755013/",
+    "pass": 3
+   },
+   {
+    "quote": "原田隼 - 株式会社plum | LinkedIn許競文 - 原田國際好設計 | LinkedInhisamitsu harada - -- | LinkedIn新垣 龍太郎 - 原田車両設計株式会社 | LinkedIn 経理、法務の採用が進んだところでHRチームの管掌をすることになり、 人事制度を設計し評価や給与制度を導入した他、 バリューの設計・導入 ... 工作經歷：原田國際好設計 · 地點：台北。上 LinkedIn 查看許競文的個人檔案，LinkedIn 是擁有 10 億會員的專業社群。 -- · 職歴: 原田車両設計株式会社 · 学歴: 東海大学 · 場所: 名古屋 · LinkedInのつながり65人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInでhisamitsu haradaさんのプロフィールを閲覧しましょう。 原田車両設計株式会社 ",
+    "url": "https://www.linkedin.com/in/shun-harada",
+    "pass": 3
+   },
+   {
+    "quote": "久光 原田 - 原田車両設計株式会社 - 代表取締役 | LinkedIn原田車両設計株式会社（愛知県）の会社概要・役員 | Compalyzehisamitsu harada - -- | LinkedIn 原田車両設計株式会社 - 代表取締役 · 職歴: 原田車両設計株式会社 · 場所: 愛知県 · LinkedInのつながり3人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで久光 原田さんのプロフィールを閲覧しましょう。 原田車両設計株式会社は、「こんなものあったらいいな」を形にする提案型モノづくり企業です。 MFG (MFG-09)、1998年設立、社会保険被保険者数99名。 代表者 原田久光。 役員1名・登記2件・関係会社18件。 -- · 職歴: 原田車両設計株式会社 · 学歴: 東海大学 · 場所: 名古屋 · LinkedInのつながり6",
+    "url": "https://jp.linkedin.com/in/原田-久光-72096b73",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "原田車両設計株式会社 / Harada Vehicle Design Co,Ltd Nov 8, 2021 · 3月29日に、熊本県県南広域本部にライフプラグを寄 贈させて戴きました。 当日は、県南広域本部長の田中浩二様より、ライフプ ラグの取付にご協力戴いた熊本トヨペット株式会社の 齋藤常務取締役と共に原田車両設計株式会社も感謝状 を贈呈戴きました。",
+    "url": "https://www.facebook.com/people/原田車両設計株式会社-Harada-Vehicle-Design-CoLtd/100039031347066/",
+    "pass": 3
+   },
+   {
+    "quote": "原田車両設計 - Facebook 原田車両設計",
+    "url": "https://www.facebook.com/原田車両設計-683313788364870/",
+    "pass": 3
+   },
+   {
+    "quote": "原田車両設計 (株) - Facebook 原田車両設計 (株)",
+    "url": "https://www.facebook.com/原田車両設計株-723615644369604/",
+    "pass": 3
+   },
+   {
+    "quote": "原田車両設計株式会社 - Facebook 原田車両設計株式会社",
+    "url": "https://www.facebook.com/原田車両設計株式会社-210570738978455/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.hvd.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hvd.co.jp/service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hvd.co.jp/service/3d-printer/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hvd.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hvd.co.jp/company/facilities/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hvd.co.jp/company/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hvd.co.jp/service/engineering/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hvd.co.jp/service/trial-and-mass/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hvd.co.jp/service/concept-model/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hvd.co.jp/works/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hvd.co.jp/company/greeting/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.recruit.hvd.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hvd.co.jp/news/p3546/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hvd.co.jp/news/p3523/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hvd.co.jp/company/contribution/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hvd.co.jp/service/trial-product/",
+    "status": "http_404",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.hvd.co.jp/pdf/sdgs.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/3Dprinter_J.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/pa2200.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/PA3200G.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/aspex.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/Asphia_PP.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.hvd.co.jp/assets/img/service/3d-printer/pressrelease_AMQ-A.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.hvd.co.jp/pdf/CERT_28607124_JP027297_V1.0_260508_SJAC_COPY.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.hvd.co.jp/wp/wp-content/themes/wp-templ/timthumb/timthumb.php?src=/wp/wp-content/uploads/2025/03/b58f2506e1a73fe2565a0422b9c5b508.png&h=464&w=720&zc=1",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.hvd.co.jp/assets/img/service/trial-product/pic_block01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.hvd.co.jp/assets/img/service/trial-product/pic_block01_sp.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.hvd.co.jp/assets/img/service/trial-product/pic_list01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.hvd.co.jp/assets/img/service/trial-product/pic_list02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.hvd.co.jp/assets/img/service/trial-product/pic_list03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.hvd.co.jp/assets/img/service/trial-product/pic_list04.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.hvd.co.jp/assets/img/service/trial-product/pic_list05.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.hvd.co.jp/assets/img/service/trial-product/pic_list06.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.hvd.co.jp/assets/img/service/trial-product/pic_list07.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.hvd.co.jp/assets/img/service/trial-product/pic_list08.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.hvd.co.jp/assets/img/service/trial-product/pic_block02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.hvd.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://job.mynavi.jp/28/pc/search/corp295316/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.haradasekkei.co.jp/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hvd.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/forte_advisory/n/ne91899c4a8cd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/nikkei_startup/status/2074825558152941976",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/toyotamura_/status/2085638345640772040",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kumamoon_55/status/2070523325177381196",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Formlabs_Japan/status/2072609525178511842",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/原田車両設計（株）",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/原田-久光-72096b73",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/view/4416755013/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/shun-harada",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/people/原田車両設計株式会社-Harada-Vehicle-Design-CoLtd/100039031347066/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/原田車両設計-683313788364870/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/原田車両設計株-723615644369604/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/原田車両設計株式会社-210570738978455/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/原田-久光-72096b73",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "原田車両設計 取扱製品 試作 小ロット",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "原田車両設計 会社概要 事業内容",
+   "results": [
+    "http://hvd.co.jp/",
+    "https://www.hvd.co.jp/company/",
+    "https://job.mynavi.jp/28/pc/search/corp295316/outline.html",
+    "https://www.atengineer.com/pr/hvd/company",
+    "https://www.harada.com/jp/aboutus/overview.html",
+    "https://growth-100-oku.smrj.go.jp/companies/pdf/02348-00.pdf",
+    "https://mono.ipros.com/company/detail/2052524/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "原田車両設計 お問い合わせ メール",
+   "results": [
+    "https://www.hvd.co.jp/contact/",
+    "http://www.haradasekkei.co.jp/contact.html",
+    "http://hvd.co.jp/",
+    "https://www.harada.com/jp/inquiry/",
+    "https://harada-kg.co.jp/contact.html",
+    "https://www.haradacorp.com/contact/?lang=ja",
+    "https://harada-bussan.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 原田車両設計",
+   "results": [
+    "https://note.com/naoyukiharada",
+    "https://note.com/naoyukiharada/n/nae409e40a092",
+    "https://note.com/forte_advisory/n/ne91899c4a8cd",
+    "https://tales.note.com/lalala7720/wmj6cefzgysu4",
+    "https://tales.note.com/kind_gnu388/wcptulc79g90l/episodes/echryamvg91d2",
+    "https://note.com/saigonyamamoto/n/nb43397e5c526",
+    "https://note.com/harada_mfg/n/na063ff0172d5"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 原田車両設計",
+   "results": [
+    "https://x.com/nikkei_startup/status/2074825558152941976",
+    "https://x.com/toyotamura_/status/2085638345640772040",
+    "https://x.com/kumamoon_55/status/2070523325177381196",
+    "https://x.com/Formlabs_Japan/status/2072609525178511842",
+    "https://x.com/harada_25_",
+    "https://x.com/HaradaMfg/status/2092084531490869483",
+    "https://x.com/supertotochan"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 原田車両設計",
+   "results": [
+    "https://jp.linkedin.com/company/原田車両設計（株）",
+    "https://jp.linkedin.com/in/原田-久光-72096b73",
+    "https://www.linkedin.com/jobs/view/4416755013/",
+    "https://www.linkedin.com/in/shun-harada",
+    "https://tw.linkedin.com/in/競文-許-b3580525b",
+    "https://jp.linkedin.com/in/hisamitsu-harada-3444b7a7",
+    "https://jp.linkedin.com/in/龍太郎-新垣-74ba1b73"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 原田車両設計",
+   "results": [
+    "https://www.facebook.com/people/原田車両設計株式会社-Harada-Vehicle-Design-CoLtd/100039031347066/",
+    "https://www.facebook.com/原田車両設計-683313788364870/",
+    "https://www.facebook.com/原田車両設計株-723615644369604/",
+    "https://www.facebook.com/原田車両設計株式会社-210570738978455/",
+    "https://www.facebook.com/profile.php/?id=1839363337",
+    "https://www.facebook.com/permalink.php/?story_fbid=1285367014881604&id=741922482559396",
+    "https://www.facebook.com/DorahsuDesign/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "原田車両設計 note 社長",
+   "results": [
+    "https://www.hvd.co.jp/company/",
+    "https://www.hvd.co.jp/company/greeting/",
+    "https://jp.linkedin.com/in/原田-久光-72096b73",
+    "https://compalyze.co.jp/company/2180301020578",
+    "https://jp.linkedin.com/in/hisamitsu-harada-3444b7a7",
+    "https://chubu-meti-gov.note.jp/n/n8bfdb70cf251",
+    "https://note.com/forte_advisory/n/ne91899c4a8cd"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "原田車両設計 X 投稿",
+   "results": [
+    "https://www.hvd.co.jp/",
+    "https://www.hvd.co.jp/works/",
+    "https://www.instagram.com/p/DSE-qDOD6MK/",
+    "https://jobcatalog.yahoo.co.jp/company/2000757982/review/",
+    "https://jp.indeed.com/q-原田車両設計-求人.html?vjk=394f551aa2aebc61",
+    "https://x.com/toyotamura_/status/2085638345640772040",
+    "https://x.com/hashtag/原田車両設計"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式16頁／PDF・画像20件／外部18頁・検索9回）"
+ }
+}

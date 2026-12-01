@@ -1,0 +1,1305 @@
+{
+ "name": "akenza",
+ "aliases": [],
+ "context": "旧営業リスト｜既存設備に追加できる軽量IoT｜未接触",
+ "researched_at": "2026-12-01T13:21:20.587968+00:00",
+ "official_url": "https://akenza.io/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Valve pressure on site C is above threshold",
+    "url": "https://akenza.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Predictive maintenance",
+    "url": "https://akenza.io/",
+    "pass": 1
+   },
+   {
+    "quote": "QR-code based one touch deployment process.",
+    "url": "https://akenza.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Deploy your devices faster than ever. QR-code based one touch deployment process.",
+    "url": "https://akenza.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Built for enterprises.",
+    "url": "https://akenza.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Choose a cloud hyperscaler: Azure, Amazon or Google. Deploy akenza as a dedicated private instance.",
+    "url": "https://akenza.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Secure and GDPR compliant",
+    "url": "https://akenza.io/",
+    "pass": 1
+   },
+   {
+    "quote": "“We found a viable solution with akenza which enabled us to connect our product to our cloud environment while respecting our tight time constraints.”",
+    "url": "https://akenza.io/",
+    "pass": 1
+   },
+   {
+    "quote": "akenza | Partners and Affiliate Program",
+    "url": "https://akenza.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Turn opportunities into revenue with transparent incentives. Our partner program is designed to help you build a sustainable income stream through commissions, margin-friendly pricing, and long-term revenue share.",
+    "url": "https://akenza.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Deliver confidently with our technical know-how at your side. We make sure you have direct access to our expertise, along with exclusive training, support channels, and regular updates.",
+    "url": "https://akenza.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Elevate your brand alongside ours through joint marketing initiatives, from shared campaigns to co-created content, aimed at driving mutual growth and exposure.",
+    "url": "https://akenza.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Integrate your technology with ours to create a synergistic solution. We engage closely with technology partners in joint marketing efforts, amplifying our combined reach.",
+    "url": "https://akenza.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Earn commissions by referring new customers to akenza. Our referral program guarantees a share of revenue for 24 months following your referral's subscription to an akenza license.",
+    "url": "https://akenza.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Future-proof your building",
+    "url": "https://akenza.io/solutions/smart-building",
+    "pass": 1
+   },
+   {
+    "quote": "Is your building data future-proof?",
+    "url": "https://akenza.io/solutions/smart-building",
+    "pass": 1
+   },
+   {
+    "quote": "Is your building data future-proof? Then neither is your portfolio.",
+    "url": "https://akenza.io/solutions/smart-building",
+    "pass": 1
+   },
+   {
+    "quote": "Our tech-agnostic approach allows us to connect anything. Even if it doesn’t exist yet.",
+    "url": "https://akenza.io/solutions/smart-building",
+    "pass": 1
+   },
+   {
+    "quote": "Our tech-agnostic approach allows us to connect anything. Even if it doesn’t exist yet. akenza is always on top of new technologies and has endless adaptability.",
+    "url": "https://akenza.io/solutions/smart-building",
+    "pass": 1
+   },
+   {
+    "quote": "Improve your cleaning process and user satisfaction.",
+    "url": "https://akenza.io/solutions/smart-building",
+    "pass": 1
+   },
+   {
+    "quote": "Automate service requests and solve problems with a push of a button.",
+    "url": "https://akenza.io/solutions/smart-building",
+    "pass": 1
+   },
+   {
+    "quote": "QR-code based one touch deployment process.",
+    "url": "https://akenza.io/solutions/smart-building",
+    "pass": 1
+   },
+   {
+    "quote": "Deploy your devices faster than ever. QR-code based one touch deployment process.",
+    "url": "https://akenza.io/solutions/smart-building",
+    "pass": 1
+   },
+   {
+    "quote": "Create new business models by adding connectivity to your existing products. Integrate into an ecosystem of smart solutions to tap into new revenue streams.",
+    "url": "https://akenza.io/solutions/industry",
+    "pass": 1
+   },
+   {
+    "quote": "Leverage connected instrumentation data to create digital services. Predictive maintenance, anomaly detection and real-time alerts translate to tangible customer benefits.",
+    "url": "https://akenza.io/solutions/industry",
+    "pass": 1
+   },
+   {
+    "quote": "\"With akenza, we’ve found a partner that provides both IoT device management and custom dashboards for monitoring and analyzing device data, all in one tool. The feedback from our customers has been positive.\"",
+    "url": "https://akenza.io/solutions/industry",
+    "pass": 1
+   },
+   {
+    "quote": "A connected product opens fresh revenue streams.",
+    "url": "https://akenza.io/solutions/industry",
+    "pass": 1
+   },
+   {
+    "quote": "A connected product opens fresh revenue streams. Neglecting to connect is a favor to your rivals.",
+    "url": "https://akenza.io/solutions/industry",
+    "pass": 1
+   },
+   {
+    "quote": "Predictive maintenance",
+    "url": "https://akenza.io/solutions/industry",
+    "pass": 1
+   },
+   {
+    "quote": "WIKA’s advanced measurement technology ensures precise and reliable data collection in industrial environments. Integrating ATEX-compliant WIKA sensors into IoT solutions enables safe operations even in potentially explosive environments. Combined with the akenza platform, these sensors support real-time monitoring across industrial plants.",
+    "url": "https://akenza.io/solutions/industry",
+    "pass": 1
+   },
+   {
+    "quote": "We implemented a gate monitoring system with Rafal at the Norðurál aluminum plant. Door sensors connected to akenza detect when gates open, helping prevent them from staying open too long. The system also enables remote monitoring, providing full visibility across the large-scale facility.",
+    "url": "https://akenza.io/solutions/industry",
+    "pass": 1
+   },
+   {
+    "quote": "Currenta Conneqtive offers a wide range of connectivity and Industry 4.0 services, helping chemical parks and industrial companies future-proof their IT and IoT ecosystems. Through its digital services, it leverages the akenza platform for advanced sensor data visualization and analysis, monitoring steam pipes and other industrial elements.",
+    "url": "https://akenza.io/solutions/industry",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial protocols supported",
+    "url": "https://akenza.io/solutions/industry",
+    "pass": 1
+   },
+   {
+    "quote": "Translate various industrial protocols into a unified data stream. Integrate it into your business applications.",
+    "url": "https://akenza.io/solutions/industry",
+    "pass": 1
+   },
+   {
+    "quote": "Centralize data from BMS protocols and IoT devices into one platform.",
+    "url": "https://akenza.io/solutions/smart-building/bms",
+    "pass": 1
+   },
+   {
+    "quote": "Co-CEO, VP Product",
+    "url": "https://akenza.io/company",
+    "pass": 1
+   },
+   {
+    "quote": "Fair prices for all stages.",
+    "url": "https://akenza.io/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise connectors",
+    "url": "https://akenza.io/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Device volume pricing",
+    "url": "https://akenza.io/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Set up indefinite data retention and process additional data points",
+    "url": "https://akenza.io/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Our Professional Services ensure",
+    "url": "https://akenza.io/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Our Professional Services ensure your solution works.",
+    "url": "https://akenza.io/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Professional services",
+    "url": "https://akenza.io/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "We got you. Our case-specific Professional services provide hands-on expertise and guarantee the quickest possible time-to-market.",
+    "url": "https://akenza.io/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Training & knowledge transfer",
+    "url": "https://akenza.io/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "The akenza Billing Cockpit gives you a comprehensive view of your product usage and expenditure.",
+    "url": "https://akenza.io/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Product introduction call (30 min)",
+    "url": "https://akenza.io/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Managed Private Cloud on Azure or GCP",
+    "url": "https://akenza.io/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Free use for academic projects up to 50 devices",
+    "url": "https://akenza.io/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "akenza | Industrial predictive maintenance",
+    "url": "https://akenza.io/white-papers/roi-calculations",
+    "pass": 1
+   },
+   {
+    "quote": "Is your office operating at its full potential? With smart technology, businesses can streamline operations, boost productivity, and reduce costs significantly.",
+    "url": "https://akenza.io/white-papers/roi-calculations",
+    "pass": 1
+   },
+   {
+    "quote": "Skip to primary navigation",
+    "url": "https://lora-alliance.org/area_of_operation/worldwide/page/3/",
+    "pass": 3
+   },
+   {
+    "quote": "Press Releases & News",
+    "url": "https://lora-alliance.org/area_of_operation/worldwide/page/3/",
+    "pass": 3
+   },
+   {
+    "quote": "Stephanie Quinn, LoRa Alliance PR",
+    "url": "https://lora-alliance.org/area_of_operation/worldwide/page/3/",
+    "pass": 3
+   },
+   {
+    "quote": ". It highlights the LoRa Alliance’s incredible achievements throughout the year, in addition to providing updates on LoRaWAN deployments, technology and certification advancements.",
+    "url": "https://lora-alliance.org/area_of_operation/worldwide/page/3/",
+    "pass": 3
+   },
+   {
+    "quote": "Deployments are delivering strong ROI, which in turn is accelerating the decision-making process for new users and projects.",
+    "url": "https://lora-alliance.org/area_of_operation/worldwide/page/3/",
+    "pass": 3
+   },
+   {
+    "quote": "The benefits and ROI of LoRaWAN deployments are exponential when end users collaborate with system integrators and solution providers.",
+    "url": "https://lora-alliance.org/area_of_operation/worldwide/page/3/",
+    "pass": 3
+   },
+   {
+    "quote": "The Alliance is meeting the emerging workforce needs of the IoT with its LoRaWAN Accredited Professional program, giving end users confidence in the vendors they select.",
+    "url": "https://lora-alliance.org/area_of_operation/worldwide/page/3/",
+    "pass": 3
+   },
+   {
+    "quote": "“In 2023, key end markets such as cities, buildings and utilities widely embraced LoRaWAN and the ROI it provides, leading to large-scale deployments that sparked further innovation in use cases,” stated Donna Moore, CEO and Chairwoman of the LoRa Alliance.",
+    "url": "https://lora-alliance.org/area_of_operation/worldwide/page/3/",
+    "pass": 3
+   },
+   {
+    "quote": "Confidence in LoRaWAN was further reinforced through our Accredited Professional program, which addresses end users’ desire for a way to evaluate vendors’ knowledge of development and implementation of LoRaWAN. As the leader in global LPWAN deployments, we anticipate an even stronger year in 2024.”",
+    "url": "https://lora-alliance.org/area_of_operation/worldwide/page/3/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "20% factory energy saving potential",
+    "url": "https://akenza.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by leading companies worldwide",
+    "url": "https://akenza.io/",
+    "pass": 1
+   },
+   {
+    "quote": "akenza gives you full transparency of your industrial site.",
+    "url": "https://akenza.io/solutions/industry",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial monitoring",
+    "url": "https://akenza.io/solutions/industry",
+    "pass": 1
+   },
+   {
+    "quote": "WIKA’s advanced measurement technology ensures precise and reliable data collection in industrial environments. Integrating ATEX-compliant WIKA sensors into IoT solutions enables safe operations even in potentially explosive environments. Combined with the akenza platform, these sensors support real-time monitoring across industrial plants.",
+    "url": "https://akenza.io/solutions/industry",
+    "pass": 1
+   },
+   {
+    "quote": "Gate monitoring at the Norðurál aluminum plant with Rafal",
+    "url": "https://akenza.io/solutions/industry",
+    "pass": 1
+   },
+   {
+    "quote": "We implemented a gate monitoring system with Rafal at the Norðurál aluminum plant. Door sensors connected to akenza detect when gates open, helping prevent them from staying open too long. The system also enables remote monitoring, providing full visibility across the large-scale facility.",
+    "url": "https://akenza.io/solutions/industry",
+    "pass": 1
+   },
+   {
+    "quote": "Shaping a connected industrial landscape with Currenta Conneqtive",
+    "url": "https://akenza.io/solutions/industry",
+    "pass": 1
+   },
+   {
+    "quote": "Currenta Conneqtive offers a wide range of connectivity and Industry 4.0 services, helping chemical parks and industrial companies future-proof their IT and IoT ecosystems. Through its digital services, it leverages the akenza platform for advanced sensor data visualization and analysis, monitoring steam pipes and other industrial elements.",
+    "url": "https://akenza.io/solutions/industry",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial protocols supported",
+    "url": "https://akenza.io/solutions/industry",
+    "pass": 1
+   },
+   {
+    "quote": "Translate various industrial protocols into a unified data stream. Integrate it into your business applications.",
+    "url": "https://akenza.io/solutions/industry",
+    "pass": 1
+   },
+   {
+    "quote": "akenza gives you full transparency of your industrial site. Integrate it to legacy systems with little effort and no interruptions.",
+    "url": "https://akenza.io/solutions/industry",
+    "pass": 1
+   },
+   {
+    "quote": "IoT Industrial Solutions Director",
+    "url": "https://akenza.io/company",
+    "pass": 1
+   },
+   {
+    "quote": "akenza | Industrial predictive maintenance",
+    "url": "https://akenza.io/white-papers/roi-calculations",
+    "pass": 1
+   },
+   {
+    "quote": "LoRaWAN® Live! Tokyo Event to Showcase How LoRaWAN is Solving Challenges in the Buildings, Retail, Cities, Industry, Manufacturing, Agriculture, and Utilities Markets in Asia",
+    "url": "https://lora-alliance.org/area_of_operation/worldwide/page/3/",
+    "pass": 3
+   },
+   {
+    "quote": "“The Asia Pacific region is a strong manufacturing hub as well as having a large aging population, both of which are driving it to demand flexible and affordable digital solutions and LoRaWAN continues to be the answer",
+    "url": "https://lora-alliance.org/area_of_operation/worldwide/page/3/",
+    "pass": 3
+   },
+   {
+    "quote": "The event features a dynamic program that will address how LoRaWAN is transforming the buildings, retail, cities, industry, manufacturing, agriculture, and utilities markets in Asia and around the world.",
+    "url": "https://lora-alliance.org/area_of_operation/worldwide/page/3/",
+    "pass": 3
+   },
+   {
+    "quote": "will present a series of key use cases deployed in Japan, including smart building, smart factory, air quality, work safety, predictive maintenance for railways, temperature/humidity monitoring for warehouses, and cold-chain monitoring.",
+    "url": "https://lora-alliance.org/area_of_operation/worldwide/page/3/",
+    "pass": 3
+   },
+   {
+    "quote": "will host a session on how LoRaWAN is being used by power utilities in Australia and New Zealand (Powerco, Tas Networks, and Horizon Power) for their smart grid needs and the use cases they are addressing.",
+    "url": "https://lora-alliance.org/area_of_operation/worldwide/page/3/",
+    "pass": 3
+   },
+   {
+    "quote": "and RAKwireless will look at how RAK’s LoRaWAN sticker tracker is being used on the Helium network for large-scale applications and roaming to support monitoring fine wines, perishables and industrial supplies.",
+    "url": "https://lora-alliance.org/area_of_operation/worldwide/page/3/",
+    "pass": 3
+   },
+   {
+    "quote": "Yokogawa Electric Corporation will discuss industrial equipment health monitoring and energy conservation in manufacturing plants, including vibration monitoring of air ventilators in railways and oil wellhead monitoring.",
+    "url": "https://lora-alliance.org/area_of_operation/worldwide/page/3/",
+    "pass": 3
+   },
+   {
+    "quote": "As an expert in radio network design, SIRADEL brings extensive experience and expertise to the LoRa Alliance. With a proven Software-as-a-Service (SaaS) LoRa design solution, and a comprehensive range of design services for customers of all scales, including national operators, cities, and industries, SIRADEL is well-equipped to deliver innovative solutions that optimize IoT connectivity.",
+    "url": "https://lora-alliance.org/area_of_operation/worldwide/page/3/",
+    "pass": 3
+   },
+   {
+    "quote": "MClimate in joint efforts with Epishine, a leading indoor solar cell producer, is now offering the self-powered CO2 Display that can monitor Carbon dioxide (CO2). Using a low-power NDIR sensing module provided by one of the leading manufacturers worldwide, the device can be used for any indoor space like classrooms, offices, hospitals, shops, public buildings, and many more.",
+    "url": "https://lora-alliance.org/area_of_operation/worldwide/page/3/",
+    "pass": 3
+   },
+   {
+    "quote": "Network Operators Forum",
+    "url": "https://lora-alliance.org/area_of_operation/worldwide/page/3/",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "ISO-certified. Deployable as SaaS and PaaS. Multi-tenancy. White labeling, and more.",
+    "url": "https://akenza.io/",
+    "pass": 1
+   },
+   {
+    "quote": "White labeling options",
+    "url": "https://akenza.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Our features, your brand identity.",
+    "url": "https://akenza.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Turn opportunities into revenue with transparent incentives. Our partner program is designed to help you build a sustainable income stream through commissions, margin-friendly pricing, and long-term revenue share.",
+    "url": "https://akenza.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Elevate your brand alongside ours through joint marketing initiatives, from shared campaigns to co-created content, aimed at driving mutual growth and exposure.",
+    "url": "https://akenza.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Digital agencies collaborate with akenza to develop highly personalized web apps for various use cases. Together, headbits and akenza developed an occupancy monitoring solution for Swisscom as well as a swimming pool monitoring app for gammaRenax.",
+    "url": "https://akenza.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Earn commissions by referring new customers to akenza. Our referral program guarantees a share of revenue for 24 months following your referral's subscription to an akenza license.",
+    "url": "https://akenza.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Build and sell solutions and services on top of akenza, under your own brand. You own the customer relationship; akenza powers the platform behind it.",
+    "url": "https://akenza.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "LoRaWAN Live! offers attendees the opportunity to network with global IoT leaders, CTOs, and technologists, developers, system integrators, OEMs,",
+    "url": "https://lora-alliance.org/area_of_operation/worldwide/page/3/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Our IoT platform connects IoT innovators for a greater impact. Discover the benefits of partnering with akenza and become part of our partner ecosystem today.",
+    "url": "https://akenza.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Turn opportunities into revenue with transparent incentives. Our partner program is designed to help you build a sustainable income stream through commissions, margin-friendly pricing, and long-term revenue share.",
+    "url": "https://akenza.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Earn commissions by referring new customers to akenza. Our referral program guarantees a share of revenue for 24 months following your referral's subscription to an akenza license.",
+    "url": "https://akenza.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "New revenue with connectivity",
+    "url": "https://akenza.io/solutions/industry",
+    "pass": 1
+   },
+   {
+    "quote": "Create new business models by adding connectivity to your existing products. Integrate into an ecosystem of smart solutions to tap into new revenue streams.",
+    "url": "https://akenza.io/solutions/industry",
+    "pass": 1
+   },
+   {
+    "quote": "A connected product opens fresh revenue streams.",
+    "url": "https://akenza.io/solutions/industry",
+    "pass": 1
+   },
+   {
+    "quote": "A connected product opens fresh revenue streams. Neglecting to connect is a favor to your rivals.",
+    "url": "https://akenza.io/solutions/industry",
+    "pass": 1
+   },
+   {
+    "quote": "Tap into new revenue streams.",
+    "url": "https://akenza.io/solutions/industry",
+    "pass": 1
+   },
+   {
+    "quote": "The leading open global standard for secure, carrier-grade IoT LPWAN connectivity.",
+    "url": "https://lora-alliance.org/area_of_operation/worldwide/page/3/",
+    "pass": 3
+   },
+   {
+    "quote": "Two Technical Recommendations were released improving and augmenting LoRaWAN functionality, including using Carrier Sense Multiple Access (CSMA) to increase network capacity and Multicast D2D communication for direct over-the-air communication between devices.",
+    "url": "https://lora-alliance.org/area_of_operation/worldwide/page/3/",
+    "pass": 3
+   },
+   {
+    "quote": "Es wurden zwei technische Empfehlungen zur Verbesserung und Erweiterung der LoRaWAN-Funktionalität veröffentlicht, einschließlich der Verwendung von Carrier Sense Multiple Access (CSMA) zur Verbesserung der Netzkapazität und der Multicast D2D-Kommunikation für die direkte drahtlose Kommunikation zwischen Geräten.",
+    "url": "https://lora-alliance.org/area_of_operation/worldwide/page/3/",
+    "pass": 3
+   },
+   {
+    "quote": "With their commitment to fully integrate Kerlink Wirnet® indoor and outdoor gateways with OrbiWise’s OrbiWAN™, a carrier-grade LoRaWAN® network server (LNS), the two companies eye expansion in market verticals, ranging from smart-metering, smart-building and smart-city to smart-agriculture.",
+    "url": "https://lora-alliance.org/area_of_operation/worldwide/page/3/",
+    "pass": 3
+   },
+   {
+    "quote": "LORIOT expands its horizons: Announces acquisition of Ecosensors and launch of LORIOT Verso Division",
+    "url": "https://lora-alliance.org/area_of_operation/worldwide/page/3/",
+    "pass": 3
+   },
+   {
+    "quote": "LORIOT, a global IoT leader, has acquired Ecosensors, an IoT solution provider, in order to launch LORIOT Verso. This new division will specialize in end-to-end IoT solutions in the field of Environmental Monitoring and Disaster Prevention. While operating independently, LORIOT’s core mission of providing Network Management Systems for long-range IoT solutions will remain unchanged.",
+    "url": "https://lora-alliance.org/area_of_operation/worldwide/page/3/",
+    "pass": 3
+   },
+   {
+    "quote": ". In total, 30 LoRa Alliance member companies will be participating as part of SCEWC.",
+    "url": "https://lora-alliance.org/area_of_operation/worldwide/page/3/",
+    "pass": 3
+   },
+   {
+    "quote": "Editors or analysts interested in joining the press conference or arranging a private briefing during the show can contact",
+    "url": "https://lora-alliance.org/area_of_operation/worldwide/page/3/",
+    "pass": 3
+   },
+   {
+    "quote": "to make arrangements.",
+    "url": "https://lora-alliance.org/area_of_operation/worldwide/page/3/",
+    "pass": 3
+   },
+   {
+    "quote": "UnaBiz acquired Sigfox 0G technology in 2022",
+    "url": "https://lora-alliance.org/area_of_operation/worldwide/page/3/",
+    "pass": 3
+   },
+   {
+    "quote": "VendorID is assigned to each member, which is an essential part of the standard device-identification QR code (spec, webinar), and GW identification in the upcoming NS-GW interface spec.",
+    "url": "https://lora-alliance.org/area_of_operation/worldwide/page/3/",
+    "pass": 3
+   },
+   {
+    "quote": "Grew 52% QoQ, from 21 to 32 employees.",
+    "url": "https://www.caplight.com/company/akenza-ag",
+    "pass": 3
+   },
+   {
+    "quote": "Will Akenza AG IPO soon?",
+    "url": "https://www.caplight.com/company/akenza-ag",
+    "pass": 3
+   },
+   {
+    "quote": "No public IPO plans have been announced for Akenza AG.",
+    "url": "https://www.caplight.com/company/akenza-ag",
+    "pass": 3
+   },
+   {
+    "quote": "akenza - IoT made simple: Revenue, Competitors, Alternatives",
+    "url": "https://growjo.com/company/akenza_-_IoT_made_simple",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue and Competitors",
+    "url": "https://growjo.com/company/akenza_-_IoT_made_simple",
+    "pass": 3
+   },
+   {
+    "quote": "Estimated Revenue & Valuation",
+    "url": "https://growjo.com/company/akenza_-_IoT_made_simple",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated annual revenue is currently",
+    "url": "https://growjo.com/company/akenza_-_IoT_made_simple",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated revenue per employee is $",
+    "url": "https://growjo.com/company/akenza_-_IoT_made_simple",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Just one more step. Fill out this short form and we'll send you the link to download our white paper via email.",
+    "url": "https://akenza.io/white-papers/roi-calculations",
+    "pass": 1
+   },
+   {
+    "quote": "For institutional investors. Book with your work email.",
+    "url": "https://www.caplight.com/company/akenza-ag",
+    "pass": 3
+   },
+   {
+    "quote": "B2B email lists",
+    "url": "https://growjo.com/company/akenza_-_IoT_made_simple",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Email Finder",
+    "url": "https://growjo.com/company/akenza_-_IoT_made_simple",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "将介绍在日本部署的一系列关键使用案例，包括智能建筑、智能工厂、空气质量、工作安全、铁路预测性维护，仓库温湿度监控和冷链监控等",
+    "url": "https://lora-alliance.org/area_of_operation/worldwide/page/3/",
+    "pass": 3
+   },
+   {
+    "quote": "奇邑科技将展示日本、台湾和东盟部署的关键",
+    "url": "https://lora-alliance.org/area_of_operation/worldwide/page/3/",
+    "pass": 3
+   },
+   {
+    "quote": "横河电机株式会社将讨论制造工厂的工业设备健康监测和节能问题，包括铁路通风设备",
+    "url": "https://lora-alliance.org/area_of_operation/worldwide/page/3/",
+    "pass": 3
+   },
+   {
+    "quote": "LoRaWAN® Live! 東京のイベントで、LoRaWANがアジアのビル、小売、都市、産業、製造、農業、公益事業の各市場における課題をどのように解決しているかを紹介",
+    "url": "https://lora-alliance.org/area_of_operation/worldwide/page/3/",
+    "pass": 3
+   },
+   {
+    "quote": "は、スマートビルディング、スマートファクトリー、空気品質、労働安 全、鉄道の予知保全、倉庫の温湿度モニタリング、コールドチェーンモニタリングなど、日本で展開されている主要なユースケースを紹介します",
+    "url": "https://lora-alliance.org/area_of_operation/worldwide/page/3/",
+    "pass": 3
+   },
+   {
+    "quote": "は、日本、台湾、",
+    "url": "https://lora-alliance.org/area_of_operation/worldwide/page/3/",
+    "pass": 3
+   },
+   {
+    "quote": "は、インド、インドネシア、日本、韓国、台湾におけるユーティリティのユースケース、メリット、主な学習についてパネルディスカッションを開催します",
+    "url": "https://lora-alliance.org/area_of_operation/worldwide/page/3/",
+    "pass": 3
+   },
+   {
+    "quote": "横河電機株式会社は、鉄道の送排風機の振動モニタリングや石油坑口のモニタリングなど、製造工場における産業機器のヘルスモニタリングと省エネルギーについて説明します",
+    "url": "https://lora-alliance.org/area_of_operation/worldwide/page/3/",
+    "pass": 3
+   },
+   {
+    "quote": "東京LoRaWAN® Live!這個活動將展示LoRaWAN如何在亞洲解決對於建築、零售、城市、工業、製造、農業和公共事業所面臨的挑戰",
+    "url": "https://lora-alliance.org/area_of_operation/worldwide/page/3/",
+    "pass": 3
+   },
+   {
+    "quote": "，今日宣佈了即將在東京舉辦",
+    "url": "https://lora-alliance.org/area_of_operation/worldwide/page/3/",
+    "pass": 3
+   },
+   {
+    "quote": "我們將在今年十月份在東京帶來一個以解決方案為基礎的極為重大的活動，以此來推動與推廣",
+    "url": "https://lora-alliance.org/area_of_operation/worldwide/page/3/",
+    "pass": 3
+   },
+   {
+    "quote": "將介紹在日本部署的一系列關鍵使用案例，包括智慧建築、智慧工廠、空氣品質、工作安全、鐵路預測性維護，倉庫溫濕度監控和冷鏈監控等",
+    "url": "https://lora-alliance.org/area_of_operation/worldwide/page/3/",
+    "pass": 3
+   },
+   {
+    "quote": "奇邑科技將展示日本、臺灣和東盟部署的關鍵",
+    "url": "https://lora-alliance.org/area_of_operation/worldwide/page/3/",
+    "pass": 3
+   },
+   {
+    "quote": "LoRaWAN® Live! Tokyo 이벤트 쇼케이스LoRaWAN을 통해 아시아 지역의 건물, 소매, 도시, 산업, 제조, 농업,유틸리티 시장에서 발생하는 어려움을 해결하는 방법",
+    "url": "https://lora-alliance.org/area_of_operation/worldwide/page/3/",
+    "pass": 3
+   },
+   {
+    "quote": "Hilton Tokyo Shinjuku",
+    "url": "https://lora-alliance.org/area_of_operation/worldwide/page/3/",
+    "pass": 3
+   },
+   {
+    "quote": "LoRaWAN® Live! Tokyo Event to Showcase How LoRaWAN is Solving Challenges in the Buildings, Retail, Cities, Industry, Manufacturing, Agriculture, and Utilities Markets in Asia",
+    "url": "https://lora-alliance.org/area_of_operation/worldwide/page/3/",
+    "pass": 3
+   },
+   {
+    "quote": "LoRaWAN Live! Tokyo Will Take Place October 11-12, 2023 at the Hilton Tokyo Shinjuku",
+    "url": "https://lora-alliance.org/area_of_operation/worldwide/page/3/",
+    "pass": 3
+   },
+   {
+    "quote": "will present a series of key use cases deployed in Japan, including smart building, smart factory, air quality, work safety, predictive maintenance for railways, temperature/humidity monitoring for warehouses, and cold-chain monitoring.",
+    "url": "https://lora-alliance.org/area_of_operation/worldwide/page/3/",
+    "pass": 3
+   },
+   {
+    "quote": "Kiwi Technology will present key LoRaWAN solutions from Japan, Taiwan and ASEAN deployments. The first is unbroken cold chain temperature monitoring in food retail and the medical industry, and the second is indoor air quality/temperature/humidity/CO",
+    "url": "https://lora-alliance.org/area_of_operation/worldwide/page/3/",
+    "pass": 3
+   },
+   {
+    "quote": "will host a panel discussion covering utilities use cases, benefits and key learnings from deployments in India, Indonesia, Japan, South Korea and Taiwan.",
+    "url": "https://lora-alliance.org/area_of_operation/worldwide/page/3/",
+    "pass": 3
+   },
+   {
+    "quote": "(Incorporation Foundation) will discuss RF regulation in Japan for LoRaWAN devices, including requirements, the latest updates, and other critical regulatory considerations.",
+    "url": "https://lora-alliance.org/area_of_operation/worldwide/page/3/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "akenza .io - LinkedIn — akenza .io - LinkedIn LinkedIn https://www.linkedin.com > akenzaiot",
+    "url": "https://www.linkedin.com/company/akenzaiot",
+    "pass": 3
+   },
+   {
+    "quote": "Akenza Golf Marrakech | Marrakesh - Facebook — Akenza Golf Marrakech | Marrakesh - Facebook Facebook https://www.facebook.com > Akenza-Golf-Marrakech-61...",
+    "url": "https://www.facebook.com/p/Akenza-Golf-Marrakech-61574653231406/",
+    "pass": 3
+   },
+   {
+    "quote": "Akenza (@akenza_iot) • Instagram photos and videos — Akenza (@akenza_iot) • Instagram photos and videos Instagram https://www.instagram.com > akenza_...",
+    "url": "https://www.instagram.com/akenza_iot/",
+    "pass": 3
+   },
+   {
+    "quote": "Akenza Golf by Alliances Group — years in the making, and ... — Akenza Golf by Alliances Group — years in the making, and ... Instagram https://www.instagram.com > reel",
+    "url": "https://www.instagram.com/reel/DNk02lmo7Zq/",
+    "pass": 3
+   },
+   {
+    "quote": "Villa Akenza Golf Resort Marrakech — Villa Akenza Golf Resort Marrakech Booking.com https://www.booking.com > hotel > vi...",
+    "url": "https://www.booking.com/hotel/ma/villa-akenza-golf-resort-marrakech.html",
+    "pass": 3
+   },
+   {
+    "quote": "Partners and Affiliate Program - akenza — Partners and Affiliate Program - akenza Akenza https://akenza.io > partners",
+    "url": "https://akenza.io/partners",
+    "pass": 3
+   },
+   {
+    "quote": "akenza 2026 Company Profile: Valuation, Investors, Acquisition — akenza 2026 Company Profile: Valuation, Investors, Acquisition PitchBook https://pitchbook.com > company",
+    "url": "https://pitchbook.com/profiles/company/431611-39",
+    "pass": 3
+   },
+   {
+    "quote": "Akenza AG Valuation & Funding History - Caplight — Akenza AG Valuation & Funding History - Caplight Caplight https://www.caplight.com > akenza-ag",
+    "url": "https://www.caplight.com/company/akenza-ag",
+    "pass": 3
+   },
+   {
+    "quote": "Akenza - Crunchbase Company Profile & Funding — Akenza - Crunchbase Company Profile & Funding Crunchbase https://www.crunchbase.com > akenza",
+    "url": "https://www.crunchbase.com/organization/akenza",
+    "pass": 3
+   },
+   {
+    "quote": "akenza - IoT made simple: Revenue , Competitors, Alternatives — akenza - IoT made simple: Revenue , Competitors, Alternatives Growjo https://growjo.com > company > aken...",
+    "url": "https://growjo.com/company/akenza_-_IoT_made_simple",
+    "pass": 3
+   },
+   {
+    "quote": "Sensor maker VEGA acquires Swiss IoT platform akenza — Sensor maker VEGA acquires Swiss IoT platform akenza Dealroom https://dealroom.co > news > 158347-...",
+    "url": "https://dealroom.co/news/158347-sensor-maker-vega-acquires-swiss-iot-platform-akenza/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "\"Monday: you can't find a desk. Friday: you have the whole ... - X \"Monday: you can't find a desk. Friday: you have the whole ... - X X https://x.com > @Akenza_IoT",
+    "url": "https://x.com/Akenza_IoT/status/2125872818009133423",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "akenza .io - LinkedIn akenza .io - LinkedIn LinkedIn https://www.linkedin.com > akenzaiot",
+    "url": "https://www.linkedin.com/company/akenzaiot",
+    "pass": 3
+   },
+   {
+    "quote": "Aargauer Kunsthaus Merges Art and IoT Technology - LinkedIn Aargauer Kunsthaus Merges Art and IoT Technology - LinkedIn LinkedIn https://www.linkedin.com > posts > akenzaiot_iot-iot-smar...",
+    "url": "https://www.linkedin.com/posts/akenzaiot_iot-iot-smartbuilding-activity-7425088507922239488-kZ1Q",
+    "pass": 3
+   },
+   {
+    "quote": "iot #newhire # akenza #growing #team - LinkedIn iot #newhire # akenza #growing #team - LinkedIn LinkedIn https://www.linkedin.com > posts > a...",
+    "url": "https://www.linkedin.com/posts/akenzaiot_iot-newhire-akenza-activity-7071750141015154688-4PnD",
+    "pass": 3
+   },
+   {
+    "quote": "Akenza Speeds Up IoT Project for Intramundana - LinkedIn Akenza Speeds Up IoT Project for Intramundana - LinkedIn LinkedIn https://www.linkedin.com > posts > akenzaiot_iot-smartcit...",
+    "url": "https://www.linkedin.com/posts/akenzaiot_iot-smartcity-testimonial-activity-7444276950359199744-DGD7",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Akenza Golf Marrakech | Marrakesh - Facebook Akenza Golf Marrakech | Marrakesh - Facebook Facebook https://www.facebook.com > Akenza-Golf-Marrakech-61...",
+    "url": "https://www.facebook.com/p/Akenza-Golf-Marrakech-61574653231406/",
+    "pass": 3
+   },
+   {
+    "quote": "Akenza Marrakech Golf Course Reviews - Facebook Akenza Marrakech Golf Course Reviews - Facebook Facebook https://www.facebook.com > fb-answers > akenza-marrak...",
+    "url": "https://www.facebook.com/fb-answers/akenza-marrakech-golf-course-reviews/",
+    "pass": 3
+   },
+   {
+    "quote": "Akenza Golf Resort Marrakech | Marrakesh - Facebook Akenza Golf Resort Marrakech | Marrakesh - Facebook Facebook https://www.facebook.com > ... > Real Estate Developer",
+    "url": "https://www.facebook.com/p/Akenza-Golf-Resort-Marrakech-61577884272998/",
+    "pass": 3
+   },
+   {
+    "quote": "Akenza Marrakech | Marrakesh - Facebook Akenza Marrakech | Marrakesh - Facebook Facebook https://www.facebook.com > ... > Businesses > Real Estate",
+    "url": "https://www.facebook.com/AkenzaMarrakech/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://akenza.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://akenza.io/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://akenza.io/solutions/smart-building",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://akenza.io/solutions/industry",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://akenza.io/solutions/smart-building/bms",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://akenza.io/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://akenza.io/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://akenza.io/white-papers/roi-calculations",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.bridgestone.co.jp/corporate/news/2026060401.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tektelic.com/ja/expertise/iot-reshaping-building-management/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://global.honda/jp/news/2026/4260305b.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lora-alliance.org/area_of_operation/worldwide/page/3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.isabellenhuette.com/ja/contact/distributors",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hits-company.co.jp/alliance/column/agency-business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.japan-port.com/news/374/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/akenzaiot",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Akenza-Golf-Marrakech-61574653231406/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.instagram.com/akenza_iot/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.instagram.com/reel/DNk02lmo7Zq/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962j-4RmK8xl8FYnfzs_0IgZ6ZmWp9Di51CNLJemfYca6cZn4EPT",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eightgen.ai/case-studies/case-study-4",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://caddi.com/en-us/case-studies/amerequip/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.akeneo.com/customer-story/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aenix.io/services/white-label-cloud/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agentz.ai/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/431611-39",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.caplight.com/company/akenza-ag",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/akenza",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/akenza_-_IoT_made_simple",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Akenza_IoT/status/2125872818009133423",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/akenzaiot",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/akenzaiot_iot-iot-smartbuilding-activity-7425088507922239488-kZ1Q",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/akenzaiot_iot-newhire-akenza-activity-7071750141015154688-4PnD",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/akenzaiot_iot-smartcity-testimonial-activity-7444276950359199744-DGD7",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Akenza-Golf-Marrakech-61574653231406/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/fb-answers/akenza-marrakech-golf-course-reviews/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Akenza-Golf-Resort-Marrakech-61577884272998/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/AkenzaMarrakech/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "akenza 日本 導入",
+   "results": [
+    "https://www.bridgestone.co.jp/corporate/news/2026060401.html",
+    "https://tektelic.com/ja/expertise/iot-reshaping-building-management/",
+    "https://global.honda/jp/news/2026/4260305b.html",
+    "https://lora-alliance.org/area_of_operation/worldwide/page/3/",
+    "https://www.fortunebusinessinsights.com/jp/%E6%A5%AD%E7%95%8C-%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88/%E3%83%AC%E3%83%99%E3%83%AB%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BC%E5%B8%82%E5%A0%B4-100859",
+    "https://www.gomutimes.co.jp/?p=209934",
+    "https://motor-fan.jp/article/26979/",
+    "https://car.watch.impress.co.jp/docs/topic/special/1666627.html",
+    "https://akenza.io/",
+    "https://marketplace.microsoft.com/ja-jp/product/hivemindag.akenza_core"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "akenza 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "https://www.isabellenhuette.com/ja/contact/distributors",
+    "https://www.hits-company.co.jp/alliance/column/agency-business/",
+    "https://www.japan-port.com/news/374/",
+    "https://www.bgent.net/",
+    "https://www.axa.co.jp/channel/ag/",
+    "https://www.nri.com/jp/knowledge/publication/chitekishisan_202212/08.html",
+    "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=4700150099535",
+    "https://www.akm.com/jp/ja/support/distributors-representatives/",
+    "https://ja.wikipedia.org/wiki/スターバックスコーヒージャパン"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "akenza Japan",
+   "results": [
+    "https://www.linkedin.com/company/akenzaiot",
+    "https://www.facebook.com/p/Akenza-Golf-Marrakech-61574653231406/",
+    "https://www.instagram.com/akenza_iot/",
+    "https://www.instagram.com/reel/DNk02lmo7Zq/",
+    "https://www.booking.com/hotel/ma/villa-akenza-golf-resort-marrakech.html",
+    "https://greenfee365.com/golf-course/akenza-golf-club-0",
+    "https://www.tripadvisor.com/Attraction_Review-g293734-d34428849-Reviews-Akenza_Golf_Resort-Marrakech_Marrakech_Safi.html",
+    "https://villa-akenza-piscine-privee-rte-dourika.marrakeshotels.com/en/",
+    "https://akenza.io/",
+    "https://akenza.io/company"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "akenza manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962j-4RmK8xl8FYnfzs_0IgZ6ZmWp9Di51CNLJemfYca6cZn4EPT",
+    "https://eightgen.ai/case-studies/case-study-4",
+    "https://caddi.com/en-us/case-studies/amerequip/",
+    "https://www.akeneo.com/customer-story/",
+    "https://www.advancedmanufacturing.org/technologies/software-update/iot-simplified-a-scalable-path-for-smart-manufacturing/article_36ab1ac6-7376-42c0-a2b8-42b831366153.html",
+    "https://ketiv.com/customer-stories/",
+    "https://aws.amazon.com/manufacturing/case-studies/",
+    "https://appliedmfg.com/case-studies/",
+    "https://www.equinix.com/insights/case-studies",
+    "https://www.casestudies.com/company/akenzaio"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "akenza white label OR reseller OR partner program",
+   "results": [
+    "https://akenza.io/partners",
+    "https://webinone.com/reseller-program",
+    "https://aenix.io/services/white-label-cloud/",
+    "https://www.agentz.ai/partners",
+    "https://wayfront.com/features/resellers",
+    "https://kannect.co/partner/",
+    "https://arvani-media.com/blog/white-label-lead-generation-reseller-programs-best-partners-for-agencies-in-2026",
+    "https://www.airstride.ai/platform/whitelabelling",
+    "https://www.agencyplatform.com/seo-reseller-program/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "akenza founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/431611-39",
+    "https://www.caplight.com/company/akenza-ag",
+    "https://www.crunchbase.com/organization/akenza",
+    "https://growjo.com/company/akenza_-_IoT_made_simple",
+    "https://dealroom.co/news/158347-sensor-maker-vega-acquires-swiss-iot-platform-akenza/",
+    "https://www.linkedin.com/company/akenzaiot",
+    "https://memoori.com/akenza-acquired-by-vega-behind-the-2026-iot-deal/",
+    "https://akenza.io/pricing",
+    "https://getlatka.com/companies/akio",
+    "https://pitchbook.com/profiles/company/555647-59"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com akenza",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/love02899487488/all",
+    "https://note.com/winracingclub",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/shinsuke510/n/n383a2d993990",
+    "https://note.com/kouga_yun/n/n73a8360976fc"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com akenza",
+   "results": [
+    "https://x.com/Akenza_IoT/status/2125872818009133423",
+    "https://x.com/xovis_ag",
+    "https://x.com/plenom",
+    "https://x.com/nccrrobotics",
+    "https://x.com/mattletiss7",
+    "https://x.com/Akenza_IoT/status/2125872818009133423/video/1",
+    "https://x.com/akenza_iot",
+    "https://x.com/Akenza_IoT/status/2069319246128025649",
+    "https://x.com/statusisdown/status/2123703949064605852",
+    "https://x.com/statusisdown/status/2122946190329217394"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:linkedin.com akenza",
+   "results": [
+    "https://www.linkedin.com/company/akenzaiot",
+    "https://www.linkedin.com/posts/akenzaiot_iot-iot-smartbuilding-activity-7425088507922239488-kZ1Q",
+    "https://www.linkedin.com/posts/akenzaiot_iot-newhire-akenza-activity-7071750141015154688-4PnD",
+    "https://www.linkedin.com/posts/akenzaiot_iot-smartcity-testimonial-activity-7444276950359199744-DGD7",
+    "https://www.linkedin.com/posts/switzerland-innovation-park-biel-bienne_isfs26-swisssmartfactory-industry50-activity-7465650637691789312-YZUL",
+    "https://www.linkedin.com/posts/akenzaiot_iot-isfs26-swisssmartfactory-activity-7485599657344151552-1FDR",
+    "https://ch.linkedin.com/in/alexis-leibbrandt",
+    "https://www.linkedin.com/posts/akenzaiot_device-type-library-activity-7330490800058920960-pMWp",
+    "https://www.linkedin.com/posts/switzerland-innovation-park-biel-bienne_milestone-iot-akenza-activity-7514195539006050306-yL1A",
+    "https://www.linkedin.com/pulse/meet-new-akenza-platform-heart-your-iot-jonas-schmid"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com akenza",
+   "results": [
+    "https://www.facebook.com/p/Akenza-Golf-Marrakech-61574653231406/",
+    "https://www.facebook.com/fb-answers/akenza-marrakech-golf-course-reviews/",
+    "https://www.facebook.com/p/Akenza-Golf-Resort-Marrakech-61577884272998/",
+    "https://www.facebook.com/AkenzaMarrakech/",
+    "https://www.facebook.com/groups/985155795780473/posts/1812250333071011/",
+    "https://www.facebook.com/groups/partiedegolf/posts/1229572969238150/",
+    "https://www.facebook.com/Golfcomstrategy/videos/akenza-golf-clublakenza-golf-club-est-une-v%C3%A9ritable-aventure-golfique-au-pied-de/1054829890685058/",
+    "https://www.facebook.com/AlliancesMAROC/videos/akenza-marrakech-golf-resort-nouvelle-tranche-en-livraison-imminente-une-adresse/638230688274879/",
+    "https://www.facebook.com/feelgolf92/posts/akenza-le-nouveau-parcours-de-marrakech-est-le-golf-du-mois-de-la-lettre-collect/1807066054752830/",
+    "https://www.facebook.com/p/Akenza-100051154541778/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "akenza note 社長",
+   "results": [
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/kodaiando",
+    "https://note.com/biz_awano",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://lp.startup-db.com/media/articles/piece-of-cake",
+    "https://note.com/nishiwada2022/m/m7cbc69085805",
+    "https://x.com/KeMfm36/status/1991451045508321636",
+    "https://note.com/galaxy",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://shachojp.com/p/note/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "akenza X 投稿",
+   "results": [
+    "https://www.instagram.com/akenza_iot/",
+    "https://x.com/akezanet/status/1978082463273414703",
+    "https://help-creator.ci-en.net/hc/ja/articles/8564348283033-X%E3%81%A7%E8%A8%98%E4%BA%8B%E6%8A%95%E7%A8%BF%E3%82%92%E8%87%AA%E5%8B%95%E3%83%9D%E3%82%B9%E3%83%88%E3%81%97%E3%81%9F%E3%81%84",
+    "https://x.com/akane813_?lang=ja",
+    "https://oakenza.com/?srsltid=AY6E963-jB_nCJo--TKCGHPpc1X0sNadxDVVBBLBesivUY6uaA4ZZbQk",
+    "https://www.facebook.com/AKENZOFFICIAL/",
+    "https://www.entax.news/",
+    "https://avenzax.com/",
+    "https://git.fh-aachen.de/explore/projects/topics/AKzentE4.0?language_name=CSS&sort=name_asc"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部32頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部32頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部32頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部32頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部32頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部32頁・検索12回）"
+ }
+}

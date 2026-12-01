@@ -1,0 +1,1006 @@
+{
+ "name": "株式会社テクノアート",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T13:49:27.332918+00:00",
+ "official_url": "http://www.kabu-tecnoart.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒513-0836 三重県鈴鹿市国府町8178",
+    "url": "http://www.kabu-tecnoart.co.jp/company_info/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　畑守 靖之",
+    "url": "http://www.kabu-tecnoart.co.jp/company_info/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "22名",
+    "url": "http://www.kabu-tecnoart.co.jp/company_info/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "自動車、電気機器部品関連の試作・試作用各種治具・プレス暫定金型 量産用各種治具・プレス用量産型・検査治具・小ロット量産 各種溶接加工・スキャンニングによるＣＡＤデータの作成",
+    "url": "http://www.kabu-tecnoart.co.jp/company_info/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "今後も自動車部品で培った深絞りプレス加工、電気機器部品で培った精密板金加工などを融合し、弊社独自の加工技術を蓄積し、今までよりも低コスト、高品質の製品をお客様に提供できるよう努めていきます",
+    "url": "http://www.kabu-tecnoart.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介 « 株式会社テクノアート｜株式会社テクノアートは三重県鈴鹿市にて自動車・電気機器部品の試作、量産用の治工具を製造しているメーカーです",
+    "url": "http://www.kabu-tecnoart.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "◎図面の無い製品、試作品のデータ化も可能",
+    "url": "http://www.kabu-tecnoart.co.jp/sys/wp-content/uploads/REVERSE-ENGINEERINGJPN.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品仕様の変更や記載内容の更新などで、取扱説明書やマニュアルは改訂が発生することがあります",
+    "url": "https://www.e-tecnoart.com/Staffblog/2026/08/24/small-lot-booklet-printing/",
+    "pass": 3
+   },
+   {
+    "quote": "製品資料や営業資料、各種案内冊子など、カラーでの冊子印刷にも対応しています",
+    "url": "https://www.e-tecnoart.com/Staffblog/2026/08/24/small-lot-booklet-printing/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内、製品案内、サービス紹介などのパンフレットは、企画・レイアウト・デザインから印刷まで一貫して対応できます",
+    "url": "https://www.e-tecnoart.com/Staffblog/2026/08/24/small-lot-booklet-printing/",
+    "pass": 3
+   },
+   {
+    "quote": "製品仕様や掲載内容が定期的に変更される冊子では、一度に大量印刷するよりも、小ロットで必要な分だけ印刷することで旧版の在庫を抑えやすくなります",
+    "url": "https://www.e-tecnoart.com/Staffblog/2026/08/24/small-lot-booklet-printing/",
+    "pass": 3
+   },
+   {
+    "quote": "販売員・営業担当者向け「製品説明ツール」も作れます",
+    "url": "https://www.e-tecnoart.com/Staffblog/2026/08/24/small-lot-booklet-printing/",
+    "pass": 3
+   },
+   {
+    "quote": "取扱説明書や3D CAD、テクニカルイラストなど既存の製品情報を、販売員・営業担当者向け資料、CG、動画、印刷物、展示会ツールへ展開",
+    "url": "https://www.e-tecnoart.com/Staffblog/2026/08/24/small-lot-booklet-printing/",
+    "pass": 3
+   },
+   {
+    "quote": "製品CGとは？写真の代わりに3DCGを活用するメリットと制作事例",
+    "url": "https://www.e-tecnoart.com/Staffblog/2026/08/24/small-lot-booklet-printing/",
+    "pass": 3
+   },
+   {
+    "quote": "テクニカルイラストとは？製品マニュアルでの重要性と活用法",
+    "url": "https://www.e-tecnoart.com/Staffblog/2026/08/24/small-lot-booklet-printing/",
+    "pass": 3
+   },
+   {
+    "quote": "販売員・営業担当者向け「製品説明ツール」も作れます",
+    "url": "https://www.e-tecnoart.com/Staffblog/category/printing/",
+    "pass": 3
+   },
+   {
+    "quote": "取扱説明書や3D CAD、テクニカルイラストなど既存の製品情報を、販売員・営業担当者向け資料、CG、動画、印刷物、展示会ツールへ展開",
+    "url": "https://www.e-tecnoart.com/Staffblog/category/printing/",
+    "pass": 3
+   },
+   {
+    "quote": "テクニカルイラストとは？製品マニュアルでの重要性と活用法",
+    "url": "https://www.e-tecnoart.com/Staffblog/category/printing/",
+    "pass": 3
+   },
+   {
+    "quote": "製品CGとは？写真の代わりに3DCGを活用するメリットと制作事例",
+    "url": "https://www.e-tecnoart.com/Staffblog/category/printing/",
+    "pass": 3
+   },
+   {
+    "quote": "業務遂行の上では「市場ニーズと環境をデザインする」を会社標語として、次の4つの事業分野で製品並びにサービスのご提供に努めてまいります",
+    "url": "https://techno-art.biz/about/",
+    "pass": 3
+   },
+   {
+    "quote": "醸造機械の製造・修理や一般産業機械の設計製作なども手掛けていたのだが、その後に醸造機械に特化し、先代（父）は独自性のある製品開発に力を入れてきた",
+    "url": "https://note.com/visavis_visit/n/nb174584fb516",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "株式会社テクノアート｜株式会社テクノアートは三重県鈴鹿市にて自動車・電気機器部品の試作、量産用の治工具を製造しているメーカーです",
+    "url": "http://www.kabu-tecnoart.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社テクノアートは三重県鈴鹿市にて自動車・電気機器部品の試作、量産用の治工具を製造しているメーカーです",
+    "url": "http://www.kabu-tecnoart.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は自動車、オートバイ、航空機、電気機器部品関連の試作開発を手掛けるメーカーです",
+    "url": "http://www.kabu-tecnoart.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "今後、弊社グループは、『試作屋』として、お客様のお困りごとに、世界中で対応させていただけるよう、日本本社を軸に、またタイをアジアの中心として、展開を進めていきます",
+    "url": "http://www.kabu-tecnoart.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要 « 株式会社テクノアート｜株式会社テクノアートは三重県鈴鹿市にて自動車・電気機器部品の試作、量産用の治工具を製造しているメーカーです",
+    "url": "http://www.kabu-tecnoart.co.jp/company_info/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社テクノアートは三重県鈴鹿市にて自動車・電気機器部品の試作、量産用の治工具を製造しているメーカーです",
+    "url": "http://www.kabu-tecnoart.co.jp/company_info/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車、電気機器部品関連の試作・試作用各種治具・プレス暫定金型",
+    "url": "http://www.kabu-tecnoart.co.jp/company_info/",
+    "pass": 1
+   },
+   {
+    "quote": "量産用各種治具・プレス用量産型・検査治具・小ロット量産",
+    "url": "http://www.kabu-tecnoart.co.jp/company_info/",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介 « 株式会社テクノアート｜株式会社テクノアートは三重県鈴鹿市にて自動車・電気機器部品の試作、量産用の治工具を製造しているメーカーです",
+    "url": "http://www.kabu-tecnoart.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社テクノアートは三重県鈴鹿市にて自動車・電気機器部品の試作、量産用の治工具を製造しているメーカーです",
+    "url": "http://www.kabu-tecnoart.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "設備紹介 « 株式会社テクノアート｜株式会社テクノアートは三重県鈴鹿市にて自動車・電気機器部品の試作、量産用の治工具を製造しているメーカーです",
+    "url": "http://www.kabu-tecnoart.co.jp/introduction/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社テクノアートは三重県鈴鹿市にて自動車・電気機器部品の試作、量産用の治工具を製造しているメーカーです",
+    "url": "http://www.kabu-tecnoart.co.jp/introduction/",
+    "pass": 1
+   },
+   {
+    "quote": "設備一覧 « 株式会社テクノアート｜株式会社テクノアートは三重県鈴鹿市にて自動車・電気機器部品の試作、量産用の治工具を製造しているメーカーです",
+    "url": "http://www.kabu-tecnoart.co.jp/equipments/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社テクノアートは三重県鈴鹿市にて自動車・電気機器部品の試作、量産用の治工具を製造しているメーカーです",
+    "url": "http://www.kabu-tecnoart.co.jp/equipments/",
+    "pass": 1
+   },
+   {
+    "quote": "アクセス « 株式会社テクノアート｜株式会社テクノアートは三重県鈴鹿市にて自動車・電気機器部品の試作、量産用の治工具を製造しているメーカーです",
+    "url": "http://www.kabu-tecnoart.co.jp/access/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社テクノアートは三重県鈴鹿市にて自動車・電気機器部品の試作、量産用の治工具を製造しているメーカーです",
+    "url": "http://www.kabu-tecnoart.co.jp/access/",
+    "pass": 1
+   },
+   {
+    "quote": "求人採用HPへはこちらから « 株式会社テクノアート｜株式会社テクノアートは三重県鈴鹿市にて自動車・電気機器部品の試作、量産用の治工具を製造しているメーカーです",
+    "url": "http://www.kabu-tecnoart.co.jp/%E6%B1%82%E4%BA%BA%E6%8E%A1%E7%94%A8hp%E3%81%B8%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%E3%81%8B%E3%82%89/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社テクノアートは三重県鈴鹿市にて自動車・電気機器部品の試作、量産用の治工具を製造しているメーカーです",
+    "url": "http://www.kabu-tecnoart.co.jp/%E6%B1%82%E4%BA%BA%E6%8E%A1%E7%94%A8hp%E3%81%B8%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%E3%81%8B%E3%82%89/",
+    "pass": 1
+   },
+   {
+    "quote": "◎図面の無い製品、試作品のデータ化も可能",
+    "url": "http://www.kabu-tecnoart.co.jp/sys/wp-content/uploads/REVERSE-ENGINEERINGJPN.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "小ロット冊子印刷・オンデマンド印刷｜モノクロ冊子対応｜テクノアート | テクノアート★ブログ",
+    "url": "https://www.e-tecnoart.com/Staffblog/2026/08/24/small-lot-booklet-printing/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットの冊子印刷ならオンデマンド印刷｜モノクロ冊子を内製するメリット",
+    "url": "https://www.e-tecnoart.com/Staffblog/2026/08/24/small-lot-booklet-printing/",
+    "pass": 3
+   },
+   {
+    "quote": "必要な部数だけ印刷しやすく、特に数十部から数百部程度の小ロット印刷に適しています",
+    "url": "https://www.e-tecnoart.com/Staffblog/2026/08/24/small-lot-booklet-printing/",
+    "pass": 3
+   },
+   {
+    "quote": "この記事では、オンデマンド印刷が小ロット冊子に向いている理由や、どのような印刷物に適しているのか、部数による印刷方法の考え方などを紹介します",
+    "url": "https://www.e-tecnoart.com/Staffblog/2026/08/24/small-lot-booklet-printing/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロット冊子印刷にオンデマンド印刷が向いている理由",
+    "url": "https://www.e-tecnoart.com/Staffblog/2026/08/24/small-lot-booklet-printing/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットで印刷しておけば、内容変更のたびに大量の旧版在庫を抱えるリスクを抑えやすくなります",
+    "url": "https://www.e-tecnoart.com/Staffblog/2026/08/24/small-lot-booklet-printing/",
+    "pass": 3
+   },
+   {
+    "quote": "テクノアートでは、案件の仕様にもよりますが、概ね300部程度までの小ロット印刷を社内のオンデマンド印刷設備で対応しています",
+    "url": "https://www.e-tecnoart.com/Staffblog/2026/08/24/small-lot-booklet-printing/",
+    "pass": 3
+   },
+   {
+    "quote": "テクノアートでは、取扱説明書や各種マニュアル、技術資料など、文字や線画を中心としたモノクロ冊子の小ロット印刷を得意としています",
+    "url": "https://www.e-tecnoart.com/Staffblog/2026/08/24/small-lot-booklet-printing/",
+    "pass": 3
+   },
+   {
+    "quote": "製品仕様や掲載内容が定期的に変更される冊子では、一度に大量印刷するよりも、小ロットで必要な分だけ印刷することで旧版の在庫を抑えやすくなります",
+    "url": "https://www.e-tecnoart.com/Staffblog/2026/08/24/small-lot-booklet-printing/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットの冊子印刷では、必要な部数だけ印刷しやすいオンデマンド印刷が有力な選択肢になります",
+    "url": "https://www.e-tecnoart.com/Staffblog/2026/08/24/small-lot-booklet-printing/",
+    "pass": 3
+   },
+   {
+    "quote": "オンデマンド印刷・冊子印刷｜小ロット対応｜テクノアート | テクノアート★ブログ",
+    "url": "https://www.e-tecnoart.com/Staffblog/category/printing/",
+    "pass": 3
+   },
+   {
+    "quote": "1枚ものの印刷から冊子まで対応し、とくにモノクロ冊子の小ロット印刷を得意としています",
+    "url": "https://www.e-tecnoart.com/Staffblog/category/printing/",
+    "pass": 3
+   },
+   {
+    "quote": "オンデマンド印刷は必要な部数だけ印刷しやすいため、数十部から数百部程度の冊子や資料、パンフレット、チラシなど、小ロットの印刷に適しています",
+    "url": "https://www.e-tecnoart.com/Staffblog/category/printing/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットの冊子印刷やモノクロ冊子にオンデマンド印刷を活用するポイントについては、",
+    "url": "https://www.e-tecnoart.com/Staffblog/category/printing/",
+    "pass": 3
+   },
+   {
+    "quote": "「小ロットの冊子印刷ならオンデマンド印刷｜モノクロ冊子を内製するメリット」",
+    "url": "https://www.e-tecnoart.com/Staffblog/category/printing/",
+    "pass": 3
+   },
+   {
+    "quote": "オンデマンド印刷と外部の印刷設備を使い分けることで、小ロットの冊子から大部数の印刷物、パンフレット、チラシなど、目的や仕様に応じた印刷方法をご提案しています",
+    "url": "https://www.e-tecnoart.com/Staffblog/category/printing/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットの冊子印刷ならオンデマンド印刷｜モノクロ冊子を内製するメリット",
+    "url": "https://www.e-tecnoart.com/Staffblog/category/printing/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットの冊子印刷に適したオンデマンド印刷を解説",
+    "url": "https://www.e-tecnoart.com/Staffblog/category/printing/",
+    "pass": 3
+   },
+   {
+    "quote": "そのため当社では、単に機械を導入すれば同じものができるという考えではなく、お客様ごとのニーズを聞き取り、最適な設備を提案する「技術と感性のフルオーダーメイドサービス」にこだわっている",
+    "url": "https://note.com/visavis_visit/n/nb174584fb516",
+    "pass": 3
+   },
+   {
+    "quote": "フルオーダーメイドを重視するだけに社内には和を尊ぶ風土があり、社内のメンバーやお客様と信頼関係を構築できることや当社のビジョンへの共感も重要",
+    "url": "https://note.com/visavis_visit/n/nb174584fb516",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "株式会社テクノアート｜株式会社テクノアートは三重県鈴鹿市にて自動車・電気機器部品の試作、量産用の治工具を製造しているメーカーです",
+    "url": "http://www.kabu-tecnoart.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社テクノアートは三重県鈴鹿市にて自動車・電気機器部品の試作、量産用の治工具を製造しているメーカーです",
+    "url": "http://www.kabu-tecnoart.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は自動車、オートバイ、航空機、電気機器部品関連の試作開発を手掛けるメーカーです",
+    "url": "http://www.kabu-tecnoart.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "今後も自動車部品で培った深絞りプレス加工、電気機器部品で培った精密板金加工などを融合し、弊社独自の加工技術を蓄積し、今までよりも低コスト、高品質の製品をお客様に提供できるよう努めていきます",
+    "url": "http://www.kabu-tecnoart.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要 « 株式会社テクノアート｜株式会社テクノアートは三重県鈴鹿市にて自動車・電気機器部品の試作、量産用の治工具を製造しているメーカーです",
+    "url": "http://www.kabu-tecnoart.co.jp/company_info/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社テクノアートは三重県鈴鹿市にて自動車・電気機器部品の試作、量産用の治工具を製造しているメーカーです",
+    "url": "http://www.kabu-tecnoart.co.jp/company_info/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車、電気機器部品関連の試作・試作用各種治具・プレス暫定金型",
+    "url": "http://www.kabu-tecnoart.co.jp/company_info/",
+    "pass": 1
+   },
+   {
+    "quote": "量産用各種治具・プレス用量産型・検査治具・小ロット量産",
+    "url": "http://www.kabu-tecnoart.co.jp/company_info/",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介 « 株式会社テクノアート｜株式会社テクノアートは三重県鈴鹿市にて自動車・電気機器部品の試作、量産用の治工具を製造しているメーカーです",
+    "url": "http://www.kabu-tecnoart.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社テクノアートは三重県鈴鹿市にて自動車・電気機器部品の試作、量産用の治工具を製造しているメーカーです",
+    "url": "http://www.kabu-tecnoart.co.jp/products/",
+    "pass": 1
+   },
+   {
+    "quote": "設備紹介 « 株式会社テクノアート｜株式会社テクノアートは三重県鈴鹿市にて自動車・電気機器部品の試作、量産用の治工具を製造しているメーカーです",
+    "url": "http://www.kabu-tecnoart.co.jp/introduction/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社テクノアートは三重県鈴鹿市にて自動車・電気機器部品の試作、量産用の治工具を製造しているメーカーです",
+    "url": "http://www.kabu-tecnoart.co.jp/introduction/",
+    "pass": 1
+   },
+   {
+    "quote": "設備一覧 « 株式会社テクノアート｜株式会社テクノアートは三重県鈴鹿市にて自動車・電気機器部品の試作、量産用の治工具を製造しているメーカーです",
+    "url": "http://www.kabu-tecnoart.co.jp/equipments/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社テクノアートは三重県鈴鹿市にて自動車・電気機器部品の試作、量産用の治工具を製造しているメーカーです",
+    "url": "http://www.kabu-tecnoart.co.jp/equipments/",
+    "pass": 1
+   },
+   {
+    "quote": "アクセス « 株式会社テクノアート｜株式会社テクノアートは三重県鈴鹿市にて自動車・電気機器部品の試作、量産用の治工具を製造しているメーカーです",
+    "url": "http://www.kabu-tecnoart.co.jp/access/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社テクノアートは三重県鈴鹿市にて自動車・電気機器部品の試作、量産用の治工具を製造しているメーカーです",
+    "url": "http://www.kabu-tecnoart.co.jp/access/",
+    "pass": 1
+   },
+   {
+    "quote": "求人採用HPへはこちらから « 株式会社テクノアート｜株式会社テクノアートは三重県鈴鹿市にて自動車・電気機器部品の試作、量産用の治工具を製造しているメーカーです",
+    "url": "http://www.kabu-tecnoart.co.jp/%E6%B1%82%E4%BA%BA%E6%8E%A1%E7%94%A8hp%E3%81%B8%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%E3%81%8B%E3%82%89/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社テクノアートは三重県鈴鹿市にて自動車・電気機器部品の試作、量産用の治工具を製造しているメーカーです",
+    "url": "http://www.kabu-tecnoart.co.jp/%E6%B1%82%E4%BA%BA%E6%8E%A1%E7%94%A8hp%E3%81%B8%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%E3%81%8B%E3%82%89/",
+    "pass": 1
+   },
+   {
+    "quote": "◎老朽化した金型の復元、再製作",
+    "url": "http://www.kabu-tecnoart.co.jp/sys/wp-content/uploads/REVERSE-ENGINEERINGJPN.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "◎手仕上げを施した金型の最終状態のデータ化",
+    "url": "http://www.kabu-tecnoart.co.jp/sys/wp-content/uploads/REVERSE-ENGINEERINGJPN.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "単なる輸入販売にとどまらず、モータースポーツや自動車整備の現場で培った経験を活かし、最適なオイルのご提案から導入後のアフターサポートまでをワンストップで提供しています",
+    "url": "https://techno-art.biz/about/",
+    "pass": 3
+   },
+   {
+    "quote": "香港航空って実際どう？HX607・HX610搭乗レビュー【正直レポ】",
+    "url": "https://technoart-ent.com/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "3D CAD/CAM",
+    "url": "http://www.kabu-tecnoart.co.jp/equipments/",
+    "pass": 1
+   },
+   {
+    "quote": "IGES/JAMA/TDEX（中間ファイル）",
+    "url": "http://www.kabu-tecnoart.co.jp/equipments/",
+    "pass": 1
+   },
+   {
+    "quote": "レーザー用3D CAM",
+    "url": "http://www.kabu-tecnoart.co.jp/equipments/",
+    "pass": 1
+   },
+   {
+    "quote": "2.5D CAD/CAM",
+    "url": "http://www.kabu-tecnoart.co.jp/equipments/",
+    "pass": 1
+   },
+   {
+    "quote": "CAD/CAM ソフトウェアに転送するために一般",
+    "url": "http://www.kabu-tecnoart.co.jp/sys/wp-content/uploads/REVERSE-ENGINEERINGJPN.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "顧客管理-Dynamics365-",
+    "url": "https://www.technoart.co.jp/gaiyou/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "小ロット冊子印刷・オンデマンド印刷｜モノクロ冊子対応｜テクノアー... — Oct 10, 2026 · テクノアートでは、案件の仕様にもよりますが、概ね300部程度までの小ロット印刷を社内のオンデマンド印刷設備で対応しています。 大部数や特殊な仕様についても、協力会社との連携により対応可能です。",
+    "url": "https://www.e-tecnoart.com/Staffblog/2026/08/24/small-lot-booklet-printing/",
+    "pass": 3
+   },
+   {
+    "quote": "オンデマンド印刷・冊子印刷｜小ロット対応｜テクノアート | テクノア... — Sep 26, 2026 · オンデマンド印刷は必要な部数だけ印刷しやすいため、数十部から数百部程度の冊子や資料、パンフレット、チラシなど、小ロットの印刷に適しています。テクノアートでは、案件の仕様やページ数などを確認しながら、概ね300部程度までを目安に社内で印刷対応しています。",
+    "url": "https://www.e-tecnoart.com/Staffblog/category/printing/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - — ♦会社概要 商 号 株式会社テクノアート 設 立 1992年4月 資本金 2,800万円 社員数 36名（",
+    "url": "https://www.technoart.co.jp/gaiyou/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 株式会社テクノアートテクノアート株式会社 イラスト・デザイン制作 –株式会社テクノアート会社概要 | テクノアートリサーチ会社概要 – 株式会社テクノアート｜3DCG テクニカルイラスト 地図製作... — 理念 当社は平成3年12月1日に現称号に変更し、依頼事業内容の充実に努めてまいりました。業務遂行の上では「市場ニーズと環境をデザインする」を会社標語として、次の4つの事業分野で製品並びにサービスのご提供に努めてまいります。 テクノアート株式会社エンターテイメント事業部は2015年3月設立のイラスト制作を中心としたデジタルコンテンツ総合デザイン会社です。イラスト・デザイン制作を通じて世界にディライトを発信していきます！ 会社概要や経営理念等はこちらに記載しています。 詳しくはこちら 会社名 株式会社テクノアートリサーチ 所在地 〒461-0008 愛知県名古屋市東区武平町5",
+    "url": "https://techno-art.biz/about/",
+    "pass": 3
+   },
+   {
+    "quote": "テクノアート株式会社 イラスト・デザイン制作 – — テクノアート株式会社エンターテイメント事業部は2015年3月設立のイラスト制作を中心としたデジタルコンテンツ総合デザイン会社です。イラスト・デザイン制作を通じて世界にディライトを発信していきます！",
+    "url": "https://technoart-ent.com/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社テクノアート — 会社概要や経営理念等はこちらに記載しています。 詳しくはこちら",
+    "url": "http://technoarts-p.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | テクノアートリサーチ — 会社名 株式会社テクノアートリサーチ 所在地 〒461-0008 愛知県名古屋市東区武平町5丁目1番地 名古屋栄ビルディング8F TEL 052-962-9911 役員 代表取締役社長 園田 達也 代表取締役副社長 岡本 浩志 非常勤取締役 サイモン ハンフリーズ トヨタ自動車（株）執行役員／チーフブランディングオフィサー ...",
+    "url": "https://www.tar.co.jp/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社テクノアート — お問い合わせ CONTACT 下記フォーマットにご記入いただき、ご確認のうえ「送信」ボタンを押して、内容を送信していただくと、自動で受付メールを送信いたします。 ※必須 の項目は必ず入力してください。",
+    "url": "https://techno-art.biz/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ « 株式会社テクノアート｜株式会社テクノアートは三重県... — 株式会社テクノアートへのご相談、お問い合わせはこちらのメール送信フォームもしくはお電話、FAXにて受け付けております。 お気軽にお問合せください。 TEL.059-378-8255 / FAX.059-378-8256 CADデータの送信は",
+    "url": "http://www.kabu-tecnoart.co.jp/inquiry/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ – 株式会社テクノアート｜3DCG テクニカルイラスト 地図... — 株式会社テクノアート ＜本社制作室＞ 〒666-0015兵庫県川西市小花1丁目16番17号 ＜池田事業所＞ 〒563-0033大阪府池田市住吉2丁目3番17号アネックスビル2F・3F TEL：072-761-5884 FAX:072-761-5863 ＜西宮分室＞ 〒651-1434兵庫県西宮市山口町 阪神流通センター1丁目78番1号",
+    "url": "https://tac.osaka.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | テクノアート株式会社 — テクノアート株式会社の問い合わせフォームです。お気軽にお問い合わせください。",
+    "url": "https://www.techno-art-sado.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社テクノアート・一級建築士事務所 » お問い合わせ — キッチンやトイレを快適に便利にしたい、デッキがほしい、外壁の塗装や 内装の壁など、些細なことでもかまいません。 お問い合わせやご相談などは、無料です。お気軽にお問い合わせ下さい。 TEL 044-511-5177 FAX 044-511-5178 EMAIL info@techno-a.com",
+    "url": "https://techno-a.com/contact",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "下記フォーマットにご記入いただき、ご確認のうえ「送信」ボタンを押して、内容を送信していただくと、自動で受付メールを送信いたします",
+    "url": "https://techno-art.biz/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ – 株式会社テクノアート｜3DCG テクニカルイラスト 地図製作 テクニカルドキュメント オンデマンド印刷受注 の制作会社｜近畿 大阪 兵庫",
+    "url": "https://tac.osaka.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社テクノアートへのお問い合わせは下記のフォームからお願いします",
+    "url": "https://tac.osaka.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "会社・法人様からのお問い合わせの場合、内容欄にご連絡先などもご記入くださいます様",
+    "url": "https://tac.osaka.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "入力された個人情報は、お客さまのご要望やお問い合わせに対する当社からの",
+    "url": "https://tac.osaka.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "INTERVIEW｜株式会社フジワラテクノアート 代表取締役副社長 藤原 加... Apr 23, 2026 · 技術と感性の融合で新領域に挑む 好循環を加速化するビジョン浸透 醸造機械メーカーの㈱フジワラテクノアート（岡山市北区富吉2827－3）は、90年以上にわたって醸造分野で培った「微生物の潜在能力を引き出して高度に利用するものづくり」を先端分野に応用していく挑戦をしている。 先達 ...",
+    "url": "https://note.com/visavis_visit/n/nb174584fb516",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社フジワラテクノアートさんにアートを納品しました！ Jun 3, 2026 · 株式会社フジワラテクノアートさんがレンタルアートを交換してくださいました！ アーティスト・伊藤士隼の作品をアーティスト・川上岳史がお届けしました。 これからもどうぞよろしくお願いします！ フジワラテクノアートの方（左）とアーティスト・川上岳史（右）納品したアーティスト ...",
+    "url": "https://note.com/art_office/n/n131330b326bf",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "INTERVIEW｜株式会社フジワラテクノアート 代表取締役副社長 藤原 加奈 氏｜はたらく鼓動ラボ。VISit｜ビザビ公式note",
+    "url": "https://note.com/visavis_visit/n/nb174584fb516",
+    "pass": 3
+   },
+   {
+    "quote": "INTERVIEW｜株式会社フジワラテクノアート 代表取締役副社長 藤原 加奈 氏",
+    "url": "https://note.com/visavis_visit/n/nb174584fb516",
+    "pass": 3
+   },
+   {
+    "quote": "はたらく鼓動ラボ。VISit｜ビザビ公式note",
+    "url": "https://note.com/visavis_visit/n/nb174584fb516",
+    "pass": 3
+   },
+   {
+    "quote": "醸造機械メーカーの㈱フジワラテクノアート（岡山市北区富吉2827－3）は、90年以上にわたって醸造分野で培った「微生物の潜在能力を引き出して高度に利用するものづくり」を先端分野に応用していく挑戦をしている。",
+    "url": "https://note.com/visavis_visit/n/nb174584fb516",
+    "pass": 3
+   },
+   {
+    "quote": "先達の想いを受け継ぎながら、新しい時代にふさわしい企業像にまい進する藤原加奈副社長に、経営理念に込められた想いや、その実現に向けたアプローチについて聞いた。",
+    "url": "https://note.com/visavis_visit/n/nb174584fb516",
+    "pass": 3
+   },
+   {
+    "quote": "――フジワラテクノアートの歴史について教えてください。",
+    "url": "https://note.com/visavis_visit/n/nb174584fb516",
+    "pass": 3
+   },
+   {
+    "quote": "醸造機械の会社から独立した創業者（曾祖父）が、1933年に創業した藤原製作所がルーツ。",
+    "url": "https://note.com/visavis_visit/n/nb174584fb516",
+    "pass": 3
+   },
+   {
+    "quote": "醸造機械の製造・修理や一般産業機械の設計製作なども手掛けていたのだが、その後に醸造機械に特化し、先代（父）は独自性のある製品開発に力を入れてきた。",
+    "url": "https://note.com/visavis_visit/n/nb174584fb516",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社フジワラテクノアートさんにアートを納品しました！｜アートオフィスStory",
+    "url": "https://note.com/art_office/n/n131330b326bf",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社フジワラテクノアートさんにアートを納品しました！",
+    "url": "https://note.com/art_office/n/n131330b326bf",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社フジワラテクノアートさんがレンタルアートを交換してくださいました！",
+    "url": "https://note.com/art_office/n/n131330b326bf",
+    "pass": 3
+   },
+   {
+    "quote": "アーティスト・伊藤士隼の作品をアーティスト・川上岳史がお届けしました。",
+    "url": "https://note.com/art_office/n/n131330b326bf",
+    "pass": 3
+   },
+   {
+    "quote": "フジワラテクノアートの方（左）とアーティスト・川上岳史（右）",
+    "url": "https://note.com/art_office/n/n131330b326bf",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "テクノアート株式会社 【公式】デザイン•イラスト制作 (@tokyoinfo2) ... テクノアート株式会社の公式Twitterアカウントです。 「世界にディライトを届ける」イラスト制作中心のデジタルコンテンツ総合デザイン会社。 お問い合わせはHPまで！",
+    "url": "https://x.com/tokyoinfo2",
+    "pass": 3
+   },
+   {
+    "quote": "野田奏美 / テクノアート株式会社 代表取締役 (@syocho_tech) / X テクノアート株式会社 代表（佐渡島）｜累計1万枚以上の制作実績｜専任アートディレクターによる徹底した品質管理で、IP案件が強み。ゲーム・商業イラスト・マンガ等のビジュアル制作を組織力でサポートします。レタッチ、コンペ相談歓迎。佐渡島から全国対応。お見積りはHPへ！",
+    "url": "https://x.com/syocho_tech",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社テクノアート 営業部 (@tecnoart_2011) / X 47 株式会社テクノアート 営業部 @tecnoart_2011 Nov 18 ダイハツ工業「冬季5Daysインターンシップ 生産調達コース 対面開催」｜インターンシップガイド",
+    "url": "https://x.com/tecnoart_2011",
+    "pass": 3
+   },
+   {
+    "quote": "「テクノアートはどんな仕事をしてるの？」と思った皆様、まずこちら... テクノアート株式会社 【公式】デザイン•イラスト制作 (@tokyoinfo2). 18 likes 126 views. 「テクノアートはどんな仕事をしてるの？ 」と思った皆様、まずこちらを見てください📚当社の実績から制作の流れまでマンガでご紹介しました 漫画制作も受付中！",
+    "url": "https://x.com/tokyoinfo2/status/2067094888911699977",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "株式会社テクノアート | LinkedIn 株式会社テクノアート ITサービス・ITコンサルティング 合志市、熊本県 10人のフォロワー 緑豊かな文化都市熊本と九州経済の中心地福岡に拠点を置き、あえて地方に住み世界に挑戦する情報発信型の企業です。お客様の業務内容を的確に把握し、業務の改善とシステム化を実現するため最新の ...",
+    "url": "https://jp.linkedin.com/company/technoart-corp",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社フジワラテクノアート | LinkedIn 株式会社フジワラテクノアート | LinkedInのフォロワー数26人。 醸造を原点に、世界で「微生物インダストリー」を共創する企業へ。 | フジワラテクノアートは、伝統的な麹づくりを全自動・無人化する技術を確立した醸造設備のリーディングメーカーです。",
+    "url": "https://jp.linkedin.com/company/fujiwara-techno-art",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社テクノアート | Suzuka-shi Mie - Facebook株式会社テクノアート - Facebookテクノ アート - Facebook株式会社テクノアート - Facebook株式会社テクノロジックアート | Minato-ku Tokyoテクノアート株式会社 エンターテイメント事業部TechnoArt.org | Tel Aviv - Facebook Feb 21, 2025 · 株式会社テクノアート is at Hiromitsu Tecnoart (Thailand) Co.,Ltd. 弊社タイ工場でZAS型を鋳造しています😊 弊社の日本本社🇯🇵株式会社テクノアートでは業務拡張に より新規正社員及びパートさんを募集中です☺️ 興味のある方はコメントして下さい😁 Jan 8, 2021 · テクノアート イブニングセミナーのご案内（福岡開 催） 日時：平成30年4",
+    "url": "https://www.facebook.com/ZiDongCheotobaiKaiFaShiZuoBuPinZhiZao/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社テクノアート - Facebookテクノ アート - Facebook株式会社テクノアート - Facebook株式会社テクノロジックアート | Minato-ku Tokyoテクノアート株式会社 エンターテイメント事業部TechnoArt.org | Tel Aviv - Facebook Jan 8, 2021 · テクノアート イブニングセミナーのご案内（福岡開 催） 日時：平成30年4月26日 (木) 16：00～17：30（15：3 0～受付開始） 場所：日本マイクロソフト株式会社 九州支店 （福岡市博多区上川端町12-20 ふくぎん博多ビル10階） 費用：無料（法人様、エンドユーザー ... テクノ アート is on Facebook. Join Facebook to connect with テクノ アート and others you may know. Fac",
+    "url": "https://www.facebook.com/TechnoartCorp/",
+    "pass": 3
+   },
+   {
+    "quote": "テクノ アート - Facebook テクノ アート is on Facebook. Join Facebook to connect with テクノ アート and others you may know. Facebook gives people the power to share and makes the world more open and connected.",
+    "url": "https://www.facebook.com/profile.php/?id=100044993167639",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社テクノアート - Facebook Feb 19, 2025 · 株式会社テクノアート Jan 18, 2022 · 久しぶりの投稿です！ . . ウルトラファインバブルにより白濁している様子です ( ^^) . . 用途は無限大です🙌 株式会社テクノアート Sep 23, 2021 新聞（岩手日報）に掲載されました😊 ...",
+    "url": "https://www.facebook.com/people/株式会社テクノアート/100063608634591/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.kabu-tecnoart.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.kabu-tecnoart.co.jp/company_info/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.kabu-tecnoart.co.jp/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.kabu-tecnoart.co.jp/introduction/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.kabu-tecnoart.co.jp/equipments/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.kabu-tecnoart.co.jp/access/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.kabu-tecnoart.co.jp/%E6%B1%82%E4%BA%BA%E6%8E%A1%E7%94%A8hp%E3%81%B8%E3%81%AF%E3%81%93%E3%81%A1%E3%82%89%E3%81%8B%E3%82%89/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://www.kabu-tecnoart.co.jp/sys/wp-content/uploads/REVERSE-ENGINEERINGJPN.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.e-tecnoart.com/Staffblog/2026/08/24/small-lot-booklet-printing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.e-tecnoart.com/Staffblog/category/printing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://techno-labo.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.technoart.co.jp/gaiyou/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://techno-art.biz/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://technoart-ent.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://techno-art.biz/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tac.osaka.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/visavis_visit/n/nb174584fb516",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/art_office/n/n131330b326bf",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/tokyoinfo2",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/syocho_tech",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/tecnoart_2011",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/tokyoinfo2/status/2067094888911699977",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/technoart-corp",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/fujiwara-techno-art",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ZiDongCheotobaiKaiFaShiZuoBuPinZhiZao/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/TechnoartCorp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/profile.php/?id=100044993167639",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/people/株式会社テクノアート/100063608634591/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/visavis_visit/n/nb174584fb516",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/tokyoinfo2",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "テクノアート 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.e-tecnoart.com/Staffblog/2026/08/24/small-lot-booklet-printing/",
+    "https://www.e-tecnoart.com/Staffblog/category/printing/",
+    "https://techno-labo.com/",
+    "http://www.plus-atlas.co.jp/trial.php",
+    "https://denken-ec.com/trial/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "http://www.kabu-tecnoart.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "テクノアート 会社概要 事業内容",
+   "results": [
+    "https://www.technoart.co.jp/gaiyou/",
+    "https://techno-art.biz/about/",
+    "https://technoart-ent.com/",
+    "http://technoarts-p.co.jp/",
+    "https://www.tar.co.jp/outline.html",
+    "https://tac.osaka.jp/about/",
+    "https://www.technoart.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "テクノアート お問い合わせ メール",
+   "results": [
+    "https://techno-art.biz/contact/",
+    "http://www.kabu-tecnoart.co.jp/inquiry/",
+    "https://tac.osaka.jp/contact/",
+    "https://www.techno-art-sado.com/contact",
+    "https://techno-a.com/contact",
+    "https://tecart.jp/archives/365",
+    "https://technoart.sakura.ne.jp/contact.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com テクノアート",
+   "results": [
+    "https://note.com/visavis_visit/n/nb174584fb516",
+    "https://note.com/art_office/n/n131330b326bf",
+    "https://note.com/pmaj/n/ne56e8cc9018c",
+    "https://note.com/official_/n/n5a3c2a0beefe",
+    "https://note.com/masakihagino_art/n/nc13a012f42c3",
+    "https://note.com/masiro_art/n/nd83398bbb59d",
+    "https://note.com/marukichi913/n/n4090924faa3c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com テクノアート",
+   "results": [
+    "https://x.com/tokyoinfo2",
+    "https://x.com/syocho_tech",
+    "https://x.com/tecnoart_2011",
+    "https://x.com/tokyoinfo2/status/2067094888911699977",
+    "https://x.com/tokyoinfo2/status/2110566345075204270",
+    "https://x.com/tokyoinfo2/status/2023306360809796065",
+    "https://x.com/May_technoart"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com テクノアート",
+   "results": [
+    "https://jp.linkedin.com/company/technoart-corp",
+    "https://jp.linkedin.com/company/fujiwara-techno-art",
+    "https://www.linkedin.com/company/technoartha",
+    "https://www.linkedin.com/company/technoart-org",
+    "https://pk.linkedin.com/company/technoartsco",
+    "https://in.linkedin.com/company/technoartzpune",
+    "https://in.linkedin.com/company/technoartservices"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com テクノアート",
+   "results": [
+    "https://www.facebook.com/ZiDongCheotobaiKaiFaShiZuoBuPinZhiZao/",
+    "https://www.facebook.com/TechnoartCorp/",
+    "https://www.facebook.com/profile.php/?id=100044993167639",
+    "https://www.facebook.com/people/株式会社テクノアート/100063608634591/",
+    "https://www.facebook.com/technologicarts/",
+    "https://www.facebook.com/テクノアート株式会社-エンターテイメント事業部-619256421507366/",
+    "https://www.facebook.com/TechnoArt.life/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "テクノアート note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://technoart-ent.com/【何者？】イラスト会社の社長、登場！テクノア/",
+    "https://note.com/visavis_visit/n/nb174584fb516",
+    "https://www.youtube.com/watch?v=G7D004BILaI",
+    "https://note.com/rose_techno",
+    "https://technoart-ent.com/author/sofia/",
+    "https://www.technoart.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "テクノアート X 投稿",
+   "results": [
+    "https://x.com/tokyoinfo2",
+    "https://technoart-ent.com/",
+    "https://www.instagram.com/technoart_sado/",
+    "https://technoart-ent.com/author/techno-art/",
+    "https://x.com/May_technoart",
+    "https://www.technoart.co.jp/",
+    "https://www.instagram.com/p/DXEOS_Nj7Tx/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部22頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部22頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部22頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部22頁・検索9回）"
+ }
+}

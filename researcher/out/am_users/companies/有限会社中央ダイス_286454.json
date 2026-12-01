@@ -1,0 +1,278 @@
+{
+ "name": "有限会社中央ダイス",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T13:31:31.976616+00:00",
+ "official_url": "http://www.chuoh-dies.co.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "金属製品｜有限会社中央ダイス — 有限会社中央ダイスの金型製品ページです。 こちらでは、当社制作の金型製品をご紹介いたします。 お客様のご要望に合わせた形状を分野問わず制作いたしますので、お気軽にお問い合わせください。",
+    "url": "https://chuoh-dies.co.jp/products",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社中央ダイス — 有限会社中央ダイスのホームページへようこそ！ 当社は、お客様と一緒によりよいものを作っていきたいという想いで、日々金型の製造を行っております。 金型に関するご相談はぜひ私たちにお任せください。",
+    "url": "https://chuoh-dies.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "中央ダイスの製品・サービス一覧｜イプロスものづくり — Aug 24, 2021 · 中央ダイス の製品・サービス一覧です。 【安心・安全で使いやすい】をモットーに超硬ダイスをはじめ、冷間鍛造・塑成金型の設計・製造・アフターまで提供させていただきます。",
+    "url": "https://mono.ipros.com/company/detail/2077542/category/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜有限会社中央ダイス - chuoh-dies.co.jp — 中央ダイスは町工場としてスタートし、スプライン金型をはじめとする冷間鍛造用の金型をつくり続けてきた会社です。 私自身、はじめから大きな志や理念があったわけではありません。",
+    "url": "https://chuoh-dies.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 – 中部ダイス中央ダイス | 企業情報 | イプロスものづくりCOMPANY | 株式会社ダイス — 会社概要 GREETINGS 私たち中部ダイスは1970年の創業以来、冷間・温間鋳造金型の製造に従事してまいりました。 設立当初は4人でスタートした会社ですが現在では30人の所帯へと成長いたしました。 良い物を早く、安く、を掲げ日々金型づくりに励んでおります。 Aug 24, 2021 · 中央ダイスの企業情報や製品・サービス、関連カタログをご紹介。 【安心・安全で使いやすい】をモットーに超硬ダイスをはじめ、冷間鍛造・塑成金型の設計・製造・アフターまで提供させていただきます。 私たちは常に人と人が最良の関係でいられる”何か”を想像し、あらゆるビジネスニーズをかなえる「イベント総合アウトソーシング事業」として無限大の可能性を胸に、企業様の事業発展に向かって羽ばたいていきます。",
+    "url": "http://chubudaisu.com/about/",
+    "pass": 3
+   },
+   {
+    "quote": "中央ダイス | 企業情報 | イプロスものづくり — Aug 24, 2021 · 中央ダイスの企業情報や製品・サービス、関連カタログをご紹介。 【安心・安全で使いやすい】をモットーに超硬ダイスをはじめ、冷間鍛造・塑成金型の設計・製造・アフターまで提供させていただきます。",
+    "url": "https://mono.ipros.com/company/detail/2077542/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜有限会社中央ダイス — 有限会社中央ダイスのお問い合わせページです。 ご質問などは当ページのお問い合わせフォームよりお問い合わせください。 内容によりご返信にお時間をいただく場合がございます。 あらかじめご了承ください。",
+    "url": "https://chuoh-dies.co.jp/contact",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Dice&Dice | Fukuoka-shi Fukuoka - Facebook矢野正人 - FacebookLog Into FacebookDa-iCE - FacebookMaria Dee - FacebookSnack DICE | Niigata-shi Niigata - FacebookYukio Maki - 昼に和泉中央駅の自助会Acquaに参加します。 このダイス... Nov 9, 2026 · 福岡のセレクトショップ Dice&Dice 内にて展開するショップ・イン・ショップ「& DICE & DICE supported by TOKYO DESIGN STUDIO New Balance」では、10月30日（金）より「BATONER x TOKYO DESIGN STUDIO New Balance FW26 Capsule Collection」の特別イ",
+    "url": "https://www.facebook.com/dicexdice/",
+    "pass": 3
+   },
+   {
+    "quote": "矢野正人 - Facebook #中央ダイス #超硬加工 #冷間鍛造 #金型 じつは、海に面さない場所でも海産の美味しいものを 提供してくれるとこはある。 先日は滋賀のお客さんへ向かいがてらの昼食となった 。 正直、行く店は見つけてある。 国道沿いの「サンチョク」だ。",
+    "url": "https://www.facebook.com/61559170486856/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.chuoh-dies.co.jp",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://chuoh-dies.co.jp/products",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daisu.co.jp/658/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://chuoh-dies.co.jp/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://chuoh-dies.co.jp/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://chuoh-dies.co.jp/company",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fujidie.co.jp/corp/overview",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://chuoh-dies.co.jp/contact",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://chuoh-dies.co.jp/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fujidie.co.jp/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/dicexdice/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/61559170486856/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "中央ダイス 取扱製品 試作 小ロット",
+   "results": [
+    "https://chuoh-dies.co.jp/products",
+    "https://www.daisu.co.jp/658/",
+    "https://chuoh-dies.co.jp/",
+    "https://ja.nc-net.or.jp/company/47504/product/detail/258703/",
+    "https://mono.ipros.com/company/detail/2077542/category/",
+    "https://ja.nc-net.or.jp/company/47504/product/detail/253631/",
+    "https://www.daisu.co.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "中央ダイス 会社概要 事業内容",
+   "results": [
+    "https://chuoh-dies.co.jp/",
+    "https://chuoh-dies.co.jp/company",
+    "https://www.fujidie.co.jp/corp/overview",
+    "http://chubudaisu.com/about/",
+    "https://mono.ipros.com/company/detail/2077542/",
+    "https://eigyo-mfg.com/service/navi/company/dKi8dQupUvmM",
+    "http://dice-sp.com/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "中央ダイス お問い合わせ メール",
+   "results": [
+    "https://chuoh-dies.co.jp/contact",
+    "https://chuoh-dies.co.jp/",
+    "https://www.fujidie.co.jp/contact",
+    "https://dice-group.com/contact/",
+    "http://chubudaisu.com/contact/",
+    "https://www.dice-co.com/Inquiry/",
+    "https://dice.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 中央ダイス",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com 中央ダイス",
+   "results": [
+    "https://help.x.com/en/x-for-websites-ads-info-and-privacy",
+    "https://x.com/chuospirits/status/2116104798177288420",
+    "https://x.com/i/status/2094666567359602825",
+    "https://x.com/DiCE_YKM",
+    "https://x.com/DiCE_YKM/status/2112396228285829269",
+    "https://x.com/Dice_rinrin/status/2124486689204920519",
+    "https://x.com/chuospirits"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 中央ダイス",
+   "results": [
+    "https://uk.linkedin.com/in/michael-cole-6b6965369",
+    "https://www.linkedin.com/pub/dir/Cécile/VERGNES",
+    "https://in.linkedin.com/company/linkedin",
+    "https://za.linkedin.com/company/linkedin",
+    "https://www.linkedin.com/",
+    "https://ca.linkedin.com/in/tayloralana",
+    "https://uk.linkedin.com/in/charis-hickey-23808818"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 中央ダイス",
+   "results": [
+    "https://www.facebook.com/dicexdice/",
+    "https://www.facebook.com/61559170486856/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/Da.iCE.official/",
+    "https://www.facebook.com/MariaDee12/",
+    "https://www.facebook.com/SnackDice/",
+    "https://www.facebook.com/yukio.maki.313/posts/昼に和泉中央駅の自助会acquaに参加します-このダイスの合計は-パータンはいくつ-8秒以内で考えてください-1-9-3-3-3-3-22-1-3-3-3-1/4476874279240062/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "中央ダイス note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://chuoh-dies.co.jp/company",
+    "https://chuoh-dies.co.jp/",
+    "http://e-gyousyu.net/interview/0702/gg_chuoh/2.html",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://compalyze.co.jp/company/2180302024173",
+    "https://note.jp/n/neb4da3c9a8b5"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "中央ダイス X 投稿",
+   "results": [
+    "https://chuoh-dies.co.jp/",
+    "https://booth.pm/en/search/中央ダイス",
+    "https://chuoh-dies.co.jp/company",
+    "https://x.com/popl_dice/status/2127598565333827705",
+    "https://x.com/popl_dice/status/2125508967451484399",
+    "https://search.yahoo.co.jp/realtime/search/ダイス/",
+    "http://chubudaisu.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索9回）",
+  "取扱製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索9回）",
+  "製品分野": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部11頁・検索9回）"
+ }
+}

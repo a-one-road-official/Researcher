@@ -1,0 +1,247 @@
+{
+ "name": "株式会社西村製作所 飛島工場",
+ "aliases": [],
+ "context": "ipros_all:単品",
+ "researched_at": "2026-12-01T13:26:00.687952+00:00",
+ "official_url": "http://www.nishimuraworks.co.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "西村製作所の製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2086316/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2086316/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2086316/catalog/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "当社ではアルミ、鉄、ステンレス、樹脂など、様々な素材を精密加工することが可能です",
+    "url": "https://mono.ipros.com/company/detail/2086316/category/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "航空宇宙関連治工具の製造で培ったノウハウと技術力で、他業界・他分野のお客様の要望にも迅速にお応えいたします",
+    "url": "https://mono.ipros.com/company/detail/2086316/category/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.nishimuraworks.co.jp",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2086316/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2086316/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nishimura-seisakusyo.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nishimuraworks-rec.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kensetumap.com/company/312078/profile.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://job.mynavi.jp/28/pc/search/corp107564/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nishimura-mfg.co.jp/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.nishimura-ss.co.jp/mail.html",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://nishimura-mfg.jp/contact.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "西村製作所 飛島工場 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/company/detail/2086316/category/",
+    "https://mono.ipros.com/company/detail/2086316/catalog/",
+    "https://nishimura-seisakusyo.jp/",
+    "https://nishimuraworks-rec.com/company/",
+    "https://nishimurass.com/product/",
+    "https://www.ns-slitter.co.jp/",
+    "https://nishimura-seisakusyo.jp/business/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "西村製作所 飛島工場 会社概要 事業内容",
+   "results": [
+    "https://nishimuraworks-rec.com/company/",
+    "https://www.kensetumap.com/company/312078/profile.php",
+    "https://job.mynavi.jp/28/pc/search/corp107564/outline.html",
+    "https://www.ns-slitter.co.jp/company",
+    "https://nishimurass.com/company/",
+    "https://www.ns-slitter.co.jp/",
+    "https://www.nishimura-opt.co.jp/company/corporate/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "西村製作所 飛島工場 お問い合わせ メール",
+   "results": [
+    "https://nishimura-mfg.co.jp/contact.html",
+    "http://www.nishimura-ss.co.jp/mail.html",
+    "https://nishimura-mfg.jp/contact.html",
+    "https://www.nishimura-opt.co.jp/contact/",
+    "https://www.ns-slitter.co.jp/contact",
+    "https://www.nishimura-mfg.co.jp/mail.html",
+    "https://nishi-ss.net/contacts/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 西村製作所 飛島工場",
+   "results": [
+    "https://note.com/mobio_osaka/n/n65a34ba22a15",
+    "https://note.com/minamina_minami/n/nb2bb8432cbd8",
+    "https://note.com/niloop_note/n/n5a815262b139",
+    "https://note.com/mobio_osaka/n/n8593ee315cf0",
+    "https://note.com/mobio_osaka/n/n0bd5821965eb",
+    "https://note.com/quiet_avocet4468/n/n4fdc5ea12761",
+    "https://note.com/decn_note/n/n392c5fa2734b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 西村製作所 飛島工場",
+   "results": [
+    "https://x.com/ogawaissui/status/2122922126848233604",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/takuyakimura758/status/2119410627613696409",
+    "https://x.com/nvslive/status/1912332994553212964",
+    "https://x.com/nishiogiminami5/status/2127303138743112187",
+    "https://x.com/seikakojyo",
+    "https://x.com/tss_nishimura"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 西村製作所 飛島工場",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 西村製作所 飛島工場",
+   "results": [
+    "https://www.facebook.com/飛島製作所-102662715138905/",
+    "https://www.facebook.com/株式会社-西村製作所-257692387736104/",
+    "https://www.facebook.com/三菱重工業名古屋航空宇宙システム製作所飛島工場総務課-167236983797934/",
+    "https://www.facebook.com/pages/西村製作所/241665429340550/",
+    "https://www.facebook.com/pages/西村機械製作所/155636214508576/",
+    "https://www.facebook.com/tipton.corp/posts/飛島工場にロビーを新設しました4月に飛島工場の玄関ホールを改装しロビーを新設しましたロビーでは当社研磨石の新製品と研磨前後の工作物当社機械製品の説明動画をご覧い/204364109205142/",
+    "https://www.facebook.com/makoto.sugimura555/videos/飛島埠頭-トビシマクルーズ工場へ行こうⅢ-amazing-factory工場夜景を撮りたくて申し込みガントクレーンがコンテナを運び物流の港の入り口-活躍する人と/1893096198327807/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "西村製作所 飛島工場 note 社長",
+   "results": [
+    "https://nishimuraworks-rec.com/company/",
+    "https://www.ns-slitter.co.jp/company",
+    "https://job.mynavi.jp/28/pc/search/corp107564/outline.html",
+    "https://job.mynavi.jp/27/pc/search/corp107564/outline.html",
+    "https://nishimura-seisakusyo.jp/company/message/",
+    "https://www.ns-slitter.co.jp/news/3984",
+    "https://www.kaijipress.com/person/logbook/2026/10/205115/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "西村製作所 飛島工場 X 投稿",
+   "results": [
+    "https://x.com/hashtag/飛島工場",
+    "https://nishimuraworks-rec.com/company/",
+    "https://nishimura-seisakusyo.jp/",
+    "https://www.ns-slitter.co.jp/company",
+    "http://www.nishimura-ss.co.jp/",
+    "https://www.ns-slitter.co.jp/",
+    "https://x.com/ken_mizushima/status/2125378493370478699"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部9頁・検索9回）"
+ }
+}

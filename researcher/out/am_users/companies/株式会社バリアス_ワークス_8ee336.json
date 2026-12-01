@@ -1,0 +1,742 @@
+{
+ "name": "株式会社バリアス・ワークス",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T13:20:00.526716+00:00",
+ "official_url": "http://www.various-works.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "・本社 〒448-0008 愛知県刈谷市今岡町弁天22 TEL：0566-36-9419 FAX：0566-26-1123 MAIL： info@various-works.com ・星崎工場 〒457-0068 愛知県名古屋市南区南野3-33",
+    "url": "https://www.various-works.com/company.php",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "稲葉 哲夫",
+    "url": "https://www.various-works.com/company.php",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "・インジェクション金型 (試作・量産) ・インジェクション成形 (試作・量産)",
+    "url": "https://www.various-works.com/company.php",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "社員数",
+    "value": "11名(パート含む)",
+    "url": "https://www.various-works.com/company.php",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱材料": [
+   {
+    "quote": "株式会社バリアス・ワークス-愛知県刈谷市/三河の金型・樹脂型・プラスチック型・射出成形・インジェクションお任せください",
+    "url": "https://www.various-works.com/",
+    "pass": 1
+   },
+   {
+    "quote": "その中で培ってきた、スーパーエンプラを始めとした高温度帯の金型や、",
+    "url": "https://www.various-works.com/service.php",
+    "pass": 1
+   },
+   {
+    "quote": "PPSやPPA、PEEKなどのスーパーエンプラを始めとした",
+    "url": "https://www.various-works.com/service.php",
+    "pass": 1
+   },
+   {
+    "quote": "絶縁 : 樹脂の特性である電気抵抗が低く、絶縁性に優れております",
+    "url": "https://mono.ipros.com/product/detail/2000504677/",
+    "pass": 3
+   },
+   {
+    "quote": "樹脂材料も使用用途に対して各種材料対応可能です",
+    "url": "https://mono.ipros.com/product/detail/2000504677/",
+    "pass": 3
+   },
+   {
+    "quote": "樹脂の材質によっては耐候性が低く、野外用途は注意が必要です",
+    "url": "https://mono.ipros.com/product/detail/2000504677/",
+    "pass": 3
+   },
+   {
+    "quote": "水回りで使われるエンジニアリングプラスチック樹脂の金型の実績を重ね",
+    "url": "https://mono.ipros.com/product/detail/2000504677/",
+    "pass": 3
+   },
+   {
+    "quote": "社内でトライする為 樹脂の除湿乾燥機、高圧水温調器、ヒーターコントローラーなど付帯設備を有して100t～450t迄の成型機にて試作・量産立ち上げまで可能です",
+    "url": "https://mono.ipros.com/product/detail/2000504677/",
+    "pass": 3
+   },
+   {
+    "quote": "水回りで使われるエンジニアリングプラスチック樹脂の金型の実績を重ね",
+    "url": "https://mono.ipros.com/company/detail/2074201/",
+    "pass": 3
+   },
+   {
+    "quote": "社内でトライする為 樹脂の除湿乾燥機、高圧水温調器、ヒーターコントローラーなど付帯設備を有して100t～450t迄の成型機にて試作・量産立ち上げまで可能です",
+    "url": "https://mono.ipros.com/company/detail/2074201/",
+    "pass": 3
+   },
+   {
+    "quote": "エンプラの射出成形金型は樹脂温も300°～350°と高く肉が厚い成形品では熱がたまりやすいスライドなどにも出来る限り高圧水音調(現設備150°迄)にて冷却回路を組み込みタクトタイムの低減に心がけお客様に喜んで頂ける金型づくりを心掛け提案させて頂いております",
+    "url": "https://mono.ipros.com/company/detail/2074201/",
+    "pass": 3
+   },
+   {
+    "quote": "エンプラ樹脂で必要な除湿乾燥機・高圧水温調器・金型温調器も当社設備しておりますので当社にて製品の試作トライも可能です",
+    "url": "https://mono.ipros.com/company/detail/2074201/",
+    "pass": 3
+   },
+   {
+    "quote": "愛知県 プラスチック 樹脂 金型 設計製造 トライ メンテナンス",
+    "url": "https://mono.ipros.com/company/detail/2074201/",
+    "pass": 3
+   },
+   {
+    "quote": "樹脂の特性である電気抵抗が高く、絶縁性に優れております",
+    "url": "https://ja.nc-net.or.jp/company/78427/product/detail/85291/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "株式会社バリアス・ワークス-愛知県刈谷市/三河の金型・樹脂型・プラスチック型・射出成形・インジェクションお任せください",
+    "url": "https://www.various-works.com/",
+    "pass": 1
+   },
+   {
+    "quote": "インジェクション金型（試作・量産） ・ インジェクション成形（試作・量産）",
+    "url": "https://www.various-works.com/service.php",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は創業より、自動車部品を中心に産業機器部品、住宅設備部品、家電部品や",
+    "url": "https://www.various-works.com/service.php",
+    "pass": 1
+   },
+   {
+    "quote": "その中で培ってきた、スーパーエンプラを始めとした高温度帯の金型や、",
+    "url": "https://www.various-works.com/service.php",
+    "pass": 1
+   },
+   {
+    "quote": "製品検討、金型設計、製作、成形、検査まで社内ですべて行う体制を構築しております",
+    "url": "https://www.various-works.com/service.php",
+    "pass": 1
+   },
+   {
+    "quote": "金型のみ、成形のみなどあらゆるご要望にお応えいたしますので、",
+    "url": "https://www.various-works.com/service.php",
+    "pass": 1
+   },
+   {
+    "quote": "製品設計、金型設計および寸法公差/変形作りこみなどをすべて3Dデータ上で行い、",
+    "url": "https://www.various-works.com/machine.php",
+    "pass": 1
+   },
+   {
+    "quote": "ハイクオリティ・クイックレスポンス・ローコストをモットーに、日本の基幹産業でもある自動車産業を中心に、",
+    "url": "https://www.various-works.com/recruit.php",
+    "pass": 1
+   },
+   {
+    "quote": "金型製作～金型トータルサポートを展開しています",
+    "url": "https://www.various-works.com/recruit.php",
+    "pass": 1
+   },
+   {
+    "quote": "製品検討、金型設計",
+    "url": "https://www.various-works.com/recruit.php",
+    "pass": 1
+   },
+   {
+    "quote": "精密な金型を作り出すため、細かな修正や微調整もおまかせ！",
+    "url": "https://www.various-works.com/recruit.php",
+    "pass": 1
+   },
+   {
+    "quote": "製品測定、金型検査、",
+    "url": "https://www.various-works.com/recruit.php",
+    "pass": 1
+   },
+   {
+    "quote": "できあがった金型を使って製品を作ってみます",
+    "url": "https://www.various-works.com/recruit.php",
+    "pass": 1
+   },
+   {
+    "quote": "今後長期間たくさんの製品を生み出していく金型が、難しい製品形状も再現できるか確認し、不良の原因をすぐに見抜ける知識と経験が重要です",
+    "url": "https://www.various-works.com/recruit.php",
+    "pass": 1
+   },
+   {
+    "quote": "学歴不問(未経験者歓迎)、要普通自動車運転免許",
+    "url": "https://www.various-works.com/recruit.php",
+    "pass": 1
+   },
+   {
+    "quote": "【設計】3DCAD等を使用した金型設計、製品検討等",
+    "url": "https://www.various-works.com/recruit.php",
+    "pass": 1
+   },
+   {
+    "quote": "自動車通勤可(無料駐車場)、",
+    "url": "https://www.various-works.com/recruit.php",
+    "pass": 1
+   },
+   {
+    "quote": "軽い！金属ばねで課題となる腐蝕・非磁等を解消した代替資材として、自動車・電気機器等、幅広い分野で用いられると思います",
+    "url": "https://mono.ipros.com/product/detail/2000504677/",
+    "pass": 3
+   },
+   {
+    "quote": "金属ばねで課題となる腐蝕・非磁等を解消した代替資材として、自動車・電気機器等、幅広い分野での検討が可能です",
+    "url": "https://mono.ipros.com/product/detail/2000504677/",
+    "pass": 3
+   },
+   {
+    "quote": "インジェクション金型（試作・量産）製作してます他県のお客様もお見えになります",
+    "url": "https://mono.ipros.com/product/detail/2000504677/",
+    "pass": 3
+   },
+   {
+    "quote": "水回りで使われるエンジニアリングプラスチック樹脂の金型の実績を重ね",
+    "url": "https://mono.ipros.com/product/detail/2000504677/",
+    "pass": 3
+   },
+   {
+    "quote": "エンプラの試作金型は量産に近い冷却回路を施し量産時の成形時間が予測できる金型作成を提案させて頂いております",
+    "url": "https://mono.ipros.com/product/detail/2000504677/",
+    "pass": 3
+   },
+   {
+    "quote": "オーダーメード商品となりますのでご希望の大きさで金型製作から成形迄",
+    "url": "https://mono.ipros.com/product/detail/2000504677/",
+    "pass": 3
+   },
+   {
+    "quote": "【航空宇宙向け】RAV-N型 窒化処理設備",
+    "url": "https://mono.ipros.com/product/detail/2000504677/",
+    "pass": 3
+   },
+   {
+    "quote": "汎用プラスチック・エンプラ金型の設計製作 他社製の金型修正・メンテナンスを承ります",
+    "url": "https://mono.ipros.com/company/detail/2074201/",
+    "pass": 3
+   },
+   {
+    "quote": "インジェクション金型（試作・量産）製作してます他県のお客様もお見えになります",
+    "url": "https://mono.ipros.com/company/detail/2074201/",
+    "pass": 3
+   },
+   {
+    "quote": "水回りで使われるエンジニアリングプラスチック樹脂の金型の実績を重ね",
+    "url": "https://mono.ipros.com/company/detail/2074201/",
+    "pass": 3
+   },
+   {
+    "quote": "エンプラの試作金型は量産に近い冷却回路を施し量産時の成形時間が予測できる金型作成を提案させて頂いております",
+    "url": "https://mono.ipros.com/company/detail/2074201/",
+    "pass": 3
+   },
+   {
+    "quote": "オーダーメード商品となりますのでご希望の大きさで金型製作から成形迄",
+    "url": "https://mono.ipros.com/company/detail/2074201/",
+    "pass": 3
+   },
+   {
+    "quote": "汎用金型～エンジニアリングプラスチック金型まで量産トラブルの起きない高精度金型をご提案させて頂いております",
+    "url": "https://mono.ipros.com/company/detail/2074201/",
+    "pass": 3
+   },
+   {
+    "quote": "エンプラ金型はキャビ・コアはもちろんスライドなどのガス焼けやバリ発生を抑え耐久性を持たせる為金型母材から提案させて頂いております",
+    "url": "https://mono.ipros.com/company/detail/2074201/",
+    "pass": 3
+   },
+   {
+    "quote": "エンプラの射出成形金型は樹脂温も300°～350°と高く肉が厚い成形品では熱がたまりやすいスライドなどにも出来る限り高圧水音調(現設備150°迄)にて冷却回路を組み込みタクトタイムの低減に心がけお客様に喜んで頂ける金型づくりを心掛け提案させて頂いております",
+    "url": "https://mono.ipros.com/company/detail/2074201/",
+    "pass": 3
+   },
+   {
+    "quote": "エンプラ樹脂で必要な除湿乾燥機・高圧水温調器・金型温調器も当社設備しておりますので当社にて製品の試作トライも可能です",
+    "url": "https://mono.ipros.com/company/detail/2074201/",
+    "pass": 3
+   },
+   {
+    "quote": "■汎用インジェクション金型（試作・量産）製作",
+    "url": "https://mono.ipros.com/company/detail/2074201/",
+    "pass": 3
+   },
+   {
+    "quote": "■エンジニアリングプラスチック金型（試作・量産）製作",
+    "url": "https://mono.ipros.com/company/detail/2074201/",
+    "pass": 3
+   },
+   {
+    "quote": "愛知県 プラスチック 樹脂 金型 設計製造 トライ メンテナンス",
+    "url": "https://mono.ipros.com/company/detail/2074201/",
+    "pass": 3
+   },
+   {
+    "quote": "オーダーメード商品となりますのでご希望の大きさで金型製作から成形迄",
+    "url": "https://ja.nc-net.or.jp/company/78427/product/detail/85291/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "共同開発製品、材料メーカーのテスト型などの製作に携わってまいりました",
+    "url": "https://www.various-works.com/service.php",
+    "pass": 1
+   },
+   {
+    "quote": "製品検討、金型設計、製作、成形、検査まで社内ですべて行う体制を構築しております",
+    "url": "https://www.various-works.com/service.php",
+    "pass": 1
+   },
+   {
+    "quote": "製品設計、金型設計および寸法公差/変形作りこみなどをすべて3Dデータ上で行い、",
+    "url": "https://www.various-works.com/machine.php",
+    "pass": 1
+   },
+   {
+    "quote": "製品検討、金型設計",
+    "url": "https://www.various-works.com/recruit.php",
+    "pass": 1
+   },
+   {
+    "quote": "製品図面や3Dデータ、時にはヒアリングを元に、最適な形状をご提案します",
+    "url": "https://www.various-works.com/recruit.php",
+    "pass": 1
+   },
+   {
+    "quote": "製品測定、金型検査、",
+    "url": "https://www.various-works.com/recruit.php",
+    "pass": 1
+   },
+   {
+    "quote": "できあがった金型を使って製品を作ってみます",
+    "url": "https://www.various-works.com/recruit.php",
+    "pass": 1
+   },
+   {
+    "quote": "今後長期間たくさんの製品を生み出していく金型が、難しい製品形状も再現できるか確認し、不良の原因をすぐに見抜ける知識と経験が重要です",
+    "url": "https://www.various-works.com/recruit.php",
+    "pass": 1
+   },
+   {
+    "quote": "【設計】3DCAD等を使用した金型設計、製品検討等",
+    "url": "https://www.various-works.com/recruit.php",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス一覧 (5)",
+    "url": "https://mono.ipros.com/product/detail/2000504677/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(5)",
+    "url": "https://mono.ipros.com/company/detail/2074201/",
+    "pass": 3
+   },
+   {
+    "quote": "エンプラ樹脂で必要な除湿乾燥機・高圧水温調器・金型温調器も当社設備しておりますので当社にて製品の試作トライも可能です",
+    "url": "https://mono.ipros.com/company/detail/2074201/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (5)",
+    "url": "https://mono.ipros.com/company/detail/2074201/",
+    "pass": 3
+   },
+   {
+    "quote": "技術・製品情報(2)",
+    "url": "https://ja.nc-net.or.jp/company/78427/product/detail/85291/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "インジェクション金型（試作・量産） ・ インジェクション成形（試作・量産）",
+    "url": "https://www.various-works.com/service.php",
+    "pass": 1
+   },
+   {
+    "quote": "試作成形、量産成形",
+    "url": "https://www.various-works.com/recruit.php",
+    "pass": 1
+   },
+   {
+    "quote": "バネの大きさ線形の太さなどフルオーダーメイドにて",
+    "url": "https://mono.ipros.com/product/detail/2000504677/",
+    "pass": 3
+   },
+   {
+    "quote": "インジェクション金型（試作・量産）製作してます他県のお客様もお見えになります",
+    "url": "https://mono.ipros.com/product/detail/2000504677/",
+    "pass": 3
+   },
+   {
+    "quote": "エンプラの試作金型は量産に近い冷却回路を施し量産時の成形時間が予測できる金型作成を提案させて頂いております",
+    "url": "https://mono.ipros.com/product/detail/2000504677/",
+    "pass": 3
+   },
+   {
+    "quote": "社内でトライする為 樹脂の除湿乾燥機、高圧水温調器、ヒーターコントローラーなど付帯設備を有して100t～450t迄の成型機にて試作・量産立ち上げまで可能です",
+    "url": "https://mono.ipros.com/product/detail/2000504677/",
+    "pass": 3
+   },
+   {
+    "quote": "インジェクション金型（試作・量産）製作してます他県のお客様もお見えになります",
+    "url": "https://mono.ipros.com/company/detail/2074201/",
+    "pass": 3
+   },
+   {
+    "quote": "エンプラの試作金型は量産に近い冷却回路を施し量産時の成形時間が予測できる金型作成を提案させて頂いております",
+    "url": "https://mono.ipros.com/company/detail/2074201/",
+    "pass": 3
+   },
+   {
+    "quote": "社内でトライする為 樹脂の除湿乾燥機、高圧水温調器、ヒーターコントローラーなど付帯設備を有して100t～450t迄の成型機にて試作・量産立ち上げまで可能です",
+    "url": "https://mono.ipros.com/company/detail/2074201/",
+    "pass": 3
+   },
+   {
+    "quote": "エンプラ樹脂で必要な除湿乾燥機・高圧水温調器・金型温調器も当社設備しておりますので当社にて製品の試作トライも可能です",
+    "url": "https://mono.ipros.com/company/detail/2074201/",
+    "pass": 3
+   },
+   {
+    "quote": "■汎用インジェクション金型（試作・量産）製作",
+    "url": "https://mono.ipros.com/company/detail/2074201/",
+    "pass": 3
+   },
+   {
+    "quote": "■エンジニアリングプラスチック金型（試作・量産）製作",
+    "url": "https://mono.ipros.com/company/detail/2074201/",
+    "pass": 3
+   },
+   {
+    "quote": "■トライ成形 100t～450t 少量の量産には対応致します",
+    "url": "https://mono.ipros.com/company/detail/2074201/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "弊社は、長年培ってきた切削・研削・研磨など、各種素材に応じた加工技術と、CAD/CAMシステムなど先端技術を融合し、",
+    "url": "https://www.various-works.com/recruit.php",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社 バリアス ・ ワークス -愛知県刈谷市/三河の金型・樹脂 ... — 株式会社 バリアス ・ ワークス -愛知県刈谷市/三河の金型・樹脂 ... 株式会社バリアス・ワークス https://www.various-works.com",
+    "url": "https://www.various-works.com/",
+    "pass": 3
+   },
+   {
+    "quote": "プラスチックばね バリアス ・ ワークス - イプロス ものづくり — プラスチックばね バリアス ・ ワークス - イプロス ものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > ... > 機械部品 > 機械要素 > ばね",
+    "url": "https://mono.ipros.com/product/detail/2000504677/",
+    "pass": 3
+   },
+   {
+    "quote": "事業案内 - 株式会社 バリアス ・ ワークス — 事業案内 - 株式会社 バリアス ・ ワークス 株式会社バリアス・ワークス https://www.various-works.com > service",
+    "url": "https://www.various-works.com/service.php",
+    "pass": 3
+   },
+   {
+    "quote": "プラスチックばね - 株式会社 バリアス ・ ワークス — プラスチックばね - 株式会社 バリアス ・ ワークス エミダス https://ja.nc-net.or.jp > company > product > detail",
+    "url": "https://ja.nc-net.or.jp/company/78427/product/detail/85291/",
+    "pass": 3
+   },
+   {
+    "quote": "会社 案内 - 株式会社バリアス・ワークス — 会社 案内 - 株式会社バリアス・ワークス 株式会社バリアス・ワークス https://www.various-works.com > company",
+    "url": "https://www.various-works.com/company.php",
+    "pass": 3
+   },
+   {
+    "quote": "バリアス ・ ワークス | 企業 情報 | イプロスものづくり — バリアス ・ ワークス | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2074201/",
+    "pass": 3
+   },
+   {
+    "quote": "【株式 会社バリアス ・ ワークス 】の採用サイト — 【株式 会社バリアス ・ ワークス 】の採用サイト arwrk.net https://arwrk.net > recruit > various-works",
+    "url": "https://arwrk.net/recruit/various-works/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社バリアス ・ ワークス の共創プロフィール - AUBA — 株式 会社バリアス ・ ワークス の共創プロフィール - AUBA AUBA https://auba.eiicon.net > projects",
+    "url": "https://auba.eiicon.net/projects/21037",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 バリアス ・ ワークス - 会社概要 - engineer — 株式会社 バリアス ・ ワークス - 会社概要 - engineer atengineer.com https://www.atengineer.com > various-works > company",
+    "url": "https://www.atengineer.com/pr/various-works/company",
+    "pass": 3
+   },
+   {
+    "quote": "採用情報 - 株式会社バリアス・ワークス — 採用情報 - 株式会社バリアス・ワークス 株式会社バリアス・ワークス https://www.various-works.com > recruit",
+    "url": "https://www.various-works.com/recruit.php",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 - 株式会社バリアス・ワークス — 会社案内 - 株式会社バリアス・ワークス 株式会社バリアス・ワークス https://www.various-works.com > company",
+    "url": "https://www.various-works.com/company.php",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.various-works.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.various-works.com/service.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.various-works.com/company.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.various-works.com/machine.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.various-works.com/recruit.php",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/product/detail/2000504677/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2074201/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arwrk.net/recruit/various-works/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/78427/product/detail/85291/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "バリアス・ワークス 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.various-works.com/",
+    "https://mono.ipros.com/product/detail/2000504677/",
+    "https://www.various-works.com/service.php",
+    "https://ja.nc-net.or.jp/company/78427/product/detail/85291/",
+    "https://mono.ipros.com/cg1/%E9%87%91%E5%9E%8B/cad%20cam/",
+    "https://eigyo-mfg.com/service/navi/process/shashutsu-seikei/equipment/1229",
+    "https://www.atengineer.com/pr/various-works/company",
+    "https://www.various-works.com/company.php",
+    "https://plastwork.co.jp/service/",
+    "http://www.various-works.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "バリアス・ワークス 会社概要 事業内容",
+   "results": [
+    "https://www.various-works.com/company.php",
+    "https://mono.ipros.com/company/detail/2074201/",
+    "https://arwrk.net/recruit/various-works/",
+    "https://auba.eiicon.net/projects/21037",
+    "https://www.atengineer.com/pr/various-works/company",
+    "https://www.various-works.com/service.php",
+    "https://www.buffett-code.com/company/ca5yerl1sm/",
+    "https://baseconnect.in/branch_offices/0529dacf-a2ce-459b-9726-4da577a7aaf8",
+    "https://ja.nc-net.or.jp/company/78427/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "バリアス・ワークス お問い合わせ メール",
+   "results": [
+    "https://www.various-works.com/recruit.php",
+    "https://ja.nc-net.or.jp/company/78427/product/detail/85291/",
+    "https://www.various-works.com/company.php",
+    "https://www.yamaha-g.com/service/",
+    "https://www.various-works.com/",
+    "https://nagoya-sanso.co.jp/equipment/",
+    "https://various-gardens.com/contact/",
+    "https://aws.amazon.com/jp/premiumsupport/tech-support-guidelines/",
+    "https://www.occto.or.jp/various/saiene/funding_tetsuduki.html",
+    "https://val-works.com/contact/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com バリアス・ワークス",
+   "results": [
+    "https://note.com/poppogame/n/n2012be0230ee",
+    "https://note.com/poppogame/n/n79eb186bd3bb?hl=en",
+    "https://note.com/hyper01/n/n90835039a814",
+    "https://note.com/sari4775/n/n2b46f7c2761c",
+    "https://note.com/poppogame/n/n598ff0f4cdc4?hl=en",
+    "https://note.com/yuunagi_kari/n/n9d83414bf359?hl=en",
+    "https://note.com/bunguo/n/n93158cf73abd",
+    "https://note.com/hitocoe/n/na5a284ac10db",
+    "https://note.com/samuraiproduce/n/nf226c329217d",
+    "https://note.com/rw_nagareyama/n/n61cd9afbfda2"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com バリアス・ワークス",
+   "results": [
+    "https://x.com/Renka_schedule/status/1957819632464851279",
+    "https://x.com/atf_evawork",
+    "https://x.com/Gun_Smith_G/status/2060298910242075020",
+    "https://x.com/HmxqHIcRUj6g9Mq",
+    "https://x.com/BDBL_OFFICIAL/all",
+    "https://x.com/switchsale/status/2122067010775593372",
+    "https://x.com/CreativeUnit2",
+    "https://x.com/cBjTluoDlD5XVky",
+    "https://x.com/og_works2022",
+    "https://x.com/Yokohama1885"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com バリアス・ワークス",
+   "results": [
+    "https://jp.linkedin.com/in/takehiro-nakano-a4721650",
+    "https://www.linkedin.com/company/bureauworks",
+    "https://www.linkedin.com/company/braille-works",
+    "https://jp.linkedin.com/in/タイガサン-バリアス栗原さん-62620545",
+    "https://jp.linkedin.com/in/良輔-村田-69a365145",
+    "https://za.linkedin.com/company/linkedin",
+    "https://uk.linkedin.com/",
+    "https://uk.linkedin.com/in/charis-hickey-23808818"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:facebook.com バリアス・ワークス",
+   "results": [
+    "https://www.facebook.com/100037095918102/videos/%E6%B1%97%E3%82%84%E7%AA%81%E7%84%B6%E3%81%AE%E9%9B%A8%E3%81%A7%E6%B1%9A%E3%82%8C%E3%82%84%E3%81%99%E3%81%84%E3%81%93%E3%81%AE%E5%AD%A3%E7%AF%80-%E3%83%90%E3%83%AA%E3%82%A2%E3%82%B9%E3%82%B3%E3%83%BC%E3%83%88%E3%81%AF%E3%82%AC%E3%83%A9%E3%82%B9%E7%B3%BB%E3%82%B3%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%81%A7%E3%83%95%E3%83%AC%E3%83%BC%E3%83%A0%E3%82%92%E4%BF%9D%E8%AD%B7%E3%81%97%E6%B1%97%E3%82%84%E6%B3%A5%E6%B1%9A%E3%82%8C%E3%81%8C%E4%BB%98%E3%81%8D%E3%81%AB%E3%81%8F%E3%81%8F%E6%B1%9A%E3%82%8C%E3%81%A6%E3%82%82%E3%82%B5%E3%83%83%E3%81%A8%E6%8B%AD%E3%81%8F%E3%81%A0%E3%81%91-%E6%84%9B%E8%BB%8A%E3%81%AE%E3%83%84%E3%83%A4%E3%82%92%E4%BF%9D%E3%81%A1%E3%81%AA%E3%81%8C%E3%82%89%E6%97%A5%E9%A0%83/1812150543491057/",
+    "https://m.facebook.com/cycle.pit/photos/%E3%83%AF%E3%82%B3%E3%83%BC%E3%82%BA%E3%81%AE%E3%83%AA%E3%83%95%E3%83%AC%E3%83%83%E3%82%B7%E3%83%A5%E3%82%B3%E3%83%BC%E3%83%88%E3%82%AC%E3%83%A9%E3%82%B9%E3%82%B3%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%90%E3%83%AA%E3%82%A2%E3%82%B9%E3%82%B3%E3%83%BC%E3%83%88%E3%83%AA%E3%82%AD%E3%83%83%E3%83%89%E3%81%AE%E3%83%A1%E3%83%B3%E3%83%86%E3%83%8A%E3%83%B3%E3%82%B9%E3%82%B1%E3%83%9F%E3%82%AB%E3%83%AB%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E8%87%AA%E8%BB%A2%E8%BB%8A%E4%BD%BF%E7%94%A8%E3%81%97%E5%A7%8B%E3%82%81%E3%81%A6%E3%81%8B%E3%82%89%E3%81%AE%E3%82%B3%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E6%92%A5%E6%B0%B4%E5%9F%BA%E5%B1%A4%E3%82%92%E5%BE%A9%E5%85%83%E3%81%95%E3%81%9B%E3%82%8B%E8%89%B6%E5%87%BA/868824185048778/",
+    "https://www.facebook.com/ta1sat/videos/%E3%82%AC%E3%83%A9%E3%82%B9%E3%82%B3%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B03%E7%A8%AE%E6%AF%94%E8%BC%83/592992331437256/",
+    "https://www.facebook.com/bhekameva.ncube/posts/psalms-133-1behold-how-good-and-how-pleasant-it-is-for-brethren-to-dwell-togethe/3884715235189605/",
+    "https://www.facebook.com/cycleshopendoShonanHiratsuka/posts/%E7%8F%BE%E5%9C%A8%E3%82%AA%E3%83%BC%E3%83%90%E3%83%BC%E3%83%9B%E3%83%BC%E3%83%AB%E4%BD%9C%E6%A5%AD%E4%B8%AD%E3%81%AEtrek-emonda-sl%E3%81%A8%E5%85%88%E6%97%A5%E3%82%AA%E3%83%BC%E3%83%90%E3%83%BC%E3%83%9B%E3%83%BC%E3%83%AB%E3%81%95%E3%81%9B%E3%81%A6%E3%81%84%E3%81%9F%E3%81%A0%E3%81%84%E3%81%9Ftrek-madone-sl-%E5%BD%93%E5%BA%97%E3%81%A7%E3%81%AF%E6%96%B0%E8%BB%8A%E8%B2%A9%E5%A3%B2%E6%99%82%E3%82%84%E3%82%AA%E3%83%BC%E3%83%90%E3%83%BC%E3%83%9B%E3%83%BC%E3%83%AB%E4%BD%9C%E6%A5%AD%E3%81%AE/1126334970004442/",
+    "https://www.facebook.com/MedStarWashington/posts/time-is-of-the-essence-in-the-minutes-immediately-following-a-gunshot-injury-muc/448396564000182/",
+    "https://www.facebook.com/balbatakaoka/videos/time%E3%82%92%E3%82%B3%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0-%E3%82%AB%E3%83%BC%E3%83%9C%E3%83%B3%E3%81%AE%E7%B7%A8%E7%9B%AE%E7%B6%BA%E9%BA%97%E3%82%84%E3%82%8F-%E3%83%AD%E3%83%BC%E3%83%89%E3%83%90%E3%82%A4%E3%82%AF-roadbike-%E5%A4%A7%E5%88%87%E3%81%AB-%E3%82%B3%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0-%E3%82%BD%E3%83%95%E3%83%8899-%E7%B7%A8%E7%9B%AE-%E3%82%AB%E3%83%BC%E3%83%9C%E3%83%B3%E3%81%AE%E9%AD%94%E8%A1%93%E5%B8%AB-%E5%AF%8C%E5%B1%B1%E7%9C%8C-%E9%AB%98%E5%B2%A1%E5%B8%82-%E8%87%AA%E8%BB%A2%E8%BB%8A/1687399101870938/",
+    "https://www.facebook.com/cycleshopendoShonanHiratsuka/videos/%E7%8F%BE%E5%9C%A8%E3%82%AA%E3%83%BC%E3%83%90%E3%83%BC%E3%83%9B%E3%83%BC%E3%83%AB%E4%BD%9C%E6%A5%AD%E4%B8%AD%E3%81%AEtrek-emonda-sl%E3%81%A8%E5%85%88%E6%97%A5%E3%82%AA%E3%83%BC%E3%83%90%E3%83%BC%E3%83%9B%E3%83%BC%E3%83%AB%E3%81%95%E3%81%9B%E3%81%A6%E3%81%84%E3%81%9F%E3%81%A0%E3%81%84%E3%81%9Ftrek-madone-sl-%E5%BD%93%E5%BA%97%E3%81%A7%E3%81%AF%E6%96%B0%E8%BB%8A%E8%B2%A9%E5%A3%B2%E6%99%82%E3%82%84%E3%82%AA%E3%83%BC%E3%83%90%E3%83%BC%E3%83%9B%E3%83%BC%E3%83%AB%E4%BD%9C%E6%A5%AD%E3%81%AE/2233540970527614/",
+    "https://www.facebook.com/biko.works/",
+    "https://www.facebook.com/pcvarious/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "バリアス・ワークス note 社長",
+   "results": [
+    "https://www.various-works.com/company.php",
+    "https://syukatsu-kaigi.jp/companies/133673/post_items/11/word_mouths",
+    "https://arwrk.net/recruit/various-works/",
+    "https://doda.jp/DodaFront/View/Company/j_id__10089782787/",
+    "https://mono.ipros.com/company/detail/2074201/",
+    "https://auba.eiicon.net/projects/21037",
+    "https://xtox.co.jp/kakouba/company/01ac52553b/",
+    "https://ja.nc-net.or.jp/company/78427/",
+    "http://www.various-works.com/",
+    "https://note.com/ritaworks_note"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "バリアス・ワークス X 投稿",
+   "results": [
+    "https://syukatsu-kaigi.jp/companies/133673/word_mouths",
+    "https://x.com/bcherny/status/2102543349102338309",
+    "https://journals.aps.org/prx/authors",
+    "https://syukatsu-kaigi.jp/companies/133673/post_items/11/word_mouths",
+    "https://www.work-wheels.co.jp/en/search/detail/12/",
+    "https://aapexperience.org/abstracts/",
+    "https://apps.apple.com/jp/app/followers-analyzer-for-twitter/id1350019098",
+    "https://www.tandfonline.com/",
+    "http://www.various-works.com/",
+    "https://www.instagram.com/variousworks_official/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部4頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部4頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部4頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部4頁・検索9回）"
+ }
+}

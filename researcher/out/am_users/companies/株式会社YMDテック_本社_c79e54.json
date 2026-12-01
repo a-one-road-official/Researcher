@@ -1,0 +1,852 @@
+{
+ "name": "株式会社YMDテック 本社",
+ "aliases": [],
+ "context": "ipros_all:特注",
+ "researched_at": "2026-12-01T13:17:09.143129+00:00",
+ "official_url": "http://www.e-yamada.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　北村泰三",
+    "url": "http://www.e-yamada.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "label": "代表取締役",
+    "value": "北村泰三",
+    "url": "http://www.e-yamada.co.jp/feature/factory/",
+    "pass": 1
+   },
+   {
+    "label": "代表取締役",
+    "value": "山本 翔（総経理）",
+    "url": "http://www.e-yamada.co.jp/feature/factory/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒465-0024 名古屋市名東区本郷1-152",
+    "url": "http://www.e-yamada.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒470-0217 愛知県みよし市根浦町5-1-20",
+    "url": "http://www.e-yamada.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒470-0217 愛知県みよし市根浦町5-1-19",
+    "url": "http://www.e-yamada.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "201600 （中国）上海市松江区泗泾鎮方泗路158号",
+    "url": "http://www.e-yamada.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒470-0217 愛知県みよし市根浦町5-1-20",
+    "url": "http://www.e-yamada.co.jp/feature/factory/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒470-0217 愛知県みよし市根浦町5-1-19",
+    "url": "http://www.e-yamada.co.jp/feature/factory/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "201600 （中国）上海市松江区泗泾鎮方泗路158号",
+    "url": "http://www.e-yamada.co.jp/feature/factory/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "社員数",
+    "value": "94名（2025年時点）",
+    "url": "http://www.e-yamada.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "label": "社員数",
+    "value": "15名（製造部門13名、工程管理部門2名）",
+    "url": "http://www.e-yamada.co.jp/feature/factory/",
+    "pass": 1
+   },
+   {
+    "label": "社員数",
+    "value": "59名 （生産：単品15名・量産20名、検査：6名、生産技術：5名、営業：8名、 経理総務：5名）",
+    "url": "http://www.e-yamada.co.jp/feature/factory/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "モノづくりに関わるすべての製品のオーダーメイド販売 【分野】 精密部品/治具部品/金型部品/特殊部品（コレット、ギヤ、カム、ゲージなど）/その他オーダーメイド部品全般/各種生産設備の設計製作/各種ユニット組付全般（パレット、検査治具、受け治具など）/改造工事/ロボット関連/生産設備の保守部品や改造部品/開発部品/試作部品/3Dプリンタによる製作部品 【材質】 金属部品/非鉄金属部品/樹脂部品/特殊材部品（超硬・ダイヤ・セラミック・チタンなど） 【その他】 板金/レーザー/製缶/バネ/ワッシャ/ワイヤーロープ/ホースバンド/各種表面処理/焼入/塗装/バイクパーツ関連　など",
+    "url": "http://www.e-yamada.co.jp/about/",
+    "pass": 1
+   }
+  ],
+  "売上高": [
+   {
+    "label": "売上",
+    "value": "5,433百万円（2025年5月期決算）",
+    "url": "http://www.e-yamada.co.jp/about/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "製品の99％がオーダーメイド！",
+    "url": "http://www.e-yamada.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "最適調達された製品は、徹底した品質管理方針に則り、専任の検査員が原則全数検査します",
+    "url": "http://www.e-yamada.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "外部委託の手間を省き、経済的・時間的コストを削減しながら、YMDならではの品質の高い製品をお届けします",
+    "url": "http://www.e-yamada.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "YMDは、自動車機械部品をはじめとする幅広い製品の卸販売に加え、",
+    "url": "http://www.e-yamada.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "より良い製品を、",
+    "url": "http://www.e-yamada.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "先見性とスピードで製品の最適調達を推進する",
+    "url": "http://www.e-yamada.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "モノづくりに関わるすべての製品のオーダーメイド販売",
+    "url": "http://www.e-yamada.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "最適調達された製品にさらなる付加価値をつけるため、徹底した品質管理方針に則り、専任の検査員がすべての製品に対して検査を行っています",
+    "url": "http://www.e-yamada.co.jp/feature/",
+    "pass": 1
+   },
+   {
+    "quote": "豊富な検査設備から、一つ一つの製品に最適なものを選定",
+    "url": "http://www.e-yamada.co.jp/feature/",
+    "pass": 1
+   },
+   {
+    "quote": "より質の高い製品を送り出せるよう、新しい検査設備の導入や検査員の教育訓練など、常に改善を続けています",
+    "url": "http://www.e-yamada.co.jp/feature/",
+    "pass": 1
+   },
+   {
+    "quote": "外部委託手配の手間を含めたコスト削減や、経済的・時間的メリットを生み出し、YMDならではの品質の高い製品をお届けします",
+    "url": "http://www.e-yamada.co.jp/feature/",
+    "pass": 1
+   },
+   {
+    "quote": "製品を挟む形状の治具でIDタグを管理していたが、治具の樹脂の部分が割れてしまう",
+    "url": "http://www.e-yamada.co.jp/feature/",
+    "pass": 1
+   },
+   {
+    "quote": "製品と接触しても壊れにくいものを探している",
+    "url": "http://www.e-yamada.co.jp/feature/",
+    "pass": 1
+   },
+   {
+    "quote": "黒染め工程で製品同士が干渉し、傷が入ってしまう",
+    "url": "http://www.e-yamada.co.jp/feature/",
+    "pass": 1
+   },
+   {
+    "quote": "材質を変更したことで、製品同士の干渉・傷の発生がなくなった",
+    "url": "http://www.e-yamada.co.jp/feature/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様のニーズに合わせて、製品を調達します",
+    "url": "http://www.e-yamada.co.jp/feature/",
+    "pass": 1
+   },
+   {
+    "quote": "調達した製品を設計・加工、必要に応じて組付けも行います",
+    "url": "http://www.e-yamada.co.jp/feature/",
+    "pass": 1
+   },
+   {
+    "quote": "品質を保証するため、専任の検査員がすべての製品に対して検査を行います",
+    "url": "http://www.e-yamada.co.jp/feature/",
+    "pass": 1
+   },
+   {
+    "quote": "「より良い製品を、より早く、より的確に」という経営理念のもと、オーダーメイドの精密機械部品調達を軸に、多面的な事業を展開してまいりました",
+    "url": "http://www.e-yamada.co.jp/about/message/",
+    "pass": 1
+   },
+   {
+    "quote": "豊富な検査設備から、一つ一つの製品に最適なものを選定",
+    "url": "http://www.e-yamada.co.jp/feature/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2080319/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/2080319/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "愛知県でオーダーメイド部品の製造・調達なら株式会社YMD",
+    "url": "http://www.e-yamada.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "オーダーメイドの生産設備部品で「最適解」を導きます",
+    "url": "http://www.e-yamada.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "99％がオーダーメイド",
+    "url": "http://www.e-yamada.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の99％がオーダーメイド！",
+    "url": "http://www.e-yamada.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社の部品は99％がオーダーメイドです",
+    "url": "http://www.e-yamada.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "精密部品・金型部品・組付部品などをオーダーメイドでご提供します",
+    "url": "http://www.e-yamada.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "機械部品のオーダーメイドや生産設備に関することなら、YMDにお任せください",
+    "url": "http://www.e-yamada.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要｜愛知県でオーダーメイド部品の製造・調達なら㈱YMD",
+    "url": "http://www.e-yamada.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "モノづくりに関わるすべての製品のオーダーメイド販売",
+    "url": "http://www.e-yamada.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "精密部品/治具部品/金型部品/特殊部品（コレット、ギヤ、カム、ゲージなど）/その他オーダーメイド部品全般/各種生産設備の設計製作/各種ユニット組付全般（パレット、検査治具、受け治具など）/改造工事/ロボット関連/生産設備の保守部品や改造部品/開発部品/試作部品/3Dプリンタによる製作部品",
+    "url": "http://www.e-yamada.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "機械部品のオーダーメイドや生産設備に関することなら、YMDにお任せください",
+    "url": "http://www.e-yamada.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "加工・組付工場｜愛知県でオーダーメイド部品調達なら㈱YMD",
+    "url": "http://www.e-yamada.co.jp/feature/factory/",
+    "pass": 1
+   },
+   {
+    "quote": "（生産：単品15名・量産20名、検査：6名、生産技術：5名、営業：8名、",
+    "url": "http://www.e-yamada.co.jp/feature/factory/",
+    "pass": 1
+   },
+   {
+    "quote": "機械部品のオーダーメイドや生産設備に関することなら、YMDにお任せください",
+    "url": "http://www.e-yamada.co.jp/feature/factory/",
+    "pass": 1
+   },
+   {
+    "quote": "YMDの強み｜愛知県でオーダーメイド部品調達なら㈱YMD",
+    "url": "http://www.e-yamada.co.jp/feature/",
+    "pass": 1
+   },
+   {
+    "quote": "当社が納品する部品は99％がオーダーメイドです",
+    "url": "http://www.e-yamada.co.jp/feature/",
+    "pass": 1
+   },
+   {
+    "quote": "オーダーメイドの部品を海外で製造するのは難易度が高く、他社がなかなか進出できない環境要因がある中、当社は、中国・韓国・ベトナム・スウェーデンの調達先と連携、上海には協力工場を保有",
+    "url": "http://www.e-yamada.co.jp/feature/",
+    "pass": 1
+   },
+   {
+    "quote": "機械部品のオーダーメイドや生産設備に関することなら、YMDにお任せください",
+    "url": "http://www.e-yamada.co.jp/feature/",
+    "pass": 1
+   },
+   {
+    "quote": "代表挨拶｜愛知県でオーダーメイド部品調達なら株式会社YMD",
+    "url": "http://www.e-yamada.co.jp/about/message/",
+    "pass": 1
+   },
+   {
+    "quote": "「より良い製品を、より早く、より的確に」という経営理念のもと、オーダーメイドの精密機械部品調達を軸に、多面的な事業を展開してまいりました",
+    "url": "http://www.e-yamada.co.jp/about/message/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は海外からも高い評価を受けており、国内外へオーダーメイド部品を届けています",
+    "url": "http://www.e-yamada.co.jp/about/message/",
+    "pass": 1
+   },
+   {
+    "quote": "機械部品のオーダーメイドや生産設備に関することなら、YMDにお任せください",
+    "url": "http://www.e-yamada.co.jp/about/message/",
+    "pass": 1
+   },
+   {
+    "quote": "オーダーメイド部品を手掛ける私達は、十人十色のお客様ニーズに対して、常に「最適調達・最良品質」の実現を目指しています",
+    "url": "http://www.e-yamada.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "オーダーメイド部品製造を多く手掛ける当社では、状況やお客様のニーズに応じて、適切な対応ができる柔軟さが求められます",
+    "url": "http://www.e-yamada.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "機械部品のオーダーメイドや生産設備に関することなら、YMDにお任せください",
+    "url": "http://www.e-yamada.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "機械部品のオーダーメイドや生産設備に関することなら、YMDにお任せください",
+    "url": "http://www.e-yamada.co.jp/about-ymd/",
+    "pass": 1
+   },
+   {
+    "quote": "設備一覧｜愛知県でオーダーメイド部品の製造・調達なら㈱YMD",
+    "url": "http://www.e-yamada.co.jp/feature/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "機械部品のオーダーメイドや生産設備に関することなら、YMDにお任せください",
+    "url": "http://www.e-yamada.co.jp/feature/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "各種チャック及び周辺治具および特注品の設計・製作なども行っております",
+    "url": "https://mono.ipros.com/company/detail/2080319/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "精密部品・金型部品・組付部品などをオーダーメイドでご提供します",
+    "url": "http://www.e-yamada.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "YMDは、自動車機械部品をはじめとする幅広い製品の卸販売に加え、",
+    "url": "http://www.e-yamada.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "精密部品/治具部品/金型部品/特殊部品（コレット、ギヤ、カム、ゲージなど）/その他オーダーメイド部品全般/各種生産設備の設計製作/各種ユニット組付全般（パレット、検査治具、受け治具など）/改造工事/ロボット関連/生産設備の保守部品や改造部品/開発部品/試作部品/3Dプリンタによる製作部品",
+    "url": "http://www.e-yamada.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "従来の治具部品製作に加え、増加するユニット組付需要にも対応できるようになりました",
+    "url": "http://www.e-yamada.co.jp/feature/factory/",
+    "pass": 1
+   },
+   {
+    "quote": "製品を挟む形状の治具でIDタグを管理していたが、治具の樹脂の部分が割れてしまう",
+    "url": "http://www.e-yamada.co.jp/feature/",
+    "pass": 1
+   },
+   {
+    "quote": "治具を細分化し摩擦対策の観点から、",
+    "url": "http://www.e-yamada.co.jp/feature/",
+    "pass": 1
+   },
+   {
+    "quote": "変更以降、治具の寿命が延び、現在も破損なく使用可能に",
+    "url": "http://www.e-yamada.co.jp/feature/",
+    "pass": 1
+   },
+   {
+    "quote": "仕切りを追加した治具にて、干渉や傷が発生しないかテスト検証を実施",
+    "url": "http://www.e-yamada.co.jp/feature/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は1964年の創業以来、自動車産業の盛んな東海地区において、生産設備に携わる仕事を60年以上続けてまいりました",
+    "url": "http://www.e-yamada.co.jp/about/message/",
+    "pass": 1
+   },
+   {
+    "quote": "また、各種金型部品の製作や、単能機・多軸自動盤・専用機等に使用される",
+    "url": "https://mono.ipros.com/company/detail/2080319/",
+    "pass": 3
+   },
+   {
+    "quote": "各種チャック及び周辺治具および特注品の設計・製作なども行っております",
+    "url": "https://mono.ipros.com/company/detail/2080319/",
+    "pass": 3
+   },
+   {
+    "quote": "■コレットチャック、超硬治具、精密治工具及び専用機設計製作、切削工具、",
+    "url": "https://mono.ipros.com/company/detail/2080319/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "金属部品/非鉄金属部品/樹脂部品/特殊材部品（超硬・ダイヤ・セラミック・チタンなど）",
+    "url": "http://www.e-yamada.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "各種設備を駆使して、さまざまな材質、形状、サイズの加工に対応可能です",
+    "url": "http://www.e-yamada.co.jp/feature/factory/",
+    "pass": 1
+   },
+   {
+    "quote": "様々な材質の角・丸問わず多様な形状や寸法の加工に対応しています",
+    "url": "http://www.e-yamada.co.jp/feature/factory/",
+    "pass": 1
+   },
+   {
+    "quote": "鉄、ステンレス、アルミ、銅、樹脂 など",
+    "url": "http://www.e-yamada.co.jp/feature/factory/",
+    "pass": 1
+   },
+   {
+    "quote": "製品を挟む形状の治具でIDタグを管理していたが、治具の樹脂の部分が割れてしまう",
+    "url": "http://www.e-yamada.co.jp/feature/",
+    "pass": 1
+   },
+   {
+    "quote": "材質を変更したことで、製品同士の干渉・傷の発生がなくなった",
+    "url": "http://www.e-yamada.co.jp/feature/",
+    "pass": 1
+   },
+   {
+    "quote": "YMDグループの加工工場である株式会社YMDテック、上海山田机械有限公司の、加工材質・処理技術をご紹介します",
+    "url": "http://www.e-yamada.co.jp/feature/equipment/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "精密部品/治具部品/金型部品/特殊部品（コレット、ギヤ、カム、ゲージなど）/その他オーダーメイド部品全般/各種生産設備の設計製作/各種ユニット組付全般（パレット、検査治具、受け治具など）/改造工事/ロボット関連/生産設備の保守部品や改造部品/開発部品/試作部品/3Dプリンタによる製作部品",
+    "url": "http://www.e-yamada.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "We also have suppliers in China, Korea, Vietnam, and Sweden. We maintain our skills and technology overseas as well.",
+    "url": "http://www.e-yamada.co.jp/about-ymd/",
+    "pass": 1
+   },
+   {
+    "quote": "Taizo Kitamura,President",
+    "url": "http://www.e-yamada.co.jp/about-ymd/",
+    "pass": 1
+   },
+   {
+    "quote": "Metal parts/Non-ferrous metal parts/Resin parts/Specialty parts (carbide, diamond, ceramic, titanium, etc.)",
+    "url": "http://www.e-yamada.co.jp/about-ymd/",
+    "pass": 1
+   },
+   {
+    "quote": "Chukyo Bank,Kamiyashiro Branch／MUFG Bank,Fujigaoka Branch,etc.",
+    "url": "http://www.e-yamada.co.jp/about-ymd/",
+    "pass": 1
+   },
+   {
+    "quote": "Since obtaining the certification in 2006, we have been continually updating it, with all of our executives and employees working to maintain and *Excluding Shanghai Yamada Machinery Co., Ltd.",
+    "url": "http://www.e-yamada.co.jp/about-ymd/",
+    "pass": 1
+   },
+   {
+    "quote": "DENSO FA YAMAGATA CO.,LTD.",
+    "url": "http://www.e-yamada.co.jp/about-ymd/",
+    "pass": 1
+   },
+   {
+    "quote": "HAMANAKODENSO CO., LTD.",
+    "url": "http://www.e-yamada.co.jp/about-ymd/",
+    "pass": 1
+   },
+   {
+    "quote": "IDAKA VIETNAM CO., LTD.",
+    "url": "http://www.e-yamada.co.jp/about-ymd/",
+    "pass": 1
+   },
+   {
+    "quote": "YAMAOKA SEISAKUSHO CO.,LTD.",
+    "url": "http://www.e-yamada.co.jp/about-ymd/",
+    "pass": 1
+   },
+   {
+    "quote": "YAMASHITA MACHINERY CO., LTD.",
+    "url": "http://www.e-yamada.co.jp/about-ymd/",
+    "pass": 1
+   },
+   {
+    "quote": "Shanghai Yamada Machinery Co.,Ltd",
+    "url": "http://www.e-yamada.co.jp/about-ymd/",
+    "pass": 1
+   },
+   {
+    "quote": "3D CAD/CAMシステム",
+    "url": "http://www.e-yamada.co.jp/feature/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "Shanghai Yamada Machinery Co.,Ltd.",
+    "url": "http://www.e-yamada.co.jp/feature/equipment/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Please feel free to contact us if you have any requests or questions, such as ” is it possible?”",
+    "url": "http://www.e-yamada.co.jp/about-ymd/",
+    "pass": 1
+   },
+   {
+    "quote": "Please feel free to contact us for “optimal procurement and best quality”.",
+    "url": "http://www.e-yamada.co.jp/about-ymd/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.e-yamada.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.e-yamada.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.e-yamada.co.jp/feature/factory/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.e-yamada.co.jp/feature/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.e-yamada.co.jp/about/message/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.e-yamada.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.e-yamada.co.jp/about-ymd/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.e-yamada.co.jp/feature/equipment/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://www.e-yamada.co.jp/wp/wp-content/uploads/2024/09/ymdlogo-1.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.e-yamada.co.jp/wp/wp-content/themes/standard_sass/images/top/products-ttl.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.e-yamada.co.jp/wp/wp-content/themes/standard_sass/images/top/product-img01.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.e-yamada.co.jp/wp/wp-content/themes/standard_sass/images/top/product-img02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.e-yamada.co.jp/wp/wp-content/themes/standard_sass/images/top/product-img03.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/cg2/%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E7%94%9F%E7%94%A3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yumoparts.com/resources/blog/high-mix-low-volume-machining",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2080319/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://job.mynavi.jp/28/pc/search/corp205532/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.e-ymd.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2080319/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ymd-online.com/contact/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.e-ymd.com/news/%E4%BC%91%E6%A5%AD%E6%97%A5%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/p5954/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "YMDテック 本社 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/cg2/%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E7%94%9F%E7%94%A3/",
+    "https://injection-lab.com/technology/64-2.html",
+    "https://yumoparts.com/resources/blog/high-mix-low-volume-machining",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.youtube.com/watch?v=hUn4tT9VgWU",
+    "https://kyoeidesign.co.jp/lot-production/",
+    "https://www.xeffect.com/small/",
+    "https://eht.co.jp/small-lot/",
+    "https://www.rd-stuff.com/injectionmolding-lp/",
+    "https://www.e-ymd.com/about/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "YMDテック 本社 会社概要 事業内容",
+   "results": [
+    "https://mono.ipros.com/company/detail/2080319/",
+    "https://job.mynavi.jp/28/pc/search/corp205532/outline.html",
+    "https://www.e-ymd.com/about/",
+    "https://job.mynavi.jp/27/pc/search/corp205532/outline.html",
+    "https://www.openwork.jp/a0C1000000tCoKc/job/",
+    "https://compalyze.co.jp/company/5180301020666",
+    "https://leapy.jp/works/corporatesite/e-ymd/",
+    "https://doda.jp/DodaFront/View/Company/j_id__10006731845/",
+    "https://www.buffett-code.com/company/7tifdykquc/",
+    "https://www.y-m-d.net/company"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "YMDテック 本社 お問い合わせ メール",
+   "results": [
+    "https://mono.ipros.com/company/detail/2080319/",
+    "https://ymd-online.com/contact/",
+    "https://www.e-ymd.com/news/%E4%BC%91%E6%A5%AD%E6%97%A5%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/p5954/",
+    "https://ymd2020.co.jp/contact/",
+    "https://www.y-m-d.net/contact",
+    "https://ymdmusic.jp/support/contact",
+    "https://ymd-n.com/contact/",
+    "http://ymd-inc.com/inquiry/",
+    "https://www.office-ymd.com/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "https://www.ymd-ltd.co.jp/pc/contact.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:note.com YMDテック 本社",
+   "results": [
+    "https://note.com/genedatajapan/n/n8f00f67c25e7",
+    "https://note.com/tag/MotionBoard",
+    "https://note.com/mfc_partner/n/n130b5eda35f9",
+    "https://note.com/yossy2020/n/n2142f4443aa9",
+    "https://note.com/clipcorporation/n/n2cbddc784d34",
+    "https://note.com/clipcorporation/n/n2f0981122cd6",
+    "https://note.com/clipcorporation/n/n99c00c474995",
+    "https://note.com/gifted_cr0wn627/n/n6b4e3af7ebb2",
+    "https://note.com/satsumaimo92/n/n8c8eae1fbcd7",
+    "https://note.com/ymd_nextrun/n/nd3a377d83860"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com YMDテック 本社",
+   "results": [
+    "https://x.com/shige_13_",
+    "https://x.com/Journey_MG",
+    "https://x.com/JOPS_JP",
+    "https://x.com/ath_up",
+    "https://x.com/yamada421YMD",
+    "https://x.com/yamada1109",
+    "https://help.x.com/zh-cn/using-x",
+    "https://x.com/ymd_project",
+    "https://x.com/Gyaooyamada",
+    "https://x.com/ymd_xz"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "site:linkedin.com YMDテック 本社",
+   "results": [
+    "https://jp.linkedin.com/company/ymd",
+    "https://jp.linkedin.com/company/nisshinbo-automotive-mfg-inc",
+    "https://www.linkedin.com/company/ymd-precision-technology-co.-ltd.",
+    "https://in.linkedin.com/company/ymdnetwork",
+    "https://cf.linkedin.com/company/ymd-boon-ltd",
+    "https://nz.linkedin.com/in/akira-endo",
+    "https://in.linkedin.com/company/ymdelectromacindia",
+    "https://www.linkedin.com/company/ymd_org"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:facebook.com YMDテック 本社",
+   "results": [
+    "https://www.facebook.com/ymd.electric/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/",
+    "https://www.facebook.com/groups/907537413148335/",
+    "https://www.facebook.com/ymdelectro/",
+    "https://www.facebook.com/ymdmusicjp/",
+    "https://www.facebook.com/YMD.Turbo.Experts/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "YMDテック 本社 note 社長",
+   "results": [
+    "https://mono.ipros.com/company/detail/2080319/",
+    "https://job.mynavi.jp/27/pc/search/corp205532/outline.html",
+    "https://www.e-ymd.com/about/",
+    "https://doda.jp/DodaFront/View/Company/j_id__10008761055/",
+    "https://note.com/techtouch_imuta/n/n29d3171b3b07",
+    "https://note.com/jtechjapan/n/na01857a4c505",
+    "https://note.com/yanou/n/n26a1660e5ae7",
+    "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=5180301020666",
+    "https://note.com/willtec_ir/n/n233141d9ce45",
+    "https://compalyze.co.jp/company/5180301020666"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "YMDテック 本社 X 投稿",
+   "results": [
+    "https://x.com/y_am_a_da",
+    "https://www.maru-t.co.jp/news/article.php?d=326",
+    "https://job.mynavi.jp/27/pc/search/corp205532/obog.html",
+    "https://www.instagram.com/ymd__tt/",
+    "https://www.bbc.com/japanese/articles/c8xv9nzvdl8o",
+    "https://x.com/ymd_jk",
+    "https://www.yomiuri.co.jp/economy/20231208-OYT1T50150/",
+    "https://gaiax-socialmedialab.jp/post-37064/",
+    "https://note.com/maekawa_ip/n/naa2cdb17a763",
+    "https://www.e-ymd.com/about/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "取引先": "記載なし（3回確認済み：公式8頁／PDF・画像5件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式8頁／PDF・画像5件／外部9頁・検索9回）"
+ }
+}

@@ -1,0 +1,820 @@
+{
+ "name": "株式会社トリイ",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T13:39:08.112420+00:00",
+ "official_url": "http://www.kk-torii.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "愛知県安城市安城町西広畔95番地 TEL 0566-76-4336（代） FAX 0566-76-4452",
+    "url": "https://www.kk-torii.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "愛知県安城市安城町西広畔95番地 TEL 0566-76-4336（代） FAX 0566-76-4452",
+    "url": "https://www.kk-torii.co.jp/company/company.html",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "工場敷地",
+    "value": "5,700m2",
+    "url": "https://www.kk-torii.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "工場建坪",
+    "value": "2,855m2",
+    "url": "https://www.kk-torii.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "工場敷地",
+    "value": "5,700m2",
+    "url": "https://www.kk-torii.co.jp/company/company.html",
+    "pass": 1
+   },
+   {
+    "label": "工場建坪",
+    "value": "2,855m2",
+    "url": "https://www.kk-torii.co.jp/company/company.html",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　鳥居　浩",
+    "url": "https://www.kk-torii.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "代表取締役　鳥居　浩",
+    "url": "https://www.kk-torii.co.jp/company/company.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "20名",
+    "url": "https://www.kk-torii.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "20名",
+    "url": "https://www.kk-torii.co.jp/company/company.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "金属加工(アルミニウム加工、ステンレス加工、総切削、その他各種金属加工） 冶具・工具製作 自動車関連部品　試作 電子機器関連部品　試作 その他各種部品　試作～小ロット量産",
+    "url": "https://www.kk-torii.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "金属加工(アルミニウム加工、ステンレス加工、総切削、その他各種金属加工） 冶具・工具製作 自動車関連部品　試作 電子機器関連部品　試作 その他各種部品　試作～小ロット量産",
+    "url": "https://www.kk-torii.co.jp/company/company.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "製品分野": [
+   {
+    "quote": "株式会社トリイは、様々な金属加工を通じて、電子機器、工作機械、自動車産業を始めとする各種産業を支えていきます",
+    "url": "https://www.kk-torii.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "各種治具、木工品、ハンドワーク品の作製",
+    "url": "https://ktorii.co.jp/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "インジェクション成形、ゴム成形、板金プレス加工など、要求される試作内容に応じて金型を作製し、量産時と同じ材質・材料で試作品を製作します",
+    "url": "https://ktorii.co.jp/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "データ設計・金型加工・成形まで、全て社内で行なっています",
+    "url": "https://ktorii.co.jp/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "量産に向けた検査治具の製作でも、高い評価をいただいております",
+    "url": "https://ktorii.co.jp/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "検査方案や使用方法に応じて御要望に沿った検査治具を作成致します",
+    "url": "https://ktorii.co.jp/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "金型・重量物反転機 5.0ton：1台",
+    "url": "https://ktorii.co.jp/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "検査治具・測定治具作製（樹脂部品、プレス部品、工業製品）",
+    "url": "https://ktorii.co.jp/index.html",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "私たちはお客さまの新製品開発に伴う試作工程において、ワンストップ生産による迅速な対応、培ったノウハウによるご提案などを通して、お客さまに高い評価をいただいております",
+    "url": "https://ktorii.co.jp/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "お客さまのご要望に的確に応え、よりよい製品づくりの一助となれるよう、技術の研鑽に努めてまいります",
+    "url": "https://ktorii.co.jp/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "培ったノウハウと日々の創意工夫が正確な製品づくりを支えます",
+    "url": "https://ktorii.co.jp/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "製品を一つひとつ丁寧に仕上げ、より良い製品づくりに寄与することが私たちの誇りであり、喜びです",
+    "url": "https://ktorii.co.jp/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "大切な製品を、確実にお届けします",
+    "url": "https://ktorii.co.jp/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "日々技術を磨き、意匠性と機能性を併せ持つ製品づくりを支えています",
+    "url": "https://ktorii.co.jp/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "検査治具・測定治具作製（樹脂部品、プレス部品、工業製品）",
+    "url": "https://ktorii.co.jp/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "単なる製品供給にとどまらず、お客様の課題に寄り添いながら最適なソリューションを提案します",
+    "url": "https://e-torii.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "80年にわたる豊富な実績と専門知識を活かし、水処理から化学製品、食品素材まで、幅広いソリューションをご提供",
+    "url": "https://e-torii.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "化学薬品屋の製品・ソリューション事例紹介（トリイ株式会社）",
+    "url": "https://note.com/torii_co_jp",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "小物、大物、樹脂、金属問わず１点から承ります",
+    "url": "https://ktorii.co.jp/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "インジェクション成形、ゴム成形、板金プレス加工など、要求される試作内容に応じて金型を作製し、量産時と同じ材質・材料で試作品を製作します",
+    "url": "https://ktorii.co.jp/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "樹脂型（ケミカルウッド、シリコン等）による試作部品作成",
+    "url": "https://ktorii.co.jp/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "検査治具・測定治具作製（樹脂部品、プレス部品、工業製品）",
+    "url": "https://ktorii.co.jp/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "軟水器のイオン交換樹脂の取り替え作業を見ていきましょう！",
+    "url": "https://note.com/torii_co_jp/n/n1a392be1481b",
+    "pass": 3
+   },
+   {
+    "quote": "軟水器の性能を維持するためには、内部に入っている イオン交換樹脂 の交換が必要です！",
+    "url": "https://note.com/torii_co_jp/n/n1a392be1481b",
+    "pass": 3
+   },
+   {
+    "quote": "今回の作業では、使い古したイオン交換樹脂を取り出し、新しい樹脂へ交換する作業を行いました🌟",
+    "url": "https://note.com/torii_co_jp/n/n1a392be1481b",
+    "pass": 3
+   },
+   {
+    "quote": "これは使い古したイオン交換樹脂をバキュームカーで全部撮っている様子です！",
+    "url": "https://note.com/torii_co_jp/n/n1a392be1481b",
+    "pass": 3
+   },
+   {
+    "quote": "土台の石を入れてからイオン交換樹脂を入れていきます！！その後にイオン交換樹脂を入れていきます！！",
+    "url": "https://note.com/torii_co_jp/n/n1a392be1481b",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "2輪・4輪のニューモデル開発において、量産化に向けた試作・検証は大きなウェイトを占めています",
+    "url": "https://ktorii.co.jp/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "私たちはお客さまの新製品開発に伴う試作工程において、ワンストップ生産による迅速な対応、培ったノウハウによるご提案などを通して、お客さまに高い評価をいただいております",
+    "url": "https://ktorii.co.jp/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "2輪4輪部品試作",
+    "url": "https://ktorii.co.jp/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "インジェクション成形、ゴム成形、板金プレス加工など、要求される試作内容に応じて金型を作製し、量産時と同じ材質・材料で試作品を製作します",
+    "url": "https://ktorii.co.jp/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "短納期、低価格で試作品を製作する場合に適します",
+    "url": "https://ktorii.co.jp/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "数個の試作対応から、少量少ロット、月産1,000個程度までの量産にも対応",
+    "url": "https://ktorii.co.jp/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "試作型・簡易型（アルミ、ZAS、鉄材）による試作部品作成",
+    "url": "https://ktorii.co.jp/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "樹脂型（ケミカルウッド、シリコン等）による試作部品作成",
+    "url": "https://ktorii.co.jp/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリント・3D造形による試作部品作成",
+    "url": "https://ktorii.co.jp/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "私たちは、「化学」「環境」「食品」という幅広い分野でのトータルサポートを提案し、お客様に寄り添うオーダーメイドのサポートを提供します",
+    "url": "https://e-torii.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "画一的な商品提供ではなく、お客様一社一社の課題や目標に合わせたオーダーメイドの提案力",
+    "url": "https://e-torii.co.jp/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "正確でスピーディーなマシニング加工を実現するために、CAD/CAMを駆使して最適なデータを作成します",
+    "url": "https://ktorii.co.jp/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "TOPcam：1台",
+    "url": "https://ktorii.co.jp/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Space-E/CAM：1台",
+    "url": "https://ktorii.co.jp/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンタ",
+    "url": "https://ktorii.co.jp/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリント・3D造形による試作部品作成",
+    "url": "https://ktorii.co.jp/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "CAD/CAM、マシニングセンタを導入",
+    "url": "https://ktorii.co.jp/index.html",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "MAIL ： kt@ktorii.co.jp",
+    "url": "https://ktorii.co.jp/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "> お問い合わせはこちらからお願いいたします",
+    "url": "https://e-torii.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "トリイ株式会社にお問い合わせの方は、下記のお問い合わせフォームに必要事項をご入力の上送信してください",
+    "url": "https://e-torii.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ内容を確認後、ご連絡させていただきます",
+    "url": "https://e-torii.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "小ロット量産品 | 技術紹介 | 株式会社トリイ — 小ロット量産品 鍛造品、ダイカスト品、削り出し品等、単品より小ロット（～2000ヶ/月程度まで）量産品に対応いたします。 ※ご要望に応じて検査データを添付しております。",
+    "url": "https://www.kk-torii.co.jp/technology/entry-44.html",
+    "pass": 3
+   },
+   {
+    "quote": "技術紹介 - 株式会社トリイ — 株式会社トリイは5軸マシニングセンタなどの最新の設備で、自動車関連部品や電子部品の試作から小ロットの量産、冶具・工具の製作まで幅広い金属加工のニーズに応えます。金属加工のノウハウを活かし温度変化を見越したアルミニウムの加工など、金属の総切削のことならお任せ下さい。",
+    "url": "https://www.kk-torii.co.jp/technology/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社トリイ 公式サイト — 株式会社トリイは、静岡県磐田市を拠点に2輪、4輪のニューモデルパーツ試作等を行っています。",
+    "url": "https://ktorii.co.jp/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "トリイ株式会社 | 課題解決のケミカルパートナー — トリイ株式会社は、環境・化学・食品の3つの専門分野で、お客様の課題解決をサポートしています。 80年にわたる豊富な実績と専門知識を活かし、水処理から化学製品、食品素材まで、幅広いソリューションをご提供。",
+    "url": "http://e-torii.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要・沿革 | トリイ株式会社会社概要 | 会社案内 | 株式会社トリイ会社案内 - 株式会社トリイ企業情報 | トリイ - Powered by イプロスものづくり会社概要 - trsys.co.jp株式会社トリイ 公式サイト — 会社概要 Company Overview 会社名 トリイ株式会社 代表者名 代表取締役 鳥居宏臣 所在地 〒444-0422 愛知県西尾市一色町味浜江向36番地 TEL 0563-72-8220 FAX 0563-72- 会社概要について書いています。 株式会社トリイは5軸マシニングセンタなどの最新の設備で、自動車関連部品や電子部品の試作から小ロットの量産、冶具・工具の製作まで幅広い金属加工のニーズに応えます。金属加工のノウハウを活かし温度変化を見越したアルミニウムの加工など、金属の総切削のことならお任せ下さい。 企業概要 企業名 トリイ株式会社 設立 ",
+    "url": "https://e-torii.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 会社案内 | 株式会社トリイ会社案内 - 株式会社トリイ企業情報 | トリイ - Powered by イプロスものづくり会社概要 - trsys.co.jp株式会社トリイ 公式サイト — 会社概要について書いています。 株式会社トリイは5軸マシニングセンタなどの最新の設備で、自動車関連部品や電子部品の試作から小ロットの量産、冶具・工具の製作まで幅広い金属加工のニーズに応えます。金属加工のノウハウを活かし温度変化を見越したアルミニウムの加工など、金属の総切削のことならお任せ下さい。 企業概要 企業名 トリイ株式会社 設立 所在地 〒444-0422 愛知県 西尾市 一色町味浜江向36 地図で見る TEL 0563-72-8220 FAX 0563-72-7363 会社概要 製品一覧 お知らせ グループ会社 お問い合わせ 株式会社トリイは、静岡県磐田市を拠点に2輪、4輪のニュー",
+    "url": "https://www.kk-torii.co.jp/company/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 - 株式会社トリイ企業情報 | トリイ - Powered by イプロスものづくり会社概要 - trsys.co.jp株式会社トリイ 公式サイト — 株式会社トリイは5軸マシニングセンタなどの最新の設備で、自動車関連部品や電子部品の試作から小ロットの量産、冶具・工具の製作まで幅広い金属加工のニーズに応えます。金属加工のノウハウを活かし温度変化を見越したアルミニウムの加工など、金属の総切削のことならお任せ下さい。 企業概要 企業名 トリイ株式会社 設立 所在地 〒444-0422 愛知県 西尾市 一色町味浜江向36 地図で見る TEL 0563-72-8220 FAX 0563-72-7363 会社概要 製品一覧 お知らせ グループ会社 お問い合わせ 株式会社トリイは、静岡県磐田市を拠点に2輪、4輪のニューモデルパーツ試作等を行っています。",
+    "url": "https://www.kk-torii.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "企業情報 | トリイ - Powered by イプロスものづくり — 企業概要 企業名 トリイ株式会社 設立 所在地 〒444-0422 愛知県 西尾市 一色町味浜江向36 地図で見る TEL 0563-72-8220 FAX 0563-72-7363",
+    "url": "https://pr.mono.ipros.com/e-torii/information/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | トリイ株式会社 — トリイ株式会社にお問い合わせの方は、下記のお問い合わせフォームに必要事項をご入力の上送信してください。お問い合わせ内容を確認後、ご連絡させていただきます。",
+    "url": "https://e-torii.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社トリイ — 株式会社トリイは5軸マシニングセンタなどの最新の設備で、自動車関連部品や電子部品の試作から小ロットの量産、冶具・工具の製作まで幅広い金属加工のニーズに応えます。金属加工のノウハウを活かし温度変化を見越したアルミニウムの加工など、金属の総切削のことならお任せ下さい。",
+    "url": "https://www.kk-torii.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "1948年創業 化学薬品屋 （トリイ株式会社）｜note 1948年創業 化学薬品屋 （トリイ株式会社） 「人と社会をつなぐ、化学の窓口」 トリイ株式会社はお客様のニーズに合わせた、効率的な製品調達から設備管理までのソリューションを提供する愛知県の化学品専門商社です。 公式HP： https://e-torii.co.jp/",
+    "url": "https://note.com/torii_co_jp",
+    "pass": 3
+   },
+   {
+    "quote": "トリイの記事一覧｜note（ノート） トリイです。 #全力で推したいゲーム というと、いくつも思いついてしまうので、ひとつずつ行こうかと！ 東京鬼祓師（とうきょうものはらし）私が好きなゲームひとつめはこちら。 ・メーカー：アトラス ・機種：PSP ・発売時期：2010年 amazonの商品説明は ...",
+    "url": "https://note.com/toripaco/all",
+    "pass": 3
+   },
+   {
+    "quote": "スケール・サビを防ぐ仕事、水処理技術の現場 トリイ株式会社の役割と... Mar 8, 2026 · 「人と社会をつなぐ、化学の窓口」 トリイ株式会社はお客様のニーズに合わせた、効率的な製品調達から設備管理までのソリューションを提供する愛知県の化学品専門商社です。 公式HP： https://e-torii.co.jp/",
+    "url": "https://note.com/torii_co_jp/n/n1a392be1481b",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "1948年創業 化学薬品屋 （トリイ株式会社）｜note",
+    "url": "https://note.com/torii_co_jp",
+    "pass": 3
+   },
+   {
+    "quote": "ボイラーで起こる「キャリーオーバー」とは？",
+    "url": "https://note.com/torii_co_jp",
+    "pass": 3
+   },
+   {
+    "quote": "1948年創業 化学薬品屋 （トリイ株式会社）",
+    "url": "https://note.com/torii_co_jp",
+    "pass": 3
+   },
+   {
+    "quote": "水処理現場で起こる「スライム障害」とは？わかりやすく解説！",
+    "url": "https://note.com/torii_co_jp",
+    "pass": 3
+   },
+   {
+    "quote": "ゲーム、文具、インターネット、ガジェットが大好きな会社員。日々どうやったら会社が良くなってみんなにとって良くなるか考えながら働くひと。noteは自分の頭の中と好きなものの詰め置き場にする予定。",
+    "url": "https://note.com/toripaco/all",
+    "pass": 3
+   },
+   {
+    "quote": "ゲーム、文具、インターネット、ガジェットが大好きな会社員。日々どうやったら会社が良くなっ…",
+    "url": "https://note.com/toripaco/all",
+    "pass": 3
+   },
+   {
+    "quote": "東京鬼祓師を移植してほしいなという人のつぶやき",
+    "url": "https://note.com/toripaco/all",
+    "pass": 3
+   },
+   {
+    "quote": "スケール・サビを防ぐ仕事、水処理技術の現場 トリイ株式会社の役割とは！？｜1948年創業 化学薬品屋 （トリイ株式会社）",
+    "url": "https://note.com/torii_co_jp/n/n1a392be1481b",
+    "pass": 3
+   },
+   {
+    "quote": "スケール・サビを防ぐ仕事、水処理技術の現場 トリイ株式会社の役割とは！？",
+    "url": "https://note.com/torii_co_jp/n/n1a392be1481b",
+    "pass": 3
+   },
+   {
+    "quote": "1948年創業 化学薬品屋 （トリイ株式会社）",
+    "url": "https://note.com/torii_co_jp/n/n1a392be1481b",
+    "pass": 3
+   },
+   {
+    "quote": "こんにちは！今回のブログは、今までのブログとは違い、",
+    "url": "https://note.com/torii_co_jp/n/n1a392be1481b",
+    "pass": 3
+   },
+   {
+    "quote": "トリイ株式会社のことについてお話していきます！",
+    "url": "https://note.com/torii_co_jp/n/n1a392be1481b",
+    "pass": 3
+   },
+   {
+    "quote": "トリイ株式会社では、工場や設備で使われる「水」を管理する仕事をしています！",
+    "url": "https://note.com/torii_co_jp/n/n1a392be1481b",
+    "pass": 3
+   },
+   {
+    "quote": "工場では、ボイラーや冷却設備など、さまざまな設備で水が使われています。",
+    "url": "https://note.com/torii_co_jp/n/n1a392be1481b",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、水はただ使えばいいというものではありません。",
+    "url": "https://note.com/torii_co_jp/n/n1a392be1481b",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "トリイ (@tori_3181) / X 『甘い香り/白檀に寄せて』蘭菊7p 蘭さんを待つ菊さんがいとおしすぎて、引用のトリイさんのお話の蘭さん視点を書かせていただきました🙇 ご許可いただきありがとうございました🥹 4/7",
+    "url": "https://x.com/tori_3181",
+    "pass": 3
+   },
+   {
+    "quote": "トリイリト⛩ (@tori_i) / Posts / X 韓国にお嫁に行った姪っ子ちゃんのベビーと初対面してきました。赤ちゃんはかわいいねぇ、生命の塊。お土産で貰ったKANUのコーヒーがインスタントとは思えない美味しさで売ってるところ探したけど手軽に買えない感じなの残念。 💬0 🔄0 🤍1 📊201 📎 🔁Reposted by トリイリト⛩ セント ...",
+    "url": "https://x.com/tori_i",
+    "pass": 3
+   },
+   {
+    "quote": "ソウゲン【トリイ産業㍿】 (@torii_ind) / X トリイ産業㍿副社長のソウゲンは、未来世界の闇社会を牛耳る「武器商人🔫」である。 同人作品『未來流忍者』に出演中です！ 17忍証LIVERで御座る🔰 現代では一般社団法人TORII GATEの闇の理事 #トリイ産業 #ソウゲン #惡忍會 ※ I can only speak Japanese.",
+    "url": "https://x.com/torii_ind",
+    "pass": 3
+   },
+   {
+    "quote": "トリイ (@torii0230) / Posts / X 🤍 0 📊 79 📎 トリイ torii0230 Mar 4 ダンスとかが来ると思ってたのに今までやってなかったショートコントが急に来て声出して笑てる 当たり前のように一人二役やってるのもおもろい",
+    "url": "https://x.com/torii0230",
+    "pass": 3
+   },
+   {
+    "quote": "トリイ on X: \"動画内の公開許可を頂けたので、提供音声を含めた動画... 4 days ago · Conversation トリイ @Getemonosky Show translation 動画内の公開許可を頂けたので、提供音声を含めた動画に上書き更新しました🙌 最後に付け加える形で上書き更新をしているので、聴き逃しちゃった方も是非聞いていただけますと幸いです トリイ @Getemonosky Nov 27 投稿されました～～～ 琴詠ニア誕生祭 ...",
+    "url": "https://x.com/Getemonosky/status/2126331286478561610",
+    "pass": 3
+   },
+   {
+    "quote": "トリイ on X: \"動画投稿した直後、みんながコメントしてくれたり広告... 4 days ago · 絵とゲームと音楽。 RT等に成人向け要素含む。品も節操もないです。18歳未満はフォローしないようお願いします。skeb⇒ skeb.jp/@GetemonoskyBluesky⇒ bsky.app/profile/getemo ...",
+    "url": "https://x.com/Getemonosky/status/2126286147248886188",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Tadashi Torii - 代表取締役 - 株式会社トリイデザイン研究所 | Linke... 代表取締役 - 株式会社トリイデザイン研究所 · 職歴: 株式会社トリイデザイン研究所 · 学歴: 東京大学 / The University of Tokyo · 場所: 東京 · LinkedInのつながり35人。10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInでTadashi Toriiさんのプロフィールを閲覧しましょう。",
+    "url": "https://jp.linkedin.com/in/tadashi-torii-84261a41",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社トリイ（トリイ楽器） - FacebookTorii MWR - Okinawa - FacebookLog Into Facebook株式会社トリイ（トリイ楽器） | Facebook有限会社 トリイ - Facebook株式会社トリイアンドカンパニー | Anjo-shi Aichiトリイソース Torii Sauce | Hamamatsu-shi Shizuoka 株式会社トリイ（トリイ楽器）. 722 followers · 235 talking about this · 12 were here. 京都・滋賀・福井近郊｜中古ピアノ、購入、調律、修理、移動、買取のご相談｜大津市・高島市のヤマハ音楽教室、ピアノ教室などの各種楽器レッスン、英語教室のご案内 Nov 24, 2026 · Torii MWR - Okinawa. 13,549 followers · 108 ",
+    "url": "https://www.facebook.com/toriimusic2012/",
+    "pass": 3
+   },
+   {
+    "quote": "Torii MWR - Okinawa - FacebookLog Into Facebook株式会社トリイ（トリイ楽器） | Facebook有限会社 トリイ - Facebook株式会社トリイアンドカンパニー | Anjo-shi Aichiトリイソース Torii Sauce | Hamamatsu-shi Shizuoka Nov 24, 2026 · Torii MWR - Okinawa. 13,549 followers · 108 talking about this. Welcome to the official Torii Family & MWR-Okinawa Facebook page. Stay up-to-date with all the latest. Log into Facebook to start sharing and connecting w",
+    "url": "https://www.facebook.com/toriimwrokinawa/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社トリイ（トリイ楽器） | Facebook 株式会社トリイ（トリイ楽器）. 764 followers · 57 talking about this · 13 were here. 京都・滋賀・福井近郊｜中古ピアノ、購入、調律、修理、移動、買取のご相談｜大津市・高島市のヤマハ音楽教室、ピアノ教室などの各種楽器レッスン、英語教室のご案内",
+    "url": "https://www.facebook.com/toriimusic2012/posts/1632297942249092/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.kk-torii.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kk-torii.co.jp/company/entry-41.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kk-torii.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kk-torii.co.jp/equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kk-torii.co.jp/company/company.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ktorii.co.jp/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://e-torii.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://e-torii.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://e-torii.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://torii-industrial.jp/?page_id=13",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/torii_co_jp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/toripaco/all",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/torii_co_jp/n/n1a392be1481b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/tori_3181",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/tori_i",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/torii_ind",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/torii0230",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/tadashi-torii-84261a41",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/toriimusic2012/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/toriimwrokinawa/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/toriimusic2012/posts/1632297942249092/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Getemonosky/status/2126331286478561610",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Getemonosky/status/2126286147248886188",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "トリイ 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.kk-torii.co.jp/technology/entry-44.html",
+    "https://www.kk-torii.co.jp/technology/",
+    "https://ktorii.co.jp/index.html",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://nagatsu.co.jp/outline/outline02/",
+    "https://e-torii.co.jp/取扱製品/",
+    "https://www.tritek.co.jp/service_category/small-lot/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "トリイ 会社概要 事業内容",
+   "results": [
+    "http://e-torii.co.jp/",
+    "https://e-torii.co.jp/company/",
+    "https://www.kk-torii.co.jp/company/company.html",
+    "https://www.kk-torii.co.jp/company/",
+    "https://pr.mono.ipros.com/e-torii/information/",
+    "http://www.trsys.co.jp/sub1.html",
+    "https://ktorii.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "トリイ お問い合わせ メール",
+   "results": [
+    "https://e-torii.co.jp/contact/",
+    "https://www.kk-torii.co.jp/contact/",
+    "https://torii-industrial.jp/?page_id=13",
+    "https://try-0912.co.jp/contact/",
+    "https://www.torii.co.jp/contact/index.html",
+    "https://ja.nc-net.or.jp/company/95623/inquiry/",
+    "https://toriisc.xrea.jp/お問い合わせ/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com トリイ",
+   "results": [
+    "https://note.com/torii_co_jp",
+    "https://note.com/toripaco/all",
+    "https://note.com/torinko",
+    "https://note.com/torii_co_jp/n/n1a392be1481b",
+    "https://note.com/torii_co_jp/m/md3d7c5c81edc",
+    "https://note.com/torii_co_jp/n/ncfd8c1400fe1",
+    "https://tales.note.com/araya_noen2018/wnyhkbqjgalh4/episodes/ep6vvk5pktr7f"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com トリイ",
+   "results": [
+    "https://x.com/tori_3181",
+    "https://x.com/tori_i",
+    "https://x.com/torii_ind",
+    "https://x.com/torii0230",
+    "https://help.x.com/en/using-x",
+    "https://x.com/Toriiza5000",
+    "https://x.com/lately0403"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com トリイ",
+   "results": [
+    "https://jp.linkedin.com/in/tadashi-torii-84261a41",
+    "https://www.linkedin.com/company/torii-technology-corporation/",
+    "https://jp.linkedin.com/in/yukitorii",
+    "https://www.linkedin.com/in/kentorii/ja",
+    "https://admincenter.linkedin.com/",
+    "https://za.linkedin.com/company/linkedin",
+    "https://be.linkedin.com/in/annuyttens/en"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com トリイ",
+   "results": [
+    "https://www.facebook.com/toriimusic2012/",
+    "https://www.facebook.com/toriimwrokinawa/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/toriimusic2012/posts/1632297942249092/",
+    "https://www.facebook.com/有限会社-トリイ-101392371254414/",
+    "https://www.facebook.com/p/株式会社トリイアンドカンパニー-61561503750712/",
+    "https://www.facebook.com/p/トリイソース-Torii-Sauce-100064033990579/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "トリイ note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.com/saiyou_dekirukun/all",
+    "https://note.jp/n/ncc37a1d4aa0b",
+    "https://note.com/trio_corporation"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "トリイ X 投稿",
+   "results": [
+    "https://x.com/Getemonosky/status/2126331286478561610",
+    "https://x.com/Getemonosky/status/2126286147248886188",
+    "https://www.youtube.com/watch?v=QacsjWJNdik",
+    "https://help.x.com/ja/using-x/posting-gifs-and-pictures",
+    "https://twiranking.net/",
+    "https://addness.co.jp/media/twitter-video-posting/",
+    "https://help.x.com/ja/using-x/how-to-post"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部18頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部18頁・検索9回）"
+ }
+}

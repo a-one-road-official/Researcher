@@ -1,0 +1,751 @@
+{
+ "name": "株式会社前田技研 本社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T13:17:16.308591+00:00",
+ "official_url": "https://www.maedauni.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "必須 住所",
+    "value": "都道府県 市区郡 町名・番地",
+    "url": "https://www.maedauni.co.jp/case_comic/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "綺麗な空気環境を作り出す超高性能圧縮空気用エアフィルター、メンテナンス性が向上したマグネットフィルター、省エネ・省資源に直結するウレタン・カーボン製品など、自分たちがものづくりを行う企業だからこそわかる「あったらいいな」を形にしてきました",
+    "url": "https://www.maedauni.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "マグキャッチフィルター | 製品詳細 | 前田シェルサービス",
+    "url": "https://www.maedauni.co.jp/products/p11762/",
+    "pass": 1
+   },
+   {
+    "quote": "これまで以上にお客様に満足いただける製品を目指しリニューアル クーラント液中の”スラッジ” ”鉄粉”を捕えて捨てる",
+    "url": "https://www.maedauni.co.jp/products/p11762/",
+    "pass": 1
+   },
+   {
+    "quote": "3in1マルチ・ドライフィルター | 製品詳細 | 前田シェルサービス",
+    "url": "https://www.maedauni.co.jp/products/p474/",
+    "pass": 1
+   },
+   {
+    "quote": "【旧モデル】マグキャッチフィルター | 製品詳細 | 前田シェルサービス",
+    "url": "https://www.maedauni.co.jp/products/p640/",
+    "pass": 1
+   },
+   {
+    "quote": "しかし製品自体は不良ではなかったため、リークテスターの不良が考えられました",
+    "url": "https://www.maedauni.co.jp/casestudy/p969/",
+    "pass": 1
+   },
+   {
+    "quote": "インラインメンブレンフィルター | 製品詳細 | 前田シェルサービス",
+    "url": "https://www.maedauni.co.jp/products/p959/",
+    "pass": 1
+   },
+   {
+    "quote": "●流量の低下が見られた場合には製品を交換してください",
+    "url": "https://www.maedauni.co.jp/products/p959/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の錆によるクレームを多発しておりました",
+    "url": "https://www.maedauni.co.jp/casestudy/p1002/",
+    "pass": 1
+   },
+   {
+    "quote": "エアブロー時のトラブルが減り、製品の錆クレームを低減できました",
+    "url": "https://www.maedauni.co.jp/casestudy/p1002/",
+    "pass": 1
+   },
+   {
+    "quote": "レマン・ドライフィルター | 製品詳細 | 前田シェルサービス",
+    "url": "https://www.maedauni.co.jp/products/p706/",
+    "pass": 1
+   },
+   {
+    "quote": "コンポータンハンマー／ユニコンハンマー （ウレタンハンマー） | 製品詳細 | 前田シェルサービス",
+    "url": "https://www.maedauni.co.jp/products/p1033/",
+    "pass": 1
+   },
+   {
+    "quote": "抗菌・除菌3in1マルチ・ドライフィルター | 製品詳細 | 前田シェルサービス",
+    "url": "https://www.maedauni.co.jp/products/p552/",
+    "pass": 1
+   },
+   {
+    "quote": "抗菌・除菌3in1マルチ・ドライフィルタースケルトン | 製品詳細 | 前田シェルサービス",
+    "url": "https://www.maedauni.co.jp/products/p609/",
+    "pass": 1
+   },
+   {
+    "quote": "製品仕様(MGCF-200) 製品仕様(MGCF-225)",
+    "url": "https://www.maedauni.co.jp/wp/wp-content/uploads/2022/01/41e9d61ca8807eba48cd720887b575cf.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "この製品の使い方や修理について、さらにご質問がございましたら下記の営業所、またはご相談窓口",
+    "url": "https://www.maedauni.co.jp/wp/wp-content/uploads/2022/01/41e9d61ca8807eba48cd720887b575cf.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "@ 油分が多い場合には、レマン・ドライフィルターを併用し、 本製品はエアー機器側にお取り付けください",
+    "url": "https://www.maedauni.co.jp/wp/wp-content/uploads/2020/10/ebaca1b8b1f1ccacb0753ab1716f6c2f.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品の使い方と修理に関するお問い合わせ …P.8",
+    "url": "https://www.maedauni.co.jp/wp/wp-content/uploads/2020/10/T-103A-1000_2507-1.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "・取り付ける製品の上下前方は、メンテナンスの為、寸法図（P .4）の中に記載されているスペースを設けてください",
+    "url": "https://www.maedauni.co.jp/wp/wp-content/uploads/2020/10/T-103A-1000_2507-1.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "圧縮空気は取扱いを誤ると危険ですので、製品仕様を守るとともに、エレメントの交換やその他のメンテナ",
+    "url": "https://www.maedauni.co.jp/wp/wp-content/uploads/2020/10/T-103A-1000_2507-1.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品を取り外す時は必ず供給圧力を止めて配管中の圧縮空気を排気して、大気開放状態を確認して",
+    "url": "https://www.maedauni.co.jp/wp/wp-content/uploads/2020/10/T-103A-1000_2507-1.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "3. 購入製品に関わる損害賠償責任保険の無料加入",
+    "url": "https://www.maedauni.co.jp/wp/wp-content/uploads/2020/10/T-103A-1000_2507-1.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "お客様に安心して製品をお使いいただくために、こちらの製品はお買い上げ日より",
+    "url": "https://www.maedauni.co.jp/wp/wp-content/uploads/2020/10/T-103A-1000_2507-1.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "・取り付ける製品の上下前方は、メンテナンスの為、寸法図（P .4）の中に記載されているスペースを設けてください",
+    "url": "https://www.maedauni.co.jp/wp/wp-content/uploads/2020/10/T-105A-1000_2403.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "圧縮空気は取扱いを誤ると危険ですので、製品仕様を守るとともに、エレメントの交換やその他のメンテナ",
+    "url": "https://www.maedauni.co.jp/wp/wp-content/uploads/2020/10/T-105A-1000_2403.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品を取り外す時は必ず供給圧力を止めて配管中の圧縮空気を排気して、大気開放状態（圧力計",
+    "url": "https://www.maedauni.co.jp/wp/wp-content/uploads/2020/10/T-105A-1000_2403.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品の使い方と修理に関するお問い合わせ …P.8",
+    "url": "https://www.maedauni.co.jp/wp/wp-content/uploads/2020/10/T-105A-1000_2403.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "3. 購入製品に関わる損害賠償責任保険の無料加入",
+    "url": "https://www.maedauni.co.jp/wp/wp-content/uploads/2020/10/T-105A-1000_2403.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "お客様に安心して製品をお使いいただくために、こちらの製品はお買い上げ日より",
+    "url": "https://www.maedauni.co.jp/wp/wp-content/uploads/2020/10/T-105A-1000_2403.pdf",
+    "pass": 2
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "例：maeda-sell-servise@mail.com",
+    "url": "https://www.maedauni.co.jp/case_comic/",
+    "pass": 1
+   },
+   {
+    "quote": "MEMO 使い方や修理に関するお問い合わせ",
+    "url": "https://www.maedauni.co.jp/wp/wp-content/uploads/2022/01/41e9d61ca8807eba48cd720887b575cf.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品の使い方と修理に関するお問い合わせ …P.8",
+    "url": "https://www.maedauni.co.jp/wp/wp-content/uploads/2020/10/T-103A-1000_2507-1.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "URL https://www.maedauni.co.jp MAIL sales@maedauni.co.jp",
+    "url": "https://www.maedauni.co.jp/wp/wp-content/uploads/2020/10/T-103A-1000_2507-1.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品の使い方と修理に関するお問い合わせ …P.8",
+    "url": "https://www.maedauni.co.jp/wp/wp-content/uploads/2020/10/T-105A-1000_2403.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "URL https://www.maedauni.co.jp MAIL sales@maedauni.co.jp",
+    "url": "https://www.maedauni.co.jp/wp/wp-content/uploads/2020/10/T-105A-1000_2403.pdf",
+    "pass": 2
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "自動車部品メーカー様にて、リニアスケールの不具合が頻繁に起こっていました",
+    "url": "https://www.maedauni.co.jp/casestudy/p224/",
+    "pass": 1
+   },
+   {
+    "quote": "● T-120A-1000以上はブラケット・ブラケットボルトはオプションです",
+    "url": "https://www.maedauni.co.jp/products/p474/",
+    "pass": 1
+   },
+   {
+    "quote": "■食品機械、包装機械 ■ミニシリンダー、電磁弁 ■半導体製造装置 ■医科、歯科機器",
+    "url": "https://www.maedauni.co.jp/products/p959/",
+    "pass": 1
+   },
+   {
+    "quote": "●機械修理 ●組立ライン作業 ●自動車修理・板金 ●ブッシュやベアリングの圧入 ●固着した部品の分離 ●金型などの位置決め ●機械設置時の位置決め ●歪み修正 ● ホッパーへの衝撃 ●バルブ等の開閉 ●航空機・船舶・鉄道 保全関連 ●家具組立・工作 ●石材関連 ●建築足場の組立・分解 ●土木作業 ●震災など有事に対する備品 ●その他 プラスチックハンマーなどを使用している用途に",
+    "url": "https://www.maedauni.co.jp/products/p1033/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車塗装の不良率低減を目指す！！ | 導入・改善事例 | 前田シェルサービス",
+    "url": "https://www.maedauni.co.jp/casestudy/p1042/",
+    "pass": 1
+   },
+   {
+    "quote": "塗装ロボットから出るエアーの清浄度を測定したところ、多数不純物がありました",
+    "url": "https://www.maedauni.co.jp/casestudy/p1042/",
+    "pass": 1
+   },
+   {
+    "quote": "塗装ロボットのエアー対策に3in1マルチ・ドライフィルターを設置！！",
+    "url": "https://www.maedauni.co.jp/casestudy/p1042/",
+    "pass": 1
+   },
+   {
+    "quote": "● T-120A-1000以上はブラケット・ブラケットボルトはオプションです",
+    "url": "https://www.maedauni.co.jp/products/p552/",
+    "pass": 1
+   },
+   {
+    "quote": "介 | ブラケット MGCF-200-10",
+    "url": "https://www.maedauni.co.jp/wp/wp-content/uploads/2022/01/d383e24bbaa10564afaacb516e0e44f1.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "@ | | スタンド(ブラケット付) MGCF-200-11",
+    "url": "https://www.maedauni.co.jp/wp/wp-content/uploads/2022/01/d383e24bbaa10564afaacb516e0e44f1.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "用 ik @精密計測器 @高級塗装 @液晶製造関連 @⑯エアーブロー @製紙 人@半導体",
+    "url": "https://www.maedauni.co.jp/wp/wp-content/uploads/2020/10/ebaca1b8b1f1ccacb0753ab1716f6c2f.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "※T-120A-1000以上はブラケット・ブラケットボルトはオブションです",
+    "url": "https://www.maedauni.co.jp/wp/wp-content/uploads/2020/10/ebaca1b8b1f1ccacb0753ab1716f6c2f.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "wy-at S| A|B)/C/DIE;F|G/H/I/3J |K|L/|M|N]O|P | SY き 取付ブラケット寸法",
+    "url": "https://www.maedauni.co.jp/wp/wp-content/uploads/2020/10/ebaca1b8b1f1ccacb0753ab1716f6c2f.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "19 T-10318 ブラケット【T-10318-2 ブラケットボルト 2個付】 1",
+    "url": "https://www.maedauni.co.jp/wp/wp-content/uploads/2020/10/T-103A-1000_2507-1.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "20 T-10318-2 ブラケット用ボルト 2",
+    "url": "https://www.maedauni.co.jp/wp/wp-content/uploads/2020/10/T-103A-1000_2507-1.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "20 T-10518 ブラケット 【T-10518-2 ブラケットボルト 4個付】 1",
+    "url": "https://www.maedauni.co.jp/wp/wp-content/uploads/2020/10/T-105A-1000_2403.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "21 T-10518-2 ブラケット用ボルト 4",
+    "url": "https://www.maedauni.co.jp/wp/wp-content/uploads/2020/10/T-105A-1000_2403.pdf",
+    "pass": 2
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "ハンマーは特殊な衝撃に対して強力な耐久性がありますが、樹脂の欠点である刃物状の物・鋭角部などに使用されますと、切れたり、引裂が起き、破損の原因になります",
+    "url": "https://www.maedauni.co.jp/products/p1033/",
+    "pass": 1
+   },
+   {
+    "quote": "●ハウジングとボウルの材質はポリカーボネイトです",
+    "url": "https://www.maedauni.co.jp/products/p609/",
+    "pass": 1
+   },
+   {
+    "quote": "華1103A- 1000のみ樹脂製",
+    "url": "https://www.maedauni.co.jp/wp/wp-content/uploads/2020/10/ebaca1b8b1f1ccacb0753ab1716f6c2f.pdf",
+    "pass": 2
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "marmp Ame MAG-CATCH-FILTER-225",
+    "url": "https://www.maedauni.co.jp/wp/wp-content/uploads/2022/01/MGCF225.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Item No. Part No. Part Name Q'ty",
+    "url": "https://www.maedauni.co.jp/wp/wp-content/uploads/2020/10/T-103A-1000_2507-1.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "1. Amazonギフト券 500円分 進呈",
+    "url": "https://www.maedauni.co.jp/wp/wp-content/uploads/2020/10/T-103A-1000_2507-1.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Item No. Part No. Part Name Q'ty",
+    "url": "https://www.maedauni.co.jp/wp/wp-content/uploads/2020/10/T-105A-1000_2403.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "1. Amazonギフト券 500円分 進呈",
+    "url": "https://www.maedauni.co.jp/wp/wp-content/uploads/2020/10/T-105A-1000_2403.pdf",
+    "pass": 2
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.maedauni.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maedauni.co.jp/aboutus/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maedauni.co.jp/products/?txtSearch=%E3%82%A6%E3%83%AC%E3%82%BF%E3%83%B3%E3%82%A8%E3%83%A9%E3%82%B9%E3%83%88%E3%83%9E%E3%83%BC&strSearch=&btnSearch=search",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maedauni.co.jp/products/?txtSearch=%E6%BC%8F%E6%B4%A9&strSearch=&btnSearch=search",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maedauni.co.jp/products/p11762/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maedauni.co.jp/casestudy/p862/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maedauni.co.jp/case_comic/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maedauni.co.jp/casestudy/p224/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maedauni.co.jp/casestudy/p906/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maedauni.co.jp/products/p474/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maedauni.co.jp/casestudy/p388/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maedauni.co.jp/products/p640/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maedauni.co.jp/casestudy/p921/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maedauni.co.jp/casestudy/p979/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maedauni.co.jp/casestudy/p996/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maedauni.co.jp/casestudy/p938/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maedauni.co.jp/casestudy/p969/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maedauni.co.jp/products/p959/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maedauni.co.jp/casestudy/p1002/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maedauni.co.jp/casestudy/p952/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maedauni.co.jp/products/p706/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maedauni.co.jp/casestudy/p1026/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maedauni.co.jp/products/p1033/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maedauni.co.jp/casestudy/p1042/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maedauni.co.jp/casestudy/p1054/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maedauni.co.jp/products/p552/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maedauni.co.jp/products/p609/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maedauni.co.jp/casestudy/p1069/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maedauni.co.jp/casestudy/p1086/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.maedauni.co.jp/wp/wp-content/uploads/2022/01/41e9d61ca8807eba48cd720887b575cf.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.maedauni.co.jp/wp/wp-content/uploads/2022/01/5949ee2229338842f7f465ffd6a890b7.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.maedauni.co.jp/wp/wp-content/uploads/2022/01/MGCF200.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.maedauni.co.jp/wp/wp-content/uploads/2022/01/d383e24bbaa10564afaacb516e0e44f1.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.maedauni.co.jp/wp/wp-content/uploads/2022/01/MGCF225.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.maedauni.co.jp/wp/wp-content/uploads/2020/10/ebaca1b8b1f1ccacb0753ab1716f6c2f.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.maedauni.co.jp/wp/wp-content/uploads/2020/10/T-103A-1000_2507-1.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.maedauni.co.jp/wp/wp-content/uploads/2020/10/T-105A-1000_2403.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.maedauni.co.jp/assets/img/aboutus/img_04.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.maedauni.co.jp/assets/img/aboutus/img_05.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/10134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aichi-brand.pref.aichi.jp/corporate/auth-0323/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maeda.co.jp/hotline/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://maedagiken.com/contact/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "前田技研 本社 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.hotty.co.jp/product/shasyutsuseikei/",
+    "https://moldgiken.co.jp/service/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://www.maedauni.co.jp/maeda-giken/aboutus/",
+    "https://partners.solize.com/manufacturing/technology/rapid-mold",
+    "https://www.youtube.com/watch?v=hUn4tT9VgWU"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "前田技研 本社 会社概要 事業内容",
+   "results": [
+    "https://www.maedauni.co.jp/maeda-giken/aboutus/",
+    "https://aichi-brand.pref.aichi.jp/corporate/auth-0323/",
+    "https://www.maedauni.co.jp/maeda-giken/",
+    "https://maedagiken.com/",
+    "https://mono.ipros.com/company/detail/2097245/",
+    "https://eigyo-mfg.com/service/navi/company/1sUHK9nQhwkk",
+    "http://www.intermold.jp/2022/outline/search_2022_detail/182/",
+    "https://plasticjournal.net/backnumber/companies-and-people/19922.html",
+    "https://www.gakujo.ne.jp/campus/company/baseinfo/14075/",
+    "https://www.maedauni.co.jp/company/overview/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "前田技研 本社 お問い合わせ メール",
+   "results": [
+    "https://www.maedauni.co.jp/contact/",
+    "https://www.maeda.co.jp/hotline/",
+    "https://maedagiken.com/contact/",
+    "https://www.maeda-tec.jp/pages/5/",
+    "https://www.maedakosen.jp/product/form/",
+    "https://www.mvk.co.jp/mvk_mailer.html",
+    "https://www.maesei.co.jp/contact-us/",
+    "https://mono.ipros.com/company/detail/2097245/",
+    "https://www.maedakiko.com/contact",
+    "https://www.maedauni.co.jp/maeda-giken/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "site:note.com 前田技研 本社",
+   "results": [
+    "https://note.com/takumigiken/n/n4b029c6a6d65",
+    "https://note.com/takumigiken/n/n563d2e629c68",
+    "https://note.com/h_srdi/n/nc4119edcd8a2",
+    "https://note.com/nannan_soko/n/nf7a43cd9951a",
+    "https://note.com/aklo/n/nfa1237dc6981",
+    "https://note.com/nihon_new_nozzle/n/n3998af9cda49",
+    "https://note.com/mobio_osaka/n/nbc5c280119e6",
+    "https://note.com/xoperation/n/n93109494872d",
+    "https://note.com/mobio_osaka/n/n84f82bfbd05b",
+    "https://note.com/shizuoka_factory/n/n231741cd52eb"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com 前田技研 本社",
+   "results": [
+    "https://x.com/agsc_jp",
+    "https://x.com/uchimura_p",
+    "https://x.com/NanriYutaro",
+    "https://x.com/POS19118080",
+    "https://x.com/miura_golf",
+    "https://x.com/dsign365",
+    "https://x.com/zukan_biz",
+    "https://x.com/kachofugetsujp/reposts",
+    "https://x.com/shizuokagas_hr",
+    "https://x.com/MasafumiAsakura"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com 前田技研 本社",
+   "results": [
+    "https://www.linkedin.com/pub/dir/%E6%98%8C%E5%BD%A6/+",
+    "https://jp.linkedin.com/in/%E6%B5%A9%E4%B8%80%E9%83%8E-%E9%87%8C%E8%A6%8B-b969ab204",
+    "https://jp.linkedin.com/in/tomokazu-ikeda-6a901443",
+    "https://jp.linkedin.com/in/%E5%9C%AD%E5%90%BE-%E6%9C%A8%E6%9D%91-223492a1",
+    "https://jp.linkedin.com/in/takane-matsubara-a22847167",
+    "https://jp.linkedin.com/in/omrongrouphrttkato",
+    "https://jp.linkedin.com/in/shohei-namiki-19b8b9138",
+    "https://jp.linkedin.com/in/masahiro-fukushi-b5a343140",
+    "https://jp.linkedin.com/in/yumi-usui-3b654990",
+    "https://jp.linkedin.com/in/riku-takahashi-47b932106"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:facebook.com 前田技研 本社",
+   "results": [
+    "https://www.facebook.com/OSGikenJapan/posts/racechip%E6%9C%AC%E7%A4%BE%E3%82%B9%E3%82%BF%E3%83%83%E3%83%95%E3%81%8C%E6%9D%A5%E6%97%A5%E3%81%97%E3%81%BE%E3%81%97%E3%81%9Fos%E6%8A%80%E7%A0%94%E3%81%8C%E6%AD%A3%E8%A6%8F%E4%BB%A3%E7%90%86%E5%BA%97%E3%81%A8%E3%81%97%E3%81%A6%E5%8F%96%E3%82%8A%E6%89%B1%E3%81%86%E3%83%89%E3%82%A4%E3%83%84%E7%94%9F%E3%81%BE%E3%82%8C%E3%81%AE%E3%82%B5%E3%83%96%E3%82%B3%E3%83%B3%E3%83%96%E3%83%A9%E3%83%B3%E3%83%89racechip%E4%BB%8A%E5%9B%9E%E3%81%AF%E6%9C%AC%E7%A4%BE%E3%81%AE%E6%8B%85%E5%BD%93%E8%80%85%E3%81%8C%E6%9D%A5%E6%97%A5%E3%81%97%E8%A3%BD%E5%93%81%E9%96%8B%E7%99%BA%E3%81%AE%E8%80%83/1367538708888326/",
+    "https://www.facebook.com/fukuipumpgiken/posts/%E5%BA%83%E5%B3%B6%E7%9C%8C%E7%A6%8F%E5%B1%B1%E5%B8%82%E3%81%AB%E3%81%82%E3%82%8B%E3%83%86%E3%83%A9%E3%83%AB%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E6%9C%AC%E7%A4%BE%E5%B7%A5%E5%A0%B4%E3%81%AE%E5%B7%A5%E5%A0%B4%E8%A6%8B%E5%AD%A6%E3%81%AB%E7%A4%BE%E5%93%A1%E4%B8%80%E5%90%8C%E3%81%A7%E8%A1%8C%E3%81%A3%E3%81%A6%E3%81%BE%E3%81%84%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F%E3%81%8B%E3%82%93%E3%81%B0%E3%82%93%E6%96%B9%E5%BC%8F%E3%81%8C%E6%8E%A1%E7%94%A8%E3%81%95%E3%82%8C%E3%81%A6%E3%81%84%E3%82%8B%E3%83%8F%E3%82%A4%E3%83%86%E3%82%AF%E5%B7%A5%E5%A0%B4%E3%81%A7%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%97%E3%81%9F%E3%81%AA%E3%82%93%E3%81%A8%E3%81%8B%E3%82%93%E3%81%B0%E3%82%93%E3%82%92%E5%8F%96%E3%82%8A%E4%BB%95%E5%88%87/773098422712080/",
+    "https://www.facebook.com/okunairyokka/posts/%E6%9D%A5%E9%80%B1-1027%E6%9C%A8%E9%96%8B%E5%82%AC%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%91%E3%82%BD%E3%83%8A%E3%81%AE%E7%B7%91%E5%8C%96%E3%81%AE%E5%8F%96%E7%B5%84%E3%81%A8%E7%B6%AD%E6%8C%81%E7%AE%A1%E7%90%86%E3%81%AE%E5%AE%9F%E9%9A%9B%E7%AC%AC4%E5%BC%BE%E3%82%92%E4%B8%8B%E8%A8%98%E3%81%AE%E3%81%A8%E3%81%8A%E3%82%8A%E9%96%8B%E5%82%AC%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%99%E6%9D%B1%E4%BA%AC%E9%A7%85%E8%BF%91%E6%8E%A5%E5%9C%B0%E5%8C%BA%E3%81%AE%E5%86%8D%E9%96%8B%E7%99%BA%E3%81%AE%E3%81%9F%E3%82%81%E3%83%93%E3%83%AB%E3%81%AE%E8%A7%A3%E4%BD%93%E3%81%8C%E5%A7%8B%E3%81%BE%E3%81%A3%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E3%83%91%E3%82%BD%E3%83%8A%E6%9C%AC%E7%A4%BE/538738009645480/",
+    "https://www.facebook.com/GIKENLTD/posts/%E9%AB%98%E7%9F%A5%E3%83%A6%E3%83%8A%E3%82%A4%E3%83%86%E3%83%83%E3%83%89sc%E7%87%83%E3%82%86%E3%82%8B%E6%84%9F%E5%8B%95%E3%81%8B%E3%81%94%E3%81%97%E3%81%BE%E5%9B%BD%E4%BD%932023-%E5%84%AA%E5%8B%9D%E5%A0%B1%E5%91%8A%E4%BC%9A%E3%82%92%E9%96%8B%E5%82%AC%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E5%BD%93%E7%A4%BE%E3%81%8C%E3%82%AA%E3%83%95%E3%82%A3%E3%82%B7%E3%83%A3%E3%83%AB%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%E3%82%92%E5%8B%99%E3%82%81%E3%82%8B%E9%AB%98%E7%9F%A5%E3%83%A6%E3%83%8A%E3%82%A4%E3%83%86%E3%83%83%E3%83%89sc%E3%81%8C10%E6%9C%8812%E6%97%A5%E3%82%88%E3%82%8A%E9%96%8B%E5%82%AC%E3%81%95%E3%82%8C%E3%81%9F/749924887132193/",
+    "https://www.facebook.com/labowada/posts/3%E5%B9%B4%E7%A0%94%E4%BF%AE%E3%82%92%E5%AE%9F%E6%96%BD%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-927%E9%87%9128%E5%9C%9F%E3%81%AE2%E6%97%A5%E9%96%933%E5%B9%B4%E7%A4%BE%E5%93%A1%E7%A0%94%E4%BF%AE%E3%82%92%E5%AE%9F%E6%96%BD%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-%E7%A0%94%E4%BF%AE%E5%8F%82%E5%8A%A0%E8%80%8562%E5%90%8D%E3%81%8C%E5%85%A8%E5%9B%BD%E3%81%8B%E3%82%89%E9%9B%86%E5%90%88%E3%81%97%E6%9C%AC%E7%A4%BE%E5%A4%A7%E9%98%AA%E3%81%A7%E9%A1%94%E3%82%92%E5%90%88%E3%82%8F%E3%81%9B%E3%81%BE%E3%81%97%E3%81%9F-%E5%88%9D%E6%97%A5%E3%81%AF%E8%87%AA%E5%B7%B1%E7%B4%B9%E4%BB%8B%E3%81%AE%E5%BE%8C%E3%83%99%E3%82%A2%E3%83%AA%E3%83%B3/1053785536755560/",
+    "https://www.facebook.com/TIERSGALLERY/",
+    "https://www.facebook.com/recordasia.biz/posts/%E4%B8%8B%E8%A8%98%E4%BC%81%E6%A5%ADob%E3%81%AE%E6%96%B9%E3%82%92%E5%8B%9F%E9%9B%86%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99-%E4%BC%81%E6%A5%AD%E9%A1%A7%E5%95%8F%E3%81%A8%E3%81%97%E3%81%A6%E3%81%82%E3%81%AA%E3%81%9F%E3%81%AE%E5%8A%9B%E3%82%92%E7%99%BA%E6%8F%AE%E3%81%97%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84-%E6%BF%B1%E7%94%B0%E9%85%92%E9%80%A0-%E6%BF%B1%E6%9D%91%E5%B1%8B-%E6%BE%A4%E8%97%A4%E9%9B%BB%E6%A9%9F-%E6%BE%81%E8%B0%B7%E5%B7%A5%E6%A5%AD-%E6%AB%BB%E4%BA%95%E7%B2%BE%E6%8A%80-%E5%BB%A3%E5%B1%8B%E5%9B%BD%E5%88%86-%E9%88%B4%E5%BB%A3%E3%81%8B%E3%81%BE%E3%81%BC%E3%81%93-%E9%88%B4%E4%B8%8E-%E6%9E%97%E6%91%A0/1503209253066459/",
+    "https://www.facebook.com/Mazda.Japan/photos/678227715598346/",
+    "https://www.facebook.com/labowada/posts/%E5%90%88%E5%90%8C%E4%BC%81%E6%A5%AD%E8%AA%AC%E6%98%8E%E4%BC%9A%E3%81%AB%E5%8F%82%E5%8A%A0%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-74%E5%9C%9F%E5%A4%A7%E9%98%AA%E3%81%A7%E9%96%8B%E5%82%AC%E3%81%95%E3%82%8C%E3%81%9F%E6%97%A5%E6%9C%AC%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5%E6%89%80%E5%8D%94%E4%BC%9A%E3%81%AE%E5%90%88%E5%90%8C%E4%BC%81%E6%A5%AD%E8%AA%AC%E6%98%8E%E4%BC%9A%E3%81%B8%E5%8F%82%E5%8A%A0%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-%E5%A4%9A%E3%81%8F%E3%81%AE%E4%BC%81%E6%A5%AD%E3%81%8C%E5%8F%82%E5%8A%A0%E3%81%99%E3%82%8B%E4%B8%AD%E3%81%A7%E5%BD%93%E7%A4%BE%E3%81%AE%E7%89%B9%E5%BE%B4%E3%82%92%E5%8D%81%E5%88%86%E3%81%AB%E4%BC%9D%E3%81%88%E3%82%89%E3%82%8C%E3%82%8B%E3%81%8B%E3%81%AA/1637091201758321/",
+    "https://www.facebook.com/株式会社前田技研-103157395459009/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "前田技研 本社 note 社長",
+   "results": [
+    "https://note.com/takumigiken/n/n6e5050022e07",
+    "https://x.com/MaedaShota/status/1830511282958811339",
+    "https://note.com/takumigiken",
+    "https://note.com/info/n/nc5faed17f736",
+    "https://note.com/takumigiken/n/n29934dffa295",
+    "https://www.youtube.com/watch?v=R8V18MLiiW0",
+    "https://note.com/medicalforce/n/n06f7fda8d2f1",
+    "https://www.nikkei.com/article/DGXZQOUC265M60W3A920C2000000/",
+    "https://www.instagram.com/p/C_g-AAgShAo/",
+    "https://compalyze.co.jp/company/2130001026302"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "前田技研 本社 X 投稿",
+   "results": [
+    "https://x.com/MaedaShota",
+    "https://www.maedauni.co.jp/maeda-giken/fuubi/",
+    "https://www.instagram.com/p/C_g-AAgShAo/",
+    "https://prtimes.jp/main/html/searchrlp/company_id/121692",
+    "https://news.sharelab.jp/3dp-news/3dprinting/exf-12-220404/",
+    "https://x.com/maedakosengroup",
+    "https://www.maedauni.co.jp/maeda-giken/prototype/",
+    "https://www.maedakosen.jp/news-mdk/7895/",
+    "https://note.com/tota100/n/n6b906acbfba5",
+    "https://x.com/maedagroup"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式29頁／PDF・画像10件／外部6頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式29頁／PDF・画像10件／外部6頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式29頁／PDF・画像10件／外部6頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式29頁／PDF・画像10件／外部6頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式29頁／PDF・画像10件／外部6頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式29頁／PDF・画像10件／外部6頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式29頁／PDF・画像10件／外部6頁・検索9回）"
+ }
+}

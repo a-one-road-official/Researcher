@@ -1,0 +1,430 @@
+{
+ "name": "有限会社マサル産業 本社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T13:49:13.147852+00:00",
+ "official_url": "http://masaru-sangyo.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "加藤かをり",
+    "url": "https://masaru-sangyo.co.jp/summary.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "本社 愛知県安城市東端町南用地65番地 TEL   0566-92-1338 FAX        0566-92-1105 E-mail  : info@masaru-sangyo.co.jp",
+    "url": "https://masaru-sangyo.co.jp/summary.html",
+    "pass": 1
+   },
+   {
+    "label": "本社",
+    "value": "愛知県安城市東端町南用地65番地",
+    "url": "https://masaru-sangyo.co.jp/summary.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "小さな製品から50cm程の大きな製品まで、用途に応じて、素材・形状・数に柔軟に対応いたします",
+    "url": "https://masaru-sangyo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社はゴム練りから配合設計まで行う技術ノウハウを強みに、常にユーザーのニーズに適したゴム製品を企画・生産",
+    "url": "https://masaru-sangyo.co.jp/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形機、大型真空プレス機を中心に多様なゴム製品を自動車、建築、インテリア、特殊部品等まで幅広い業種に向けて提供",
+    "url": "https://masaru-sangyo.co.jp/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "類似した製品でも文字入れ・色替えなどの加工により差別化でき、現場での生産力をアップするためのご提案をさせて頂きます",
+    "url": "https://masaru-sangyo.co.jp/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "練り、配合からこだわり、高品質の製品をご提供します",
+    "url": "https://masaru-sangyo.co.jp/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "工業用、医療用、スポーツ用、インテリア用などあらゆるゴム製品を小ロットからつくります",
+    "url": "https://masaru-sangyo.co.jp/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "ゴムと金属などの他素材との接着製品も弊社の得意な分野です",
+    "url": "https://masaru-sangyo.co.jp/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "弊社使用の大型真空プレス機は～50cmほどの大型製品も対応可能です",
+    "url": "https://masaru-sangyo.co.jp/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "熟練の職人技で安定した品質の製品をご提供致します",
+    "url": "https://masaru-sangyo.co.jp/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "始まりは1つの製品を作り上げることからでした",
+    "url": "https://masaru-sangyo.co.jp/summary.html",
+    "pass": 1
+   },
+   {
+    "quote": "熟練の「練り」は高い品質の製品にはかかせない技術です",
+    "url": "https://masaru-sangyo.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "quote": "常任のスタッフがひとつひとつの製品の検品を行います",
+    "url": "https://masaru-sangyo.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "quote": "検査もお客様に安定した製品をお届けするための大切な技術のひとつです",
+    "url": "https://masaru-sangyo.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "quote": "マサル産業はゴム製品の開発、 練り、 接着、 成形、生産までを一括で行っております",
+    "url": "https://masaru-sangyo.co.jp/image/top_img1.png",
+    "pass": 2
+   },
+   {
+    "quote": "の製品一覧｜マサル産業｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2046100/category/41265/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(24)",
+    "url": "https://mono.ipros.com/company/detail/2046100/category/41265/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "標準品・規格品から加工品・特注品まであらゆるゴム製工業用品をワンストップでご提供します",
+    "url": "https://masaru-sangyo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ゴム製キャップ&カバーに関するオーダーメイドを",
+    "url": "https://masaru-sangyo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "小ロット・短納期・高品質をモットーとし、国内メーカーとしての責任とプライドを持ってユーザーに貢献する価値あるものづくりを促進しています",
+    "url": "https://masaru-sangyo.co.jp/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "耐久性・耐油性・耐水性、防塵性に優れた各種キャップをオーダーメイドでつくります",
+    "url": "https://masaru-sangyo.co.jp/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "キャップ同様、各種カバーをオーダーメイドでつくります",
+    "url": "https://masaru-sangyo.co.jp/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "工業用、医療用、スポーツ用、インテリア用などあらゆるゴム製品を小ロットからつくります",
+    "url": "https://masaru-sangyo.co.jp/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "キャップカバーのオーダーメイド受注サイト開設",
+    "url": "https://masaru-sangyo.co.jp/summary.html",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お電話、FAX、メールでお気軽にお問合せください",
+    "url": "https://masaru-sangyo.co.jp/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "射出成形機、大型真空プレス機を中心に多様なゴム製品を自動車、建築、インテリア、特殊部品等まで幅広い業種に向けて提供",
+    "url": "https://masaru-sangyo.co.jp/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "工業用、医療用、スポーツ用、インテリア用などあらゆるゴム製品を小ロットからつくります",
+    "url": "https://masaru-sangyo.co.jp/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "医療用で使われるパッキンなどにも対応できます",
+    "url": "https://masaru-sangyo.co.jp/service.html",
+    "pass": 1
+   },
+   {
+    "quote": "ゴム成形用金型、その他加工に関するご提案等、貴社様・当社、共に更なる業務拡大に繋げていければと思っております",
+    "url": "https://masaru-sangyo.co.jp/summary.html",
+    "pass": 1
+   },
+   {
+    "quote": "高温に温めた金型に材料を圧入（射出）して加熱硬化させる成形方法です｡ ゴム射出成形機",
+    "url": "https://masaru-sangyo.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "quote": "細かい部品や医療用など検査基準の厳しいものの検査に使用します",
+    "url": "https://masaru-sangyo.co.jp/equipment.html",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://masaru-sangyo.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://masaru-sangyo.co.jp/service.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://masaru-sangyo.co.jp/summary.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://masaru-sangyo.co.jp/equipment.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://masaru-sangyo.co.jp/navi-img/gnav2_off.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://masaru-sangyo.co.jp/image/service_img1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://masaru-sangyo.co.jp/image/service_img5.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://masaru-sangyo.co.jp/image/service_img6.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://masaru-sangyo.co.jp/image/service_img7.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://masaru-sangyo.co.jp/image/service_img8.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://masaru-sangyo.co.jp/navi-img/gnav2_on.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://masaru-sangyo.co.jp/image/summary_main.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://masaru-sangyo.co.jp/image/top_img1.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.ipros.com/company/detail/2046100/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2046100/category/41265/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.masaru-co.jp/outline/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://masarukk.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.masaru-co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://masarukk.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "マサル産業 本社 取扱製品 試作 小ロット",
+   "results": [
+    "http://masaru-sangyo.co.jp/",
+    "https://www.ipros.com/company/detail/2046100/category/",
+    "https://mono.ipros.com/company/detail/2046100/category/41265/",
+    "https://masaru-sangyo.co.jp/service.html",
+    "https://mono.ipros.com/company/detail/2046100/category/",
+    "https://masarukk.co.jp/",
+    "https://masarukk.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "マサル産業 本社 会社概要 事業内容",
+   "results": [
+    "https://masaru-sangyo.co.jp/summary.html",
+    "https://www.masaru-co.jp/outline/company.html",
+    "https://masarukk.co.jp/company/",
+    "https://masaru-sangyo.co.jp/service.html",
+    "https://masaru-3dp.com/company/",
+    "https://www.masaru-co.jp/",
+    "https://masarukk.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "マサル産業 本社 お問い合わせ メール",
+   "results": [
+    "https://www.masaru-co.jp/contact/",
+    "https://masarukk.co.jp/contact/",
+    "https://masaru-sangyo.co.jp/inquiry.php",
+    "https://ec-masarukk.jp/shop/contact/contact.aspx",
+    "https://www.mkgr.jp/contact/",
+    "https://marusangyou.co.jp/contact/",
+    "https://www.marl-sangyo.co.jp/?page_id=15"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com マサル産業 本社",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/madayumiko_0516",
+    "https://note.com/daikidomon/n/n238268ba8967",
+    "https://note.com/open_serval1650/n/nc8604a35d171",
+    "https://note.com/dejiden/n/n0fc2eb802445",
+    "https://note.com/yoshino_mogura/n/n72591c89380c",
+    "https://note.com/tosaka50/n/n39116a51e1d9"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com マサル産業 本社",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com マサル産業 本社",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com マサル産業 本社",
+   "results": [
+    "https://www.facebook.com/MasaruKK/",
+    "https://www.facebook.com/p/キャップカバー有限会社マサル産業-100057211910087/",
+    "https://www.facebook.com/MasaruKK.NP/",
+    "https://www.facebook.com/mochiagirl/posts/モチアガールを製造販売するマサル産業の所在する愛知県安城市に事務所を構える国会議員の大西健介さんにモチアガールを体験していただきましたモチアガールのことは地元の/2621189618150728/",
+    "https://www.facebook.com/baroness.masaru/",
+    "https://www.facebook.com/permalink.php/?story_fbid=1052149611464829&id=629086560437805",
+    "https://www.facebook.com/mochiagirl/posts/みなさんこんにちはモチアガール広報担当です-モチアガールの製造開発元のマサル産業は昨年に引き続き来月5月18日より開催される安城ものづくりコンベンション2017/1879228329013531/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "マサル産業 本社 note 社長",
+   "results": [
+    "https://masaru-sangyo.co.jp/summary.html",
+    "https://www.masaru-co.jp/outline/company.html",
+    "https://masarukk.co.jp/company/",
+    "https://the-shashi.com/tse/1795/ceo/",
+    "https://www.masaru-co.jp/outline/message.html",
+    "https://kigyo-scope.jp/company/1795/ceo/",
+    "https://saiyo-jp.com/companies/masaru"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "マサル産業 本社 X 投稿",
+   "results": [
+    "https://masaru-sangyo.co.jp/summary.html",
+    "https://mono.ipros.com/en/company/detail/2046100/",
+    "http://masaru-sangyo.co.jp/",
+    "https://x.com/masaru20230108/status/2127547329087734068",
+    "https://x.com/masarumoritsuki",
+    "https://masarukk.co.jp/",
+    "https://www.masaru-co.jp/outline/company.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式4頁／PDF・画像9件／外部6頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像9件／外部6頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像9件／外部6頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式4頁／PDF・画像9件／外部6頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式4頁／PDF・画像9件／外部6頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式4頁／PDF・画像9件／外部6頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式4頁／PDF・画像9件／外部6頁・検索9回）"
+ }
+}

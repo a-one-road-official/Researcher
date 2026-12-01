@@ -1,0 +1,425 @@
+{
+ "name": "a-metal AG",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜AI送信済み",
+ "researched_at": "2026-12-01T13:28:51.385460+00:00",
+ "official_url": "https://www.a-metal.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Für professionelle Anforderungen von Grund auf neu gedacht. Unser System vereint industriell hohe Qualität mit bezahlbarem Invest, kompakter Bauweise und sicherer Bedienung. Durch Innovation statt Kompromisse.",
+    "url": "https://a-metal.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Durch ein neuartiges Anlagenkonzept mit proprietär entwickelter Mechanik, Elektronik, Soft- und Firmware ermöglichen wir Ihnen, mit einer gesamten Investition von unter CHF 100’000 in den eigenen Metall 3D-Druck einzusteigen.",
+    "url": "https://a-metal.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Ihren Anwendungsbereich besprechen",
+    "url": "https://a-metal.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Für Vorbestellungen bis 31. Dezember 2026 jetzt 10 % Preisvorteil auf den Metall 3D-Drucker",
+    "url": "https://a-metal.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Auslieferung ab April 2027, nach individueller Vereinbarung.",
+    "url": "https://a-metal.com/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://a-metal.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.youtube.com/watch?v=2xJIpy04i5A",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.amag-al4u.com/en/amag-group/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aluminium-stewardship.org/about-asi/members/AMAG-Austria-Metall-AG",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lightmetalage.com/news/industry-news/flat-rolled-sheet/article-amag-completes-massive-growth-plan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://product.tdk.com/ja/contact/distributer.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vatgroup.com/ja/about-vat-group/our-locations/vat-japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.schlenk.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=3024",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.amag-al4u.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Austria_Metall",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ots.at/presseaussendung/OTE_20190709_OTE0001/eans-news-amag-austria-metall-ag-sales-cooperation-concluded-with-marubeni-corporation-and-marubeni-itochu-steel-japan-attachment",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.alcircle.com/news/amag-austria-signs-sales-agreement-with-japans-marubeni-itochu-steel-and-marubeni-corporation-47378?srsltid=AY6E9621sw964IO56hMph974srr35qvRglV5tv7hquEBrVeMf3NAHA0A",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960mDLDziMd8F5xn3bUKPkIf32be4vetHR-E2bYFBhRZAix8XSpF",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3deo.co/metal-3d-printing-applications-customer-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://thevirtualfoundry.com/manufacturing-using-3d-printing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sciencedirect.com/science/article/pii/S2351978917304961",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agentz.ai/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://abx.com/technology-services/abx-white-label-solutions/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.metal.so/metal-news/press-release",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/518338-99",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://growjo.com/company/Metal",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=3d8hBSMSAls",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "a-metal AG 日本 導入",
+   "results": [
+    "https://www.youtube.com/watch?v=2xJIpy04i5A",
+    "https://www.amag-al4u.com/en/amag-group/about-us",
+    "https://aluminium-stewardship.org/about-asi/members/AMAG-Austria-Metall-AG",
+    "https://www.lightmetalage.com/news/industry-news/flat-rolled-sheet/article-amag-completes-massive-growth-plan/",
+    "https://www.youtube.com/watch?v=-JDzIc85xvk",
+    "https://tamashiiweb.com/item_brand/metal_build/?wovn=en",
+    "https://jp.globaladvancedmetals.com/%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB%E3%81%AA%E4%BA%8B%E6%A5%AD%E5%B1%95%E9%96%8B%E5%9F%BA%E6%9C%AC%E7%9A%84%E4%BE%A1%E5%80%A4%E8%A6%B3/",
+    "https://www.ricoh.co.jp/3dp/metal/column_desktopmetal01",
+    "https://www.hcltech.com/ja-jp/node/808641",
+    "https://a-metal.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "a-metal AG 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://product.tdk.com/ja/contact/distributer.html",
+    "https://www.vatgroup.com/ja/about-vat-group/our-locations/vat-japan",
+    "https://www.schlenk.com/",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=3024",
+    "https://www.alpha-elec.co.jp/osa.html",
+    "https://www.ag-point.jp/en/company.html",
+    "https://www.kgk-j.co.jp/solution/solution-import/solution-imp-metal/solution-imp-metal-amt/",
+    "https://www.nikkan.co.jp/articles/view/496176",
+    "https://amt-jp.com/en/business/",
+    "https://ja.wikipedia.org/wiki/LSグループ"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "a-metal AG Japan",
+   "results": [
+    "https://www.amag-al4u.com/en/",
+    "https://en.wikipedia.org/wiki/Austria_Metall",
+    "https://www.ots.at/presseaussendung/OTE_20190709_OTE0001/eans-news-amag-austria-metall-ag-sales-cooperation-concluded-with-marubeni-corporation-and-marubeni-itochu-steel-japan-attachment",
+    "https://www.alcircle.com/news/amag-austria-signs-sales-agreement-with-japans-marubeni-itochu-steel-and-marubeni-corporation-47378?srsltid=AY6E9621sw964IO56hMph974srr35qvRglV5tv7hquEBrVeMf3NAHA0A",
+    "https://www.malco.co.jp/en/corporate/message.html",
+    "https://aichi-metal.co.jp/en/",
+    "https://www.alleima.com/",
+    "https://www.advantageaustria.org/us/company/en/amag-austria-metall-ag-2",
+    "https://www.mitsubishicorprtm.com/japan/english/sales/base-metals-and-aluminium/",
+    "https://a-metal.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "a-metal AG manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960mDLDziMd8F5xn3bUKPkIf32be4vetHR-E2bYFBhRZAix8XSpF",
+    "https://www.3deo.co/metal-3d-printing-applications-customer-case-studies/",
+    "https://thevirtualfoundry.com/manufacturing-using-3d-printing/",
+    "https://www.sciencedirect.com/science/article/pii/S2351978917304961",
+    "https://proto3000.com/resources/case_studies/",
+    "https://www.apecusa.com/information-center/case-studies/",
+    "https://www.mcmachinery.com/case-studies/",
+    "https://gmggroup.org/wp-content/uploads/2024/07/Case-Study-Fabricating-Change-Through-Additive-Manufacturing-1.pdf",
+    "https://www.nature.com/articles/s41598-026-37315-2",
+    "https://www.apecusa.com/case_studies/custom-fabricated-brackets/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "a-metal AG white label OR reseller OR partner program",
+   "results": [
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.agentz.ai/partners",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://abx.com/technology-services/abx-white-label-solutions/",
+    "https://help.salesplay.com/help/introducing-the-salesplay-partner-white-label-program/",
+    "https://wayfront.com/features/resellers",
+    "https://resources.rework.com/libraries/partnership-management/white-label-partnership",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://insightsalesglobal.com/white-label",
+    "https://hmmtcorp.com/blog/authorized-reseller-program"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "a-metal AG founded funding employees revenue",
+   "results": [
+    "https://www.metal.so/metal-news/press-release",
+    "https://pitchbook.com/profiles/company/518338-99",
+    "https://growjo.com/company/Metal",
+    "https://www.youtube.com/watch?v=3d8hBSMSAls",
+    "https://multiples.vc/private-comps/agile-robots-ag",
+    "https://tracxn.com/d/companies/metal/__mJ-AL83VDDIS_lQPK-LrqZnGdnHOSHDKlWelLrdx3V4",
+    "https://www.facebook.com/powerradio99/posts/usman-gul-has-raised-45-million-in-seed-funding-for-metal-his-ai-company-the-rou/1654436800025274/",
+    "https://www.linkedin.com/posts/y-combinator_metal-has-raised-5m-in-funding-to-build-activity-7371988408144990208-kO34",
+    "https://www.crunchbase.com/organization/metal-515f",
+    "https://pitchbook.com/profiles/company/510192-01"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com a-metal AG",
+   "results": [
+    "https://note.com/kagakunooomura/n/nd5d31e4f15b7?hl=en",
+    "https://note.com/novalisnova/n/n2d97cbc33bc5?hl=en",
+    "https://note.com/kazzima/n/nf8cc9e3855ab?hl=en",
+    "https://note.com/bake_gaku/n/nf8c8a72ba759?hl=en",
+    "https://note.com/33mddt/n/n13ff2f297c04?hl=en",
+    "https://note.com/kaketani/n/nf5c54a75bbf8?hl=en",
+    "https://note.com/nari4d/n/n28cf6ffe4eeb?hl=en",
+    "https://note.com/kens_reading1/n/n2a5c8a12f5e5?hl=en",
+    "https://note.com/shijimiota/n/n1243dd54da1e?hl=en",
+    "https://note.com/kaneta_kami1478/n/ndc33680b5c97?hl=en"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com a-metal AG",
+   "results": [
+    "https://x.com/feni_book/status/2075933686223290706",
+    "https://x.com/theroomacattack/status/1828571480269238721?lang=ca",
+    "https://x.com/MetalEnergyCorp",
+    "https://x.com/haynesdeborah/status/2113240644210577903",
+    "https://x.com/ucanr",
+    "https://x.com/parklandcollege/status/2122336596921872640",
+    "https://x.com/shenpo0o/status/2105109240448962704",
+    "https://x.com/SilvercorpSVM/status/2002067997737775268",
+    "https://x.com/beyondB_DAG/status/2126362873005855192",
+    "https://x.com/metal__ai"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com a-metal AG",
+   "results": [
+    "https://ch.linkedin.com/company/a-metal",
+    "https://www.linkedin.com/pulse/can-you-install-metal-roof-over-shingles-what-code-actually-iwozc",
+    "https://www.linkedin.com/pulse/3-best-reasons-get-metal-roof-chase-construction-north-west-inc--vgmwc",
+    "https://www.linkedin.com/company/metals-direct-inc-",
+    "https://il.linkedin.com/company/a-g-metals-ltd",
+    "https://www.linkedin.com/company/metal-sales-manufacturing",
+    "https://ca.linkedin.com/company/metal-exterior-products",
+    "https://www.linkedin.com/company/metal-construction-association",
+    "https://ch.linkedin.com/in/stephan-dominik-steiner/en",
+    "https://www.linkedin.com/company/a-metal/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com a-metal AG",
+   "results": [
+    "https://www.facebook.com/westernstatesmetalroofing/videos/what-is-ag-panel-in-this-quick-video-we-break-down-one-of-the-most-versatile-and/979658701308275/",
+    "https://www.facebook.com/westernstatesmetalroofing/videos/from-barns-to-modern-homes-the-ag-panel-advantage-what-do-classic-barns-and-slee/1847172559460290/",
+    "https://www.facebook.com/westernstatesmetalroofing/videos/ag-panels-feature-a-traditional-36-coverage-width-with-exposed-fasteners-and-a-c/1543909786913056/",
+    "https://www.facebook.com/westernstatesmetalroofing/videos/introducing-ag-panel-short-for-agricultural-panel-is-one-of-the-most-versatile-a/854341733747447/",
+    "https://www.facebook.com/CabreraBuildingSupply/videos/r-panels-vs-ag-panels-which-one-is-right-for-your-project-when-it-comes-to-metal/1475932337100446/",
+    "https://www.facebook.com/groups/619389758489669/posts/2532851803810112/",
+    "https://www.facebook.com/rexroofingllc/posts/completion-on-this-metal-roof-came-out-clean-and-sharp-we-installed-an-ag-panel-/1610402507759625/",
+    "https://www.facebook.com/groups/1703760320011649/posts/2311958495858492/",
+    "https://www.facebook.com/DavisMetal/posts/pbr-or-ag-panelwhats-the-difference-for-day-2-of-pbr-week-were-putting-them-side/1687354376722999/",
+    "https://www.facebook.com/AGmetalz/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "a-metal AG note 社長",
+   "results": [
+    "https://www.nature.com/articles/s41586-025-09042-7",
+    "https://oklahoma.gov/service/popular-services/readysettag.html",
+    "https://en.wikipedia.org/wiki/Metal",
+    "https://www.metalpanelsinc.com/wp-content/uploads/2018/04/Installation-Manual-AG-121416.pdf",
+    "https://www.science.org/doi/10.1126/sciadv.adk9051",
+    "https://www.amag-al4u.com/en/amag-group/about-us/management-supervisory-board",
+    "https://www.youtube.com/watch?v=ZMEbvSumJnE",
+    "https://note.com/firebrand",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://a-metal.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "a-metal AG X 投稿",
+   "results": [
+    "https://www.am-expo.ch/en/p/a-metal-ag.134457",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/a-metal-ag/mf_6_0052591531_5314306_10000133202601.html",
+    "https://a-metal.com/",
+    "https://markforged.com/jp/resources/videos/metal-3d-printer-process",
+    "https://x.com/AG",
+    "https://www.facebook.com/abe.blair/videos/ever-wonder-how-a-metal-print-is-made-ill-walk-you-through-the-process-over-at-e/1928065611468633/",
+    "https://www.youtube.com/watch?v=uOwWxC-OmZg",
+    "https://www.amag-al4u.com/en/",
+    "https://github.com/a-metal/",
+    "https://agmetals.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

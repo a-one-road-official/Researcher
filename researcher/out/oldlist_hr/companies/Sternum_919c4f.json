@@ -1,0 +1,1230 @@
+{
+ "name": "Sternum",
+ "aliases": [],
+ "context": "旧営業リスト｜OT／サプライチェーンセキュリティ｜AI送信済み",
+ "researched_at": "2026-12-01T13:18:00.124086+00:00",
+ "official_url": "https://sternumiot.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Embedded Runtime Prevention",
+    "url": "https://sternumiot.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Embedded System Protection",
+    "url": "https://sternumiot.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Prevent memory & command injection attacks in real-time",
+    "url": "https://sternumiot.com/",
+    "pass": 1
+   },
+   {
+    "quote": "prevention of fileless attacks in benchmark security testing",
+    "url": "https://sternumiot.com/",
+    "pass": 1
+   },
+   {
+    "quote": "device metrics processed each day",
+    "url": "https://sternumiot.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Prevention in benchmark security tests",
+    "url": "https://sternumiot.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“Sternum enhances Zephyr’s built-in security features by providing embedded developers and device manufacturers with additional runtime protection and monitoring capabilities, which they can implement with minimal complexity and zero performance compromises.”",
+    "url": "https://sternumiot.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“Sternum’s solution saves us time, manpower, and money. Being able to lean on Sternum as an active mitigation is a game changer and the data insights help us build better products and make better decisions.”",
+    "url": "https://sternumiot.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Former Product Security Director at Medtronic",
+    "url": "https://sternumiot.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“All attacks NXP crafted were blocked by Sternum with CPU overhead of less than 3%. Sternum’s ability to successfully addresses runtime attacks is a valuable addition to many of NXP products.”",
+    "url": "https://sternumiot.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“We were searching for a solution that delivered advanced security and monitoring capabilities. Sternum provided us exactly with what we needed, all with an effortless integration and without any negative impact on performance.”",
+    "url": "https://sternumiot.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Head of Product at Vibrant",
+    "url": "https://sternumiot.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“We have long admired Sternum, for its unique ability to provide remote analysis of firmware runtime. Access to this technology improves our IoT offering and helps our partners deliver more reliable and competitive IoT products and services.”",
+    "url": "https://sternumiot.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“Seamless baked-in security with none of the added investment or complexity. Sternum alerts users to any attempt to compromise one of their deployed devices, providing early security intelligence.”",
+    "url": "https://sternumiot.com/",
+    "pass": 1
+   },
+   {
+    "quote": "embedded integrity verification software technologies profile processes in runtime, deterministically prevent all exploit attempts, and serve as IDS/IPS for Medical Devices.",
+    "url": "https://sternumiot.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Supply chain protection (third-party code and libraries)",
+    "url": "https://sternumiot.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Detect 0-day Vulnerabilities in Preproduction",
+    "url": "https://sternumiot.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A Fortune 500 device manufacturer engaged Sternum for POC, during which Sternum’s runtime protection was integrated into the development process.",
+    "url": "https://sternumiot.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Almost immediately, by profiling their firmware in runtime, the team was able to discover four security bugs, including potential memory information leaks and corruption vulnerabilities.",
+    "url": "https://sternumiot.com/",
+    "pass": 1
+   },
+   {
+    "quote": "By addressing these bugs pre-market, the company was to resolve issues with relative ease, avoid patching in the field, and prevent future risks to device users.",
+    "url": "https://sternumiot.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AI-powered predictive analytics",
+    "url": "https://sternumiot.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The team used Sternum to utilize additional custom traces and use them to track nuanced metrics which could help predict battery failures.",
+    "url": "https://sternumiot.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A device manufacturer was facing a security issue with one of their products, which called for a prolonged and costly CAPA (Corrective and Preventive Actions) re-submission.",
+    "url": "https://sternumiot.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Using Sternum, the company was able to demonstrate the presence of robust security controls and streamline the CAPA process, without any negative impact on its business.",
+    "url": "https://sternumiot.com/",
+    "pass": 1
+   },
+   {
+    "quote": "of Your Product Lifecycle",
+    "url": "https://sternumiot.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Low overhead embedded security with zero-day protection capabilities",
+    "url": "https://sternumiot.com/iot-blog/case-study-fortune-500-company-closes-memory-leaks-in-its-new-mission-critical-device/",
+    "pass": 1
+   },
+   {
+    "quote": "A well-known Fortune 500 company was developing a new mission-critical device in 2022. It was to be an extension of its existing product line, one of the main promises of which was the ability to secure sensitive data.",
+    "url": "https://sternumiot.com/iot-blog/case-study-fortune-500-company-closes-memory-leaks-in-its-new-mission-critical-device/",
+    "pass": 1
+   },
+   {
+    "quote": "To make good on this promise, the product team invested heavily in researching best-of-breed embedded security solutions. It sought a comprehensive solution that included these requirements:",
+    "url": "https://sternumiot.com/iot-blog/case-study-fortune-500-company-closes-memory-leaks-in-its-new-mission-critical-device/",
+    "pass": 1
+   },
+   {
+    "quote": "Protection for sensitive information being kept in TrustZone",
+    "url": "https://sternumiot.com/iot-blog/case-study-fortune-500-company-closes-memory-leaks-in-its-new-mission-critical-device/",
+    "pass": 1
+   },
+   {
+    "quote": "0-day protection, with security controls to ensure memory and control flow integrity",
+    "url": "https://sternumiot.com/iot-blog/case-study-fortune-500-company-closes-memory-leaks-in-its-new-mission-critical-device/",
+    "pass": 1
+   },
+   {
+    "quote": "Compliance with regulatory demands, calling for advanced and demonstrable security controls with post-production vulnerability and exploit visibility",
+    "url": "https://sternumiot.com/iot-blog/case-study-fortune-500-company-closes-memory-leaks-in-its-new-mission-critical-device/",
+    "pass": 1
+   },
+   {
+    "quote": "For these and other criteria, the Sternum platform was identified as the best match based on its ability to demonstrate comprehensive security and monitoring solutions with near-zero overhead.",
+    "url": "https://sternumiot.com/iot-blog/case-study-fortune-500-company-closes-memory-leaks-in-its-new-mission-critical-device/",
+    "pass": 1
+   },
+   {
+    "quote": "Preventing TrustZone Data Theft in POC",
+    "url": "https://sternumiot.com/iot-blog/case-study-fortune-500-company-closes-memory-leaks-in-its-new-mission-critical-device/",
+    "pass": 1
+   },
+   {
+    "quote": "During the POC, Sternum demonstrated how a common software vulnerability in the application process could lead to a total compromise of the TrustZone environment and theft of sensitive information. We also showed how the same vulnerability could be automatically blocked by its security controls.",
+    "url": "https://sternumiot.com/iot-blog/case-study-fortune-500-company-closes-memory-leaks-in-its-new-mission-critical-device/",
+    "pass": 1
+   },
+   {
+    "quote": "In addition, Sternum confirmed protection against other vulnerabilities that bypass Zephyr’s native memory protection, such as heap",
+    "url": "https://sternumiot.com/iot-blog/case-study-fortune-500-company-closes-memory-leaks-in-its-new-mission-critical-device/",
+    "pass": 1
+   },
+   {
+    "quote": ", and return-oriented programming (code reuse) attacks.",
+    "url": "https://sternumiot.com/iot-blog/case-study-fortune-500-company-closes-memory-leaks-in-its-new-mission-critical-device/",
+    "pass": 1
+   },
+   {
+    "quote": "as it began profiling memory during runtime.",
+    "url": "https://sternumiot.com/iot-blog/case-study-fortune-500-company-closes-memory-leaks-in-its-new-mission-critical-device/",
+    "pass": 1
+   },
+   {
+    "quote": "The alert was triggered upon processing a cloud server request. It identified a non-null-terminated JSON string used with a",
+    "url": "https://sternumiot.com/iot-blog/case-study-fortune-500-company-closes-memory-leaks-in-its-new-mission-critical-device/",
+    "pass": 1
+   },
+   {
+    "quote": "function. This presented security issues; in the absence of termination,",
+    "url": "https://sternumiot.com/iot-blog/case-study-fortune-500-company-closes-memory-leaks-in-its-new-mission-critical-device/",
+    "pass": 1
+   },
+   {
+    "quote": "Example: Improper Null Termination",
+    "url": "https://sternumiot.com/iot-blog/case-study-fortune-500-company-closes-memory-leaks-in-its-new-mission-critical-device/",
+    "pass": 1
+   },
+   {
+    "quote": "Using a non-null-terminated character sequence could result in buffer overflow or data corruption. This would render the system in an undefined state, thus making it prone to crashing and remote code execution attacks. (for more information:",
+    "url": "https://sternumiot.com/iot-blog/case-study-fortune-500-company-closes-memory-leaks-in-its-new-mission-critical-device/",
+    "pass": 1
+   },
+   {
+    "quote": "CWE-170: Improper Null Termination",
+    "url": "https://sternumiot.com/iot-blog/case-study-fortune-500-company-closes-memory-leaks-in-its-new-mission-critical-device/",
+    "pass": 1
+   },
+   {
+    "quote": "As for the device in question, when string termination didn’t occur, EIV™ immediately issued an automatic alert and provided engineers with precise details, including identification of the exact lines of problematic code and memory addresses. They were able to quickly make the fix, using code similar to this:",
+    "url": "https://sternumiot.com/iot-blog/case-study-fortune-500-company-closes-memory-leaks-in-its-new-mission-critical-device/",
+    "pass": 1
+   },
+   {
+    "quote": "Baking Security Into Your Product Lifecycle",
+    "url": "https://sternumiot.com/iot-blog/case-study-fortune-500-company-closes-memory-leaks-in-its-new-mission-critical-device/",
+    "pass": 1
+   },
+   {
+    "quote": "contents and its trailing memory was accidentally",
+    "url": "https://sternumiot.com/iot-blog/case-study-fortune-500-company-closes-memory-leaks-in-its-new-mission-critical-device/",
+    "pass": 1
+   },
+   {
+    "quote": "function appeared to be behaving correctly from a static analysis point of view. This illustrates the gaps rooted in any static or passive approach, which lacks visibility to runtime program execution.",
+    "url": "https://sternumiot.com/iot-blog/case-study-fortune-500-company-closes-memory-leaks-in-its-new-mission-critical-device/",
+    "pass": 1
+   },
+   {
+    "quote": "Instantly surfacing the problem, this case study illustrates how EIV’s use of dynamic memory profiling and runtime memory protection helps with both active mitigation for deployed devices and the identification of runtime issues that evade static analysis.",
+    "url": "https://sternumiot.com/iot-blog/case-study-fortune-500-company-closes-memory-leaks-in-its-new-mission-critical-device/",
+    "pass": 1
+   },
+   {
+    "quote": "Moreover, in-memory attacks can bypass hardware security, secure boot, and naive memory protections of some operating systems, resulting in fully compromised sensitive data, secure elements, and the device itself.",
+    "url": "https://sternumiot.com/iot-blog/case-study-fortune-500-company-closes-memory-leaks-in-its-new-mission-critical-device/",
+    "pass": 1
+   },
+   {
+    "quote": "Embedded Runtime Prevention",
+    "url": "https://sternumiot.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Embedded Runtime Protection",
+    "url": "https://sternumiot.com/company/",
+    "pass": 1
+   },
+   {
+    "quote": "This is when we had an idea for a different approach; a deterministic security model that would be a perfect fit for deterministic devices. It would be an airtight and future-proof solution that would stop hackers, like us, from ever getting in.",
+    "url": "https://sternumiot.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "The next generation of IoT is set to improve every aspect of our lives, from health and well-being to travel and communication, home life, and work. But first it has to win the battle for consumer trust. This is the role we intend for Sternum to play – to become a new standard for trusted device protection and help the IoT industry build the bridge to a more connected tomorrow.",
+    "url": "https://sternumiot.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Deployed on 100K IoT devices, produced by the world’s largest IoT manufacturers",
+    "url": "https://sternumiot.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Granted three security patents for flow integrity, code, and memory protection",
+    "url": "https://sternumiot.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Embedded Runtime Protection",
+    "url": "https://sternumiot.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "HARDWARIO Deploys Sternum, Improves Security and Monitoring of Its Zephyr Devices",
+    "url": "https://sternumiot.com/iot-blog/category/customer-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "NXP Partner Webinar: Bringing Security and Device-level Insights to IoT Products",
+    "url": "https://sternumiot.com/iot-blog/category/customer-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Embedded Runtime Protection",
+    "url": "https://sternumiot.com/iot-blog/category/customer-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "NXP Partner Webinar: Bringing Security and Device-level Insights to IoT Products | Sternum IoT",
+    "url": "https://sternumiot.com/iot-blog/nxp-partner-webinar-bringing-security-and-device-level-insights-to-iot-products/",
+    "pass": 1
+   },
+   {
+    "quote": "In this joint webinar with NXP, Natali Tshuva (Sternum CEO) outlines a pragmatic foundation for an embedded security model based on runtime self-protection, and Lian Granot (Sternum CTO) demonstrates how Sternum could be easily installed on NXP LPC55S6x MCU board, and how – once active – it could immediately boost device security and observability.",
+    "url": "https://sternumiot.com/iot-blog/nxp-partner-webinar-bringing-security-and-device-level-insights-to-iot-products/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "“Sternum enhances Zephyr’s built-in security features by providing embedded developers and device manufacturers with additional runtime protection and monitoring capabilities, which they can implement with minimal complexity and zero performance compromises.”",
+    "url": "https://sternumiot.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A Fortune 500 device manufacturer engaged Sternum for POC, during which Sternum’s runtime protection was integrated into the development process.",
+    "url": "https://sternumiot.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Read the full case study",
+    "url": "https://sternumiot.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A device manufacturer was facing a security issue with one of their products, which called for a prolonged and costly CAPA (Corrective and Preventive Actions) re-submission.",
+    "url": "https://sternumiot.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Case Study: Fortune 500 Company Closes Memory Leaks in Its New Mission-critical Device | Sternum IoT",
+    "url": "https://sternumiot.com/iot-blog/case-study-fortune-500-company-closes-memory-leaks-in-its-new-mission-critical-device/",
+    "pass": 1
+   },
+   {
+    "quote": "Instantly surfacing the problem, this case study illustrates how EIV’s use of dynamic memory profiling and runtime memory protection helps with both active mitigation for deployed devices and the identification of runtime issues that evade static analysis.",
+    "url": "https://sternumiot.com/iot-blog/case-study-fortune-500-company-closes-memory-leaks-in-its-new-mission-critical-device/",
+    "pass": 1
+   },
+   {
+    "quote": "Fast forward a few years—now working shoulder to shoulder with leading device manufacturers—we see our technology needed more than ever before, in a world reshaped by network agility and integrated AI.",
+    "url": "https://sternumiot.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Deployed on 100K IoT devices, produced by the world’s largest IoT manufacturers",
+    "url": "https://sternumiot.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Case Study: Fortune 500 Company Closes Memory Leaks in Its New Mission-critical Device",
+    "url": "https://sternumiot.com/iot-blog/category/customer-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Lastly we’re also concerned about the – we also have some concern about the industrial standards that we may need to conform. So for example it could be common criteria FIPS",
+    "url": "https://sternumiot.com/iot-blog/nxp-partner-webinar-bringing-security-and-device-level-insights-to-iot-products/",
+    "pass": 1
+   },
+   {
+    "quote": "Secure debug authentication is a challenge and response protocol to authenticate the identity and credential of the debugger. Access right settings can be preloaded to the MCU before it leaves the factory.",
+    "url": "https://sternumiot.com/iot-blog/nxp-partner-webinar-bringing-security-and-device-level-insights-to-iot-products/",
+    "pass": 1
+   },
+   {
+    "quote": "Even though we won this award, we are continuing the improvement of our platform as we would like to really help developers, device manufacturers to build the best products they can build in a secure way and in an observed way.",
+    "url": "https://sternumiot.com/iot-blog/nxp-partner-webinar-bringing-security-and-device-level-insights-to-iot-products/",
+    "pass": 1
+   },
+   {
+    "quote": "Of course there is no on-device XDR or EDR solutions that are popular in that space. You can’t buy Crowdstrike and put it on your embedded system. The implications are really varied but a few to mention, manufacturers are caught in an expensive cat and mouse game with security patches.",
+    "url": "https://sternumiot.com/iot-blog/nxp-partner-webinar-bringing-security-and-device-level-insights-to-iot-products/",
+    "pass": 1
+   },
+   {
+    "quote": "Olfactory Nerve (CN I)",
+    "url": "https://teachmeanatomy.info/thorax/bones/sternum/",
+    "pass": 3
+   },
+   {
+    "quote": "Planning of surgical implant placement on 3-D reconstruction.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11371963/",
+    "pass": 3
+   },
+   {
+    "quote": "Intraoperative view of the implanted neo-sternum prosthesis.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11371963/",
+    "pass": 3
+   },
+   {
+    "quote": "The cost and the time associated with procuring customized implants in our country are limiting factors making its wide use, particularly in patients with malignant tumour a concerning issue.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11371963/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "A Fortune 500 device manufacturer engaged Sternum for POC, during which Sternum’s runtime protection was integrated into the development process.",
+    "url": "https://sternumiot.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Case Study: Fortune 500 Company Closes Memory Leaks in Its New Mission-critical Device | Sternum IoT",
+    "url": "https://sternumiot.com/iot-blog/case-study-fortune-500-company-closes-memory-leaks-in-its-new-mission-critical-device/",
+    "pass": 1
+   },
+   {
+    "quote": "Fortune 500",
+    "url": "https://sternumiot.com/iot-blog/case-study-fortune-500-company-closes-memory-leaks-in-its-new-mission-critical-device/",
+    "pass": 1
+   },
+   {
+    "quote": "A well-known Fortune 500 company was developing a new mission-critical device in 2022. It was to be an extension of its existing product line, one of the main promises of which was the ability to secure sensitive data.",
+    "url": "https://sternumiot.com/iot-blog/case-study-fortune-500-company-closes-memory-leaks-in-its-new-mission-critical-device/",
+    "pass": 1
+   },
+   {
+    "quote": "Case Study: Fortune 500 Company Closes Memory Leaks in Its New Mission-critical Device",
+    "url": "https://sternumiot.com/iot-blog/category/customer-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "The secure part of the device is non-accessible to the debugger until the debug authentication process is successfully complete.",
+    "url": "https://sternumiot.com/iot-blog/nxp-partner-webinar-bringing-security-and-device-level-insights-to-iot-products/",
+    "pass": 1
+   },
+   {
+    "quote": "So let’s take a memory attack for example. You can see here that memory override is listed here and Stella mentioned many of the vulnerabilities are memory-based vulnerabilities. Heap overflow, use after free, double free. But preventing all of them is almost impossible. But if you ask yourself, “OK, I have a memory vulnerability. How is the attacker going to exploit it?”",
+    "url": "https://sternumiot.com/iot-blog/nxp-partner-webinar-bringing-security-and-device-level-insights-to-iot-products/",
+    "pass": 1
+   },
+   {
+    "quote": "Those emails will come to us. I’m happy to arrange that. We will send that out in an email as well. Natali, are we on this one? It’s for you. How does Sternum help if you’re already using TPM or SE as an example?",
+    "url": "https://sternumiot.com/iot-blog/nxp-partner-webinar-bringing-security-and-device-level-insights-to-iot-products/",
+    "pass": 1
+   },
+   {
+    "quote": "Barra audio Tendenze del mercato",
+    "url": "https://harshitvalemont.inkrich.com/posts/392/",
+    "pass": 3
+   },
+   {
+    "quote": "As part of the bony thoracic wall, the sternum helps",
+    "url": "https://teachmeanatomy.info/thorax/bones/sternum/",
+    "pass": 3
+   },
+   {
+    "quote": "(half-facet) for articulation with part of the costal cartilage of the 2nd rib.",
+    "url": "https://teachmeanatomy.info/thorax/bones/sternum/",
+    "pass": 3
+   },
+   {
+    "quote": "is flat and elongated – the largest part of the sternum. It articulates with the manubrium superiorly (manubriosternal joint) and the xiphoid process inferiorly (xiphisternal joint).",
+    "url": "https://teachmeanatomy.info/thorax/bones/sternum/",
+    "pass": 3
+   },
+   {
+    "quote": "is the most inferior and smallest part of the sternum. It is variable in shape and size, with its tip located at the level of the T10 vertebrae. The xiphoid process is largely cartilaginous in structure, and completely ossifies late in life – around the age of 40.",
+    "url": "https://teachmeanatomy.info/thorax/bones/sternum/",
+    "pass": 3
+   },
+   {
+    "quote": "In some individuals, the xiphoid process articulates with part of the costal cartilage of the seventh rib.",
+    "url": "https://teachmeanatomy.info/thorax/bones/sternum/",
+    "pass": 3
+   },
+   {
+    "quote": "The xiphoid process, the smallest part of the sternum, is primarily cartilaginous in youth and typically ossifies by the age of 40. Its position corresponds to the T10 vertebra and may articulate with the costal cartilage of the seventh rib in some individuals.",
+    "url": "https://teachmeanatomy.info/thorax/bones/sternum/",
+    "pass": 3
+   },
+   {
+    "quote": "Part of the TeachMe Series",
+    "url": "https://teachmeanatomy.info/thorax/bones/sternum/",
+    "pass": 3
+   },
+   {
+    "quote": "Bryan Barrus, MD, Cardiothoracic Surgery, URMC",
+    "url": "https://www.hajim.rochester.edu/senior-design-day/temporary-sternal-spacer/",
+    "pass": 3
+   },
+   {
+    "quote": "or the \"princess carry posture.\"",
+    "url": "https://note.com/mori_swim/n/nd223c6eab43b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "the expression \"arrows\" inside the body appears,",
+    "url": "https://note.com/sayamodeedee/n/ndf91a26fd0f1?hl=en",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "So every other asset you can imagine, cloud, laptops, PCs, email, everything has real-time protection preventing threats, preventing zero days, identifying malware.",
+    "url": "https://sternumiot.com/iot-blog/nxp-partner-webinar-bringing-security-and-device-level-insights-to-iot-products/",
+    "pass": 1
+   },
+   {
+    "quote": "Those emails will come to us. I’m happy to arrange that. We will send that out in an email as well. Natali, are we on this one? It’s for you. How does Sternum help if you’re already using TPM or SE as an example?",
+    "url": "https://sternumiot.com/iot-blog/nxp-partner-webinar-bringing-security-and-device-level-insights-to-iot-products/",
+    "pass": 1
+   },
+   {
+    "quote": "Please enter your username or email address below. You will receive a link to create a new password via email and please check that the email has not been delivered into your spam folder.",
+    "url": "https://teachmeanatomy.info/thorax/bones/sternum/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "自律型セキュリティの無償ライセンス | 日本イスラエル総合研究所",
+    "url": "https://soi-ri.jp/column/916",
+    "pass": 3
+   },
+   {
+    "quote": "日本とイスラエルを結ぶインキュベーション支援事業をワンストップにて提供しております",
+    "url": "https://soi-ri.jp/column/916",
+    "pass": 3
+   },
+   {
+    "quote": "スタートアップやベンチャー企業、また、当研究所からしかご紹介することが出来ないビッグプロジェクトのマッチング、紹介、参画募集や代理店募集など、すべて直付の紹介を行っております",
+    "url": "https://soi-ri.jp/column/916",
+    "pass": 3
+   },
+   {
+    "quote": "Japan Israel Research Institute",
+    "url": "https://soi-ri.jp/column/916",
+    "pass": 3
+   },
+   {
+    "quote": "弊社ストライカーは、電動パワーツールの静明期からバッテリー式胸骨鎧をご提供し、日本でその",
+    "url": "https://www.stryker.com/content/dam/stryker/ja/ja/portfolios/medical-and-surgical-equipment/power-tools/IT01-105_Stryker%20Stermun_190513HP.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "ストライカー社製品 日本ストライカー株式会社",
+    "url": "https://www.stryker.com/content/dam/stryker/ja/ja/portfolios/medical-and-surgical-equipment/power-tools/IT01-105_Stryker%20Stermun_190513HP.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "112-0004 東京都文京区後楽2-6-1 飯田橋ファーストタワー",
+    "url": "https://www.stryker.com/content/dam/stryker/ja/ja/portfolios/medical-and-surgical-equipment/power-tools/IT01-105_Stryker%20Stermun_190513HP.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "日本では、医療機器は「医薬品医療機器等法」（PMDA）の下で規制されています",
+    "url": "https://harshitvalemont.inkrich.com/posts/392/",
+    "pass": 3
+   },
+   {
+    "quote": "**地域:** 中国、日本、インド、オーストラリア、インドネシア、タイ、マレーシア",
+    "url": "https://harshitvalemont.inkrich.com/posts/392/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "The Sternum - Body - Manubrium - Xiphoid - TeachMeAnatomy — The Sternum - Body - Manubrium - Xiphoid - TeachMeAnatomy TeachMeAnatomy https://teachmeanatomy.info > sternum",
+    "url": "https://teachmeanatomy.info/thorax/bones/sternum/",
+    "pass": 3
+   },
+   {
+    "quote": "An Avian Sternum (Aves: Procellariidae) from the Pleistocene ... — An Avian Sternum (Aves: Procellariidae) from the Pleistocene ... BioOne Complete https://bioone.org > journals > issue-1",
+    "url": "https://bioone.org/journals/paleontological-research/volume-26/issue-1/PR200007/An-Avian-Sternum-Aves--Procellariidae-from-the-Pleistocene-Ichijiku/10.2517/PR200007.full",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese Sternum Tattoo - Pinterest — Japanese Sternum Tattoo - Pinterest Pinterest https://www.pinterest.com > ideas > ja...",
+    "url": "https://www.pinterest.com/ideas/japanese-sternum-tattoo/932190034799/",
+    "pass": 3
+   },
+   {
+    "quote": "Success story Sternum ZipFix system made of PEEK — Success story Sternum ZipFix system made of PEEK Swiss Medtech Expo https://www.medtech-expo.ch > succe...",
+    "url": "https://www.medtech-expo.ch/en/c/success-story-sternum-zipfix-system-made-of-peek.36588",
+    "pass": 3
+   },
+   {
+    "quote": "Sternum – Arm® — Sternum – Arm® Arm https://www.arm.com > sternum",
+    "url": "https://www.arm.com/partners/catalog/sternum",
+    "pass": 3
+   },
+   {
+    "quote": "Sternum 2026 Company Profile: Valuation, Funding & Investors — Sternum 2026 Company Profile: Valuation, Funding & Investors PitchBook https://pitchbook.com > company",
+    "url": "https://pitchbook.com/profiles/company/267661-54",
+    "pass": 3
+   },
+   {
+    "quote": "Sternum — Cyber Security - Startup Nation Finder — Sternum — Cyber Security - Startup Nation Finder Startup Nation Central https://finder.startupnationcentral.org > ...",
+    "url": "https://finder.startupnationcentral.org/company_page/sternum",
+    "pass": 3
+   },
+   {
+    "quote": "Sternum - Crunchbase Company Profile & Funding — Sternum - Crunchbase Company Profile & Funding Crunchbase https://www.crunchbase.com > sternum",
+    "url": "https://www.crunchbase.com/organization/sternum",
+    "pass": 3
+   },
+   {
+    "quote": "IoT cybersecurity platform Sternum raises $27 million Series B — IoT cybersecurity platform Sternum raises $27 million Series B calcalistech.com https://www.calcalistech.com > ... > AI",
+    "url": "https://www.calcalistech.com/ctech/articles/0,7340,L-3918292,00.html",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": ", federal agencies are now using \"Super Intelligence\" (SI) in place of \"Artificial Intelligence\" (AI). You may see both terms across NIH content during this transition.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11371963/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "[Instruction Manual] X-ray Imaging Procedure - Sternum X-ray [Instruction Manual] X-ray Imaging Procedure - Sternum X-ray note https://note.com > rissy",
+    "url": "https://note.com/rissy/n/nbf5b5ece2581?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Backstroke | Use the direction of your \" sternum \" to lift your hips! Backstroke | Use the direction of your \" sternum \" to lift your hips! note https://note.com > スポーツ > 水泳・スイミング",
+    "url": "https://note.com/mori_swim/n/nd223c6eab43b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Living with an awareness of the sternum ｜sayamo - note Living with an awareness of the sternum ｜sayamo - note note https://note.com > sayamo > 胸骨を意識して過ごす",
+    "url": "https://note.com/sayamodeedee/n/ndf91a26fd0f1?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "[Instruction Manual] X-ray Imaging Procedure - Sternum X-ray｜issy",
+    "url": "https://note.com/rissy/n/nbf5b5ece2581?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[Instruction Manual] X-ray Imaging Procedure - Sternum X-ray",
+    "url": "https://note.com/rissy/n/nbf5b5ece2581?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "・Frontal: PA, 2 oblique views, shallow angle to avoid overlap with thoracic vertebrae",
+    "url": "https://note.com/rissy/n/nbf5b5ece2581?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "・Lateral: Clasp hands behind back, arch shoulders backward, and puff out chest",
+    "url": "https://note.com/rissy/n/nbf5b5ece2581?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Tube voltage: 70kV (75-80kV for lateral view)",
+    "url": "https://note.com/rissy/n/nbf5b5ece2581?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Exposure time: 0.11sec",
+    "url": "https://note.com/rissy/n/nbf5b5ece2581?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Source-to-image distance: 130cm",
+    "url": "https://note.com/rissy/n/nbf5b5ece2581?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Points for bilateral oblique views of the sternum",
+    "url": "https://note.com/rissy/n/nbf5b5ece2581?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Backstroke | Use the direction of your \"sternum\" to lift your hips!｜毎日更新！森せんせーの水泳ブログ",
+    "url": "https://note.com/mori_swim/n/nd223c6eab43b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Backstroke | Use the direction of your \"sternum\" to lift your hips!",
+    "url": "https://note.com/mori_swim/n/nd223c6eab43b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "For backstroke posture,",
+    "url": "https://note.com/mori_swim/n/nd223c6eab43b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "the direction of your \"sternum\" is important.",
+    "url": "https://note.com/mori_swim/n/nd223c6eab43b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The sternum is the yellow part!",
+    "url": "https://note.com/mori_swim/n/nd223c6eab43b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "As shown in the illustration below,",
+    "url": "https://note.com/mori_swim/n/nd223c6eab43b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "if you are not raising your arms,",
+    "url": "https://note.com/mori_swim/n/nd223c6eab43b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "the sternum should face the ceiling.",
+    "url": "https://note.com/mori_swim/n/nd223c6eab43b?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Living with an awareness of the sternum｜sayamo",
+    "url": "https://note.com/sayamodeedee/n/ndf91a26fd0f1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Living with an awareness of the sternum",
+    "url": "https://note.com/sayamodeedee/n/ndf91a26fd0f1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I have been searching for the right posture for playing the piano for a long time.",
+    "url": "https://note.com/sayamodeedee/n/ndf91a26fd0f1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I once took an Alexander Technique lesson,",
+    "url": "https://note.com/sayamodeedee/n/ndf91a26fd0f1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "and although there was no piano there at the time,",
+    "url": "https://note.com/sayamodeedee/n/ndf91a26fd0f1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I had the teacher watch me mimic playing on an air piano.",
+    "url": "https://note.com/sayamodeedee/n/ndf91a26fd0f1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I still cannot forget the words the teacher said to me then.",
+    "url": "https://note.com/sayamodeedee/n/ndf91a26fd0f1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "It was, \"You are supporting yourself too much with your abdominal muscles.\"",
+    "url": "https://note.com/sayamodeedee/n/ndf91a26fd0f1?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Sternum - LinkedIn Sternum - LinkedIn LinkedIn https://www.linkedin.com > sternum",
+    "url": "https://www.linkedin.com/company/sternum",
+    "pass": 3
+   },
+   {
+    "quote": "Sternum - Cyber Security Center | LinkedIn Sternum - Cyber Security Center | LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/sternum-cyber-security-center",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Sternum : The Protective Bone of the Chest - Facebook Sternum : The Protective Bone of the Chest - Facebook Facebook https://www.facebook.com > ... > GKBooks.in > Videos",
+    "url": "https://www.facebook.com/Gkbooks44/videos/sternum-the-protective-bone-of-the-chest/1540318637114395/",
+    "pass": 3
+   },
+   {
+    "quote": "The sternum (breastbone), located at the very center of the rib ... The sternum (breastbone), located at the very center of the rib ... Facebook https://www.facebook.com > posts > the-sternum-breastbo...",
+    "url": "https://www.facebook.com/memorialhospitalsgroup/posts/the-sternum-breastbone-located-at-the-very-center-of-the-rib-cage-plays-a-much-m/1364492625714782/",
+    "pass": 3
+   },
+   {
+    "quote": "the sternum is also known as? - Facebook the sternum is also known as? - Facebook Facebook https://www.facebook.com > HumanAnatomyStudy > posts",
+    "url": "https://www.facebook.com/groups/HumanAnatomyStudy/posts/1789671181742003/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://sternumiot.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sternumiot.com/iot-blog/case-study-fortune-500-company-closes-memory-leaks-in-its-new-mission-critical-device/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sternumiot.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sternumiot.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sternumiot.com/iot-blog/category/customer-stories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sternumiot.com/iot-blog/nxp-partner-webinar-bringing-security-and-device-level-insights-to-iot-products/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://soi-ri.jp/column/916",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jetro.go.jp/world/middle_east/il/jiin/links/startup.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stryker.com/content/dam/stryker/ja/ja/portfolios/medical-and-surgical-equipment/power-tools/IT01-105_Stryker%20Stermun_190513HP.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://harshitvalemont.inkrich.com/posts/392/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nayuta-hoken.co.jp/inhouse-agency/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rakus.co.jp/rakurakucloud/hanbai/column/2021/0202.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36924618/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://teachmeanatomy.info/thorax/bones/sternum/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S1344622323000524",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://bioone.org/journals/paleontological-research/volume-26/issue-1/PR200007/An-Avian-Sternum-Aves--Procellariidae-from-the-Pleistocene-Ichijiku/10.2517/PR200007.full",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sciencedirect.com/science/article/pii/S2772993125003754",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jtcvstechniques.org/article/S2666-2507(25)00375-X/fulltext",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11371963/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.hajim.rochester.edu/senior-design-day/temporary-sternal-spacer/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arm.com/company/success-library#sortCriteria=%40originalcreationdate%20descending",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://journeybee.io/resources/top-100-reseller-programs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agentz.ai/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/267661-54",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://finder.startupnationcentral.org/company_page/sternum",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/sternum",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.calcalistech.com/ctech/articles/0,7340,L-3918292,00.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/rissy/n/nbf5b5ece2581?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/mori_swim/n/nd223c6eab43b?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sayamodeedee/n/ndf91a26fd0f1?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/sternum",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/sternum-cyber-security-center",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Gkbooks44/videos/sternum-the-protective-bone-of-the-chest/1540318637114395/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/memorialhospitalsgroup/posts/the-sternum-breastbone-located-at-the-very-center-of-the-rib-cage-plays-a-much-m/1364492625714782/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/HumanAnatomyStudy/posts/1789671181742003/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Sternum 日本 導入",
+   "results": [
+    "https://soi-ri.jp/column/916",
+    "https://www.jetro.go.jp/world/middle_east/il/jiin/links/startup.html",
+    "https://www.stryker.com/content/dam/stryker/ja/ja/portfolios/medical-and-surgical-equipment/power-tools/IT01-105_Stryker%20Stermun_190513HP.pdf",
+    "https://harshitvalemont.inkrich.com/posts/392/",
+    "https://i.kawasaki-m.ac.jp/mwsoc/journal/jp/2026-j35-2/P279-288_inoue.pdf",
+    "https://www.sphericalinsights.com/jp/reports/sternal-closure-systems-market",
+    "https://www.databridgemarketresearch.com/jp/press-release/global-sternal-closure-systems-market",
+    "https://webview.isho.jp/journal/detail/abs/10.15106/j_kyobu75_557",
+    "https://www.jstage.jst.go.jp/article/jjcvs/53/2/53_56/_pdf",
+    "https://toha3.fromation.co.jp/archives/568"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Sternum 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://nayuta-hoken.co.jp/inhouse-agency/",
+    "https://www.rakus.co.jp/rakurakucloud/hanbai/column/2021/0202.php",
+    "https://dairitenboshu.com/column/detail/seiki-dairiten",
+    "https://www.bgent.net/",
+    "https://dprofessions.co.jp/%E4%BC%81%E6%A5%AD%E6%B3%95%E5%8B%99/%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97%E7%89%B9%E7%B4%84%E5%BA%97%E3%83%95%E3%83%A9%E3%83%B3%E3%83%81%E3%83%A3%E3%82%A4%E3%82%BA%E5%A5%91%E7%B4%84/%E5%9B%BD%E9%9A%9B%E4%BB%A3%E7%90%86%E5%BA%97%E5%A5%91%E7%B4%84/",
+    "https://solxia.co.jp/import-agency",
+    "https://hkn.jp/column/130/",
+    "https://ja.wikipedia.org/wiki/日本サムスン"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Sternum Japan",
+   "results": [
+    "https://pubmed.ncbi.nlm.nih.gov/36924618/",
+    "https://teachmeanatomy.info/thorax/bones/sternum/",
+    "https://www.sciencedirect.com/science/article/abs/pii/S1344622323000524",
+    "https://bioone.org/journals/paleontological-research/volume-26/issue-1/PR200007/An-Avian-Sternum-Aves--Procellariidae-from-the-Pleistocene-Ichijiku/10.2517/PR200007.full",
+    "https://www.pinterest.com/ideas/japanese-sternum-tattoo/932190034799/",
+    "https://www.annalsthoracicsurgery.org/article/S0003-4975(09)01846-3/fulltext",
+    "https://www.youtube.com/watch?v=djUsSS7Y43Q",
+    "https://ja.wikipedia.org/wiki/胸骨",
+    "https://ejje.weblio.jp/content/sternum",
+    "https://kotobank.jp/ejword/sternum"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Sternum manufacturing customer case study",
+   "results": [
+    "https://www.sciencedirect.com/science/article/pii/S2772993125003754",
+    "https://www.jtcvstechniques.org/article/S2666-2507(25)00375-X/fulltext",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11371963/",
+    "https://www.hajim.rochester.edu/senior-design-day/temporary-sternal-spacer/",
+    "https://www.medtech-expo.ch/en/c/success-story-sternum-zipfix-system-made-of-peek.36588",
+    "https://pdfs.semanticscholar.org/b5ee/233416f301b49487f0a41497264564e264ce.pdf",
+    "https://jajalmedical.com/cases/sternum",
+    "https://www.jnj.com/media-center/press-releases/depuy-synthes-launches-matrixsternum-fixation-system-for-enhanced-chest-stability-following-cardiac-surgery",
+    "https://www.casestudies.com/company/sternum",
+    "https://www.featuredcustomers.com/vendor/sternum/case-studies"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Sternum white label OR reseller OR partner program",
+   "results": [
+    "https://www.arm.com/partners/catalog/sternum",
+    "https://journeybee.io/resources/top-100-reseller-programs",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://www.agentz.ai/partners",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://webinone.com/reseller-program",
+    "https://intandem.vcita.com/partner-program",
+    "https://wayfront.com/features/resellers",
+    "https://partner.vw.com/partner"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Sternum founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/267661-54",
+    "https://finder.startupnationcentral.org/company_page/sternum",
+    "https://www.crunchbase.com/organization/sternum",
+    "https://www.calcalistech.com/ctech/articles/0,7340,L-3918292,00.html",
+    "https://www.indexventures.com/rewarding-talent/founders-investors-and-employees",
+    "https://www.saastr.com/the-bar-to-get-funded-is-far-higher-than-most-founders-realize-900-median-growth-under-10m-115-at-100m-and-655k-in-revenue-per-employee/",
+    "https://www.reveliolabs.com/news/tech/startups-are-hiring-less-and-raising-more",
+    "https://en.wikipedia.org/wiki/Founders_Fund",
+    "https://www.stord.com/newsroom/stord-raises-$200-million-for-fast-seamless-ecommerce-experiences?from_theconsensus=1",
+    "https://prospeo.io/c/sternum-revenue"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com Sternum",
+   "results": [
+    "https://note.com/rissy/n/nbf5b5ece2581?hl=en",
+    "https://note.com/mori_swim/n/nd223c6eab43b?hl=en",
+    "https://note.com/sayamodeedee/n/ndf91a26fd0f1?hl=en",
+    "https://note.com/radiology_matome/n/n4fe6ca47c73a?hl=en",
+    "https://note.com/seiya_sato/n/nef80d9c9fc9c?hl=en",
+    "https://note.com/li_fe_igaku/n/n128a05bcd086?hl=en",
+    "https://note.com/jaka/n/nd9a19b03c5fb?hl=en",
+    "https://note.com/zerobaserunning/n/nf8ce6e0b4625?hl=en",
+    "https://note.com/eager_turkey1693/n/n723ff4dd68fc?hl=en",
+    "https://note.com/magic_sorrel5329/n/n73242d193a94"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:x.com Sternum",
+   "results": [
+    "https://x.com/RespiratoryZone/status/2124910895855722700",
+    "https://x.com/MedEd_Cases/status/2056533684363169886",
+    "https://x.com/RebeccasBones/status/1086274753994870784",
+    "https://x.com/drdozellodc/status/1683058120250261505",
+    "https://x.com/MedEd_Cases/status/2007271048304079163",
+    "https://x.com/MedEd_Cases/status/2104664420693447037",
+    "https://x.com/Joel_Tattoo_12/status/2074408636567175444",
+    "https://x.com/Radiology_Vibes/status/1679192958896046087",
+    "https://x.com/TejasTekk/status/1952009965809406278",
+    "https://x.com/R6Sternum"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com Sternum",
+   "results": [
+    "https://www.linkedin.com/company/sternum",
+    "https://www.linkedin.com/posts/respiratory-therapy-zone_the-sternum-or-breastbone-is-a-flat-bone-activity-7463408364413345792-47Ln",
+    "https://www.linkedin.com/company/sternum-cyber-security-center",
+    "https://www.linkedin.com/posts/jeff-lebowitz_a-few-weeks-ago-i-concluded-my-tenure-as-activity-7483641535696285696-u1Vc",
+    "https://www.linkedin.com/posts/dr-krishna-kant-prasad-b11725253_humanatomy-anatomyandphysiology-anatomyfacts-activity-7459221575783849984-YN5v",
+    "https://www.linkedin.com/pulse/common-symptoms-may-indicate-fractured-sternum-bovbc",
+    "https://in.linkedin.com/company/sternum-pharmaceuticals-pvt-ltd",
+    "https://www.linkedin.com/posts/khalpey-ai_sternum-cardiacsurgery-thoracicanatomy-activity-7323330304365015040-b_uT",
+    "https://be.linkedin.com/in/sophie-peelman-71b952106",
+    "https://uk.linkedin.com/in/tony-haworth-6268a268"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com Sternum",
+   "results": [
+    "https://www.facebook.com/Gkbooks44/videos/sternum-the-protective-bone-of-the-chest/1540318637114395/",
+    "https://www.facebook.com/CTVSTexas/videos/pectus-excavatum/694995158515577/",
+    "https://www.facebook.com/memorialhospitalsgroup/posts/the-sternum-breastbone-located-at-the-very-center-of-the-rib-cage-plays-a-much-m/1364492625714782/",
+    "https://www.facebook.com/groups/HumanAnatomyStudy/posts/1789671181742003/",
+    "https://www.facebook.com/groups/1373698567440367/posts/1680019816808239/",
+    "https://www.facebook.com/prokotv/videos/latin-names-in-anatomy-have-some-interesting-origins-the-sternum-has-one-of-the/1082540302797081/",
+    "https://www.facebook.com/Teachmeanatomy/posts/can-you-name-this-part-of-the-sternum-located-at-the-inferior-tip-of-the-bone-it/1473579098101416/",
+    "https://www.facebook.com/respiratorytherapyzone/posts/sternum-the-flat-bone-at-the-center-of-the-chest-connecting-the-ribs-and-protect/1135809048584691/",
+    "https://www.facebook.com/fb-answers/sternum-anatomy-explained/",
+    "https://www.facebook.com/Hiddenanatomy/videos/the-armor-of-your-heart-the-sternum/1597860829147383/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Sternum note 社長",
+   "results": [
+    "https://lp.startup-db.com/media/articles/piece-of-cake",
+    "https://x.com/sadaaki",
+    "https://note.com/sadaaki",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://note.com/note_ir/n/n722b1675e9e7",
+    "https://note.jp/n/n51b6ea4b0bd6",
+    "https://diamond.jp/articles/-/388572",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "Sternum X 投稿",
+   "results": [
+    "https://www.reddit.com/r/Radiology/comments/1opryyd/centring_tips_for_rao_sternum/",
+    "https://www.wjgnet.com/1949-8470/full/v6/i12/928.htm",
+    "https://x.com/sternshow",
+    "https://stock.adobe.com/jp/search?k=sternum",
+    "https://www.airitilibrary.com/Article/Detail/00016578-199002-31-1-35-39-a",
+    "http://twitter.com/SternoShots",
+    "https://www.facebook.com/georgiaballgolfcoach/videos/driver-further-made-easy-golf-golfstagram-golftips-longdrive-golflessons/1641609273982973/",
+    "https://create.vista.com/ja/photos/sternum-bone-anatomy/",
+    "https://radiography101.org/articles/sternum-xray-positioning",
+    "https://blog.naver.com/yamchae_96/224294616202"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部32頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部32頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部32頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部32頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部32頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部32頁・検索12回）"
+ }
+}

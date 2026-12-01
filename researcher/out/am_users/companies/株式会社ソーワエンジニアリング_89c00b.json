@@ -1,0 +1,433 @@
+{
+ "name": "株式会社ソーワエンジニアリング",
+ "aliases": [],
+ "context": "ipros_all:少量",
+ "researched_at": "2026-12-01T13:23:03.140724+00:00",
+ "official_url": "http://www.sowamd.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所 在 地：",
+    "value": "本社及び工場　〒251-0016 神奈川県藤沢市弥勒寺80番地 TEL 0466-27-3310 / FAX 0466-27-3335",
+    "url": "http://www.sowamd.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従 業 員 数：",
+    "value": "5名",
+    "url": "http://www.sowamd.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内 容：",
+    "value": "自動化省力化設備及びラインの企画・計画・製作 研究用理化学機器の設計・製作 真空装置内用無塵搬送装置の設計・製作 半導体製造装置用搬送ユニット設計・製作 （組立完成、動作試験） 福祉機器の設計・製作・販売 金属切削加工品 サービスロボット開発設計製作",
+    "url": "http://www.sowamd.co.jp/company.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱材料": [
+   {
+    "quote": "樹脂加工品、ゴム加工品を専門業者に製作依頼したくても素材の知識や加工法の知識が必要なのでなかなか直接発注しにくいですよね",
+    "url": "http://www.sowamd.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "充実したネットワークで、様々な樹脂加工に対応致します｜ソーワエンジニアリング",
+    "url": "http://www.sowamd.co.jp/gyomu-7.html",
+    "pass": 1
+   },
+   {
+    "quote": "充実したネットワークで、様々な樹脂加工に対応致します",
+    "url": "http://www.sowamd.co.jp/gyomu-7.html",
+    "pass": 1
+   },
+   {
+    "quote": "エンプラ、スーパーエンプラの特殊な切削加工",
+    "url": "http://www.sowamd.co.jp/gyomu-7.html",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "株式会社ソーワエンジニアリング｜切削加工｜半導体ロボット設計製作｜食品製造機械｜機械設計製作｜自動機屋",
+    "url": "http://www.sowamd.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "半導体搬送装置の開発設計～製作～組立までを一貫して承ります",
+    "url": "http://www.sowamd.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "産業用ロボット製作で培った技術を活かし、サービスロボットの設計～製作を行っております",
+    "url": "http://www.sowamd.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "サービスロボット設計製作｜サッカーロボット｜研究｜実験",
+    "url": "http://www.sowamd.co.jp/gyomu-3.html",
+    "pass": 1
+   },
+   {
+    "quote": "産業用ロボット製作で培った技術を活かし、サービスロボットの設計～製作を行っております",
+    "url": "http://www.sowamd.co.jp/gyomu-3.html",
+    "pass": 1
+   },
+   {
+    "quote": "信頼性・安全性・耐久性の向上を課題に社会貢献度の高いサービスロボットの製作を目指しております",
+    "url": "http://www.sowamd.co.jp/gyomu-3.html",
+    "pass": 1
+   },
+   {
+    "quote": "大学での研究材料としてのロボット製作も承ります",
+    "url": "http://www.sowamd.co.jp/gyomu-3.html",
+    "pass": 1
+   },
+   {
+    "quote": "遠隔操作のロボットが被災地のあちこちにセンサーノードを置いてまわるわけですが、被災地の状況によってはロボットが行かれない壁の向こう側や瓦礫の山の先などにセンサーノードを配置して、より詳細な情報の収集が必要になります",
+    "url": "http://www.sowamd.co.jp/gyomu-3.html",
+    "pass": 1
+   },
+   {
+    "quote": "基本的にはボールを発射する装置なのですがロボットが運搬できる重量、大きさの制限や想定する飛翔距離を得るためのエネルギーを溜めこんで一気に発射する機構の構築には少し苦労しました",
+    "url": "http://www.sowamd.co.jp/gyomu-3.html",
+    "pass": 1
+   },
+   {
+    "quote": "写真のクローラーロボットは当社のものではありません、クローラーロボットの後ろに付いている大砲のような装置の設計製作に関してお手伝いしました",
+    "url": "http://www.sowamd.co.jp/gyomu-3.html",
+    "pass": 1
+   },
+   {
+    "quote": "用途：薬品用、食品用、真空、半導体",
+    "url": "http://www.sowamd.co.jp/gyomu-7.html",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "少量加工品の最適調達｜ソーワエンジニアリング",
+    "url": "http://www.sowamd.co.jp/gyomu-6.html",
+    "pass": 1
+   },
+   {
+    "quote": "少量品、特急品、どこで製作可能か不明など、お困りの際はまず当社までご相談ください",
+    "url": "http://www.sowamd.co.jp/gyomu-6.html",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "３Dプリンタ造形出力",
+    "url": "http://www.sowamd.co.jp/gyomu-6.html",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "ソーワエンジニアリングは、最先端の制御技術を駆使して環境に配慮した省エネルギー製品の開発に取り組み、お客様の快適空間の「構想」から「実現」まで寄り添います",
+    "url": "http://www.sowa-eng.com/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "ご要望・ご質問は電話・メール・お問い合わせフォームにて受付しております",
+    "url": "http://www.sowa-eng.com/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - SOWA ソーワエンジニアリング株式会社",
+    "url": "https://sowa-eng.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ-送信内容の確認 - SOWA ソーワエンジニアリング株式会社",
+    "url": "https://sowa-eng.jp/contact/confirm/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社ソーワエンジニアリング | 空調制御システムの設計・開発・製... — 空調制御機器の設計・開発・製造・販売・メンテナンスなら株式会社ソーワエンジニアリング。 ファンコイル制御、ペリメータヒータ、床暖房、自然換気制御など最先端のバルブ・コントローラで、省エネで快適な空間を実現します。 埼玉県所沢市。",
+    "url": "http://www.sowa-eng.com/",
+    "pass": 3
+   },
+   {
+    "quote": "基板実装・組立｜小ロット・多品種少量対応｜双和電機株式会社製品一覧案内 - 株式会社ソーワエンジニアリングソーワエンジニアリング｜日本のまじめなものづくり｜切削加工｜自動...基板実装メーカー｜小ロット・多品種少量対応の双和電機株式会社 — 双和電機は、プリント基板の実装・組立を小ロットから対応しています。 年間約4,000機種、平均ロット約20台の多品種少量生産に特化し、SMT・挿入実装など幅広いニーズに対応します。 ソーワエンジニアリングの製品案内。 ファンコイル制御、ペリメータヒータ、床暖房、自然換気制御、熱動弁、フィルムヒータなど空調制御機器を幅広くラインアップしています。 少量加工品の最適調達 「こんなモノどこに頼んだらいいのだろう？ ネットでも見つからないし」 そういう時は当社にご相談ください 小規模な町工場から、特殊な機械を揃えた専門企業と取引があります！ 双和電機は京都の基",
+    "url": "https://www.sowa-denki.co.jp/service/mounting/",
+    "pass": 3
+   },
+   {
+    "quote": "製品一覧案内 - 株式会社ソーワエンジニアリング — ソーワエンジニアリングの製品案内。 ファンコイル制御、ペリメータヒータ、床暖房、自然換気制御、熱動弁、フィルムヒータなど空調制御機器を幅広くラインアップしています。",
+    "url": "https://www.sowa-eng.com/products.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - SOWA ソーワエンジニアリング株式会社 — お問い合わせ入力フォーム お問い合わせ種別 海難防除 油槽メンテナンス 各種塗装、清掃 ドローン・水中ドローン ドライアイスブラスト ソーワオイルスイープ その他問い合わせ",
+    "url": "https://sowa-eng.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ-送信内容の確認 - SOWA ソーワエンジニアリング株式会社 — 緊急連絡先 093-616-7270 受付時間 | 土日・祝日を除く 月〜金 9:00〜17:00 メールでお問い合わせ 受付時間 土日・祝日を除く月〜金 9:00〜17:00 緊急連絡先 093-616-7270 メールでお問い合わせ",
+    "url": "https://sowa-eng.jp/contact/confirm/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "おかやま海ごみゼロ大作戦中高生実行委員会からのお願い Dec 23, 2024 · 株式会社奥野組、落合刃物工業株式会社、ソーワエンジニアリング株式会社、オカネツ工業株式会社、一般社団法人みんなでびぜん（ひなせうみラボ）、岡山市漁業協同組合、株式会社荒木組 おかやま海ごみゼロ大作戦中高生実行委員会からのお願い",
+    "url": "https://note.com/marinelitterzero/n/n3782a180e511",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社ソーワエンジニアリング | Fujisawa-shi Kanagawaソーワエンジニアリング（株） - FacebookFacebook - log in or sign upソーワエンジニアリング（株） - Facebookソーワエンジニアリング株式会社 | Facebookソーワエンジニアリング (株) - Facebook㈱ソーワエンジニアリング - Facebook Sep 25, 2019 · 株式会社ソーワエンジニアリング, Fujisawa-shi. 14 likes. 【事業内容】 機械装置、研究用設備、検査装置等の開発 設計 製作 試作品製作 治具製作 精密部品加工 制御設計 ものづくり全般におけるトータルコーディネート ソーワエンジニアリング（株） 11w · Public 国際フロンティア産業メッセ2026に出展しました。 ーザーブラストでの作業状況と活性炭フ",
+    "url": "https://www.facebook.com/sowaengineering.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ソーワエンジニアリング（株） - Facebook ソーワエンジニアリング（株） 11w · Public 国際フロンティア産業メッセ2026に出展しました。 ーザーブラストでの作業状況と活性炭フィルターの展 示を行い優秀賞を受賞いたしました。 協力していただ いた光陽社様ありがとうございました。 Masahiro Noguchi ...",
+    "url": "https://www.facebook.com/pages/category/Product-service/ソーワエンジニアリング株-115157846522357/",
+    "pass": 3
+   },
+   {
+    "quote": "ソーワエンジニアリング（株） - Facebook Oct 22, 2025 · 「なんとしても、次の世代には残したくない」 その思いが回を重ねるごとに増していきます。 ソーワエンジニアリングではこれからも関係団体、地 元ボランティアの方々と協力しながら環境問題に積極 的に取り組み、社会貢献を果たして参ります。",
+    "url": "https://www.facebook.com/p/ソーワエンジニアリング株-100057459998380/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.sowamd.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.sowamd.co.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.sowamd.co.jp/toi.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.sowamd.co.jp/gyomu-3.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.sowamd.co.jp/gyomu-6.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.sowamd.co.jp/gyomu-7.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://sowa.company/?service=sample-service1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.sowa-eng.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sowa-denki.co.jp/service/mounting/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sowa-eng.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sowa-eng.jp/contact/confirm/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sowa-kk.co.jp/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/marinelitterzero/n/n3782a180e511",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.facebook.com/sowaengineering.jp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/category/Product-service/ソーワエンジニアリング株-115157846522357/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/ソーワエンジニアリング株-100057459998380/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/category/Product-service/ソーワエンジニアリング株-115157846522357/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ソーワエンジニアリング 取扱製品 試作 小ロット",
+   "results": [
+    "https://sowa.company/?service=sample-service1",
+    "http://www.sowa-eng.com/",
+    "https://www.sowa-denki.co.jp/service/mounting/",
+    "https://www.sowa-eng.com/products.html",
+    "https://www.sowa-denki.co.jp/",
+    "http://sowa-eng.jp/",
+    "http://sowamd.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ソーワエンジニアリング 会社概要 事業内容",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ソーワエンジニアリング お問い合わせ メール",
+   "results": [
+    "https://sowa-eng.jp/contact/",
+    "https://sowa-eng.jp/contact/confirm/",
+    "https://www.sowa-kk.co.jp/contact.html",
+    "https://www.sowaeng.com/contact/",
+    "http://www.sowa-kk.jp/contact/",
+    "https://www.sowa-eng.com/inquiry.html",
+    "https://souwa-eng.net/contact.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ソーワエンジニアリング",
+   "results": [
+    "https://note.com/surf_engineering",
+    "https://note.com/sowadelight_com",
+    "https://note.com/marinelitterzero/n/n3782a180e511",
+    "https://note.com/miraikyoso/n/nf269c230a1c1",
+    "https://note.com/kachikachienji/n/n97e08c9df3e4",
+    "https://note.com/papapapapa_llc/n/n4ce031ba87c0",
+    "https://note.com/kyoto_gonchan/n/n1e503046345b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ソーワエンジニアリング",
+   "results": [
+    "https://x.com/cafe_sowa",
+    "https://x.com/SakamotoENG",
+    "https://x.com/towaeng_jpn",
+    "https://x.com/sakura_p_tw",
+    "https://x.com/humilliatedTina",
+    "https://x.com/SOTA170317/status/1781231298503475480",
+    "https://x.com/Frontieresmedia/status/2112260730405949728"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ソーワエンジニアリング",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com ソーワエンジニアリング",
+   "results": [
+    "https://www.facebook.com/sowaengineering.jp/",
+    "https://www.facebook.com/pages/category/Product-service/ソーワエンジニアリング株-115157846522357/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/p/ソーワエンジニアリング株-100057459998380/",
+    "https://www.facebook.com/ソーワエンジニアリング株式会社-387708171359575/",
+    "https://www.facebook.com/ソーワエンジニアリング株-343838285703488/",
+    "https://www.facebook.com/ソーワエンジニアリング-780512055387911/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ソーワエンジニアリング note 社長",
+   "results": [
+    "http://www.sowa-eng.com/",
+    "https://sowa-eng.jp/company/",
+    "https://sowa-eng.jp/",
+    "https://note.com/apt_fish9240/n/n0fad9ae2183a",
+    "https://www.sowa-eng.com/company.html",
+    "http://sowamd.co.jp/",
+    "https://www.sowaeng.com/about/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ソーワエンジニアリング X 投稿",
+   "results": [
+    "https://sowa-eng.jp/",
+    "http://www.sowa-eng.com/",
+    "https://www.facebook.com/pages/category/Product-service/ソーワエンジニアリング株-115157846522357/",
+    "http://sowamd.co.jp/",
+    "https://x.com/shuwa_so/status/2125912416194310557",
+    "https://x.com/yuuazuma/status/2127462675814764559",
+    "https://www.sanwa-eg.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "代表者": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部11頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部11頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部11頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部11頁・検索9回）"
+ }
+}

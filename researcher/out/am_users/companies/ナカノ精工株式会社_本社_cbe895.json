@@ -1,0 +1,463 @@
+{
+ "name": "ナカノ精工株式会社 本社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T13:38:56.128057+00:00",
+ "official_url": "http://nakano-seikou.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "〒485-0059　　愛知県小牧市小木東一丁目28番地",
+    "url": "http://nakano-seikou.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "成形事業部",
+    "value": "〒485-0059　　 愛知県小牧市小木東二丁目31番地",
+    "url": "http://nakano-seikou.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85",
+    "pass": 1
+   },
+   {
+    "label": "営業品目",
+    "value": "自動車内装部品　・　機能部品  　遊戯機器 家電　　弱電等の精密樹脂金型　　　設計/製作全般 食品　医療機器　フィルムインサート成形 試作/量産品射出成形加工",
+    "url": "http://nakano-seikou.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　中野　修一",
+    "url": "http://nakano-seikou.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "プラスチックの金型製作、試作設計、成形生産は愛知県小牧市のナカノ精工株式会社",
+    "url": "http://nakano-seikou.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品、家電機械、遊戯機部品および医療機器部品などプラスチック部品制作のお問い合わせ | プラスチックの金型製作、試作設計、成形生産は愛知県小牧市のナカノ精工株式会社",
+    "url": "http://nakano-seikou.co.jp/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B",
+    "pass": 1
+   },
+   {
+    "quote": "会社案内｜愛知県小牧市のナカノ精工株式会社の紹介 | プラスチックの金型製作、試作設計、成形生産は愛知県小牧市のナカノ精工株式会社",
+    "url": "http://nakano-seikou.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85",
+    "pass": 1
+   },
+   {
+    "quote": "設備紹介｜愛知県小牧市のナカノ精工株式会社の保有設備紹介 | プラスチックの金型製作、試作設計、成形生産は愛知県小牧市のナカノ精工株式会社",
+    "url": "http://nakano-seikou.co.jp/%E8%A8%AD%E5%82%99%E7%B4%B9%E4%BB%8B",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック製品の金型製作、成形生産、製品設計を各事業部でトータルデュース | プラスチックの金型製作、試作設計、成形生産は愛知県小牧市のナカノ精工株式会社",
+    "url": "http://nakano-seikou.co.jp/%E4%BA%8B%E6%A5%AD%E9%83%A8%E7%B4%B9%E4%BB%8B",
+    "pass": 1
+   },
+   {
+    "quote": "自社で制作した金型をもとに、お客様が欲しい「製品」を試作・量産いたします",
+    "url": "http://nakano-seikou.co.jp/%E4%BA%8B%E6%A5%AD%E9%83%A8%E7%B4%B9%E4%BB%8B",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "プラスチックの金型製作、試作設計、成形生産は愛知県小牧市のナカノ精工株式会社",
+    "url": "http://nakano-seikou.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品、家電機械、遊戯機部品および医療機器部品などプラスチック部品制作のお問い合わせ | プラスチックの金型製作、試作設計、成形生産は愛知県小牧市のナカノ精工株式会社",
+    "url": "http://nakano-seikou.co.jp/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B",
+    "pass": 1
+   },
+   {
+    "quote": "会社案内｜愛知県小牧市のナカノ精工株式会社の紹介 | プラスチックの金型製作、試作設計、成形生産は愛知県小牧市のナカノ精工株式会社",
+    "url": "http://nakano-seikou.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85",
+    "pass": 1
+   },
+   {
+    "quote": "ナカノ精工株式会社では、昭和６３年の会社創立以来、樹脂製品用の「金型製作」及び「成形生産」を軸に展開してまいりました",
+    "url": "http://nakano-seikou.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85",
+    "pass": 1
+   },
+   {
+    "quote": "近年では既存事業の「金型製作・成形生産」はもとより、自動車部品から家電機器、遊技機部品や医療機器部品まで、幅広い分野で培われた「実績」を評価頂き、「開発サポート業務」等もご依頼頂くようになりました",
+    "url": "http://nakano-seikou.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85",
+    "pass": 1
+   },
+   {
+    "quote": "家電 弱電等の精密樹脂金型 設計/製作全般",
+    "url": "http://nakano-seikou.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85",
+    "pass": 1
+   },
+   {
+    "quote": "設備紹介｜愛知県小牧市のナカノ精工株式会社の保有設備紹介 | プラスチックの金型製作、試作設計、成形生産は愛知県小牧市のナカノ精工株式会社",
+    "url": "http://nakano-seikou.co.jp/%E8%A8%AD%E5%82%99%E7%B4%B9%E4%BB%8B",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック製品の金型製作、成形生産、製品設計を各事業部でトータルデュース | プラスチックの金型製作、試作設計、成形生産は愛知県小牧市のナカノ精工株式会社",
+    "url": "http://nakano-seikou.co.jp/%E4%BA%8B%E6%A5%AD%E9%83%A8%E7%B4%B9%E4%BB%8B",
+    "pass": 1
+   },
+   {
+    "quote": "ナカノ精工㈱の技術の基本は「金型製作」にあります",
+    "url": "http://nakano-seikou.co.jp/%E4%BA%8B%E6%A5%AD%E9%83%A8%E7%B4%B9%E4%BB%8B",
+    "pass": 1
+   },
+   {
+    "quote": "創業以来２５年にわたり、自動車部品から家電機器、遊技機部品や医療機器部品まで幅広い分野のインジェクション金型の製作を長年手掛けてきました",
+    "url": "http://nakano-seikou.co.jp/%E4%BA%8B%E6%A5%AD%E9%83%A8%E7%B4%B9%E4%BB%8B",
+    "pass": 1
+   },
+   {
+    "quote": "「良い製品は良い金型から」をモットーにお客様の多くのニーズにお応えしていきます",
+    "url": "http://nakano-seikou.co.jp/%E4%BA%8B%E6%A5%AD%E9%83%A8%E7%B4%B9%E4%BB%8B",
+    "pass": 1
+   },
+   {
+    "quote": "自社で制作した金型をもとに、お客様が欲しい「製品」を試作・量産いたします",
+    "url": "http://nakano-seikou.co.jp/%E4%BA%8B%E6%A5%AD%E9%83%A8%E7%B4%B9%E4%BB%8B",
+    "pass": 1
+   },
+   {
+    "quote": "金型製作・成形量産で積み上げてきた技術を製品及び商品の「開発工程」に提供いたします",
+    "url": "http://nakano-seikou.co.jp/%E4%BA%8B%E6%A5%AD%E9%83%A8%E7%B4%B9%E4%BB%8B",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "自動車部品、家電機械、遊戯機部品および医療機器部品などプラスチック部品制作のお問い合わせ | プラスチックの金型製作、試作設計、成形生産は愛知県小牧市のナカノ精工株式会社",
+    "url": "http://nakano-seikou.co.jp/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "ナカノ精工株式会社では、昭和６３年の会社創立以来、樹脂製品用の「金型製作」及び「成形生産」を軸に展開してまいりました",
+    "url": "http://nakano-seikou.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック製品の金型製作、成形生産、製品設計を各事業部でトータルデュース | プラスチックの金型製作、試作設計、成形生産は愛知県小牧市のナカノ精工株式会社",
+    "url": "http://nakano-seikou.co.jp/%E4%BA%8B%E6%A5%AD%E9%83%A8%E7%B4%B9%E4%BB%8B",
+    "pass": 1
+   },
+   {
+    "quote": "「良い製品は良い金型から」をモットーにお客様の多くのニーズにお応えしていきます",
+    "url": "http://nakano-seikou.co.jp/%E4%BA%8B%E6%A5%AD%E9%83%A8%E7%B4%B9%E4%BB%8B",
+    "pass": 1
+   },
+   {
+    "quote": "自社で制作した金型をもとに、お客様が欲しい「製品」を試作・量産いたします",
+    "url": "http://nakano-seikou.co.jp/%E4%BA%8B%E6%A5%AD%E9%83%A8%E7%B4%B9%E4%BB%8B",
+    "pass": 1
+   },
+   {
+    "quote": "汎用樹脂（ＰＰ、ＡＢＳ、ＰＣ）を中心に、様々な分野の樹脂製品を取り扱っております",
+    "url": "http://nakano-seikou.co.jp/%E4%BA%8B%E6%A5%AD%E9%83%A8%E7%B4%B9%E4%BB%8B",
+    "pass": 1
+   },
+   {
+    "quote": "デザイン性の高い「外観部品」を得意としており、徹底した品質管理を大切にし「満足いく製品」をお届けします",
+    "url": "http://nakano-seikou.co.jp/%E4%BA%8B%E6%A5%AD%E9%83%A8%E7%B4%B9%E4%BB%8B",
+    "pass": 1
+   },
+   {
+    "quote": "金型製作・成形量産で積み上げてきた技術を製品及び商品の「開発工程」に提供いたします",
+    "url": "http://nakano-seikou.co.jp/%E4%BA%8B%E6%A5%AD%E9%83%A8%E7%B4%B9%E4%BB%8B",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック製品として、実際に製作・生産し、より良い商品にするために開発段階での「製品設計のサポート」をいたします",
+    "url": "http://nakano-seikou.co.jp/%E4%BA%8B%E6%A5%AD%E9%83%A8%E7%B4%B9%E4%BB%8B",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "ナカノ精工株式会社では、昭和６３年の会社創立以来、樹脂製品用の「金型製作」及び「成形生産」を軸に展開してまいりました",
+    "url": "http://nakano-seikou.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85",
+    "pass": 1
+   },
+   {
+    "quote": "家電 弱電等の精密樹脂金型 設計/製作全般",
+    "url": "http://nakano-seikou.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85",
+    "pass": 1
+   },
+   {
+    "quote": "汎用樹脂（ＰＰ、ＡＢＳ、ＰＣ）を中心に、様々な分野の樹脂製品を取り扱っております",
+    "url": "http://nakano-seikou.co.jp/%E4%BA%8B%E6%A5%AD%E9%83%A8%E7%B4%B9%E4%BB%8B",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "2D CADCAM",
+    "url": "http://nakano-seikou.co.jp/%E8%A8%AD%E5%82%99%E7%B4%B9%E4%BB%8B",
+    "pass": 1
+   },
+   {
+    "quote": "3D CADCAM",
+    "url": "http://nakano-seikou.co.jp/%E8%A8%AD%E5%82%99%E7%B4%B9%E4%BB%8B",
+    "pass": 1
+   },
+   {
+    "quote": "3D CAM",
+    "url": "http://nakano-seikou.co.jp/%E8%A8%AD%E5%82%99%E7%B4%B9%E4%BB%8B",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://nakano-seikou.co.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "http://nakano-seikou.co.jp/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://nakano-seikou.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://nakano-seikou.co.jp/%E8%A8%AD%E5%82%99%E7%B4%B9%E4%BB%8B",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://nakano-seikou.co.jp/%E4%BA%8B%E6%A5%AD%E9%83%A8%E7%B4%B9%E4%BB%8B",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://nakano-seikou.co.jp/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://nakano-seikou.co.jp/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://nakano-seikou.co.jp/%E4%BA%8B%E6%A5%AD%E9%83%A8%E7%B4%B9%E4%BB%8B",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2068014/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2068014/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nakano-seisakusho.co.jp/company/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://compalyze.co.jp/company/6180001074631",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/product/detail/2000366687/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nakano-seiko.co.jp/cmfmail.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.nsk.com/jp-ja/contact-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tanakaseiko.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ナカノ精工 本社 取扱製品 試作 小ロット",
+   "results": [
+    "http://nakano-seikou.co.jp/会社案内",
+    "https://mono.ipros.com/company/detail/2068014/",
+    "https://mono.ipros.com/company/detail/2068014/category/",
+    "https://www.nakano-seisakusho.co.jp/company/",
+    "https://compalyze.co.jp/company/6180001074631",
+    "http://nakano-seikou.co.jp/",
+    "https://www.nakano-works.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ナカノ精工 本社 会社概要 事業内容",
+   "results": [
+    "https://www.nakano-seisakusho.co.jp/company/",
+    "https://compalyze.co.jp/company/6180001074631",
+    "https://mono.ipros.com/product/detail/2000366687/",
+    "https://eigyo-mfg.com/service/navi/company/FaTocgGMAVH4",
+    "http://nakano-seikou.co.jp/会社案内",
+    "http://nakano-seikou.co.jp/",
+    "https://www.nakano-inter.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ナカノ精工 本社 お問い合わせ メール",
+   "results": [
+    "https://www.nakano-seiko.co.jp/cmfmail.html",
+    "https://www.nsk.com/jp-ja/contact-us/",
+    "https://tanakaseiko.co.jp/contact/",
+    "https://www.al-nakano.co.jp/contact/",
+    "https://www.k-nakao.co.jp/contact/",
+    "https://www.info.nsk.com/other-inquiry",
+    "http://nakano-seikou.co.jp/お問い合わせ"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ナカノ精工 本社",
+   "results": [
+    "https://note.com/yuki_nakano/n/n7286d77ce3da",
+    "https://note.com/fab_kanano",
+    "https://note.com/nakanotakuma",
+    "https://note.com/kaito_restart/n/nc09b3f1ef989",
+    "https://note.com/kyoei_seiko/n/n980e40331edd",
+    "https://note.com/asialink/n/n1b2cf3249c1f",
+    "https://note.com/odakawatanabe/n/n1ded43d89491"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ナカノ精工 本社",
+   "results": [
+    "https://x.com/ai_nakano21/status/1455007951740014595",
+    "https://x.com/NITTOSEIKO_/status/2127310809890230380",
+    "https://x.com/SHOWASEIKO_",
+    "https://x.com/nakanoeng",
+    "https://x.com/Toyokeizai/status/2113414174684721217",
+    "https://x.com/nakano_ichiko",
+    "https://x.com/nakanofactory"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ナカノ精工 本社",
+   "results": [
+    "https://jp.linkedin.com/company/ナカノエンジニアリング（株）",
+    "https://jp.linkedin.com/company/casa-nakano",
+    "https://www.linkedin.com/in/adamrobinsonatx",
+    "https://www.linkedin.com/company/nakano-associates",
+    "https://in.linkedin.com/in/hiroyuki-nakano-804501335",
+    "https://uk.linkedin.com/in/chienakano",
+    "https://ch.linkedin.com/in/melissa-mulholland"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ナカノ精工 本社",
+   "results": [
+    "https://www.facebook.com/p/ナカノ株式会社-ECOSOPHY-100057631142620/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/p/株式会社ナカノ-100064291532697/",
+    "https://www.facebook.com/Garage-Nakano-本社横浜泉工場-240449476479644/",
+    "https://www.facebook.com/nittoseiko/posts/11月4日水-α-station-エフエム京都one-fine-dayの月一コーナーayabe-connects毎月第１水曜日-10時35分ごろoa予定に日東精/1841719734057286/",
+    "https://www.facebook.com/nittoseiko/posts/ニュースレター11月号を発行しました-11月10日より受注を開始した-新型電流制御ナットランナkx-r1-シリーズの誕生についてご紹介-その他にも当社のモノづく/1856578995904693/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ナカノ精工 本社 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://compalyze.co.jp/company/6180001074631",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "http://nakano-seikou.co.jp/会社案内",
+    "https://www.top-seiko.co.jp/news/detail_76.html",
+    "https://www.nose-seiko.co.jp/ja/company/message/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ナカノ精工 本社 X 投稿",
+   "results": [
+    "http://nakano-seikou.co.jp/会社案内",
+    "http://nakano-seikou.co.jp/",
+    "https://www.nakano-inter.co.jp/",
+    "https://x.com/tnfee_2nd/status/2106215154136605032",
+    "https://www.nsk.com/jp-ja/company/",
+    "https://www.nakano-works.co.jp/",
+    "http://www.nagano-seiko.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部8頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部8頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部8頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部8頁・検索9回）"
+ }
+}

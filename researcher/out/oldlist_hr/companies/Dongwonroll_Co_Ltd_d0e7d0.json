@@ -1,0 +1,507 @@
+{
+ "name": "Dongwonroll Co.,Ltd",
+ "aliases": [],
+ "context": "旧営業リスト｜Carbon/CNT/Composite｜未接触",
+ "researched_at": "2026-12-01T14:07:00.882474+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "The essential tool for cross-border due diligence, compliance, and data cleansing. A one-stop solution for precise industry code mapping.",
+    "url": "https://kor.bizdirlib.com/ja/node/66506",
+    "pass": 3
+   },
+   {
+    "quote": "Bulk matching, API access, and full database downloads.",
+    "url": "https://kor.bizdirlib.com/ja/node/66506",
+    "pass": 3
+   },
+   {
+    "quote": "Comprehensive Japanese Company Reports",
+    "url": "https://kor.bizdirlib.com/ja/node/66506",
+    "pass": 3
+   },
+   {
+    "quote": "The essential tool for cross-border due diligence, compliance, and data cleansing. A one-stop solution for precise industry code mapping.",
+    "url": "https://kor.bizdirlib.com/node/66506",
+    "pass": 3
+   },
+   {
+    "quote": "Bulk matching, API access, and full database downloads.",
+    "url": "https://kor.bizdirlib.com/node/66506",
+    "pass": 3
+   },
+   {
+    "quote": "Comprehensive Japanese Company Reports",
+    "url": "https://kor.bizdirlib.com/node/66506",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Comprehensive Japanese Company Reports",
+    "url": "https://kor.bizdirlib.com/ja/node/66506",
+    "pass": 3
+   },
+   {
+    "quote": "Comprehensive Japanese Company Reports",
+    "url": "https://kor.bizdirlib.com/node/66506",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Dong Won Roll Co., Ltd. — Our Partner Company DONGWON ROLL CO., LTD were established in 1989 as Calender Machine maker which gradually expanded into specialist in the Calendering industry.",
+    "url": "https://www.ksoprimaroll.com/trading/4/dong-won-roll-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "DONG WON ROLL, The Republic of Korea - Komachine Supplier ... — Dongwon Roll Co., Ltd. is a technologically strong company specializing in industrial special roll manufacturing since its establishment in 1989. The company holds unique technological capabilities in the induction heating roll sector, utilizing electromagnetic induction phenomena.",
+    "url": "https://www.komachine.com/en/companies/dong-won-roll",
+    "pass": 3
+   },
+   {
+    "quote": "Dongwon Roll Co., Ltd. - textile roll machine, steel calender ... — Dongwon Roll Co., Ltd. - Korea supplier of textile roll machine, steel calender, elastic roll, heating roll, laser engraving roll",
+    "url": "https://dwroll.en.ec21.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Dongwon Roll Co., Ltd. | Exhibitor Techtextil 2026 — Techtextil & Texprocess 2026 show how innovations are brought into practice – details in the final report. Industry portal for textile trends with daily news and developments. Find which manufacturers will be exhibiting at the upcoming Techtextil.",
+    "url": "https://techtextil.messefrankfurt.com/frankfurt/en/exhibitor-search.detail.html/dongwon-roll-co-ltd.html",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "http://dongwonroll.com/en/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://kor.bizdirlib.com/ja/node/66506",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ksoprimaroll.com/trading/4/dong-won-roll-co-ltd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://dongwonroll.com/jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%AB_(%E4%BC%9A%E7%A4%BE)",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.danfoss.com/ja-jp/about-danfoss/company-profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.loreal.com/ja-jp/japan/pages/group/about-nihonloreal/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aon.com/japan/company-overview",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://dongwonroll.com/en/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://kor.bizdirlib.com/ja/node/66506",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ksoprimaroll.com/trading/4/dong-won-roll-co-ltd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kor.bizdirlib.com/node/66506",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://dongwonroll.com/en/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.ksoprimaroll.com/trading/4/dong-won-roll-co-ltd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dwroll.en.ec21.com/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "http://dongwonroll.com/en/company-introduction/rd/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://droam.com/white-label-esim-store/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mycompanyworks.com/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://suitedash.com/reseller-program/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Dongwonroll Co.,Ltd",
+   "results": [
+    "http://dongwonroll.com/en/",
+    "https://www.emis.com/php/company-profile/KR/Dongwon_Roll_Co_Ltd_en_13793073.html",
+    "https://dwroll.en.ec21.com/",
+    "https://www.ksoprimaroll.com/trading/4/dong-won-roll-co-ltd",
+    "https://www.paper-world.com/en/company/dong-won-roll-co-ltd-seoul-2066378",
+    "https://www.nonwovens-industry.com/contents/getcompanyoverview/58673/1",
+    "http://dongwonroll.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社Dongwonroll Co.,Ltd",
+   "results": [
+    "https://dwroll.en.ec21.com/",
+    "https://www.ksoprimaroll.com/trading/4/dong-won-roll-co-ltd",
+    "https://www.paper-world.com/en/company/dong-won-roll-co-ltd-seoul-2066378",
+    "http://dongwonroll.com/en/",
+    "https://www.komachine.com/en/companies/dong-won-roll",
+    "http://dongwonroll.com/jp/",
+    "https://dongwonroll.gobizkorea.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dongwonroll Co.,Ltd 株式会社",
+   "results": [
+    "http://dongwonroll.com/en/",
+    "https://www.ksoprimaroll.com/trading/4/dong-won-roll-co-ltd",
+    "https://www.paper-world.com/en/company/dong-won-roll-co-ltd-seoul-2066378",
+    "https://dwroll.en.ec21.com/",
+    "https://www.nonwovens-industry.com/contents/getcompanyoverview/58673/1",
+    "http://dongwonroll.com/jp/",
+    "https://www.komachine.com/en/companies/dong-won-roll"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ｄｏｎｇｗｏｎｒｏｌｌ　Ｃｏ．，Ｌｔｄ",
+   "results": [
+    "http://dongwonroll.com/en/",
+    "http://dongwonroll.com/",
+    "https://dwroll.en.ec21.com/",
+    "https://techtextil.messefrankfurt.com/frankfurt/en/exhibitor-search.detail.html/dongwon-roll-co-ltd.html",
+    "https://dongwonroll.gobizkorea.com/",
+    "https://www.ksoprimaroll.com/trading/4/dong-won-roll-co-ltd",
+    "https://www.komachine.com/en/companies/dong-won-roll"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DongwonrollCo.,Ltd",
+   "results": [
+    "https://www.emis.com/php/company-profile/KR/Dongwon_Roll_Co_Ltd_en_13793073.html",
+    "https://www.paper-world.com/en/company/dong-won-roll-co-ltd-seoul-2066378",
+    "https://dwroll.en.ec21.com/",
+    "https://www.ksoprimaroll.com/trading/4/dong-won-roll-co-ltd",
+    "http://dongwonroll.com/en/",
+    "http://dongwonroll.com/en/product/",
+    "https://www.komachine.com/en/companies/dong-won-roll"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dongwonroll Co.,Ltd Japan",
+   "results": [
+    "http://dongwonroll.com/en/",
+    "https://kor.bizdirlib.com/ja/node/66506",
+    "https://www.ksoprimaroll.com/trading/4/dong-won-roll-co-ltd",
+    "https://kor.bizdirlib.com/node/66506",
+    "https://www.nonwovens-industry.com/contents/getcompanyoverview/58673/1",
+    "https://www.komachine.com/en/companies/dong-won-roll",
+    "http://dongwonroll.com/jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dongwonroll Co.,Ltd 日本",
+   "results": [
+    "http://dongwonroll.com/en/",
+    "https://kor.bizdirlib.com/ja/node/66506",
+    "https://www.ksoprimaroll.com/trading/4/dong-won-roll-co-ltd",
+    "http://dongwonroll.com/jp/",
+    "https://www.komachine.com/en/companies/dong-won-roll",
+    "http://old.drbworld.com/jp/corporate/global-network/overseas.php",
+    "https://dongwon.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dongwonroll Co.,Ltd K.K.",
+   "results": [
+    "http://dongwonroll.com/en/",
+    "https://dwroll.en.ec21.com/",
+    "https://www.paper-world.com/en/company/dong-won-roll-co-ltd-seoul-2066378",
+    "https://www.ksoprimaroll.com/trading/4/dong-won-roll-co-ltd",
+    "https://kor.bizdirlib.com/node/66506",
+    "https://www.komachine.com/en/companies/dong-won-roll",
+    "http://dongwonroll.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dongwonroll Co.,Ltd 日本 導入",
+   "results": [
+    "http://dongwonroll.com/en/",
+    "https://kor.bizdirlib.com/ja/node/66506",
+    "https://www.ksoprimaroll.com/trading/4/dong-won-roll-co-ltd",
+    "http://dongwonroll.com/jp/",
+    "https://www.komachine.com/en/companies/dong-won-roll",
+    "https://prtimes.jp/main/html/rd/p/000000003.000163503.html",
+    "https://www.material-expo.jp/tokyo/ja-jp/search/2026mwt0930/directory/details.dongwonroll+co+ltd.org-b4966533-81dc-4f2e-b5fb-03cece1ea5e8.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dongwonroll Co.,Ltd 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/クロール_(会社)",
+    "https://www.danfoss.com/ja-jp/about-danfoss/company-profile/",
+    "https://www.loreal.com/ja-jp/japan/pages/group/about-nihonloreal/",
+    "https://www.aon.com/japan/company-overview",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://www.doshisha.co.jp/global.html",
+    "https://www.kroll.com/en/global-locations/asia-pacific/tokyo"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dongwonroll Co.,Ltd Japan",
+   "results": [
+    "http://dongwonroll.com/en/",
+    "https://kor.bizdirlib.com/ja/node/66506",
+    "https://www.ksoprimaroll.com/trading/4/dong-won-roll-co-ltd",
+    "https://kor.bizdirlib.com/node/66506",
+    "https://www.nonwovens-industry.com/contents/getcompanyoverview/58673/1",
+    "https://www.komachine.com/en/companies/dong-won-roll",
+    "http://dongwonroll.com/jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dongwonroll Co.,Ltd manufacturing customer case study",
+   "results": [
+    "http://dongwonroll.com/en/",
+    "https://www.ksoprimaroll.com/trading/4/dong-won-roll-co-ltd",
+    "https://dwroll.en.ec21.com/",
+    "http://dongwonroll.com/en/company-introduction/rd/",
+    "https://techtextil.messefrankfurt.com/frankfurt/en/exhibitor-search.detail.html/dongwon-roll-co-ltd.html",
+    "https://www.komachine.com/en/companies/dong-won-roll",
+    "https://dongwonroll.gobizkorea.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dongwonroll Co.,Ltd white label OR reseller OR partner program",
+   "results": [
+    "https://droam.com/white-label-esim-store/",
+    "https://www.mycompanyworks.com/reseller",
+    "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "https://suitedash.com/reseller-program/",
+    "https://www.psprint.com/resources/reseller-program/",
+    "https://wayfront.com/features/resellers",
+    "https://www.trumpia.com/partner-programs/whitelabel-reseller"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dongwonroll Co.,Ltd founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com Dongwonroll Co.,Ltd",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/hirokimiyano",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/toinomori",
+    "https://note.com/staffrole_hr/n/nece2b746a246?hl=en",
+    "https://note.com/aki_aoba/n/n9479f4d663fb",
+    "https://tales.note.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Dongwonroll Co.,Ltd",
+   "results": [
+    "https://about.x.com/en",
+    "https://jf.x.com/images/media-preview/2122680496702566461",
+    "https://x.com/dongwon_oh",
+    "https://x.com/dongwon",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://x.com/dongwon_lee",
+    "https://x.com/blonddtyler/status/2116733204950352049"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Dongwonroll Co.,Ltd",
+   "results": [
+    "https://www.linkedin.com/company/dongwonparts/",
+    "https://www.linkedin.com/company/dongwon/",
+    "https://kr.linkedin.com/company/dwmic",
+    "https://br.linkedin.com/company/dwmic",
+    "https://sn.linkedin.com/company/dongwon",
+    "https://kr.linkedin.com/in/sang-park-a17a227b",
+    "https://br.linkedin.com/company/dongwonbrasil"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Dongwonroll Co.,Ltd",
+   "results": [
+    "https://www.facebook.com/Dongwon-Industries-Co-Ltd-103338852331431/",
+    "https://www.facebook.com/dongwonvina/",
+    "https://secure.facebook.com/login/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/public/Dongwon/",
+    "https://www.facebook.com/dongwonparts/",
+    "https://www.facebook.com/dwindustryusa/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dongwonroll Co.,Ltd note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "http://dongwonroll.com/en/company-introduction/ceo-greetings/",
+    "http://dongwonroll.com/en/",
+    "https://www.saramin.co.kr/zf_user/company-info/view/csn/MHNYbGN1UXRUSlVNWU52THBVTFMzdz09/company_nm/(주)동원롤",
+    "https://shachojp.com/p/note/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://www.komachine.com/en/companies/dong-won-roll"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Dongwonroll Co.,Ltd X 投稿",
+   "results": [
+    "http://dongwonroll.com/en/",
+    "https://dwroll.en.ec21.com/",
+    "https://www.hgsj.com/enterprise/detail/c3VwcGxpZXJ8RE9OR1dPTlJPTEwgQ08gTFRE",
+    "https://techtextil.messefrankfurt.com/frankfurt/en/exhibitor-search.detail.html/dongwon-roll-co-ltd.html",
+    "http://dongwonroll.com/",
+    "https://x.com/sweetcdy_/status/2127618618796233138",
+    "https://www.komachine.com/en/companies/dong-won-roll"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）"
+ }
+}

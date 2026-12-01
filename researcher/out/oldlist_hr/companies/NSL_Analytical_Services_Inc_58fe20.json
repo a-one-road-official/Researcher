@@ -1,0 +1,1388 @@
+{
+ "name": "NSL Analytical Services, Inc.",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T13:37:25.095104+00:00",
+ "official_url": "https://www.nslanalytical.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "You can rest assured your production won’t be delayed because you’re still waiting on test results. Our certified testing, quality systems and expertise align with the most challenging timelines.",
+    "url": "https://www.nslanalytical.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Testing requires consistency. We maintain a rigorous quality system that demands attention to detail across every step of the testing process and deliver reliably consistent results.",
+    "url": "https://www.nslanalytical.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Production delays are costly. That’s why we pride ourselves on delivering industry-leading, timely results to keep your production schedule on track.",
+    "url": "https://www.nslanalytical.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our clients have high quality expectations. NSL’s laboratories routinely complete quality audits by industry accreditation bodies and clients alike as evidenced by our extensive list of approvals.",
+    "url": "https://www.nslanalytical.com/",
+    "pass": 1
+   },
+   {
+    "quote": "What Leads to Failed or Inaccurate Vibration and Shock Test Results?",
+    "url": "https://www.nslanalytical.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A vibration or shock test brings together a shaker, fixtures, sensors, and the part itself. Each component affects the accuracy of test results, and a problem with any of them can produce a false failure or, worse, a false pass. That’s why proper fixture design, precise sensor mounting, and iterative tuning are essential to trustworthy…",
+    "url": "https://www.nslanalytical.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Which Tests Ensure a Product Can Withstand Mechanical Stresses in Its Environment?",
+    "url": "https://www.nslanalytical.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Every product faces a different real-world environment. Depending on the industry, a part might endure constant vibration during highway or air travel, the sudden jolt of a drop, or the sustained g-forces of an aircraft climb. Mechanical stress testing recreates those forces in the lab to identify structural vulnerabilities and verify component integrity. That gives…",
+    "url": "https://www.nslanalytical.com/",
+    "pass": 1
+   },
+   {
+    "quote": "When products are built for real-world use, mechanical durability is a requirement. Whether it’s an engine component for a car or airplane, or a sensitive medical device shipped across the country, engineers use vibration and shock testing to prove components can survive their environment. At the most basic level, vibration is sustained, and shock is…",
+    "url": "https://www.nslanalytical.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our reputation is driven by our ability to deliver consistently accurate data. It’s our team’s mission to fully understand your organization’s unique testing needs and then provide an unbiased, reliable assessment of your materials.",
+    "url": "https://www.nslanalytical.com/",
+    "pass": 1
+   },
+   {
+    "quote": "New materials and process innovations are fueling a golden age of innovation in design and manufacturing for space applications,",
+    "url": "https://www.nslanalytical.com/industries-served/space-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": ". Each component of a launch vehicle, rocket engine or satellite requires precision engineering and advanced materials such as titanium, superalloys and niobium, copper and refractory metal alloys that have been fully vetted.",
+    "url": "https://www.nslanalytical.com/industries-served/space-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "At NSL Analytical, our qualified analysts support space materials and manufacturing with thorough testing. This ranges from validation of feedstock materials in additive manufacturing to ensure their conformance to chemistry and physical properties requirements all the way through supporting the development of design curves for mechanical properties testing.",
+    "url": "https://www.nslanalytical.com/industries-served/space-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "We provide quality, repeatable results using high-performing equipment and built-in redundancies for timely analysis that you can trust.",
+    "url": "https://www.nslanalytical.com/industries-served/space-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Accreditations & Approvals for Space Manufacturing",
+    "url": "https://www.nslanalytical.com/industries-served/space-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "NSL is a trusted testing vendor for top manufacturers and maintains several quality approvals, including:",
+    "url": "https://www.nslanalytical.com/industries-served/space-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Pratt and Whitney Aircraft Engine Group",
+    "url": "https://www.nslanalytical.com/industries-served/space-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Applying chemical, mechanical and metallurgical tests on materials like titanium alloys or rare earth elements verifies chemical composition, microstructure, and properties to ensure the highest quality standard.",
+    "url": "https://www.nslanalytical.com/industries-served/defense-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "NSL Analytical is proud to support materials and manufacturing innovation across the United States defense supply chain.",
+    "url": "https://www.nslanalytical.com/industries-served/defense-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Our services support the production of metal alloys that are critical to groups like the U.S. Army, Navy, Air Force, and Space Force for development of everything from submarines to hypersonic vehicles.",
+    "url": "https://www.nslanalytical.com/industries-served/defense-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "This includes the chemistry validation of metal ingots that are processed using castings and forgings, and evaluation of new metal additive technologies that are improving readiness across the board.",
+    "url": "https://www.nslanalytical.com/industries-served/defense-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Government organizations trust NSL to provide full-service testing and analysis. We deliver fast and accurate results for the safety and dependability of finished products. Especially considering the critical importance of the application, all of our materials testing is executed with strict scrutiny in areas such as:",
+    "url": "https://www.nslanalytical.com/industries-served/defense-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "The qualified analysts at NSL use advanced equipment and fully redundant processes to provide reliable data with fast turnarounds.",
+    "url": "https://www.nslanalytical.com/industries-served/defense-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Nadcap (National Aerospace and Defense Contractors Accreditation Program) ensures supplier quality throughout the aerospace supply chain by establishing and auditing stringent industry-managed consensus quality process standards.",
+    "url": "https://www.nslanalytical.com/industries-served/defense-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "NSL is proud to maintain our Nadcap accreditation for our Analytical and Metallurgical testing techniques. This is foundational to our quality management process and our industry-leading accuracy.",
+    "url": "https://www.nslanalytical.com/industries-served/defense-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing & 3D Printing - NSL Analytical : NSL Analytical",
+    "url": "https://www.nslanalytical.com/industries-served/additive-manufacturing-3d-printing",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing & 3D Printing",
+    "url": "https://www.nslanalytical.com/industries-served/additive-manufacturing-3d-printing",
+    "pass": 1
+   },
+   {
+    "quote": "Metal additive manufacturing productivity has improved by orders of magnitude in its 2+ decades of industrial use. It is going through an exponential development cycle with myriad new alloy development approaches coupled with exciting new process improvements.",
+    "url": "https://www.nslanalytical.com/industries-served/additive-manufacturing-3d-printing",
+    "pass": 1
+   },
+   {
+    "quote": "Taken together a new phase of industrial application expansion of its use is happening. The key to unlocking this potential is increasing the confidence and speed of deployment for new process and alloy combinations. The foundation for doing that is creation of salient materials data sets that inform the use of AM printed metals for specific applications.",
+    "url": "https://www.nslanalytical.com/industries-served/additive-manufacturing-3d-printing",
+    "pass": 1
+   },
+   {
+    "quote": "Today, NSL is a world leader in testing for industrial metal AM powder feedstock and components and is deeply invested in growing this exciting community of practice. We have extensive capabilities ranging from alloy chemistry, to powder, to characterization, to mechanical testing.",
+    "url": "https://www.nslanalytical.com/industries-served/additive-manufacturing-3d-printing",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing is a broad industry term that encompasses many feedstock and manufacturing processes.",
+    "url": "https://www.nslanalytical.com/industries-served/additive-manufacturing-3d-printing",
+    "pass": 1
+   },
+   {
+    "quote": "defines 7 different categories of manufacturing processes that are considered to be part of additive manufacturing. Below is an overview of the major classes of metal additive manufacturing that NSL is testing today. We also support development and commercialization of new processes, for example cold metal fusion, by providing foundational data sets compliant with the highest quality systems.",
+    "url": "https://www.nslanalytical.com/industries-served/additive-manufacturing-3d-printing",
+    "pass": 1
+   },
+   {
+    "quote": "Accreditations & Approvals for Additive Manufacturing & 3D Printing",
+    "url": "https://www.nslanalytical.com/industries-served/additive-manufacturing-3d-printing",
+    "pass": 1
+   },
+   {
+    "quote": "Nadcap Certification and Scope [PRI]",
+    "url": "https://www.nslanalytical.com/industries-served/additive-manufacturing-3d-printing",
+    "pass": 1
+   },
+   {
+    "quote": "Join the team at NSL Analytical, an independent Commercial Testing Laboratory that provides a variety of testing services! At NSL, we help customers achieve the highest standards of product quality from design to launch by providing accurate, reliable, and repeatable material testing results.",
+    "url": "https://www.nslanalytical.com/about/careers",
+    "pass": 1
+   },
+   {
+    "quote": "– We do what we say, continually look for ways to improve the customer experience and cater to their needs.",
+    "url": "https://www.nslanalytical.com/about/careers",
+    "pass": 1
+   },
+   {
+    "quote": "– We collaborate, help one another develop and share openly in a supportive and professional manner",
+    "url": "https://www.nslanalytical.com/about/careers",
+    "pass": 1
+   },
+   {
+    "quote": "This link leads to the machine-readable files that are made available in response to the federal Transparency in Coverage Rule and includes negotiated service rates and out-of-network allowed amounts between health plans and healthcare providers. The machine readable files are formatted to allow researchers, regulators, and application developers to more easily access and analyze data.",
+    "url": "https://www.nslanalytical.com/about/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Metallurgist and lab supervisor at NSL Analytical, Eric Roth, has been nominated for Heat Treat Today’s 40 Under 40 Class of 2025. Eric began his career as a process engineer at Nitrex after college, quickly advancing to his current position at NSL. This recognition from Heat Treat Today stems from Eric’s unique combination of deep...",
+    "url": "https://www.nslanalytical.com/about/company-news",
+    "pass": 1
+   },
+   {
+    "quote": "LOS ANGELES – June 27, 2024 – Levine Leichtman Capital Partners (“LLCP”), a Los Angeles-based private equity firm, today announced that it has acquired NSL Analytical Services, Inc. (“NSL” or the “Company”) in partnership with management. Financial terms of the transaction were not disclosed. NSL is a leading materials testing provider serving a diverse client...",
+    "url": "https://www.nslanalytical.com/about/company-news",
+    "pass": 1
+   },
+   {
+    "quote": "NSL Analytical Offers Delta Qualification to Speed Up Parts Production Through Additive Manufacturing",
+    "url": "https://www.nslanalytical.com/about/company-news",
+    "pass": 1
+   },
+   {
+    "quote": "Qualification of materials made by additive manufacturing is an essential step toward moving to the production of parts for regulated industries. This is a thorough process requiring many tests to be completed in order to set standards that validate the printed material. It also points the way toward reliable and consistent industrial additive manufacturing. The...",
+    "url": "https://www.nslanalytical.com/about/company-news",
+    "pass": 1
+   },
+   {
+    "quote": "Over the past 30 years, additive manufacturing has progressed from simple design prototypes to full-fledged production across all metal alloy types and materials classes. It is a fundamentally enabling technology that links digital design for performance to advanced materials science.",
+    "url": "https://www.nslanalytical.com/testing-services/additive-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "for expanded production.",
+    "url": "https://www.nslanalytical.com/testing-services/additive-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Powder Physical Properties testing",
+    "url": "https://www.nslanalytical.com/testing-services/additive-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Additively printed part testing and characterization",
+    "url": "https://www.nslanalytical.com/testing-services/additive-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "In the area of materials chemistry analysis we provide services from mass spectroscopy,",
+    "url": "https://www.nslanalytical.com/testing-services/additive-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Accreditations & Approvals for Additive Manufacturing & 3D Printing",
+    "url": "https://www.nslanalytical.com/testing-services/additive-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Nadcap Certification and Scope [PRI]",
+    "url": "https://www.nslanalytical.com/testing-services/additive-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Product Validation Testing Services",
+    "url": "https://www.nslanalytical.com/industries-served",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing & 3D Printing",
+    "url": "https://www.nslanalytical.com/industries-served",
+    "pass": 1
+   },
+   {
+    "quote": "Metal Ingots / Mill Products",
+    "url": "https://www.nslanalytical.com/industries-served",
+    "pass": 1
+   },
+   {
+    "quote": "At NSL Analytical, we are proud to work with mission-critical industries to provide the most thorough chemical and metallurgical testing possible. From commercial aerospace and hypersonics to defense and additive manufacturing, our accredited testing laboratory and expert scientists deliver reliable results and fast turnarounds for your unique material needs.",
+    "url": "https://www.nslanalytical.com/industries-served",
+    "pass": 1
+   },
+   {
+    "quote": "Advances in materials and design mean commercial airframes and engines are becoming more efficient every day. However, the construction materials and process technology are more complex than ever. That means it has become even more critical for the final parts to be characterized to guarantee that they will function properly.",
+    "url": "https://www.nslanalytical.com/industries-served/aerospace",
+    "pass": 1
+   },
+   {
+    "quote": "Carbon/carbon composites are being applied in an increasing number of aerospace applications because of their low weight, high strength, and high operating temperatures. However, these complex materials require close process control to prevent delamination, voids, and other flaws.",
+    "url": "https://www.nslanalytical.com/industries-served/aerospace",
+    "pass": 1
+   },
+   {
+    "quote": "Composites are tested for the same properties of strength, hardness, shear, flexure, fracture toughness, and fatigue as conventional materials but our experienced team modifies these tests to match the structures of the many varieties of composites found on today’s aircraft.",
+    "url": "https://www.nslanalytical.com/industries-served/aerospace",
+    "pass": 1
+   },
+   {
+    "quote": "Learn how NSL Analytical supports innovation by testing powder metal feed stock, prototype designs and final product in the",
+    "url": "https://www.nslanalytical.com/industries-served/aerospace",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing & 3D Printing",
+    "url": "https://www.nslanalytical.com/industries-served/aerospace",
+    "pass": 1
+   },
+   {
+    "quote": "Accreditations & Approvals for Aerospace Industry",
+    "url": "https://www.nslanalytical.com/industries-served/aerospace",
+    "pass": 1
+   },
+   {
+    "quote": "Pratt and Whitney Aircraft Engine Group",
+    "url": "https://www.nslanalytical.com/industries-served/aerospace",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "You can be confident in your materials after our experts test and confirm your quality, composition and formulations. “NSL delivers the most consistent test results we have experienced” - Aerospace Client",
+    "url": "https://www.nslanalytical.com/",
+    "pass": 1
+   },
+   {
+    "quote": "You’re in good hands. With talented and experienced metallurgists, scientists and laboratory technicians on staff, our team members are the reason why we’ve been an industry leader since 1945.",
+    "url": "https://www.nslanalytical.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ASTM AM CoE Snapshot Workshop on Advanced Metal Manufacturing",
+    "url": "https://www.nslanalytical.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Space Manufacturing - NSL Analytical : NSL Analytical",
+    "url": "https://www.nslanalytical.com/industries-served/space-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Reliable, Accurate Testing for Space Manufacturing",
+    "url": "https://www.nslanalytical.com/industries-served/space-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Space manufacturing is at the forefront of innovation, technology and material science, pioneering sustainable development for space exploration and new industries. This makes full service testing a critical step for risk mitigation, equipment qualification and quality assurance.",
+    "url": "https://www.nslanalytical.com/industries-served/space-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://www.nslanalytical.com/industries-served/space-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "The right analyses are the key to advancing the new space manufacturing ecosystem.",
+    "url": "https://www.nslanalytical.com/industries-served/space-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "New materials and process innovations are fueling a golden age of innovation in design and manufacturing for space applications,",
+    "url": "https://www.nslanalytical.com/industries-served/space-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "At NSL Analytical, our qualified analysts support space materials and manufacturing with thorough testing. This ranges from validation of feedstock materials in additive manufacturing to ensure their conformance to chemistry and physical properties requirements all the way through supporting the development of design curves for mechanical properties testing.",
+    "url": "https://www.nslanalytical.com/industries-served/space-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Accreditations & Approvals for Space Manufacturing",
+    "url": "https://www.nslanalytical.com/industries-served/space-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "NSL is a trusted testing vendor for top manufacturers and maintains several quality approvals, including:",
+    "url": "https://www.nslanalytical.com/industries-served/space-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "GE Aerospace S-400",
+    "url": "https://www.nslanalytical.com/industries-served/space-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Rolls Royce Civil Aerospace",
+    "url": "https://www.nslanalytical.com/industries-served/space-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Defense Manufacturing - NSL Analytical : NSL Analytical",
+    "url": "https://www.nslanalytical.com/industries-served/defense-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Defense Manufacturing",
+    "url": "https://www.nslanalytical.com/industries-served/defense-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://www.nslanalytical.com/industries-served/defense-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "NSL Analytical is proud to support materials and manufacturing innovation across the United States defense supply chain.",
+    "url": "https://www.nslanalytical.com/industries-served/defense-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "It includes testing of critical materials like rare earth elements and titanium. Applications we support include hypersonics and submarine manufacturing.",
+    "url": "https://www.nslanalytical.com/industries-served/defense-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Accreditations for Defense Manufacturing",
+    "url": "https://www.nslanalytical.com/industries-served/defense-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Nadcap (National Aerospace and Defense Contractors Accreditation Program) ensures supplier quality throughout the aerospace supply chain by establishing and auditing stringent industry-managed consensus quality process standards.",
+    "url": "https://www.nslanalytical.com/industries-served/defense-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing & 3D Printing - NSL Analytical : NSL Analytical",
+    "url": "https://www.nslanalytical.com/industries-served/additive-manufacturing-3d-printing",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing & 3D Printing",
+    "url": "https://www.nslanalytical.com/industries-served/additive-manufacturing-3d-printing",
+    "pass": 1
+   },
+   {
+    "quote": "Leaders in Metal Additive Manufacturing Testing",
+    "url": "https://www.nslanalytical.com/industries-served/additive-manufacturing-3d-printing",
+    "pass": 1
+   },
+   {
+    "quote": "Metal additive manufacturing productivity has improved by orders of magnitude in its 2+ decades of industrial use. It is going through an exponential development cycle with myriad new alloy development approaches coupled with exciting new process improvements.",
+    "url": "https://www.nslanalytical.com/industries-served/additive-manufacturing-3d-printing",
+    "pass": 1
+   },
+   {
+    "quote": "Taken together a new phase of industrial application expansion of its use is happening. The key to unlocking this potential is increasing the confidence and speed of deployment for new process and alloy combinations. The foundation for doing that is creation of salient materials data sets that inform the use of AM printed metals for specific applications.",
+    "url": "https://www.nslanalytical.com/industries-served/additive-manufacturing-3d-printing",
+    "pass": 1
+   },
+   {
+    "quote": "Today, NSL is a world leader in testing for industrial metal AM powder feedstock and components and is deeply invested in growing this exciting community of practice. We have extensive capabilities ranging from alloy chemistry, to powder, to characterization, to mechanical testing.",
+    "url": "https://www.nslanalytical.com/industries-served/additive-manufacturing-3d-printing",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing Services",
+    "url": "https://www.nslanalytical.com/industries-served/additive-manufacturing-3d-printing",
+    "pass": 1
+   },
+   {
+    "quote": "Metal Additive Manufacturing Modalities",
+    "url": "https://www.nslanalytical.com/industries-served/additive-manufacturing-3d-printing",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing is a broad industry term that encompasses many feedstock and manufacturing processes.",
+    "url": "https://www.nslanalytical.com/industries-served/additive-manufacturing-3d-printing",
+    "pass": 1
+   },
+   {
+    "quote": "defines 7 different categories of manufacturing processes that are considered to be part of additive manufacturing. Below is an overview of the major classes of metal additive manufacturing that NSL is testing today. We also support development and commercialization of new processes, for example cold metal fusion, by providing foundational data sets compliant with the highest quality systems.",
+    "url": "https://www.nslanalytical.com/industries-served/additive-manufacturing-3d-printing",
+    "pass": 1
+   },
+   {
+    "quote": "Accreditations & Approvals for Additive Manufacturing & 3D Printing",
+    "url": "https://www.nslanalytical.com/industries-served/additive-manufacturing-3d-printing",
+    "pass": 1
+   },
+   {
+    "quote": "GE Aerospace S-400",
+    "url": "https://www.nslanalytical.com/industries-served/additive-manufacturing-3d-printing",
+    "pass": 1
+   },
+   {
+    "quote": "NSL Analytical Offers Delta Qualification to Speed Up Parts Production Through Additive Manufacturing",
+    "url": "https://www.nslanalytical.com/about/company-news",
+    "pass": 1
+   },
+   {
+    "quote": "Qualification of materials made by additive manufacturing is an essential step toward moving to the production of parts for regulated industries. This is a thorough process requiring many tests to be completed in order to set standards that validate the printed material. It also points the way toward reliable and consistent industrial additive manufacturing. The...",
+    "url": "https://www.nslanalytical.com/about/company-news",
+    "pass": 1
+   },
+   {
+    "quote": "A New Collaboration in Additive Manufacturing",
+    "url": "https://www.nslanalytical.com/about/company-news",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing - NSL Analytical : NSL Analytical",
+    "url": "https://www.nslanalytical.com/testing-services/additive-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://www.nslanalytical.com/testing-services/additive-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Over the past 30 years, additive manufacturing has progressed from simple design prototypes to full-fledged production across all metal alloy types and materials classes. It is a fundamentally enabling technology that links digital design for performance to advanced materials science.",
+    "url": "https://www.nslanalytical.com/testing-services/additive-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "NSL Analytical is a thought leader in testing for industrial additive manufacturing. From metal powder to metal wire to ceramic powders our services are supplying the source of truth data for feedstock characterization that manufacturers and end users need to introduce additive technologies. We are also active in supporting standards development and",
+    "url": "https://www.nslanalytical.com/testing-services/additive-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "NSL supports Additive Manufacturing in several major efforts:",
+    "url": "https://www.nslanalytical.com/testing-services/additive-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Accreditations & Approvals for Additive Manufacturing & 3D Printing",
+    "url": "https://www.nslanalytical.com/testing-services/additive-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "GE Aerospace S-400",
+    "url": "https://www.nslanalytical.com/testing-services/additive-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://www.nslanalytical.com/industries-served",
+    "pass": 1
+   },
+   {
+    "quote": "Defense Manufacturing",
+    "url": "https://www.nslanalytical.com/industries-served",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing & 3D Printing",
+    "url": "https://www.nslanalytical.com/industries-served",
+    "pass": 1
+   },
+   {
+    "quote": "At NSL Analytical, we are proud to work with mission-critical industries to provide the most thorough chemical and metallurgical testing possible. From commercial aerospace and hypersonics to defense and additive manufacturing, our accredited testing laboratory and expert scientists deliver reliable results and fast turnarounds for your unique material needs.",
+    "url": "https://www.nslanalytical.com/industries-served",
+    "pass": 1
+   },
+   {
+    "quote": "Commercial Aerospace - NSL Analytical : NSL Analytical",
+    "url": "https://www.nslanalytical.com/industries-served/aerospace",
+    "pass": 1
+   },
+   {
+    "quote": "Aerospace Testing Results You Can Trust",
+    "url": "https://www.nslanalytical.com/industries-served/aerospace",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing Services",
+    "url": "https://www.nslanalytical.com/industries-served/aerospace",
+    "pass": 1
+   },
+   {
+    "quote": "Carbon/carbon composites are being applied in an increasing number of aerospace applications because of their low weight, high strength, and high operating temperatures. However, these complex materials require close process control to prevent delamination, voids, and other flaws.",
+    "url": "https://www.nslanalytical.com/industries-served/aerospace",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing & 3D Printing",
+    "url": "https://www.nslanalytical.com/industries-served/aerospace",
+    "pass": 1
+   },
+   {
+    "quote": "Accreditations & Approvals for Aerospace Industry",
+    "url": "https://www.nslanalytical.com/industries-served/aerospace",
+    "pass": 1
+   },
+   {
+    "quote": "NSL is a trusted vendor to many top manufacturers and maintains several quality",
+    "url": "https://www.nslanalytical.com/industries-served/aerospace",
+    "pass": 1
+   },
+   {
+    "quote": "GE Aerospace S-400",
+    "url": "https://www.nslanalytical.com/industries-served/aerospace",
+    "pass": 1
+   },
+   {
+    "quote": "Rolls Royce Civil Aerospace",
+    "url": "https://www.nslanalytical.com/industries-served/aerospace",
+    "pass": 1
+   },
+   {
+    "quote": "Our team of metallurgical engineers, scientists and technicians provides accurate nuclear materials specifications and testing results based on our comprehensive",
+    "url": "https://www.nslanalytical.com/industries-served/power-generation",
+    "pass": 1
+   },
+   {
+    "quote": "Materials for nuclear power plants include Zircaloy alloys for reactors and reactor vessels, various materials for steam generators, turbines, heat exchangers and piping, plus Boron enriched stainless steel materials for radiation shielding, and B4C pellets for B10 concentration. Materials must retain their function, strength and toughness under bombardment by neutrons and gamma radiation.",
+    "url": "https://www.nslanalytical.com/industries-served/power-generation",
+    "pass": 1
+   },
+   {
+    "quote": "Therefore, reliable operation of nuclear plant components demands certainty of alloy chemistry, assurance that materials are defect-free, and confidence in alloy strength, fracture toughness, and resistance to fatigue, corrosion, and stress corrosion cracking.",
+    "url": "https://www.nslanalytical.com/industries-served/power-generation",
+    "pass": 1
+   },
+   {
+    "quote": "At NSL Analytical, we are dedicated to providing the highest quality, reliable results for our customers. Our experienced team of scientists, metallurgists and technicians apply their expertise in testing chemicals, alloys, composites and other materials for a wide range of applications in many industries.",
+    "url": "https://www.nslanalytical.com/industries-served/additional-industries",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "NSL Analytical Services Expands Testing Capabilities with Acquisition of Rocky Mountain Testing Solutions - Read More",
+    "url": "https://www.nslanalytical.com/",
+    "pass": 1
+   },
+   {
+    "quote": "defines 7 different categories of manufacturing processes that are considered to be part of additive manufacturing. Below is an overview of the major classes of metal additive manufacturing that NSL is testing today. We also support development and commercialization of new processes, for example cold metal fusion, by providing foundational data sets compliant with the highest quality systems.",
+    "url": "https://www.nslanalytical.com/industries-served/additive-manufacturing-3d-printing",
+    "pass": 1
+   },
+   {
+    "quote": "NSL Analytical Services Expands Testing Capabilities with Acquisition of Rocky Mountain Testing Solutions",
+    "url": "https://www.nslanalytical.com/about/company-news",
+    "pass": 1
+   },
+   {
+    "quote": "LOS ANGELES – June 27, 2024 – Levine Leichtman Capital Partners (“LLCP”), a Los Angeles-based private equity firm, today announced that it has acquired NSL Analytical Services, Inc. (“NSL” or the “Company”) in partnership with management. Financial terms of the transaction were not disclosed. NSL is a leading materials testing provider serving a diverse client...",
+    "url": "https://www.nslanalytical.com/about/company-news",
+    "pass": 1
+   },
+   {
+    "quote": "We can also test the particle size distribution of powder materials used in electrodes and solid electrolytes with techniques such as sieve analysis or laser diffraction. Laser diffraction analysis can be carried out on either wet- or dry-dispersed samples down to submicron resolution.",
+    "url": "https://www.nslanalytical.com/industries-served/battery-materials",
+    "pass": 1
+   },
+   {
+    "quote": "If you do not see a particular service listed above, contact us today to learn more about our nuclear power materials testing services.",
+    "url": "https://www.nslanalytical.com/industries-served/power-generation",
+    "pass": 1
+   },
+   {
+    "quote": "Electronic devices are basically arrays of transistors, resistors, capacitors, and semiconductor devices arranged on printed circuit boards (PCBs) that drive computers, cell phones, keyboards, cameras, televisions, radios, and the unending multitude of software programs that enable so many people to be so productive.",
+    "url": "https://www.nslanalytical.com/industries-served/additional-industries",
+    "pass": 1
+   },
+   {
+    "quote": "Modern printed circuit boards are the most complex devices imaginable. Today’s PCBs consist of multilayer boards arrayed with ever-smaller devices connected in novel ways to reduce size and weight. They combine through-hole and surface mount processes involving thousands of components that require precision to less than a millimeter, and often down to micron levels.",
+    "url": "https://www.nslanalytical.com/industries-served/additional-industries",
+    "pass": 1
+   },
+   {
+    "quote": "Because the industry is largely unregulated, consumers are sometimes skeptical that the products contain the nutraceuticals listed. To address this issue, manufacturers can establish credibility by having an independent testing lab such as NSL analyze their products and guarantee the presence of the beneficial chemicals they claim.",
+    "url": "https://www.nslanalytical.com/industries-served/additional-industries",
+    "pass": 1
+   },
+   {
+    "quote": "NSL Analytical Services corporate offices and chemistry lab are located at 4450 Cranwood Parkway in Warrensville Heights, OH — a suburb of Cleveland. The 31,000 square foot facility houses our administrative offices, customer service department, and polymer, ophthalmic, elemental chemical analysis, and composite materials testing laboratory.",
+    "url": "https://www.nslanalytical.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "For 80 years, we’ve strived to always earn our customers’ trust by first listening to their needs and then delivering the most accurate and dependable results possible. That trust has been the touchstone of our business since its inception and will continue to carry us for the next 80 years.",
+    "url": "https://www.nslanalytical.com/about/years-of-success",
+    "pass": 1
+   },
+   {
+    "quote": "NSL will be a company that is a customer responsive, growth directed, and profitable organization that develops, empowers, and challenges all employees to excel in their areas of expertise.",
+    "url": "https://www.nslanalytical.com/about/years-of-success",
+    "pass": 1
+   },
+   {
+    "quote": "around the world, according to Larry Somrack, President.",
+    "url": "https://www.labvantage.com/pdfs/knowledge-center/case-studies/Contract-Testing-NSL-Analytical-Services.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "The information contained in this document is proprietary and confidential to LABVANTAGE Solutions, Inc. No part of this document may be reproduced or transmitted in any form or by any means,",
+    "url": "https://www.labvantage.com/pdfs/knowledge-center/case-studies/Contract-Testing-NSL-Analytical-Services.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "notice, and LABVANTAGE does not warrant that the material contained in this document is error-free. If you find any problems with this document, please report them to LABVANTAGE in writing.",
+    "url": "https://www.labvantage.com/pdfs/knowledge-center/case-studies/Contract-Testing-NSL-Analytical-Services.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "NSL Analytical Services: Revenue, Competitors, Alternatives",
+    "url": "https://growjo.com/company/NSL_Analytical_Services",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue and Competitors",
+    "url": "https://growjo.com/company/NSL_Analytical_Services",
+    "pass": 3
+   },
+   {
+    "quote": "Estimated Revenue & Valuation",
+    "url": "https://growjo.com/company/NSL_Analytical_Services",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated annual revenue is currently",
+    "url": "https://growjo.com/company/NSL_Analytical_Services",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated revenue per employee is $",
+    "url": "https://growjo.com/company/NSL_Analytical_Services",
+    "pass": 3
+   },
+   {
+    "quote": "Annual Revenue, Growth & Competitor Analysis Report for Nsl Analytical Services - IncFact",
+    "url": "https://incfact.com/company/nslanalyticalservices-cleveland-oh/",
+    "pass": 3
+   },
+   {
+    "quote": "Nsl Analytical Services Revenue, Growth & Competitor Profile",
+    "url": "https://incfact.com/company/nslanalyticalservices-cleveland-oh/",
+    "pass": 3
+   },
+   {
+    "quote": "See Exact Annual Revenue",
+    "url": "https://incfact.com/company/nslanalyticalservices-cleveland-oh/",
+    "pass": 3
+   },
+   {
+    "quote": "Note: Revenues for privately held companies are statistical evaluations.",
+    "url": "https://incfact.com/company/nslanalyticalservices-cleveland-oh/",
+    "pass": 3
+   },
+   {
+    "quote": "What is the company's size? (Annual sales and employees)",
+    "url": "https://incfact.com/company/nslanalyticalservices-cleveland-oh/",
+    "pass": 3
+   },
+   {
+    "quote": "Nsl Analytical Services's annual revenues are $10 - $100 million",
+    "url": "https://incfact.com/company/nslanalyticalservices-cleveland-oh/",
+    "pass": 3
+   },
+   {
+    "quote": "(see exact revenue data)",
+    "url": "https://incfact.com/company/nslanalyticalservices-cleveland-oh/",
+    "pass": 3
+   },
+   {
+    "quote": "Nsl Analytical Services Annual Revenue and Growth Rate",
+    "url": "https://incfact.com/company/nslanalyticalservices-cleveland-oh/",
+    "pass": 3
+   },
+   {
+    "quote": "Note: Nsl Analytical Services's revenues are gauged from an analysis of company filings.",
+    "url": "https://incfact.com/company/nslanalyticalservices-cleveland-oh/",
+    "pass": 3
+   },
+   {
+    "quote": "These are the largest companies by revenue. However, they may not have the largest market share in this industry if they have diversified into other business lines.",
+    "url": "https://incfact.com/company/nslanalyticalservices-cleveland-oh/",
+    "pass": 3
+   },
+   {
+    "quote": "While some companies compete with neighboring businesses for customers, other companies may compete to attract skilled employees.",
+    "url": "https://incfact.com/company/nslanalyticalservices-cleveland-oh/",
+    "pass": 3
+   },
+   {
+    "quote": "These companies are in the same general field as Nsl Analytical Services and are rapidly expanding. Companies may grow organically or through acquisition. In some cases apparently high growth rates may be caused by data that weren't available in previous years.",
+    "url": "https://incfact.com/company/nslanalyticalservices-cleveland-oh/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "If you do not see a particular service listed above, contact us today to learn more about our nuclear power materials testing services.",
+    "url": "https://www.nslanalytical.com/industries-served/power-generation",
+    "pass": 1
+   },
+   {
+    "quote": "At NSL, we deliver mission-critical information that our customers trust through accurate, timely, objective materials analysis testing & consulting. Learn more about our Mission, Vision, and Core Values below, then contact us to learn more or request a quote.",
+    "url": "https://www.nslanalytical.com/about/years-of-success",
+    "pass": 1
+   },
+   {
+    "quote": "To learn how NSL can work with you, contact us online or call our technical sales team at 877.560.3875.",
+    "url": "https://www.nslanalytical.com/about/years-of-success",
+    "pass": 1
+   },
+   {
+    "quote": "Test reliability and valid results are of the utmost importance for quality assurance. That’s why NSL is dedicated to providing accuracy, repeatability, traceability, and dependability. Contact us to speak with our dedicated team to learn more about our commitment to reliability.",
+    "url": "https://www.nslanalytical.com/about/reliability",
+    "pass": 1
+   },
+   {
+    "quote": "B2B email lists",
+    "url": "https://growjo.com/company/NSL_Analytical_Services",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Email Finder",
+    "url": "https://growjo.com/company/NSL_Analytical_Services",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Companies that use materials regulated by government agencies must deal with far more than manufacturing a product that will function effectively. They must be able to prove that they follow all regulations by keeping detailed records complete with documentation.",
+    "url": "https://www.nslanalytical.com/industries-served/additional-industries",
+    "pass": 1
+   },
+   {
+    "quote": "Materials are regulated and monitored by many federal and state agencies. The following are the major federal agencies that regulate materials:",
+    "url": "https://www.nslanalytical.com/industries-served/additional-industries",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "NSL Analytical — Mar 5, 2024 · Since 1945, NSL Analytical Services has been your trusted partner for fast, thorough, and reliable analytical chemistry and metallurgical materials testing.",
+    "url": "https://www.nslanalytical.com/",
+    "pass": 3
+   },
+   {
+    "quote": "NSL Analytical - 仪舶仪器 — Jan 25, 2023 · NSL Analytical Services Inc. is an independent commercial materials testing laboratory. NSL's analytical testing services include a broad spectrum of analytical testing capabilities for …",
+    "url": "https://www.yiboyiqi.com/nsl-analytical/",
+    "pass": 3
+   },
+   {
+    "quote": "NSL Analytical Services, Inc. Company Overview, Contact ... — NSL Analytical Services, Inc. Consumer Services Ohio, United States 51-200 Employees NSL Analytical Services, Inc. is an independent testing laboratory specializing in materials analysis and testing across metals, plastics, composites, and ceramics, in various states of matter. Founded in 1945 and based in the Cleveland area, the compan",
+    "url": "https://leadiq.com/c/nsl-analytical-services-inc/5a1d82cb24000024005d925f",
+    "pass": 3
+   },
+   {
+    "quote": "NSL Analytical Services - NAATBatt International — Whether you require material characterization, process evaluation, failure analysis, quality control or specialized testing, you can trust the chemists, metallurgists, and technicians at NSL Analytical to provide accurate, reliable and repeatable testing results.",
+    "url": "https://www.naatbatt.org/business-directory/nsl-analytical-services",
+    "pass": 3
+   },
+   {
+    "quote": "NSL Analytical Services Inc - Company Profile and NewsNSL Analytical Services Company Profile - Office Locations ...Nsl Analytical Services - laboratorynetwork.comNSL Analytical Services | Company Profiles | Lucintel — Aug 31, 1993 · NSL Analytical Services, Inc. provides materials testing and analysis services. The Company specializes in chemical composition testing, metallurgical analysis, and a",
+    "url": "https://www.bloomberg.com/profile/company/0005093D:US",
+    "pass": 3
+   },
+   {
+    "quote": "NSL Analytical Services Company Profile - Office Locations ...Nsl Analytical Services - laboratorynetwork.comNSL Analytical Services | Company Profiles | Lucintel — NSL Analytical Services operates as a commercial materials testing laboratory. It is also involved in inorganic trace element analysis, metallurgical evaluations, thermal analysis, safety testing, and more. Sep 22, 2000 · An independen",
+    "url": "https://craft.co/nsl-analytical-services",
+    "pass": 3
+   },
+   {
+    "quote": "NSL ANALYTICAL SERVICES - LabVantage — NSL Analytical Services, Inc., a Cleveland-based independent commercial testing laboratory, has been specializing in elemental chemical analysis for all types of materials since 1945.",
+    "url": "https://www.labvantage.com/pdfs/knowledge-center/case-studies/Contract-Testing-NSL-Analytical-Services.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: NSL Analytical Services achieves a paperless ... — NSL Analytical Services (Consumer Services) partnered with LabVantage Solutions (Computer Software) to solve key challenges. \"Commercial Testing Lab for inorganic materials creates paperless environment to enhance operations\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/labvantage-solutions/case-study/commercial-testing-lab-for-inorganic-materials-creates-paperless-environment-to-enhance-operations",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies: How NSL Analytical Services Uses Software ... — Explore case studies featuring NSL Analytical Services as the customer — learn how vendors and partners helped NSL Analytical Services solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/nsl-analytical-services",
+    "pass": 3
+   },
+   {
+    "quote": "NSL ANALytiCAL ServiCeS — Prices, customer-specific details, complementary tests and services, order commitments and inventory are readily available in the system. From initial quote to final statistics, reports can be accessed online via a secure browser connection.",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/labvantage-solutions_nsl-analytical-services_802995.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "NSL Analytical Services – Performance Metrics & Competitor Int… — Discover NSL Analytical Services's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/nsl-analytical-services",
+    "pass": 3
+   },
+   {
+    "quote": "NSL Analytical Services: Revenue, Competitors, Alternatives — An independent Commercial Testing Laboratory in business since 1945, NSL is a leader in the chemical analysis of all types of materials. Whether the product is metallic or non-metallic, powdered, solid, or liquid, NSL can perform most chemical analyses, from less than 1-ppm to 99.999% using ICP, ICPMS, ICP-MS, DCAR-C, Wet Chemistry and ",
+    "url": "https://growjo.com/company/NSL_Analytical_Services",
+    "pass": 3
+   },
+   {
+    "quote": "Nsl Analytical Services Revenue, Growth & Competitor ProfileNSL AnalyticalNSL Analytical Services, Inc. Company Profile: Financials ...NSL Analytical Services 2026 Company Profile: Valuation ...NSL Analytical Services, Inc. Information - RocketReach — A competitive analysis shows these companies are in the same general field as Nsl Analytical Services, even though they may not compete head-to-head",
+    "url": "https://incfact.com/company/nslanalyticalservices-cleveland-oh/",
+    "pass": 3
+   },
+   {
+    "quote": "NSL Analytical Services, Inc. Company Profile: Financials ... — NSL Analytical Services, Inc. is a privately-held firm that offers independent laboratory testing services to a diverse array of customers and end markets. NSL Analytical Services, Inc. was founded in 2000.",
+    "url": "https://www.privco.com/company/nsl-analytical-services",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "NSL Analytical Services, Inc. - LinkedIn Our staff of experienced chemists, metallurgists, and technicians are experts in testing metals, alloys, plastics, composites, and ceramic materials whether in powdered, solid, or liquid state....",
+    "url": "https://hr.linkedin.com/company/nsl-analytical-services",
+    "pass": 3
+   },
+   {
+    "quote": "Joshua M. - NSL Analytical Services, Inc. | LinkedInRon Wesel - NSL Analytical Services, Inc. | LinkedInRoss Cunningham, Ph.D. - NSL Analytical Services, Inc. | LinkedInChris Keith - NSL Analytical Services, Inc. | LinkedInRoxanne Skinner - Director of Analytical Laboratory ...Dan Mauser - Chemist III/Team Lead ICP-OES at NSL Analytical ... · Experience: NSL Analytical Services, Inc. · Location: C",
+    "url": "https://www.linkedin.com/in/joshuamarrara",
+    "pass": 3
+   },
+   {
+    "quote": "Ron Wesel - NSL Analytical Services, Inc. | LinkedInRoss Cunningham, Ph.D. - NSL Analytical Services, Inc. | LinkedInChris Keith - NSL Analytical Services, Inc. | LinkedInRoxanne Skinner - Director of Analytical Laboratory ...Dan Mauser - Chemist III/Team Lead ICP-OES at NSL Analytical ... · Experience: NSL Analytical Services, Inc. · Location: Naples · 500+ connections on LinkedIn. View Ron Wesel",
+    "url": "https://www.linkedin.com/in/ron-wesel-6a94146",
+    "pass": 3
+   },
+   {
+    "quote": "Ross Cunningham, Ph.D. - NSL Analytical Services, Inc. | LinkedInChris Keith - NSL Analytical Services, Inc. | LinkedInRoxanne Skinner - Director of Analytical Laboratory ...Dan Mauser - Chemist III/Team Lead ICP-OES at NSL Analytical ... I have spent my career dedicated to bridging the gap… · Experience: NSL Analytical Services, Inc. · Education: Carnegie Mellon University · Location: New York · ",
+    "url": "https://www.linkedin.com/in/rosscunningham-phd",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "NSL Analytical Services, Inc. | Cleveland OH - FacebookNsl Analytical Services - FacebookNSL Analytical Services, LLC - FacebookNSL Analytical Services INC. - FacebookNSL Analytical Services, Inc. - FacebookNSL Analytical Services INC. - FacebookNSL Analytical is the... - NSL Analytical Services, Inc ... NSL hosted Northeast Ohio Women in 3D Printing at our Analytical Lab in Cleveland, OH. We had ",
+    "url": "https://www.facebook.com/NSLAnalytical/",
+    "pass": 3
+   },
+   {
+    "quote": "Nsl Analytical Services - Facebook Nsl Analytical Services",
+    "url": "https://www.facebook.com/Nsl-Analytical-Services-215425678477348/",
+    "pass": 3
+   },
+   {
+    "quote": "NSL Analytical Services, LLC - Facebook NSL Analytical Services, LLC",
+    "url": "https://www.facebook.com/NSL-Analytical-Services-LLC-105502672274399/",
+    "pass": 3
+   },
+   {
+    "quote": "NSL Analytical Services INC. - Facebook Facebook is showing information to help you better understand the purpose of a Page. See actions taken by the people who manage and post content.",
+    "url": "https://www.facebook.com/NSL-Analytical-Services-INC-107907092117108/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.nslanalytical.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nslanalytical.com/industries-served/space-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nslanalytical.com/industries-served/defense-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nslanalytical.com/industries-served/additive-manufacturing-3d-printing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nslanalytical.com/about/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nslanalytical.com/about/company-news",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nslanalytical.com/industries-served/additive-manufacturing-3d-printing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nslanalytical.com/about/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nslanalytical.com/testing-services/additive-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nslanalytical.com/industries-served",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nslanalytical.com/industries-served/aerospace",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nslanalytical.com/industries-served/battery-materials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nslanalytical.com/industries-served/power-generation",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nslanalytical.com/industries-served/mining",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nslanalytical.com/industries-served/additional-industries",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nslanalytical.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nslanalytical.com/about/years-of-success",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nslanalytical.com/about/reliability",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nslanalytical.com/about/turnaround",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nslanalytical.com/about/events",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.nslanalytical.com/wp-content/themes/DH-Blank-Theme/img/footer-logos-top.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.nslanalytical.com/wp-content/themes/DH-Blank-Theme/img/footer-logos-bottom.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.nslanalytical.com/wp-content/uploads/2024/06/PowderLab-1.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.nslanalytical.com/wp-content/uploads/2022/02/LaserAdditive-1.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.elsevier.com/ja-jp/products/analytical-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nslnet.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.analytical-sales.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yiboyiqi.com/nsl-analytical/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.naatbatt.org/business-directory/nsl-analytical-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/0005093D:US",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.labvantage.com/pdfs/knowledge-center/case-studies/Contract-Testing-NSL-Analytical-Services.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.casestudies.com/company/labvantage-solutions/case-study/commercial-testing-lab-for-inorganic-materials-creates-paperless-environment-to-enhance-operations",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/nsl-analytical-services",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://buildfire.com/white-label-software-services-resell-make-money/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.progress.com/partners?instrck=eyJhIjoiNjdjYmU2YzMtZDYyYi01MjZkLTNjN2ItZDczNmEwY2Q3OTA0IiwicyI6IjE3OTI2NTg2NDUwMjQtYjNjYTA4MzItMWZhMy00Mzk4LTk0NGUtMWU1ZjU2YjJhMDhlIiwiZCI6IldlYnNpdGUiLCJ0IjoxNzkyNjU4NjUyMzg0LCJzaSI6IjE3OTI2NTg2NDUwMjgtNDk0ZWM1MzMtOTk3OC00ZWJkLWI1NWItYjU5NDczMzljMjQyIn0=",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://compworth.com/company/nsl-analytical-services",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/NSL_Analytical_Services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://incfact.com/company/nslanalyticalservices-cleveland-oh/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hr.linkedin.com/company/nsl-analytical-services",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/joshuamarrara",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/ron-wesel-6a94146",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/rosscunningham-phd",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/NSLAnalytical/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Nsl-Analytical-Services-215425678477348/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/NSL-Analytical-Services-LLC-105502672274399/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/NSL-Analytical-Services-INC-107907092117108/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "NSL Analytical Services 日本 導入",
+   "results": [
+    "https://www.nslanalytical.com/",
+    "https://www.nslanalytical.com/materials-matter/a-trusting-journey-celebrating-80-years-of-nsl-analytical-services-inc",
+    "https://www.elsevier.com/ja-jp/products/analytical-services",
+    "https://www.nslnet.jp/",
+    "https://www.nslnet.jp/company-profile/business-history/",
+    "http://www.nsl.gr.jp/",
+    "https://www.nsl.nikon.com/jpn/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NSL Analytical Services 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.nslanalytical.com/",
+    "https://www.nslanalytical.com/testing-services",
+    "https://www.analytical-sales.com/",
+    "https://www.yiboyiqi.com/nsl-analytical/",
+    "https://leadiq.com/c/nsl-analytical-services-inc/5a1d82cb24000024005d925f",
+    "https://rocketreach.co/nsl-analytical-services-inc-profile_b5e1ecacf42e74bb",
+    "https://innovation-science.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NSL Analytical Services Japan",
+   "results": [
+    "https://www.nslanalytical.com/",
+    "https://www.nslanalytical.com/accreditations/iso-iec-17025-accreditation",
+    "https://www.naatbatt.org/business-directory/nsl-analytical-services",
+    "https://www.bloomberg.com/profile/company/0005093D:US",
+    "https://craft.co/nsl-analytical-services",
+    "https://www.laboratorynetwork.com/doc/nsl-analytical-services-0002",
+    "https://www.lucintel.com/company-profiles-list/nsl-analytical-services.aspx"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NSL Analytical Services manufacturing customer case study",
+   "results": [
+    "https://www.labvantage.com/pdfs/knowledge-center/case-studies/Contract-Testing-NSL-Analytical-Services.pdf",
+    "https://www.casestudies.com/company/labvantage-solutions/case-study/commercial-testing-lab-for-inorganic-materials-creates-paperless-environment-to-enhance-operations",
+    "https://www.nslanalytical.com/",
+    "https://www.casestudies.com/customer/nsl-analytical-services",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/labvantage-solutions_nsl-analytical-services_802995.pdf",
+    "https://www.nslanalytical.com/advanced-materials-testing",
+    "https://blog.nslanalytical.com/metallurgical-failure-analysis-case-studies"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NSL Analytical Services white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://buildfire.com/white-label-software-services-resell-make-money/",
+    "https://www.progress.com/partners?instrck=eyJhIjoiNjdjYmU2YzMtZDYyYi01MjZkLTNjN2ItZDczNmEwY2Q3OTA0IiwicyI6IjE3OTI2NTg2NDUwMjQtYjNjYTA4MzItMWZhMy00Mzk4LTk0NGUtMWU1ZjU2YjJhMDhlIiwiZCI6IldlYnNpdGUiLCJ0IjoxNzkyNjU4NjUyMzg0LCJzaSI6IjE3OTI2NTg2NDUwMjgtNDk0ZWM1MzMtOTk3OC00ZWJkLWI1NWItYjU5NDczMzljMjQyIn0=",
+    "https://www.servicenow.com/partners.html",
+    "https://www.databricks.com/partners/partner-program",
+    "https://aws.amazon.com/partners/programs/",
+    "https://www.seoreseller.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NSL Analytical Services founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/nsl-analytical-services",
+    "https://growjo.com/company/NSL_Analytical_Services",
+    "https://incfact.com/company/nslanalyticalservices-cleveland-oh/",
+    "https://www.nslanalytical.com/",
+    "https://www.privco.com/company/nsl-analytical-services",
+    "https://pitchbook.com/profiles/company/391823-29",
+    "https://rocketreach.co/nsl-analytical-services-inc-profile_b5e1ecacf42e74bb"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com NSL Analytical Services",
+   "results": [
+    "https://note.com/nsl_thinking/n/nded8c795aed7?hl=en",
+    "https://note.com/fab_kanano",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/dashboard",
+    "https://note.com/magic_bee6592/n/n8517f28f1ed5",
+    "https://note.com/take1029tomar/n/necbf91c49751",
+    "https://note.com/shinsuke510/n/n383a2d993990"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com NSL Analytical Services",
+   "results": [
+    "https://x.com/nslanalytical",
+    "https://x.com/EMSLAnalytical",
+    "https://x.com/LtdNsl",
+    "https://x.com/NSLNews",
+    "https://x.com/saslabindia",
+    "https://x.com/NSL_MX",
+    "https://x.com/allegrorealty"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com NSL Analytical Services",
+   "results": [
+    "https://hr.linkedin.com/company/nsl-analytical-services",
+    "https://www.linkedin.com/in/joshuamarrara",
+    "https://www.linkedin.com/in/ron-wesel-6a94146",
+    "https://www.linkedin.com/in/rosscunningham-phd",
+    "https://www.linkedin.com/in/chris-keith-b5867a5",
+    "https://www.linkedin.com/in/roxanne-skinner-abb2b4114",
+    "https://www.linkedin.com/in/dan-mauser-7a1922bb"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com NSL Analytical Services",
+   "results": [
+    "https://www.facebook.com/NSLAnalytical/",
+    "https://www.facebook.com/Nsl-Analytical-Services-215425678477348/",
+    "https://www.facebook.com/NSL-Analytical-Services-LLC-105502672274399/",
+    "https://www.facebook.com/NSL-Analytical-Services-INC-107907092117108/",
+    "https://www.facebook.com/NSLAnalytical/posts/388119896646420/",
+    "https://www.facebook.com/pages/NSL-Analytical-Services-INC/107907092117108/",
+    "https://www.facebook.com/NSLAnalytical/posts/nsl-analytical-is-the-largest-independent-laboratory-doing-elemental-and-materia/740213396071603/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NSL Analytical Services note 社長",
+   "results": [
+    "https://www.nslanalytical.com/",
+    "https://www.nslanalytical.com/materials-matter/a-trusting-journey-celebrating-80-years-of-nsl-analytical-services-inc",
+    "https://www.cbinsights.com/company/nsl-analytical-services/people",
+    "https://rocketreach.co/nsl-analytical-services-inc-management_b5e1ecacf42e74bb",
+    "https://www.linkedin.com/in/ron-wesel-6a94146",
+    "https://www.linkedin.com/in/roxanne-skinner-abb2b4114",
+    "https://hr.linkedin.com/company/nsl-analytical-services"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NSL Analytical Services X 投稿",
+   "results": [
+    "https://x.com/nslanalytical",
+    "https://www.nslanalytical.com/",
+    "https://www.nslanalytical.com/advanced-materials-testing",
+    "https://blog.nslanalytical.com/",
+    "https://blog.nslanalytical.com/all",
+    "https://www.labvantage.com/pdfs/knowledge-center/case-studies/Contract-Testing-NSL-Analytical-Services.pdf",
+    "https://www.analytical-sales.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部24頁・検索12回）"
+ }
+}

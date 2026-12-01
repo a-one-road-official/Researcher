@@ -1,0 +1,483 @@
+{
+ "name": "中森技研株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T13:15:17.391742+00:00",
+ "official_url": "http://www.nakamorigiken.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役　中森 秀樹",
+    "url": "http://www.nakamorigiken.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "代表取締役 中森 秀樹",
+    "url": "https://tenshoku.mynavi.jp/company/433489/",
+    "pass": 3
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "川崎重工業株式会社 川重明石エンジニアリング株式会社 川重岐阜サービス株式会社 川重マリンエンジニアリング株式会社 川重ファシリテック株式会社 住友理工株式会社 日本ガイシ株式会社 中央工機株式会社 黒田精工株式会社 その他",
+    "url": "http://www.nakamorigiken.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "■加工治具・組立治具・測定治具・研究開発装置・生産設備などの設計・製作 ■セラミック加工 ■ゲージ加工 ■研究開発試作 ■電気・配管工事 【主要取引先】 川崎重工業株式会社 川重明石エンジニアリング株式会社 川重岐阜サービス株式会社 川重マリンエンジニアリング株式会社 川重ファシリテック株式会社 住友理工株式会社 日本ガイシ株式会社 中央工機株式会社 黒田精工株式会社　ほか",
+    "url": "https://tenshoku.mynavi.jp/company/433489/",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "〒498-0042\n愛知県弥富市松名2-61-1",
+    "url": "https://tenshoku.mynavi.jp/company/433489/",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "15名＋役員3名",
+    "url": "https://tenshoku.mynavi.jp/company/433489/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "また、より高品質な製品を短納期でお届けしたいとの思いから設計・加工から組み付け、測定、納品までを一貫して社内で行える設備を整えてきました",
+    "url": "http://www.nakamorigiken.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "こうして先代が築き上げてきた中森ブランドの誇り・イズムをこれからもしっかりと継承し、お客様の期待に応え、さらにお客様の期待を超える製品を作り続けていきたいと考えています",
+    "url": "http://www.nakamorigiken.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2104350/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/2104350/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "加工治具・組立治具・測定治具・研究開発装置・生産設備等の設計・製作",
+    "url": "http://www.nakamorigiken.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、昭和５9年の設立以来、ここ弥富市で治工具、自動車部品、研究開発装置などの製造に携わってきました",
+    "url": "http://www.nakamorigiken.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "治具製作に関わるすべての工程を自社完結するための設備を取り揃えています",
+    "url": "http://www.nakamorigiken.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "レイ治具研削ヘッド HNI-ANA スイス製",
+    "url": "http://www.nakamorigiken.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "■加工治具・組立治具・測定治具・研究開発装置・生産設備などの設計・製作",
+    "url": "https://tenshoku.mynavi.jp/company/433489/",
+    "pass": 3
+   },
+   {
+    "quote": "治具製作に関わるすべての工程を自社完結するための設備を取り揃えています",
+    "url": "https://mono.ipros.com/company/detail/2104350/",
+    "pass": 3
+   },
+   {
+    "quote": "当社では加工治具・組立治具・測定治具・研究開発装置・生産設備等の",
+    "url": "https://mono.ipros.com/company/detail/2104350/",
+    "pass": 3
+   },
+   {
+    "quote": "■加工治具・組立治具・測定治具・研究開発装置・生産設備等の設計・製作",
+    "url": "https://mono.ipros.com/company/detail/2104350/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "3Dプリンター",
+    "url": "http://www.nakamorigiken.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "CAD/CAM Dassault Systèmes CATIA",
+    "url": "http://www.nakamorigiken.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "CAD/CAM OPEN MIND hyperMILL",
+    "url": "http://www.nakamorigiken.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "CAD/CAM 松浦Virtual Gibbs",
+    "url": "http://www.nakamorigiken.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンター",
+    "url": "http://www.nakamorigiken.co.jp/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "https://www.nakamorigiken.co.jp/",
+    "url": "https://tenshoku.mynavi.jp/company/433489/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "高硬度のセラミックまで幅広い素材で高精度部品の切削加工を行っております",
+    "url": "http://www.nakamorigiken.co.jp/processing/",
+    "pass": 1
+   },
+   {
+    "quote": "設計・製作をはじめ、セラミック加工、ゲージ加工などさまざまな事業を",
+    "url": "https://mono.ipros.com/company/detail/2104350/",
+    "pass": 3
+   },
+   {
+    "quote": "セラミックまで幅広い素材で高精度部品の切削加工を行っております",
+    "url": "https://mono.ipros.com/company/detail/2104350/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "「掲載お知らせ」に登録しておくと、この企業が求人を再開した際にメールでお知らせします",
+    "url": "https://tenshoku.mynavi.jp/company/433489/",
+    "pass": 3
+   },
+   {
+    "quote": "この企業の「掲載お知らせ」メールを受けとる",
+    "url": "https://tenshoku.mynavi.jp/company/433489/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "中森技研 株式会社の 会社概要 - マイナビ転職 — 中森技研 株式会社の 会社概要 - マイナビ転職 マイナビ転職 https://tenshoku.mynavi.jp > company",
+    "url": "https://tenshoku.mynavi.jp/company/433489/",
+    "pass": 3
+   },
+   {
+    "quote": "中森技研 | 企業 情報 - イプロス ものづくり — 中森技研 | 企業 情報 - イプロス ものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 産業用機械",
+    "url": "https://mono.ipros.com/company/detail/2104350/",
+    "pass": 3
+   },
+   {
+    "quote": "会社 案内 - 中森技研 株式 会社 — 会社 案内 - 中森技研 株式 会社 中森技研株式会社 http://www.nakamorigiken.co.jp > company",
+    "url": "http://www.nakamorigiken.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "中森技研 株式 会社 の求人・中途採用 情報 - doda — 中森技研 株式 会社 の求人・中途採用 情報 - doda doda https://doda.jp > CompanyJobs > j_id__10165840635",
+    "url": "https://doda.jp/DodaFront/View/CompanyJobs/j_id__10165840635/",
+    "pass": 3
+   },
+   {
+    "quote": "中森技研 株式 会社 のアルバイト・バイト求人 情報 - タウンワーク — 中森技研 株式 会社 のアルバイト・バイト求人 情報 - タウンワーク タウンワーク https://townwork.net > ... > 宇宙関連機器の製造スタッフ",
+    "url": "https://townwork.net/viewjob/jobid_06a21adfa366c736/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 中森技研 株式会社 — お問い合わせ - 中森技研 株式会社 中森技研株式会社 https://www.nakamorigiken.co.jp > inquiry",
+    "url": "https://www.nakamorigiken.co.jp/inquiry/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.nakamorigiken.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.nakamorigiken.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.nakamorigiken.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.nakamorigiken.co.jp/equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.nakamorigiken.co.jp/processing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.nakamorigiken.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.nakamorigiken.co.jp/equipment/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://www.nakamorigiken.co.jp/img/recruit/recruit_catch.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.gkn.co.jp/business/mold/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/cg2/%E8%A9%A6%E4%BD%9C%E9%87%91%E5%9E%8B/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tenshoku.mynavi.jp/company/433489/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2104350/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gkn-kk.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chunichi-giken.com/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "中森技研 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.gkn.co.jp/business/mold/",
+    "https://mono.ipros.com/cg2/%E8%A9%A6%E4%BD%9C%E9%87%91%E5%9E%8B/",
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://partners.solize.com/manufacturing/technology/rapid-mold",
+    "https://kakounosusume.com/product/epomold/",
+    "http://www.nakamorigiken.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "中森技研 会社概要 事業内容",
+   "results": [
+    "https://tenshoku.mynavi.jp/company/433489/",
+    "https://mono.ipros.com/company/detail/2104350/",
+    "http://www.nakamorigiken.co.jp/company/",
+    "https://doda.jp/DodaFront/View/CompanyJobs/j_id__10165840635/",
+    "https://townwork.net/viewjob/jobid_06a21adfa366c736/",
+    "https://tsukulink.net/aichi/city_232351/575748",
+    "https://eigyo-mfg.com/service/navi/company/uCkcyY4u6r44",
+    "https://compalyze.co.jp/company/2180001097603",
+    "https://employment.en-japan.com/comp-58168/",
+    "https://nakamorigiken.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "中森技研 お問い合わせ メール",
+   "results": [
+    "https://www.nakamorigiken.co.jp/inquiry/",
+    "https://www.gkn-kk.co.jp/contact/",
+    "https://www.chunichi-giken.com/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "https://nakamura-machinery.jp/contact/index.html",
+    "https://www.nakajimagiken.com/contact",
+    "https://nogamigiken.com/contact/",
+    "https://nakata-giken.com/contact/",
+    "https://www.giken.com/ja/contact/",
+    "https://www.kawaguchigiken.co.jp/contact/",
+    "https://nakamorigiken.co.jp/inquiry/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com 中森技研",
+   "results": [
+    "https://note.com/hyouga_2000/n/n2eeaea364bf5",
+    "https://note.com/clipcorporation/n/n265f7fe4f42f",
+    "https://note.com/takeshi_tada/n/n34da698339dc",
+    "https://note.com/richio_chikano/n/n6fc1938183c0",
+    "https://note.com/ikinoko4101/n/n7a189129f7ae",
+    "https://note.com/shirounakamori/n/n32ca0bcd812e",
+    "https://note.com/hyouga_2000/n/nf1c493f38e93",
+    "https://note.com/7tsukimoto",
+    "https://note.com/areai/n/n7576235b60b6",
+    "https://note.com/tag/%E3%83%AC%E3%83%BC%E3%83%B3%E3%82%B3%E3%83%B3%E3%83%87%E3%82%A3%E3%82%B7%E3%83%A7%E3%83%B3"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com 中森技研",
+   "results": [
+    "https://x.com/narumikeisuke/status/2124829742251790692",
+    "https://x.com/2jp_7/status/2078089482742771897",
+    "https://x.com/i/trending/2118724005024927978",
+    "https://x.com/p_curation/status/2067505432600674787",
+    "https://x.com/p_curation/status/2069240713997697256",
+    "https://x.com/hasi07170923/status/852115080703385600",
+    "https://x.com/narumikeisuke",
+    "https://x.com/DAIOTHEGARDEN/status/2021079878880440505",
+    "https://x.com/NTyanagihara/status/2105925500669714520?lang=ar",
+    "https://x.com/kotobuki_nakao/status/2110098245880025276"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com 中森技研",
+   "results": [
+    "https://www.linkedin.com/pub/dir/%E5%8D%83%E8%B3%80/+",
+    "https://jp.linkedin.com/in/shota-nakamori-46295815a",
+    "https://jp.linkedin.com/in/shunsuke-%E4%BF%8A%E4%BB%8B-someya-%E6%9F%93%E8%B0%B7-894a28131",
+    "https://jp.linkedin.com/in/nakamori",
+    "https://www.linkedin.com/pub/dir/%E7%AB%A0%E5%A4%AA/+",
+    "https://jp.linkedin.com/in/tetsuji-ishii-a3501830",
+    "https://jp.linkedin.com/in/%E6%81%B5%E5%90%BE-%E4%B8%AD%E7%94%B0-17466941",
+    "https://jp.linkedin.com/posts/hiroyuki-uchida-a89b26104_%E3%81%94%E5%A0%B1%E5%91%8Apwc%E3%82%92%E9%80%80%E8%81%B7%E3%81%97nameless%E3%81%A8%E3%81%97%E3%81%A6%E6%96%B0%E3%81%9F%E3%81%AA%E6%8C%91%E6%88%A6%E3%82%92%E5%A7%8B%E3%82%81%E3%81%BE%E3%81%99-%E7%A7%81%E4%BA%8B%E3%81%A7%E3%81%99%E3%81%8C-activity-7479801343747227648-POl2",
+    "https://jp.linkedin.com/in/yusuke-kambara-a0b87128"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com 中森技研",
+   "results": [
+    "https://www.facebook.com/machibusevn/videos/%E7%9F%B3%E5%B7%9D%E3%81%B2%E3%81%A8%E3%81%BF-ishikawa-hitomi-%E4%B8%AD%E6%A3%AE%E6%98%8E%E8%8F%9C-nakamori-akina-%E6%96%89%E8%97%A4%E7%94%B1%E8%B2%B4-sait%C5%8D-yuki-1986/1126993755133479/",
+    "https://www.facebook.com/tonmasa.nara/posts/%E6%9C%80%E6%96%B0%E3%83%95%E3%82%A9%E3%83%AD%E3%83%AF%E3%83%BC%E3%81%AE%E7%9A%86%E3%81%95%E3%82%93%E3%82%88%E3%81%86%E3%81%93%E3%81%9D%E3%81%94%E5%8F%82%E5%8A%A0%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99-%E7%AA%AA%E6%B4%A5-%E6%96%87%E5%BD%A6-%E4%B8%AD%E6%A3%AE-%E7%89%A7%E5%AD%90-%E6%9D%B1%E7%94%B0%E5%85%85%E5%BA%B7-%E3%81%BE-%E3%81%BE/1791821732944686/",
+    "https://www.facebook.com/HondaJP/posts/%E3%83%99%E3%83%AB%E3%83%AA%E3%83%B3%E3%83%9E%E3%83%A9%E3%82%BD%E3%83%B3-%E8%BB%8A%E3%81%84%E3%81%99%E5%A5%B3%E5%AD%90%E3%81%AE%E9%83%A8-%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A8%E3%83%A9%E3%82%B7%E3%83%A3%E3%83%BC%E9%81%B8%E6%89%8B%E5%84%AA%E5%8B%9D-%E3%82%A2%E3%83%9C%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89%E3%83%9E%E3%83%A9%E3%82%BD%E3%83%B3%E3%83%A1%E3%82%B8%E3%83%A3%E3%83%BC%E3%82%BA%E3%81%AE%E4%B8%80%E3%81%A4%E3%81%A7%E3%81%82%E3%82%8B%E3%83%99%E3%83%AB%E3%83%AA%E3%83%B3%E3%83%9E%E3%83%A9%E3%82%BD%E3%83%B3%E3%81%8C921%E6%97%A5%E3%81%AB%E9%96%8B%E5%82%AC%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F-%E8%BB%8A%E3%81%84%E3%81%99%E5%A5%B3/1239089354909821/",
+    "https://www.facebook.com/Acura/",
+    "https://www.facebook.com/HondaJP/posts/%E3%83%9B%E3%83%B3%E3%83%80%E3%82%B3%E3%83%A9%E3%82%A4%E3%83%89%E3%83%B3-%E8%B5%B0%E8%A1%8C%E3%81%AE%E6%A7%98%E5%AD%90%E3%82%92%E3%81%8A%E5%B1%8A%E3%81%91suzuka8hours-%E9%88%B4%E9%B9%BF8%E8%80%90-hondaridingassist-/1195929742559116/",
+    "https://www.facebook.com/japan.kawasaki/posts/%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%A8%E3%83%BC%E3%82%AF%E5%B8%82%E4%BA%A4%E9%80%9A%E5%B1%80%E5%90%91%E3%81%91r268%E5%9E%8B%E5%9C%B0%E4%B8%8B%E9%89%84%E9%9B%BB%E8%BB%8A378%E4%B8%A1%E3%81%AE%E5%8F%97%E6%B3%A8%E5%86%85%E5%AE%9A-%E5%B7%9D%E5%B4%8E%E8%BB%8A%E4%B8%A1%E3%81%AF%E7%B1%B3%E5%9B%BD%E7%8F%BE%E5%9C%B0%E6%B3%95%E4%BA%BAkawasaki-rail-car-inc%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%A8%E3%83%BC%E3%82%AF%E5%B7%9E%E3%83%A8%E3%83%B3%E3%82%AB%E3%83%BC%E3%82%B9%E5%B8%82%E3%82%92%E9%80%9A%E3%81%98/1358569866055682/",
+    "https://www.facebook.com/spotlighttenjin/posts/%EF%B8%8F5%E6%9C%8818%E6%97%A5%E6%9C%88%E6%9B%9C%E6%97%A5%E6%98%AD%E5%92%8C63%E5%B9%B4%E3%81%AE%E4%BB%8A%E6%97%A5%E3%81%AF-%E4%B8%AD%E6%A3%AE%E6%98%8E%E8%8F%9C-%E3%81%AE21th%E3%82%B7%E3%83%B3%E3%82%B0%E3%83%AB-tattoo-%E3%81%8C%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E3%83%9F%E3%83%8B%E3%82%B9%E3%82%AB%E3%83%9C%E3%83%87%E3%82%A3%E3%82%B3%E3%83%B3%E3%81%AE%E8%A1%A3%E8%A3%8550s%E3%81%BD%E3%81%84%E3%82%AF%E3%83%BC%E3%83%AB%E3%81%AA%E6%A5%BD%E6%9B%B2%E6%AD%8C%E8%AC%A1%E6%9B%B2%E3%81%AE%E6%9E%A0%E3%82%92%E8%B6%85%E3%81%88%E3%81%9F%E5%90%8D%E7%9B%A4/1516814540453452/",
+    "https://www.facebook.com/nosaimie/posts/%E4%B8%89%E9%87%8D%E7%9C%8C%E3%81%84%E3%81%AA%E3%81%B9%E5%B8%82%E3%81%AEfujihub%E3%83%95%E3%82%B8%E3%83%8F%E3%83%96%E3%81%95%E3%82%93%E3%82%92%E3%81%94%E7%B4%B9%E4%BB%8B%E3%81%97%E3%81%BE%E3%81%99-%E8%87%AA%E5%8B%95%E8%BB%8A%E9%83%A8%E5%93%81%E3%81%AE%E8%A3%BD%E9%80%A0%E3%81%AA%E3%81%A9%E3%81%AB%E6%90%BA%E3%82%8F%E3%82%8B%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%95%E3%82%B8%E6%8A%80%E7%A0%94%E3%81%95%E3%82%93%E3%81%AE%E6%96%B0%E3%81%9F%E3%81%AA%E6%8C%91%E6%88%A6%E3%81%A8%E3%81%97%E3%81%A6%E4%BA%BA%E3%81%A8%E4%BA%BA%E3%81%8C%E7%B9%8B%E3%81%8C%E3%82%8B%E5%A0%B4%E6%89%80%E3%83%A2%E3%83%8E%E3%81%A5%E3%81%8F%E3%82%8A%E3%82%84%E6%96%B0%E3%81%97/1046666283495310/",
+    "https://www.facebook.com/Acura/photos/what-would-you-name-the-paint-color-on-this-nsx/10151584642357410/",
+    "https://www.facebook.com/HondaJP/videos/%E3%83%9B%E3%83%B3%E3%83%80%E3%82%B3%E3%83%A9%E3%82%A4%E3%83%89%E3%83%B3%E3%81%8C%E5%8B%95%E3%81%8F%E3%81%BE%E3%81%A7-%E5%A4%9A%E3%81%8F%E3%81%AE%E3%83%A9%E3%82%A4%E3%83%80%E3%83%BC%E3%82%84%E3%83%89%E3%83%A9%E3%82%A4%E3%83%90%E3%83%BC%E9%81%94%E3%81%AE%E5%A4%A2%E3%81%AE%E8%88%9E%E5%8F%B0%E9%88%B4%E9%B9%BF%E3%82%B5%E3%83%BC%E3%82%AD%E3%83%83%E3%83%88%E3%81%A7%E3%81%AE%E8%B5%B0%E8%A1%8C%E5%AE%9F%E7%8F%BE%E3%81%AB%E5%90%91%E3%81%91%E3%81%A6honda%E3%81%AE%E6%8A%80%E8%A1%93%E8%80%85%E3%81%9F%E3%81%A1%E3%81%8C%E6%9C%AC%E6%B0%97%E3%81%A7%E6%8C%91%E3%82%93%E3%81%A0%E9%96%8B%E7%99%BA%E3%81%AE%E6%A7%98%E5%AD%90%E3%82%92%E3%81%8A%E5%B1%8A%E3%81%91-%E3%81%BE%E3%81%9F/732206866361011/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "中森技研 note 社長",
+   "results": [
+    "http://www.nakamorigiken.co.jp/company/",
+    "https://note.com/coconutworks/n/n90fd9b2cf323",
+    "https://doda.jp/DodaFront/View/Company/j_id__10165840635/",
+    "https://note.com/takumigiken",
+    "https://note.com/takumigiken/n/n13ef654f4d9c",
+    "https://note.com/shinei_giken",
+    "https://www.openwork.jp/company.php?m_id=a0C1000001IOM2K",
+    "https://eigyo-mfg.com/service/navi/company/uCkcyY4u6r44",
+    "https://compalyze.co.jp/company/2180001097603",
+    "https://houjin.jp/c/2180001097603"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "中森技研 X 投稿",
+   "results": [
+    "https://x.com/tak_nakamori",
+    "https://twitter.com/k0hei_nakamura/status/1615496807790022657",
+    "https://times.abema.tv/articles/-/10091616",
+    "https://nsc-net.co.jp/staff_tokita/",
+    "https://note.com/takumigiken/n/n2f52388bca2c",
+    "https://www.instagram.com/akiart469/",
+    "http://www.nakamorigiken.co.jp/",
+    "http://www.nakamorigiken.co.jp/company/",
+    "https://x.com/alex1124yj",
+    "https://x.com/kemurismoke"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部7頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部7頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式7頁／PDF・画像1件／外部7頁・検索9回）"
+ }
+}

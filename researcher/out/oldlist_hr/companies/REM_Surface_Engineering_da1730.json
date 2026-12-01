@@ -1,0 +1,1293 @@
+{
+ "name": "REM Surface Engineering",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜AI送信済み",
+ "researched_at": "2026-12-01T13:23:06.101422+00:00",
+ "official_url": "https://www.remchem.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "REM Surface Engineering brings the vast experience and knowledge needed to achieve the right surface finish in all projects. Our engineers apply their chemical and mechanical engineering knowledge to each finishing project that comes through our door.",
+    "url": "https://www.remchem.com/",
+    "pass": 1
+   },
+   {
+    "quote": "REM Surface Engineering is the world’s leader in isotropic superfinishing technology. High volume production, one-off specialty projects, large or small components, we’ve got the expertise to meet your surface finishing needs.",
+    "url": "https://www.remchem.com/",
+    "pass": 1
+   },
+   {
+    "quote": "is the answer to your Metal AM post-processing surface finishing needs. Powder-bed fusion, DED, Binder Jet, Metal FDM, we’ve got additive polishing solutions to meet your surface finishing needs.",
+    "url": "https://www.remchem.com/",
+    "pass": 1
+   },
+   {
+    "quote": ", is the most trusted isotropic superfinishing technology for flight critical power transmission components. Critical gear profiles, exotic alloys, ultra-low roughness requirements, we’ve got the experience to meet your surface finishing needs.",
+    "url": "https://www.remchem.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Technology and global leaders in precision isotropic superfinishing, REM has the experience, technical expertise, and quality management systems to meet almost any metal surface finishing challenge.",
+    "url": "https://www.remchem.com/",
+    "pass": 1
+   },
+   {
+    "quote": "REM provides complete technology solutions to meet your metal surface finishing needs via our range of chemically accelerated surface finishing/polishing technologies through process installation and outsourced processing services.",
+    "url": "https://www.remchem.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Joint Capabilities Development Effort With NASA & AFRL/NCDMM Leads To Surface Finishing Processes For Large-scale Additively Manufactured Components",
+    "url": "https://www.remchem.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Metal additive manufacturing (AM) can revolutionize metal component production by reducing operation steps, scrap, lead time, and/or cost. It can...",
+    "url": "https://www.remchem.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Chemical-Mechanical Surface Polishing to Improve Mechanical Performance and Corrosion Resistance",
+    "url": "https://www.remchem.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The first paper presented in this session came from Agustin Diaz and Patrick McFadden from REM Surface Engineering, USA, and...",
+    "url": "https://www.remchem.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The Metal Additive Manufacturing (Metal AM) Industry is revolutionizing manufacturing processes and part design. However, the industry faces challenges as it seeks to move into new and more challenging applications.",
+    "url": "https://www.remchem.com/industries/additive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Poor surface finish and limited fatigue life are two of the largest challenges present in as-printed Metal AM components. REM’s",
+    "url": "https://www.remchem.com/industries/additive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "(a suite of isotropic superfinishing/polishing processes) has been shown to significantly improve Metal AM component fatigue life (matching machined component performance in some cases) and is capable of finishing the extremely challenging geometries that generative design and design for additive manufacturing (DfAM) are known to produce.",
+    "url": "https://www.remchem.com/industries/additive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Improved Laminar Flow Properties/Reduced Turbulence",
+    "url": "https://www.remchem.com/industries/additive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Improved Component Cleanliness",
+    "url": "https://www.remchem.com/industries/additive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Improved Aesthetic Appearance",
+    "url": "https://www.remchem.com/industries/additive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Production Benefits for Metal Additive Manufacturing Applications:",
+    "url": "https://www.remchem.com/industries/additive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Improved Component Inspection Capability (FPI, MPI, etc.)",
+    "url": "https://www.remchem.com/industries/additive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Metal Additive Manufacturing Categories the Extreme ISF Process can Improve:",
+    "url": "https://www.remchem.com/industries/additive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Interested in learning more, ready to start a project, or have an application that you don’t see listed here?",
+    "url": "https://www.remchem.com/industries/additive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "In an ideal partnership, both partners prosper and thrive. At REM Surface Engineering, a mutually beneficial partnership with our associates and colleagues is a core value. When our associates grow and advance in their careers, we grow as a company. And, as a third-generation family-owned business, we consider every employee a part of the family.",
+    "url": "https://www.remchem.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Process Design Engineers",
+    "url": "https://www.remchem.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": ", is the specified surface finishing/surface polishing process for a wide range of aerospace power transmission and aero-engine applications because of its exceptional performance benefits; its proven process reliability and repeatability over decades of processing runs and tens of thousands of flight-critical components; and its range of peer-reviewed, published technical papers/studies.",
+    "url": "https://www.remchem.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "has been proven to be capable of",
+    "url": "https://www.remchem.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "used, lightly damaged flight-critical gearing allowing otherwise scrap components to be put back into service. Technical studies have shown that these ISF Process repaired gears equal or exceed the fatigue life performance of new, non-ISF Processed gears.",
+    "url": "https://www.remchem.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "has also been shown to be capable of aiding in maintaining blade cleanliness in addition to the obvious laminar flow property improvements and derivative system efficiency increases (especially during engine acceleration events).",
+    "url": "https://www.remchem.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "Common Aerospace Applications for the ISF Process",
+    "url": "https://www.remchem.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "Improved Laminar Flow Properties/Reduced Turbulence",
+    "url": "https://www.remchem.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "Production Benefits for Aerospace Applications",
+    "url": "https://www.remchem.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "Improved Component Inspection Capability",
+    "url": "https://www.remchem.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "Standard Gear and Nitriding Steels (ex. SAE 9310, Pryowear",
+    "url": "https://www.remchem.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "Specialty Steels (ex. M50/M50 NIL, 440C, Pryowear",
+    "url": "https://www.remchem.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "Common Aerospace Component Forming Techniques the ISF Process can Improve",
+    "url": "https://www.remchem.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "Interested in learning more, ready to start a project, or have an application that you don’t see listed here?",
+    "url": "https://www.remchem.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "Fuel efficiency, longer part life, component downsizing, and the transition to electric vehicles (EV’s) are all challenges and opportunities that exist in the Automotive industry. Additionally, the Automotive industry has to execute its production at volumes that are far beyond the scale of most other industries while also maintaining very competitive price points.",
+    "url": "https://www.remchem.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Part Sizes and Production Scaling",
+    "url": "https://www.remchem.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Gear Ring Before ISF Process",
+    "url": "https://www.remchem.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "is capable of delivering all of the performance benefits of the ISF Process while reducing cycle times from, on average 1 – 4 hours to <10 minutes. As a near single-piece flow/just-in-time (JIT) production system, the Rapid ISF Process and its associated equipment are well-suited to full production automation in both existing and new production lines.",
+    "url": "https://www.remchem.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive Gear Ring After ISF Process",
+    "url": "https://www.remchem.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "are proven to be effective in delivering low roughness surfaces while maintaining component geometry and contact pattern without increasing",
+    "url": "https://www.remchem.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "generates can allow design engineers to downsize components or increase power input to the gear system. The improved surface roughness and unique surface texture generated by REM’s ISF",
+    "url": "https://www.remchem.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Common Automotive Applications for the ISF & Rapid ISF Processes:",
+    "url": "https://www.remchem.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Production Benefits for Automotive Applications:",
+    "url": "https://www.remchem.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Common Automotive Component Forming Methods the ISF Process can Improve:",
+    "url": "https://www.remchem.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Interested in learning more, ready to start a project, or have an application that you don’t see listed here?",
+    "url": "https://www.remchem.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Creating a smooth and bright, pre-plate finish on metal parts can be challenging. Traditional, manual methods such as belting are labor-intensive and produce inconsistent results with high overhead costs.",
+    "url": "https://www.remchem.com/industries/decorative/",
+    "pass": 1
+   },
+   {
+    "quote": "Metal parts having complex geometries are difficult to hand-polish, and mass finishing with traditional vibratory equipment can be extremely time-consuming, complicating production throughput demands and introducing problematic maintenance requirements due to high levels of solid waste generation.",
+    "url": "https://www.remchem.com/industries/decorative/",
+    "pass": 1
+   },
+   {
+    "quote": "and industry that REM has been serving for over forty years. The REM Process is also capable of producing the required bright, smooth finish on steel and stainless steel cutlery, pocket knives, and the like.",
+    "url": "https://www.remchem.com/industries/decorative/",
+    "pass": 1
+   },
+   {
+    "quote": "Common Decorative Applications for the REM Process:",
+    "url": "https://www.remchem.com/industries/decorative/",
+    "pass": 1
+   },
+   {
+    "quote": "Improved Aesthetic Appearance",
+    "url": "https://www.remchem.com/industries/decorative/",
+    "pass": 1
+   },
+   {
+    "quote": "Improved Corrosion Resistance",
+    "url": "https://www.remchem.com/industries/decorative/",
+    "pass": 1
+   },
+   {
+    "quote": "Production Benefits for Decorative Applications:",
+    "url": "https://www.remchem.com/industries/decorative/",
+    "pass": 1
+   },
+   {
+    "quote": "Improve Finish Consistency and Quality",
+    "url": "https://www.remchem.com/industries/decorative/",
+    "pass": 1
+   },
+   {
+    "quote": "Eliminate Solid Waste Generation from Abrasive Mass Finishing Processes",
+    "url": "https://www.remchem.com/industries/decorative/",
+    "pass": 1
+   },
+   {
+    "quote": "Common Decorative Component Forming Methods the REM Process can Improve:",
+    "url": "https://www.remchem.com/industries/decorative/",
+    "pass": 1
+   },
+   {
+    "quote": "Interested in learning more, ready to start a project, or have an application that you don’t see listed here?",
+    "url": "https://www.remchem.com/industries/decorative/",
+    "pass": 1
+   },
+   {
+    "quote": "Defense or Military power transfer, propulsion, and other metal-wear components have unique",
+    "url": "https://www.remchem.com/industries/defense/",
+    "pass": 1
+   },
+   {
+    "quote": "is an isotropic superfinishing process that has been proven to be extremely effective at both increasing the service life of many metal to metal contact power transfer and wear components and in",
+    "url": "https://www.remchem.com/industries/defense/",
+    "pass": 1
+   },
+   {
+    "quote": "used, lightly damaged metal components that would otherwise be scrap and require replacement. Thus, the ISF Process is able to reduce sustainment costs by both remediating spare parts into high-performing usable components and derivatively reduce the required spare part inventory.",
+    "url": "https://www.remchem.com/industries/defense/",
+    "pass": 1
+   },
+   {
+    "quote": "components, and numerous other metal component applications that benefit from reductions in roughness/friction and improvements to surface texture through REM’s unique polishing technology. Additionally, the",
+    "url": "https://www.remchem.com/industries/defense/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "From Aerospace to Additive Manufacturing to High Volume MIM applications and more, REM has your solution.",
+    "url": "https://www.remchem.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://www.remchem.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Metal additive manufacturing (AM) can revolutionize metal component production by reducing operation steps, scrap, lead time, and/or cost. It can...",
+    "url": "https://www.remchem.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing Surface Finish - REM Surface Engineering",
+    "url": "https://www.remchem.com/industries/additive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://www.remchem.com/industries/additive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "The Metal Additive Manufacturing (Metal AM) Industry is revolutionizing manufacturing processes and part design. However, the industry faces challenges as it seeks to move into new and more challenging applications.",
+    "url": "https://www.remchem.com/industries/additive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "(a suite of isotropic superfinishing/polishing processes) has been shown to significantly improve Metal AM component fatigue life (matching machined component performance in some cases) and is capable of finishing the extremely challenging geometries that generative design and design for additive manufacturing (DfAM) are known to produce.",
+    "url": "https://www.remchem.com/industries/additive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Component Benefits for Metal Additive Manufacturing Applications:",
+    "url": "https://www.remchem.com/industries/additive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Production Benefits for Metal Additive Manufacturing Applications:",
+    "url": "https://www.remchem.com/industries/additive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Common Metal Additive Manufacturing Alloys REM can Assist with:",
+    "url": "https://www.remchem.com/industries/additive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Metal Additive Manufacturing Categories the Extreme ISF Process can Improve:",
+    "url": "https://www.remchem.com/industries/additive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Aerospace Surface Finishing | REM Surface Engineering",
+    "url": "https://www.remchem.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "The aerospace/aviation industry requires the highest standards of manufacturing and part quality. Component failure is simply not an option on flight-critical aero-engine and power transmission components.",
+    "url": "https://www.remchem.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": ", is the specified surface finishing/surface polishing process for a wide range of aerospace power transmission and aero-engine applications because of its exceptional performance benefits; its proven process reliability and repeatability over decades of processing runs and tens of thousands of flight-critical components; and its range of peer-reviewed, published technical papers/studies.",
+    "url": "https://www.remchem.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "Common Aerospace Applications for the ISF Process",
+    "url": "https://www.remchem.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "Component Benefits for Aerospace Applications",
+    "url": "https://www.remchem.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "Production Benefits for Aerospace Applications",
+    "url": "https://www.remchem.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "Potential to Reduce Manufacturing Steps",
+    "url": "https://www.remchem.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "Common Aerospace Alloys REM can Assist with",
+    "url": "https://www.remchem.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "Common Aerospace Component Forming Techniques the ISF Process can Improve",
+    "url": "https://www.remchem.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive Industry - REM Surface Engineering",
+    "url": "https://www.remchem.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Fuel efficiency, longer part life, component downsizing, and the transition to electric vehicles (EV’s) are all challenges and opportunities that exist in the Automotive industry. Additionally, the Automotive industry has to execute its production at volumes that are far beyond the scale of most other industries while also maintaining very competitive price points.",
+    "url": "https://www.remchem.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "is capable of delivering all of the performance benefits of the ISF Process while reducing cycle times from, on average 1 – 4 hours to <10 minutes. As a near single-piece flow/just-in-time (JIT) production system, the Rapid ISF Process and its associated equipment are well-suited to full production automation in both existing and new production lines.",
+    "url": "https://www.remchem.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive Gear Ring After ISF Process",
+    "url": "https://www.remchem.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Common Automotive Applications for the ISF & Rapid ISF Processes:",
+    "url": "https://www.remchem.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Component Benefits for Automotive Applications:",
+    "url": "https://www.remchem.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Production Benefits for Automotive Applications:",
+    "url": "https://www.remchem.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Common Automotive Alloys REM can Assist with:",
+    "url": "https://www.remchem.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Common Automotive Component Forming Methods the ISF Process can Improve:",
+    "url": "https://www.remchem.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Eliminate Handwork, Blasting, and Other Manufacturing Steps",
+    "url": "https://www.remchem.com/industries/decorative/",
+    "pass": 1
+   },
+   {
+    "quote": "Potential to Reduce Manufacturing Steps",
+    "url": "https://www.remchem.com/industries/defense/",
+    "pass": 1
+   },
+   {
+    "quote": "Upgrade Firearm Performance and Manufacturing with REM Surface Engineering",
+    "url": "https://www.remchem.com/industries/firearms/",
+    "pass": 1
+   },
+   {
+    "quote": ", an isotropic superfinishing process, enhances both firearm performance and manufacturing. It can eliminate abrasive tumbling, blasting and/or hand polishing operations thereby reducing costs and increasing throughput.",
+    "url": "https://www.remchem.com/industries/firearms/",
+    "pass": 1
+   },
+   {
+    "quote": "is a drop-in, turn-key solution that will simplify your firearms manufacturing process while simultaneously providing an upgrade in product quality.",
+    "url": "https://www.remchem.com/industries/firearms/",
+    "pass": 1
+   },
+   {
+    "quote": "Simplified manufacturing process",
+    "url": "https://www.remchem.com/industries/firearms/",
+    "pass": 1
+   },
+   {
+    "quote": "Eliminate handwork, blasting, and other manufacturing steps",
+    "url": "https://www.remchem.com/industries/firearms/",
+    "pass": 1
+   },
+   {
+    "quote": "Gas and Steam Turbines are critical power generating tools both for powering our day-to-day lives and for critical propulsion applications in the aerospace and other industries. These devices commonly",
+    "url": "https://www.remchem.com/industries/gas-steam-turbine/",
+    "pass": 1
+   },
+   {
+    "quote": "The medical device, medical implant, and surgical tool industries demand the highest quality components and the most reliable manufacturing processes given the critical nature of the end-use applications. Medically implanted devices often have complex geometries and are composed of",
+    "url": "https://www.remchem.com/industries/medical/",
+    "pass": 1
+   },
+   {
+    "quote": "Artificial Knee and Hip Implants",
+    "url": "https://www.remchem.com/industries/medical/",
+    "pass": 1
+   },
+   {
+    "quote": ") can address for cost-conscious high volume manufacturing.",
+    "url": "https://www.remchem.com/industries/metal-injection-molding-mim/",
+    "pass": 1
+   },
+   {
+    "quote": ", Orthodontics, Industrial,",
+    "url": "https://www.remchem.com/industries/metal-injection-molding-mim/",
+    "pass": 1
+   },
+   {
+    "quote": "Eliminate Handwork, Blasting, and Other Manufacturing Steps",
+    "url": "https://www.remchem.com/industries/metal-injection-molding-mim/",
+    "pass": 1
+   },
+   {
+    "quote": "RAMPT (Rapid Analysis and Manufacturing Propulsion Technology",
+    "url": "https://www.remchem.com/industries/space/",
+    "pass": 1
+   },
+   {
+    "quote": "additive manufacturing",
+    "url": "https://www.remchem.com/industries/space/",
+    "pass": 1
+   },
+   {
+    "quote": "Elimination of Granular Roughness for Powder-Based Additive Manufacturing Processes",
+    "url": "https://www.remchem.com/industries/space/",
+    "pass": 1
+   },
+   {
+    "quote": "Potential to Reduce Manufacturing Steps",
+    "url": "https://www.remchem.com/industries/wind-turbine/",
+    "pass": 1
+   },
+   {
+    "quote": "additive manufacturing",
+    "url": "https://www.remchem.com/services/obtaining-isf/installed-solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Many of the parts that go into completed assemblies are currently created through additive manufacturing, which initially created some bottlenecks for the REM Surface Engineering team.",
+    "url": "https://industry.nikon.com/en-us/case-studies/rem-surface-engineering-smooths-out-issues-using-nikons-micro-x-ray-ct-scanning/",
+    "pass": 3
+   },
+   {
+    "quote": "“Almost 15 years ago, the aerospace manufacturers that we were working with became some of the first companies to jump into the metal additive manufacturing space in a meaningful sense,” says Michaud. “When those parts began to arrive, they obviously looked very different than the precision, machined or milled components that we were used to.”",
+    "url": "https://industry.nikon.com/en-us/case-studies/rem-surface-engineering-smooths-out-issues-using-nikons-micro-x-ray-ct-scanning/",
+    "pass": 3
+   },
+   {
+    "quote": "Michaud explains the surface characteristics of additive manufactured parts are quite different from those produced by more traditional manufacturing processes.",
+    "url": "https://industry.nikon.com/en-us/case-studies/rem-surface-engineering-smooths-out-issues-using-nikons-micro-x-ray-ct-scanning/",
+    "pass": 3
+   },
+   {
+    "quote": "“These are more complex than machined surfaces,” agrees Agustin Diaz, Ph.D., REM Surface Engineering’s Advanced Manufacturing and Innovation Manager. “The additively manufactured parts have really rich types of surface textures.”",
+    "url": "https://industry.nikon.com/en-us/case-studies/rem-surface-engineering-smooths-out-issues-using-nikons-micro-x-ray-ct-scanning/",
+    "pass": 3
+   },
+   {
+    "quote": "As manufacturing applications become more complex and measuring surface finishes gets more challenging, the engineers at REM Surface Engineering and Nikon will enhance their processes to provide better surface finishes that meet the increasing demands across various industries.",
+    "url": "https://industry.nikon.com/en-us/case-studies/rem-surface-engineering-smooths-out-issues-using-nikons-micro-x-ray-ct-scanning/",
+    "pass": 3
+   },
+   {
+    "quote": "X-ray technology inspires new book on plant life",
+    "url": "https://industry.nikon.com/en-us/case-studies/rem-surface-engineering-smooths-out-issues-using-nikons-micro-x-ray-ct-scanning/",
+    "pass": 3
+   },
+   {
+    "quote": "said Dr. Agustin Diaz, Advanced Manufacturing and Innovation Manager at REM Surface Engineering.",
+    "url": "https://www.remchem.it/news-item/chalmers-peer-review/",
+    "pass": 3
+   },
+   {
+    "quote": "Through this partnership with Chalmers University of Technology, REM continues to push the boundaries of additive manufacturing post-processing technologies, contributing to global innovation in materials science and engineering.",
+    "url": "https://www.remchem.it/news-item/chalmers-peer-review/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Fortune 500",
+    "url": "https://www.remchem.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Interested in learning more, ready to start a project, or have an application that you don’t see listed here?",
+    "url": "https://www.remchem.com/industries/additive-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "In an ideal partnership, both partners prosper and thrive. At REM Surface Engineering, a mutually beneficial partnership with our associates and colleagues is a core value. When our associates grow and advance in their careers, we grow as a company. And, as a third-generation family-owned business, we consider every employee a part of the family.",
+    "url": "https://www.remchem.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Increased Power Density Allowable/Component Load Carrying Capacity",
+    "url": "https://www.remchem.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "Interested in learning more, ready to start a project, or have an application that you don’t see listed here?",
+    "url": "https://www.remchem.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "load carrying capacity/power density",
+    "url": "https://www.remchem.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Increased Power Density Allowable/Component Load Carrying Capacity",
+    "url": "https://www.remchem.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Interested in learning more, ready to start a project, or have an application that you don’t see listed here?",
+    "url": "https://www.remchem.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Interested in learning more, ready to start a project, or have an application that you don’t see listed here?",
+    "url": "https://www.remchem.com/industries/decorative/",
+    "pass": 1
+   },
+   {
+    "quote": "Short and Long Barrel Weapons Systems (ex. Howitzer)",
+    "url": "https://www.remchem.com/industries/defense/",
+    "pass": 1
+   },
+   {
+    "quote": "Increased Power Density Allowable/Component Load Carrying Capacity",
+    "url": "https://www.remchem.com/industries/defense/",
+    "pass": 1
+   },
+   {
+    "quote": "Interested in learning more, ready to start a project, or have an application that you don’t see listed here?",
+    "url": "https://www.remchem.com/industries/defense/",
+    "pass": 1
+   },
+   {
+    "quote": "Barrels and Barrel Components",
+    "url": "https://www.remchem.com/industries/firearms/",
+    "pass": 1
+   },
+   {
+    "quote": "Increased Power Density Allowable/Component Load Carrying Capacity",
+    "url": "https://www.remchem.com/industries/gas-steam-turbine/",
+    "pass": 1
+   },
+   {
+    "quote": "Reduced Warranty Maintenance Costs",
+    "url": "https://www.remchem.com/industries/gas-steam-turbine/",
+    "pass": 1
+   },
+   {
+    "quote": "Interested in learning more, ready to start a project, or have an application that you don’t see listed here?",
+    "url": "https://www.remchem.com/industries/gas-steam-turbine/",
+    "pass": 1
+   },
+   {
+    "quote": "Interested in learning more, ready to start a project, or have an application that you don’t see listed here?",
+    "url": "https://www.remchem.com/industries/medical/",
+    "pass": 1
+   },
+   {
+    "quote": "Interested in learning more, ready to start a project, or have an application that you don’t see listed here?",
+    "url": "https://www.remchem.com/industries/metal-injection-molding-mim/",
+    "pass": 1
+   },
+   {
+    "quote": "Increased Power Density Allowable/Component Load Carrying Capacity",
+    "url": "https://www.remchem.com/industries/motorsports/",
+    "pass": 1
+   },
+   {
+    "quote": "Interested in learning more, ready to start a project, or have an application that you don’t see listed here?",
+    "url": "https://www.remchem.com/industries/motorsports/",
+    "pass": 1
+   },
+   {
+    "quote": "Increased Power Density Allowable/Component Load Carrying Capacity",
+    "url": "https://www.remchem.com/industries/off-highway/",
+    "pass": 1
+   },
+   {
+    "quote": "Reduced Warranty Maintenance Costs",
+    "url": "https://www.remchem.com/industries/off-highway/",
+    "pass": 1
+   },
+   {
+    "quote": "Interested in learning more, ready to start a project, or have an application that you don’t see listed here?",
+    "url": "https://www.remchem.com/industries/off-highway/",
+    "pass": 1
+   },
+   {
+    "quote": "Housings and Carriers",
+    "url": "https://www.remchem.com/industries/space/",
+    "pass": 1
+   },
+   {
+    "quote": "Increased Power Density Allowable/Component Load Carrying Capacity",
+    "url": "https://www.remchem.com/industries/wind-turbine/",
+    "pass": 1
+   },
+   {
+    "quote": "Reduced Warranty Maintenance Costs",
+    "url": "https://www.remchem.com/industries/wind-turbine/",
+    "pass": 1
+   },
+   {
+    "quote": "Interested in learning more, ready to start a project, or have an application that you don’t see listed here?",
+    "url": "https://www.remchem.com/industries/wind-turbine/",
+    "pass": 1
+   },
+   {
+    "quote": "REM Surface Engineering - Products, Competitors, Financials, Employees, Headquarters Locations",
+    "url": "https://www.cbinsights.com/company/rem-surface-engineering",
+    "pass": 3
+   },
+   {
+    "quote": "“Almost 15 years ago, the aerospace manufacturers that we were working with became some of the first companies to jump into the metal additive manufacturing space in a meaningful sense,” says Michaud. “When those parts began to arrive, they obviously looked very different than the precision, machined or milled components that we were used to.”",
+    "url": "https://industry.nikon.com/en-us/case-studies/rem-surface-engineering-smooths-out-issues-using-nikons-micro-x-ray-ct-scanning/",
+    "pass": 3
+   },
+   {
+    "quote": "Dr. Diaz agrees that the strong level of support offered by the Nikon team when it comes to REM Surface Engineering’s specific requirements has been an important part of the successful collaboration.",
+    "url": "https://industry.nikon.com/en-us/case-studies/rem-surface-engineering-smooths-out-issues-using-nikons-micro-x-ray-ct-scanning/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Please email your resume to:",
+    "url": "https://www.remchem.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "at our facility or yours, the results are equally impressive. Contact us to learn more about our equipment offering and to start a project.",
+    "url": "https://www.remchem.com/services/obtaining-isf/installed-solutions/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Metal and Surface Finishing: Surface Engineering by REM — Metal and Surface Finishing: Surface Engineering by REM REM Surface Engineering https://www.remchem.com",
+    "url": "https://www.remchem.com/",
+    "pass": 3
+   },
+   {
+    "quote": "REM Surface Engineering | Southington CT - Facebook — REM Surface Engineering | Southington CT - Facebook Facebook https://www.facebook.com > ... > Engineering Service",
+    "url": "https://www.facebook.com/REMSurfaceEngineering/",
+    "pass": 3
+   },
+   {
+    "quote": "REM Surface Engineering Expands Operations with New ... — REM Surface Engineering Expands Operations with New ... REM Surface Engineering https://www.remchem.com > news-item",
+    "url": "https://www.remchem.com/news-item/rem-surface-engineering-expands-operations-with-new-larger-facility-in-willich-germany/",
+    "pass": 3
+   },
+   {
+    "quote": "REM Surface Engineering - Products, Competitors, Financials ... — REM Surface Engineering - Products, Competitors, Financials ... CB Insights https://www.cbinsights.com > rem-surface-engineering",
+    "url": "https://www.cbinsights.com/company/rem-surface-engineering",
+    "pass": 3
+   },
+   {
+    "quote": "REM Surface Engineering — REM Surface Engineering REM Surface Engineering https://www.remchem.com > surface",
+    "url": "https://www.remchem.com/technology/surface/",
+    "pass": 3
+   },
+   {
+    "quote": "REM Surface Engineering | LinkedIn — REM Surface Engineering | LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/rem-surface-engineering",
+    "pass": 3
+   },
+   {
+    "quote": "REM Surface Engineering smooths out issues using Nikon's ... — REM Surface Engineering smooths out issues using Nikon's ... Nikon Industrial Metrology https://industry.nikon.com > en-us > r...",
+    "url": "https://industry.nikon.com/en-us/case-studies/rem-surface-engineering-smooths-out-issues-using-nikons-micro-x-ray-ct-scanning/",
+    "pass": 3
+   },
+   {
+    "quote": "REM Surface Engineering Announces New Peer-Reviewed ... — REM Surface Engineering Announces New Peer-Reviewed ... REM Surface Engineering https://www.remchem.it > news-item",
+    "url": "https://www.remchem.it/news-item/chalmers-peer-review/",
+    "pass": 3
+   },
+   {
+    "quote": "From Fixed Processes to Flight Parts - REM Surface Engineering — From Fixed Processes to Flight Parts - REM Surface Engineering REM Surface Engineering https://www.remchem.com > resources",
+    "url": "https://www.remchem.com/resources/from-fixed-processes-to-flight-parts-how-rems-advanced-surface-finishing-supports-nasa-jpls-am-innovations/",
+    "pass": 3
+   },
+   {
+    "quote": "REM Surface Engineering (@remsurfaceengineering) — REM Surface Engineering (@remsurfaceengineering) Instagram https://www.instagram.com > remsurf...",
+    "url": "https://www.instagram.com/remsurfaceengineering/",
+    "pass": 3
+   },
+   {
+    "quote": "REM Surface Engineering to Return to RAPID + TCT This April — REM Surface Engineering to Return to RAPID + TCT This April REM Surface Engineering https://www.remchem.it > news-item",
+    "url": "https://www.remchem.it/news-item/rem-surface-engineering-to-return-to-rapid-tct-this-april/",
+    "pass": 3
+   },
+   {
+    "quote": "REM Surface Engineering - Overview, News & Similar ... — REM Surface Engineering - Overview, News & Similar ... ZoomInfo https://www.zoominfo.com > rem-che...",
+    "url": "https://www.zoominfo.com/c/rem-chemicals-inc/32555564",
+    "pass": 3
+   },
+   {
+    "quote": "REM Surface Engineering Celebrates 50 Years of Business — REM Surface Engineering Celebrates 50 Years of Business REM Surface Engineering https://www.remchem.com > news-item",
+    "url": "https://www.remchem.com/news-item/rem-surface-engineering-celebrates-50-years/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "REM Surface Engineering | LinkedIn REM Surface Engineering | LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/rem-surface-engineering",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "REM Surface Engineering | Southington CT - Facebook REM Surface Engineering | Southington CT - Facebook Facebook https://www.facebook.com > ... > Engineering Service",
+    "url": "https://www.facebook.com/REMSurfaceEngineering/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.remchem.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.remchem.com/industries/additive-manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.remchem.com/careers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.remchem.com/industries/aerospace/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.remchem.com/industries/automotive/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.remchem.com/industries/decorative/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.remchem.com/industries/defense/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.remchem.com/industries/firearms/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.remchem.com/industries/gas-steam-turbine/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.remchem.com/industries/medical/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.remchem.com/industries/metal-injection-molding-mim/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.remchem.com/industries/motorsports/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.remchem.com/industries/off-highway/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.remchem.com/industries/space/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.remchem.com/industries/wind-turbine/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.remchem.com/services/obtaining-isf/installed-solutions/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.remchem.com/wp-content/uploads/2020/08/Putter_Angle-scaled.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.remchem.com/about-rem-leaders-in-the-metal-finishing-industry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.remchem.com/services/benefits/bending-fatigue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.remchem.com/wp-content/uploads/2020/06/Knives-Decorative-scaled.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.leybold-kk.com/media/2018/03/05/21",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/REMSurfaceEngineering/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.waseda.jp/inst/research/news/77100",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/rem-surface-engineering",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://motoro.co.jp/parentcom/corporate/m-kaigaidairiten/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/rem-surface-engineering",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://industry.nikon.com/en-us/case-studies/rem-surface-engineering-smooths-out-issues-using-nikons-micro-x-ray-ct-scanning/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/REMSurfaceEngineering/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://industry.nikon.com/en-us/case-studies/rem-surface-engineering-smooths-out-issues-using-nikons-micro-x-ray-ct-scanning/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.remchem.it/news-item/chalmers-peer-review/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.diva-portal.org/smash/get/diva2:2069055/FULLTEXT01.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.linkedin.com/company/rem-surface-engineering",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/REMSurfaceEngineering/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.instagram.com/remsurfaceengineering/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.zoominfo.com/c/rem-chemicals-inc/32555564",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/12274-84",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/rem-surface-engineering",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/rem-surface-engineering",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/REMSurfaceEngineering/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/REMSurfaceEngineering/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "REM Surface Engineering 日本 導入",
+   "results": [
+    "https://www.remchem.com/",
+    "https://www.leybold-kk.com/media/2018/03/05/21",
+    "https://www.facebook.com/REMSurfaceEngineering/",
+    "https://www.waseda.jp/inst/research/news/77100",
+    "https://www.remchem.com/news-item/rem-surface-engineering-expands-operations-with-new-larger-facility-in-willich-germany/",
+    "https://www.remchem.com/services/",
+    "https://www.remchem.com/technology/surface/",
+    "https://re-m.jp/",
+    "https://www.cadjapan.com/news/2025/d20251215_03.html",
+    "https://www.remchem.it/?s=2025"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "REM Surface Engineering 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.remchem.com/",
+    "https://www.cbinsights.com/company/rem-surface-engineering",
+    "https://www.remchem.com/technology/surface/",
+    "https://motoro.co.jp/parentcom/corporate/m-kaigaidairiten/",
+    "https://product.torexsemi.com/ja/sample-and-purchase/distributor?_pid=272883005696_1778716800150",
+    "https://www.shinysmooth.com/ja/rem-polishing-machine",
+    "https://fsicti.com/ja/locations/distributors/",
+    "https://www.pre-tokyo.co.jp/customer/",
+    "https://re-m.jp/",
+    "https://www.linkedin.com/jobs/rem-surface-engineering-代理店-jobs"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "REM Surface Engineering Japan",
+   "results": [
+    "https://www.remchem.com/",
+    "https://www.linkedin.com/company/rem-surface-engineering",
+    "https://industry.nikon.com/en-us/case-studies/rem-surface-engineering-smooths-out-issues-using-nikons-micro-x-ray-ct-scanning/",
+    "https://www.facebook.com/REMSurfaceEngineering/",
+    "https://www.cbinsights.com/company/rem-surface-engineering",
+    "https://www.remchem.com/contact/",
+    "https://www.engineeringup.co.uk/4120/rem-surface-engineering",
+    "https://www.instagram.com/remsurfaceengineering/",
+    "https://www.metal-am.com/articles/from-fixed-processes-to-flight-parts-how-rems-advanced-surface-finishing-supports-nasa-jpls-am-innovations/",
+    "https://www.remchem.com/technology/surface/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "REM Surface Engineering manufacturing customer case study",
+   "results": [
+    "https://industry.nikon.com/en-us/case-studies/rem-surface-engineering-smooths-out-issues-using-nikons-micro-x-ray-ct-scanning/",
+    "https://www.remchem.it/news-item/chalmers-peer-review/",
+    "https://www.diva-portal.org/smash/get/diva2:2069055/FULLTEXT01.pdf",
+    "https://www.remchem.com/resources/from-fixed-processes-to-flight-parts-how-rems-advanced-surface-finishing-supports-nasa-jpls-am-innovations/",
+    "https://www.sciencedirect.com/science/article/pii/S2238785426012366",
+    "https://www.osti.gov/servlets/purl/3017861",
+    "https://www.metal-am.com/articles/advancing-rocket-propulsion-through-3d-printing-novel-surface-finishing-technologies-and-public-private-partnerships/",
+    "https://spinoff.nasa.gov/Some-Engineering-Is-Only-Skin-Deep",
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962saqClEzQbuXf-RTlpUtzzpMXDOCgth8gYSafIJXhGChH4eBl0",
+    "https://www.gtma.co.uk/wp-content/uploads/2023/11/CS-REM-surface-engineering-EN.pdf"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "REM Surface Engineering white label OR reseller OR partner program",
+   "results": [
+    "https://www.remchem.com/",
+    "https://www.linkedin.com/company/rem-surface-engineering",
+    "https://www.facebook.com/REMSurfaceEngineering/",
+    "https://www.instagram.com/remsurfaceengineering/",
+    "https://www.remchem.it/news-item/rem-surface-engineering-to-return-to-rapid-tct-this-april/",
+    "https://www.metal-am.com/articles/from-fixed-processes-to-flight-parts-how-rems-advanced-surface-finishing-supports-nasa-jpls-am-innovations/",
+    "https://www.fours.com/prm/partner-portal/",
+    "https://resources.rework.com/libraries/partnership-management/white-label-partnership",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://www.microsoft.com/en-us/surface/business/where-to-buy-microsoft-surface"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "REM Surface Engineering founded funding employees revenue",
+   "results": [
+    "https://www.zoominfo.com/c/rem-chemicals-inc/32555564",
+    "https://pitchbook.com/profiles/company/12274-84",
+    "https://www.cbinsights.com/company/rem-surface-engineering",
+    "https://www.remchem.com/news-item/rem-surface-engineering-celebrates-50-years/",
+    "https://pitchbook.com/profiles/company/12435-40",
+    "https://www.zoominfo.com/c/grant-specialty-coatings/98550933",
+    "https://www.remchem.com/our-vision-rems-mission-and-values/",
+    "https://www.nenasf.org/wp-content/uploads/2022/08/NASF-Programs-and-Initiatives-Brochure.pdf",
+    "https://www.sec.gov/Archives/edgar/data/1832483/000121390024018566/ea0200355-10k_serverobot.htm",
+    "https://prospeo.io/c/rem-surface-engineering-revenue"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com REM Surface Engineering",
+   "results": [
+    "https://note.com/kudoucraft/n/n96b33975427a?hl=en",
+    "https://note.com/akari_0x28/n/n7be454011f5c",
+    "https://note.com/sena_teck_hack/n/nb69c74f5d6a8",
+    "https://note.com/yukkuri_sainan/n/n37fc874a8e80?hl=en",
+    "https://note.com/luck_researcher/n/n58b1c96db0d8?hl=en",
+    "https://note.com/heavywisteriasix/n/ncd9f0b423dbe?hl=en",
+    "https://note.com/sekixyo/n/nc6b89388e23e?hl=en",
+    "https://note.com/mute_deer9931/n/n483143bb0eea?hl=en",
+    "https://note.com/figfig_0527/n/n4b15f2d4204f?hl=en",
+    "https://note.com/two_u/n/n2dda0d5fca5f?hl=en"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com REM Surface Engineering",
+   "results": [
+    "https://x.com/XtalPi",
+    "https://x.com/DanielleFong",
+    "https://x.com/TheLastFlaneur",
+    "https://x.com/vector35",
+    "https://x.com/0xNemi",
+    "https://x.com/StefanMundlos",
+    "https://x.com/JoshuaCAgar",
+    "https://x.com/MacrinePhD",
+    "https://x.com/sleepdiplomat",
+    "https://x.com/REMSurfaceEng"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com REM Surface Engineering",
+   "results": [
+    "https://www.linkedin.com/company/rem-surface-engineering",
+    "https://www.linkedin.com/in/justin-michaud-rem",
+    "https://www.linkedin.com/in/matt-neil-p-e-pmp-a770b34",
+    "https://www.linkedin.com/in/christina-michaud-23562615",
+    "https://www.linkedin.com/in/derek-poehlmann-6a1390197",
+    "https://www.linkedin.com/in/danieljestrada",
+    "https://www.linkedin.com/in/frank-reeves-0713a81b",
+    "https://www.linkedin.com/in/eric-reese-14126a10",
+    "https://www.linkedin.com/in/christopher-mershon-4a46259",
+    "https://www.linkedin.com/in/agustin-diaz-13b0b619"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com REM Surface Engineering",
+   "results": [
+    "https://www.facebook.com/REMSurfaceEngineering/",
+    "https://www.facebook.com/Bowlerperformance/videos/you-asked-we-listenedafter-our-last-rem-post-we-got-a-lot-of-questions-about-wha/1388447963097894/",
+    "https://www.facebook.com/RemTechInc/posts/breaking-new-ground-at-rem-tech-this-marks-an-exciting-milestone-for-rem-tech-as/947293887529653/",
+    "https://www.facebook.com/FlyinRyanPerformance/posts/x-metal-engineering-isf-super-finish-now-available-through-frp-behind-this-finis/1699269055525714/",
+    "https://www.facebook.com/Procryo/videos/raw-gear-mirror-finish-%EF%B8%8Fthese-gears-just-came-out-of-our-rem-superfinishing-proc/1129779716582166/",
+    "https://www.facebook.com/Skunk2Racing/videos/happy-thanksgiving-group-a-engineering-will-be-closed-thursday-1126-through-sund/1886899085637976/",
+    "https://www.facebook.com/3DAdept/",
+    "https://www.facebook.com/MASHRAE/videos/engineering-knowledge-is-valuable-learning-from-professionals-who-apply-it-every/1007073741717812/",
+    "https://www.facebook.com/Competitionplus/videos/hope-everyone-has-a-great-thanksgiving-no-alan-reinhart-podcast-today-but-he-doe/2998233130544303/",
+    "https://www.facebook.com/REMSurfaceEngineering/posts/10160601987537270/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "REM Surface Engineering note 社長",
+   "results": [
+    "https://www.geartechnology.com/rem-surface-engineering-celebrates-20-year-milestone-for-president-ceo-justin-michaud",
+    "https://www.remchem.com/news-item/rem-surface-engineering-announces-new-executive-leadership-justin-michaud/",
+    "https://www.remchem.com/team/",
+    "https://www.remchem.com/news-item/rem-surface-engineering-celebrates-20-year-anniversary-of-key-leader-chris-mershon/",
+    "https://www.remchem.com/team-category/rem-leadership-team/",
+    "https://www.remchem.it/team/justin-michaud/",
+    "https://www.remchem.de/press-room/",
+    "https://www.remchem.de/ueber-un-rem/about-rem-team-2/",
+    "https://www.metal-am.com/rem-surface-engineering-marks-ceos-20th-anniversary/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "REM Surface Engineering X 投稿",
+   "results": [
+    "https://www.remchem.com/",
+    "https://www.facebook.com/REMSurfaceEngineering/",
+    "https://industry.nikon.com/en-us/case-studies/rem-surface-engineering-smooths-out-issues-using-nikons-micro-x-ray-ct-scanning/",
+    "https://www.instagram.com/remsurfaceengineering/",
+    "https://www.metal-am.com/articles/from-fixed-processes-to-flight-parts-how-rems-advanced-surface-finishing-supports-nasa-jpls-am-innovations/",
+    "https://www.linkedin.com/posts/martin-mccormick-42210316_additivemanufacturing-3dprinting-surfaceengineering-activity-7445002709293768704-vwEJ",
+    "https://www.remchem.com/resources/",
+    "https://finishingandcoating.com/index.php/plating/1118-nasf-sur-fin-technical-preview-bill-nebiolo-rem-surface-engineering",
+    "https://x.com/REMSurfaceEng",
+    "https://journals.sagepub.com/author-instructions/SEN"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部20頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部20頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部20頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部20頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部20頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部20頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部20頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部20頁・検索12回）"
+ }
+}

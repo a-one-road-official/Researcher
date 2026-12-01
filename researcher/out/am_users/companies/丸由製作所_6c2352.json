@@ -1,0 +1,349 @@
+{
+ "name": "丸由製作所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T13:40:04.546343+00:00",
+ "official_url": "http://www.e-maruyoshi.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒467-0853 名古屋市瑞穂区内浜町19-17　➤ アクセスマップはコチラ",
+    "url": "https://www.e-maruyoshi.co.jp/corporate-guidance/gaiyou/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "33名",
+    "url": "https://www.e-maruyoshi.co.jp/corporate-guidance/gaiyou/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "各種自動化装置（自動車・半導体・環境・薬品・部品）のシステム開発・設計・製作・施行及び技術サービス 高速画像処理システム開発・ロボットアプリケーション設計製作 生産ライン合理化提案(自動化ネック技術試作) 各種自動化機器及び自動化ラインの開発・設計・製造 （加工・組立・検査・画像処理・レーザーマーキング等の装置） 各種機器及びＦＡユニット商品の製作及び販売 （ロボット・搬送・ＮＣ圧入ユニット・カシメ・ネジ締めユニット機器等）",
+    "url": "https://www.e-maruyoshi.co.jp/corporate-guidance/gaiyou/",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "海外拠点",
+    "value": "MARUYOSHI（THAILAND）CO., LTD. 代表取締役 社長　澤田 匡希 取締役　北野 芳則 取締役　城 尭",
+    "url": "https://www.e-maruyoshi.co.jp/corporate-guidance/gaiyou/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "製品分野": [
+   {
+    "quote": "燃成炉の搬送装置製造、半導体NCパンチング設備の受注に伴い、コンピュータ技術の習得・開発が始まりました",
+    "url": "https://www.e-maruyoshi.co.jp/corporate-guidance/",
+    "pass": 1
+   },
+   {
+    "quote": "プリウスのニッケル水素電池、ロボットと高速画像処理の技術をドッキングさせたオートメーションライン製作により高生産性を実現しました",
+    "url": "https://www.e-maruyoshi.co.jp/corporate-guidance/",
+    "pass": 1
+   },
+   {
+    "quote": "さらに外観検査ロボットや経済産業省から認定された細口径交差穴切削加工品のバリ検査自動判定と検査装置インライン自動化技術開発など、たゆまぬモノづくり・コトづくりに挑戦を続けています",
+    "url": "https://www.e-maruyoshi.co.jp/corporate-guidance/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットと高速画像処理の技術をドッキングさせたオートメーションラインの製作を開始し、人の能力を超えた高速画像処理により高生産性を実現",
+    "url": "https://www.e-maruyoshi.co.jp/corporate-guidance/enkaku/",
+    "pass": 1
+   },
+   {
+    "quote": "デンソーウェーブと共同で、寸法検査、傷検査などの外観検査ロボットを開発",
+    "url": "https://www.e-maruyoshi.co.jp/corporate-guidance/enkaku/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車切削部品の高速画像検査システムで、PC4台で高速データ処理、高速パレタイジングを実現",
+    "url": "https://www.e-maruyoshi.co.jp/corporate-guidance/enkaku/",
+    "pass": 1
+   },
+   {
+    "quote": "各種自動化装置（自動車・半導体・環境・薬品・部品）のシステム開発・設計・製作・施行及び技術サービス",
+    "url": "https://www.e-maruyoshi.co.jp/corporate-guidance/gaiyou/",
+    "pass": 1
+   },
+   {
+    "quote": "高速画像処理システム開発・ロボットアプリケーション設計製作",
+    "url": "https://www.e-maruyoshi.co.jp/corporate-guidance/gaiyou/",
+    "pass": 1
+   },
+   {
+    "quote": "（ロボット・搬送・ＮＣ圧入ユニット・カシメ・ネジ締めユニット機器等）",
+    "url": "https://www.e-maruyoshi.co.jp/corporate-guidance/gaiyou/",
+    "pass": 1
+   },
+   {
+    "quote": "高速画像処理システム、ロボットアプリケーションの技術力でお客様の生産性を向上させる",
+    "url": "https://www.e-maruyoshi.co.jp/corporate-guidance/rinen/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "全国中小企業団体中央会による平成24年度「中小企業・小規模事業者ものづくり・商業・サービス革新事業」において、「細口径交差穴のバリ検査自動判定と検査自動化技術の試作開発」が採択",
+    "url": "https://www.e-maruyoshi.co.jp/corporate-guidance/enkaku/",
+    "pass": 1
+   },
+   {
+    "quote": "生産ライン合理化提案(自動化ネック技術試作)",
+    "url": "https://www.e-maruyoshi.co.jp/corporate-guidance/gaiyou/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "機械設計製作・機械加工・機械保全なら丸由製作所 — 丸由製作所の挑戦 私たちは、お客様が必要とするプロセスを実現するため、 独創的な技術と情熱で「夢 (む)」から「有 (ゆう)」を創造する装置メーカーです。 常に時代のニーズを先取りすることはもちろんのこと、",
+    "url": "https://www.e-maruyoshi.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社塚由製作所 | ボルト・ピン・線材曲げ物を小ロットからカスタ...受託加工サービス 分析用、試作用「加工試作サービス」小ロット対応 |...会社案内 | 機械設計製作・機械加工・機械保全なら株式会社丸由製作所 — Nov 6, 2026 · 特殊ネジを、 図面ひとつから かたちに。 ボルト・ピン・線材曲げ物を、小ロットからカスタマイズ。 規格品では対応できない特殊ネジ・リベット・ビスを、東大阪から製造販売しています。 主に研究・技術・開発・品質管理・理工学・地学分野などで、長年多くの皆様にご活用いただいています。 『未来工房 試作室』は、ミクロンレベルの超精密部品加工を、1～2個の小ロットから受託加工する試作サービスです。 ホーム Home 会社案内 Corporate guidance 工場案内 Factory guidance 丸由製作所の挑戦 challenge 事業案内 B",
+    "url": "https://tsukayoshiseisakusho.co.jp/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社丸由製作所 株式会社丸由製作所",
+    "url": "https://www.facebook.com/株式会社丸由製作所-199717040522831/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.e-maruyoshi.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.e-maruyoshi.co.jp/corporate-guidance/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.e-maruyoshi.co.jp/corporate-guidance/enkaku/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.e-maruyoshi.co.jp/corporate-guidance/gaiyou/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.e-maruyoshi.co.jp/corporate-guidance/accessmap/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.e-maruyoshi.co.jp/business-prospectus/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.e-maruyoshi.co.jp/corporate-guidance/rinen/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.e-maruyoshi.co.jp/corporate-guidance/chart/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.e-maruyoshi.co.jp/factoryguidance/syuyousetsubi/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://3d-moroto.com/prototype/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maruya-mfg.com/ask",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/株式会社丸由製作所-199717040522831/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/株式会社丸由製作所-199717040522831/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "丸由製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.e-maruyoshi.co.jp/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://3d-moroto.com/prototype/",
+    "https://tsukayoshiseisakusho.co.jp/",
+    "https://pr.mono.ipros.com/maruto/product/detail/2000116930/",
+    "https://www.e-maruyoshi.co.jp/corporate-guidance/",
+    "https://morpha.co.jp/work/precision/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "丸由製作所 会社概要 事業内容",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "丸由製作所 お問い合わせ メール",
+   "results": [
+    "https://www.e-maruyoshi.co.jp/inquiry/",
+    "https://www.e-maruyoshi.co.jp/",
+    "https://www.maruya-mfg.com/ask",
+    "https://www.maruyama.co.jp/contact/",
+    "http://www.k-maru.co.jp/contact/",
+    "https://ja.nc-net.or.jp/company/79782/inquiry/input/",
+    "https://maruto-group.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 丸由製作所",
+   "results": [
+    "https://note.com/maruyoshidesign/n/n1f09eff0f7fd",
+    "https://note.com/arcmasters/n/n660c5e8d8b16",
+    "https://note.com/arcmasters/n/n91e06972a862",
+    "https://tales.note.com/",
+    "https://tales.note.com/witty_daisy9993/wzojeqvafqee8/episodes/eirnqiffhelhm",
+    "https://note.com/mobio_osaka/n/ndf1989c9a22a",
+    "https://note.com/mobio_osaka/n/n7458c488c999"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 丸由製作所",
+   "results": [
+    "https://x.com/maruatamashop",
+    "https://x.com/maruyosyouten",
+    "https://x.com/maruyoshi_fc",
+    "https://x.com/maruorc_info",
+    "https://x.com/maruyo_",
+    "https://x.com/maruomfg_bucho",
+    "https://x.com/hashtag/まるお製作所"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 丸由製作所",
+   "results": [
+    "https://jp.linkedin.com/in/存亮-牟-3794a5142",
+    "https://hk.linkedin.com/in/rick-lai-40588628",
+    "https://ie.linkedin.com/company/linkedin",
+    "https://www.linkedin.com/in/danielvykhopen",
+    "https://fr.linkedin.com/in/guillaume-piqueras",
+    "https://ro.linkedin.com/in/ana-cristina-varga-0376257b",
+    "https://hu.linkedin.com/in/judit-csenge-vizi"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 丸由製作所",
+   "results": [
+    "https://www.facebook.com/株式会社丸由製作所-199717040522831/",
+    "https://www.facebook.com/maruyosyouten/",
+    "https://www.facebook.com/marutomo.hs/",
+    "https://www.facebook.com/k.maruyoshi/",
+    "https://www.facebook.com/Maruyoshi.Factory/",
+    "https://www.facebook.com/marushiba.ss/",
+    "https://www.facebook.com/kaneyoshimaru/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "丸由製作所 note 社長",
+   "results": [
+    "https://www.e-maruyoshi.co.jp/",
+    "https://www.e-maruyoshi.co.jp/corporate-guidance/gaiyou/",
+    "https://www.ea21.jp/list/pdfn/0003284.pdf",
+    "https://compalyze.co.jp/company/5180001011098",
+    "https://note.com/maruyamaofficial",
+    "https://www.atengineer.com/pr/e-maruyoshi/company",
+    "https://note.com/arcmasters/n/n660c5e8d8b16"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "丸由製作所 X 投稿",
+   "results": [
+    "https://www.e-maruyoshi.co.jp/",
+    "https://www.e-maruyoshi.co.jp/corporate-guidance/",
+    "https://jobcatalog.yahoo.co.jp/company/1500218292/review/",
+    "https://www.facebook.com/株式会社丸由製作所-199717040522831/",
+    "https://www.ea21.jp/list/pdfn/0003284.pdf",
+    "https://x.com/maruyoshi_fc",
+    "https://x.com/maruyosyouten"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "代表者": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部5頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部5頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部5頁・検索9回）",
+  "取扱製品": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部5頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部5頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部5頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部5頁・検索9回）"
+ }
+}

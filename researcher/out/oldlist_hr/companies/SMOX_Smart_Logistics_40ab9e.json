@@ -1,0 +1,338 @@
+{
+ "name": "SMOX Smart Logistics",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜AI送信済み",
+ "researched_at": "2026-12-01T13:23:06.274242+00:00",
+ "official_url": "https://www.smox.de/en",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "empty containers only require a quarter of the previous floor space",
+    "url": "https://www.smox.de/en",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "EURO standard 40 x 60 cm for euro and industrial pallets",
+    "url": "https://www.smox.de/en",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing & industry",
+    "url": "https://www.smox.de/en",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.smox.de/en",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.kochinews.co.jp/article/detail/1070772",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://kyodonewsprwire.jp/release/202611271185",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.chibanippo.co.jp/prwire/1698976",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iba-tradefair.com/en/discover/all-exhibitors-and-suppliers/smox-smart-logistics",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iba-tradefair.com/en/discover/posts/smox-the-smart-box",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fachpack.de/en/events-programme/2025/speakers-corner/smox-smart-logistics-simple-solutions-save-a-lot-of-money",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://japan.cnet.com/release/31227926/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smart-logistic.jp/tokyo/en-gb.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iba-tradefair.com/en/discover/all-exhibitors-and-suppliers/smox-smart-logistics",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.logisticsplus.com/about-us/media-resources/case-studies/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://flore.unifi.it/retrieve/2c5a4023-207d-45a3-ab27-bb2aad292acc/SMOX+Healthcare+Smart+Box.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.sciencedirect.com/science/article/pii/S2212827121011914",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unifyr.com/blog/the-reseller-channel-how-and-why-to-use-it",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/smart-logistics-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/smartr-logistics/mqw2mzc2agaq7ejbf",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/471606-04",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://incfact.com/company/smartlogistics-marylandheights-mo/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "SMOX Smart Logistics 日本 導入",
+   "results": [
+    "https://www.smox.de/",
+    "https://www.kochinews.co.jp/article/detail/1070772",
+    "https://kyodonewsprwire.jp/release/202611271185",
+    "https://www.chibanippo.co.jp/prwire/1698976",
+    "https://www.smart-logistic.jp/hub/zh-cn.html",
+    "https://smartlogistics.jp/",
+    "https://www.hikari-ax.co.jp/news/report-smart-logistics-nagoya2026"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SMOX Smart Logistics 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.iba-tradefair.com/en/discover/all-exhibitors-and-suppliers/smox-smart-logistics",
+    "https://www.smox.de/",
+    "https://www.iba-tradefair.com/en/discover/posts/smox-the-smart-box",
+    "https://www.fachpack.de/en/events-programme/2025/speakers-corner/smox-smart-logistics-simple-solutions-save-a-lot-of-money",
+    "https://smartlogisticsinc.com/",
+    "https://www.smj.sc/",
+    "https://www.smith-nephew.com/contact-us/companyinfo"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SMOX Smart Logistics Japan",
+   "results": [
+    "https://www.smox.de/",
+    "https://japan.cnet.com/release/31227926/",
+    "https://www.smart-logistic.jp/tokyo/en-gb.html",
+    "https://www.iba-tradefair.com/en/p/smox-smart-logistics.140367?_p=e",
+    "https://www.manilatimes.net/2026/11/27/tmt-newswire/pr-newswire/neolix-establishes-japan-subsidiary-debuts-at-smart-logistics-expo-to-deepen-local-service/2478889",
+    "https://www.smart-logistic.jp/hub/ja-jp.html",
+    "https://www.jalox.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SMOX Smart Logistics manufacturing customer case study",
+   "results": [
+    "https://www.smox.de/",
+    "https://www.logisticsplus.com/about-us/media-resources/case-studies/",
+    "https://flore.unifi.it/retrieve/2c5a4023-207d-45a3-ab27-bb2aad292acc/SMOX+Healthcare+Smart+Box.pdf",
+    "https://www.sciencedirect.com/science/article/pii/S2212827121011914",
+    "https://rxo.com/resources/case-study/",
+    "https://www.fachpack.de/en/events-programme/2025/speakers-corner/smox-smart-logistics-simple-solutions-save-a-lot-of-money",
+    "https://www.iba-tradefair.com/en/discover/posts/smox-smart-logistics-innovative-solutions-for-bakeries"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SMOX Smart Logistics white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.unifyr.com/blog/the-reseller-channel-how-and-why-to-use-it",
+    "https://www.daniel-one.com/create-reseller-channel-partner-program",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.logitech.com/en-us/resellers/find-a-reseller.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SMOX Smart Logistics founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/smart-logistics-revenue",
+    "https://www.thecompanycheck.com/company/b/smartr-logistics/mqw2mzc2agaq7ejbf",
+    "https://pitchbook.com/profiles/company/471606-04",
+    "https://incfact.com/company/smartlogistics-marylandheights-mo/",
+    "https://stockanalysis.com/stocks/slgb/revenue/",
+    "https://www.crunchbase.com/organization/smart-logistics",
+    "https://tracxn.com/d/companies/smart-logistics/__qxNxeTYdCqW9F8MwwSZkYjPONClnueSZOcmBfZqm5KI"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com SMOX Smart Logistics",
+   "results": [
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/taida_reizi/n/nce434b91bd49",
+    "https://note.com/arafune/n/n6d730f4b90f7",
+    "https://note.com/closedalpha/n/n88be599390ae"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com SMOX Smart Logistics",
+   "results": [
+    "https://x.com/smox_",
+    "https://about.x.com/en",
+    "https://x.com/SSLExhibition",
+    "https://x.com/SMOX_genius",
+    "https://business.x.com/en/advertising",
+    "https://help.x.com/en/using-x",
+    "https://help.x.com/en/using-x/create-x-account"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com SMOX Smart Logistics",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com SMOX Smart Logistics",
+   "results": [
+    "https://www.facebook.com/smartlogisticstx/",
+    "https://www.facebook.com/p/Smart-Logistics-100064138810721/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/profile.php/?id=100064118404418",
+    "https://www.facebook.com/SmartlogisticsPanama/",
+    "https://www.facebook.com/MKSSmartLogistics/",
+    "https://www.facebook.com/p/Smart-Logistics-LLC-100059728183886/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SMOX Smart Logistics note 社長",
+   "results": [
+    "https://www.pressebox.com/newsroom/smox-smart-logistics-hilko-und-uwe-koch-gbr/press-releases",
+    "https://www.smox.de/",
+    "https://www.pressebox.de/newsroom/smox-smart-logistics-hilko-und-uwe-koch-gbr/pressemitteilungen",
+    "https://www.pr-web.com/2026/01/15/world-first-smox-the-smart-box-innovation-in-empty-container-logistics/",
+    "https://www.iba-tradefair.com/en/discover/all-exhibitors-and-suppliers/smox-smart-logistics",
+    "https://www.pressebox.com/newsroom/smox-smart-logistics-hilko-und-uwe-koch-gbr",
+    "https://www.hortidaily.com/article/9745537/our-system-can-save-significant-costs-for-storage-and-transport/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SMOX Smart Logistics X 投稿",
+   "results": [
+    "https://x.com/smox_",
+    "https://x.com/SMOX_genius",
+    "https://www.smox.de/",
+    "https://www.pr-web.com/author/firma_smoxsmartlogistics/",
+    "https://smartxlogistics.com/",
+    "https://www.iba-tradefair.com/en/discover/all-exhibitors-and-suppliers/smox-smart-logistics",
+    "https://www.iba-tradefair.com/en/discover/posts/smox-the-smart-box"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）"
+ }
+}

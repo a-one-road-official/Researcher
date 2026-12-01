@@ -1,0 +1,244 @@
+{
+ "name": "濱田プレス工藝株式会社 東京営業所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T13:28:24.403906+00:00",
+ "official_url": "http://www.hmd-hamada.co.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {},
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.hmd-hamada.co.jp/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/download/1955-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zen.co.jp/area/tokyo/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2100996/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.adeast.net/hmd/corporate/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.adeast.net/hmd/corporate/index.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "濱田プレス工藝 東京営業所 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/download/1955-2.html",
+    "https://www.hmd-hamada.co.jp/mass/",
+    "https://www.zen.co.jp/area/tokyo/",
+    "https://metoree.com/categories/8550/area/tokyo/",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mono.ipros.com/cg1/%E8%A9%A6%E4%BD%9C/%E6%A8%B9%E8%84%82/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.hmd-hamada.co.jp/sample/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "濱田プレス工藝 東京営業所 会社概要 事業内容",
+   "results": [
+    "https://mono.ipros.com/company/detail/2100996/",
+    "https://www.hmd-hamada.co.jp/corporate/profile.html",
+    "https://www.adeast.net/hmd/corporate/index.html",
+    "https://job.mynavi.jp/27/pc/search/corp219318/outline.html",
+    "https://baseconnect.in/companies/08b23223-c2de-44f6-8c01-4e023ee0b854",
+    "https://hamada-web.co.jp/products/464/",
+    "https://doda.jp/DodaFront/View/CompanyJobs/j_id__10010367098/",
+    "https://metoree.com/companies/1010574/distributors/",
+    "https://atvk.kyoto/tenants/hmd/",
+    "https://www.ipros.com/company/detail/2100996/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "濱田プレス工藝 東京営業所 お問い合わせ メール",
+   "results": [
+    "https://www.hmd-hamada.co.jp/corporate/profile.html",
+    "https://www.adeast.net/hmd/corporate/index.html",
+    "https://www.hmd-hamada.co.jp/corporate/base.html",
+    "http://www.miyama-sangyo.co.jp/manufacturers.html",
+    "https://www.industrial-products.jp/contact/",
+    "https://mono.ipros.com/cg1/%E9%98%B2%E7%8A%AF%E7%81%AF/",
+    "https://doda.jp/DodaFront/View/CompanyJobs/j_id__10010367098/",
+    "https://metoree.com/companies/41650/",
+    "https://www.adeast.net/hmd/contact/index.html",
+    "https://www.hmd-hamada.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com 濱田プレス工藝 東京営業所",
+   "results": [
+    "https://note.com/clipcorporation/n/ndf38f2b2fb8e",
+    "https://note.com/daigaku__syokuin/n/n9e8b1b07640a",
+    "https://note.com/tanakakeitaro/n/n535e485e7728",
+    "https://note.com/clipcorporation/n/n5b2a79f3d6ba",
+    "https://note.com/clipcorporation/n/nc7e6aced122a",
+    "https://note.com/clipcorporation/n/n80cf524f6213",
+    "https://note.com/clipcorporation/n/n2cbddc784d34",
+    "https://note.com/_____noma/n/n8392a3c7b8c0",
+    "https://note.com/clipcorporation/n/n249c55faa785",
+    "https://note.com/oisiyasai_11510/n/nd6cd6f18b115"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com 濱田プレス工藝 東京営業所",
+   "results": [
+    "https://x.com/kobikicho_y/status/1282545084412485633",
+    "https://x.com/ayamanaco",
+    "https://x.com/SpringSnowBower",
+    "https://x.com/trademark_bot/status/2074018579465330863",
+    "https://x.com/handsawpress",
+    "https://x.com/PRTIMES_JP/status/2084806595238564314",
+    "https://x.com/LeatherPhoenix/status/2066365319669788893",
+    "https://x.com/pressbuttersand/status/1960592453100024032",
+    "https://help.x.com/zh-cn/using-x",
+    "https://x.com/Hiro_Hamada"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com 濱田プレス工藝 東京営業所",
+   "results": [
+    "https://jp.linkedin.com/in/%E5%85%83%E7%B4%80-%E6%BF%B1%E7%94%B0-ba35a6116",
+    "https://www.linkedin.com/pub/dir/%E5%B9%B9%E4%B9%9F/+",
+    "https://jp.linkedin.com/in/shin-sodeyama",
+    "https://jp.linkedin.com/directory/companies/z-3",
+    "https://jp.linkedin.com/in/daisuke-akiba",
+    "https://jp.linkedin.com/in/輝之-宮田-160520165",
+    "https://jp.linkedin.com/in/英弘-岩﨑-661a07272",
+    "https://www.linkedin.com/pub/dir/直人/濱田",
+    "https://www.linkedin.com/pub/dir/直人/濱田/jp-0-Japan",
+    "https://es.linkedin.com/in/aristide-andrea-d-b03228102"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "site:facebook.com 濱田プレス工藝 東京営業所",
+   "results": [
+    "https://www.facebook.com/kogei.ivy6/",
+    "https://www.facebook.com/asanolab/",
+    "https://www.facebook.com/give.and.gift.osaka/",
+    "https://www.facebook.com/shimanebrand/posts/%E5%8B%95%E7%94%BB%E7%B4%B9%E4%BB%8B%E5%B3%B6%E6%A0%B9%E5%87%BA%E8%BA%AB%E3%81%AE%E5%A4%A7%E9%A3%9F%E3%81%84%E3%82%BF%E3%83%AC%E3%83%B3%E3%83%88%E3%83%AD%E3%82%B7%E3%82%A2%E3%83%B3%E4%BD%90%E8%97%A4%E3%81%95%E3%82%93%E3%81%8C%E6%B4%A5%E5%92%8C%E9%87%8E%E7%9B%8A%E7%94%B0%E3%81%A7%E3%82%B0%E3%83%AB%E3%83%A1%E3%82%B5%E3%82%A6%E3%83%8A%E6%97%85%E6%96%99%E7%90%86%E7%B3%BB%E5%A4%A7%E9%A3%9F%E3%81%84youtuber%E3%81%A8%E3%81%97%E3%81%A6%E5%A4%A7%E4%BA%BA%E6%B0%97%E3%81%AE%E3%83%AD%E3%82%B7%E3%82%A2%E3%83%B3%E4%BD%90%E8%97%A4%E3%81%95%E3%82%93%E5%87%BA%E9%9B%B2%E5%B8%82%E5%87%BA%E8%BA%AB%E3%81%8C%E5%B3%B6%E6%A0%B9%E7%9C%8C%E3%81%AE%E7%9F%B3%E8%A6%8B%E5%9C%B0/720201443467055/",
+    "https://www.facebook.com/groups/978567126306497/",
+    "https://www.facebook.com/濱田プレス工藝株式会社-513042182087815/",
+    "https://www.facebook.com/濱田プレス工藝株-式会社-130450453488071/",
+    "https://secure.facebook.com/login/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/people/濱田-恵/100005308693357/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "濱田プレス工藝 東京営業所 note 社長",
+   "results": [
+    "https://www.hmd-hamada.co.jp/corporate/profile.html",
+    "https://www.adeast.net/hmd/corporate/index.html",
+    "https://job.mynavi.jp/27/pc/search/corp219318/outline.html",
+    "https://doda.jp/DodaFront/View/EndJobDetail/j_id__3008475080/",
+    "https://note.com/factory_lab_jp/archives",
+    "https://www.openwork.jp/company_answer.php?m_id=a0C1000000poaK9&q_no=1",
+    "https://baseconnect.in/companies/08b23223-c2de-44f6-8c01-4e023ee0b854",
+    "https://atvk.kyoto/tenants/hmd/",
+    "https://jobtalk.jp/companies/26936/answers/8286365",
+    "https://www.ipros.com/company/detail/2100996/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "濱田プレス工藝 東京営業所 X 投稿",
+   "results": [
+    "https://x.com/UTokyo_News/photo",
+    "https://syukatsu-kaigi.jp/companies/42455/word_mouths",
+    "https://twitter.com/hankoyama/status/1286274920687624192",
+    "https://note.com/upgrade_tokyo/n/n4e8b4533bd62",
+    "https://kyodonewsprwire.jp/release/202610057249",
+    "https://www.hab.co.jp/",
+    "https://times.abema.tv/articles/-/10091616",
+    "https://www.sbbit.jp/article/cont1/32526",
+    "https://x.com/HamadaHideaki/status/1985311028570464619",
+    "https://mono.ipros.com/company/detail/2100996/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部5頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部5頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部5頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部5頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部5頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部5頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部5頁・検索9回）",
+  "取扱製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部5頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部5頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部5頁・検索9回）",
+  "製品分野": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部5頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部5頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部5頁・検索9回）"
+ }
+}

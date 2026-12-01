@@ -1,0 +1,749 @@
+{
+ "name": "株式会社池田製作所",
+ "aliases": [],
+ "context": "ipros_all:一品物",
+ "researched_at": "2026-12-01T13:21:19.517452+00:00",
+ "official_url": "http://www.k-ikeda-ss.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役 池田洋人",
+    "url": "http://www.k-ikeda-ss.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "精密機械部品製作 各種治具工具設計製作 各種専用機設計製作",
+    "url": "http://www.k-ikeda-ss.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒457-0064 愛知県名古屋市南区星崎1丁目240番地6 Tel. 052-824-8625　Fax. 052-824-8859",
+    "url": "http://www.k-ikeda-ss.co.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "製品分野": [
+   {
+    "quote": "精密機械部品製作・各種治具工具設計製作・各種専用機設計製作｜池田製作所",
+    "url": "http://www.k-ikeda-ss.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "主に自動車、航空機、産業機械等の製品・部品の製作を行なっています",
+    "url": "http://www.k-ikeda-ss.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "たとえば、医療機器向けの生体適合性樹脂や、耐熱・耐薬品性が求められる産業機器部品にも実績があります",
+    "url": "https://www.ikedass-shiga.jp/qa/",
+    "pass": 3
+   },
+   {
+    "quote": "A: 弊社の精密樹脂部品は、医療機器、半導体製造装置、自動車部品、産業機械など幅広い業界で採用されています",
+    "url": "https://www.ikedass-shiga.jp/qa/",
+    "pass": 3
+   },
+   {
+    "quote": "たとえば、半導体製造装置向けでは、微細な樹脂部品の高い寸法精度が評価され、医療分野では生体適合性素材を用いた部品供給で信頼を得ています",
+    "url": "https://www.ikedass-shiga.jp/qa/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車部品の製造・販売、金型設計・製作・販売、半導体関連装置及び精密機器のメカ設計・配線、製造加工組立",
+    "url": "https://www.ikeda-mfg.jp/company/access.php",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容：半導体製造装置設計作、太陽電池、有機EL用各種洗浄装置設計製作、合成樹脂加工製品、クリーンルーム周辺機器・備品",
+    "url": "https://www.ikeda-mfg.jp/company/access.php",
+    "pass": 3
+   },
+   {
+    "quote": "金型設計、機能用部品の製造、切削加工",
+    "url": "https://www.ikeda-mfg.jp/company/access.php",
+    "pass": 3
+   },
+   {
+    "quote": "自動車部品メーカーですが、半導体関連事業で精密機械のメカ設計や製造・加工・組立も行っている会社です",
+    "url": "https://job.mynavi.jp/27/pc/search/corp221300/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "自動車の基本性能である「走る・曲がる・止まる」そして、自動車にとって不可欠な要素である「安全」に係わる部品を手掛けています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp221300/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "ワイヤーカット放電加工機を用いて、金型の部品を製作するのが主な仕事です",
+    "url": "https://job.mynavi.jp/27/pc/search/corp221300/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "■ 自動車部品の製造・製作・塗装、金型の製造・製作・販売",
+    "url": "https://job.mynavi.jp/27/pc/search/corp221300/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "■ 半導体関連装置のメカ設計、配線、加工組立組付け",
+    "url": "https://job.mynavi.jp/27/pc/search/corp221300/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "（自動車部品工場）群馬県太田市西新町135-3",
+    "url": "https://job.mynavi.jp/27/pc/search/corp221300/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "（半導体関連工場）群馬県太田市新田小金井町320-26",
+    "url": "https://job.mynavi.jp/27/pc/search/corp221300/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "新ロボットラインRY－10ライン（200t×6台）",
+    "url": "https://job.mynavi.jp/27/pc/search/corp221300/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "半導体関連事業 新田工場クリーンルーム完成（９月）",
+    "url": "https://job.mynavi.jp/27/pc/search/corp221300/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "医療雑貨・装具の製作: 患者様に合わせたオーダーメードの装具や医療雑貨の提供が可能です",
+    "url": "https://www.big-advance.site/c/161/1373/service",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "主に自動車、航空機、産業機械等の製品・部品の製作を行なっています",
+    "url": "http://www.k-ikeda-ss.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "過去には、関西のお客様と共同で新素材のテスト加工を行い、短期間で製品化に成功した事例もあります",
+    "url": "https://www.ikedass-shiga.jp/qa/",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容：半導体製造装置設計作、太陽電池、有機EL用各種洗浄装置設計製作、合成樹脂加工製品、クリーンルーム周辺機器・備品",
+    "url": "https://www.ikeda-mfg.jp/company/access.php",
+    "pass": 3
+   },
+   {
+    "quote": "「カタい材料を自在に変化させるのはソフトな知性」様々な製品を手掛ける私たちだからこそ、固定概念に捉われず、皆で知識を持ち寄り協力することで、製品一つ一つを作り上げています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp221300/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 池田製作所に関する各種お問い合わせ(製品情報・採用)は下記の電話・メールフォームより承っております",
+    "url": "https://www.ikeda-mfg.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "一品物の加工、多品種少量の生産、試作品の製作、難削材の加工等、「これって、どうしたら？」といったお客様の様々なご相談やご要望にお応えします",
+    "url": "http://www.k-ikeda-ss.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "一点物の小さなご相談から大物・量産加工まで、解決策をご提案します",
+    "url": "http://www.k-ikeda-ss.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "A: 弊社は、手のひらサイズの精密樹脂部品の加工を得意とし、多品種少量生産において高精度と高品質を実現しています",
+    "url": "https://www.ikedass-shiga.jp/qa/",
+    "pass": 3
+   },
+   {
+    "quote": "試作用途から量産まで、柔軟な生産体制で顧客ニーズに応えます",
+    "url": "https://www.ikedass-shiga.jp/qa/",
+    "pass": 3
+   },
+   {
+    "quote": "Q4: 試作用部品の製作は可能ですか？納期はどのくらいですか？",
+    "url": "https://www.ikedass-shiga.jp/qa/",
+    "pass": 3
+   },
+   {
+    "quote": "A: はい、試作用部品の製作は弊社の得意分野です",
+    "url": "https://www.ikedass-shiga.jp/qa/",
+    "pass": 3
+   },
+   {
+    "quote": "3DデータやDXFデータをご提供いただければ、迅速に試作対応いたします",
+    "url": "https://www.ikedass-shiga.jp/qa/",
+    "pass": 3
+   },
+   {
+    "quote": "試作から量産へのスムーズな移行をサポートするため、初期設計段階での技術相談も歓迎しています",
+    "url": "https://www.ikedass-shiga.jp/qa/",
+    "pass": 3
+   },
+   {
+    "quote": "Q5: 多品種少量生産におけるコスト管理の方法は？",
+    "url": "https://www.ikedass-shiga.jp/qa/",
+    "pass": 3
+   },
+   {
+    "quote": "A: 弊社では、多品種少量生産のコスト効率を高めるため、「マチカン」を活用した工程最適化を行っています",
+    "url": "https://www.ikedass-shiga.jp/qa/",
+    "pass": 3
+   },
+   {
+    "quote": "また、少量生産専用の柔軟な生産ラインを構築し、ムダを排除します",
+    "url": "https://www.ikedass-shiga.jp/qa/",
+    "pass": 3
+   },
+   {
+    "quote": "Q7: 小ロットでも高品質を維持できる理由は何ですか？",
+    "url": "https://www.ikedass-shiga.jp/qa/",
+    "pass": 3
+   },
+   {
+    "quote": "A: 小ロット生産でも高品質を維持するため、弊社では以下の取り組みを行っています：",
+    "url": "https://www.ikedass-shiga.jp/qa/",
+    "pass": 3
+   },
+   {
+    "quote": "これにより、1個の試作から数百個の小ロットまで、量産と同等の品質を提供します",
+    "url": "https://www.ikedass-shiga.jp/qa/",
+    "pass": 3
+   },
+   {
+    "quote": "たとえば、試作段階での設計最適化や、量産前の工程確認など、きめ細かなサポートを提供",
+    "url": "https://www.ikedass-shiga.jp/qa/",
+    "pass": 3
+   },
+   {
+    "quote": "試作・検証：必要に応じ試作品を製作し、品質確認",
+    "url": "https://www.ikedass-shiga.jp/qa/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "Q1: 池田製作所の精密樹脂切削加工の強みは何ですか？",
+    "url": "https://www.ikedass-shiga.jp/qa/",
+    "pass": 3
+   },
+   {
+    "quote": "A: 弊社は、手のひらサイズの精密樹脂部品の加工を得意とし、多品種少量生産において高精度と高品質を実現しています",
+    "url": "https://www.ikedass-shiga.jp/qa/",
+    "pass": 3
+   },
+   {
+    "quote": "A: 弊社では、汎用樹脂（例：ABS、POM、PC）からエンジニアリングプラスチック（例：PEEK、PTFE）、さらには特殊樹脂まで幅広く対応可能です",
+    "url": "https://www.ikedass-shiga.jp/qa/",
+    "pass": 3
+   },
+   {
+    "quote": "たとえば、医療機器向けの生体適合性樹脂や、耐熱・耐薬品性が求められる産業機器部品にも実績があります",
+    "url": "https://www.ikedass-shiga.jp/qa/",
+    "pass": 3
+   },
+   {
+    "quote": "A: 弊社の精密樹脂部品は、医療機器、半導体製造装置、自動車部品、産業機械など幅広い業界で採用されています",
+    "url": "https://www.ikedass-shiga.jp/qa/",
+    "pass": 3
+   },
+   {
+    "quote": "たとえば、半導体製造装置向けでは、微細な樹脂部品の高い寸法精度が評価され、医療分野では生体適合性素材を用いた部品供給で信頼を得ています",
+    "url": "https://www.ikedass-shiga.jp/qa/",
+    "pass": 3
+   },
+   {
+    "quote": "A: 弊社は環境負荷低減を目指し、リサイクル可能な樹脂素材の積極活用や、加工時の廃材削減に取り組んでいます",
+    "url": "https://www.ikedass-shiga.jp/qa/",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容：半導体製造装置設計作、太陽電池、有機EL用各種洗浄装置設計製作、合成樹脂加工製品、クリーンルーム周辺機器・備品",
+    "url": "https://www.ikeda-mfg.jp/company/access.php",
+    "pass": 3
+   },
+   {
+    "quote": "🌟 樹脂を活用した3Dデータ作成サービス 🌟",
+    "url": "https://www.big-advance.site/c/161/1373/service",
+    "pass": 3
+   },
+   {
+    "quote": "多彩な樹脂素材: ゴムライク、耐熱樹脂、ナイロンなど、用途に応じた様々な樹脂素材から選択します",
+    "url": "https://www.big-advance.site/c/161/1373/service",
+    "pass": 3
+   },
+   {
+    "quote": "樹脂の多様性と技術の精度が、あなたのビジョンを現実に変えます",
+    "url": "https://www.big-advance.site/c/161/1373/service",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "A: はい、技術相談はオンライン（Zoom/Teams）や現地訪問で対応可能です",
+    "url": "https://www.ikedass-shiga.jp/qa/",
+    "pass": 3
+   },
+   {
+    "quote": "789/25,789/80, Moo 1, Pinthong Industrial Estate,Nongkoh-Laemchabang Road,Tambol Nongkarm, Amphur Sriracha,Chonburi 20230 Thailand",
+    "url": "https://www.ikeda-mfg.jp/company/access.php",
+    "pass": 3
+   },
+   {
+    "quote": "789/1 Moo 1 Pinthong Industrial Estate,Nongkoh-Laemchabang Road,Tambol Nongkarm, Amphur Sriracha,Chonburi 20230 Thailand",
+    "url": "https://www.ikeda-mfg.jp/company/access.php",
+    "pass": 3
+   },
+   {
+    "quote": "I.W.K Vietnam Co., LTD.",
+    "url": "https://www.ikeda-mfg.jp/company/access.php",
+    "pass": 3
+   },
+   {
+    "quote": "Lot B_ 3B18_CN, NE5A Road, My Phuoc IP 3, Thoi Hoa Ward, Ben Cat Town, Binh Duong Province, Vietnam",
+    "url": "https://www.ikeda-mfg.jp/company/access.php",
+    "pass": 3
+   },
+   {
+    "quote": "★DX専用サイトはこちら！https://www.ikeda-stamping.com/",
+    "url": "https://job.mynavi.jp/27/pc/search/corp221300/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "I.W.K Vietnam Co.,Ltd.",
+    "url": "https://job.mynavi.jp/27/pc/search/corp221300/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "https://twitter.com/steedam0501",
+    "url": "https://www.big-advance.site/c/161/1373/service",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ：HPのフォームまたは電話でご連絡",
+    "url": "https://www.ikedass-shiga.jp/qa/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 池田製作所（群馬県太田市）",
+    "url": "https://www.ikeda-mfg.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 池田製作所に関する各種お問い合わせ(製品情報・採用)は下記の電話・メールフォームより承っております",
+    "url": "https://www.ikeda-mfg.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "なお、頂きましたお客様の個人情報、お問い合わせ内容につきましては、弊社にて厳重に取り扱い、お客様の同意がある場合を除き、他社に情報提供することはいたしません",
+    "url": "https://www.ikeda-mfg.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "下記のメールフォームにて必要事項を入力し、「入力内容の確認」ボタンを押してください",
+    "url": "https://www.ikeda-mfg.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "メールでのお問い合わせは下記フォームに必要事項をご記入の上、「送信」ボタンを選択してください",
+    "url": "https://www.ikeda-ss.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせの内容によって、返答にお時間をいただく場合がございます",
+    "url": "https://www.ikeda-ss.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Q&A | 株式会社 池田製作所 — Q&A | 株式会社 池田製作所 ikedass-shiga.jp https://www.ikedass-shiga.jp > ...",
+    "url": "https://www.ikedass-shiga.jp/qa/",
+    "pass": 3
+   },
+   {
+    "quote": "金型製造 - 株式会社 池田製作所 — 金型製造 - 株式会社 池田製作所 ikeda-sei.co.jp https://ikeda-sei.co.jp > mold-manufacturing",
+    "url": "https://ikeda-sei.co.jp/mold-manufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 ・アクセス | 会社情報 | 池田製作所 （群馬県太田市） — 会社概要 ・アクセス | 会社情報 | 池田製作所 （群馬県太田市） 池田製作所（群馬県太田市） https://www.ikeda-mfg.jp > company > access",
+    "url": "https://www.ikeda-mfg.jp/company/access.php",
+    "pass": 3
+   },
+   {
+    "quote": "(株) 池田製作所 の新卒採用・ 会社概要 | マイナビ2027 — (株) 池田製作所 の新卒採用・ 会社概要 | マイナビ2027 マイナビ https://job.mynavi.jp > search > corp221300 > outline",
+    "url": "https://job.mynavi.jp/27/pc/search/corp221300/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "事業内容 | 株式 会社池田製作所 株式 会社池田製作所 — 事業内容 | 株式 会社池田製作所 株式 会社池田製作所 big-advance.site https://www.big-advance.site > service",
+    "url": "https://www.big-advance.site/c/161/1373/service",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社池田製作所 （製造業） — 株式 会社池田製作所 （製造業） １００億企業成長ポータル PDF https://growth-100-oku.smrj.go.jp > companies > pdf",
+    "url": "https://growth-100-oku.smrj.go.jp/companies/pdf/01617-00.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 有限会社池田製作所 — 会社概要 - 有限会社池田製作所 有限会社池田製作所 https://www.ikeda-al.co.jp > about",
+    "url": "https://www.ikeda-al.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 池田製作所 — お問い合わせ - 池田製作所 k-ikeda-ss.co.jp http://www.k-ikeda-ss.co.jp > contact",
+    "url": "http://www.k-ikeda-ss.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 池田製作所 （群馬県太田市） — お問い合わせ | 池田製作所 （群馬県太田市） 池田製作所（群馬県太田市） https://www.ikeda-mfg.jp > contact",
+    "url": "https://www.ikeda-mfg.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社池田製作所 — お問い合わせ - 株式会社池田製作所 ikeda-ss.jp https://www.ikeda-ss.jp > contact",
+    "url": "https://www.ikeda-ss.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社 池田製作所 — お問い合わせ - 株式会社 池田製作所 ikeda-sei.co.jp https://ikeda-sei.co.jp > contact",
+    "url": "https://ikeda-sei.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 有限会社池田製作所 — お問い合わせ - 有限会社池田製作所 有限会社池田製作所 https://www.ikeda-al.co.jp > contact",
+    "url": "https://www.ikeda-al.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "池田製作所 (@steedam0501) / X 池田製作所 (@steedam0501) / X X https://x.com > steedam0501",
+    "url": "https://x.com/steedam0501",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "池田製作所 - Sunfield Inc. - Office Associate | LinkedIn 池田製作所 - Sunfield Inc. - Office Associate | LinkedIn LinkedIn https://www.linkedin.com > 製作所-池田-5a64bb202",
+    "url": "https://www.linkedin.com/in/%E8%A3%BD%E4%BD%9C%E6%89%80-%E6%B1%A0%E7%94%B0-5a64bb202",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "(有) 池田製作所 - Home - Facebook (有) 池田製作所 - Home - Facebook Facebook https://www.facebook.com > pages > 有池田製作所",
+    "url": "https://www.facebook.com/pages/%E6%9C%89%E6%B1%A0%E7%94%B0%E8%A3%BD%E4%BD%9C%E6%89%80/216318801779465",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 池田製作所 (@ikeda.mfg.inc) - Facebook 株式会社 池田製作所 (@ikeda.mfg.inc) - Facebook Facebook https://www.facebook.com > ... > Businesses > Real Estate",
+    "url": "https://www.facebook.com/ikeda.mfg.inc/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 池田製作所 added a new photo. - Facebook 株式会社 池田製作所 added a new photo. - Facebook Facebook https://www.facebook.com > ikeda.mfg.inc > photos",
+    "url": "https://www.facebook.com/ikeda.mfg.inc/photos/1833232594279333/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 池田製作所 - 折板屋根を施工する為のタイトフレーム ... 株式会社 池田製作所 - 折板屋根を施工する為のタイトフレーム ... Facebook https://www.facebook.com > ikeda.mfg.inc > photos > 折...",
+    "url": "https://www.facebook.com/ikeda.mfg.inc/photos/%E6%8A%98%E6%9D%BF%E5%B1%8B%E6%A0%B9%E3%82%92%E6%96%BD%E5%B7%A5%E3%81%99%E3%82%8B%E7%82%BA%E3%81%AE%E3%82%BF%E3%82%A4%E3%83%88%E3%83%95%E3%83%AC%E3%83%BC%E3%83%A0%E3%82%92%E6%A2%81%E3%81%AB%E6%BA%B6%E6%8E%A5%E4%B8%AD%E5%9F%BA%E6%9C%AC%E7%9A%84%E3%81%AB%E3%81%AF%E9%89%84%E9%AA%A8%E3%82%92%E5%BB%BA%E3%81%A6%E3%81%A6%E3%81%8B%E3%82%89%E6%BA%B6%E6%8E%A5%E3%81%99%E3%82%8B%E3%82%82%E3%81%AE%E3%81%AA%E3%81%AE%E3%81%A7%E3%81%99%E3%81%8C%E5%BB%BA%E3%81%A6%E6%96%B9%E5%89%8D%E3%81%AB%E4%B8%80%E6%B0%97%E3%81%AB%E6%BA%B6%E6%8E%A5%E3%81%99%E3%82%8B%E4%BA%8B%E3%81%A7%E5%B7%A5%E6%9C%9F%E7%9F%AD%E7%B8%AE%E3%81%AB%E7%B9%8B%E3%81%8C%E3%82%8A%E3%81%BE%E3%81%99%E9%89%84%E9%AA%A8%E5%A4%96%E8%A3%85%E3%82%92%E4%B8%80%E8%B2%AB%E6%96%BD/1847130512087095/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.k-ikeda-ss.co.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "http://www.k-ikeda-ss.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/download/1955-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ikedass-shiga.jp/qa/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/10134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ikeda-mfg.jp/company/access.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://job.mynavi.jp/27/pc/search/corp221300/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.big-advance.site/c/161/1373/service",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ikeda-mfg.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ikeda-ss.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/steedam0501",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/%E8%A3%BD%E4%BD%9C%E6%89%80-%E6%B1%A0%E7%94%B0-5a64bb202",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/%E6%9C%89%E6%B1%A0%E7%94%B0%E8%A3%BD%E4%BD%9C%E6%89%80/216318801779465",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ikeda.mfg.inc/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ikeda.mfg.inc/photos/1833232594279333/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ikeda.mfg.inc/photos/%E6%8A%98%E6%9D%BF%E5%B1%8B%E6%A0%B9%E3%82%92%E6%96%BD%E5%B7%A5%E3%81%99%E3%82%8B%E7%82%BA%E3%81%AE%E3%82%BF%E3%82%A4%E3%83%88%E3%83%95%E3%83%AC%E3%83%BC%E3%83%A0%E3%82%92%E6%A2%81%E3%81%AB%E6%BA%B6%E6%8E%A5%E4%B8%AD%E5%9F%BA%E6%9C%AC%E7%9A%84%E3%81%AB%E3%81%AF%E9%89%84%E9%AA%A8%E3%82%92%E5%BB%BA%E3%81%A6%E3%81%A6%E3%81%8B%E3%82%89%E6%BA%B6%E6%8E%A5%E3%81%99%E3%82%8B%E3%82%82%E3%81%AE%E3%81%AA%E3%81%AE%E3%81%A7%E3%81%99%E3%81%8C%E5%BB%BA%E3%81%A6%E6%96%B9%E5%89%8D%E3%81%AB%E4%B8%80%E6%B0%97%E3%81%AB%E6%BA%B6%E6%8E%A5%E3%81%99%E3%82%8B%E4%BA%8B%E3%81%A7%E5%B7%A5%E6%9C%9F%E7%9F%AD%E7%B8%AE%E3%81%AB%E7%B9%8B%E3%81%8C%E3%82%8A%E3%81%BE%E3%81%99%E9%89%84%E9%AA%A8%E5%A4%96%E8%A3%85%E3%82%92%E4%B8%80%E8%B2%AB%E6%96%BD/1847130512087095/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/steedam0501",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "池田製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/download/1955-2.html",
+    "https://www.ikedass-shiga.jp/qa/",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://ikeda-sei.co.jp/mold-manufacturing/",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://yumoparts.com/resources/blog/high-mix-low-volume-machining",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://www.watanabe-mfg.co.jp/business/mold/",
+    "https://ikeda9822.com/よくある質問/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "池田製作所 会社概要 事業内容",
+   "results": [
+    "https://www.ikeda-mfg.jp/company/access.php",
+    "https://job.mynavi.jp/27/pc/search/corp221300/outline.html",
+    "https://www.big-advance.site/c/161/1373/service",
+    "https://growth-100-oku.smrj.go.jp/companies/pdf/01617-00.pdf",
+    "https://www.ikeda-al.co.jp/about/",
+    "https://www.ikeda-ss.jp/company/",
+    "https://compalyze.co.jp/company/7013102005660",
+    "https://ikeda-seisakusyo.co.jp/company/history",
+    "https://en-gage.net/ikedass/",
+    "https://www.ikeda-mfg.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "池田製作所 お問い合わせ メール",
+   "results": [
+    "http://www.k-ikeda-ss.co.jp/contact/",
+    "https://www.ikeda-mfg.jp/contact/",
+    "https://www.ikeda-ss.jp/contact/",
+    "https://ikeda-sei.co.jp/contact/",
+    "https://www.ikeda-al.co.jp/contact/",
+    "https://www.big-advance.site/c/161/1373/privacy-policy",
+    "https://ikeda-seisakusyo.co.jp/contact",
+    "https://ikeda-seisakusho.com/contact/",
+    "https://growth-100-oku.smrj.go.jp/companies/pdf/01617-00.pdf",
+    "https://ikeda-mfg.co.jp/contact.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "site:note.com 池田製作所",
+   "results": [
+    "https://note.com/idl_mag/n/n61e3b93b0e62",
+    "https://note.com/s_ikeda/n/nbea8122bd9c4",
+    "https://note.com/airtime/n/n3dbd87d63f38",
+    "https://note.com/tag/%E6%97%A5%E7%AB%8B%E8%A3%BD%E4%BD%9C%E6%89%80",
+    "https://note.com/tomoyasu_machi/n/n18968a378c59",
+    "https://note.com/shiny_swan7612/n/n6ec491f216cf",
+    "https://note.com/s_ikeda/n/n2e9310da24f0",
+    "https://note.com/s_ikeda/n/nf8c78dcae188",
+    "https://note.com/farmbiz/n/n342bf23768aa",
+    "https://note.com/zito_0528/n/n0afe8d8e2d6a"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com 池田製作所",
+   "results": [
+    "https://x.com/steedam0501",
+    "https://x.com/fishbowl2021/status/2031686823911608323",
+    "https://x.com/Let_Them_In/status/2064985290117451837",
+    "https://x.com/steedam0501/status/2039875237647720635",
+    "https://x.com/On_the_Plants/status/1812708803252732384",
+    "https://x.com/steedam0501/status/1911699434590576847",
+    "https://x.com/steedam0501/status/1950086391280304219",
+    "https://x.com/steedam0501/status/1730039970373750917",
+    "https://x.com/steedam0501/status/1815944995792417165",
+    "https://x.com/ikeda9822"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:linkedin.com 池田製作所",
+   "results": [
+    "https://www.linkedin.com/in/%E8%A3%BD%E4%BD%9C%E6%89%80-%E6%B1%A0%E7%94%B0-5a64bb202",
+    "https://www.linkedin.com/pub/dir/+/%E6%B1%A0%E7%94%B0/us-0-United-States",
+    "https://jp.linkedin.com/in/%E6%98%AD%E5%BD%A6-%E6%B1%A0%E7%94%B0%EF%BC%88%E5%B9%B3%E9%87%8E%EF%BC%89-975640b6",
+    "https://www.linkedin.com/pub/dir/Ikeda/%E6%B1%A0%E7%94%B0",
+    "https://jp.linkedin.com/in/%E6%8B%93%E5%A3%AB-%E6%B1%A0%E7%94%B0-379821193",
+    "https://www.linkedin.com/pub/dir/Akihiko/Ikeda",
+    "https://jp.linkedin.com/in/%E5%AE%8F%E4%B8%80-%E6%B1%A0%E7%94%B0-4580412b5",
+    "https://www.linkedin.com/pub/dir/%E3%81%82%E3%81%8D/%E6%B1%A0%E7%94%B0/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://www.linkedin.com/pub/dir/Minoru/Ikeda"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com 池田製作所",
+   "results": [
+    "https://www.facebook.com/pages/%E6%9C%89%E6%B1%A0%E7%94%B0%E8%A3%BD%E4%BD%9C%E6%89%80/216318801779465",
+    "https://www.facebook.com/ikeda.mfg.inc/",
+    "https://www.facebook.com/ikeda.mfg.inc/photos/1833232594279333/",
+    "https://www.facebook.com/ikeda.mfg.inc/photos/%E6%8A%98%E6%9D%BF%E5%B1%8B%E6%A0%B9%E3%82%92%E6%96%BD%E5%B7%A5%E3%81%99%E3%82%8B%E7%82%BA%E3%81%AE%E3%82%BF%E3%82%A4%E3%83%88%E3%83%95%E3%83%AC%E3%83%BC%E3%83%A0%E3%82%92%E6%A2%81%E3%81%AB%E6%BA%B6%E6%8E%A5%E4%B8%AD%E5%9F%BA%E6%9C%AC%E7%9A%84%E3%81%AB%E3%81%AF%E9%89%84%E9%AA%A8%E3%82%92%E5%BB%BA%E3%81%A6%E3%81%A6%E3%81%8B%E3%82%89%E6%BA%B6%E6%8E%A5%E3%81%99%E3%82%8B%E3%82%82%E3%81%AE%E3%81%AA%E3%81%AE%E3%81%A7%E3%81%99%E3%81%8C%E5%BB%BA%E3%81%A6%E6%96%B9%E5%89%8D%E3%81%AB%E4%B8%80%E6%B0%97%E3%81%AB%E6%BA%B6%E6%8E%A5%E3%81%99%E3%82%8B%E4%BA%8B%E3%81%A7%E5%B7%A5%E6%9C%9F%E7%9F%AD%E7%B8%AE%E3%81%AB%E7%B9%8B%E3%81%8C%E3%82%8A%E3%81%BE%E3%81%99%E9%89%84%E9%AA%A8%E5%A4%96%E8%A3%85%E3%82%92%E4%B8%80%E8%B2%AB%E6%96%BD/1847130512087095/",
+    "https://www.facebook.com/ikeda.mfg.inc/posts/%E4%BA%8B%E5%8B%99%E6%89%80%E5%A2%97%E8%A8%AD%E5%B7%A5%E4%BA%8B-%E3%81%93%E3%82%8C%E3%81%BE%E3%81%9F%E4%BB%A5%E5%89%8D%E3%81%AB%E5%BB%BA%E3%81%A6%E3%81%95%E3%81%9B%E3%81%A6%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%E8%BB%8A%E5%BA%AB%E3%81%AB-%E9%AA%A8%E7%B5%84%E3%81%BF%E3%81%97%E4%BA%8B%E5%8B%99%E6%89%80%E3%82%92%E5%A2%97%E8%A8%AD%E3%81%97%E3%81%9F%E5%B7%A5%E4%BA%8B%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%99-%E9%9B%BB%E6%B0%97%E5%B7%A5%E4%BA%8B%E4%BB%A5%E5%A4%96%E3%81%AF%E3%81%BB%E3%81%BC%E5%BC%8A%E7%A4%BE%E4%B8%80%E8%B2%AB%E6%96%BD%E5%B7%A5%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%99-%E5%85%83%E3%80%85%E9%AB%98%E3%81%95%E3%82%82%E3%81%82%E3%81%A3%E3%81%9F/1833225184280074/",
+    "https://www.facebook.com/694357924077016",
+    "https://www.facebook.com/ikeda.mfg.inc/posts/%E3%81%93%E3%81%AE%E5%BA%A6%E5%95%86%E5%B7%A5%E4%BC%9A%E9%96%A2%E4%BF%82%E8%80%85%E3%81%AE%E6%96%B9%E3%81%AE%E3%81%94%E6%94%AF%E6%8F%B4%E3%82%82%E3%81%82%E3%81%A3%E3%81%A6%E4%BA%8B%E6%A5%AD%E7%B6%99%E7%B6%9A%E5%8A%9B%E5%BC%B7%E5%8C%96%E8%A8%88%E7%94%BB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E8%AA%8D%E5%AE%9A%E3%82%92%E5%8F%97%E3%81%91%E3%82%8B%E4%BA%8B%E3%81%8C%E5%87%BA%E6%9D%A5%E3%81%BE%E3%81%97%E3%81%9F%EF%B8%8F%E5%86%85%E5%AE%B9%E3%81%A8%E3%81%97%E3%81%BE%E3%81%97%E3%81%A6%E3%81%AF%E8%BF%91%E5%B9%B4%E8%A2%AB%E5%AE%B3%E3%81%8C%E5%A4%A7%E8%A6%8F%E6%A8%A1%E3%81%A8%E3%81%AA%E3%82%8B%E5%82%BE%E5%90%91%E3%81%8C%E3%81%82%E3%82%8B%E8%87%AA%E7%84%B6%E7%81%BD%E5%AE%B3%E7%AD%89%E3%81%AB%E3%82%88%E3%82%8B%E4%BA%8B%E6%A5%AD/1952790858187726/",
+    "https://www.facebook.com/ikeda.mfg.inc/posts/%E3%82%B9%E3%83%AC%E3%83%BC%E3%83%88%E5%B1%8B%E6%A0%B9%E3%82%AB%E3%83%90%E3%83%BC%E3%83%AB%E3%83%BC%E3%83%95%E5%B7%A5%E4%BA%8B%E3%81%8A%E9%A6%B4%E6%9F%93%E3%81%BF%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%A6%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%E3%82%AB%E3%83%90%E3%83%BC%E3%83%AB%E3%83%BC%E3%83%95%E5%B7%A5%E4%BA%8B%E3%81%A7%E3%81%99%E8%B2%BB%E7%94%A8%E9%9D%A2%E6%96%BD%E5%B7%A5%E6%80%A7%E6%96%AD%E7%86%B1%E6%80%A7%EF%B8%8F3%E3%81%A4%E3%83%A8%E3%82%B7%E3%81%AE%E3%82%AA%E3%82%B9%E3%82%B9%E3%83%A1%E3%81%AE%E5%B7%A5%E6%B3%95%E3%81%A7%E3%81%99%E5%89%8D%E5%9B%9E%E3%82%82%E3%81%94%E4%BE%9D%E9%A0%BC%E3%81%84%E3%81%9F%E3%81%A0%E3%81%84%E3%81%9F%E3%81%8A%E5%AE%A2%E6%A7%98%E3%81%8B%E3%82%89%E5%BC%95%E3%81%8D%E7%B6%9A%E3%81%8D/1607197060216222/",
+    "https://www.facebook.com/100066283076539/posts/5%E9%80%A3%E3%82%A2%E3%83%BC%E3%83%81%E3%81%BB%E3%81%BC%E5%AE%8C%E6%88%90/878961685544835/",
+    "https://www.facebook.com/people/株式会社-池田製作所/100093455490337/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "池田製作所 note 社長",
+   "results": [
+    "https://note.com/profound",
+    "https://www.instagram.com/p/DZ__daOmliO/?img_index=3",
+    "https://note.com/notemag_business/n/n9c670bb81295",
+    "https://www.facebook.com/crico.jp/posts/crico%E5%85%AC%E5%BC%8Fnote%E3%81%A7%E5%9F%B7%E8%A1%8C%E5%BD%B9%E5%93%A1%E3%81%AE%E6%B1%A0%E7%94%B0%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E8%A8%98%E4%BA%8B%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-%E7%99%BB%E9%8C%B2%E3%82%AF%E3%83%AA%E3%82%A8%E3%82%A4%E3%82%BF%E3%83%BC2200%E5%90%8D%E8%B6%85%E7%B4%AF%E8%A8%88%E3%82%AF%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%88600%E7%A4%BE%E4%BB%A5%E4%B8%8A%E3%81%AEcrico%E3%81%AE%E6%AD%B4%E5%8F%B2%E3%81%A8%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88%E3%82%A2%E3%83%83/1299993031821595/",
+    "https://note.com/hrs_1223",
+    "https://www.nikkan.co.jp/articles/view/716906",
+    "https://note.com/tamaike1962",
+    "https://www.mynet.co.jp/news/media/20201130_02",
+    "https://www.ikeda-mfg.jp/",
+    "https://the-shashi.com/tse/5243/ceo/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "池田製作所 X 投稿",
+   "results": [
+    "https://x.com/steedam0501",
+    "https://x.com/fishbowl2021/status/2031686823911608323",
+    "https://www.ikedass-shiga.jp/%E6%B1%A0%E7%94%B0%E8%A3%BD%E4%BD%9C%E6%89%80-x-%E5%A4%A7%E5%AD%A6%E3%83%BB%E7%A0%94%E7%A9%B6%E6%A9%9F%E9%96%A2%E3%81%AE%E7%9A%86%E6%A7%98%E3%81%B8%E3%83%86%E3%83%95%E3%83%AD%E3%83%B3%E6%A8%B9/",
+    "https://www.instagram.com/reel/DfGwDGiN7rv/",
+    "https://syukatsu-kaigi.jp/companies/82019/word_mouths/employee/ages/10",
+    "https://www.facebook.com/ikedatekko/videos/%E4%BC%9A%E7%A4%BE%E7%B4%B9%E4%BB%8B%E3%81%AE%E3%83%97%E3%83%AD%E3%83%A2%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E5%8B%95%E7%94%BB%E3%82%92%E5%88%B6%E4%BD%9C%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-%E7%A7%81%E3%81%9F%E3%81%A1%E3%81%AF%E3%83%97%E3%83%A9%E3%83%B3%E3%83%88%E9%85%8D%E7%AE%A1%E8%A3%BD%E7%BC%B6%E3%82%92%E4%B8%AD%E5%BF%83%E3%81%AB-%E8%A8%AD%E8%A8%88%E8%A3%BD%E4%BD%9C%E7%8F%BE%E5%A0%B4%E5%8F%96%E4%BB%98%E3%83%A1%E3%83%B3%E3%83%86%E3%83%8A%E3%83%B3%E3%82%B9%E3%81%BE%E3%81%A7%E4%B8%80%E8%B2%AB%E3%81%97%E3%81%A6%E8%A1%8C%E3%81%A3%E3%81%A6%E3%81%8A%E3%82%8A%E3%81%BE%E3%81%99-%E5%B7%A5%E5%A0%B4%E3%82%84%E4%BB%95%E4%BA%8B%E3%81%AE%E9%9B%B0%E5%9B%B2%E6%B0%97%E3%81%8C%E4%BC%9D%E3%82%8F%E3%82%8B/3922110811428763/",
+    "https://x.com/steedam0501/status/2039875237647720635",
+    "https://www.instagram.com/p/DNEirlKT2hU/",
+    "https://x.com/steedam0501/status/1826750215782891758",
+    "https://www.ikeda-mfg.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部15頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部15頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部15頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部15頁・検索9回）"
+ }
+}

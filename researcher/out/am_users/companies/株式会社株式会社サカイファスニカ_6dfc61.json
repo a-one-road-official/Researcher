@@ -1,0 +1,262 @@
+{
+ "name": "株式会社株式会社サカイファスニカ",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T13:26:42.301085+00:00",
+ "official_url": "http://www.sakai-gfs.co.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "工業部品｜株式会社サカイファスニカ — サカイ産業およびサカイファスニカでは住宅部材,建具,ねじなど様々な工業部品の試作開発からアッセンブリまで一貫で対応しております。 このページで様々な実績を紹介しております。",
+    "url": "https://sakai-gfs.co.jp/parts/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内｜株式会社サカイファスニカ — 1.私達は、顧客に最適な製品を最適な価格で最適に管理し、提案し、お届けすることを喜びとします。 また、顧客の環境負荷低減・効率化に配慮した製品の提案も行います。 2.私達は、品質改善活動や省エネ・効率化活動を通じて環境改善に貢献します。",
+    "url": "http://www.sakai-gfs.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内｜株式会社サカイファスニカ — 支障をきたさない為です。 さて、私共サカイグループ (株式会社サカイファスニカ・株式会社サカイ産業)は創業以来取引先様の ニーズに最新の技術を結集して対応し、又、コストパフォーマンスにおいても高い評価を頂いております。",
+    "url": "http://www.sakai-gfs.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社サカイファスニカの会社概要とプレスリリース — Nov 2, 2026 · 株式会社サカイファスニカの登記簿謄本 株式会社サカイファスニカの法人登記簿（全部事項）を請求（仮登録企業） 税込670円で最新の登記簿謄本（全部事項）PDFを取得できます。",
+    "url": "https://companydata.tsujigawa.com/company2/4180001068032/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社サカイファスニカの会社概要・求人情報【2026年時点】| Sales... — Oct 11, 2026 · 株式会社サカイファスニカの会社概要・法人情報。 求人情報も確認できます。 所在地は愛知県長久手市、正社員規模（推定）は約7名。 SalesNow DBで企業データを無料で確認。",
+    "url": "https://salesnow.jp/db/companies/jcb1ek2a01p8vtw4",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社株式会社サカイファスニカの会社概要・製品情報 | Metoree会社概要 ：サカイグループの概要 | サカイ産業株式会社株式会社サカイファスニカ（愛知県長久手市） 概要 - 企業情報 — 株式会社株式会社サカイファスニカは1993年に設立された愛知県長久手市蟹原2104番地に本社が所在する会社です。 スポット溶接、板ばね、電子ビーム溶接、溶接加工、レーザー加工、表面処理等を取り扱っています。 企業情報 PROFILE 会社概要 1世紀に渡り培った無限の技術で未来を支える先端材料を ... 繊維事業部 本社工場 産業用繊維資材の設計・開発及び製造 複合材事業部 本社工場 航空及び防衛分野に使用される複合材製品の設計・開発及び製造 Oct 5, 2015 · 職業安定局（厚生労働省）が運営しており、事業者が許認可情報の公開や報告を行うために活用され、派遣会社などの人材ビジネス事業者につ",
+    "url": "https://metoree.com/companies/5800/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜株式会社サカイファスニカ — メールアドレス（確認のためもう一度） * /home/users/web09/4/4/0298944/www.sakai-gfs.co.jp/contact/index.php on line 208 \"> Warning: Undefined variable $error in /home/users/web09/4/4/0298944/www.sakai-gfs.co.jp/contact/index.php on line 209",
+    "url": "https://sakai-gfs.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "決済画面でご入力いただいたメールアドレス宛にPDFダウンロード案内をお送りいたします",
+    "url": "https://companydata.tsujigawa.com/company2/4180001068032/",
+    "pass": 3
+   },
+   {
+    "quote": "メールアドレスにお間違いがある場合、PDFをお届けできない可能性がございます",
+    "url": "https://companydata.tsujigawa.com/company2/4180001068032/",
+    "pass": 3
+   },
+   {
+    "quote": "誠に恐れ入りますが、決済リンク先でのメールアドレスのご入力に十分ご注意くださいますようお願い申し上げます",
+    "url": "https://companydata.tsujigawa.com/company2/4180001068032/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.sakai-gfs.co.jp/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://sakai-gfs.co.jp/parts/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "http://www.sakaguchi-tanko.co.jp/service/lot.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sakai-grp.co.jp/business",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://companydata.tsujigawa.com/company2/4180001068032/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sakai-gfs.co.jp/contact/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ai-sakai.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sakai-group.com/contact/index.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "サカイファスニカ 取扱製品 試作 小ロット",
+   "results": [
+    "https://sakai-gfs.co.jp/parts/",
+    "http://www.sakaguchi-tanko.co.jp/service/lot.php",
+    "http://www.sakai-gfs.co.jp/company/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://sakai-meat.com/orijinal",
+    "https://www.sakai-grp.co.jp/fiber-material",
+    "https://www.sakai-grp.co.jp/composite-material"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "サカイファスニカ 会社概要 事業内容",
+   "results": [
+    "http://www.sakai-gfs.co.jp/company/",
+    "https://www.sakai-grp.co.jp/business",
+    "https://companydata.tsujigawa.com/company2/4180001068032/",
+    "https://salesnow.jp/db/companies/jcb1ek2a01p8vtw4",
+    "https://metoree.com/companies/5800/",
+    "https://www.sakai-grp.co.jp/profile",
+    "https://data-link-plus.com/jp/corporation/4180001068032"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "サカイファスニカ お問い合わせ メール",
+   "results": [
+    "https://sakai-gfs.co.jp/contact/",
+    "https://ai-sakai.com/contact/",
+    "https://www.sakai-group.com/contact/index.html",
+    "https://www.sanica.co.jp/contact/",
+    "https://www.sakaisangyo.co.jp/inquiry/",
+    "https://www.sakaisangyo.co.jp/inquiry/form/",
+    "https://www.sakai-fas.co.jp/cgi-bin/sakai-fas170822/siteup.cgi?category=4&page=5"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com サカイファスニカ",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/kentarokobayashi/n/n2c8d7961264a",
+    "https://note.com/kentarokobayashi/n/nc78cea522d3f",
+    "https://note.com/kentarokobayashi/n/n116f6462c73b",
+    "https://note.com/mute_frog1178/n/nd15e9847c51b",
+    "https://tales.note.com/",
+    "https://note.com/holy_sorrel3935/n/n8bca0b0b87da"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com サカイファスニカ",
+   "results": [
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/SakaiFilmW",
+    "https://x.com/G_SAKAI",
+    "https://x.com/Sakai_anim/status/2126714559805497422",
+    "https://x.com/fasme_media/status/2125122570576072931",
+    "https://x.com/t2nashiko",
+    "https://x.com/saxist07"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com サカイファスニカ",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com サカイファスニカ",
+   "results": [
+    "https://www.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/masashi.sakai.777/photos/",
+    "https://www.facebook.com/sakaicycle/",
+    "https://www.facebook.com/sacai.jp/",
+    "https://www.facebook.com/sakepump/",
+    "https://www.facebook.com/sakaifoods/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "サカイファスニカ note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "http://www.sakai-gfs.co.jp/company/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/just_sakai1029",
+    "https://note.com/just_sakai1029/n/ndd3d17983e32",
+    "http://www.sakai-grp.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "サカイファスニカ X 投稿",
+   "results": [
+    "http://www.sakai-gfs.co.jp/company/",
+    "https://companydata.tsujigawa.com/company2/4180001068032/",
+    "https://en-hyouban.com/company/10101121955/",
+    "https://x.com/nonfujichan/status/2039296608538628148",
+    "https://x.com/aisaka_megumi/status/2072686537905713644",
+    "https://posfie.com/@muni_mnk/p/tbzqSj0",
+    "https://www.sakai-fas.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）",
+  "取扱製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）",
+  "製品分野": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部7頁・検索9回）"
+ }
+}

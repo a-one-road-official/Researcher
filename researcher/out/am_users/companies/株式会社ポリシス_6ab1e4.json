@@ -1,0 +1,806 @@
+{
+ "name": "株式会社ポリシス",
+ "aliases": [],
+ "context": "ipros_all:少量",
+ "researched_at": "2026-12-01T13:32:45.354239+00:00",
+ "official_url": "http://www.polysis.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社・工場",
+    "value": "〒434-0035静岡県浜松市浜名区寺島2374-1",
+    "url": "https://polysis.jp/conpanyinfo/",
+    "pass": 1
+   },
+   {
+    "label": "本社・工場",
+    "value": "〒434-0035静岡県浜松市浜名区寺島2374-1",
+    "url": "http://polysis.jp/conpanyinfo/",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "毛利　俊甫　毛利　隆人",
+    "url": "https://polysis.jp/conpanyinfo/",
+    "pass": 1
+   },
+   {
+    "label": "代表取締役",
+    "value": "毛利　俊甫　毛利　隆人",
+    "url": "http://polysis.jp/conpanyinfo/",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業",
+    "value": "ポリウレタン樹脂の新規開発及び製造",
+    "url": "https://polysis.jp/conpanyinfo/",
+    "pass": 1
+   },
+   {
+    "label": "事業",
+    "value": "ポリウレタン樹脂の新規開発及び製造",
+    "url": "http://polysis.jp/conpanyinfo/",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "7名",
+    "url": "https://polysis.jp/conpanyinfo/",
+    "pass": 1
+   },
+   {
+    "label": "従業員",
+    "value": "7名",
+    "url": "http://polysis.jp/conpanyinfo/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "ウレタン樹脂にこだわりオンリーワンの製品を開発しています",
+    "url": "https://polysis.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "超軟質のゲル体から塗料までポリウレタンで作られる様々な製品を開発しています",
+    "url": "https://polysis.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ポリシスではお客様のニーズ似合わせた製品を開発しています",
+    "url": "https://polysis.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品案内ーPDFカタログよりダウンロードできます",
+    "url": "https://polysis.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ウレタン樹脂にこだわりオンリーワンの製品を開発しています",
+    "url": "https://polysis.jp/productinfo/",
+    "pass": 1
+   },
+   {
+    "quote": "超軟質のゲル体から塗料までポリウレタンで作られる様々な製品を開発しています",
+    "url": "https://polysis.jp/productinfo/",
+    "pass": 1
+   },
+   {
+    "quote": "ポリシスではお客様のニーズに合わせて多種多様な製品を開発しています",
+    "url": "https://polysis.jp/productinfo/",
+    "pass": 1
+   },
+   {
+    "quote": "ウレタン樹脂にこだわりオンリーワンの製品を開発しています",
+    "url": "https://polysis.jp/conpanyinfo/",
+    "pass": 1
+   },
+   {
+    "quote": "超軟質のゲル体から塗料までポリウレタンで作られる様々な製品を開発しています",
+    "url": "https://polysis.jp/conpanyinfo/",
+    "pass": 1
+   },
+   {
+    "quote": "ウレタン樹脂にこだわりオンリーワンの製品を開発しています",
+    "url": "https://polysis.jp/newproduct/",
+    "pass": 1
+   },
+   {
+    "quote": "超軟質のゲル体から塗料までポリウレタンで作られる様々な製品を開発しています",
+    "url": "https://polysis.jp/newproduct/",
+    "pass": 1
+   },
+   {
+    "quote": "ウレタン樹脂にこだわりオンリーワンの製品を開発しています",
+    "url": "http://polysis.jp/productinfo/",
+    "pass": 1
+   },
+   {
+    "quote": "超軟質のゲル体から塗料までポリウレタンで作られる様々な製品を開発しています",
+    "url": "http://polysis.jp/productinfo/",
+    "pass": 1
+   },
+   {
+    "quote": "ポリシスではお客様のニーズに合わせて多種多様な製品を開発しています",
+    "url": "http://polysis.jp/productinfo/",
+    "pass": 1
+   },
+   {
+    "quote": "ウレタン樹脂にこだわりオンリーワンの製品を開発しています",
+    "url": "https://polysis.jp/pdf/",
+    "pass": 1
+   },
+   {
+    "quote": "超軟質のゲル体から塗料までポリウレタンで作られる様々な製品を開発しています",
+    "url": "https://polysis.jp/pdf/",
+    "pass": 1
+   },
+   {
+    "quote": "ウレタン樹脂にこだわりオンリーワンの製品を開発しています",
+    "url": "https://polysis.jp/access/",
+    "pass": 1
+   },
+   {
+    "quote": "超軟質のゲル体から塗料までポリウレタンで作られる様々な製品を開発しています",
+    "url": "https://polysis.jp/access/",
+    "pass": 1
+   },
+   {
+    "quote": "ウレタン樹脂にこだわりオンリーワンの製品を開発しています",
+    "url": "http://polysis.jp/conpanyinfo/",
+    "pass": 3
+   },
+   {
+    "quote": "超軟質のゲル体から塗料までポリウレタンで作られる様々な製品を開発しています",
+    "url": "http://polysis.jp/conpanyinfo/",
+    "pass": 3
+   },
+   {
+    "quote": "ウレタン樹脂にこだわりオンリーワンの製品を開発しています",
+    "url": "https://polysis.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "超軟質のゲル体から塗料までポリウレタンで作られる様々な製品を開発しています",
+    "url": "https://polysis.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "ウレタン樹脂にこだわりオンリーワンの製品を開発しています",
+    "url": "https://polysis.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "シリコン又はポリキャストで簡易樹脂型を作る方法",
+    "url": "https://polysis.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ウレタン樹脂にこだわりオンリーワンの製品を開発しています",
+    "url": "https://polysis.jp/productinfo/",
+    "pass": 1
+   },
+   {
+    "quote": "可塑剤を使わずポリウレタン樹脂１００％で構成しながら、人肌並みの柔らかさを実現している画期的な材料です",
+    "url": "https://polysis.jp/productinfo/",
+    "pass": 1
+   },
+   {
+    "quote": "特徴 ・可塑剤不使用 １００％ポリウレタン樹脂で構成しており、 …",
+    "url": "https://polysis.jp/productinfo/",
+    "pass": 1
+   },
+   {
+    "quote": "粘着層となる官能基を樹脂自体に組み込んだ分子設計であるため、粘着力は継続して落ちません",
+    "url": "https://polysis.jp/productinfo/",
+    "pass": 1
+   },
+   {
+    "quote": "ポリウレタン樹脂１００％でできているため、対象物を傷めることなく剥がすことができます",
+    "url": "https://polysis.jp/productinfo/",
+    "pass": 1
+   },
+   {
+    "quote": "２液を混ぜて常温約２分で硬く極めて強靭な樹脂を作ることができる低粘度２液混合反応タイプのポリウレタン樹脂原液です",
+    "url": "https://polysis.jp/productinfo/",
+    "pass": 1
+   },
+   {
+    "quote": "ガラスファイバーを用いない樹脂オンリーのＦＲＰ代替材料として使用することができます",
+    "url": "https://polysis.jp/productinfo/",
+    "pass": 1
+   },
+   {
+    "quote": "透明ポリウレタン樹脂で、黄変のない又は極めて少ないアクリル樹脂と同等の透明性を示します",
+    "url": "https://polysis.jp/productinfo/",
+    "pass": 1
+   },
+   {
+    "quote": "ハプラフリーレ [粘土になる不思議な材質]",
+    "url": "https://polysis.jp/productinfo/",
+    "pass": 1
+   },
+   {
+    "quote": "６０℃以上の温度に応答して粘土になる自由変形樹脂です",
+    "url": "https://polysis.jp/productinfo/",
+    "pass": 1
+   },
+   {
+    "quote": "一般的に販売されている自由樹脂に比べて粘土状態にいる時間が２〜３倍長く、シート状であることから作 …",
+    "url": "https://polysis.jp/productinfo/",
+    "pass": 1
+   },
+   {
+    "quote": "ウレタン樹脂にこだわりオンリーワンの製品を開発しています",
+    "url": "https://polysis.jp/conpanyinfo/",
+    "pass": 1
+   },
+   {
+    "quote": "ウレタン樹脂にこだわりオンリーワンの製品を開発しています",
+    "url": "https://polysis.jp/newproduct/",
+    "pass": 1
+   },
+   {
+    "quote": "ウレタン樹脂にこだわりオンリーワンの製品を開発しています",
+    "url": "http://polysis.jp/productinfo/",
+    "pass": 1
+   },
+   {
+    "quote": "可塑剤を使わずポリウレタン樹脂１００％で構成しながら、人肌並みの柔らかさを実現している画期的な材料です",
+    "url": "http://polysis.jp/productinfo/",
+    "pass": 1
+   },
+   {
+    "quote": "特徴 ・可塑剤不使用 １００％ポリウレタン樹脂で構成しており、 …",
+    "url": "http://polysis.jp/productinfo/",
+    "pass": 1
+   },
+   {
+    "quote": "粘着層となる官能基を樹脂自体に組み込んだ分子設計であるため、粘着力は継続して落ちません",
+    "url": "http://polysis.jp/productinfo/",
+    "pass": 1
+   },
+   {
+    "quote": "ポリウレタン樹脂１００％でできているため、対象物を傷めることなく剥がすことができます",
+    "url": "http://polysis.jp/productinfo/",
+    "pass": 1
+   },
+   {
+    "quote": "２液を混ぜて常温約２分で硬く極めて強靭な樹脂を作ることができる低粘度２液混合反応タイプのポリウレタン樹脂原液です",
+    "url": "http://polysis.jp/productinfo/",
+    "pass": 1
+   },
+   {
+    "quote": "ガラスファイバーを用いない樹脂オンリーのＦＲＰ代替材料として使用することができます",
+    "url": "http://polysis.jp/productinfo/",
+    "pass": 1
+   },
+   {
+    "quote": "透明ポリウレタン樹脂で、黄変のない又は極めて少ないアクリル樹脂と同等の透明性を示します",
+    "url": "http://polysis.jp/productinfo/",
+    "pass": 1
+   },
+   {
+    "quote": "ハプラフリーレ [粘土になる不思議な材質]",
+    "url": "http://polysis.jp/productinfo/",
+    "pass": 1
+   },
+   {
+    "quote": "６０℃以上の温度に応答して粘土になる自由変形樹脂です",
+    "url": "http://polysis.jp/productinfo/",
+    "pass": 1
+   },
+   {
+    "quote": "一般的に販売されている自由樹脂に比べて粘土状態にいる時間が２〜３倍長く、シート状であることから作 …",
+    "url": "http://polysis.jp/productinfo/",
+    "pass": 1
+   },
+   {
+    "quote": "ウレタン樹脂にこだわりオンリーワンの製品を開発しています",
+    "url": "https://polysis.jp/pdf/",
+    "pass": 1
+   },
+   {
+    "quote": "ウレタン樹脂にこだわりオンリーワンの製品を開発しています",
+    "url": "https://polysis.jp/access/",
+    "pass": 1
+   },
+   {
+    "quote": "ウレタン樹脂にこだわりオンリーワンの製品を開発しています",
+    "url": "http://polysis.jp/conpanyinfo/",
+    "pass": 3
+   },
+   {
+    "quote": "ウレタン樹脂にこだわりオンリーワンの製品を開発しています",
+    "url": "https://polysis.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "人と同じ水分量でできたゲルで、医療の進歩に貢献します",
+    "url": "https://polysis.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "さらに医療クリニックとエステの決定的な違いも包み隠さずお伝えします",
+    "url": "https://note.com/taku_san93/n/n412a1af64a5b",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、ネットの宣伝では見えにくい赤みや痛みといった副作用、そして医療クリニックとエステサロンの決定的な違いまで包み隠さずまとめました",
+    "url": "https://note.com/taku_san93/n/n412a1af64a5b",
+    "pass": 3
+   },
+   {
+    "quote": "脂肪冷却のデメリット・副作用とは？医療とエステの違いも比較",
+    "url": "https://note.com/taku_san93/n/n412a1af64a5b",
+    "pass": 3
+   },
+   {
+    "quote": "医療機関であれば、医師が適切に診察し対処してくれるので心強いです",
+    "url": "https://note.com/taku_san93/n/n412a1af64a5b",
+    "pass": 3
+   },
+   {
+    "quote": "こうしてリアルな体験談を聞くと少し怖くなってしまうかもしれませんが、どんな美容医療にもリスクは必ずあります",
+    "url": "https://note.com/taku_san93/n/n412a1af64a5b",
+    "pass": 3
+   },
+   {
+    "quote": "失敗しない選び方：医療クリニックとエステサロンの違い・費用対効果",
+    "url": "https://note.com/taku_san93/n/n412a1af64a5b",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、しっかり調べていくうちに気づいた脂肪冷却 エステ 医療 違いは、法律と機器の出力という決定的な差でした",
+    "url": "https://note.com/taku_san93/n/n412a1af64a5b",
+    "pass": 3
+   },
+   {
+    "quote": "医療機関で提供される脂肪冷却（クールスカルプティングなど）は、医療従事者のみが扱える強力な医療機器を使用します",
+    "url": "https://note.com/taku_san93/n/n412a1af64a5b",
+    "pass": 3
+   },
+   {
+    "quote": "エステの脂肪冷却は1回の料金は魅力的ですが、出力が弱いため何度も通う必要があり、結果的に総額が医療クリニックと変わらない、あるいは高くなってしまうケースも少なくありません",
+    "url": "https://note.com/taku_san93/n/n412a1af64a5b",
+    "pass": 3
+   },
+   {
+    "quote": "確実に脂肪を減らし、少ない回数で部分痩せを完了させたい方：医療機関がおすすめです",
+    "url": "https://note.com/taku_san93/n/n412a1af64a5b",
+    "pass": 3
+   },
+   {
+    "quote": "また、赤みや痛みといったダウンタイム、そして医療クリニックとエステサロンの違いによる出力や効果の差も、失敗を防ぐために欠かせないポイントです",
+    "url": "https://note.com/taku_san93/n/n412a1af64a5b",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "新素材ウレタンのポリシス — 新カタログ 2020年5月29日 ハプラプリンゲル、ポリキャスト、ハプラキャストINS、ハプラキャストEL、ポリクリスタル、スプリングセル 新カタログを掲載しました。 製品案内ーPDFカタログよりダウンロードできます。",
+    "url": "http://polysis.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "企業情報 | 新素材ウレタンのポリシス — 会社案内 会社名 株式会社ポリシス 本社・工場 〒434-0035静岡県浜松市浜北区寺島2374-1 電話番号 053-586-9410 FAX番号 053-586-9354 E-Mail polysis@dance.ocn.ne.jp 設立",
+    "url": "http://polysis.jp/conpanyinfo/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ポリシスの会社概要・製品情報 | Metoree会社概要｜株式会社ポリシスジャパン会社概要｜株式会社プラシス - plasis.co.jpPublicis Groupe Japan | 会社概要 — 株式会社ポリシスは1995年に設立された静岡県浜松市浜北区寺島2374-1に本社が所在する会社です。 ウレタン樹脂等を取り扱っています。 株式会社ポリシスの基本情報や取り扱い製品などの情報を掲載中です 株式会社ポリシスジャパン 北海道札幌市白石区菊水元町8条3-1-3 TEL：011-807-4562 会社概要 ... Copyright© 2002-2026 Plasis Co., Ltd. All Rights Reserved. Web Design:Template-Party リーダーシップチームは、ピュブリシス・グループ・ジャパンの専門性と協調性を支え、すべてのクライアント",
+    "url": "https://metoree.com/companies/43437/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜株式会社ポリシスジャパン会社概要｜株式会社プラシス - plasis.co.jpPublicis Groupe Japan | 会社概要 — 株式会社ポリシスジャパン 北海道札幌市白石区菊水元町8条3-1-3 TEL：011-807-4562 会社概要 ... Copyright© 2002-2026 Plasis Co., Ltd. All Rights Reserved. Web Design:Template-Party リーダーシップチームは、ピュブリシス・グループ・ジャパンの専門性と協調性を支え、すべてのクライアントにワールドクラスのアイデアとソリューションを提供することをお約束します。",
+    "url": "https://www.kensetumap.com/company/62781/profile.php",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 新素材ウレタンのポリシス — PAGETOP 株式会社ポリシス 〒434-0035 静岡県浜松市浜名区寺島2374-1 TEL:053-586-9410/FAX:053-586-9354 サイトマップ",
+    "url": "https://polysis.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ | 新素材ウレタンのポリシス",
+    "url": "https://polysis.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "脂肪冷却の効果は本当にあるのか？副作用やデメリットも詳しく解説 Aug 30, 2026 · 脂肪冷却は、専門用語で「クライオリポリシス」と呼ばれるしっかりとした理論に基づいています。 この仕組みの最大のポイントは、「水と脂肪の凍る温度の違い」にあります。 皆さんもご存知の通り、水は0度で凍りますよね。",
+    "url": "https://note.com/taku_san93/n/n412a1af64a5b",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "脂肪冷却の効果は本当にあるのか？副作用やデメリットも詳しく解説｜takumi",
+    "url": "https://note.com/taku_san93/n/n412a1af64a5b",
+    "pass": 3
+   },
+   {
+    "quote": "脂肪冷却の効果は本当にあるのか？副作用やデメリットも詳しく解説",
+    "url": "https://note.com/taku_san93/n/n412a1af64a5b",
+    "pass": 3
+   },
+   {
+    "quote": "「脂肪冷却って本当に痩せるの？」そんな疑問や不安を抱えていませんか？本記事では、脂肪冷却で痩せる科学的メカニズムや効果が出るまでの期間、気になる痛みなどの副作用までリアルな実態を徹底解説。さらに医療クリニックとエステの決定的な違いも包み隠さずお伝えします。リバウンドを繰り返し「次こそお金の無駄にしたくない」と悩む方が、後悔のない選択で理想の体型を手に入れるための必読ガイドです。",
+    "url": "https://note.com/taku_san93/n/n412a1af64a5b",
+    "pass": 3
+   },
+   {
+    "quote": "「本当に凍らせるだけでお肉がなくなるの？」脂肪冷却について初めて知ったとき、私も全く同じように疑っていました。これまで食事制限や運動など色々なダイエットに挑戦しては、少し気を抜くと元通りになってしまうというリバウンドを何度も経験してきたからです。「今回も高いお金を払って、結局は一時的な気休めで終わってしまうのでは…」と、なかなか一歩を踏み出せずにいました。",
+    "url": "https://note.com/taku_san93/n/n412a1af64a5b",
+    "pass": 3
+   },
+   {
+    "quote": "だからこそ、同じようにお金の無駄にならないかと不安を抱えている方に向けて、実際に経験して分かった脂肪冷却のリアルをお伝えします。本記事では、ただ冷やすだけでなぜ痩せるのかという科学的なメカニズムや、効果が出るまでの現実的な期間について客観的に解説していきます。",
+    "url": "https://note.com/taku_san93/n/n412a1af64a5b",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、ネットの宣伝では見えにくい赤みや痛みといった副作用、そして医療クリニックとエステサロンの決定的な違いまで包み隠さずまとめました。決して安い金額ではないからこそ、良い部分だけでなくデメリットも正しく知っておくことが大切です。不安をすっきりと解消し、ご自身にとって",
+    "url": "https://note.com/taku_san93/n/n412a1af64a5b",
+    "pass": 3
+   },
+   {
+    "quote": "をするための判断基準として活用してみてください。",
+    "url": "https://note.com/taku_san93/n/n412a1af64a5b",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Re:tropolises（レトロポリシス） Re:tropolises（レトロポリシス） (@re_tropolice619). 366 likes. 【メトロ9114F、新横浜線に入線】 本日の東急新横浜線入線試験はメトロ9000系9114Fが充当。 東京メトロの車両としては初めて新横浜線に入線となりました。 日吉への入線、地下へ入るシーンなどを。",
+    "url": "https://x.com/re_tropolice619/status/1585913656172478464",
+    "pass": 3
+   },
+   {
+    "quote": "Re:tropolises（レトロポリシス） (@re_tropolice619) / X 東急を中心とした鉄道＆バス、音楽（B'z、サザン、ドリカム、福山雅治、スピッツ、ミスチル、イエモン、GLAY、西川貴教 ...",
+    "url": "https://x.com/re_tropolice619",
+    "pass": 3
+   },
+   {
+    "quote": "Re:tropolises（レトロポリシス） (@re_tropolice619) on X そして明日で国内単独のライブは最後のよう。 明日の終演時には来年の予定が一気に発表でしょうか？ (久しぶりのドームライブ？) 何にせよ、来年もまだまだ止まらないゆずの音楽と姿を追いかけていきます🙏 待っているよ 未来――― #ゆず #ゆず_心を止めないで #ゆず_30周年開幕",
+    "url": "https://x.com/re_tropolice619/status/2113948636786946433",
+    "pass": 3
+   },
+   {
+    "quote": "Re:tropolises（レトロポリシス） (@re_tropolice619) on X 大山町から ・井の頭通り環七までの区間 ・都道420号笹塚付近、甲州街道まで バス路線が撤退かあ… 前者は2003年に前身となる渋67の開設で新たなバス路線網を開拓も現在の渋69を見るあたり厳しいのかな？ 後者も東北沢より南の都市計画道路が開通していれば状況は変わっていたか？",
+    "url": "https://x.com/re_tropolice619/status/2117139133265326119",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "医療用クライオリポリシス装置の主要メーカーと競争環境 Nov 19, 2026 · 医療用クライオリポリシス装置を導入するとき、まず気になるのが「どのメーカーが強いのか」という点です。 ここでは医療用クライオリポリシス装置市場の主要プレイヤーを整理し、各社がどの領域で存在感を持っているかを解説します。",
+    "url": "https://jp.linkedin.com/pulse/医療用クライオリポリシス装置の主要メーカーと競争環境-bioaxis-market-research-xnfef",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "≪ジェグテック掲載企業のご紹介≫ 株式会社ポリシス... - J-GoodTech ... 株式会社ポリシスはポリウレタン樹脂の応用開発を専業としています。 熱（60℃以上）で応答し、粘土状になるプラスチック「ハプラフリーレ」を開発！ 色々な形への変形が可能なため、多くの用途に使用できそうです。",
+    "url": "https://www.facebook.com/JGoodTech.SMRJ/posts/ジェグテック掲載企業のご紹介株式会社ポリシス株式会社ポリシスはポリウレタン樹脂の応用開発を専業としています熱60以上で応答し粘土状になるプラスチックハプラフリー/1681970045437907/",
+    "pass": 3
+   },
+   {
+    "quote": "≪ジェグテック掲載企業のご紹介≫ 株式会社ポリシス... - J-GoodTech ... 株式会社ポリシスはポリウレタン樹脂の応用開発を専業としています。 熱（60℃以上）で応答し、粘土状になるプラスチック「ハプラフリーレ」を開発！ 色々な形への変形が可能なため、多くの用途に使用できそうです！",
+    "url": "https://www.facebook.com/JGoodTech.SMRJ/posts/ジェグテック掲載企業のご紹介株式会社ポリシス株式会社ポリシスはポリウレタン樹脂の応用開発を専業としています熱60以上で応答し粘土状になるプラスチックハプラフリー/1507821732852740/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://polysis.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://polysis.jp/productinfo/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://polysis.jp/conpanyinfo/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://polysis.jp/newproduct/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://polysis.jp/productinfo/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://polysis.jp/pdf/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://polysis.jp/access/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://polysis.xsrv.jp/wp/wp-content/uploads/2015/07/product-pr3.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://polysis.xsrv.jp/wp/wp-content/uploads/2015/07/product-prs1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.furutaka-netsel.co.jp/utility/elec_26_small-lot",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/1924/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyoeidesign.co.jp/lot-production/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "http://polysis.jp/conpanyinfo/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/43437/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.kensetumap.com/company/62781/profile.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://polysis.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blog.form-mailer.jp/useful/howto_write_inquirymail/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.molsis.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/taku_san93/n/n412a1af64a5b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/re_tropolice619/status/1585913656172478464",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/re_tropolice619",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/re_tropolice619/status/2113948636786946433",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/re_tropolice619/status/2117139133265326119",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/pulse/医療用クライオリポリシス装置の主要メーカーと競争環境-bioaxis-market-research-xnfef",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/JGoodTech.SMRJ/posts/ジェグテック掲載企業のご紹介株式会社ポリシス株式会社ポリシスはポリウレタン樹脂の応用開発を専業としています熱60以上で応答し粘土状になるプラスチックハプラフリー/1681970045437907/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/JGoodTech.SMRJ/posts/ジェグテック掲載企業のご紹介株式会社ポリシス株式会社ポリシスはポリウレタン樹脂の応用開発を専業としています熱60以上で応答し粘土状になるプラスチックハプラフリー/1507821732852740/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ポリシス 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.furutaka-netsel.co.jp/utility/elec_26_small-lot",
+    "https://mfg-hack.com/plastic/1924/",
+    "https://kyoeidesign.co.jp/lot-production/",
+    "https://www.protech-japan.jp/products/resin/small-lot-resin.html",
+    "http://polysis.jp/",
+    "https://kouno-ss.com/small-lot/",
+    "https://koutoku-pla.com/少ロット生産/",
+    "https://www.zen.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "ポリシス 会社概要 事業内容",
+   "results": [
+    "http://polysis.jp/conpanyinfo/",
+    "https://metoree.com/companies/43437/",
+    "https://www.kensetumap.com/company/62781/profile.php",
+    "https://plasis.co.jp/company.html",
+    "http://polysis.jp/",
+    "https://data-link-plus.com/jp/corporation/8080401010467",
+    "https://publicisgroupe.jp/who-we-are/index.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ポリシス お問い合わせ メール",
+   "results": [
+    "https://polysis.jp/contact/",
+    "https://blog.form-mailer.jp/useful/howto_write_inquirymail/",
+    "https://www.molsis.co.jp/contact/",
+    "https://digi-mado.jp/articles/24f42f68-7229-4888-a415-5b5ac0370840/",
+    "https://form.run/home/blog/contact/design/mail-example",
+    "https://jp.ext.hp.com/prod/poly/sales_contact/",
+    "https://polimill.jp/contact-us/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ポリシス",
+   "results": [
+    "https://note.com/96mituneko/n/n5cade87d0902",
+    "https://note.com/taku_san93/n/n412a1af64a5b",
+    "https://note.com/shiny_oxalis335/n/nf9b36b1b1274",
+    "https://note.com/fair_elk327/n/nc4d19eb6f207",
+    "https://note.com/sorasora_kk/n/n6fd8dc6d8d8d?hl=en",
+    "https://note.com/akechi_mushi/n/nda05e771518a",
+    "https://note.com/effortless_gt/n/n5e6d742e00f2"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ポリシス",
+   "results": [
+    "https://x.com/re_tropolice619/status/1585913656172478464",
+    "https://x.com/re_tropolice619",
+    "https://x.com/re_tropolice619/status/2113948636786946433",
+    "https://x.com/re_tropolice619/status/2117139133265326119",
+    "https://x.com/re_tropolice619/status/2005847548800405651",
+    "https://x.com/re_tropolice619/status/2119269353711644891",
+    "https://x.com/re_tropolice619/status/2121559567452823972"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ポリシス",
+   "results": [
+    "https://jp.linkedin.com/pulse/医療用クライオリポリシス装置の主要メーカーと競争環境-bioaxis-market-research-xnfef",
+    "https://za.linkedin.com/company/linkedin",
+    "https://www.linkedin.com/in/hayetegallot",
+    "https://ca.linkedin.com/in/stephanie-fadous-06739522",
+    "https://www.linkedin.com/jobs/sports-2027-internships-jobs",
+    "https://uk.linkedin.com/in/charis-hickey-23808818",
+    "https://uk.linkedin.com/in/katie-stephens-84b62913"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ポリシス",
+   "results": [
+    "https://www.facebook.com/JGoodTech.SMRJ/posts/ジェグテック掲載企業のご紹介株式会社ポリシス株式会社ポリシスはポリウレタン樹脂の応用開発を専業としています熱60以上で応答し粘土状になるプラスチックハプラフリー/1681970045437907/",
+    "https://www.facebook.com/JGoodTech.SMRJ/posts/ジェグテック掲載企業のご紹介株式会社ポリシス株式会社ポリシスはポリウレタン樹脂の応用開発を専業としています熱60以上で応答し粘土状になるプラスチックハプラフリー/1507821732852740/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/mickeystopsirloin/",
+    "https://www.facebook.com/keiko.akatsuka/",
+    "https://www.facebook.com/polisherJP/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ポリシス note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.com/koala_president/all",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/sprout_me",
+    "http://polysis.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ポリシス X 投稿",
+   "results": [
+    "http://polysis.jp/",
+    "https://help.x.com/ja/rules-and-policies",
+    "https://help.x.com/ja/rules-and-policies/adult-content",
+    "https://x.com/LibDSue/status/2127648429979599322",
+    "https://x.com/Physi0910/status/2055617676869837116",
+    "https://note.com/matu_bokkuri/n/nf841af0d4ad2",
+    "https://japan.cnet.com/article/35219623/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式7頁／PDF・画像2件／外部17頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式7頁／PDF・画像2件／外部17頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式7頁／PDF・画像2件／外部17頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式7頁／PDF・画像2件／外部17頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式7頁／PDF・画像2件／外部17頁・検索9回）"
+ }
+}

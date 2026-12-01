@@ -1,0 +1,1252 @@
+{
+ "name": "株式会社加藤数物 本社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T13:44:08.831295+00:00",
+ "official_url": "http://www.kato-suubutu.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "愛知県豊川市足山田町西川94",
+    "url": "https://kato-suubutu.com/company",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "15名",
+    "url": "https://kato-suubutu.com/company",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "加藤　晶平",
+    "url": "https://kato-suubutu.com/company",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "金属プレス加工に加えて、体験事業やhitode bracket等の自社製品の開発にも入れ取り組んでいます",
+    "url": "https://kato-suubutu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "鉄の板が並び、職人の真剣な眼差しが注がれ、日々人の手で機械を動かし、人の手で製品をつくっています",
+    "url": "https://kato-suubutu.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "：一人一人が品質向上を目指し、よりよい製品をお客様へお届けできるよう目指しています",
+    "url": "https://kato-suubutu.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "創業当初は、金属製品ではなく、木工の学校用教材を作っていました",
+    "url": "https://kato-suubutu.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "図面をもとに正確な製作するのはもちろんのこと、製品開発段階からのサポートも一貫して提供しています",
+    "url": "https://kato-suubutu.com/solution",
+    "pass": 1
+   },
+   {
+    "quote": "製品の性能や品質がどれほど優れていても、使い続ける中で部品の劣化や不具合は避けられません",
+    "url": "https://kato-suubutu.com/solution",
+    "pass": 1
+   },
+   {
+    "quote": "金属レーザーマーキングの製品例を紹介！印字の種類・マーキングに適した材料・加工用途などまとめて解説",
+    "url": "https://kato-suubutu.com/solution",
+    "pass": 1
+   },
+   {
+    "quote": "これらの技術は、製品の形状や生産量、精度要求...",
+    "url": "https://kato-suubutu.com/solution",
+    "pass": 1
+   },
+   {
+    "quote": "また、「製品開発の段階で図面が無い」というご要望に対しても、デザイン提案及び製図からお手伝いをさせていただいています",
+    "url": "https://kato-suubutu.com/solution/business",
+    "pass": 1
+   },
+   {
+    "quote": "当社ではいただいた図面をもとに正確な製作するのはもちろんのこと、製品開発段階からのサポートも一貫して提供しています",
+    "url": "https://kato-suubutu.com/solution/business",
+    "pass": 1
+   },
+   {
+    "quote": "製品の性能や品質がどれほど優れていても、使い続ける中で部品の劣化や不具合は避けられません",
+    "url": "https://kato-suubutu.com/solution/techblog/serviceparts",
+    "pass": 1
+   },
+   {
+    "quote": "補給品の有無が製品寿命と企業の信頼を左右する",
+    "url": "https://kato-suubutu.com/solution/techblog/serviceparts",
+    "pass": 1
+   },
+   {
+    "quote": "自社の製品が補給対応すべきかどのように判断する？",
+    "url": "https://kato-suubutu.com/solution/techblog/serviceparts",
+    "pass": 1
+   },
+   {
+    "quote": "補給品（サービスパーツ）は、製品を長く使い続けるために欠かせない部品です",
+    "url": "https://kato-suubutu.com/solution/techblog/serviceparts",
+    "pass": 1
+   },
+   {
+    "quote": "製品が故障した際に部品を交換できるかどうかは、その製品の寿命を左右します",
+    "url": "https://kato-suubutu.com/solution/techblog/serviceparts",
+    "pass": 1
+   },
+   {
+    "quote": "重要なのは、補給品が安定して供給されることで、ユーザーが製品を安心して長く使い続けられるという点です",
+    "url": "https://kato-suubutu.com/solution/techblog/serviceparts",
+    "pass": 1
+   },
+   {
+    "quote": "補給品が確保されていなければ、本体に不具合がなくても、製品の使用をあきらめざるを得ません",
+    "url": "https://kato-suubutu.com/solution/techblog/serviceparts",
+    "pass": 1
+   },
+   {
+    "quote": "このような状況は、ユーザーの不満につながり、製品そのものだけでなく、企業への信頼にも影響を及ぼします",
+    "url": "https://kato-suubutu.com/solution/techblog/serviceparts",
+    "pass": 1
+   },
+   {
+    "quote": "とくに自動車や家電のように長期使用が前提となる製品では、補給品の供給体制が選定時の重要な判断基準となります",
+    "url": "https://kato-suubutu.com/solution/techblog/serviceparts",
+    "pass": 1
+   },
+   {
+    "quote": "法人向け製品であれば、",
+    "url": "https://kato-suubutu.com/solution/techblog/serviceparts",
+    "pass": 1
+   },
+   {
+    "quote": "近年では、環境配慮やSDGsの観点から「長く使える製品」が評価されており、補給品の継続提供は",
+    "url": "https://kato-suubutu.com/solution/techblog/serviceparts",
+    "pass": 1
+   },
+   {
+    "quote": "補給品（サービスパーツ）は製品の使用を継続するうえで不可欠です",
+    "url": "https://kato-suubutu.com/solution/techblog/serviceparts",
+    "pass": 1
+   },
+   {
+    "quote": "補給品は、製品の量産期を過ぎたあとの部品供給であるため、大半が少量生産になります",
+    "url": "https://kato-suubutu.com/solution/techblog/serviceparts",
+    "pass": 1
+   },
+   {
+    "quote": "補給品を継続的に生産するためには、製品ごとの専用金型や在庫部品、材料などを長期間にわたっての保管・管理が必要です",
+    "url": "https://kato-suubutu.com/solution/techblog/serviceparts",
+    "pass": 1
+   },
+   {
+    "quote": "補給対応が必要かどうかは、製品の性質とユーザーの期待値によって判断すべきです",
+    "url": "https://kato-suubutu.com/solution/techblog/serviceparts",
+    "pass": 1
+   },
+   {
+    "quote": "すべての製品に補給体制が求められるわけではありません",
+    "url": "https://kato-suubutu.com/solution/techblog/serviceparts",
+    "pass": 1
+   },
+   {
+    "quote": "新規製品から量産試作など設計段階からの技術提案もお任せください",
+    "url": "https://kato-suubutu.com/solution/works-trial",
+    "pass": 1
+   },
+   {
+    "quote": "金属レーザーマーキングの製品例を紹介！印字の種類・マーキングに適した材料・加工用途などまとめて解説 | 加藤数物",
+    "url": "https://kato-suubutu.com/solution/techblog/laser-marking",
+    "pass": 1
+   },
+   {
+    "quote": "金属レーザーマーキングの製品例を紹介！印字の種類・マーキングに適した材料・加工用途などまとめて解説",
+    "url": "https://kato-suubutu.com/solution/techblog/laser-marking",
+    "pass": 1
+   },
+   {
+    "quote": "当社での製品加工例もご紹介していますので、ぜひ、参考にしてください",
+    "url": "https://kato-suubutu.com/solution/techblog/laser-marking",
+    "pass": 1
+   },
+   {
+    "quote": "印字が半永久的に持続するため、産業界での製品追跡や品質管理はもちろん、一般消費者向けの商品にも活用されている技術です",
+    "url": "https://kato-suubutu.com/solution/techblog/laser-marking",
+    "pass": 1
+   },
+   {
+    "quote": "し、製品の寿命が尽きるまでその情報が維持されます",
+    "url": "https://kato-suubutu.com/solution/techblog/laser-marking",
+    "pass": 1
+   },
+   {
+    "quote": "特に産業用途では、製品の追跡や真正性の証明が必要な場合、この技術の役立つ範囲が広がります",
+    "url": "https://kato-suubutu.com/solution/techblog/laser-marking",
+    "pass": 1
+   },
+   {
+    "quote": "消費電子製品、自動車部品",
+    "url": "https://kato-suubutu.com/solution/techblog/laser-marking",
+    "pass": 1
+   },
+   {
+    "quote": "製品の識別や装飾的な要素を加えたい場合にも有効で、電子機器のボディや装飾品など、細かなディテールが求められる用途に広く利用されています",
+    "url": "https://kato-suubutu.com/solution/techblog/laser-marking",
+    "pass": 1
+   },
+   {
+    "quote": "されており、レーザーマーキングは製品識別や装飾的な要素の追加に利用されます",
+    "url": "https://kato-suubutu.com/solution/techblog/laser-marking",
+    "pass": 1
+   },
+   {
+    "quote": "特に、ファイバーレーザーやYAGレーザーを使用することで、銅上に鮮明で耐久性のあるマーキングを施すことができ、彫刻は製品の美観と機能を高めます",
+    "url": "https://kato-suubutu.com/solution/techblog/laser-marking",
+    "pass": 1
+   },
+   {
+    "quote": "真鍮へのレーザーマーキングは、コントラストが高く耐久性のある印字を生成し、製品の美観を損なうことなく、長期間その情報を保持することができます",
+    "url": "https://kato-suubutu.com/solution/techblog/laser-marking",
+    "pass": 1
+   },
+   {
+    "quote": "また、製品の追跡と管理を効率的に行うための信頼性の高い方法として、多くの企業に採用されています",
+    "url": "https://kato-suubutu.com/solution/techblog/laser-marking",
+    "pass": 1
+   },
+   {
+    "quote": "製品の美観を損なわずに耐久性のある印字を提供します",
+    "url": "https://kato-suubutu.com/solution/techblog/laser-marking",
+    "pass": 1
+   },
+   {
+    "quote": "特に、製品の美観を損なわずに識別情報を付加したい場合に適しています",
+    "url": "https://kato-suubutu.com/solution/techblog/laser-marking",
+    "pass": 1
+   },
+   {
+    "quote": "」などの独自の製品開発にも力を入れており、これら製品にもレーザーマーキング技術を活用しています",
+    "url": "https://kato-suubutu.com/solution/techblog/laser-marking",
+    "pass": 1
+   },
+   {
+    "quote": "これらの技術は、製品の形状や生産量、精度要求に応じて選ばれ、それぞれが独自の特性とメリットを持ちます",
+    "url": "https://kato-suubutu.com/solution/techblog/metalstampingmethod",
+    "pass": 1
+   },
+   {
+    "quote": "トランスファープレスは、高い生産効率と一貫性のある製品品質を実現できるところが魅力です",
+    "url": "https://kato-suubutu.com/solution/techblog/metalstampingmethod",
+    "pass": 1
+   },
+   {
+    "quote": "また、自動化により人的ミスが減少し、製品の精度が向上します",
+    "url": "https://kato-suubutu.com/solution/techblog/metalstampingmethod",
+    "pass": 1
+   },
+   {
+    "quote": "順送プレスは特に自動車産業や家電製品の製造に広く用いられ、生産効率と連続性でコスト削減と生産性向上を実現します",
+    "url": "https://kato-suubutu.com/solution/techblog/metalstampingmethod",
+    "pass": 1
+   },
+   {
+    "quote": "各プレス機を個別に調整することで、非常に精密な製品の製造が可能です",
+    "url": "https://kato-suubutu.com/solution/techblog/metalstampingmethod",
+    "pass": 1
+   },
+   {
+    "quote": "また、プレス機のセットアップや金型の交換に時間がかかるため、製品の変更や新規製品の導入には柔軟性が欠ける場合があるのが課題です",
+    "url": "https://kato-suubutu.com/solution/techblog/metalstampingmethod",
+    "pass": 1
+   },
+   {
+    "quote": "単発プレスは、製品ごとに個別の設定が可能であり、多様な製品デザインに対応できます",
+    "url": "https://kato-suubutu.com/solution/techblog/metalstampingmethod",
+    "pass": 1
+   },
+   {
+    "quote": "また、異なる製品を製造するためには、プレス機のセットアップや金型の交換が頻繁に必要となるため、生産の柔軟性には制限があります",
+    "url": "https://kato-suubutu.com/solution/techblog/metalstampingmethod",
+    "pass": 1
+   },
+   {
+    "quote": "アイダは、プレス機器の製造において国際的に認知されたメーカーであり、製品は高品質と革新性で知られています",
+    "url": "https://kato-suubutu.com/solution/techblog/metalstampingmethod",
+    "pass": 1
+   },
+   {
+    "quote": "は、精度の高さや効率の良さ、そして多岐にわたる金属加工の適用性から、製品作成の現場での採用が進んでいます",
+    "url": "https://kato-suubutu.com/solution/techblog/laser-processing",
+    "pass": 1
+   },
+   {
+    "quote": "金属レーザーマーキングの製品例を紹介！印字の種類・マーキングに適した材料・加工用途などまとめて解説",
+    "url": "https://kato-suubutu.com/solution/techblog/laser-processing",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、お客様一人ひとりのニーズに合わせた高品質のプレス加工製品をご提供いたします",
+    "url": "https://kato-suubutu.com/solution/techblog/laser-processing",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "加藤数物 | 試作、小ロット、量産まで対応",
+    "url": "https://kato-suubutu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "《「試作1個～量産数10万個」まで対応》",
+    "url": "https://kato-suubutu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "100～数十万単位での量産加工はもちろんのこと、試作段階からのご提案もサポートしています",
+    "url": "https://kato-suubutu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "試作、小ロット、量産",
+    "url": "https://kato-suubutu.com/solution",
+    "pass": 1
+   },
+   {
+    "quote": "設計からの試作ご依頼も実績があり、お客様のご要望に応じて幅広く対応します",
+    "url": "https://kato-suubutu.com/solution",
+    "pass": 1
+   },
+   {
+    "quote": "開発段階のデザイン提案や短納期での試作加工、数百個による小ロット量産など、柔軟に対応します",
+    "url": "https://kato-suubutu.com/solution",
+    "pass": 1
+   },
+   {
+    "quote": "数個単位の試作提案から、月産100程度の小ロットから数十万単位以上での量産のご要望にまで、柔軟に対応します",
+    "url": "https://kato-suubutu.com/solution/business",
+    "pass": 1
+   },
+   {
+    "quote": "当社には試作段階における様々なご相談が届きます",
+    "url": "https://kato-suubutu.com/solution/business",
+    "pass": 1
+   },
+   {
+    "quote": "例えば、大まかなイメージを表したポンチ絵からデザインを数種類ご提案し、その中から選ばれたものを図面に起こし、試作品を製造するといった対応も可能です",
+    "url": "https://kato-suubutu.com/solution/business",
+    "pass": 1
+   },
+   {
+    "quote": "試作1個～数十万個/月",
+    "url": "https://kato-suubutu.com/solution/business",
+    "pass": 1
+   },
+   {
+    "quote": "補給品は、製品の量産期を過ぎたあとの部品供給であるため、大半が少量生産になります",
+    "url": "https://kato-suubutu.com/solution/techblog/serviceparts",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、補給品は少量・不定期な案件が多く、段取りや検品にも特別な対応が必要となるため、限られた人員の中で柔軟に運用する体制が求められます",
+    "url": "https://kato-suubutu.com/solution/techblog/serviceparts",
+    "pass": 1
+   },
+   {
+    "quote": "そのため、以下のような「少量でも確実に必要」な補給品ニーズに、無駄なく対応できます",
+    "url": "https://kato-suubutu.com/solution/techblog/serviceparts",
+    "pass": 1
+   },
+   {
+    "quote": "「小ロットだから断られた」「金型費がネックで対応できない」といった悩みを持つ企業にとって、ダイレス加工は高い導入効果を発揮します",
+    "url": "https://kato-suubutu.com/solution/techblog/serviceparts",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、こうした補給品特有の課題に対応するため、少量・不定期生産に特化した製造体制と、部品復元・短納期対応のノウハウを備えています",
+    "url": "https://kato-suubutu.com/solution/techblog/serviceparts",
+    "pass": 1
+   },
+   {
+    "quote": "プレス加工の試作や少量品だけでなく板金にも対応",
+    "url": "https://kato-suubutu.com/solution/works-trial",
+    "pass": 1
+   },
+   {
+    "quote": "新規製品から量産試作など設計段階からの技術提案もお任せください",
+    "url": "https://kato-suubutu.com/solution/works-trial",
+    "pass": 1
+   },
+   {
+    "quote": "順送だけでなく専門金型職人による試作型、",
+    "url": "https://kato-suubutu.com/solution/works-trial",
+    "pass": 1
+   },
+   {
+    "quote": "少量品単発の単発加工での対応実績も多数あります",
+    "url": "https://kato-suubutu.com/solution/works-trial",
+    "pass": 1
+   },
+   {
+    "quote": "JFE443Cを使用した建材の試作品",
+    "url": "https://kato-suubutu.com/solution/works-trial",
+    "pass": 1
+   },
+   {
+    "quote": "アウトドア向けSUS304の試作品製作",
+    "url": "https://kato-suubutu.com/solution/works-trial",
+    "pass": 1
+   },
+   {
+    "quote": "SUS304材を使用した農業設備の少量品",
+    "url": "https://kato-suubutu.com/solution/works-trial",
+    "pass": 1
+   },
+   {
+    "quote": "しかし、複雑な形状の部品や小ロット生産には不向きな面があり、 製造品に応じた選択が必要です",
+    "url": "https://kato-suubutu.com/solution/techblog/metalstampingmethod",
+    "pass": 1
+   },
+   {
+    "quote": "トランスファープレス機器は複雑で高価であり、特に大規模生産に適しているため、小ロットの生産にはコスト効率が低い場合があります",
+    "url": "https://kato-suubutu.com/solution/techblog/metalstampingmethod",
+    "pass": 1
+   },
+   {
+    "quote": "複雑な形状や変更が頻繁に必要な部品には向いておらず、小ロットや多様な形状の部品生産には不向きです",
+    "url": "https://kato-suubutu.com/solution/techblog/metalstampingmethod",
+    "pass": 1
+   },
+   {
+    "quote": "特に、小ロットの生産やカスタマイズされた部品、試作品製造に適しています",
+    "url": "https://kato-suubutu.com/solution/techblog/metalstampingmethod",
+    "pass": 1
+   },
+   {
+    "quote": "小規模な試作品から大規模な製造ラインまで、幅広いニーズに対応可能です",
+    "url": "https://kato-suubutu.com/solution/techblog/metalstampingmethod",
+    "pass": 1
+   },
+   {
+    "quote": "SUS材のガスケット試作部品 | 加藤数物",
+    "url": "https://kato-suubutu.com/solution/works-trial/%E3%82%AC%E3%82%B9%E3%82%B1%E3%83%83%E3%83%88",
+    "pass": 1
+   },
+   {
+    "quote": "板厚0.4の薄肉試作加工",
+    "url": "https://kato-suubutu.com/solution/works-trial/%E3%82%AC%E3%82%B9%E3%82%B1%E3%83%83%E3%83%88",
+    "pass": 1
+   },
+   {
+    "quote": "JFE443Cを使用した建材の試作品 | 加藤数物",
+    "url": "https://kato-suubutu.com/solution/works-trial/jfe443c%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%97%E3%81%9F%E5%BB%BA%E6%9D%90%E3%81%AE%E8%A9%A6%E4%BD%9C%E5%93%81",
+    "pass": 1
+   },
+   {
+    "quote": "JFE443Cを使用した建材の試作品",
+    "url": "https://kato-suubutu.com/solution/works-trial/jfe443c%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%97%E3%81%9F%E5%BB%BA%E6%9D%90%E3%81%AE%E8%A9%A6%E4%BD%9C%E5%93%81",
+    "pass": 1
+   },
+   {
+    "quote": "SUS304材を使用した農業設備の少量品 | 加藤数物",
+    "url": "https://kato-suubutu.com/solution/works-trial/sus304%E6%9D%90%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%97%E3%81%9F%E8%BE%B2%E6%A5%AD%E8%A8%AD%E5%82%99%E3%81%AE%E5%B0%91%E9%87%8F%E5%93%81",
+    "pass": 1
+   },
+   {
+    "quote": "SUS304材を使用した農業設備の少量品",
+    "url": "https://kato-suubutu.com/solution/works-trial/sus304%E6%9D%90%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%97%E3%81%9F%E8%BE%B2%E6%A5%AD%E8%A8%AD%E5%82%99%E3%81%AE%E5%B0%91%E9%87%8F%E5%93%81",
+    "pass": 1
+   },
+   {
+    "quote": "金型を用いた少量生産の要望で金型費のコスト削減したい",
+    "url": "https://kato-suubutu.com/solution/works-trial/sus304%E6%9D%90%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%97%E3%81%9F%E8%BE%B2%E6%A5%AD%E8%A8%AD%E5%82%99%E3%81%AE%E5%B0%91%E9%87%8F%E5%93%81",
+    "pass": 1
+   },
+   {
+    "quote": "JFE443Cを使用した建材の試作品",
+    "url": "https://kato-suubutu.com/works_cat4/home",
+    "pass": 1
+   },
+   {
+    "quote": "SUS304材を使用した農業設備の少量品",
+    "url": "https://kato-suubutu.com/works_cat4/agriculture",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "ブラケット製作など金属プレス・板金加工は愛知県豊川市の加藤数物へ",
+    "url": "https://kato-suubutu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品の製造を中心に様々な金属プレス加工を行っています",
+    "url": "https://kato-suubutu.com/",
+    "pass": 1
+   },
+   {
+    "quote": "現在の主軸である自動車部品の生産は約50年前から始まりました",
+    "url": "https://kato-suubutu.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "現在は自動車部品を中心とした金属プレス加工による生産を続けています",
+    "url": "https://kato-suubutu.com/solution/business",
+    "pass": 1
+   },
+   {
+    "quote": "金型不要でも補給品を作れる！ダイレス加工について",
+    "url": "https://kato-suubutu.com/solution/techblog/serviceparts",
+    "pass": 1
+   },
+   {
+    "quote": "自動車業界では、量産終了後も7〜10年程度",
+    "url": "https://kato-suubutu.com/solution/techblog/serviceparts",
+    "pass": 1
+   },
+   {
+    "quote": "とくに自動車や家電のように長期使用が前提となる製品では、補給品の供給体制が選定時の重要な判断基準となります",
+    "url": "https://kato-suubutu.com/solution/techblog/serviceparts",
+    "pass": 1
+   },
+   {
+    "quote": "補給品を継続的に生産するためには、製品ごとの専用金型や在庫部品、材料などを長期間にわたっての保管・管理が必要です",
+    "url": "https://kato-suubutu.com/solution/techblog/serviceparts",
+    "pass": 1
+   },
+   {
+    "quote": "従来は補給品の製造に専用金型が不可欠でしたが、近年では金型を使わずに部品を再現できる「ダイレス加工」も実用化されています",
+    "url": "https://kato-suubutu.com/solution/techblog/serviceparts",
+    "pass": 1
+   },
+   {
+    "quote": "ここでは、金型レスでも対応できるケースや技術の進化、そして現場ニーズやコスト面でのメリットについて解説していきます",
+    "url": "https://kato-suubutu.com/solution/techblog/serviceparts",
+    "pass": 1
+   },
+   {
+    "quote": "ダイレス加工とは、金型を使わずに部品を再現する技術です",
+    "url": "https://kato-suubutu.com/solution/techblog/serviceparts",
+    "pass": 1
+   },
+   {
+    "quote": "図面や現物さえあれば、スキャン技術や3D測定を使って形状をデータ化し、金型を作らずに加工できます",
+    "url": "https://kato-suubutu.com/solution/techblog/serviceparts",
+    "pass": 1
+   },
+   {
+    "quote": "従来の「金型ありき」を覆す選択肢としても注目されています",
+    "url": "https://kato-suubutu.com/solution/techblog/serviceparts",
+    "pass": 1
+   },
+   {
+    "quote": "ダイレス加工は、金型を使わず必要なときに必要な分だけ部品を製造できる柔軟性にあります",
+    "url": "https://kato-suubutu.com/solution/techblog/serviceparts",
+    "pass": 1
+   },
+   {
+    "quote": "従来のプレス加工では、金型製作に数十万〜数百万円の初期投資が必要となり、量産前提（数百個以上）の体制が一般的でした",
+    "url": "https://kato-suubutu.com/solution/techblog/serviceparts",
+    "pass": 1
+   },
+   {
+    "quote": "また、金型を持たないこと自体が大きなメリットです",
+    "url": "https://kato-suubutu.com/solution/techblog/serviceparts",
+    "pass": 1
+   },
+   {
+    "quote": "金型の保管スペースや維持管理にかかるコスト・工数が不要となり、在庫リスクも最小限に抑えられます",
+    "url": "https://kato-suubutu.com/solution/techblog/serviceparts",
+    "pass": 1
+   },
+   {
+    "quote": "「小ロットだから断られた」「金型費がネックで対応できない」といった悩みを持つ企業にとって、ダイレス加工は高い導入効果を発揮します",
+    "url": "https://kato-suubutu.com/solution/techblog/serviceparts",
+    "pass": 1
+   },
+   {
+    "quote": "たとえば自動車業界では、",
+    "url": "https://kato-suubutu.com/solution/techblog/serviceparts",
+    "pass": 1
+   },
+   {
+    "quote": "特に電気用品、自動車、医療機器などは、各分野の法令や行政ガイドラインに沿った対応が求められます",
+    "url": "https://kato-suubutu.com/solution/techblog/serviceparts",
+    "pass": 1
+   },
+   {
+    "quote": "また、立ち上げ時のコストも考慮し、簡易金型の活用など柔軟なご提案が可能です",
+    "url": "https://kato-suubutu.com/solution/techblog/serviceparts",
+    "pass": 1
+   },
+   {
+    "quote": "専門の金型職人、プレス職人のノウハウをもとに、",
+    "url": "https://kato-suubutu.com/solution/works-mass",
+    "pass": 1
+   },
+   {
+    "quote": "自動車業界を中心に建材、設備など様々な業界のお客様より",
+    "url": "https://kato-suubutu.com/solution/works-mass",
+    "pass": 1
+   },
+   {
+    "quote": "他社様の移管金型での生産も対応しております",
+    "url": "https://kato-suubutu.com/solution/works-mass",
+    "pass": 1
+   },
+   {
+    "quote": "CO2溶接アッセンブリの自動車部品",
+    "url": "https://kato-suubutu.com/solution/works-mass",
+    "pass": 1
+   },
+   {
+    "quote": "順送だけでなく専門金型職人による試作型、",
+    "url": "https://kato-suubutu.com/solution/works-trial",
+    "pass": 1
+   },
+   {
+    "quote": "レーザーによるマーキングは、耐久性が要求される環境での使用に特に適しており、航空宇宙から医療、自動車産業に至るまで、広範囲にわたる用途で信頼されています",
+    "url": "https://kato-suubutu.com/solution/techblog/laser-marking",
+    "pass": 1
+   },
+   {
+    "quote": "医療器具、食品加工機械",
+    "url": "https://kato-suubutu.com/solution/techblog/laser-marking",
+    "pass": 1
+   },
+   {
+    "quote": "消費電子製品、自動車部品",
+    "url": "https://kato-suubutu.com/solution/techblog/laser-marking",
+    "pass": 1
+   },
+   {
+    "quote": "航空宇宙部品、医療インプラント",
+    "url": "https://kato-suubutu.com/solution/techblog/laser-marking",
+    "pass": 1
+   },
+   {
+    "quote": "スポーツ用品、航空宇宙部品",
+    "url": "https://kato-suubutu.com/solution/techblog/laser-marking",
+    "pass": 1
+   },
+   {
+    "quote": "レーザーマーキングは、ステンレスの表面に高精度で耐久性のあるマーキングを施すことが可能で、医療機器や自動車部品、食品加工機械など、多岐にわたる産業で広く使用されています",
+    "url": "https://kato-suubutu.com/solution/techblog/laser-marking",
+    "pass": 1
+   },
+   {
+    "quote": "特に航空宇宙産業や自動車産業での部品識別やトレーサビリティ向上に活用されています",
+    "url": "https://kato-suubutu.com/solution/techblog/laser-marking",
+    "pass": 1
+   },
+   {
+    "quote": "ステンレス鋼や鉄などの重厚な材料に深いマーキングを施す能力があり、産業機械や自動車部品の識別など広く使用されています",
+    "url": "https://kato-suubutu.com/solution/techblog/laser-marking",
+    "pass": 1
+   },
+   {
+    "quote": "性質にあり、産業機器の識別タグや医療機器に広く用いられています",
+    "url": "https://kato-suubutu.com/solution/techblog/laser-marking",
+    "pass": 1
+   },
+   {
+    "quote": "視覚的に際立つことと、その対比による識別の容易さがあるという特徴があり、自動車部品や電子機器の識別マーキングに広く用いられています",
+    "url": "https://kato-suubutu.com/solution/techblog/laser-marking",
+    "pass": 1
+   },
+   {
+    "quote": "航空宇宙、自動車、電子機器の部品に広く採用",
+    "url": "https://kato-suubutu.com/solution/techblog/laser-marking",
+    "pass": 1
+   },
+   {
+    "quote": "当社（加藤数物）は金属プレス加工を専門としており、自動車部品製造など厳しい品質要求にも応えられるようレーザーマーキングを活用して対応しております",
+    "url": "https://kato-suubutu.com/solution/techblog/laser-marking",
+    "pass": 1
+   },
+   {
+    "quote": "NC-1（ロボット）",
+    "url": "https://kato-suubutu.com/solution/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "順送プレスは特に自動車産業や家電製品の製造に広く用いられ、生産効率と連続性でコスト削減と生産性向上を実現します",
+    "url": "https://kato-suubutu.com/solution/techblog/metalstampingmethod",
+    "pass": 1
+   },
+   {
+    "quote": "また、プレス機のセットアップや金型の交換に時間がかかるため、製品の変更や新規製品の導入には柔軟性が欠ける場合があるのが課題です",
+    "url": "https://kato-suubutu.com/solution/techblog/metalstampingmethod",
+    "pass": 1
+   },
+   {
+    "quote": "また、異なる製品を製造するためには、プレス機のセットアップや金型の交換が頻繁に必要となるため、生産の柔軟性には制限があります",
+    "url": "https://kato-suubutu.com/solution/techblog/metalstampingmethod",
+    "pass": 1
+   },
+   {
+    "quote": "金型設計製作 治具設計 検査具製作 絞り加工 スポット溶接",
+    "url": "https://kato-suubutu.com/solution/works-mass/%E7%B5%9E%E3%82%8A%E5%8A%A0%E5%B7%A5%E3%81%A8%E3%82%B9%E3%83%9D%E3%83%83%E3%83%88%E6%BA%B6%E6%8E%A5%E3%81%AE%E9%87%8F%E7%94%A3%E5%8A%A0%E5%B7%A5%E5%93%81",
+    "pass": 1
+   },
+   {
+    "quote": "金型設計製作 治具設計 検査具製作 単発プレス加工 スポット溶接 バレル研磨",
+    "url": "https://kato-suubutu.com/solution/works-mass/sus304%E3%82%92%E7%94%A8%E3%81%84%E3%81%9F%E4%BD%8F%E5%AE%85%E9%83%A8%E5%93%81%E3%81%AE%E9%87%8F%E7%94%A3",
+    "pass": 1
+   },
+   {
+    "quote": "CO2溶接アッセンブリの自動車部品",
+    "url": "https://kato-suubutu.com/works_cat3/one-press",
+    "pass": 1
+   },
+   {
+    "quote": "金型を用いた少量生産の要望で金型費のコスト削減したい",
+    "url": "https://kato-suubutu.com/solution/works-trial/sus304%E6%9D%90%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%97%E3%81%9F%E8%BE%B2%E6%A5%AD%E8%A8%AD%E5%82%99%E3%81%AE%E5%B0%91%E9%87%8F%E5%93%81",
+    "pass": 1
+   },
+   {
+    "quote": "例えば、精密機器の部品や半導体の製造過程での微細なパターン形成など、従来の方法では難しい加工もレーザーを使えば実現できるのです",
+    "url": "https://kato-suubutu.com/solution/techblog/laser-processing",
+    "pass": 1
+   },
+   {
+    "quote": "レーザー加工は、レーザーの特性と加工過程の物理的性質に基づいており、半導体の微細なパターン形成のような具体例を通じて、その効果と可能性が確認されています",
+    "url": "https://kato-suubutu.com/solution/techblog/laser-processing",
+    "pass": 1
+   },
+   {
+    "quote": "また、ジュエリーや医療機器の微細な部品製造にも頻繁に使用されるなど、その実用性が広範囲にわたっていることが確認できます",
+    "url": "https://kato-suubutu.com/solution/techblog/laser-processing",
+    "pass": 1
+   },
+   {
+    "quote": "YAGレーザー：半導体やセラミックスのマイクロ加工",
+    "url": "https://kato-suubutu.com/solution/techblog/laser-processing",
+    "pass": 1
+   },
+   {
+    "quote": "具体例として、精密機器の部品や時計の微小部分、さらには医療機器の製造など、精度が命となる場面での利用が考えられます",
+    "url": "https://kato-suubutu.com/solution/techblog/laser-processing",
+    "pass": 1
+   },
+   {
+    "quote": "大量生産が要求される自動車部品の製造ライン",
+    "url": "https://kato-suubutu.com/solution/techblog/laser-processing",
+    "pass": 1
+   },
+   {
+    "quote": "具体例として、航空宇宙産業では、超硬金属の",
+    "url": "https://kato-suubutu.com/solution/techblog/laser-processing",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "プレス加工においてよくお問い合わせいただく質問に",
+    "url": "https://kato-suubutu.com/solution",
+    "pass": 1
+   },
+   {
+    "quote": "レーザーマーキングに関するお問い合わせは当社まで！",
+    "url": "https://kato-suubutu.com/solution/techblog/laser-marking",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "もちろん、材質や形状によって難易度は変わりますが、",
+    "url": "https://kato-suubutu.com/solution/techblog/serviceparts",
+    "pass": 1
+   },
+   {
+    "quote": "材質：SUS304",
+    "url": "https://kato-suubutu.com/solution/works-mass",
+    "pass": 1
+   },
+   {
+    "quote": "材質：S45C",
+    "url": "https://kato-suubutu.com/solution/works-mass",
+    "pass": 1
+   },
+   {
+    "quote": "材質：SUS304",
+    "url": "https://kato-suubutu.com/solution/works-trial",
+    "pass": 1
+   },
+   {
+    "quote": "材質：A5052",
+    "url": "https://kato-suubutu.com/solution/works-trial",
+    "pass": 1
+   },
+   {
+    "quote": "材質：JFE443C",
+    "url": "https://kato-suubutu.com/solution/works-trial",
+    "pass": 1
+   },
+   {
+    "quote": "​​それぞれの材質に関して詳細を確認していきましょう",
+    "url": "https://kato-suubutu.com/solution/techblog/laser-marking",
+    "pass": 1
+   },
+   {
+    "quote": "チタンおよびチタン合金は、",
+    "url": "https://kato-suubutu.com/solution/techblog/laser-marking",
+    "pass": 1
+   },
+   {
+    "quote": "チタンの光学的特性と熱伝導性がレーザー照射時の刻印品質を高め、清潔かつ明瞭な印字を実現します",
+    "url": "https://kato-suubutu.com/solution/techblog/laser-marking",
+    "pass": 1
+   },
+   {
+    "quote": "材質：SUS304",
+    "url": "https://kato-suubutu.com/works_cat1/home",
+    "pass": 1
+   },
+   {
+    "quote": "材質：S45C",
+    "url": "https://kato-suubutu.com/works_cat3/press",
+    "pass": 1
+   },
+   {
+    "quote": "材質：SUS304",
+    "url": "https://kato-suubutu.com/works_cat3/one-press",
+    "pass": 1
+   },
+   {
+    "quote": "材質：JFE443C",
+    "url": "https://kato-suubutu.com/works_cat4/home",
+    "pass": 1
+   },
+   {
+    "quote": "材質：SUS304",
+    "url": "https://kato-suubutu.com/works_cat4/agriculture",
+    "pass": 1
+   },
+   {
+    "quote": "YAGレーザー：半導体やセラミックスのマイクロ加工",
+    "url": "https://kato-suubutu.com/solution/techblog/laser-processing",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://kato-suubutu.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kato-suubutu.com/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kato-suubutu.com/solution",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kato-suubutu.com/solution",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kato-suubutu.com/solution/business",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kato-suubutu.com/solution/techblog/serviceparts",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kato-suubutu.com/solution/works-mass",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kato-suubutu.com/solution/works-trial",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kato-suubutu.com/solution/business",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kato-suubutu.com/solution/techblog/laser-marking",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kato-suubutu.com/solution/equipment",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kato-suubutu.com/solution/techblog/metalstampingmethod",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kato-suubutu.com/solution/works-mass/s45c%E9%8D%9B%E9%80%A0%E5%BE%8C%E3%83%97%E3%83%AC%E3%82%B9%E5%8A%A0%E5%B7%A5%E3%81%AE%E9%87%8F%E7%94%A3%E5%93%81",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kato-suubutu.com/solution/works-trial",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kato-suubutu.com/solution/works-mass/%E7%B5%9E%E3%82%8A%E5%8A%A0%E5%B7%A5%E3%81%A8%E3%82%B9%E3%83%9D%E3%83%83%E3%83%88%E6%BA%B6%E6%8E%A5%E3%81%AE%E9%87%8F%E7%94%A3%E5%8A%A0%E5%B7%A5%E5%93%81",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kato-suubutu.com/solution/works-mass",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kato-suubutu.com/solution/works-mass/sus304%E3%82%92%E7%94%A8%E3%81%84%E3%81%9F%E4%BD%8F%E5%AE%85%E9%83%A8%E5%93%81%E3%81%AE%E9%87%8F%E7%94%A3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kato-suubutu.com/solution/works-mass/%E5%8D%98%E7%99%BA%E5%8A%A0%E5%B7%A5%E3%81%AE%E3%82%A2%E3%83%AB%E3%83%9F%E7%B5%9E%E3%82%8A%E8%A3%BD%E5%93%81",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kato-suubutu.com/works_cat1/home",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kato-suubutu.com/works_cat3/press",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kato-suubutu.com/works_cat3/one-press",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kato-suubutu.com/works_cat3/one-shot",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kato-suubutu.com/solution/works-trial/%E3%82%AC%E3%82%B9%E3%82%B1%E3%83%83%E3%83%88",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kato-suubutu.com/solution/works-trial/jfe443c%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%97%E3%81%9F%E5%BB%BA%E6%9D%90%E3%81%AE%E8%A9%A6%E4%BD%9C%E5%93%81",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kato-suubutu.com/solution/works-trial/sus304%E6%9D%90%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%97%E3%81%9F%E8%BE%B2%E6%A5%AD%E8%A8%AD%E5%82%99%E3%81%AE%E5%B0%91%E9%87%8F%E5%93%81",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kato-suubutu.com/solution/works-trial/%E8%BE%B2%E6%A9%9F%E3%81%AE%E3%83%97%E3%83%BC%E3%83%AA%E3%83%BC%E8%A3%BD%E4%BD%9C",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kato-suubutu.com/works_cat4/home",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kato-suubutu.com/works_cat4/agriculture",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kato-suubutu.com/solution/techblog/laser-processing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kato-suubutu.com/solution/works-mass/%e6%97%a5%e7%94%a8%e5%93%81%e5%90%91%e3%81%91%e3%82%a2%e3%83%ab%e3%83%9f%e7%b5%9e%e3%82%8a%e3%81%ae%e3%83%97%e3%83%ac%e3%82%b9%e5%8a%a0%e5%b7%a5-2",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://kato-suubutu.com/wp2022/wp-content/themes/susty-master/solu/images/top/img01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://kato-suubutu.com/wp2022/wp-content/themes/susty-master/solu/images/top/img02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://kato-suubutu.com/wp2022/wp-content/uploads/0d113e56c53f686be376a7ec37158bb2.jpeg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://kato-suubutu.com/wp2022/wp-content/themes/susty-master/solu/images/business/img05.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://kato-suubutu.com/wp2022/wp-content/themes/susty-master/solu/images/works-mass/main.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://kato-suubutu.com/wp2022/wp-content/uploads/015-1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://kato-suubutu.com/wp2022/wp-content/themes/susty-master/solu/images/works-trial/main.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://kato-suubutu.com/wp2022/wp-content/uploads/0d113e56c53f686be376a7ec37158bb2-500x300.jpeg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://kato-suubutu.com/wp2022/wp-content/uploads/product5_ph01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://kato-suubutu.com/wp2022/wp-content/uploads/product60_ph01_L.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://kato-suubutu.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://katosuubutu.bsj.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/91630/product/detail/70624",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kato-suubutu.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://katosuubutu.bsj.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kato-suubutu.com/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kato-suubutu.com/solution/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hitode-bracket.com/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://katoubussan.jp/pages/49/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "加藤数物 本社 取扱製品 試作 小ロット",
+   "results": [
+    "https://kato-suubutu.com/",
+    "https://katosuubutu.bsj.jp/",
+    "https://ja.nc-net.or.jp/company/91630/product/detail/70624",
+    "https://mono.ipros.com/company/detail/2046244/category/",
+    "https://kato-suubutu.com/solution",
+    "https://ja.nc-net.or.jp/company/91630/",
+    "https://www.katocam.co.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "加藤数物 本社 会社概要 事業内容",
+   "results": [
+    "https://kato-suubutu.com/",
+    "https://katosuubutu.bsj.jp/",
+    "https://kato-suubutu.com/company",
+    "https://www.atengineer.com/pr/kato-subutu/company",
+    "https://www.k-subutsu.com/",
+    "https://compalyze.co.jp/company/7180302013031",
+    "https://kato-kk.jp/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "加藤数物 本社 お問い合わせ メール",
+   "results": [
+    "https://kato-suubutu.com/solution/contact",
+    "https://hitode-bracket.com/contact",
+    "https://katoubussan.jp/pages/49/",
+    "https://info.kato-kanamono.co.jp/inquiry/",
+    "https://www.kato-kk.jp/contact/",
+    "https://www.katosangyo.co.jp/contact/",
+    "https://kato-suubutu.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 加藤数物 本社",
+   "results": [
+    "https://note.com/kato_suubutsu/n/nb310f4797776",
+    "https://note.com/kato_suubutsu/n/n85b520800092",
+    "https://note.com/kato_suubutsu/n/n1f4502d7e2db",
+    "https://note.com/kato_suubutsu/n/n1a3dc9a7e1ac",
+    "https://note.com/kato_suubutsu/n/n92a00ff07a4d",
+    "https://note.com/kato_suubutsu/n/n9906f2e0a36c",
+    "https://note.com/kato_suubutsu/n/nf9931c21e6b9"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 加藤数物 本社",
+   "results": [
+    "https://x.com/katosuubutsu",
+    "https://x.com/NK50415804/status/2126552161924608482",
+    "https://x.com/i/status/1418350375157919749",
+    "https://x.com/cate_kk55",
+    "https://x.com/katosuubutsu/status/1367632058890153984",
+    "https://x.com/Higasiaichinews/status/2107016879453897017",
+    "https://x.com/katosuubutsu/status/1268914313906905093"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 加藤数物 本社",
+   "results": [
+    "https://jp.linkedin.com/in/晶平-加藤-b4372830a",
+    "https://jp.linkedin.com/in/晶平-加藤-a600351a2",
+    "https://www.linkedin.com/pub/dir/晶平/加藤",
+    "https://www.linkedin.com/pub/dir/晶/加藤",
+    "https://ch.linkedin.com/in/melissa-mulholland",
+    "https://bm.linkedin.com/in/slottimore",
+    "https://hu.linkedin.com/in/judit-csenge-vizi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 加藤数物 本社",
+   "results": [
+    "https://www.facebook.com/kato.suubutu/about/",
+    "https://www.facebook.com/KATO-Subutsu-CoLtd-287188498155914/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/kato.suubutu/posts/曽田-梅太郎-昨年から曽田氏の生涯を紹介する漫画が地元豊川市内の小学校で道徳の授業などで活用されていますがこの方は-加藤数物の創業に深い関わりのあった人物なん/834230802041273/",
+    "https://www.facebook.com/kato.suubutu/posts/新製品-hitode-bracket-リリースのお知らせこの度自社製品hitode-bracketの先行予約販売を開始しました-自分で組み立てる簡単安価な幾何学/2548008661963066/",
+    "https://www.facebook.com/kato.suubutu/posts/金曜日は金属の日雑誌掲載のお知らせ三栄書房-様が出版している男の隠れ家にネイチャークラフト作家-長野修平さんが弊社のhitodebracketを使って組み立てた/279367427527616/",
+    "https://www.facebook.com/kato.suubutu/posts/-出展ワークショップのお知らせ-hitode-bracket-は-workers-camp-2025-に出店します️-出展内容はhitode-bracketの-/1384500167014331/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "加藤数物 本社 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://shachojp.com/p/note/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/sadaaki",
+    "https://kato-suubutu.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "加藤数物 本社 X 投稿",
+   "results": [
+    "https://x.com/katosuubutsu",
+    "https://kato-suubutu.com/",
+    "https://katosuubutu.bsj.jp/",
+    "https://www.instagram.com/katosuubutsu/",
+    "https://www.k-subutsu.com/",
+    "https://kato-suubutu.com/solution/business",
+    "https://x.com/cate_kk55"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式30頁／PDF・画像10件／外部9頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式30頁／PDF・画像10件／外部9頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式30頁／PDF・画像10件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式30頁／PDF・画像10件／外部9頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式30頁／PDF・画像10件／外部9頁・検索9回）"
+ }
+}

@@ -1,0 +1,647 @@
+{
+ "name": "株式会社ユウキ工業",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T13:18:24.401558+00:00",
+ "official_url": "http://www.yuki-k.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒252-0254　神奈川県相模原市中央区下九沢1093-1",
+    "url": "https://yuki-k.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "相模原市中央区下九沢1093-1",
+    "url": "https://industry.city.sagamihara.kanagawa.jp/company/sgm-49/",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "営業品目",
+    "value": "【営業品目】 試作及び量産の精密板金加工一式 業務用プリンター部品、電子機器部品、各種カバー、パネル、シャーシ、配電盤、筐体 【加工実績】 通信機器の配電盤、業務用プリンター、液晶製造装置、半導体製造装置、基板検査装置",
+    "url": "https://yuki-k.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "27名（2026年3月現在）",
+    "url": "https://yuki-k.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "29人",
+    "url": "https://industry.city.sagamihara.kanagawa.jp/company/sgm-49/",
+    "pass": 3
+   }
+  ],
+  "取引先": [
+   {
+    "label": "取引先銀行",
+    "value": "きらぼし銀行　相模原支店 横浜銀行　相模原支店",
+    "url": "https://yuki-k.co.jp/company.html",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者名",
+    "value": "北澤 芳恵",
+    "url": "https://industry.city.sagamihara.kanagawa.jp/company/sgm-49/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "「難しい接合組み立ての製品づくりを実現してくれる」といった、うれしい評価をいただいております",
+    "url": "https://yuki-k.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、新設備の増設や入れ替えにより、常にお客様にご納得頂ける製品作りを研究しております",
+    "url": "https://yuki-k.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品 | 精密板金試作～量産まで、YAG溶接、薄板加工、レーザー加工、微細溶接、プラズマ溶接、ステンレス加工、電子機器部品各種カバー、パネル、配電盤、筐体は株式会社ユウキ工業へ",
+    "url": "https://yuki-k.co.jp/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "各種加工を施した板厚1.2mmボンデ鋼板部品製品例",
+    "url": "https://yuki-k.co.jp/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2081500/",
+    "pass": 3
+   },
+   {
+    "quote": "また、新設備の増設や入れ替えにより、常にお客様にご納得頂ける製品作りを",
+    "url": "https://mono.ipros.com/company/detail/2081500/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/2081500/",
+    "pass": 3
+   },
+   {
+    "quote": "Point1.お客様から、最新設備の導入と余裕ある人員の配置で、「確実な短納期」と「難しい接合組み立ての製品づくりを実現してくれる」といった、うれしい評価をいただいております",
+    "url": "https://industry.city.sagamihara.kanagawa.jp/company/sgm-49/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "鉄・ステンレス・アルミ・銅・チタン・マグネシウム合金まで対応",
+    "url": "https://yuki-k.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "厚さ5mmマグネシウム合金板のティグによる片面溶接トライアル例",
+    "url": "https://yuki-k.co.jp/welding.html",
+    "pass": 1
+   },
+   {
+    "quote": "厚板マグネシウム材水平すみ肉継手で十分な溶け込みが得られる溶接を可能にしました",
+    "url": "https://yuki-k.co.jp/welding.html",
+    "pass": 1
+   },
+   {
+    "quote": "板厚45mmと板厚24mmのマグネシウム合金板の水平すみ肉継手において、溶け込み深さ3mm（さらに深い溶け込み、脚長の溶接も可能）ほぼ一定の溶接を可能にしました",
+    "url": "https://yuki-k.co.jp/welding.html",
+    "pass": 1
+   },
+   {
+    "quote": "材質：SPC、SECC、SUS、SUS304、SUS443C",
+    "url": "https://yuki-k.co.jp/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "鉄・ステンレス・アルミ・銅・チタン・マグネシウム合金まで対応可能です",
+    "url": "https://mono.ipros.com/company/detail/2081500/",
+    "pass": 3
+   },
+   {
+    "quote": "鉄・ステンレス・アルミ・銅・チタン・マグネシウム合金まで対応",
+    "url": "https://industry.city.sagamihara.kanagawa.jp/company/sgm-49/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "精密板金試作～量産まで、YAG溶接、薄板加工、レーザー加工、微細溶接、プラズマ溶接、ステンレス加工、電子機器部品各種カバー、パネル、配電盤、筐体は株式会社ユウキ工業へ",
+    "url": "https://yuki-k.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "会社案内 | 精密板金試作～量産まで、YAG溶接、薄板加工、レーザー加工、微細溶接、プラズマ溶接、ステンレス加工、電子機器部品各種カバー、パネル、配電盤、筐体は株式会社ユウキ工業へ",
+    "url": "https://yuki-k.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "事業案内 | 精密板金試作～量産まで、YAG溶接、薄板加工、レーザー加工、微細溶接、プラズマ溶接、ステンレス加工、電子機器部品各種カバー、パネル、配電盤、筐体は株式会社ユウキ工業へ",
+    "url": "https://yuki-k.co.jp/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "加工技術 | 精密板金試作～量産まで、YAG溶接、薄板加工、レーザー加工、微細溶接、プラズマ溶接、ステンレス加工、電子機器部品各種カバー、パネル、配電盤、筐体は株式会社ユウキ工業へ",
+    "url": "https://yuki-k.co.jp/welding.html",
+    "pass": 1
+   },
+   {
+    "quote": "設備情報 | 精密板金試作～量産まで、YAG溶接、薄板加工、レーザー加工、微細溶接、プラズマ溶接、ステンレス加工、電子機器部品各種カバー、パネル、配電盤、筐体は株式会社ユウキ工業へ",
+    "url": "https://yuki-k.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品 | 精密板金試作～量産まで、YAG溶接、薄板加工、レーザー加工、微細溶接、プラズマ溶接、ステンレス加工、電子機器部品各種カバー、パネル、配電盤、筐体は株式会社ユウキ工業へ",
+    "url": "https://yuki-k.co.jp/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "■試作及び量産の精密板金加工一式、業務用プリンター部品、",
+    "url": "https://mono.ipros.com/company/detail/2081500/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 精密板金試作～量産まで、YAG溶接、薄板加工、レーザー加工、微細溶接、プラズマ溶接、ステンレス加工、電子機器部品各種カバー、パネル、配電盤、筐体は株式会社ユウキ工業へ",
+    "url": "https://yuki-k.co.jp/contact.html",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "通信機器の配電盤、業務用プリンター、液晶製造装置、半導体製造装置、基板検査装置",
+    "url": "https://yuki-k.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "レーザー加工後、YAGレーザー溶接（ロボット付）にて溶接加工",
+    "url": "https://yuki-k.co.jp/welding.html",
+    "pass": 1
+   },
+   {
+    "quote": "厚さ0.1mm～2mm各種金属板をロボット・手動によるレーザー溶接を多用し、ひずみの少ない高精度で焼け発生が少なく、仕上がりの良い溶接加工を提供します",
+    "url": "https://yuki-k.co.jp/welding.html",
+    "pass": 1
+   },
+   {
+    "quote": "従来では、絞り加工の為、機械加工の金型が必要でしたが、社内にて積層型を作り、加工することで、コストダウンが可能となりました",
+    "url": "https://yuki-k.co.jp/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "6/13（土）に「ロボットWEEKイベント」を開催します！",
+    "url": "https://industry.city.sagamihara.kanagawa.jp/company/sgm-49/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "AMADAN035",
+    "url": "https://yuki-k.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "quote": "アマスペースAMS1248",
+    "url": "https://yuki-k.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "quote": "E-mail：sangyou.k@city.sagamihara.",
+    "url": "https://industry.city.sagamihara.kanagawa.jp/company/sgm-49/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "活動実績 - ユウキ工業株式会社 — 活動実績 - ユウキ工業株式会社 ユウキ工業株式会社 https://www.anchor-yukikogyo.com > works",
+    "url": "https://www.anchor-yukikogyo.com/works",
+    "pass": 3
+   },
+   {
+    "quote": "ユウキ工業 | 企業 情報 - イプロスものづくり — ユウキ工業 | 企業 情報 - イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2081500/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - （有） ユウキ工業 (大阪府堺市北区) | ツクリンク — 会社概要 - （有） ユウキ工業 (大阪府堺市北区) | ツクリンク ツクリンク https://tsukulink.net > 大阪府 > 堺市北区",
+    "url": "https://tsukulink.net/osaka/city_271462/469845",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社ユウキ工業 | 加工 会社 ナビ - 営業製作所 — 株式 会社ユウキ工業 | 加工 会社 ナビ - 営業製作所 営業製作所株式会社 https://eigyo-mfg.com > TOP > 神奈川県の加工会社",
+    "url": "https://eigyo-mfg.com/service/navi/company/Jdm3k32XYOXG",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 ｜株式会社 ユウキ工業 - 建設工事会社マップ — 会社概要 ｜株式会社 ユウキ工業 - 建設工事会社マップ 建設工事会社マップ https://www.kensetumap.com > company > profile",
+    "url": "https://www.kensetumap.com/company/738409/profile.php",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - ユウキ工業株式会社 — お問い合わせ - ユウキ工業株式会社 ユウキ工業株式会社 https://www.anchor-yukikogyo.com > contact",
+    "url": "https://www.anchor-yukikogyo.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 精密板金試作～量産まで、YAG溶接、薄板加工 — お問い合わせ | 精密板金試作～量産まで、YAG溶接、薄板加工 株式会社ユウキ工業 https://yuki-k.co.jp > contact",
+    "url": "https://yuki-k.co.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 ユウキ工業 - 相模原市ものづくり企業支援サイト — 株式会社 ユウキ工業 - 相模原市ものづくり企業支援サイト 相模原市 https://industry.city.sagamihara.kanagawa.jp > sgm-49",
+    "url": "https://industry.city.sagamihara.kanagawa.jp/company/sgm-49/",
+    "pass": 3
+   },
+   {
+    "quote": "FLOW生産管理の流れ - YAG溶接 - 株式会社ユウキ工業 — FLOW生産管理の流れ - YAG溶接 - 株式会社ユウキ工業 株式会社ユウキ工業 https://yuki-k.co.jp > flow",
+    "url": "https://yuki-k.co.jp/flow.html",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "九州・関西一円で各種アンカー・コア打ちの専門業を営む【ユウキ工業株式会社】では、メールやお電話での各種お問い合わせを承っております",
+    "url": "https://www.anchor-yukikogyo.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "メールでのお問い合わせの際には、下記フォームに従って必要事項を入力し送信してください",
+    "url": "https://www.anchor-yukikogyo.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせの際は下記の「個人情報保護方針」をご確認ください",
+    "url": "https://www.anchor-yukikogyo.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "個人情報の利用目的：お問い合わせへの回答にご利用させていただく場合があります",
+    "url": "https://www.anchor-yukikogyo.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 精密板金試作～量産まで、YAG溶接、薄板加工、レーザー加工、微細溶接、プラズマ溶接、ステンレス加工、電子機器部品各種カバー、パネル、配電盤、筐体は株式会社ユウキ工業へ",
+    "url": "https://yuki-k.co.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "当社の事業に興味を持たれた方、お見積もりをご希望の方、求人に関して、その他各種ご質問は、下記メールフォームからご連絡頂くか、お電話にてご連絡下さい",
+    "url": "https://yuki-k.co.jp/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "info▲yuki-k.co.jp（正式なメールアドレスは、「▲」を「@」に変更してください",
+    "url": "https://industry.city.sagamihara.kanagawa.jp/company/sgm-49/",
+    "pass": 3
+   },
+   {
+    "quote": "E-mail：sangyou.k@city.sagamihara.",
+    "url": "https://industry.city.sagamihara.kanagawa.jp/company/sgm-49/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://yuki-k.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yuki-k.co.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yuki-k.co.jp/business.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yuki-k.co.jp/welding.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yuki-k.co.jp/equipment.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yuki-k.co.jp/product.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://yuki-k.co.jp/images/product/main.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://yuki-k.co.jp/images/product/list1_1.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://yuki-k.co.jp/images/product/list1_2.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://yuki-k.co.jp/images/product/list1_3.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://yuki-k.co.jp/images/product/list1_4.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://yuki-k.co.jp/images/product/list1_5.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://yuki-k.co.jp/images/product/list1_6.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://yuki-k.co.jp/images/product/list2_1.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://yuki-k.co.jp/images/product/list2_2.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://yuki-k.co.jp/images/product/list2_3.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://yuki-k.co.jp/images/product/list2_4.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://yuki-k.co.jp/images/product/list3_1.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/download/1955-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/10134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anchor-yukikogyo.com/works",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2081500/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tsukulink.net/osaka/city_271462/469845",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anchor-yukikogyo.com/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yuki-k.co.jp/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://industry.city.sagamihara.kanagawa.jp/company/sgm-49/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ユウキ工業 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/download/1955-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://shinko56.com/rubber.html",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://partners.solize.com/manufacturing/technology/rapid-mold",
+    "https://www.hotty.co.jp/product/shasyutsuseikei/",
+    "https://www.xeffect.com/small/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://ja.nc-net.or.jp/company/74567/product/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ユウキ工業 会社概要 事業内容",
+   "results": [
+    "https://www.anchor-yukikogyo.com/works",
+    "https://mono.ipros.com/company/detail/2081500/",
+    "https://tsukulink.net/osaka/city_271462/469845",
+    "https://eigyo-mfg.com/service/navi/company/Jdm3k32XYOXG",
+    "https://www.kensetumap.com/company/738409/profile.php",
+    "https://www.voice-report.jp/report/2023_188/",
+    "https://yuki-k.co.jp/company.html",
+    "https://baseconnect.in/companies/081c6b79-be39-43a1-b4dd-ac8278883f23",
+    "https://www.anchor-yukikogyo.com/recruit",
+    "https://www.anchor-yukikogyo.com/business"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ユウキ工業 お問い合わせ メール",
+   "results": [
+    "https://www.anchor-yukikogyo.com/contact",
+    "https://yuki-k.co.jp/contact.html",
+    "https://industry.city.sagamihara.kanagawa.jp/company/sgm-49/",
+    "https://yuki-k.co.jp/flow.html",
+    "https://www.yuuki-kougyou.com/contact",
+    "https://www.yuki-co.net/company/",
+    "https://kensetu-mirai.com/companies/toyama/5993296/",
+    "https://eigyo-mfg.com/service/navi/company/Jdm3k32XYOXG",
+    "https://www.yuuki-g.co.jp/contact.html",
+    "https://youki.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com ユウキ工業",
+   "results": [
+    "https://note.com/stocks365days/n/ned0d9d71846a",
+    "https://note.com/stocks365days/n/nf14d971c502f",
+    "https://note.com/takumigiken/n/n1dde38964386",
+    "https://note.com/tsukioka_yuuki/n/nedbb6babcaa5",
+    "https://note.com/tsukioka_yuuki/n/nd8b4df9208f4",
+    "https://note.com/nemchan_nel/n/n14ede3d6a2be",
+    "https://note.com/press_rikujo/n/ne93709c3ba91",
+    "https://note.com/investor_yuuki/n/n1b3e45e97335",
+    "https://note.com/youkifoods/n/nae6a20629de5",
+    "https://note.com/youkifoods/n/nace164ddc058"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com ユウキ工業",
+   "results": [
+    "https://x.com/yu_ki_sdcmzk/status/2126321642456732143",
+    "https://x.com/youki_shokuhin/status/2021018030856368435",
+    "https://x.com/yuki_8ba/status/2116651525661479336",
+    "https://x.com/yukimiura1984/status/1971098977480351757",
+    "https://x.com/youki_shokuhin/status/1982585533718020300",
+    "https://x.com/yuki_8ba/status/2087660498950950961",
+    "https://x.com/d30VGYYDBYl00Pi/status/2092802395369795862",
+    "https://x.com/cgu_ekiden/status/795106218645725185",
+    "https://x.com/yuki_8ba/status/2119913346371650047",
+    "https://x.com/yuki_rotom"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com ユウキ工業",
+   "results": [
+    "https://www.linkedin.com/pub/dir/yuuki/kawamura/jp-0-Japan",
+    "https://www.linkedin.com/pub/dir/Yuuki/ABE/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://www.linkedin.com/pub/dir/Yuuki/Maruyama",
+    "https://jp.linkedin.com/pub/dir/%E3%83%A6%E3%82%A6%E3%82%AD/%E3%82%A4%E3%83%88%E3%82%A6",
+    "https://www.linkedin.com/pub/dir/Yuuki/Iida",
+    "https://jp.linkedin.com/in/morimoto-yuuki-a0b157102",
+    "https://www.linkedin.com/pub/dir/Yuuki/Ono",
+    "https://jp.linkedin.com/pub/dir/%E3%83%A6%E3%82%A6%E3%82%AD/%E3%83%A8%E3%82%B3%E3%82%BF/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://jp.linkedin.com/in/yuuki-miyagawa-855b7791",
+    "https://jp.linkedin.com/in/masatoshi-tubosaki-10228872"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com ユウキ工業",
+   "results": [
+    "https://www.facebook.com/yukicleaning/",
+    "https://www.facebook.com/yuuki.hirate.9/",
+    "https://www.facebook.com/yuuki.horiai/videos/%E3%83%A4%E3%83%9E%E3%83%80%E3%82%AD%E3%82%AB%E3%82%A4%E5%B7%A5%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%81%95%E3%82%93%E3%81%AB1%E6%97%A5%E5%AF%86%E7%9D%80%E5%8B%95%E7%94%BB%E4%BD%9C%E6%88%90%E3%81%97%E3%81%A6%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%EF%B8%8F%E5%BD%93%E7%A4%BE%E3%81%AE%E7%8F%BE%E5%A0%B4%E4%BB%A3%E7%90%86%E4%BA%BA%E3%81%AE1%E6%97%A5%E5%AF%86%E7%9D%80%E3%81%A7%E3%81%99%EF%B8%8F%E3%81%8A%E6%99%82%E9%96%93%E3%81%AE%E3%81%82%E3%82%8B%E6%96%B9%E3%81%AF%E3%81%9C%E3%81%B2%E8%A6%8B%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%EF%B8%8F%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB%E7%99%BB%E9%8C%B2%E3%82%82%E3%82%88%E3%82%8D%E3%81%97%E3%81%8F%E3%81%8A%E9%A1%98/2081904279233719/",
+    "https://www.facebook.com/andpad/videos/andpad%E3%83%88%E3%83%83%E3%83%97%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E3%81%AB%E8%81%9E%E3%81%8F-%E3%82%86%E3%81%86%E3%81%8D%E7%B7%8F%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E6%A7%98%E5%B1%B1%E5%BD%A2%E7%9C%8C%E3%81%A7%E5%A4%96%E5%A3%81%E5%B1%8B%E6%A0%B9%E5%B7%A5%E4%BA%8B%E3%82%92%E4%B8%AD%E5%BF%83%E3%81%AB%E6%89%8B%E3%81%8C%E3%81%91%E3%82%8B%E3%82%86%E3%81%86%E3%81%8D%E7%B7%8F%E6%A5%AD%E6%A7%98%E7%9A%86%E3%81%95%E3%82%93%E3%81%AEandpad%E3%81%AE%E3%81%8A%E3%81%99%E3%81%99%E3%82%81%E6%A9%9F%E8%83%BD%E3%82%84%E3%81%93%E3%82%8C%E3%81%8B%E3%82%89andpad%E3%82%92/29122172157366133/",
+    "https://www.facebook.com/media/set/?set=a.1121418454554488.1073742026.354410111255330&type=3",
+    "https://www.facebook.com/secomrugguts/posts/happy-birthday%E6%9C%AC%E6%97%A57%E6%9C%8826%E6%97%A5%E3%81%AF%E8%BE%BB%E5%B2%A1%E5%84%AA%E5%B8%8C-%E9%81%B8%E6%89%8B%E3%81%AE%E8%AA%95%E7%94%9F%E6%97%A5%E3%81%A7%E3%81%99%E3%81%8A%E3%82%81%E3%81%A7%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99%EF%B8%8F%E6%84%9B%E7%A7%B0%E3%82%86%E3%81%86%E3%81%8D%E5%87%BA%E8%BA%AB%E6%A0%A1%E5%92%8C%E6%AD%8C%E5%B1%B1%E5%B7%A5%E6%A5%AD%E9%AB%98%E6%A0%A1%E5%A4%A7%E6%9D%B1%E6%96%87%E5%8C%96%E5%A4%A7%E5%AD%A6%EF%B8%8F%E5%BA%A7%E5%8F%B3%E3%81%AE%E9%8A%98%E8%87%A5%E8%96%AA%E5%98%97%E8%83%86%E3%82%86%E3%81%86%E3%81%8D%E3%81%B8/1526499729275821/",
+    "https://www.facebook.com/yuuki.horiai/videos/%E3%81%8A%E3%81%AF%E3%82%88%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99-%E3%81%8A%E4%B9%85%E3%81%97%E3%81%B6%E3%82%8A%E3%81%AB%E7%94%B3%E8%AB%8B%E6%8B%85%E5%BD%93-%E7%A8%B2%E5%9E%A3%E3%81%A7%E3%81%99-%E5%85%88%E6%97%A5%E5%B1%B1%E7%94%B0%E6%A9%9F%E6%A2%B0%E5%B7%A5%E6%A5%AD%E6%A7%98-%E3%81%8A%E4%BA%8C%E4%BA%BA%E3%81%8C%E6%9D%A5%E3%81%A6%E3%81%8F%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F-%E4%BB%8A%E5%9B%9E%E3%81%AF%E5%8B%95%E7%94%BB%E3%81%AE%E3%83%8A%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E6%92%AE%E3%82%8A%E3%82%92%E3%81%97%E3%81%A6%E3%81%8F%E3%82%8C%E3%82%8B%E3%82%88%E3%81%86%E3%81%A7%E3%81%99-%E3%81%9D%E3%81%AE%E8%A3%8F%E5%81%B4%E3%82%92%E5%8F%96%E3%82%8A/934859962775897/",
+    "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%83%A6%E3%82%A6%E3%82%AD%E6%8A%80%E5%B7%A5-100070253763947/",
+    "https://www.facebook.com/groups/694162514038581/posts/4246874258767371/",
+    "https://www.facebook.com/有限会社ユウキ工業-100946302281718/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "ユウキ工業 note 社長",
+   "results": [
+    "https://note.com/yukiedu",
+    "https://note.com/yuki_miura1984/n/nbde0fb612d4e",
+    "https://sokeinp.com/?p=3210",
+    "https://note.com/youkifoods",
+    "https://www.anchor-yukikogyo.com/company",
+    "https://note.com/yuuking_youtube",
+    "https://yuki-k.co.jp/company.html",
+    "https://www.voice-report.jp/report/2023_188/",
+    "https://sokeinp.com/?p=8544",
+    "https://www.ea21.jp/list/pdfn/0001302.pdf"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "ユウキ工業 X 投稿",
+   "results": [
+    "https://x.com/yutani1965_k",
+    "https://www.anchor-yukikogyo.com/works",
+    "https://youki.co.jp/",
+    "https://www.instagram.com/reel/DXgdq4yiUqD/",
+    "https://twitter.com/yutani1965_k/status/2122478209510109389",
+    "https://www.instagram.com/p/DY0-DlvJ1t1/",
+    "https://x.com/uemubass/status/2126290270744698900",
+    "https://www.instagram.com/reel/DfeIR0uTg3V/",
+    "https://www.instagram.com/anchor__yukikogyo/",
+    "https://yuki-k.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像12件／外部9頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式6頁／PDF・画像12件／外部9頁・検索9回）"
+ }
+}

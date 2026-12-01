@@ -1,0 +1,737 @@
+{
+ "name": "有限会社多賀精密",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T13:35:47.052257+00:00",
+ "official_url": "https://www.taga-p.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表",
+    "value": "多賀　謙次",
+    "url": "https://www.taga-p.jp/company",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒503-0963　岐阜県大垣市西大外羽1-238",
+    "url": "https://www.taga-p.jp/company",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒503-0963　岐阜県大垣市西大外羽1-238",
+    "url": "https://www.taga-p.jp/machine",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒503-0963　岐阜県大垣市西大外羽1-238",
+    "url": "https://www.taga-p.jp/nc_machine",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "大手半導体部品関連会社 トヨタグループ関連会社",
+    "url": "https://www.taga-p.jp/company",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "業務内容",
+    "value": "アルミ合金・銅タングステン・ステンレスなど3次元マシニング加工・ワイヤー加工での治具部品・試作品製造",
+    "url": "https://www.taga-p.jp/machine",
+    "pass": 1
+   },
+   {
+    "label": "業務内容",
+    "value": "アルミ合金・銅タングステン・ステンレスなど3次元マシニング加工・ワイヤー加工での治具部品・試作品製造",
+    "url": "https://www.taga-p.jp/nc_machine",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "当社では、「アルミ製テーパーゲージ」「プリント基板ルーター分割治具」「マニホールドジョイント」「自動車部品測定治具」など、豊富な製品を製造しております",
+    "url": "https://www.taga-p.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "鉄・非鉄金属部品・樹脂製品・あらゆる固形物の測定",
+    "url": "https://www.taga-p.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "『小回りの効く製品製造』をモットーに、アルミ合金・非鉄金属・銅合金・ステンレス・自動車部品、半導体部品の加工などあらゆるニーズにお応えします",
+    "url": "https://www.taga-p.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "大型のマシニングセンタを完備し、皆様のご要望に沿った製品の製造を、",
+    "url": "https://www.taga-p.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "特に試作関連製品や製造設備の部品といった短納期製品の受注が多数ございます",
+    "url": "https://www.taga-p.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、『車内に飾るこんな感じのオリジナル物を1つ作りたいんだけど・・・』というような、一品物製品製作も是非お気軽にご相談ください",
+    "url": "https://www.taga-p.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "『小回りの効く製品製造』でお客様のアイデアを形にします",
+    "url": "https://www.taga-p.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "製品の寸法測定から、形状評価などあらゆる測定方法でお客様の製品を保証させいていただきます",
+    "url": "https://www.taga-p.jp/service",
+    "pass": 1
+   },
+   {
+    "quote": "また、当社では精密部品を製造している経験から、図面・CADデータの無いサンプルを測定し図面・CADデータに展開し、製品を製作できます",
+    "url": "https://www.taga-p.jp/service",
+    "pass": 1
+   },
+   {
+    "quote": "「製品はあるけど図面がない」などお気軽にご相談ください",
+    "url": "https://www.taga-p.jp/service",
+    "pass": 1
+   },
+   {
+    "quote": "近県の企業様の場合、製品は当社で直接、回収・返却に伺います（無料）",
+    "url": "https://www.taga-p.jp/service",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、大型のマシニングセンタを完備し、皆様のご要望に沿った製品の製造を、短期にご納品することを可能にしています",
+    "url": "https://www.taga-p.jp/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "また、複数の工程を1台で済ませることで、製品の加工精度を維持したまま効率良く大量生産することも可能です",
+    "url": "https://www.taga-p.jp/machine",
+    "pass": 1
+   },
+   {
+    "quote": "金属加工というと、長年の経験で培った職人の技術によってひとつひとつ製作するイメージもあると思いますが、マシニング加工のように、作業者の経験年数を問わず同品質の製品を作り出す技術も発達しているのです",
+    "url": "https://www.taga-p.jp/machine",
+    "pass": 1
+   },
+   {
+    "quote": "複雑な形の加工を高い精度で行えるため、熟練者以外の方でも高精度の製品を安定して製作することが可能です",
+    "url": "https://www.taga-p.jp/nc_machine",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "鉄・非鉄金属部品・樹脂製品・あらゆる固形物の測定",
+    "url": "https://www.taga-p.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "市販のテーパーゲージでは材質がスチール製ということもあり、デリケートな箇所を測定する際につくキズが問題となっておりました",
+    "url": "https://www.taga-p.jp/product",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、ステンレス以外の材質も加工可能です",
+    "url": "https://www.taga-p.jp/product",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂に取付けられたスイッチの可動範囲を測定する治具です",
+    "url": "https://www.taga-p.jp/product",
+    "pass": 1
+   },
+   {
+    "quote": "材質:アルミA2017",
+    "url": "https://www.taga-p.jp/product",
+    "pass": 1
+   },
+   {
+    "quote": "ワイヤーハーネスを組付ける際、樹脂部品を固定する治具を用いることにより、実際使用される状態を忠実に再現することでハーネス組付け精度を図面の要求する値に定められます",
+    "url": "https://www.taga-p.jp/product",
+    "pass": 1
+   },
+   {
+    "quote": "材質:銅タングステンに微細穴φ0.7穴あけ（1600穴）精密加工技術です",
+    "url": "https://www.taga-p.jp/product",
+    "pass": 1
+   },
+   {
+    "quote": "Discovery.V12は、さまざまな材質のワークの高精度な画像測定を可能にします",
+    "url": "https://www.taga-p.jp/product_specification",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "アルミやステンレスなどの試作品、試作開発なら多賀精密におまかせください",
+    "url": "https://www.taga-p.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "短納期で高精度、高品質の試作品部品製造から、小ロットあるいは大量生産まで柔軟に対応いたします",
+    "url": "https://www.taga-p.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "加工を必要とする試作品の製造を短納期でお求めなら、岐阜県大垣市にある当社にお任せください",
+    "url": "https://www.taga-p.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作品製造でお困りの際はお気軽にご相談ください",
+    "url": "https://www.taga-p.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "特に試作関連製品や製造設備の部品といった短納期製品の受注が多数ございます",
+    "url": "https://www.taga-p.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "試作開発では過剰品質にならないようお客様と綿密な打ち合わせをする",
+    "url": "https://www.taga-p.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "試作品製作もOK！一品生産・少量生産もお任せください",
+    "url": "https://www.taga-p.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "といった、試作品の製造も承ります",
+    "url": "https://www.taga-p.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、『車内に飾るこんな感じのオリジナル物を1つ作りたいんだけど・・・』というような、一品物製品製作も是非お気軽にご相談ください",
+    "url": "https://www.taga-p.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "オリジナル試作品を製造したいというお客様のご希望に合わせて、高品質なものづくりを設計から製作までご支援いたします",
+    "url": "https://www.taga-p.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ製テーパーゲージ、プリント基板ルーター分割治具、L型アングル、銅タングステンなど多品種の一品生産・少量生産も可能です",
+    "url": "https://www.taga-p.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "スピード部品加工・試作品製造ならお任せください",
+    "url": "https://www.taga-p.jp/product",
+    "pass": 1
+   },
+   {
+    "quote": "これまでの経験で養われた加工技術と充実した設備を用いて、市販されていないワンオフパーツやアルミ合金・ステンレス製の金型部品を小ロットから生産いたします",
+    "url": "https://www.taga-p.jp/product",
+    "pass": 1
+   },
+   {
+    "quote": "3次元マシニング加工やワイヤー加工での治具部品・試作品製造も是非お任せください",
+    "url": "https://www.taga-p.jp/product",
+    "pass": 1
+   },
+   {
+    "quote": "岐阜県大垣市にある当社では、アルミ合金や銅合金、ステンレスの加工、ワイヤー加工、試作品製造など様々な依頼に対応しております",
+    "url": "https://www.taga-p.jp/machine",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ合金・銅タングステン・ステンレスなど3次元マシニング加工・ワイヤー加工での治具部品・試作品製造",
+    "url": "https://www.taga-p.jp/machine",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ合金・非鉄金属・銅合金・ステンレス・自動車部品、半導体部品の加工など短納期の製作・小ロットの発注も可能です",
+    "url": "https://www.taga-p.jp/machine",
+    "pass": 1
+   },
+   {
+    "quote": "短納期で試作品製造を行っている当社が、NC機械加工についてご紹介いたします",
+    "url": "https://www.taga-p.jp/nc_machine",
+    "pass": 1
+   },
+   {
+    "quote": "岐阜県で加工を必要とする試作品製造を短納期で依頼したいという方は、当社をご利用ください",
+    "url": "https://www.taga-p.jp/nc_machine",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、治工具設計や金型部品設計、NCプログラム作成、試作品加工など様々なニーズにお応えしております",
+    "url": "https://www.taga-p.jp/nc_machine",
+    "pass": 1
+   },
+   {
+    "quote": "試作品製造や治工具設計なら納期が早い有限会社多賀精密",
+    "url": "https://www.taga-p.jp/nc_machine",
+    "pass": 1
+   },
+   {
+    "quote": "試作品製造や治工具設計なら【有限会社多賀精密】",
+    "url": "https://www.taga-p.jp/nc_machine",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ合金・銅タングステン・ステンレスなど3次元マシニング加工・ワイヤー加工での治具部品・試作品製造",
+    "url": "https://www.taga-p.jp/nc_machine",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ合金・非鉄金属・銅合金・ステンレス・自動車部品、半導体部品の加工など短納期の製作・小ロットの発注も可能です",
+    "url": "https://www.taga-p.jp/nc_machine",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "自動車や半導体関連の部品製造実績は多数ございます",
+    "url": "https://www.taga-p.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、「アルミ製テーパーゲージ」「プリント基板ルーター分割治具」「マニホールドジョイント」「自動車部品測定治具」など、豊富な製品を製造しております",
+    "url": "https://www.taga-p.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "『小回りの効く製品製造』をモットーに、アルミ合金・非鉄金属・銅合金・ステンレス・自動車部品、半導体部品の加工などあらゆるニーズにお応えします",
+    "url": "https://www.taga-p.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "東海地域ということもあり自動車関連、半導体関連のお客様からの受注があります",
+    "url": "https://www.taga-p.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ製テーパーゲージ、プリント基板ルーター分割治具、L型アングル、銅タングステンなど多品種の一品生産・少量生産も可能です",
+    "url": "https://www.taga-p.jp/business",
+    "pass": 1
+   },
+   {
+    "quote": "ICチップ・LEDチップなどが実装された基盤に、ルーター機を使用して型枠から切り出すための治具でございます",
+    "url": "https://www.taga-p.jp/product",
+    "pass": 1
+   },
+   {
+    "quote": "当社では様々なルーター分割治具を製作しております",
+    "url": "https://www.taga-p.jp/product",
+    "pass": 1
+   },
+   {
+    "quote": "要求される角度穴に対して専用の治具を製作して穴加工しておりますので、高精度の角度穴を開けられます",
+    "url": "https://www.taga-p.jp/product",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂に取付けられたスイッチの可動範囲を測定する治具です",
+    "url": "https://www.taga-p.jp/product",
+    "pass": 1
+   },
+   {
+    "quote": "自動車電装部品 ハーネス テーピング治具 アルミ（A2017）製",
+    "url": "https://www.taga-p.jp/product",
+    "pass": 1
+   },
+   {
+    "quote": "業界:自動車（量産）・自動車電装品・生産設備",
+    "url": "https://www.taga-p.jp/product",
+    "pass": 1
+   },
+   {
+    "quote": "自動車電装部品 ハーネス テーピング治具です",
+    "url": "https://www.taga-p.jp/product",
+    "pass": 1
+   },
+   {
+    "quote": "ワイヤーハーネスを組付ける際、樹脂部品を固定する治具を用いることにより、実際使用される状態を忠実に再現することでハーネス組付け精度を図面の要求する値に定められます",
+    "url": "https://www.taga-p.jp/product",
+    "pass": 1
+   },
+   {
+    "quote": "設計段階で3次元CADを用い設計しているため、組付け図面寸法に忠実に再現した治具となっております",
+    "url": "https://www.taga-p.jp/product",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、様々なハーネス関連の治具を製作しております",
+    "url": "https://www.taga-p.jp/product",
+    "pass": 1
+   },
+   {
+    "quote": "半導体関連部品、放電電極に使用します",
+    "url": "https://www.taga-p.jp/product",
+    "pass": 1
+   },
+   {
+    "quote": "これまでの経験で養われた加工技術と充実した設備を用いて、市販されていないワンオフパーツやアルミ合金・ステンレス製の金型部品を小ロットから生産いたします",
+    "url": "https://www.taga-p.jp/product",
+    "pass": 1
+   },
+   {
+    "quote": "3次元マシニング加工やワイヤー加工での治具部品・試作品製造も是非お任せください",
+    "url": "https://www.taga-p.jp/product",
+    "pass": 1
+   },
+   {
+    "quote": "岐阜県でアルミ合金や銅合金、ステンレス、治具部品などの加工依頼先をお探しなら、当社をご利用ください",
+    "url": "https://www.taga-p.jp/machine",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ合金・銅タングステン・ステンレスなど3次元マシニング加工・ワイヤー加工での治具部品・試作品製造",
+    "url": "https://www.taga-p.jp/machine",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ合金・非鉄金属・銅合金・ステンレス・自動車部品、半導体部品の加工など短納期の製作・小ロットの発注も可能です",
+    "url": "https://www.taga-p.jp/machine",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、治工具設計や金型部品設計、NCプログラム作成、試作品加工など様々なニーズにお応えしております",
+    "url": "https://www.taga-p.jp/nc_machine",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ合金・銅タングステン・ステンレスなど3次元マシニング加工・ワイヤー加工での治具部品・試作品製造",
+    "url": "https://www.taga-p.jp/nc_machine",
+    "pass": 1
+   },
+   {
+    "quote": "アルミ合金・非鉄金属・銅合金・ステンレス・自動車部品、半導体部品の加工など短納期の製作・小ロットの発注も可能です",
+    "url": "https://www.taga-p.jp/nc_machine",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "当社では、電話、メール、FAXにてお問い合わせ可能です",
+    "url": "https://www.taga-p.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ後は、担当スタッフがお打ち合わせから納品まで対応いたします",
+    "url": "https://www.taga-p.jp/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "CDH-3AM",
+    "url": "https://www.taga-p.jp/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "3D-CAD/CAM",
+    "url": "https://www.taga-p.jp/equipment",
+    "pass": 1
+   },
+   {
+    "quote": "2D-CAD/CAM",
+    "url": "https://www.taga-p.jp/equipment",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "有限会社多賀精密｜会社案内｜企業理念・会社概要会社概要 - Corporate Profile | 企業情報 - Corporate | 多賀製作所 ...HOME - 有限会社多賀精密有限会社多賀精密 | 加工会社ナビ有限会社多賀精密（岐阜県）の会社概要・役員 | Compalyze有限会社多賀精密の会社概要・製品情報 | Metoree多賀製作所 - TAGA - EVER CREATIVE — 岐阜県大垣市は、水の都と呼ばれる大変自然豊かな町です。 その町の中で創業から約30年に渡り地域密着型の経営をしてきました。 そのお蔭で度重なる経済不況の煽りをものともせず今に至っております。 東海地域ということもあり自動車関連、半導体関連のお客様からの受注があります ... 商号 株式会社 多賀製作所（TAGA CO.,LTD.） 設立 1952年5月（昭和27年） 所在地 本社工場 埼玉県上",
+    "url": "https://www.taga-p.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社多賀精密 | 加工会社ナビ — 有限会社多賀精密の 概要 同社は、自動車・半導体関連業界向けに、アルミ合金やステンレスなどの金属加工部品製造を手がけています。 3次元マシニング加工やワイヤー加工を駆使し、治具部品や試作品の製造を得意としています。",
+    "url": "https://eigyo-mfg.com/service/navi/company/OiSOttlYQ5we",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社多賀精密（岐阜県）の会社概要・役員 | Compalyze — 〒503-0963 岐阜県大垣市に本社を置く有限会社多賀精密の企業情報。有限会社多賀精密は、アルミ合金、銅・真鍮、銅タングステン、ステンレス、鉄、チタン、ニッケル、インコネル。製造業 (精密機器・光学)、1990年設立、社会保険被保険者数2名。代表者 多賀謙次。役員1名・登記1件。",
+    "url": "https://compalyze.co.jp/company/6200002012835",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社多賀精密の会社概要・製品情報 | Metoree — 有限会社多賀精密は岐阜県大垣市西大外羽1-238に本社が所在する会社です。精密機械加工、加工治具、テーパーゲージ、機械加工、銅板加工、タングステン加工等を取り扱っています。有限会社多賀精密の基本情報や取り扱い製品などの情報を掲載中です",
+    "url": "https://metoree.com/companies/20750/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "有限会社 多賀精密 - Facebook 有限会社 多賀精密",
+    "url": "https://www.facebook.com/有限会社-多賀精密-364602980222847/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.taga-p.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taga-p.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taga-p.jp/business",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taga-p.jp/product",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taga-p.jp/service",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taga-p.jp/equipment",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taga-p.jp/machine",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taga-p.jp/nc_machine",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taga-p.jp/product_specification",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.taga-p.jp/wp-content/uploads/pdf/product_specification_img010.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.taga-p.jp/wp-content/uploads/product_img007.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.taga-p.jp/wp-content/uploads/product_img002.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.taga-p.jp/wp-content/uploads/product_img003.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.taga-p.jp/wp-content/uploads/product_img004.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.taga-p.jp/wp-content/uploads/product_img005.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.taga-p.jp/wp-content/uploads/product_img006.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.taga-p.jp/wp-content/uploads/product_specification_img001-1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.taga-p.jp/wp-content/uploads/product_specification_img002.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.taga-p.jp/wp-content/uploads/product_specification_img003.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.taga-p.jp/wp-content/uploads/product_specification_img004.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.taga-p.jp/wp-content/uploads/product_specification_img005.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.taga-p.jp/wp-content/uploads/product_specification_img006.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "http://www.taga-inc.co.jp/corporate/corporate_profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eigyo-mfg.com/service/navi/company/OiSOttlYQ5we",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.facebook.com/有限会社-多賀精密-364602980222847/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "多賀精密 取扱製品 試作 小ロット",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "多賀精密 会社概要 事業内容",
+   "results": [
+    "https://www.taga-p.jp/company",
+    "http://www.taga-inc.co.jp/corporate/corporate_profile/",
+    "https://eigyo-mfg.com/service/navi/company/OiSOttlYQ5we",
+    "https://compalyze.co.jp/company/6200002012835",
+    "https://metoree.com/companies/20750/",
+    "https://www.taga-p.jp/",
+    "http://taga-inc.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "多賀精密 お問い合わせ メール",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com 多賀精密",
+   "results": [
+    "https://note.com/tagatomoki",
+    "https://note.com/tagamachinet",
+    "https://note.com/pacificav8/n/ncd8533e5efc4",
+    "https://note.com/_takumi_inoue_/n/nac11d6a8ad1e",
+    "https://note.com/tagamachinet/n/nb54dfbff5f4d",
+    "https://note.com/tagamachinet/n/n288eb02557b8",
+    "https://note.com/tagamachinet/n/n2a81e695ba35"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 多賀精密",
+   "results": [
+    "https://x.com/",
+    "https://x.com/intermold_jp/status/2054697698234663223",
+    "https://x.com/Tagachan1",
+    "https://x.com/takerutagaito",
+    "https://x.com/TagajoCity",
+    "https://x.com/daiki_taga",
+    "https://x.com/tagahirofumi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 多賀精密",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 多賀精密",
+   "results": [
+    "https://www.facebook.com/有限会社-多賀精密-364602980222847/",
+    "https://www.facebook.com/kenji.taga/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/public/多賀/",
+    "https://www.facebook.com/takashi.taga.7/",
+    "https://www.facebook.com/mickeystopsirloin/",
+    "https://www.facebook.com/100066670243653/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "多賀精密 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://shachojp.com/p/note/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.com/sadaaki",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "http://taga-inc.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "多賀精密 X 投稿",
+   "results": [
+    "https://www.taga-p.jp/",
+    "https://www.taga-p.jp/product",
+    "https://x.com/tgkk_00/status/1933176233078211065",
+    "https://x.com/wondercute_1979/status/2127438444142199147",
+    "https://search.yahoo.co.jp/realtime/search/多賀/",
+    "http://taga-inc.co.jp/",
+    "https://taga-inc.co.jp/business_sites/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式9頁／PDF・画像13件／外部3頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式9頁／PDF・画像13件／外部3頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式9頁／PDF・画像13件／外部3頁・検索9回）"
+ }
+}

@@ -1,0 +1,1616 @@
+{
+ "name": "Exein",
+ "aliases": [],
+ "context": "旧営業リスト｜OT／サプライチェーンセキュリティ｜未接触",
+ "researched_at": "2026-12-01T13:15:10.935701+00:00",
+ "official_url": "https://www.exein.io/",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "Piazzale Flaminio 19, 00196 Rome, Italy",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000191079.html",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Exein is building a healthier future for digital life by protecting your Physical AI Systems with self-sustaining cybersecurity solutions",
+    "url": "https://www.exein.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Exein’s all-in-one runtime security platform provides",
+    "url": "https://www.exein.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Exein Runtime is a real-time security platform protecting Physical AI Systems, Linux-based environments, and RTOS-based devices.",
+    "url": "https://www.exein.io/",
+    "pass": 1
+   },
+   {
+    "quote": "It enables continuous on-device threat detection and response, and is optimized for resource-constrained environments, making it faster, lighter, and more proactive than others on the market.",
+    "url": "https://www.exein.io/",
+    "pass": 1
+   },
+   {
+    "quote": "It combines binary analysis and SBOM ingestion with reachability scoring to prioritize what's actually exploitable, mapping findings to CRA compliance requirements with automated remediation guidance.",
+    "url": "https://www.exein.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Devices protected at runtime in the field",
+    "url": "https://www.exein.io/",
+    "pass": 1
+   },
+   {
+    "quote": "A future-proof answer to compliance",
+    "url": "https://www.exein.io/",
+    "pass": 1
+   },
+   {
+    "quote": "“As part of critical infrastructure, rail traffic is particularly vulnerable to cyber threats. Protecting the vast number of connected devices within trains is a major challenge, and our partner Exein plays a crucial role in helping us overcome it.”",
+    "url": "https://www.exein.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Head of IT Process Data Connection, Vehicles, Telematics, IoT & Edge Computing,",
+    "url": "https://www.exein.io/",
+    "pass": 1
+   },
+   {
+    "quote": "“We have chosen Exein for its seamless integration and exceptional protection, particularly optimized for Embedded Systems. Additionally, Exein ensures compliance with stringent international security standards, offering our Customer's confidence in the reliability of our products.”",
+    "url": "https://www.exein.io/",
+    "pass": 1
+   },
+   {
+    "quote": "“Exein represents a new paradigm in IoT security with its innovative, AI-powered solution for real-time threat detection and response in on-field devices. Integrated with our Clea IoT platform, it enables us to provide customers with a secure-by-design solution with a flexible SaaS model to optimize their cybersecurity investments.”",
+    "url": "https://www.exein.io/",
+    "pass": 1
+   },
+   {
+    "quote": "\"Customers want to have the utmost confidence that their products are safe and secure using MediaTek Genio chipsets. To achieve this, we began working together with Exein, a leader in IoT security solutions, to ensure that Genio provides our partners with the peace of mind needed for optimal security and protection.\"",
+    "url": "https://www.exein.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Damage to critical energy infrastructure is too costly to gamble on an IoT security solution that isn’t future-proof. Defend the essential systems that power modern society by securing firmware at its core while maintaining compliance with industry regulations.",
+    "url": "https://www.exein.io/",
+    "pass": 1
+   },
+   {
+    "quote": "There are more cybersecurity threats in healthcare than ever before. Prioritize the health of your devices by giving them their own Immune System, ensuring sensitive patient data stays safe while keeping compliant with strict healthcare regulations.",
+    "url": "https://www.exein.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Secure semiconductor manufacturing means stage-by-stage protection at the device level. Automate your development process and explore airtight go-to-market solutions like on-device chipset integration.",
+    "url": "https://www.exein.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Exein secures the critical systems that power modern life—from energy grids to railways and water treatment. By protecting firmware at the core, we defend against cyber threats and ensure regulatory compliance.",
+    "url": "https://www.exein.io/",
+    "pass": 1
+   },
+   {
+    "quote": "OpenAI’s self-replicating prompt injection spreads from one AI agent to the next and shows how slowly model guardrails catch up. Here is why runtime enforcement at the kernel is the layer that limits what a compromised agent can actually do.",
+    "url": "https://www.exein.io/",
+    "pass": 1
+   },
+   {
+    "quote": "As manufacturing becomes smarter and more connected, the attack surface expands. Exein provides security at the firmware level, where attacks often begin, without slowing down production.",
+    "url": "https://www.exein.io/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "End-to-end runtime protection for embedded devices—scalable, secure, and built into your existing systems.",
+    "url": "https://www.exein.io/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Protect and monitor connected devices, even in the field—with no disruption to production.",
+    "url": "https://www.exein.io/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing cybersecurity involves the technologies and practices used to protect industrial production environments from digital threats. It focuses on securing Operational Technology (OT) systems such as PLCs, HMIs, and SCADA, along with industrial IoT devices that support smart factories.",
+    "url": "https://www.exein.io/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Protocol anomaly detection for industrial protocols like Modbus and DNP3.",
+    "url": "https://www.exein.io/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Real-time monitoring to detect and respond to threats promptly.",
+    "url": "https://www.exein.io/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "These solutions help prevent downtime, data loss, and interruptions to production.",
+    "url": "https://www.exein.io/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Use of legacy systems that may lack modern protections.",
+    "url": "https://www.exein.io/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Compliance pressures, including NIS2, IEC 62443, and ISO 27001 requirements.",
+    "url": "https://www.exein.io/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Risk assessment of assets, protocols, and vulnerabilities across IT/OT.",
+    "url": "https://www.exein.io/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Protocol monitoring for anomalies (e.g., Modbus, OPC UA, BACnet).",
+    "url": "https://www.exein.io/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Incident response plans tailored to production disruptions.",
+    "url": "https://www.exein.io/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Personnel training to reduce phishing and credential theft risks.",
+    "url": "https://www.exein.io/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturers often rely on platforms purpose-built for industrial cybersecurity to ensure scalable protection across plants, suppliers, and connected machinery.",
+    "url": "https://www.exein.io/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Integrating our solutions inside pre-existing IoT management systems is fast and easy.",
+    "url": "https://www.exein.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Advanced runtime protection for devices",
+    "url": "https://www.exein.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Protecting clients from cyber attacks",
+    "url": "https://www.exein.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Get your IoT products in front of leads",
+    "url": "https://www.exein.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "“As part of critical infrastructure, rail traffic is particularly vulnerable to cyber threats. Protecting the vast number of connected devices within trains is a major challenge, and our partner Exein plays a crucial role in helping us overcome it.”",
+    "url": "https://www.exein.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Head of IT Process Data Connection, Vehicles, Telematics, IoT & Edge Computing,",
+    "url": "https://www.exein.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "“We have chosen Exein for its seamless integration and exceptional protection, particularly optimized for Embedded Systems. Additionally, Exein ensures compliance with stringent international security standards, offering our Customer's confidence in the reliability of our products.”",
+    "url": "https://www.exein.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "“Exein represents a new paradigm in IoT security with its innovative, AI-powered solution for real-time threat detection and response in on-field devices. Integrated with our Clea IoT platform, it enables us to provide customers with a secure-by-design solution with a flexible SaaS model to optimize their cybersecurity investments.”",
+    "url": "https://www.exein.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "\"Customers want to have the utmost confidence that their products are safe and secure using MediaTek Genio chipsets. To achieve this, we began working together with Exein, a leader in IoT security solutions, to ensure that Genio provides our partners with the peace of mind needed for optimal security and protection.\"",
+    "url": "https://www.exein.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Exein embeds intelligent security directly into the firmware of medical devices and healthcare systems, delivering real-time threat detection, anomaly response, and compliance-ready protection at the hardware level.",
+    "url": "https://www.exein.io/industries/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Exein enables manufacturers and care providers to embed real-time threat monitoring and secure-by-design infrastructure into every connected device—without changing the existing hardware stack.",
+    "url": "https://www.exein.io/industries/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "End-to-end runtime protection for embedded devices—scalable, secure, and built into your existing systems.",
+    "url": "https://www.exein.io/industries/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Protect and monitor connected devices—with no disruption to care or patient convenience.",
+    "url": "https://www.exein.io/industries/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Healthcare cybersecurity involves protecting sensitive patient information, clinical systems, and connected medical devices from cyberattacks. As healthcare increasingly relies on electronic health records (EHRs) and IoT-enabled devices, safeguarding these assets is critical.",
+    "url": "https://www.exein.io/industries/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Compliance with regulations like HIPAA helps ensure data privacy and security. Effective cybersecurity maintains patient safety, preserves trust, and prevents costly breaches that can disrupt care delivery.",
+    "url": "https://www.exein.io/industries/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Phishing and business email compromise (BEC).",
+    "url": "https://www.exein.io/industries/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "The Internet of Medical Things (IoMT) refers to connected healthcare devices that collect and transmit patient data. While they improve care delivery and monitoring, they also create new attack surfaces due to limited onboard security, legacy software, and inconsistent updates.",
+    "url": "https://www.exein.io/industries/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Securing IoMT requires specialized firmware protection, network segmentation, and continuous monitoring.",
+    "url": "https://www.exein.io/industries/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "High likelihood of ransom payment due to patient safety pressures.",
+    "url": "https://www.exein.io/industries/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "These factors make hospitals and medical networks prime targets for cybercriminals.",
+    "url": "https://www.exein.io/industries/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "How can healthcare organizations protect their systems?",
+    "url": "https://www.exein.io/industries/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Healthcare organizations can strengthen their cybersecurity posture by implementing multiple layers of protection, including:",
+    "url": "https://www.exein.io/industries/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Layered security for IoMT devices: Since many medical devices have limited built-in security, organizations should apply external protections such as network segmentation and specialized monitoring.",
+    "url": "https://www.exein.io/industries/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Business continuity and incident response planning: Preparing for breaches with comprehensive plans enables rapid recovery, minimizing downtime and data loss.",
+    "url": "https://www.exein.io/industries/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Identity and privileged access management: Enforcing least privilege access and just-in-time credentials limits the risk of insider threats and unauthorized access.",
+    "url": "https://www.exein.io/industries/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "These measures collectively reduce vulnerabilities and help healthcare providers protect sensitive patient data and critical medical operations.",
+    "url": "https://www.exein.io/industries/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Exein embeds intelligent security directly into the firmware of your industrial devices and systems, delivering real-time threat detection, anomaly response, and compliance-ready protection at the hardware level.",
+    "url": "https://www.exein.io/industries/industrial-iot",
+    "pass": 1
+   },
+   {
+    "quote": "End-to-end runtime protection for embedded devices—scalable, secure, and built into your existing systems.",
+    "url": "https://www.exein.io/industries/industrial-iot",
+    "pass": 1
+   },
+   {
+    "quote": "Protect and monitor connected devices, even in the field—with no disruption to production.",
+    "url": "https://www.exein.io/industries/industrial-iot",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by Industry Leaders",
+    "url": "https://www.exein.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Secure semiconductor manufacturing means stage-by-stage protection at the device level. Automate your development process and explore airtight go-to-market solutions like on-device chipset integration.",
+    "url": "https://www.exein.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Modern vehicles are major targets for cyberattacks that can greatly endanger your customers. Fortify your automotive cybersecurity with an IoT security solution that secures in-vehicle firmware and ensures compliance with evolving safety standards.",
+    "url": "https://www.exein.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Built by you, trusted by your customers, secured by Exein",
+    "url": "https://www.exein.io/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Security Solutions | Exein",
+    "url": "https://www.exein.io/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "As manufacturing becomes smarter and more connected, the attack surface expands. Exein provides security at the firmware level, where attacks often begin, without slowing down production.",
+    "url": "https://www.exein.io/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing cyberattacks target",
+    "url": "https://www.exein.io/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Average cost of a smart factory breach",
+    "url": "https://www.exein.io/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Smart security for smarter manufacturing",
+    "url": "https://www.exein.io/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "What is manufacturing cybersecurity?",
+    "url": "https://www.exein.io/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing cybersecurity involves the technologies and practices used to protect industrial production environments from digital threats. It focuses on securing Operational Technology (OT) systems such as PLCs, HMIs, and SCADA, along with industrial IoT devices that support smart factories.",
+    "url": "https://www.exein.io/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Key manufacturing cybersecurity measures include:",
+    "url": "https://www.exein.io/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Protocol anomaly detection for industrial protocols like Modbus and DNP3.",
+    "url": "https://www.exein.io/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Why is manufacturing a common target for cyberattacks?",
+    "url": "https://www.exein.io/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing is a frequent target for cyberattacks because of its critical role in supply chains and the increasing connectivity of OT environments. Attacks often exploit credential theft, ransomware, and supply chain vulnerabilities.",
+    "url": "https://www.exein.io/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "What are the biggest cybersecurity challenges in manufacturing?",
+    "url": "https://www.exein.io/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "The manufacturing sector faces six core security challenges, including:",
+    "url": "https://www.exein.io/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Ransomware, which now accounts for 65% of industrial cyber incidents.",
+    "url": "https://www.exein.io/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "How is cybersecurity implemented in manufacturing environments?",
+    "url": "https://www.exein.io/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Cybersecurity in manufacturing is implemented through a multi-layered strategy:",
+    "url": "https://www.exein.io/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Network segmentation using industrial firewalls.",
+    "url": "https://www.exein.io/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturers often rely on platforms purpose-built for industrial cybersecurity to ensure scalable protection across plants, suppliers, and connected machinery.",
+    "url": "https://www.exein.io/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Built by you, trusted by your customers, secured by Exein",
+    "url": "https://www.exein.io/industries/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by Industry Leaders",
+    "url": "https://www.exein.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Built by you, trusted by your customers, secured by Exein",
+    "url": "https://www.exein.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Exein enables manufacturers and care providers to embed real-time threat monitoring and secure-by-design infrastructure into every connected device—without changing the existing hardware stack.",
+    "url": "https://www.exein.io/industries/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Smart implantable devices (e.g., pacemakers).",
+    "url": "https://www.exein.io/industries/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Built by you, trusted by your customers, secured by Exein",
+    "url": "https://www.exein.io/industries/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial IoT Cybersecurity Solutions | Exein",
+    "url": "https://www.exein.io/industries/industrial-iot",
+    "pass": 1
+   },
+   {
+    "quote": "Securing the future of a connected industrial IOT",
+    "url": "https://www.exein.io/industries/industrial-iot",
+    "pass": 1
+   },
+   {
+    "quote": "Exein embeds intelligent security directly into the firmware of your industrial devices and systems, delivering real-time threat detection, anomaly response, and compliance-ready protection at the hardware level.",
+    "url": "https://www.exein.io/industries/industrial-iot",
+    "pass": 1
+   },
+   {
+    "quote": "Smarter security for a smarter Industrial IoT",
+    "url": "https://www.exein.io/industries/industrial-iot",
+    "pass": 1
+   },
+   {
+    "quote": "What is Industrial IoT cybersecurity and why is it important?",
+    "url": "https://www.exein.io/industries/industrial-iot",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial IoT (IIoT) cybersecurity involves protecting connected industrial devices, sensors, controllers, and networks from cyber threats. It is crucial because:",
+    "url": "https://www.exein.io/industries/industrial-iot",
+    "pass": 1
+   },
+   {
+    "quote": "IIoT systems control critical infrastructure such as manufacturing plants, utilities, and transportation.",
+    "url": "https://www.exein.io/industries/industrial-iot",
+    "pass": 1
+   },
+   {
+    "quote": "What are the biggest cybersecurity challenges in Industrial IoT environments?",
+    "url": "https://www.exein.io/industries/industrial-iot",
+    "pass": 1
+   },
+   {
+    "quote": "Legacy Systems: Approximately 60% of industrial OT environments still rely on legacy systems lacking modern security controls, making them vulnerable.",
+    "url": "https://www.exein.io/industries/industrial-iot",
+    "pass": 1
+   },
+   {
+    "quote": "Supply Chain Risks: Around 30% of industrial cyber incidents stem from compromised third-party hardware or software components.",
+    "url": "https://www.exein.io/industries/industrial-iot",
+    "pass": 1
+   },
+   {
+    "quote": "What types of cyber threats most commonly target Industrial IoT systems?",
+    "url": "https://www.exein.io/industries/industrial-iot",
+    "pass": 1
+   },
+   {
+    "quote": "Embedded security in Industrial IoT devices faces specific challenges from cyber threats such as:",
+    "url": "https://www.exein.io/industries/industrial-iot",
+    "pass": 1
+   },
+   {
+    "quote": "Supply chain attacks: Malicious hardware or compromised firmware can be introduced during manufacturing, bypassing traditional security controls.",
+    "url": "https://www.exein.io/industries/industrial-iot",
+    "pass": 1
+   },
+   {
+    "quote": "What best practices should organizations follow to secure Industrial IoT environments?",
+    "url": "https://www.exein.io/industries/industrial-iot",
+    "pass": 1
+   },
+   {
+    "quote": "Organizations should adopt a multi-layered security approach for Industrial IoT environments, including:",
+    "url": "https://www.exein.io/industries/industrial-iot",
+    "pass": 1
+   },
+   {
+    "quote": "Built by you, trusted by your customers, secured by Exein",
+    "url": "https://www.exein.io/industries/industrial-iot",
+    "pass": 1
+   },
+   {
+    "quote": "Economic stability: Ensuring energy costs remain predictable and affordable for sustained industrial growth. Modern energy security increasingly depends on cybersecurity as power grids become more digitized and interconnected across regions.",
+    "url": "https://www.exein.io/industries/energy",
+    "pass": 1
+   },
+   {
+    "quote": "Regulatory frameworks like the EU's NIS 2 Directive and the Network Code on Cybersecurity provide additional governance and compliance standards for energy operators.",
+    "url": "https://www.exein.io/industries/energy",
+    "pass": 1
+   },
+   {
+    "quote": "Built by you, trusted by your customers, secured by Exein",
+    "url": "https://www.exein.io/industries/energy",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive Cybersecurity Solutions | Exein",
+    "url": "https://www.exein.io/industries/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "Securing the future of connected automotives",
+    "url": "https://www.exein.io/industries/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "of all automotive cyberattacks come through unsecured infotainment systems",
+    "url": "https://www.exein.io/industries/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "What is automotive cybersecurity and why is it critical for connected vehicles?",
+    "url": "https://www.exein.io/industries/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive cybersecurity protects connected vehicles from digital attacks and unauthorized access. It secures IoT-enabled components, including Electronic Control Units (ECUs), infotainment systems, sensors, and telematics units. Modern vehicles are vulnerable through multiple attack vectors:",
+    "url": "https://www.exein.io/industries/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "With the automotive IoT market expected to reach $946.29 billion by 2033, securing these systems is essential to prevent vehicle theft, protect personal data, and ensure passenger safety.",
+    "url": "https://www.exein.io/industries/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "What are the key automotive cybersecurity standards and regulations?",
+    "url": "https://www.exein.io/industries/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "The UN Economic Commission for Europe (UNECE) introduced automotive cybersecurity regulations through WP.29. UNECE regulations:",
+    "url": "https://www.exein.io/industries/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "These regulations require manufacturers to conduct regular Threat Analysis and Risk Assessments (TARA) and implement security measures before vehicle type approval.",
+    "url": "https://www.exein.io/industries/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "How can automotive manufacturers implement effective cybersecurity solutions?",
+    "url": "https://www.exein.io/industries/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "Effective automotive cybersecurity requires multi-layered protection throughout the vehicle lifecycle. Essential components:",
+    "url": "https://www.exein.io/industries/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "Success requires collaboration between manufacturers, suppliers, and cybersecurity specialists.",
+    "url": "https://www.exein.io/industries/automotive",
+    "pass": 1
+   },
+   {
+    "quote": "Built by you, trusted by your customers, secured by Exein",
+    "url": "https://www.exein.io/industries/automotive",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "“As part of critical infrastructure, rail traffic is particularly vulnerable to cyber threats. Protecting the vast number of connected devices within trains is a major challenge, and our partner Exein plays a crucial role in helping us overcome it.”",
+    "url": "https://www.exein.io/",
+    "pass": 1
+   },
+   {
+    "quote": "A crafted Base64 string is enough to make the JVM write past the end of a heap array on x86-64 servers with AVX-512, and the fix only lands when each JVM restarts. Here is what Java4Shell does, how to switch off the vulnerable code today, and how Photon keeps the JVMs you cannot restart yet from reaching the rest of the host.",
+    "url": "https://www.exein.io/",
+    "pass": 1
+   },
+   {
+    "quote": "“As part of critical infrastructure, rail traffic is particularly vulnerable to cyber threats. Protecting the vast number of connected devices within trains is a major challenge, and our partner Exein plays a crucial role in helping us overcome it.”",
+    "url": "https://www.exein.io/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Phishing schemes: Deceptive emails targeting employees to steal credentials and gain network access.",
+    "url": "https://www.exein.io/industries/energy",
+    "pass": 1
+   },
+   {
+    "quote": "the negative impact to revenue suffered by MKS Instruments from a ransomware attack",
+    "url": "https://www.exein.io/industries/semiconductor",
+    "pass": 1
+   },
+   {
+    "quote": "Over half of industrial employees believe that the robotic systems in their organization are at significant risk of being hacked",
+    "url": "https://www.exein.io/industries/robotics",
+    "pass": 1
+   },
+   {
+    "quote": "Securing Industrial Control Systems (ICS) and Supervisory Control and Data Acquisition (SCADA) networks.",
+    "url": "https://www.exein.io/industries/critical-infrastructure",
+    "pass": 1
+   },
+   {
+    "quote": "Short-listed Finalist",
+    "url": "https://www.exein.io/about",
+    "pass": 1
+   },
+   {
+    "quote": "We're looking for a GTM Engineer to design, build, and launch the systems for our global expansion, while acting as the connective tissue between Marketing, Sales, and Revenue Operations.",
+    "url": "https://www.exein.io/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We are looking for a Content Marketing Manager who can turn complex technical concepts into clear, compelling narratives that resonate with technical audiences and business decision-makers.",
+    "url": "https://www.exein.io/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Working closely with the VP of Product Marketing, you will own the execution of our content strategy, helping rebuild the content funnel, shape the company narrative, and create the flagship assets that support Exein's growth and market positioning.",
+    "url": "https://www.exein.io/careers",
+    "pass": 1
+   },
+   {
+    "quote": "2026年上半期のARR（年間経常収益）は前年同期比4倍に成長",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000191079.html",
+    "pass": 3
+   },
+   {
+    "quote": "同社の2026年上半期のARRは前年同期比4倍に増加しました",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000191079.html",
+    "pass": 3
+   },
+   {
+    "quote": "同社が運用している資産は50億ドルを超え、米国、欧州、アジア、中南米全域にわたり、地域に特化したアーリーステージファンドを通じて投資を行っているだけでなく、シリーズBから上場市場まで、世界中で投資を行う「Headline Growth」も展開しています",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000191079.html",
+    "pass": 3
+   },
+   {
+    "quote": "Cision Ltd.の子会社として、Cisionクラウドベースコミュニケーション製品、世界最大のマルチチャネル、多文化コンテンツ普及ネットワークと包括的なワークフローツールおよびプラットフォームを組み合わせることで、様々な組織のストーリーを支えています",
+    "url": "https://kyodonewsprwire.jp/release/202604217823",
+    "pass": 3
+   },
+   {
+    "quote": "Acquisitions, Mergers & Takeovers",
+    "url": "https://www.prnewswire.com/apac/news-releases/exein-establishes-apac-headquarters-and-taipei-office-302746099.html",
+    "pass": 3
+   },
+   {
+    "quote": "Telecommunications Carriers & Services",
+    "url": "https://www.prnewswire.com/apac/news-releases/exein-establishes-apac-headquarters-and-taipei-office-302746099.html",
+    "pass": 3
+   },
+   {
+    "quote": "The APAC region contributes nearly 50% of Exein's global revenue and has seen growth in 2025. Through strategic partnerships with MediaTek and ASPEED, Exein is expanding its footprint from IoT into data center infrastructure, integrating security capabilities into both edge devices and server platforms.",
+    "url": "https://www.prnewswire.com/apac/news-releases/exein-establishes-apac-headquarters-and-taipei-office-302746099.html",
+    "pass": 3
+   },
+   {
+    "quote": "Exein Revenue, Valuation, Funding & Investors | Multiples",
+    "url": "https://multiples.vc/private-comps/exein",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue, Valuation, Funding & Investors",
+    "url": "https://multiples.vc/private-comps/exein",
+    "pass": 3
+   },
+   {
+    "quote": "Exein is valued at $1.7B as of September 2026. Exein revenue was $14M, as disclosed with its December 2025 round.",
+    "url": "https://multiples.vc/private-comps/exein",
+    "pass": 3
+   },
+   {
+    "quote": "Exein's latest recorded revenue is $14M, as of its undisclosed-stage round in December 2025. At a $822M valuation, that implies a 60.3x revenue multiple.",
+    "url": "https://multiples.vc/private-comps/exein",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue moved from $23M in July 2025 to $14M in December 2025, while the revenue multiple moved from 17.5x to 60.3x.",
+    "url": "https://multiples.vc/private-comps/exein",
+    "pass": 3
+   },
+   {
+    "quote": "Exein revenue by funding round",
+    "url": "https://multiples.vc/private-comps/exein",
+    "pass": 3
+   },
+   {
+    "quote": "Exein revenue and valuation multiple by funding round",
+    "url": "https://multiples.vc/private-comps/exein",
+    "pass": 3
+   },
+   {
+    "quote": "* Revenue (or ARR) figures are the values recorded alongside each funding round. Typically run-rate revenue at the time of the deal, or a reported LTM (last 12 months) revenue.",
+    "url": "https://multiples.vc/private-comps/exein",
+    "pass": 3
+   },
+   {
+    "quote": "The July 2025 Series C round raised €70 million, led by Balderton Capital with participation from Supernova Invest, Lakestar, and follow-on from 33N Ventures, United Ventures, and Partech. This followed a Series B in July 2024 and fueled 450% year-over-year growth, global expansion (including a Taipei office), and plans for strategic acquisitions in cybersecurity.",
+    "url": "https://multiples.vc/private-comps/exein",
+    "pass": 3
+   },
+   {
+    "quote": "Exein's 2025 hyper-growth featured 5x year-on-year revenue increase, customer expansion in critical infrastructure and advanced manufacturing, and projection to exceed 2 billion protected devices by Q1 2026 amid rising regulatory demands.",
+    "url": "https://multiples.vc/private-comps/exein",
+    "pass": 3
+   },
+   {
+    "quote": "Sign up to see data on 350K+ funding rounds and disclosed revenue and EBITDA valuation multiples, from seed, through growth stage, to pre-IPO.",
+    "url": "https://multiples.vc/private-comps/exein",
+    "pass": 3
+   },
+   {
+    "quote": "Exein competitors include listed companies like CETC Cyberspace Security and Progress Software, and private ones like Verkada, Avathon, Incode and RootCloud.",
+    "url": "https://multiples.vc/private-comps/exein",
+    "pass": 3
+   },
+   {
+    "quote": "Is Exein publicly listed?",
+    "url": "https://multiples.vc/private-comps/exein",
+    "pass": 3
+   },
+   {
+    "quote": "What is Exein's revenue?",
+    "url": "https://multiples.vc/private-comps/exein",
+    "pass": 3
+   },
+   {
+    "quote": "Exein's latest recorded revenue is $14M (December 2025).",
+    "url": "https://multiples.vc/private-comps/exein",
+    "pass": 3
+   },
+   {
+    "quote": "What is Exein's revenue multiple?",
+    "url": "https://multiples.vc/private-comps/exein",
+    "pass": 3
+   },
+   {
+    "quote": "Exein's latest valuation implies a 60.3x revenue multiple ($822M valuation on $14M of revenue).",
+    "url": "https://multiples.vc/private-comps/exein",
+    "pass": 3
+   },
+   {
+    "quote": "Aura is a Boston-headquartered digital security company protecting consumers with all-in-one antivirus, VPN, password manager, and identity theft monitoring. Its platform detects dark web leaks and provides 24/7 US-based support. Aura serves members through family plans covering unlimited devices. Founded in 2020, it acquired Iron Dome for parental controls.",
+    "url": "https://multiples.vc/private-comps/exein",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Phishing and business email compromise (BEC).",
+    "url": "https://www.exein.io/industries/healthcare",
+    "pass": 1
+   },
+   {
+    "quote": "Phishing schemes: Deceptive emails targeting employees to steal credentials and gain network access.",
+    "url": "https://www.exein.io/industries/energy",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Senior Financial Controller Japan",
+    "url": "https://www.exein.io/careers",
+    "pass": 1
+   },
+   {
+    "quote": "operations in Japan, supporting the company's expansion across the APAC region. The role will",
+    "url": "https://www.exein.io/careers",
+    "pass": 1
+   },
+   {
+    "quote": "play a key part in setting up the new Japanese legal entity and supporting the opening of the",
+    "url": "https://www.exein.io/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Tokyo office, planned for spring 2027. The successful candidate will be responsible for building",
+    "url": "https://www.exein.io/careers",
+    "pass": 1
+   },
+   {
+    "quote": "excellent English communication skills and native-level Japanese. The role will report directly to",
+    "url": "https://www.exein.io/careers",
+    "pass": 1
+   },
+   {
+    "quote": "「書道」がユネスコ無形文化遺産に登録決定 日本の無形文化遺産は24件に",
+    "url": "https://kyodonewsprwire.jp/release/202011106897",
+    "pass": 3
+   },
+   {
+    "quote": "東京オフィスの開設とカントリーマネージャーの任命により、10月から日本市場での事業拡大が本格始動",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000191079.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本では現地法人を設立し、東京にオフィスを開設しました",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000191079.html",
+    "pass": 3
+   },
+   {
+    "quote": "すでに10月1日付で就任予定のカントリーマネージャーの採用も決定しており、これによって日本市場での本格的な事業拡大が始動することになります",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000191079.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本・東京 -Media OutReach Newswire- 2025年12月19日 - コネクテッドデバイス向けの組み込みサイバーセキュリティーにおける欧州の主要企業であるExein (",
+    "url": "https://digitalpr.jp/r/125162",
+    "pass": 3
+   },
+   {
+    "quote": "Exeinのアジア太平洋・日本地域バイスプレジデントのCaesar Chuangは次のように述べています",
+    "url": "https://digitalpr.jp/r/125162",
+    "pass": 3
+   },
+   {
+    "quote": "「驚楽の殿堂 ロビン・フッド」東京から埼玉へ出店エリア拡大",
+    "url": "https://digitalpr.jp/r/125162",
+    "pass": 3
+   },
+   {
+    "quote": "カテゴリ別取扱商品 | エグゼイン | 丸文株式会社",
+    "url": "https://www.marubun.co.jp/maker/exein/item/",
+    "pass": 3
+   },
+   {
+    "quote": "また、能動的サイバー防御の一環として「脅威ハンティング」の推進方針を日本政府が決定し...",
+    "url": "https://www.marubun.co.jp/maker/exein/item/",
+    "pass": 3
+   },
+   {
+    "quote": "欧州の「冷蔵庫ハッキング」被害に学ぶ、IoT機器に必要なランタイムセキュリティ対策とは？― Exein社製セキュリティソフトウェア「Exein Runtime」 | 丸文株式会社",
+    "url": "https://www.marubun.co.jp/products/91966/",
+    "pass": 3
+   },
+   {
+    "quote": "Q. Exein製品の導入評価やデモ、技術サポートは丸文株式会社に相談できますか？",
+    "url": "https://www.marubun.co.jp/products/91966/",
+    "pass": 3
+   },
+   {
+    "quote": "A. Exein社製品の日本国内における導入検討、技術デモの実施、評価ライセンスの手配、および導入支援は、正規代理店である丸文株式会社で承っています",
+    "url": "https://www.marubun.co.jp/products/91966/",
+    "pass": 3
+   },
+   {
+    "quote": "丸文株式会社では、",
+    "url": "https://www.marubun.co.jp/products/91966/",
+    "pass": 3
+   },
+   {
+    "quote": "社の公式記事を、同社の許諾を得て日本語に翻訳・編集したものです",
+    "url": "https://www.marubun.co.jp/products/91966/",
+    "pass": 3
+   },
+   {
+    "quote": "Exeinのアジア太平洋・日本担当副社長であるCaesar Chuangは、次のように付け加えました",
+    "url": "https://kyodonewsprwire.jp/release/202604217823",
+    "pass": 3
+   },
+   {
+    "quote": "「書道」がユネスコ無形文化遺産に登録決定 日本の無形文化遺産は24件に",
+    "url": "https://kyodonewsprwire.jp/release/202604217823",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | エグゼイン | 丸文株式会社",
+    "url": "https://www.marubun.co.jp/maker/exein/maker/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Exein が世界を変えるような組み込み型セキュリティー ... — Exein が世界を変えるような組み込み型セキュリティー ... 共同通信PRワイヤー https://kyodonewsprwire.jp > release",
+    "url": "https://kyodonewsprwire.jp/release/202011106897",
+    "pass": 3
+   },
+   {
+    "quote": "フィジカルAIのセキュリティレイヤーを構築 | Exein S.p.A.の ... — フィジカルAIのセキュリティレイヤーを構築 | Exein S.p.A.の ... PR TIMES https://prtimes.jp > 経営情報",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000191079.html",
+    "pass": 3
+   },
+   {
+    "quote": "Exein 、1億ユーロを調達、新たなサイバー脅威に対応する次 ... — Exein 、1億ユーロを調達、新たなサイバー脅威に対応する次 ... Digital PR Platform https://digitalpr.jp > ...",
+    "url": "https://digitalpr.jp/r/125162",
+    "pass": 3
+   },
+   {
+    "quote": "エグゼイン Exein SpA - 丸文 — エグゼイン Exein SpA - 丸文 丸文株式会社 https://www.marubun.co.jp > メーカ",
+    "url": "https://www.marubun.co.jp/maker/exein/",
+    "pass": 3
+   },
+   {
+    "quote": "IoT機器に必要なランタイムセキュリティ対策とは？― Exein ... — IoT機器に必要なランタイムセキュリティ対策とは？― Exein ... 丸文株式会社 https://www.marubun.co.jp > 商品",
+    "url": "https://www.marubun.co.jp/products/91966/",
+    "pass": 3
+   },
+   {
+    "quote": "Exein 、アジア太平洋地域本部および台北事務所を設立 — Exein 、アジア太平洋地域本部および台北事務所を設立 共同通信PRワイヤー https://kyodonewsprwire.jp > 広告・広報 > Cision",
+    "url": "https://kyodonewsprwire.jp/release/202604217823",
+    "pass": 3
+   },
+   {
+    "quote": "Exein : Physical AI Security — Exein : Physical AI Security Exein https://www.exein.io",
+    "url": "https://www.exein.io/",
+    "pass": 3
+   },
+   {
+    "quote": "Exein establishes APAC headquarters and Taipei office — Exein establishes APAC headquarters and Taipei office PR Newswire https://www.prnewswire.com > apac",
+    "url": "https://www.prnewswire.com/apac/news-releases/exein-establishes-apac-headquarters-and-taipei-office-302746099.html",
+    "pass": 3
+   },
+   {
+    "quote": "Securing Physical AI: Our Investment in Exein — Securing Physical AI: Our Investment in Exein blog.headline.com https://blog.headline.com > securing-...",
+    "url": "https://blog.headline.com/p/securing-physical-ai-our-investment",
+    "pass": 3
+   },
+   {
+    "quote": "Exein – Arm® — Exein – Arm® Arm https://www.arm.com > catalog > exein",
+    "url": "https://www.arm.com/partners/catalog/exein",
+    "pass": 3
+   },
+   {
+    "quote": "Exein Seller Profile | AWS Marketplace — Exein Seller Profile | AWS Marketplace Amazon Web Services (AWS) https://aws.amazon.com > seller-profile",
+    "url": "https://aws.amazon.com/marketplace/seller-profile?id=seller-mixkuezryar5u",
+    "pass": 3
+   },
+   {
+    "quote": "Kontron and Exein Announce Strategic Partnership to Build a ... — Kontron and Exein Announce Strategic Partnership to Build a ... Kontron https://www.kontron.com > ... > News",
+    "url": "https://www.kontron.com/en/media/news/kontron-and-exein-announce-strategic-partnership-to-build-a-safer-digital-world",
+    "pass": 3
+   },
+   {
+    "quote": "Our Partner : Exein - Teguar Computers — Our Partner : Exein - Teguar Computers Teguar https://teguar.com > exein",
+    "url": "https://teguar.com/exein/?srsltid=AY6E960z48JpV5iMdBX0UbqYxe0iqywmSJajPS0lnqYHfU0hNkE_M_Ep",
+    "pass": 3
+   },
+   {
+    "quote": "Exein Revenue , Valuation, Funding & Investors - Multiples.vc — Exein Revenue , Valuation, Funding & Investors - Multiples.vc Multiples.vc https://multiples.vc > Companies",
+    "url": "https://multiples.vc/private-comps/exein",
+    "pass": 3
+   },
+   {
+    "quote": "Exein Raises $270M at $1.7B Valuation to Secure Physical AI — Exein Raises $270M at $1.7B Valuation to Secure Physical AI Exein https://www.exein.io > blog > exein-r...",
+    "url": "https://www.exein.io/blog/exein-raises-270m-at-1-7bn-valuation-to-build-the-security-layer-for-physical-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Exein - 2026 Company Profile, Team, Funding & Competitors — Exein - 2026 Company Profile, Team, Funding & Competitors Tracxn https://tracxn.com > ... > Companies",
+    "url": "https://tracxn.com/d/companies/exein/__LAEh7bRtosETKcf93tHclcNPHgnMDZBALdWvGV1KM-g",
+    "pass": 3
+   },
+   {
+    "quote": "Exein raises €100m in new funding to accelerate its global ... — Exein raises €100m in new funding to accelerate its global ... Intrepid Growth Partners https://www.intrepidgp.com > insights",
+    "url": "https://www.intrepidgp.com/insights/exein-raises-eu100m-in-new-funding-to-accelerate-its-global-expansion",
+    "pass": 3
+   },
+   {
+    "quote": "Exein CEO Gianni Cuozzo on How $270 Million ... - YouTube — Exein CEO Gianni Cuozzo on How $270 Million ... - YouTube YouTube https://www.youtube.com > watch",
+    "url": "https://www.youtube.com/watch?v=LGdoG6_tvc8",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "私たちは、デバイスメーカーやOEMに比類のない組み込みサイバーセキュリティソリューションを提供します",
+    "url": "https://aws.amazon.com/marketplace/seller-profile?id=seller-mixkuezryar5u",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Physical AI向けサイバーセキュリティを提供する Exein が2億 ... Physical AI向けサイバーセキュリティを提供する Exein が2億 ... note.com https://note.com > startuplog",
+    "url": "https://note.com/startuplog/n/n74db381011ff",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "Physical AI向けサイバーセキュリティを提供するExeinが2億7,000万ドルの資金調達を実施｜STARTUP LOG｜スタートアップの挑戦を、もっと身近に｜スタログ｜STALOG｜",
+    "url": "https://startuplog.com/n/n74db381011ff?gs=36969b574a66e5327f67e892720492b7",
+    "pass": 3
+   },
+   {
+    "quote": "Physical AI向けサイバーセキュリティを提供するExeinが2億7,000万ドルの資金調達を実施",
+    "url": "https://startuplog.com/n/n74db381011ff?gs=36969b574a66e5327f67e892720492b7",
+    "pass": 3
+   },
+   {
+    "quote": "STARTUP LOG｜スタートアップの挑戦を、もっと身近に｜スタログ｜STALOG｜",
+    "url": "https://startuplog.com/n/n74db381011ff?gs=36969b574a66e5327f67e892720492b7",
+    "pass": 3
+   },
+   {
+    "quote": "調達額：2億7,000万ドル（約419億3,424万円）",
+    "url": "https://startuplog.com/n/n74db381011ff?gs=36969b574a66e5327f67e892720492b7",
+    "pass": 3
+   },
+   {
+    "quote": "Global Insight -海外スタートアップニュース-",
+    "url": "https://startuplog.com/n/n74db381011ff?gs=36969b574a66e5327f67e892720492b7",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Exein .io (@Exein_io) / X Exein .io (@Exein_io) / X X https://x.com > Exein_io",
+    "url": "https://x.com/Exein_io",
+    "pass": 3
+   },
+   {
+    "quote": "Italian start-up Exein raises $270mn to fight AI hackers with AI Italian start-up Exein raises $270mn to fight AI hackers with AI X https://x.com > status",
+    "url": "https://x.com/TheCyberSecHub/status/2099719299535614079",
+    "pass": 3
+   },
+   {
+    "quote": "Class CNBC on X: \"L'italiana Exein entra nel club degli ... Class CNBC on X: \"L'italiana Exein entra nel club degli ... X https://x.com > @classcnbc",
+    "url": "https://x.com/classcnbc/status/2100122513632333973",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Exein - LinkedIn Exein - LinkedIn LinkedIn https://www.linkedin.com > exein",
+    "url": "https://www.linkedin.com/company/exein",
+    "pass": 3
+   },
+   {
+    "quote": "Gerardo Gagliardo - CFO & Co-Founder Exein | $500M Raised Gerardo Gagliardo - CFO & Co-Founder Exein | $500M Raised LinkedIn Italia https://it.linkedin.com > gerardo-gagli...",
+    "url": "https://it.linkedin.com/in/gerardo-gagliardo-508558110",
+    "pass": 3
+   },
+   {
+    "quote": "Linux Security Engineer at Exein — European Union - LinkedIn Linux Security Engineer at Exein — European Union - LinkedIn LinkedIn https://www.linkedin.com > jobs > view",
+    "url": "https://www.linkedin.com/jobs/view/linux-security-engineer-at-exein-4310358325",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Exein | Rome - Facebook Exein | Rome - Facebook Facebook https://www.facebook.com > exeinspa",
+    "url": "https://www.facebook.com/exeinspa/",
+    "pass": 3
+   },
+   {
+    "quote": "Exein becomes Italy's first deep-tech unicorn in cybersecurity Exein becomes Italy's first deep-tech unicorn in cybersecurity Facebook https://www.facebook.com > ItalyinSanFran > posts > exei...",
+    "url": "https://www.facebook.com/ItalyinSanFran/posts/exein-is-a-unicorn-a-major-milestone-for-italian-deep-tech-and-cybersecurity-la/1516615704000019/",
+    "pass": 3
+   },
+   {
+    "quote": "Rome-based startup Exein raises $270 million, reaching a ... Rome-based startup Exein raises $270 million, reaching a ... Facebook https://www.facebook.com > euronews > posts > rome-bas...",
+    "url": "https://www.facebook.com/euronews/posts/rome-based-startup-exein-raises-270-million-reaching-a-17-billion-valuation-the/1465266118982047/",
+    "pass": 3
+   },
+   {
+    "quote": "Exein Promotes Sustainability in Cybersecurity It is with great ... Exein Promotes Sustainability in Cybersecurity It is with great ... Facebook https://www.facebook.com > exeinspa > posts",
+    "url": "https://www.facebook.com/exeinspa/posts/-exein-promotes-sustainability-in-cybersecurity-it-is-with-great-commitment-and-/1121959616600741/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.exein.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.exein.io/industries/manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.exein.io/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.exein.io/industries/healthcare",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.exein.io/industries/industrial-iot",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.exein.io/industries/energy",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.exein.io/industries/automotive",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.exein.io/industries/semiconductor",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.exein.io/industries/robotics",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.exein.io/industries/critical-infrastructure",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.exein.io/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.exein.io/careers",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://cdn.prod.website-files.com/685fce904fe880c8d21eee20/6882651db4a471fa5bd243fa_Property%201%3DnavImageManufacturing.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/685fce904fe880c8d21eee20/685fce904fe880c8d21eefca_manufacturing-header-img.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/685fce904fe880c8d21eee20/6880c07479c1ba19bff3d424_Property%201%3DManufacturing2.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/685fce904fe880c8d21eee20/68714bbd7d42dc183850b363_partnersEasyToDeploy-v3.svg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://kyodonewsprwire.jp/release/202011106897",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000191079.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digitalpr.jp/r/125162",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.marubun.co.jp/maker/exein/item/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.marubun.co.jp/maker/exein/item/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.marubun.co.jp/products/91966/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://enterprisezine.jp/article/detail/25132",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://kyodonewsprwire.jp/release/202604217823",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.marubun.co.jp/maker/exein/maker/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://enterprisezine.jp/article/detail/25132",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.prnewswire.com/apac/news-releases/exein-establishes-apac-headquarters-and-taipei-office-302746099.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.epsilon3.io/case-studies-white-papers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blog.headline.com/p/securing-physical-ai-our-investment",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://c3.ai/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arm.com/company/success-library#sortCriteria=%40originalcreationdate%20descending",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aws.amazon.com/marketplace/seller-profile?id=seller-mixkuezryar5u",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kontron.com/en/media/news/kontron-and-exein-announce-strategic-partnership-to-build-a-safer-digital-world",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://multiples.vc/private-comps/exein",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/exein/__LAEh7bRtosETKcf93tHclcNPHgnMDZBALdWvGV1KM-g",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.intrepidgp.com/insights/exein-raises-eu100m-in-new-funding-to-accelerate-its-global-expansion",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://startuplog.com/n/n74db381011ff?gs=36969b574a66e5327f67e892720492b7",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Exein_io",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/TheCyberSecHub/status/2099719299535614079",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/classcnbc/status/2100122513632333973",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/exein",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://it.linkedin.com/in/gerardo-gagliardo-508558110",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/view/linux-security-engineer-at-exein-4310358325",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/exeinspa/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ItalyinSanFran/posts/exein-is-a-unicorn-a-major-milestone-for-italian-deep-tech-and-cybersecurity-la/1516615704000019/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/euronews/posts/rome-based-startup-exein-raises-270-million-reaching-a-17-billion-valuation-the/1465266118982047/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/exeinspa/posts/-exein-promotes-sustainability-in-cybersecurity-it-is-with-great-commitment-and-/1121959616600741/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Exein_io",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Exein 日本 導入",
+   "results": [
+    "https://kyodonewsprwire.jp/release/202011106897",
+    "https://prtimes.jp/main/html/rd/p/000000001.000191079.html",
+    "https://digitalpr.jp/r/125162",
+    "https://www.marubun.co.jp/maker/exein/",
+    "https://enterprisezine.jp/article/detail/25132",
+    "https://www.seco.com/jp/news/embedded-world-china-2023-seco-and-exein-team-up-to-transform-iot-cybersecurity",
+    "https://www.okinawatimes.co.jp/articles/-/1738998",
+    "https://www.atpartners.co.jp/news/2025-07-16-embedded-cybersecurity-startup-exein-raises-70m-81m-in-series-c",
+    "https://finance.biggo.jp/news/596a5c36-8915-433d-93d5-faad0dd36961",
+    "https://www.exein.io/jp"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Exein 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.marubun.co.jp/maker/exein/",
+    "https://www.marubun.co.jp/products/91966/",
+    "https://enterprisezine.jp/article/detail/25132",
+    "https://kyodonewsprwire.jp/release/202604217823",
+    "https://www.japan-it.jp/autumn/ja-jp/search/2026a07/directory.html",
+    "https://plus-web3.com/media/tech-news-exein-270m-funding-1-7bn-valuation-physical-ai/",
+    "https://www.seco.com/jp/company/partners",
+    "https://map.seranova.jp/?fde=1&model=partner-program",
+    "https://prtimes.jp/main/html/rd/p/000000001.000191079.html",
+    "https://kathalo.com/kathalog/import-business/1027/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Exein Japan",
+   "results": [
+    "https://www.exein.io/",
+    "https://www.marubun.co.jp/maker/exein/maker/",
+    "https://enterprisezine.jp/article/detail/25132",
+    "https://www.prnewswire.com/apac/news-releases/exein-establishes-apac-headquarters-and-taipei-office-302746099.html",
+    "https://prtimes.jp/main/html/rd/p/000000001.000191079.html",
+    "https://www.japan-it.jp/autumn/ja-jp/search/2026a07/directory/directory-details.exein.org-27661b46-d472-4c90-9e26-949aaa518ba0.html",
+    "https://www.marubun.co.jp/maker/exein/",
+    "https://www.exein.io/blog/exein-raises-270m-at-1-7bn-valuation-to-build-the-security-layer-for-physical-ai",
+    "https://itbusinesstoday.com/ja/tech/cybersecurity/exein-ray-ai-agent-helps-manufacturers-prioritize-connected-device-firmware-risks/",
+    "https://www.exein.io/about"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Exein manufacturing customer case study",
+   "results": [
+    "https://www.exein.io/",
+    "https://www.epsilon3.io/case-studies-white-papers",
+    "https://blog.headline.com/p/securing-physical-ai-our-investment",
+    "https://c3.ai/customers",
+    "https://www.youtube.com/watch?v=qHwK8ughSNk",
+    "https://www.velotic.com/resources/case-study/packaging-company-builds-resiliency-after-cyberattack-kepware",
+    "https://www.equinix.com/insights/case-studies",
+    "https://www.epicor.com/en/blog/technology-and-data/manufacturing-case-study/",
+    "https://geodesiccap.com/insight/securing-the-invisible-edge-announcing-our-investment-in-exein/",
+    "https://www.casestudies.com/company/execontrol/case-study/large-manufacturing-company-customer-case-study"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Exein white label OR reseller OR partner program",
+   "results": [
+    "https://www.exein.io/",
+    "https://www.arm.com/partners/catalog/exein",
+    "https://aws.amazon.com/marketplace/seller-profile?id=seller-mixkuezryar5u",
+    "https://www.kontron.com/en/media/news/kontron-and-exein-announce-strategic-partnership-to-build-a-safer-digital-world",
+    "https://teguar.com/exein/?srsltid=AY6E960z48JpV5iMdBX0UbqYxe0iqywmSJajPS0lnqYHfU0hNkE_M_Ep",
+    "https://vijilan.com/partners",
+    "https://www.cybaverse.co.uk/partner",
+    "https://securis360.com/partner-program.shtml",
+    "https://www.linuxfoundation.org/press/yocto-project-announces-exein-and-lts-release-plan",
+    "https://www.canva.com/partners/reseller/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Exein founded funding employees revenue",
+   "results": [
+    "https://multiples.vc/private-comps/exein",
+    "https://www.exein.io/blog/exein-raises-270m-at-1-7bn-valuation-to-build-the-security-layer-for-physical-ai",
+    "https://tracxn.com/d/companies/exein/__LAEh7bRtosETKcf93tHclcNPHgnMDZBALdWvGV1KM-g",
+    "https://www.intrepidgp.com/insights/exein-raises-eu100m-in-new-funding-to-accelerate-its-global-expansion",
+    "https://www.youtube.com/watch?v=LGdoG6_tvc8",
+    "https://dealroom.co/news/other-ueijn8-italian-start-up-exein-raises-270mn-to-fight-ai-hackers-with-ai/",
+    "https://www.crunchbase.com/organization/exein",
+    "https://equityzen.com/company/exein/",
+    "https://www.linkedin.com/posts/tech-funding-news_cybersecurity-startup-exein-secures-270m-activity-7505559477182607360-XJF0",
+    "https://compworth.com/company/exein"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com Exein",
+   "results": [
+    "https://note.com/startuplog/n/n74db381011ff",
+    "https://note.com/glad_auklet4142/n/naf3b5362760e?hl=en",
+    "https://note.com/kagawatomo/n/nad1d2ecd022e",
+    "https://note.com/joyful_lily5779/n/n9561df11764a",
+    "https://note.com/panzer03/n/n5b97031dd963",
+    "https://note.com/dashboard",
+    "https://note.com/tag/オデュッセイア",
+    "https://note.com/glad_auklet4142/n/naf3b5362760e",
+    "https://note.com/maxmatsuura/n/ne59969fd6e71",
+    "https://note.com/0plus/n/n367904716782"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "site:x.com Exein",
+   "results": [
+    "https://x.com/Exein_io",
+    "https://x.com/TheCyberSecHub/status/2099719299535614079",
+    "https://x.com/classcnbc/status/2100122513632333973",
+    "https://x.com/NYSE/status/2099863493344162208",
+    "https://x.com/tomotake94/status/2100177645476708678",
+    "https://x.com/guilleflorvs/status/2124900006473678886",
+    "https://x.com/duncanriley",
+    "https://x.com/TrySoar",
+    "https://x.com/aonetti",
+    "https://x.com/exein_io"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com Exein",
+   "results": [
+    "https://www.linkedin.com/company/exein",
+    "https://www.linkedin.com/posts/tech-funding-news_cybersecurity-startup-exein-secures-270m-activity-7505559477182607360-XJF0",
+    "https://it.linkedin.com/in/gerardo-gagliardo-508558110",
+    "https://www.linkedin.com/jobs/view/linux-security-engineer-at-exein-4310358325",
+    "https://it.linkedin.com/in/gianni-cuozzo-48a39031",
+    "https://www.linkedin.com/posts/rami-rahal-923b1811_exein-photon-cybersecurity-activity-7440817041525100544-RQpp",
+    "https://www.linkedin.com/posts/nyse_the-next-leap-in-security-for-physical-ai-activity-7505627921009659905-gJ3A",
+    "https://www.linkedin.com/posts/gianni-cuozzo-48a39031_introducing-exein-ray-we-are-bringing-activity-7531024099251482624-pGph",
+    "https://it.linkedin.com/in/domenico-salvatore-b3870815a",
+    "https://www.linkedin.com/school/exin/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:facebook.com Exein",
+   "results": [
+    "https://www.facebook.com/exeinspa/",
+    "https://www.facebook.com/ItalyinSanFran/posts/exein-is-a-unicorn-a-major-milestone-for-italian-deep-tech-and-cybersecurity-la/1516615704000019/",
+    "https://www.facebook.com/euronews/posts/rome-based-startup-exein-raises-270-million-reaching-a-17-billion-valuation-the/1465266118982047/",
+    "https://www.facebook.com/exeinspa/posts/-exein-promotes-sustainability-in-cybersecurity-it-is-with-great-commitment-and-/1121959616600741/",
+    "https://www.facebook.com/ciociariaoggieditoriale/posts/dalla-cybersecurity-allintelligenza-artificiale-il-fondatore-di-exein-a-nexus/1786744103459760/",
+    "https://www.facebook.com/Ermit.Italy/",
+    "https://www.facebook.com/forbesitaly/posts/exein-la-deep-tech-italiana-della-cybersecurity-per-la-physical-ai-annuncia-un-n/1560616426110539/",
+    "https://www.facebook.com/100070687853783/posts/%E7%BE%A9%E5%A4%A7%E5%88%A9%E5%B5%8C%E5%85%A5%E5%BC%8F%E8%B3%87%E5%AE%89%E6%A5%AD%E8%80%85%E8%89%BE%E8%8A%AF%E8%BB%9F%E9%AB%94exein%E7%9C%8B%E4%B8%AD%E5%8F%B0%E7%81%A3%E4%BD%9C%E7%82%BA%E5%85%A8%E7%90%83%E5%8D%8A%E5%B0%8E%E9%AB%94%E5%92%8C%E7%A7%91%E6%8A%80%E8%A3%BD%E9%80%A0%E7%94%A2%E6%A5%AD%E4%B8%AD%E5%BF%83%E7%9A%84%E5%9C%B0%E4%BD%8D%E9%81%B8%E5%AE%9A%E5%8F%B0%E7%81%A3%E6%AD%A3%E5%BC%8F%E6%88%90%E7%AB%8B%E4%BA%9E%E5%A4%AA%E7%87%9F%E9%81%8B%E4%B8%AD%E5%BF%83%E4%B8%A6%E8%A8%AD%E7%AB%8B%E5%8F%B0%E5%8C%97%E8%BE%A6%E5%85%AC%E5%AE%A4%E5%8A%A0%E9%80%9F%E5%B0%8E%E5%85%A5%E5%B5%8C%E5%85%A5%E5%BC%8F%E5%9F%B7%E8%A1%8C%E9%9A%8E%E6%AE%B5%E8%B3%87%E5%AE%89exe/981262770906642/",
+    "https://www.facebook.com/Zscaler/videos/-were-not-saying-zenith-live-india-on-12-september-will-change-your-lifebut-your/742730778162349/",
+    "https://www.facebook.com/exein.exein/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Exein note 社長",
+   "results": [
+    "https://app.dealroom.co/news/note/gianni-cuozzo-s-journey-from-economics-to-leading-exein-in-italy-s-embedded-cybersecurity-market",
+    "https://www.youtube.com/watch?v=3UUQ0dx313c",
+    "https://www.exein.io/about",
+    "https://partechpartners.com/companies/exein",
+    "https://www.youtube.com/watch?v=BiSxhoW-nJU",
+    "https://jp.linkedin.com/in/akikawai",
+    "https://resiliencemedia.co/exein-the-embedded-security-startup-nabs-e100m-at-e700m-valuation/",
+    "https://www.youtube.com/watch?v=LGdoG6_tvc8",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://x.com/jin_ai_shacho/status/2127249987960782930"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Exein X 投稿",
+   "results": [
+    "https://x.com/Exein_io",
+    "https://www.exein.io/blog",
+    "https://github.com/exein-io",
+    "https://www.instagram.com/exein.io/",
+    "https://www.youtube.com/watch?v=3UUQ0dx313c",
+    "https://www.facebook.com/exeinspa/",
+    "https://www.aaeon.com/en/news/detail/exein_partnership_announcement",
+    "https://www.youtube.com/@Exein_io",
+    "https://x.com/exein_io",
+    "https://x.com/Exein3"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式12頁／PDF・画像4件／外部32頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式12頁／PDF・画像4件／外部32頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式12頁／PDF・画像4件／外部32頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式12頁／PDF・画像4件／外部32頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式12頁／PDF・画像4件／外部32頁・検索12回）"
+ }
+}

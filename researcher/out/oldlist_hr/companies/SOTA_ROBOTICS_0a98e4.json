@@ -1,0 +1,713 @@
+{
+ "name": "SOTA ROBOTICS",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜AI送信済み",
+ "researched_at": "2026-12-01T13:48:05.894918+00:00",
+ "official_url": "https://sotarobotics.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "April 13, 2026",
+    "url": "https://sotarobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The team has a solid foundation in both academia and industry. Led by professors and tech geeks from The Chinese University of Hong Kong and advised by senior industry experts, we are dedicated to AI and robotics research and aim to translate our techniques into world-changing products for the benefit of society.",
+    "url": "https://sotarobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Employee development is also a priority for us, which leads to greater mobility and lower turnover.",
+    "url": "https://sotarobotics.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Promotion opportunities every year",
+    "url": "https://sotarobotics.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Proactive mindset leaders",
+    "url": "https://sotarobotics.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "April 13, 2026",
+    "url": "https://sotarobotics.com/2026/04/sota-companys-humanoid-flute-playing-robot-makes-debut-at-hong-kong-innoex-2026/",
+    "pass": 1
+   },
+   {
+    "quote": "A representative from SOTA stated, “We are thrilled to showcase our latest technological innovations on the international stage of INNOEX. The development of this flute-playing robot is a significant milestone in our exploration of the integration of robotics and the arts. We hope to inspire more people to contemplate the future relationship between humans and robots through music.”",
+    "url": "https://sotarobotics.com/2026/04/sota-companys-humanoid-flute-playing-robot-makes-debut-at-hong-kong-innoex-2026/",
+    "pass": 1
+   },
+   {
+    "quote": "The Hong Kong International Innovation and Technology Expo will continue until April 16. During this period, the SOTA humanoid flute-playing robot will perform at designated times in the RoboPark exhibition area, offering visitors a unique audiovisual experience.",
+    "url": "https://sotarobotics.com/2026/04/sota-companys-humanoid-flute-playing-robot-makes-debut-at-hong-kong-innoex-2026/",
+    "pass": 1
+   },
+   {
+    "quote": "This is what I (Sota Miyajima of Orboh) am realizing most strongly now as I host the humanoid hackathon \"HumanoidHack Tokyo.\" Robotics is no longer something for a limited few—I would like to share this sense of progress in this second report.",
+    "url": "https://note.com/sxb/n/n15f8201686a6?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Unitree's G1 can already walk and move its arms while maintaining balance. Basic motions like raising a hand are also now functional. In other words, the foundation is already in place to move a humanoid just by sending simple commands and to prototype applications on top of that.",
+    "url": "https://note.com/sxb/n/n15f8201686a6?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Pre-registration was 236 people (more than double the first event). The 36 spectator tickets for Day 2 sold out before the team selection was even finished.",
+    "url": "https://note.com/sxb/n/n15f8201686a6?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "6 teams and 24 people were selected from 19 applicant teams. About 70% of them were developers from overseas.",
+    "url": "https://note.com/sxb/n/n15f8201686a6?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "What was impressive was that",
+    "url": "https://note.com/sxb/n/n15f8201686a6?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Even though there were only 3 of the same G1 units, the demos that came out were all different for all 6 teams. I realized that it is precisely because it is a general-purpose platform that such a range of ideas is born.",
+    "url": "https://note.com/sxb/n/n15f8201686a6?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Rescue G1 (Grand Prize)",
+    "url": "https://note.com/sxb/n/n15f8201686a6?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "— A 'Humanoid Snow Assistant' that clears snow in front of entrances and on stairs. Centered on classical control, it combined verification in Isaac Sim with 3D-printed custom parts to tackle the issue of snow-shoveling accidents due to aging.",
+    "url": "https://note.com/sxb/n/n15f8201686a6?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "— A monitoring skill Copilot for nursing care facilities. It recognizes signs of falls or unresponsiveness and automatically selects voice prompts and notifications for caregivers (VLA/imitation learning).",
+    "url": "https://note.com/sxb/n/n15f8201686a6?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "— A group exercise facilitator where G1 leads exercises to music, recognizes the movements of each participant, and provides individual encouragement.",
+    "url": "https://note.com/sxb/n/n15f8201686a6?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "— An \"AI Omikuji Shrine Maiden\" that listens to worries and helps organize feelings through fortune colors and LLM interpretation.",
+    "url": "https://note.com/sxb/n/n15f8201686a6?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The grand prize went to",
+    "url": "https://note.com/sxb/n/n15f8201686a6?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": ", which took on disaster rescue support. The runner-up prize went to",
+    "url": "https://note.com/sxb/n/n15f8201686a6?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": ", which tackled snow removal in heavy snowfall regions. The fact that two teams from completely different fields—search and snow removal—topped the list is proof that \"versatility leads to a wider range of ideas.\"",
+    "url": "https://note.com/sxb/n/n15f8201686a6?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Grand Prize \"Rescue G1\" — G1 discovers and reports disaster victims in rubble environments",
+    "url": "https://note.com/sxb/n/n15f8201686a6?hl=en",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "We encourage our employees to work",
+    "url": "https://sotarobotics.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": ", we encourage experimentation and ask our employees to keep the user central at all times.",
+    "url": "https://sotarobotics.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "The era has arrived where even those touching robots for the first time can create applications. That is precisely why we are building a foundation of knowledge and safety to support that development. We will make HumanoidHack a place that advances both of those goals.",
+    "url": "https://note.com/sxb/n/n15f8201686a6?hl=en",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Sota (ロボット) - WikipediaSota (ソータ)×AIアプリ開発 - 株式会社ヘッドウォータースSOTA Robotics - DEV with HEART介護ロボット普及推進センター公開事業所にNTT東日本のコミュニケーシ... — Sota （ソータ）は人と関わるロボットを広く普及させる目的で作られたテーブルトップタイプの小型 ヒューマノイド ロボット。 日本 の ヴイストン 、 日本電信電話 、 NTTデータ により共同開発されている。 AI・IoT連携でより賢く 多くのベンダーよりも先駆けてSotaアプリの開発に携わっており、その経験より他社様では真似できないようなオリジナルSotaアプリの開発も行っております。 We don’t just build robots—we redefine the limits of what machines can do. A",
+    "url": "https://ja.wikipedia.org/wiki/Sota_(ロボット)",
+    "pass": 3
+   },
+   {
+    "quote": "コミュニケーションロボット「Sota（ソータ）」 | ヴイストン株式会社コミュニケーションロボット「Sota®（ソータ）」を活用したSota (ロボット) - WikipediaSota (ソータ)×AIアプリ開発 - 株式会社ヘッドウォータースSOTA Robotics - DEV with HEART介護ロボット普及推進センター公開事業所にNTT東日本のコミュニケーシ... — Vstone公式Youtubeチャンネル YouTubeチャンネルにて、弊社製品を題材とした解説動画や活用動画などを配信しております。 毎週配信を目標に取り組んでおりますので、動画をお楽しみ頂けましたらチャンネル登録・高評価をお願いします！！ 下記blogにて、Sotaに関する技術解説を公開しております。 1. 技術的小話【その106】今月のメインテーマはSotaです！ See full list on vst",
+    "url": "https://www.vstone.co.jp/products/sota/",
+    "pass": 3
+   },
+   {
+    "quote": "SOTA Robotics - DEV with HEART — We don’t just build robots—we redefine the limits of what machines can do. At SOTA Robotics, our engineering DNA is wired for the impossible: we create humanoid robots that master tasks once thought exclusive to human hands, like playing the flute with nuanced expression and precise breath control.",
+    "url": "https://sotarobotics.com/",
+    "pass": 3
+   },
+   {
+    "quote": "SOTA Robotics - DEV with HEART — Engineering the Impossible: Where Machines Match Human Dexterity. We don’t just build robots—we redefine the limits of what machines can do. At SOTA Robotics, our engineering DNA is wired for the impossible: we create humanoid robots that master tasks once thought exclusive to human hands, like playing the flute with nuanced expression and precise breath control. T",
+    "url": "https://sotarobotics.com/",
+    "pass": 3
+   },
+   {
+    "quote": "SOTA Robotics - DEV with HEART — We push the boundaries of whole-body manipulation, embodied perception, and data-driven model training, using SOTA (state-of-the-art) robotics and AI to build machines that don’t just operate autonomously, but adapt, learn, and perform with human-like dexterity in the most demanding scenarios.",
+    "url": "https://sotarobotics.com/",
+    "pass": 3
+   },
+   {
+    "quote": "SOTA Robotics - Overview, News & Similar companies - ZoomInfo — View SOTA Robotics (www.sotarobotics.com) location in N.t., China , revenue, industry and description. Find related and similar companies as well as employees by title and much more.",
+    "url": "https://www.zoominfo.com/c/sota-robotics/1339010576",
+    "pass": 3
+   },
+   {
+    "quote": "SOTA Robotics - Crunchbase Company Profile & Funding — SOTA Robotics is an AI and robotics technology company that offers waste sorting and auditing solutions for the recycling industry.",
+    "url": "https://www.crunchbase.com/organization/sota-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "SOTA Robotics - DEV with HEART — Led by professors and tech geeks from The Chinese University of Hong Kong and advised by senior industry experts, we are dedicated to AI and robotics research and aim to translate our techniques into world-changing products for the benefit of society.",
+    "url": "https://sotarobotics.com/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Robot development is no longer just for robotics engineers ... Jul 19, 2026 · This is what I (Sota Miyajima of Orboh) am realizing most strongly now as I host the humanoid hackathon \"HumanoidHack Tokyo.\" Robotics is no longer something for a limited few—I would like to share this sense of progress in this second report.",
+    "url": "https://note.com/sxb/n/n15f8201686a6?hl=en",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Robot development is no longer just for robotics engineers — HumanoidHack Tokyo 2 Event Report｜Sota Miyajima",
+    "url": "https://note.com/sxb/n/n15f8201686a6?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Robot development is no longer just for robotics engineers — HumanoidHack Tokyo 2 Event Report",
+    "url": "https://note.com/sxb/n/n15f8201686a6?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "HumanoidHack Tokyo 2 Participants and Organizers (Shibuya, GMO Humanoid Lab)",
+    "url": "https://note.com/sxb/n/n15f8201686a6?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "July 2026, Shibuya, Tokyo. The people standing in front of the humanoid robots were not necessarily robotics researchers or engineers. There were people who usually create UI for web and apps, people who work with AI models, and people who touched a real robot for the first time that day. Six teams, including such members, built working humanoid applications in just two days.",
+    "url": "https://note.com/sxb/n/n15f8201686a6?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This is what I (Sota Miyajima of Orboh) am realizing most strongly now as I host the humanoid hackathon \"HumanoidHack Tokyo.\" Robotics is no longer something for a limited few—I would like to share this sense of progress in this second report.",
+    "url": "https://note.com/sxb/n/n15f8201686a6?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "“HumanoidHack Tokyo 2” was held for two days from Saturday, July 11 to Sunday, July 12, 2026, at the GMO Humanoid Lab on the 11th floor of Cerulean Tower. It was co-hosted by Orboh-Japan LLC and RobotMateHub, with the cooperation of GMO AI & Robotics Trading (GMO AIR) and Unitree Robotics.",
+    "url": "https://note.com/sxb/n/n15f8201686a6?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Organizer: Orboh-Japan LLC / Sota Miyajima.",
+    "url": "https://note.com/sxb/n/n15f8201686a6?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "HumanoidHack Tokyo 2 was co-organized by Orboh-Japan and RobotMateHub, with the cooperation of GMO AIR and Unitree Robotics.",
+    "url": "https://note.com/sxb/n/n15f8201686a6?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "Robot development is no longer just for robotics engineers — HumanoidHack Tokyo 2 Event Report｜Sota Miyajima",
+    "url": "https://note.com/sxb/n/n15f8201686a6?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Robot development is no longer just for robotics engineers — HumanoidHack Tokyo 2 Event Report",
+    "url": "https://note.com/sxb/n/n15f8201686a6?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "HumanoidHack Tokyo 2 Participants and Organizers (Shibuya, GMO Humanoid Lab)",
+    "url": "https://note.com/sxb/n/n15f8201686a6?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "July 2026, Shibuya, Tokyo. The people standing in front of the humanoid robots were not necessarily robotics researchers or engineers. There were people who usually create UI for web and apps, people who work with AI models, and people who touched a real robot for the first time that day. Six teams, including such members, built working humanoid applications in just two days.",
+    "url": "https://note.com/sxb/n/n15f8201686a6?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This is what I (Sota Miyajima of Orboh) am realizing most strongly now as I host the humanoid hackathon \"HumanoidHack Tokyo.\" Robotics is no longer something for a limited few—I would like to share this sense of progress in this second report.",
+    "url": "https://note.com/sxb/n/n15f8201686a6?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Why is this possible now?",
+    "url": "https://note.com/sxb/n/n15f8201686a6?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "What I think after running the hackathon is that because it is a general-purpose humanoid, many ideas are born, and those ideas can actually be tested.",
+    "url": "https://note.com/sxb/n/n15f8201686a6?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Unitree's G1 can already walk and move its arms while maintaining balance. Basic motions like raising a hand are also now functional. In other words, the foundation is already in place to move a humanoid just by sending simple commands and to prototype applications on top of that.",
+    "url": "https://note.com/sxb/n/n15f8201686a6?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Introducing Gemini Robotics ER 1.6, our new SOTA robotics ... Apr 14, 2026 · Logan Kilpatrick (@OfficialLoganK). 74 replies. Introducing Gemini Robotics ER 1.6, our new SOTA robotics model 🤖 which excels at visual and spacial reasoning, now available via the Gemini API!",
+    "url": "https://x.com/OfficialLoganK/status/2044080025474126065",
+    "pass": 3
+   },
+   {
+    "quote": "Sota Miyajima on X: \"We’ve opened our new lab in Fukuoka ... Oct 27, 2026 · We’ve opened our new lab in Fukuoka, Japan! Our lab is currently equipped with: * 1 × OpenArm setup * 2 × SO-101 robot arm setups * 2 × 3D printers We host weekly events where you can visit our lab, explore the space, and connect with others interested in robotics. Check out our upcoming events…",
+    "url": "https://x.com/sotamiyajima/status/2114976340583518699",
+    "pass": 3
+   },
+   {
+    "quote": "This is already the present for SOTA robotics architecture ... JasonMa2020 (Jason Ma). 287 likes 7 replies. This is already the present for SOTA robotics architecture https://t.co/rfPTz7V4nG https://t.co/jHG6x5kzpz",
+    "url": "https://x.com/JasonMa2020/status/2117033459604709691",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "SOTA Robotics (HK) Limited - LinkedIn The company develops and markets automated sorting robots and solutions for recycling metal waste, municipal waste, WEEE and waste batteries, as well as sensing, processing and computing hardware...",
+    "url": "https://hk.linkedin.com/company/sota-robotics-hk-limited",
+    "pass": 3
+   },
+   {
+    "quote": "Aiden Chan - Chief Artistic Director at SOTA Robotics (HK ... Chief Artistic Director at SOTA Robotics (HK) Limited · Experienced in developing and implementing sales and marketing methodologies with expertise in various industries.",
+    "url": "https://www.linkedin.com/in/thedungeonmaestro",
+    "pass": 3
+   },
+   {
+    "quote": "Matvey Boguslavskiy - R&D, Robotics, Director of SoTA | LinkedInShixiong WANG - SOTA Robotics (HK) Limited | LinkedInSota - LinkedInSota Hirose - Tokyo Robotics - ソフトウェアエンジニア | LinkedIn R&D, Robotics, Director of SoTA · Serial hackathon winner, hackathon organiser and huge space enthusiast. Eater of technical debt · Experience: Society for Technological Advancement (SoTA) ·... SOTA Robotics (HK) L",
+    "url": "https://uk.linkedin.com/in/matvey-boguslavskiy",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "SOTAbots - FRC Team 2557 | Tacoma WA - FacebookSOTA robotics - FacebookSOTA Cyberdragons: FRC Robotics Team 5700 - FacebookSOTAbots ‘shifting’ up to... - SOTAbots - FRC Team 2557 ...Oh, Yupp!!!!! - - - -... - SOTAbots - FRC Team 2557 | Facebooklate clack post (clack short for clackamas)!!! #frc # ...SOTA RC Products - Facebook Panther Robotics is having another bonding night THIS FRIDAY from 6 pm ",
+    "url": "https://www.facebook.com/SOTABots2557/",
+    "pass": 3
+   },
+   {
+    "quote": "SOTA robotics - Facebook SOTA robotics - Facebook ... SOTA robotics",
+    "url": "https://www.facebook.com/SOTA-robotics-108302017609314/",
+    "pass": 3
+   },
+   {
+    "quote": "SOTA Cyberdragons: FRC Robotics Team 5700 - FacebookSOTAbots ‘shifting’ up to... - SOTAbots - FRC Team 2557 ...Oh, Yupp!!!!! - - - -... - SOTAbots - FRC Team 2557 | Facebooklate clack post (clack short for clackamas)!!! #frc # ...SOTA RC Products - Facebook Oct 28, 2025 · Thank you to everyone who came to the first robotics meeting of the year! GO CYBERDRAGOMS 🐉🐉🐉 We look forward to working, teach",
+    "url": "https://www.facebook.com/SOTACyberdragons/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://sotarobotics.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sotarobotics.com/careers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sotarobotics.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sotarobotics.com/2026/04/sota-companys-humanoid-flute-playing-robot-makes-debut-at-hong-kong-innoex-2026/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/Sota_(%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vstone.co.jp/products/sota/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ntt-east.co.jp/tokyo/info/detail/1277118_2608.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.headwaters.co.jp/service/ai/sota.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sotabots.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sotatek.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sato-global.com/ja/about/company/overview/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vstone.co.jp/products/sota/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vstone.co.jp/products/sota/gallery.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sota.vstone.co.jp/home/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sotatek.com/blogs/ai-and-machine-learning/ai-in-manufacturing-case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sota.co.uk/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/fantich-media/case-study/state-of-the-art-sota-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://learn.g2.com/what-is-a-partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/sota-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/sota-robotics/1339010576",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/sota-robotics",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sxb/n/n15f8201686a6?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/OfficialLoganK/status/2044080025474126065",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/sotamiyajima/status/2114976340583518699",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/JasonMa2020/status/2117033459604709691",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://hk.linkedin.com/company/sota-robotics-hk-limited",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/thedungeonmaestro",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/in/matvey-boguslavskiy",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SOTABots2557/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SOTA-robotics-108302017609314/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SOTACyberdragons/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "SOTA ROBOTICS 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/Sota_(ロボット)",
+    "https://www.vstone.co.jp/products/sota/",
+    "https://www.ntt-east.co.jp/tokyo/info/detail/1277118_2608.html",
+    "https://www.headwaters.co.jp/service/ai/sota.html",
+    "https://sotarobotics.com/",
+    "https://digitalmirai.co.jp/product-sota/case/",
+    "https://www.ntt-east.co.jp/kanagawa/information/detail/20200114_2.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SOTA ROBOTICS 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://sotarobotics.com/",
+    "https://www.sotabots.com/",
+    "https://www.sotatek.com/",
+    "https://www.sato-global.com/ja/about/company/overview/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.softbankrobotics.com/jp/corp/",
+    "https://www.sato-sos.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SOTA ROBOTICS Japan",
+   "results": [
+    "https://sotarobotics.com/",
+    "https://www.vstone.co.jp/products/sota/",
+    "https://www.vstone.co.jp/products/sota/gallery.html",
+    "https://sota.vstone.co.jp/home/",
+    "https://www.personalrobots.biz/sota-smart-robot-presenter-from-japan/",
+    "https://sota.digitalmirai.co.jp/",
+    "https://www.sotatek.com/jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SOTA ROBOTICS manufacturing customer case study",
+   "results": [
+    "https://www.sotatek.com/blogs/ai-and-machine-learning/ai-in-manufacturing-case-study/",
+    "https://sotarobotics.com/",
+    "https://sota.co.uk/case-studies/",
+    "https://www.casestudies.com/company/fantich-media/case-study/state-of-the-art-sota-customer-case-study",
+    "https://data-science-ua.com/case-studies/sota-model-for-high-precision-product-identification/",
+    "https://www.universal-robots.com/case-stories/",
+    "https://ifr.org/case-studies/industry-robots-case-studies"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SOTA ROBOTICS white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://learn.g2.com/what-is-a-partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://www.arista.com/en/partner/partner-program"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SOTA ROBOTICS founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/sota-revenue",
+    "https://www.zoominfo.com/c/sota-robotics/1339010576",
+    "https://www.crunchbase.com/organization/sota-robotics",
+    "https://sotarobotics.com/",
+    "https://www.crunchbase.com/organization/sota-382f",
+    "https://prospeo.io/c/sota-vision-revenue",
+    "https://www.thecompanycheck.com/company/b/figure/hf6jxkno23dsw61mw",
+    "https://www.thecompanycheck.com/company/b/sotaog/xjakpzo30lyougo5y"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:note.com SOTA ROBOTICS",
+   "results": [
+    "https://note.com/sxb/n/n15f8201686a6?hl=en",
+    "https://note.com/r7038xx/n/ne2830ca0dacb",
+    "https://note.com/aicrosstime/n/nebc11bf7ffa5?hl=en",
+    "https://note.com/dairy_note/n/n274527bd5ff8?hl=en",
+    "https://note.com/shocolt76/n/nd483e2c7c8d4?hl=en",
+    "https://note.com/minomako39/n/n1dad57cc53f8?hl=en",
+    "https://note.com/sxb/n/n15f8201686a6"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com SOTA ROBOTICS",
+   "results": [
+    "https://x.com/OfficialLoganK/status/2044080025474126065",
+    "https://x.com/sotamiyajima/status/2114976340583518699",
+    "https://x.com/JasonMa2020/status/2117033459604709691",
+    "https://x.com/SOTA_kke/status/2051368651383775375",
+    "https://x.com/sotamiyajima/status/2110716892352823376",
+    "https://x.com/kuan_yiii/status/2111818005961154883",
+    "https://x.com/deepakpathak/status/2118151126445129928"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com SOTA ROBOTICS",
+   "results": [
+    "https://hk.linkedin.com/company/sota-robotics-hk-limited",
+    "https://www.linkedin.com/company/sotatechnology",
+    "https://www.linkedin.com/in/thedungeonmaestro",
+    "https://uk.linkedin.com/in/matvey-boguslavskiy",
+    "https://hk.linkedin.com/in/shixiong-wang-61b544274/en",
+    "https://uk.linkedin.com/company/sota-solutions",
+    "https://jp.linkedin.com/in/sota-hirose-058508304"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com SOTA ROBOTICS",
+   "results": [
+    "https://www.facebook.com/SOTABots2557/",
+    "https://www.facebook.com/SOTA-robotics-108302017609314/",
+    "https://www.facebook.com/SOTACyberdragons/",
+    "https://www.facebook.com/SOTABots2557/posts/sotabots-shifting-up-to-houston-heres-some-team-photos-form-our-last-competition/300776728877649/",
+    "https://www.facebook.com/SOTABots2557/posts/oh-yupp-clackamas-sotabots-robotics-dotheclimbything-roboticsclub-robot-robotics/5056574044390593/",
+    "https://www.facebook.com/61571875515370/",
+    "https://www.facebook.com/SOTABots2557/videos/late-clack-post-clack-short-for-clackamasfrc-firstroboticscompetition-omgrobot-r/27150079827931369/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SOTA ROBOTICS note 社長",
+   "results": [
+    "https://sotarobotics.com/",
+    "https://note.com/oishi_sota",
+    "https://sotarobotics.com/zh/about/",
+    "https://note.com/sxb",
+    "https://www.linkedin.com/in/thedungeonmaestro",
+    "https://www.sotatek.com/leadership/",
+    "https://www.36kr.com/p/3808597597200130"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SOTA ROBOTICS X 投稿",
+   "results": [
+    "https://sotarobotics.com/",
+    "https://x.com/Sota_Web3",
+    "https://sotarobotics.com/zh/",
+    "https://github.com/jatinsikka/sota-robotics/tree/main",
+    "https://github.com/jatinsikka/sota-robotics/blob/main/README.md",
+    "https://x.com/SOTA170317",
+    "https://sotabot.ai/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部30頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部30頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部30頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部30頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部30頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部30頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部30頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部30頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部30頁・検索12回）"
+ }
+}

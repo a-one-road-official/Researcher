@@ -1,0 +1,485 @@
+{
+ "name": "HG SOLUTION CO., Ltd.",
+ "aliases": [],
+ "context": "旧営業リスト｜Carbon/CNT/Composite｜未接触",
+ "researched_at": "2026-12-01T14:02:21.277894+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "HG Insights 2026 Company Profile: Valuation, Funding ...Hg Revenue, Funding & ValuationHG Solutions - Crunchbase Company Profile & FundingHG – Company Insights & Financial Strength – 2026HG International Revenue, Funding & ValuationHg Solution Co., Ltd. Company Profile - South Korea ... - EMIS — Information on valuation, funding, acquisitions, investors, and executives for HG Insights. Use the Pit",
+    "url": "https://pitchbook.com/profiles/company/56326-33",
+    "pass": 3
+   },
+   {
+    "quote": "Hg Solution Co., Ltd. Company Profile - South Korea ... - EMIS — Oct 19, 2026 · Hg Solution Co., Ltd. is an enterprise located in South Korea, with the main office in Jeonju. It operates in the Other Electrical Equipment and Component Manufacturing industry. The company was established on 2017. It currently has a total number of 9 (2024) employees.",
+    "url": "https://www.emis.com/php/company-profile/KR/Hg_Solution_Co_Ltd_en_23441137.html",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://hg-solution.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.hgsol.co.jp/index_en.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hgsolution-global.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hgsol.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dairitenboshu.com/column/detail/soudairiten",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kkhashi.com/blogs/detail/145/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner-prop.com/lab/partner-business/agency/256/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hgsol.co.jp/index_en.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hg-solution.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.hg_solutions_kk.214c8fd69b583ceb4ee7f1ae282b0f1e.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://hgsolution-global.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/hg",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.hgautomation.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.slimstock.com/customers/hg-international/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hginsights.com/solutions-use-case/overview/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.seoreseller.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sap.com/partners/partner-program",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/707293-45",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/56326-33",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/hg-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/hg-solutions-9636",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "HG SOLUTION CO.",
+   "results": [
+    "https://hg-solution.com/",
+    "https://hgsolution-global.com/",
+    "https://www.emis.com/php/company-profile/KR/Hg_Solution_Co_Ltd_en_23441137.html",
+    "https://hgsolution.com.my/",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=458308",
+    "https://hg-solutions-llc.com/",
+    "http://www.hgcns.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社HG SOLUTION CO.",
+   "results": [
+    "https://hg-solution.com/",
+    "https://hgsolution-global.com/",
+    "https://www.emis.com/php/company-profile/KR/Hg_Solution_Co_Ltd_en_23441137.html",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=F58393",
+    "https://www.hgsol.co.jp/index_en.html",
+    "http://www.hgcns.com/",
+    "https://www.hgsol.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HG SOLUTION CO. 株式会社",
+   "results": [
+    "https://www.hgsol.co.jp/",
+    "https://hgsolution-global.com/",
+    "https://hg-solution.com/",
+    "https://www.emis.com/php/company-profile/KR/Hg_Solution_Co_Ltd_en_23441137.html",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=458308",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=F58393",
+    "http://www.hgcns.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＨＧ　ＳＯＬＵＴＩＯＮ　ＣＯ．",
+   "results": [
+    "https://hg-solution.com/",
+    "https://hgsolution-global.com/",
+    "http://www.hgcns.com/",
+    "https://hgsolution.com.my/",
+    "https://hgsolutionsinc.com/",
+    "https://www.dnb.com/business-directory/company-profiles.hg_solution_co_ltd.69ffa94dda958cb8dc4634ca5f0a1a22.html",
+    "https://www.emis.com/php/company-profile/KR/Hg_Solution_Co_Ltd_en_23441137.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HGSOLUTIONCO.",
+   "results": [
+    "https://hg-solution.com/",
+    "https://hgsolution-global.com/",
+    "https://hgsolutionsinc.com/",
+    "https://hgsolution-global.com/products.html",
+    "https://hgsolutions.ltd/about-us/",
+    "https://hg-solutions-llc.com/",
+    "https://www.instagram.com/hgsolutions.inc/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HG SOLUTION CO. Japan",
+   "results": [
+    "https://www.hgsol.co.jp/index_en.html",
+    "https://hg-solution.com/",
+    "https://www.dnb.com/business-directory/company-profiles.hg_solutions_kk.214c8fd69b583ceb4ee7f1ae282b0f1e.html",
+    "https://hgsolution-global.com/",
+    "https://www.hgsol.co.jp/",
+    "https://ja.hgprecision.com/",
+    "https://www.hagisol.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HG SOLUTION CO. 日本",
+   "results": [
+    "https://www.hgsol.co.jp/index_en.html",
+    "https://hg-solution.com/",
+    "https://hgsolution-global.com/",
+    "https://www.dnb.com/business-directory/company-profiles.hg_solutions_kk.214c8fd69b583ceb4ee7f1ae282b0f1e.html",
+    "https://www.dnb.com/business-directory/company-profiles.hg_solution_co_ltd.69ffa94dda958cb8dc4634ca5f0a1a22.html",
+    "https://www.hgsol.co.jp/",
+    "https://www.hagisol.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HG SOLUTION CO. K.K.",
+   "results": [
+    "https://hg-solution.com/",
+    "https://hgsolution-global.com/",
+    "https://www.emis.com/php/company-profile/KR/Hg_Solution_Co_Ltd_en_23441137.html",
+    "https://hgsolution.com.my/",
+    "https://www.dnb.com/business-directory/company-profiles.hg_solutions_kk.214c8fd69b583ceb4ee7f1ae282b0f1e.html",
+    "https://pitchbook.com/profiles/company/707293-45",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=F58393"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HG SOLUTION CO. 日本 導入",
+   "results": [
+    "https://hg-solution.com/",
+    "https://www.hgsol.co.jp/index_en.html",
+    "https://hgsolution-global.com/",
+    "https://www.hgsol.co.jp/",
+    "https://www.hg-nic.co.jp/",
+    "https://www.hagisol.co.jp/",
+    "https://www.hg-nic.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HG SOLUTION CO. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://www.kkhashi.com/blogs/detail/145/",
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://www.hagisol.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HG SOLUTION CO. Japan",
+   "results": [
+    "https://www.hgsol.co.jp/index_en.html",
+    "https://hg-solution.com/",
+    "https://www.dnb.com/business-directory/company-profiles.hg_solutions_kk.214c8fd69b583ceb4ee7f1ae282b0f1e.html",
+    "https://hgsolution-global.com/",
+    "https://www.hgsol.co.jp/",
+    "https://ja.hgprecision.com/",
+    "https://www.hagisol.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HG SOLUTION CO. manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/customer/hg",
+    "https://www.hgautomation.com/",
+    "https://www.slimstock.com/customers/hg-international/",
+    "https://hginsights.com/solutions-use-case/overview/",
+    "https://hgtechnology.co.uk/case-studies/",
+    "https://hgitsolutions.com/resources/case-studies",
+    "https://hginsights.com/case-studies/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HG SOLUTION CO. white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.seoreseller.com/",
+    "https://www.sap.com/partners/partner-program",
+    "https://www.progress.com/partners",
+    "https://www.shopify.com/partners",
+    "https://www.databricks.com/partners/partner-program"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HG SOLUTION CO. founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/707293-45",
+    "https://pitchbook.com/profiles/company/56326-33",
+    "https://prospeo.io/c/hg-revenue",
+    "https://www.crunchbase.com/organization/hg-solutions-9636",
+    "https://www.emis.com/php/company-profile/KR/Hg_Solution_Co_Ltd_en_23441137.html",
+    "https://prospeo.io/c/hg-international-revenue",
+    "https://compworth.com/company/hg-machinescom"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com HG SOLUTION CO.",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/geoscience16",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/tbola/n/nfb0cb0948651",
+    "https://note.com/fp_tax_note/n/n64645f20c992",
+    "https://note.com/gifted_ixora801/n/n31f7068484a3?hl=en",
+    "https://note.com/quirky_hosta1908/n/nd6d649b7840e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com HG SOLUTION CO.",
+   "results": [
+    "https://x.com/hgrsolutions",
+    "https://x.com/hghsolution",
+    "https://jf.x.com/images/media-preview/2113178545891750144",
+    "https://jf.x.com/images/media-preview/2124746637675528652",
+    "https://x.com/Solution_Co",
+    "https://x.com/solutions_hg",
+    "https://x.com/hgsolutions123"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com HG SOLUTION CO.",
+   "results": [
+    "https://www.linkedin.com/company/hgsolutionsdnbhd",
+    "https://www.linkedin.com/company/h&g-solutions",
+    "https://co.linkedin.com/company/higsolutions",
+    "https://it.linkedin.com/company/higsolutions",
+    "https://mx.linkedin.com/company/hgssoluciones",
+    "https://uk.linkedin.com/company/ghg",
+    "https://uk.linkedin.com/company/hayman-group"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com HG SOLUTION CO.",
+   "results": [
+    "https://www.facebook.com/HGSolutionsLLC/",
+    "https://www.facebook.com/hgsolutionsdnbhd/",
+    "https://www.facebook.com/HGsolution/",
+    "https://www.facebook.com/HGSecSolutions/",
+    "https://www.facebook.com/p/HG-soluciones-61565432369885/",
+    "https://www.facebook.com/hgcoshowroom/",
+    "https://www.facebook.com/HGSolutionsPR/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HG SOLUTION CO. note 社長",
+   "results": [
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=F58393",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=458308",
+    "https://hg-solution.com/",
+    "https://hgsolution-global.com/",
+    "https://www.emis.com/php/company-profile/KR/Hg_Solution_Co_Ltd_en_23441137.html",
+    "http://www.hgsol.kr/",
+    "http://www.hgcns.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HG SOLUTION CO. X 投稿",
+   "results": [
+    "https://hg-solution.com/",
+    "https://hgsolution-global.com/",
+    "https://hgsolution.com.my/",
+    "http://www.hgcns.com/",
+    "https://x.com/sobatoul/status/2127302246622970223",
+    "https://x.com/gundams_blog/status/2118694832764072128",
+    "https://www.hgsol.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

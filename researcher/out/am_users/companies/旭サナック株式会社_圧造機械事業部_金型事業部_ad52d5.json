@@ -1,0 +1,1286 @@
+{
+ "name": "旭サナック株式会社 圧造機械事業部・金型事業部",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T13:18:43.613763+00:00",
+ "official_url": "https://www.sunac.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "中村 守",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/11/No.458.pdf",
+    "pass": 2
+   },
+   {
+    "label": "代表取締役",
+    "value": "岩瀬 裕紀",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/11/No.457.pdf",
+    "pass": 2
+   },
+   {
+    "label": "代表取締役社長",
+    "value": "小波津 隆二 創業 : 1965 年",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/09/No.456.pdf",
+    "pass": 2
+   },
+   {
+    "label": "代表取締役社長",
+    "value": "稲田 耕一 創業 : 1918 年",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/07/No.455.pdf",
+    "pass": 2
+   },
+   {
+    "label": "代表取締役",
+    "value": "丸山 俊和",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/06/No.454.pdf",
+    "pass": 2
+   },
+   {
+    "label": "代表取締役社長",
+    "value": "川手 清彦 設立 :1974年",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/03/No.453.pdf",
+    "pass": 2
+   },
+   {
+    "label": "代表取締役会長",
+    "value": "田口 裕一",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/02/No.452.pdf",
+    "pass": 2
+   },
+   {
+    "label": "代表取締役社長",
+    "value": "田口 博章",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/02/No.452.pdf",
+    "pass": 2
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "金属および樹脂部品への焼き付け塗",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/11/No.458.pdf",
+    "pass": 2
+   },
+   {
+    "label": "事業内容",
+    "value": "カチオン電着塗装および静電塗装に",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/11/No.457.pdf",
+    "pass": 2
+   },
+   {
+    "label": "事業内容",
+    "value": "建設機械部品・バッテリー・農業用",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/07/No.455.pdf",
+    "pass": 2
+   },
+   {
+    "label": "事業内容",
+    "value": "金属塗装 (溶剤・粉体) ・樹脂塗装",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/06/No.454.pdf",
+    "pass": 2
+   },
+   {
+    "label": "事業内容",
+    "value": "家電・送風プレジャーノ自動車商",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/03/No.453.pdf",
+    "pass": 2
+   },
+   {
+    "label": "事業内容",
+    "value": "建設機械アタッチメント、 各種機械の",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/02/No.452.pdf",
+    "pass": 2
+   }
+  ],
+  "拠点": [
+   {
+    "label": "工場敷地面積",
+    "value": "740m:",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/06/No.454.pdf",
+    "pass": 2
+   },
+   {
+    "label": "工場敷地面積",
+    "value": "32.842mz",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/03/No.453.pdf",
+    "pass": 2
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "旭サナックの製品は自社開発の機械を⾃社⽣産しています",
+    "url": "https://www.sunac.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "導入事例に工場ルポNo.458『金属製品の静電塗装』を追加しました",
+    "url": "https://www.sunac.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "新製品「HB7000シリーズ」発売のお知らせ",
+    "url": "https://www.sunac.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製品情報に“ホットメルト装置”を追加しました‼",
+    "url": "https://www.sunac.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "塗装専業の同社では、製品形状に応じて自動塗装と手吹き塗装を使い分けている",
+    "url": "https://www.sunac.co.jp/coating/repo/",
+    "pass": 1
+   },
+   {
+    "quote": "同社は自動車部品をはじめ、産業用機械部品などの金属製品にカチオン電着塗装や静電塗装を行う塗装専業メーカー",
+    "url": "https://www.sunac.co.jp/coating/repo/",
+    "pass": 1
+   },
+   {
+    "quote": "前補正対象製品がなくなり、塗装ムラもほぼ解消しました",
+    "url": "https://www.sunac.co.jp/coating/repo/",
+    "pass": 1
+   },
+   {
+    "quote": "同社は、掃除機や換気扇フードなどの家電製品を中心に、多彩な製品の開発から設計・製造までを一貫して行っています",
+    "url": "https://www.sunac.co.jp/coating/repo/",
+    "pass": 1
+   },
+   {
+    "quote": "金属製品の溶剤・粉体塗装を中心に、耐熱・フッ素塗装まで幅広く手がける塗装専業メーカー",
+    "url": "https://www.sunac.co.jp/coating/repo/",
+    "pass": 1
+   },
+   {
+    "quote": "塗料使用量や補正作業が減少し、無補正で対応できる製品が増加",
+    "url": "https://www.sunac.co.jp/coating/repo/",
+    "pass": 1
+   },
+   {
+    "quote": "製品｜ 塗装機械事業 ｜ 旭サナック株式会社",
+    "url": "https://www.sunac.co.jp/coating/products/",
+    "pass": 1
+   },
+   {
+    "quote": "塗装作業に応じて小型～大型タイプまで豊富なラインナップを取り揃えています",
+    "url": "https://www.sunac.co.jp/coating/products/",
+    "pass": 1
+   },
+   {
+    "quote": "製品｜ニューコンポーネント事業｜旭サナック株式会社",
+    "url": "https://www.sunac.co.jp/nc/products/",
+    "pass": 1
+   },
+   {
+    "quote": "導入事例に工場ルポNo.458『金属製品の静電塗装』を追加しました",
+    "url": "https://www.sunac.co.jp/coating/",
+    "pass": 1
+   },
+   {
+    "quote": "塗装専業の同社では、製品形状に応じて自動塗装と手吹き塗装を使い分けている",
+    "url": "https://www.sunac.co.jp/coating/",
+    "pass": 1
+   },
+   {
+    "quote": "同社は自動車部品をはじめ、産業用機械部品などの金属製品にカチオン電着塗装や静電塗装を行う塗装専業メーカー",
+    "url": "https://www.sunac.co.jp/coating/",
+    "pass": 1
+   },
+   {
+    "quote": "前補正対象製品がなくなり、塗装ムラもほぼ解消しました",
+    "url": "https://www.sunac.co.jp/coating/",
+    "pass": 1
+   },
+   {
+    "quote": "「より高精度な製品をつくりたい」、「難加工をスピーディーに行いたい」",
+    "url": "https://www.sunac.co.jp/forging/",
+    "pass": 1
+   },
+   {
+    "quote": "このサポート体制こそが、お客様の製品づくりをよりハイレベルに引き上げ、永続的な信頼を獲得できると考えています",
+    "url": "https://www.sunac.co.jp/forging/",
+    "pass": 1
+   },
+   {
+    "quote": "加工を行うことでガラス製品にも微細なバリは発生します",
+    "url": "https://www.sunac.co.jp/nc/",
+    "pass": 1
+   },
+   {
+    "quote": "私達は創業当時から「顧客第一」主義を貫き、塗装機械、圧造機械、精密洗浄機械をご採用頂いている顧客との対話や、生きた情報からいち早く製品開発やサービス化を行い、顧客と感動を共有する新しい価値を創造してきました",
+    "url": "https://www.sunac.co.jp/about/message.html",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の要求品質に応える製品を提供し、",
+    "url": "https://www.sunac.co.jp/about/philosophy.html",
+    "pass": 1
+   },
+   {
+    "quote": "精密部品、特殊な形状、先端素材の加工まで、高精度な製品の加工を可能にします",
+    "url": "https://www.sunac.co.jp/about/factory/",
+    "pass": 1
+   },
+   {
+    "quote": "私達は経営基本方針「技術創造企業として国際社会に貢献する」のもと、創業当時から「顧客第一」主義を貫き、顧客との対話や生きた情報から、いち早く製品開発やサービス化を行い、顧客との感動を共有する新しい価値を創造してきました",
+    "url": "https://www.sunac.co.jp/about/csr/",
+    "pass": 1
+   },
+   {
+    "quote": "導入事例に工場ルポNo.458『金属製品の静電塗装』を追加しました",
+    "url": "https://www.sunac.co.jp/topics/category/coating/",
+    "pass": 1
+   },
+   {
+    "quote": "新製品「HB7000シリーズ」発売のお知らせ",
+    "url": "https://www.sunac.co.jp/topics/category/coating/",
+    "pass": 1
+   },
+   {
+    "quote": "製品情報に“ホットメルト装置”を追加しました‼",
+    "url": "https://www.sunac.co.jp/topics/category/nc/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は塗装機械、圧造機械・金型、洗浄・コーティング装置の分野で、オンリーワンやシェアトップの製品を持つ機械メーカーです",
+    "url": "https://www.sunac.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "これからも、新しい発想で未来をワクワクさせるようなすてきな製品を生み出していきます",
+    "url": "https://www.sunac.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "温湿度の変化を抑える恒温恒湿の空調設備を完備し、精密部品、特殊な形状、先端素材の加工まで、高精度な製品の加工を可能にします",
+    "url": "https://www.sunac.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "生産終了製品｜ 製品｜ 塗装機械事業 ｜ 旭サナック株式会社",
+    "url": "https://www.sunac.co.jp/coating/products/discontinued/",
+    "pass": 1
+   },
+   {
+    "quote": "ホットメルト ポンプユニット AMCシリーズ｜製品｜ニューコンポーネント事業｜旭サナック株式会社",
+    "url": "https://www.sunac.co.jp/nc/products/pump/",
+    "pass": 1
+   },
+   {
+    "quote": "(樹脂製)、通信関連製品などを対象に溶剤および",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/11/No.458.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品仕様に応じた最新設備を導入すると共に、シ",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/11/No.458.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ルク印刷加工にも対応し、多様な素材や製品への",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/11/No.458.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "前処理後は、製品の 8 割以上で必要となるマス",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/11/No.458.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "連続して流れるため、製品形状に応じてレシプロ",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/11/No.458.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "など、人金属製品へのカチオン電着塗装や静電塗装",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/11/No.457.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "これにより、製品形状を",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/11/No.457.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "また、同社で扱う製品は",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/11/No.457.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "コの字形状も多いことから、製品の形状をマルチ",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/11/No.457.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "従来は一部製品で、製品を回転",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/11/No.457.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ムラや長尺製品下側の凹部でのスケ発生が課題と",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/11/No.457.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "の更新で、製品をレシプロ中央で反転させる方式",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/11/No.457.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "象製品がなくなり、塗装ムラもほぼ解消されるな",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/11/No.457.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "工程・製品等のあらゆる情報を確認・共有できる",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/09/No.456.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "また、1 製品当たりの塗装",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/09/No.456.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "貫を設立し、乗用動力運搬車の自社ブランド製品",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/07/No.455.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "その間、自社ブランド製品の拡充、鉛式バッ",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/07/No.455.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "は、塗装製品の移ろいから、天吊りロボットは休",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/06/No.454.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "の協力企業として家電・送風製品を中心に多彩な",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/03/No.453.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "真ん中は、新製品の竹・草刈り機「タケカルゴン」",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/02/No.452.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "製品であるつかみ機「元祖強カグラスパー」の販",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/02/No.452.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "リングするだけで加工や塗装ができる、製品に合",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/02/No.452.pdf",
+    "pass": 2
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "金型から圧造機械・システムまで開発・設計・製造し、幅広いニーズに対応します",
+    "url": "https://www.sunac.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "導入事例に工場ルポNo.457『自動車部品の静電塗装』を追加しました",
+    "url": "https://www.sunac.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "（2） 金型、治具、工具及び各種部品の設計、製造、販売並びに加工",
+    "url": "https://www.sunac.co.jp/about/brief.html",
+    "pass": 1
+   },
+   {
+    "quote": "・第二環状自動車道 大森I.C.より約10分",
+    "url": "https://www.sunac.co.jp/about/brief.html",
+    "pass": 1
+   },
+   {
+    "quote": "「圧造技術教室（FTS）」を開講し、工程設計・金型設計について、ユーザーの技術者を対象に研修会を開催（継続中）",
+    "url": "https://www.sunac.co.jp/about/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "ニューコンポーネント（NC）事業部を発足し、液晶・半導体用洗浄装置事業を創業",
+    "url": "https://www.sunac.co.jp/about/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "同社は自動車部品をはじめ、産業用機械部品などの金属製品にカチオン電着塗装や静電塗装を行う塗装専業メーカー",
+    "url": "https://www.sunac.co.jp/coating/repo/",
+    "pass": 1
+   },
+   {
+    "quote": "大型ロボット用エア静電自動ガン Robo Gun Ⅳ EAB400R（EAB400R/EAB400WBR）",
+    "url": "https://www.sunac.co.jp/coating/repo/",
+    "pass": 1
+   },
+   {
+    "quote": "角度をつけた小型ヘッド構造の自動ガンを採用し、塗装ロボットの軌跡を最適化したことでティーチングの簡易化を実現",
+    "url": "https://www.sunac.co.jp/coating/repo/",
+    "pass": 1
+   },
+   {
+    "quote": "大型ロボット用エア静電自動ガン Robo Gun Ⅳ EAB400R",
+    "url": "https://www.sunac.co.jp/coating/products/",
+    "pass": 1
+   },
+   {
+    "quote": "小型軽量設計により適用範囲が広くロボット塗装等に最適です",
+    "url": "https://www.sunac.co.jp/coating/products/",
+    "pass": 1
+   },
+   {
+    "quote": "同社は自動車部品をはじめ、産業用機械部品などの金属製品にカチオン電着塗装や静電塗装を行う塗装専業メーカー",
+    "url": "https://www.sunac.co.jp/coating/",
+    "pass": 1
+   },
+   {
+    "quote": "導入事例に工場ルポNo.457『自動車部品の静電塗装』を追加しました",
+    "url": "https://www.sunac.co.jp/coating/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様が望むニーズを満たすため、旭サナックでは圧造機械の開発やその性能を最大限に活かす金型設計、そしてアフターサービスが一体となった体制を構築しています",
+    "url": "https://www.sunac.co.jp/forging/",
+    "pass": 1
+   },
+   {
+    "quote": "集積化を続ける半導体デバイスを支えるCMP(chemical mechanical polishing)の研磨パッドを洗浄し、パッドライフとマイクロスクラッチ低減に貢献しています",
+    "url": "https://www.sunac.co.jp/nc/",
+    "pass": 1
+   },
+   {
+    "quote": "2024年圧造技術スクール(工程・金型)開催日程",
+    "url": "https://www.sunac.co.jp/event/category/forging/",
+    "pass": 1
+   },
+   {
+    "quote": "導入事例に工場ルポNo.457『自動車部品の静電塗装』を追加しました",
+    "url": "https://www.sunac.co.jp/topics/category/coating/",
+    "pass": 1
+   },
+   {
+    "quote": "2024年圧造技術スクール(工程・金型)開催日程",
+    "url": "https://www.sunac.co.jp/topics/category/forging/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は塗装機械、圧造機械・金型、洗浄・コーティング装置の分野で、オンリーワンやシェアトップの製品を持つ機械メーカーです",
+    "url": "https://www.sunac.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "さらに、これらの部品の元になる金型も一緒につくっています",
+    "url": "https://www.sunac.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "なぜなら、金型がしっかりしていないと、精密な部品をつくることができないから",
+    "url": "https://www.sunac.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車補修専用スプレイハンドガン Car’Coater MGB40",
+    "url": "https://www.sunac.co.jp/coating/products/discontinued/",
+    "pass": 1
+   },
+   {
+    "quote": "主に、アミューズメント、医療、半導体、防災",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/11/No.458.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "焼き付け乾燥炉出口付近 自動車部品を取り外し 代表取締役の岩瀬 裕紀 氏(左) と課長の休 佑樹 氏(右)",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/11/No.457.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "今回の工場ルポは、自動車産業の中心地・愛知",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/11/No.457.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "県において、自動車部品を主体とした金属焼き付",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/11/No.457.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "が増加し、事業の中心は自動車部品塗装へと移行",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/11/No.457.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "部品などの自動車部品をはじめ、産業用機械部品",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/11/No.457.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "される自動車業界において、特に外観品質にこだ",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/11/No.457.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "わった高精度な塗装技術により、自動車・自動車",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/11/No.457.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "全体の 9 割以上を自動車部品塗装が占めている",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/11/No.457.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "SICH (ES) される自動車部品への防錆性お",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/11/No.457.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "そのため、自動車部品塗装に求められる高",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/11/No.457.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "品質要求の厳しい自動車部品塗装に対応してき",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/11/No.457.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "バーレーザー溶接ロボットなど、加工工程の省人",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/09/No.456.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "建機・農機・自動車・船舶メーカーに正式採用さ",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/07/No.455.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ロと天吊り塗装ロボットによる自動静電塗装ライ",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/06/No.454.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "角部を塗装ロボットが行う (無補正) 塗装システム",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/06/No.454.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "は、塗装製品の移ろいから、天吊りロボットは休",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/06/No.454.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "品、スチール家具のパネル、 自動車部品、 換気フー",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/06/No.454.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "金型や治工具の製作支援、生産性改善や技術の支",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/03/No.453.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "事業内容 : 家電・送風プレジャーノ自動車商",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/03/No.453.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "生産性向上とロボットテイーチングの人簡素化を実現する",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/02/No.452.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "大型ロボット用丸吹きエア静電自動ガンEAB400Rを装着",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/02/No.452.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ついても、試行錯誤を重ねた結果、ロボット化を",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/02/No.452.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "フォークリフト使用時の 出 eee wk 大型ロボット用九吹きエア静電",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/02/No.452.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "き、ロボット塗装を行う (常温乾燥用塗料)",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/02/No.452.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "塗装ロボットには、大型ロボット用丸吹きエア",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/02/No.452.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ムーズにしたい、塗装ノウハウをロボットに移管",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/02/No.452.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "調塗装や協働ロボットによる塗装システムやモデ",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/02/No.452.pdf",
+    "pass": 2
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "米国現地法人 ASAHI AMERICA CORP.（AAC）を全額出資で設立",
+    "url": "https://www.sunac.co.jp/about/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "ドイツ現地法人 AO Machinery Service GmbH.（AMG）を西華産業（株）と折半出資で設立",
+    "url": "https://www.sunac.co.jp/about/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "ホットメルト ポンプユニット AMCシリーズ｜製品｜ニューコンポーネント事業｜旭サナック株式会社",
+    "url": "https://www.sunac.co.jp/nc/products/pump/",
+    "pass": 1
+   },
+   {
+    "quote": "AMC05 AMC10 AMC25 AMC50",
+    "url": "https://www.sunac.co.jp/nc/products/pump/",
+    "pass": 1
+   },
+   {
+    "quote": "AMC05S AMC10S AMC25S AMC50S",
+    "url": "https://www.sunac.co.jp/nc/products/pump/",
+    "pass": 1
+   },
+   {
+    "quote": "AMC05S",
+    "url": "https://www.sunac.co.jp/nc/products/pump/",
+    "pass": 1
+   },
+   {
+    "quote": "AMC10S",
+    "url": "https://www.sunac.co.jp/nc/products/pump/",
+    "pass": 1
+   },
+   {
+    "quote": "AMC25S",
+    "url": "https://www.sunac.co.jp/nc/products/pump/",
+    "pass": 1
+   },
+   {
+    "quote": "AMC50S",
+    "url": "https://www.sunac.co.jp/nc/products/pump/",
+    "pass": 1
+   },
+   {
+    "quote": "AMC02-1 AMC02-2",
+    "url": "https://www.sunac.co.jp/nc/products/pump/",
+    "pass": 1
+   },
+   {
+    "quote": "AMC02-1",
+    "url": "https://www.sunac.co.jp/nc/products/pump/",
+    "pass": 1
+   },
+   {
+    "quote": "AMC02-2",
+    "url": "https://www.sunac.co.jp/nc/products/pump/",
+    "pass": 1
+   },
+   {
+    "quote": "AMC10VS",
+    "url": "https://www.sunac.co.jp/nc/products/pump/",
+    "pass": 1
+   },
+   {
+    "quote": "ルク ‘7am",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/11/No.458.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "わせた CADプCAM システムを構築できれば、 JE",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/02/No.452.pdf",
+    "pass": 2
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "建設機械部品のOEM製造をおこなう同社は、月7,000種類以上に及ぶ多品種のワーク塗装を行っている",
+    "url": "https://www.sunac.co.jp/coating/repo/",
+    "pass": 1
+   },
+   {
+    "quote": "今回、小ロット品の生産ラインにおいて生産効率の低下が課題となっていたことから、小ロット専用の粉体塗装ラインを新設し、生産性の向上を図りました",
+    "url": "https://www.sunac.co.jp/coating/repo/",
+    "pass": 1
+   },
+   {
+    "quote": "ンディング装置、多品種小ロットに最適なファイ",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/09/No.456.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "はなく単品ごとに塗装したい、燃雑な色替えをス",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/02/No.452.pdf",
+    "pass": 2
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "大吐出量仕様・高粘度対応については、弊社までお問い合わせ願います",
+    "url": "https://www.sunac.co.jp/nc/products/pump/",
+    "pass": 1
+   },
+   {
+    "quote": "200℃以上の温度設定が必要な場合は、弊社までお問い合わせ願います",
+    "url": "https://www.sunac.co.jp/nc/products/pump/",
+    "pass": 1
+   },
+   {
+    "quote": "E-mail sunac_c@sunac.co,jp",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/11/No.458.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "E-mail sunac_c@sunac.co.jp",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/11/No.457.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "E-mail sunac_c@sunac.co,jp",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/09/No.456.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "E-mail sunac_c@sunac.coJDp",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/07/No.455.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "E-mail sunac_c@sunac.coJDp",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/06/No.454.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "E-mail sunac_c@sunac.co,jp",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/03/No.453.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "E-mail sunac_c@sunac.coJDp",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/02/No.452.pdf",
+    "pass": 2
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "第 458 回の工場ルポは、人金属および樹脂塗装を",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/11/No.458.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "二工場を、 2024 年に樹脂塗装専用設備および手吹",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/11/No.458.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "(樹脂製)、通信関連製品などを対象に溶剤および",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/11/No.458.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "調環境を整備した樹脂専用塗装設備など、用途や",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/11/No.458.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "事業内容 : 金属および樹脂部品への焼き付け塗",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/11/No.458.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ニウム、ステンレス) 人塗装および樹脂塗装を行う",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/06/No.454.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "玩具の塗装に始まり、その後は金属や樹脂塗装",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/06/No.454.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "また、工場 3 階には金属および樹脂塗装が可能",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/06/No.454.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "インカーへの人金属塗装、検査装置の樹脂製部品へ",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/06/No.454.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "事業内容 : 金属塗装 (溶剤・粉体) ・樹脂塗装",
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/06/No.454.pdf",
+    "pass": 2
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.sunac.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunac.co.jp/about/brief.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunac.co.jp/about/history.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunac.co.jp/coating/repo/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunac.co.jp/mysunac/public/profile",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.sunac.co.jp/mysunac/public/profile/edit",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.sunac.co.jp/coating/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunac.co.jp/forging/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunac.co.jp/nc/products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunac.co.jp/coating/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunac.co.jp/forging/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunac.co.jp/nc/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunac.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunac.co.jp/about/message.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunac.co.jp/about/philosophy.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunac.co.jp/about/landmark.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunac.co.jp/about/factory/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunac.co.jp/about/bases.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunac.co.jp/about/csr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunac.co.jp/event/category/coating/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunac.co.jp/event/category/forging/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunac.co.jp/event/category/nc/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunac.co.jp/topics/category/coating/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunac.co.jp/topics/category/forging/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunac.co.jp/topics/category/nc/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunac.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunac.co.jp/coating/service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunac.co.jp/forging/service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunac.co.jp/coating/products/discontinued/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sunac.co.jp/nc/products/pump/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/03/yakuinjinji_20260325.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/11/No.458.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/11/No.457.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/09/No.456.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/07/No.455.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/06/No.454.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/03/No.453.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/02/No.452.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.sunac.co.jp/sunaccms/wp-content/uploads/2026/11/No.458-224x320.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sunac.co.jp/assets/images/forging/products/products-list_p01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sunac.co.jp/assets/images/forging/products/products-list_p02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sunac.co.jp/assets/images/forging/products/products-list_p11.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sunac.co.jp/assets/images/forging/products/products-list_p03.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sunac.co.jp/assets/images/forging/products/products-list_p04.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sunac.co.jp/assets/images/forging/products/products-list_p05.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sunac.co.jp/assets/images/forging/products/products-list_p06.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sunac.co.jp/assets/images/forging/products/products-list_p12.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sunac.co.jp/assets/images/forging/products/products-list_p13.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sunac.co.jp/assets/images/forging/products/products-list_p08.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sunac.co.jp/assets/images/forging/products/products-list_p09.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/product/detail/2000372257/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://injection-lab.com/technology/64-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2047412/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://job.mynavi.jp/28/pc/search/corp5775/outline.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "旭サナック 圧造機械事業部・金型事業部 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.sunac.co.jp/forging/",
+    "https://mono.ipros.com/product/detail/2000372257/",
+    "https://injection-lab.com/technology/64-2.html",
+    "https://www.sunac.co.jp/forging/faq/",
+    "https://www.zen.co.jp/",
+    "https://www.daytech.co.jp/reason/prototype-mold",
+    "https://www.watanabe-mfg.co.jp/business/mold/",
+    "https://partners.solize.com/manufacturing/technology/rapid-mold",
+    "https://www.sunac.co.jp/",
+    "https://mono.ipros.com/company/detail/2047412/catalog/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "旭サナック 圧造機械事業部・金型事業部 会社概要 事業内容",
+   "results": [
+    "https://www.sunac.co.jp/about/brief.html",
+    "https://mono.ipros.com/company/detail/2047412/",
+    "https://job.mynavi.jp/28/pc/search/corp5775/outline.html",
+    "https://www.sunac.co.jp/forging/",
+    "https://www.cognavi.jp/catalog/101164/000001/",
+    "https://www.city.owariasahi.lg.jp/page/11581.html",
+    "https://www.nipc.or.jp/cgi_bin/membership/detail.cgi?id=138",
+    "https://www.youtube.com/channel/UCoHqaGMNO7onnEWOVAdTgAw",
+    "https://j-fma.or.jp/3kai/kaiin_shoukai/asahisunac.html",
+    "https://ja.wikipedia.org/wiki/旭サナック"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "旭サナック 圧造機械事業部・金型事業部 お問い合わせ メール",
+   "results": [
+    "https://www.sunac.co.jp/contactus/forging.html",
+    "https://www.sunac.co.jp/contactus/contactus_from/sunac",
+    "https://www.sunac.co.jp/contactus/",
+    "https://www.sunac.co.jp/forging/",
+    "https://www.city.owariasahi.lg.jp/page/11581.html",
+    "https://job.mynavi.jp/27/pc/search/corp5775/recruiting_course27014852/recruiting_course.html?site_preference=pc",
+    "https://www.ssemachines.com/Home/Inquiry/message",
+    "https://www.sunac.co.jp/forging/faq/",
+    "https://www.jfa-tanzo.jp/wp-content/uploads/2026/01/%E5%AE%9F%E8%B7%B5%E5%9E%8B%E4%BA%BA%E6%9D%90%E9%A4%8A%E6%88%90%E3%82%B3%E3%83%BC%E3%82%B9%E6%97%A5%E7%A8%8B%E6%9B%B4%E6%96%B0%E7%89%88-R8%E5%B9%B4%E5%BA%A6%E4%BA%BA%E6%9D%90%E8%82%B2%E6%88%90%E4%BA%8B%E6%A5%AD%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85-.pdf",
+    "https://static.lasmoiras.org/お問い合わせフォームお問い合わせ旭サナック株/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com 旭サナック 圧造機械事業部・金型事業部",
+   "results": [
+    "https://note.com/disclosure_picks/n/n04ecd30c31f5",
+    "https://note.com/dapper_squid9109/n/n8ab0601e1a10",
+    "https://note.com/kabutica/n/n542c4f7751a7",
+    "https://note.com/aeddgin/n/ne467c54b7894",
+    "https://note.com/kessankokokku/n/n11ff4eb5b6f5",
+    "https://note.com/legit_snipe297/n/n95e20870c15e",
+    "https://note.com/wise_bobcat3694/n/n9fd58c53845d"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 旭サナック 圧造機械事業部・金型事業部",
+   "results": [
+    "https://x.com/hashtag/旭サナック",
+    "https://jf.x.com/images/media-preview/2122439531681272250",
+    "https://jf.x.com/images/media-preview/2102903775501713566",
+    "https://x.com/kessan_db/status/2043574158496559344",
+    "https://x.com/seika_corp/status/2122140758086234115",
+    "https://x.com/seika_corp/status/2075383836608024619",
+    "https://x.com/Matsuno_Mold/status/2118825129367236904"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 旭サナック 圧造機械事業部・金型事業部",
+   "results": [
+    "https://www.linkedin.com/company/旭サナック（株）",
+    "https://jp.linkedin.com/in/健太-中村-b32491292",
+    "https://jp.linkedin.com/in/哲也-國松-aa53551a6",
+    "https://jp.linkedin.com/in/tetsuya-kunimatsu-722b20358",
+    "https://jp.linkedin.com/in/泉-加藤-a1a35a1a1",
+    "https://jp.linkedin.com/in/大地-加藤-231916285",
+    "https://www.linkedin.com/posts/株式会社-旭鉄工-6160b821b_旭鉄工-製造業-ものづくり-activity-7056003496604561408-3-sr"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 旭サナック 圧造機械事業部・金型事業部",
+   "results": [
+    "https://www.facebook.com/旭サナック-363986167038939/",
+    "https://www.facebook.com/nejibane.news/posts/圧造機械大手の旭サナック愛知県が自社初のバーチャルショールームを開設httpwwwneji-banejpnews20220502_06_01/5405606442824643/",
+    "https://www.facebook.com/emanakgroup/posts/ねじjapan-登録企業紹介旭サナック株式会社様ねじjapanはすべての会員企業向け機能が無料でご利用いただけます本日は旭サナック株式会社様をご紹介します-企業/4662440403773967/",
+    "https://www.facebook.com/nikkan.BusinessLine/posts/名古屋旭サナック愛知県尾張旭市服部修一社長は生産性と段取り作業性の向上を図った２ダイ２ブロータイプのヘッダーｓｈｔを７月１６日に発売する-日刊工業新聞/1286329640164369/",
+    "https://www.facebook.com/kkmarusin1116/posts/先日塗装設備の納入業者である旭サナックさんが主催する年三回の行事であるユーザー技術教室utsに講師として参加しました今年はuts40周年の記念すべき年であり一緒/2100826170198631/",
+    "https://www.facebook.com/旭有機械-190337591615413/",
+    "https://www.facebook.com/aikoudai/posts/電気学科の清家善之教授が岩木賞優秀賞事業賞を同時受賞-電気学科の清家善之教授電気電子材料研究室が旭サナック株式会社九州大学との共同研究で第11回-岩木トライボコ/1960335844091821/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "旭サナック 圧造機械事業部・金型事業部 note 社長",
+   "results": [
+    "https://www.sunac.co.jp/forging/",
+    "https://www.nikkan.co.jp/articles/view/675844",
+    "https://www.sunac.co.jp/forging/technology/",
+    "https://www.nejinews.co.jp/news/fastener/archive/eid11431.html",
+    "https://www.e-toryo.co.jp/companies/sunac-9/",
+    "https://www.chusanren.or.jp/members/a.html",
+    "https://note.com/mobio_osaka/n/nfda4648220a8",
+    "https://kanagata-shimbun.com/210210intervoiew-l-nihon/",
+    "https://www.sunac.co.jp/about/",
+    "https://www.neji-bane.jp/news/20230807_02_05"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "旭サナック 圧造機械事業部・金型事業部 X 投稿",
+   "results": [
+    "https://www.sunac.co.jp/forging/",
+    "https://mono.ipros.com/product/detail/2000372257/",
+    "https://www.youtube.com/channel/UCoHqaGMNO7onnEWOVAdTgAw",
+    "https://www.sunac.co.jp/contactus/forging.html",
+    "https://atsuzouki.net/process/process-3/",
+    "https://www.nejinews.co.jp/archives/12554",
+    "https://x.com/kanagatashimbun",
+    "https://www.kongobyora.co.jp/setsubi/history_setsubi.php",
+    "https://www.sunac.co.jp/",
+    "https://mono.ipros.com/company/detail/2047412/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式30頁／PDF・画像20件／外部4頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式30頁／PDF・画像20件／外部4頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式30頁／PDF・画像20件／外部4頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式30頁／PDF・画像20件／外部4頁・検索9回）"
+ }
+}

@@ -1,0 +1,729 @@
+{
+ "name": "BAQ GmbH Automatisierung & QS",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜AI送信済み",
+ "researched_at": "2026-12-01T13:25:21.896911+00:00",
+ "official_url": "https://www.baq.de/",
+ "identified_by": "given",
+ "profile": {
+  "連絡先": [
+   {
+    "label": "Email",
+    "value": "info@baq.de",
+    "url": "https://www.baq.de/template.cgi?page=kontakt_datenschutz&lang=en",
+    "pass": 1
+   },
+   {
+    "label": "Email",
+    "value": "info@baq.de",
+    "url": "https://www.baq.de/template.cgi?page=kontakt_datenschutz&rubrik=&id=&lang=en",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "files/news/2/bild.jpg§template.cgi?page=artikel_detail&id=2001&lang=en§§5000§Fully automised hardness testing§ROCKWELLmodule§for standardized testing in the production",
+    "url": "https://www.baq.de/",
+    "pass": 1
+   },
+   {
+    "quote": "files/news/18/bild.jpg§https://www.baq.de/template.cgi?page=artikel_liste&rubrik=33&lang=de§§5000§Different probes for§UCI hardness testing§",
+    "url": "https://www.baq.de/",
+    "pass": 1
+   },
+   {
+    "quote": "The BAQ GmbH develops and produces mobile and stationary hardness testing devices for various measuring methods, as well as laboratory equipment to characterize coatings (calotest).",
+    "url": "https://www.baq.de/",
+    "pass": 1
+   },
+   {
+    "quote": "We develop, besides our serial devices Made in Germany, special-purpose solutions fitting to your measuring tasks or for the automated testing procedure.",
+    "url": "https://www.baq.de/",
+    "pass": 1
+   },
+   {
+    "quote": "files/news/2/bild.jpg§template.cgi?page=artikel_detail&id=2001&lang=en§§5000§Fully automised hardness testing§ROCKWELLmodule§for standardized testing in the production",
+    "url": "https://www.baq.de/template.cgi?page=baq_unternehmensprofil&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "files/news/18/bild.jpg§https://www.baq.de/template.cgi?page=artikel_liste&rubrik=33&lang=de§§5000§Different probes for§UCI hardness testing§",
+    "url": "https://www.baq.de/template.cgi?page=baq_unternehmensprofil&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "The product range covers stationary and portable hardness testers (Vickers, Rockwell, Brinell, Shore, impact hardness and ultrasonic contact impedance (UCI) method) as well as devices for testing layer thickness, abrasion resistance, scratching resistance and coating adhesion strength.",
+    "url": "https://www.baq.de/template.cgi?page=baq_unternehmensprofil&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "These devices are used in all areas of material testing, e.g. inspection of incoming goods, production, research and development.",
+    "url": "https://www.baq.de/template.cgi?page=baq_unternehmensprofil&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "and others as well as in-house development and production in Germany guarantee good quality and optimal service.",
+    "url": "https://www.baq.de/template.cgi?page=baq_unternehmensprofil&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "files/news/2/bild.jpg§template.cgi?page=artikel_detail&id=2001&lang=en§§5000§Fully automised hardness testing§ROCKWELLmodule§for standardized testing in the production",
+    "url": "https://www.baq.de/template.cgi?page=kontakt_daten&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "files/news/18/bild.jpg§https://www.baq.de/template.cgi?page=artikel_liste&rubrik=33&lang=de§§5000§Different probes for§UCI hardness testing§",
+    "url": "https://www.baq.de/template.cgi?page=kontakt_daten&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Here you can see our products and we are able to advise you directly.",
+    "url": "https://www.baq.de/template.cgi?page=kontakt_daten&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Orders from abroad are processed directly or by local resellers.",
+    "url": "https://www.baq.de/template.cgi?page=kontakt_daten&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "files/news/2/bild.jpg§template.cgi?page=artikel_detail&id=2001&lang=en§§5000§Fully automised hardness testing§ROCKWELLmodule§for standardized testing in the production",
+    "url": "https://www.baq.de/template.cgi?page=kontakt_formular&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "files/news/18/bild.jpg§https://www.baq.de/template.cgi?page=artikel_liste&rubrik=33&lang=de§§5000§Different probes for§UCI hardness testing§",
+    "url": "https://www.baq.de/template.cgi?page=kontakt_formular&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "files/news/2/bild.jpg§template.cgi?page=artikel_detail&id=2001&lang=en§§5000§Fully automised hardness testing§ROCKWELLmodule§for standardized testing in the production",
+    "url": "https://www.baq.de/template.cgi?page=baq_unternehmensprofil&rubrik=&id=&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "files/news/18/bild.jpg§https://www.baq.de/template.cgi?page=artikel_liste&rubrik=33&lang=de§§5000§Different probes for§UCI hardness testing§",
+    "url": "https://www.baq.de/template.cgi?page=baq_unternehmensprofil&rubrik=&id=&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "The product range covers stationary and portable hardness testers (Vickers, Rockwell, Brinell, Shore, impact hardness and ultrasonic contact impedance (UCI) method) as well as devices for testing layer thickness, abrasion resistance, scratching resistance and coating adhesion strength.",
+    "url": "https://www.baq.de/template.cgi?page=baq_unternehmensprofil&rubrik=&id=&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "These devices are used in all areas of material testing, e.g. inspection of incoming goods, production, research and development.",
+    "url": "https://www.baq.de/template.cgi?page=baq_unternehmensprofil&rubrik=&id=&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "and others as well as in-house development and production in Germany guarantee good quality and optimal service.",
+    "url": "https://www.baq.de/template.cgi?page=baq_unternehmensprofil&rubrik=&id=&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "files/news/2/bild.jpg§template.cgi?page=artikel_detail&id=2001&lang=en§§5000§Fully automised hardness testing§ROCKWELLmodule§for standardized testing in the production",
+    "url": "https://www.baq.de/template.cgi?page=kontakt_daten&rubrik=&id=&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "files/news/18/bild.jpg§https://www.baq.de/template.cgi?page=artikel_liste&rubrik=33&lang=de§§5000§Different probes for§UCI hardness testing§",
+    "url": "https://www.baq.de/template.cgi?page=kontakt_daten&rubrik=&id=&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Here you can see our products and we are able to advise you directly.",
+    "url": "https://www.baq.de/template.cgi?page=kontakt_daten&rubrik=&id=&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Orders from abroad are processed directly or by local resellers.",
+    "url": "https://www.baq.de/template.cgi?page=kontakt_daten&rubrik=&id=&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "files/news/2/bild.jpg§template.cgi?page=artikel_detail&id=2001&lang=en§§5000§Fully automised hardness testing§ROCKWELLmodule§for standardized testing in the production",
+    "url": "https://www.baq.de/template.cgi?page=kontakt_datenschutz&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "files/news/18/bild.jpg§https://www.baq.de/template.cgi?page=artikel_liste&rubrik=33&lang=de§§5000§Different probes for§UCI hardness testing§",
+    "url": "https://www.baq.de/template.cgi?page=kontakt_datenschutz&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Personal data (usually referred to just as \"data\" below) will only be processed by us to the extent necessary and for the purpose of providing a functional and user-friendly website, including its contents, and the services offered there.",
+    "url": "https://www.baq.de/template.cgi?page=kontakt_datenschutz&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Our privacy policy is structured as follows:",
+    "url": "https://www.baq.de/template.cgi?page=kontakt_datenschutz&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "III. Information about the data processing",
+    "url": "https://www.baq.de/template.cgi?page=kontakt_datenschutz&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "The party responsible for this website (the \"controller\") for purposes of data protection law is:",
+    "url": "https://www.baq.de/template.cgi?page=kontakt_datenschutz&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "With regard to the data processing to be described in more detail below, users and data subjects have the right",
+    "url": "https://www.baq.de/template.cgi?page=kontakt_datenschutz&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "to confirmation of whether data concerning them is being processed, information about the data being processed, further information about the nature of the data processing, and copies of the data (cf. also Art. 15 GDPR);",
+    "url": "https://www.baq.de/template.cgi?page=kontakt_datenschutz&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "to correct or complete incorrect or incomplete data (cf. also Art. 16 GDPR);",
+    "url": "https://www.baq.de/template.cgi?page=kontakt_datenschutz&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "to the immediate deletion of data concerning them (cf. also Art. 17 DSGVO), or, alternatively, if further processing is necessary as stipulated in Art. 17 Para. 3 GDPR, to restrict said processing per Art. 18 GDPR;",
+    "url": "https://www.baq.de/template.cgi?page=kontakt_datenschutz&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "to receive copies of the data concerning them and/or provided by them and to have the same transmitted to other providers/controllers (cf. also Art. 20 GDPR);",
+    "url": "https://www.baq.de/template.cgi?page=kontakt_datenschutz&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "to file complaints with the supervisory authority if they believe that data concerning them is being processed by the controller in breach of data protection provisions (see also Art. 77 GDPR).",
+    "url": "https://www.baq.de/template.cgi?page=kontakt_datenschutz&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "In addition, the controller is obliged to inform all recipients to whom it discloses data of any such corrections, deletions, or restrictions placed on processing the same per Art. 16, 17 Para. 1, 18 GDPR. However, this obligation does not apply if such notification is impossible or involves a disproportionate effort. Nevertheless, users have a right to information about these recipients.",
+    "url": "https://www.baq.de/template.cgi?page=kontakt_datenschutz&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Likewise, under Art. 21 GDPR, users and data subjects have the right to object to the controller's future processing of their data pursuant to Art. 6 Para. 1 lit. f) GDPR. In particular, an objection to data processing for the purpose of direct advertising is permissible.",
+    "url": "https://www.baq.de/template.cgi?page=kontakt_datenschutz&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Your data processed when using our website will be deleted or blocked as soon as the purpose for its storage ceases to apply, provided the deletion of the same is not in breach of any statutory storage obligations or unless otherwise stipulated below.",
+    "url": "https://www.baq.de/template.cgi?page=kontakt_datenschutz&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "This processing makes our website more user-friendly, efficient, and secure, allowing us, for example, to display our website in different languages or to offer a shopping cart function.",
+    "url": "https://www.baq.de/template.cgi?page=kontakt_datenschutz&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "If the processing does not serve to initiate or process a contract, our legitimate interest lies in improving the functionality of our website. The legal basis is then Art. 6 Para. 1 lit. f) GDPR.",
+    "url": "https://www.baq.de/template.cgi?page=kontakt_datenschutz&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "If you contact us via email or the contact form, the data you provide will be used for the purpose of processing your request. We must have this data in order to process and answer your inquiry; otherwise we will not be able to answer it in full or at all.",
+    "url": "https://www.baq.de/template.cgi?page=kontakt_datenschutz&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "The legal basis for this data processing is Art. 6 Para. 1 lit. b) GDPR.",
+    "url": "https://www.baq.de/template.cgi?page=kontakt_datenschutz&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "We use Google Analytics on our website. This is a web analytics service provided by Google Inc., 1600 Amphitheatre Parkway, Mountain View, CA 94043 (hereinafter: Google).",
+    "url": "https://www.baq.de/template.cgi?page=kontakt_datenschutz&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Through certification according to the EU-US Privacy Shield",
+    "url": "https://www.baq.de/template.cgi?page=kontakt_datenschutz&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "https://www.privacyshield.gov/participant?id=a2zt000000001L5AAI&status=Active",
+    "url": "https://www.baq.de/template.cgi?page=kontakt_datenschutz&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Google guarantees that it will follow the EU's data protection regulations when processing data in the United States.",
+    "url": "https://www.baq.de/template.cgi?page=kontakt_datenschutz&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "The Google Analytics service is used to analyze how our website is used. The legal basis is Art. 6 Para. 1 lit. f) GDPR. Our legitimate interest lies in the analysis, optimization, and economic operation of our site.",
+    "url": "https://www.baq.de/template.cgi?page=kontakt_datenschutz&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "The data collected in this way is in turn used by Google to provide us with an evaluation of visits to our website and what visitors do once there. This data can also be used to provide other services related to the use of our website and of the internet in general.",
+    "url": "https://www.baq.de/template.cgi?page=kontakt_datenschutz&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "files/news/2/bild.jpg§template.cgi?page=artikel_detail&id=2001&lang=en§§5000§Fully automised hardness testing§ROCKWELLmodule§for standardized testing in the production",
+    "url": "https://www.baq.de/template.cgi?page=kontakt_formular&rubrik=&id=&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "files/news/18/bild.jpg§https://www.baq.de/template.cgi?page=artikel_liste&rubrik=33&lang=de§§5000§Different probes for§UCI hardness testing§",
+    "url": "https://www.baq.de/template.cgi?page=kontakt_formular&rubrik=&id=&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "files/news/2/bild.jpg§template.cgi?page=artikel_detail&id=2001&lang=en§§5000§Fully automised hardness testing§ROCKWELLmodule§for standardized testing in the production",
+    "url": "https://www.baq.de/template.cgi?page=kontakt_datenschutz&rubrik=&id=&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "files/news/18/bild.jpg§https://www.baq.de/template.cgi?page=artikel_liste&rubrik=33&lang=de§§5000§Different probes for§UCI hardness testing§",
+    "url": "https://www.baq.de/template.cgi?page=kontakt_datenschutz&rubrik=&id=&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Personal data (usually referred to just as \"data\" below) will only be processed by us to the extent necessary and for the purpose of providing a functional and user-friendly website, including its contents, and the services offered there.",
+    "url": "https://www.baq.de/template.cgi?page=kontakt_datenschutz&rubrik=&id=&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Our privacy policy is structured as follows:",
+    "url": "https://www.baq.de/template.cgi?page=kontakt_datenschutz&rubrik=&id=&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "III. Information about the data processing",
+    "url": "https://www.baq.de/template.cgi?page=kontakt_datenschutz&rubrik=&id=&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "The party responsible for this website (the \"controller\") for purposes of data protection law is:",
+    "url": "https://www.baq.de/template.cgi?page=kontakt_datenschutz&rubrik=&id=&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "With regard to the data processing to be described in more detail below, users and data subjects have the right",
+    "url": "https://www.baq.de/template.cgi?page=kontakt_datenschutz&rubrik=&id=&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "to confirmation of whether data concerning them is being processed, information about the data being processed, further information about the nature of the data processing, and copies of the data (cf. also Art. 15 GDPR);",
+    "url": "https://www.baq.de/template.cgi?page=kontakt_datenschutz&rubrik=&id=&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "to correct or complete incorrect or incomplete data (cf. also Art. 16 GDPR);",
+    "url": "https://www.baq.de/template.cgi?page=kontakt_datenschutz&rubrik=&id=&lang=en",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Orders from abroad are processed directly or by local resellers.",
+    "url": "https://www.baq.de/template.cgi?page=kontakt_daten&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Orders from abroad are processed directly or by local resellers.",
+    "url": "https://www.baq.de/template.cgi?page=kontakt_daten&rubrik=&id=&lang=en",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "The data collected in this way is in turn used by Google to provide us with an evaluation of visits to our website and what visitors do once there. This data can also be used to provide other services related to the use of our website and of the internet in general.",
+    "url": "https://www.baq.de/template.cgi?page=kontakt_datenschutz&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "The data collected in this way is in turn used by Google to provide us with an evaluation of visits to our website and what visitors do once there. This data can also be used to provide other services related to the use of our website and of the internet in general.",
+    "url": "https://www.baq.de/template.cgi?page=kontakt_datenschutz&rubrik=&id=&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Your appointment request will be sent to the manufacturer with your name and e-mail address. You will receive your appointment confirmation by e-mail from BAQ GmbH Automatisierung & QS.",
+    "url": "https://www.control-messe.de/en/Exhibitor-Index/43680-baq-gmbh/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "If you contact us via email or the contact form, the data you provide will be used for the purpose of processing your request. We must have this data in order to process and answer your inquiry; otherwise we will not be able to answer it in full or at all.",
+    "url": "https://www.baq.de/template.cgi?page=kontakt_datenschutz&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "If you contact us via email or the contact form, the data you provide will be used for the purpose of processing your request. We must have this data in order to process and answer your inquiry; otherwise we will not be able to answer it in full or at all.",
+    "url": "https://www.baq.de/template.cgi?page=kontakt_datenschutz&rubrik=&id=&lang=en",
+    "pass": 1
+   },
+   {
+    "quote": "Your appointment request will be sent to the manufacturer with your name and e-mail address. You will receive your appointment confirmation by e-mail from BAQ GmbH Automatisierung & QS.",
+    "url": "https://www.control-messe.de/en/Exhibitor-Index/43680-baq-gmbh/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Exhibitor details of: BAQ GmbH - control-messe.de — Feb 6, 2025 · BAQ GmbH Automatisierung & QS 06. February 2025. The dynaROCK III works according to the Leeb rebound hardness test method for metallic materials (DIN EN ISO 16859 and ASTM A956). It is developed and produced by BAQ GmbH. The dynaROCK III combines easy operation with high precision and reliability. For different applications, six ..",
+    "url": "https://www.control-messe.de/en/Exhibitor-Index/43680-baq-gmbh/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.baq.de/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.baq.de/template.cgi?page=baq_unternehmensprofil&lang=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.baq.de/template.cgi?page=kontakt_daten&lang=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.baq.de/template.cgi?page=kontakt_formular&lang=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.baq.de/template.cgi?page=baq_unternehmensprofil&rubrik=&id=&lang=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.baq.de/template.cgi?page=kontakt_daten&rubrik=&id=&lang=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.baq.de/template.cgi?page=kontakt_datenschutz&lang=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.baq.de/template.cgi?page=kontakt_formular&rubrik=&id=&lang=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.baq.de/template.cgi?page=kontakt_datenschutz&rubrik=&id=&lang=en",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.control-messe.de/en/Exhibitor-Index/43680-baq-gmbh/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tw.linkedin.com/company/baq-gmbh-bs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%90%E3%83%BC%E3%82%AC%E3%83%BC%E3%83%BB%E3%83%90%E3%83%BC%E3%83%9E%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%8A%E3%83%8F%E3%83%BC",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.control-messe.de/en/Exhibitor-Index/43680-baq-gmbh/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.control-messe.de/en/Exhibitor-Index/43680-baq-gmbh/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/baq-gmbh-bs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://baq-tdc.com/en/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.control-messe.de/en/Exhibitor-Index/43680-baq-gmbh/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sap.com/partners/partner-program",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/B&Q",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/baq",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/the-baq-gmbh/535444187",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/509527-99",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "BAQ GmbH Automatisierung & QS 日本 導入",
+   "results": [
+    "https://www.baq.de/template.cgi?page=start&lang=en",
+    "https://www.control-messe.de/en/Exhibitor-Index/43680-baq-gmbh/",
+    "https://www.baq.de/template.cgi?page=start&lang=de",
+    "https://tw.linkedin.com/company/baq-gmbh-bs",
+    "https://www.directindustry.com/prod/baq-gmbh-122821.html",
+    "https://ndtsupply.com/hardness-testers-portable/uci-ultrasonic-contact-impedence-mic/baq/baq-alphadur-mini-uci-hardness-tester/",
+    "https://app.implisense.com/en/companies/baq-automatisierungs-und-qualitaetssicherungsges-mbh-braunschweig--DEFU739U3V39"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BAQ GmbH Automatisierung & QS 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ニューバーガー・バーマン",
+    "https://ja.wikipedia.org/wiki/ダナハー",
+    "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "https://www.control-messe.de/en/Exhibitor-Index/43680-baq-gmbh/",
+    "https://www.atlassian.com/ja/blog/atlassian-japan-launched",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BAQ GmbH Automatisierung & QS Japan",
+   "results": [
+    "https://www.baq.de/template.cgi?page=start&lang=en",
+    "https://www.control-messe.de/en/Exhibitor-Index/43680-baq-gmbh/",
+    "https://www.baq.de/template.cgi?page=start&lang=de",
+    "https://www.linkedin.com/company/baq-gmbh-bs",
+    "https://www.directindustry.com/prod/baq-gmbh-122821.html",
+    "https://app.implisense.com/en/companies/baq-automatisierungs-und-qualitaetssicherungsges-mbh-braunschweig--DEFU739U3V39",
+    "https://www.control-messe.de/Ausstellerverzeichnis/43680-baq-gmbh/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BAQ GmbH Automatisierung & QS manufacturing customer case study",
+   "results": [
+    "https://baq-tdc.com/en/case-studies/",
+    "https://www.baq.de/template.cgi?page=start&lang=en",
+    "https://www.control-messe.de/en/Exhibitor-Index/43680-baq-gmbh/",
+    "https://www.baq.de/template.cgi?page=start&lang=de",
+    "https://www.linkedin.com/company/baq-gmbh-bs",
+    "https://baq-tdc.com/case-studies/",
+    "https://www.kks.com.au/baq-automation-and-quality-assurance-in-material-testing-product-overview/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BAQ GmbH Automatisierung & QS white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.sap.com/partners/partner-program",
+    "https://www.godaddy.com/en/reseller-program",
+    "https://www.salesforce.com/partners/become-a-partner/",
+    "https://www.reseller.co.nz/",
+    "https://learn.microsoft.com/en-us/partner-center/enroll/enroll-as-indirect-reseller"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "BAQ GmbH Automatisierung & QS founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/B&Q",
+    "https://www.crunchbase.com/organization/baq",
+    "https://www.zoominfo.com/c/the-baq-gmbh/535444187",
+    "https://pitchbook.com/profiles/company/509527-99",
+    "https://www.crunchbase.com/organization/baq-9778",
+    "https://www.datanyze.com/companies/bac-qs/480487045",
+    "https://craft.co/b-q"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com BAQ GmbH Automatisierung & QS",
+   "results": [
+    "https://note.com/dashboard",
+    "https://note.com/lithe_allium4803",
+    "https://note.com/tag/生徒会",
+    "https://note.com/eager_tiger5557",
+    "https://note.com/kentabright",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/kouga_yun/n/n73a8360976fc"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com BAQ GmbH Automatisierung & QS",
+   "results": [
+    "https://x.com/NFLSTROUD/status/2123533406470545762",
+    "https://x.com/afkostka/status/2122728453673758979",
+    "https://x.com/TDavenport_NFL/status/2123151312934084792",
+    "https://x.com/giana_jade/status/2124618838868439311",
+    "https://x.com/tombogert/status/2124292215883395103",
+    "https://x.com/NickiJhabvala/status/2122420120702324845",
+    "https://x.com/calvinwatkins/status/2123474551632015786"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com BAQ GmbH Automatisierung & QS",
+   "results": [
+    "https://www.linkedin.com/company/baq-gmbh-bs",
+    "https://www.linkedin.com/posts/baq-gmbh-bs_activity-7505986436429553664-PcbQ",
+    "https://de.linkedin.com/in/hendrik-siebert-328984172/en",
+    "https://www.linkedin.com/posts/baq-gmbh-bs_hardness-hardnesstesting-qualityassurance-activity-7082669051176443904-TeDn",
+    "https://www.linkedin.com/company/boka-automatisierung-gmbh",
+    "https://www.linkedin.com/posts/baq-gmbh-bs_hardness-hardnesstesting-activity-6952547017902440448-jns1",
+    "https://www.linkedin.com/posts/baq-gmbh-bs_hardness-hardnesstesting-ndt-activity-7104791535807774720-a88x"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com BAQ GmbH Automatisierung & QS",
+   "results": [
+    "https://www.facebook.com/baq-gmbh/",
+    "https://www.facebook.com/BAQ-GmbH-246366193963105/",
+    "https://secure.facebook.com/login/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/automatisierungen.de/",
+    "https://www.facebook.com/baggmbh/",
+    "https://www.facebook.com/gsautomatisierung/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BAQ GmbH Automatisierung & QS note 社長",
+   "results": [
+    "https://www.baq.de/template.cgi?page=start&lang=en",
+    "https://www.baq.de/template.cgi?page=kontakt_impressum&lang=en",
+    "https://www.control-messe.de/en/Exhibitor-Index/43680-baq-gmbh/",
+    "https://www.linkedin.com/company/baq-gmbh-bs",
+    "https://app.implisense.com/en/companies/baq-automatisierungs-und-qualitaetssicherungsges-mbh-braunschweig--DEFU739U3V39",
+    "https://de.linkedin.com/in/hendrik-siebert-328984172/en",
+    "https://handelsregister-online.de/firma/baq-automatisierungs-und-qualitaetssicherungsges-mbh-braunschweig-hrb-3503"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BAQ GmbH Automatisierung & QS X 投稿",
+   "results": [
+    "https://www.baq.de/template.cgi?page=start&lang=en",
+    "https://www.control-messe.de/en/Exhibitor-Index/43680-baq-gmbh/",
+    "https://www.baq.de/template.cgi?page=start&lang=de",
+    "https://www.control-messe.de/Ausstellerverzeichnis/43680-baq-gmbh/",
+    "https://www.youtube.com/watch?v=gH7R0FETjyI",
+    "https://www.youtube.com/watch?v=6fLemWLOT0w",
+    "https://beq-gmbh.de/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部18頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部18頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部18頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部18頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部18頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部18頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部18頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式9頁／PDF・画像0件／外部18頁・検索12回）"
+ }
+}

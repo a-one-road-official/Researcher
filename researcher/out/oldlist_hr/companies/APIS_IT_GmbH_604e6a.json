@@ -1,0 +1,425 @@
+{
+ "name": "APIS IT GmbH",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜AI送信済み",
+ "researched_at": "2026-12-01T13:24:10.408436+00:00",
+ "official_url": "https://www.apis.de/en/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "APIS IQ-Software is the reference product in the field of FMEA and risk analysis and has been meeting the highest demands of well over a thousand companies worldwide for years.",
+    "url": "https://www.apis.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Try our software APIS IQ-RM PRO",
+    "url": "https://www.apis.de/en/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "APIS IT GmbH - LinkedIn — APIS® IQ‑Software is an industry‑leading solution for FMEA, Risk Analysis, and Functional Safety. Since 1992, our tools have helped organizations run rigorous risk assessments, optimize products...",
+    "url": "https://sg.linkedin.com/company/apisinformationstechnologiengmbh",
+    "pass": 3
+   },
+   {
+    "quote": "APIS IT GmbH | 领英 - 领英 (中国) — APIS® IQ‑Software is an industry‑leading solution for FMEA, Risk Analysis, and Functional Safety. Since 1992, our tools have helped organizations run rigorous risk assessments, optimize products...",
+    "url": "https://cn.linkedin.com/company/apisinformationstechnologiengmbh",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "RCE Security GmbH (@rcesecurity) / X RCE Security provides penetration testing, source code reviews, bug bounty support, and offensive security services for web, mobile, APIs, and infrastructure.",
+    "url": "https://x.com/rcesecurity",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "APIS IT GmbH - LinkedIn In 2025, APIS became part of PeakAvenue — joining Isograph, PLATO, iqs, and OSSENO Software — to build a connected portfolio of world‑class engineering and quality solutions.",
+    "url": "https://www.linkedin.com/company/apisinformationstechnologiengmbh",
+    "pass": 3
+   },
+   {
+    "quote": "APIS IT GmbH | LinkedIn APIS® IQ‑Software is an industry‑leading solution for FMEA, Risk Analysis, and Functional Safety. Since 1992, our tools have helped organizations run rigorous risk assessments, optimize products...",
+    "url": "https://in.linkedin.com/company/apisinformationstechnologiengmbh",
+    "pass": 3
+   },
+   {
+    "quote": "APIS IT GmbH | 领英 - 领英 (中国) APIS® IQ‑Software is an industry‑leading solution for FMEA, Risk Analysis, and Functional Safety. Since 1992, our tools have helped organizations run rigorous risk assessments, optimize products...",
+    "url": "https://cn.linkedin.com/company/apisinformationstechnologiengmbh",
+    "pass": 3
+   },
+   {
+    "quote": "APIS IT GmbH - LinkedIn APIS® IQ‑Software is an industry‑leading solution for FMEA, Risk Analysis, and Functional Safety. Since 1992, our tools have helped organizations run rigorous risk assessments, optimize products...",
+    "url": "https://www.linkedin.com/company/apisinformationstechnologiengmbh",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "A.P.I Security | Chicago IL - FacebookApis - Agenzia per il lavoro | Salerno - FacebookFacebookAPIS-Germany - Facebook A.P.I Security Fastest Growing Private Security Service Indiana/Illinois. Illinois’s Concealed Carry ... See more Nov 18, 2026 · Siamo qui per incontrare aziende e professionisti, ascoltare le loro esigenze e contribuire a creare il giusto incontro tra talenti e opportunità. Perch",
+    "url": "https://www.facebook.com/AngelProtectionInvestigation/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.apis.de/en/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E4%BA%8B%E5%89%8D%E6%97%85%E5%AE%A2%E6%83%85%E5%A0%B1%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ibm.com/jp-ja/case-studies/apis-it",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ibm.com/jp-ja/case-studies/apis-it-aiops",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://news.microsoft.com/source/asia/features/microsoft-names-miki-tsusaka-and-yang-hou-to-lead-its-business-across-asia/?lang=ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.analog.com/jp/who-we-are/corporate-information.html",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://sg.linkedin.com/company/apisinformationstechnologiengmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://cn.linkedin.com/company/apisinformationstechnologiengmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.ibm.com/case-studies/apis-it-aiops",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ibm.com/case-studies/apis-it-z-aiops-transformation",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/ibm/case-study/apis-it-protects-its-containerized-environment-with-ibm-spectrum-protect-plus",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.mycompanyworks.com/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shopify.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.appspace.com/resellers-alliances/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/apis-informationstechnologien-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/apis/i6morkcwzdpo5vubj",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/755546-95",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/apis-it/financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/rcesecurity",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/apisinformationstechnologiengmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/apisinformationstechnologiengmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://cn.linkedin.com/company/apisinformationstechnologiengmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/AngelProtectionInvestigation/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/apisinformationstechnologiengmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/apisinformationstechnologiengmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "APIS IT GmbH 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/事前旅客情報システム",
+    "https://www.ibm.com/jp-ja/case-studies/apis-it",
+    "https://www.apis.de/en",
+    "https://www.ibm.com/jp-ja/case-studies/apis-it-aiops",
+    "https://www.apis.de/en/company/about-apis",
+    "https://www.argo-graph.co.jp/product-service/apis-iq/",
+    "https://www.redhat.com/ja/success-stories/apis-it"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "APIS IT GmbH 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://news.microsoft.com/source/asia/features/microsoft-names-miki-tsusaka-and-yang-hou-to-lead-its-business-across-asia/?lang=ja",
+    "https://www.analog.com/jp/who-we-are/corporate-information.html",
+    "https://www.u-blox.com/en/about-us/sales-network-offices/japan-2",
+    "https://www.workday.com/ja-jp/pages/company-information-jp.html",
+    "https://biz.toyokeizai.net/data/service/detail/id=418"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "APIS IT GmbH Japan",
+   "results": [
+    "https://www.apis.de/en/company/locations",
+    "https://www.apis.de/en/company/about-apis",
+    "https://sg.linkedin.com/company/apisinformationstechnologiengmbh",
+    "https://cn.linkedin.com/company/apisinformationstechnologiengmbh",
+    "https://www.argo-graph.co.jp/product-service/apis-iq/",
+    "https://www.api.de/en/",
+    "https://www.apis-iq.cn/en/category/company/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "APIS IT GmbH manufacturing customer case study",
+   "results": [
+    "https://www.ibm.com/case-studies/apis-it-aiops",
+    "https://www.ibm.com/case-studies/apis-it-z-aiops-transformation",
+    "https://www.apis.de/en/company/our-customers",
+    "https://www.casestudies.com/company/ibm/case-study/apis-it-protects-its-containerized-environment-with-ibm-spectrum-protect-plus",
+    "https://www.apis.de/en",
+    "https://www.linkedin.com/pulse/client-case-study-global-apis-ictseuropesystems-eld3e",
+    "https://www.casestudies.com/company/mulesoft/case-study/airbus-digital-transformation-takes-flight-with-apis"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "APIS IT GmbH white label OR reseller OR partner program",
+   "results": [
+    "https://www.mycompanyworks.com/reseller",
+    "https://www.shopify.com/partners",
+    "https://www.appspace.com/resellers-alliances/",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.namesilo.com/reseller",
+    "https://www.seoreseller.com/",
+    "https://www.vizrt.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "APIS IT GmbH founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/apis-informationstechnologien-revenue",
+    "https://www.thecompanycheck.com/company/b/apis/i6morkcwzdpo5vubj",
+    "https://pitchbook.com/profiles/company/755546-95",
+    "https://www.cbinsights.com/company/apis-it/financials",
+    "https://rocketreach.co/apis-informationstechnologien-gmbh-profile_b401bedbffefb466",
+    "https://www.zoominfo.com/c/apis-informationstechnologien-gmbh/6999710",
+    "https://www.cbinsights.com/company/apis-informationstechnologien"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com APIS IT GmbH",
+   "results": [
+    "https://note.com/hashtag/ギャンブル依存症",
+    "https://note.com/contest/創作大賞2026",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/dashboard",
+    "https://note.com/royal_vole835",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/turon/n/n1ca87a614f37"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com APIS IT GmbH",
+   "results": [
+    "https://x.com/",
+    "https://x.com/rcesecurity",
+    "https://help.x.com/en/rules-and-policies/x-api",
+    "https://x.com/ACM_GmbH",
+    "https://legal.x.com/content/dam/legal-twitter/site-assets/x-privacy-policy-2026-09-21/en/x-privacy-policy-2026-09-21.pdf",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/here"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com APIS IT GmbH",
+   "results": [
+    "https://www.linkedin.com/company/apisinformationstechnologiengmbh",
+    "https://in.linkedin.com/company/apisinformationstechnologiengmbh",
+    "https://cn.linkedin.com/company/apisinformationstechnologiengmbh",
+    "https://hr.linkedin.com/company/apis-it-d-o-o-",
+    "https://www.linkedin.com/posts/apisinformationstechnologiengmbh_empower-your-success-with-apis-iq-software-activity-7201195507837267968-YSW8",
+    "https://www.linkedin.com/posts/apisinformationstechnologiengmbh_feature-apisinformationstechnologiengmbh-activity-7297560151014711297-mxKH",
+    "https://de.linkedin.com/company/apigmbh"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com APIS IT GmbH",
+   "results": [
+    "https://www.facebook.com/100093908150265/",
+    "https://www.facebook.com/apiseuropegmbh/",
+    "https://www.facebook.com/apiGmbH/about/",
+    "https://www.facebook.com/AngelProtectionInvestigation/",
+    "https://www.facebook.com/apis.apl/",
+    "https://www.facebook.com/ApisGermany/",
+    "https://www.facebook.com/apiComputerhandelGmbH/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "APIS IT GmbH note 社長",
+   "results": [
+    "https://www.apis.de/en/company/about-apis/history",
+    "https://www.apis.de/en/company",
+    "https://www.linkedin.com/company/apisinformationstechnologiengmbh",
+    "https://www.cbinsights.com/company/apis-it/people",
+    "https://openregister.de/company/DE-HRB-R2604-8595",
+    "https://in.linkedin.com/company/apisinformationstechnologiengmbh",
+    "https://cn.linkedin.com/company/apisinformationstechnologiengmbh"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "APIS IT GmbH X 投稿",
+   "results": [
+    "https://www.linkedin.com/company/apisinformationstechnologiengmbh",
+    "https://www.xing.com/pages/apisitgmbh",
+    "https://www.apis.de/en/company",
+    "https://x.com/Aipictors/status/2127418510246834267",
+    "https://qiita.com/sky2432/items/9a89443e08d6b77b4687",
+    "https://note.com/sakurabaamu/n/nc0849b8ee95f",
+    "https://note.com/yaoyoroztech/n/n818fbc6e2477"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）"
+ }
+}

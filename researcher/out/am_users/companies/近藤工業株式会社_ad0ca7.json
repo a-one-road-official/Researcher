@@ -1,0 +1,1085 @@
+{
+ "name": "近藤工業株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T13:21:46.156862+00:00",
+ "official_url": "https://kdmfg.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表",
+    "value": "近藤　徹",
+    "url": "https://kdmfg.co.jp/company/about/",
+    "pass": 1
+   },
+   {
+    "label": "(社長",
+    "value": "近藤/営業課:内山)",
+    "url": "https://kdmfg.co.jp/service/senban/",
+    "pass": 1
+   },
+   {
+    "label": "(社長",
+    "value": "近藤/営業課:内山)",
+    "url": "https://kdmfg.co.jp/service/fries/",
+    "pass": 1
+   },
+   {
+    "label": "(社長",
+    "value": "近藤/営業課:内山)",
+    "url": "https://kdmfg.co.jp/service/kenma/",
+    "pass": 1
+   },
+   {
+    "label": "(社長",
+    "value": "近藤/営業課:内山)",
+    "url": "https://kdmfg.co.jp/service/kensa/",
+    "pass": 1
+   },
+   {
+    "label": "(社長",
+    "value": "近藤/営業課:内山)",
+    "url": "https://kdmfg.co.jp/service/wire/",
+    "pass": 1
+   },
+   {
+    "label": "(社長",
+    "value": "近藤/営業課:内山)",
+    "url": "https://kdmfg.co.jp/service/3dscan/",
+    "pass": 1
+   },
+   {
+    "label": "(社長",
+    "value": "近藤/営業課:内山)",
+    "url": "https://kdmfg.co.jp/service/jig/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "愛知県刈谷市小垣江町池上58",
+    "url": "https://kdmfg.co.jp/company/about/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "愛知県刈谷市小垣江町池上58",
+    "url": "https://kdmfg.co.jp/company/access/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "営業品目",
+    "value": "組付設備設計製作 加工設備設計製作 試作品 治具部品 金型製作 設計（ISO登録範囲外）",
+    "url": "https://kdmfg.co.jp/company/about/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "31名",
+    "url": "https://kdmfg.co.jp/company/about/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "トヨタ自動車株式会社 株式会社アイシン アイシン高丘株式会社 株式会社ADVICS 株式会社ジェイテクト トヨタ紡織精工株式会社 豊田通商株式会社 株式会社豊通テック 株式会社豊通マシナリー ブラザー精密工業株式会社 リケンブラザー精密工業株式会社 武蔵精密工業株式会社",
+    "url": "https://kdmfg.co.jp/company/about/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "加工・組付け・検査にて、対象物を高精度に位置出しをして固定することは、製品製造において重要な要素となります",
+    "url": "https://kdmfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "繰り返し精度が悪ければ、製品のバラつきが出てしまいます",
+    "url": "https://kdmfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "そうした中、安定した精度の高い製品",
+    "url": "https://kdmfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "加工・組付け・検査にて、対象物を高精度に位置出しをして固定することは、製品製造において重要な要素となります",
+    "url": "https://kdmfg.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "繰り返し精度が悪ければ、製品のバラつきが出てしまいます",
+    "url": "https://kdmfg.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "そうした中、安定した精度の高い製品",
+    "url": "https://kdmfg.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "加工・組付け・検査にて、対象物を高精度に位置出しをして固定することは、製品製造において重要な要素となります",
+    "url": "https://kdmfg.co.jp/service/jig/",
+    "pass": 1
+   },
+   {
+    "quote": "繰り返し精度が悪ければ、製品のバラつきが出てしまいます",
+    "url": "https://kdmfg.co.jp/service/jig/",
+    "pass": 1
+   },
+   {
+    "quote": "そうした中、安定した精度の高い製品を製造する為に必要な設備部品を「治工具・治具(読：ジグ 英語表記:jig)」と言います",
+    "url": "https://kdmfg.co.jp/service/jig/",
+    "pass": 1
+   },
+   {
+    "quote": "高精度な製品作りには、その精度以上に高い精度の治具が必要となり、耐久性も必要となります",
+    "url": "https://kdmfg.co.jp/service/jig/",
+    "pass": 1
+   },
+   {
+    "quote": "また、WINKEL製品の日本における販売総代理店としてベアリングの輸入販売も行っています",
+    "url": "https://pr.mono.ipros.com/kogyo-kondo/information/",
+    "pass": 3
+   },
+   {
+    "quote": "規格の製品もございますが、出荷している製品の88％は仕様を変えたカスタマイズ製品です",
+    "url": "https://note.com/elent/n/neabaaf969171",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "対応材質も、アルミ・ステンレス・チタン・鋳物と、幅広く対応致します",
+    "url": "https://kdmfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "対応材質も、アルミ・ステンレス・チタン・鋳物と、幅広く対応致します",
+    "url": "https://kdmfg.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "対応材質も、アルミ・ステンレス・チタン・鋳物と、幅広く対応致します",
+    "url": "https://kdmfg.co.jp/service/masining/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "弊社は創業以来、４０年以上にわたり自動車部品に関わる治具設計製作やライン設備、 試作品加工等に携わり、お客様のお困り事を一つでも対応・ 解決出来るよう、様々なことに取り組んで参りました",
+    "url": "https://kdmfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では様々な工程に対応できるよう多種多様な加工機を扱っており、高い精度が求められる治具製作や、柔軟性が求められる試作品製作など、お客様のご要望に合わせて最適な加工を実現します",
+    "url": "https://kdmfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "その他、同時5軸加工機により、試作品等を高精度にて総切削加工する事が出来ます",
+    "url": "https://kdmfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は、４０年以上にわたり様々な小ロット品や異形物の加工を行うなかで、より困難な加工にも高品質かつ短納期で対応できる技術力を蓄積してまいりました",
+    "url": "https://kdmfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社はこれまで、お客様のご要望に合わせてオーダーメイドの治具や試作品を多数製作してまいりました",
+    "url": "https://kdmfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "認証範囲：金属製治具及び試作品の切削加工業務（設計業務は範囲外）",
+    "url": "https://kdmfg.co.jp/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "その他、同時5軸加工機により、試作品等を高精度にて総切削加工する事が出来ます",
+    "url": "https://kdmfg.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は創業以来、自動車部品に関わる治具設計製作やライン設備、 試作品加工等に携わり、お客様のお困り事を一つでも対応・ 解決出来るよう、様々なことに取り組んで参りました",
+    "url": "https://kdmfg.co.jp/company/topmessage/",
+    "pass": 1
+   },
+   {
+    "quote": "その他、同時5軸加工機により、試作品等を高精度にて総切削加工する事が出来ます",
+    "url": "https://kdmfg.co.jp/service/masining/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "自動車部品の治具設計・製作で金属加工と向き合って40年以上",
+    "url": "https://kdmfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は創業以来、４０年以上にわたり自動車部品に関わる治具設計製作やライン設備、 試作品加工等に携わり、お客様のお困り事を一つでも対応・ 解決出来るよう、様々なことに取り組んで参りました",
+    "url": "https://kdmfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では様々な工程に対応できるよう多種多様な加工機を扱っており、高い精度が求められる治具製作や、柔軟性が求められる試作品製作など、お客様のご要望に合わせて最適な加工を実現します",
+    "url": "https://kdmfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "設備の設計から、加工治具等の設計、三次元CAD/CAMによる設計等をしております",
+    "url": "https://kdmfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社はこれまで、お客様のご要望に合わせてオーダーメイドの治具や試作品を多数製作してまいりました",
+    "url": "https://kdmfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では、精密部品加工に特化した職人や同時5軸加工・小径穴加工のできる最新加工機を揃えるほか、自社独自設計の治具を使用することにより、短納期・コスト削減に対応いたします",
+    "url": "https://kdmfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "認証範囲：金属製治具及び試作品の切削加工業務（設計業務は範囲外）",
+    "url": "https://kdmfg.co.jp/company/about/",
+    "pass": 1
+   },
+   {
+    "quote": "国道155号線から豊田衣浦自動車道を経て、国道419号線へ",
+    "url": "https://kdmfg.co.jp/company/access/",
+    "pass": 1
+   },
+   {
+    "quote": "設備の設計から、加工治具等の設計、三次元CAD/CAMによる設計等をしております",
+    "url": "https://kdmfg.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "創業から４０年以上の自動車部品に関わる治具設計製作などの経験を活かし、 お客様のニーズに合ったご提案をさせて頂きます",
+    "url": "https://kdmfg.co.jp/company/topmessage/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は創業以来、自動車部品に関わる治具設計製作やライン設備、 試作品加工等に携わり、お客様のお困り事を一つでも対応・ 解決出来るよう、様々なことに取り組んで参りました",
+    "url": "https://kdmfg.co.jp/company/topmessage/",
+    "pass": 1
+   },
+   {
+    "quote": "設備の設計から、加工治具等の設計、三次元CAD/CAMによる設計等をしております",
+    "url": "https://kdmfg.co.jp/service/sekkei/",
+    "pass": 1
+   },
+   {
+    "quote": "また、焼入れ鋼に対して治具研磨等の仕上げ加工をすることが出来ます",
+    "url": "https://kdmfg.co.jp/service/fries/",
+    "pass": 1
+   },
+   {
+    "quote": "治具 - 近藤工業株式会社｜愛知県刈谷市の金属加工メーカー",
+    "url": "https://kdmfg.co.jp/service/jig/",
+    "pass": 1
+   },
+   {
+    "quote": "そうした中、安定した精度の高い製品を製造する為に必要な設備部品を「治工具・治具(読：ジグ 英語表記:jig)」と言います",
+    "url": "https://kdmfg.co.jp/service/jig/",
+    "pass": 1
+   },
+   {
+    "quote": "高精度な製品作りには、その精度以上に高い精度の治具が必要となり、耐久性も必要となります",
+    "url": "https://kdmfg.co.jp/service/jig/",
+    "pass": 1
+   },
+   {
+    "quote": "（参照1）一人一台と言っても過言ではないような自動車の普及に影響されるようにカーポートの市場も拡大していき、私たちエレントの近藤工業もカーポートメーカーとして車を雨風から守ってきました",
+    "url": "https://note.com/elent/n/neabaaf969171",
+    "pass": 3
+   },
+   {
+    "quote": "四輪車 | JAMA - 一般社団法人日本自動車工業会",
+    "url": "https://note.com/elent/n/neabaaf969171",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "設備の設計から、加工治具等の設計、三次元CAD/CAMによる設計等をしております",
+    "url": "https://kdmfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "頂いたデータをCADCAMにてプログラム化し、加工を実施致します",
+    "url": "https://kdmfg.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "設備の設計から、加工治具等の設計、三次元CAD/CAMによる設計等をしております",
+    "url": "https://kdmfg.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "頂いたデータをCADCAMにてプログラム化し、加工を実施致します",
+    "url": "https://kdmfg.co.jp/service/",
+    "pass": 1
+   },
+   {
+    "quote": "設備の設計から、加工治具等の設計、三次元CAD/CAMによる設計等をしております",
+    "url": "https://kdmfg.co.jp/service/sekkei/",
+    "pass": 1
+   },
+   {
+    "quote": "VELO SURFCAM 2015",
+    "url": "https://kdmfg.co.jp/service/sekkei/",
+    "pass": 1
+   },
+   {
+    "quote": "VELO EDGECAM 2015R2",
+    "url": "https://kdmfg.co.jp/service/sekkei/",
+    "pass": 1
+   },
+   {
+    "quote": "頂いたデータをCADCAMにてプログラム化し、加工を実施致します",
+    "url": "https://kdmfg.co.jp/service/masining/",
+    "pass": 1
+   },
+   {
+    "quote": "四輪車 | JAMA - 一般社団法人日本自動車工業会",
+    "url": "https://note.com/elent/n/neabaaf969171",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "・パスワードなど、作業に必要な情報や個人情報をメールなどの電子記録で受け取った場合、管理伝票に記載後、電子記録は端末から削除します",
+    "url": "https://kdmfg.co.jp/company/%E6%A9%9F%E5%AF%86%E6%83%85%E5%A0%B1%E4%BF%9D%E8%AD%B7%E6%96%B9%E9%87%9D/",
+    "pass": 1
+   },
+   {
+    "quote": "お客さまからお預かりした個人情報は、当社からのご連絡や業務のご案内やご質問に対する回答として、 電子メールや資料のご送付に利用いたします",
+    "url": "https://kdmfg.co.jp/company/%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E4%BF%9D%E8%AD%B7%E6%96%B9%E9%87%9D/",
+    "pass": 1
+   },
+   {
+    "quote": "ご注文・お見積・加工のご相談などのお問い合わせ",
+    "url": "https://kdmfg.co.jp/service/senban/",
+    "pass": 1
+   },
+   {
+    "quote": "ご注文・お見積・加工のご相談などのお問い合わせ",
+    "url": "https://kdmfg.co.jp/service/fries/",
+    "pass": 1
+   },
+   {
+    "quote": "ご注文・お見積・加工のご相談などのお問い合わせ",
+    "url": "https://kdmfg.co.jp/service/kenma/",
+    "pass": 1
+   },
+   {
+    "quote": "ご注文・お見積・加工のご相談などのお問い合わせ",
+    "url": "https://kdmfg.co.jp/service/kensa/",
+    "pass": 1
+   },
+   {
+    "quote": "ご注文・お見積・加工のご相談などのお問い合わせ",
+    "url": "https://kdmfg.co.jp/service/wire/",
+    "pass": 1
+   },
+   {
+    "quote": "ご注文・お見積・加工のご相談などのお問い合わせ",
+    "url": "https://kdmfg.co.jp/service/3dscan/",
+    "pass": 1
+   },
+   {
+    "quote": "ご注文・お見積・加工のご相談などのお問い合わせ",
+    "url": "https://kdmfg.co.jp/service/jig/",
+    "pass": 1
+   },
+   {
+    "quote": "採用に関するお問い合わせ・会社見学をご希望の方は、下記フォームよりお気軽にご連絡ください",
+    "url": "https://kdmfg.co.jp/recruit/entryform/",
+    "pass": 1
+   },
+   {
+    "quote": "「掲載お知らせ」に登録しておくと、この企業が求人を再開した際にメールでお知らせします",
+    "url": "https://tenshoku.mynavi.jp/company/460221/",
+    "pass": 3
+   },
+   {
+    "quote": "この企業の「掲載お知らせ」メールを受けとる",
+    "url": "https://tenshoku.mynavi.jp/company/460221/",
+    "pass": 3
+   },
+   {
+    "quote": "入力いただきましたお客様の個人情報・お問い合わせ内容は弊社にて厳重に取り扱いいたします",
+    "url": "https://www.kogyo.kondo.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ内容によってはメールではなくお電話等でお返事させていただく場合もございます",
+    "url": "https://www.kogyo.kondo.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "弊社からのメールの一部または全部を転載、二次利用することはご遠慮願います",
+    "url": "https://www.kogyo.kondo.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社概要 ・ 事業 所一覧 ｜ 企業情報 - 近藤工業 — 会社概要 ・ 事業 所一覧 ｜ 企業情報 - 近藤工業 近藤工業株式会社 https://www.kogyo.kondo.co.jp > company > about",
+    "url": "https://www.kogyo.kondo.co.jp/company/about/",
+    "pass": 3
+   },
+   {
+    "quote": "近藤工業 株式会社の 会社概要 - マイナビ転職 — 近藤工業 株式会社の 会社概要 - マイナビ転職 マイナビ転職 https://tenshoku.mynavi.jp > company",
+    "url": "https://tenshoku.mynavi.jp/company/460221/",
+    "pass": 3
+   },
+   {
+    "quote": "企業 情報 | 近藤工業 環境機器 事業 部 - イプロス ものづくり — 企業 情報 | 近藤工業 環境機器 事業 部 - イプロス ものづくり 製造業向け情報検索サイト イプロスものづくり https://pr.mono.ipros.com > kogyo-kondo > information",
+    "url": "https://pr.mono.ipros.com/kogyo-kondo/information/",
+    "pass": 3
+   },
+   {
+    "quote": "会社 案内 - 株式 会社 近藤工業 — 会社 案内 - 株式 会社 近藤工業 株式会社 近藤工業 https://kondo-ind.com > company",
+    "url": "https://kondo-ind.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 近藤工業 株式会社 - 愛知県刈谷市の金属加工メーカー — 会社概要 - 近藤工業 株式会社 - 愛知県刈谷市の金属加工メーカー kdmfg.co.jp https://kdmfg.co.jp > 会社情報",
+    "url": "https://kdmfg.co.jp/company/about/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 近藤工業 株式会社 — お問い合わせ | 近藤工業 株式会社 近藤工業株式会社 https://www.kogyo.kondo.co.jp > contact",
+    "url": "https://www.kogyo.kondo.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お知らせ NEWS - 株式会社近藤工業 — お知らせ NEWS - 株式会社近藤工業 kondoukougyou.com https://kondoukougyou.com > news",
+    "url": "https://kondoukougyou.com/news/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ Contact Us - 株式会社 近藤工業 — お問い合わせ Contact Us - 株式会社 近藤工業 株式会社 近藤工業 https://kondo-ind.com > contact",
+    "url": "https://kondo-ind.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "近藤工業 株式会社の お問い合わせ ページ — 近藤工業 株式会社の お問い合わせ ページ kondokougyou.com https://kondokougyou.com > contact",
+    "url": "https://kondokougyou.com/contact",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "エレントの 近藤工業 歴史について - note エレントの 近藤工業 歴史について - note note https://note.com > DIY > ガレージ",
+    "url": "https://note.com/elent/n/neabaaf969171",
+    "pass": 3
+   },
+   {
+    "quote": "“贅沢品”ではなく“快適な暮らし” 近藤工業 のカーポート ... - note “贅沢品”ではなく“快適な暮らし” 近藤工業 のカーポート ... - note note https://note.com > ライフスタイル > 住宅",
+    "url": "https://note.com/elent/n/ncf11a60ef402",
+    "pass": 3
+   },
+   {
+    "quote": "私たちの会社  ｜有限会社 近藤工業 （福岡県柳川市） - note 私たちの会社  ｜有限会社 近藤工業 （福岡県柳川市） - note note https://note.com > ビジネス > ビジネス全般",
+    "url": "https://note.com/kondoh_kohgyo/n/n6ebe638bd48c",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "エレントの近藤工業 歴史について｜ELENT（エレント：カーポート＆ガレージ）",
+    "url": "https://note.com/elent/n/neabaaf969171",
+    "pass": 3
+   },
+   {
+    "quote": "ELENT（エレント：カーポート＆ガレージ）",
+    "url": "https://note.com/elent/n/neabaaf969171",
+    "pass": 3
+   },
+   {
+    "quote": "今回は、エレントの歴史についてご紹介したいと思います。",
+    "url": "https://note.com/elent/n/neabaaf969171",
+    "pass": 3
+   },
+   {
+    "quote": "弊社 近藤工業(株)は、(株)近藤組のグループ会社として1962年に設立されました。",
+    "url": "https://note.com/elent/n/neabaaf969171",
+    "pass": 3
+   },
+   {
+    "quote": "エレントは、近藤工業のエクステリア事業部で展開している折板カーポートの自社ブランドです。1974年にエクステリア事業がスタートし、カーポートやガレージの自社開発・製造・販売・施工を行ってきました。今年で事業開始から52年を迎えます。",
+    "url": "https://note.com/elent/n/neabaaf969171",
+    "pass": 3
+   },
+   {
+    "quote": "第2次ベビーブームの人々が成人を迎えた1990年、車が爆発的に売れ乗用車の生産台数が990万台になったというデータがあります。（参照1）一人一台と言っても過言ではないような自動車の普及に影響されるようにカーポートの市場も拡大していき、私たちエレントの近藤工業もカーポートメーカーとして車を雨風から守ってきました。",
+    "url": "https://note.com/elent/n/neabaaf969171",
+    "pass": 3
+   },
+   {
+    "quote": "過去30年～40年前にエレントの倉庫を建てた方で、現在も変わらず使い続けてくださっているユーザー様も数多くいらっしゃいます。自社独自の強度基準は厳しく設定しているため、耐久性があり長く使っていくことができます。",
+    "url": "https://note.com/elent/n/neabaaf969171",
+    "pass": 3
+   },
+   {
+    "quote": "ホワイトシリーズ（1987年販売）→  現在はエレントガレージ",
+    "url": "https://note.com/elent/n/neabaaf969171",
+    "pass": 3
+   },
+   {
+    "quote": "“贅沢品”ではなく“快適な暮らし”近藤工業のカーポート「エレント」が選ばれる理由｜ELENT（エレント：カーポート＆ガレージ）",
+    "url": "https://note.com/elent/n/ncf11a60ef402",
+    "pass": 3
+   },
+   {
+    "quote": "“贅沢品”ではなく“快適な暮らし”近藤工業のカーポート「エレント」が選ばれる理由",
+    "url": "https://note.com/elent/n/ncf11a60ef402",
+    "pass": 3
+   },
+   {
+    "quote": "ELENT（エレント：カーポート＆ガレージ）",
+    "url": "https://note.com/elent/n/ncf11a60ef402",
+    "pass": 3
+   },
+   {
+    "quote": "家づくりをしていると、「どこまでお金をかけるべきか」という迷いが必ず出てきます。キッチン、外壁、照明、家具。どれも暮らしに関わる大切な要素です。そして外構の中で、最後まで判断が難しいのが“カーポート”です。",
+    "url": "https://note.com/elent/n/ncf11a60ef402",
+    "pass": 3
+   },
+   {
+    "quote": "本当に必要なのか。無くても困らないのではないか。費用に見合う価値があるのか。そんな迷いの中で、近藤工業のカーポート『エレント』を選ぶ人が増えています。",
+    "url": "https://note.com/elent/n/ncf11a60ef402",
+    "pass": 3
+   },
+   {
+    "quote": "カーポートの役割は、車を雨や日差しから守ることが基本です。しかし、エレントが生む価値はそれだけではありません。",
+    "url": "https://note.com/elent/n/ncf11a60ef402",
+    "pass": 3
+   },
+   {
+    "quote": "・霜や雪からも愛車を守り、フロントガラスなどの霜取りなどの手間が省ける",
+    "url": "https://note.com/elent/n/ncf11a60ef402",
+    "pass": 3
+   },
+   {
+    "quote": "毎日の小さなストレスが、ひとつずつ消えていく。その積み重ねは、暮らしの快適さを確実に底上げします。",
+    "url": "https://note.com/elent/n/ncf11a60ef402",
+    "pass": 3
+   },
+   {
+    "quote": "私たちの会社☺｜有限会社近藤工業（福岡県柳川市）",
+    "url": "https://note.com/kondoh_kohgyo/n/n6ebe638bd48c",
+    "pass": 3
+   },
+   {
+    "quote": "今回は、私たち(有)近藤工業について簡単にご紹介します。",
+    "url": "https://note.com/kondoh_kohgyo/n/n6ebe638bd48c",
+    "pass": 3
+   },
+   {
+    "quote": "(有)近藤工業は基礎工事、杭工事、土木工事を中心に行っている 福岡県柳川市大和町に本社をかまえる会社です。",
+    "url": "https://note.com/kondoh_kohgyo/n/n6ebe638bd48c",
+    "pass": 3
+   },
+   {
+    "quote": "柳川市三橋町起田の土場の方では改良土販売・残土処分も行っております。",
+    "url": "https://note.com/kondoh_kohgyo/n/n6ebe638bd48c",
+    "pass": 3
+   },
+   {
+    "quote": "残土処分は今現在受入数の方に制限がありますのでいつでもお問い合わせください。",
+    "url": "https://note.com/kondoh_kohgyo/n/n6ebe638bd48c",
+    "pass": 3
+   },
+   {
+    "quote": "これからも、お客様に信頼される会社を目指して努力していきたいと思います。",
+    "url": "https://note.com/kondoh_kohgyo/n/n6ebe638bd48c",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "遊び人の中さん on X: \"おお、 近藤工業 さんとこの再再販 ... 遊び人の中さん on X: \"おお、 近藤工業 さんとこの再再販 ... X https://x.com > @Azlaelx",
+    "url": "https://x.com/Azlaelx/status/1917115945702854690",
+    "pass": 3
+   },
+   {
+    "quote": "ゼロカーボン推進、 近藤工業 に三つ星 小樽市認定 - X ゼロカーボン推進、 近藤工業 に三つ星 小樽市認定 - X X https://x.com > @doshinweb",
+    "url": "https://x.com/doshinweb/status/2079559533136093204",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Kyosuke Kondo - 近藤工業 - 設計 | LinkedIn Kyosuke Kondo - 近藤工業 - 設計 | LinkedIn LinkedIn https://jp.linkedin.com > ...",
+    "url": "https://jp.linkedin.com/in/kyosuke-kondo-26b34b50",
+    "pass": 3
+   },
+   {
+    "quote": "三宅 誠 - 近藤工業 株式会社 - 環境事業部 環境営業部 | LinkedIn 三宅 誠 - 近藤工業 株式会社 - 環境事業部 環境営業部 | LinkedIn LinkedIn https://jp.linkedin.com > 誠-三宅-27882277",
+    "url": "https://jp.linkedin.com/in/%E8%AA%A0-%E4%B8%89%E5%AE%85-27882277",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "近藤工業 株式会社 (@kdmfg) - Facebook 近藤工業 株式会社 (@kdmfg) - Facebook Facebook https://www.facebook.com > ... > Industrial Company",
+    "url": "https://www.facebook.com/kdmfg/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 近藤工業 | Ama-gun Aichi - Facebook 株式会社 近藤工業 | Ama-gun Aichi - Facebook Facebook https://www.facebook.com > ... > Construction Company",
+    "url": "https://www.facebook.com/kondo.kouhou/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 近藤工業 - Facebook 株式会社 近藤工業 - Facebook Facebook https://www.facebook.com > ... > Construction Company",
+    "url": "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E8%BF%91%E8%97%A4%E5%B7%A5%E6%A5%AD-100086028212426/",
+    "pass": 3
+   },
+   {
+    "quote": "近藤工業 の社員紹介 ／ 今回ご紹介するのは、営業部の「R ... 近藤工業 の社員紹介 ／ 今回ご紹介するのは、営業部の「R ... Facebook https://www.facebook.com > kondo.kouhou > posts",
+    "url": "https://www.facebook.com/kondo.kouhou/posts/-%E8%BF%91%E8%97%A4%E5%B7%A5%E6%A5%AD%E3%81%AE%E7%A4%BE%E5%93%A1%E7%B4%B9%E4%BB%8B-%E4%BB%8A%E5%9B%9E%E3%81%94%E7%B4%B9%E4%BB%8B%E3%81%99%E3%82%8B%E3%81%AE%E3%81%AF%E5%96%B6%E6%A5%AD%E9%83%A8%E3%81%AEr%E3%81%95%E3%82%93-%E5%85%A5%E7%A4%BE4%E5%B9%B4%E7%9B%AE%E3%81%AEr%E3%81%95%E3%82%93%E3%81%AF%E3%81%8A%E5%AE%A2%E6%A7%98%E3%81%A8%E3%81%AE%E5%B7%A5%E4%BA%8B%E3%81%AE%E6%89%93%E3%81%A1%E5%90%88%E3%82%8F%E3%81%9B%E3%82%92%E3%81%AF%E3%81%98%E3%82%81%E8%A6%8B%E7%A9%8D%E3%82%84%E5%B7%A5%E4%BA%8B%E3%81%AB%E5%BF%85%E8%A6%81%E3%81%AA%E6%9B%B8%E9%A1%9E%E3%81%AE%E4%BD%9C%E6%88%90%E3%81%AA%E3%81%A9%E3%82%92%E6%8B%85%E5%BD%93%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%EF%B8%8F/1786369479097709/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 近藤工業 株式会社 近藤工業 Facebook https://www.facebook.com > kondo.kouhou > posts > こ...",
+    "url": "https://www.facebook.com/kondo.kouhou/posts/%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF-%E8%BF%91%E8%97%A4%E5%B7%A5%E6%A5%AD%E3%81%AEr%E3%81%A7%E3%81%99-%E4%BB%8A%E5%9B%9E%E3%81%AF%E6%AF%8E%E6%9C%88%E6%81%92%E4%BE%8B%E3%81%82%E3%82%8B%E3%81%82%E3%82%8B%E3%81%AE%E6%8A%95%E7%A8%BF%E3%81%A7%E3%81%99-%E9%87%8D%E9%87%8F%E5%B1%8B%E3%81%95%E3%82%93%E3%81%AF%E4%BA%BA%E3%81%AE%E5%8A%9B%E3%81%A7%E3%81%AF%E5%8B%95%E3%81%8B%E3%81%9B%E3%81%AA%E3%81%84%E7%89%A9%E3%82%92%E5%8B%95%E3%81%8B%E3%81%99%E3%81%8A%E4%BB%95%E4%BA%8B%E3%81%AA%E3%81%AE%E3%81%A7-%E9%87%8D%E6%A9%9F%E3%82%92%E4%BD%BF%E3%81%86%E4%BA%8B%E3%81%8C%E3%82%88%E3%81%8F%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99-%E3%81%A8%E3%81%84%E3%81%86%E4%BA%8B%E3%81%A7%E4%BB%8A/1843529610048362/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://kdmfg.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kdmfg.co.jp/company/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kdmfg.co.jp/company/access/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kdmfg.co.jp/service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kdmfg.co.jp/service/%E7%B5%82%E6%B4%BB%E6%94%AF%E6%8F%B4/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kdmfg.co.jp/news_category/company-news/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kdmfg.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kdmfg.co.jp/company/topmessage/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kdmfg.co.jp/company/csr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kdmfg.co.jp/company/%E6%A9%9F%E5%AF%86%E6%83%85%E5%A0%B1%E4%BF%9D%E8%AD%B7%E6%96%B9%E9%87%9D/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kdmfg.co.jp/company/%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E4%BF%9D%E8%AD%B7%E6%96%B9%E9%87%9D/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kdmfg.co.jp/service/sekkei/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kdmfg.co.jp/service/senban/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kdmfg.co.jp/service/fries/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kdmfg.co.jp/service/kenma/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kdmfg.co.jp/service/masining/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kdmfg.co.jp/service/kensa/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kdmfg.co.jp/service/wire/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kdmfg.co.jp/service/3dscan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kdmfg.co.jp/service/jig/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kdmfg.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kdmfg.co.jp/recruit/entryform/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kdmfg.co.jp/wp/recruit",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/download/1955-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://shinko56.com/plastic.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kogyo.kondo.co.jp/company/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tenshoku.mynavi.jp/company/460221/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pr.mono.ipros.com/kogyo-kondo/information/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kogyo.kondo.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://konken.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kondoukougyou.com/news/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/elent/n/neabaaf969171",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/elent/n/ncf11a60ef402",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kondoh_kohgyo/n/n6ebe638bd48c",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Azlaelx/status/1917115945702854690",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/doshinweb/status/2079559533136093204",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/kyosuke-kondo-26b34b50",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/%E8%AA%A0-%E4%B8%89%E5%AE%85-27882277",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kdmfg/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kondo.kouhou/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E8%BF%91%E8%97%A4%E5%B7%A5%E6%A5%AD-100086028212426/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kondo.kouhou/posts/-%E8%BF%91%E8%97%A4%E5%B7%A5%E6%A5%AD%E3%81%AE%E7%A4%BE%E5%93%A1%E7%B4%B9%E4%BB%8B-%E4%BB%8A%E5%9B%9E%E3%81%94%E7%B4%B9%E4%BB%8B%E3%81%99%E3%82%8B%E3%81%AE%E3%81%AF%E5%96%B6%E6%A5%AD%E9%83%A8%E3%81%AEr%E3%81%95%E3%82%93-%E5%85%A5%E7%A4%BE4%E5%B9%B4%E7%9B%AE%E3%81%AEr%E3%81%95%E3%82%93%E3%81%AF%E3%81%8A%E5%AE%A2%E6%A7%98%E3%81%A8%E3%81%AE%E5%B7%A5%E4%BA%8B%E3%81%AE%E6%89%93%E3%81%A1%E5%90%88%E3%82%8F%E3%81%9B%E3%82%92%E3%81%AF%E3%81%98%E3%82%81%E8%A6%8B%E7%A9%8D%E3%82%84%E5%B7%A5%E4%BA%8B%E3%81%AB%E5%BF%85%E8%A6%81%E3%81%AA%E6%9B%B8%E9%A1%9E%E3%81%AE%E4%BD%9C%E6%88%90%E3%81%AA%E3%81%A9%E3%82%92%E6%8B%85%E5%BD%93%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%EF%B8%8F/1786369479097709/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/elent/n/neabaaf969171",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/kondo.kouhou/posts/%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF-%E8%BF%91%E8%97%A4%E5%B7%A5%E6%A5%AD%E3%81%AEr%E3%81%A7%E3%81%99-%E4%BB%8A%E5%9B%9E%E3%81%AF%E6%AF%8E%E6%9C%88%E6%81%92%E4%BE%8B%E3%81%82%E3%82%8B%E3%81%82%E3%82%8B%E3%81%AE%E6%8A%95%E7%A8%BF%E3%81%A7%E3%81%99-%E9%87%8D%E9%87%8F%E5%B1%8B%E3%81%95%E3%82%93%E3%81%AF%E4%BA%BA%E3%81%AE%E5%8A%9B%E3%81%A7%E3%81%AF%E5%8B%95%E3%81%8B%E3%81%9B%E3%81%AA%E3%81%84%E7%89%A9%E3%82%92%E5%8B%95%E3%81%8B%E3%81%99%E3%81%8A%E4%BB%95%E4%BA%8B%E3%81%AA%E3%81%AE%E3%81%A7-%E9%87%8D%E6%A9%9F%E3%82%92%E4%BD%BF%E3%81%86%E4%BA%8B%E3%81%8C%E3%82%88%E3%81%8F%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99-%E3%81%A8%E3%81%84%E3%81%86%E4%BA%8B%E3%81%A7%E4%BB%8A/1843529610048362/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "近藤工業 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/download/1955-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://shinko56.com/plastic.html",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://kanto-seisakusyo.jp/en/information/%E3%80%90youtube%E6%9B%B4%E6%96%B0%E3%80%91%E3%80%8C%E7%B7%8F%E9%9B%86%E7%B7%A8%EF%BC%9A%E5%B0%84%E5%87%BA%E6%88%90%E5%BD%A2%E3%81%AE%E6%88%90%E5%BD%A2%E4%B8%8D%E8%89%AF%E3%80%8D.html",
+    "https://kishimotokogyo.co.jp/archives/plastic-small-lot/",
+    "https://yumoparts.com/resources/blog/high-mix-low-volume-machining",
+    "https://partners.solize.com/manufacturing/technology/rapid-mold",
+    "https://formlabs.com/jp/blog/low-volume-injection-molding/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "近藤工業 会社概要 事業内容",
+   "results": [
+    "https://www.kogyo.kondo.co.jp/company/about/",
+    "https://tenshoku.mynavi.jp/company/460221/",
+    "https://pr.mono.ipros.com/kogyo-kondo/information/",
+    "https://kondo-ind.com/company/",
+    "https://kdmfg.co.jp/company/about/",
+    "http://www.kondo-ky.co.jp/about.php/",
+    "https://kondohkougyo.jp/about.html",
+    "https://en-gage.net/kogyo_saiyou/desc_1997/",
+    "https://www.kogyo.kondo.co.jp/company/",
+    "https://www.frp-kondokogyo.com/business/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "近藤工業 お問い合わせ メール",
+   "results": [
+    "https://www.kogyo.kondo.co.jp/contact/",
+    "https://konken.co.jp/contact/",
+    "https://kondoukougyou.com/news/",
+    "https://kondo-ind.com/contact/",
+    "https://kondokougyou.com/contact",
+    "https://kdmfg.co.jp/contact/",
+    "https://kondo-iic.com/company",
+    "https://www.frp-kondokogyo.com/info/detail.php?id=18",
+    "https://www.kogyo.kondo.co.jp/company/",
+    "https://www.kondokogyo.com/contact/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "site:note.com 近藤工業",
+   "results": [
+    "https://note.com/elent/n/neabaaf969171",
+    "https://note.com/elent/n/ncf11a60ef402",
+    "https://note.com/elent",
+    "https://note.com/kondoh_kohgyo/n/n6ebe638bd48c",
+    "https://note.com/brandedshorts/n/n2617dc2849d6",
+    "https://note.com/elent/n/nf5811b60e706",
+    "https://note.com/kondoh_kohgyo/n/n9640846ec90b",
+    "https://note.com/elent/n/n98375af57f63",
+    "https://note.com/elent/n/ne48df1d7739a",
+    "https://note.com/kondoh_kohgyo/n/n5f4f381482ef"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "site:x.com 近藤工業",
+   "results": [
+    "https://x.com/s_s_f_f/status/2002934251499741224",
+    "https://x.com/VELTEX_SHIZUOKA/status/2106897625224245518",
+    "https://x.com/Azlaelx/status/1917115945702854690",
+    "https://x.com/doshinweb/status/2079559533136093204",
+    "https://x.com/SEKISUI_jp/status/2123657636306714813",
+    "https://x.com/kontex_towel/status/1313278427332403201",
+    "https://x.com/Azlaelx/status/1854449316624318519",
+    "https://x.com/ohmura_hideaki/status/1198432731807412229",
+    "https://x.com/Nikkan_BizLine/status/1976514696854306818",
+    "https://x.com/KONDO_GROUP"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com 近藤工業",
+   "results": [
+    "https://jp.linkedin.com/jobs/view/%E3%80%90%E5%90%B9%E7%94%B0%E5%B8%82%E3%80%91%E7%92%B0%E5%A2%83%E8%A8%AD%E5%82%99%E3%83%A1%E3%83%B3%E3%83%86%E3%83%8A%E3%83%B3%E3%82%B9%E2%97%86%E5%B7%A5%E5%A0%B4%E3%81%AE%E2%80%9C%E3%81%AB%E3%81%8A%E3%81%84%E2%80%9D%E3%82%92%E8%A7%A3%E6%B1%BA%E3%81%99%E3%82%8B%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC%EF%BC%8F%E5%B9%B4%E4%BC%91121%E6%97%A5-%E5%9C%9F%E6%97%A5-at-doda-%E3%83%87%E3%83%A5%E3%83%BC%E3%83%80-4496376831",
+    "https://jp.linkedin.com/in/kyosuke-kondo-26b34b50",
+    "https://jp.linkedin.com/in/%E8%AA%A0-%E4%B8%89%E5%AE%85-27882277",
+    "https://jp.linkedin.com/in/%E5%85%85%E5%8A%9F-%E8%BF%91%E8%97%A4-61a709a5",
+    "https://www.linkedin.com/pub/dir/Makoto/Miyake",
+    "https://jp.linkedin.com/in/takeshi-kawase-052031131",
+    "https://jp.linkedin.com/pub/dir/%E8%AA%A0/%E4%B8%89%E5%AE%85",
+    "https://www.linkedin.com/pub/dir/Masahiro/Hamada",
+    "https://www.linkedin.com/pub/dir/Takeshi/Kawase",
+    "https://jp.linkedin.com/in/修弘-近藤-5725b6120"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com 近藤工業",
+   "results": [
+    "https://www.facebook.com/kdmfg/",
+    "https://www.facebook.com/kondo.kouhou/",
+    "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E8%BF%91%E8%97%A4%E5%B7%A5%E6%A5%AD-100086028212426/",
+    "https://www.facebook.com/kondo.kouhou/posts/-%E8%BF%91%E8%97%A4%E5%B7%A5%E6%A5%AD%E3%81%AE%E7%A4%BE%E5%93%A1%E7%B4%B9%E4%BB%8B-%E4%BB%8A%E5%9B%9E%E3%81%94%E7%B4%B9%E4%BB%8B%E3%81%99%E3%82%8B%E3%81%AE%E3%81%AF%E5%96%B6%E6%A5%AD%E9%83%A8%E3%81%AEr%E3%81%95%E3%82%93-%E5%85%A5%E7%A4%BE4%E5%B9%B4%E7%9B%AE%E3%81%AEr%E3%81%95%E3%82%93%E3%81%AF%E3%81%8A%E5%AE%A2%E6%A7%98%E3%81%A8%E3%81%AE%E5%B7%A5%E4%BA%8B%E3%81%AE%E6%89%93%E3%81%A1%E5%90%88%E3%82%8F%E3%81%9B%E3%82%92%E3%81%AF%E3%81%98%E3%82%81%E8%A6%8B%E7%A9%8D%E3%82%84%E5%B7%A5%E4%BA%8B%E3%81%AB%E5%BF%85%E8%A6%81%E3%81%AA%E6%9B%B8%E9%A1%9E%E3%81%AE%E4%BD%9C%E6%88%90%E3%81%AA%E3%81%A9%E3%82%92%E6%8B%85%E5%BD%93%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%EF%B8%8F/1786369479097709/",
+    "https://www.facebook.com/100086028212426/posts/%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E6%98%A8%E6%97%A5%E3%81%AF%E5%BF%98%E5%B9%B4%E4%BC%9A%E3%81%A7%E3%81%97%E3%81%9F%E8%BF%91%E8%97%A4%E5%B7%A5%E6%A5%AD2%E5%B9%B4%E7%9B%AE%E4%BA%8B%E6%A5%AD%E6%8B%A1%E5%A4%A7%E3%81%AB%E4%BC%B4%E3%81%84%E5%88%87%E7%A3%8B%E7%90%A2%E7%A3%A8%E3%81%AE1%E5%B9%B4%E3%81%A7%E3%81%97%E3%81%9F%E4%BB%8A%E5%B9%B4%E3%81%AF%E6%96%B0%E3%81%97%E3%81%84%E4%BB%B2%E9%96%93%E3%81%8C%E3%81%BE%E3%81%9F1%E4%BA%BA%E5%A2%97%E3%81%88%E3%81%9D%E3%81%97%E3%81%A6%E3%81%82%E3%82%89%E3%82%86%E3%82%8B%E7%B8%81%E3%81%A7%E3%81%9F%E3%81%8F%E3%81%95%E3%82%93%E3%81%AE%E7%B4%A0%E6%95%B5%E3%81%AA%E6%96%B9%E3%80%85%E3%81%A8%E5%87%BA%E4%BC%9A%E3%81%88%E3%81%BE%E3%81%97%E3%81%9F%E7%9A%86/564366556440947/",
+    "https://www.facebook.com/kondo.kouhou/posts/%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E8%BF%91%E8%97%A4%E5%B7%A5%E6%A5%AD%E3%81%AEr%E3%81%A7%E3%81%99%E4%BB%8A%E5%9B%9E%E3%81%AF%E9%87%8D%E9%87%8F%E5%B1%8B%E3%82%89%E3%81%97%E3%81%8F%E7%8F%BE%E5%A0%B4%E3%81%A7%E3%82%88%E3%81%8F%E4%BD%BF%E3%81%86%E9%81%93%E5%85%B7%E3%82%92%E7%B4%B9%E4%BB%8B%E3%81%97%E3%81%BE%E3%81%99%E4%BB%8A%E5%9B%9E%E7%B4%B9%E4%BB%8B%E3%81%99%E3%82%8B%E3%81%AE%E3%81%AF%E7%88%AA%E3%82%B8%E3%83%A3%E3%83%83%E3%82%AD%E6%B2%B9%E5%9C%A7%E3%81%AE%E5%8A%9B%E3%81%A7%E9%87%8D%E3%81%9F%E3%81%84%E8%A8%AD%E5%82%99%E3%82%92%E6%8C%81%E3%81%A1%E4%B8%8A%E3%81%92%E3%82%8B%E9%87%8D%E9%87%8F%E5%B1%8B%E3%81%AB%E3%81%AF%E6%AC%A0%E3%81%8B%E3%81%9B%E3%81%AA%E3%81%84%E9%81%93%E5%85%B7%E3%81%AE%E3%81%B2/1796882478046409/",
+    "https://www.facebook.com/kondo.kouhou/posts/%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF-%E8%BF%91%E8%97%A4%E5%B7%A5%E6%A5%AD%E3%81%AE%E3%81%9F%E3%81%AA%E3%81%BE%E3%82%8B%E3%81%A7%E3%81%99-%E5%AE%89%E5%85%A8%E5%AF%BE%E7%AD%96%E3%82%92%E5%BC%B7%E5%8C%96%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-%E6%95%B7%E5%9C%B0%E5%86%85%E5%88%B6%E9%99%90%E9%80%9F%E5%BA%A610km%E7%9C%8B%E6%9D%BF%E3%81%AB%E7%B6%9A%E3%81%8D-%E6%95%B7%E5%9C%B0%E5%86%85%E3%81%AE%E5%AE%89%E5%85%A8%E5%AF%BE%E7%AD%96%E3%81%A8%E3%81%97%E3%81%A6%E5%B1%8B%E5%A4%96%E7%94%A8%E3%83%8F%E3%83%BC%E3%83%95%E3%83%89%E3%83%BC%E3%83%A0%E3%83%9F%E3%83%A9%E3%83%BC%E3%82%92-%E8%A8%AD%E7%BD%AE%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-%E8%A6%96/1645107176557274/",
+    "https://www.facebook.com/kondo.kouhou/posts/%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF-%E8%BF%91%E8%97%A4%E5%B7%A5%E6%A5%AD%E3%81%AEr%E3%81%A7%E3%81%99-%E4%BB%8A%E5%9B%9E%E3%81%AF%E6%AF%8E%E6%9C%88%E6%81%92%E4%BE%8B%E3%81%82%E3%82%8B%E3%81%82%E3%82%8B%E3%81%AE%E6%8A%95%E7%A8%BF%E3%81%A7%E3%81%99-%E9%87%8D%E9%87%8F%E5%B1%8B%E3%81%95%E3%82%93%E3%81%AF%E4%BA%BA%E3%81%AE%E5%8A%9B%E3%81%A7%E3%81%AF%E5%8B%95%E3%81%8B%E3%81%9B%E3%81%AA%E3%81%84%E7%89%A9%E3%82%92%E5%8B%95%E3%81%8B%E3%81%99%E3%81%8A%E4%BB%95%E4%BA%8B%E3%81%AA%E3%81%AE%E3%81%A7-%E9%87%8D%E6%A9%9F%E3%82%92%E4%BD%BF%E3%81%86%E4%BA%8B%E3%81%8C%E3%82%88%E3%81%8F%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99-%E3%81%A8%E3%81%84%E3%81%86%E4%BA%8B%E3%81%A7%E4%BB%8A/1843529610048362/",
+    "https://www.facebook.com/100086028212426/photos/565720536305549/",
+    "https://www.facebook.com/p/株式会社-近藤工業-100086028212426/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "近藤工業 note 社長",
+   "results": [
+    "https://note.com/elent/n/neabaaf969171",
+    "https://note.com/elent",
+    "https://note.com/jtekt_kondou",
+    "https://x.com/JTEKT_PR/status/1967785515014332419",
+    "https://note.com/kondo_gumi/n/na9907c656f9c",
+    "https://unique1.co.jp/column/case/12781/",
+    "https://note.com/kondoh_noboru",
+    "https://www.facebook.com/bwg.press/posts/note%E6%9B%B4%E6%96%B0%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B-%E8%BF%91%E8%97%A4%E6%98%87%E3%81%AE%E3%83%96%E3%83%AD%E3%82%B0%E6%9C%AA%E6%9D%A5%E3%82%92%E3%81%A4%E3%82%80%E3%81%90%E7%BE%85%E9%87%9D%E7%9B%A4-%E7%9F%A5%E3%81%A8%E7%B5%8C%E9%A8%93%E3%82%92%E6%9C%AA%E6%9D%A5%E3%81%AB%E3%81%A4%E3%81%AA%E3%81%90-%E3%81%8C%E6%9B%B4%E6%96%B0%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F-%E9%95%B7%E3%81%90%E3%81%A4%E3%82%92%E8%84%B1%E3%81%84%E3%81%A0%E7%8C%AB%E7%AC%AC2%E5%BC%BE%E4%BA%BA%E7%94%9F120%E6%AD%B3%E3%81%BE%E3%81%A7%E6%A5%BD%E3%81%97%E3%82%80%E7%94%B7-%E4%B8%8A%E5%A0%B4%E4%BC%81%E6%A5%AD%E3%81%AE%E5%89%B5/1771958238263026/",
+    "https://note.com/kondokiyoto/n/nd355801844fa",
+    "https://note.com/jtekt_kondou/all"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "近藤工業 X 投稿",
+   "results": [
+    "https://www.instagram.com/p/DgHC_yniCaD/",
+    "https://www.instagram.com/reel/DedC5Oyi71A/",
+    "https://x.com/KONDO__Official/with_replies",
+    "https://www.facebook.com/kondo.kouhou/posts/%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF-%E8%BF%91%E8%97%A4%E5%B7%A5%E6%A5%AD%E3%81%AEr%E3%81%A7%E3%81%99-%E4%BB%8A%E5%9B%9E%E3%81%AF%E6%AF%8E%E6%9C%88%E6%81%92%E4%BE%8B%E3%81%82%E3%82%8B%E3%81%82%E3%82%8B%E3%81%AE%E6%8A%95%E7%A8%BF%E3%81%A7%E3%81%99-%E9%87%8D%E9%87%8F%E5%B1%8B%E3%81%95%E3%82%93%E3%81%AF%E4%BA%BA%E3%81%AE%E5%8A%9B%E3%81%A7%E3%81%AF%E5%8B%95%E3%81%8B%E3%81%9B%E3%81%AA%E3%81%84%E7%89%A9%E3%82%92%E5%8B%95%E3%81%8B%E3%81%99%E3%81%8A%E4%BB%95%E4%BA%8B%E3%81%AA%E3%81%AE%E3%81%A7-%E9%87%8D%E6%A9%9F%E3%82%92%E4%BD%BF%E3%81%86%E4%BA%8B%E3%81%8C%E3%82%88%E3%81%8F%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99-%E3%81%A8%E3%81%84%E3%81%86%E4%BA%8B%E3%81%A7%E4%BB%8A/1843529610048362/",
+    "https://www.kondo-plastichouse.com/instagram",
+    "https://syukatsu-kaigi.jp/companies/38555/word_mouths",
+    "https://www.nexyzgroup.jp/press/2025/0825160000.html",
+    "https://www.tiktok.com/@kondokogyo",
+    "https://www.kogyo.kondo.co.jp/",
+    "https://www.instagram.com/reel/DflS1_UifKG/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式23頁／PDF・画像0件／外部22頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式23頁／PDF・画像0件／外部22頁・検索9回）"
+ }
+}

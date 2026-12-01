@@ -1,0 +1,853 @@
+{
+ "name": "GRANUTOOLS",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜AI送信済み",
+ "researched_at": "2026-12-01T13:20:33.773955+00:00",
+ "official_url": "https://www.granutools.com/",
+ "identified_by": "given",
+ "profile": {
+  "連絡先": [
+   {
+    "label": "Email",
+    "value": "info@granutools.com",
+    "url": "https://belgian-research.eu/granutools-your-partner-for-powder-flow-characterization/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Develop, optimize, and control your processes with powder characterization tools tailored to your applications.",
+    "url": "https://www.granutools.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "with strict initialization protocols and a high level of automation.",
+    "url": "https://www.granutools.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "flow properties of your products",
+    "url": "https://www.granutools.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "to granular materials. How will your powders work after processes, pre-and post-treatment? Like exposure to moisture or heat, the effect of storage and mixing.",
+    "url": "https://www.granutools.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "regarding the flowability? Considering the grain size distribution, chemical products, fill, and blend.",
+    "url": "https://www.granutools.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "manufacturing processes under control",
+    "url": "https://www.granutools.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "? Are they affected by the quality of the precursors, raw products, or process conditions?",
+    "url": "https://www.granutools.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "system performance based on an understanding of materials and processes? By using",
+    "url": "https://www.granutools.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "predict the behavior of powders",
+    "url": "https://www.granutools.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Webinars replay, roadshow, loop back & more",
+    "url": "https://www.granutools.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "How Powder Flow Characterization Can Optimize Workflow in the Additive Manufacturing Process",
+    "url": "https://www.azom.com/article.aspx?ArticleID=17654",
+    "pass": 3
+   },
+   {
+    "quote": "Metallic fine powders and granular materials are extensively used in several industries such as sintering, 3D printing, alloys, and so on. The physics of powders should be accurately analyzed to control and optimize processing techniques. This article demonstrates user cases and concrete examples concerning the selection of powders and optimization of processes for additive manufacturing (AM).",
+    "url": "https://www.azom.com/article.aspx?ArticleID=17654",
+    "pass": 3
+   },
+   {
+    "quote": "GranuTools enhances powder understanding by offering cutting-edge physical characterization tools. Integrating years of experience in scientific instrumentation with fundamental studies on powder characterization, GranuTools provides a special set of complementary instruments.",
+    "url": "https://www.azom.com/article.aspx?ArticleID=17654",
+    "pass": 3
+   },
+   {
+    "quote": "The quality of the powders employed in additive manufacturing is extremely important as these powders will affect the physical properties of the end product. Furthermore, advancements in the quality of the powders used will help in increasing the number of products that can be made and also aid in saving money.",
+    "url": "https://www.azom.com/article.aspx?ArticleID=17654",
+    "pass": 3
+   },
+   {
+    "quote": "For this reason, powder quality evaluation is a vital question for the AM process. To address this query, properties such as flowability, spreadability, and compaction dynamic of powders must be examined.",
+    "url": "https://www.azom.com/article.aspx?ArticleID=17654",
+    "pass": 3
+   },
+   {
+    "quote": "Schematic diagram of a PBF process.",
+    "url": "https://www.azom.com/article.aspx?ArticleID=17654",
+    "pass": 3
+   },
+   {
+    "quote": "For all the processing techniques dealing with powder, the measurement technique used for characterizing the powder should be as close as possible to the process. Particularly, the flow field and the stress state of the powder must be similar in the process and in the measurement cell.",
+    "url": "https://www.azom.com/article.aspx?ArticleID=17654",
+    "pass": 3
+   },
+   {
+    "quote": "A range of new publications have demonstrated that the classical flow meters are not capable of providing relevant information about powder spreadability in powder-bed-based additive manufacturing.",
+    "url": "https://www.azom.com/article.aspx?ArticleID=17654",
+    "pass": 3
+   },
+   {
+    "quote": "In classical rheometers and shear cell testers, the existence of a compressive load is not compatible with the free surface flow used in AM devices.",
+    "url": "https://www.azom.com/article.aspx?ArticleID=17654",
+    "pass": 3
+   },
+   {
+    "quote": "On the other hand, the measurement technique based on the rotating drum can serve this purpose because the powder flow is accurately analyzed (2.2%) at the powder/air interface without any compressive load.",
+    "url": "https://www.azom.com/article.aspx?ArticleID=17654",
+    "pass": 3
+   },
+   {
+    "quote": "The rotating drum geometry also makes it possible to examine the relevant powders properties for AM, specifically the spreadability of powders. GranuTools have demonstrated recently that the probability to obtain waves at the time of layer formation is proportional to the Cohesive Index measured by the",
+    "url": "https://www.azom.com/article.aspx?ArticleID=17654",
+    "pass": 3
+   },
+   {
+    "quote": "Apart from the spreadability and flowability, the powder packing fraction is another main parameter. Indeed, the porosity of the produced part is reduced by a high packing fraction. Thus, an exact measurement of the range of packing fractions accessible by the powder is also required as precursors quality control with batch-to-batch differentiation.",
+    "url": "https://www.azom.com/article.aspx?ArticleID=17654",
+    "pass": 3
+   },
+   {
+    "quote": "The GranuPack instrument determines a compaction curve (density plotted as a function of the tap number) with excellent precision of 0.4%",
+    "url": "https://www.azom.com/article.aspx?ArticleID=17654",
+    "pass": 3
+   },
+   {
+    "quote": ". The precision arises from the use of an initialization protocol and from the measurement automation (operator independence). From this compaction curve, the speed, optimal density, compaction range, and bulk density are extracted. Furthermore, the compaction curves of different samples can be compared to show the differences related to both flowability and density.",
+    "url": "https://www.azom.com/article.aspx?ArticleID=17654",
+    "pass": 3
+   },
+   {
+    "quote": "Bulk density variation for a Duraform Polyamide 12 virgin and recycled powder (after a SLS process). GranuPack can make differentiation between the two powders.",
+    "url": "https://www.azom.com/article.aspx?ArticleID=17654",
+    "pass": 3
+   },
+   {
+    "quote": "The funnel or silo configuration is a common approach for powder feeding. Thus, the flowability of a product must be perfectly understood. Conversely, nowadays, basic flow meters only provide information for one aperture diameter, typically 2.5 mm. The GranuFlow was developed to fill the gap in terms of the powder flow rate measurements.",
+    "url": "https://www.azom.com/article.aspx?ArticleID=17654",
+    "pass": 3
+   },
+   {
+    "quote": "This parameter is automatically calculated from the slope of the mass temporal evolution determined with the balance. The aperture size is changed easily and rapidly with an original rotating system. As a result, the flowability in a die filling configuration can be easily obtained with a high precision of 1%.",
+    "url": "https://www.azom.com/article.aspx?ArticleID=17654",
+    "pass": 3
+   },
+   {
+    "quote": "Charge density of a Virgin and Recycled (after only one SLM process) Stainless-Steel 316L powder in contact with different pipe materials (SS 316L and Aluminium). The aging is perfectly highlighted.",
+    "url": "https://www.azom.com/article.aspx?ArticleID=17654",
+    "pass": 3
+   },
+   {
+    "quote": "Workflow for Process Optimization",
+    "url": "https://www.azom.com/article.aspx?ArticleID=17654",
+    "pass": 3
+   },
+   {
+    "quote": "Granutools takes pride in introducing the revolutionary workflow for the process optimization of 3D printing. The workflow is important for 3D printer manufacturers, powder companies, and parts producers.",
+    "url": "https://www.azom.com/article.aspx?ArticleID=17654",
+    "pass": 3
+   },
+   {
+    "quote": "This information has been sourced, reviewed and adapted from materials provided by Granutools.",
+    "url": "https://www.azom.com/article.aspx?ArticleID=17654",
+    "pass": 3
+   },
+   {
+    "quote": "Granutools. (2023, February 17). How Powder Flow Characterization Can Optimize Workflow in the Additive Manufacturing Process. AZoM. Retrieved on December 01, 2026 from https://www.azom.com/article.aspx?ArticleID=17654.",
+    "url": "https://www.azom.com/article.aspx?ArticleID=17654",
+    "pass": 3
+   },
+   {
+    "quote": "Granutools. \"How Powder Flow Characterization Can Optimize Workflow in the Additive Manufacturing Process\".",
+    "url": "https://www.azom.com/article.aspx?ArticleID=17654",
+    "pass": 3
+   },
+   {
+    "quote": "Granutools. \"How Powder Flow Characterization Can Optimize Workflow in the Additive Manufacturing Process\". AZoM. https://www.azom.com/article.aspx?ArticleID=17654. (accessed December 01, 2026).",
+    "url": "https://www.azom.com/article.aspx?ArticleID=17654",
+    "pass": 3
+   },
+   {
+    "quote": "Private Question to Supplier",
+    "url": "https://www.azom.com/article.aspx?ArticleID=17654",
+    "pass": 3
+   },
+   {
+    "quote": "The Granutools powder analysis suite (GranuPack, GranuFlow, and GranuDrum) provides quantitative evaluation of powder packing behavior, flowability, and cohesion under dynamic conditions. These measurements are critical for understanding powder performance in LPBF, DED, cold spray, and powder metallurgy processes.",
+    "url": "https://engineering.purdue.edu/MMRL/equipment/granutools-powder-analysis",
+    "pass": 3
+   },
+   {
+    "quote": "LPBF, DED, cold spray, powder metallurgy",
+    "url": "https://engineering.purdue.edu/MMRL/equipment/granutools-powder-analysis",
+    "pass": 3
+   },
+   {
+    "quote": "Tracks how bulk density evolves under repeated taps, quantifying packing behavior relevant to powder bed spreading and die filling.",
+    "url": "https://engineering.purdue.edu/MMRL/equipment/granutools-powder-analysis",
+    "pass": 3
+   },
+   {
+    "quote": "Provides a repeatable measure of powder flow and inter-particle cohesion for comparing powder lots and feedstock conditions.",
+    "url": "https://engineering.purdue.edu/MMRL/equipment/granutools-powder-analysis",
+    "pass": 3
+   },
+   {
+    "quote": "View the manufacturer’s product page →",
+    "url": "https://engineering.purdue.edu/MMRL/equipment/granutools-powder-analysis",
+    "pass": 3
+   },
+   {
+    "quote": "Specializing in the development and manufacture of advanced industrial laboratory instruments for characterizing powder behavior, Granutools boasts an impressive 3-digit percentage growth and an installed base across 25 countries on 4 different continents.",
+    "url": "https://belgian-research.eu/granutools-your-partner-for-powder-flow-characterization/",
+    "pass": 3
+   },
+   {
+    "quote": "Providing accurate and reproducible measurement techniques for powders: that’s Granutools’ goal. Founded in 2016 to bridge the gap between complex systems and manual devices, the company offers a range of instruments and services to help industries handle and process powders efficiently.",
+    "url": "https://belgian-research.eu/granutools-your-partner-for-powder-flow-characterization/",
+    "pass": 3
+   },
+   {
+    "quote": "Recently, Granutools has expanded its product range with several innovative instruments. At the end of 2023, Granutools launched the",
+    "url": "https://belgian-research.eu/granutools-your-partner-for-powder-flow-characterization/",
+    "pass": 3
+   },
+   {
+    "quote": "(HT), a cutting-edge instrument for analyzing powder flowability and cohesion at temperatures up to 250°C. This instrument allows users to simulate high-temperature conditions, providing valuable insights into powder behavior for industries like additive manufacturing.",
+    "url": "https://belgian-research.eu/granutools-your-partner-for-powder-flow-characterization/",
+    "pass": 3
+   },
+   {
+    "quote": "(AL), a breakthrough instrument for real-time electrostatic charge measurement directly on the production line. The GranuCharge AL delivers instant, high-precision charge-per-mass readouts during powder flow, supporting process optimization and troubleshooting in industries such as pharmaceuticals and additive manufacturing.",
+    "url": "https://belgian-research.eu/granutools-your-partner-for-powder-flow-characterization/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "manufacturing processes under control",
+    "url": "https://www.granutools.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "How Powder Flow Characterization Can Optimize Workflow in the Additive Manufacturing Process",
+    "url": "https://www.azom.com/article.aspx?ArticleID=17654",
+    "pass": 3
+   },
+   {
+    "quote": "Metallic fine powders and granular materials are extensively used in several industries such as sintering, 3D printing, alloys, and so on. The physics of powders should be accurately analyzed to control and optimize processing techniques. This article demonstrates user cases and concrete examples concerning the selection of powders and optimization of processes for additive manufacturing (AM).",
+    "url": "https://www.azom.com/article.aspx?ArticleID=17654",
+    "pass": 3
+   },
+   {
+    "quote": "The quality of the powders employed in additive manufacturing is extremely important as these powders will affect the physical properties of the end product. Furthermore, advancements in the quality of the powders used will help in increasing the number of products that can be made and also aid in saving money.",
+    "url": "https://www.azom.com/article.aspx?ArticleID=17654",
+    "pass": 3
+   },
+   {
+    "quote": "A range of new publications have demonstrated that the classical flow meters are not capable of providing relevant information about powder spreadability in powder-bed-based additive manufacturing.",
+    "url": "https://www.azom.com/article.aspx?ArticleID=17654",
+    "pass": 3
+   },
+   {
+    "quote": "Granutools takes pride in introducing the revolutionary workflow for the process optimization of 3D printing. The workflow is important for 3D printer manufacturers, powder companies, and parts producers.",
+    "url": "https://www.azom.com/article.aspx?ArticleID=17654",
+    "pass": 3
+   },
+   {
+    "quote": "Granutools. (2023, February 17). How Powder Flow Characterization Can Optimize Workflow in the Additive Manufacturing Process. AZoM. Retrieved on December 01, 2026 from https://www.azom.com/article.aspx?ArticleID=17654.",
+    "url": "https://www.azom.com/article.aspx?ArticleID=17654",
+    "pass": 3
+   },
+   {
+    "quote": "Granutools. \"How Powder Flow Characterization Can Optimize Workflow in the Additive Manufacturing Process\".",
+    "url": "https://www.azom.com/article.aspx?ArticleID=17654",
+    "pass": 3
+   },
+   {
+    "quote": "Granutools. \"How Powder Flow Characterization Can Optimize Workflow in the Additive Manufacturing Process\". AZoM. https://www.azom.com/article.aspx?ArticleID=17654. (accessed December 01, 2026).",
+    "url": "https://www.azom.com/article.aspx?ArticleID=17654",
+    "pass": 3
+   },
+   {
+    "quote": "Granutools Launches GranuCharge At Line Real-Time Electrostatic Charge Analysis Directly at the Production Line",
+    "url": "https://www.azom.com/article.aspx?ArticleID=17654",
+    "pass": 3
+   },
+   {
+    "quote": "How Powder Behavior Influences Additive Manufacturing",
+    "url": "https://www.azom.com/article.aspx?ArticleID=17654",
+    "pass": 3
+   },
+   {
+    "quote": "Granutools GranuPack, GranuFlow & GranuDrum - Manufacturing and Materials Research Laboratories (MMRL) - Purdue University",
+    "url": "https://engineering.purdue.edu/MMRL/equipment/granutools-powder-analysis",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturer Information",
+    "url": "https://engineering.purdue.edu/MMRL/equipment/granutools-powder-analysis",
+    "pass": 3
+   },
+   {
+    "quote": "View the manufacturer’s product page →",
+    "url": "https://engineering.purdue.edu/MMRL/equipment/granutools-powder-analysis",
+    "pass": 3
+   },
+   {
+    "quote": "Specializing in the development and manufacture of advanced industrial laboratory instruments for characterizing powder behavior, Granutools boasts an impressive 3-digit percentage growth and an installed base across 25 countries on 4 different continents.",
+    "url": "https://belgian-research.eu/granutools-your-partner-for-powder-flow-characterization/",
+    "pass": 3
+   },
+   {
+    "quote": "(HT), a cutting-edge instrument for analyzing powder flowability and cohesion at temperatures up to 250°C. This instrument allows users to simulate high-temperature conditions, providing valuable insights into powder behavior for industries like additive manufacturing.",
+    "url": "https://belgian-research.eu/granutools-your-partner-for-powder-flow-characterization/",
+    "pass": 3
+   },
+   {
+    "quote": "(AL), a breakthrough instrument for real-time electrostatic charge measurement directly on the production line. The GranuCharge AL delivers instant, high-precision charge-per-mass readouts during powder flow, supporting process optimization and troubleshooting in industries such as pharmaceuticals and additive manufacturing.",
+    "url": "https://belgian-research.eu/granutools-your-partner-for-powder-flow-characterization/",
+    "pass": 3
+   },
+   {
+    "quote": "University of Bolton/Centre for Advanced Manufacturing (CfAM)",
+    "url": "https://belgian-research.eu/granutools-your-partner-for-powder-flow-characterization/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "GranuDrum/動的安息角・凝集性 自動評価装置 | 株式会社マツボー",
+    "url": "https://www.matsubo.co.jp/product/granudrums/",
+    "pass": 3
+   },
+   {
+    "quote": "【東京本社】 TEL：03-5472-1731",
+    "url": "https://www.matsubo.co.jp/product/granudrums/",
+    "pass": 3
+   },
+   {
+    "quote": "ライフィクスアナリティカル株式会社は、製薬会社を中心に全国を営業活動しています",
+    "url": "https://pr.mono.ipros.com/reifycsant/product/detail/2000699694/",
+    "pass": 3
+   },
+   {
+    "quote": "当社のネットワークは海外にも渡っているため、日本の代理店にない製品のご提案や、現時点で世の中にない製品の開発提案をすることが可能です",
+    "url": "https://pr.mono.ipros.com/reifycsant/product/detail/2000699694/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Granutools Distributor Matsubo at WCPT10 – World Congress ... — Granutools Distributor Matsubo at WCPT10 – World Congress ... Granutools https://www.granutools.com > news",
+    "url": "https://www.granutools.com/en/news/436_granutools-and-matsubo-at-wcpt10-world-congress-on-particle-technology",
+    "pass": 3
+   },
+   {
+    "quote": "Granutools | LinkedIn — Granutools | LinkedIn LinkedIn Belgium https://be.linkedin.com > granutools",
+    "url": "https://be.linkedin.com/company/granutools",
+    "pass": 3
+   },
+   {
+    "quote": "Granutools – Powder Flow Characterization Experts — Granutools – Powder Flow Characterization Experts Granutools https://www.granutools.com > ...",
+    "url": "https://www.granutools.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Granutools : Quotes, Address, Contact - AZoM — Granutools : Quotes, Address, Contact - AZoM AZoM https://www.azom.com > suppliers",
+    "url": "https://www.azom.com/suppliers.aspx?SupplierID=14079",
+    "pass": 3
+   },
+   {
+    "quote": "Measuring additive manufacturing powder flowability with ... — Measuring additive manufacturing powder flowability with ... Granutools https://www.granutools.com > news",
+    "url": "https://www.granutools.com/en/news/63_measuring-additive-manufacturing-powder-flowability-with-granutools-instruments-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Granutools GranuPack, GranuFlow & GranuDrum — Granutools GranuPack, GranuFlow & GranuDrum Purdue University https://engineering.purdue.edu > gran...",
+    "url": "https://engineering.purdue.edu/MMRL/equipment/granutools-powder-analysis",
+    "pass": 3
+   },
+   {
+    "quote": "GRANUTOOLS – POWDER FLOW CHARACTERIZATION — GRANUTOOLS – POWDER FLOW CHARACTERIZATION FineEngineering Magazine https://fineeng.eu > granutools-powde...",
+    "url": "https://fineeng.eu/granutools-powder-flow-characterization/",
+    "pass": 3
+   },
+   {
+    "quote": "Granutools Launches GranuFlow's New Software — Granutools Launches GranuFlow's New Software Granutools https://www.granutools.com > news",
+    "url": "https://www.granutools.com/en/news/298_granutools-launches-granuflow-new-software-better-faster-and-more-user-friendly",
+    "pass": 3
+   },
+   {
+    "quote": "Customers - Granutools — Customers - Granutools Granutools https://www.granutools.com > custom...",
+    "url": "https://www.granutools.com/en/customers",
+    "pass": 3
+   },
+   {
+    "quote": "Granutools : Your partner for powder flow characterization — Granutools : Your partner for powder flow characterization Belgian Research https://belgian-research.eu > granutoo...",
+    "url": "https://belgian-research.eu/granutools-your-partner-for-powder-flow-characterization/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "I understand, and agree to receive occasional emails about Azthena such as usage tips and new feature announcements.",
+    "url": "https://www.azom.com/article.aspx?ArticleID=17654",
+    "pass": 3
+   },
+   {
+    "quote": "Your questions, but not your email details will be shared with",
+    "url": "https://www.azom.com/article.aspx?ArticleID=17654",
+    "pass": 3
+   },
+   {
+    "quote": "Email: info@granutools.com",
+    "url": "https://belgian-research.eu/granutools-your-partner-for-powder-flow-characterization/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Filip Francqui, Managing Director at #Granutools, will be ... GRANUTOOLS (@granutools). Filip Francqui, Managing Director at #Granutools, will be present at #AMUG as one of the #pannelist of the Materials Test Lab #Workshop.",
+    "url": "https://x.com/granutools/status/1499302143865626624",
+    "pass": 3
+   },
+   {
+    "quote": "GRANUTOOLS on X: \"Are you looking for a #job? You might be ... We are actively looking for: 💼 A Sales Manager Jr (PhD or MSc) 💻 A Software Developer (Rust/C++) More info: ️ granutools.com/en/jobs #applynow #joboffer #jobopportunity #sales #software #developer",
+    "url": "https://x.com/granutools/status/1681962823306424320",
+    "pass": 3
+   },
+   {
+    "quote": "GRANUTOOLS on X: \"Aurélien Neveu will attend SFF Symposium on ... GRANUTOOLS on X: \"Aurélien Neveu will attend SFF Symposium on August 14-16 in Austin, TX, USA. 📃 He will give a presentation titled: \"Effect of temperature on the cohesiveness of polymeric powders: implications on spreadability\".",
+    "url": "https://x.com/granutools/status/1686667919269220353",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Granutools | LinkedIn Granutools | LinkedIn LinkedIn Belgium https://be.linkedin.com > granutools",
+    "url": "https://be.linkedin.com/company/granutools",
+    "pass": 3
+   },
+   {
+    "quote": "Granutools | LinkedIn Granutools | LinkedIn LinkedIn https://jp.linkedin.com > company > granutools",
+    "url": "https://jp.linkedin.com/company/granutools",
+    "pass": 3
+   },
+   {
+    "quote": "Aurélien Neveu - Granutools - LinkedIn Aurélien Neveu - Granutools - LinkedIn LinkedIn Belgium https://be.linkedin.com > ...",
+    "url": "https://be.linkedin.com/in/aur%C3%A9lien-neveu-b3b914135",
+    "pass": 3
+   },
+   {
+    "quote": "More Automation, Faster Results, Higher Accuracy | Granutools More Automation, Faster Results, Higher Accuracy | Granutools LinkedIn https://www.linkedin.com > posts > gr...",
+    "url": "https://www.linkedin.com/posts/granutools_the-new-granudrum-more-automation-faster-activity-7508903694248169472-7uoN",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.granutools.com/en/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://pr.mono.ipros.com/matsubo/product/detail/2000546141/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.matsubo.co.jp/product/granudrums/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pr.mono.ipros.com/reifycsant/product/detail/2000699694/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.integra-biosciences.com/japan/ja/node/2236",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pr.mono.ipros.com/reifycsant/product/detail/2000699694/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tamuracorp.com/products/agency/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daido-sangyo.co.jp/distributor.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arb-ls.com/distributor/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://be.linkedin.com/company/granutools",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pr.mono.ipros.com/reifycsant/product/detail/2000699694/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E9633qzceTPRfMbHcjGErZUOcXYq7cNSYkXIGSUtHkOOuvqtw9tX-",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.azom.com/article.aspx?ArticleID=17654",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://engineering.purdue.edu/MMRL/equipment/granutools-powder-analysis",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://whitelabelapps.ca/blog/top-white-label-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/granular",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://belgian-research.eu/granutools-your-partner-for-powder-flow-characterization/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/granular",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/granutools/status/1499302143865626624",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/granutools/status/1681962823306424320",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/granutools/status/1686667919269220353",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://be.linkedin.com/company/granutools",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/granutools",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://be.linkedin.com/in/aur%C3%A9lien-neveu-b3b914135",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/granutools_the-new-granudrum-more-automation-faster-activity-7508903694248169472-7uoN",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "GRANUTOOLS 日本 導入",
+   "results": [
+    "https://pr.mono.ipros.com/matsubo/product/detail/2000546141/",
+    "https://www.matsubo.co.jp/product/granudrums/",
+    "https://pr.mono.ipros.com/reifycsant/product/detail/2000699694/",
+    "https://www.integra-biosciences.com/japan/ja/node/2236",
+    "https://portal.brexa-tech.jp/node/855",
+    "https://ptj.jiho.jp/product/156481/product-service/158521",
+    "https://www.mt.com/jp/ja/home/products/lab-solutions.html",
+    "https://jp.ctetechcorp.com/news/content?id=45",
+    "https://www.granulator.co.jp/news/202404/",
+    "https://www.granutools.com/en/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "GRANUTOOLS 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://pr.mono.ipros.com/reifycsant/product/detail/2000699694/",
+    "https://www.tamuracorp.com/products/agency/",
+    "https://daido-sangyo.co.jp/distributor.html",
+    "https://arb-ls.com/distributor/",
+    "https://www.nihondoki.co.jp/agentlist.html",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=5668",
+    "https://industrial-diagnostics.biz.sdc.shimadzu.co.jp/support/distributor/",
+    "https://myoridge.co.jp/distributor/",
+    "https://vericut.com/ja-jp/resellers",
+    "https://www.granutools.com/en/contact"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "GRANUTOOLS Japan",
+   "results": [
+    "https://www.granutools.com/en/news/436_granutools-and-matsubo-at-wcpt10-world-congress-on-particle-technology",
+    "https://be.linkedin.com/company/granutools",
+    "https://www.granutools.com/en/",
+    "https://pr.mono.ipros.com/reifycsant/product/detail/2000699694/",
+    "https://www.azom.com/suppliers.aspx?SupplierID=14079",
+    "https://www.metal-am.com/granutools-offers-metal-process-optimisation-powder-characterisation/",
+    "https://belgian-research.eu/granutools-your-partner-for-powder-flow-characterization/",
+    "https://www.youtube.com/watch?v=oey3_n2N_Is",
+    "https://m.blog.naver.com/bobtd/221691750289",
+    "https://www.granutools.com/en/granutools"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "GRANUTOOLS manufacturing customer case study",
+   "results": [
+    "https://www.granutools.com/en/news/63_measuring-additive-manufacturing-powder-flowability-with-granutools-instruments-case-study",
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E9633qzceTPRfMbHcjGErZUOcXYq7cNSYkXIGSUtHkOOuvqtw9tX-",
+    "https://www.azom.com/article.aspx?ArticleID=17654",
+    "https://engineering.purdue.edu/MMRL/equipment/granutools-powder-analysis",
+    "https://fineeng.eu/granutools-powder-flow-characterization/",
+    "https://belgian-research.eu/granutools-your-partner-for-powder-flow-characterization/",
+    "https://www.stratasys.com/en/resources/case-studies/",
+    "https://m.blog.naver.com/bobtd/221701567940",
+    "https://www.granutools.com/en/news/cat3_blog",
+    "https://www.granutools.com/en/customers"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "GRANUTOOLS white label OR reseller OR partner program",
+   "results": [
+    "https://www.granutools.com/en/news/298_granutools-launches-granuflow-new-software-better-faster-and-more-user-friendly",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://whitelabelapps.ca/blog/top-white-label-reseller-programs/",
+    "https://getquantic.com/become-white-label-software-reseller/",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://www.monkeybusiness.agency/reseller-partner-program",
+    "https://www.nuwebgroup.com/blog/entrepreneur/everything-you-need-to-know-about-white-label-reseller-programs",
+    "https://www.qubesense.com/partner/",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "GRANUTOOLS founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/granular",
+    "https://www.granutools.com/en/customers",
+    "https://belgian-research.eu/granutools-your-partner-for-powder-flow-characterization/",
+    "https://www.crunchbase.com/organization/granular",
+    "https://tracxn.com/d/companies/granular/__mP-kZvPIktWqko2SrL2_Quh1YtvGES3zQMlbQ3NSCOM",
+    "https://growjo.com/company/Granular",
+    "https://multiples.vc/private-comps/granulate",
+    "https://www.facebook.com/RobertKiyosaki/posts/zero-employees-15-million-in-revenue-80-million-cash-exit-six-months-meet-maor-s/1613076306850577/",
+    "https://www.gruntwork.io/blog/how-we-got-to-1-million-in-annual-recurring-revenue-with-0-in-fundraising",
+    "https://www.zoominfo.com/c/granutools-co/374712483"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com GRANUTOOLS",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/dashboard",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/taida_reizi/n/ncf7255a9db72",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/closedalpha/n/n88be599390ae"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com GRANUTOOLS",
+   "results": [
+    "https://x.com/granutools/status/1499302143865626624",
+    "https://x.com/granutools/status/1681962823306424320",
+    "https://about.x.com/en",
+    "https://x.com/granutools/status/1686667919269220353",
+    "https://x.com/",
+    "https://help.x.com/en",
+    "https://help.x.com/en/using-x/download-the-x-app"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com GRANUTOOLS",
+   "results": [
+    "https://be.linkedin.com/company/granutools",
+    "https://jp.linkedin.com/company/granutools",
+    "https://be.linkedin.com/in/aur%C3%A9lien-neveu-b3b914135",
+    "https://www.linkedin.com/posts/granutools_the-new-granudrum-more-automation-faster-activity-7508903694248169472-7uoN",
+    "https://be.linkedin.com/in/geoffroy-lumay-3621753a",
+    "https://be.linkedin.com/in/filipfrancqui",
+    "https://www.linkedin.com/posts/granutools_granudrum-granupack-granuflow-activity-7520511317703585792-yeAM",
+    "https://be.linkedin.com/in/stephanecaubergh",
+    "https://www.linkedin.com/in/aaronberding",
+    "https://www.linkedin.com/company/granutools"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:facebook.com GRANUTOOLS",
+   "results": [
+    "https://www.facebook.com/meritics/posts/inconsistent-ingredient-powders-causing-processing-headaches-in-food-and-chemica/1464849065639953/",
+    "https://www.facebook.com/fb-answers/physical-pharmaceutics-unit-5-notes/",
+    "https://www.facebook.com/ExcipientWorld/",
+    "https://www.facebook.com/KnowledgethroSmartphone/posts/pharma-manufacturing-magazine-issue-november-2025thanks-to-the-magazine-link-to-/864144192932661/",
+    "https://www.facebook.com/ONdrugDelivery/",
+    "https://www.facebook.com/CPHIandPMECIndia/posts/last-chance-today-to-visit-the-cleanroom-zone-meet-the-specialists-before-day-2/1176015804996838/",
+    "https://www.facebook.com/kewaunee/posts/get-ready-for-cphi-pmec-india-2026-this-november-2426-november-2026-ieml-greater/1543408067809405/",
+    "https://www.facebook.com/p/K-Battery-Show-61550605162550/",
+    "https://www.facebook.com/CaymanPharma/posts/kolegyn%C4%9B-veronika-z-odd%C4%9Blen%C3%AD-v%C3%BDzkumu-a-v%C3%BDvoje-se-za-cayman-pharma-z%C3%BA%C4%8Dastnila-ana/1473871528084455/",
+    "https://www.facebook.com/Granutools-105702238845193/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "GRANUTOOLS note 社長",
+   "results": [
+    "https://note.com/routinenew100",
+    "https://note.com/efalcon_ceo",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://lp.startup-db.com/media/articles/piece-of-cake",
+    "https://note.com/tokuriki/n/nb880fbe1aa47",
+    "https://note.ga-tech.co.jp/followers",
+    "https://plus-note.jp/message/",
+    "https://note.com/aomorio",
+    "https://www.wantedly.com/companies/company_1284824/post_articles/483167"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "GRANUTOOLS X 投稿",
+   "results": [
+    "https://www.granutools.com/en/granulyzer",
+    "https://x.com/gas93740656/status/1905757688241516665",
+    "https://note.com/noteebook/n/n5cca3d11f1e7",
+    "https://www.gas-laboratory.com/courses/twitter-bot-with-image",
+    "https://jp.linkedin.com/in/bendjenkins",
+    "https://www.granquartz.com/?srsltid=AY6E9625YE9VyL1VX4Ws-ELfHk3B4nKgWzjFduajZq8i3A9dFyETZ_5s",
+    "https://www.machinetools.com/en/models/ngr-x-gran-225-180",
+    "https://github.com/AlexHarker/HISSTools_Granular",
+    "https://www.youtube.com/watch?v=tqu2PMIEKY8",
+    "https://www.granutools.com/en/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索12回）"
+ }
+}

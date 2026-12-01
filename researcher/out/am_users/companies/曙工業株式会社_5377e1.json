@@ -1,0 +1,792 @@
+{
+ "name": "曙工業株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T13:46:11.144516+00:00",
+ "official_url": "http://akevono.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役社⻑ 杉⼭ 明隆",
+    "url": "https://akevono.co.jp/corporate/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "愛知県安城市⾥町南歌⼝55-1",
+    "url": "https://akevono.co.jp/corporate/",
+    "pass": 1
+   },
+   {
+    "label": "住所 必須",
+    "value": "例：愛知県安城市⾥町南歌⼝55-1",
+    "url": "https://akevono.co.jp/entry/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "製造業 ⾃動⾞部品 量産加⼯ ⾃動⾞部品 試作加⼯ ⼀般機械部品 半導体製造装置 部品加⼯ FAロボット 部品加⼯ 航空宇宙 部品加⼯ 当社は⾃動⾞部品の試作加⼯をメインとし、その他量産加⼯、精密機器部品加⼯を⾏っています。他社との差別化として⾼難度のモノでも短納期・⾼品質にてお客様に製品供給しています。また⾃動⾞産業以外にも積極的にアプローチを⾏い、技術向上を追求し続けています",
+    "url": "https://akevono.co.jp/corporate/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "85名",
+    "url": "https://akevono.co.jp/corporate/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "製品難易度、数量、特殊加工（メッキなどの表面処理、熱処理、刃切加工、研磨など）に応じた協力工場が、国内に40社以上あり、対応の幅を確保しています",
+    "url": "https://akevono.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "また製品仕様やコストによっては、中国など海外の協力工場も活用し、お客様の要求に柔軟にお応えできる体制で対応しています",
+    "url": "https://akevono.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "各協力工場で製作した製品についても、すべて本社工場にて品質検査、チェックを行い、高品質な製品の納入を行っています",
+    "url": "https://akevono.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "また、粗材の手配やメッキ・表面処理などの⼆次加⼯も含めて当社の品質保証の元、製品を提供しております",
+    "url": "https://akevono.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金属製品の切削加工業務を適正に行うために､法律や条令及び利害関係者との同意事項を遵守します｡",
+    "url": "https://akevono.co.jp/corporate/",
+    "pass": 1
+   },
+   {
+    "quote": "⾼度な機械加⼯技術を転⽤した独⾃の製品開発により、持続可能な社会の実現に貢献していきます",
+    "url": "https://akevono.co.jp/corporate/",
+    "pass": 1
+   },
+   {
+    "quote": "他社との差別化として⾼難度のモノでも短納期・⾼品質にてお客様に製品供給しています",
+    "url": "https://akevono.co.jp/corporate/",
+    "pass": 1
+   },
+   {
+    "quote": "製品難易度、数量、特殊加⼯（メッキなどの表⾯処理、熱処理、刃切加⼯、研磨など）に応じた協⼒⼯場が、国内に40社以上あり、対応の幅を確保しています",
+    "url": "https://akevono.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "また製品仕様やコストによっては、中国など海外の協⼒⼯場も活⽤し、お客様の要求に柔軟にお応えできる体制で対応しています",
+    "url": "https://akevono.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "各協⼒⼯場で製作した製品についても、すべて本社⼯場にて品質検査、チェックを⾏い、⾼品質な製品の納⼊を⾏っています",
+    "url": "https://akevono.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "出荷製品を傷がつかない様に梱包しお客様へお届けします",
+    "url": "https://akevono.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(6)",
+    "url": "https://mono.ipros.com/company/detail/2033665/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "高難度のモノでも短納期・高品質にて製品供給しています",
+    "url": "https://mono.ipros.com/product/detail/2000141128/",
+    "pass": 3
+   },
+   {
+    "quote": "→高度な技術力によって、高精度な製品を製造",
+    "url": "https://mono.ipros.com/product/detail/2000141128/",
+    "pass": 3
+   },
+   {
+    "quote": "他社との差別化として、高難度のモノでも短納期・高品質にてお客様に製品供給しています",
+    "url": "https://mono.ipros.com/product/detail/2000141128/",
+    "pass": 3
+   },
+   {
+    "quote": "他社との差別化として高難度のモノでも短納期・高品質にてお客様に製品供給しています",
+    "url": "https://mono.ipros.com/product/detail/2000141128/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス一覧 (6)",
+    "url": "https://mono.ipros.com/product/detail/2000141128/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社鈴木工業 製品紹介「自動車部品試作品」",
+    "url": "https://mono.ipros.com/product/detail/2000141128/",
+    "pass": 3
+   },
+   {
+    "quote": "【製品紹介】自動車の内装部品・外装部品・電装部品等の試作・追加工",
+    "url": "https://mono.ipros.com/product/detail/2000141128/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "異形材ではデフケースをはじめとするFC鋳物、ロボットアームをはじめとするアルミ鋳物、産業機器分野のステンレス鋳物などの試作・小ロットにも対応しています",
+    "url": "https://akevono.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "あらゆる産業の変化や挑戦を⽀える試作品づくりを通して、",
+    "url": "https://akevono.co.jp/corporate/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は⾃動⾞部品の試作加⼯をメインとし、その他量産加⼯、精密機器部品加⼯を⾏っています",
+    "url": "https://akevono.co.jp/corporate/",
+    "pass": 1
+   },
+   {
+    "quote": "当社はあらゆる機械部品のサプライヤーとして、試作品から量産品まで、⼀貫体制で製造を⾏っています",
+    "url": "https://akevono.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "試作加⼯から量産加⼯までフレキシブルに対応",
+    "url": "https://akevono.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "また、試作加⼯で製作した治具や⽣産設備の他、特に品質特性や改善ポイントをいかして量産へ移⾏することで、リードタイムの短縮や安定した品質が提供できます",
+    "url": "https://akevono.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "試作加⼯から量産まで⼀貫した流れで、低コスト・スピーディな納⼊を可能にしています",
+    "url": "https://akevono.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "試作製作では、打ち合わせ段階から技術に精通した技術者が対応し、求められる精度や納期について打ち合わせを⾏います",
+    "url": "https://akevono.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "⽤途に応じた多様な機器を充実させることで効率のよい⽣産が可能になり、昼夜稼働体制によってムダのない多品種⼩ロットを実現しています",
+    "url": "https://akevono.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では⽉産10個や年産50個等の少量品、限定品、ロット⽣産品から、数万単位の⼤量⽣産まで、幅広いご要望にお応えする量産体制を整えています",
+    "url": "https://akevono.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "また試作加⼯から量産まで当社で⼀貫して⾏う場合には、試作段階から量産を念頭に置いて、⼯程の設定、治具の製作などを⾏います",
+    "url": "https://akevono.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "試作で使⽤した治具や⽣産設備のノウハウを量産にそのまま活かすので、低コストで効率のよい⽣産が可能となります",
+    "url": "https://akevono.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "多品種少量⽣産に特化した設備で7パレットプールを設備しています",
+    "url": "https://akevono.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "試作・ロット用設備の立上げから、量産設備立上げ、客先との技術打合せが定常業務となります",
+    "url": "https://akevono.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は長年、試作・小ロット加工を得意分野としつつ量産加工まで対応して成長してきました",
+    "url": "https://akevono.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は⻑年、試作・⼩ロット加⼯を得意分野としつつ量産加⼯まで対応して成⻑してきました",
+    "url": "https://akevono.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "エンジンヘッド、ミッションケースなど 自動車部品試作品 曙工業 | イプロスものづくり",
+    "url": "https://mono.ipros.com/product/detail/2000141128/",
+    "pass": 3
+   },
+   {
+    "quote": "エンジンヘッド、ミッションケースなど 自動車部品試作品",
+    "url": "https://mono.ipros.com/product/detail/2000141128/",
+    "pass": 3
+   },
+   {
+    "quote": "→月産10個や年産50個等の少量品や限定品などに対応",
+    "url": "https://mono.ipros.com/product/detail/2000141128/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は自動車部品の試作加工をメインとし、その他量産加工、精密機器部品加工を行っています",
+    "url": "https://mono.ipros.com/product/detail/2000141128/",
+    "pass": 3
+   },
+   {
+    "quote": "素材の手配から完成品まで、試作品から量産品の製作までを一貫して対応することで、無駄な工程を省いて効率よく製造します",
+    "url": "https://mono.ipros.com/product/detail/2000141128/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車部品の試作加工をメインとし、その他量産加工、精密機器部品加工を行っています",
+    "url": "https://mono.ipros.com/product/detail/2000141128/",
+    "pass": 3
+   },
+   {
+    "quote": "医療ポンプ、眼内レンズ研磨治具など 医療機器、開発試作品",
+    "url": "https://mono.ipros.com/product/detail/2000141128/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社鈴木工業 製品紹介「自動車部品試作品」",
+    "url": "https://mono.ipros.com/product/detail/2000141128/",
+    "pass": 3
+   },
+   {
+    "quote": "【製品紹介】自動車の内装部品・外装部品・電装部品等の試作・追加工",
+    "url": "https://mono.ipros.com/product/detail/2000141128/",
+    "pass": 3
+   },
+   {
+    "quote": "木型費で断られた試作鋳物を1個から｜オイルフィルター事例",
+    "url": "https://mono.ipros.com/product/detail/2000141128/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "その技術は⾃動⾞部品業界、航空機、医療、鉄道⾞両など多くの産業や業界に活かされています",
+    "url": "https://akevono.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "異形材ではデフケースをはじめとするFC鋳物、ロボットアームをはじめとするアルミ鋳物、産業機器分野のステンレス鋳物などの試作・小ロットにも対応しています",
+    "url": "https://akevono.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品、各種機械部品、航空機部品の金属切削加工及び関連業務",
+    "url": "https://akevono.co.jp/corporate/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品、各種機械部品の金属切削加工及び関連業務（量産品のラインに限る）",
+    "url": "https://akevono.co.jp/corporate/",
+    "pass": 1
+   },
+   {
+    "quote": "⽣産⽤の治具を⾃社で設計、製作しているので、受注から⽣産までの⼯程がスムーズ",
+    "url": "https://akevono.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "また、試作加⼯で製作した治具や⽣産設備の他、特に品質特性や改善ポイントをいかして量産へ移⾏することで、リードタイムの短縮や安定した品質が提供できます",
+    "url": "https://akevono.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "⽣産に必要な治具、加⼯基準、測定⽅法、品質保証の⽅法などを検討して、最適な⼯程を選定",
+    "url": "https://akevono.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "生産準備会議にて治具や生産設備、加工基準、測定方法など、",
+    "url": "https://akevono.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "また試作加⼯から量産まで当社で⼀貫して⾏う場合には、試作段階から量産を念頭に置いて、⼯程の設定、治具の製作などを⾏います",
+    "url": "https://akevono.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "試作で使⽤した治具や⽣産設備のノウハウを量産にそのまま活かすので、低コストで効率のよい⽣産が可能となります",
+    "url": "https://akevono.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "プログラム作成から帳票類作成、必要に応じて治具設計・製作と業務の幅は広いです",
+    "url": "https://akevono.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の産業はすそ野が広く、自動車分野、FAロボット部品、航空宇宙部品、半導体製造装置部品、専用設備部品など様々な分野の切削加工を行っています",
+    "url": "https://akevono.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の産業はすそ野が広く、⾃動⾞分野、FAロボット部品、航空宇宙部品、半導体製造装置部品、専⽤設備部品など様々な分野の切削加⼯を⾏っています",
+    "url": "https://akevono.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "エンジンヘッド、ミッションケースなど 自動車部品試作品 曙工業 | イプロスものづくり",
+    "url": "https://mono.ipros.com/product/detail/2000141128/",
+    "pass": 3
+   },
+   {
+    "quote": "エンジンヘッド、ミッションケースなど 自動車部品試作品",
+    "url": "https://mono.ipros.com/product/detail/2000141128/",
+    "pass": 3
+   },
+   {
+    "quote": "→治具・工具・金具の製作、ゴム・樹脂・非鉄金属の製作をはじめ、",
+    "url": "https://mono.ipros.com/product/detail/2000141128/",
+    "pass": 3
+   },
+   {
+    "quote": "付帯設備といった、規模の大きなものから、治具・機械部品の",
+    "url": "https://mono.ipros.com/product/detail/2000141128/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は自動車部品の試作加工をメインとし、その他量産加工、精密機器部品加工を行っています",
+    "url": "https://mono.ipros.com/product/detail/2000141128/",
+    "pass": 3
+   },
+   {
+    "quote": "また、自動車産業以外にも積極的にアプローチを行い、技術向上を追求し続けています",
+    "url": "https://mono.ipros.com/product/detail/2000141128/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車部品の試作加工をメインとし、その他量産加工、精密機器部品加工を行っています",
+    "url": "https://mono.ipros.com/product/detail/2000141128/",
+    "pass": 3
+   },
+   {
+    "quote": "また自動車産業以外にも積極的にアプローチを行い「曙工業」というメーカーになる為、技術向上を追求し続けています",
+    "url": "https://mono.ipros.com/product/detail/2000141128/",
+    "pass": 3
+   },
+   {
+    "quote": "医療ポンプ、眼内レンズ研磨治具など 医療機器、開発試作品",
+    "url": "https://mono.ipros.com/product/detail/2000141128/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社鈴木工業 製品紹介「自動車部品試作品」",
+    "url": "https://mono.ipros.com/product/detail/2000141128/",
+    "pass": 3
+   },
+   {
+    "quote": "【製品紹介】自動車の内装部品・外装部品・電装部品等の試作・追加工",
+    "url": "https://mono.ipros.com/product/detail/2000141128/",
+    "pass": 3
+   },
+   {
+    "quote": "【自動車部品製造向け】株式会社鬼頭精器製作所",
+    "url": "https://mono.ipros.com/product/detail/2000141128/",
+    "pass": 3
+   },
+   {
+    "quote": "砂型アルミ鋳物 ブラケット｜1個から月産30個まで 木型から一貫",
+    "url": "https://mono.ipros.com/product/detail/2000141128/",
+    "pass": 3
+   },
+   {
+    "quote": "アルミ金型鋳物｜砂型では多くダイカストでは少ない数量に",
+    "url": "https://mono.ipros.com/product/detail/2000141128/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "精度の⾼さが求められる異形材の加⼯や、チタン合⾦、インコネルなどの難削材の加⼯にも、短期での納品を実現しているのが当社の強みです",
+    "url": "https://akevono.co.jp/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "→治具・工具・金具の製作、ゴム・樹脂・非鉄金属の製作をはじめ、",
+    "url": "https://mono.ipros.com/product/detail/2000141128/",
+    "pass": 3
+   },
+   {
+    "quote": "○ミッションケース：材質 アルミダイキャスト",
+    "url": "https://mono.ipros.com/product/detail/2000141128/",
+    "pass": 3
+   },
+   {
+    "quote": "○ターボチャージャー用部品 削り出し：材質 SUS304",
+    "url": "https://mono.ipros.com/product/detail/2000141128/",
+    "pass": 3
+   },
+   {
+    "quote": "○キャリア：材質 FCD450",
+    "url": "https://mono.ipros.com/product/detail/2000141128/",
+    "pass": 3
+   },
+   {
+    "quote": "○デフケース：材質 FCD450",
+    "url": "https://mono.ipros.com/product/detail/2000141128/",
+    "pass": 3
+   },
+   {
+    "quote": "○シャフトステータ：材質 SCR420",
+    "url": "https://mono.ipros.com/product/detail/2000141128/",
+    "pass": 3
+   },
+   {
+    "quote": "○ABSアクチュエーター評価用：材質 アクリル",
+    "url": "https://mono.ipros.com/product/detail/2000141128/",
+    "pass": 3
+   },
+   {
+    "quote": "材質 SUS304",
+    "url": "https://mono.ipros.com/product/detail/2000141128/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "MAM-700HG",
+    "url": "https://akevono.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "◆CAD/CAMおよび加工プログラムの作成経験",
+    "url": "https://akevono.co.jp/recruit/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "本方針における個人情報とは、氏名、住所、電話番号、メールアドレス、生年月日、職務経歴、学歴、資格情報、その他個人を特定できる情報を指します",
+    "url": "https://akevono.co.jp/entry/",
+    "pass": 1
+   },
+   {
+    "quote": "希望される場合は、以下の【お問い合わせ窓口】までご連絡ください",
+    "url": "https://akevono.co.jp/entry/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "自動車部品の量産・試作加工、半導体ロボット部品加工、航空宇宙部品...事業内容｜曙工業株式会社曙工業のカタログ一覧 | イプロスものづくりエンジンヘッド、ミッションケースなど 自動車部品試作品 曙工業 | イ...[ロボットが活躍する現場vol.49]生きているうちに小ロット品の自動化...試作・小ロットプレス加工サービス | 株式会社福田工業 — 自動車試作・量産品に始まり、設備・ロボット部品などを、錄物、鋼、アルミ、銅、ステ ンレス、MCナイロン、インコネル、カーボン、etcといった多種類の材料を用いて専門性、 独自性を活かし加工、製造してまいりました。 ⽣産数量に応じた専⽤設備の導⼊をはじめ、総計100台の充実した設備と⽣産環境が整っています。 ⽤途に応じた多様な機器を充実させることで効率のよい⽣産が可能になり、昼夜稼働体制によってムダのない多品種⼩ロットを実現しています。 Aug ",
+    "url": "https://www.aperza.com/catalog/page/1075/5338/",
+    "pass": 3
+   },
+   {
+    "quote": "曙工業のカタログ一覧 | イプロスものづくり — Aug 26, 2016 · 曙工業のカタログ一覧です。 無料でダウンロードできます。 曙工業は、Hi Quality & Technology自動車部品の試作加工をメインとし、その他量産加工、精密機器部品加工を行っています。",
+    "url": "https://mono.ipros.com/company/detail/2033665/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "エンジンヘッド、ミッションケースなど 自動車部品試作品 曙工業 | イ... — 曙工業のエンジンヘッド、ミッションケースなど 自動車部品試作品の技術や価格情報などをご紹介。 高難度のモノでも短納期・高品質にて製品供給しています。 蓄積された技術ノウハウと最先端の設備で高精度かつスピーディーに対応します。",
+    "url": "https://mono.ipros.com/product/detail/2000141128/",
+    "pass": 3
+   },
+   {
+    "quote": "[ロボットが活躍する現場vol.49]生きているうちに小ロット品の自動化... — Aug 25, 2025 · 曙工業様は、産業用ロボットと加工機を組み合わせて自動車部品の量産加工ラインを自動化しました。 今後は小ロット品の自動化にも挑戦する構えで、杉山社長は「生きているうちに達成したい」と意欲を示しています。",
+    "url": "https://www.fanuc.co.jp/ja/product/robot/article/np202509-06.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜曙工業株式会社 — 会社名 必須 例：曙⼯業株式会社 お名前 必須 例：⼭⽥太郎 メールアドレス 必須 例：sample@sample.com 住所 任意 例：愛知県安城市⾥町南歌⼝55-1 電話番号 任意 例：0566-97-0677 お問い合わせ内容 必須 確認 電話でのお問い合わせはこちら 0566-97-0677 受付時間 平⽇9 ...",
+    "url": "https://akevono.co.jp/inquiry/index.php",
+    "pass": 3
+   },
+   {
+    "quote": "確認画面｜曙工業株式会社 - akevono.co.jp — お問い合わせ CONTACT 入力にエラーがあります。 下記をご確認の上「戻る」ボタンにて修正をお願い致します。 【会社名】が未選択です。 【お名前】が未選択です。 【メールアドレス】が未選択です。 【お問い合わせ内容】が未選択です。",
+    "url": "https://akevono.co.jp/inquiry/mail.php",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "半導体装置関連などの加工に牧野フライス製MCを導入。／曙工業、小ロ... 黄昏の六角穴付きボルト@工作機械とかいろいろ (@HexagonScrew). 8 likes 419 views. 半導体装置関連などの加工に牧野フライス製MCを導入。 ／曙工業、小ロット加工増強 愛知・安城に新工場 | 日刊工業新聞 電子版",
+    "url": "https://x.com/HexagonScrew/status/2036922679991923157",
+    "pass": 3
+   },
+   {
+    "quote": "@3203sucks 曙工業さん。 30年前だけどそこそこデカい鉄骨階段をパイ... しぇるりん (@miw_pinkupanku). 387 views. @3203sucks 曙工業さん。 30年前だけどそこそこデカい鉄骨階段をパイプ通して3人で人力で運んで設置してたよ……ビビったねwww 🧟🧟🧟 まぢきち (褒め言葉)",
+    "url": "https://x.com/miw_pinkupanku/status/2030883113115828330",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "曙工業株式会社 - Facebook Nov 14, 2025 · 隣地境界や周囲住居への環境 騒音対策及び工場内の騒音対策のご相談は、曙工業に ご相談ください。 曙工業では、自社工場で設計・製作 した防音パネルを使用し、様々な工場機械騒音対策に 対応いたします。",
+    "url": "https://www.facebook.com/p/曙工業株式会社-100063529209756/",
+    "pass": 3
+   },
+   {
+    "quote": "曙工業株式会社 - Facebook Apr 11, 2024 · Pinned post 曙工業株式会社 Nov 27, 2019 曙工業は、屋外及び、建屋内に設置する防音壁まで、 アルミ製、鋼製、押出成形セメント板など場所、性能 、費用などの条件より、最適な対策をご提案させてい",
+    "url": "https://www.facebook.com/100063529209756/",
+    "pass": 3
+   },
+   {
+    "quote": "曙工業株式会社 | Anjo-shi Aichi - Facebook Apr 5, 2013 · 曙工業株式会社, Anjo-shi. 5 followers · 1 was here. 感動の会社創り。 ビジョンの実現に向かって組織の構築をスタート。 若き柔軟性のある人材が創り上げる未来のチームです。",
+    "url": "https://www.facebook.com/p/曙工業株式会社-100069189392139/",
+    "pass": 3
+   },
+   {
+    "quote": "曙工業株式会社 - Facebook 曙工業株式会社 Apr 5, 2013 新着情報更新しました！ 6FBL25・フォークリフトバッテリー納入しまし た。 See translation 曙工業株式会社 Mar 29, 2013 新着情報更新しました！ 2．5トン・カウンターフォークリフトバッテリー納 入しました。",
+    "url": "https://www.facebook.com/pages/曙工業株式会社/291588064288203/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://akevono.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://akevono.co.jp/corporate/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://akevono.co.jp/profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://akevono.co.jp/equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://akevono.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://akevono.co.jp/entry/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://akevono.co.jp/img/recruit/i-2.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://akevono.co.jp/img/recruit/i-3.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.aperza.com/catalog/page/1075/5338/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2033665/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/product/detail/2000141128/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.akebono-brake.com/contact/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/HexagonScrew/status/2036922679991923157",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/miw_pinkupanku/status/2030883113115828330",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/曙工業株式会社-100063529209756/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/100063529209756/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/曙工業株式会社-100069189392139/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/曙工業株式会社/291588064288203/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "曙工業 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.aperza.com/catalog/page/1075/5338/",
+    "https://mono.ipros.com/company/detail/2033665/catalog/",
+    "https://mono.ipros.com/product/detail/2000141128/",
+    "https://www.fanuc.co.jp/ja/product/robot/article/np202509-06.html",
+    "https://fukuda-kk.com/service/",
+    "https://akevono.co.jp/",
+    "https://akevono.co.jp/profile/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "曙工業 会社概要 事業内容",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "曙工業 お問い合わせ メール",
+   "results": [
+    "https://www.akebono-brake.com/contact/index.html",
+    "https://akevono.co.jp/inquiry/index.php",
+    "https://akevono.co.jp/inquiry/mail.php",
+    "https://www.akebono-sa.co.jp/contact",
+    "https://akebono-net.co.jp/inquiry/",
+    "https://www.big-advance.site/c/127/1310/contact",
+    "https://www.akebono-brake.com/contact/inquiry.php?type=automobile&language=jp"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 曙工業",
+   "results": [
+    "https://note.com/tag/vm/investment_money/company-7238",
+    "https://note.com/happy_hebe580/n/nc0a8a5b3fe3c",
+    "https://note.com/satsuma_logic/n/n0c3950e65473",
+    "https://note.com/china_case/n/nb16f983b96c1",
+    "https://note.com/kabutabi2000/n/n2e54531376af",
+    "https://note.com/royal_yarrow4263/n/n02473b5a0442",
+    "https://note.com/great_bear1694/n/n8418034c4504"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 曙工業",
+   "results": [
+    "https://x.com/HexagonScrew/status/2036922679991923157",
+    "https://x.com/miw_pinkupanku/status/2030883113115828330",
+    "https://x.com/akebonobbt",
+    "https://x.com/akebonorasi",
+    "https://x.com/shin_akebonomc",
+    "https://x.com/CEO__1234/status/2116871321753694565",
+    "https://x.com/hashtag/曙ブレーキ工業"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 曙工業",
+   "results": [
+    "https://jp.linkedin.com/company/akebono-brake-industry-co-ltd",
+    "https://www.linkedin.com/pub/dir/潔/田中/jp-0-Japan",
+    "https://ch.linkedin.com/in/melissa-mulholland",
+    "https://jp.linkedin.com/in/晨之助-荒井-2572991a3",
+    "https://jp.linkedin.com/company/曙ブレーキ工業（株）",
+    "https://jp.linkedin.com/company/曙機械工業（株）",
+    "https://fr.linkedin.com/in/hirono-matsunaga/ja"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 曙工業",
+   "results": [
+    "https://www.facebook.com/p/曙工業株式会社-100063529209756/",
+    "https://www.facebook.com/100063529209756/",
+    "https://www.facebook.com/p/曙工業株式会社-100069189392139/",
+    "https://www.facebook.com/pages/曙工業株式会社/291588064288203/",
+    "https://www.facebook.com/株式会社-曙工業-1425868367698935/",
+    "https://www.facebook.com/100063529209756/posts/3714414478639912/",
+    "https://www.facebook.com/100063529209756/posts/7215ee9c/958247616302870/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "曙工業 note 社長",
+   "results": [
+    "https://akevono.co.jp/corporate/",
+    "https://sunrise-project.org/曙工業株式会社-社長-曙工業-会社概要-歴代社長-曙/",
+    "https://the-shashi.com/tse/7238/ceo/",
+    "https://the-shashi.com/tse/7238/executives/ceo/長岡宏/",
+    "https://www.akebono-brake.com/corporate/executive/bio_nhi.html",
+    "https://www.akebono-brake.com/corporate/executive/index.html",
+    "https://diamond.jp/articles/-/376500"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "曙工業 X 投稿",
+   "results": [
+    "https://www.instagram.com/p/DVRDgQ0CSnX/",
+    "https://www.instagram.com/akevono.official/",
+    "https://akevono.co.jp/",
+    "https://akevono.co.jp/corporate/",
+    "https://x.com/akebonorasi",
+    "https://x.com/akebonorasi/status/1787134908785479850",
+    "https://finance.yahoo.co.jp/quote/7238.T/forum"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像2件／外部10頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式6頁／PDF・画像2件／外部10頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式6頁／PDF・画像2件／外部10頁・検索9回）"
+ }
+}

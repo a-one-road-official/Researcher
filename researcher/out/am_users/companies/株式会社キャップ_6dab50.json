@@ -1,0 +1,1187 @@
+{
+ "name": "株式会社キャップ",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T13:42:55.833932+00:00",
+ "official_url": "http://www.cap-inc.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "事業内容": [
+   {
+    "label": "金型事業",
+    "value": "強み",
+    "url": "https://www.cap-inc.co.jp/",
+    "pass": 1
+   },
+   {
+    "label": "軽量化事業",
+    "value": "射出成形",
+    "url": "https://www.cap-inc.co.jp/",
+    "pass": 1
+   },
+   {
+    "label": "海外事業",
+    "value": "インドネシア",
+    "url": "https://www.cap-inc.co.jp/",
+    "pass": 1
+   },
+   {
+    "label": "金型事業",
+    "value": "強み",
+    "url": "https://www.cap-inc.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "軽量化事業",
+    "value": "射出成形",
+    "url": "https://www.cap-inc.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "海外事業",
+    "value": "インドネシア",
+    "url": "https://www.cap-inc.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "金型事業",
+    "value": "強み",
+    "url": "https://www.cap-inc.co.jp/mold/",
+    "pass": 1
+   },
+   {
+    "label": "軽量化事業",
+    "value": "射出成形",
+    "url": "https://www.cap-inc.co.jp/mold/",
+    "pass": 1
+   },
+   {
+    "label": "海外事業",
+    "value": "インドネシア",
+    "url": "https://www.cap-inc.co.jp/mold/",
+    "pass": 1
+   },
+   {
+    "label": "金型事業",
+    "value": "強み",
+    "url": "https://www.cap-inc.co.jp/weightsaving/",
+    "pass": 1
+   },
+   {
+    "label": "軽量化事業",
+    "value": "射出成形",
+    "url": "https://www.cap-inc.co.jp/weightsaving/",
+    "pass": 1
+   },
+   {
+    "label": "海外事業",
+    "value": "インドネシア",
+    "url": "https://www.cap-inc.co.jp/weightsaving/",
+    "pass": 1
+   },
+   {
+    "label": "金型事業",
+    "value": "強み",
+    "url": "https://www.cap-inc.co.jp/international/",
+    "pass": 1
+   },
+   {
+    "label": "軽量化事業",
+    "value": "射出成形",
+    "url": "https://www.cap-inc.co.jp/international/",
+    "pass": 1
+   },
+   {
+    "label": "海外事業",
+    "value": "インドネシア",
+    "url": "https://www.cap-inc.co.jp/international/",
+    "pass": 1
+   },
+   {
+    "label": "金型事業",
+    "value": "強み",
+    "url": "https://www.cap-inc.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "label": "軽量化事業",
+    "value": "射出成形",
+    "url": "https://www.cap-inc.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "label": "海外事業",
+    "value": "インドネシア",
+    "url": "https://www.cap-inc.co.jp/recruit/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒437-0223 静岡県周智郡森町中川2022-2",
+    "url": "https://www.cap-inc.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "水谷 暢孝",
+    "url": "https://www.cap-inc.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "30名",
+    "url": "https://www.cap-inc.co.jp/company/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "新製品の開発支援、少数ロットから量産まで、幅広く対応しています",
+    "url": "https://www.cap-inc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "次世代製品を創り出すCFRTP&TAM成形法",
+    "url": "https://www.cap-inc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "平成21年度 ものづくり中小企業製品開発等支援補助金の採択",
+    "url": "https://www.cap-inc.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "また外装や内装や機能部品などのあらゆる製品の製作実績があり、お客様の新しい製品への取り組みに対し今までの実績を活かした提案が可能です",
+    "url": "https://www.cap-inc.co.jp/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "繊維長が6mmから10mmの長繊維ペレットを、混錬時に破断することなく製品内に残存させる事ができ、従来の成形機では達成する事ができなかった高強度部品を提供する事が可能です",
+    "url": "https://www.cap-inc.co.jp/weightsaving/",
+    "pass": 1
+   },
+   {
+    "quote": "平成21年度、ものづくり中小企業製品開発等支援補助金対象事業",
+    "url": "https://www.cap-inc.co.jp/weightsaving/",
+    "pass": 1
+   },
+   {
+    "quote": "次世代製品に求められる、",
+    "url": "https://www.cap-inc.co.jp/weightsaving/",
+    "pass": 1
+   },
+   {
+    "quote": "次世代製品を創り出すCFRTP&TAM成形法",
+    "url": "https://www.cap-inc.co.jp/weightsaving/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社OPULAの帽子のOEMでは、既製品にロゴを入れるだけのクイックパータンから、完全オリジナルで１から製造するパターンなど様々な用途に対応しています",
+    "url": "https://opula.co.jp/hat/",
+    "pass": 3
+   },
+   {
+    "quote": "・柔らかいウォッシュドコットン生地を使用、豊富なカラーリングをラインナップ",
+    "url": "https://note.com/totoko_07/n/ndc5005bb6212",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "熱可塑樹脂、軽合金、炭素繊維の複合材料",
+    "url": "https://www.cap-inc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂成形金型(型締力15t～1300t)",
+    "url": "https://www.cap-inc.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "2014年 日本マグネシウム協会",
+    "url": "https://www.cap-inc.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "「連続炭素繊維を骨格とした長繊維入熱可塑性CFRP射出成形技術開発」",
+    "url": "https://www.cap-inc.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "「健康器具部材向けのマグネシウム板材によるプレス加工法の確立」",
+    "url": "https://www.cap-inc.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "「連続炭素繊維を骨格とした長繊維入熱可塑性ＣＦＲＰ射出成形技術開発」",
+    "url": "https://www.cap-inc.co.jp/weightsaving/",
+    "pass": 1
+   },
+   {
+    "quote": "熱可塑樹脂、",
+    "url": "https://www.cap-inc.co.jp/weightsaving/",
+    "pass": 1
+   },
+   {
+    "quote": "マグネ･アルミ･チタン・プラスチックなどの",
+    "url": "https://www.cap-inc.co.jp/weightsaving/",
+    "pass": 1
+   },
+   {
+    "quote": "刺繍・ワッペン・3D刺繍（パフ刺繍）、コットンツイル・ナイロン・メッシュの生地選択、金属・樹脂・レザーのアジャスター選択まで、細部にこだわったヘッドウェアを実現します",
+    "url": "https://oem.blanketlabo.com/products/cap",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "株式会社キャップ 射出成形金型の設計製作やCFRTP成形の工法開発とCF複合成形品開発販売などをしている企業です",
+    "url": "https://www.cap-inc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "小物精密金型から大物金型(1300tクラス)、外装・内装・機能部品など、幅広い制作実績と海外拠点を活かした、短納期と高品質を実現しています",
+    "url": "https://www.cap-inc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社の歴史は、金型の改善と進化を表しています",
+    "url": "https://www.cap-inc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "インドネシアと韓国に独資の金型工場を保有しております",
+    "url": "https://www.cap-inc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "日本やインドネシアのお客様にグローバルネットワークの金型を提供します",
+    "url": "https://www.cap-inc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "インドネシアに進出している現地の日本企業に対して、日本品質の金型を提供しています",
+    "url": "https://www.cap-inc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "キャップグループのHUB工場として日本とインドネシアに輸出する金型を製造しています",
+    "url": "https://www.cap-inc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "企業情報 | 株式会社キャップ 射出成形金型の設計製作やCFRTP成形の工法開発とCF複合成形品開発販売などをしている企業です",
+    "url": "https://www.cap-inc.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "日本の金型技術は素晴らしく、精度の高い機械と経験で品質の良い金型を造る事は今や当たり前となっている中、お客様は何を望むのか、それは生産の安定や技術のサポート、困り事を一緒に解決する協働だと考えております",
+    "url": "https://www.cap-inc.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "1990年の創業から32年目を迎え、気が付けばこれまで2000型以上の金型を製造させていただきました",
+    "url": "https://www.cap-inc.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "これからも、一つ一つの金型に全力で取り組み『キャップにお願いして良かった』と言っていただけるよう、社員一同、金型作りに真摯に向き合っていく所存です",
+    "url": "https://www.cap-inc.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "そして株式会社キャップは日本をリードする金型メーカーに成るべく勇往邁進して参ります",
+    "url": "https://www.cap-inc.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂成形金型(型締力15t～1300t)",
+    "url": "https://www.cap-inc.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "新社屋を建設 現本社所在地に移転 金型製造を開始",
+    "url": "https://www.cap-inc.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "インドネシア金型工場【PT.CAP MOLDENGINEERING INDONESIA】設立",
+    "url": "https://www.cap-inc.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "韓国金型工場【CAP MOLD KOREA CO.,LTD】設立",
+    "url": "https://www.cap-inc.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "「金型表面層の温度(30度～300度)制御が可能な金型開発と試作開発」",
+    "url": "https://www.cap-inc.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "「金型成形表面層の高速温調金型の開発・事業化」",
+    "url": "https://www.cap-inc.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "「高速昇温冷却温調金型による成形装置の高度化開発」",
+    "url": "https://www.cap-inc.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "「金型構成小物部品の自動加工システムの開発と設備導入」",
+    "url": "https://www.cap-inc.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "金型事業 | 株式会社キャップ 射出成形金型の設計製作やCFRTP成形の工法開発とCF複合成形品開発販売などをしている企業です",
+    "url": "https://www.cap-inc.co.jp/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社は主に自動車関連のプラスチック金型を主体に20年以上の製造経験があり、小物精密金型から大物金型(1300tクラス)まで対応が可能です",
+    "url": "https://www.cap-inc.co.jp/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットによる24時間自動運転",
+    "url": "https://www.cap-inc.co.jp/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "→ 金型製作から成形まで一貫して対応します",
+    "url": "https://www.cap-inc.co.jp/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "インドネシア金型工場【PT.CAP MOLDENGINEERING INDONESIA】設立",
+    "url": "https://www.cap-inc.co.jp/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボット自動電極加工機【ファナック α-Ｄ21ＭiA5】を導入",
+    "url": "https://www.cap-inc.co.jp/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "韓国金型工場【CAP MOLD KOREA CO.,LTD】設立",
+    "url": "https://www.cap-inc.co.jp/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "軽量化事業 | 株式会社キャップ 射出成形金型の設計製作やCFRTP成形の工法開発とCF複合成形品開発販売などをしている企業です",
+    "url": "https://www.cap-inc.co.jp/weightsaving/",
+    "pass": 1
+   },
+   {
+    "quote": "カーボンファイバー専用の射出成形機の導入、およびヒート&クール金型の開発に取り組み、次世代ものづくりに必要な軽量・高強度な部品づくりに貢献します",
+    "url": "https://www.cap-inc.co.jp/weightsaving/",
+    "pass": 1
+   },
+   {
+    "quote": "「金型表面層の温度制御(30℃～300℃)が可能な金型開発と試作開発」",
+    "url": "https://www.cap-inc.co.jp/weightsaving/",
+    "pass": 1
+   },
+   {
+    "quote": "世界初「TAM成形法」を発明し、「通電抵抗加熱金型」専用の成形機を自社開発",
+    "url": "https://www.cap-inc.co.jp/weightsaving/",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形などに用いられる技術とは異なり、最高で400℃の金型温度を実現",
+    "url": "https://www.cap-inc.co.jp/weightsaving/",
+    "pass": 1
+   },
+   {
+    "quote": "400℃の温度の金型で",
+    "url": "https://www.cap-inc.co.jp/weightsaving/",
+    "pass": 1
+   },
+   {
+    "quote": "海外事業 | 株式会社キャップ 射出成形金型の設計製作やCFRTP成形の工法開発とCF複合成形品開発販売などをしている企業です",
+    "url": "https://www.cap-inc.co.jp/international/",
+    "pass": 1
+   },
+   {
+    "quote": "日本法人で長年にわたり培ってきた金型技術をインドネシアに伝承し、日本品質の金型を現地のお客様に提供する事を前提に進出しました",
+    "url": "https://www.cap-inc.co.jp/international/",
+    "pass": 1
+   },
+   {
+    "quote": "インドネシアでは日本の自動車が96％以上のシェアを誇っておりますが、ほとんどは海外からの金型輸入に頼っているのが現状です",
+    "url": "https://www.cap-inc.co.jp/international/",
+    "pass": 1
+   },
+   {
+    "quote": "我々は現地の日本のお客様にメンテナンス・修理・改造・量産金型の設計製作をする事で日本人スタッフの方への安心を提供すると同時にインドネシアの発展の為に日々技術を高めることを信念に取り組んで参ります",
+    "url": "https://www.cap-inc.co.jp/international/",
+    "pass": 1
+   },
+   {
+    "quote": "スズキ自動車と直接取引 自動車関連部品製作の開始",
+    "url": "https://www.cap-inc.co.jp/international/",
+    "pass": 1
+   },
+   {
+    "quote": "日本の精密金型製作技術を伝承し、韓国での加工・製作スピードと日本の品質を掛け合わせた金型作りを実現する",
+    "url": "https://www.cap-inc.co.jp/international/",
+    "pass": 1
+   },
+   {
+    "quote": "日本やインドネシアに日本品質の金型を供給し、将来的には世界に供給するHUB工場になるように取り組んでいます",
+    "url": "https://www.cap-inc.co.jp/international/",
+    "pass": 1
+   },
+   {
+    "quote": "採用情報 | 株式会社キャップ 射出成形金型の設計製作やCFRTP成形の工法開発とCF複合成形品開発販売などをしている企業です",
+    "url": "https://www.cap-inc.co.jp/recruit/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "全ての機械PCに自社開発CAD/CAMを導入",
+    "url": "https://www.cap-inc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "次世代製品を創り出すCFRTP&TAM成形法",
+    "url": "https://www.cap-inc.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "自社開発CAD/CAMソフトウエア【CAP Auto CAM】を開発",
+    "url": "https://www.cap-inc.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "2012年 TAM成形機およびTAM成形法 特許取得",
+    "url": "https://www.cap-inc.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "2014年 TAM 商標登録",
+    "url": "https://www.cap-inc.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "自社開発の3次元CAD/CAMシステムを使い、図面レスの推進、現場での3Dデータ確認、データ作成が可能",
+    "url": "https://www.cap-inc.co.jp/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "世界初「TAM成形法」を発明し、「通電抵抗加熱金型」専用の成形機を自社開発",
+    "url": "https://www.cap-inc.co.jp/weightsaving/",
+    "pass": 1
+   },
+   {
+    "quote": "次世代製品を創り出すCFRTP&TAM成形法",
+    "url": "https://www.cap-inc.co.jp/weightsaving/",
+    "pass": 1
+   },
+   {
+    "quote": "KUTAMEKAR, CIAMPEL,KARAWANG,JAWA BARAT,41361",
+    "url": "https://www.cap-inc.co.jp/international/",
+    "pass": 1
+   },
+   {
+    "quote": "VARZAR（バザール）【公式直営店】 3D Monogram logo over fit ball cap",
+    "url": "https://note.com/totoko_07/n/n8cf4ad02ccfd",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "「金型表面層の温度(30度～300度)制御が可能な金型開発と試作開発」",
+    "url": "https://www.cap-inc.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "ものづくり中小企業・小規模事業者試作開発等支援補助金",
+    "url": "https://www.cap-inc.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "量産前の少数試作物取りは弊社にて対応します",
+    "url": "https://www.cap-inc.co.jp/mold/",
+    "pass": 1
+   },
+   {
+    "quote": "「金型表面層の温度制御(30℃～300℃)が可能な金型開発と試作開発」",
+    "url": "https://www.cap-inc.co.jp/weightsaving/",
+    "pass": 1
+   },
+   {
+    "quote": "キャップ OEM製造｜小ロット50個〜｜BLANKET LABO",
+    "url": "https://oem.blanketlabo.com/products/cap",
+    "pass": 3
+   },
+   {
+    "quote": "試作確認後、そのまま量産へ進む標準フローです",
+    "url": "https://oem.blanketlabo.com/products/cap",
+    "pass": 3
+   },
+   {
+    "quote": "最小ロットは50個からです",
+    "url": "https://oem.blanketlabo.com/products/cap",
+    "pass": 3
+   },
+   {
+    "quote": "50個からの小ロット対応",
+    "url": "https://oem.blanketlabo.com/products/cap",
+    "pass": 3
+   },
+   {
+    "quote": "BLANKET LABOの最小ロット数は？",
+    "url": "https://oem.blanketlabo.com/products/cap",
+    "pass": 3
+   },
+   {
+    "quote": "帽子やキャップのOEMを個人＆法人が小ロットで製作可能 | 株式会社OPULA",
+    "url": "https://opula.co.jp/hat/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロット100個〜OK",
+    "url": "https://opula.co.jp/hat/",
+    "pass": 3
+   },
+   {
+    "quote": "オリジナル帽子のOEM生産を小ロットから承ります",
+    "url": "https://opula.co.jp/hat/",
+    "pass": 3
+   },
+   {
+    "quote": "また、個人的なご依頼で小ロットから注文をしたいというご要望も歓迎しております",
+    "url": "https://opula.co.jp/hat/",
+    "pass": 3
+   },
+   {
+    "quote": "帽子・キャップ｜オリジナルグッズ・小ロット製作",
+    "url": "https://www.noveltyseizou.com/product/cap/",
+    "pass": 3
+   },
+   {
+    "quote": "オーダーメイドで、オリジナルの帽子・キャップを作りませんか？",
+    "url": "https://www.noveltyseizou.com/product/cap/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットのご注文から大量生産まで柔軟に対応いたします",
+    "url": "https://www.noveltyseizou.com/product/cap/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "メール：ishimaru@cap-mold.co.id",
+    "url": "https://www.cap-inc.co.jp/international/",
+    "pass": 1
+   },
+   {
+    "quote": "※カスタムオプションをご希望の場合は、お問い合わせ時の備考欄にご記入ください",
+    "url": "https://oem.blanketlabo.com/products/cap",
+    "pass": 3
+   },
+   {
+    "quote": "正確なお見積もりはお問い合わせ後にご案内します",
+    "url": "https://oem.blanketlabo.com/products/cap",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ時に帽子のイメージ画像をお送りください",
+    "url": "https://opula.co.jp/hat/",
+    "pass": 3
+   },
+   {
+    "quote": "キャップジェミニ | 日本 | お問い合わせ",
+    "url": "https://www.capgemini.com/jp-jp/about-us/contact-us/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせの内容に応じて、下記窓口よりご連絡ください",
+    "url": "https://www.capgemini.com/jp-jp/about-us/contact-us/",
+    "pass": 3
+   },
+   {
+    "quote": "当社サービスや各部門へのお問い合わせは、下記フォームに必要事項をご記入のうえ送信してください",
+    "url": "https://www.capgemini.com/jp-jp/about-us/contact-us/",
+    "pass": 3
+   },
+   {
+    "quote": "また、当社への入社をご検討中の方は「採用に関するお問い合わせ」より、IRに関するお問い合わせは「IRに関するお問い合わせ」よりご連絡ください",
+    "url": "https://www.capgemini.com/jp-jp/about-us/contact-us/",
+    "pass": 3
+   },
+   {
+    "quote": "↓ 当社サービスや各部門へのお問い合わせは、以下フォームをご利用ください ↓",
+    "url": "https://www.capgemini.com/jp-jp/about-us/contact-us/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ先（当社部門） は有効ではありません",
+    "url": "https://www.capgemini.com/jp-jp/about-us/contact-us/",
+    "pass": 3
+   },
+   {
+    "quote": "この度はお問い合わせをいただき、誠にありがとうございました",
+    "url": "https://www.capgemini.com/jp-jp/about-us/contact-us/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "キャップ OEM製造｜小ロット50個〜｜BLANKET LABO — キャップ ベース型や加工方法を変えることで幅広いテイストに対応できるキャップです。 アパレル展開の入口としても扱いやすい商材です。 ※商品画像はサンプルです。 デザインや仕様などは柔軟にご相談可能です。 まずはお気軽にお問い合わせください。",
+    "url": "https://oem.blanketlabo.com/products/cap",
+    "pass": 3
+   },
+   {
+    "quote": "帽子やキャップのOEMを個人＆法人が小ロットで製作可能 | 株式会社OPU... — デザインと素材を指定して製造します。 OPULAのオリジナルキャップOEMは、カスタムロゴやデザインを帽子の前面や側面に刺繍またはプリントが可能です。 カスタマイズして、快適な着用感と共に、ブランドイメージを強化します。",
+    "url": "https://opula.co.jp/hat/",
+    "pass": 3
+   },
+   {
+    "quote": "帽子・キャップ｜オリジナルグッズ・小ロット製作 — 「ノベルティ製造」は、自社工場製造で高品質・低価格・短納期を実現。 小ロットのご注文から大量生産まで柔軟に対応いたします。 お客様のニーズに合わせて、完全オリジナルの帽子・キャップを製作します！",
+    "url": "https://www.noveltyseizou.com/product/cap/",
+    "pass": 3
+   },
+   {
+    "quote": "motown co.,ltd – 帽子とバックの小ロットoem生産 東京 キャップ バケ... — 新規起ち上げのブランドの小ロットのご相談から大手アパレルメーカーの大ロット対応まで多数の企業の製品を製造してきました。 お客様の頭の中にあるイメージ、デザインを100%具現化できるように素材・加工法を選び製造致します。",
+    "url": "https://motown.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "企業情報 | 株式会社キャップ 射出成形金型の設計製作やCFRTP成形の工... — これからも、一つ一つの金型に全力で取り組み『キャップにお願いして良かった』と言っていただけるよう、社員一同、金型作りに真摯に向き合っていく所存です。 そして株式会社キャップは日本をリードする金型メーカーに成るべく勇往邁進して参ります。",
+    "url": "https://www.cap-inc.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 株式会社キャップ会社概要 | Cap Co. Ltd.株式会社キャップ - 会社概要事業内容 | 会社情報 | 株式会社カプコン — 環境計量証明事業所として、水質、大気、土壌、騒音、振動などの分析、厚生労働大臣登録水質検査機関としての水道水質検査、作業環境測定、大規模小売店舗立地法に基づく申請業務など、幅広い分析、測定、調査業務に携わっています。 社名有限会社キャップ / Cap Co. Ltd.設立平成5年9月資本金300万円代表者土田 哲大事業内容分光器およびその応用設備の製造所在地福岡県福岡市博多区千代4丁目29−30ふろうかん202連絡先TEL: 092-292-5660FAX: 092-292-5661設備など保有設備FTIR, EDX (XRF), TG/DTA ... 株式会社キャップの事業概要 各種ファインセラミックス材料 ・旭硝子セラミックス㈱のファインセ",
+    "url": "https://cap.daiki-axis.com/company/about/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | Cap Co. Ltd.株式会社キャップ - 会社概要事業内容 | 会社情報 | 株式会社カプコン — 社名有限会社キャップ / Cap Co. Ltd.設立平成5年9月資本金300万円代表者土田 哲大事業内容分光器およびその応用設備の製造所在地福岡県福岡市博多区千代4丁目29−30ふろうかん202連絡先TEL: 092-292-5660FAX: 092-292-5661設備など保有設備FTIR, EDX (XRF), TG/DTA ... 株式会社キャップの事業概要 各種ファインセラミックス材料 ・旭硝子セラミックス㈱のファインセラミックス材料を中心に貴方ニーズに最適な材料、形状設計を提案いたします 「ワンコンテンツ・マルチユース展開」とは、当社が開発する人気オリジナルコンテンツを家庭用ゲームだけでなく、キャラクターグッズや映画などの近接事業へ幅広く展開することにより、収益",
+    "url": "http://www.capsortec.jp/corporate/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社キャップ - 会社概要 — 株式会社キャップの事業概要 各種ファインセラミックス材料 ・旭硝子セラミックス㈱のファインセラミックス材料を中心に貴方ニーズに最適な材料、形状設計を提案いたします",
+    "url": "https://www.atengineer.com/pr/cap_co/company",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社キャップ 射出成形金型の設計製作やCFRTP成形の工法開発とCF... — SOLUTION 金型事業 小物精密金型から大物金型 (1300tクラス)、外装・内装・機能部品など、幅広い制作実績と海外拠点を活かした、短納期と高品質を実現しています。",
+    "url": "https://www.cap-inc.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社キャップ 射出成形金型の設計製作やCFRTP成形... — お問い合わせフォーム・電話によるお問い合わせの際に、お客様に関する情報（お客様のお名前、電話番号、emailアドレス）をお伺いいたします。 お預かりしたお客様の情報は、弊社が責任を持って安全に管理致します。",
+    "url": "https://www.cap-inc.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "キャップジェミニ | 日本 | お問い合わせ — キャップジェミニに関心をお寄せくださり、ありがとうございます。 当社サービスや各部門へのお問い合わせは、フォームに必要事項をご記入の上、送信してください。 人材・採用、IRに関する情報は、適切な窓口からお問い合わせください。",
+    "url": "https://www.capgemini.com/jp-jp/about-us/contact-us/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜キャップコミュニケーションズ株式会社（CAP communica... — ＜個人情報の取り扱いについて＞ 本「お問い合せフォーム」（以下、当フォームという）にご記入いただいたお客様の個人情報は、お客様のお問い合わせに対し、本サイトから回答するために利用させていただきます。",
+    "url": "https://cap-com.co.jp/contact.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "センスのいい女性が選ぶキャップブランド10選｜おしゃれに効く定番モ... Sep 11, 2026 · この記事では、おしゃれな人が実際に手に取っているキャップブランドを10、日常使いの定番からラグジュアリーまで並べました。 あわせて、失敗しない選び方のベースになる考え方と、かぶり方のコツもまとめています。",
+    "url": "https://note.com/real_research/n/n7e8c559c952f",
+    "pass": 3
+   },
+   {
+    "quote": "【2026年】レディースキャップおすすめ10選＆選び方ガイド｜大人カジ... Apr 10, 2026 · レディースキャップは、日差し対策として使いやすいだけでなく、コーディネートの印象を手軽に整えやすいアイテムです。 スポーティな印象が強いと思われがちですが、形や素材、色の選び方しだいで、きれいめな服装にも自然になじみます。",
+    "url": "https://note.com/totoko_07/n/ndc5005bb6212",
+    "pass": 3
+   },
+   {
+    "quote": "大人女子に似合う！キャップおすすめ深めデザイン15選｜小顔見え効果... Jun 24, 2025 · 「大人がかぶっても浮かない」「小顔に見える」「コーデがまとまる」そんな理想のキャップ、見つけたくありませんか？ 深めキャップには大人のおしゃれを叶える秘密がたくさん詰まっているんです。",
+    "url": "https://note.com/totoko_07/n/n8cf4ad02ccfd",
+    "pass": 3
+   },
+   {
+    "quote": "大人の夏コーデにハマる！キャップブランド8選 May 26, 2025 · キャップと言えばニューエラが大定番ですが、実はそれ以外にも、大人に似合うキャップってあるんです。 今回は、大人の夏コーディネートにハマる、8つのキャップブランドを紹介します！ 【2025年】女性に人気のキャップブランドランキング！",
+    "url": "https://note.com/ladysme/n/n4b919e99f93a",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "センスのいい女性が選ぶキャップブランド10選｜おしゃれに効く定番モデル！｜ブランドナビ",
+    "url": "https://note.com/real_research/n/n7e8c559c952f",
+    "pass": 3
+   },
+   {
+    "quote": "センスのいい女性が選ぶキャップブランド10選｜おしゃれに効く定番モデル！",
+    "url": "https://note.com/real_research/n/n7e8c559c952f",
+    "pass": 3
+   },
+   {
+    "quote": "キャップは一つあると便利なアイテム。ただ、実際にかぶってみたら思っていたのと違った、という話もよく聞きます。同じような形なのに、人によってはすんなりサマになって、人によっては急に部屋着っぽく見えてしまう。",
+    "url": "https://note.com/real_research/n/n7e8c559c952f",
+    "pass": 3
+   },
+   {
+    "quote": "その差は、顔の形でも年齢でもありません。選んでいるものと、合わせ方の問題です。",
+    "url": "https://note.com/real_research/n/n7e8c559c952f",
+    "pass": 3
+   },
+   {
+    "quote": "この記事では、おしゃれな人が実際に手に取っているキャップブランドを10、日常使いの定番からラグジュアリーまで並べました。あわせて、失敗しない選び方のベースになる考え方と、かぶり方のコツもまとめています。",
+    "url": "https://note.com/real_research/n/n7e8c559c952f",
+    "pass": 3
+   },
+   {
+    "quote": "センスの良いおしゃれな人が、キャップで見ているのはこの4つ",
+    "url": "https://note.com/real_research/n/n7e8c559c952f",
+    "pass": 3
+   },
+   {
+    "quote": "【１】クラウンの深さ「浅すぎると子供っぽく、深すぎると顔が沈む」",
+    "url": "https://note.com/real_research/n/n7e8c559c952f",
+    "pass": 3
+   },
+   {
+    "quote": "クラウンというのは、頭を覆う部分のこと。ここが浅いと軽やかに見える反面、頭の上にちょこんと乗った感じになりやすく、人によっては幼く見えます。逆に深すぎると、顔が帽子に埋もれて重たい印象になります。",
+    "url": "https://note.com/real_research/n/n7e8c559c952f",
+    "pass": 3
+   },
+   {
+    "quote": "【2026年】レディースキャップおすすめ10選＆選び方ガイド｜大人カジュアルに似合う一枚を見つけるコツ｜ととこ｜今知りたいことを今すぐお届け！家電・美容大好き｜アフィリエイト広告を利用しています",
+    "url": "https://note.com/totoko_07/n/ndc5005bb6212",
+    "pass": 3
+   },
+   {
+    "quote": "【2026年】レディースキャップおすすめ10選＆選び方ガイド｜大人カジュアルに似合う一枚を見つけるコツ",
+    "url": "https://note.com/totoko_07/n/ndc5005bb6212",
+    "pass": 3
+   },
+   {
+    "quote": "ととこ｜今知りたいことを今すぐお届け！家電・美容大好き｜アフィリエイト広告を利用しています",
+    "url": "https://note.com/totoko_07/n/ndc5005bb6212",
+    "pass": 3
+   },
+   {
+    "quote": "レディースキャップは、日差し対策として使いやすいだけでなく、コーディネートの印象を手軽に整えやすいアイテムです。スポーティな印象が強いと思われがちですが、形や素材、色の選び方しだいで、きれいめな服装にも自然になじみます。",
+    "url": "https://note.com/totoko_07/n/ndc5005bb6212",
+    "pass": 3
+   },
+   {
+    "quote": "ただ、何となく選ぶと顔まわりとのバランスが取りにくかったり、手持ちの服に合わせにくかったりすることもあります。取り入れやすさを重視するなら、見た目の好みだけでなく、深さやつばの形、素材感まで確認して選ぶことが大切です。キャップを探している方はぜひ参考にしてくださいね。",
+    "url": "https://note.com/totoko_07/n/ndc5005bb6212",
+    "pass": 3
+   },
+   {
+    "quote": "まずは人気の高いレディースキャップを見ていきましょう。",
+    "url": "https://note.com/totoko_07/n/ndc5005bb6212",
+    "pass": 3
+   },
+   {
+    "quote": "[VARZAR] バザール Stud logo over fit ball cap/スタッドロゴオーバーフィットボールキャップ",
+    "url": "https://note.com/totoko_07/n/ndc5005bb6212",
+    "pass": 3
+   },
+   {
+    "quote": "・深めでこだわりのカタチが特徴のボールキャップ",
+    "url": "https://note.com/totoko_07/n/ndc5005bb6212",
+    "pass": 3
+   },
+   {
+    "quote": "大人女子に似合う！キャップおすすめ深めデザイン15選｜小顔見え効果も！｜ととこ｜今知りたいことを今すぐお届け！家電・美容大好き｜アフィリエイト広告を利用しています",
+    "url": "https://note.com/totoko_07/n/n8cf4ad02ccfd",
+    "pass": 3
+   },
+   {
+    "quote": "大人女子に似合う！キャップおすすめ深めデザイン15選｜小顔見え効果も！",
+    "url": "https://note.com/totoko_07/n/n8cf4ad02ccfd",
+    "pass": 3
+   },
+   {
+    "quote": "ととこ｜今知りたいことを今すぐお届け！家電・美容大好き｜アフィリエイト広告を利用しています",
+    "url": "https://note.com/totoko_07/n/n8cf4ad02ccfd",
+    "pass": 3
+   },
+   {
+    "quote": "「大人がかぶっても浮かない」「小顔に見える」「コーデがまとまる」そんな理想のキャップ、見つけたくありませんか？深めキャップには大人のおしゃれを叶える秘密がたくさん詰まっているんです。",
+    "url": "https://note.com/totoko_07/n/n8cf4ad02ccfd",
+    "pass": 3
+   },
+   {
+    "quote": "おしゃれな深めキャップで、素敵コーデを叶えてみてくださいね♪",
+    "url": "https://note.com/totoko_07/n/n8cf4ad02ccfd",
+    "pass": 3
+   },
+   {
+    "quote": "まずは深めでおしゃれなキャップの人気アイテムをご紹介していきましょう。",
+    "url": "https://note.com/totoko_07/n/n8cf4ad02ccfd",
+    "pass": 3
+   },
+   {
+    "quote": "VARZAR（バザール）【公式直営店】 Stud logo over fit ball cap",
+    "url": "https://note.com/totoko_07/n/n8cf4ad02ccfd",
+    "pass": 3
+   },
+   {
+    "quote": "・深めでこだわりのカタチが特徴のボールキャップ",
+    "url": "https://note.com/totoko_07/n/n8cf4ad02ccfd",
+    "pass": 3
+   },
+   {
+    "quote": "大人の夏コーデにハマる！キャップブランド８選｜レディースMe「女性ブランド情報」",
+    "url": "https://note.com/ladysme/n/n4b919e99f93a",
+    "pass": 3
+   },
+   {
+    "quote": "大人の夏コーデにハマる！キャップブランド８選",
+    "url": "https://note.com/ladysme/n/n4b919e99f93a",
+    "pass": 3
+   },
+   {
+    "quote": "キャップと言えばニューエラが大定番ですが、実はそれ以外にも、大人に似合うキャップってあるんです。",
+    "url": "https://note.com/ladysme/n/n4b919e99f93a",
+    "pass": 3
+   },
+   {
+    "quote": "今回は、大人の夏コーディネートにハマる、８つのキャップブランドを紹介します！",
+    "url": "https://note.com/ladysme/n/n4b919e99f93a",
+    "pass": 3
+   },
+   {
+    "quote": "ニューエラキャップは、ストリートファッションの枠を超え、今や大人の女性の日常スタイルを格上げするアイテムとして注目されています。",
+    "url": "https://note.com/ladysme/n/n4b919e99f93a",
+    "pass": 3
+   },
+   {
+    "quote": "深めのシルエットや計算されたデザインは、カジュアルな中にも洗練された印象を与え、きれいめなコーディネートにも自然に馴染みます。",
+    "url": "https://note.com/ladysme/n/n4b919e99f93a",
+    "pass": 3
+   },
+   {
+    "quote": "特に、淡いベージュや上品なネイビーといったカラーリング、そして主張しすぎないロゴのキャップは、大人の品格を保ちつつ、こなれ感を演出するのに最適です。",
+    "url": "https://note.com/ladysme/n/n4b919e99f93a",
+    "pass": 3
+   },
+   {
+    "quote": "アウトドアプロダクツのキャップは、アクティブな日々を送る大人女性にとって、機能性とファッション性を兼ね備えた頼れるアイテムです。",
+    "url": "https://note.com/ladysme/n/n4b919e99f93a",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "JCBA (一社)日本キャップ野球協会【公式】 (@JCBA_main) / X 今日はキャップ野球というスポーツのMCでした！ 🎙️ なんと協会の佐藤さんは7年前にキャップ野球を楽しむ大学生として、 #flag847 でいのあやのリポートを受けてくれていました！ 運命！ 😳 ちなみにキャップを投げて打つの、めちゃくちゃ面白いっす🔥🔥",
+    "url": "https://x.com/jcba_main",
+    "pass": 3
+   },
+   {
+    "quote": "キャップ (@CAP_from_AKASEN) / X These posts are protected Only approved followers can see @CAP_from_AKASEN’s posts.",
+    "url": "https://x.com/CAP_from_AKASEN",
+    "pass": 3
+   },
+   {
+    "quote": "世界の子どもにワクチンを 日本委員会（JCV） on X: \"【「#キャップア... Jun 8, 2026 · ペットボトルキャップを含む写真や動画、イラストに、 #キャップアクション と付けてInstagram、XまたはThreadsに投稿すると、1投稿につき1人分の子どもワクチン支援につながります。 6/1（月）から1週間たったところでの投稿数は、既に2,000件を突破しています！",
+    "url": "https://x.com/NPO_JCV/status/2063902682562388300",
+    "pass": 3
+   },
+   {
+    "quote": "キャップアクション」キャンペーン、終了まで残り3日！】 現時点の「#... Jun 27, 2026 · ⚠️キャップアクション〇〇など、似たタグを付けていただく場合は、必ず「#キャップアクション 」も付けてご投稿ください。 ⚠️その他、詳細は特設ページからキャンペーン規約をご覧ください。",
+    "url": "https://x.com/NPO_JCV/status/2070843507384946985",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "New Era Japan - FacebookCap America | Fredericktown MO - FacebookFacebook - log in or sign upFacebookCapCut Community - FacebookMeta for Business (formerly Facebook for Business)Dodge ram 1500 20in wheels - Car Wheels, Tires & Parts ... Oct 23, 2026 · オープンを記念して、ニューエラ名古屋駅限定デザイ ンのキャップを発売いたします。 名古屋名物の「あん バタートースト」をイメージしたカラーリングや、食 パンの角のディテールをデザインに取り入れたキャッ プ2種とサイドパッチを展開いたします。 Nov 13, 2026 · Halloween sp",
+    "url": "https://www.facebook.com/newerajapan/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.cap-inc.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cap-inc.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cap-inc.co.jp/mold/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cap-inc.co.jp/weightsaving/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cap-inc.co.jp/international/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cap-inc.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.cap-inc.co.jp/pdf/catalog2022.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.cap-inc.co.jp/pdf/capmoldkorea_catalog.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://oem.blanketlabo.com/products/cap",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://opula.co.jp/hat/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.noveltyseizou.com/product/cap/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cap.daiki-axis.com/company/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.capsortec.jp/corporate/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://caap.jp/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.capgemini.com/jp-jp/about-us/contact-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/real_research/n/n7e8c559c952f",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/totoko_07/n/ndc5005bb6212",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/totoko_07/n/n8cf4ad02ccfd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ladysme/n/n4b919e99f93a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/jcba_main",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/CAP_from_AKASEN",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/newerajapan/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/NPO_JCV/status/2063902682562388300",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/NPO_JCV/status/2070843507384946985",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "キャップ 取扱製品 試作 小ロット",
+   "results": [
+    "https://oem.blanketlabo.com/products/cap",
+    "https://opula.co.jp/hat/",
+    "https://www.noveltyseizou.com/product/cap/",
+    "https://www.shimada-oem.com/",
+    "https://motown.co.jp/",
+    "https://ikegami-boushi.com/oem/",
+    "https://sewing-biz.sakuraweb.com/hat-sewing-factory-small-lot/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "キャップ 会社概要 事業内容",
+   "results": [
+    "https://www.cap-inc.co.jp/company/",
+    "https://cap.daiki-axis.com/company/about/",
+    "http://www.capsortec.jp/corporate/",
+    "https://www.atengineer.com/pr/cap_co/company",
+    "https://www.cap-inc.co.jp/",
+    "https://www.cap.co.jp/outline.html",
+    "https://www.capcom.co.jp/ir/company/business.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "キャップ お問い合わせ メール",
+   "results": [
+    "https://www.cap-inc.co.jp/contact/",
+    "https://caap.jp/contact.html",
+    "https://www.capgemini.com/jp-jp/about-us/contact-us/",
+    "https://cap-com.co.jp/contact.html",
+    "https://www.capcom.co.jp/ir/inquiry.html",
+    "https://www.markestra-jp.com/cap/contact/",
+    "https://www.unioncap.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com キャップ",
+   "results": [
+    "https://note.com/real_research/n/n7e8c559c952f",
+    "https://note.com/totoko_07/n/ndc5005bb6212",
+    "https://note.com/totoko_07/n/n8cf4ad02ccfd",
+    "https://note.com/ladysme/n/n4b919e99f93a",
+    "https://note.com/chibioji/n/n87091fdc9b27",
+    "https://note.com/ryudiggy/n/ne59e37714b73",
+    "https://note.com/akari_style/n/nabdb8794cce7"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com キャップ",
+   "results": [
+    "https://x.com/",
+    "https://shop.x.com/products/x-embroidery-trucker-cap",
+    "https://x.com/jcba_main",
+    "https://x.com/CAP_from_AKASEN",
+    "https://x.com/varzar_japan",
+    "https://help.x.com/en/using-x/premium-longer-videos",
+    "https://help.x.com/en/rules-and-policies/inactive-x-accounts"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com キャップ",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com キャップ",
+   "results": [
+    "https://www.facebook.com/newerajapan/",
+    "https://www.facebook.com/CapAmerica85/",
+    "https://secure.facebook.com/",
+    "https://l.facebook.com/",
+    "https://business.facebook.com/groups/capcutcommunity/",
+    "https://business.facebook.com/business/loginpage/?next=/hashtag/capcitação/&login_options[0]=FB&login_options[1]=IG&login_options[2]=SSO&cma_account_switch=0&is_workplatform=0&is_targeting_other_login_options=0&is_from_invitation_flow=0",
+    "https://l.facebook.com/marketplace/item/1877499669939902/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "キャップ note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://shachojp.com/p/note/",
+    "https://note.com/sadaaki",
+    "https://note.com/tsubasatsunagaru/n/nbf0702f1e7e3"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "キャップ X 投稿",
+   "results": [
+    "https://x.com/NPO_JCV/status/2063902682562388300",
+    "https://x.com/NPO_JCV/status/2070843507384946985",
+    "https://www.jcv-jp.org/news/capaction/2026/6/8",
+    "https://www.fnn.jp/articles/-/1145702",
+    "https://www.jcv-jp.org/news/capaction/2026/7/1",
+    "https://mirailab-blog.com/2026/06/05/x-posts-to-shorts-workflow/",
+    "https://www.capcut.com/template-detail/投稿の仕方解説/7305271940623650049"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像2件／外部16頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式6頁／PDF・画像2件／外部16頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式6頁／PDF・画像2件／外部16頁・検索9回）"
+ }
+}

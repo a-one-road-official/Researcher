@@ -1,0 +1,482 @@
+{
+ "name": "株式会社岡崎エンプラ",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T13:37:21.814012+00:00",
+ "official_url": "http://enpla.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "加藤　尚也",
+    "url": "https://enpla.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "代表者",
+    "value": "加藤　尚也 ( かとう　ひさや )",
+    "url": "https://www.okamono.com/member_det.php?no=165",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒444-0858 愛知県岡崎市上六名3丁目11番地14 TEL：0564-55-9797 FAX：0564-55-9798 MAIL：mail@enpla.co.jp",
+    "url": "https://enpla.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "愛知県岡崎市上六名3丁目11番地14",
+    "url": "https://www.okamono.com/member_det.php?no=165",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "18名",
+    "url": "https://www.okamono.com/member_det.php?no=165",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "1981年に創業した現在の株式会社岡崎エンプラ(1985年9月株式会社設立)は、樹脂の切削加工から始まり、樹脂モデルのデザイン、機構設計などを経て、今では樹脂切削加工、射出成形品と射出用金型製作、軽金属加工、金属加工、2次加工、製品組立および検査治具設計＆製作、CAD・CAMデータサービス等、実に多種多様な品目を提供しております",
+    "url": "https://enpla.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック製品及びダイキャスト製品の製造委託管理",
+    "url": "https://enpla.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様に信頼される製品およびサービスを提供する",
+    "url": "https://enpla.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "環境関連の法令及び同意したその他の要求事項を遵守し、製品含有化学物質の管理を適正に行う",
+    "url": "https://enpla.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "各国・地域の安全規格の遵守をはじめとした製品・サービスの安全性の確保と、お客様の求める品質の維",
+    "url": "https://enpla.co.jp/wp-content/themes/okazaki/img/pamp_CSR/CSR_2017.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "株式会社 岡崎エンプラの強み・得意な製品・技術",
+    "url": "https://www.okamono.com/member_det.php?no=165",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "1981年に創業した現在の株式会社岡崎エンプラ(1985年9月株式会社設立)は、樹脂の切削加工から始まり、樹脂モデルのデザイン、機構設計などを経て、今では樹脂切削加工、射出成形品と射出用金型製作、軽金属加工、金属加工、2次加工、製品組立および検査治具設計＆製作、CAD・CAMデータサービス等、実に多種多様な品目を提供しております",
+    "url": "https://enpla.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "1981年に創業した現在の株式会社岡崎エンプラ(1985年9月設立)は、樹脂の切削加工から始まり、樹脂モデルのデザイン、機構設計などを経て、今では射出成形と金型製作、軽金属、金属加工、加工および検査治具製作、CAD・CAMデータサービス等、実に多種多様な品目が製作可能な、Group企業を構築し試作業界では老舗と呼ばれるようになりました",
+    "url": "https://enpla.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "1981年に創業した現在の株式会社岡崎エンプラ(1985年9月設立)は、樹脂の切削加工から始まり、樹脂モデルのデザイン、機構設計などを経て、今では射出成形と金型製作、軽金属、金属加工、加工および検査治具製作、CAD・CAMデータサービス等、実に多種多様な品目が製作可能な、Group企業を構築し試作業界では老舗と呼ばれるようになりました",
+    "url": "https://enpla.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "金属加工 樹脂成形 ／ 加工 測定 ・ 計測 表面処理 その他",
+    "url": "https://www.okamono.com/member_det.php?no=165",
+    "pass": 3
+   },
+   {
+    "quote": "試作～量産立ち上げ/樹脂/金属の切削加工/ギヤ製作＆測定/金型製作/成型/アルミ/亜鉛ダイカスト",
+    "url": "https://www.okamono.com/member_det.php?no=165",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "試作業界の老舗として創業より培われた卓越した技術力と提案力",
+    "url": "https://enpla.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "打ち合わせから構想設計、試作、量産までトータルサポートを得意としております",
+    "url": "https://enpla.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "３DCAD/試作の作業は岡崎エンプラの得意とするところで、長年の実績により品質・納期・価格には絶対の自信がございます",
+    "url": "https://enpla.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "デザインから量産まで製作可能なGroup企業を構築し、創業来30年以降試作業界では老舗と呼ばれるようになりました",
+    "url": "https://enpla.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "1999年から海外進出を果たし、試作業界ではいち早く東南アジア進出し成果を残しております",
+    "url": "https://enpla.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "1981年に創業した現在の株式会社岡崎エンプラ(1985年9月設立)は、樹脂の切削加工から始まり、樹脂モデルのデザイン、機構設計などを経て、今では射出成形と金型製作、軽金属、金属加工、加工および検査治具製作、CAD・CAMデータサービス等、実に多種多様な品目が製作可能な、Group企業を構築し試作業界では老舗と呼ばれるようになりました",
+    "url": "https://enpla.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "2000年にThailand,SukhumvitにFirst Trial Co.,Ltd.事務所をOpenし、翌年にはマレーシアのクアラルンプールにFirst TrailSdn.Bhdを設立し、2013年にはタイのバンコクにAI-Tomodachi Co.,Ltdを設立するなど、試作業界ではいち早く東南アジア進出を果たしています",
+    "url": "https://enpla.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "1981年に創業した現在の株式会社岡崎エンプラ(1985年9月設立)は、樹脂の切削加工から始まり、樹脂モデルのデザイン、機構設計などを経て、今では射出成形と金型製作、軽金属、金属加工、加工および検査治具製作、CAD・CAMデータサービス等、実に多種多様な品目が製作可能な、Group企業を構築し試作業界では老舗と呼ばれるようになりました",
+    "url": "https://enpla.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "2013年にはタイのバンコクにAI-Tomodachi Co.,Ltdを設立するなど、試作業界ではいち早く東南アジア進出を果たしています",
+    "url": "https://enpla.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "試作～量産立ち上げ/樹脂/金属の切削加工/ギヤ製作＆測定/金型製作/成型/アルミ/亜鉛ダイカスト",
+    "url": "https://www.okamono.com/member_det.php?no=165",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "1981年に創業した現在の株式会社岡崎エンプラ(1985年9月株式会社設立)は、樹脂の切削加工から始まり、樹脂モデルのデザイン、機構設計などを経て、今では樹脂切削加工、射出成形品と射出用金型製作、軽金属加工、金属加工、2次加工、製品組立および検査治具設計＆製作、CAD・CAMデータサービス等、実に多種多様な品目を提供しております",
+    "url": "https://enpla.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "1981年に創業した現在の株式会社岡崎エンプラ(1985年9月設立)は、樹脂の切削加工から始まり、樹脂モデルのデザイン、機構設計などを経て、今では射出成形と金型製作、軽金属、金属加工、加工および検査治具製作、CAD・CAMデータサービス等、実に多種多様な品目が製作可能な、Group企業を構築し試作業界では老舗と呼ばれるようになりました",
+    "url": "https://enpla.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "1981年に創業した現在の株式会社岡崎エンプラ(1985年9月設立)は、樹脂の切削加工から始まり、樹脂モデルのデザイン、機構設計などを経て、今では射出成形と金型製作、軽金属、金属加工、加工および検査治具製作、CAD・CAMデータサービス等、実に多種多様な品目が製作可能な、Group企業を構築し試作業界では老舗と呼ばれるようになりました",
+    "url": "https://enpla.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "試作～量産立ち上げ/樹脂/金属の切削加工/ギヤ製作＆測定/金型製作/成型/アルミ/亜鉛ダイカスト",
+    "url": "https://www.okamono.com/member_det.php?no=165",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "1981年に創業した現在の株式会社岡崎エンプラ(1985年9月株式会社設立)は、樹脂の切削加工から始まり、樹脂モデルのデザイン、機構設計などを経て、今では樹脂切削加工、射出成形品と射出用金型製作、軽金属加工、金属加工、2次加工、製品組立および検査治具設計＆製作、CAD・CAMデータサービス等、実に多種多様な品目を提供しております",
+    "url": "https://enpla.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "1981年に創業した現在の株式会社岡崎エンプラ(1985年9月設立)は、樹脂の切削加工から始まり、樹脂モデルのデザイン、機構設計などを経て、今では射出成形と金型製作、軽金属、金属加工、加工および検査治具製作、CAD・CAMデータサービス等、実に多種多様な品目が製作可能な、Group企業を構築し試作業界では老舗と呼ばれるようになりました",
+    "url": "https://enpla.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "1981年に創業した現在の株式会社岡崎エンプラ(1985年9月設立)は、樹脂の切削加工から始まり、樹脂モデルのデザイン、機構設計などを経て、今では射出成形と金型製作、軽金属、金属加工、加工および検査治具製作、CAD・CAMデータサービス等、実に多種多様な品目が製作可能な、Group企業を構築し試作業界では老舗と呼ばれるようになりました",
+    "url": "https://enpla.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "CAD・CAMシステムを模索し、",
+    "url": "https://enpla.co.jp/business/",
+    "pass": 1
+   },
+   {
+    "quote": "光造形機･粉体造形機 2台(500×600×500)",
+    "url": "https://enpla.co.jp/facilities/",
+    "pass": 1
+   },
+   {
+    "quote": "光造形機･粉体造形機 3台(500×600×500)",
+    "url": "https://enpla.co.jp/facilities/",
+    "pass": 1
+   },
+   {
+    "quote": "Dial Gauge-1 *Minimam scale:0.01mm",
+    "url": "https://enpla.co.jp/facilities/",
+    "pass": 1
+   },
+   {
+    "quote": "Dial Gauge-2 *Minimam scale:0.001mm",
+    "url": "https://enpla.co.jp/facilities/",
+    "pass": 1
+   },
+   {
+    "quote": "市場競争力のある価格を追求するため、最新の NC 工作機と CAD/CAM ソフトを導入して、 On the Job",
+    "url": "https://enpla.co.jp/wp-content/themes/okazaki/img/pamp_CSR/CSR_2017.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "2016 年には最新の NC 工作機 2 台と最新の CAD/CAM システムを導入し 4、現在熟練技術者の技術承継と",
+    "url": "https://enpla.co.jp/wp-content/themes/okazaki/img/pamp_CSR/CSR_2017.pdf",
+    "pass": 2
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "MAIL：mail@enpla.co.jp",
+    "url": "https://enpla.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社 岡崎エンプラへお問い合わせはこちら",
+    "url": "https://www.okamono.com/member_det.php?no=165",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社概要 | 株式会社岡崎エンプラ AIグループ株式会社 岡崎エンプラ合同会社オリプラ｜3Dプリント・3Dデータ作成・試作・小ロット製造法人向け3Dプリント・試作・小ロット製造｜設計から対応｜オリプラ試作・小ロット・補給品 - kanto-seisakusyo.jp岡崎エンプラの製品・サービス一覧｜イプロスものづくり — 1981年に創業した現在の株式会社岡崎エンプラ (1985年9月設立)は、樹脂の切削加工から始まり、樹脂モデルのデザイン、機構設計などを経て、今では射出成形と金型製作、軽金属、金属加工、加工および検査治具製作、CAD・CAMデータサービス等、実に多種多様 ... 株式会社 岡崎エンプラの強み・得意な製品・技術 国内2社 (岡崎1社、豊川1社)海外3社 (マレーシア2社、タイ1社)の6社で資本及び技術提携によるAI-GROUPを結成しており。 合同会社オリプラは、手書き・写",
+    "url": "https://enpla.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 岡崎エンプラ — 株式会社 岡崎エンプラの強み・得意な製品・技術 国内2社 (岡崎1社、豊川1社)海外3社 (マレーシア2社、タイ1社)の6社で資本及び技術提携によるAI-GROUPを結成しており。",
+    "url": "https://www.okamono.com/member_det.php?no=165",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社岡崎エンプラ AIグループ — 打ち合わせから構想設計、試作、量産までトータルサポートを得意としております。 もちろんどのステージからでもサービス可能で案件にあった作業を柔軟にご提案させていただきます。",
+    "url": "https://enpla.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "contact | 株式会社岡崎エンプラ AIグループ — 創業32年 / 樹脂の切削加工から始まった岡崎エンプラ",
+    "url": "https://enpla.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社岡崎エンプラ AIグループ — 株式会社 岡崎エンプラは、AIグループとして現在では多種多様な品目が可能になりました。 グループ間の資本提携により、安定した納期・コストメリットを実現・ご提供しております。 冶具設計～試作、量産品、少量・多品種生産に対応できます。",
+    "url": "https://enpla.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "岡崎ものづくり推進協議会 [公式] | お問い合わせ — 全て必須項目です お問い合わせ先 * 株式会社 岡崎エンプラ お名前 * フリガナ * メールアドレス * メールアドレス確認 * お電話番号 * 郵便番号 * ご住所 * お問合せ内容 *",
+    "url": "https://www.okamono.com/contact.php?uid=165",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://enpla.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://enpla.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://enpla.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://enpla.co.jp/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://enpla.co.jp/facilities/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://enpla.co.jp/access/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://enpla.co.jp/business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://enpla.co.jp/facilities/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://enpla.co.jp/access/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://enpla.co.jp/wp-content/themes/okazaki/img/pamp_CSR/Pamphlet.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://enpla.co.jp/wp-content/themes/okazaki/img/pamp_CSR/CSR_2017.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://enpla.co.jp/wp-content/themes/okazaki/img/company/main-visual.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://enpla.co.jp/wp-content/themes/okazaki/img/title/text-business-outline.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://enpla.co.jp/wp-content/themes/okazaki/img/business/pict-1.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.okamono.com/member_det.php?no=165",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://oripra.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.enplas.co.jp/inquiry/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "岡崎エンプラ 取扱製品 試作 小ロット",
+   "results": [
+    "https://enpla.co.jp/company/",
+    "https://www.okamono.com/member_det.php?no=165",
+    "https://oripra.com/",
+    "https://oripra.com/corporate-3d-printing.html",
+    "https://enpla.co.jp/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://mono.ipros.com/company/detail/2079075/category/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "岡崎エンプラ 会社概要 事業内容",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "岡崎エンプラ お問い合わせ メール",
+   "results": [
+    "https://enpla.co.jp/contact/",
+    "https://www.enplas.co.jp/inquiry/",
+    "https://enpla.co.jp/",
+    "https://www.okamono.com/contact.php?uid=165",
+    "https://www.okazaki-mfg.com/contact/",
+    "https://www.enpla-kyoto.co.jp/contact",
+    "https://www.h-enpla.co.jp/contact/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 岡崎エンプラ",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com 岡崎エンプラ",
+   "results": [
+    "https://x.com/okazaki_shizuka",
+    "https://x.com/tokai_news/status/2100122524982124571",
+    "https://x.com/MonodzukuriJP/status/2099985359786672355",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://x.com/okazakityo",
+    "https://x.com/aldol202506",
+    "https://x.com/engi_plus"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 岡崎エンプラ",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 岡崎エンプラ",
+   "results": [
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/engiplus/",
+    "https://www.facebook.com/enpr.co.jp/about/",
+    "https://www.facebook.com/HillbillyRamblin/",
+    "https://www.facebook.com/thornvilleumc/",
+    "https://www.facebook.com/sagasiki.spc/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "岡崎エンプラ note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "岡崎エンプラ X 投稿",
+   "results": [
+    "https://enpla.co.jp/",
+    "https://enpla.co.jp/company/",
+    "https://www.okamono.com/member_det.php?no=165",
+    "https://x.com/4XJ05TWajr69473/status/2106973086197391831",
+    "https://x.com/drecap_okazaki/status/2127674515450953992",
+    "https://search.yahoo.co.jp/realtime/search/#岡崎市/",
+    "https://note.com/mgane/n/n1c0d7384c8a0"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式9頁／PDF・画像5件／外部3頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式9頁／PDF・画像5件／外部3頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式9頁／PDF・画像5件／外部3頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式9頁／PDF・画像5件／外部3頁・検索9回）"
+ }
+}

@@ -1,0 +1,1130 @@
+{
+ "name": "Galexon Robotics",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜AI送信済み",
+ "researched_at": "2026-12-01T13:47:52.815065+00:00",
+ "official_url": "https://www.galexonrobotics.com/",
+ "identified_by": "given",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "Founded in Coimbatore",
+    "value": "Founded in Coimbatore：2013",
+    "url": "https://www.galexonrobotics.com/about",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": ", Galexon Robotics is a robotic automation integrator and Special Purpose Machine manufacturer. We take projects from concept and simulation through mechanical and electrical engineering, programming and integration to final commissioning on your shop floor.",
+    "url": "https://www.galexonrobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The result is automation that improves productivity, precision and consistency, built by one accountable team and supported for the long run.",
+    "url": "https://www.galexonrobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "From a single cobot to a fully guarded production cell, every system is engineered around your parts, cycle times and floor space.",
+    "url": "https://www.galexonrobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "MIG, TIG, spot and laser welding cells with positioners and fixtures, built for repeatable, clean welds at production speed.",
+    "url": "https://www.galexonrobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Precise bead and dot dispensing for adhesives and sealants, from benchtop units to robot-mounted systems.",
+    "url": "https://www.galexonrobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Spray Painting Automation",
+    "url": "https://www.galexonrobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Robotic painting and coating for uniform film thickness, less overspray and safer paint shops.",
+    "url": "https://www.galexonrobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Autonomous mobile robots, collaborative robots, humanoids, PLC programming and IoT connectivity for flexible, connected plants.",
+    "url": "https://www.galexonrobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Installation, programming, preventive maintenance and breakdown support for FANUC, ABB, Yaskawa and other robot brands.",
+    "url": "https://www.galexonrobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Describe your part and process, and an engineer will suggest the right approach.",
+    "url": "https://www.galexonrobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Collaborative robots work safely beside your operators, and autonomous mobile robots carry them between stations. Ideal for high-mix production where fixed cells don't pay back.",
+    "url": "https://www.galexonrobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "From your problem to a running cell",
+    "url": "https://www.galexonrobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We study your parts, cycle times and constraints on your shop floor before proposing anything.",
+    "url": "https://www.galexonrobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We manufacture, program and test the cell in our facility, then install and commission it at your plant.",
+    "url": "https://www.galexonrobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Operator training, spares and service engineers in India and worldwide keep the system productive for years.",
+    "url": "https://www.galexonrobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Guarded robotic production cell",
+    "url": "https://www.galexonrobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "One team from concept and design to programming, integration and commissioning.",
+    "url": "https://www.galexonrobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Feedback from production and plant heads who run Galexon systems every shift.",
+    "url": "https://www.galexonrobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We integrated Galexon's robotic welding automation into our production line and the results have been excellent. Their team understood our real-time challenges and fine-tuned the system on site.",
+    "url": "https://www.galexonrobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Galexon provided a machine tending robot for our CNC line. The system runs flawlessly and has increased our productivity by nearly 40%. Their after-sales support is quick and dependable.",
+    "url": "https://www.galexonrobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We adopted Galexon's portable cobot welding system. The transition from manual welding was seamless, and our production efficiency improved by over 50%.",
+    "url": "https://www.galexonrobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Their automation system for machine loading and unloading has significantly reduced our downtime. Prompt service and a professional technical team.",
+    "url": "https://www.galexonrobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Galexon's cobot automation improved operator safety and efficiency. Their engineers explained every step, ensuring a smooth move from manual to semi-automated operation.",
+    "url": "https://www.galexonrobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We chose Galexon for our pick & place automation project. The setup was completed on time and their team handled integration very professionally. Reliable, low-maintenance and good value.",
+    "url": "https://www.galexonrobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We opted for welding automation from Galexon to handle repetitive MIG welding jobs. Superb accuracy and productivity, with much less operator fatigue.",
+    "url": "https://www.galexonrobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Since 2013, Galexon Robotics has helped manufacturers build smarter, more efficient production with robotic automation and custom Special Purpose Machines.",
+    "url": "https://www.galexonrobotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "in Coimbatore, one of India's great engineering centres. We specialise in robotic automation and custom-built Special Purpose Machines (SPMs) that raise productivity, improve process consistency and reduce operating costs.",
+    "url": "https://www.galexonrobotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Built on a strong foundation in precision mechanical engineering and automation integration, we deliver complete turnkey solutions: concept design and simulation, mechanical and electrical engineering, manufacturing, programming, installation and after-sales support.",
+    "url": "https://www.galexonrobotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "We design custom automation for complex industrial problems, combining advanced robotics with practical engineering.",
+    "url": "https://www.galexonrobotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Stringent quality control, testing and validation at every stage of the project lifecycle.",
+    "url": "https://www.galexonrobotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Efficient planning and dependable execution, so projects finish on schedule without compromising quality.",
+    "url": "https://www.galexonrobotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "“Bring your problem to us. Take your solution from us.”",
+    "url": "https://www.galexonrobotics.com/downloads/galexon-robotics-company-profile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "automation solutions designed to maximize productivity, precision, and profitability. From concept",
+    "url": "https://www.galexonrobotics.com/downloads/galexon-robotics-company-profile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "24/7 Continuous Production",
+    "url": "https://www.galexonrobotics.com/downloads/galexon-robotics-company-profile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Consistent Quality & Precision",
+    "url": "https://www.galexonrobotics.com/downloads/galexon-robotics-company-profile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Improved Safety & Compliance",
+    "url": "https://www.galexonrobotics.com/downloads/galexon-robotics-company-profile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Productivity, Efficiency, and Work",
+    "url": "https://www.galexonrobotics.com/downloads/galexon-robotics-company-profile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Our Products - Adhesive Dispensing Equipments",
+    "url": "https://www.galexonrobotics.com/downloads/galexon-robotics-company-profile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Focus on Quality Individual training Explore with real-time No duration 100% Industrial",
+    "url": "https://www.galexonrobotics.com/downloads/galexon-robotics-company-profile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "& Excellence with Industrial experts Industrial Projects upto satisfaction Knowledge Guaranteed",
+    "url": "https://www.galexonrobotics.com/downloads/galexon-robotics-company-profile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "New Product Development",
+    "url": "https://galexon.com/galexon-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Spray Painting Robotic Automation",
+    "url": "https://galexon.com/galexon-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Robot and PLC Programming",
+    "url": "https://galexon.com/galexon-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Mechanical Industrial Training",
+    "url": "https://galexon.com/galexon-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "It offers advantages like precision, efficiency, and improved weld quality,",
+    "url": "https://galexon.com/galexon-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "making it an indispensable technology for modern manufacturing processes.",
+    "url": "https://galexon.com/galexon-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Precision welding, minimal human error",
+    "url": "https://galexon.com/galexon-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Increased productivity, continuous operation",
+    "url": "https://galexon.com/galexon-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Cost savings, improved ROI.",
+    "url": "https://galexon.com/galexon-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Improved precision for high-quality output",
+    "url": "https://galexon.com/galexon-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Increased productivity with faster tasks",
+    "url": "https://galexon.com/galexon-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Welcome to the future of Material Handling with Robotic Automation! Material Handling Robotic Automation is essential in industries like Manufacturing, Logistics, Automotive, Electronics, Food, Pharmaceuticals, Aerospace, E-Commerce, Consumer Goods, and Energy. It streamlines processes, increases productivity, and reduces manual labour.",
+    "url": "https://galexon.com/galexon-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Enhanced Productivity",
+    "url": "https://galexon.com/galexon-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Step into the future of spray painting with us!",
+    "url": "https://galexon.com/galexon-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Improved paint application",
+    "url": "https://galexon.com/galexon-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Increased production efficiency",
+    "url": "https://galexon.com/galexon-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Environmentally friendly practices",
+    "url": "https://galexon.com/galexon-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Enhanced precision and quality",
+    "url": "https://galexon.com/galexon-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Improved workplace safety",
+    "url": "https://galexon.com/galexon-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Higher production output",
+    "url": "https://galexon.com/galexon-robotics/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Industrial robotics · SPMs · Since",
+    "url": "https://www.galexonrobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Galexon designs, builds and services welding cells, machine tending robots, palletizing lines and custom Special Purpose Machines for manufacturers in India and worldwide.",
+    "url": "https://www.galexonrobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Engineers & technicians",
+    "url": "https://www.galexonrobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": ", Galexon Robotics is a robotic automation integrator and Special Purpose Machine manufacturer. We take projects from concept and simulation through mechanical and electrical engineering, programming and integration to final commissioning on your shop floor.",
+    "url": "https://www.galexonrobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "design, manufacturing and integration in Coimbatore",
+    "url": "https://www.galexonrobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Autonomous mobile robots, collaborative robots, humanoids, PLC programming and IoT connectivity for flexible, connected plants.",
+    "url": "https://www.galexonrobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Collaborative robots work safely beside your operators, and autonomous mobile robots carry them between stations. Ideal for high-mix production where fixed cells don't pay back.",
+    "url": "https://www.galexonrobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We study your parts, cycle times and constraints on your shop floor before proposing anything.",
+    "url": "https://www.galexonrobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We manufacture, program and test the cell in our facility, then install and commission it at your plant.",
+    "url": "https://www.galexonrobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "What manufacturers say",
+    "url": "https://www.galexonrobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Feedback from production and plant heads who run Galexon systems every shift.",
+    "url": "https://www.galexonrobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We integrated Galexon's robotic welding automation into our production line and the results have been excellent. Their team understood our real-time challenges and fine-tuned the system on site.",
+    "url": "https://www.galexonrobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Engineers close to your plant",
+    "url": "https://www.galexonrobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Headquartered and manufacturing in Coimbatore, with sales and service teams across India and support for customers worldwide: fast installation, breakdown support and preventive maintenance.",
+    "url": "https://www.galexonrobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Headquarters & factory",
+    "url": "https://www.galexonrobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Since 2013, Galexon Robotics has helped manufacturers build smarter, more efficient production with robotic automation and custom Special Purpose Machines.",
+    "url": "https://www.galexonrobotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Built on a strong foundation in precision mechanical engineering and automation integration, we deliver complete turnkey solutions: concept design and simulation, mechanical and electrical engineering, manufacturing, programming, installation and after-sales support.",
+    "url": "https://www.galexonrobotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Today our engineers serve manufacturers from our Coimbatore headquarters and factory, a Chennai branch and factory, and sales and service teams across India, supporting customers worldwide.",
+    "url": "https://www.galexonrobotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Engineers & technicians",
+    "url": "https://www.galexonrobotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "We design custom automation for complex industrial problems, combining advanced robotics with practical engineering.",
+    "url": "https://www.galexonrobotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Plot 173, near Karnataka Bank, Bommasandra Industrial Area, Bengaluru 560099, Karnataka",
+    "url": "https://www.galexonrobotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Galexon Robotics, is a trusted system integrator and leader in industrial Robotics Automation",
+    "url": "https://www.galexonrobotics.com/downloads/galexon-robotics-company-profile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Solutions and SPM Manufacturing. We deliver intelligent, high-performance, and cost-optimized",
+    "url": "https://www.galexonrobotics.com/downloads/galexon-robotics-company-profile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Assembly Line Cobot Vision-Based Integrated AMR & PLC & Industrial loT",
+    "url": "https://www.galexonrobotics.com/downloads/galexon-robotics-company-profile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Focus on Quality Individual training Explore with real-time No duration 100% Industrial",
+    "url": "https://www.galexonrobotics.com/downloads/galexon-robotics-company-profile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "& Excellence with Industrial experts Industrial Projects upto satisfaction Knowledge Guaranteed",
+    "url": "https://www.galexonrobotics.com/downloads/galexon-robotics-company-profile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "© Factory :No. 296 / 1 , Flat No.1E, Shed 97,Ambattur, Chennai - 600 053",
+    "url": "https://www.galexonrobotics.com/downloads/galexon-robotics-company-profile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Industrial Robot and PLC Programming",
+    "url": "https://galexon.com/galexon-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Mechanical Industrial Training",
+    "url": "https://galexon.com/galexon-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "including Automotive, Aerospace, Heavy Machinery,",
+    "url": "https://galexon.com/galexon-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "making it an indispensable technology for modern manufacturing processes.",
+    "url": "https://galexon.com/galexon-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Step into the future of manufacturing with us!",
+    "url": "https://galexon.com/galexon-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Welcome to the future of Material Handling with Robotic Automation! Material Handling Robotic Automation is essential in industries like Manufacturing, Logistics, Automotive, Electronics, Food, Pharmaceuticals, Aerospace, E-Commerce, Consumer Goods, and Energy. It streamlines processes, increases productivity, and reduces manual labour.",
+    "url": "https://galexon.com/galexon-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Our solution finds applications in diverse industries such as automotive, electronics, packaging, textiles, and more, catering to various adhesive application needs.",
+    "url": "https://galexon.com/galexon-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Whether you're a small manufacturer or an industrial giant, our solution seamlessly adapts to your production scale, ensuring flexibility and scalability.",
+    "url": "https://galexon.com/galexon-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive Manufacturing",
+    "url": "https://galexon.com/galexon-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Aerospace and Aviation",
+    "url": "https://galexon.com/galexon-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Effortlessly optimize material handling with our Machine Vision Cobots designed for pick and place tasks. These robots employ sophisticated vision systems to identify, pick up, and accurately place items, enhancing production line efficiency and reducing operational cycle times.",
+    "url": "https://galexon.com/galexon-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Easily programmable and adaptable, these Cobots can swiftly switch between different tasks, providing versatility and agility in manufacturing processes..",
+    "url": "https://galexon.com/galexon-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Designed for safe interaction with human operators, Machine Vision Cobots facilitate harmonious collaboration, enhancing workplace efficiency.",
+    "url": "https://galexon.com/galexon-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Comprehensive Automation Support: Enhancing Your Industrial Efficiency",
+    "url": "https://galexon.com/galexon-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "wide range of industrial robots from manufacturers such as Yaskawa, Fanuc, TM Robot, Kuka, and",
+    "url": "https://galexon.com/galexon-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "programming and optimizing existing industrial robots, regardless of the manufacturer. Whether it's",
+    "url": "https://galexon.com/galexon-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "We understand the significance of fixtures in manufacturing. Our team excels in developing and",
+    "url": "https://galexon.com/galexon-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "your production line to ensure optimal product positioning, accuracy, and throughput.",
+    "url": "https://galexon.com/galexon-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "sector. Whether it's automotive, electronics, textiles, or any other industry, we tailor our services to",
+    "url": "https://galexon.com/galexon-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Benefit from a team well-versed in various industrial robots and PLC",
+    "url": "https://galexon.com/galexon-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "your industrial operations. Contact us today to explore how our expertise in robot programming,",
+    "url": "https://galexon.com/galexon-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Providing a complete Robotic Automation and Design solution to the client to adopt technology in a cost-effective manner and provide immediate support for the Industrial Automation",
+    "url": "https://galexon.com/galexon-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Design & Mgf.Solution",
+    "url": "https://galexon.com/galexon-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Bommasandra Industrial Area,",
+    "url": "https://galexon.com/galexon-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "No.200E NTTC Industrial Area,",
+    "url": "https://galexon.com/galexon-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Robot and PLC Programming",
+    "url": "https://galexon.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Mechanical Industrial Training",
+    "url": "https://galexon.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Robotic and Automation Solutions",
+    "url": "https://galexon.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Design and Manufacturing solution",
+    "url": "https://galexon.com/",
+    "pass": 3
+   },
+   {
+    "quote": "We are the leading system integrator in Robotics and Industrial Automation based in Coimbatore. We provide complete turnkey solutions required for the Robot Integration and Industrial Automation.. We work with customer’s right from concept,design, mechanical integration, electrical integration, programming, and execution.",
+    "url": "https://galexon.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Design Internship",
+    "url": "https://galexon.com/",
+    "pass": 3
+   },
+   {
+    "quote": "This is Satheya Narayanan. I joined internship at Galexon Engineering Industries. I have gained knowledge about design and as well Technical, 3D Part modelling, Industrial drafting and GD&T. Now I'm going to join as a Design Engineer in their client's company. Thanks for Galaxeon Engineering Industries.",
+    "url": "https://galexon.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Design & Mgf.Solution",
+    "url": "https://galexon.com/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Collaborative robots work safely beside your operators, and autonomous mobile robots carry them between stations. Ideal for high-mix production where fixed cells don't pay back.",
+    "url": "https://www.galexonrobotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "No. 72, Ebrahim Sahib Street, Parrys, George Town, Chennai 600001, Tamil Nadu",
+    "url": "https://www.galexonrobotics.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "© Branch Office : No. 72, Ebrahim sahib st. Parrys, George Town, Chennai - 600 001",
+    "url": "https://www.galexonrobotics.com/downloads/galexon-robotics-company-profile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "No. 12 Saiva Muthaiya Street, Parrys,",
+    "url": "https://galexon.com/galexon-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Over 20 years of experience we’ll ensure you always get the best guidance. We serve a clients at every level of their organization we can be most useful, whether as a trusted advisor to top trusted our management coach for fronts line employees.",
+    "url": "https://galexon.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Most Employees Support Measures to Prevent Spread",
+    "url": "https://galexon.com/",
+    "pass": 3
+   },
+   {
+    "quote": "No. 12 Saiva Muthaiya Street, Parrys,",
+    "url": "https://galexon.com/",
+    "pass": 3
+   },
+   {
+    "quote": "No. 12 Saiva Muthaiya Street, Parrys, Chennai – 600 001.",
+    "url": "https://robotics.triopneumax.com/",
+    "pass": 3
+   },
+   {
+    "quote": "No. 12 Saiva Muthaiya Street, Parrys,",
+    "url": "https://galexon.com/our-products/",
+    "pass": 3
+   },
+   {
+    "quote": "No. 12 Saiva Muthaiya Street, Parrys,",
+    "url": "https://galexon.com/about-us/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "@ Contact us: +91 9986999120 /+91 8056999120",
+    "url": "https://www.galexonrobotics.com/downloads/galexon-robotics-company-profile.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Experience the future of automation with our Machine Vision Cobots. These innovative solutions are poised to reshape inspection, bar code scanning, pick and place, and numerous other operations, driving efficiency, precision, and competitiveness in your industry. Contact us today to embark on a transformative automation journey.",
+    "url": "https://galexon.com/galexon-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "your industrial operations. Contact us today to explore how our expertise in robot programming,",
+    "url": "https://galexon.com/galexon-robotics/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Galexon Robotics — We are here to revolutionize CNC (Computer Numerical Control), VMC (Vertical Machining Centre), and HMC (Horizontal Machining Centre) operations by harnessing the power of advanced Robotics.",
+    "url": "https://galexon.com/galexon-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Galexon Robotics — Robotics Our Solutions and Expertise Robotics Robotic Welding Automation (TIG/MIG/SPOT/Laser) Robotic Welding finds Applications in various industries, including Automotive, Aerospace, Heavy Machinery, Construction, Energy, Electronics, Medical Devices, Furniture, Shipbuilding, And Oil & Gas. It offers advantages like precision, efficiency, and improved weld quality, making it a",
+    "url": "https://galexon.com/galexon-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Robotics — Established in 2013, Galexon Robotics is a forward-thinking industrial robotics and automation company dedicated to transforming manufacturing through intelligent engineering. We specialize in delivering advanced robotic automation systems and custom-built Special Purpose Machines (SPMs) that enhance productivity, improve process consistency, and reduce operational costs across industri",
+    "url": "https://robotics.triopneumax.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Galexon robotics - rbtx.de — Galexon Robotics is a leading system integrator for robotics and industrial automation solutions based in India. Founded in 2013, the company supports customers worldwide in implementing efficient and future-ready manufacturing processes. Galexon designs and delivers customized robotic solutions for welding, machine tending, material handling, pick-and-place, assembly,",
+    "url": "https://rbtx.de/en-GB/partners/galexon-robotics",
+    "pass": 3
+   },
+   {
+    "quote": "Galexon Robotics — Welcome to the future of Manufacturing with Machine Tending Robotic Automation! We are here to revolutionize CNC (Computer Numerical Control), VMC (Vertical Machining Centre), and HMC (Horizontal Machining Centre) operations by harnessing the power of advanced Robotics.",
+    "url": "https://galexon.com/galexon-robotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Galexon Products — Contact Us +91 7200046755 / +91 8056999120 info@galexon.com For Robotic Automation +91 9986999120 / +91 7200059256 projects@galexonrobotics.com Just Reach Us",
+    "url": "https://galexon.com/our-products/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Galexon Robotics | LinkedIn In 2013 Established Galexon is the leading system integrator in Robotics and Industrial Automation based in Coimbatore /Chennai /Bangalore . We provide complete turnkey solutions required for...",
+    "url": "https://in.linkedin.com/company/galexon-engineering-industries",
+    "pass": 3
+   },
+   {
+    "quote": "Galexon Robotics’ Post - LinkedIn At Galexon Robotics, we specialize in delivering advanced and customized robotic automation solutions for diverse manufacturing industries.",
+    "url": "https://www.linkedin.com/posts/galexon-engineering-industries_galexonrobotics-welcomeaboard-businessdevelopment-activity-7523261460106502144-P0JL",
+    "pass": 3
+   },
+   {
+    "quote": "Galexon Robotics: Industrial Automation Solutions for Various ... At Galexon Robotics, we deliver advanced automation solutions that can be implemented across a wide range of industries, including gear manufacturing, product manufacturing, machine shops ...",
+    "url": "https://www.linkedin.com/posts/galexon-engineering-industries_galexonrobotics-industrialautomation-industry40-activity-7441823604343943169-JQll",
+    "pass": 3
+   },
+   {
+    "quote": "Abdul Samad - Managing Director@Galexon Robotics | Industrial ...About Us – Robotics#galexonrobotics #welcomeaboard #businessdevelopment # ... Galexon Robotics specialises in the design, manufacturing and integration of cost-effective, high-quality and safe Robotic Automation Solutions for diverse industries. At Galexon, clients are at the heart of everything we do. We take the time to understand ",
+    "url": "https://in.linkedin.com/in/abdul-samad-93825958",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Galexon Robotics | Coimbatore - FacebookGalexon Engineering Industries | Coimbatore - FacebookCOBOT OR INDUSTRIAL ROBOT? WHICH ONE IS RIGHT FOR YOUR ...Welcome 2026 with smarter... - Galexon Robotics | FacebookWelcome to a new era of automotive manufacturing! In this ...Galexon Robotics – Industrial Robotic Automation Experts We ...From welding to finishing — FANUC robots handle it all with ... Au",
+    "url": "https://www.facebook.com/GalexonRobotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Galexon Engineering Industries | Coimbatore - FacebookCOBOT OR INDUSTRIAL ROBOT? WHICH ONE IS RIGHT FOR YOUR ...Welcome 2026 with smarter... - Galexon Robotics | FacebookWelcome to a new era of automotive manufacturing! In this ...Galexon Robotics – Industrial Robotic Automation Experts We ...From welding to finishing — FANUC robots handle it all with ... Galexon Engineering Industries, Coimbatore",
+    "url": "https://www.facebook.com/GalexonEngineeringIndustries/",
+    "pass": 3
+   },
+   {
+    "quote": "Welcome 2026 with smarter... - Galexon Robotics | Facebook Jan 1, 2026 · At Galexon Robotics, we deliver high-quality, cost- effective, future-ready robotic automation solutions that help manufacturers improve productivity, consistency, and operational performance.",
+    "url": "https://www.facebook.com/GalexonRobotics/posts/welcome-2026-with-smarter-manufacturingat-galexon-robotics-we-deliver-high-quali/1275044241314982/",
+    "pass": 3
+   },
+   {
+    "quote": "Welcome to a new era of automotive manufacturing! In this ... In this video, Galexon Robotics showcases India’s First Robotic Seat Cover Stapling Automation System, engineered to improve productivity, consistency, and manufacturing quality. Traditional seat cover stapling relies heavily on manual operations, resulting in quality variation and inconsistent cycle times. Our robotic automation",
+    "url": "https://www.facebook.com/GalexonRobotics/videos/welcome-to-a-new-era-of-automotive-manufacturingin-this-video-galexon-robotics-s/1076988518009762/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.galexonrobotics.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.galexonrobotics.com/about",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.galexonrobotics.com/downloads/galexon-robotics-company-profile.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://galexon.com/galexon-robotics/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ga-robotics.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://galexon.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://robotstart.info/article/2026/07/01/382100.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://galexon.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://galexon.com/galexon-robotics/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.galaxis-tech.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://robotics.triopneumax.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://galexon.com/galexon-robotics/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://galexon.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/galexon-engineering-industries_roboticwelding-automationcasestudy-automotivemanufacturing-activity-7411799668830961664-lMwi",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://galexon.com/our-products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://learn.g2.com/what-is-a-partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autodesk.com/support/partners",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://business.google.com/us/support/become-a-partner/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://exa.ai/exapedia/agility-robotics",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://galexon.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/galen-robotics/__oo7rNjovVQRy6RZs4C4X1-x7c8NWhcmIVAbzq4tQBSQ",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://craft.co/galen-robotics",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://in.linkedin.com/company/galexon-engineering-industries",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/galexon-engineering-industries_galexonrobotics-welcomeaboard-businessdevelopment-activity-7523261460106502144-P0JL",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/galexon-engineering-industries_galexonrobotics-industrialautomation-industry40-activity-7441823604343943169-JQll",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/GalexonRobotics/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/GalexonEngineeringIndustries/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/GalexonRobotics/posts/welcome-2026-with-smarter-manufacturingat-galexon-robotics-we-deliver-high-quali/1275044241314982/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/GalexonRobotics/videos/welcome-to-a-new-era-of-automotive-manufacturingin-this-video-galexon-robotics-s/1076988518009762/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/galexon-engineering-industries",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/in/abdul-samad-93825958",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Galexon Robotics 日本 導入",
+   "results": [
+    "https://galexon.com/galexon-robotics/",
+    "https://ga-robotics.co.jp/",
+    "https://galexon.com/",
+    "https://robotstart.info/article/2026/07/01/382100.html",
+    "https://ga-robotics.co.jp/service/",
+    "https://anatato.jp/galbot-humanoid-robot-japan-expo-2026/",
+    "https://monoist.itmedia.co.jp/mn/articles/2609/10/news040.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Galexon Robotics 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://galexon.com/",
+    "https://galexon.com/galexon-robotics/",
+    "https://en.galaxis-tech.com/",
+    "https://robotics.triopneumax.com/",
+    "https://rbtx.de/en-GB/partners/galexon-robotics",
+    "https://robotics.triopneumax.com/about-us/",
+    "https://partner-prop.com/lab/partner-business/agency/256/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Galexon Robotics Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Galexon Robotics manufacturing customer case study",
+   "results": [
+    "https://galexon.com/galexon-robotics/",
+    "https://galexon.com/",
+    "https://www.linkedin.com/posts/galexon-engineering-industries_roboticwelding-automationcasestudy-automotivemanufacturing-activity-7411799668830961664-lMwi",
+    "https://galexon.com/our-products/",
+    "https://galexon.com/wp-content/uploads/2023/08/Galexon-Robotics-Profile.pdf",
+    "https://galexon.com/about-us/",
+    "https://galexon.com/contact/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Galexon Robotics white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://learn.g2.com/what-is-a-partner-program",
+    "https://www.autodesk.com/support/partners",
+    "https://business.google.com/us/support/become-a-partner/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.t-mobile.com/business/partner-recruitment"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Galexon Robotics founded funding employees revenue",
+   "results": [
+    "https://exa.ai/exapedia/agility-robotics",
+    "https://galexon.com/about-us/",
+    "https://tracxn.com/d/companies/galen-robotics/__oo7rNjovVQRy6RZs4C4X1-x7c8NWhcmIVAbzq4tQBSQ",
+    "https://craft.co/galen-robotics",
+    "https://prospeo.io/c/galen-robotics-revenue",
+    "https://galexon.com/wp-content/uploads/2023/08/Galexon-Robotics-Profile.pdf",
+    "https://galexon.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Galexon Robotics",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/hirokimiyano",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/shinsuke510/n/n383a2d993990",
+    "https://note.com/suzukan01/n/n03dd42e7794c",
+    "https://note.com/math_translator/n/n5d2600a29405"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Galexon Robotics",
+   "results": [
+    "https://x.com/GreenSproutCorp/status/2124840807123333619",
+    "https://x.com/FoundryRobotics",
+    "https://x.com/MigunaMiguna/status/839566291660902407",
+    "https://x.com/",
+    "https://x.com/Galexon/status/2104994838231834924",
+    "https://x.com/Galexon/status/2109321712818954448",
+    "https://x.com/bigmonkeong/status/2125283574727282817"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Galexon Robotics",
+   "results": [
+    "https://in.linkedin.com/company/galexon-engineering-industries",
+    "https://in.linkedin.com/company/galexon-robotics",
+    "https://www.linkedin.com/posts/galexon-engineering-industries_galexonrobotics-welcomeaboard-businessdevelopment-activity-7523261460106502144-P0JL",
+    "https://www.linkedin.com/posts/galexon-engineering-industries_galexonrobotics-industrialautomation-industry40-activity-7441823604343943169-JQll",
+    "https://in.linkedin.com/in/galexon-robotics-52032a231",
+    "https://in.linkedin.com/in/abdul-samad-93825958",
+    "https://www.linkedin.com/posts/galexon-engineering-industries_galexonrobotics-whygalexon-brandstory-activity-7391113757667549184-vPS9"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Galexon Robotics",
+   "results": [
+    "https://www.facebook.com/GalexonRobotics/",
+    "https://www.facebook.com/GalexonEngineeringIndustries/",
+    "https://www.facebook.com/GalexonRobotics/posts/welcome-2026-with-smarter-manufacturingat-galexon-robotics-we-deliver-high-quali/1275044241314982/",
+    "https://www.facebook.com/GalexonRobotics/videos/welcome-to-a-new-era-of-automotive-manufacturingin-this-video-galexon-robotics-s/1076988518009762/",
+    "https://www.facebook.com/GalexonRobotics/videos/galexon-robotics-industrial-robotic-automation-expertswe-provide-cost-effective-/1540063053833679/",
+    "https://www.facebook.com/GalexonRobotics/videos/cobot-or-industrial-robot-which-one-is-right-for-your-factory-not-every-robotic/3499326656905470/",
+    "https://www.facebook.com/GalexonRobotics/videos/from-welding-to-finishing-fanuc-robots-handle-it-all-with-precisionat-galexon-ro/1280758853979348/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Galexon Robotics note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://galexon.com/",
+    "https://in.linkedin.com/company/galexon-engineering-industries",
+    "https://in.linkedin.com/in/abdul-samad-93825958",
+    "https://robotics.triopneumax.com/about-us/",
+    "https://www.linkedin.com/posts/galexon-engineering-industries_galexonrobotics-welcomeaboard-businessdevelopment-activity-7523261460106502144-P0JL",
+    "https://galexon.com/wp-content/uploads/2023/08/Galexon-Robotics-Profile.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Galexon Robotics X 投稿",
+   "results": [
+    "https://galexon.com/",
+    "https://www.instagram.com/galexon_robotics/",
+    "https://www.instagram.com/reel/DfCcPJvTtnH/",
+    "https://www.instagram.com/reel/DerQzjchQOq/",
+    "https://galexon.com/galexon-robotics/",
+    "https://www.instagram.com/reel/Ddl2C8BtpW0/",
+    "https://x.com/ROX_Robotics"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部29頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部29頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部29頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部29頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部29頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部29頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像1件／外部29頁・検索12回）"
+ }
+}

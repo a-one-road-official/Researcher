@@ -4,7 +4,7 @@
   "ジョブズリサーチセンター"
  ],
  "context": "求人・採用の調査",
- "researched_at": "2026-12-01T05:14:13.178124+00:00",
+ "researched_at": "2026-12-01T13:25:32.465622+00:00",
  "official_url": "https://jbrc.recruit.co.jp/",
  "identified_by": "given",
  "profile": {
@@ -44,185 +44,427 @@
   ]
  },
  "evidence": {
-  "料金": [
+  "売り方": [
    {
-    "quote": "サービス内容、料金体系など、お気軽に",
+    "quote": "Zoomを使用したオンライン形式でのセミナーになります",
     "url": "https://fujiarte.co.jp/seminar/post-553",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "サービスや料金体系など、ご不明点を直接ご相談したい方はこちらから",
+    "quote": "今回は “製造業における人手不足を解消する外国人活用”をテーマに、2回のオンラインセミナーを開催します",
     "url": "https://fujiarte.co.jp/seminar/post-553",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "リクルートホールディングスの平均年収 1162.5万円（年収JP）→",
+    "quote": "9月16日開催セミナー詳細はこちらから",
+    "url": "https://fujiarte.co.jp/seminar/post-553",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "外国人材を活用することで、どのようなメリットを得ることができるのか、事例とともにご紹介します",
+    "url": "https://fujiarte.co.jp/seminar/post-553",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "セミナー事務局 担当：貴田・牧野・南方（きだ・まきの・なんぽう）TEL：06-6314-6307",
+    "url": "https://fujiarte.co.jp/seminar/post-553",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "1.本サイト上に掲載されている文章、画像、映像、音声、プログラム等の全てのコンテンツについての著作権等の権利は当社または当社が提携等を行う第三者に帰属するものとします",
+    "url": "https://cdn.p.recruit.co.jp/terms/jbr-t-1002/index.html",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "3.本サイト上にて使用されている商標、商品・サービス名称等は、当社または当社と提携等を行う第三者の登録商標であり、これらを当社の事前の承諾なく使用することはできないものとします",
+    "url": "https://cdn.p.recruit.co.jp/terms/jbr-t-1002/index.html",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "営業利益: 3,800億円",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "会員登録など簡単な作業でお金がもらえるお得なキャッシュバックキャンペーンを紹介しています！以下の記事をご覧ください！",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "リクルートの歴史は意外にも長く、1960年に東大の学生新聞の広告代理店として設立されたのがルーツです",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "人材領域では、個人ユーザーの求職活動と企業クライアントの採用活動を支援するマッチングプラットフォームの運営と、人材紹介サービスなどを展開しています",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "以下、リクルートを構成する主要7社について、事業内容や社風などを基にご紹介します",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "人材紹介業の営業は、取引先企業の採用責任者など、職位の高い人と向き合います",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "広告・制作事業であるため、社員には大手広告代理店からの転職者、内定者が多くいます",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "今回は人材業界の市場規模を、主要3業界（人材派遣業、人材紹介業、再就職支援業）のデータをもとに考察していきます",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "まずは人材ビジネス3業界（人材派遣業、人材紹介業、再就職支援業）の市場規模を、2019年度の統計を踏まえて解説いたします",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2019年度の人材紹介業の市場規模は、3,080億円（同1.7％増）",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "人材紹介業は、人材派遣業と比較すると人材業界での売上高は小さいのが現状です",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "同じく矢野経済研究所の調査によると、2010年度の人材紹介業の市場規模は前年度比111.8％の850 億円",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "人材関連ビジネス市場規模の推移(人材紹介)",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "人材ビジネス3業界のうち、人材派遣業と人材紹介業は好況時に市場が拡大する傾向",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "人材業界3ビジネスのうち、近年続いているのが「人材派遣業者の人材紹介業への参入」です",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "【お客様インタビュー】紹介8割から新規7割へ",
+    "url": "https://www.youtube.com/watch?v=DeAR_eGpXsM",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "【SaaS転職のリアル】今転職するのはアリ？SaaS企業の成長戦略とキャリアの可能性を転職のプロが徹底解説！【SaaS業界／スタートアップ企業／IT企業／新規事業／営業・事業企画／業界分析】",
+    "url": "https://www.youtube.com/watch?v=DeAR_eGpXsM",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "【日系ソフトウェアからセールスフォースへ】転職時の不安は？／インサイドセールス→中小企業アカウント営業→エンタープライズ営業／“退屈”だった年は一度もない／セールスフォースでは営業がなぜ育つのか？",
+    "url": "https://www.youtube.com/watch?v=DeAR_eGpXsM",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "【ダイジェスト】セミナー「あなたにとって、AIの進化は望ましいものですか？」／インディードリクルートパートナーズ特任研究員 高田悠矢講演",
+    "url": "https://www.youtube.com/watch?v=DeAR_eGpXsM",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "たとえるなら、人手が足りない会社への「助っ人の紹介」",
     "url": "https://uriage-jp.com/companies/recruit-holdings",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "1人当たり売上 8,111万円",
+    "quote": "成長企業のオフィス事例をOFFICEMILLで紹介しています",
     "url": "https://uriage-jp.com/companies/recruit-holdings",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "平均年収 1162.5万円（年収JP）",
-    "url": "https://uriage-jp.com/companies/recruit-holdings",
+    "quote": "⭐︎前編⭐︎【9560／プログリット】売上71億円・営業利益率20%／英語業界を変革する「人×テクノロジー」戦略【東京勉強会】",
+    "url": "https://www.youtube.com/watch?v=DeAR_eGpXsM",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "良質な学習コンテンツをウェブベース且つ低価格で提供するモデルを展開",
-    "url": "https://uriage-jp.com/companies/recruit-holdings",
+    "quote": "採用対策や営業手法、投資分析など、実務に即した様々な記事が集まっています",
+    "url": "https://note.com/tag/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "リクルートホールディングスの平均年収 1162.5万円",
-    "url": "https://uriage-jp.com/companies/recruit-holdings",
+    "quote": "転職か起業か、それとも今の会社で挑戦するか〜25歳トップ営業の僕が、キャリアに迷い続けて見つけた一つの答え〜",
+    "url": "https://note.com/tag/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "売上収益 (百万円) ー 1, 941, 922 2, 173, 385 2, 310, 756",
-    "url": "https://recruit-holdings.com/ja/ir/library/upload/report_201903Q4_sr_jp.pdf",
+    "quote": "強い商材を手放して、会社紹介から始める場所へ",
+    "url": "https://note.com/tag/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "税引前利益 (百万円) ー 198, 929 199, 228 239, 814",
-    "url": "https://recruit-holdings.com/ja/ir/library/upload/report_201903Q4_sr_jp.pdf",
+    "quote": "リクルートの営業が、今Algomaticを選んだ理由",
+    "url": "https://note.com/tag/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "当期利益 (百万円) ー 137, 260 152, 329 175, 381",
-    "url": "https://recruit-holdings.com/ja/ir/library/upload/report_201903Q4_sr_jp.pdf",
+    "quote": "仕事と育児を両立したリクルートトップ営業の森本千賀子さん【経沢香保子】",
+    "url": "https://note.com/tag/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "ARE (百万円) ー 136, 654 151, 667 174, 280",
-    "url": "https://recruit-holdings.com/ja/ir/library/upload/report_201903Q4_sr_jp.pdf",
+    "quote": "もうすぐ30歳、内向的な僕の自己紹介",
+    "url": "https://note.com/tag/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "NR (百万円) ー 132, 135 154, 405 172, 216",
-    "url": "https://recruit-holdings.com/ja/ir/library/upload/report_201903Q4_sr_jp.pdf",
+    "quote": "【Udemy】10万人が学んだ最強の営業術／もっとも重要なのはヒアリング／ヒアリングの4ステップ／説得ではなく納得",
+    "url": "https://www.youtube.com/watch?v=DeAR_eGpXsM",
     "pass": 3,
-    "first_seen": "2026-11-07"
+    "first_seen": "2026-11-06"
    },
    {
-    "quote": "Re OS NT (百万円) 663, 755 737, 575 835, 605 965, 775",
-    "url": "https://recruit-holdings.com/ja/ir/library/upload/report_201903Q4_sr_jp.pdf",
+    "quote": "【即興ロープレ】ラスベガス営業研修を売れ──今井晶也の顧客の体験を呼び起こす“キラークエスチョン”が炸裂！",
+    "url": "https://www.youtube.com/watch?v=DeAR_eGpXsM",
     "pass": 3,
-    "first_seen": "2026-11-07"
+    "first_seen": "2026-11-06"
    },
    {
-    "quote": "資産合計 (百万円) 1, 098, 049 1, 462, 903 1, 574, 032 1, 748, 982",
-    "url": "https://recruit-holdings.com/ja/ir/library/upload/report_201903Q4_sr_jp.pdf",
+    "quote": "NEW SALES チャンネル ~みんなが売れる営業になる~",
+    "url": "https://www.youtube.com/watch?v=DeAR_eGpXsM",
     "pass": 3,
-    "first_seen": "2026-11-07"
+    "first_seen": "2026-11-06"
    },
    {
-    "quote": "によう (百万円) ー 154, 373 194, 117 276, 960",
-    "url": "https://recruit-holdings.com/ja/ir/library/upload/report_201903Q4_sr_jp.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "EOE SS (百万円) ー A213, 886 A65, 937 A204, 619",
-    "url": "https://recruit-holdings.com/ja/ir/library/upload/report_201903Q4_sr_jp.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "BEDE (百万円) ー 107, 152 人へ83, 169 人へ68, 521",
-    "url": "https://recruit-holdings.com/ja/ir/library/upload/report_201903Q4_sr_jp.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "ye ne (百万円) 309, 860 355, 196 389, 822 402, 911",
-    "url": "https://recruit-holdings.com/ja/ir/library/upload/report_201903Q4_sr_jp.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "連結：6,446億18百万円",
+    "quote": "10月 - 資本提携により、プロメトリック株式会社をアール・プロメトリック株式会社（現・",
     "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "連結：4,969億12百万円",
+    "quote": "- 経営者・経営幹部・エグゼクティブ人材に特化した人材紹介",
     "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "連結：1兆5,945億58百万円",
+    "quote": "- リフォーム会社紹介サイト「ホームプロ」の運営",
     "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "連結：2兆7,890億18百万円",
+    "quote": "株式会社リクルートカーセンサー - 『カーセンサー』北海道および、一部関東エリアの営業、広告制作事業",
     "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "リクルートMUFGビジネス、新たな金融インフラ構築へ 決済ブランド『COIN+』で手数料0.99%を実現 本日開始『エアウォレット』に搭載 良品計画とOEM連携も",
+    "quote": "株式会社リクルートゼクシィなび - 国内外の結婚式場やウエディングアイテムなどの紹介事業",
     "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "』2007年12月3日号「官業 日給12万円の『異常』委託費 - ジョブカフェ内部文書入手、「高額人件費」のからくり」",
+    "quote": "2023年6月5日、学生向けオンラインセミナーにて社員が参加学生を装って質問を投げかけていたことや、学生に対し不適切な発言をしたなどといった「サクラ」行為が発覚し、謝罪を行った",
     "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "【企業分析：リクルート】3年前に「新リクルート」に変わった／2021年7社統合を機に大改革／退職金一律100万円に激減／非正規の地域正社員化／人材輩出企業から長く働ける会社へ／リクルート株まだ上がる？",
+    "quote": "“リクルートが「サクラ」行為を認めて謝罪 オンラインセミナーで学生装い、質問投稿”",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "求人広告に留まらず、企業クライアントが従来人材紹介企業に支払っていた費用、並びに人材採用に関わる社内費用も取り込み、マネタイゼーションの進化と売上収益の増大を実現しています",
+    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "セミナー「あなたにとって、AIの進化は望ましいものですか？」／インディードリクルートパートナーズ特任研究員 高田悠矢講演",
     "url": "https://www.youtube.com/watch?v=DeAR_eGpXsM",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "良質な学習コンテンツをウェブベースかつ低価格で提供するモデルを展開",
+    "quote": "企業情報 / 事業紹介",
     "url": "https://recruit-holdings.com/ja/about/history/",
     "pass": 3
    },
    {
-    "quote": "Databricks のご利用料金",
-    "url": "https://www.databricks.com/jp/customers/recruit",
+    "quote": "1960年に大学新聞専門の広告代理店として創業",
+    "url": "https://recruit-holdings.com/ja/about/history/",
     "pass": 3
    },
    {
-    "quote": "料金設定、DBU、その他",
-    "url": "https://www.databricks.com/jp/customers/recruit",
+    "quote": "中途採用、人材紹介、人材派遣等人材関連事業を拡げるほか、進学、住宅、中古車、結婚等のライフイベント領域へ、そして旅行、飲食、美容等の日常消費領域へと事業を拡大し、近年では、SaaS（Software",
+    "url": "https://recruit-holdings.com/ja/about/history/",
     "pass": 3
    },
    {
-    "quote": "料金設定の概要",
-    "url": "https://www.databricks.com/jp/customers/recruit",
+    "quote": "企業情報 / 事業紹介",
+    "url": "https://recruit-holdings.com/ja/ir/market-research-data/",
     "pass": 3
    },
    {
-    "quote": "料金計算ツール",
-    "url": "https://www.databricks.com/jp/customers/recruit",
+    "quote": "無料セミナー",
+    "url": "https://www.recruit-ms.co.jp/casestudy/",
     "pass": 3
    },
    {
-    "quote": "「部長年収4,000万円、20代で1,000万円以上」でも幸せじゃない…？エリート商社「伊藤忠」の \"知られざる現実”に迫る【OFFRECO.】",
+    "quote": "セミナー・イベント（ライブ）",
+    "url": "https://www.recruit-ms.co.jp/casestudy/",
+    "pass": 3
+   },
+   {
+    "quote": "動画セミナー（オンデマンド）",
+    "url": "https://www.recruit-ms.co.jp/casestudy/",
+    "pass": 3
+   },
+   {
+    "quote": "無料セミナー・イベント",
+    "url": "https://www.recruit-ms.co.jp/casestudy/",
+    "pass": 3
+   },
+   {
+    "quote": "無料動画セミナー",
+    "url": "https://www.recruit-ms.co.jp/casestudy/",
+    "pass": 3
+   },
+   {
+    "quote": "さまざまなテーマの無料動画セミナーがお好きなタイミングで全てご視聴いただけます",
+    "url": "https://www.recruit-ms.co.jp/casestudy/",
+    "pass": 3
+   },
+   {
+    "quote": "各種サービスに関する特長をご紹介します",
+    "url": "https://www.recruit-ms.co.jp/casestudy/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせから導入、サポートまでの流れをご紹介します",
+    "url": "https://www.recruit-ms.co.jp/casestudy/",
+    "pass": 3
+   },
+   {
+    "quote": "セミナー情報",
+    "url": "https://www.spi.recruit.co.jp/spi3/case/",
+    "pass": 3
+   },
+   {
+    "quote": "【1日密着】トップクラスの営業力でマンション用地を仕入！不動産ディベロッパーのしごと／オープンハウス・ディベロップメント",
     "url": "https://www.youtube.com/watch?v=DeAR_eGpXsM",
+    "pass": 3
+   },
+   {
+    "quote": "48年目の人材紹介が、Indeedの一部になった日",
+    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
+    "pass": 3
+   },
+   {
+    "quote": "HRテクノロジー事業は、Indeed、国内人材紹介サービス及びその他の関連する事業で構成されています",
+    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
+    "pass": 3
+   },
+   {
+    "quote": "また、リクルートエージェントを通じて国内人材紹介サービスも提供しています",
+    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
+    "pass": 3
+   },
+   {
+    "quote": "1977年に始まった日本最古級の人材紹介サービスが、48年目にして",
+    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
+    "pass": 3
+   },
+   {
+    "quote": "そしてこれは、人材紹介という商売に何を意味するのか",
+    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
+    "pass": 3
+   },
+   {
+    "quote": "有料職業紹介は厳しく制限されていました",
+    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
+    "pass": 3
+   },
+   {
+    "quote": "職業安定法のもと、国（公共職業安定所）が職業紹介を担うのが原則で、民間が行える範囲は限定されていた",
+    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
+    "pass": 3
+   },
+   {
+    "quote": "その出発点が、人材紹介事業の一部門だった",
+    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
+    "pass": 3
+   },
+   {
+    "quote": "人材紹介事業も、その中で事業を続けています",
+    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
+    "pass": 3
+   },
+   {
+    "quote": "人材紹介の営業組織は、放っておくと決定数と売上だけを見るようになります",
+    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
+    "pass": 3
+   },
+   {
+    "quote": "BCGの日本代表が「営業改革の好例」として紹介しているのは、この取り組みです",
+    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
+    "pass": 3
+   },
+   {
+    "quote": "Indeed PLUSと国内人材紹介を一体運営する体制で「Simplify Hiring」戦略を実行段階へ進める意図があり、2026年3月期はその1年目でした",
+    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
+    "pass": 3
+   },
+   {
+    "quote": "そこに人材紹介がつながると、何が起きるか",
+    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
+    "pass": 3
+   },
+   {
+    "quote": "同じ求職者データを、求人広告と人材紹介の両方で使える",
+    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
     "pass": 3
    },
    {
@@ -231,42 +473,107 @@
     "pass": 3
    },
    {
-    "quote": "求人広告に留まらず、企業クライアントが従来人材紹介企業に支払っていた費用、並びに人材採用に関わる社内費用も取り込み、マネタイゼーションの進化と売上収益の増大を実現しています",
+    "quote": "法人営業・新規事業・商品企画を経験したことで感じた、ジレンマと起業への想い",
+    "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
+    "pass": 3
+   },
+   {
+    "quote": "求人広告営業、代理店渉外、採用コンサルタントを経験後、営業企画・商品企画として新規事業のSaaSプロダクト(ATS/採用管理システム)と運用型広告商品(Indeed連携商品)の立ち上げに従事",
+    "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
+    "pass": 3
+   },
+   {
+    "quote": "経営者になるために社内外に対する営業力を身に付けたかった",
+    "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
+    "pass": 3
+   },
+   {
+    "quote": "大学生の頃から漠然と「将来は経営者になる」と思っていて、経営者になるために必要な営業力が身に付きそうな会社を受けました",
+    "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
+    "pass": 3
+   },
+   {
+    "quote": "面接でも「将来は社長になりたいので、営業をやりたいです」とはっきり伝えていて",
+    "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
+    "pass": 3
+   },
+   {
+    "quote": "その結果、営業が強いと言われているキーエンスとリクルートの2社に内定をもらい、リクルートに入社しました",
+    "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
+    "pass": 3
+   },
+   {
+    "quote": "リクルートは飛び込み営業があると面接の時に聞いていたので、それだったら修行として泥臭く頑張ってみようと思い、リクルートを選びました",
+    "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
+    "pass": 3
+   },
+   {
+    "quote": "入社後の3年間は担当エリアの中小企業を対象とした求人広告の営業を行っていました",
+    "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
+    "pass": 3
+   },
+   {
+    "quote": "入社する前から覚悟はしていましたが、予想していた以上に泥臭い仕事で、新人は毎日飛び込みと電話営業を繰り返す日々でした",
+    "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
+    "pass": 3
+   },
+   {
+    "quote": "担当エリア内の顧客にも数の限りがあるので、数日前に「求人の予定は無いよ」と言われたにもかかわらず、営業の行動ノルマを達成するためだけの目的で再度同じ企業に電話や訪問をしなければならず、それは正直辛かったです",
+    "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
+    "pass": 3
+   },
+   {
+    "quote": "入社4年目に、転勤した先の福岡で代理店渉外担当になったのですが、今思うとその経験が自分の仕事観が変化する転機となりました",
+    "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
+    "pass": 3
+   },
+   {
+    "quote": "元々リクルートの求人広告は直販に比べ代理店さんの売上高が高く、起業のためにもいつか、自分の指示や考えで他者・他社に動いてもらう経験をしたいと考えており、自ら手をあげて代理店部に異動をしました",
+    "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
+    "pass": 3
+   },
+   {
+    "quote": "この時は代理店さんと共に福岡の求人広告マーケットの拡大を行いつつ、途中、タウンワーク大分版の立ち上げのために3ヶ月間大分にも行きました",
+    "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
+    "pass": 3
+   },
+   {
+    "quote": "その後は企画畑に移り、営業企画や商品企画を経験しました",
+    "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
+    "pass": 3
+   },
+   {
+    "quote": "―営業の現場から、コンサルティング、新規事業の立ち上げ、営業企画・商品企画と、営業にまつわる仕事をほぼ一通り経験されてきたのですね",
+    "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "【企業分析】 リクルート ホールディングス｜kabuya66 - note 【企業分析】 リクルート ホールディングス｜kabuya66 - note note https://note.com > ビジネス > ビジネス全般",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "リクルート を辞めて起業したら、マネジメント、事業戦略 - note リクルート を辞めて起業したら、マネジメント、事業戦略 - note note https://note.com > ビジネス > 経営・マネジメント",
+    "url": "https://note.com/takeuchi_keita/n/nabda867ba5bc",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "リクルート の人気・新着記事まとめ - note リクルート の人気・新着記事まとめ - note note https://note.com > tag > リクルート",
+    "url": "https://note.com/tag/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "リクルート エージェントってなんでこんなに伸びてるの？ - note リクルート エージェントってなんでこんなに伸びてるの？ - note note https://note.com > ビジネス > 人事・労務・採用",
     "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
     "pass": 3
    },
    {
-    "quote": "「従来人材紹介企業に支払っていた費用」を、Indeedが取り込む",
-    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
-    "pass": 3
-   },
-   {
-    "quote": "人材紹介会社に払っていた手数料を、プラットフォーム側に移す",
-    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
-    "pass": 3
-   },
-   {
-    "quote": "変化①｜「紹介手数料」という収益モデルへの圧力",
-    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
-    "pass": 3
-   },
-   {
-    "quote": "リクルートHDが明言している通り、同社は「従来人材紹介企業に支払っていた費用」をプラットフォーム側で取り込もうとしています",
-    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
-    "pass": 3
-   },
-   {
-    "quote": "人材紹介の手数料は、年収の30〜35%が相場です",
-    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
-    "pass": 3
-   },
-   {
-    "quote": "・経歴書のスクリーニングは、機械が行う ・求人広告と人材紹介は、同じプラットフォームの上で動く ・企業が人材紹介会社に払っていた費用は、テクノロジー側に移る",
-    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
-    "pass": 3
-   },
-   {
-    "quote": "いまのように成功報酬型（応募課金・採用課金）ではないので、お客様は採用が成功するまで掲載費用を払い続ける仕組みになっているんです",
+    "quote": "【代表インタビュー前編】新卒で リクルート に入社し9年 ... 【代表インタビュー前編】新卒で リクルート に入社し9年 ... note https://note.com > ... > ビジネスリーダーインタビュー",
     "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
     "pass": 3
    }
@@ -281,6 +588,42 @@
    {
     "quote": "採用方法比較リスト、外国人雇用ハンドブックなど資料をダウンロード頂けます",
     "url": "https://fujiarte.co.jp/seminar/post-553",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "先進的なテクノロジ ーを活用したオンライン求人プラットフォームの運営や、人材ビジネス に関するソリューションの提供により、個人ユーザーの求職活動と中小企業を含む企業の採用活動をサポートしています",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "人材領域では、個人ユーザーの求職活動と企業クライアントの採用活動を支援するマッチングプラットフォームの運営と、人材紹介サービスなどを展開しています",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "人材紹介業の営業は、取引先企業の採用責任者など、職位の高い人と向き合います",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "新卒採用について「ロマンとそろばん、どちらかに秀でている人を取りたい」と社員が語るように、社員は、ロマンを熱く語る人と、論理的思考力に優れた人の2パターンに大きく分かれるようです",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "採用HPの社員のインタビューにも「成長し続け、キラキラと働く人になりたい」と語る社員がいます",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "日本も含め米国や欧州では経済活動の回復が継続し、 前年に比べ人材採用が活発となり、増収増益になりました",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
@@ -885,215 +1228,356 @@
     "pass": 3
    }
   ],
-  "SNS・note（note・検索結果の抜粋）": [
+  "SNS・note（X・検索結果の抜粋）": [
    {
-    "quote": "リクルート を辞めて起業したら、マネジメント、事業戦略 - note リクルート を辞めて起業したら、マネジメント、事業戦略 - note note https://note.com > ビジネス > 経営・マネジメント",
-    "url": "https://note.com/takeuchi_keita/n/nabda867ba5bc",
+    "quote": "［公式］ リクルート /インディード リクルート パートナーズ - X ［公式］ リクルート /インディード リクルート パートナーズ - X X https://x.com > Recruit_PR",
+    "url": "https://x.com/Recruit_PR",
     "pass": 3,
-    "first_seen": "2026-11-10"
+    "first_seen": "2026-11-05"
    },
    {
-    "quote": "リクルート の人気・新着記事まとめ - note リクルート の人気・新着記事まとめ - note note https://note.com > tag > リクルート",
-    "url": "https://note.com/tag/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "リクルート エージェントってなんでこんなに伸びてるの？ - note リクルート エージェントってなんでこんなに伸びてるの？ - note note https://note.com > ビジネス > 人事・労務・採用",
-    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
-    "pass": 3
-   },
-   {
-    "quote": "【代表インタビュー前編】新卒で リクルート に入社し9年 ... 【代表インタビュー前編】新卒で リクルート に入社し9年 ... note https://note.com > ... > ビジネスリーダーインタビュー",
-    "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
+    "quote": "リクルート ワークス研究所 (@Recruit_works) / X リクルート ワークス研究所 (@Recruit_works) / X X https://x.com > Recruit_works",
+    "url": "https://x.com/Recruit_works",
     "pass": 3
    }
   ],
-  "SNS・note（note・本文）": [
+  "株主構成": [
    {
-    "quote": "【T×ACTION】１年生諸君、君たちはどう生きる？",
-    "url": "https://note.com/tag/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88",
+    "quote": "設立年:1963年、2014年上場",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "リクルートを辞めて起業したら、マネジメント、事業戦略、組織づくり……すべて失敗した話｜竹内 渓太",
-    "url": "https://note.com/takeuchi_keita/n/nabda867ba5bc",
+    "quote": "主要株主:凸版印刷 6.76%、電通 3.76%、大日本印刷 3.47%、リクルートグループ社員持株会 2.80%、TBSテレビ 1.99%、日本テレビ放送網 1.99%、エヌ・ティ・ティ・データ 1.88%",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
     "pass": 3,
-    "first_seen": "2026-11-10"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "リクルートを辞めて起業したら、マネジメント、事業戦略、組織づくり……すべて失敗した話",
-    "url": "https://note.com/takeuchi_keita/n/nabda867ba5bc",
+    "quote": "2019年 イギリスのSyft Onlineを子会社化",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
     "pass": 3,
-    "first_seen": "2026-11-10"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "僕は社長なんですが「経営」の仕事がまったくできません。",
-    "url": "https://note.com/takeuchi_keita/n/nabda867ba5bc",
+    "quote": "ダイエーグループ入りの際、ダイエーは「もの言わぬ株主」に徹する代わりに負債の肩代わりはしない立場をとった",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
     "pass": 3,
-    "first_seen": "2026-11-10"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "リクルートを辞めて、2020年にレイニーという会社を創業しました。創業期は自信満々でした。リクルートではそれなりに頑張っていたので、経営者としてもやっていけるだろう、と。",
-    "url": "https://note.com/takeuchi_keita/n/nabda867ba5bc",
+    "quote": "上場企業3,174社中／人材・教育では1位（税引前利益6,446億円）",
+    "url": "https://uriage-jp.com/companies/recruit-holdings",
     "pass": 3,
-    "first_seen": "2026-11-10"
+    "first_seen": "2026-11-07"
    },
    {
-    "quote": "事業計画が作れない。マネジメントもダメ、組織づくりもうまくできない。とにかく失敗続き。経営者なのに、",
-    "url": "https://note.com/takeuchi_keita/n/nabda867ba5bc",
+    "quote": "上場企業3,252社中／人材・教育では1位（売上収益3兆6,974億円）",
+    "url": "https://uriage-jp.com/companies/recruit-holdings",
     "pass": 3,
-    "first_seen": "2026-11-10"
+    "first_seen": "2026-11-07"
    },
    {
-    "quote": "自分が会社のボトルネックになってるんじゃないか？",
-    "url": "https://note.com/takeuchi_keita/n/nabda867ba5bc",
+    "quote": "上場企業の真ん中の会社（売上411億円）の",
+    "url": "https://uriage-jp.com/companies/recruit-holdings",
     "pass": 3,
-    "first_seen": "2026-11-10"
+    "first_seen": "2026-11-07"
    },
    {
-    "quote": "向いてないもんは向いてないから、頑張るのをやめよう、と。もう開き直ることにした。",
-    "url": "https://note.com/takeuchi_keita/n/nabda867ba5bc",
+    "quote": "マッチング&ソリューション事業の人材領域をHRテクノロジー事業に移管 マッチング&ソリューション事業の人材領域をHRテクノロジー事業に移管し、マッチング&ソリューション事業の名称をマーケティング・マッチング・テクノロジー事業に変更 (株)インディードリクルートパートナーズ*を連結子会社化",
+    "url": "https://uriage-jp.com/companies/recruit-holdings",
     "pass": 3,
-    "first_seen": "2026-11-10"
+    "first_seen": "2026-11-07"
    },
    {
-    "quote": "そうしたら、むしろ経営がうまくいくようになったんです。",
-    "url": "https://note.com/takeuchi_keita/n/nabda867ba5bc",
+    "quote": "SBU配下の子会社及び事業を統括する会社として、SBU統括会社を設置 SBU統括会社として以下の会社を設置 HRテクノロジーSBU : RGF OHR USA, Inc. * マッチング&ソリューションSBU : (株)リクルート (旧 (株)リクルートアドミニストレーション)* 人材派遣SBU :Recruit Global Staffing B.V.(現 RGF Staffing B.V.)*",
+    "url": "https://uriage-jp.com/companies/recruit-holdings",
     "pass": 3,
-    "first_seen": "2026-11-10"
+    "first_seen": "2026-11-07"
    },
    {
-    "quote": "野元義久｜ファミリービジネスの組織開発（BRICOLEUR）",
-    "url": "https://note.com/tag/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88",
+    "quote": "当社を持株会社として以下のとおり会社分割を実施 これに伴い、当社の社名を(株)リクルートホールディングスに変更 新設分割により以下の会社を設立 (株)リクルート住まいカンパニー (株)リクルートマーケティングパートナーズ (株)リクルートライフスタイル (株)リクルートテクノロジーズ (株)リクルートオフィスサポート*と共同新設分割により以下の会社を設立 (株)リクルートアドミニストレーション(現 (株)リクルート*) 吸収分割により、当社の100%子会社である以下の会社に一部事業等を承継 (株)リクルートキャリア(旧 (株)リクルートエージェント) (株)リクルートジョブズ(旧 (株)リクルートHRマーケティング) (株)リクルートコミュニケーションズ(旧 (株)リクルートメディアコミュニケーションズ)",
+    "url": "https://uriage-jp.com/companies/recruit-holdings",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-11-07"
    },
    {
-    "quote": "リクルートの人気・新着記事まとめ｜note",
+    "quote": "(株)リクルートコンピュータプリントを設立 情報誌等の印刷前工程のデジタル化にいち早く取組むための子会社を設立",
+    "url": "https://uriage-jp.com/companies/recruit-holdings",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "1 【提出会社の親会社等の情報】",
+    "url": "https://recruit-holdings.com/ja/ir/library/upload/report_201903Q4_sr_jp.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "移行日に当該株式分割が行われたと仮定して、1 株当たり親会社所有者帰属持分、基本的 1 株当たり当期利",
+    "url": "https://recruit-holdings.com/ja/ir/library/upload/report_201903Q4_sr_jp.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "経沢香保子｜元最年少女性上場社長｜資本主義サバイバル",
     "url": "https://note.com/tag/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "情報仲介からプラットフォームへと進化を遂げた企業の歩みや、独自の組織文化を扱っています。",
-    "url": "https://note.com/tag/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88",
+    "quote": "【社員2500人・DeNA全社会1日密着】タクシーアプリ『GO』上場までの裏話",
+    "url": "https://www.youtube.com/watch?v=DeAR_eGpXsM",
     "pass": 3,
-    "first_seen": "2026-11-07"
+    "first_seen": "2026-11-06"
    },
    {
-    "quote": "採用対策や営業手法、投資分析など、実務に即した様々な記事が集まっています。",
-    "url": "https://note.com/tag/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88",
+    "quote": "や、金融子会社の",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
     "pass": 3,
-    "first_seen": "2026-11-07"
+    "first_seen": "2026-11-05"
    },
    {
-    "quote": "情報仲介からプラットフォームへと進化を遂げた企業の歩みや、独自の組織文化を扱…",
-    "url": "https://note.com/tag/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88",
+    "quote": "ダイエーグループ入りの際、ダイエーは「物言わぬ株主」に徹する代わりに、負債の肩代わりはしないとの立場を採った",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
     "pass": 3,
-    "first_seen": "2026-11-07"
+    "first_seen": "2026-11-05"
    },
    {
-    "quote": "会社を大きくするより、面白いことを大きくしたい。",
-    "url": "https://note.com/tag/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88",
+    "quote": "すなわち、親会社が存在しない独立系企業として、",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
     "pass": 3,
-    "first_seen": "2026-11-07"
+    "first_seen": "2026-11-05"
    },
    {
-    "quote": "はるひ｜ 30代共働きワーママ｜フォロバ100",
-    "url": "https://note.com/tag/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88",
+    "quote": "の子会社である株式会社日本ビジネスセンターを設立",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
     "pass": 3,
-    "first_seen": "2026-11-07"
+    "first_seen": "2026-11-05"
    },
    {
-    "quote": "半径2キロだけを狙ったホットペッパーが、売上300億円事業になった理由",
-    "url": "https://note.com/tag/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88",
+    "quote": "4月 - 金融業の子会社",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
     "pass": 3,
-    "first_seen": "2026-11-07"
+    "first_seen": "2026-11-05"
    },
    {
-    "quote": "リクルートエージェントってなんでこんなに伸びてるの？｜堀 凌也",
+    "quote": "2月 - 日本経済新聞社と共同出資で、株式会社マップデータを設立",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "1月 - マンションリフォームの子会社株式会社",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "2月 - 障害者雇用のための特例子会社株式会社リクルートプラシス（現・株式会社リクルートオフィスサポート）を設立",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "7月 - リクルートとリクルートフロムエーの出資による音楽出版会社、株式会社ミュージック・マインを設立",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "6月 - 株式会社西東京リクルートをAbout.com Inc.の出資により株式会社リクルート・アバウトドットコム・ジャパン（現・株式会社",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "10月 - 資本提携により、プロメトリック株式会社をアール・プロメトリック株式会社（現・",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "3月 - 株式会社シーエーシー情報サービス（現・株式会社リクルートスタッフィング情報サービス）を子会社化",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "7月 - 株式会社日本医療情報センター（現・株式会社リクルートメディカルキャリア）を子会社化",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "株式会社広報社（現・株式会社リクルート北関東マーケティング）を子会社化",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "8月 - 株式会社リクルートスタッフィング、日本人材センター株式会社（後のリクルートスタッフィング静岡、リクルートスタッフィングシティーズ）を子会社化",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "11月 - 株式会社ゆこゆこを子会社化",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "3月 - 株式会社ジョブダイレクトを子会社化",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "3月 - 株式会社リクルートスタッフィング、株式会社キャリアメイツを子会社化",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "4月 - 株式会社セプトの中古車情報誌「カッチャオ」事業を承継する新会社（現・株式会社リクルート西日本カーセンサー）を子会社化",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "12月27日 - ユメックスHD株式会社を子会社化",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "1月 - 株式会社リクルートエージェント、シーディエスアイ株式会社（現・RGFタレントソリューションズ株式会社）を子会社化",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Good Job Creation (Asia) Ltd. （現・RGF HR Agent Hong Kong Limited）を子会社化",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "7月 - The CSI Companies, Inc.を子会社化",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "10月 - 米国における人材派遣事業を拡大するため、STAFFMARK HOLDINGS, INC. の株式を取得（子会社化）",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "12月 - 北米における人材派遣事業を拡大と欧州における人材派遣事業に進出を目的に、アメリカAdvantage Resourcing America, IncとオランダAdvantage Resourcing Europe B.V.の株式取得（子会社化）",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "情報誌などの印刷前工程のデジタル化にいち早く取り組むための子会社を設立",
+    "url": "https://recruit-holdings.com/ja/about/history/",
+    "pass": 3
+   },
+   {
+    "quote": "吸収分割により、当社の100%子会社である以下の会社に一部事業等を承継",
+    "url": "https://recruit-holdings.com/ja/about/history/",
+    "pass": 3
+   },
+   {
+    "quote": "東京証券取引所市場第一部に株式を上場",
+    "url": "https://recruit-holdings.com/ja/about/history/",
+    "pass": 3
+   },
+   {
+    "quote": "SBU配下の子会社及び事業を統括する会社として、SBU統括会社を設置",
+    "url": "https://recruit-holdings.com/ja/about/history/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社インディードリクルートパートナーズ*を連結子会社化",
+    "url": "https://recruit-holdings.com/ja/about/history/",
+    "pass": 3
+   },
+   {
+    "quote": "*は連結子会社（2026年3月31日現在）",
+    "url": "https://recruit-holdings.com/ja/about/history/",
+    "pass": 3
+   },
+   {
+    "quote": "この局面で経営トップが持ち込んだのが、親会社と同じ考え方でした",
     "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
     "pass": 3
    },
    {
-    "quote": "リクルートエージェントってなんでこんなに伸びてるの？",
+    "quote": "親会社のリクルートでは当時、全社を挙げて、顧客への提供価値を言語化・数値化してマネジメントする試みが推進されていた",
     "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
-    "pass": 3
-   },
-   {
-    "quote": "48年目の人材紹介が、Indeedの一部になった日",
-    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
-    "pass": 3
-   },
-   {
-    "quote": "リクルートホールディングスは、マッチング＆ソリューション事業のうち人材領域を、HRテクノロジー事業に移管した。",
-    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
-    "pass": 3
-   },
-   {
-    "quote": "分かりにくい言い方ですが、中身はこうです。",
-    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
-    "pass": 3
-   },
-   {
-    "quote": "リクルートエージェントが、Indeedと同じ事業セグメントに入った。",
-    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
-    "pass": 3
-   },
-   {
-    "quote": "それまでリクルートエージェントは、SUUMO・ホットペッパー・ゼクシィなどと同じ「マッチング＆ソリューション事業」にいました。",
-    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
-    "pass": 3
-   },
-   {
-    "quote": "それが、Indeed・Glassdoor・リクナビNEXTと並ぶセグメントに移された。",
-    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
-    "pass": 3
-   },
-   {
-    "quote": "【代表インタビュー前編】新卒でリクルートに入社し9年。法人営業・新規事業・商品企画を経験したことで感じた、ジレンマと起業への想い。｜株式会社リライアス note編集部",
-    "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
-    "pass": 3
-   },
-   {
-    "quote": "【代表インタビュー前編】新卒でリクルートに入社し9年。法人営業・新規事業・商品企画を経験したことで感じた、ジレンマと起業への想い。",
-    "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
-    "pass": 3
-   },
-   {
-    "quote": "※2024年2月に執筆した記事を再投稿しています。",
-    "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
-    "pass": 3
-   },
-   {
-    "quote": "こんにちは、リライアス採用担当です。今回より２回にわたりリライアス代表取締役社長・江本誠一のインタビュー記事をお届けします。前編では生い立ちから創業までを聞きました。",
-    "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
-    "pass": 3
-   },
-   {
-    "quote": "青山学院大学国際政治経済学部卒業後、リクルートに新卒入社。求人広告営業、代理店渉外、採用コンサルタントを経験後、営業企画・商品企画として新規事業のSaaSプロダクト(ATS/採用管理システム)と運用型広告商品(Indeed連携商品)の立ち上げに従事。HRの側面からクライアントの事業成長を支援したいという想いから、2017年6月に株式会社リライアスを創業。代表取締役に就任。",
-    "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
-    "pass": 3
-   },
-   {
-    "quote": "目立ちたがり屋な少年時代。バスケとテニスを続けた学生時代",
-    "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
-    "pass": 3
-   },
-   {
-    "quote": "出身は大阪で、両親は販促什器の町工場を経営していました。コンビニやスーパーに商品を陳列するためのオリジナル什器をつくっている会社です。3人姉弟の長男で、小学生の頃から目立ちたがり屋な性格でした。中学からはバスケを始めて、中学で副キャプテン、高校ではキャプテンを務めました。顧問の先生がほぼ不在だったこともあり、練習メニューや目標設定などといったことは全部自分で考え、部活のメンバーを引っ張っていましたね。",
-    "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
-    "pass": 3
-   },
-   {
-    "quote": "大学に入ってからはテニスサークルの代表も務めました。中学高校の部活動とは違い、大学のサークルはメンバーの参加意欲や熱量にばらつきがあったり、いろいろな考え方のメンバーがいるので、割と周りに気を使って運営をしていた記憶があります。サークルを束ねてみんなについてきてもらう存在になるには、まず自分がやるべきことをきちんとしないといけないなって言うことをそこでは学びましたね。休まずに練習に出るとか、遅刻しないとか、そういった小さなことが大事なんだなと。同時に、代表を務めるにはサークルの中で一番ストイックな存在じゃないといけないなと思っていました。",
-    "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
     "pass": 3
    }
   ],
   "発言": [
+   {
+    "quote": "代表者: 出木場久征(代表取締役社長兼CEO)",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "また、人材のなかでも正社員を扱うことから、自分の未来に対してもビジョンを持つ社員が多く、「自分のなりたい将来像」を熱く語る人が多いようです",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "以前社長が、ある事業コンテストの公表において「ロマンとそろばんを掛け合わせて考えたか」という趣旨の発言をしており、社内でもこの言葉を耳にすることは少なくないようです",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "新卒採用について「ロマンとそろばん、どちらかに秀でている人を取りたい」と社員が語るように、社員は、ロマンを熱く語る人と、論理的思考力に優れた人の2パターンに大きく分かれるようです",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "採用HPの社員のインタビューにも「成長し続け、キラキラと働く人になりたい」と語る社員がいます",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "出木場 久征（いでこば ひさゆき、1975年〈昭和50年〉4月22日 - ）が代表取締役社長兼CEOを務める",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2019年に取締役就任、2020年より副社長執行役員を兼任し、ファイナンス本部、事業本部（COO）を担当",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2021年より代表取締役社長兼CEO",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "1988年の、戦後最大級の疑獄事件ともいわれたリクルート事件の後、創業者である江副が経営から退くと共に、大手スーパー・ダイエーの創業者・社長（当時）の中内㓛へ保有株式が譲渡され、ダイエーの系列下に入ったが、ダイエーグループの業績悪化などにより2000年ごろに離脱している",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
    {
     "quote": "【AI時代に稼げるコンサルの条件：濱岡大社長】「とりあえずコンサル」はアリか？／対人関係スキルの重要性アップ／ゼロイチの能力／大量採用は続けるか？／離職率を下げるには？／10年後のイメージ",
     "url": "https://www.youtube.com/watch?v=DeAR_eGpXsM",
@@ -1435,278 +1919,37 @@
     "pass": 3
    }
   ],
-  "SNS・note（X・検索結果の抜粋）": [
-   {
-    "quote": "［公式］ リクルート /インディード リクルート パートナーズ - X ［公式］ リクルート /インディード リクルート パートナーズ - X X https://x.com > Recruit_PR",
-    "url": "https://x.com/Recruit_PR",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "リクルート ワークス研究所 (@Recruit_works) / X リクルート ワークス研究所 (@Recruit_works) / X X https://x.com > Recruit_works",
-    "url": "https://x.com/Recruit_works",
-    "pass": 3
-   }
-  ],
-  "株主構成": [
-   {
-    "quote": "上場企業3,174社中／人材・教育では1位（税引前利益6,446億円）",
-    "url": "https://uriage-jp.com/companies/recruit-holdings",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "上場企業3,252社中／人材・教育では1位（売上収益3兆6,974億円）",
-    "url": "https://uriage-jp.com/companies/recruit-holdings",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "上場企業の真ん中の会社（売上411億円）の",
-    "url": "https://uriage-jp.com/companies/recruit-holdings",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "マッチング&ソリューション事業の人材領域をHRテクノロジー事業に移管 マッチング&ソリューション事業の人材領域をHRテクノロジー事業に移管し、マッチング&ソリューション事業の名称をマーケティング・マッチング・テクノロジー事業に変更 (株)インディードリクルートパートナーズ*を連結子会社化",
-    "url": "https://uriage-jp.com/companies/recruit-holdings",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "SBU配下の子会社及び事業を統括する会社として、SBU統括会社を設置 SBU統括会社として以下の会社を設置 HRテクノロジーSBU : RGF OHR USA, Inc. * マッチング&ソリューションSBU : (株)リクルート (旧 (株)リクルートアドミニストレーション)* 人材派遣SBU :Recruit Global Staffing B.V.(現 RGF Staffing B.V.)*",
-    "url": "https://uriage-jp.com/companies/recruit-holdings",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "当社を持株会社として以下のとおり会社分割を実施 これに伴い、当社の社名を(株)リクルートホールディングスに変更 新設分割により以下の会社を設立 (株)リクルート住まいカンパニー (株)リクルートマーケティングパートナーズ (株)リクルートライフスタイル (株)リクルートテクノロジーズ (株)リクルートオフィスサポート*と共同新設分割により以下の会社を設立 (株)リクルートアドミニストレーション(現 (株)リクルート*) 吸収分割により、当社の100%子会社である以下の会社に一部事業等を承継 (株)リクルートキャリア(旧 (株)リクルートエージェント) (株)リクルートジョブズ(旧 (株)リクルートHRマーケティング) (株)リクルートコミュニケーションズ(旧 (株)リクルートメディアコミュニケーションズ)",
-    "url": "https://uriage-jp.com/companies/recruit-holdings",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "(株)リクルートコンピュータプリントを設立 情報誌等の印刷前工程のデジタル化にいち早く取組むための子会社を設立",
-    "url": "https://uriage-jp.com/companies/recruit-holdings",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "1 【提出会社の親会社等の情報】",
-    "url": "https://recruit-holdings.com/ja/ir/library/upload/report_201903Q4_sr_jp.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "移行日に当該株式分割が行われたと仮定して、1 株当たり親会社所有者帰属持分、基本的 1 株当たり当期利",
-    "url": "https://recruit-holdings.com/ja/ir/library/upload/report_201903Q4_sr_jp.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "経沢香保子｜元最年少女性上場社長｜資本主義サバイバル",
-    "url": "https://note.com/tag/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "【社員2500人・DeNA全社会1日密着】タクシーアプリ『GO』上場までの裏話",
-    "url": "https://www.youtube.com/watch?v=DeAR_eGpXsM",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "や、金融子会社の",
-    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ダイエーグループ入りの際、ダイエーは「物言わぬ株主」に徹する代わりに、負債の肩代わりはしないとの立場を採った",
-    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "すなわち、親会社が存在しない独立系企業として、",
-    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "の子会社である株式会社日本ビジネスセンターを設立",
-    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "4月 - 金融業の子会社",
-    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "2月 - 日本経済新聞社と共同出資で、株式会社マップデータを設立",
-    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "1月 - マンションリフォームの子会社株式会社",
-    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "2月 - 障害者雇用のための特例子会社株式会社リクルートプラシス（現・株式会社リクルートオフィスサポート）を設立",
-    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "7月 - リクルートとリクルートフロムエーの出資による音楽出版会社、株式会社ミュージック・マインを設立",
-    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "6月 - 株式会社西東京リクルートをAbout.com Inc.の出資により株式会社リクルート・アバウトドットコム・ジャパン（現・株式会社",
-    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "10月 - 資本提携により、プロメトリック株式会社をアール・プロメトリック株式会社（現・",
-    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "3月 - 株式会社シーエーシー情報サービス（現・株式会社リクルートスタッフィング情報サービス）を子会社化",
-    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "7月 - 株式会社日本医療情報センター（現・株式会社リクルートメディカルキャリア）を子会社化",
-    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "株式会社広報社（現・株式会社リクルート北関東マーケティング）を子会社化",
-    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "8月 - 株式会社リクルートスタッフィング、日本人材センター株式会社（後のリクルートスタッフィング静岡、リクルートスタッフィングシティーズ）を子会社化",
-    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "11月 - 株式会社ゆこゆこを子会社化",
-    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "3月 - 株式会社ジョブダイレクトを子会社化",
-    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "3月 - 株式会社リクルートスタッフィング、株式会社キャリアメイツを子会社化",
-    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "4月 - 株式会社セプトの中古車情報誌「カッチャオ」事業を承継する新会社（現・株式会社リクルート西日本カーセンサー）を子会社化",
-    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "12月27日 - ユメックスHD株式会社を子会社化",
-    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "1月 - 株式会社リクルートエージェント、シーディエスアイ株式会社（現・RGFタレントソリューションズ株式会社）を子会社化",
-    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Good Job Creation (Asia) Ltd. （現・RGF HR Agent Hong Kong Limited）を子会社化",
-    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "7月 - The CSI Companies, Inc.を子会社化",
-    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "10月 - 米国における人材派遣事業を拡大するため、STAFFMARK HOLDINGS, INC. の株式を取得（子会社化）",
-    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "12月 - 北米における人材派遣事業を拡大と欧州における人材派遣事業に進出を目的に、アメリカAdvantage Resourcing America, IncとオランダAdvantage Resourcing Europe B.V.の株式取得（子会社化）",
-    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "情報誌などの印刷前工程のデジタル化にいち早く取り組むための子会社を設立",
-    "url": "https://recruit-holdings.com/ja/about/history/",
-    "pass": 3
-   },
-   {
-    "quote": "吸収分割により、当社の100%子会社である以下の会社に一部事業等を承継",
-    "url": "https://recruit-holdings.com/ja/about/history/",
-    "pass": 3
-   },
-   {
-    "quote": "東京証券取引所市場第一部に株式を上場",
-    "url": "https://recruit-holdings.com/ja/about/history/",
-    "pass": 3
-   },
-   {
-    "quote": "SBU配下の子会社及び事業を統括する会社として、SBU統括会社を設置",
-    "url": "https://recruit-holdings.com/ja/about/history/",
-    "pass": 3
-   },
-   {
-    "quote": "株式会社インディードリクルートパートナーズ*を連結子会社化",
-    "url": "https://recruit-holdings.com/ja/about/history/",
-    "pass": 3
-   },
-   {
-    "quote": "*は連結子会社（2026年3月31日現在）",
-    "url": "https://recruit-holdings.com/ja/about/history/",
-    "pass": 3
-   },
-   {
-    "quote": "この局面で経営トップが持ち込んだのが、親会社と同じ考え方でした",
-    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
-    "pass": 3
-   },
-   {
-    "quote": "親会社のリクルートでは当時、全社を挙げて、顧客への提供価値を言語化・数値化してマネジメントする試みが推進されていた",
-    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
-    "pass": 3
-   }
-  ],
   "創業年度": [
+   {
+    "quote": "設立年:1963年、2014年上場",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "リクルートの歴史は意外にも長く、1960年に東大の学生新聞の広告代理店として設立されたのがルーツです",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "これが、リクルートグループが創業より大切にしビジネスのエンジンとして活用してきたビジネスモデルです",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "1988年の、戦後最大級の疑獄事件ともいわれたリクルート事件の後、創業者である江副が経営から退くと共に、大手スーパー・ダイエーの創業者・社長（当時）の中内㓛へ保有株式が譲渡され、ダイエーの系列下に入ったが、ダイエーグループの業績悪化などにより2000年ごろに離脱している",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2018年4月1日には、グループ組織再編を行い、HRテクノロジー事業、メディア&ソリューション事業、人材派遣事業の3つの戦略ビジネスユニットを新たに構成するとともに、それぞれの事業統括会社を設立した",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
    {
     "quote": "創業60年超の工務店が「待つ集客」をやめて受注を安定させるまで｜建築工房やました屋（tatta）山下平様",
     "url": "https://www.youtube.com/watch?v=DeAR_eGpXsM",
@@ -2143,6 +2386,96 @@
    {
     "quote": "3.本サイト上にて使用されている商標、商品・サービス名称等は、当社または当社と提携等を行う第三者の登録商標であり、これらを当社の事前の承諾なく使用することはできないものとします",
     "url": "https://cdn.p.recruit.co.jp/terms/jbr-t-1002/index.html",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "売上高: 2.9兆円",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "営業利益: 3,800億円",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "従業員数: 51,757人",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "海外売上高比率が40%以上を超える",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "緑のキャラクターで有名な「SUUMO」を持つ、販促メディア業務のカンパニー",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "人材業界の市場規模は7兆128億円",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2019年度の人材派遣業の市場規模は、6兆6,800億円（前年度比4.7％増）",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2019年度の人材紹介業の市場規模は、3,080億円（同1.7％増）",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "人材紹介業は、人材派遣業と比較すると人材業界での売上高は小さいのが現状です",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "同じく矢野経済研究所の調査によると、2010年度の人材紹介業の市場規模は前年度比111.8％の850 億円",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2019年度の再就職支援業市場の市場規模は、248億円（同3.3％増）",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "業界動向SEARCH.COMの2018〜2019年のデータを参考に、売上別の人材紹介会社ランキングをまとめました",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "売上高は前年度比26.54%増の2,871,705百万円になりました",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "営業利益は132.36%増の378,929百万円になりました",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "このため、リクルートはダイエーより来た高木邦夫の下、バブル期の不動産やノンバンク事業の失敗で94年3月期に約1兆4000億円あった有利子負債を自力で完済した",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
@@ -2783,9 +3116,15 @@
     "pass": 3
    }
   ],
-  "売り方": [
+  "製造業の顧客": [
    {
-    "quote": "Zoomを使用したオンライン形式でのセミナーになります",
+    "quote": "【開催終了】緊急提言！人手不足に襲われる製造業の “次の一手”としての外国人材活用 | 製造業の人材派遣会社ならフジアルテ",
+    "url": "https://fujiarte.co.jp/seminar/post-553",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "【開催終了】緊急提言！人手不足に襲われる製造業の “次の一手”としての外国人材活用",
     "url": "https://fujiarte.co.jp/seminar/post-553",
     "pass": 3,
     "first_seen": "2026-12-01"
@@ -2797,118 +3136,22 @@
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "9月16日開催セミナー詳細はこちらから",
+    "quote": "第1部 「緊急提言！人手不足に襲われる製造業の“次の一手”としての外国人材活用」",
     "url": "https://fujiarte.co.jp/seminar/post-553",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "外国人材を活用することで、どのようなメリットを得ることができるのか、事例とともにご紹介します",
-    "url": "https://fujiarte.co.jp/seminar/post-553",
+    "quote": "日本並びに欧州、 米国および豪州で構成され、事務職派遣、製造業務・軽作業の派遣ならびに各種専門職の派遣などの総合的な人材派遣サービス事業を世界各国で展開しています",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "セミナー事務局 担当：貴田・牧野・南方（きだ・まきの・なんぽう）TEL：06-6314-6307",
-    "url": "https://fujiarte.co.jp/seminar/post-553",
+    "quote": "人材紹介業の営業は、取引先企業の採用責任者など、職位の高い人と向き合います",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
     "pass": 3,
     "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "1.本サイト上に掲載されている文章、画像、映像、音声、プログラム等の全てのコンテンツについての著作権等の権利は当社または当社が提携等を行う第三者に帰属するものとします",
-    "url": "https://cdn.p.recruit.co.jp/terms/jbr-t-1002/index.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "3.本サイト上にて使用されている商標、商品・サービス名称等は、当社または当社と提携等を行う第三者の登録商標であり、これらを当社の事前の承諾なく使用することはできないものとします",
-    "url": "https://cdn.p.recruit.co.jp/terms/jbr-t-1002/index.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "【お客様インタビュー】紹介8割から新規7割へ",
-    "url": "https://www.youtube.com/watch?v=DeAR_eGpXsM",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "【SaaS転職のリアル】今転職するのはアリ？SaaS企業の成長戦略とキャリアの可能性を転職のプロが徹底解説！【SaaS業界／スタートアップ企業／IT企業／新規事業／営業・事業企画／業界分析】",
-    "url": "https://www.youtube.com/watch?v=DeAR_eGpXsM",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "【日系ソフトウェアからセールスフォースへ】転職時の不安は？／インサイドセールス→中小企業アカウント営業→エンタープライズ営業／“退屈”だった年は一度もない／セールスフォースでは営業がなぜ育つのか？",
-    "url": "https://www.youtube.com/watch?v=DeAR_eGpXsM",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "【ダイジェスト】セミナー「あなたにとって、AIの進化は望ましいものですか？」／インディードリクルートパートナーズ特任研究員 高田悠矢講演",
-    "url": "https://www.youtube.com/watch?v=DeAR_eGpXsM",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "たとえるなら、人手が足りない会社への「助っ人の紹介」",
-    "url": "https://uriage-jp.com/companies/recruit-holdings",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "成長企業のオフィス事例をOFFICEMILLで紹介しています",
-    "url": "https://uriage-jp.com/companies/recruit-holdings",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "⭐︎前編⭐︎【9560／プログリット】売上71億円・営業利益率20%／英語業界を変革する「人×テクノロジー」戦略【東京勉強会】",
-    "url": "https://www.youtube.com/watch?v=DeAR_eGpXsM",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "採用対策や営業手法、投資分析など、実務に即した様々な記事が集まっています",
-    "url": "https://note.com/tag/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "転職か起業か、それとも今の会社で挑戦するか〜25歳トップ営業の僕が、キャリアに迷い続けて見つけた一つの答え〜",
-    "url": "https://note.com/tag/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "強い商材を手放して、会社紹介から始める場所へ",
-    "url": "https://note.com/tag/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "リクルートの営業が、今Algomaticを選んだ理由",
-    "url": "https://note.com/tag/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "仕事と育児を両立したリクルートトップ営業の森本千賀子さん【経沢香保子】",
-    "url": "https://note.com/tag/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "もうすぐ30歳、内向的な僕の自己紹介",
-    "url": "https://note.com/tag/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "【Udemy】10万人が学んだ最強の営業術／もっとも重要なのはヒアリング／ヒアリングの4ステップ／説得ではなく納得",
-    "url": "https://www.youtube.com/watch?v=DeAR_eGpXsM",
-    "pass": 3,
-    "first_seen": "2026-11-06"
    },
    {
     "quote": "【即興ロープレ】ラスベガス営業研修を売れ──今井晶也の顧客の体験を呼び起こす“キラークエスチョン”が炸裂！",
@@ -2917,252 +3160,105 @@
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "NEW SALES チャンネル ~みんなが売れる営業になる~",
-    "url": "https://www.youtube.com/watch?v=DeAR_eGpXsM",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "10月 - 資本提携により、プロメトリック株式会社をアール・プロメトリック株式会社（現・",
+    "quote": "4月 - 企業向けITの導入検討をする方とIT製品メーカーとのマッチングを行なう会員サイト「",
     "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "- 経営者・経営幹部・エグゼクティブ人材に特化した人材紹介",
+    "quote": "SUUMO注文住宅 - 地元のハウスメーカー・工務店情報を地元の人に届ける住宅情報誌",
     "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "- リフォーム会社紹介サイト「ホームプロ」の運営",
-    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "株式会社リクルートカーセンサー - 『カーセンサー』北海道および、一部関東エリアの営業、広告制作事業",
-    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "株式会社リクルートゼクシィなび - 国内外の結婚式場やウエディングアイテムなどの紹介事業",
-    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "2023年6月5日、学生向けオンラインセミナーにて社員が参加学生を装って質問を投げかけていたことや、学生に対し不適切な発言をしたなどといった「サクラ」行為が発覚し、謝罪を行った",
-    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "“リクルートが「サクラ」行為を認めて謝罪 オンラインセミナーで学生装い、質問投稿”",
-    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "求人広告に留まらず、企業クライアントが従来人材紹介企業に支払っていた費用、並びに人材採用に関わる社内費用も取り込み、マネタイゼーションの進化と売上収益の増大を実現しています",
-    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "セミナー「あなたにとって、AIの進化は望ましいものですか？」／インディードリクルートパートナーズ特任研究員 高田悠矢講演",
+    "quote": "【リクルートグループ/新卒採用】顧客接点（じゃらん）社員インタビュー|Long ver.",
     "url": "https://www.youtube.com/watch?v=DeAR_eGpXsM",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "企業情報 / 事業紹介",
+    "quote": "今日、過去に類を見ないスピードで社会や顧客のニーズが急激な変化を遂げているなか、私たちはこれからも自らを進化させ、「まだ、ここにない、出会い」を桁違いに速く、驚くほどシンプルに、もっと身近に創出し続けるよう努めてまいります",
     "url": "https://recruit-holdings.com/ja/about/history/",
     "pass": 3
    },
    {
-    "quote": "1960年に大学新聞専門の広告代理店として創業",
-    "url": "https://recruit-holdings.com/ja/about/history/",
+    "quote": "導入事例：リクルート | Databricks",
+    "url": "https://www.databricks.com/jp/customers/recruit",
     "pass": 3
    },
    {
-    "quote": "中途採用、人材紹介、人材派遣等人材関連事業を拡げるほか、進学、住宅、中古車、結婚等のライフイベント領域へ、そして旅行、飲食、美容等の日常消費領域へと事業を拡大し、近年では、SaaS（Software",
-    "url": "https://recruit-holdings.com/ja/about/history/",
+    "quote": "注目の導入事例",
+    "url": "https://www.databricks.com/jp/customers/recruit",
     "pass": 3
    },
    {
-    "quote": "企業情報 / 事業紹介",
-    "url": "https://recruit-holdings.com/ja/ir/market-research-data/",
+    "quote": "顧客データプラットフォーム",
+    "url": "https://www.databricks.com/jp/customers/recruit",
     "pass": 3
    },
    {
-    "quote": "無料セミナー",
+    "quote": "導入事例：リクルート",
+    "url": "https://www.databricks.com/jp/customers/recruit",
+    "pass": 3
+   },
+   {
+    "quote": "導入事例 | 人材育成・研修のリクルートマネジメントソリューションズ",
     "url": "https://www.recruit-ms.co.jp/casestudy/",
     "pass": 3
    },
    {
-    "quote": "セミナー・イベント（ライブ）",
+    "quote": "ピックアップ導入事例",
     "url": "https://www.recruit-ms.co.jp/casestudy/",
     "pass": 3
    },
    {
-    "quote": "動画セミナー（オンデマンド）",
+    "quote": "製造・メーカー",
     "url": "https://www.recruit-ms.co.jp/casestudy/",
     "pass": 3
    },
    {
-    "quote": "無料セミナー・イベント",
-    "url": "https://www.recruit-ms.co.jp/casestudy/",
-    "pass": 3
-   },
-   {
-    "quote": "無料動画セミナー",
-    "url": "https://www.recruit-ms.co.jp/casestudy/",
-    "pass": 3
-   },
-   {
-    "quote": "さまざまなテーマの無料動画セミナーがお好きなタイミングで全てご視聴いただけます",
-    "url": "https://www.recruit-ms.co.jp/casestudy/",
-    "pass": 3
-   },
-   {
-    "quote": "各種サービスに関する特長をご紹介します",
-    "url": "https://www.recruit-ms.co.jp/casestudy/",
-    "pass": 3
-   },
-   {
-    "quote": "お問い合わせから導入、サポートまでの流れをご紹介します",
-    "url": "https://www.recruit-ms.co.jp/casestudy/",
-    "pass": 3
-   },
-   {
-    "quote": "セミナー情報",
+    "quote": "SPI３の導入事例｜SPI３リクルートMSの適性検査",
     "url": "https://www.spi.recruit.co.jp/spi3/case/",
     "pass": 3
    },
    {
-    "quote": "【1日密着】トップクラスの営業力でマンション用地を仕入！不動産ディベロッパーのしごと／オープンハウス・ディベロップメント",
-    "url": "https://www.youtube.com/watch?v=DeAR_eGpXsM",
+    "quote": "適性検査SPI３ 導入事例",
+    "url": "https://www.spi.recruit.co.jp/spi3/case/",
     "pass": 3
    },
    {
-    "quote": "48年目の人材紹介が、Indeedの一部になった日",
+    "quote": "「顧客の事業成長にチームで向き合う」デザイナー採用に向けた対話ツールとして活用",
+    "url": "https://www.spi.recruit.co.jp/spi3/case/",
+    "pass": 3
+   },
+   {
+    "quote": "地方の旅館・ホテルにはリモートワークの仕事はないと考えている人もいるようだが、実際に、ＳＮＳブランディングやＥＣサイトの構築、顧客データの2次活用などの業務で副業・兼業人材を募集し、成果を上げている施設が出てきている",
+    "url": "https://www.kankokeizai.com/%E3%80%90%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%81%AE%E6%99%82%E4%BB%A3%E3%81%AB%E3%80%91%E7%B5%8C%E5%96%B6%E8%80%85%E3%83%BB%E8%AD%98%E8%80%85%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC-5/",
+    "pass": 3
+   },
+   {
+    "quote": "親会社のリクルートでは当時、全社を挙げて、顧客への提供価値を言語化・数値化してマネジメントする試みが推進されていた",
     "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
     "pass": 3
    },
    {
-    "quote": "HRテクノロジー事業は、Indeed、国内人材紹介サービス及びその他の関連する事業で構成されています",
+    "quote": "その背景にあるのは、「売上げとは、顧客がその商品やサービスに価値を見出していることの結果である",
     "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
     "pass": 3
    },
    {
-    "quote": "また、リクルートエージェントを通じて国内人材紹介サービスも提供しています",
+    "quote": "したがって、追求すべきなのは、売上げではなく、顧客に（提供する価値である）」",
     "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
     "pass": 3
    },
    {
-    "quote": "1977年に始まった日本最古級の人材紹介サービスが、48年目にして",
+    "quote": "・管理部門と士業だけで36年やってきた会社 ・メーカーの機電系だけを20年やってきた会社 ・コンサル業界だけに20年以上特化してきた会社",
     "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
     "pass": 3
    },
    {
-    "quote": "そしてこれは、人材紹介という商売に何を意味するのか",
-    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
-    "pass": 3
-   },
-   {
-    "quote": "有料職業紹介は厳しく制限されていました",
-    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
-    "pass": 3
-   },
-   {
-    "quote": "職業安定法のもと、国（公共職業安定所）が職業紹介を担うのが原則で、民間が行える範囲は限定されていた",
-    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
-    "pass": 3
-   },
-   {
-    "quote": "その出発点が、人材紹介事業の一部門だった",
-    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
-    "pass": 3
-   },
-   {
-    "quote": "人材紹介事業も、その中で事業を続けています",
-    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
-    "pass": 3
-   },
-   {
-    "quote": "人材紹介の営業組織は、放っておくと決定数と売上だけを見るようになります",
-    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
-    "pass": 3
-   },
-   {
-    "quote": "BCGの日本代表が「営業改革の好例」として紹介しているのは、この取り組みです",
-    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
-    "pass": 3
-   },
-   {
-    "quote": "Indeed PLUSと国内人材紹介を一体運営する体制で「Simplify Hiring」戦略を実行段階へ進める意図があり、2026年3月期はその1年目でした",
-    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
-    "pass": 3
-   },
-   {
-    "quote": "そこに人材紹介がつながると、何が起きるか",
-    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
-    "pass": 3
-   },
-   {
-    "quote": "同じ求職者データを、求人広告と人材紹介の両方で使える",
-    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
-    "pass": 3
-   },
-   {
-    "quote": "求人広告及び採用ツール、人材紹介、エグゼクティブリサーチ、人材採用に関わる社内費用の中で外部委託に転換される可能性のある機能に関わる費用を含む採用オートメーションの合計の約2,000億ドルと、人材派遣 約1,100億ドルの合計",
-    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
-    "pass": 3
-   },
-   {
-    "quote": "法人営業・新規事業・商品企画を経験したことで感じた、ジレンマと起業への想い",
-    "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
-    "pass": 3
-   },
-   {
-    "quote": "求人広告営業、代理店渉外、採用コンサルタントを経験後、営業企画・商品企画として新規事業のSaaSプロダクト(ATS/採用管理システム)と運用型広告商品(Indeed連携商品)の立ち上げに従事",
-    "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
-    "pass": 3
-   },
-   {
-    "quote": "経営者になるために社内外に対する営業力を身に付けたかった",
-    "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
-    "pass": 3
-   },
-   {
-    "quote": "大学生の頃から漠然と「将来は経営者になる」と思っていて、経営者になるために必要な営業力が身に付きそうな会社を受けました",
-    "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
-    "pass": 3
-   },
-   {
-    "quote": "面接でも「将来は社長になりたいので、営業をやりたいです」とはっきり伝えていて",
-    "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
-    "pass": 3
-   },
-   {
-    "quote": "その結果、営業が強いと言われているキーエンスとリクルートの2社に内定をもらい、リクルートに入社しました",
-    "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
-    "pass": 3
-   },
-   {
-    "quote": "リクルートは飛び込み営業があると面接の時に聞いていたので、それだったら修行として泥臭く頑張ってみようと思い、リクルートを選びました",
-    "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
-    "pass": 3
-   },
-   {
-    "quote": "入社後の3年間は担当エリアの中小企業を対象とした求人広告の営業を行っていました",
-    "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
-    "pass": 3
-   },
-   {
-    "quote": "入社する前から覚悟はしていましたが、予想していた以上に泥臭い仕事で、新人は毎日飛び込みと電話営業を繰り返す日々でした",
+    "quote": "出身は大阪で、両親は販促什器の町工場を経営していました",
     "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
     "pass": 3
    },
@@ -3172,27 +3268,503 @@
     "pass": 3
    },
    {
-    "quote": "入社4年目に、転勤した先の福岡で代理店渉外担当になったのですが、今思うとその経験が自分の仕事観が変化する転機となりました",
+    "quote": "しかも業績が上がったわけでもないので、この時の経験がのちの起業の原体験のひとつとなり「顧客にとっても自社にとっても価値のある事に時間を費やすべきである」という事を学びました",
     "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
     "pass": 3
    },
    {
-    "quote": "元々リクルートの求人広告は直販に比べ代理店さんの売上高が高く、起業のためにもいつか、自分の指示や考えで他者・他社に動いてもらう経験をしたいと考えており、自ら手をあげて代理店部に異動をしました",
+    "quote": "応募数最大化のためにデータを基にコンサルテーションを行い、お客様に納得してもらいながらシステムを利用いただき、満足度が高いと継続率が上がりLTV（顧客生涯価値/Life Time Value）が上がる",
     "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
     "pass": 3
    },
    {
-    "quote": "この時は代理店さんと共に福岡の求人広告マーケットの拡大を行いつつ、途中、タウンワーク大分版の立ち上げのために3ヶ月間大分にも行きました",
+    "quote": "クライアントファーストな提案を行い、顧客に本当に価値を感じていただけるコンサルティングをすることで、売上数字も上がっていく訳なんです",
     "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
     "pass": 3
    },
    {
-    "quote": "その後は企画畑に移り、営業企画や商品企画を経験しました",
+    "quote": "ATSの営業で「顧客価値を高める事」の重要性を痛感し、優秀な方の多いリクルートの企画畑で経験を詰めたのは幸運でした",
     "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
     "pass": 3
    },
    {
-    "quote": "―営業の現場から、コンサルティング、新規事業の立ち上げ、営業企画・商品企画と、営業にまつわる仕事をほぼ一通り経験されてきたのですね",
+    "quote": "どこを向いて仕事をしているのか、誰の何のために仕事をしているのか、色々考えるきっかけがあり、顧客に向かい合うだけの事業と組織を作りたいと思い起業することになったのです",
+    "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
+    "pass": 3
+   },
+   {
+    "quote": "自社利益を追求するための提案をするのではなく、本当に顧客のためになる提案をし続けたいと思い、クライアントファーストなビジネスを実現するために起業しました",
+    "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
+    "pass": 3
+   }
+  ],
+  "料金": [
+   {
+    "quote": "サービス内容、料金体系など、お気軽に",
+    "url": "https://fujiarte.co.jp/seminar/post-553",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "サービスや料金体系など、ご不明点を直接ご相談したい方はこちらから",
+    "url": "https://fujiarte.co.jp/seminar/post-553",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "売上高は前年度比26.54%増の2,871,705百万円になりました",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "営業利益は132.36%増の378,929百万円になりました",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "リクルートホールディングスの平均年収 1162.5万円（年収JP）→",
+    "url": "https://uriage-jp.com/companies/recruit-holdings",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "1人当たり売上 8,111万円",
+    "url": "https://uriage-jp.com/companies/recruit-holdings",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "平均年収 1162.5万円（年収JP）",
+    "url": "https://uriage-jp.com/companies/recruit-holdings",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "良質な学習コンテンツをウェブベース且つ低価格で提供するモデルを展開",
+    "url": "https://uriage-jp.com/companies/recruit-holdings",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "リクルートホールディングスの平均年収 1162.5万円",
+    "url": "https://uriage-jp.com/companies/recruit-holdings",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "売上収益 (百万円) ー 1, 941, 922 2, 173, 385 2, 310, 756",
+    "url": "https://recruit-holdings.com/ja/ir/library/upload/report_201903Q4_sr_jp.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "税引前利益 (百万円) ー 198, 929 199, 228 239, 814",
+    "url": "https://recruit-holdings.com/ja/ir/library/upload/report_201903Q4_sr_jp.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "当期利益 (百万円) ー 137, 260 152, 329 175, 381",
+    "url": "https://recruit-holdings.com/ja/ir/library/upload/report_201903Q4_sr_jp.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "ARE (百万円) ー 136, 654 151, 667 174, 280",
+    "url": "https://recruit-holdings.com/ja/ir/library/upload/report_201903Q4_sr_jp.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "NR (百万円) ー 132, 135 154, 405 172, 216",
+    "url": "https://recruit-holdings.com/ja/ir/library/upload/report_201903Q4_sr_jp.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Re OS NT (百万円) 663, 755 737, 575 835, 605 965, 775",
+    "url": "https://recruit-holdings.com/ja/ir/library/upload/report_201903Q4_sr_jp.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "資産合計 (百万円) 1, 098, 049 1, 462, 903 1, 574, 032 1, 748, 982",
+    "url": "https://recruit-holdings.com/ja/ir/library/upload/report_201903Q4_sr_jp.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "によう (百万円) ー 154, 373 194, 117 276, 960",
+    "url": "https://recruit-holdings.com/ja/ir/library/upload/report_201903Q4_sr_jp.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "EOE SS (百万円) ー A213, 886 A65, 937 A204, 619",
+    "url": "https://recruit-holdings.com/ja/ir/library/upload/report_201903Q4_sr_jp.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "BEDE (百万円) ー 107, 152 人へ83, 169 人へ68, 521",
+    "url": "https://recruit-holdings.com/ja/ir/library/upload/report_201903Q4_sr_jp.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "ye ne (百万円) 309, 860 355, 196 389, 822 402, 911",
+    "url": "https://recruit-holdings.com/ja/ir/library/upload/report_201903Q4_sr_jp.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "連結：6,446億18百万円",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "連結：4,969億12百万円",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "連結：1兆5,945億58百万円",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "連結：2兆7,890億18百万円",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "リクルートMUFGビジネス、新たな金融インフラ構築へ 決済ブランド『COIN+』で手数料0.99%を実現 本日開始『エアウォレット』に搭載 良品計画とOEM連携も",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "』2007年12月3日号「官業 日給12万円の『異常』委託費 - ジョブカフェ内部文書入手、「高額人件費」のからくり」",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "【企業分析：リクルート】3年前に「新リクルート」に変わった／2021年7社統合を機に大改革／退職金一律100万円に激減／非正規の地域正社員化／人材輩出企業から長く働ける会社へ／リクルート株まだ上がる？",
+    "url": "https://www.youtube.com/watch?v=DeAR_eGpXsM",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "良質な学習コンテンツをウェブベースかつ低価格で提供するモデルを展開",
+    "url": "https://recruit-holdings.com/ja/about/history/",
+    "pass": 3
+   },
+   {
+    "quote": "Databricks のご利用料金",
+    "url": "https://www.databricks.com/jp/customers/recruit",
+    "pass": 3
+   },
+   {
+    "quote": "料金設定、DBU、その他",
+    "url": "https://www.databricks.com/jp/customers/recruit",
+    "pass": 3
+   },
+   {
+    "quote": "料金設定の概要",
+    "url": "https://www.databricks.com/jp/customers/recruit",
+    "pass": 3
+   },
+   {
+    "quote": "料金計算ツール",
+    "url": "https://www.databricks.com/jp/customers/recruit",
+    "pass": 3
+   },
+   {
+    "quote": "「部長年収4,000万円、20代で1,000万円以上」でも幸せじゃない…？エリート商社「伊藤忠」の \"知られざる現実”に迫る【OFFRECO.】",
+    "url": "https://www.youtube.com/watch?v=DeAR_eGpXsM",
+    "pass": 3
+   },
+   {
+    "quote": "求人広告及び採用ツール、人材紹介、エグゼクティブリサーチ、人材採用に関わる社内費用の中で外部委託に転換される可能性のある機能に関わる費用を含む採用オートメーションの合計の約2,000億ドルと、人材派遣 約1,100億ドルの合計",
+    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
+    "pass": 3
+   },
+   {
+    "quote": "求人広告に留まらず、企業クライアントが従来人材紹介企業に支払っていた費用、並びに人材採用に関わる社内費用も取り込み、マネタイゼーションの進化と売上収益の増大を実現しています",
+    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
+    "pass": 3
+   },
+   {
+    "quote": "「従来人材紹介企業に支払っていた費用」を、Indeedが取り込む",
+    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
+    "pass": 3
+   },
+   {
+    "quote": "人材紹介会社に払っていた手数料を、プラットフォーム側に移す",
+    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
+    "pass": 3
+   },
+   {
+    "quote": "変化①｜「紹介手数料」という収益モデルへの圧力",
+    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
+    "pass": 3
+   },
+   {
+    "quote": "リクルートHDが明言している通り、同社は「従来人材紹介企業に支払っていた費用」をプラットフォーム側で取り込もうとしています",
+    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
+    "pass": 3
+   },
+   {
+    "quote": "人材紹介の手数料は、年収の30〜35%が相場です",
+    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
+    "pass": 3
+   },
+   {
+    "quote": "・経歴書のスクリーニングは、機械が行う ・求人広告と人材紹介は、同じプラットフォームの上で動く ・企業が人材紹介会社に払っていた費用は、テクノロジー側に移る",
+    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
+    "pass": 3
+   },
+   {
+    "quote": "いまのように成功報酬型（応募課金・採用課金）ではないので、お客様は採用が成功するまで掲載費用を払い続ける仕組みになっているんです",
+    "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【企業分析】リクルートホールディングス｜kabuya66",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "事業内容: 持株会社(人材領域、非人材領域（販促領域）、機能会社)",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "本社: 日本🇯🇵東京都千代田区丸の内グラントウキョウサウスタワー内",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "代表者: 出木場久征(代表取締役社長兼CEO)",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "主要株主:凸版印刷 6.76%、電通 3.76%、大日本印刷 3.47%、リクルートグループ社員持株会 2.80%、TBSテレビ 1.99%、日本テレビ放送網 1.99%、エヌ・ティ・ティ・データ 1.88%",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "会員登録など簡単な作業でお金がもらえるお得なキャッシュバックキャンペーンを紹介しています！以下の記事をご覧ください！",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "株式会社リクルートホールディングス（英: Recruit Holdings Co.,Ltd.）は、求人広告、人材派遣、販売促進、ITソリューションなどのサービスを手掛けるリクルートグループの持株会社である。海外売上高比率が40%以上を超える。日経平均株価およびTOPIX Core30、JPX日経インデックス400の構成銘柄の一つ",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "本社が入居するグラントウキョウサウスタワー",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "【T×ACTION】１年生諸君、君たちはどう生きる？",
+    "url": "https://note.com/tag/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "リクルートを辞めて起業したら、マネジメント、事業戦略、組織づくり……すべて失敗した話｜竹内 渓太",
+    "url": "https://note.com/takeuchi_keita/n/nabda867ba5bc",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "リクルートを辞めて起業したら、マネジメント、事業戦略、組織づくり……すべて失敗した話",
+    "url": "https://note.com/takeuchi_keita/n/nabda867ba5bc",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "僕は社長なんですが「経営」の仕事がまったくできません。",
+    "url": "https://note.com/takeuchi_keita/n/nabda867ba5bc",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "リクルートを辞めて、2020年にレイニーという会社を創業しました。創業期は自信満々でした。リクルートではそれなりに頑張っていたので、経営者としてもやっていけるだろう、と。",
+    "url": "https://note.com/takeuchi_keita/n/nabda867ba5bc",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "事業計画が作れない。マネジメントもダメ、組織づくりもうまくできない。とにかく失敗続き。経営者なのに、",
+    "url": "https://note.com/takeuchi_keita/n/nabda867ba5bc",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "自分が会社のボトルネックになってるんじゃないか？",
+    "url": "https://note.com/takeuchi_keita/n/nabda867ba5bc",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "向いてないもんは向いてないから、頑張るのをやめよう、と。もう開き直ることにした。",
+    "url": "https://note.com/takeuchi_keita/n/nabda867ba5bc",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "そうしたら、むしろ経営がうまくいくようになったんです。",
+    "url": "https://note.com/takeuchi_keita/n/nabda867ba5bc",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "野元義久｜ファミリービジネスの組織開発（BRICOLEUR）",
+    "url": "https://note.com/tag/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "リクルートの人気・新着記事まとめ｜note",
+    "url": "https://note.com/tag/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "情報仲介からプラットフォームへと進化を遂げた企業の歩みや、独自の組織文化を扱っています。",
+    "url": "https://note.com/tag/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "採用対策や営業手法、投資分析など、実務に即した様々な記事が集まっています。",
+    "url": "https://note.com/tag/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "情報仲介からプラットフォームへと進化を遂げた企業の歩みや、独自の組織文化を扱…",
+    "url": "https://note.com/tag/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "会社を大きくするより、面白いことを大きくしたい。",
+    "url": "https://note.com/tag/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "はるひ｜ 30代共働きワーママ｜フォロバ100",
+    "url": "https://note.com/tag/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "半径2キロだけを狙ったホットペッパーが、売上300億円事業になった理由",
+    "url": "https://note.com/tag/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "リクルートエージェントってなんでこんなに伸びてるの？｜堀 凌也",
+    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
+    "pass": 3
+   },
+   {
+    "quote": "リクルートエージェントってなんでこんなに伸びてるの？",
+    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
+    "pass": 3
+   },
+   {
+    "quote": "48年目の人材紹介が、Indeedの一部になった日",
+    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
+    "pass": 3
+   },
+   {
+    "quote": "リクルートホールディングスは、マッチング＆ソリューション事業のうち人材領域を、HRテクノロジー事業に移管した。",
+    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
+    "pass": 3
+   },
+   {
+    "quote": "分かりにくい言い方ですが、中身はこうです。",
+    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
+    "pass": 3
+   },
+   {
+    "quote": "リクルートエージェントが、Indeedと同じ事業セグメントに入った。",
+    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
+    "pass": 3
+   },
+   {
+    "quote": "それまでリクルートエージェントは、SUUMO・ホットペッパー・ゼクシィなどと同じ「マッチング＆ソリューション事業」にいました。",
+    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
+    "pass": 3
+   },
+   {
+    "quote": "それが、Indeed・Glassdoor・リクナビNEXTと並ぶセグメントに移された。",
+    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
+    "pass": 3
+   },
+   {
+    "quote": "【代表インタビュー前編】新卒でリクルートに入社し9年。法人営業・新規事業・商品企画を経験したことで感じた、ジレンマと起業への想い。｜株式会社リライアス note編集部",
+    "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
+    "pass": 3
+   },
+   {
+    "quote": "【代表インタビュー前編】新卒でリクルートに入社し9年。法人営業・新規事業・商品企画を経験したことで感じた、ジレンマと起業への想い。",
+    "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
+    "pass": 3
+   },
+   {
+    "quote": "※2024年2月に執筆した記事を再投稿しています。",
+    "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
+    "pass": 3
+   },
+   {
+    "quote": "こんにちは、リライアス採用担当です。今回より２回にわたりリライアス代表取締役社長・江本誠一のインタビュー記事をお届けします。前編では生い立ちから創業までを聞きました。",
+    "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
+    "pass": 3
+   },
+   {
+    "quote": "青山学院大学国際政治経済学部卒業後、リクルートに新卒入社。求人広告営業、代理店渉外、採用コンサルタントを経験後、営業企画・商品企画として新規事業のSaaSプロダクト(ATS/採用管理システム)と運用型広告商品(Indeed連携商品)の立ち上げに従事。HRの側面からクライアントの事業成長を支援したいという想いから、2017年6月に株式会社リライアスを創業。代表取締役に就任。",
+    "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
+    "pass": 3
+   },
+   {
+    "quote": "目立ちたがり屋な少年時代。バスケとテニスを続けた学生時代",
+    "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
+    "pass": 3
+   },
+   {
+    "quote": "出身は大阪で、両親は販促什器の町工場を経営していました。コンビニやスーパーに商品を陳列するためのオリジナル什器をつくっている会社です。3人姉弟の長男で、小学生の頃から目立ちたがり屋な性格でした。中学からはバスケを始めて、中学で副キャプテン、高校ではキャプテンを務めました。顧問の先生がほぼ不在だったこともあり、練習メニューや目標設定などといったことは全部自分で考え、部活のメンバーを引っ張っていましたね。",
+    "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
+    "pass": 3
+   },
+   {
+    "quote": "大学に入ってからはテニスサークルの代表も務めました。中学高校の部活動とは違い、大学のサークルはメンバーの参加意欲や熱量にばらつきがあったり、いろいろな考え方のメンバーがいるので、割と周りに気を使って運営をしていた記憶があります。サークルを束ねてみんなについてきてもらう存在になるには、まず自分がやるべきことをきちんとしないといけないなって言うことをそこでは学びましたね。休まずに練習に出るとか、遅刻しないとか、そういった小さなことが大事なんだなと。同時に、代表を務めるにはサークルの中で一番ストイックな存在じゃないといけないなと思っていました。",
     "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
     "pass": 3
    }
@@ -3213,6 +3785,12 @@
    {
     "quote": "社員紹介 事業企画・営業企画（旅行領域）｜キャリア採用 — 社員紹介 事業企画・営業企画（旅行領域）｜キャリア採用 株式会社リクルート https://www.recruit.co.jp > ... > 社員インタビュー",
     "url": "https://www.recruit.co.jp/employment/mid-career/interview/businessplanning-salesplanning/",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ジョブズリサーチセンター が「女性の就業に関する1万人調査 ... — ジョブズリサーチセンター が「女性の就業に関する1万人調査 ... 日本経済新聞 https://www.nikkei.com > article",
+    "url": "https://www.nikkei.com/article/DGXZRSP654261_Y3A420C2000000/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
@@ -3416,176 +3994,6 @@
     "url": "https://www.facebook.com/kankokeizai/posts/%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%81%AE%E6%99%82%E4%BB%A3%E3%81%AB%E7%B5%8C%E5%96%B6%E8%80%85%E8%AD%98%E8%80%85%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC-%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88-%E3%82%B8%E3%83%A7%E3%83%96%E3%82%BA%E3%83%AA%E3%82%B5%E3%83%BC%E3%83%81%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC-%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E9%95%B7%E5%AE%87%E4%BD%90%E5%B7%9D%E9%82%A6%E5%AD%90%E6%B0%8F%E3%81%AB%E8%81%9E%E3%81%8F/901536471961706/",
     "pass": 3
    }
-  ],
-  "製造業の顧客": [
-   {
-    "quote": "【開催終了】緊急提言！人手不足に襲われる製造業の “次の一手”としての外国人材活用 | 製造業の人材派遣会社ならフジアルテ",
-    "url": "https://fujiarte.co.jp/seminar/post-553",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "【開催終了】緊急提言！人手不足に襲われる製造業の “次の一手”としての外国人材活用",
-    "url": "https://fujiarte.co.jp/seminar/post-553",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "今回は “製造業における人手不足を解消する外国人活用”をテーマに、2回のオンラインセミナーを開催します",
-    "url": "https://fujiarte.co.jp/seminar/post-553",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "第1部 「緊急提言！人手不足に襲われる製造業の“次の一手”としての外国人材活用」",
-    "url": "https://fujiarte.co.jp/seminar/post-553",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "【即興ロープレ】ラスベガス営業研修を売れ──今井晶也の顧客の体験を呼び起こす“キラークエスチョン”が炸裂！",
-    "url": "https://www.youtube.com/watch?v=DeAR_eGpXsM",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "4月 - 企業向けITの導入検討をする方とIT製品メーカーとのマッチングを行なう会員サイト「",
-    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "SUUMO注文住宅 - 地元のハウスメーカー・工務店情報を地元の人に届ける住宅情報誌",
-    "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "【リクルートグループ/新卒採用】顧客接点（じゃらん）社員インタビュー|Long ver.",
-    "url": "https://www.youtube.com/watch?v=DeAR_eGpXsM",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "今日、過去に類を見ないスピードで社会や顧客のニーズが急激な変化を遂げているなか、私たちはこれからも自らを進化させ、「まだ、ここにない、出会い」を桁違いに速く、驚くほどシンプルに、もっと身近に創出し続けるよう努めてまいります",
-    "url": "https://recruit-holdings.com/ja/about/history/",
-    "pass": 3
-   },
-   {
-    "quote": "導入事例：リクルート | Databricks",
-    "url": "https://www.databricks.com/jp/customers/recruit",
-    "pass": 3
-   },
-   {
-    "quote": "注目の導入事例",
-    "url": "https://www.databricks.com/jp/customers/recruit",
-    "pass": 3
-   },
-   {
-    "quote": "顧客データプラットフォーム",
-    "url": "https://www.databricks.com/jp/customers/recruit",
-    "pass": 3
-   },
-   {
-    "quote": "導入事例：リクルート",
-    "url": "https://www.databricks.com/jp/customers/recruit",
-    "pass": 3
-   },
-   {
-    "quote": "導入事例 | 人材育成・研修のリクルートマネジメントソリューションズ",
-    "url": "https://www.recruit-ms.co.jp/casestudy/",
-    "pass": 3
-   },
-   {
-    "quote": "ピックアップ導入事例",
-    "url": "https://www.recruit-ms.co.jp/casestudy/",
-    "pass": 3
-   },
-   {
-    "quote": "製造・メーカー",
-    "url": "https://www.recruit-ms.co.jp/casestudy/",
-    "pass": 3
-   },
-   {
-    "quote": "SPI３の導入事例｜SPI３リクルートMSの適性検査",
-    "url": "https://www.spi.recruit.co.jp/spi3/case/",
-    "pass": 3
-   },
-   {
-    "quote": "適性検査SPI３ 導入事例",
-    "url": "https://www.spi.recruit.co.jp/spi3/case/",
-    "pass": 3
-   },
-   {
-    "quote": "「顧客の事業成長にチームで向き合う」デザイナー採用に向けた対話ツールとして活用",
-    "url": "https://www.spi.recruit.co.jp/spi3/case/",
-    "pass": 3
-   },
-   {
-    "quote": "地方の旅館・ホテルにはリモートワークの仕事はないと考えている人もいるようだが、実際に、ＳＮＳブランディングやＥＣサイトの構築、顧客データの2次活用などの業務で副業・兼業人材を募集し、成果を上げている施設が出てきている",
-    "url": "https://www.kankokeizai.com/%E3%80%90%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%81%AE%E6%99%82%E4%BB%A3%E3%81%AB%E3%80%91%E7%B5%8C%E5%96%B6%E8%80%85%E3%83%BB%E8%AD%98%E8%80%85%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC-5/",
-    "pass": 3
-   },
-   {
-    "quote": "親会社のリクルートでは当時、全社を挙げて、顧客への提供価値を言語化・数値化してマネジメントする試みが推進されていた",
-    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
-    "pass": 3
-   },
-   {
-    "quote": "その背景にあるのは、「売上げとは、顧客がその商品やサービスに価値を見出していることの結果である",
-    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
-    "pass": 3
-   },
-   {
-    "quote": "したがって、追求すべきなのは、売上げではなく、顧客に（提供する価値である）」",
-    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
-    "pass": 3
-   },
-   {
-    "quote": "・管理部門と士業だけで36年やってきた会社 ・メーカーの機電系だけを20年やってきた会社 ・コンサル業界だけに20年以上特化してきた会社",
-    "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
-    "pass": 3
-   },
-   {
-    "quote": "出身は大阪で、両親は販促什器の町工場を経営していました",
-    "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
-    "pass": 3
-   },
-   {
-    "quote": "担当エリア内の顧客にも数の限りがあるので、数日前に「求人の予定は無いよ」と言われたにもかかわらず、営業の行動ノルマを達成するためだけの目的で再度同じ企業に電話や訪問をしなければならず、それは正直辛かったです",
-    "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
-    "pass": 3
-   },
-   {
-    "quote": "しかも業績が上がったわけでもないので、この時の経験がのちの起業の原体験のひとつとなり「顧客にとっても自社にとっても価値のある事に時間を費やすべきである」という事を学びました",
-    "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
-    "pass": 3
-   },
-   {
-    "quote": "応募数最大化のためにデータを基にコンサルテーションを行い、お客様に納得してもらいながらシステムを利用いただき、満足度が高いと継続率が上がりLTV（顧客生涯価値/Life Time Value）が上がる",
-    "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
-    "pass": 3
-   },
-   {
-    "quote": "クライアントファーストな提案を行い、顧客に本当に価値を感じていただけるコンサルティングをすることで、売上数字も上がっていく訳なんです",
-    "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
-    "pass": 3
-   },
-   {
-    "quote": "ATSの営業で「顧客価値を高める事」の重要性を痛感し、優秀な方の多いリクルートの企画畑で経験を詰めたのは幸運でした",
-    "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
-    "pass": 3
-   },
-   {
-    "quote": "どこを向いて仕事をしているのか、誰の何のために仕事をしているのか、色々考えるきっかけがあり、顧客に向かい合うだけの事業と組織を作りたいと思い起業することになったのです",
-    "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
-    "pass": 3
-   },
-   {
-    "quote": "自社利益を追求するための提案をするのではなく、本当に顧客のためになる提案をし続けたいと思い、クライアントファーストなビジネスを実現するために起業しました",
-    "url": "https://note.com/relyus_official/n/nb6b46b5fbf65",
-    "pass": 3
-   }
   ]
  },
  "checked": {
@@ -3609,7 +4017,7 @@
     "method": "http"
    },
    {
-    "url": "https://recruit-holdings.com/ja/about/history/",
+    "url": "https://recruit-holdings.com/ja/ir/market-research-data/",
     "status": "ok",
     "method": "http"
    },
@@ -3629,12 +4037,12 @@
     "method": "browser"
    },
    {
-    "url": "https://www.spi.recruit.co.jp/spi3/case/",
+    "url": "https://www.canon-its.co.jp/solution/industry/manufacturing/case",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.recruit-ms.co.jp/casestudy/",
+    "url": "https://mfg.dentsusoken.com/case/",
     "status": "ok",
     "method": "http"
    },
@@ -3649,17 +4057,7 @@
     "method": "http"
    },
    {
-    "url": "https://cdn.p.recruit.co.jp/terms/jbr-t-1002/index.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.recruit.co.jp/employment/mid-career/interview/businessplanning-salesplanning/",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://positive-ryouritsu.mhlw.go.jp/positivedb/intv_usagawa.html",
+    "url": "https://www.recruit.co.jp/newsroom/recruitjobs/press/pr20131001_528/",
     "status": "ok",
     "method": "browser"
    },
@@ -3667,6 +4065,11 @@
     "url": "https://www.facebook.com/kankokeizai/posts/%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%81%AE%E6%99%82%E4%BB%A3%E3%81%AB%E7%B5%8C%E5%96%B6%E8%80%85%E8%AD%98%E8%80%85%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC-%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88-%E3%82%B8%E3%83%A7%E3%83%96%E3%82%BA%E3%83%AA%E3%82%B5%E3%83%BC%E3%83%81%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC-%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E9%95%B7%E5%AE%87%E4%BD%90%E5%B7%9D%E9%82%A6%E5%AD%90%E6%B0%8F%E3%81%AB%E8%81%9E%E3%81%8F/901536471961706/",
     "status": "robots_disallowed",
     "method": ""
+   },
+   {
+    "url": "https://www.kankokeizai.com/%E3%80%90%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%81%AE%E6%99%82%E4%BB%A3%E3%81%AB%E3%80%91%E7%B5%8C%E5%96%B6%E8%80%85%E3%83%BB%E8%AD%98%E8%80%85%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC-5/",
+    "status": "ok",
+    "method": "http"
    },
    {
     "url": "https://note.com/humble_fowl4938/n/nf9377bfd2838",
@@ -3679,7 +4082,7 @@
     "method": ""
    },
    {
-    "url": "https://note.com/takeuchi_keita/n/nabda867ba5bc",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
     "status": "ok",
     "method": "http"
    },
@@ -3713,14 +4116,14 @@
    "query": "リクルート(ジョブズリサーチセンター) 設立 OR 創業",
    "results": [
     "https://jbrc.recruit.co.jp/",
-    "https://recruit-holdings.com/ja/about/history/",
+    "https://recruit-holdings.com/ja/ir/market-research-data/",
     "https://www.recruit.co.jp/newsroom/recruitjobs/press/pr20131001_528/",
     "https://service.jinjibu.jp/news/detl/7591/",
+    "https://www.nikkei.com/article/DGXZRSP654261_Y3A420C2000000/",
     "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
-    "https://www.recruit.co.jp/company/history/",
+    "https://www.works-i.com/",
+    "https://cdn.p.recruit.co.jp/terms/jbr-t-1002/index.html",
     "https://br-campus.jp/articles/report/104",
-    "https://www.onecareer.jp/companies/206",
-    "https://syukatsu-kaigi.jp/companies/87575",
     "http://jbrc.recruit.co.jp/"
    ],
    "engines": [
@@ -3735,12 +4138,12 @@
     "https://jbrc.recruit.co.jp/",
     "https://recruit-holdings.com/ja/ir/market-research-data/",
     "https://www.recruit.co.jp/company/profile/",
-    "https://www.openwork.jp/a0910000002ZSOo/analysis/",
     "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9",
+    "https://www.recruit.co.jp/",
     "https://www.recruit.co.jp/employment/students/service/",
-    "https://kaijiwire.jp/companies/6010001096469",
-    "https://s.srdb.jp/6098/content-3-1.html",
-    "https://diamond.jp/articles/-/387613"
+    "https://corp-ratings.com/%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9/",
+    "https://jp.investing.com/news/earnings/article-93CH-1752740",
+    "https://s.srdb.jp/6098/content-3-1.html"
    ],
    "engines": [
     "yahoo_jp"
@@ -3750,19 +4153,19 @@
   {
    "query": "リクルート(ジョブズリサーチセンター) 製造業 導入事例",
    "results": [
-    "https://www.spi.recruit.co.jp/spi3/case/",
-    "https://www.recruit-ms.co.jp/casestudy/",
+    "https://www.canon-its.co.jp/solution/industry/manufacturing/case",
+    "https://mfg.dentsusoken.com/case/",
     "https://fujiarte.co.jp/seminar/post-553",
-    "https://www.recruit.co.jp/sustainability/report/service-work-0014.html",
-    "https://www.tracom.co.jp/tralog/airwork/",
+    "https://www.atled.jp/agileworks/case/case_industory/manufacturing/",
+    "https://talenco.jp/library/",
+    "https://qualica-ss.com/casestudy",
     "https://www.works-i.com/research/project/small-and-medium-enterprise/local02/",
-    "https://service.mil.movie/recruit/interview/",
-    "https://prtimes.jp/main/html/rd/p/000000006.000143827.html",
-    "https://www.ricoh.co.jp/service/digital-manufacturing/media/article/detail16",
-    "http://jbrc.recruit.co.jp/"
+    "https://www.tracom.co.jp/tralog/airwork/",
+    "https://solution.i3-digital.com/casestudies",
+    "https://www.recruit.co.jp/service/souken/service_entry-3/"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 15
@@ -3770,19 +4173,19 @@
   {
    "query": "リクルート(ジョブズリサーチセンター) 料金",
    "results": [
-    "https://jbrc.recruit.co.jp/",
     "https://recruit-holdings.com/ja/ir/market-research-data/",
-    "https://cdn.p.recruit.co.jp/terms/jbr-t-1002/index.html",
+    "https://jbrc.recruit.co.jp/",
+    "https://www.recruit.co.jp/newsroom/recruitjobs/press/pr20131001_528/",
     "https://www.indeedrecruit-partners.co.jp/newsroom/data/hr/",
     "https://www.r-agent.com/business/service/price/",
     "https://www.nikkei.com/article/DGKKZO77563040Q4A110C2EP0000/",
     "https://www.works-i.com/",
-    "https://www.recruit.co.jp/newsroom/recruitjobs/press/pr20131001_528/",
+    "https://cdn.p.recruit.co.jp/terms/jbr-t-1002/index.html",
     "https://www.zoho.com/jp/recruit/pricing.html",
-    "http://jbrc.recruit.co.jp/"
+    "https://www.recruit.co.jp/service/souken/service_entry-3/"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
    "n_hits": 16
@@ -3790,16 +4193,16 @@
   {
    "query": "リクルート(ジョブズリサーチセンター) 社長 インタビュー",
    "results": [
+    "https://jbrc.recruit.co.jp/",
+    "https://www.facebook.com/kankokeizai/posts/%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%81%AE%E6%99%82%E4%BB%A3%E3%81%AB%E7%B5%8C%E5%96%B6%E8%80%85%E8%AD%98%E8%80%85%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC-%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88-%E3%82%B8%E3%83%A7%E3%83%96%E3%82%BA%E3%83%AA%E3%82%B5%E3%83%BC%E3%83%81%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC-%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E9%95%B7%E5%AE%87%E4%BD%90%E5%B7%9D%E9%82%A6%E5%AD%90%E6%B0%8F%E3%81%AB%E8%81%9E%E3%81%8F/901536471961706/",
+    "https://www.kankokeizai.com/%E3%80%90%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%81%AE%E6%99%82%E4%BB%A3%E3%81%AB%E3%80%91%E7%B5%8C%E5%96%B6%E8%80%85%E3%83%BB%E8%AD%98%E8%80%85%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC-5/",
+    "https://www.youtube.com/watch?v=DeAR_eGpXsM",
     "https://www.recruit.co.jp/employment/mid-career/interview/businessplanning-salesplanning/",
     "https://positive-ryouritsu.mhlw.go.jp/positivedb/intv_usagawa.html",
-    "https://www.facebook.com/kankokeizai/posts/%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%81%AE%E6%99%82%E4%BB%A3%E3%81%AB%E7%B5%8C%E5%96%B6%E8%80%85%E8%AD%98%E8%80%85%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC-%E3%83%AA%E3%82%AF%E3%83%AB%E3%83%BC%E3%83%88-%E3%82%B8%E3%83%A7%E3%83%96%E3%82%BA%E3%83%AA%E3%82%B5%E3%83%BC%E3%83%81%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC-%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E9%95%B7%E5%AE%87%E4%BD%90%E5%B7%9D%E9%82%A6%E5%AD%90%E6%B0%8F%E3%81%AB%E8%81%9E%E3%81%8F/901536471961706/",
-    "https://www.youtube.com/watch?v=DeAR_eGpXsM",
-    "https://www.kankokeizai.com/%E3%80%90%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E3%81%AE%E6%99%82%E4%BB%A3%E3%81%AB%E3%80%91%E7%B5%8C%E5%96%B6%E8%80%85%E3%83%BB%E8%AD%98%E8%80%85%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC-5/",
+    "https://callcenter-japan.com/magazine/2620.html",
     "https://www.recruit.co.jp/employment/mid-career/interview/",
     "https://x.com/kankokeizai/status/1866996970578964890",
-    "https://callcenter-japan.com/magazine/2620.html",
-    "https://recruit-holdings.com/ja/blog/post_155/",
-    "https://ja.wikipedia.org/wiki/出木場久征"
+    "http://jbrc.recruit.co.jp/"
    ],
    "engines": [
     "ddgs:google",
@@ -3817,8 +4220,8 @@
     "https://note.com/diversity_study/n/n4e9e69a4e9d0",
     "https://note.com/kuwa589/n/ncc3472cf2115?hl=en",
     "https://note.com/make_many_money/n/na8903cbee98b",
-    "https://note.com/happy_quince292/n/n84a58d0883f1",
     "https://note.com/beds24japan/n/n1f19c949f99c",
+    "https://note.com/happy_quince292/n/n84a58d0883f1",
     "https://note.com/escarando/n/na39bccb7fdcc"
    ],
    "engines": [
@@ -3842,7 +4245,7 @@
     "https://x.com/HRTechNews2022/status/1768389625067004076"
    ],
    "engines": [
-    "ddgs:yahoo",
+    "ddgs:bing",
     "yahoo_jp"
    ],
    "n_hits": 15
@@ -3851,14 +4254,14 @@
    "query": "site:linkedin.com リクルート(ジョブズリサーチセンター)",
    "results": [
     "https://www.linkedin.com/news/story/%E3%83%90%E3%82%A4%E3%83%88%E6%99%82%E7%B5%A6-10%E6%9C%88%E3%81%AF%E9%81%8E%E5%8E%BB%E6%9C%80%E9%AB%98%E6%9B%B4%E6%96%B0-5624626/",
-    "https://jp.linkedin.com/in/%E9%82%A6%E5%AD%90-%E5%AE%87%E4%BD%90%E5%B7%9D-368515148",
-    "https://jp.linkedin.com/in/ryosuke-higuchi-a050a1113",
-    "https://jp.linkedin.com/in/mihozono",
-    "https://jp.linkedin.com/in/watambo",
-    "https://jp.linkedin.com/in/%E7%B6%BE%E5%AD%90-%E6%A9%98-871b451b5",
     "https://jp.linkedin.com/in/yokoyama2621",
-    "https://jp.linkedin.com/in/manami-sotozaki-b5a746199",
-    "https://jp.linkedin.com/in/%E6%B7%B3%E4%BC%B8-%E8%8D%92%E6%9C%A8-83460b138",
+    "https://jp.linkedin.com/in/%E9%82%A6%E5%AD%90-%E5%AE%87%E4%BD%90%E5%B7%9D-368515148",
+    "https://jp.linkedin.com/in/watambo",
+    "https://jp.linkedin.com/in/ryosuke-higuchi-a050a1113",
+    "https://jp.linkedin.com/in/yosshi-",
+    "https://jp.linkedin.com/in/issei-odera-b09a9223",
+    "https://jp.linkedin.com/directory/companies/more",
+    "https://jp.linkedin.com/in/mihozono",
     "https://jp.linkedin.com/in/邦子-宇佐川-368515148"
    ],
    "engines": [
@@ -3874,12 +4277,12 @@
     "https://www.facebook.com/npocareerken/posts/%E3%82%B7%E3%82%A7%E3%82%A2%E6%8B%A1%E6%95%A3%E6%AD%93%E8%BF%8E%E3%81%97%E3%81%BE%E3%81%99-2023%E5%B9%B4%E5%BA%A6-%E7%B7%8F%E5%90%88%E3%82%B7%E3%83%B3%E3%83%9D%E3%82%B8%E3%82%A6%E3%83%A0%E5%A5%B3%E6%80%A7%E6%B4%BB%E8%BA%8D%E3%81%AE%E7%8F%BE%E6%B3%81%E3%82%92%E8%80%83%E3%81%88%E3%82%8B-%E3%81%84%E3%81%BE%E7%A7%81%E3%81%9F%E3%81%A1%E3%81%AF%E3%81%A9%E3%81%93%E3%81%BE%E3%81%A7%E3%81%8D%E3%81%9F%E3%81%AE%E3%81%8B%E9%96%8B%E5%82%AC%E6%97%A5%E6%99%82-2024%E4%BB%A4%E5%92%8C%EF%BC%96%E5%B9%B42%E6%9C%8820%E6%97%A5%E7%81%AB%E6%9B%9C-18%E6%99%8230%E5%88%862/777094184453606/",
     "https://www.facebook.com/setouchi.hr.forum/posts/%E4%BA%BA%E6%9D%90%E6%88%A6%E7%95%A5%E3%81%AF%E7%B5%8C%E5%96%B6%E8%AA%B2%E9%A1%8C%E8%A7%A3%E6%B1%BA%E3%81%AE%E7%AA%81%E7%A0%B4%E5%8F%A3%E3%81%AB%E3%81%AA%E3%82%8B%E3%81%8B%E5%A4%96%E9%83%A8%E4%BA%BA%E6%9D%90%E6%B4%BB%E7%94%A8%E3%82%92%E5%90%AB%E3%82%80%E4%BA%BA%E6%9D%90%E6%88%A6%E7%95%A5%E3%81%AE%E8%80%83%E3%81%88%E6%96%B9%E3%82%84%E4%BA%8B%E4%BE%8B%E3%82%92%E5%AD%A6%E3%81%B6%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%AD%E7%AD%89%E5%90%91%E3%81%91%E3%82%BB%E3%83%9F%E3%83%8A%E3%83%BC%E3%82%92%E9%96%8B%E5%82%AC%E3%81%97%E3%81%BE%E3%81%99%E5%9B%9B%E5%9B%BD%E7%B5%8C%E6%B8%88%E7%94%A3%E6%A5%AD%E5%B1%80%E3%81%95%E3%81%BE%E3%82%88%E3%82%8A%E3%81%94%E7%B4%B9%E4%BB%8B%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F/122134442007167874/",
     "https://www.facebook.com/npocareerken/?locale=ja_JP",
-    "https://www.facebook.com/tsukubajapan/posts/1747814508735065/",
-    "https://www.facebook.com/Shushoku.mirai/",
     "https://www.facebook.com/tamakigeneki/posts/株式会社リクルート-ジョブズリサーチセンター-センター長の宇佐川邦子さんを講師にお招きし人材不足時代に効く新しい働き方についてレクチャーいただきますフルタイムア/5506819549342512/",
+    "https://www.facebook.com/Shushoku.mirai/",
     "https://www.facebook.com/pages/株式会社リクルートジョブズ/342065372550405/",
-    "https://www.facebook.com/sakiko.fukunaka/",
-    "https://www.facebook.com/abilitainc/"
+    "https://www.facebook.com/worksinstitute/",
+    "https://www.facebook.com/tsukubajapan/posts/1747814508735065/",
+    "https://www.facebook.com/VAWWRAC/posts/1571420853242561/"
    ],
    "engines": [
     "ddgs:google",
@@ -3891,18 +4294,18 @@
    "query": "リクルート(ジョブズリサーチセンター) note 社長",
    "results": [
     "https://note.com/bml_bml_2000/n/n07014cb03e30",
-    "https://note.com/takeuchi_keita/n/nabda867ba5bc",
     "https://jbrc.recruit.co.jp/",
-    "https://service.jinjibu.jp/news/detl/7591/",
     "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "https://service.jinjibu.jp/news/detl/7591/",
+    "https://note.com/takeuchi_keita/n/nabda867ba5bc",
+    "https://www.recruit.co.jp/newsroom/recruitjobs/press/pr20131001_528/",
     "https://note.com/recruit_pd/n/nd3ed937bbba0",
     "https://note.com/gaku_onomura/n/n068390ac4b8b",
     "https://www.nikkei.com/article/DGXZRSP654261_Y3A420C2000000/",
-    "https://www.recruit.co.jp/blog/culture/20190627_165.html",
-    "http://jbrc.recruit.co.jp/"
+    "https://www.recruit.co.jp/service/souken/service_entry-3/"
    ],
    "engines": [
-    "ddgs:yahoo",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 16
@@ -3911,14 +4314,14 @@
    "query": "リクルート(ジョブズリサーチセンター) X 投稿",
    "results": [
     "https://x.com/Recruit_works",
-    "https://jbrc.recruit.co.jp/",
     "https://www.works-i.com/research/labour/column/roundup/detail033.html",
     "https://k-tai.watch.impress.co.jp/docs/news/1527079.html",
-    "https://www.recruit.co.jp/newsroom/recruitjobs/press/pr20131001_528/",
-    "https://cdn.p.recruit.co.jp/terms/jbr-t-1002/index.html",
-    "http://twitter.com/jinjibujp",
+    "https://ilo-inc.jp/articles/x-job-change-posts-what-gets-saved/",
     "https://x.com/Recruit_PR",
-    "http://jbrc.recruit.co.jp/",
+    "https://jinjibu.jp/news/detl/9677/",
+    "https://www.recruit.co.jp/blog/",
+    "https://www.reddit.com/r/jobs/comments/1mem01k/hiring_manager_twitterx_post_about_applications/",
+    "https://www.recruit.co.jp/service/souken/service_entry-3/",
     "https://www.works-i.com/"
    ],
    "engines": [
@@ -3929,160 +4332,446 @@
   }
  ],
  "missing": {
-  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
-  "資本金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
-  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
-  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
-  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
-  "許認可": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
-  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）"
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "資本金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "許認可": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）"
  },
  "new_this_run": {
-  "料金": [
+  "売り方": [
    {
-    "quote": "サービス内容、料金体系など、お気軽に",
-    "url": "https://fujiarte.co.jp/seminar/post-553",
+    "quote": "営業利益: 3,800億円",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "サービスや料金体系など、ご不明点を直接ご相談したい方はこちらから",
-    "url": "https://fujiarte.co.jp/seminar/post-553",
+    "quote": "会員登録など簡単な作業でお金がもらえるお得なキャッシュバックキャンペーンを紹介しています！以下の記事をご覧ください！",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "リクルートの歴史は意外にも長く、1960年に東大の学生新聞の広告代理店として設立されたのがルーツです",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "人材領域では、個人ユーザーの求職活動と企業クライアントの採用活動を支援するマッチングプラットフォームの運営と、人材紹介サービスなどを展開しています",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "以下、リクルートを構成する主要7社について、事業内容や社風などを基にご紹介します",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "人材紹介業の営業は、取引先企業の採用責任者など、職位の高い人と向き合います",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "広告・制作事業であるため、社員には大手広告代理店からの転職者、内定者が多くいます",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "今回は人材業界の市場規模を、主要3業界（人材派遣業、人材紹介業、再就職支援業）のデータをもとに考察していきます",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "まずは人材ビジネス3業界（人材派遣業、人材紹介業、再就職支援業）の市場規模を、2019年度の統計を踏まえて解説いたします",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2019年度の人材紹介業の市場規模は、3,080億円（同1.7％増）",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "人材紹介業は、人材派遣業と比較すると人材業界での売上高は小さいのが現状です",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "同じく矢野経済研究所の調査によると、2010年度の人材紹介業の市場規模は前年度比111.8％の850 億円",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "人材関連ビジネス市場規模の推移(人材紹介)",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "人材ビジネス3業界のうち、人材派遣業と人材紹介業は好況時に市場が拡大する傾向",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "人材業界3ビジネスのうち、近年続いているのが「人材派遣業者の人材紹介業への参入」です",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "【企業分析】 リクルート ホールディングス｜kabuya66 - note 【企業分析】 リクルート ホールディングス｜kabuya66 - note note https://note.com > ビジネス > ビジネス全般",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
     "pass": 3,
     "first_seen": "2026-12-01"
    }
   ],
   "採用・人数": [
    {
-    "quote": "各々の業界の特色を踏まえ、求人・採用活動、人材育成・定着、さらに定着促進のための従業員満足のメカニズム等、「雇用に関する課題とその解決に向けた新たな取り組み」をテーマに講演・提言を行う",
-    "url": "https://fujiarte.co.jp/seminar/post-553",
+    "quote": "先進的なテクノロジ ーを活用したオンライン求人プラットフォームの運営や、人材ビジネス に関するソリューションの提供により、個人ユーザーの求職活動と中小企業を含む企業の採用活動をサポートしています",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "採用方法比較リスト、外国人雇用ハンドブックなど資料をダウンロード頂けます",
-    "url": "https://fujiarte.co.jp/seminar/post-553",
+    "quote": "人材領域では、個人ユーザーの求職活動と企業クライアントの採用活動を支援するマッチングプラットフォームの運営と、人材紹介サービスなどを展開しています",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "人材紹介業の営業は、取引先企業の採用責任者など、職位の高い人と向き合います",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "新卒採用について「ロマンとそろばん、どちらかに秀でている人を取りたい」と社員が語るように、社員は、ロマンを熱く語る人と、論理的思考力に優れた人の2パターンに大きく分かれるようです",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "採用HPの社員のインタビューにも「成長し続け、キラキラと働く人になりたい」と語る社員がいます",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "日本も含め米国や欧州では経済活動の回復が継続し、 前年に比べ人材採用が活発となり、増収増益になりました",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "株主構成": [
+   {
+    "quote": "設立年:1963年、2014年上場",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "主要株主:凸版印刷 6.76%、電通 3.76%、大日本印刷 3.47%、リクルートグループ社員持株会 2.80%、TBSテレビ 1.99%、日本テレビ放送網 1.99%、エヌ・ティ・ティ・データ 1.88%",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2019年 イギリスのSyft Onlineを子会社化",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "ダイエーグループ入りの際、ダイエーは「もの言わぬ株主」に徹する代わりに負債の肩代わりはしない立場をとった",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "発言": [
+   {
+    "quote": "代表者: 出木場久征(代表取締役社長兼CEO)",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "また、人材のなかでも正社員を扱うことから、自分の未来に対してもビジョンを持つ社員が多く、「自分のなりたい将来像」を熱く語る人が多いようです",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "以前社長が、ある事業コンテストの公表において「ロマンとそろばんを掛け合わせて考えたか」という趣旨の発言をしており、社内でもこの言葉を耳にすることは少なくないようです",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "新卒採用について「ロマンとそろばん、どちらかに秀でている人を取りたい」と社員が語るように、社員は、ロマンを熱く語る人と、論理的思考力に優れた人の2パターンに大きく分かれるようです",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "採用HPの社員のインタビューにも「成長し続け、キラキラと働く人になりたい」と語る社員がいます",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "出木場 久征（いでこば ひさゆき、1975年〈昭和50年〉4月22日 - ）が代表取締役社長兼CEOを務める",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2019年に取締役就任、2020年より副社長執行役員を兼任し、ファイナンス本部、事業本部（COO）を担当",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2021年より代表取締役社長兼CEO",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "1988年の、戦後最大級の疑獄事件ともいわれたリクルート事件の後、創業者である江副が経営から退くと共に、大手スーパー・ダイエーの創業者・社長（当時）の中内㓛へ保有株式が譲渡され、ダイエーの系列下に入ったが、ダイエーグループの業績悪化などにより2000年ごろに離脱している",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "創業年度": [
+   {
+    "quote": "設立年:1963年、2014年上場",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "リクルートの歴史は意外にも長く、1960年に東大の学生新聞の広告代理店として設立されたのがルーツです",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "これが、リクルートグループが創業より大切にしビジネスのエンジンとして活用してきたビジネスモデルです",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "1988年の、戦後最大級の疑獄事件ともいわれたリクルート事件の後、創業者である江副が経営から退くと共に、大手スーパー・ダイエーの創業者・社長（当時）の中内㓛へ保有株式が譲渡され、ダイエーの系列下に入ったが、ダイエーグループの業績悪化などにより2000年ごろに離脱している",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "2018年4月1日には、グループ組織再編を行い、HRテクノロジー事業、メディア&ソリューション事業、人材派遣事業の3つの戦略ビジネスユニットを新たに構成するとともに、それぞれの事業統括会社を設立した",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
     "pass": 3,
     "first_seen": "2026-12-01"
    }
   ],
   "売上・規模": [
    {
-    "quote": "200名​​",
-    "url": "https://fujiarte.co.jp/seminar/post-553",
+    "quote": "売上高: 2.9兆円",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "各々の業界の特色を踏まえ、求人・採用活動、人材育成・定着、さらに定着促進のための従業員満足のメカニズム等、「雇用に関する課題とその解決に向けた新たな取り組み」をテーマに講演・提言を行う",
-    "url": "https://fujiarte.co.jp/seminar/post-553",
+    "quote": "営業利益: 3,800億円",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "(2)著作権、商標権、プライバシー権、氏名権、肖像権、名誉等の他人の権利を侵害する行為",
-    "url": "https://cdn.p.recruit.co.jp/terms/jbr-t-1002/index.html",
+    "quote": "従業員数: 51,757人",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "3.本サイト上にて使用されている商標、商品・サービス名称等は、当社または当社と提携等を行う第三者の登録商標であり、これらを当社の事前の承諾なく使用することはできないものとします",
-    "url": "https://cdn.p.recruit.co.jp/terms/jbr-t-1002/index.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ],
-  "売り方": [
-   {
-    "quote": "Zoomを使用したオンライン形式でのセミナーになります",
-    "url": "https://fujiarte.co.jp/seminar/post-553",
+    "quote": "海外売上高比率が40%以上を超える",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "今回は “製造業における人手不足を解消する外国人活用”をテーマに、2回のオンラインセミナーを開催します",
-    "url": "https://fujiarte.co.jp/seminar/post-553",
+    "quote": "緑のキャラクターで有名な「SUUMO」を持つ、販促メディア業務のカンパニー",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "9月16日開催セミナー詳細はこちらから",
-    "url": "https://fujiarte.co.jp/seminar/post-553",
+    "quote": "人材業界の市場規模は7兆128億円",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "外国人材を活用することで、どのようなメリットを得ることができるのか、事例とともにご紹介します",
-    "url": "https://fujiarte.co.jp/seminar/post-553",
+    "quote": "2019年度の人材派遣業の市場規模は、6兆6,800億円（前年度比4.7％増）",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "セミナー事務局 担当：貴田・牧野・南方（きだ・まきの・なんぽう）TEL：06-6314-6307",
-    "url": "https://fujiarte.co.jp/seminar/post-553",
+    "quote": "2019年度の人材紹介業の市場規模は、3,080億円（同1.7％増）",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "1.本サイト上に掲載されている文章、画像、映像、音声、プログラム等の全てのコンテンツについての著作権等の権利は当社または当社が提携等を行う第三者に帰属するものとします",
-    "url": "https://cdn.p.recruit.co.jp/terms/jbr-t-1002/index.html",
+    "quote": "人材紹介業は、人材派遣業と比較すると人材業界での売上高は小さいのが現状です",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "3.本サイト上にて使用されている商標、商品・サービス名称等は、当社または当社と提携等を行う第三者の登録商標であり、これらを当社の事前の承諾なく使用することはできないものとします",
-    "url": "https://cdn.p.recruit.co.jp/terms/jbr-t-1002/index.html",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ],
-  "検索結果の抜粋": [
-   {
-    "quote": "リクルートジョブズ 「企業分析」 OpenWork — リクルートジョブズ 「企業分析」 OpenWork OpenWork https://www.openwork.jp > ... > リクルートジョブズ",
-    "url": "https://www.openwork.jp/a0910000002ZSOo/analysis/",
+    "quote": "同じく矢野経済研究所の調査によると、2010年度の人材紹介業の市場規模は前年度比111.8％の850 億円",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "ジョブズリサーチセンター 「オープンデータ」のご利用 ... — ジョブズリサーチセンター 「オープンデータ」のご利用 ... 株式会社リクルート https://cdn.p.recruit.co.jp > terms > jbr-t-1002",
-    "url": "https://cdn.p.recruit.co.jp/terms/jbr-t-1002/index.html",
+    "quote": "2019年度の再就職支援業市場の市場規模は、248億円（同3.3％増）",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "社員紹介 事業企画・営業企画（旅行領域）｜キャリア採用 — 社員紹介 事業企画・営業企画（旅行領域）｜キャリア採用 株式会社リクルート https://www.recruit.co.jp > ... > 社員インタビュー",
-    "url": "https://www.recruit.co.jp/employment/mid-career/interview/businessplanning-salesplanning/",
+    "quote": "業界動向SEARCH.COMの2018〜2019年のデータを参考に、売上別の人材紹介会社ランキングをまとめました",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "売上高は前年度比26.54%増の2,871,705百万円になりました",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "営業利益は132.36%増の378,929百万円になりました",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "このため、リクルートはダイエーより来た高木邦夫の下、バブル期の不動産やノンバンク事業の失敗で94年3月期に約1兆4000億円あった有利子負債を自力で完済した",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
     "pass": 3,
     "first_seen": "2026-12-01"
    }
   ],
   "製造業の顧客": [
    {
-    "quote": "【開催終了】緊急提言！人手不足に襲われる製造業の “次の一手”としての外国人材活用 | 製造業の人材派遣会社ならフジアルテ",
-    "url": "https://fujiarte.co.jp/seminar/post-553",
+    "quote": "日本並びに欧州、 米国および豪州で構成され、事務職派遣、製造業務・軽作業の派遣ならびに各種専門職の派遣などの総合的な人材派遣サービス事業を世界各国で展開しています",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "【開催終了】緊急提言！人手不足に襲われる製造業の “次の一手”としての外国人材活用",
-    "url": "https://fujiarte.co.jp/seminar/post-553",
+    "quote": "人材紹介業の営業は、取引先企業の採用責任者など、職位の高い人と向き合います",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "料金": [
+   {
+    "quote": "売上高は前年度比26.54%増の2,871,705百万円になりました",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "今回は “製造業における人手不足を解消する外国人活用”をテーマに、2回のオンラインセミナーを開催します",
-    "url": "https://fujiarte.co.jp/seminar/post-553",
+    "quote": "営業利益は132.36%増の378,929百万円になりました",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【企業分析】リクルートホールディングス｜kabuya66",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "第1部 「緊急提言！人手不足に襲われる製造業の“次の一手”としての外国人材活用」",
-    "url": "https://fujiarte.co.jp/seminar/post-553",
+    "quote": "事業内容: 持株会社(人材領域、非人材領域（販促領域）、機能会社)",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "本社: 日本🇯🇵東京都千代田区丸の内グラントウキョウサウスタワー内",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "代表者: 出木場久征(代表取締役社長兼CEO)",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "主要株主:凸版印刷 6.76%、電通 3.76%、大日本印刷 3.47%、リクルートグループ社員持株会 2.80%、TBSテレビ 1.99%、日本テレビ放送網 1.99%、エヌ・ティ・ティ・データ 1.88%",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "会員登録など簡単な作業でお金がもらえるお得なキャッシュバックキャンペーンを紹介しています！以下の記事をご覧ください！",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "株式会社リクルートホールディングス（英: Recruit Holdings Co.,Ltd.）は、求人広告、人材派遣、販売促進、ITソリューションなどのサービスを手掛けるリクルートグループの持株会社である。海外売上高比率が40%以上を超える。日経平均株価およびTOPIX Core30、JPX日経インデックス400の構成銘柄の一つ",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "本社が入居するグラントウキョウサウスタワー",
+    "url": "https://note.com/kabuya66/n/n575e94b8ee7b",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ジョブズリサーチセンター が「女性の就業に関する1万人調査 ... — ジョブズリサーチセンター が「女性の就業に関する1万人調査 ... 日本経済新聞 https://www.nikkei.com > article",
+    "url": "https://www.nikkei.com/article/DGXZRSP654261_Y3A420C2000000/",
     "pass": 3,
     "first_seen": "2026-12-01"
    }
   ]
  },
- "runs": 19,
+ "runs": 20,
  "first_researched_at": "2026-11-04T15:01:03.053458+00:00"
 }

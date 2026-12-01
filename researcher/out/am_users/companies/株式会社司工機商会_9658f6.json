@@ -1,0 +1,416 @@
+{
+ "name": "株式会社司工機商会",
+ "aliases": [],
+ "context": "ipros_all:少量",
+ "researched_at": "2026-12-01T14:00:37.391394+00:00",
+ "official_url": "https://tukasakoki.net",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "小島　富美",
+    "url": "https://tukasakoki.net/companyoutline/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "6名",
+    "url": "https://tukasakoki.net/companyoutline/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "愛知県名古屋市熱田区神宮4丁目1番31号",
+    "url": "https://tukasakoki.net/companyoutline/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "・切削工具の販売 ・機械工具の販売 ・現場周辺備品等の販売",
+    "url": "https://tukasakoki.net/companyoutline/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "弊社が提供する取扱製品及び製作メーカーについて紹介します",
+    "url": "https://tukasakoki.net/",
+    "pass": 1
+   },
+   {
+    "quote": "メーカー標準品をはじめ、特殊製作品（超硬製品、ハイス製品、ダイヤ及びCBNなどのドリル・エンドミル・リーマー・サイドカッター等）多種少量から、大量の注文にもご対応させていただきます",
+    "url": "https://tukasakoki.net/",
+    "pass": 1
+   },
+   {
+    "quote": "最新技術を取り入れた製品を通じて、業務の最適化とコスト削減を支援しています",
+    "url": "https://salesnow.jp/db/companies/jcbuyg7cwye48rbt",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "メーカー標準品をはじめ、特殊製作品（超硬製品、ハイス製品、ダイヤ及びCBNなどのドリル・エンドミル・リーマー・サイドカッター等）多種少量から、大量の注文にもご対応させていただきます",
+    "url": "https://tukasakoki.net/",
+    "pass": 1
+   },
+   {
+    "quote": "司工機商会は特殊切削工具を専門とした商社として、特殊製作をした特注品の販売、再研磨等手掛けております",
+    "url": "https://tukasakoki.net/service/",
+    "pass": 1
+   },
+   {
+    "quote": "工具の一部（角度やR等）がオーダーメイド可能なアイテムがあり、オーダーメイド加工含めて納期はノンコートであれば１週間程度、コーティング品でも２週間程度で入手が可能となっております",
+    "url": "https://tukasakoki.net/service/",
+    "pass": 1
+   },
+   {
+    "quote": "オーダーメイド品ではない標準仕様のものはさらに早くお手元に届きます",
+    "url": "https://tukasakoki.net/service/",
+    "pass": 1
+   },
+   {
+    "quote": "その他アイテムは受注生産アイテムになります",
+    "url": "http://tukasakoki.net/wp-content/uploads/2024/04/TCC.pdf",
+    "pass": 2
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "切削工具、航空機用切削工具の事ならお任せください",
+    "url": "https://tukasakoki.net/",
+    "pass": 1
+   },
+   {
+    "quote": "特に航空機用特殊切削工具に関しては50年以上の経験があります",
+    "url": "https://tukasakoki.net/",
+    "pass": 1
+   },
+   {
+    "quote": "一部航空機産業向け特殊工具を標準在庫として常備しております",
+    "url": "https://tukasakoki.net/service/",
+    "pass": 1
+   },
+   {
+    "quote": "主に航空機の組立分野で実用的な工具となっておりますので、一度ご覧下さい",
+    "url": "https://tukasakoki.net/service/",
+    "pass": 1
+   },
+   {
+    "quote": "工作機械・ウォータージェット・バニシングツール・産業用ロボット",
+    "url": "https://tukasakoki.net/%E5%8F%96%E6%89%B1%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "材質 :SKH51",
+    "url": "http://tukasakoki.net/wp-content/uploads/2024/04/TCC.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "材質: SKH51 | 1",
+    "url": "http://tukasakoki.net/wp-content/uploads/2024/04/TSND.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "材質 : SKH56",
+    "url": "http://tukasakoki.net/wp-content/uploads/2024/04/THSND.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "材質 : SKH51",
+    "url": "http://tukasakoki.net/wp-content/uploads/2024/04/TSTD.pdf",
+    "pass": 2
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "E-mail: tukasa@lilac.ocn.ne.jp",
+    "url": "http://tukasakoki.net/wp-content/uploads/2024/04/TSTD.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "切削工具専門商社 司工機商会｜お問い合わせ",
+    "url": "http://www.tukasakoki.net/mailform.htm",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社概要 | 司工機商会ホームページ切削工具専門商社 株式会社 司工機商会 会社案内司工機株式会社 - 会社概要株式会社司工機商会の会社概要・従業員5名【2026年最新】| SalesNow D...会社概要 - tsukasaya-store.net株式会社司工機商会（愛知県）の会社概要・役員 | Compalyze会社概要｜司工機株式会社 — アクセス 公共交通機関で来られる場合 名古屋市営地下鉄名城線伝馬町駅徒歩5分 名鉄神宮前駅より 徒歩10分 司工機商会、会社案内及び会社経歴紹介のページです。 企業プロフィール 企業名 司工機株式会社 企業名かな つかさこうき 住所 〒444-2215 愛知県豊田市中垣内町高瀬5番地1 代表者名 代表取締役社長 宮田 義弘 ホームページ 司工機株式会社のホームページ Dec 5, 2025 · 株式会社司工機商会の会社概要・事業内容。従業員数約5",
+    "url": "https://tukasakoki.net/companyoutline/",
+    "pass": 3
+   },
+   {
+    "quote": "切削工具専門商社 株式会社 司工機商会 会社案内 — 司工機商会、会社案内及び会社経歴紹介のページです。",
+    "url": "http://www.tukasakoki.net/corpinfo.htm",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社司工機商会の会社概要・従業員5名【2026年最新】| SalesNow D... — Dec 5, 2025 · 株式会社司工機商会の会社概要・事業内容。従業員数約5人（推定）、1954-09設立、未上場。SalesNow DBで最新の企業データを無料で確認。",
+    "url": "https://salesnow.jp/db/companies/jcbuyg7cwye48rbt",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - tsukasaya-store.net株式会社司工機商会（愛知県）の会社概要・役員 | Compalyze会社概要｜司工機株式会社 — 切削工具・モノづくりアイテム専門としたツカサヤ。ドリル、アーバー、フライスチップなどお探しの皆さま、ぜひご利用 ... Jul 27, 2026 · 〒456-0031 愛知県名古屋市熱田区に本社を置く株式会社司工機商会の企業情報。株式会社司工機商会は、切削工具の販売を中核に、機械工具、加工機、製造現場周辺の備品・消耗品を扱う専門商社である。卸売・商社 (機械・設備)、1954年設立、社会保険被保険者数5名。代表者 小島富美。役員1名 ... 司工機株式会社 愛知県豊田市中垣内町高瀬5-1 TEL：0565-58-3066",
+    "url": "https://www.tsukasaya-store.net/shop/helps/view/1",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社司工機商会（愛知県）の会社概要・役員 | Compalyze — Jul 27, 2026 · 〒456-0031 愛知県名古屋市熱田区に本社を置く株式会社司工機商会の企業情報。株式会社司工機商会は、切削工具の販売を中核に、機械工具、加工機、製造現場周辺の備品・消耗品を扱う専門商社である。卸売・商社 (機械・設備)、1954年設立、社会保険被保険者数5名。代表者 小島富美。役員1名 ...",
+    "url": "https://compalyze.co.jp/company/4180001022294",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 司工機商会ホームページ — 弊社に興味をお持ちいただきありがとうございます。お問い合わせいただきました内容は、弊社の掲げる個人情報保護方針に沿って管理し、お客様の同意なく第三者に開示・提供することはございません。詳細につきましては、当サイトの「プライバシーポリシー」をご参照ください。",
+    "url": "http://tukasakoki.net/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "切削工具専門商社 司工機商会｜お問い合わせ — また、お急ぎの際は下記電話番号へご連絡下さい。 株式会社 司工機商会 TEL： 052-681-5051",
+    "url": "http://www.tukasakoki.net/mailform.htm",
+    "pass": 3
+   },
+   {
+    "quote": "切削工具専門商社 司工機商会｜お問い合わせ – 特殊切削工具 メーカー... — Oct 14, 2025 · お気軽にお問い合わせください。 052-681-5051 受付時間 9:00-17:00 [ 土日祝除く ] お問い合わせ お気軽にお問い合わせください司工機商会は特殊切削工具を専門とした商社として、特殊製作をした特注品の販売、再研磨等手掛けております。また、各メーカーの標準切削工具も取り扱っております ...",
+    "url": "https://ascqp.cunei.org/切削工具専門商社-司工機商会お問い合わせ-特殊/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://tukasakoki.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tukasakoki.net/service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tukasakoki.net/companyoutline/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tukasakoki.net/companyoutline/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tukasakoki.net/%E5%8F%96%E6%89%B1%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tukasakoki.net/new-products-info-20180201/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://tukasakoki.net/wp-content/uploads/2024/04/TCC.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "http://tukasakoki.net/wp-content/uploads/2024/04/TSND.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "http://tukasakoki.net/wp-content/uploads/2024/04/THSND.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "http://tukasakoki.net/wp-content/uploads/2024/04/TSTD.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "http://tukasakoki.net/wp-content/uploads/2023/04/2023STS.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "http://www.tukasakoki.net/corpinfo.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://salesnow.jp/db/companies/jcbuyg7cwye48rbt",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.tukasakoki.net/mailform.htm",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "http://tsukasa-shokai.co.jp/contact.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "司工機商会 取扱製品 試作 小ロット",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "司工機商会 会社概要 事業内容",
+   "results": [
+    "https://tukasakoki.net/companyoutline/",
+    "http://www.tukasakoki.net/corpinfo.htm",
+    "https://salesnow.jp/db/companies/jcbuyg7cwye48rbt",
+    "https://www.tsukasaya-store.net/shop/helps/view/1",
+    "https://compalyze.co.jp/company/4180001022294",
+    "https://www.atengineer.com/pr/tsukasa-koki/company",
+    "https://www.kensetumap.com/company/312860/profile.php"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "司工機商会 お問い合わせ メール",
+   "results": [
+    "http://tukasakoki.net/contact/",
+    "http://www.tukasakoki.net/mailform.htm",
+    "http://tsukasa-shokai.co.jp/contact.html",
+    "https://ascqp.cunei.org/切削工具専門商社-司工機商会お問い合わせ-特殊/",
+    "https://tsukasak.jp/contact/",
+    "https://sugu-tsukasa.co.jp/contact.html",
+    "https://tsukasa-kogyou.com/contact/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 司工機商会",
+   "results": [
+    "https://note.com/tag/酒蔵めぐり",
+    "https://note.com/clipcorporation/n/nca78525a8096",
+    "https://note.com/z_hortulanus/n/n478301f1e12c",
+    "https://note.com/clipcorporation/n/n265f7fe4f42f",
+    "https://note.com/chikama_teppei/n/nd5b65fb5e514",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/wadakura/n/nf1f2f73653b5"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 司工機商会",
+   "results": [
+    "https://x.com/rokkotsukasa",
+    "https://x.com/nihonsakeshokai/status/2125949005289160942",
+    "https://help.x.com/zh-cn/using-x",
+    "https://x.com/abakamromasaga/status/2126796498998591974",
+    "https://x.com/hashtag/shraddha",
+    "https://x.com/paygoddesslilly/status/2115668034924781701",
+    "https://x.com/YASUHISA_KOKI"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 司工機商会",
+   "results": [
+    "https://jp.linkedin.com/in/司恩-悠羽-837222123",
+    "https://www.linkedin.com/pub/dir/機/+",
+    "https://jp.linkedin.com/in/司-平井-2802b0315",
+    "https://www.linkedin.com/in/sijia-gao-2bb706101",
+    "https://mx.linkedin.com/in/ana-lin-latintender",
+    "https://ro.linkedin.com/in/silvia-maican-0989a117",
+    "https://cn.linkedin.com/in/占峰-司-722536159"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 司工機商会",
+   "results": [
+    "https://www.facebook.com/eikichi.yamamoto.5/",
+    "https://www.facebook.com/司工機株式会社-109396054533061/",
+    "https://www.facebook.com/p/株式会社-司鋼商会-100042391545373/",
+    "https://www.facebook.com/profile.php/?id=61580718029360",
+    "https://www.facebook.com/profile.php/?id=100042391545373",
+    "https://www.facebook.com/株式会社大成工機商会-1618563495041348/",
+    "https://www.facebook.com/daifukukiko/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "司工機商会 note 社長",
+   "results": [
+    "http://tukasakoki.net/",
+    "http://www.tukasakoki.net/corpinfo.htm",
+    "https://compalyze.co.jp/company/4180001022294",
+    "https://www.atengineer.com/pr/tsukasa-koki/company",
+    "https://www.tsukasaya-store.net/shop/helps/view/1",
+    "https://shikosyokai.com/",
+    "https://shikosyokai.com/company-info/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "司工機商会 X 投稿",
+   "results": [
+    "http://tukasakoki.net/",
+    "https://www.instagram.com/shiko4500/",
+    "https://tukasakoki.net/companyoutline/",
+    "https://www.info7.biz/司工機商会",
+    "https://x.com/sentoukishoukai",
+    "https://x.com/IKK_1974/status/2076816355236696131",
+    "https://shikosyokai.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像5件／外部4頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式6頁／PDF・画像5件／外部4頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式6頁／PDF・画像5件／外部4頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式6頁／PDF・画像5件／外部4頁・検索9回）"
+ }
+}

@@ -1,0 +1,1539 @@
+{
+ "name": "Teltonika Networks",
+ "aliases": [],
+ "context": "旧営業リスト｜既存設備に追加できる軽量IoT｜未接触",
+ "researched_at": "2026-12-01T13:17:22.024301+00:00",
+ "official_url": "https://www.teltonika-networks.com/",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒105-0014 東京都港区芝2丁目29番11号 高浦ビル3F",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000182425.html",
+    "pass": 3
+   },
+   {
+    "label": "本社所在地",
+    "value": "東京都港区芝二丁目29番11号\n高浦ビル3階",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000182425.html",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "設立",
+    "value": "設立：2022年01月",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000182425.html",
+    "pass": 3
+   },
+   {
+    "label": "創業",
+    "value": "創業：1998年（約28年の実績）",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000182425.html",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Roll out with instant auto-provisioning the moment devices power up anywhere in the world.",
+    "url": "https://www.teltonika-networks.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how an open ecosystem future-proofs your infrastructure and cuts total cost of ownership.",
+    "url": "https://www.teltonika-networks.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our ecosystem provides the reliable core for projects of every size. Discover how partners across the globe use Teltonika connectivity hardware and RMS to keep their businesses moving.",
+    "url": "https://www.teltonika-networks.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Auto-failover between redundant operators to prevent downtime. Ensure mission-critical systems stay continuously online.",
+    "url": "https://www.teltonika-networks.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A dedicated portal for our partners to submit direct support tickets and receive personalized project assistance.",
+    "url": "https://www.teltonika-networks.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore our latest product updates, deep-dive case studies, and expert insights from",
+    "url": "https://www.teltonika-networks.com/",
+    "pass": 1
+   },
+   {
+    "quote": "IoT isn’t always easy or simple. Don’t worry, we’re here to help. Reach out to our support team and get your questions answered and problems solved!",
+    "url": "https://www.teltonika-networks.com/support/product-support",
+    "pass": 1
+   },
+   {
+    "quote": "*Support is provided in English and Lithuanian",
+    "url": "https://www.teltonika-networks.com/support/product-support",
+    "pass": 1
+   },
+   {
+    "quote": "We’re here to provide you with reliable and comprehensive support – even after our products have left the warehouse!",
+    "url": "https://www.teltonika-networks.com/support/product-support",
+    "pass": 1
+   },
+   {
+    "quote": "Below you’ll find 3 support channels to choose from. The VIP Helpdesk is available for clients who purchased directly from us, and for those who didn't – the Community Support forum and Wiki Knowledge Base are excellent information and help resources for our products.",
+    "url": "https://www.teltonika-networks.com/support/product-support",
+    "pass": 1
+   },
+   {
+    "quote": "Extensive directory of user manuals, configuration guides, and more helpful resources about using our products.",
+    "url": "https://www.teltonika-networks.com/support/product-support",
+    "pass": 1
+   },
+   {
+    "quote": "We're constantly looking for new tools and ways to improve our services. Help us get better by dropping a few lines.",
+    "url": "https://www.teltonika-networks.com/support/product-support",
+    "pass": 1
+   },
+   {
+    "quote": "DATA PROCESSING AGREEMENT",
+    "url": "https://www.teltonika-networks.com/about-us/policies-certificates",
+    "pass": 1
+   },
+   {
+    "quote": "RECRUITMENT DATA POLICY",
+    "url": "https://www.teltonika-networks.com/about-us/policies-certificates",
+    "pass": 1
+   },
+   {
+    "quote": "Product maintenance policy",
+    "url": "https://www.teltonika-networks.com/about-us/policies-certificates",
+    "pass": 1
+   },
+   {
+    "quote": "We are always ready to change and adapt to new circumstances. We not only seek solutions but also explore opportunities that inspire new ideas and provide value to our customers.",
+    "url": "https://www.teltonika-iot-group.com/mission-vision-values",
+    "pass": 1
+   },
+   {
+    "quote": "We believe that true strength is found in honesty and trust. We don't just talk but deliver on our promises, and we listen to every word with sincere care.",
+    "url": "https://www.teltonika-iot-group.com/mission-vision-values",
+    "pass": 1
+   },
+   {
+    "quote": "President of the Teltonika company group",
+    "url": "https://www.teltonika-iot-group.com/career",
+    "pass": 1
+   },
+   {
+    "quote": "Freedom of expression",
+    "url": "https://www.teltonika-iot-group.com/career",
+    "pass": 1
+   },
+   {
+    "quote": "In sales, every day has the potential to change your life. This excitement keeps driving me forward, motivating me to grow and succeed in both my personal and professional life. I'm grateful that, by chance and a timely recommendation, I applied for a vacant position at Teltonika. Now I can prove to myself that I am capable of achieving much more.",
+    "url": "https://www.teltonika-iot-group.com/career",
+    "pass": 1
+   },
+   {
+    "quote": "What makes this job especially rewarding for me is the dynamic nature of the work and the company’s ambitious goals in the global market – goals that I’m proud to contribute to.",
+    "url": "https://www.teltonika-iot-group.com/career",
+    "pass": 1
+   },
+   {
+    "quote": "I’ve been working in electronics design at Teltonika for more than seven years. My journey here started with an internship, after which I became an electronics engineer and spent several years working on circuit, PCB, and antenna design, as well as product improvement. During that time, both the team and I grew.",
+    "url": "https://www.teltonika-iot-group.com/career",
+    "pass": 1
+   },
+   {
+    "quote": "Later, I became a team lead, and recently I took on a new challenge – building an integrated circuit (IC) design department from scratch. This is a field that is still developing in Lithuania, so it feels like an exciting new professional journey.",
+    "url": "https://www.teltonika-iot-group.com/career",
+    "pass": 1
+   },
+   {
+    "quote": "Over eight years at Teltonika, I’ve had many opportunities to grow both as an engineer and as a person. I currently work as a mechanical engineer for test equipment, designing custom mechanical and pneumatic fixtures that enable precise and reliable testing of all the electronic PCB boards we produce.",
+    "url": "https://www.teltonika-iot-group.com/career",
+    "pass": 1
+   },
+   {
+    "quote": "My ideas turn into real devices used in production, directly impacting the final product. This sense of purpose in my work is very important to me.",
+    "url": "https://www.teltonika-iot-group.com/career",
+    "pass": 1
+   },
+   {
+    "quote": "Collapsible text is perfect for longer content like paragraphs and descriptions. It's a great way to give people more information while keeping your layout clean. Link your text to anything, including an external website or a different page. You can set your text box to expand and collapse when people click, so they can read more or less info.",
+    "url": "https://www.teltonika-iot-group.com/career",
+    "pass": 1
+   },
+   {
+    "quote": "Toggle the table of contents",
+    "url": "https://wiki.teltonika-networks.com/view/RUTM50_JAPAN",
+    "pass": 3
+   },
+   {
+    "quote": "Certification & Approvals",
+    "url": "https://wiki.teltonika-networks.com/view/RUTM50_JAPAN",
+    "pass": 3
+   },
+   {
+    "quote": "Product Change Notifications",
+    "url": "https://wiki.teltonika-networks.com/view/RUTM50_JAPAN",
+    "pass": 3
+   },
+   {
+    "quote": "https://teltonika-networks.com/products/routers/RUTM50",
+    "url": "https://wiki.teltonika-networks.com/view/RUTM50_JAPAN",
+    "pass": 3
+   },
+   {
+    "quote": "High-End Manufacturing: LED Chips Mass Production in China",
+    "url": "https://www.youtube.com/watch?v=SfmQNGFv0W8",
+    "pass": 3
+   },
+   {
+    "quote": "VLOG#02 - Fiber Distribution Terminal (FDT) - ODF Cable Preparation and Splicing",
+    "url": "https://www.youtube.com/watch?v=SfmQNGFv0W8",
+    "pass": 3
+   },
+   {
+    "quote": "16,299回視聴 • 2019/12/12 • #Production #IndustrialIoT #Industrialconnectivity",
+    "url": "https://www.youtube.com/watch?v=SfmQNGFv0W8",
+    "pass": 3
+   },
+   {
+    "quote": "Ever wondered how our products come to life? Check out this new video from our manufacturing plant to find out!",
+    "url": "https://www.youtube.com/watch?v=SfmQNGFv0W8",
+    "pass": 3
+   },
+   {
+    "quote": "Videos about Teltonika Networks:",
+    "url": "https://www.youtube.com/watch?v=SfmQNGFv0W8",
+    "pass": 3
+   },
+   {
+    "quote": "Digital Risk Protection",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": "Built by GrowthX - Hire Us",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": "from leading AI providers",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": "These protect users fro...",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": "Top access point (AP) solutions for 2026 focus on high-density Wi-Fi 6/7 performance, with Ubiquiti UniFi U6 Pro/U7 Pro leading for scalability, TP-Link Omada (EAP660 HD/EAP723) for value, and Cisco M...",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": ", Teltonika Networks operates from Lithuania as a vertically integrated manufacturer of industrial networking equipment. The company maintains proprietary in-house R&D and manufacturing facilities entirely based in Lithuania, enabling direct production control from design through assembly.",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": "Teltonika solves connectivity failures in harsh industrial environments where consumer-grade equipment can't survive. Their products deliver cyber-resistant communication channels for critical infrastructure—energy grids experiencing extreme weather, construction sites in remote locations, heavy machinery operating in mining conditions, and municipal utilities requiring continuous uptime.",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": "The company serves enterprise customers across",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": "in 2024 with approximately",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": ", operating as a self-funded private entity without external venture capital.",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": "Teltonika Networks Product Features",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": "exemplifies their approach—5G industrial routers built for extreme conditions with multi-connectivity architecture combining cellular, Wi-Fi, and Ethernet.",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": "Teltonika serves enterprise-scale organizations deploying connectivity infrastructure in",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": ". Primary verticals include:",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": ": Manufacturers implementing predictive maintenance systems, machine builders requiring remote equipment management, process automation across factory floors",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": "show deployments in cold chain logistics requiring real-time temperature monitoring, heavy machinery video surveillance on construction equipment, generator health monitoring with automated maintenance scheduling, and network edge management for enterprise locations.",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": "SCADA engineers evaluating cybersecurity and industrial protocol compatibility, IT/OT integration leads concerned about network resilience, and procurement teams analyzing total cost of ownership across 3-5 year asset lifecycles. Plant managers influence final adoption based on field reliability and mean time to resolution.",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": "Ideal Company Profile:",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": "Teltonika operates as a self-funded private company generating",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": "($384M USD) in 2024 revenue with €53.8M net profit—15.2% margins. Revenue grew 20% year-over-year from €294M in 2023, while profit increased 18% from €45.7M.",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": "The financial profile shows efficient scaling: €59M revenue increase funded entirely through operations while maintaining consistent 15%+ profit margins. This suggests strong unit economics and pricing power in industrial networking markets. Net profit growing 18% alongside 20% revenue growth indicates scaling without margin compression.",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": "No valuation data exists for the private company. Standard business intelligence databases report no comparable transactions or market valuation estimates. The profitable growth trajectory without external capital demonstrates financial health but limits valuation benchmarking versus venture-backed competitors or publicly traded peers like Digi International.",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": "Product portfolios overlap substantially. All five competitors offer ruggedized hardware with multi-generation cellular support (4G/5G), industrial-grade construction, and remote management platforms. All target enterprise customers deploying equipment in challenging physical environments requiring continuous uptime.",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": "Available sources provide no documented differentiation for Teltonika—no independent benchmarking data, analyst positioning reports, or verified competitive advantages appear in official documentation or business intelligence databases. The vertical integration story (all manufacturing in Lithuania) represents an operational choice rather than customer-facing differentiation.",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": "Teltonika maintains minimal presence on enterprise review platforms. G2 shows no product listings or user reviews.",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Teltonika Networks: Industrial IoT Routers & Gateways",
+    "url": "https://www.teltonika-networks.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Always-on connection for critical industrial",
+    "url": "https://www.teltonika-networks.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Auto-failover between redundant operators to prevent downtime. Ensure mission-critical systems stay continuously online.",
+    "url": "https://www.teltonika-networks.com/",
+    "pass": 1
+   },
+   {
+    "quote": "the leaders of industrial networking.",
+    "url": "https://www.teltonika-networks.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial & automation",
+    "url": "https://www.teltonika-networks.com/use-cases?features=54%2C55",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial & automation",
+    "url": "https://www.teltonika-networks.com/support/product-support",
+    "pass": 1
+   },
+   {
+    "quote": "We’re here to provide you with reliable and comprehensive support – even after our products have left the warehouse!",
+    "url": "https://www.teltonika-networks.com/support/product-support",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial & automation",
+    "url": "https://www.teltonika-networks.com/about-us/policies-certificates",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing, the field where I’ve been working for several years, is interesting to me because every task starts with many tiny components – barely visible to the naked eye – and ends with a fully assembled electronic device. That device will be used in different countries around the world, helping people in areas like healthcare, transport, or internet technologies. Isn’t that amazing?",
+    "url": "https://www.teltonika-iot-group.com/career",
+    "pass": 1
+   },
+   {
+    "quote": "Teltonika Networks の産業用LTEルーター RUT241 が、日本の通信・自動車関連機器を対象とするサイバーセキュリティ規格「JC-STAR（Japan Cybersecurity Standard for Telecommunication and Automotive Related devices）」のレベル1認定を取得しました",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000182425.html",
+    "pass": 3
+   },
+   {
+    "quote": "DAP Industrial Access Points",
+    "url": "https://wiki.teltonika-networks.com/view/RUTM50_JAPAN",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial & automation",
+    "url": "https://wiki.teltonika-networks.com/view/RUTM50_JAPAN",
+    "pass": 3
+   },
+   {
+    "quote": "Cellular Industrial Routers Manufacturing Facility Tour | Teltonika Networks - YouTube",
+    "url": "https://www.youtube.com/watch?v=SfmQNGFv0W8",
+    "pass": 3
+   },
+   {
+    "quote": "Cellular Industrial Routers Manufacturing Facility Tour | Teltonika Networks",
+    "url": "https://www.youtube.com/watch?v=SfmQNGFv0W8",
+    "pass": 3
+   },
+   {
+    "quote": "High-End Manufacturing: LED Chips Mass Production in China",
+    "url": "https://www.youtube.com/watch?v=SfmQNGFv0W8",
+    "pass": 3
+   },
+   {
+    "quote": "Hidden Industrial Geo",
+    "url": "https://www.youtube.com/watch?v=SfmQNGFv0W8",
+    "pass": 3
+   },
+   {
+    "quote": "#Industrialconnectivity",
+    "url": "https://www.youtube.com/watch?v=SfmQNGFv0W8",
+    "pass": 3
+   },
+   {
+    "quote": "16,299回視聴 • 2019/12/12 • #Production #IndustrialIoT #Industrialconnectivity",
+    "url": "https://www.youtube.com/watch?v=SfmQNGFv0W8",
+    "pass": 3
+   },
+   {
+    "quote": "Ever wondered how our products come to life? Check out this new video from our manufacturing plant to find out!",
+    "url": "https://www.youtube.com/watch?v=SfmQNGFv0W8",
+    "pass": 3
+   },
+   {
+    "quote": "Teltonika Networks manufactures ruggedized industrial cellular routers and IoT gateways for critical infrastructure deployments in energy, smart cities, and industrial automation.",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": ", Teltonika Networks operates from Lithuania as a vertically integrated manufacturer of industrial networking equipment. The company maintains proprietary in-house R&D and manufacturing facilities entirely based in Lithuania, enabling direct production control from design through assembly.",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": "Teltonika solves connectivity failures in harsh industrial environments where consumer-grade equipment can't survive. Their products deliver cyber-resistant communication channels for critical infrastructure—energy grids experiencing extreme weather, construction sites in remote locations, heavy machinery operating in mining conditions, and municipal utilities requiring continuous uptime.",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": "industrial automation, energy utilities, smart cities",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": ": cellular routers supporting 2G through 5G networks, IoT gateways connecting industrial sensors and devices, Power over Ethernet switches, and cellular modems for M2M communication. The",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": "exemplifies their approach—5G industrial routers built for extreme conditions with multi-connectivity architecture combining cellular, Wi-Fi, and Ethernet.",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": "(RMS) platform, enabling centralized fleet administration. RMS handles over-the-air firmware updates, remote device configuration, secure access to deployed equipment, and monitoring across thousands of distributed devices. This combination addresses the core challenge in industrial IoT: maintaining connectivity and security for equipment scattered across remote, physically inaccessible locations.",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": ": Power grid operators integrating SCADA systems, utility companies managing distributed infrastructure, requiring remote asset monitoring across substations and generation facilities",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Automation",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": ": Manufacturers implementing predictive maintenance systems, machine builders requiring remote equipment management, process automation across factory floors",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": ": Public transit authorities collecting vehicle data, emergency response organizations, automotive fleet operators monitoring distributed vehicles",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": "SCADA engineers evaluating cybersecurity and industrial protocol compatibility, IT/OT integration leads concerned about network resilience, and procurement teams analyzing total cost of ownership across 3-5 year asset lifecycles. Plant managers influence final adoption based on field reliability and mean time to resolution.",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": "The financial profile shows efficient scaling: €59M revenue increase funded entirely through operations while maintaining consistent 15%+ profit margins. This suggests strong unit economics and pricing power in industrial networking markets. Net profit growing 18% alongside 20% revenue growth indicates scaling without margin compression.",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": "—all manufacturing industrial cellular routers, IoT gateways, and M2M connectivity devices targeting the same verticals: manufacturing, energy, smart cities, transportation, and industrial automation.",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": "Product portfolios overlap substantially. All five competitors offer ruggedized hardware with multi-generation cellular support (4G/5G), industrial-grade construction, and remote management platforms. All target enterprise customers deploying equipment in challenging physical environments requiring continuous uptime.",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": "Available sources provide no documented differentiation for Teltonika—no independent benchmarking data, analyst positioning reports, or verified competitive advantages appear in official documentation or business intelligence databases. The vertical integration story (all manufacturing in Lithuania) represents an operational choice rather than customer-facing differentiation.",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": "Hardware revenue flows through channel partners including NTS Direct and TD Synnex. Pricing isn't published—customers obtain quotes through distributors with volume-based negotiations for enterprise deployments. This distribution approach enables global reach while Teltonika maintains manufacturing control in Lithuania.",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": "Doosan Corporation is a South Korean industrial conglomerate manufacturing construction equipment, gas turbines, industrial automation systems, and ro...",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": "Robert Bosch GmbH is a privately held industrial manufacturer producing automotive electronics, industrial automation systems, consumer appliances, an...",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": "Navixy provides white-label GPS tracking and telematics platform infrastructure for service providers, integrators, and fleet operators to offer brand...",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": "Raspberry Pi manufactures affordable single-board computers and microcontrollers for education, hobbyist projects, and industrial embedded systems.",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": "Magic Leap develops enterprise-focused augmented reality hardware and software for complex spatial visualization in healthcare, manufacturing, and arc...",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": "Qualcomm designs semiconductor chipsets and wireless technologies powering smartphones, automotive systems, and IoT devices for Fortune 500 manufactur...",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": "DAP Industrial Access Points",
+    "url": "https://wiki.teltonika-networks.com/view/2020-03-26",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial & automation",
+    "url": "https://wiki.teltonika-networks.com/view/2020-03-26",
+    "pass": 3
+   },
+   {
+    "quote": "While many companies want to advance their IoT initiatives, \"how to safely connect on-site equipment to the Internet\" is a challenge they face. This is where the Teltonika Networks industrial 4G LTE gateway \"TRB140\" comes into focus.",
+    "url": "https://note.com/iot_mcmjapan/n/nd73c7da2a7e6?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Despite its extremely compact chassis, it supports LTE Cat 4, Gigabit Ethernet, industrial protocols, VPN, and remote management, making it a product that can be used as a communication gateway to make existing equipment IoT-enabled.",
+    "url": "https://note.com/iot_mcmjapan/n/nd73c7da2a7e6?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "designed for industrial applications.",
+    "url": "https://note.com/iot_mcmjapan/n/nd73c7da2a7e6?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "It supports LTE Cat.4 and can provide an Internet connection environment via a mobile network to Ethernet-connected devices. It also supports industrial protocols such as Modbus and DNP3, as well as remote management via Teltonika Networks' \"RMS (Remote Management System).\"",
+    "url": "https://note.com/iot_mcmjapan/n/nd73c7da2a7e6?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "At Flash Battery, an Italian lithium battery manufacturer, the TRB140 is used in monitoring systems for batteries for EVs and industrial machinery.",
+    "url": "https://note.com/iot_mcmjapan/n/nd73c7da2a7e6?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Remote monitoring of industrial EV battery status",
+    "url": "https://note.com/iot_mcmjapan/n/nd73c7da2a7e6?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": ", which adds communication functions to conventional industrial machinery.",
+    "url": "https://note.com/iot_mcmjapan/n/nd73c7da2a7e6?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "24/7 remote monitoring of solar power plants",
+    "url": "https://note.com/iot_mcmjapan/n/nd73c7da2a7e6?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The TRB140 is not just for industrial equipment.",
+    "url": "https://note.com/iot_mcmjapan/n/nd73c7da2a7e6?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The TRB140 is an industrial IoT gateway that features a compact, lightweight, and power-saving design while supporting LTE Cat.4, Gigabit Ethernet, industrial protocols such as Modbus and DNP3, and remote management via RMS.",
+    "url": "https://note.com/iot_mcmjapan/n/nd73c7da2a7e6?hl=en",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "WHAT OUR EMPLOYEES VALUE ABOUT OUR Teltonika",
+    "url": "https://www.teltonika-iot-group.com/career",
+    "pass": 1
+   },
+   {
+    "quote": ", transportation systems, and logistics operations. Revenue reached",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": "635 employees",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": "($384M USD) in 2024 revenue with €53.8M net profit—15.2% margins. Revenue grew 20% year-over-year from €294M in 2023, while profit increased 18% from €45.7M.",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": "The financial profile shows efficient scaling: €59M revenue increase funded entirely through operations while maintaining consistent 15%+ profit margins. This suggests strong unit economics and pricing power in industrial networking markets. Net profit growing 18% alongside 20% revenue growth indicates scaling without margin compression.",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": "hybrid B2B revenue model",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": "Hardware revenue flows through channel partners including NTS Direct and TD Synnex. Pricing isn't published—customers obtain quotes through distributors with volume-based negotiations for enterprise deployments. This distribution approach enables global reach while Teltonika maintains manufacturing control in Lithuania.",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": "generates recurring revenue through credit-based subscriptions. Free tier includes 5 GB data allowance; paid consumption scales based on data volume, device count, and contract duration. A",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": "This structure aligns with enterprise buying patterns—initial hardware purchases followed by ongoing platform subscriptions create predictable recurring revenue as deployed device fleets grow. The model also reduces friction for pilot deployments where customers can test equipment on free tier before committing to fleet-wide subscriptions.",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": "Qualcomm designs semiconductor chipsets and wireless technologies powering smartphones, automotive systems, and IoT devices for Fortune 500 manufactur...",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": "Your carrier GSM towers may have not yet updated your device location. If the devices in question still do not show up on the map, you can individually set each device location.",
+    "url": "https://wiki.teltonika-networks.com/view/2020-03-26",
+    "pass": 3
+   },
+   {
+    "quote": "Teltonika Networks Number of Employees 2026 | Employee Count & Headcount Data | Revelio Labs",
+    "url": "https://www.reveliolabs.com/companies/teltonika-networks/employees",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does",
+    "url": "https://www.reveliolabs.com/companies/teltonika-networks/employees",
+    "pass": 3
+   },
+   {
+    "quote": "total employees worldwide as of",
+    "url": "https://www.reveliolabs.com/companies/teltonika-networks/employees",
+    "pass": 3
+   },
+   {
+    "quote": "from 872 employees in 2023 to 1,066 in 2026",
+    "url": "https://www.reveliolabs.com/companies/teltonika-networks/employees",
+    "pass": 3
+   },
+   {
+    "quote": "of total employees, followed by South Asia and Southeast Asia.",
+    "url": "https://www.reveliolabs.com/companies/teltonika-networks/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Teltonika Networks employees by region",
+    "url": "https://www.reveliolabs.com/companies/teltonika-networks/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Teltonika Networks employees by department",
+    "url": "https://www.reveliolabs.com/companies/teltonika-networks/employees",
+    "pass": 3
+   },
+   {
+    "quote": "globally. Employees in Arab States receive the highest compensation. Pay is lowest in South Asia, at a median of",
+    "url": "https://www.reveliolabs.com/companies/teltonika-networks/employees",
+    "pass": 3
+   },
+   {
+    "quote": "employees, up from",
+    "url": "https://www.reveliolabs.com/companies/teltonika-networks/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Where are Teltonika Networks employees located?",
+    "url": "https://www.reveliolabs.com/companies/teltonika-networks/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Most Teltonika Networks employees are based in Northern Europe (",
+    "url": "https://www.reveliolabs.com/companies/teltonika-networks/employees",
+    "pass": 3
+   },
+   {
+    "quote": "By connecting the battery monitoring and control device \"Smart Connect\" to the TRB140, battery data is transmitted to a data center via LTE. Furthermore, it enables remote troubleshooting using OpenVPN and predictive maintenance utilizing the acquired information.",
+    "url": "https://note.com/iot_mcmjapan/n/nd73c7da2a7e6?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "By combining Odyssey Energy Solutions' \"FernFlex\" controller with the TRB140, data from water purification systems dispersed across different regions can be acquired remotely. A system has been built to monitor information such as the amount of water produced, the status of filters, total dissolved solids, and residual chlorine.",
+    "url": "https://note.com/iot_mcmjapan/n/nd73c7da2a7e6?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Remote acquisition of water treatment data",
+    "url": "https://note.com/iot_mcmjapan/n/nd73c7da2a7e6?hl=en",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "電気自動車(EV)を含むOEM車両データの読取りに対応します",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000182425.html",
+    "pass": 3
+   },
+   {
+    "quote": "Hardware revenue flows through channel partners including NTS Direct and TD Synnex. Pricing isn't published—customers obtain quotes through distributors with volume-based negotiations for enterprise deployments. This distribution approach enables global reach while Teltonika maintains manufacturing control in Lithuania.",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": "through KORE Wireless shows the subscription model extends through value-added resellers.",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": "Esri develops ArcGIS, an enterprise geospatial platform that transforms location-based data into actionable intelligence for government agencies and l...",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": "Navixy provides white-label GPS tracking and telematics platform infrastructure for service providers, integrators, and fleet operators to offer brand...",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": "Can login screen be also \"white labeled\"?",
+    "url": "https://wiki.teltonika-networks.com/view/2020-03-26",
+    "pass": 3
+   },
+   {
+    "quote": "If by “white labeled” you mean re-branded to your company, then yes, you can purchase a re-branded RMS version.",
+    "url": "https://wiki.teltonika-networks.com/view/2020-03-26",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "テルトニカ、日本市場への本格投資を加速 | テルトニカジャパン合同会社のプレスリリース",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000182425.html",
+    "pass": 3
+   },
+   {
+    "quote": "テルトニカ、日本市場への本格投資を加速",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000182425.html",
+    "pass": 3
+   },
+   {
+    "quote": "産業用IoT接続・フリート管理の2事業で日本語サポート体制を整備、国内サイバーセキュリティ規格「JC-STAR」認定も取得",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000182425.html",
+    "pass": 3
+   },
+   {
+    "quote": "東京、2026年6月2日 — 産業用IoTおよびフリート管理・テレマティクスのグローバルリーダー、テルトニカ（Teltonika）は、日本市場への本格的な投資拡大を発表します",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000182425.html",
+    "pass": 3
+   },
+   {
+    "quote": "同社はテルトニカ ジャパン合同会社として日本法人を設立し、産業用IoT接続ソリューションを手がける Teltonika Networks と、フリート管理・GPS追跡に特化した Teltonika Telematics の両事業において、国内パートナー・顧客向けの専用サポート体制を構築しました",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000182425.html",
+    "pass": 3
+   },
+   {
+    "quote": "「日本は世界でも屈指の技術力と品質水準を誇る市場であり、当社の継続的な投資はこの地での長期的なコミットメントを表しています",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000182425.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本語プラットフォームの整備と現地認証への対応により、産業用接続とテレマティクスの両分野において、顧客・パートナーとのより緊密な協働の基盤を確立しています",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000182425.html",
+    "pass": 3
+   },
+   {
+    "quote": "これは市場拡大にとどまらず、日本全土およびアジア地域全体における企業のデジタルトランスフォーメーションと業務レジリエンスの向上に貢献する機会と捉えています",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000182425.html",
+    "pass": 3
+   },
+   {
+    "quote": "テルトニカは日本市場に向けて、以下の取り組みを完了しています",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000182425.html",
+    "pass": 3
+   },
+   {
+    "quote": "Teltonika Networks の産業用LTEルーター RUT241 が、日本の通信・自動車関連機器を対象とするサイバーセキュリティ規格「JC-STAR（Japan Cybersecurity Standard for Telecommunication and Automotive Related devices）」のレベル1認定を取得しました",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000182425.html",
+    "pass": 3
+   },
+   {
+    "quote": "■ 日本語版製品カタログ（2026年版）の提供開始",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000182425.html",
+    "pass": 3
+   },
+   {
+    "quote": "Teltonika Networks・Teltonika Telematics それぞれの日本語版製品カタログを2026年版として整備し、国内パートナーおよびエンドユーザー向けに提供を開始しました",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000182425.html",
+    "pass": 3
+   },
+   {
+    "quote": "■ 1,500ページ超の日本語技術ドキュメント整備",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000182425.html",
+    "pass": 3
+   },
+   {
+    "quote": "国内のエンジニアがスムーズに製品を導入・設定できるよう、Wikiとして整備した 1,500ページ以上 の技術ドキュメントを日本語で提供しています",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000182425.html",
+    "pass": 3
+   },
+   {
+    "quote": "コミュニティサポートフォーラムも日本語で利用可能です",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000182425.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本市場向けに技適(技術基準適合証明)を取得したセルラー5Gルーター",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000182425.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本の物流・建設・モビリティ分野のニーズに対応した製品ラインナップを展開しています",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000182425.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本国内導入事例：カーリース業界における車両管理の高度化",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000182425.html",
+    "pass": 3
+   },
+   {
+    "quote": "同デバイスは複数のデジタル入出力を備え、日本国内で必要な認証を取得しています",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000182425.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本JC-STAR認定：RUT241 Level 1",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000182425.html",
+    "pass": 3
+   },
+   {
+    "quote": "〒105-0014 東京都港区芝2丁目29番11号 高浦ビル3F",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000182425.html",
+    "pass": 3
+   },
+   {
+    "quote": "産業用IoT接続ソリューション（Teltonika Networks）、フリート管理・GPS追跡ソリューション（Teltonika Telematics）の日本市場展開",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000182425.html",
+    "pass": 3
+   },
+   {
+    "quote": "東京都港区芝二丁目29番11号",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000182425.html",
+    "pass": 3
+   },
+   {
+    "quote": "RUTM50 JAPAN - Teltonika Networks Wiki",
+    "url": "https://wiki.teltonika-networks.com/view/RUTM50_JAPAN",
+    "pass": 3
+   },
+   {
+    "quote": "RUTM50 JAPAN",
+    "url": "https://wiki.teltonika-networks.com/view/RUTM50_JAPAN",
+    "pass": 3
+   },
+   {
+    "quote": "https://wiki.teltonika-networks.com/index.php?title=RUTM50_JAPAN&oldid=180537",
+    "url": "https://wiki.teltonika-networks.com/view/RUTM50_JAPAN",
+    "pass": 3
+   },
+   {
+    "quote": "なぜ日本の工場は人の手を使うのか｜大型インバータ製造の裏側",
+    "url": "https://www.youtube.com/watch?v=SfmQNGFv0W8",
+    "pass": 3
+   },
+   {
+    "quote": "A small 4G gateway supports on-site IoT. Teltonika Networks \"TRB140\" and 5 use cases｜IoT@MCM JAPAN",
+    "url": "https://note.com/iot_mcmjapan/n/nd73c7da2a7e6?hl=en",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Industrial IoT Routers & Gateways - Teltonika Networks — Industrial IoT Routers & Gateways - Teltonika Networks Teltonika Networks https://www.teltonika-networks.com > ...",
+    "url": "https://www.teltonika-networks.com/ja",
+    "pass": 3
+   },
+   {
+    "quote": "Teltonika Networks - LinkedIn — Teltonika Networks - LinkedIn LinkedIn https://jp.linkedin.com > company > teltonika-networks",
+    "url": "https://jp.linkedin.com/company/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": "1NCE技術パートナー： Teltonika Networks — 1NCE技術パートナー： Teltonika Networks 1NCE https://www.1nce.com > partners > teltonika-networks",
+    "url": "https://www.1nce.com/ja-jp/about/partners/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": "LTE Routers, Gateways & Modems for IoT - Teltonika Networks — LTE Routers, Gateways & Modems for IoT - Teltonika Networks Teltonika Networks https://www.teltonika-networks.com > about-us > contacts",
+    "url": "https://www.teltonika-networks.com/ja/about-us/contacts",
+    "pass": 3
+   },
+   {
+    "quote": "Teltonika Networks : Industrial IoT Routers & Gateways — Teltonika Networks : Industrial IoT Routers & Gateways Teltonika Networks https://teltonika-networks.com",
+    "url": "https://teltonika-networks.com/",
+    "pass": 3
+   },
+   {
+    "quote": "RUTM50 JAPAN - Teltonika Networks Wiki — RUTM50 JAPAN - Teltonika Networks Wiki Teltonika Networks Wiki https://wiki.teltonika-networks.com > ...",
+    "url": "https://wiki.teltonika-networks.com/view/RUTM50_JAPAN",
+    "pass": 3
+   },
+   {
+    "quote": "Remote management of manufacturing network infrastructure — Remote management of manufacturing network infrastructure Teltonika Networks https://www.teltonika-networks.com > ...",
+    "url": "https://www.teltonika-networks.com/use-cases/industrial-automation/remote-management-of-manufacturing-network-infrastructure",
+    "pass": 3
+   },
+   {
+    "quote": "Teltonika Networks : Leading the Way in Industrial and Smart ... — Teltonika Networks : Leading the Way in Industrial and Smart ... Contra Technology https://contratechnology.com > blogs",
+    "url": "https://contratechnology.com/en/blogs/teltonika-blog/teltonika-networks-leading-the-way-in-industrial-and-smart-connectivity-solutions",
+    "pass": 3
+   },
+   {
+    "quote": "Teltonika Networks AI Visibility Data - CheckThat.ai — Teltonika Networks AI Visibility Data - CheckThat.ai CheckThat.ai https://checkthat.ai > Brands",
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": "2020-03-26 - Teltonika Networks Wiki — 2020-03-26 - Teltonika Networks Wiki Teltonika Networks Wiki https://wiki.teltonika-networks.com > ...",
+    "url": "https://wiki.teltonika-networks.com/view/2020-03-26",
+    "pass": 3
+   },
+   {
+    "quote": "Teltonika Networks Number of Employees 2026 - Revelio Labs — Teltonika Networks Number of Employees 2026 - Revelio Labs Revelio Labs https://www.reveliolabs.com > emplo...",
+    "url": "https://www.reveliolabs.com/companies/teltonika-networks/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Teltonika Networks - Overview, News & Similar companies — Teltonika Networks - Overview, News & Similar companies ZoomInfo https://www.zoominfo.com > teltonik...",
+    "url": "https://www.zoominfo.com/c/teltonika-networks/1289909347",
+    "pass": 3
+   },
+   {
+    "quote": "TELTONIKA NETWORKS , UAB revenue , profit - Rekvizitai.lt — TELTONIKA NETWORKS , UAB revenue , profit - Rekvizitai.lt Rekvizitai.lt https://rekvizitai.vz.lt > turnover",
+    "url": "https://rekvizitai.vz.lt/en/company/teltonika_networks/turnover/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Yes, you can get email alerts.",
+    "url": "https://wiki.teltonika-networks.com/view/2020-03-26",
+    "pass": 3
+   },
+   {
+    "quote": "SMS/Email alert will come from SIM card of the router or from RMS web?",
+    "url": "https://wiki.teltonika-networks.com/view/2020-03-26",
+    "pass": 3
+   },
+   {
+    "quote": "SMS alerts will be sent from the router SIM card, Email alerts will be sent from RMS.",
+    "url": "https://wiki.teltonika-networks.com/view/2020-03-26",
+    "pass": 3
+   },
+   {
+    "quote": "Can reports be automated and sent to a specific e-mail?",
+    "url": "https://wiki.teltonika-networks.com/view/2020-03-26",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "A small 4G gateway supports on-site IoT. Teltonika Networks ... A small 4G gateway supports on-site IoT. Teltonika Networks ... note https://note.com > コンピュータ・IT > ネットワーク",
+    "url": "https://note.com/iot_mcmjapan/n/nd73c7da2a7e6?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "A small 4G gateway supports on-site IoT. Teltonika Networks \"TRB140\" and 5 use cases｜IoT@MCM JAPAN",
+    "url": "https://note.com/iot_mcmjapan/n/nd73c7da2a7e6?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "A small 4G gateway supports on-site IoT. Teltonika Networks \"TRB140\" and 5 use cases",
+    "url": "https://note.com/iot_mcmjapan/n/nd73c7da2a7e6?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "While many companies want to advance their IoT initiatives, \"how to safely connect on-site equipment to the Internet\" is a challenge they face. This is where the Teltonika Networks industrial 4G LTE gateway \"TRB140\" comes into focus.",
+    "url": "https://note.com/iot_mcmjapan/n/nd73c7da2a7e6?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Despite its extremely compact chassis, it supports LTE Cat 4, Gigabit Ethernet, industrial protocols, VPN, and remote management, making it a product that can be used as a communication gateway to make existing equipment IoT-enabled.",
+    "url": "https://note.com/iot_mcmjapan/n/nd73c7da2a7e6?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In this article, we will provide a concise introduction to the features of the TRB140 and five use cases: EV batteries, construction machinery, water purification equipment, solar power generation, and digital signage.",
+    "url": "https://note.com/iot_mcmjapan/n/nd73c7da2a7e6?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "compact, lightweight, and energy-efficient 4G LTE IoT gateway",
+    "url": "https://note.com/iot_mcmjapan/n/nd73c7da2a7e6?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "designed for industrial applications.",
+    "url": "https://note.com/iot_mcmjapan/n/nd73c7da2a7e6?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "It supports LTE Cat.4 and can provide an Internet connection environment via a mobile network to Ethernet-connected devices. It also supports industrial protocols such as Modbus and DNP3, as well as remote management via Teltonika Networks' \"RMS (Remote Management System).\"",
+    "url": "https://note.com/iot_mcmjapan/n/nd73c7da2a7e6?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Teltonika Networks (@TeltonikaNET) / X Teltonika Networks (@TeltonikaNET) / X X https://x.com > TeltonikaNET",
+    "url": "https://x.com/TeltonikaNET",
+    "pass": 3
+   },
+   {
+    "quote": "Teltonika Networks on X Teltonika Networks on X X https://x.com > @TeltonikaNET",
+    "url": "https://x.com/TeltonikaNET/status/1868551634303000992",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Teltonika Networks - LinkedIn Teltonika Networks - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/teltonika-networks",
+    "pass": 3
+   },
+   {
+    "quote": "Teltonika Networks Jobs in Worldwide (24000+ Open Roles) Teltonika Networks Jobs in Worldwide (24000+ Open Roles) LinkedIn https://www.linkedin.com > jobs > telt...",
+    "url": "https://www.linkedin.com/jobs/teltonika-networks-jobs-worldwide",
+    "pass": 3
+   },
+   {
+    "quote": "Teltonika Networks - LinkedIn Teltonika Networks - LinkedIn LinkedIn https://tw.linkedin.com > company > t...",
+    "url": "https://tw.linkedin.com/company/teltonika-networks",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Join Our Hands-On Teltonika Networks Seminar ... - Facebook Join Our Hands-On Teltonika Networks Seminar ... - Facebook Facebook https://www.facebook.com > geticcom > posts > join-our-...",
+    "url": "https://www.facebook.com/geticcom/posts/join-our-hands-on-teltonika-networks-seminar-teltonikaready-to-level-up-your-net/1570914428367928/",
+    "pass": 3
+   },
+   {
+    "quote": "Teltonika Networks product and technology webinar - Facebook Teltonika Networks product and technology webinar - Facebook Facebook https://www.facebook.com > posts > join-us-for-an-exclus...",
+    "url": "https://www.facebook.com/SublimeTelecomSdnBhd/posts/join-us-for-an-exclusive-webinar-with-teltonika-networks-covering-the-latest-dev/1834184804209602/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.teltonika-networks.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.teltonika-networks.com/use-cases?features=54%2C55",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.teltonika-networks.com/support/product-support",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.teltonika-networks.com/about-us/policies-certificates",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.teltonika-iot-group.com/mission-vision-values",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.teltonika-iot-group.com/career",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000182425.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/teltonika-networks",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.macnica.co.jp/business/connectivity/manufacturers/teltonika_networks/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.macnica.co.jp/business/connectivity/manufacturers/teltonika_networks/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tme.com/jp/ja/news/events/page/39847/TMETELTONIKA/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://sonet.co.jp/teltonika/mobilerouter",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.teltonika-networks.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/teltonika-networks",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.digikey.jp/en/supplier-centers/teltonika",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://wiki.teltonika-networks.com/view/RUTM50_JAPAN",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=SfmQNGFv0W8",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://contratechnology.com/en/blogs/teltonika-blog/teltonika-networks-leading-the-way-in-industrial-and-smart-connectivity-solutions",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://checkthat.ai/brands/teltonika-networks",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wiki.teltonika-networks.com/view/2020-03-26",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.intermedia.com/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agentz.ai/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reveliolabs.com/companies/teltonika-networks/employees",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/teltonika-networks/1289909347",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Teltonika",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://rekvizitai.vz.lt/en/company/teltonika_networks/turnover/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/iot_mcmjapan/n/nd73c7da2a7e6?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/TeltonikaNET",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/TeltonikaNET/status/1868551634303000992",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/teltonika-networks",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/teltonika-networks-jobs-worldwide",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://tw.linkedin.com/company/teltonika-networks",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/geticcom/posts/join-our-hands-on-teltonika-networks-seminar-teltonikaready-to-level-up-your-net/1570914428367928/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SublimeTelecomSdnBhd/posts/join-us-for-an-exclusive-webinar-with-teltonika-networks-covering-the-latest-dev/1834184804209602/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/iot_mcmjapan/n/nd73c7da2a7e6?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/TeltonikaNET",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Teltonika Networks 日本 導入",
+   "results": [
+    "https://www.teltonika-networks.com/ja",
+    "https://prtimes.jp/main/html/rd/p/000000001.000182425.html",
+    "https://jp.linkedin.com/company/teltonika-networks",
+    "https://www.macnica.co.jp/business/connectivity/manufacturers/teltonika_networks/",
+    "https://www.1nce.com/ja-jp/about/partners/teltonika-networks",
+    "https://www.takachiho-kk.co.jp/prod/network/teltonika/",
+    "https://www.mcm.co.jp/category/teltonika-networks/",
+    "https://itbusinesstoday.com/ja/iot/teltonica-accelerates-full-scale-investment-in-the-japanese-market/",
+    "https://x.com/TeltonikaNetJP",
+    "https://teltonika-networks.com/ja"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Teltonika Networks 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.teltonika-networks.com/ja/about-us/contacts",
+    "https://www.macnica.co.jp/business/connectivity/manufacturers/teltonika_networks/",
+    "https://www.tme.com/jp/ja/news/events/page/39847/TMETELTONIKA/",
+    "https://sonet.co.jp/teltonika/mobilerouter",
+    "https://www.takachiho-kk.co.jp/prod/network/teltonika/",
+    "https://t-routers.com/",
+    "https://compalyze.co.jp/company/4011003014008",
+    "https://www.mcm.co.jp/category/teltonika-networks/",
+    "https://distymap.com/manufacturers/teltonika-networks",
+    "https://en.wikipedia.org/wiki/Teltonika"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Teltonika Networks Japan",
+   "results": [
+    "https://teltonika-networks.com/",
+    "https://jp.linkedin.com/company/teltonika-networks",
+    "https://www.digikey.jp/en/supplier-centers/teltonika",
+    "https://wiki.teltonika-networks.com/view/RUTM50_JAPAN",
+    "https://itbusinesstoday.com/iot/teltonica-accelerates-full-scale-investment-in-the-japanese-market/",
+    "https://www.teltonika-iot-group.com/",
+    "https://prtimes.jp/main/html/rd/p/000000001.000182425.html",
+    "https://www.aiotrf.com/en/ai/band-atlas/models/trb140-1/jp/",
+    "https://www.linkedin.com/posts/teltonika-networks_connectivity-5g-tokyo-activity-7244948872450502659-9nKq",
+    "https://en.wikipedia.org/wiki/Teltonika"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Teltonika Networks manufacturing customer case study",
+   "results": [
+    "https://www.teltonika-networks.com/use-cases/industrial-automation/remote-management-of-manufacturing-network-infrastructure",
+    "https://www.youtube.com/watch?v=SfmQNGFv0W8",
+    "https://contratechnology.com/en/blogs/teltonika-blog/teltonika-networks-leading-the-way-in-industrial-and-smart-connectivity-solutions",
+    "https://checkthat.ai/brands/teltonika-networks",
+    "https://www.slideshare.net/slideshow/teltonikanetworksusecasecatalogv12pdf/252305912",
+    "https://www.reddit.com/r/TeltonikaNetworks/comments/12ug9za/very_disappointed_in_teltonika/",
+    "https://www.youtube.com/watch?v=cAUS1GGVw2Q&vl=ja",
+    "https://nationalwireless.ca/blog-posts/blog-posts-teltonika-cellular-routers-real-world-deployments",
+    "https://devicedeal-au.zendesk.com/hc/en-us/articles/49362469286041-What-Are-Teltonika-Use-Cases",
+    "https://teltonika-networks.com/use-cases/industrial-automation"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Teltonika Networks white label OR reseller OR partner program",
+   "results": [
+    "https://wiki.teltonika-networks.com/view/2020-03-26",
+    "https://www.intermedia.com/resellers",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.agentz.ai/partners",
+    "https://textus.com/blog/white-label-telecom-reseller",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://tca.gov.au/news/tca-type-approves-teltonikas-telematics-device-as-first-white-label-device-for-asps/",
+    "https://www.whitelabelcomm.com/white-label-partner-program/",
+    "https://whitelabelapps.ca/blog/top-white-label-reseller-programs/",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Teltonika Networks founded funding employees revenue",
+   "results": [
+    "https://www.reveliolabs.com/companies/teltonika-networks/employees",
+    "https://www.zoominfo.com/c/teltonika-networks/1289909347",
+    "https://en.wikipedia.org/wiki/Teltonika",
+    "https://rekvizitai.vz.lt/en/company/teltonika_networks/turnover/",
+    "https://5gstore.com/blog/2025/05/06/teltonika-revenue-growth/?srsltid=AY6E963qflnxwY23wT2aFrHtMzsd001f_faIC2uiW4fuoLyhdgU2RaHo",
+    "https://www.teltonika-iot-group.com/company-history",
+    "https://www.linkedin.com/company/teltonika-networks",
+    "https://tracxn.com/d/companies/teltonika/__tjf7AFmEGnhHe5ADT4kuvWZanGx_liN8V_AKpLanzcc",
+    "https://www.cbinsights.com/company/teltonika/financials",
+    "https://tracxn.com/d/companies/teltonika-iot-group/__M-aMJblDJ1ajtH9Ihy0RG84IBnNe5QJErElSP59GMnY"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com Teltonika Networks",
+   "results": [
+    "https://note.com/iot_mcmjapan/n/nd73c7da2a7e6?hl=en",
+    "https://note.com/iot_mcmjapan/n/n83b315f84768",
+    "https://note.com/iot_mcmjapan/n/n8b422848b865",
+    "https://note.com/iot_mcmjapan/n/n003efb1c5ca7",
+    "https://note.com/iot_mcmjapan/n/n8b422848b865?hl=ko",
+    "https://note.com/iot_mcmjapan/n/n00ad8518f1f9",
+    "https://note.com/iot_mcmjapan/n/nc9c9569d2520",
+    "https://note.com/iot_mcmjapan/n/n05a612735bf6",
+    "https://note.com/iot_mcmjapan/n/ncbbc74a05064",
+    "https://note.com/iot_mcmjapan/all"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:x.com Teltonika Networks",
+   "results": [
+    "https://x.com/TeltonikaNET",
+    "https://x.com/teltonika",
+    "https://x.com/TeltonikaNET/status/1868551634303000992",
+    "https://x.com/TeltonikaNetJP",
+    "https://x.com/trymero",
+    "https://x.com/gynvael",
+    "https://x.com/getic_com",
+    "https://x.com/LinITX",
+    "https://x.com/modsengineering",
+    "https://x.com/teltonikanet"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:linkedin.com Teltonika Networks",
+   "results": [
+    "https://www.linkedin.com/company/teltonika-networks",
+    "https://www.linkedin.com/posts/teltonika-networks_updated-teltonika-networking-product-catalogue-activity-7453327789224734720-LV53",
+    "https://www.linkedin.com/jobs/teltonika-networks-jobs-worldwide",
+    "https://tw.linkedin.com/company/teltonika-networks",
+    "https://www.linkedin.com/posts/teltonika-networks_teltonika-oxa-is-here-activity-7480516148678213632-rvhY",
+    "https://www.linkedin.com/pulse/rms-open-ecosystem-certification-training-choosing-0jpgf",
+    "https://lt.linkedin.com/in/giedrius-kukauskas",
+    "https://lt.linkedin.com/in/simonas-girnis-6841a71a3",
+    "https://ae.linkedin.com/in/issam-merzougui-573a67216",
+    "https://lt.linkedin.com/company/teltonika-networks"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com Teltonika Networks",
+   "results": [
+    "https://www.facebook.com/TELTONIKAinternational/posts/we-are-proud-to-present-new-series-of-routers-in-teltonika-networking-devices-po/1554785904534081/",
+    "https://www.facebook.com/geticcom/posts/join-our-hands-on-teltonika-networks-seminar-teltonikaready-to-level-up-your-net/1570914428367928/",
+    "https://www.facebook.com/countrifinetworks/posts/we-often-get-asked-whats-the-difference-is-between-peplink-and-teltonika-well-ha/1319748260152178/",
+    "https://www.facebook.com/SublimeTelecomSdnBhd/posts/join-us-for-an-exclusive-webinar-with-teltonika-networks-covering-the-latest-dev/1834184804209602/",
+    "https://www.facebook.com/NologySA/videos/unboxing-the-teltonika-rut906-a-powerful-4g-lte-router-with-rs232rs485-support-b/2179252579479144/",
+    "https://www.facebook.com/epcomusa/videos/teltonika-rut240-industrial-cellular-router-stay-connected-anywhere-with-the-tel/1549939276176925/",
+    "https://www.facebook.com/groups/starlinkusersaustralia/posts/2023017838091417/",
+    "https://www.facebook.com/EcoRobotics/posts/5g-speed-for-serious-connectivity-this-teltonika-router-delivers-fast-reliable-m/1334651291980878/",
+    "https://www.facebook.com/EcoRobotics/posts/-stay-connected-where-it-counts-the-teltonika-rut906-is-a-rugged-lte-cat-4-route/1042796711166339/",
+    "https://www.facebook.com/teltonikanetworks/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Teltonika Networks note 社長",
+   "results": [
+    "https://www.youtube.com/watch?v=f5CF_tWEYDc",
+    "https://wiki.teltonika-networks.com/view/TRB246_Product_Change_Notifications",
+    "https://note.com/iot_mcmjapan/n/nd73c7da2a7e6?hl=en",
+    "https://note.com/iot_mcmjapan/n/n83b315f84768",
+    "https://www.youtube.com/watch?v=F9ufPAmknCY",
+    "https://note.com/iot_mcmjapan/n/nc9c9569d2520",
+    "https://note.com/iot_mcmjapan/n/n8b422848b865",
+    "https://note.com/iot_mcmjapan/n/n003efb1c5ca7",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://en.wikipedia.org/wiki/Teltonika"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Teltonika Networks X 投稿",
+   "results": [
+    "https://x.com/TeltonikaNET",
+    "https://www.youtube.com/TeltonikaNetworks",
+    "https://www.youtube.com/watch?v=ayOpaEBu4pQ",
+    "https://wiki.teltonika-networks.com/view/RUTX10_Device_security",
+    "https://www.sentinelone.com/vulnerability-database/cve-2026-8914/",
+    "https://www.youtube.com/watch?v=hKIyeuZ0t1U",
+    "https://www.reddit.com/r/TeltonikaNetworks/",
+    "https://github.com/teltonika-networks",
+    "https://en.wikipedia.org/wiki/Teltonika",
+    "https://x.com/teltonikanet"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部31頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部31頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部31頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部31頁・検索12回）"
+ }
+}

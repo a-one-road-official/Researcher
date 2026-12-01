@@ -1,0 +1,276 @@
+{
+ "name": "アイ電子工業株式会社 三方原事業所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T13:44:56.178702+00:00",
+ "official_url": "http://www.ai-d.co.jp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "主に電子基板の製品検査に用いる治具の設計製作を行っております",
+    "url": "http://www.ai-d.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "各種製品の生産工程の一部をお引き受けします",
+    "url": "http://www.ai-d.co.jp/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "量産ラインで実施している電気検査用の装置、試作評価用に用いる計測治具、",
+    "url": "http://www.ai-d.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "入手困難品、緊急調達品、小ロット品などの代理購買（電子部品）",
+    "url": "http://www.ai-d.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製造部門では、少量、多品種の作業から、中ロット程度までの作業を得意としています",
+    "url": "http://www.ai-d.co.jp/Production.html",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "主に電子基板の製品検査に用いる治具の設計製作を行っております",
+    "url": "http://www.ai-d.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "量産ラインで実施している電気検査用の装置、試作評価用に用いる計測治具、",
+    "url": "http://www.ai-d.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "簡単な通電確認治具など、ご要望に応じて、設計製作を行います",
+    "url": "http://www.ai-d.co.jp/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "Visual Studio(C++,C#,VB)Ver6から2022(.NET Framework),",
+    "url": "http://www.ai-d.co.jp/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社 アイ電子工業 — 三方原事業所に設置 ハードウエア設計製作 主に電子基板の製品検査に用いる治具の設計製作を行っております。 量産ラインで実施している電気検査用の装置、試作評価用に用いる計測治具、 簡単な通電確認治具など、ご要望に応じて、設計製作を行います。",
+    "url": "http://www.ai-d.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 アイ電子工業 — 三方原事業所に設置 ハードウエア設計製作 主に電子基板の製品検査に用いる治具の設計製作を行っております。 量産ラインで実施している電気検査用の装置、試作評価用に用いる計測治具、 簡単な通電確認治具など、ご要望に応じて、設計製作を行います。",
+    "url": "http://www.ai-d.co.jp/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社アイ電子工業 三方原事業所（浜松市/電気・事務用機械・器具...アイ電子工業 | 企業情報 | イプロスものづくり設計・製造のトータルソリューション 株式会社アイ電子工業（株）アイ電子工業 三方原事業所 | 企業を探す | 浜松就職・転職ナビ... — 株式会社アイ電子工業 三方原事業所の詳細情報ページでは、電話番号・住所・周辺施設の情報をご案内しています。 マピオン独自の詳細地図や最寄りのさぎの宮駅からの徒歩ルート案内など便利な機能も満載！ Apr 20, 2016 · アイ電子工業の会社概要 トータルサポーターとして、確かな技術を提供します 株式会社アイ電子工業は、主に制御機器の設計製作、ソフト開発など幅広い分野での開発を行っています。 弊社のOEM/ODM事業は、自社商品の開発・製造で培ったノウハウをもとにトータルソリューションをご提供します。 ISO13485認証取得済であ",
+    "url": "https://www.mapion.co.jp/phonebook/M26039/22138/22230457123/",
+    "pass": 3
+   },
+   {
+    "quote": "（株）アイ電子工業 三方原事業所 | 企業を探す | 浜松就職・転職ナビ... — 」 / 企業を探す / （株）アイ電子工業 三方原事業所 少量、他品種製造に迅速に対応！ 電子機器の設計から製造まで幅広くお客様のニーズに沿った事業を展開しております。 社員の得意分野をのばし、やりがいのある仕事、作業環境を目指します。",
+    "url": "https://www.shigoto-hamamatsu.com/company/717/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 アイ電子工業 — 設計、製造のご相談やご依頼、その他各種お問い合わせは下記までお願いします。 ☆製造に関するお問い合わせ 〒430-0807 静岡県浜松市中央区三方原町58-1 アイ電子工業 三方原事業所 製造1課 電話：053-436-3313 FAX：053-436-6713 担当 渡瀬 iden-co@ai-d.co.jp",
+    "url": "http://www.ai-d.co.jp/Inquiry.html",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.ai-d.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.ai-d.co.jp/info.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.ai-d.co.jp/Production.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://www.ai-d.co.jp/image/head_Production.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2052165/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mapion.co.jp/phonebook/M26039/22138/22230457123/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ai-elec.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ailove.co.jp/contact",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "アイ電子工業 三方原事業所 取扱製品 試作 小ロット",
+   "results": [
+    "http://www.ai-d.co.jp/",
+    "http://www.ai-d.co.jp/info.html",
+    "https://mono.ipros.com/company/detail/2052165/",
+    "https://mono.ipros.com/company/detail/2052165/catalog/",
+    "https://ailove.co.jp/",
+    "https://www.joyobank.co.jp/enterpri/monozukuri/2017/3-3-1.html",
+    "https://ailove.co.jp/business/ems"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アイ電子工業 三方原事業所 会社概要 事業内容",
+   "results": [
+    "http://www.ai-d.co.jp/info.html",
+    "http://www.ai-d.co.jp/index.html",
+    "https://www.mapion.co.jp/phonebook/M26039/22138/22230457123/",
+    "https://mono.ipros.com/company/detail/2052165/",
+    "https://www.shigoto-hamamatsu.com/company/717/",
+    "https://ailove.co.jp/company",
+    "https://ailove.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アイ電子工業 三方原事業所 お問い合わせ メール",
+   "results": [
+    "http://www.ai-d.co.jp/Inquiry.html",
+    "https://ai-elec.co.jp/contact/",
+    "https://ailove.co.jp/contact",
+    "https://aidenshi-net.co.jp/contact/",
+    "https://idk-inc.co.jp/contact/",
+    "http://www.ai-d.co.jp/",
+    "https://ailove.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com アイ電子工業 三方原事業所",
+   "results": [
+    "https://note.com/sankituushin/n/n649b21dfa028",
+    "https://note.com/sankituushin/n/n17f6a05a7963",
+    "https://note.com/caferes_asahiya/n/n3d4ee83351bf",
+    "https://note.com/aidoman/n/naf10caeec60f",
+    "https://note.com/daikidomon/n/n238268ba8967",
+    "https://note.com/wish11_11/n/ne7e53eb42ad8",
+    "https://note.com/densen_note/n/nb284a686b038"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com アイ電子工業 三方原事業所",
+   "results": [
+    "https://jf.x.com/images/media-preview/2112383715657822354",
+    "https://jf.x.com/images/media-preview/2103111089580024093",
+    "https://x.com/Chance_NAVI/status/2119627575429677130",
+    "https://x.com/iriso_connector",
+    "https://x.com/keinziDX_PR",
+    "https://x.com/futaba6986",
+    "https://x.com/jupiter_mi1226"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com アイ電子工業 三方原事業所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com アイ電子工業 三方原事業所",
+   "results": [
+    "https://www.facebook.com/アイ電子工業-278201425535087/",
+    "https://www.facebook.com/株式会社アイ電子工業-273462129402250/",
+    "https://www.facebook.com/アイ電子工業株式会社-111789546991891/",
+    "https://www.facebook.com/p/アイアール-電子工業-100011745384529/",
+    "https://www.facebook.com/アイ電子測器-1416642505221036/",
+    "https://www.facebook.com/people/アイアール-電子工業/100011745384529/",
+    "https://www.facebook.com/profile.php/?id=100011745384529"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アイ電子工業 三方原事業所 note 社長",
+   "results": [
+    "http://www.ai-d.co.jp/info.html",
+    "http://www.ai-d.co.jp/",
+    "https://www.nissei-el.co.jp/whatsnew/news/00078/",
+    "https://mono.ipros.com/company/detail/2052165/",
+    "https://ailove.co.jp/company",
+    "https://ailove.co.jp/",
+    "https://www.ihara-group.com/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アイ電子工業 三方原事業所 X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部4頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部4頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部4頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部4頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部4頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部4頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部4頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部4頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式3頁／PDF・画像1件／外部4頁・検索9回）"
+ }
+}

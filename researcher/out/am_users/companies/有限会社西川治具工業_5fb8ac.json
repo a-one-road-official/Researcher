@@ -1,0 +1,614 @@
+{
+ "name": "有限会社西川治具工業",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T13:40:53.190002+00:00",
+ "official_url": "https://www.n-jigu.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒503-2413　岐阜県揖斐郡池田町白鳥140",
+    "url": "https://www.n-jigu.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "西川 昭",
+    "url": "https://www.n-jigu.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "10名（内訳：男7名,女3名）",
+    "url": "https://www.n-jigu.co.jp/company/",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "業務内容",
+    "value": "機械加工",
+    "url": "https://www.n-jigu.co.jp/recruit/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "製品の企画から提案・設計製作・アフターサポートまで、全てをお任せください",
+    "url": "https://www.n-jigu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "治具は品質のばらつきを最小限に抑え、同一製品を迅速かつ大量に生産するために欠かせません",
+    "url": "https://www.n-jigu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "厳密な精度が必要となる新製品の試作も、お任せください",
+    "url": "https://www.n-jigu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "厳密な精度が必要となる新製品の試作も、お任せください",
+    "url": "https://www.n-jigu.co.jp/metallic/",
+    "pass": 1
+   },
+   {
+    "quote": "冶具は品質のばらつきを最小限に抑え、同一製品を迅速かつ大量に生産するために欠かせません",
+    "url": "https://www.n-jigu.co.jp/fixture/",
+    "pass": 1
+   },
+   {
+    "quote": "西川治具工業の製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2075803/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2075803/category/",
+    "pass": 3
+   },
+   {
+    "quote": "同一製品を迅速かつ大量に生産するために欠かせません",
+    "url": "https://mono.ipros.com/company/detail/2075803/category/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2075803/catalog/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "揖斐郡にある「有限会社 西川治具工業～にしかわじぐこうぎょう～」では、創業当初よりプレス金型、加工治具、検査治具、自動車関係の試作品を製作しております",
+    "url": "https://www.n-jigu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "厳密な精度が必要となる新製品の試作も、お任せください",
+    "url": "https://www.n-jigu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、岐阜県揖斐川水系の右岸に位置し、創業当初よりプレス金型、加工治具、検査治具、自動車関係の試作品を製作しております",
+    "url": "https://www.n-jigu.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "精密自動車関係試作品、",
+    "url": "https://www.n-jigu.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "精密電気関係試作品、単金型、",
+    "url": "https://www.n-jigu.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "多品種・小ロット生産を得意とし、お客様の求める品質・コスト・納期などに柔軟に対応できるよう、企画のご提案の段階から最終的な生産ラインに載せるまで一貫して携わる事により、無駄がなく、きめ細かいフォローが可能な体制を整えております",
+    "url": "https://www.n-jigu.co.jp/assembly/",
+    "pass": 1
+   },
+   {
+    "quote": "各種の技術を駆使し、お客様にご満足いただける開発試作部品を、ご提供いたします",
+    "url": "https://www.n-jigu.co.jp/metallic/",
+    "pass": 1
+   },
+   {
+    "quote": "厳密な精度が必要となる新製品の試作も、お任せください",
+    "url": "https://www.n-jigu.co.jp/metallic/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車関係の試作品を試験する際に使う治具を制作しております",
+    "url": "https://www.n-jigu.co.jp/fixture/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "揖斐郡にある治具製作会社「有限会社 西川冶具工業」",
+    "url": "https://www.n-jigu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "揖斐郡にある「有限会社 西川治具工業～にしかわじぐこうぎょう～」では、創業当初よりプレス金型、加工治具、検査治具、自動車関係の試作品を製作しております",
+    "url": "https://www.n-jigu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "西川治具工業では、企画のご提案の段階から最終的な生産ラインに載せるまで一貫して携わる事により、無駄がなく、きめ細かいフォローが可能な体制を整えております",
+    "url": "https://www.n-jigu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "治具は品質のばらつきを最小限に抑え、同一製品を迅速かつ大量に生産するために欠かせません",
+    "url": "https://www.n-jigu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、企業様からのご要望に合わせて、様々な治具の設計・制作を行います",
+    "url": "https://www.n-jigu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "「こんな治具が欲しい」などお気軽にご相談ください",
+    "url": "https://www.n-jigu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金型においてもその本質的な役割に根差した設計製作に取り組んでいます",
+    "url": "https://www.n-jigu.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要 | 揖斐郡にある治具製作会社「有限会社 西川冶具工業」",
+    "url": "https://www.n-jigu.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は、岐阜県揖斐川水系の右岸に位置し、創業当初よりプレス金型、加工治具、検査治具、自動車関係の試作品を製作しております",
+    "url": "https://www.n-jigu.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "精密自動車関係試作品、",
+    "url": "https://www.n-jigu.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "精密電気関係試作品、単金型、",
+    "url": "https://www.n-jigu.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "精密検査治具、加工治具、板、栓ゲージ、専用機設計製作",
+    "url": "https://www.n-jigu.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "部品加工 | 揖斐郡にある治具製作会社「有限会社 西川冶具工業」",
+    "url": "https://www.n-jigu.co.jp/assembly/",
+    "pass": 1
+   },
+   {
+    "quote": "西川治具の7本柱で一貫制作を実現",
+    "url": "https://www.n-jigu.co.jp/assembly/",
+    "pass": 1
+   },
+   {
+    "quote": "西川治具では的確で分かり易いご提案をはじめとして、7つの柱を立てて一貫製作に取り組んでおります",
+    "url": "https://www.n-jigu.co.jp/assembly/",
+    "pass": 1
+   },
+   {
+    "quote": "金型加工 | 揖斐郡にある治具製作会社「有限会社 西川冶具工業」",
+    "url": "https://www.n-jigu.co.jp/metallic/",
+    "pass": 1
+   },
+   {
+    "quote": "金型においてもその本質的な役割に根差した設計・製作に取り組んでいます",
+    "url": "https://www.n-jigu.co.jp/metallic/",
+    "pass": 1
+   },
+   {
+    "quote": "そのため、故障が発生したり、不具合が出たからといって、新品の金型を発注することはできないと思います",
+    "url": "https://www.n-jigu.co.jp/metallic/",
+    "pass": 1
+   },
+   {
+    "quote": "西川治具ではお客様の抱えるさまざまな問題も、当社の技術とノウハウで柔軟にご対応させていただきます",
+    "url": "https://www.n-jigu.co.jp/metallic/",
+    "pass": 1
+   },
+   {
+    "quote": "金型に関してのご相談などはお気軽にご連絡ください",
+    "url": "https://www.n-jigu.co.jp/metallic/",
+    "pass": 1
+   },
+   {
+    "quote": "採用情報 | 揖斐郡にある治具製作会社「有限会社 西川冶具工業」",
+    "url": "https://www.n-jigu.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "各種冶具 | 揖斐郡にある治具製作会社「有限会社 西川冶具工業」",
+    "url": "https://www.n-jigu.co.jp/fixture/",
+    "pass": 1
+   },
+   {
+    "quote": "「こんな治具が欲しい」「コストダウンを計りたい」",
+    "url": "https://www.n-jigu.co.jp/fixture/",
+    "pass": 1
+   },
+   {
+    "quote": "「治具が壊れたので修理して欲しい」「冶具の耐久性をあげたい」",
+    "url": "https://www.n-jigu.co.jp/fixture/",
+    "pass": 1
+   },
+   {
+    "quote": "西川治具では加工治具の設計から製作まで全てに対応",
+    "url": "https://www.n-jigu.co.jp/fixture/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車関係の試作品を試験する際に使う治具を制作しております",
+    "url": "https://www.n-jigu.co.jp/fixture/",
+    "pass": 1
+   },
+   {
+    "quote": "どのような試験で使うのかご相談頂ければ、西川治具が解決いたします",
+    "url": "https://www.n-jigu.co.jp/fixture/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車用検査治具・検具を中心に開発から設計・製作まで自社一貫生産を行っております",
+    "url": "https://www.n-jigu.co.jp/fixture/",
+    "pass": 1
+   },
+   {
+    "quote": "精度が求められる検査治具だからこそ、自社での設計・製作とハイレベルな技術を駆使して、お客様に満足していただける検査治具製作を心がけております",
+    "url": "https://www.n-jigu.co.jp/fixture/",
+    "pass": 1
+   },
+   {
+    "quote": "西川治具工業の製品・サービス一覧｜イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2075803/category/",
+    "pass": 3
+   },
+   {
+    "quote": "各種検査治具の設計から製作までお任せください",
+    "url": "https://mono.ipros.com/company/detail/2075803/category/",
+    "pass": 3
+   },
+   {
+    "quote": "「こんな治具が欲しい」「コストダウンを計りたい」",
+    "url": "https://mono.ipros.com/company/detail/2075803/category/",
+    "pass": 3
+   },
+   {
+    "quote": "「治具が壊れたので修理して欲しい」「冶具の耐久性をあげたい」",
+    "url": "https://mono.ipros.com/company/detail/2075803/category/",
+    "pass": 3
+   },
+   {
+    "quote": "西川治具工業のカタログ一覧 | イプロスものづくり",
+    "url": "https://mono.ipros.com/company/detail/2075803/catalog/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "ガラスや、FRP、セラミック、石など通常は切断しにくいものに最適です！",
+    "url": "https://www.n-jigu.co.jp/assembly/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "また、5軸用のCADCAM（OPENMIND製）の導入により、高精度の加工が可能になりました",
+    "url": "https://www.n-jigu.co.jp/assembly/",
+    "pass": 1
+   },
+   {
+    "quote": "社内で設計された3Dモデルデータを基に、長年培った高硬度材を効力良く正確に削る高度な加工ノウハウを熟知したCAMスタッフが最適な工具の動きを計算します",
+    "url": "https://www.n-jigu.co.jp/metallic/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "ご応募、お問い合わせお待ちしております！",
+    "url": "https://www.n-jigu.co.jp/recruit/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "西川治具工業の製品・サービス一覧｜イプロスものづくり — Dec 14, 2018 · 西川治具工業 の製品・サービス一覧です。 揖斐郡の治具製作会社 当社は創業当初より、プレス金型、加工治具、検査治具、自動車関係の 試作品を製作しております。 お客様のご要望されるカタチを設計から製作までをお手伝いさせて頂きます。",
+    "url": "https://mono.ipros.com/company/detail/2075803/category/",
+    "pass": 3
+   },
+   {
+    "quote": "西川治具工業のカタログ一覧 | イプロスものづくり — Dec 14, 2018 · 西川治具工業のカタログ一覧です。 無料でダウンロードできます。 西川治具工業は、揖斐郡の治具製作会社当社は創業当初より、プレス金型、加工治具、検査治具、自動車関係の試作品を製作しております。",
+    "url": "https://mono.ipros.com/company/detail/2075803/catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "技術・製品 - 有限会社 西川治具工業 岐阜県 揖斐郡池田町白鳥 — Mar 24, 2025 · 仕事を委託する 製品検索 中古機械を探す 中古機械を売る 発注情報 案件に応募する 案件を掲載する 知識・技術 製造業を学びたい モノづくりコミュニティ モノづくり講座 エミダスジョブナビ エミダス・ジョブナビとは？ エミダス・ジョブナビ特集 ...",
+    "url": "https://ja.nc-net.or.jp/company/106044/product/",
+    "pass": 3
+   },
+   {
+    "quote": "揖斐郡にある治具製作会社「有限会社 西川冶具工業」 — 揖斐郡にある「有限会社 西川治具工業～にしかわじぐこうぎょう～」では、創業当初よりプレス金型、加工治具、検査治具、自動車関係の試作品を製作しております。 お客様のご要望されるカタチを設計～製作までをお手伝いさせて頂きます。",
+    "url": "https://www.n-jigu.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 有限会社 西川治具工業 岐阜県 揖斐郡池田町白鳥 — Mar 21, 2025 · 当社からの連絡に必要な電子メールアドレスを用意してそのアドレスを当社に対して登録すること その他、必要に応じて当社の定める入会に関する規約・規則に従うこと 第6条 (契約申込の承諾)",
+    "url": "https://ja.nc-net.or.jp/company/106044/inquiry/input/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "有限会社西川治具工業 | Ibi-gun Gifu - Facebook有限会社西川治具工業 - 当社は、岐阜県揖斐川水系の右岸に位置し、創...(有)西川治具工業 - Facebook有限会社西川治具工業 - 久々です。金属加工業なのに最近樹脂加工の依...有限会社西川治具工業 - 来年の新機導入のため社内改装中。治具屋 (何...有限会社西川治具工業 - 久々に書き ... - Facebook有限会社西川治具工業 - 明後日、機械が搬入されます。 日本に数台し... Oct 19, 2015 · 当社は、岐阜県揖斐川水系の右岸に位置し、創業当初 よりプレス金型、加工治具、検査治具、自動車関係の 試作品を製作しております。 社内体質を強化し、品質の向上、納期の短縮化等、不 断の努力を続け、今後一層の飛躍発展をめざしていま す。 Jan 18, 2013 · 当社は、岐阜県揖斐川水系の右",
+    "url": "https://www.facebook.com/nishikawa.jigu/",
+    "pass": 3
+   },
+   {
+    "quote": "(有)西川治具工業 - Facebook (有)西川治具工業",
+    "url": "https://www.facebook.com/pages/有西川治具工業/156205817856235/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社西川治具工業 - 久々です。金属加工業なのに最近樹脂加工の依... Oct 19, 2015 · 4 有限会社西川治具工業 Sep 4, 2013 久々に書きました。 先日富山のメーカーに行って加工テストをして来まし た。 いろんな材質が混じり合った集合体が切断できちゃう んです。 私の会社にとっては画期的なことなんです。 ( ( ( (；ﾟДﾟ) ))))))",
+    "url": "https://www.facebook.com/nishikawa.jigu/posts/久々です金属加工業なのに最近樹脂加工の依頼が多い気がしますσ_3dプリンターの登場でこの手の依頼は無くなるんじゃないかと思ってました弊社も導入に前向きに進めてた/927257364010685/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社西川治具工業 - 久々に書き ... - Facebook Sep 4, 2013 · 有限会社西川治具工業 dtperSonosh88feS8tag9e,2c0mtab4133g690fp6r7u68cmglmt2t13ae · Shared with Public",
+    "url": "https://www.facebook.com/nishikawa.jigu/photos/久々に書きました先日富山のメーカーに行って加工テストをして来ましたいろんな材質が混じり合った集合体が切断できちゃうんです私の会社にとっては画期的なことなんですﾟ/540175406052218/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社西川治具工業 | Ibi-gun Gifu - Facebook西川ゴム工業株式会社有限会社西川治具工業の会社概要とプレスリリース Oct 19, 2015 · 当社は、岐阜県揖斐川水系の右岸に位置し、創業当初 よりプレス金型、加工治具、検査治具、自動車関係の 試作品を製作しております。 社内体質を強化し、品質の向上、納期の短縮化等、不 断の努力を続け、今後一層の飛躍発展をめざしていま す。 Base introduction 拠点紹介 日本国内15 拠点、 8ヵ国に渡る海外拠点 西川ゴムの技術から生み出す製品・サービスを必要としている世界中の お客様のご要望にお応えするため、現在グローバル展開を加速させています。 拠点紹介を見る 有限会社西川治具工業が設立登記され、法人番号が指定されました。 ※2015/10/05より前に設立された法人の法人番号は、一律で2015/10/05に指",
+    "url": "https://www.facebook.com/nishikawa.jigu/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.n-jigu.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.n-jigu.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.n-jigu.co.jp/assembly/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.n-jigu.co.jp/metallic/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.n-jigu.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.n-jigu.co.jp/fixture/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.n-jigu.co.jp/image/common/gnav05_on.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.n-jigu.co.jp/image/common/gnav05_off.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2075803/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2075803/catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fukuda-kk.com/service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nishikawa1566.com/business/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nishikawa1566.com/contact/cs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nishikawa-rbr.co.jp/inquiry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/nishikawa.jigu/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/有西川治具工業/156205817856235/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/nishikawa.jigu/posts/久々です金属加工業なのに最近樹脂加工の依頼が多い気がしますσ_3dプリンターの登場でこの手の依頼は無くなるんじゃないかと思ってました弊社も導入に前向きに進めてた/927257364010685/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/nishikawa.jigu/photos/久々に書きました先日富山のメーカーに行って加工テストをして来ましたいろんな材質が混じり合った集合体が切断できちゃうんです私の会社にとっては画期的なことなんですﾟ/540175406052218/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/nishikawa.jigu/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "西川治具工業 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/company/detail/2075803/category/",
+    "https://mono.ipros.com/company/detail/2075803/catalog/",
+    "https://fukuda-kk.com/service/",
+    "https://ja.nc-net.or.jp/company/106044/product/",
+    "https://www.n-jigu.co.jp/",
+    "https://www.n-jigu.co.jp/fixture/",
+    "https://ja.nc-net.or.jp/company/106044/product/detail/245981/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "西川治具工業 会社概要 事業内容",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "西川治具工業 お問い合わせ メール",
+   "results": [
+    "https://www.nishikawa1566.com/business/contact/",
+    "https://www.nishikawa1566.com/contact/cs/",
+    "https://www.nishikawa-rbr.co.jp/inquiry/",
+    "https://ja.nc-net.or.jp/company/106044/inquiry/input/",
+    "https://r.goope.jp/nisikawakogyo/contact",
+    "http://www.nishikawakogyo.co.jp/instanthp/page08.html",
+    "https://www.n-jigu.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 西川治具工業",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com 西川治具工業",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com 西川治具工業",
+   "results": [
+    "https://jp.linkedin.com/in/勉-西川-783b333b6",
+    "https://tw.linkedin.com/in/政華-閻-6504b0253",
+    "https://tw.linkedin.com/in/zhengming-wei-5a6bba112",
+    "https://fr.linkedin.com/in/bruno-hohmann-5b08172",
+    "https://www.linkedin.com/games/wend/?skipRedirect=true",
+    "https://jp.linkedin.com/company/西川ゴム工業（株）",
+    "https://mx.linkedin.com/jobs/view/programa-de-prácticas-–-recursos-humanos-2027-at-baker-hughes-4482174133"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 西川治具工業",
+   "results": [
+    "https://www.facebook.com/nishikawa.jigu/",
+    "https://www.facebook.com/pages/有西川治具工業/156205817856235/",
+    "https://www.facebook.com/nishikawa.jigu/posts/久々です金属加工業なのに最近樹脂加工の依頼が多い気がしますσ_3dプリンターの登場でこの手の依頼は無くなるんじゃないかと思ってました弊社も導入に前向きに進めてた/927257364010685/",
+    "https://www.facebook.com/nishikawa.jigu/photos/久々に書きました先日富山のメーカーに行って加工テストをして来ましたいろんな材質が混じり合った集合体が切断できちゃうんです私の会社にとっては画期的なことなんですﾟ/540175406052218/",
+    "https://www.facebook.com/nishikawa.jigu/posts/明後日機械が搬入されます日本に数台しかない機械だそうでちょっと戸惑っています搬入されたら写真アップします/441865575883202/",
+    "https://www.facebook.com/nishikawa.jigu/posts/474735789257135/",
+    "https://www.facebook.com/nishikawa.jigu/posts/来年の新機導入のため社内改装中治具屋何でも屋には宿命かもしれないが機械が次から次へと壊れて行くσ_利益はほぼ次の機械へただ来年の機械は利益産まないんだなぁ信頼は/775327492537007/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "西川治具工業 note 社長",
+   "results": [
+    "https://www.n-jigu.co.jp/company/",
+    "https://www.fmgifu.com/blog/detail_12410_104_0_0.html",
+    "https://www.doyu.jp/topics/080122-145303",
+    "https://www.n-jigu.co.jp/",
+    "https://shachojp.com/p/nishikawa-rubber",
+    "https://note.com/yoikaisha/n/n0a50d211e7ac",
+    "https://www.nishikawa1566.com/company/message/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "西川治具工業 X 投稿",
+   "results": [
+    "https://www.n-jigu.co.jp/company/",
+    "https://www.facebook.com/nishikawa.jigu/",
+    "https://companydata.tsujigawa.com/company2/5200002015616/",
+    "https://www.n-jigu.co.jp/",
+    "https://x.com/nishikawa_sleep",
+    "https://x.com/Poeta_Laureatus/status/2127691609362018704",
+    "https://www.nishikawa-rbr.co.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像2件／外部11頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式6頁／PDF・画像2件／外部11頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式6頁／PDF・画像2件／外部11頁・検索9回）"
+ }
+}

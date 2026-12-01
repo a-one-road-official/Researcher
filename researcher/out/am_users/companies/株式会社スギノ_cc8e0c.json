@@ -1,0 +1,1044 @@
+{
+ "name": "株式会社スギノ",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T13:46:29.737907+00:00",
+ "official_url": "https://kksugino.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地 （10月移転予定）",
+    "value": "愛知県豊橋市神野新田町ハノ割24",
+    "url": "https://kksugino.com/company_profile/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "41名",
+    "url": "https://kksugino.com/company_profile/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "取締役社長",
+    "value": "尾矢 晃",
+    "url": "https://kksugino.com/company_profile/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "時代が加速的に進歩する昨今高品質の製品をよりスピーディーに供給する能力が求められています",
+    "url": "https://kksugino.com/",
+    "pass": 1
+   },
+   {
+    "quote": "表面にキズをつけるおそれがある製品等、外観品質が重要なものは抜き取りで検査を行うことで対応します",
+    "url": "https://kksugino.com/sokutei_service/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の大きさ､形状等で出来ない事があります",
+    "url": "https://kksugino.com/sokutei_service/",
+    "pass": 1
+   },
+   {
+    "quote": "【03】製品情報 – 株式会社 スギノ",
+    "url": "https://kksugino.com/shikagikokojyo-seihin-jyoho/",
+    "pass": 1
+   },
+   {
+    "quote": "スギノを象徴する世界的に名高いトップグレードのトラックレース用製品群",
+    "url": "https://www.suginoltd.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "OXシリーズ製品およびXCD IDS24製品の自主回収・無償交換のお知らせ",
+    "url": "https://www.suginoltd.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "IDS24製品の左クランクについて",
+    "url": "https://www.suginoltd.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "S3コーティング製品のメンテナンスについて",
+    "url": "https://www.suginoltd.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Suginoの製品には、長年にわたり培われた技術と経験が惜しみなく注ぎ込まれています",
+    "url": "https://www.suginoltd.co.jp/corpinfo/",
+    "pass": 3
+   },
+   {
+    "quote": "欧州製品に対抗して開発されたレース用の軽合金クランク",
+    "url": "https://www.suginoltd.co.jp/corpinfo/",
+    "pass": 3
+   },
+   {
+    "quote": "現行品はSuginoを象徴するトップグレードのトラックレース用製品として世界的に名高い",
+    "url": "https://www.suginoltd.co.jp/corpinfo/",
+    "pass": 3
+   },
+   {
+    "quote": "Suginoの製品は競技と日常の双方で揺るぎない価値を生みながら、次の時代へと歩みを進めています",
+    "url": "https://www.suginoltd.co.jp/corpinfo/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "産業用大型リニア駆動同時５軸加工機(ミーリングマシーン)を導入し、ハイブリットレジン･ジルコニア・チタン・コバルトクロム等を高精度に切削加工します",
+    "url": "https://kksugino.com/",
+    "pass": 1
+   },
+   {
+    "quote": "湿式微粒化装置の活用の場#05 チタン酸バリウムの分散",
+    "url": "https://www.sugino.com/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "株式会社 スギノ – 株式会社スギノは、愛知県豊橋市に本社を置き、精密機械部品等の設計製作・各種試作、歯科技工品の製作やアフタースクール、カフェ、レンタルルームを運営しております",
+    "url": "https://kksugino.com/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の工機工場たれをモットーに、試作部品から金型、機械部品、オリジナル部品を",
+    "url": "https://kksugino.com/",
+    "pass": 1
+   },
+   {
+    "quote": "極少量対応型 湿式微粒化装置 スターバーストミニ",
+    "url": "https://www.sugino.com/",
+    "pass": 3
+   },
+   {
+    "quote": "少量生産向け 湿式微粒化装置 スターバーストラボ",
+    "url": "https://www.sugino.com/",
+    "pass": 3
+   },
+   {
+    "quote": "少量生産向け 湿式微粒化装置 スターバースト10",
+    "url": "https://www.sugino.com/",
+    "pass": 3
+   },
+   {
+    "quote": "極少量対応型 湿式微粒化装置 スターバーストミニ",
+    "url": "https://www.sugino.com/about/corporate/",
+    "pass": 3
+   },
+   {
+    "quote": "少量生産向け 湿式微粒化装置 スターバーストラボ",
+    "url": "https://www.sugino.com/about/corporate/",
+    "pass": 3
+   },
+   {
+    "quote": "少量生産向け 湿式微粒化装置 スターバースト10",
+    "url": "https://www.sugino.com/about/corporate/",
+    "pass": 3
+   },
+   {
+    "quote": "極少量対応型 湿式微粒化装置 スターバーストミニ",
+    "url": "https://www.sugino.com/support/",
+    "pass": 3
+   },
+   {
+    "quote": "少量生産向け 湿式微粒化装置 スターバーストラボ",
+    "url": "https://www.sugino.com/support/",
+    "pass": 3
+   },
+   {
+    "quote": "少量生産向け 湿式微粒化装置 スターバースト10",
+    "url": "https://www.sugino.com/support/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "株式会社 スギノ – 株式会社スギノは、愛知県豊橋市に本社を置き、精密機械部品等の設計製作・各種試作、歯科技工品の製作やアフタースクール、カフェ、レンタルルームを運営しております",
+    "url": "https://kksugino.com/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様の工機工場たれをモットーに、試作部品から金型、機械部品、オリジナル部品を",
+    "url": "https://kksugino.com/",
+    "pass": 1
+   },
+   {
+    "quote": "新しい試みとして、現在の事業ノウハウを少しでも活かせる業界への事業の展開する運びとなり、歯科技工のデジタル時代に対応すべくCAD/CAMミーリング加工の導入を決めました",
+    "url": "https://kksugino.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットマシニングユニット SELFEEDER DUO Robot Edition(セルフィーダ)",
+    "url": "https://www.sugino.com/",
+    "pass": 3
+   },
+   {
+    "quote": "航空機用高精度ドリリングユニット PNEUCONFEEDER / ELECONFEEDER(ニューコンフィーダ/エレコンフィーダ)",
+    "url": "https://www.sugino.com/",
+    "pass": 3
+   },
+   {
+    "quote": "ロボットバリ取り用スピンドルモーター BRQ-EZ01",
+    "url": "https://www.sugino.com/",
+    "pass": 3
+   },
+   {
+    "quote": "ロボットバリ取り用スピンドルモーター BRQ-EL01",
+    "url": "https://www.sugino.com/",
+    "pass": 3
+   },
+   {
+    "quote": "クローラ式小型作業ロボット Crawler Type Multi-Joint Robot",
+    "url": "https://www.sugino.com/",
+    "pass": 3
+   },
+   {
+    "quote": "溶接ロボットシステム ファイバーレーザー/TIG",
+    "url": "https://www.sugino.com/",
+    "pass": 3
+   },
+   {
+    "quote": "仕上げロボットシステム（研磨・カエリ取り）",
+    "url": "https://www.sugino.com/",
+    "pass": 3
+   },
+   {
+    "quote": "ロボット自動化ソリューション CRb – Connected Robot",
+    "url": "https://www.sugino.com/",
+    "pass": 3
+   },
+   {
+    "quote": "ロボット-洗浄システム | 医薬品・化粧品・食品向け",
+    "url": "https://www.sugino.com/",
+    "pass": 3
+   },
+   {
+    "quote": "産業ロボット用シミュレーションソフト CROROROS（クロロロス）",
+    "url": "https://www.sugino.com/",
+    "pass": 3
+   },
+   {
+    "quote": "多関節ロボット形 超高圧水切断加工装置 ウォータージェットカッタRb",
+    "url": "https://www.sugino.com/",
+    "pass": 3
+   },
+   {
+    "quote": "壁面吸着式 塗装剥離ロボット サーフ・ジェット",
+    "url": "https://www.sugino.com/",
+    "pass": 3
+   },
+   {
+    "quote": "缶内面用 5軸制御 ウォータージェット(WJ)洗浄装置 5軸ロボット洗浄装置",
+    "url": "https://www.sugino.com/",
+    "pass": 3
+   },
+   {
+    "quote": "水中7軸同時制御型多関節ロボット",
+    "url": "https://www.sugino.com/",
+    "pass": 3
+   },
+   {
+    "quote": "ロボットモジュール 4軸タイプ",
+    "url": "https://www.sugino.com/",
+    "pass": 3
+   },
+   {
+    "quote": "ロボットモジュール 5軸タイプ",
+    "url": "https://www.sugino.com/",
+    "pass": 3
+   },
+   {
+    "quote": "ロボットモジュール 6軸タイプ",
+    "url": "https://www.sugino.com/",
+    "pass": 3
+   },
+   {
+    "quote": "ロボット-加工機テンディング（無人化の適応例）",
+    "url": "https://www.sugino.com/",
+    "pass": 3
+   },
+   {
+    "quote": "ロボット-装置内設置 インライン洗浄・乾燥機",
+    "url": "https://www.sugino.com/",
+    "pass": 3
+   },
+   {
+    "quote": "ロボット-装置内設置 ターンテーブル式水中洗浄・乾燥機",
+    "url": "https://www.sugino.com/",
+    "pass": 3
+   },
+   {
+    "quote": "産業ロボット用シミュレーションソフト TOP",
+    "url": "https://www.sugino.com/",
+    "pass": 3
+   },
+   {
+    "quote": "ロボットマシニング（ロボット切削加工）とは？ 次世代の加工技術を徹底解説",
+    "url": "https://www.sugino.com/",
+    "pass": 3
+   },
+   {
+    "quote": "【12/3(木) 開催】ロボットマシニング Webセミナー",
+    "url": "https://www.sugino.com/",
+    "pass": 3
+   },
+   {
+    "quote": "ロボットマシニングシステム 加工テストのご案内",
+    "url": "https://www.sugino.com/",
+    "pass": 3
+   },
+   {
+    "quote": "溶接未経験でもワークを置いて、ボタンを押すだけ！ ティーチングレス＆自動経路補正で正確に溶接 【株式会社ロング様｜ファイバーレーザー溶接ロボットシステム】",
+    "url": "https://www.sugino.com/",
+    "pass": 3
+   },
+   {
+    "quote": "ロボットマシニングユニット SELFEEDER DUO Robot Edition(セルフィーダ)",
+    "url": "https://www.sugino.com/about/corporate/",
+    "pass": 3
+   },
+   {
+    "quote": "航空機用高精度ドリリングユニット PNEUCONFEEDER / ELECONFEEDER(ニューコンフィーダ/エレコンフィーダ)",
+    "url": "https://www.sugino.com/about/corporate/",
+    "pass": 3
+   },
+   {
+    "quote": "ロボットバリ取り用スピンドルモーター BRQ-EZ01",
+    "url": "https://www.sugino.com/about/corporate/",
+    "pass": 3
+   },
+   {
+    "quote": "ロボットバリ取り用スピンドルモーター BRQ-EL01",
+    "url": "https://www.sugino.com/about/corporate/",
+    "pass": 3
+   },
+   {
+    "quote": "クローラ式小型作業ロボット Crawler Type Multi-Joint Robot",
+    "url": "https://www.sugino.com/about/corporate/",
+    "pass": 3
+   },
+   {
+    "quote": "溶接ロボットシステム ファイバーレーザー/TIG",
+    "url": "https://www.sugino.com/about/corporate/",
+    "pass": 3
+   },
+   {
+    "quote": "仕上げロボットシステム（研磨・カエリ取り）",
+    "url": "https://www.sugino.com/about/corporate/",
+    "pass": 3
+   },
+   {
+    "quote": "ロボット自動化ソリューション CRb – Connected Robot",
+    "url": "https://www.sugino.com/about/corporate/",
+    "pass": 3
+   },
+   {
+    "quote": "ロボット-洗浄システム | 医薬品・化粧品・食品向け",
+    "url": "https://www.sugino.com/about/corporate/",
+    "pass": 3
+   },
+   {
+    "quote": "産業ロボット用シミュレーションソフト CROROROS（クロロロス）",
+    "url": "https://www.sugino.com/about/corporate/",
+    "pass": 3
+   },
+   {
+    "quote": "多関節ロボット形 超高圧水切断加工装置 ウォータージェットカッタRb",
+    "url": "https://www.sugino.com/about/corporate/",
+    "pass": 3
+   },
+   {
+    "quote": "壁面吸着式 塗装剥離ロボット サーフ・ジェット",
+    "url": "https://www.sugino.com/about/corporate/",
+    "pass": 3
+   },
+   {
+    "quote": "缶内面用 5軸制御 ウォータージェット(WJ)洗浄装置 5軸ロボット洗浄装置",
+    "url": "https://www.sugino.com/about/corporate/",
+    "pass": 3
+   },
+   {
+    "quote": "水中7軸同時制御型多関節ロボット",
+    "url": "https://www.sugino.com/about/corporate/",
+    "pass": 3
+   },
+   {
+    "quote": "ロボットモジュール 4軸タイプ",
+    "url": "https://www.sugino.com/about/corporate/",
+    "pass": 3
+   },
+   {
+    "quote": "ロボットモジュール 5軸タイプ",
+    "url": "https://www.sugino.com/about/corporate/",
+    "pass": 3
+   },
+   {
+    "quote": "ロボットモジュール 6軸タイプ",
+    "url": "https://www.sugino.com/about/corporate/",
+    "pass": 3
+   },
+   {
+    "quote": "ロボット-加工機テンディング（無人化の適応例）",
+    "url": "https://www.sugino.com/about/corporate/",
+    "pass": 3
+   },
+   {
+    "quote": "ロボット-装置内設置 インライン洗浄・乾燥機",
+    "url": "https://www.sugino.com/about/corporate/",
+    "pass": 3
+   },
+   {
+    "quote": "ロボット-装置内設置 ターンテーブル式水中洗浄・乾燥機",
+    "url": "https://www.sugino.com/about/corporate/",
+    "pass": 3
+   },
+   {
+    "quote": "産業ロボット用シミュレーションソフト TOP",
+    "url": "https://www.sugino.com/about/corporate/",
+    "pass": 3
+   },
+   {
+    "quote": "高圧ジェット洗浄装置、超高圧水切断装置、原子力発電所検査保守用機器、湿式・乾式微粒化装置、ドリリングユニット、タッピングユニット、マシニングセンタ、拡管工具･装置、抜管装置、鏡面仕上工具、バイオマスナノファイバー、産業用ロボット等の開発・設計、製造、販売",
+    "url": "https://www.sugino.com/about/corporate/",
+    "pass": 3
+   },
+   {
+    "quote": "高圧ジェット洗浄装置、超高圧水切断装置、原子力発電所検査保守用機器、湿式・乾式微粒化装置、ドリリングユニット、タッピングユニット、マシニングセンタ、拡管工具･装置、抜管装置、鏡面仕上工具、バイオマスナノファイバー、産業用ロボット等の開発・設計、製造、販売",
+    "url": "https://www.sugino.com/recruit/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "ロボットマシニングユニット SELFEEDER DUO Robot Edition(セルフィーダ)",
+    "url": "https://www.sugino.com/support/",
+    "pass": 3
+   },
+   {
+    "quote": "航空機用高精度ドリリングユニット PNEUCONFEEDER / ELECONFEEDER(ニューコンフィーダ/エレコンフィーダ)",
+    "url": "https://www.sugino.com/support/",
+    "pass": 3
+   },
+   {
+    "quote": "ロボットバリ取り用スピンドルモーター BRQ-EZ01",
+    "url": "https://www.sugino.com/support/",
+    "pass": 3
+   },
+   {
+    "quote": "ロボットバリ取り用スピンドルモーター BRQ-EL01",
+    "url": "https://www.sugino.com/support/",
+    "pass": 3
+   },
+   {
+    "quote": "クローラ式小型作業ロボット Crawler Type Multi-Joint Robot",
+    "url": "https://www.sugino.com/support/",
+    "pass": 3
+   },
+   {
+    "quote": "溶接ロボットシステム ファイバーレーザー/TIG",
+    "url": "https://www.sugino.com/support/",
+    "pass": 3
+   },
+   {
+    "quote": "仕上げロボットシステム（研磨・カエリ取り）",
+    "url": "https://www.sugino.com/support/",
+    "pass": 3
+   },
+   {
+    "quote": "ロボット自動化ソリューション CRb – Connected Robot",
+    "url": "https://www.sugino.com/support/",
+    "pass": 3
+   },
+   {
+    "quote": "ロボット-洗浄システム | 医薬品・化粧品・食品向け",
+    "url": "https://www.sugino.com/support/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "新しい試みとして、現在の事業ノウハウを少しでも活かせる業界への事業の展開する運びとなり、歯科技工のデジタル時代に対応すべくCAD/CAMミーリング加工の導入を決めました",
+    "url": "https://kksugino.com/",
+    "pass": 1
+   },
+   {
+    "quote": "WATERBEAM MACHINE (ウォータービームマシン)",
+    "url": "https://www.sugino.com/",
+    "pass": 3
+   },
+   {
+    "quote": "ドリリング・タッピングユニット用固定アタッチメント LEVEL CLAMPS(レベルクランプ)",
+    "url": "https://www.sugino.com/",
+    "pass": 3
+   },
+   {
+    "quote": "切削＆ローラバニシングツール REAM ROLLER",
+    "url": "https://www.sugino.com/",
+    "pass": 3
+   },
+   {
+    "quote": "WATERBEAM MACHINE (ウォータービームマシン)",
+    "url": "https://www.sugino.com/about/corporate/",
+    "pass": 3
+   },
+   {
+    "quote": "ドリリング・タッピングユニット用固定アタッチメント LEVEL CLAMPS(レベルクランプ)",
+    "url": "https://www.sugino.com/about/corporate/",
+    "pass": 3
+   },
+   {
+    "quote": "切削＆ローラバニシングツール REAM ROLLER",
+    "url": "https://www.sugino.com/about/corporate/",
+    "pass": 3
+   },
+   {
+    "quote": "WATERBEAM MACHINE (ウォータービームマシン)",
+    "url": "https://www.sugino.com/support/",
+    "pass": 3
+   },
+   {
+    "quote": "ドリリング・タッピングユニット用固定アタッチメント LEVEL CLAMPS(レベルクランプ)",
+    "url": "https://www.sugino.com/support/",
+    "pass": 3
+   },
+   {
+    "quote": "切削＆ローラバニシングツール REAM ROLLER",
+    "url": "https://www.sugino.com/support/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "E-mail oya@kksugino.com",
+    "url": "https://kksugino.com/saiyo/",
+    "pass": 1
+   },
+   {
+    "quote": "その他（企業・報道・採用など）のお問い合わせ",
+    "url": "https://www.sugino.com/support/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせフォームはこちら（スギノマシンのWebサイトが開きます）",
+    "url": "https://www.sugino.com/sds/site/contact-sds/support.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社スギノマシン — スギノマシンは，1936年創業の産業機械メーカーです。 ウォータージェット技術をはじめ，多様な商品を開発・製造・販売しています。 世界で必要とされる「グローカルニッチリーダー」を目指しています。",
+    "url": "https://www.sugino.com/",
+    "pass": 3
+   },
+   {
+    "quote": "PDF 製品資料およびパンフレット - 株式会社スギノ — sales@スギノコープ.com 888.784.4661 グローバルロケーション 本社：1380 Hamilton Parkway - Itasca, IL 60143 | 電話番号： 630-250-8585 | メールアドレス： sales@suginocorp.com テクノロジーセンター：49145 Wixom Tech Drive - Wixom, MI 48393 | 電話： 248.956.8320 | メール： sales@suginocorp.com",
+    "url": "https://ja.suginocorp.com/pdf-library/",
+    "pass": 3
+   },
+   {
+    "quote": "スギノエンジニアリング — 新製品情報 2026.02.25 Chain Line Checker トラックバイクなどのシングルスピードにおいて極めて重要な要素であるチェーンラインを明確化するツールです。",
+    "url": "https://www.suginoltd.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 スギノ – 株式会社スギノは、愛知県豊橋市に本社を置き、精... — お客様の工機工場たれをモットーに、試作部品から金型、機械部品、オリジナル部品を 設計製作をしている企業です。 「MESSAGE」 時代が加速的に進歩する昨今高品質の製品をよりスピーディーに供給する能力が求められています。",
+    "url": "https://kksugino.com/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 株式会社スギノマシン会社情報｜スギノマシン - SUGINO会社概要 : スギノエンジニアリング -会社案内 – 株式会社 スギノ株式会社スギノマシン - 会社概要株式会社杉野製作所｜スギノテクニーズ株式会社スギノ - 事業内容 - Google Sites — スギノマシンは，1936年創業の産業機械メーカーです。 ウォータージェット技術をはじめ，多様な商品を開発・製造・販売しています。 世界で必要とされる「グローカルニッチリーダー」を目指しています。 戦争による疎開で創業者の故郷、富山県にやってきました。 創業から戦後にかけては、機械メーカーとして発展を遂げてきました。 産業の機械化が加速する潮流のなかで、スギノマシンの技術は必要不可欠なものとなっていきました。 会社概要 Suginoは、ハイエンドな自転車パーツメーカーとして100年以上の歴史を誇ります。 1998年豊橋",
+    "url": "https://www.sugino.com/about/corporate/",
+    "pass": 3
+   },
+   {
+    "quote": "会社情報｜スギノマシン - SUGINO — 戦争による疎開で創業者の故郷、富山県にやってきました。 創業から戦後にかけては、機械メーカーとして発展を遂げてきました。 産業の機械化が加速する潮流のなかで、スギノマシンの技術は必要不可欠なものとなっていきました。",
+    "url": "https://www.sugino.com/recruit/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 : スギノエンジニアリング - — 会社概要 Suginoは、ハイエンドな自転車パーツメーカーとして100年以上の歴史を誇ります。",
+    "url": "https://www.suginoltd.co.jp/corpinfo/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社スギノマシン - 会社概要 — 株式会社スギノマシンの製品・技術・サービス 1.ウォータージェット製品 ジェットクリーナ（高速噴射水で各種スケールを除去する高圧水洗浄ポンプ、産業用洗浄機器） ・高圧水洗浄ポンプ (モーター駆動式、エンジン駆動式)",
+    "url": "https://www.atengineer.com/pr/sugino/company",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社杉野製作所｜スギノテクニーズ — 主な事業内容、製品のご紹介 お取引が初めてのお客様、下請けを希望されるお客様に向けた案内をはじめ、受注からお引き渡しまでの流れをご案内します。 ご不明点等ございましたらお気軽にお問い合わせください。",
+    "url": "https://www.suginofactory.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社スギノマシン — スギノマシンは，1936年創業の産業機械メーカーです。 ウォータージェット技術をはじめ，多様な商品を開発・製造・販売しています。 世界で必要とされる「グローカルニッチリーダー」を目指しています。",
+    "url": "https://www.sugino.com/support/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社スギノダイレクトサービス｜サポート・お問合せ — メールでのお問合せ セルフセンタ・シリーズ および、ガンフィーダ・シリーズ の お問い合わせフォームはこちら（スギノマシンのWebサイトが開きます） 電話／FAXでのお問合せ お急ぎの方は、最寄のサービスセンターへお電話ください。",
+    "url": "https://www.sugino.com/sds/site/contact-sds/support.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社スギノ — 上海 商号： スギノ上海有限公司 住所: 中国上海市普陀区藍高路304号エグゼクティブマンション305-597号室 TEL：+ 86-21-5385-5031 FAX：+ 86-21-5385-5032 広州 支店名： 杉野上海有限公司（広州支店） TEL：+ 86-20-8363-4719 天津 支店名： スギノ上海有限公司 （天津支店）",
+    "url": "https://ja.suginocorp.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社スギノエンジニアリング | お問い合わせ — お問い合わせ お電話によるお問い合わせは受け付けておりません。 こちらのお問い合わせフォームにて対応させていただきますので、 必要事項を入力後 [入力確認ページへ]ボタンをクリックしてください。",
+    "url": "https://suginoltd.co.jp/inquiry/index.php",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社スギノ印刷 — お問い合わせ メールフォーム Mail form 以下の項目にご記入の上、最下部の [ 確認 ] ボタンを押してください。 ※半角カタカナは利用しないようお願い致します。 * 印は入力必須項目です。",
+    "url": "https://sugiin.net/contact.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "SUGINO MACHINE（スギノマシン） (@SUGINOMACHINE) / X 工作機械・産業機械メーカー「スギノマシン」公式アカウントです。 6つの超技術「切る」「削る」「洗う」「磨く」「砕く」「繋ぐ」などの技術情報 ／ 製品情報 ／ 展示会情報 ／ 新技術・新商品情報など、ものづくりの現場に役立つ情報をお届けします。",
+    "url": "https://x.com/SUGINOMACHINE",
+    "pass": 3
+   },
+   {
+    "quote": "SUGINO MACHINE（スギノマシン） (@SUGINOMACHINE) on X SUGINO MACHINE（スギノマシン） @SUGINOMACHINE Oct 28 #40 立形・小型マシニングセンタ SELF-CENTER SC-V40aの詳細はこちら",
+    "url": "https://x.com/SUGINOMACHINE/status/2115330997252493580",
+    "pass": 3
+   },
+   {
+    "quote": "スギノミキ (@suginomiki69109) / X Follow AllAll RepliesReplies RepostsReposts MediaMedia Pinned スギノミキ @suginomiki69109 Oct 20",
+    "url": "https://x.com/suginomiki69109/all",
+    "pass": 3
+   },
+   {
+    "quote": "SUGINO MACHINE（スギノマシン） (@SUGINOMACHINE) on X #40 立形・小型マシニングセンタ SELF-CENTER SC-V40a (セルフセンタ) | 株式会社スギノマシン From sugino.com 6:30 AM · Oct 23, 2026 · 277",
+    "url": "https://x.com/SUGINOMACHINE/status/2113518327754829959",
+    "pass": 3
+   },
+   {
+    "quote": "パカパカ工房 on X: \"【にいかっぷホロシリ乗馬クラブ】 スギノエンデ... 13 hours ago · パカパカ工房 @pakapakakobo Show translation 【にいかっぷホロシリ乗馬クラブ】 スギノエンデバー ※見学可（10:00〜16:00） 00:00 6:27 AM · Dec 1, 2026 · 566",
+    "url": "https://x.com/pakapakakobo/status/2127650713325199739",
+    "pass": 3
+   },
+   {
+    "quote": "スギノミキ (@suginomiki69109) / X クロスタday2 8-3でしたトナメ逃しましたが崖で逃げずに頑張って良かったです。 勝つと外面が豊かになるが負けたほうが多くの経験値を得て内面が豊かになる。皆さん2日おつかれさまでした😊",
+    "url": "https://x.com/suginomiki69109",
+    "pass": 3
+   },
+   {
+    "quote": "スギノミキ on X: \"ホロカ デジタル版（非公式）を公開しました。 オ... Jun 23, 2026 · ホロカ デジタル版（非公式）を公開しました。 オンライン対戦・一人回しに対応。 カード効果を自動で処理してくれるの ...",
+    "url": "https://x.com/suginomiki69109/status/2069390661464584449",
+    "pass": 3
+   },
+   {
+    "quote": "スギノミキ on X: \"更新のモチベないのじゃ、\" Sep 30, 2026 · 更新のモチベないのじゃ、",
+    "url": "https://x.com/suginomiki69109/status/2105306614471459137",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Steve Sugino - My life work is helping people live longer ...スギノハルカ Haruka Sugino - 俳句好きなインタビュアー| 共著『ひと...杉野弘樹 - プロクラ鈴鹿校 代表 | LinkedInLinkedIn | LinkedIn6 \"Masahito Kubota\" profiles | LinkedInLinkedIn | LinkedInAna Cristina Varga - Business & Marketing | Digital ... My life work is helping people live longer, healthier, more active lives. · Senior executive with 25+ years of broad health care expe",
+    "url": "https://jp.linkedin.com/in/steve-sugino-5a232610",
+    "pass": 3
+   },
+   {
+    "quote": "スギノハルカ Haruka Sugino - 俳句好きなインタビュアー| 共著『ひと...杉野弘樹 - プロクラ鈴鹿校 代表 | LinkedInLinkedIn | LinkedIn6 \"Masahito Kubota\" profiles | LinkedInLinkedIn | LinkedInAna Cristina Varga - Business & Marketing | Digital ... ^_^。 · 職歴: フリーランス · 場所: 東京都 · LinkedInのつながり234人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInでスギノハルカ Haruka Suginoさんのプロフィールを閲覧しましょう。 Experience 従業員 （株）ミツギ産業 代表 ヒロスギクリエイティブアクションズ Apr 2024 - Present 2 ",
+    "url": "https://jp.linkedin.com/in/matousugino",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社スギノ | Toyohashi-shi Aichi - Facebook株式会社スギノマシン - FacebookHidemi sugino | Chuo-ku Tokyo - Facebookスギノトーキ | Yokkaichi-shi Mie - FacebookSugino Engineering - Facebook株式会社スギヨ - Facebookスギノ美容室 | Matsusaka-shi Mie - Facebook Mar 31, 2026 · この度株式会社スギノではフリーランスの営業職を募 集します！ あなたのアイデアや情熱が、私たちの未来を創ります 。 業界をリードする製品を通じて、お客様との信頼関係 を築き 共に成功を目指しましょう！ 挑戦する意欲がある方をお待ちしています！ Jul 21, 2026 · スギノマシンは 西ホール「W2-22-18」で出展",
+    "url": "https://www.facebook.com/SuginoToyohashi/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社スギノマシン - Facebook Jul 21, 2026 · スギノマシンは 西ホール「W2-22-18」で出展中！ 実機を使った加工実演や1日5組様限定で切断操作体験 をご用意しました。 食品専用ウォータージェットカッタ「AQUA KNIFE」を 「見て、触れて、相談できる」貴重な機会となってお ります。",
+    "url": "https://www.facebook.com/p/株式会社スギノマシン-61567250676706/",
+    "pass": 3
+   },
+   {
+    "quote": "Hidemi sugino | Chuo-ku Tokyo - Facebookスギノトーキ | Yokkaichi-shi Mie - FacebookSugino Engineering - Facebook株式会社スギヨ - Facebookスギノ美容室 | Matsusaka-shi Mie - Facebook Aug 2, 2022 · 決して 自分たちだけで成し得たイデミスギノの歴史ではござ いません。 1992年創業以来、神戸、東京と30年というひとつの時 代を皆様と共にお菓子を通してロマンあふれる希望に 満ちた時間を過ごすことができました。 スギノトーキ, Yokkaichi-shi. 167 followers · 56 talking about this · 273 were here. 普段使いの器を中心に取り扱っている陶器屋です。 【出展情報】 5/30（土）・",
+    "url": "https://www.facebook.com/kyobashihidemisugino/",
+    "pass": 3
+   },
+   {
+    "quote": "スギノトーキ | Yokkaichi-shi Mie - FacebookSugino Engineering - Facebook株式会社スギヨ - Facebookスギノ美容室 | Matsusaka-shi Mie - Facebook スギノトーキ, Yokkaichi-shi. 167 followers · 56 talking about this · 273 were here. 普段使いの器を中心に取り扱っている陶器屋です。 【出展情報】 5/30（土）・31（日）の2日間、淀川河川公園さくら であい館および背割堤地区で開催される 「チャリサイ！ 2026」に出展いたします。 スギノブースでは、展示をはじめ、特価品の販売など を行います！ ぜひお立ち寄りください！ #チャリサイ ... スギヨ、スイーツはじめました🍰 お魚使っておりません！ ヘルシー&ハッピーなスイーツ。",
+    "url": "https://www.facebook.com/suginotoki/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "スギノ｜note 利用企業一覧 よくある質問・noteの使い方 マガジン ユーザー ハッシュタグ 安心安全ガイドライン プライバシー ご利用規約 通常ポイント利用特約 加盟店規約 資⾦決済法に基づく表⽰ 特商法表記 クリエイターへのお問い合わせ フィードバック ...",
+    "url": "https://note.com/sugino2019",
+    "pass": 3
+   },
+   {
+    "quote": "スギノマシン、社長に杉野岳氏が昇格、創業90周年に向け経営体制を刷... Jun 26, 2025 · スギノマシン （富山県滑川市）は6月26日、代表取締役の異動を発表した。 同日付で、杉野良暁（すぎの・よしあき）社長が取締役会長に就任し、後任として杉野岳（すぎの・がく）代表取締役副社長が代表取締役社長に昇格した。",
+    "url": "https://note.com/sankituushin/n/n15fdd7683229",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "GMOペパボ株式会社に勤務しています。所属は内部監査室です。",
+    "url": "https://note.com/sugino2019",
+    "pass": 3
+   },
+   {
+    "quote": "スギノマシン、社長に杉野岳氏が昇格、創業90周年に向け経営体制を刷新｜kikai-news.net 産機通信",
+    "url": "https://note.com/sankituushin/n/n15fdd7683229",
+    "pass": 3
+   },
+   {
+    "quote": "スギノマシン、社長に杉野岳氏が昇格、創業90周年に向け経営体制を刷新",
+    "url": "https://note.com/sankituushin/n/n15fdd7683229",
+    "pass": 3
+   },
+   {
+    "quote": "（富山県滑川市）は6月26日、代表取締役の異動を発表した。同日付で、杉野良暁（すぎの・よしあき）社長が取締役会長に就任し、後任として杉野岳（すぎの・がく）代表取締役副社長が代表取締役社長に昇格した。",
+    "url": "https://note.com/sankituushin/n/n15fdd7683229",
+    "pass": 3
+   },
+   {
+    "quote": "同社は2026年に創業90周年を迎えるのを前に、経営環境の不確実性が高まるなかで、迅速な意思決定を可能とする体制を構築することを今回の異動の理由としている。顧客ニーズの多様化・高度化への対応と、グローバル企業としての競争力強化を図る方針。",
+    "url": "https://note.com/sankituushin/n/n15fdd7683229",
+    "pass": 3
+   },
+   {
+    "quote": "新社長に就任した杉野岳氏は1974年生まれ。良暁氏の実弟。1997年に京都大学を卒業後、2001年にスギノマシンへ入社。新規事業開発本部長、経営企画本部長、常務執行役員、副社長執行役員などを経て、2023年に代表取締役副社長に就任していた。",
+    "url": "https://note.com/sankituushin/n/n15fdd7683229",
+    "pass": 3
+   },
+   {
+    "quote": "岳氏は社長就任にあたり、「これまでの延長線上の経営では生き残れない。地政学的リスク、人口減少、環境問題、DXやAIなどの変化に対応し、当社が世界中で必要とされ続ける存在であるために、次の100年を見据えた新たなスギノマシングループを築いていきたい」と決意を表明した。",
+    "url": "https://note.com/sankituushin/n/n15fdd7683229",
+    "pass": 3
+   },
+   {
+    "quote": "スギノマシンは、高圧水技術を活かした洗浄・剥離・切断装置や微細加工装置などの開発・製造で知られ、精密機械、自動車、医療、電子部品など多様な分野で活躍する。今後も「グローカルニッチリーダー戦略」を掲げ、地方発の技術で世界のニッチ市場をリードする企業を目指すとしている。",
+    "url": "https://note.com/sankituushin/n/n15fdd7683229",
+    "pass": 3
+   },
+   {
+    "quote": "kikai-news.net note版（産機通信）",
+    "url": "https://note.com/sankituushin/n/n15fdd7683229",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://kksugino.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kksugino.com/company_profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kksugino.com/sokutei_service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kksugino.com/shikagikokojyo-seihin-jyoho/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kksugino.com/saiyo/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.sugino.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suginocorp.com/pdf-library/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.suginoltd.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sugino.com/about/corporate/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sugino.com/recruit/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.suginoltd.co.jp/corpinfo/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sugino.com/support/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sugino.com/sds/site/contact-sds/support.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suginocorp.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/SUGINOMACHINE",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/SUGINOMACHINE/status/2115330997252493580",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/suginomiki69109/all",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/SUGINOMACHINE/status/2113518327754829959",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/steve-sugino-5a232610",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/matousugino",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SuginoToyohashi/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/株式会社スギノマシン-61567250676706/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kyobashihidemisugino/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/suginotoki/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/sugino2019",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sankituushin/n/n15fdd7683229",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/pakapakakobo/status/2127650713325199739",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/suginomiki69109",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/suginomiki69109/status/2069390661464584449",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/suginomiki69109/status/2105306614471459137",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "スギノ 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.sugino.com/",
+    "https://ja.suginocorp.com/pdf-library/",
+    "https://www.suginoltd.co.jp/",
+    "https://kouno-ss.com/small-lot/",
+    "https://kksugino.com/",
+    "https://www.signus.co.jp/",
+    "https://www.sugino.com/en/downloads/catalog/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "スギノ 会社概要 事業内容",
+   "results": [
+    "https://www.sugino.com/about/corporate/",
+    "https://www.sugino.com/recruit/company.html",
+    "https://www.suginoltd.co.jp/corpinfo/",
+    "https://www.atengineer.com/pr/sugino/company",
+    "https://www.suginofactory.co.jp/",
+    "https://sites.google.com/view/kk-sugino/事業内容",
+    "https://kksugino.com/company_profile/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "スギノ お問い合わせ メール",
+   "results": [
+    "https://www.sugino.com/support/",
+    "https://www.sugino.com/sds/site/contact-sds/support.html",
+    "https://ja.suginocorp.com/contact/",
+    "https://suginoltd.co.jp/inquiry/index.php",
+    "https://sugiin.net/contact.html",
+    "https://www.sugi-hd.co.jp/contact/",
+    "https://sites.google.com/view/kk-sugino/お問い合わせ"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com スギノ",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com スギノ",
+   "results": [
+    "https://x.com/SUGINOMACHINE",
+    "https://x.com/SUGINOMACHINE/status/2115330997252493580",
+    "https://x.com/suginomiki69109/all",
+    "https://x.com/SUGINOMACHINE/status/2113518327754829959",
+    "https://x.com/konokiwasugi",
+    "https://x.com/suginomiki69109",
+    "https://x.com/suginomiki69109/status/2069390661464584449"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com スギノ",
+   "results": [
+    "https://jp.linkedin.com/in/steve-sugino-5a232610",
+    "https://jp.linkedin.com/in/matousugino",
+    "https://in.linkedin.com/company/linkedin",
+    "https://www.linkedin.com/pub/dir/Masahito/Kubota/jp-0-Japan",
+    "https://za.linkedin.com/company/linkedin",
+    "https://www.linkedin.com/pub/dir/弘樹/杉野",
+    "https://ro.linkedin.com/in/ana-cristina-varga-0376257b"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com スギノ",
+   "results": [
+    "https://www.facebook.com/SuginoToyohashi/",
+    "https://www.facebook.com/p/株式会社スギノマシン-61567250676706/",
+    "https://www.facebook.com/kyobashihidemisugino/",
+    "https://www.facebook.com/suginotoki/",
+    "https://www.facebook.com/profile.php/?id=100064946532005",
+    "https://www.facebook.com/p/スギノ美容室-100050961597059/",
+    "https://www.facebook.com/sugiyo.official/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "スギノ note 社長",
+   "results": [
+    "https://www.bms.com/jp/media/press-release-listing/press-release-listing-20221/20230104.html",
+    "https://note.com/sugino2019",
+    "https://www.sugino.com/news/info250626/",
+    "https://note.com/sankituushin/n/n15fdd7683229",
+    "https://hoshinotone.com/suginogaku/",
+    "https://etutorend.com/6111/",
+    "https://www.bms.com/jp/media/press-release-listing/press-release-listing-2025/20250106.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "スギノ X 投稿",
+   "results": [
+    "https://x.com/pakapakakobo/status/2127650713325199739",
+    "https://x.com/suginomiki69109",
+    "https://x.com/suginomiki69109/status/2069390661464584449",
+    "https://x.com/suginomiki69109/status/2105306614471459137",
+    "https://x.com/suginomiki69109/status/2076017346985279761",
+    "https://x.com/suginomiki69109/status/2011868746781278401",
+    "https://x.com/suginomiki69109/status/2079047379169530055"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部25頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部25頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部25頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部25頁・検索9回）"
+ }
+}

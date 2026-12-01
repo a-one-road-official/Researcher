@@ -1,0 +1,1046 @@
+{
+ "name": "株式会社オーテック",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T13:55:55.619257+00:00",
+ "official_url": "http://www.kk-otec.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "■ 住所",
+    "value": "： 〒433-8102 静岡県浜松市中央区大原町495-1",
+    "url": "http://www.kk-otec.jp/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱材料": [
+   {
+    "quote": "自動車、二輪、楽器、船外機、設備用部品をはじめあらゆる産業の部品を加工しており、材質はステンレス、難削材、アルミ、樹脂にいたる全ての材質にも対応しています",
+    "url": "http://www.kk-otec.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "❸難削ステンレス、炭素鋼・難鋼（鉄）、銅、アルミ、樹脂の全材質の加工対応",
+    "url": "http://www.kk-otec.jp/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "・当社は、ステンレスをはじめとし、チタン、純銅、炭素鋼、アルミ（純アルミを含む）材の切削加工を手がけております",
+    "url": "http://www.kk-otec.jp/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "チタン、純銅などの難加工材の切削加工",
+    "url": "http://www.kk-otec.jp/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "・当社は、新素材のチタン、純銅など加工の難しいものに対しても前向きに取り組んでおります",
+    "url": "http://www.kk-otec.jp/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "・チタン製品としては、歯を固定するねじや骨を固定するねじを取り扱っており、純銅製品では、ハイブリッドカーや電気自動車のモータ駆動用バッテリー関係部品に取り組んでおります",
+    "url": "http://www.kk-otec.jp/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "あらゆる難削ステンレス材の切削加工と全ての材質にわたってのトライモデル、試作形状の研究開発を1～2日間にて完成させ納入致しております",
+    "url": "http://www.kk-otec.jp/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "ゴム・樹脂の加工ならオーテックへお任せください",
+    "url": "https://www.o-tec56.com/top/contact/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "１個から２０万個単位までの切削加工に対応、多品種を早く、安く、フレキシブルに対応する切削技術のエキスパートです",
+    "url": "http://www.kk-otec.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "・62台のCNC旋盤で無人切削加工ができ、フライスと転造での少量、多量の二次加工を行っております",
+    "url": "http://www.kk-otec.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "製造の8割が量産品、テストモデル、試作機などが残り2割を占めています",
+    "url": "http://www.kk-otec.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "・当社は、少量多品種、納期が短い、設計変更が多いといった製品に適した独自の事業モデルを確立しております",
+    "url": "http://www.kk-otec.jp/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "2輪車の試作品、量産品、4輪車の試作品及び量産品の一部では、旋削加工で制作した方が型の必要な鍛造を利用するよりコスト的、納期的に有利なことが多く、当社の事業モデルに合致しております",
+    "url": "http://www.kk-otec.jp/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "あらゆる難削ステンレス材の切削加工と全ての材質にわたってのトライモデル、試作形状の研究開発を1～2日間にて完成させ納入致しております",
+    "url": "http://www.kk-otec.jp/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "小ロット、多品種を、早く、",
+    "url": "http://www.kk-otec.jp/achievements.html",
+    "pass": 1
+   },
+   {
+    "quote": "❷ 多品種少量生産品を大量生産品並みのコストで対応！",
+    "url": "http://www.kk-otec.jp/achievements.html",
+    "pass": 1
+   },
+   {
+    "quote": "を兼ね備えた試作対応で、",
+    "url": "https://autec-h.co.jp/services/prototype-service/",
+    "pass": 3
+   },
+   {
+    "quote": "お客様の開発初期段階から量産立ち上げまでを支援する試作対応サービスを提供しています",
+    "url": "https://autec-h.co.jp/services/prototype-service/",
+    "pass": 3
+   },
+   {
+    "quote": "電子部品、電線、チューブ、テープ、成形品、特殊印刷など、幅広い分野での試作実績を活かし、",
+    "url": "https://autec-h.co.jp/services/prototype-service/",
+    "pass": 3
+   },
+   {
+    "quote": "試作段階では、製品の仕様・性能・デザインを検証するための最適な材料選定と加工提案を行い、",
+    "url": "https://autec-h.co.jp/services/prototype-service/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロット対応から量産プロセスへのスムーズな移行までを一貫して支援します",
+    "url": "https://autec-h.co.jp/services/prototype-service/",
+    "pass": 3
+   },
+   {
+    "quote": "3Dプリンターによるスピーディな形状確認試作",
+    "url": "https://autec-h.co.jp/services/prototype-service/",
+    "pass": 3
+   },
+   {
+    "quote": "試作型を用いた量産前評価・フィッティング確認",
+    "url": "https://autec-h.co.jp/services/prototype-service/",
+    "pass": 3
+   },
+   {
+    "quote": "各種部品を組み合わせたユニット組立試作に対応",
+    "url": "https://autec-h.co.jp/services/prototype-service/",
+    "pass": 3
+   },
+   {
+    "quote": "機械加工／小ロット（1個から）対応",
+    "url": "https://ohtech.info/class.html",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "自動車、二輪、楽器、船外機、設備用部品をはじめあらゆる産業の部品を加工しており、材質はステンレス、難削材、アルミ、樹脂にいたる全ての材質にも対応しています",
+    "url": "http://www.kk-otec.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車用部品、楽器部品、医療用機械部品、住宅用部品、弱電製品部品と幅広い分野の部品製造を手がけており受注しております",
+    "url": "http://www.kk-otec.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品、航空機部品、楽器部品、医療部品、住宅部品、OA機器、船外機、自転車",
+    "url": "http://www.kk-otec.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "・チタン製品としては、歯を固定するねじや骨を固定するねじを取り扱っており、純銅製品では、ハイブリッドカーや電気自動車のモータ駆動用バッテリー関係部品に取り組んでおります",
+    "url": "http://www.kk-otec.jp/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社オーテックは、半導体メモリー製品、ストレージ製品、",
+    "url": "https://ohtec-ic.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "変化の大きい半導体・電子部品市場において、国内外のネットワークを活かし、",
+    "url": "https://ohtec-ic.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "半導体メモリー製品、ストレージ製品および関連電子部品の販売・輸出入",
+    "url": "https://ohtec-ic.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "変化の大きい半導体・電子部品市場において、国内外の調達ルートを活かし、",
+    "url": "https://ohtec-ic.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "私たちは、愛知県小牧市に拠点を置く自動車部品(主に排気系、足回り)の製造をしている部品メーカーです",
+    "url": "https://note.com/e_autec/n/nbe3ca11ad33a",
+    "pass": 3
+   },
+   {
+    "quote": "自動車業界は、EV自動車の台頭や自動車運転技術、人口減少など、様々な観点で\"変化\"が求められる時代になっています",
+    "url": "https://note.com/e_autec/n/nbe3ca11ad33a",
+    "pass": 3
+   },
+   {
+    "quote": "テクノ菱和（1965）の熱狂は序章か？半導体・データセンター特需の波に乗る、隠れた実力派銘柄30選",
+    "url": "https://money.note.com/companies/1736",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "自動車用部品、楽器部品、医療用機械部品、住宅用部品、弱電製品部品と幅広い分野の部品製造を手がけており受注しております",
+    "url": "http://www.kk-otec.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "長尺ものの製品例としては、楽器用の部品が多く、材料はステンレスが多いです",
+    "url": "http://www.kk-otec.jp/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "・また、段付きのある製品も得意です",
+    "url": "http://www.kk-otec.jp/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "研削加工の場合は偏芯が問題となりますが、当社では通常研削加工が必要な精度の製品も旋削で仕上げますので、偏芯を避けることが出来ます",
+    "url": "http://www.kk-otec.jp/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "いろいろな製品を手がけて経験を積み、いかに早く、いかに安くご提供できるかを常に考えております",
+    "url": "http://www.kk-otec.jp/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "・チタン製品としては、歯を固定するねじや骨を固定するねじを取り扱っており、純銅製品では、ハイブリッドカーや電気自動車のモータ駆動用バッテリー関係部品に取り組んでおります",
+    "url": "http://www.kk-otec.jp/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "・当社は、少量多品種、納期が短い、設計変更が多いといった製品に適した独自の事業モデルを確立しております",
+    "url": "http://www.kk-otec.jp/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "開発効率と製品完成度の向上に貢献いたします",
+    "url": "https://autec-h.co.jp/services/prototype-service/",
+    "pass": 3
+   },
+   {
+    "quote": "迅速かつ柔軟な対応力でお客様の製品開発をトータルにサポートいたします",
+    "url": "https://autec-h.co.jp/services/prototype-service/",
+    "pass": 3
+   },
+   {
+    "quote": "試作段階では、製品の仕様・性能・デザインを検証するための最適な材料選定と加工提案を行い、",
+    "url": "https://autec-h.co.jp/services/prototype-service/",
+    "pass": 3
+   },
+   {
+    "quote": "電子部品・コネクタ取扱製品など、",
+    "url": "https://autec-h.co.jp/services/prototype-service/",
+    "pass": 3
+   },
+   {
+    "quote": "メモリー製品の調達・供給を通じて、",
+    "url": "https://ohtec-ic.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社オーテックは、半導体メモリー製品、ストレージ製品、",
+    "url": "https://ohtec-ic.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "法人のお客様の製品調達と安定供給を支える企業です",
+    "url": "https://ohtec-ic.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "DRAM、SSD、メモリーカードをはじめとする各種製品を、",
+    "url": "https://ohtec-ic.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "半導体メモリー製品、ストレージ製品および関連電子部品の販売・輸出入",
+    "url": "https://ohtec-ic.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "法人向けのメモリー製品販売を中心に、調達・供給・自社ブランド展開まで幅広く対応しています",
+    "url": "https://ohtec-ic.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "DRAM、SSD、メモリーカードなど、各種メモリー・ストレージ製品を法人向けにご提案します",
+    "url": "https://ohtec-ic.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "用途や仕様、必要数量に応じて、最適な製品調達をサポートいたします",
+    "url": "https://ohtec-ic.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "安定した製品供給を目指した取引体制を整えています",
+    "url": "https://ohtec-ic.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "BtoB事業で培った製品知識を活かし、",
+    "url": "https://ohtec-ic.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "自社ブランドによるストレージ製品の展開にも取り組んでいます",
+    "url": "https://ohtec-ic.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "高崎事業所では、関連製品の管理・出荷・運営サポートなど、",
+    "url": "https://ohtec-ic.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "取扱製品、在庫状況、ロット数、継続取引など、",
+    "url": "https://ohtec-ic.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "メモリー製品に関するご相談はお問い合わせフォームよりご連絡ください",
+    "url": "https://ohtec-ic.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "主力製品は、エンジンとパイプを繋ぐフランジというクルマが動く上で非常に重要な役割を持つ部品となります",
+    "url": "https://note.com/e_autec/n/nbe3ca11ad33a",
+    "pass": 3
+   },
+   {
+    "quote": "様々なお取引様からも支えられて、私たちは創業から65年(24年現在)と半世紀近くの長い歴史を築いてきましたが、新しい生産管理のカタチや新製品の開発など今まさに大きな”変化\"を求められています",
+    "url": "https://note.com/e_autec/n/nbe3ca11ad33a",
+    "pass": 3
+   },
+   {
+    "quote": "弊社の紹介 (社風、会社メンバーの働いている様子や製品のことなど)",
+    "url": "https://note.com/e_autec/n/nbe3ca11ad33a",
+    "pass": 3
+   },
+   {
+    "quote": "弊社AIアプリケーションの開発状況や、製品の紹介",
+    "url": "https://note.com/e_autec/n/nbe3ca11ad33a",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "3Dプリンターによるスピーディな形状確認試作",
+    "url": "https://autec-h.co.jp/services/prototype-service/",
+    "pass": 3
+   },
+   {
+    "quote": "From material selection and process proposals during the prototype stage to small-lot production and a seamless transition to mass production, we support every step of your development process.",
+    "url": "https://autec-h.co.jp/en/services/prototype-service/",
+    "pass": 3
+   },
+   {
+    "quote": "・ Producing samples geared for practical evaluation using cast prototypes.",
+    "url": "https://autec-h.co.jp/en/services/prototype-service/",
+    "pass": 3
+   },
+   {
+    "quote": "DRAM、SSD、メモリーカードをはじめとする各種製品を、",
+    "url": "https://ohtec-ic.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "DRAM、SSD、メモリーカードなど、各種メモリー・ストレージ製品を法人向けにご提案します",
+    "url": "https://ohtec-ic.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "【しくじり先生】なぜ、Amazonを辞めて町工場でAIサービスを立ち上げることになったのか",
+    "url": "https://note.com/e_autec/m/mf86a32308165",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "試作 | オーテック株式会社 — 迅速かつ柔軟な対応力でお客様の製品開発をトータルにサポートいたします。 試作段階では、製品の仕様・性能・デザインを検証するための最適な材料選定と加工提案を行い、 小ロット対応から量産プロセスへのスムーズな移行までを一貫して支援します。",
+    "url": "https://autec-h.co.jp/services/prototype-service/",
+    "pass": 3
+   },
+   {
+    "quote": "試作 | オーテック株式会社 — オーテック株式会社の「施策」についての事業案内ページです。 オーテックでは自動車、アミューズメント、産業機器、情報通信、民生機器向けの試作対応をしております。 ご要望に応じた形状、材質でカスタマイズ製品のご提案が可能です。",
+    "url": "https://autec-h.co.jp/en/services/prototype-service/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社オーテック - ohtech.info — 株式会社オーテック 〒959-1106 新潟県三条市吉野屋1404 TEL 0256-45-6318",
+    "url": "https://ohtech.info/class.html",
+    "pass": 3
+   },
+   {
+    "quote": "加工・処理を小ロットからお受けいたします。-オーテック複合加工 — 製品紹介 加工・処理を小ロットからお受けいたします。 加工・処理を小ロットからお受けいたします。 図面をお送り頂ければお見積させて頂きます。 まずはお気軽にご相談下さい。",
+    "url": "https://www.ohtec-ad.com/ohtec-wp/archives/29",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社オーテック – 自動車用部品・精密機器部品の製造／冷間鍛造／... — モノからコトへ、次代を創る。 オーテックは1959年の創業以来、新技術への挑戦を続けてきました。 絶え間ない設備投資と人材育成、カイゼン活動を通して、 独自の冷間鍛造を核とする金属加工技術とモノづくり力を確立してきました。",
+    "url": "https://e-autec.com/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要（組織図、沿革、グループ会社、支店営業所） | 株式会社オー...会社概要・沿革 | 株式会社オーテック｜各種装置の開発・設計・製造・...会社概要 | 株式会社オーテック企業情報 | 株式会社オーテック会社概要 – 株式会社オーテック会社概要 - 株式会社オーテック会社概要 – O-TECHNIQUE — 株式会社オーテックの会社概要（組織図、沿革、グループ会社、支店営業所）ページです。 私たちは建物の快適性・利便性を追求したライフラインの提供や環境に配慮した環境関連商品の提供に取り組んでいます。 OUT OF PLACE ARTIFACTS～最先端に関わる製造技術～ 株式会社オーテックは製造業向けの各種装置を開発・製造・販売し、保守まで手がける技術企業です。高度な開発技術と創意工夫で、お客様の課題を解決し、驚きと喜びを提供しています。私たちは、最先端の技術を設計・試作・開発し、",
+    "url": "https://www.o-tec.co.jp/company/summary/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要・沿革 | 株式会社オーテック｜各種装置の開発・設計・製造・... — OUT OF PLACE ARTIFACTS～最先端に関わる製造技術～ 株式会社オーテックは製造業向けの各種装置を開発・製造・販売し、保守まで手がける技術企業です。高度な開発技術と創意工夫で、お客様の課題を解決し、驚きと喜びを提供しています。私たちは、最先端の技術を設計・試作・開発し、未来を ...",
+    "url": "https://ohtec.jp/company_profile/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 株式会社オーテック — 変化の大きい半導体・電子部品市場において、国内外のネットワークを活かし、 DRAM、SSD、メモリーカードをはじめとする各種製品を、 用途・数量・納期に応じて柔軟にご提案しています。 株式会社オーテックの会社概要をご案内いたします。",
+    "url": "https://ohtec-ic.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 – 株式会社オーテック — 社名：株式会社オーテック／所在地：愛知県小牧市大字大草5419-10／電話：0568-78-5211／代表者：代表取締役社長 小川 正夫／創立：昭和34年7月／従業員数：80名／事業内容：自動車用部品、精密機器部品の製造および切削加工",
+    "url": "https://e-autec.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "企業情報 | 株式会社オーテック — 空調自動制御システムと建物の管工機材を扱う2事業を相互に連携させながら、「信頼」「進取」「創意」を掲げる経営理念のもと、社会にとって不可欠な建物環境の支援に尽力し、未来の環境に寄り添う100年企業を目指して成長を続けてまいります。",
+    "url": "https://www.o-tec.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社オーテック — CONTACT お問い合わせ 以下のフォームより当社に関するお問い合わせ内容を入力しご送信ください。 必須項目は必ずご入力ください。 質問へのご回答は後日メールにてご連絡させていただきます。 中途採用に関してはご希望の職種をあわせてご連絡ください。",
+    "url": "https://www.o-tec.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社オーテック — CONTACT お問い合わせ お電話でのお問い合わせ 直接お電話にて連絡を取りたい方は 平日10:00~18:00の間に東京営業所 03-5489-7187 メールでの問い合わせ すでにお取引されている方や画像添付される方は、直接メールからお送りください。 info@mail-otec.com",
+    "url": "https://www.net-otec.com/contact-form/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - オーテック株式会社 — 連絡先メールアドレス欄に携帯電話・スマートフォンのアドレスをご指定のお客様で「PCからのメールを届かないようにしている」というお客様につきましては、お手数ではありますが「@o-tec56.com」ドメインのメールを受信可能な設定にしていただきます ...",
+    "url": "https://www.o-tec56.com/top/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - オーテック — お問い合わせ CONTACT お問い合わせについては、以下の窓口よりお受けしております。 なお、お問い合わせ内容によっては、回答にお時間がかかる場合があります。 あらかじめご了承ください。",
+    "url": "https://otech.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | オーテック株式会社 — 当フォームは、お客様専用のお問い合わせ窓口です。 次の項目にご記入の上、「送信する」ボタンを押してください。 営業・セールス・勧誘等を目的としたご連絡は一切お断りしております。",
+    "url": "https://autec-h.co.jp/contact-us/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "メモリー製品に関するご相談はお問い合わせフォームよりご連絡ください",
+    "url": "https://ohtec-ic.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "すでにお取引されている方や画像添付される方は、直接メールからお送りください",
+    "url": "https://www.net-otec.com/contact-form/",
+    "pass": 3
+   },
+   {
+    "quote": "※当社からメールの返信をさせていただく場合がございます",
+    "url": "https://www.o-tec56.com/top/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "連絡先メールアドレス欄に携帯電話・スマートフォンのアドレスをご指定のお客様で「PCからのメールを届かないようにしている」というお客様につきましては、お手数ではありますが「@o-tec56.com」ドメインのメールを受信可能な設定にしていただきますよう、お願い申し上げます",
+    "url": "https://www.o-tec56.com/top/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "株式会社オーテック｜note DENSHO AIは、株式会社オーテックが開発した自社工場の課題から生まれた、保全業務特化の生成AIサービス。 紙やExcelに眠る点検記録・故障履歴・マニュアルを学習し、トラブル発生時には数分で原因推定と対策を提示します。",
+    "url": "https://note.com/e_autec",
+    "pass": 3
+   },
+   {
+    "quote": "はじめまして！オーテックです！｜株式会社オーテック Sep 16, 2024 · オーテックってどんな会社？ はじめまして！ この度、noteを始めることとなりました（株）オーテックです。 私たちは、愛知県小牧市に拠点を置く自動車部品 (主に排気系、足回り)の製造をしている部品メーカーです。",
+    "url": "https://note.com/e_autec/n/nbe3ca11ad33a",
+    "pass": 3
+   },
+   {
+    "quote": "オーテック（1736）最新株価・配当情報と今後の見通し | noteマネー オーテック（1736）の最新株価、配当情報、業績動向を徹底解説！ 今後の見通しや投資のポイントを専門家視点でわかりやすく紹介。 初心者から上級者まで役立つnoteの記事が満載！",
+    "url": "https://money.note.com/companies/1736",
+    "pass": 3
+   },
+   {
+    "quote": "メンバー紹介｜株式会社オーテック｜note 【しくじり先生】なぜ、Amazonを辞めて町工場でAIサービスを立ち上げることになったのか。",
+    "url": "https://note.com/e_autec/m/mf86a32308165",
+    "pass": 3
+   },
+   {
+    "quote": "メンバー紹介｜株式会社オーテック｜note noteプレミアム note pro ヘルプ プライバシー クリエイターへのお問い合わせ フィードバック ご利用規約 通常ポイント利用特約 加盟店規約 資金決済法に基づく表示 特商法表記 投資情報の免責事項",
+    "url": "https://note.com/e_autec/m/mf86a32308165",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "もう設備が止まっても困らない！AIのチカラで\"あの人がいないと止まる”現場から脱却できます！",
+    "url": "https://note.com/e_autec",
+    "pass": 3
+   },
+   {
+    "quote": "工場をショールームにしたら、社員が変わった。250名超が訪れた“DX/AI体感プログラム”の話",
+    "url": "https://note.com/e_autec",
+    "pass": 3
+   },
+   {
+    "quote": "2026/5/22 科学技術交流財団 委員会で見えた ー 製造業xAIの次なる挑戦領域",
+    "url": "https://note.com/e_autec",
+    "pass": 3
+   },
+   {
+    "quote": "月6時間の作業が20分になった。製造業の社員が、自分たちでAIアプリを作るまで。",
+    "url": "https://note.com/e_autec",
+    "pass": 3
+   },
+   {
+    "quote": "第10回 ものづくり日本大賞 中部経済産業局長賞を受賞しました！",
+    "url": "https://note.com/e_autec",
+    "pass": 3
+   },
+   {
+    "quote": "2026/2/3 STATION Aiで開催されたギルドイベント「モノトーーク！vol.1」で登壇させて頂きました！",
+    "url": "https://note.com/e_autec",
+    "pass": 3
+   },
+   {
+    "quote": "2025/11/5~7 メッセナゴヤ2025で「DENSHO AI」を出展しました！",
+    "url": "https://note.com/e_autec",
+    "pass": 3
+   },
+   {
+    "quote": "はじめまして！オーテックです！｜株式会社オーテック",
+    "url": "https://note.com/e_autec/n/nbe3ca11ad33a",
+    "pass": 3
+   },
+   {
+    "quote": "はじめまして！この度、noteを始めることとなりました（株）オーテックです。私たちは、愛知県小牧市に拠点を置く自動車部品(主に排気系、足回り)の製造をしている部品メーカーです。",
+    "url": "https://note.com/e_autec/n/nbe3ca11ad33a",
+    "pass": 3
+   },
+   {
+    "quote": "1959年に創業して以来、日々新しい技術の習得を目指し、",
+    "url": "https://note.com/e_autec/n/nbe3ca11ad33a",
+    "pass": 3
+   },
+   {
+    "quote": "を強みとしています。主力製品は、エンジンとパイプを繋ぐフランジというクルマが動く上で非常に重要な役割を持つ部品となります。",
+    "url": "https://note.com/e_autec/n/nbe3ca11ad33a",
+    "pass": 3
+   },
+   {
+    "quote": "noteというとIT系やBtoCの企業が運用しているケースが多く、一見するとBtoBの部品製造メーカーの私たちが運用しはじめるのに違和感がある方もいらっしゃるかもしれません。",
+    "url": "https://note.com/e_autec/n/nbe3ca11ad33a",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、これには理由があります。自動車業界は、EV自動車の台頭や自動車運転技術、人口減少など、様々な観点で\"変化\"が求められる時代になっています。様々なお取引様からも支えられて、私たちは創業から65年(24年現在)と半世紀近くの長い歴史を築いてきましたが、新しい生産管理のカタチや新製品の開発など今まさに大きな”変化\"を求められています。",
+    "url": "https://note.com/e_autec/n/nbe3ca11ad33a",
+    "pass": 3
+   },
+   {
+    "quote": "私たちは、この大きな\"変化\"に対応すべく、いち早くIoTツールを導入しDX(デジタルトランスフォーメーション)を進めております。",
+    "url": "https://note.com/e_autec/n/nbe3ca11ad33a",
+    "pass": 3
+   },
+   {
+    "quote": "IoTに取り組む前の5年前と比較すると、これまでほとんど100%紙と手書きで運用していた現場の書類の50%以上をデジタル化した実績があります。",
+    "url": "https://note.com/e_autec/n/nbe3ca11ad33a",
+    "pass": 3
+   },
+   {
+    "quote": "オーテック（1736）株価・今後の見通し・予想｜noteマネー",
+    "url": "https://money.note.com/companies/1736",
+    "pass": 3
+   },
+   {
+    "quote": "注釈: 26/11 第2四半期の決算発表、26/8 第1四半期の決算発表",
+    "url": "https://money.note.com/companies/1736",
+    "pass": 3
+   },
+   {
+    "quote": "【株初心者向け】オーテックとは？ビルの\"頭脳\"＝空調自動制御で成長する高収益・増配株を1から解説",
+    "url": "https://money.note.com/companies/1736",
+    "pass": 3
+   },
+   {
+    "quote": "オーテック(1736)利回り5.1% 利益安定成長×財務改善×配当DOE4.8%を宣言(362)",
+    "url": "https://money.note.com/companies/1736",
+    "pass": 3
+   },
+   {
+    "quote": "ronz2025｜1500万円で月5万円の不労所得を目指す",
+    "url": "https://money.note.com/companies/1736",
+    "pass": 3
+   },
+   {
+    "quote": "銘柄分析レポート：オーテック（1736）-財務健全性を盾に構造改善へ挑む",
+    "url": "https://money.note.com/companies/1736",
+    "pass": 3
+   },
+   {
+    "quote": "【オーテック】主力の空調設備が好調、上方修正あり！（FY26.3 Q3）",
+    "url": "https://money.note.com/companies/1736",
+    "pass": 3
+   },
+   {
+    "quote": "【しくじり先生】なぜ、Amazonを辞めて町工場でAIサービスを立ち上げることになったのか。",
+    "url": "https://note.com/e_autec/m/mf86a32308165",
+    "pass": 3
+   },
+   {
+    "quote": "なぜ、元東大生は外資系コンサルティングファームに入社して町工場を継ぐことを決めたのか？！（続編）",
+    "url": "https://note.com/e_autec/m/mf86a32308165",
+    "pass": 3
+   },
+   {
+    "quote": "なぜ、元東大生は外資系コンサルティングファームに入社して町工場を継ぐことを決めたのか？！",
+    "url": "https://note.com/e_autec/m/mf86a32308165",
+    "pass": 3
+   },
+   {
+    "quote": "メンバー紹介｜株式会社オーテック｜note",
+    "url": "https://note.com/e_autec/m/mf86a32308165",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "オーテックプラザ (@autecplaza) / X お客様を気持ちよくお迎えできるよう毎朝、展示場の雑草抜きを行っています‼ 新車・中古車販売・買取など👀 車のことならオーテックプラザ💪👀🛠 皆様のご来店心よりお待ちしております。 #オーテックプラザ #中古車 #茨城県 #美浦村",
+    "url": "https://x.com/autecplaza",
+    "pass": 3
+   },
+   {
+    "quote": "（有）オーテック (@otec_hiroshima) / X オーテックは広島県を拠点として、無線機、トランシーバーなどのレンタル・販売を行う業務用無線機のプロフェッショナルです。 豊富なメーカー・機器の中から、お客様のご利用シーンやニーズに合わせて最適な商品をご提案させていただきます。",
+    "url": "https://x.com/otec_hiroshima",
+    "pass": 3
+   },
+   {
+    "quote": "オーテックシー (@otc734) / Posts / X 大手通販カタログなどに卸している、安心できる商品をネットショップで販売。 介護・医療系の商品も取り扱い。 送料は全品無料でお得感いっぱい！ ！ 【株式会社オーテックシー／公式アカウント】",
+    "url": "https://x.com/otc734",
+    "pass": 3
+   },
+   {
+    "quote": "オーテックエレクトロニクス【公式】 (@OhtecEL) / X 山梨県南アルプス市にある「 (株)オーテックエレクトロニクス」です🍑🗻創業以来、提案型開発企業として「小さくても存在価値のある会社」を目指しています🔥オーダーメイド装置受託開発と自社製品を取り扱っています💡商品紹介と会社の様子を伝え ...",
+    "url": "https://x.com/OhtecEL",
+    "pass": 3
+   },
+   {
+    "quote": "オーテック@ on X: \"はるpyonめちゃくちゃカワイイ はるぴょん の投稿... Oct 19, 2026 · オーテック@🐰🩷🤍 on X: \"はるpyonめちゃくちゃカワイイ🥰🐰 🐰はるぴょん🐰の投稿動画を楽しみましょう！ #橋本陽菜 #TikTok https://t.co/1gR4Ky5Avf\" オーテック@🐰🩷🤍 @AUTECH_48G Show translation",
+    "url": "https://x.com/AUTECH_48G/status/2112196306932564045",
+    "pass": 3
+   },
+   {
+    "quote": "オーテック@ on X: \"ほぼシーズン終わってるんで今年撮った写真でも ... ほぼシーズン終わってるんで今年撮った写真でも📸 画角の中にクルマドアップでバーンと入れても良いけど広く撮って背景と組み合わせた写真も良いよね。 というかラリーに嵌まってそういう撮り方もあるのかと非常に勉強になってる😚 #モータースポーツ #S耐 #全日本ラリー 27 Nov 2026 13:29:31",
+    "url": "https://x.com/AUTECH_48G/status/2126307433446568015",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "（株）オーテック - LinkedIn （株）オーテック | About us Website http://www.o-tec.co.jp External link for （株）オーテック Industry Construction Company size 201-500 employees ...",
+    "url": "https://www.linkedin.com/company/（株）オーテック",
+    "pass": 3
+   },
+   {
+    "quote": "中川 昭彦 - 株式会社オー・テック - 代表取締役 | LinkedInオーテック 手塚本部長 - 株式会社オーテックメカニカル 代表取締役 |...AUTECH | LinkedIn盧毅 - Autech Technology Co., Ltd Sales Engineer | LinkedInRoy Piddington - Consultant in Precious Metal Reclaimation ... 株式会社オー・テック - 代表取締役 · 職歴: 株式会社オー・テック · 場所: 日本 · LinkedInのつながり1人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで中川 昭彦さんのプロフィールを閲覧しましょう。 株式会社オーテックメカニカル 代表取締役 · 職歴: 株式会社オーテックメカニカル · 場所: 日本。 10億人のメン",
+    "url": "https://jp.linkedin.com/in/昭彦-中川-1a0b4b151",
+    "pass": 3
+   },
+   {
+    "quote": "オーテック 手塚本部長 - 株式会社オーテックメカニカル 代表取締役 |...AUTECH | LinkedIn盧毅 - Autech Technology Co., Ltd Sales Engineer | LinkedInRoy Piddington - Consultant in Precious Metal Reclaimation ... 株式会社オーテックメカニカル 代表取締役 · 職歴: 株式会社オーテックメカニカル · 場所: 日本。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInでオーテック 手塚本部長さんのプロフィールを閲覧しましょう。 AUTECH | 241 seguidores en LinkedIn. SOLUCIONES INDUSTRIALES Nos especializamos en desarrollo de siste",
+    "url": "https://jp.linkedin.com/in/手塚本部長-オーテック-b34608130",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "日産モータースポーツ&カスタマイズ株式会社ATTKDオーテック | Nagano-shi Nagano株式会社オーテック | Ebetsu-shi Hokkaido - FacebookAUTECH OWNERS GROUP - Facebook株式会社オーテックエレクトロニクス | Minamiarupusu-shi Yamanashi株式会社オーテック - Facebook AUTECH 40周年... - 日産モータースポーツ&カスタマ... AUTECH LINEシリーズは、クルマにさりげない個性やこだわりを 求めるお客さまに向けて、車種ごとに最適化した特別な カスタマイズを施したシリーズ 先日一部仕様向上を受けた日産ルークスをはじめ、全5 車種にラインアップ 様々なボディタイプとパワー ... Nov 7, 2026 · ATTKDオーテック, Nagano-shi. 2,218",
+    "url": "https://www.facebook.com/AUTECH.fun/",
+    "pass": 3
+   },
+   {
+    "quote": "ATTKDオーテック | Nagano-shi Nagano株式会社オーテック | Ebetsu-shi Hokkaido - FacebookAUTECH OWNERS GROUP - Facebook株式会社オーテックエレクトロニクス | Minamiarupusu-shi Yamanashi株式会社オーテック - Facebook AUTECH 40周年... - 日産モータースポーツ&カスタマ... Nov 7, 2026 · ATTKDオーテック, Nagano-shi. 2,218 followers · 68 talking about this · 65 were here. 長野県長野市 GT-Rを中心としたチューニングショップ Oct 9, 2026 · 新築工事・内装工事・外壁工事・塗装工事のことなら 江別市にある株式会社オーテックにお任せ下さい 車屋、ガレージの内部",
+    "url": "https://www.facebook.com/Attkd/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社オーテック | Ebetsu-shi Hokkaido - FacebookAUTECH OWNERS GROUP - Facebook株式会社オーテックエレクトロニクス | Minamiarupusu-shi Yamanashi株式会社オーテック - Facebook AUTECH 40周年... - 日産モータースポーツ&カスタマ... Oct 9, 2026 · 新築工事・内装工事・外壁工事・塗装工事のことなら 江別市にある株式会社オーテックにお任せ下さい 車屋、ガレージの内部補修+防水、外壁工事、小規模な 補修や一面張替えなどのご相談も受け付けております ！ LINEでもご相談お待ちしております！ オーテックファンのための、インターネット上のコミュニケーションスペース AOG (オーテック オーナーズ グループ)です。 Aug 3, 2022 · 株式会社オーテックエレクト",
+    "url": "https://www.facebook.com/otec.home/",
+    "pass": 3
+   },
+   {
+    "quote": "AUTECH OWNERS GROUP - Facebook オーテックファンのための、インターネット上のコミュニケーションスペース AOG (オーテック オーナーズ グループ)です。",
+    "url": "https://www.facebook.com/groups/418399083315393/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.kk-otec.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.kk-otec.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.kk-otec.jp/about.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.kk-otec.jp/facility.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.kk-otec.jp/achievements.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://www.kk-otec.jp/common/images/achievements_visual_01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.kk-otec.jp/common/images/index_visual_04.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://autec-h.co.jp/services/prototype-service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://autec-h.co.jp/en/services/prototype-service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ohtech.info/class.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.o-tec.co.jp/company/summary/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ohtec.jp/company_profile/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://ohtec-ic.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.o-tec.co.jp/contact/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.net-otec.com/contact-form/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.o-tec56.com/top/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/e_autec",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/e_autec/n/nbe3ca11ad33a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://money.note.com/companies/1736",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/e_autec/m/mf86a32308165",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/autecplaza",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/otec_hiroshima",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/otc734",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/OhtecEL",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/（株）オーテック",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/昭彦-中川-1a0b4b151",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/手塚本部長-オーテック-b34608130",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/AUTECH.fun/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Attkd/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/otec.home/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/418399083315393/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/e_autec/m/mf86a32308165",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/AUTECH_48G/status/2112196306932564045",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AUTECH_48G/status/2126307433446568015",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "オーテック 取扱製品 試作 小ロット",
+   "results": [
+    "https://autec-h.co.jp/services/prototype-service/",
+    "https://autec-h.co.jp/en/services/prototype-service/",
+    "https://ohtech.info/class.html",
+    "https://www.ohtec-ad.com/ohtec-wp/archives/29",
+    "https://e-autec.com/",
+    "https://www.o-tec56.com/top/works/",
+    "https://www.u-topia.co.jp/products/low-volume-series.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "オーテック 会社概要 事業内容",
+   "results": [
+    "https://www.o-tec.co.jp/company/summary/",
+    "https://ohtec.jp/company_profile/",
+    "https://ohtec-ic.jp/company/",
+    "https://e-autec.com/company/",
+    "https://www.o-tec.co.jp/company/",
+    "https://www.otec-co.jp/about",
+    "https://www.o-technique.co.jp/company/about/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "オーテック お問い合わせ メール",
+   "results": [
+    "https://www.o-tec.co.jp/contact/",
+    "https://www.net-otec.com/contact-form/",
+    "https://www.o-tec56.com/top/contact/",
+    "https://otech.co.jp/contact/",
+    "https://autec-h.co.jp/contact-us/",
+    "https://o-tec.ltd/contact/",
+    "https://www.kk-ohtec.com/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com オーテック",
+   "results": [
+    "https://note.com/e_autec",
+    "https://note.com/e_autec/n/nbe3ca11ad33a",
+    "https://money.note.com/companies/1736",
+    "https://note.com/e_autec/m/mf86a32308165",
+    "https://note.com/e_autec/n/nbbc8da412401",
+    "https://note.com/e_autec/n/n52309ee54685",
+    "https://note.com/e_autec/n/n669aed5470d7"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com オーテック",
+   "results": [
+    "https://x.com/autecplaza",
+    "https://x.com/otec_hiroshima",
+    "https://x.com/otc734",
+    "https://x.com/OhtecEL",
+    "https://x.com/autech_com",
+    "https://x.com/AUTECH_48G",
+    "https://x.com/AUTECH_48G/status/2126307433446568015"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com オーテック",
+   "results": [
+    "https://www.linkedin.com/company/（株）オーテック",
+    "https://www.linkedin.com/company/autech",
+    "https://jp.linkedin.com/in/昭彦-中川-1a0b4b151",
+    "https://jp.linkedin.com/in/手塚本部長-オーテック-b34608130",
+    "https://mx.linkedin.com/company/autechmx",
+    "https://tw.linkedin.com/in/毅-盧-636167147",
+    "https://uk.linkedin.com/in/roy-piddington-53484783"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com オーテック",
+   "results": [
+    "https://www.facebook.com/AUTECH.fun/",
+    "https://www.facebook.com/Attkd/",
+    "https://www.facebook.com/otec.home/",
+    "https://www.facebook.com/groups/418399083315393/",
+    "https://www.facebook.com/OhtecElectronics/",
+    "https://www.facebook.com/p/株式会社オーテック-100064690626490/",
+    "https://www.facebook.com/AUTECH.fun/posts/お知らせ-autech-40周年-ステルビオtsunaguプロジェクト-第一フェーズ完了-走行可能な状態への復元を達成nismo-festival-at-fuj/1461558439519489/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "オーテック note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.com/e_autec/m/mf86a32308165",
+    "https://kigyo-scope.jp/company/1736/ceo/",
+    "https://www.o-tec.co.jp/company/message/",
+    "https://note.com/e_autec/n/nbe3ca11ad33a",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "オーテック X 投稿",
+   "results": [
+    "https://x.com/AUTECH_48G/status/2112196306932564045",
+    "https://www.o-tec.co.jp/",
+    "https://x.com/AUTECH_48G/status/2126307433446568015",
+    "https://www.autech.co.jp/",
+    "https://help.x.com/ja/using-x/how-to-post",
+    "https://network.mobile.rakuten.co.jp/sumakatsu/contents/articles/2026/00643/",
+    "https://photo-tools.tech/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式5頁／PDF・画像2件／外部27頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式5頁／PDF・画像2件／外部27頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像2件／外部27頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像2件／外部27頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式5頁／PDF・画像2件／外部27頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式5頁／PDF・画像2件／外部27頁・検索9回）"
+ }
+}

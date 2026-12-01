@@ -1,0 +1,895 @@
+{
+ "name": "岩月工業所株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T13:29:47.910129+00:00",
+ "official_url": "https://iwatsuki-k.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "岩月　暢之",
+    "url": "https://iwatsuki-k.co.jp/company.php",
+    "pass": 1
+   },
+   {
+    "label": "代表取締役",
+    "value": "岩月　暢之",
+    "url": "https://www.iwatsuki-k.co.jp/company.php",
+    "pass": 3
+   },
+   {
+    "label": "代表者名",
+    "value": "岩月　暢之",
+    "url": "http://gifukikai.co.jp/case/%E5%B2%A9%E6%9C%88%E5%B7%A5%E6%A5%AD%E6%89%80%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒471-0838 愛知県豊田市緑ヶ丘7丁目26番地　1",
+    "url": "https://iwatsuki-k.co.jp/company.php",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒471-0838 愛知県豊田市緑ヶ丘7丁目26番地　1",
+    "url": "https://www.iwatsuki-k.co.jp/company.php",
+    "pass": 3
+   },
+   {
+    "label": "住所",
+    "value": "愛知県豊田市緑ヶ丘7丁目26番地1 地図詳細はこちら",
+    "url": "http://gifukikai.co.jp/case/%E5%B2%A9%E6%9C%88%E5%B7%A5%E6%A5%AD%E6%89%80%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "トヨタ自動車規格部品製造(TMS製品)、",
+    "url": "https://iwatsuki-k.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "トヨタ自動車規格部品製造（TMS製品）、研究開発品、試作品、試験部品の加工、試験、解析、測定用治具や各種部品加工、",
+    "url": "https://iwatsuki-k.co.jp/business.php",
+    "pass": 1
+   },
+   {
+    "quote": "金属切削加工サービス - メーカー・企業22社の業務用製品ランキング | イプロスものづくり",
+    "url": "https://mono.ipros.com/cg3/%E9%87%91%E5%B1%9E%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "鋳物製品作成・スクリーン印刷等、幅広い柔軟な対応が可能です",
+    "url": "https://mono.ipros.com/cg3/%E9%87%91%E5%B1%9E%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "製品製作に対応し、製品の高性能化に伴い優れた技術と充実した設備を",
+    "url": "https://mono.ipros.com/cg3/%E9%87%91%E5%B1%9E%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "農機具・業務用家電など、様々な製品の金属加工、",
+    "url": "https://mono.ipros.com/cg3/%E9%87%91%E5%B1%9E%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "当社では、長年の歴史と独自技術を伝承し、自動車部品や工業製品の",
+    "url": "https://mono.ipros.com/cg3/%E9%87%91%E5%B1%9E%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "多品種少量に対応でき、小物部品から大型製品まで外観、精度に",
+    "url": "https://mono.ipros.com/cg3/%E9%87%91%E5%B1%9E%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "■大型製品への対応（小物～8mクラスの大型部品も製造可能）",
+    "url": "https://mono.ipros.com/cg3/%E9%87%91%E5%B1%9E%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "正確に見通し、好適な製品にいたします",
+    "url": "https://mono.ipros.com/cg3/%E9%87%91%E5%B1%9E%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "品質・納期・精度にご満足いただける製品とサービスのご提供が可能です",
+    "url": "https://mono.ipros.com/cg3/%E9%87%91%E5%B1%9E%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "トヨタ自動車規格部品製造(TMS製品)、",
+    "url": "https://www.iwatsuki-k.co.jp/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "豊田市｜機械部品｜金型｜試作の加工 岩月工業所",
+    "url": "https://iwatsuki-k.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "設計、試作、製作お任せください",
+    "url": "https://iwatsuki-k.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "トヨタ自動車規格部品製造（TMS製品）、研究開発品、試作品、試験部品の加工、試験、解析、測定用治具や各種部品加工、",
+    "url": "https://iwatsuki-k.co.jp/business.php",
+    "pass": 1
+   },
+   {
+    "quote": "単品～量産、",
+    "url": "https://iwatsuki-k.co.jp/business.php",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工と3Dプリントによる金属材質の試作品や特注部品の製作",
+    "url": "https://mono.ipros.com/cg3/%E9%87%91%E5%B1%9E%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "■小ロット1個の試作から",
+    "url": "https://mono.ipros.com/cg3/%E9%87%91%E5%B1%9E%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "その他アイデア商品の試作などまで、あらゆる分野のご要望に",
+    "url": "https://mono.ipros.com/cg3/%E9%87%91%E5%B1%9E%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "当社では、金属部品、樹脂部品製作を得意とし、試作品をはじめ、単品、",
+    "url": "https://mono.ipros.com/cg3/%E9%87%91%E5%B1%9E%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "■試作品、単品・量産品などに対応",
+    "url": "https://mono.ipros.com/cg3/%E9%87%91%E5%B1%9E%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "【高品質切削加工技術で短納期＆コスト削減を実現！】小ロット～中ロット・Φ３０～２５０に特化！木山製作所の切削加工！",
+    "url": "https://mono.ipros.com/cg3/%E9%87%91%E5%B1%9E%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "当社の部品加工部では、試作・小ロットから量産品まで、削り出し部品の",
+    "url": "https://mono.ipros.com/cg3/%E9%87%91%E5%B1%9E%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "■試作品1個から、スピード対応",
+    "url": "https://mono.ipros.com/cg3/%E9%87%91%E5%B1%9E%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "■単品、小ロット対応、短納期、特急品対応",
+    "url": "https://mono.ipros.com/cg3/%E9%87%91%E5%B1%9E%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "「少量・多品種・短納期対応」を得意とし、年間2,000～3,000種類の",
+    "url": "https://mono.ipros.com/cg3/%E9%87%91%E5%B1%9E%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "多品種少量に対応でき、小物部品から大型製品まで外観、精度に",
+    "url": "https://mono.ipros.com/cg3/%E9%87%91%E5%B1%9E%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "単品や小ロット、少量多品種の製作はもちろん、多量生産も承っております",
+    "url": "https://mono.ipros.com/cg3/%E9%87%91%E5%B1%9E%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "お客様からのオーダーメイドで成り立っており、望むものを",
+    "url": "https://mono.ipros.com/cg3/%E9%87%91%E5%B1%9E%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "■試作、単品、量産に対応",
+    "url": "https://mono.ipros.com/cg3/%E9%87%91%E5%B1%9E%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "【多品種少ロット生産対応】受託金属切削加工サービス",
+    "url": "https://mono.ipros.com/cg3/%E9%87%91%E5%B1%9E%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "半導体機器部品・液晶機器部品等、精密部品の多品種少ロット生産ならお任せください",
+    "url": "https://mono.ipros.com/cg3/%E9%87%91%E5%B1%9E%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "豊田市｜機械部品｜金型｜試作の加工 岩月工業所",
+    "url": "https://www.iwatsuki-k.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "設計、試作、製作お任せください",
+    "url": "https://www.iwatsuki-k.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "各種機械部品の設計、製作、各種試作、量産加工、完成品までトータルサポートを致します",
+    "url": "http://gifukikai.co.jp/case/%E5%B2%A9%E6%9C%88%E5%B7%A5%E6%A5%AD%E6%89%80%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "豊田市｜機械部品｜金型｜試作の加工 岩月工業所",
+    "url": "https://iwatsuki-k.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "トヨタ自動車規格部品製造(TMS製品)、",
+    "url": "https://iwatsuki-k.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "トヨタ自動車規格部品製造（TMS製品）、研究開発品、試作品、試験部品の加工、試験、解析、測定用治具や各種部品加工、",
+    "url": "https://iwatsuki-k.co.jp/business.php",
+    "pass": 1
+   },
+   {
+    "quote": "構想、設計、製作、治具工具の設計製作、生産設備の部品加工など、多種多様な請負、自動車部品の量産加工も行っています",
+    "url": "https://iwatsuki-k.co.jp/business.php",
+    "pass": 1
+   },
+   {
+    "quote": "ワークの脱着をロボットで行い無人で生産しています",
+    "url": "https://iwatsuki-k.co.jp/business.php",
+    "pass": 1
+   },
+   {
+    "quote": "部品加工は、自動車・航空機・金型・専用機・工作機械などの",
+    "url": "https://mono.ipros.com/cg3/%E9%87%91%E5%B1%9E%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、自動車や工作機械、光学部品に使われる鉄やアルミの鋳物を",
+    "url": "https://mono.ipros.com/cg3/%E9%87%91%E5%B1%9E%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "お客様の事業を効率化する治具製作にも取り組んでいます",
+    "url": "https://mono.ipros.com/cg3/%E9%87%91%E5%B1%9E%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "■業務を10～30倍効率化する治具をアイデアから形に",
+    "url": "https://mono.ipros.com/cg3/%E9%87%91%E5%B1%9E%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "産業機材、医療器材、芸能機材（演者のフライング装置など）、",
+    "url": "https://mono.ipros.com/cg3/%E9%87%91%E5%B1%9E%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "■基板用搬送治具（A5052+SS400）",
+    "url": "https://mono.ipros.com/cg3/%E9%87%91%E5%B1%9E%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "■マスク位置合わせ治具（A5052+アクリル）",
+    "url": "https://mono.ipros.com/cg3/%E9%87%91%E5%B1%9E%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "食品や化粧品、医療、半導体の製造設備部品で鍛えられた技術を、自動車、",
+    "url": "https://mono.ipros.com/cg3/%E9%87%91%E5%B1%9E%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "当社では、長年の歴史と独自技術を伝承し、自動車部品や工業製品の",
+    "url": "https://mono.ipros.com/cg3/%E9%87%91%E5%B1%9E%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "当社では、自動車・建設機械・光学・医療・計測機器等の金属精密加工を",
+    "url": "https://mono.ipros.com/cg3/%E9%87%91%E5%B1%9E%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "■油圧機構部品（用途：自動車／建設機械／油圧ソレノイドなど）",
+    "url": "https://mono.ipros.com/cg3/%E9%87%91%E5%B1%9E%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "半導体機器部品・液晶機器部品等、精密部品の多品種少ロット生産ならお任せください",
+    "url": "https://mono.ipros.com/cg3/%E9%87%91%E5%B1%9E%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "豊田市｜機械部品｜金型｜試作の加工 岩月工業所",
+    "url": "https://www.iwatsuki-k.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "トヨタ自動車規格部品製造(TMS製品)、",
+    "url": "https://www.iwatsuki-k.co.jp/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "材質：アルミ／サイズ：ø24×ø18×L36",
+    "url": "https://iwatsuki-k.co.jp/products.php",
+    "pass": 1
+   },
+   {
+    "quote": "材質：ステンレス他／サイズ：ø42.7",
+    "url": "https://iwatsuki-k.co.jp/products.php",
+    "pass": 1
+   },
+   {
+    "quote": "チタン、ステンレス、鉄、真鍮、アルミのベル",
+    "url": "https://iwatsuki-k.co.jp/products.php",
+    "pass": 1
+   },
+   {
+    "quote": "切削加工と3Dプリントによる金属材質の試作品や特注部品の製作",
+    "url": "https://mono.ipros.com/cg3/%E9%87%91%E5%B1%9E%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "200種以上の多材質の加工に対応",
+    "url": "https://mono.ipros.com/cg3/%E9%87%91%E5%B1%9E%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "また、部品材質は鉄・アルミ・ステンレス・チタン・",
+    "url": "https://mono.ipros.com/cg3/%E9%87%91%E5%B1%9E%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "樹脂・焼き入れ品加工など、お客様のニーズに合わせてご提供いたします",
+    "url": "https://mono.ipros.com/cg3/%E9%87%91%E5%B1%9E%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "樹脂加工、製缶加工、板金など、様々なお客様のニーズにお応えいたします",
+    "url": "https://mono.ipros.com/cg3/%E9%87%91%E5%B1%9E%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "当社では、金属部品、樹脂部品製作を得意とし、試作品をはじめ、単品、",
+    "url": "https://mono.ipros.com/cg3/%E9%87%91%E5%B1%9E%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "材質もアルミだけでなく鉄、ステンレス、チタン、銅、真鍮、SKD、",
+    "url": "https://mono.ipros.com/cg3/%E9%87%91%E5%B1%9E%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "主にステンレス、インコネル、ハステロイ、ニッケル系合金やチタンなど、",
+    "url": "https://mono.ipros.com/cg3/%E9%87%91%E5%B1%9E%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "金属だけではなく、樹脂をはじめ色々な素材を扱い、構想、設計～製作を",
+    "url": "https://mono.ipros.com/cg3/%E9%87%91%E5%B1%9E%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "ステンレス～鋳物まで幅広い材質の加工に対応",
+    "url": "https://mono.ipros.com/cg3/%E9%87%91%E5%B1%9E%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "HRC50以上の硬い材質から樹脂の切削まで、幅広い材質に対応",
+    "url": "https://mono.ipros.com/cg3/%E9%87%91%E5%B1%9E%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "■ステンレス〜鋳物まで幅広い材質の加工に対応",
+    "url": "https://mono.ipros.com/cg3/%E9%87%91%E5%B1%9E%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "■ステンレスはもちろんのこと、アロイ、チタン等の難削材は",
+    "url": "https://mono.ipros.com/cg3/%E9%87%91%E5%B1%9E%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "様々な材質の加工実績あり！熟練のスタッフがお客様の要望にお応えします！",
+    "url": "https://mono.ipros.com/cg3/%E9%87%91%E5%B1%9E%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "主に扱っている材質は鉄ですが、その他にもアルミ・銅・ステンレス・",
+    "url": "https://mono.ipros.com/cg3/%E9%87%91%E5%B1%9E%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "真鍮、砲金、樹脂などが主な被削材ですが、現在ではアルミニウム40％、",
+    "url": "https://mono.ipros.com/cg3/%E9%87%91%E5%B1%9E%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "APDNOAMニIO [Ds OU woe | — NO WM 1 | RATT Kt mee",
+    "url": "https://iwatsuki-k.co.jp/images/mut_i/news_p.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "te いでキ Tn NMR ¢ Pa ODIO aM [ISS ORME R WEES’ BECHER REE MNRAS | に 44 BKaitte",
+    "url": "https://iwatsuki-k.co.jp/images/mut_i/news_p.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "a IH” EO | aan” [=| —OHERUBEEIIS) |AMnQaRR fhe <0 mom’ 世",
+    "url": "https://iwatsuki-k.co.jp/images/mut_i/news_p.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "2928 Sel Maewame’ WRHRE py = Gd) RONG T’ BABE wl AWE NOHN Cy IRR MLUIWARGH § :",
+    "url": "https://iwatsuki-k.co.jp/images/mut_i/news_p.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "kpSs re a Jct? tines 3 CMiEAre JORONAMIDN ’# ZLY o@SnUnagh? JENEE | 48",
+    "url": "https://iwatsuki-k.co.jp/images/mut_i/news_p.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "ss < eaecoy aie Ativan ea AMIN SUR Lv » 3 EC",
+    "url": "https://iwatsuki-k.co.jp/images/mut_i/news_p.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "9 Tee DTG h RIE YY 888 | | INoyrGmer seaman | Sonam) Gage) neh",
+    "url": "https://iwatsuki-k.co.jp/images/mut_i/news_p.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "B SE ener?’ ENe叶上っ|tu箇hip\" xm) BX EH AMEE | AO AURA TN aE”",
+    "url": "https://iwatsuki-k.co.jp/images/mut_i/news_p.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "@ @ミ ERE Widow | aupMemELo wenrem amet’ | hg item CE SMC OMB |< (BIS",
+    "url": "https://iwatsuki-k.co.jp/images/mut_i/news_p.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Toes tt < cot aMo Da Sine” eH Cw) AN ro ERRORS | 0 RD” RUNG | OATH",
+    "url": "https://iwatsuki-k.co.jp/images/mut_i/news_p.pdf",
+    "pass": 2
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "https://yumoparts.com/contact",
+    "url": "https://mono.ipros.com/cg3/%E9%87%91%E5%B1%9E%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "pass": 3
+   },
+   {
+    "quote": "以下の項目を記載のうえ、上記メールアドレス宛に送信してください",
+    "url": "https://www.iwatsuki-k.co.jp/contact.php",
+    "pass": 3
+   },
+   {
+    "quote": "E-Mail：iwatsuki.111@iwatsuki-k.co.jp",
+    "url": "https://www.iwatsuki-k.co.jp/contact.php",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "豊田市｜機械部品｜金型｜ 試作 の加工 岩月工業所 — 豊田市｜機械部品｜金型｜ 試作 の加工 岩月工業所 岩月工業所 株式会社 https://www.iwatsuki-k.co.jp",
+    "url": "https://www.iwatsuki-k.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "豊田市｜機械部品｜金型｜試作の加工 岩月工業所 — 豊田市｜機械部品｜金型｜試作の加工 岩月工業所 岩月工業所 株式会社 https://www.iwatsuki-k.co.jp",
+    "url": "https://www.iwatsuki-k.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 試作の加工 岩月工業所 — 会社概要 - 試作の加工 岩月工業所 岩月工業所 株式会社 https://www.iwatsuki-k.co.jp > company",
+    "url": "https://www.iwatsuki-k.co.jp/company.php",
+    "pass": 3
+   },
+   {
+    "quote": "岩月工業所 株式 会社 - 岐阜機械商事株式会社 — 岩月工業所 株式 会社 - 岐阜機械商事株式会社 岐阜機械商事株式会社 http://gifukikai.co.jp > case > 岩月工業所株式会社",
+    "url": "http://gifukikai.co.jp/case/%E5%B2%A9%E6%9C%88%E5%B7%A5%E6%A5%AD%E6%89%80%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/",
+    "pass": 3
+   },
+   {
+    "quote": "岩月工業所 株式 会社 | ASNARO(アスナロ) — 岩月工業所 株式 会社 | ASNARO(アスナロ) ASNARO https://asnaro.co.jp > company_detail",
+    "url": "https://asnaro.co.jp/company_detail/1736736939119x479271633450434560",
+    "pass": 3
+   },
+   {
+    "quote": "岩月工業所 | 企業 情報 | イプロスものづくり — 岩月工業所 | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2094254/?hub=187%2B2010101",
+    "pass": 3
+   },
+   {
+    "quote": "お問合わせ - 試作の加工 岩月工業所 — お問合わせ - 試作の加工 岩月工業所 岩月工業所 株式会社 https://www.iwatsuki-k.co.jp > contact",
+    "url": "https://www.iwatsuki-k.co.jp/contact.php",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "岩月工業所 (株) | Toyota Aichi - Facebook 岩月工業所 (株) | Toyota Aichi - Facebook Facebook https://www.facebook.com > ... > Industrial Company",
+    "url": "https://www.facebook.com/Iwatsuki0565714123/",
+    "pass": 3
+   },
+   {
+    "quote": "岩月工業所 (株) updated their cover photo. - Facebook 岩月工業所 (株) updated their cover photo. - Facebook Facebook https://www.facebook.com > Iwatsuki0565714123 > photos",
+    "url": "https://www.facebook.com/Iwatsuki0565714123/photos/566808541904397/",
+    "pass": 3
+   },
+   {
+    "quote": "岩月工業所 (株) - Home | Facebook 岩月工業所 (株) - Home | Facebook Facebook https://www.facebook.com > pages > 岩月工業所株",
+    "url": "https://www.facebook.com/pages/%E5%B2%A9%E6%9C%88%E5%B7%A5%E6%A5%AD%E6%89%80%E6%A0%AA/212198635517229",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://iwatsuki-k.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://iwatsuki-k.co.jp/company.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://iwatsuki-k.co.jp/business.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://iwatsuki-k.co.jp/products.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://iwatsuki-k.co.jp/recruit.php",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://iwatsuki-k.co.jp/images/mut_i/news_p.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://iwatsuki-k.co.jp/images/products_item/keyholder_400.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://iwatsuki-k.co.jp/images/products_item/hangingBolt_400.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://iwatsuki-k.co.jp/images/products_item/flatcar_400.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://iwatsuki-k.co.jp/images/products_item/valveBody_400.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://iwatsuki-k.co.jp/images/products_item/tensileTestPiece_400.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://iwatsuki-k.co.jp/images/products_item/urethaneWheels_400.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://iwatsuki-k.co.jp/images/products_item/product1_400.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://iwatsuki-k.co.jp/images/products_item/wheelStopper_400.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://iwatsuki-k.co.jp/images/products_item/product2_400.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://iwatsuki-k.co.jp/images/products_item/jigA-B_400.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://iwatsuki-k.co.jp/images/products_item/punchDie_B_400.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://iwatsuki-k.co.jp/images/products_item/bell_400.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/cg3/%E9%87%91%E5%B1%9E%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iwatsuki-k.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.iwatsuki-k.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iwatsuki-k.co.jp/company.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://gifukikai.co.jp/case/%E5%B2%A9%E6%9C%88%E5%B7%A5%E6%A5%AD%E6%89%80%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iwatsuki-k.co.jp/contact.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iwama-me.co.jp/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iwatsuki.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/Iwatsuki0565714123/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Iwatsuki0565714123/photos/566808541904397/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/%E5%B2%A9%E6%9C%88%E5%B7%A5%E6%A5%AD%E6%89%80%E6%A0%AA/212198635517229",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "岩月工業所 取扱製品 試作 小ロット",
+   "results": [
+    "https://mono.ipros.com/cg3/%E9%87%91%E5%B1%9E%E5%88%87%E5%89%8A%E5%8A%A0%E5%B7%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/",
+    "https://www.iwatsuki-k.co.jp/",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://injection-lab.com/download/1955-2.html",
+    "https://yumoparts.com/resources/blog/high-mix-low-volume-machining",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://kishimotokogyo.co.jp/archives/plastic-small-lot/",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.yasuhisa.co.jp/metal_processing_prototype/",
+    "https://mono.ipros.com/company/detail/2094254/category/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "岩月工業所 会社概要 事業内容",
+   "results": [
+    "https://www.iwatsuki-k.co.jp/",
+    "https://www.iwatsuki-k.co.jp/company.php",
+    "http://gifukikai.co.jp/case/%E5%B2%A9%E6%9C%88%E5%B7%A5%E6%A5%AD%E6%89%80%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/",
+    "https://asnaro.co.jp/company_detail/1736736939119x479271633450434560",
+    "https://mono.ipros.com/company/detail/2094254/?hub=187%2B2010101",
+    "https://www.iwatsuki.co.jp/company/history.html",
+    "https://www.iwatsuki-k.co.jp/business.php",
+    "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=7180301021084",
+    "https://www.buffett-code.com/company/azklwc3eth/",
+    "https://eigyo-mfg.com/service/navi/company/0o3HHm1rqxa7"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "岩月工業所 お問い合わせ メール",
+   "results": [
+    "https://www.iwatsuki-k.co.jp/contact.php",
+    "https://www.iwama-me.co.jp/contact",
+    "https://www.iwatsuki.co.jp/contact/",
+    "https://www.iwatsuki-k.co.jp/",
+    "https://www.iwakidc.co.jp/privacypolicy/contact",
+    "https://www.lustro-ware.com/contact/",
+    "https://iwase-k.co.jp/contact/",
+    "https://www.iwai.co.jp/inquiry/form/",
+    "https://www.iwawakikogyo.com/contact",
+    "https://iwatsukiya.net/contact/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com 岩月工業所",
+   "results": [
+    "https://note.com/iwatetsu_daichi/n/nce4d4da5b51e?hl=en",
+    "https://note.com/shinkenchikusha/n/ndf0971011aca",
+    "https://note.com/iwatetsu_daichi/n/nc371ed979583",
+    "https://note.com/gooddesignaward/n/n4398e25d22cc",
+    "https://note.com/zarry1970/n/n83eeb9ff3200",
+    "https://note.com/iwatetsu_daichi/n/n280850a4b6d5",
+    "https://note.com/wiwiw_info/n/n0c626254f947",
+    "https://note.com/furuno_umi_note/n/n316c9e11536f",
+    "https://note.com/shincho_shop/n/n6fb7a184b9f5",
+    "https://note.com/clipcorporation/n/n265f7fe4f42f"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com 岩月工業所",
+   "results": [
+    "https://x.com/chugai_cc",
+    "https://x.com/OBAYASHI_JP",
+    "https://x.com/MAFF_JAPAN",
+    "https://x.com/mlit_yamakuni/status/2037064267707670894",
+    "https://x.com/museum_kahaku/status/1435465574885298178",
+    "https://x.com/ikiikilab/reposts",
+    "https://x.com/mizuho_ird",
+    "https://x.com/HAZAMA_ANDO",
+    "https://x.com/haya2_jaxa",
+    "https://x.com/ConcentInc"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com 岩月工業所",
+   "results": [
+    "https://jp.linkedin.com/pub/dir/%E3%81%BE/%E3%81%84%E3%82%8F/jp-0-%E6%97%A5%E6%9C%AC",
+    "https://www.linkedin.com/showcase/the-nomura-sri-innovation-center/",
+    "https://www.linkedin.com/in/austin-hua",
+    "https://www.linkedin.com/in/mengjinlin",
+    "https://jp.linkedin.com/in/alicia-peng-529973126/en",
+    "https://jp.linkedin.com/in/hiroyuki-obari-ph-d-b788045b",
+    "https://hk.linkedin.com/in/ambrose-cheong-467660218",
+    "https://hk.linkedin.com/in/alfred-tat-kei-ho-6abb9a5",
+    "https://jp.linkedin.com/pulse/low-carbon-concrete-news-digest-march-2025-sean-monkman-phd-p-eng-m31xc?tl=ja",
+    "https://www.linkedin.com/pub/dir/%E3%81%BE%E3%81%95/%E3%81%84%E3%82%8F/jp-0-%E6%97%A5%E6%9C%AC"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:facebook.com 岩月工業所",
+   "results": [
+    "https://www.facebook.com/Iwatsuki0565714123/",
+    "https://www.facebook.com/Iwatsuki0565714123/photos/566808541904397/",
+    "https://www.facebook.com/pages/%E5%B2%A9%E6%9C%88%E5%B7%A5%E6%A5%AD%E6%89%80%E6%A0%AA/212198635517229",
+    "https://www.facebook.com/yskougyousho/",
+    "https://www.facebook.com/iwaikougyousyo/?locale=ja_JP",
+    "https://www.facebook.com/iicca/",
+    "https://www.facebook.com/yskougyousho/posts/%E5%B2%A9%E6%A7%BB%E5%B7%A5%E6%A5%AD%E5%9B%A3%E5%9C%B0%E4%BA%8B%E6%A5%AD%E5%8D%94%E5%90%8C%E7%B5%84%E5%90%88%E4%B8%BB%E5%82%AC%E5%BD%A9%E3%81%AE%E5%9B%BD%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%95%E3%82%A1%E3%82%AF%E3%83%88%E3%83%AA%E3%83%BC-2025-in-%E5%B2%A9%E6%A7%BB%E3%81%AB%E5%8F%82%E5%8A%A0%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F%E6%B2%A2%E5%B1%B1%E3%81%AE%E6%96%B9%E3%81%AE%E3%81%94%E6%9D%A5%E7%A4%BE%E3%81%94%E5%8F%82%E5%8A%A0%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%97%E3%81%9F%E4%BB%8A%E5%B9%B4%E3%81%AE%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%E3%81%AF%E5%BD%93%E7%A4%BE/1421442086655313/",
+    "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E5%B2%A9%E9%96%93%E5%B7%A5%E6%A5%AD%E6%89%80-100056911632670/",
+    "https://www.facebook.com/okazakicci/posts/%E6%9C%AC%E6%97%A5%EF%BC%91%EF%BC%91%E6%9C%88%EF%BC%91%E6%97%A5%E7%AC%AC%EF%BC%92%EF%BC%94%EF%BC%91%E5%9B%9E%E8%87%A8%E6%99%82%E8%AD%B0%E5%93%A1%E7%B7%8F%E4%BC%9A%E3%81%8C%E9%96%8B%E5%82%AC%E3%81%95%E3%82%8C%E4%BC%9A%E9%A0%AD%E3%81%AB%E5%A4%A7%E6%9E%97%E5%B8%82%E9%83%8E%E6%B0%8F%E5%89%AF%E4%BC%9A%E9%A0%AD%E3%81%AB%E5%B0%8F%E5%8E%9F%E7%9D%A6%E6%B0%8F%E6%97%A9%E5%B7%9D%E4%B9%85%E5%8F%B3%E8%A1%9B%E9%96%80%E6%B0%8F%E5%B2%A9%E6%9C%88%E5%B9%B9%E9%9B%84%E6%B0%8F%E5%A4%AA%E7%94%B0%E5%81%A5%E4%BB%8B%E6%B0%8F%E5%B0%82%E5%8B%99%E7%90%86%E4%BA%8B%E3%81%AB%E5%B1%B1%E4%B8%AD%E8%B3%A2%E4%B8%80%E6%B0%8F%E3%81%AF%E3%81%98%E3%82%81%E5%B8%B8%E8%AD%B0%E5%93%A1%EF%BC%94%EF%BC%96%E4%BA%BA%E3%81%A8%E7%9B%A3%E4%BA%8B%EF%BC%93%E4%BA%BA/2340103632782444/",
+    "https://www.facebook.com/Iwatsuki0565714123/posts/886423559942892/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "岩月工業所 note 社長",
+   "results": [
+    "https://www.instagram.com/p/DFfTjzEJG1C/",
+    "https://www.nikkakyo.org/sites/default/files/Report14-2_0.pdf",
+    "https://www.nikkan.co.jp/jm/treng",
+    "https://www.chugai-pharm.co.jp/profile/about/directors_officers.html",
+    "https://note.nordson-web.jp/magazines",
+    "https://global.toyota/pages/global_toyota/ir/library/securities-report/archives/archives_2024_03.pdf",
+    "https://www.nikkei.com/article/DGKKZO75877940W3A101C2BE0P00/",
+    "https://www.g-mark.org/learn/past-awards/gda-2023/judges",
+    "https://www.tkc.jp/cc/senkei/201306_interview",
+    "https://ja.wikipedia.org/wiki/岩月達夫"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "岩月工業所 X 投稿",
+   "results": [
+    "https://x.com/IWATSUKI0503/status/1844997019288367303",
+    "https://www.instagram.com/p/DEUS393SLdI/",
+    "https://syukatsu-kaigi.jp/companies/113713/experiences/interview",
+    "https://x.com/hamakatsu_jp/status/2088832278650929461",
+    "https://www.iamas.ac.jp/iamasbooks/en/wp-content/uploads/2023/03/GCWS2022_STORYBOOK.pdf",
+    "https://x-work.jp/driver/media_7238817",
+    "https://www.asami-keiei.jp/blog/2025/08/20/22690/",
+    "https://www.instagram.com/iwatsuki__industry/",
+    "https://www.facebook.com/Iwatsuki0565714123/",
+    "https://iwatsuki-k.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式5頁／PDF・画像13件／外部12頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像13件／外部12頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像13件／外部12頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式5頁／PDF・画像13件／外部12頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式5頁／PDF・画像13件／外部12頁・検索9回）"
+ }
+}

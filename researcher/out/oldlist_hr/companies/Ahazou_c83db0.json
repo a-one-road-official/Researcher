@@ -1,0 +1,935 @@
+{
+ "name": "Ahazou",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T13:45:42.041382+00:00",
+ "official_url": "https://ahazou.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Somos a opção número 1 dos empreendedores, pela praticidade, qualidade e economia.",
+    "url": "https://ahazou.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Junte-se a esses empreendedores",
+    "url": "https://ahazou.com/",
+    "pass": 1
+   },
+   {
+    "quote": "com posts criados por profissionais",
+    "url": "https://ahazou.com/",
+    "pass": 1
+   },
+   {
+    "quote": "a mais de 350 mil conteúdos prontos",
+    "url": "https://ahazou.com/",
+    "pass": 1
+   },
+   {
+    "quote": "月額29.90ブラジルレアルの「Ahazou Prime」や月額49.90ブラジルレアルの「Ahazou PRO」を展開し、アプリストアや公式サイト等を通じた直接販売チャネルで提供している",
+    "url": "https://www.firstcvc.jp/global/ahazou.com",
+    "pass": 3
+   },
+   {
+    "quote": "Reach more users with your new, AI social media co-pilot",
+    "url": "https://huntscreens.com/ja/products/ahazou",
+    "pass": 3
+   },
+   {
+    "quote": "Case study: Redesigning Brazilian biggest marketing assistant for small and local businesses | by Henrique Perticarati | Medium",
+    "url": "https://medium.com/@henriqueperticarati/redesigning-ahazou-app-b3531c694513",
+    "pass": 3
+   },
+   {
+    "quote": "Case study: Redesigning Brazilian biggest marketing assistant for small and local businesses",
+    "url": "https://medium.com/@henriqueperticarati/redesigning-ahazou-app-b3531c694513",
+    "pass": 3
+   },
+   {
+    "quote": "In 2019 I joined Ahazou as a sole UX designer and received the mission to redesign their mobile apps. The success of this project would later allow me to lead a UX team and an innovation squad.",
+    "url": "https://medium.com/@henriqueperticarati/redesigning-ahazou-app-b3531c694513",
+    "pass": 3
+   },
+   {
+    "quote": "Ahazou is a digital marketing assistant for 200k Brazilian local businesses. In a self-service approach, the startup distributes ready-made social media content for the most varied market segments.",
+    "url": "https://medium.com/@henriqueperticarati/redesigning-ahazou-app-b3531c694513",
+    "pass": 3
+   },
+   {
+    "quote": "Press enter or click to view image in full size",
+    "url": "https://medium.com/@henriqueperticarati/redesigning-ahazou-app-b3531c694513",
+    "pass": 3
+   },
+   {
+    "quote": "They achieve that by connecting a community of designers and copywriters to an internal team of content curators that prepare briefings according to customer demands, trending topics on the media, and national or local holidays. Ahazou’s content offer is so wide that it successfully serves dozens of industries, from beauty to gastronomy.",
+    "url": "https://medium.com/@henriqueperticarati/redesigning-ahazou-app-b3531c694513",
+    "pass": 3
+   },
+   {
+    "quote": "A full-time tech team was hired;",
+    "url": "https://medium.com/@henriqueperticarati/redesigning-ahazou-app-b3531c694513",
+    "pass": 3
+   },
+   {
+    "quote": "We had three months to launch a new iOS app from scratch, and the tech team would start coding it in the next week. It was an opportunity to review our feature set and check what would make the cut to the new app and what would be discontinued. Basically, a minimum viable product (MVP) definition.",
+    "url": "https://medium.com/@henriqueperticarati/redesigning-ahazou-app-b3531c694513",
+    "pass": 3
+   },
+   {
+    "quote": "Simple tasks would take several screens to be accomplished, the lack of Design Principles and mobile UI patterns would make the team overcompensate usability issues with long explanatory texts.",
+    "url": "https://medium.com/@henriqueperticarati/redesigning-ahazou-app-b3531c694513",
+    "pass": 3
+   },
+   {
+    "quote": "My first move was to map all existing features in user flows, like the one below. From these flows and the existing iOS feature set, the team discussed improvement points and determined the scope for an MVP.",
+    "url": "https://medium.com/@henriqueperticarati/redesigning-ahazou-app-b3531c694513",
+    "pass": 3
+   },
+   {
+    "quote": "A lean Design System approach",
+    "url": "https://medium.com/@henriqueperticarati/redesigning-ahazou-app-b3531c694513",
+    "pass": 3
+   },
+   {
+    "quote": "This is the thumbnail I prepared for our Design System.",
+    "url": "https://medium.com/@henriqueperticarati/redesigning-ahazou-app-b3531c694513",
+    "pass": 3
+   },
+   {
+    "quote": "We used a lean approach where original screens were designed according to the project scope, and from them, I would “extract” the main components, add them to the Design System and reutilize them on the next screens to be designed.",
+    "url": "https://medium.com/@henriqueperticarati/redesigning-ahazou-app-b3531c694513",
+    "pass": 3
+   },
+   {
+    "quote": "Of course, one step before starting this lean approach, a basic setup had to be prepared with typographic styles, color palettes, button shapes, forms, navigation bars, etc. Complex components specific to Ahazou would be added later.",
+    "url": "https://medium.com/@henriqueperticarati/redesigning-ahazou-app-b3531c694513",
+    "pass": 3
+   },
+   {
+    "quote": "An icon set was also designed on demand. Because of that, some subsets of icons would be consistent primarily in their given contexts. Overall, the final result was very pleasing and brought a great improvement in clarity and consistency.",
+    "url": "https://medium.com/@henriqueperticarati/redesigning-ahazou-app-b3531c694513",
+    "pass": 3
+   },
+   {
+    "quote": "Using consistent typographic styles, a defined color palette, and following standards like Google’s and Apple’s, I was able to deliver a mobile usability compliant UI, in constant collaboration with developers and product managers. The following image shows the iOS app when published.",
+    "url": "https://medium.com/@henriqueperticarati/redesigning-ahazou-app-b3531c694513",
+    "pass": 3
+   },
+   {
+    "quote": "The MVP was launched just on time. In the following months, the team was focused on bringing the remaining key features, bug fixing, and optimizing the app with the later technologies and 3rd party integrations. This provided smoother and less complicated sign-up and checkout flows (just to name a few), which contributed enormously to a better user experience.",
+    "url": "https://medium.com/@henriqueperticarati/redesigning-ahazou-app-b3531c694513",
+    "pass": 3
+   },
+   {
+    "quote": ". You can check this awesome project on his Behance projects gallery.",
+    "url": "https://medium.com/@henriqueperticarati/redesigning-ahazou-app-b3531c694513",
+    "pass": 3
+   },
+   {
+    "quote": "During user research, we discovered that the Android app home screen was perceived as a social feed, giving an impression that Ahazou was a “yellow pages” app where small businesses would promote their services.",
+    "url": "https://medium.com/@henriqueperticarati/redesigning-ahazou-app-b3531c694513",
+    "pass": 3
+   },
+   {
+    "quote": "Thanks to quick guerrilla tests and a round of Heuristics evaluation, all issues listed on the project briefing regarding the home screen were addressed.",
+    "url": "https://medium.com/@henriqueperticarati/redesigning-ahazou-app-b3531c694513",
+    "pass": 3
+   },
+   {
+    "quote": "By replacing the social media look with a “curated content app” aesthetics, clearer copywriting, and a minimalistic UI focused on the content, the app proposition value was now reinforced at every screen.",
+    "url": "https://medium.com/@henriqueperticarati/redesigning-ahazou-app-b3531c694513",
+    "pass": 3
+   },
+   {
+    "quote": "With a minor but effective update to the Information Architecture, I moved the calendar feature to the home screen, in a prominent position and adopting a visual that would better communicate its purpose.",
+    "url": "https://medium.com/@henriqueperticarati/redesigning-ahazou-app-b3531c694513",
+    "pass": 3
+   },
+   {
+    "quote": "This is Ahazou home screen after the redesign, replacing the \"social feed\" with a \"curated content\" look.",
+    "url": "https://medium.com/@henriqueperticarati/redesigning-ahazou-app-b3531c694513",
+    "pass": 3
+   },
+   {
+    "quote": "The six steps content sharing flow (showed at the beginning of this article) was replaced by a simplified one, requiring only three steps.",
+    "url": "https://medium.com/@henriqueperticarati/redesigning-ahazou-app-b3531c694513",
+    "pass": 3
+   },
+   {
+    "quote": "The new and simplified content sharing flow.",
+    "url": "https://medium.com/@henriqueperticarati/redesigning-ahazou-app-b3531c694513",
+    "pass": 3
+   },
+   {
+    "quote": "$100K Hackathon product",
+    "url": "https://reforgers.com/startups/ahazou",
+    "pass": 3
+   },
+   {
+    "quote": "A new, narrower product in the same market — written for the $100K Hackathon. Free to read, no account needed.",
+    "url": "https://reforgers.com/startups/ahazou",
+    "pass": 3
+   },
+   {
+    "quote": "Local businesses in Latin America lack accessible digital platforms to establish online presence and reach customers beyond their immediate geographic area",
+    "url": "https://reforgers.com/startups/ahazou",
+    "pass": 3
+   },
+   {
+    "quote": "Ahazou is a digital platform designed to serve local businesses throughout Latin America by providing them with visibility and connectivity tools to reach customers in their regions. The platform operates as a marketplace or business directory that emphasizes local commerce and community engagement across Latin American markets.",
+    "url": "https://reforgers.com/startups/ahazou",
+    "pass": 3
+   },
+   {
+    "quote": "Ahazou functions as a podium for local businesses, enabling small and medium-sized enterprises to establish an online presence and connect with potential customers. The platform addresses the challenge faced by many local businesses in Latin America that lack robust digital infrastructure or resources to build independent online presences.",
+    "url": "https://reforgers.com/startups/ahazou",
+    "pass": 3
+   },
+   {
+    "quote": "The service targets the Latin American market with a specific emphasis on local commerce. By positioning itself as a regional platform rather than a global one, Ahazou aims to serve businesses that operate within their local communities while also providing cross-border connectivity within the Latin American region.",
+    "url": "https://reforgers.com/startups/ahazou",
+    "pass": 3
+   },
+   {
+    "quote": "As a platform connecting businesses with customers, Ahazou likely operates through a marketplace or directory model where local businesses can list their services or products and reach a broader audience. This approach enables businesses to reduce their individual marketing costs while providing customers with centralized access to local service providers.",
+    "url": "https://reforgers.com/startups/ahazou",
+    "pass": 3
+   },
+   {
+    "quote": "The primary users are local businesses seeking to expand their customer reach without significant investment in independent digital marketing infrastructure. Secondary users include customers searching for local services and products within their regions.",
+    "url": "https://reforgers.com/startups/ahazou",
+    "pass": 3
+   },
+   {
+    "quote": "Latin America represents a significant market for digital commerce platforms, with many local businesses still operating primarily through traditional channels. Ahazou positions itself to bridge this gap by providing an accessible digital platform tailored to the regional context and business needs.",
+    "url": "https://reforgers.com/startups/ahazou",
+    "pass": 3
+   },
+   {
+    "quote": "Content Creation Software",
+    "url": "https://getlatka.com/companies/ahazou.com",
+    "pass": 3
+   },
+   {
+    "quote": "Ahazou is a Content Creation Software company based in São Paulo, founded in 2017.",
+    "url": "https://getlatka.com/companies/ahazou.com",
+    "pass": 3
+   },
+   {
+    "quote": "Browse Content Creation Software",
+    "url": "https://getlatka.com/companies/ahazou.com",
+    "pass": 3
+   },
+   {
+    "quote": "All Content Creation Software companies, ranked",
+    "url": "https://getlatka.com/companies/ahazou.com",
+    "pass": 3
+   },
+   {
+    "quote": "Local Marketing Software",
+    "url": "https://getlatka.com/companies/ahazou.com",
+    "pass": 3
+   },
+   {
+    "quote": "Best Marketing Software",
+    "url": "https://getlatka.com/companies/ahazou.com",
+    "pass": 3
+   },
+   {
+    "quote": "Marketing and social media tools",
+    "url": "https://getlatka.com/companies/ahazou.com",
+    "pass": 3
+   },
+   {
+    "quote": "Content Creation Software",
+    "url": "https://getlatka.com/companies/ahazou.com#team",
+    "pass": 3
+   },
+   {
+    "quote": "Ahazou is a Content Creation Software company based in São Paulo, founded in 2017.",
+    "url": "https://getlatka.com/companies/ahazou.com#team",
+    "pass": 3
+   },
+   {
+    "quote": "Browse Content Creation Software",
+    "url": "https://getlatka.com/companies/ahazou.com#team",
+    "pass": 3
+   },
+   {
+    "quote": "All Content Creation Software companies, ranked",
+    "url": "https://getlatka.com/companies/ahazou.com#team",
+    "pass": 3
+   },
+   {
+    "quote": "Local Marketing Software",
+    "url": "https://getlatka.com/companies/ahazou.com#team",
+    "pass": 3
+   },
+   {
+    "quote": "Best Marketing Software",
+    "url": "https://getlatka.com/companies/ahazou.com#team",
+    "pass": 3
+   },
+   {
+    "quote": "Marketing and social media tools",
+    "url": "https://getlatka.com/companies/ahazou.com#team",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "フリーランスや代理店に依頼するよりも大幅にコストを抑えられます",
+    "url": "https://huntscreens.com/ja/products/ahazou",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Ahazouの資金調達・投資家情報 | 海外スタートアップ | FIRST CVC — 月額29.90ブラジルレアルの「Ahazou Prime」や月額49.90ブラジルレアルの「Ahazou PRO」を展開し、アプリストアや公式サイト等を通じた直接販売チャネルで提供している。",
+    "url": "https://www.firstcvc.jp/global/ahazou.com",
+    "pass": 3
+   },
+   {
+    "quote": "Ahazou! Seu parceiro digital para redes sociais — o Ahazou é um aplicativo de conteúdos prontos para as redes sociais, como o Instagram, Facebook, WhatsApp e Tiktok Já criamos mais de 350 mil conteúdos como posts, stories, vídeos e legendas, todos feitos por especialistas da área.",
+    "url": "https://ahazou.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Ahazou: ラテンアメリカのローカルビジネスのためのポディウム — 専門家作成の高品質なコンテンツと、多様な業種への対応により、ビジネスを新たなレベルへと導きます。 Ahazouで、ソーシャルメディア戦略を効率化し、ビジネスの可能性を最大限に開花させましょう。",
+    "url": "https://huntscreens.com/ja/products/ahazou",
+    "pass": 3
+   },
+   {
+    "quote": "Ahazou - LinkedIn — Ahazou is a SaaS app that helps offline local businesses to connect online with their customers to promote their brand, to build their reputation and to sell more.",
+    "url": "https://www.linkedin.com/company/ahazouapp",
+    "pass": 3
+   },
+   {
+    "quote": "Case study: Redesigning Brazilian biggest marketing ... - Medium — Sep 29, 2021 · In 2019 I joined Ahazou as a sole UX designer and received the mission to redesign their mobile apps. The success of this project would later allow me to lead a UX team and an innovation squad.",
+    "url": "https://medium.com/@henriqueperticarati/redesigning-ahazou-app-b3531c694513",
+    "pass": 3
+   },
+   {
+    "quote": "How Ahazou Built a Thriving SaaS Platform for LatAm Businesses — Ahazou empowers LatAm local businesses with a SaaS platform for online growth, brand building, and increased sales. Learn how they achieved $100k MRR!",
+    "url": "https://reforgers.com/startups/ahazou",
+    "pass": 3
+   },
+   {
+    "quote": "How Ahazou hit $2.7M revenue with a 16 person team in 2024. — Aug 10, 2026 · In 2024, Ahazou’s revenue reached $2.7M . Since its launch in 2017, Ahazou has shown consistent revenue growth, reflecting its expanding user base and increasing adoption across various industries.",
+    "url": "https://getlatka.com/companies/ahazou.com",
+    "pass": 3
+   },
+   {
+    "quote": "How Ahazou hit $2.7M revenue with a 16 person team in 2024. — Ahazou CEO Rui K Miadaira shares how Ahazou grew to $2.7M over the past 8 years. Ahazou has bootstrapped. See Ahazou growth here.",
+    "url": "https://getlatka.com/companies/ahazou.com/team",
+    "pass": 3
+   },
+   {
+    "quote": "Ahazou – Revenue Estimate & Market Landscape – 2026 — Discover Ahazou's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/ahazou",
+    "pass": 3
+   },
+   {
+    "quote": "Ahazou 2026 Company Profile: Valuation, Funding & Investors ...Amazon (company) - WikipediaAhazou Revenue & Market Share 2026 $2.7M | Marketing TechnologyAhazou — Company Profile & Funding | Indexed.vc — Information on valuation, funding, cap tables, investors, and executives for Ahazou. Use the PitchBook Platform to explore the full profile. Amazon.com, Inc.[1] (doing business as Amazon) [a] is a",
+    "url": "https://pitchbook.com/profiles/company/60198-85",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Case study: Redesigning Brazilian biggest marketing assistant for small and local businesses | by Henrique Perticarati | Medium",
+    "url": "https://medium.com/@henriqueperticarati/redesigning-ahazou-app-b3531c694513",
+    "pass": 3
+   },
+   {
+    "quote": "Case study: Redesigning Brazilian biggest marketing assistant for small and local businesses",
+    "url": "https://medium.com/@henriqueperticarati/redesigning-ahazou-app-b3531c694513",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Some features had complicated user flows and needed some special attention. I listed a few below, before and after the redesign.",
+    "url": "https://medium.com/@henriqueperticarati/redesigning-ahazou-app-b3531c694513",
+    "pass": 3
+   },
+   {
+    "quote": "Thanks to quick guerrilla tests and a round of Heuristics evaluation, all issues listed on the project briefing regarding the home screen were addressed.",
+    "url": "https://medium.com/@henriqueperticarati/redesigning-ahazou-app-b3531c694513",
+    "pass": 3
+   },
+   {
+    "quote": "A new, narrower product in the same market — written for the $100K Hackathon. Free to read, no account needed.",
+    "url": "https://reforgers.com/startups/ahazou",
+    "pass": 3
+   },
+   {
+    "quote": "Ahazou Revenue 2024: $2.7M Est.",
+    "url": "https://getlatka.com/companies/ahazou.com",
+    "pass": 3
+   },
+   {
+    "quote": "Ahazou has not published its revenue. GetLatka estimates it at about $2.7M a year (June 2024).",
+    "url": "https://getlatka.com/companies/ahazou.com",
+    "pass": 3
+   },
+   {
+    "quote": "Ahazou CEO, founders & employees",
+    "url": "https://getlatka.com/companies/ahazou.com",
+    "pass": 3
+   },
+   {
+    "quote": "Rui K Miadaira founded Ahazou in 2017 and runs it as CEO. Ahazou had 16 employees (December 2024, LinkedIn).",
+    "url": "https://getlatka.com/companies/ahazou.com",
+    "pass": 3
+   },
+   {
+    "quote": "What is Ahazou's revenue?",
+    "url": "https://getlatka.com/companies/ahazou.com",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates Ahazou's revenue at about",
+    "url": "https://getlatka.com/companies/ahazou.com",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Ahazou have?",
+    "url": "https://getlatka.com/companies/ahazou.com",
+    "pass": 3
+   },
+   {
+    "quote": "employees in December 2024, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/ahazou.com",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/ahazou.com",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/ahazou.com",
+    "pass": 3
+   },
+   {
+    "quote": "Ahazou Revenue 2024: $2.7M Est.",
+    "url": "https://getlatka.com/companies/ahazou.com#team",
+    "pass": 3
+   },
+   {
+    "quote": "Ahazou has not published its revenue. GetLatka estimates it at about $2.7M a year (June 2024).",
+    "url": "https://getlatka.com/companies/ahazou.com#team",
+    "pass": 3
+   },
+   {
+    "quote": "Ahazou CEO, founders & employees",
+    "url": "https://getlatka.com/companies/ahazou.com#team",
+    "pass": 3
+   },
+   {
+    "quote": "Rui K Miadaira founded Ahazou in 2017 and runs it as CEO. Ahazou had 16 employees (December 2024, LinkedIn).",
+    "url": "https://getlatka.com/companies/ahazou.com#team",
+    "pass": 3
+   },
+   {
+    "quote": "What is Ahazou's revenue?",
+    "url": "https://getlatka.com/companies/ahazou.com#team",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates Ahazou's revenue at about",
+    "url": "https://getlatka.com/companies/ahazou.com#team",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Ahazou have?",
+    "url": "https://getlatka.com/companies/ahazou.com#team",
+    "pass": 3
+   },
+   {
+    "quote": "employees in December 2024, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/ahazou.com#team",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/ahazou.com#team",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/ahazou.com#team",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Ahazou (@ahazouapp) / Posts / X Ahazou (@ahazouapp) - Posts - 💜 novas categorias de post toda semana ⠀⠀ faça um teste grátis 👇 | X (formerly Twitter)",
+    "url": "https://x.com/ahazouapp",
+    "pass": 3
+   },
+   {
+    "quote": "@thvdokki Ahazou!!! - x.com abacatchi (Abacatchi). 1 likes 0 replies. @thvdokki Ahazou!!!",
+    "url": "https://x.com/abacatchi/status/2116308631419240933",
+    "pass": 3
+   },
+   {
+    "quote": "@meghan_mcevoy Ahazou - x.com Gab (@gabisaranossa). @meghan_mcevoy Ahazou",
+    "url": "https://x.com/gabisaranossa/status/2051214802370847203",
+    "pass": 3
+   },
+   {
+    "quote": "𝒥𝑢ℎ on X: \" Ahazou!\" / X 😌 Ahazou! 18 Nov 2026 01:46:21",
+    "url": "https://x.com/ghostdriver_na/status/2122868982785171586",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Ahazou - LinkedIn Ahazou is a SaaS app that helps offline local businesses to connect online with their customers to promote their brand, to build their reputation and to sell more.",
+    "url": "https://www.linkedin.com/company/ahazouapp",
+    "pass": 3
+   },
+   {
+    "quote": "Ahazou (yc S21) Jobs in United States (5,000+ Open Roles ... Today’s top 5,000+ Ahazou (yc S21) jobs in United States. Leverage your professional network, and get hired. New Ahazou (yc S21) jobs added daily.",
+    "url": "https://www.linkedin.com/jobs/ahazou-(yc-s21)-jobs",
+    "pass": 3
+   },
+   {
+    "quote": "Ahazou Look - Blogueira na @ahazounolook | LinkedIn Blogueira na @ahazounolook · Experiência: @ahazounolook · Localidade: Serrinha. Veja Ahazou Look o perfil no LinkedIn, uma comunidade profissional de 1 bilhão de usuários.",
+    "url": "https://br.linkedin.com/in/ahazou-look-27a807130",
+    "pass": 3
+   },
+   {
+    "quote": "Proprietário na Ahazou Moda&beleza - LinkedIn Proprietário na Ahazou Moda&beleza · Experiência: Ahazou Moda&beleza · Localidade: Limeira · 26 conexões no LinkedIn. Veja o perfil de AHAZOU MODA no LinkedIn, uma comunidade...",
+    "url": "https://br.linkedin.com/in/ahazou-moda-b990591a1",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Ahazou - FacebookAhazou.ms | Porto Alegre RS - FacebookAhazou Ahazou - FacebookAhazou. - FacebookMétodo Ahazou | São Paulo SP - FacebookAhazou - FacebookAhazou - Facebook Oct 19, 2026 · Ahazou. 55,070 followers · 1 talking about this. conectamos você a conteúdos prontos de forma rápida e fácil inspire-se, divulgue-se e cresça conosco! Nov 2, 2026 · Gurias, esse conjunto é a cara do verão! ☀️🤍 Cami",
+    "url": "https://www.facebook.com/ahazouapp/",
+    "pass": 3
+   },
+   {
+    "quote": "Ahazou.ms | Porto Alegre RS - Facebook Nov 2, 2026 · Gurias, esse conjunto é a cara do verão! ☀️🤍 Camisa listrada + shorts = aquele look fresquinho, estiloso e cheio de personalidade que a gente ama! 😍 Sabe quando tu quer estar arrumadinha, confortável e linda sem precisar pensar muito na produção? É exatamente isso! 🤌🏼 Perfeito pra aproveitar os dias quentes com muito estilo! 🌴💛 📍Vem garantir o t",
+    "url": "https://www.facebook.com/Ahazou.ms/",
+    "pass": 3
+   },
+   {
+    "quote": "Ahazou Ahazou - Facebook Disponível na Ahazou Style 🫶🏼 #JaquetaParis # ModaInverno #InvernoChique #LookDeInverno #EstiloMinimalista Ela merece se sentir linda, confortável e especial — todos os dias 🤍 A nossa calça de modal é aquele presente perfeito que abraça, valoriza e acompanha em todos os momentos.",
+    "url": "https://www.facebook.com/AhazouModaStyle/",
+    "pass": 3
+   },
+   {
+    "quote": "Ahazou. - Facebook Ahazou. 2,267 likes. Um blog que aborda assuntos sobre cabelo, maquiagem, moda e entretenimento www.ahazou.com.br",
+    "url": "https://www.facebook.com/ahazouoficial/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://ahazou.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.firstcvc.jp/global/ahazou.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://huntscreens.com/ja/products/ahazou",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/ahazouapp",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/Francfranc",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ishibashi-legal.com/f_corp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gaishikei.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/nfa7d11908a21",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.amazon.co.jp/-/en/AmazonGlobal-AmazonJapan/b?node=3534638051",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.amazon.co.jp/-/en/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.amazon.co.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.amazon.com/amazon-co-jp/s?k=amazon.co.jp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aws.amazon.com/jp/solutions/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aws.amazon.com/jp/manufacturing/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://medium.com/@henriqueperticarati/redesigning-ahazou-app-b3531c694513",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://reforgers.com/startups/ahazou",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.autodesk.com/support/partners",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.logitech.com/en-us/resellers/find-a-reseller.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Amazon_(company)",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/ahazou.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/ahazou.com#team",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/ahazou",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/ahazouapp",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/abacatchi/status/2116308631419240933",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/gabisaranossa/status/2051214802370847203",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/ahazouapp",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/ahazou-(yc-s21)-jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://br.linkedin.com/in/ahazou-look-27a807130",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://br.linkedin.com/in/ahazou-moda-b990591a1",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ahazouapp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Ahazou.ms/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/AhazouModaStyle/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ahazouoficial/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ahazouapp",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ghostdriver_na/status/2122868982785171586",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Ahazou 日本 導入",
+   "results": [
+    "https://www.firstcvc.jp/global/ahazou.com",
+    "https://ahazou.com/",
+    "https://huntscreens.com/ja/products/ahazou",
+    "https://www.linkedin.com/company/ahazouapp",
+    "https://car.watch.impress.co.jp/docs/news/impression/2157014.html",
+    "https://1-president.com/services-japan-absence/",
+    "https://prtimes.jp/main/html/rd/p/000000071.000065553.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ahazou 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/Francfranc",
+    "https://www.ishibashi-legal.com/f_corp/",
+    "https://www.gaishikei.net/",
+    "https://note.com/yamamoto_ec/n/nfa7d11908a21",
+    "https://www.hascojapan.co.jp/own/index.asp",
+    "https://www.ipsen.com/japan/会社/",
+    "https://jobs.netflix.com/locations/tokyo"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ahazou Japan",
+   "results": [
+    "https://www.amazon.co.jp/-/en/AmazonGlobal-AmazonJapan/b?node=3534638051",
+    "https://www.amazon.co.jp/-/en/",
+    "https://www.amazon.co.jp/",
+    "https://www.amazon.com/amazon-co-jp/s?k=amazon.co.jp",
+    "https://www.amazon.co.jp/In-English/b?node=1094656",
+    "https://www.amazon.co.jp/-/en/amazonprime",
+    "https://www.amazon.co.jp/-/en/In-English/b?node=1094656",
+    "https://ja.wikipedia.org/wiki/Amazon_Japan"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "Ahazou manufacturing customer case study",
+   "results": [
+    "https://aws.amazon.com/solutions/case-studies/",
+    "https://aws.amazon.com/manufacturing/case-studies/",
+    "https://medium.com/@henriqueperticarati/redesigning-ahazou-app-b3531c694513",
+    "https://reforgers.com/startups/ahazou",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.autodesk.com/customer-stories/case-studies",
+    "https://www.casestudies.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ahazou white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.autodesk.com/support/partners",
+    "https://www.logitech.com/en-us/resellers/find-a-reseller.html",
+    "https://www.vizrt.com/partner-program/",
+    "https://support.spotify.com/us/creators/article/spotify-partner-program/",
+    "https://www.canva.com/partners/reseller/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ahazou founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Amazon_(company)",
+    "https://getlatka.com/companies/ahazou.com",
+    "https://getlatka.com/companies/ahazou.com/team",
+    "https://compworth.com/company/ahazou",
+    "https://pitchbook.com/profiles/company/60198-85",
+    "https://geo.sig.ai/brands/ahazou",
+    "https://indexed.vc/companies/ahazouapp"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Ahazou",
+   "results": [
+    "https://note.com/dashboard",
+    "https://note.com/",
+    "https://note.com/rank_taiketsu",
+    "https://note.com/glossy_pika3109/n/n85e1eafab62a",
+    "https://note.com/thomasnano/n/nf976333576bb",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Ahazou",
+   "results": [
+    "https://x.com/ahazouapp",
+    "https://x.com/abacatchi/status/2116308631419240933",
+    "https://jf.x.com/images/media-preview/2124375809884618794",
+    "https://x.com/gabisaranossa/status/2051214802370847203",
+    "https://x.com/gozetacu/status/2124211792742174771",
+    "https://help.x.com/en",
+    "https://help.x.com/zh-cn/managing-your-account"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Ahazou",
+   "results": [
+    "https://www.linkedin.com/company/ahazouapp",
+    "https://www.linkedin.com/jobs/ahazou-(yc-s21)-jobs",
+    "https://br.linkedin.com/in/ahazou-look-27a807130",
+    "https://br.linkedin.com/in/ahazou-moda-b990591a1",
+    "https://br.linkedin.com/in/jk-ahazou-b1a274287",
+    "https://www.linkedin.com/",
+    "https://www.linkedin.com/in/jens-gruenkemeier-308722a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Ahazou",
+   "results": [
+    "https://www.facebook.com/ahazouapp/",
+    "https://www.facebook.com/Ahazou.ms/",
+    "https://www.facebook.com/AhazouModaStyle/",
+    "https://www.facebook.com/ahazouoficial/",
+    "https://www.facebook.com/p/Método-Ahazou-61573225123856/",
+    "https://www.facebook.com/ahazou.mf/",
+    "https://www.facebook.com/61578874152787/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ahazou note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note-note.jp/",
+    "https://note.com/azarou_chan",
+    "https://note.com/claudeceo"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ahazou X 投稿",
+   "results": [
+    "https://x.com/ahazouapp",
+    "https://www.instagram.com/ahazoucb/",
+    "https://x.com/ghostdriver_na/status/2122868982785171586",
+    "https://ahazou.com/",
+    "https://www.instagram.com/lojaahazou/",
+    "https://x.com/hanzou3_55",
+    "https://x.com/HOJO_Kai"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）"
+ }
+}

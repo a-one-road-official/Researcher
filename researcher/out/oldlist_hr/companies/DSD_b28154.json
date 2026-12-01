@@ -1,0 +1,1263 @@
+{
+ "name": "DSD",
+ "aliases": [],
+ "context": "旧営業リスト｜Carbon/CNT/Composite｜未接触",
+ "researched_at": "2026-12-01T13:53:50.841581+00:00",
+ "official_url": "https://www.dsdplus.com/",
+ "identified_by": "search:ddgs:google:DSD",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "The Notes.txt file also explains how to properly install this update, so please read the docs!",
+    "url": "https://www.dsdplus.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Fast Lane program changes",
+    "url": "https://www.dsdplus.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The Fast Lane program is still active and new features continue to be released.",
+    "url": "https://www.dsdplus.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Astra WordPress Theme",
+    "url": "https://www.dsdplus.com/",
+    "pass": 1
+   },
+   {
+    "quote": "TOPPING L30II ヘッドフォンアンプ 改良型NFCA RCA 入力 PRE/RCA/HPA 出力 3500mWx2 6.35mm 3 ゲイン調整可能 HiFi ヘッドフォンアンプ プリアンプ ハイレゾ対応 E30 E30II DAC用(ブラック)",
+    "url": "https://kuon-rnd.com/journal/dsd-audio",
+    "pass": 3
+   },
+   {
+    "quote": "CLASSIC PRO / CPH7000",
+    "url": "https://kuon-rnd.com/journal/dsd-audio",
+    "pass": 3
+   },
+   {
+    "quote": "Acoustic Sounds Super HiRez",
+    "url": "https://kuon-rnd.com/journal/dsd-audio",
+    "pass": 3
+   },
+   {
+    "quote": "海外では HDtracks、NativeDSD Music、Acoustic Sounds、ProStudioMasters があります",
+    "url": "https://kuon-rnd.com/journal/dsd-audio",
+    "pass": 3
+   },
+   {
+    "quote": "ネストされたチャンク構造: FRM8（IFF形式64ビットコンテナ） → DSD → PROP → CHNL → CMPR → DSDデータ",
+    "url": "https://kuon-rnd.com/how-it-works/dsd",
+    "pass": 3
+   },
+   {
+    "quote": "The DSD recording technology allows reproducing the immersive pure audio with music expression far beyond CD.",
+    "url": "https://www.sony.co.jp/en/Products/DSD/",
+    "pass": 3
+   },
+   {
+    "quote": "This technology provides a 1-bit digital pulse density (variation) in voice signal size while PCM is based on sampling frequency and bit resolution.",
+    "url": "https://www.sony.co.jp/en/Products/DSD/",
+    "pass": 3
+   },
+   {
+    "quote": "This waveform has a shape close to the sound wave itself similar to the compression wave of the sound propagating through space.",
+    "url": "https://www.sony.co.jp/en/Products/DSD/",
+    "pass": 3
+   },
+   {
+    "quote": "The feature of audio files employed DSD format is the reproduction of sounds that are infinitesimally close to the original source material by securing at the same time both an extremely wide playback frequency range far beyond 100kHz theoretically and a sufficient dynamic range within an audible band.",
+    "url": "https://www.sony.co.jp/en/Products/DSD/",
+    "pass": 3
+   },
+   {
+    "quote": "In case Sony’s response by e-mail cannot reach you or Sony deems it appropriate to respond by phone or postal mail, Sony will respond by phone or postal mail. Please input your name, telephone number and postal address into the inquiry form.",
+    "url": "https://www.sony.co.jp/en/Products/DSD/",
+    "pass": 3
+   },
+   {
+    "quote": "Sony may share your Personal Information with Sony Group Companies* so as to have Sony Group Companies respond to your inquiry or provide other inquiry-related services.",
+    "url": "https://www.sony.co.jp/en/Products/DSD/",
+    "pass": 3
+   },
+   {
+    "quote": "* \"Sony Group Companies\" comprise subsidiaries of Sony Corporation (not limited to companies having their Head Offices in Japan).",
+    "url": "https://www.sony.co.jp/en/Products/DSD/",
+    "pass": 3
+   },
+   {
+    "quote": "Personal Information submitted via the Inquiry Form will be received and processed by Sony in Japan. Please note that Japanese privacy laws may not provide the same level of legal protection for your Personal Information as the laws in your country (for instance, in the European Union).",
+    "url": "https://www.sony.co.jp/en/Products/DSD/",
+    "pass": 3
+   },
+   {
+    "quote": "広告・PRのプロがサイネージの設置効果を最大化する為に必要なコンテンツを制作しております",
+    "url": "https://dg-okinawa.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Oh, Spring is Here！～どこかで春が(feat.Lina)",
+    "url": "https://mora.jp/special/dsd_list_jpn",
+    "pass": 3
+   },
+   {
+    "quote": "Sing with Nature Project",
+    "url": "https://mora.jp/special/dsd_list_jpn",
+    "pass": 3
+   },
+   {
+    "quote": "ヘイト船長とラヴ航海士 ～鈴木慶一 Produced by 曽我部恵一～",
+    "url": "https://mora.jp/special/dsd_list_jpn",
+    "pass": 3
+   },
+   {
+    "quote": "2026 Consumer Products Trends Report",
+    "url": "https://clarkstonconsulting.com/insights/conducting-a-dsd-assessment/",
+    "pass": 3
+   },
+   {
+    "quote": "Private Equity Consulting",
+    "url": "https://clarkstonconsulting.com/insights/conducting-a-dsd-assessment/",
+    "pass": 3
+   },
+   {
+    "quote": "Program + Project Management",
+    "url": "https://clarkstonconsulting.com/insights/conducting-a-dsd-assessment/",
+    "pass": 3
+   },
+   {
+    "quote": "Preparing SAP Security for an S/4HANA Migration",
+    "url": "https://clarkstonconsulting.com/insights/conducting-a-dsd-assessment/",
+    "pass": 3
+   },
+   {
+    "quote": "Retail Media and Representation: How Emerging Brands Can Gain Visibility",
+    "url": "https://clarkstonconsulting.com/insights/conducting-a-dsd-assessment/",
+    "pass": 3
+   },
+   {
+    "quote": "ERP Planning for Pre-Commercial Biotech Companies",
+    "url": "https://clarkstonconsulting.com/insights/conducting-a-dsd-assessment/",
+    "pass": 3
+   },
+   {
+    "quote": "View All Free Downloads...",
+    "url": "https://clarkstonconsulting.com/insights/conducting-a-dsd-assessment/",
+    "pass": 3
+   },
+   {
+    "quote": "Clarkston Scholars Program",
+    "url": "https://clarkstonconsulting.com/insights/conducting-a-dsd-assessment/",
+    "pass": 3
+   },
+   {
+    "quote": "Corporate Training Opportunities",
+    "url": "https://clarkstonconsulting.com/insights/conducting-a-dsd-assessment/",
+    "pass": 3
+   },
+   {
+    "quote": "A client pulled Clarkston Consulting in to help with conducting a DSD assessment. Read a synopsis of the project below or download the full case study.",
+    "url": "https://clarkstonconsulting.com/insights/conducting-a-dsd-assessment/",
+    "pass": 3
+   },
+   {
+    "quote": ". With a diverse brand portfolio and national retail footprint, the client faced mounting service costs and executional inconsistency stemming from an",
+    "url": "https://clarkstonconsulting.com/insights/conducting-a-dsd-assessment/",
+    "pass": 3
+   },
+   {
+    "quote": "Clarkston conducted a cross-functional assessment that included field ride-alongs, store audits, and stakeholder interviews. The assessment focused on identifying strengths and opportunities across the client’s core DSD functions, including route optimization, field execution, and",
+    "url": "https://clarkstonconsulting.com/insights/conducting-a-dsd-assessment/",
+    "pass": 3
+   },
+   {
+    "quote": "against the future-state vision. Recommendations included modernizing the existing solution with a mobile-first platform to support real-time inventory tracking, suggestive ordering, and dynamic in-store task execution. These enhancements would enable better communication between drivers and frontline operations, closing the gap between execution and planning.",
+    "url": "https://clarkstonconsulting.com/insights/conducting-a-dsd-assessment/",
+    "pass": 3
+   },
+   {
+    "quote": "Formalized onboarding and ongoing DSD training programs to reinforce executional consistency",
+    "url": "https://clarkstonconsulting.com/insights/conducting-a-dsd-assessment/",
+    "pass": 3
+   },
+   {
+    "quote": "positioned for profitability",
+    "url": "https://clarkstonconsulting.com/insights/conducting-a-dsd-assessment/",
+    "pass": 3
+   },
+   {
+    "quote": ", agility, and improved customer service.",
+    "url": "https://clarkstonconsulting.com/insights/conducting-a-dsd-assessment/",
+    "pass": 3
+   },
+   {
+    "quote": "This content was ideated, drafted, edited, and approved by a human. AI use, if any, was limited to incidental support.",
+    "url": "https://clarkstonconsulting.com/insights/conducting-a-dsd-assessment/",
+    "pass": 3
+   },
+   {
+    "quote": "5 Direct Store Delivery (DSD) Best Practices in the Food Industry",
+    "url": "https://clarkstonconsulting.com/insights/conducting-a-dsd-assessment/",
+    "pass": 3
+   },
+   {
+    "quote": "Technology has revolutionized Direct Store Delivery (DSD), transforming it into a more efficient and real-time data-driven strategy for improving consumer ...",
+    "url": "https://clarkstonconsulting.com/insights/conducting-a-dsd-assessment/",
+    "pass": 3
+   },
+   {
+    "quote": "Direct Store Delivery (DSD) offers a powerful distribution strategy for businesses aiming to enhance their supply chain efficiency and improve ...",
+    "url": "https://clarkstonconsulting.com/insights/conducting-a-dsd-assessment/",
+    "pass": 3
+   },
+   {
+    "quote": "Clarkston Consulting requests your information to share our research and content with you. You may unsubscribe from these communications at any time.",
+    "url": "https://clarkstonconsulting.com/insights/conducting-a-dsd-assessment/",
+    "pass": 3
+   },
+   {
+    "quote": "Microsoft, ERP, Consulting, Custom Programming, Training, Software, CRM, Crm Software, Accounting Software, HCM, Hr Software, Implementations, Business Intelligence Solutions, Human Resources Software, Sage Crm, Acumatica Erp, Sage Hrms, 300, 500), Sage Software (Sage 100, Sage Intaact",
+    "url": "https://prospeo.io/c/dsd-business-systems-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "DSD specializes in a client-first, service-oriented approach to cloud accounting, ERP, CRM, HR and custom developed software solutions. Our mission centers on helping growth-oriented companies automate business processes and turn disconnected data into reliable information for strategic growth.",
+    "url": "https://prospeo.io/c/dsd-business-systems-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Services include selection, customization, integration, implementation, training, and ongoing support for Sage Intacct, Acumatica Cloud ERP, Sage 100, Sage X3, Workforce Go HCM software as well as software development of over 500 unique Sage 100 Enhancements and a Sage 100 integration platform called IN-SYNCH.",
+    "url": "https://prospeo.io/c/dsd-business-systems-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Awards and accolades include: Top Sage Cloud Transformation Partner, Sage's President's Circle, Acumatica's President's Club, BBB Ethics in Business Award Winner, Accounting Today's Top 100 VARs, Bob Scott's VAR Stars & Top 100 VARs, any many more!",
+    "url": "https://prospeo.io/c/dsd-business-systems-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/dsd-business-systems-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "DSD Business Systems has approximately",
+    "url": "https://prospeo.io/c/dsd-business-systems-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/dsd-business-systems-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/dsd-business-systems-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/dsd-business-systems-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ": NativeDSD、Acoustic Sounds Super HiRezなど、海外のサイトでもDSD音源を購入できます",
+    "url": "https://note.com/tasty_mango6719/n/nb60a08a8cefe",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "日本のオンキヨーが運営する高解像度音源配信サイトで、DSD音源も多数取り扱っています",
+    "url": "https://kuon-rnd.com/journal/dsd-audio",
+    "pass": 3
+   },
+   {
+    "quote": "高解像度音源の配信に特化した日本の音楽配信サイトです",
+    "url": "https://kuon-rnd.com/journal/dsd-audio",
+    "pass": 3
+   },
+   {
+    "quote": "海外サイトの魅力は日本ではリリースされていない作品も幅広く手に入れることができる点です",
+    "url": "https://kuon-rnd.com/journal/dsd-audio",
+    "pass": 3
+   },
+   {
+    "quote": "e-Onkyo Musicやmoraなどの日本のストアでは、専用の再生アプリケーションを提供することがありますが海外サイトでは提供されないケースも多いです",
+    "url": "https://kuon-rnd.com/journal/dsd-audio",
+    "pass": 3
+   },
+   {
+    "quote": "日本では e-onkyo music、mora、OTOTOY です",
+    "url": "https://kuon-rnd.com/journal/dsd-audio",
+    "pass": 3
+   },
+   {
+    "quote": "The following are information required to exhibit by Japanese law.",
+    "url": "https://www.sony.co.jp/en/Products/DSD/",
+    "pass": 3
+   },
+   {
+    "quote": "* \"Sony Group Companies\" comprise subsidiaries of Sony Corporation (not limited to companies having their Head Offices in Japan).",
+    "url": "https://www.sony.co.jp/en/Products/DSD/",
+    "pass": 3
+   },
+   {
+    "quote": "Personal Information submitted via the Inquiry Form will be received and processed by Sony in Japan. Please note that Japanese privacy laws may not provide the same level of legal protection for your Personal Information as the laws in your country (for instance, in the European Union).",
+    "url": "https://www.sony.co.jp/en/Products/DSD/",
+    "pass": 3
+   },
+   {
+    "quote": "デジタルサイネージ広告とは？料金や導入事例、効果を紹介",
+    "url": "https://dg-okinawa.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Note Tokyo～2nd stage～\"",
+    "url": "https://mora.jp/special/dsd_list_jpn",
+    "pass": 3
+   },
+   {
+    "quote": "T-SQUARE 2020 Live Streaming Concert \"AI Factory\" at ZeppTokyo",
+    "url": "https://mora.jp/special/dsd_list_jpn",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "ネイティブDSDサポートなし — Web Audio APIはPCM（Float32Array）のみを受け入れる",
+    "url": "https://kuon-rnd.com/how-it-works/dsd",
+    "pass": 3
+   },
+   {
+    "quote": "8MBのチャンクがFileReader.readAsArrayBuffer(blob.slice(offset, offset + 8MB))経由で読み取られます",
+    "url": "https://kuon-rnd.com/how-it-works/dsd",
+    "pass": 3
+   },
+   {
+    "quote": "結果は成長するFloat32Arrayに累積されます（メモリはわずか～16MBを超えません）",
+    "url": "https://kuon-rnd.com/how-it-works/dsd",
+    "pass": 3
+   },
+   {
+    "quote": "サンプルあたり3バイトをパック（Blob.arrayBuffer用リトルエンディアン）",
+    "url": "https://kuon-rnd.com/how-it-works/dsd",
+    "pass": 3
+   },
+   {
+    "quote": "* Sony may have its third party subcontractors perform some part of the inquiry-related services for the purposes stated above.",
+    "url": "https://www.sony.co.jp/en/Products/DSD/",
+    "pass": 3
+   },
+   {
+    "quote": "DSD Business Systems Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/dsd-business-systems-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "DSD Business Systems Revenue",
+    "url": "https://prospeo.io/c/dsd-business-systems-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At DSD Business Systems",
+    "url": "https://prospeo.io/c/dsd-business-systems-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/dsd-business-systems-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/dsd-business-systems-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/dsd-business-systems-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of DSD Business Systems?",
+    "url": "https://prospeo.io/c/dsd-business-systems-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "DSD Business Systems generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/dsd-business-systems-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/dsd-business-systems-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/dsd-business-systems-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does DSD Business Systems have?",
+    "url": "https://prospeo.io/c/dsd-business-systems-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/dsd-business-systems-revenue",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "DSDとは PCMとの違いと聴くための機材 - Kotaro Studio — Mar 7, 2025 · DSDは1bitの高密度サンプリングで音を記録する方式です。 PCMとの仕組みの違い、音の傾向、そしてDSD音源を実際に聴くために必要な機材と再生方法を順に説明します。",
+    "url": "https://kuon-rnd.com/journal/dsd-audio",
+    "pass": 3
+   },
+   {
+    "quote": "DSDファイルとは？完全ガイド｜SACD・ハイレゾオーディオの真髄 | 空... — DSDファイル (Direct Stream Digital) は、Sony と Philips が共同開発した 1bit ΔΣ 変調方式の高解像度音声フォーマットで、SACD (Super Audio CD) 規格として 1999 年 5 月 21 日に Sony SCD-1 と共に日本市場で発売開始されました。",
+    "url": "https://kuon-rnd.com/guide/dsd-file",
+    "pass": 3
+   },
+   {
+    "quote": "[Breaking News] \"Japanese version of DBS\" system ... - YouTube【速報】「日本版DBS」システム導入2028年4月ごろの予定 1年以上の遅...Qobuz DSD 1 bitクオリティのすべての楽曲 - Qobuzソニー株式会社 | DSDAbout Japan DSD 日本DSD株式会社 - jdsd.co.jp — 今月25日に始まる教職員などの性犯罪歴を確認する「日本版DBS」について、システムの導入が2028年4月ごろまで遅れることが分かりました ... 13 hours ago · 今月25日に始まる教職員などの性犯罪歴を確認する「日本版DBS」について、システムの導入が2028年4月ごろまで遅れることが分かりました。システムに脆弱性が見つかっていて、1年以上、制度に影響が出そうです。こ… 13 hours ago · ",
+    "url": "https://www.youtube.com/watch?v=UFOynAqBpc4",
+    "pass": 3
+   },
+   {
+    "quote": "Qobuz DSD 1 bitクオリティのすべての楽曲 - Qobuz — 13 hours ago · DSDは、各測定値を「1」または「0」で表す単純なバイナリ・システムを使用していますが、その高いサンプリング周波数にのおかげで、量子化エラーを回避しながら音の微妙なニュアンスを正確に再現し、オーディオ信号の完全性を保ちます。",
+    "url": "https://www.qobuz.com/jp-ja/quality/DSD-1-bit/download-streaming-albums",
+    "pass": 3
+   },
+   {
+    "quote": "ソニー株式会社 | DSD — DSD方式を用いたオーディオファイルの特徴は、原理上100kHzをはるかに超える非常に広い再生帯域と、可聴帯域内での十分なダイナミックレンジの双方が同時に確保でき、原音をより忠実に再現できる点にあります。",
+    "url": "https://www.sony.co.jp/Products/DSD/",
+    "pass": 3
+   },
+   {
+    "quote": "Sony Corporation - DSD — Personal Information submitted via the Inquiry Form will be received and processed by Sony in Japan. Please note that Japanese privacy laws may not provide the same level of legal protection for your Personal Information as the laws in your country (for instance, in the European Union).",
+    "url": "https://www.sony.co.jp/en/Products/DSD/",
+    "pass": 3
+   },
+   {
+    "quote": "DELIGHT GLOBAL OKINAWA - 株式会社DSD — 株式会社DSDの公式企業ホームページです。 株式会社DSDは、最先端の技術・ノウハウと「Made In Japan」の品質によってデジタルサイネージを一つ上のステージに成長させます。",
+    "url": "https://dg-okinawa.com/",
+    "pass": 3
+   },
+   {
+    "quote": "DSD音源 配信一覧 [邦楽]｜音楽ダウンロード・音楽配信サイト mora ～... — Oct 26, 2026 · 邦楽のDSD音源配信一覧。 音の滑らかさがよりアナログ録音に近い、超高音質フォーマットの音源をお楽しみください。",
+    "url": "https://mora.jp/special/dsd_list_jpn",
+    "pass": 3
+   },
+   {
+    "quote": "DSD Business Systems - Customer Case Study — DSD Business Systems partnered with Zbra Studios (Internet) to solve key challenges. \"DSD Business Systems - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/zbra-studios/case-study/dsd-business-systems-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Premier DSD achieves greater efficiency and ... — Premier DSD partnered with inSitu Sales (Computer Software) to solve key challenges. \"Premier DSD - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/insitu-sales/case-study/premier-dsd-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "See Our Solutions in Action | Dassault SystèmesConducting a DSD Assessment for a Food CompanyEnabling a DSD Strategy to Support GrowthAccounting Software for Manufacturers - DSD Business SystemsGlacierPoint DSD Case Study [2 Pages] — Explore our customer stories and discover how Dassault Systèmes Industry Solution Experiences support our clients to create cutting-edge and innovative products. May ",
+    "url": "https://www.3ds.com/insights/customer-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "Conducting a DSD Assessment for a Food Company — May 14, 2025 · Download the Conducting a DSD Assessment Case Study Here. A leading U.S. food manufacturer partnered with Clarkston Consulting to evaluate and transform its Direct Store Delivery (DSD) operations.",
+    "url": "https://clarkstonconsulting.com/insights/conducting-a-dsd-assessment/",
+    "pass": 3
+   },
+   {
+    "quote": "Enabling a DSD Strategy to Support Growth — Apr 15, 2024 · Clarkston Consulting recently partnered with a tea and coffee roaster and retaile r on a DSD strategy. Read an overview of the project below or download the full case study.",
+    "url": "https://clarkstonconsulting.com/insights/dsd-strategy/",
+    "pass": 3
+   },
+   {
+    "quote": "DSD Business Systems Revenue, Funding & Valuation — Founded in 1984 in San Diego, DSD Business Systems is an award-winning technology partner with 45 offices across North America, serving small- to medium-sized organizations.",
+    "url": "https://prospeo.io/c/dsd-business-systems-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "DSD - 2026 Company Profile, Team, Funding & Competitors - Tracxn — Nov 17, 2026 · DSD is an acquired company based in Schenectady (United States), founded in 2012. It operates as a Provider of solar panel installation and operation & maintenance services. DSD has raised $605M in funding from investors like Morgan Stanley, Cox Enterprises and Ares Management.",
+    "url": "https://tracxn.com/d/companies/dsd/__qjTs2kHzQiJJmg7lbcmQvDmVpnq3M-SDByCUu9zEdAI",
+    "pass": 3
+   },
+   {
+    "quote": "DSD Business Systems – Strategic Position & Company Metrics – … — Discover DSD Business Systems's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/dsd-business-systems",
+    "pass": 3
+   },
+   {
+    "quote": "DSD Merchandisers – Overview – Funding, Revenue & Growth – 2026 — Financial stats for DSD Merchandisers include estimated revenue of $10.2M, team of around 40+ employees, operating from Livermore, suggesting steady progress.",
+    "url": "https://compworth.com/company/dsd-merchandisers",
+    "pass": 3
+   },
+   {
+    "quote": "DSD Renewables - 2026 Company Profile, Funding | The Company ... — Oct 15, 2026 · DSD Renewables is an Energy & Utilities company based in Schenectady, United States, founded in 2012. It has raised $605M across 8 funding rounds.",
+    "url": "https://www.thecompanycheck.com/company/b/dsd-renewables/0klfer1spg6kr4r12",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "E-mail responses sent by Sony to you are solely for the purpose to respond to your inquiry.",
+    "url": "https://www.sony.co.jp/en/Products/DSD/",
+    "pass": 3
+   },
+   {
+    "quote": "In case Sony’s response by e-mail cannot reach you or Sony deems it appropriate to respond by phone or postal mail, Sony will respond by phone or postal mail. Please input your name, telephone number and postal address into the inquiry form.",
+    "url": "https://www.sony.co.jp/en/Products/DSD/",
+    "pass": 3
+   },
+   {
+    "quote": "Contact Us to Learn More",
+    "url": "https://clarkstonconsulting.com/insights/conducting-a-dsd-assessment/",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/dsd-business-systems-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "T-SQUARE 2020 Live Streaming Concert \"AI Factory\" at ZeppTokyo",
+    "url": "https://mora.jp/special/dsd_list_jpn",
+    "pass": 3
+   },
+   {
+    "quote": "Contract Manufacturing",
+    "url": "https://clarkstonconsulting.com/insights/conducting-a-dsd-assessment/",
+    "pass": 3
+   },
+   {
+    "quote": "3PL and Serialization Vendor Selection Case Study",
+    "url": "https://clarkstonconsulting.com/insights/conducting-a-dsd-assessment/",
+    "pass": 3
+   },
+   {
+    "quote": "Developing an Indirect Sales Planning Roadmap for a Frozen Foods Manufacturer",
+    "url": "https://clarkstonconsulting.com/insights/conducting-a-dsd-assessment/",
+    "pass": 3
+   },
+   {
+    "quote": "Building a Business-Led Digital and AI Roadmap for Clinical and Commercial Manufacturing",
+    "url": "https://clarkstonconsulting.com/insights/conducting-a-dsd-assessment/",
+    "pass": 3
+   },
+   {
+    "quote": "Scaling AI in Manufacturing: What It Takes to Move Beyond the Pilot",
+    "url": "https://clarkstonconsulting.com/insights/conducting-a-dsd-assessment/",
+    "pass": 3
+   },
+   {
+    "quote": "A client pulled Clarkston Consulting in to help with conducting a DSD assessment. Read a synopsis of the project below or download the full case study.",
+    "url": "https://clarkstonconsulting.com/insights/conducting-a-dsd-assessment/",
+    "pass": 3
+   },
+   {
+    "quote": "Download the Conducting a DSD Assessment Case Study Here",
+    "url": "https://clarkstonconsulting.com/insights/conducting-a-dsd-assessment/",
+    "pass": 3
+   },
+   {
+    "quote": "A leading U.S. food manufacturer partnered with Clarkston Consulting to evaluate and",
+    "url": "https://clarkstonconsulting.com/insights/conducting-a-dsd-assessment/",
+    "pass": 3
+   },
+   {
+    "quote": "case study, and learn more about",
+    "url": "https://clarkstonconsulting.com/insights/conducting-a-dsd-assessment/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "DSD形式ハイレゾの3つの特徴と魅力！FLACとの違いは何なの？ May 15, 2025 · 約20年間、音楽業界で音楽ビジネスに携わってきた私が今日は「DSD形式ハイレゾ」について詳しくお話ししていきます。 ハイレゾ音源に興味はあるけど、「DSDって何？ 」「FLACとどう違うの？ 」って思っている方も多いんじゃないでしょうか？",
+    "url": "https://note.com/tasty_mango6719/n/nb60a08a8cefe",
+    "pass": 3
+   },
+   {
+    "quote": "CD vs. DSD／DXD ─ \"ハイレゾの真実\"をデータ量と技術で読み解く Apr 19, 2025 · 近年のハイレゾ音源ブームの中、CD（44.1kHz/16bit）を超える音質として「DSD」や「DXD」といった規格が注目されています。 しかし、これらの音源フォーマットは実際にどの程度の違いがあるのでしょうか？",
+    "url": "https://note.com/musicmann/n/n45bbff8bb0ea",
+    "pass": 3
+   },
+   {
+    "quote": "ハイレゾ音源の真髄とは？リニアPCMとDSDの7つの違いを音響エンジニア... Mar 28, 2025 · クラシックやジャズなどのアコースティック音楽を主に聴く方には、DSDの自然な音の流れが心地よく感じられることが多いでしょう。 特にアナログレコードに親しんできた方には、DSDの「滑らかさ」が懐かしく感じられるかもしれません。",
+    "url": "https://note.com/kadenz/n/n2675b11e1990",
+    "pass": 3
+   },
+   {
+    "quote": "2025夏休みの自由研究3～遥かなるDSDへの道～｜染岡 慎一 Sep 15, 2025 · 「DSD音源を再生せよ」とOTN先生から宿題が出た。 20年程前に通常のCDとSACDの聴き比べを行った時、音が全然違っていたので驚いたことがあったが、このSACDで採用されたDA変換方式がDSDで、CDに対していわゆるハイレゾの音となる。",
+    "url": "https://note.com/some127/n/n728cae0d4b2d",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "DSD形式ハイレゾの3つの特徴と魅力！FLACとの違いは何なの？｜音のしずく",
+    "url": "https://note.com/tasty_mango6719/n/nb60a08a8cefe",
+    "pass": 3
+   },
+   {
+    "quote": "DSD形式ハイレゾの3つの特徴と魅力！FLACとの違いは何なの？",
+    "url": "https://note.com/tasty_mango6719/n/nb60a08a8cefe",
+    "pass": 3
+   },
+   {
+    "quote": "DSD形式ハイレゾとは？アナログに近い滑らかな音を再現するフォーマット",
+    "url": "https://note.com/tasty_mango6719/n/nb60a08a8cefe",
+    "pass": 3
+   },
+   {
+    "quote": "みなさん、こんにちは！約20年間、音楽業界で音楽ビジネスに携わってきた私が今日は「DSD形式ハイレゾ」について詳しくお話ししていきます。ハイレゾ音源に興味はあるけど、「DSDって何？」「FLACとどう違うの？」って思っている方も多いんじゃないでしょうか？",
+    "url": "https://note.com/tasty_mango6719/n/nb60a08a8cefe",
+    "pass": 3
+   },
+   {
+    "quote": "最近では音楽配信サービスでハイレゾ音源を扱うところも増えてきて、DSD形式の音源も注目されていますよね。私自身、長年音楽業界にいる中で、音質の変化を肌で感じてきました。特にDSD形式は独特の魅力があって、一度聴くとその違いにビックリするかもしれませんよ！",
+    "url": "https://note.com/tasty_mango6719/n/nb60a08a8cefe",
+    "pass": 3
+   },
+   {
+    "quote": "この記事では、DSD形式ハイレゾの特徴や魅力、そしてよく比較されるFLAC形式との違いについて、音楽業界の視点から徹底解説します。ぜひ最後まで読んで、あなたの音楽ライフをさらに豊かにするヒントにしてくださいね！",
+    "url": "https://note.com/tasty_mango6719/n/nb60a08a8cefe",
+    "pass": 3
+   },
+   {
+    "quote": "DSD形式ハイレゾの3つの特徴とは？PCM方式との根本的な違い",
+    "url": "https://note.com/tasty_mango6719/n/nb60a08a8cefe",
+    "pass": 3
+   },
+   {
+    "quote": "まずはDSD形式ハイレゾの基本的な特徴について、詳しく見ていきましょう。DSDとはDirect Stream Digital（ダイレクト・ストリーム・デジタル）の略称で、音声をデジタル化する方式の一つです。この方式は特に「音の細かいニュアンスの忠実な再現」を目指して開発されたんですよ。",
+    "url": "https://note.com/tasty_mango6719/n/nb60a08a8cefe",
+    "pass": 3
+   },
+   {
+    "quote": "CD vs. DSD／DXD ─ \"ハイレゾの真実\"をデータ量と技術で読み解く｜musicmann",
+    "url": "https://note.com/musicmann/n/n45bbff8bb0ea",
+    "pass": 3
+   },
+   {
+    "quote": "CD vs. DSD／DXD ─ \"ハイレゾの真実\"をデータ量と技術で読み解く",
+    "url": "https://note.com/musicmann/n/n45bbff8bb0ea",
+    "pass": 3
+   },
+   {
+    "quote": "【購入者特典】オーディオライブラリ容量シミュレーター",
+    "url": "https://note.com/musicmann/n/n45bbff8bb0ea",
+    "pass": 3
+   },
+   {
+    "quote": "あなたの音楽コレクションを各フォーマットで保存した場合のストレージ要件とコストを計算できるオンラインツールをご用意しました。",
+    "url": "https://note.com/musicmann/n/n45bbff8bb0ea",
+    "pass": 3
+   },
+   {
+    "quote": "DSD512フォーマットは理論上CD解像度の32倍。しかしファイルサイズも5分の曲が1.6GBという32倍になる代償は果たして価値があるのか？",
+    "url": "https://note.com/musicmann/n/n45bbff8bb0ea",
+    "pass": 3
+   },
+   {
+    "quote": "近年のハイレゾ音源ブームの中、CD（44.1kHz/16bit）を超える音質として「DSD」や「DXD」といった規格が注目されています。しかし、これらの音源フォーマットは実際にどの程度の違いがあるのでしょうか？よく耳にする「アナログのような自然な音」「CDよりも優れた解像度」といった表現は本当なのでしょうか？",
+    "url": "https://note.com/musicmann/n/n45bbff8bb0ea",
+    "pass": 3
+   },
+   {
+    "quote": "《PCMとDSD/DXDのアーキテクチャ差》",
+    "url": "https://note.com/musicmann/n/n45bbff8bb0ea",
+    "pass": 3
+   },
+   {
+    "quote": "2. PCM vs. DSD/DXD ─ \"どう符号化が違うのか\"🎼",
+    "url": "https://note.com/musicmann/n/n45bbff8bb0ea",
+    "pass": 3
+   },
+   {
+    "quote": "ハイレゾ音源の真髄とは？リニアPCMとDSDの7つの違いを音響エンジニアが解説｜家電の教科書（失敗しない家電ガイド）",
+    "url": "https://note.com/kadenz/n/n2675b11e1990",
+    "pass": 3
+   },
+   {
+    "quote": "ハイレゾ音源の真髄とは？リニアPCMとDSDの7つの違いを音響エンジニアが解説",
+    "url": "https://note.com/kadenz/n/n2675b11e1990",
+    "pass": 3
+   },
+   {
+    "quote": "「このアルバム、ハイレゾ版とCD版で全然違うんだけど、なぜ？」",
+    "url": "https://note.com/kadenz/n/n2675b11e1990",
+    "pass": 3
+   },
+   {
+    "quote": "「リニアPCMとDSDって何が違うの？どっちを選べばいいの？」",
+    "url": "https://note.com/kadenz/n/n2675b11e1990",
+    "pass": 3
+   },
+   {
+    "quote": "私は15年以上、スタジオでレコーディングエンジニアとして働いてきました。その間に見てきたデジタルオーディオの進化は目覚ましく、特にハイレゾ音源の台頭は音楽の楽しみ方を根本から変えました。",
+    "url": "https://note.com/kadenz/n/n2675b11e1990",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、多くの音楽ファンやオーディオ愛好家の間で、「リニアPCM」と「DSD」という2つの主要なハイレゾフォーマットについて、混乱や誤解が見られます。",
+    "url": "https://note.com/kadenz/n/n2675b11e1990",
+    "pass": 3
+   },
+   {
+    "quote": "この記事では、単なる技術的な説明ではなく、実際の音の違いや使い分け方、さらには私が現場で体験した興味深いエピソードを交えながら、リニアPCMとDSDの7つの本質的な違いを解説します。",
+    "url": "https://note.com/kadenz/n/n2675b11e1990",
+    "pass": 3
+   },
+   {
+    "quote": "2025夏休みの自由研究３～遥かなるDSDへの道～｜染岡 慎一",
+    "url": "https://note.com/some127/n/n728cae0d4b2d",
+    "pass": 3
+   },
+   {
+    "quote": "2025夏休みの自由研究３～遥かなるDSDへの道～",
+    "url": "https://note.com/some127/n/n728cae0d4b2d",
+    "pass": 3
+   },
+   {
+    "quote": "(学生の)夏休みもそろそろ終わる三連休。「DSD音源を再生せよ」とOTN先生から宿題が出た。",
+    "url": "https://note.com/some127/n/n728cae0d4b2d",
+    "pass": 3
+   },
+   {
+    "quote": "20年程前に通常のCDとSACDの聴き比べを行った時、音が全然違っていたので驚いたことがあったが、このSACDで採用されたDA変換方式がDSDで、CDに対していわゆるハイレゾの音となる。",
+    "url": "https://note.com/some127/n/n728cae0d4b2d",
+    "pass": 3
+   },
+   {
+    "quote": "2017年にTEACのUD-501を導入し、いくつかPCM 352.8kHz、24bitの(無料)ハイレゾ音源(flacファイル)を入手して聴くことになった。これらの音源もまたCDとは次元のことなる音で鳴ってくれて驚いたが、もうこれ以上のスペックはないだろうと思っていたし、SACD,CDのプレーヤー部分の劣化が進むにつれて音源のファイル化(CDのリッピング)に注力するようになった。",
+    "url": "https://note.com/some127/n/n728cae0d4b2d",
+    "pass": 3
+   },
+   {
+    "quote": "2025年に自宅のオーディオに最新の？DAC、SMSL VMV D2Rを追加したのだが、マニュアルを見るとMQAやらI2S、SBC、AAC・・・等々、知らない単語が沢山あってちょっとだけ汗った(;^^A フキフキ。",
+    "url": "https://note.com/some127/n/n728cae0d4b2d",
+    "pass": 3
+   },
+   {
+    "quote": "８月の自由研究の流れで、OTN先生とハイレゾ関連の話題でメールのやりとり行ったのだが、そこでDSDの話題にもなり、そういえば自宅のSMSL VMV D2RはDSDネィティブである。OTN先生の宿題ということもあるが9月13日(土)からの三連休でDSDネィティブを聴いて(見て)みることにした。",
+    "url": "https://note.com/some127/n/n728cae0d4b2d",
+    "pass": 3
+   },
+   {
+    "quote": "まずはDSD音源である .dsf ファイルを入手。DSD 音源 無料でクグッてみて、「Muse」のDSD音源の試聴サンプルファイル(DSD128)を数曲ダウンロードした。",
+    "url": "https://note.com/some127/n/n728cae0d4b2d",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "DSD Business Systems (@DSDinc) / X All DSD Offices will be closed Thursday, Nov. 27th, and Friday, Nov. 28th 2025. Should you have an emergency that requires DSD expertise during this closure, please call 800-627-9032 and select OPTION 3 for after-hours support.",
+    "url": "https://x.com/DSDinc",
+    "pass": 3
+   },
+   {
+    "quote": "dsd (@NuiDsd) / X @NuiDsd hasn’t posted When they do, their posts will show up here.",
+    "url": "https://x.com/NuiDsd",
+    "pass": 3
+   },
+   {
+    "quote": "Department Social Development (@The_DSD) / X HAPPENING TODAY | 2ND NATIONAL COMMUNITY DEVELOPMENT CONFERENCE The Department of Social Development (DSD) is participating in the 2nd National Community Development Conference, taking place from 30 November to 3 December 2026 at the University of Johannesburg, Soweto Campus.",
+    "url": "https://x.com/The_DSD",
+    "pass": 3
+   },
+   {
+    "quote": "DSD Chicago (@ChicagoDSD) / Posts / X Jul 29, 2018 · DSD Chicago (@ChicagoDSD) - Posts - Democracia Sociedad y Desarrollo Capítulo #Chicago #USA | #RedesDSDInternacionales | #CADSD ... | X (formerly Twitter)",
+    "url": "https://x.com/ChicagoDSD",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "DSD Business Systems - LinkedIn DSD specializes in a client-first, service-oriented approach to cloud accounting, ERP, CRM, HR and custom developed software solutions.",
+    "url": "https://www.linkedin.com/company/dsd-business-systems",
+    "pass": 3
+   },
+   {
+    "quote": "DSD Renewables - LinkedIn DSD Renewables is a renewable energy solutions platform enabling a more sustainable future by deploying and operating renewable energy solutions, making solar, storage, and EV charging ...",
+    "url": "https://www.linkedin.com/company/dsdrenewables",
+    "pass": 3
+   },
+   {
+    "quote": "DSD - LinkedIn DSD | 2,371 followers on LinkedIn. Specialists in delivering Industrial, Retail, Commercial, Civil, Bridge and Road projects from concept to completion. | Our award winning capabilities extend...",
+    "url": "https://au.linkedin.com/company/dsd-group-pty-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "DSD ARCHITECT | LinkedInDSD TECNOLOGÍA - LinkedInDSD Management - LinkedInDSD - LinkedIn Founded in Ahmedabad in 2020, DSD Design Studio strives to impact people through places. No matter what project we’re designing, we always aim to make a difference in the city’s landscape. DSD TECNOLOGÍA | 1669 seguidores en LinkedIn. Construcción, fabricación y montaje en los campos metálicos, de calderería, ",
+    "url": "https://in.linkedin.com/company/dsddesignstudio",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Department of Social Development | Pretoria - FacebookDSD Transport LLC | Denmark WI - FacebookDSD Doublage | FacebookDesperately Seeking Dhaka (DSD) | FacebookAustin Development Services | Austin TX - FacebookDSD Razorback Division, LLC | Springdale AR - FacebookDevelopment Services Department City of San Antonio These were the words of Ms Civil Legodu, Chief Director: Older Persons, Families and",
+    "url": "https://www.facebook.com/SocialDevelopmentZA/",
+    "pass": 3
+   },
+   {
+    "quote": "DSD Transport LLC | Denmark WI - FacebookDSD Doublage | FacebookDesperately Seeking Dhaka (DSD) | FacebookAustin Development Services | Austin TX - FacebookDSD Razorback Division, LLC | Springdale AR - FacebookDevelopment Services Department City of San Antonio Nov 16, 2026 · DSD Transport LLC, Denmark. 25,148 followers · 13 talking about this · 1 was here. DSD Transport is a locally owned truckin",
+    "url": "https://www.facebook.com/dsdtransport18/",
+    "pass": 3
+   },
+   {
+    "quote": "DSD Doublage | Facebook Site consacré au doublage des séries télévisées et aux comédiens spécialisés dans la post-synchronisation.",
+    "url": "https://business.facebook.com/groups/56535181562/",
+    "pass": 3
+   },
+   {
+    "quote": "Desperately Seeking Dhaka (DSD) | Facebook Jun 19, 2026 · Desperately Seeking Dhaka - DSD its a page about people who are living in Dhaka. Our aim is bring harmony in Dhaka and make Dhaka more livable Explore with us.",
+    "url": "https://business.facebook.com/groups/1005823999429772/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.dsdplus.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://kuon-rnd.com/journal/dsd-audio",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kuon-rnd.com/how-it-works/dsd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=UFOynAqBpc4",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.qobuz.com/jp-ja/quality/DSD-1-bit/download-streaming-albums",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://biz.moneyforward.com/contract/basic/8378/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://partner-prop.com/lab/partner-business/agency/256/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sony.co.jp/en/Products/DSD/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dg-okinawa.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mora.jp/special/dsd_list_jpn",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kuon-rnd.com/journal/dsd-audio",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/zbra-studios/case-study/dsd-business-systems-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/insitu-sales/case-study/premier-dsd-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.3ds.com/insights/customer-stories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://clarkstonconsulting.com/insights/conducting-a-dsd-assessment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://prospeo.io/c/dsd-business-systems-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/dsd/__qjTs2kHzQiJJmg7lbcmQvDmVpnq3M-SDByCUu9zEdAI",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://compworth.com/company/dsd-business-systems",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/dsd-merchandisers",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tasty_mango6719/n/nb60a08a8cefe",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/musicmann/n/n45bbff8bb0ea",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kadenz/n/n2675b11e1990",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/some127/n/n728cae0d4b2d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/DSDinc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/NuiDsd",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/The_DSD",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ChicagoDSD",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/dsd-business-systems",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/dsdrenewables",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://au.linkedin.com/company/dsd-group-pty-ltd",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/dsddesignstudio",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SocialDevelopmentZA/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/dsdtransport18/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://business.facebook.com/groups/56535181562/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://business.facebook.com/groups/1005823999429772/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "DSD",
+   "results": [
+    "https://ja.wikipedia.org/wiki/DSD",
+    "https://en.wikipedia.org/wiki/Direct_Stream_Digital",
+    "https://www.dsdplus.com/",
+    "https://www.dsdlink.com/",
+    "https://www.nativedsd.com/",
+    "https://www.whathifi.com/advice/what-dsd-audio-how-it-works-where-to-download-files-and-more",
+    "https://grokipedia.com/page/department_of_skills_development",
+    "https://www.davis.k12.ut.us/",
+    "https://digitalsmiledesign.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "DSD 日本 導入",
+   "results": [
+    "https://kuon-rnd.com/journal/dsd-audio",
+    "https://kuon-rnd.com/guide/dsd-file",
+    "https://www.youtube.com/watch?v=UFOynAqBpc4",
+    "https://www.qobuz.com/jp-ja/quality/DSD-1-bit/download-streaming-albums",
+    "https://www.sony.co.jp/Products/DSD/",
+    "https://jdsd.co.jp/aboutus",
+    "https://newsdig.tbs.co.jp/articles/-/3123377"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DSD 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://biz.moneyforward.com/contract/basic/8378/",
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://ejje.weblio.jp/content/日本法人",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DSD Japan",
+   "results": [
+    "https://www.sony.co.jp/en/Products/DSD/",
+    "https://dg-okinawa.com/",
+    "https://mora.jp/special/dsd_list_jpn",
+    "https://kuon-rnd.com/journal/dsd-audio",
+    "https://www.sony.co.jp/Products/DSD/",
+    "https://www.drivesystemdesign.com/",
+    "https://jdsd.co.jp/",
+    "https://ja.wikipedia.org/wiki/DTC_Japan"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "DSD manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/zbra-studios/case-study/dsd-business-systems-customer-case-study",
+    "https://www.casestudies.com/company/insitu-sales/case-study/premier-dsd-customer-case-study",
+    "https://www.3ds.com/insights/customer-stories/",
+    "https://clarkstonconsulting.com/insights/conducting-a-dsd-assessment/",
+    "https://clarkstonconsulting.com/insights/dsd-strategy/",
+    "https://www.dsdinc.com/software/manufacturing/",
+    "https://cdn.prod.website-files.com/5d5888241e139880571e0c81/68b259abd3bd0eef7f680f0b_GlacierPoint+DSD+Case+Study+[2+Pages].pdf"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DSD white label OR reseller OR partner program",
+   "results": [
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://upcloud.com/partner-program/",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.samsung.com/us/business/partners/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DSD founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/dsd-business-systems-revenue",
+    "https://tracxn.com/d/companies/dsd/__qjTs2kHzQiJJmg7lbcmQvDmVpnq3M-SDByCUu9zEdAI",
+    "https://compworth.com/company/dsd-business-systems",
+    "https://compworth.com/company/dsd-merchandisers",
+    "https://www.thecompanycheck.com/company/b/dsd-renewables/0klfer1spg6kr4r12",
+    "https://prospeo.io/c/digital-smile-design-dsd-revenue",
+    "https://rocketreach.co/dsd-business-systems-profile_b5c71032f42e0d2a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com DSD",
+   "results": [
+    "https://note.com/tasty_mango6719/n/nb60a08a8cefe",
+    "https://note.com/musicmann/n/n45bbff8bb0ea",
+    "https://note.com/kadenz/n/n2675b11e1990",
+    "https://note.com/some127/n/n728cae0d4b2d",
+    "https://note.com/_perfection/n/n670bbc7dab6f",
+    "https://note.com/major_donkey618/n/n0ce1ac8a9a3c",
+    "https://note.com/emphasis_dsd/n/n6992c6fe2127?hl=en"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com DSD",
+   "results": [
+    "https://x.com/DSDinc",
+    "https://x.com/NuiDsd",
+    "https://x.com/The_DSD",
+    "https://x.com/ChicagoDSD",
+    "https://x.com/XyDmu",
+    "https://x.com/ChiefDaro",
+    "https://x.com/DSDigitalDev"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com DSD",
+   "results": [
+    "https://www.linkedin.com/company/dsd-business-systems",
+    "https://www.linkedin.com/company/dsdrenewables",
+    "https://au.linkedin.com/company/dsd-group-pty-ltd",
+    "https://in.linkedin.com/company/dsddesignstudio",
+    "https://es.linkedin.com/company/dsd-steel-tecnologia-y-montajes-s-l",
+    "https://ca.linkedin.com/company/dsdmgmt",
+    "https://au.linkedin.com/company/11188829999200yty"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com DSD",
+   "results": [
+    "https://www.facebook.com/SocialDevelopmentZA/",
+    "https://www.facebook.com/dsdtransport18/",
+    "https://business.facebook.com/groups/56535181562/",
+    "https://business.facebook.com/groups/1005823999429772/",
+    "https://www.facebook.com/developmentatx/",
+    "https://www.facebook.com/dsdrazorbackdivision/",
+    "https://www.facebook.com/SanAntonioDSD/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DSD note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/sadaaki",
+    "https://note.com/firm_duck6349",
+    "https://x.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DSD X 投稿",
+   "results": [
+    "https://dsddsddsd.tumblr.com/",
+    "https://dsd-kgn.fanbox.cc/posts",
+    "https://x.com/Dsd_kgn/status/2090819751501254956",
+    "https://x.com/Dsd_kgn/status/2092181183438397824",
+    "https://dsd-kgn.fanbox.cc/",
+    "https://note.com/mgane/n/n1c0d7384c8a0",
+    "https://dualsensex.com/download/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部40頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部40頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部40頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部40頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部40頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部40頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部40頁・検索13回）"
+ }
+}

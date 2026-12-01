@@ -1,0 +1,737 @@
+{
+ "name": "株式会社タカギスチール 本社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T13:47:54.349575+00:00",
+ "official_url": "http://www.takagi-steel.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役社長　高木 智英",
+    "url": "http://takagi-steel.co.jp/company",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "28名 (2016年4月1日)",
+    "url": "http://takagi-steel.co.jp/company",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先 （敬称略・五十音順）",
+    "value": "アイシン辰栄株式会社 アマノ株式会社 株式会社アルファ FDK株式会社 コニカミノルタ株式会社 株式会社ジェイテクト THK株式会社 株式会社月星製作所 株式会社デンソー 日東工業株式会社 ニッタ株式会社 浜名湖電装株式会社 浜名部品工業株式会社 廣瀬精工株式会社 福井鋲螺株式会社 ポップリベット・ファスナー株式会社 美和ロック株式会社 武蔵精密工業株式会社 メイラ株式会社 YKK株式会社",
+    "url": "http://takagi-steel.co.jp/company",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "試作から金型・治具・設備製作・量産 株式会社タカギスチール",
+    "url": "http://takagi-steel.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作から金型・治具・設備製作・量産 株式会社タカギスチール » BCP（事業継続計画）",
+    "url": "http://takagi-steel.co.jp/company/bcp",
+    "pass": 1
+   },
+   {
+    "quote": "試作から金型・治具・設備製作・量産 株式会社タカギスチール » 会社概要",
+    "url": "http://takagi-steel.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "試作から金型・治具・設備製作・量産 株式会社タカギスチール » 沿革",
+    "url": "http://takagi-steel.co.jp/company/history",
+    "pass": 1
+   },
+   {
+    "quote": "試作から金型・治具・設備製作・量産 株式会社タカギスチール » タカギスチールの営業スタイル",
+    "url": "http://takagi-steel.co.jp/craftmanship/business",
+    "pass": 1
+   },
+   {
+    "quote": "試作から入るもの（サンプル等をもっていく）",
+    "url": "http://takagi-steel.co.jp/craftmanship/business",
+    "pass": 1
+   },
+   {
+    "quote": "試作から金型・治具・設備製作・量産 株式会社タカギスチール » ダイカスト事業について",
+    "url": "http://takagi-steel.co.jp/craftmanship/die_cast",
+    "pass": 1
+   },
+   {
+    "quote": "当社では金型についてお困りごと解決のプロフェッショナルとしてダイカスト金型の設計から製作、それを利用した試作品、量産部品の製造までをサポートいたします",
+    "url": "http://takagi-steel.co.jp/craftmanship/die_cast",
+    "pass": 1
+   },
+   {
+    "quote": "試作から金型・治具・設備製作・量産 株式会社タカギスチール » 取扱商品実績紹介",
+    "url": "http://takagi-steel.co.jp/material/result",
+    "pass": 1
+   },
+   {
+    "quote": "試作から金型・治具・設備製作・量産 株式会社タカギスチール » 会社理念・社長挨拶",
+    "url": "http://takagi-steel.co.jp/company/management_principles",
+    "pass": 1
+   },
+   {
+    "quote": "試作から金型・治具・設備製作・量産 株式会社タカギスチール » 営業スタッフ紹介",
+    "url": "http://takagi-steel.co.jp/company/sales_staff",
+    "pass": 1
+   },
+   {
+    "quote": "試作から金型・治具・設備製作・量産 株式会社タカギスチール » DX推進",
+    "url": "http://takagi-steel.co.jp/company/digital_transformation",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは、常にお客様の試作から金型・治具・設備製作・量産にいたるすべての工程において、効率化をサポートしてまいりました",
+    "url": "http://takagi-steel.co.jp/company/digital_transformation",
+    "pass": 1
+   },
+   {
+    "quote": "これにより、お客様の個別のご要望に最適な製品を試作から量産まで提供し、お見積りからご請求にいたるお取引プロセス全体の効率化によって需要を見極め、適切な時期に適切な製品を安全・確実にお届けしていくことで、お客様からの更なる支持獲得や信頼の最大化を目指します",
+    "url": "http://takagi-steel.co.jp/company/digital_transformation",
+    "pass": 1
+   },
+   {
+    "quote": "試作から金型・治具・設備製作・量産 株式会社タカギスチール » 健康経営・健康増進",
+    "url": "http://takagi-steel.co.jp/company/health_management",
+    "pass": 1
+   },
+   {
+    "quote": "試作から金型・治具・設備製作・量産までのすべての工程で効率化をサポートします",
+    "url": "https://mono.ipros.com/company/detail/2048419/",
+    "pass": 3
+   },
+   {
+    "quote": "また、国内・海外に素材や部品加工のパートナーを持っていますから、「試作」「金型・治具・設備の製作」「量産」のすべての工程で、より効率的な生産を行うための提案が可能です",
+    "url": "https://mono.ipros.com/company/detail/2048419/",
+    "pass": 3
+   },
+   {
+    "quote": "素材や部品の手配から、モノづくりの工程のご相談をはじめとする各工程でのご相談はもちろん、試作から量産にいたるトータルコーディネートもお任せください",
+    "url": "https://mono.ipros.com/company/detail/2048419/",
+    "pass": 3
+   },
+   {
+    "quote": "○試作から金型・治具・設備製作・量産までのすべての工程で効率化をサポート",
+    "url": "https://mono.ipros.com/company/detail/2048419/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "試作から金型・治具・設備製作・量産 株式会社タカギスチール",
+    "url": "http://takagi-steel.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "試作から金型・治具・設備製作・量産 株式会社タカギスチール » BCP（事業継続計画）",
+    "url": "http://takagi-steel.co.jp/company/bcp",
+    "pass": 1
+   },
+   {
+    "quote": "試作から金型・治具・設備製作・量産 株式会社タカギスチール » 会社概要",
+    "url": "http://takagi-steel.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "試作から金型・治具・設備製作・量産 株式会社タカギスチール » 沿革",
+    "url": "http://takagi-steel.co.jp/company/history",
+    "pass": 1
+   },
+   {
+    "quote": "航空機素材のサプライヤーとしてEN9120(AS9120と同様)の認証を取得",
+    "url": "http://takagi-steel.co.jp/company/history",
+    "pass": 1
+   },
+   {
+    "quote": "航空事業の拡大に向け、",
+    "url": "http://takagi-steel.co.jp/company/history",
+    "pass": 1
+   },
+   {
+    "quote": "試作から金型・治具・設備製作・量産 株式会社タカギスチール » タカギスチールの営業スタイル",
+    "url": "http://takagi-steel.co.jp/craftmanship/business",
+    "pass": 1
+   },
+   {
+    "quote": "必要があれば、非鉄金属や樹脂、ゴム製品なども提案しますし、加工した部品や完成品、さらには治具や製造設備、金型設計製作なども提案・納入します",
+    "url": "http://takagi-steel.co.jp/craftmanship/business",
+    "pass": 1
+   },
+   {
+    "quote": "試作から金型・治具・設備製作・量産 株式会社タカギスチール » ダイカスト事業について",
+    "url": "http://takagi-steel.co.jp/craftmanship/die_cast",
+    "pass": 1
+   },
+   {
+    "quote": "当社では金型についてお困りごと解決のプロフェッショナルとしてダイカスト金型の設計から製作、それを利用した試作品、量産部品の製造までをサポートいたします",
+    "url": "http://takagi-steel.co.jp/craftmanship/die_cast",
+    "pass": 1
+   },
+   {
+    "quote": "既存の金型業者様とすでに提携しているので、と思われている方もお困りごとがきっとあるはずです",
+    "url": "http://takagi-steel.co.jp/craftmanship/die_cast",
+    "pass": 1
+   },
+   {
+    "quote": "トライ立ち会い時には台湾金型メーカーにご案内させて頂きますし、不可の場合はタカギスチール営業担当が現地より進捗をタイムリーに報告いたします",
+    "url": "http://takagi-steel.co.jp/craftmanship/die_cast",
+    "pass": 1
+   },
+   {
+    "quote": "試作から金型・治具・設備製作・量産 株式会社タカギスチール » 取扱商品実績紹介",
+    "url": "http://takagi-steel.co.jp/material/result",
+    "pass": 1
+   },
+   {
+    "quote": "型の設計～製作～型組付け～トライ（金型試打）までお引き受けしました",
+    "url": "http://takagi-steel.co.jp/material/result",
+    "pass": 1
+   },
+   {
+    "quote": "製作した金型は国内への輸入はもちろん海外の工場へも出荷します",
+    "url": "http://takagi-steel.co.jp/material/result",
+    "pass": 1
+   },
+   {
+    "quote": "試作から金型・治具・設備製作・量産 株式会社タカギスチール » 会社理念・社長挨拶",
+    "url": "http://takagi-steel.co.jp/company/management_principles",
+    "pass": 1
+   },
+   {
+    "quote": "試作から金型・治具・設備製作・量産 株式会社タカギスチール » 営業スタッフ紹介",
+    "url": "http://takagi-steel.co.jp/company/sales_staff",
+    "pass": 1
+   },
+   {
+    "quote": "材料、量産部品、金型・設備部品と全てにおいて豊富な実績あり",
+    "url": "http://takagi-steel.co.jp/company/sales_staff",
+    "pass": 1
+   },
+   {
+    "quote": "試作から金型・治具・設備製作・量産 株式会社タカギスチール » DX推進",
+    "url": "http://takagi-steel.co.jp/company/digital_transformation",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは、常にお客様の試作から金型・治具・設備製作・量産にいたるすべての工程において、効率化をサポートしてまいりました",
+    "url": "http://takagi-steel.co.jp/company/digital_transformation",
+    "pass": 1
+   },
+   {
+    "quote": "試作から金型・治具・設備製作・量産 株式会社タカギスチール » 健康経営・健康増進",
+    "url": "http://takagi-steel.co.jp/company/health_management",
+    "pass": 1
+   },
+   {
+    "quote": "試作から金型・治具・設備製作・量産までのすべての工程で効率化をサポートします",
+    "url": "https://mono.ipros.com/company/detail/2048419/",
+    "pass": 3
+   },
+   {
+    "quote": "また、国内・海外に素材や部品加工のパートナーを持っていますから、「試作」「金型・治具・設備の製作」「量産」のすべての工程で、より効率的な生産を行うための提案が可能です",
+    "url": "https://mono.ipros.com/company/detail/2048419/",
+    "pass": 3
+   },
+   {
+    "quote": "○試作から金型・治具・設備製作・量産までのすべての工程で効率化をサポート",
+    "url": "https://mono.ipros.com/company/detail/2048419/",
+    "pass": 3
+   },
+   {
+    "quote": "航空＆宇宙産業向け ”品質マネジメント規格” をご存知ですか？",
+    "url": "https://mono.ipros.com/company/detail/2048419/",
+    "pass": 3
+   },
+   {
+    "quote": "航空＆宇宙産業で使える金属素材の規格ご存知ですか？※取得認証多数",
+    "url": "https://mono.ipros.com/company/detail/2048419/",
+    "pass": 3
+   },
+   {
+    "quote": "金型や金属部品にする工程まで全てひっくるめて、モノづくり支援業という風に名乗っています",
+    "url": "https://note.com/nagoya_atotsugi/n/naf622b7a7c5c",
+    "pass": 3
+   },
+   {
+    "quote": "そのほかはファスナーをつくっているYKKとか、建築関係、電池関係などが3割くらい、そして2016年より新たに取り組んでいる航空機素材が1割という感じですね",
+    "url": "https://note.com/nagoya_atotsugi/n/naf622b7a7c5c",
+    "pass": 3
+   },
+   {
+    "quote": "電気系の会社でも自動車の関係でもそれはどこも同じなので",
+    "url": "https://note.com/nagoya_atotsugi/n/naf622b7a7c5c",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "AM8:30〜PM5:30",
+    "url": "http://takagi-steel.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "AM8:30〜PM5:30",
+    "url": "http://takagi-steel.co.jp/company/bcp",
+    "pass": 1
+   },
+   {
+    "quote": "AM8:30〜PM5:30",
+    "url": "http://takagi-steel.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "AM8:30〜PM5:30",
+    "url": "http://takagi-steel.co.jp/company/history",
+    "pass": 1
+   },
+   {
+    "quote": "AM8:30〜PM5:30",
+    "url": "http://takagi-steel.co.jp/material/result",
+    "pass": 1
+   },
+   {
+    "quote": "AM8:30〜PM5:30",
+    "url": "http://takagi-steel.co.jp/company/management_principles",
+    "pass": 1
+   },
+   {
+    "quote": "鋼材の製造工程に詳しく、AMS規格等、英語の仕様書も読みこなし、的確な提案営業を得意とする",
+    "url": "http://takagi-steel.co.jp/company/sales_staff",
+    "pass": 1
+   },
+   {
+    "quote": "AM8:30〜PM5:30",
+    "url": "http://takagi-steel.co.jp/company/sales_staff",
+    "pass": 1
+   },
+   {
+    "quote": "AM8:30〜PM5:30",
+    "url": "http://takagi-steel.co.jp/company/digital_transformation",
+    "pass": 1
+   },
+   {
+    "quote": "AM8:30〜PM5:30",
+    "url": "http://takagi-steel.co.jp/company/health_management",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "既にある製品のコストダウンや性能をUP（耐久性）",
+    "url": "http://takagi-steel.co.jp/craftmanship/business",
+    "pass": 1
+   },
+   {
+    "quote": "特殊鋼の商社としてスタートしたタカギスチールですが、今ではお客様のニーズに応えて、あらゆる製品を取り扱います",
+    "url": "http://takagi-steel.co.jp/craftmanship/business",
+    "pass": 1
+   },
+   {
+    "quote": "必要があれば、非鉄金属や樹脂、ゴム製品なども提案しますし、加工した部品や完成品、さらには治具や製造設備、金型設計製作なども提案・納入します",
+    "url": "http://takagi-steel.co.jp/craftmanship/business",
+    "pass": 1
+   },
+   {
+    "quote": "忙しい時は助け合いの精神で2トントラックに製品を積んで、営業が自分でお届けすることもあります",
+    "url": "http://takagi-steel.co.jp/craftmanship/business",
+    "pass": 1
+   },
+   {
+    "quote": "これにより、お客様の個別のご要望に最適な製品を試作から量産まで提供し、お見積りからご請求にいたるお取引プロセス全体の効率化によって需要を見極め、適切な時期に適切な製品を安全・確実にお届けしていくことで、お客様からの更なる支持獲得や信頼の最大化を目指します",
+    "url": "http://takagi-steel.co.jp/company/digital_transformation",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(42)",
+    "url": "https://mono.ipros.com/company/detail/2048419/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (42)",
+    "url": "https://mono.ipros.com/company/detail/2048419/",
+    "pass": 3
+   },
+   {
+    "quote": "たとえば、いまうちの機械で作れる製品は四角いものばかりなんです",
+    "url": "https://note.com/nagoya_atotsugi/n/naf622b7a7c5c",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "必要があれば、非鉄金属や樹脂、ゴム製品なども提案しますし、加工した部品や完成品、さらには治具や製造設備、金型設計製作なども提案・納入します",
+    "url": "http://takagi-steel.co.jp/craftmanship/business",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "FAX、メール、",
+    "url": "http://takagi-steel.co.jp/craftmanship/business",
+    "pass": 1
+   },
+   {
+    "quote": "こんなの作りたいんだけど・・・ お客様のお問い合わせが入ってきます",
+    "url": "http://takagi-steel.co.jp/craftmanship/business",
+    "pass": 1
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Nagoya Atotsugi Venture Project｜note 「会社は預かっているもの。 守るためにはどうれば良いか、そのなかの手段の一つが新規事業だということを理解して取り組むことが大切」そう話してくれたのは、名古屋市中区に本社を構える株式会社タカギスチールの5代目社長、高木智英さん。",
+    "url": "https://note.com/nagoya_atotsugi/",
+    "pass": 3
+   },
+   {
+    "quote": "新しい業態を追加したのは「守る」ため。継ぎたいと思う気持ちを大切... Feb 2, 2021 · 「会社は預かっているもの。 守るためにはどうれば良いか、そのなかの手段の一つが新規事業だということを理解して取り組むことが大切」そう話してくれたのは、名古屋市中区に本社を構える株式会社タカギスチールの5代目社長、高木智英さん。",
+    "url": "https://note.com/nagoya_atotsugi/n/naf622b7a7c5c",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "新しい業態を追加したのは「守る」ため。継ぎたいと思う気持ちを大切に｜Nagoya Atotsugi Venture Project",
+    "url": "https://note.com/nagoya_atotsugi/n/naf622b7a7c5c",
+    "pass": 3
+   },
+   {
+    "quote": "新しい業態を追加したのは「守る」ため。継ぎたいと思う気持ちを大切に",
+    "url": "https://note.com/nagoya_atotsugi/n/naf622b7a7c5c",
+    "pass": 3
+   },
+   {
+    "quote": "Nagoya Atotsugi Venture Project",
+    "url": "https://note.com/nagoya_atotsugi/n/naf622b7a7c5c",
+    "pass": 3
+   },
+   {
+    "quote": "「会社は預かっているもの。守るためにはどうれば良いか、そのなかの手段の一つが新規事業だということを理解して取り組むことが大切」そう話してくれたのは、名古屋市中区に本社を構える株式会社タカギスチールの５代目社長、高木智英さん。",
+    "url": "https://note.com/nagoya_atotsugi/n/naf622b7a7c5c",
+    "pass": 3
+   },
+   {
+    "quote": "「タカギスチールは柔軟な対応力と的確な提案力で信頼・安心を提供し、お客様のモノづくりを支える」という経営理念のもと、材料の提供はもちろん、顧客の要望に合わせて材料の加工にも対応する、まさに「モノづくりする人を支援する」会社だ。",
+    "url": "https://note.com/nagoya_atotsugi/n/naf622b7a7c5c",
+    "pass": 3
+   },
+   {
+    "quote": "尊敬する父を早くに亡くし、若いときからアトツギとしての意識を持ち、常に「会社を守るためには何をすべきか」という視点を持って取り組んできたた高木社長に、これまでの経験やアトツギとして忘れてはならないことを聞いた。",
+    "url": "https://note.com/nagoya_atotsugi/n/naf622b7a7c5c",
+    "pass": 3
+   },
+   {
+    "quote": "家族でバトンを繋いできた、タカギスチールという会社のこれまで",
+    "url": "https://note.com/nagoya_atotsugi/n/naf622b7a7c5c",
+    "pass": 3
+   },
+   {
+    "quote": "今でこそ製造業でモノをつくっているのですが、あくまで軸足を置いているのは、モノづくりをしているお客様のお手伝いをすること。材料の供給から始まった我が社の事業ですが、現在では材料を削ったりという工程もうちで引き受けています。",
+    "url": "https://note.com/nagoya_atotsugi/n/naf622b7a7c5c",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://takagi-steel.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://takagi-steel.co.jp/company/bcp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://takagi-steel.co.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://takagi-steel.co.jp/company/history",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://takagi-steel.co.jp/company/bcp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://takagi-steel.co.jp/company/history",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://takagi-steel.co.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://takagi-steel.co.jp/craftmanship/business",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://takagi-steel.co.jp/craftmanship/die_cast",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://takagi-steel.co.jp/material/result",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://takagi-steel.co.jp/company/management_principles",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://takagi-steel.co.jp/company/sales_staff",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://takagi-steel.co.jp/company/digital_transformation",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://takagi-steel.co.jp/company/health_management",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://takagi-steel.co.jp/craftmanship/die_cast",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://takagi-steel.co.jp/craftmanship/business",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://takagi-steel.co.jp/company/management_principles",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://takagi-steel.co.jp/company/sales_staff",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://takagi-steel.co.jp/company/digital_transformation",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://takagi-steel.co.jp/company/health_management",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://takagi-steel.co.jp/wp-content/themes/takagi-steel/img/top/mv_pc.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://takagi-steel.co.jp/wp-content/themes/takagi-steel/img/top/mv_sp.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "http://takagi-steel.co.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://takagi-steel.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2048419/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://takagi-steel.co.jp/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://takagi-steel.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takagi.co.jp/company_contact/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/nagoya_atotsugi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/nagoya_atotsugi/n/naf622b7a7c5c",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "タカギスチール 本社 取扱製品 試作 小ロット",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "タカギスチール 本社 会社概要 事業内容",
+   "results": [
+    "http://takagi-steel.co.jp/company",
+    "http://takagi-steel.co.jp/",
+    "https://mono.ipros.com/company/detail/2048419/",
+    "https://www.takagi-esc.jp/company/index.html",
+    "https://www.takagi.co.jp/company/outline.html",
+    "https://mono.ipros.com/product/detail/2000229206/",
+    "https://www.takagi.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "タカギスチール 本社 お問い合わせ メール",
+   "results": [
+    "http://takagi-steel.co.jp/contact",
+    "http://takagi-steel.co.jp/",
+    "https://www.takagi.co.jp/company_contact/",
+    "https://www.takagi-plc.co.jp/contact",
+    "http://www.tiger-steel.com/inguiry.html",
+    "https://takagi.ltd/contact/",
+    "https://www.takagi.co.jp/support/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com タカギスチール 本社",
+   "results": [
+    "https://note.com/nagoya_atotsugi/",
+    "https://note.com/tommynaga7",
+    "https://note.com/nagoya_atotsugi/n/naf622b7a7c5c",
+    "https://note.com/takagi_innerwear/n/nc974e59d9671",
+    "https://note.com/interoffice_note/n/ndfc4d7807483",
+    "https://note.com/yucky_39/n/n93507c1e3026",
+    "https://note.com/note_spica/n/nd4f859863d85"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com タカギスチール 本社",
+   "results": [
+    "https://x.com/TAKAGI3281",
+    "https://x.com/humilliatedTina",
+    "https://x.com/innerwear_tkg",
+    "https://x.com/tgk_takimoto",
+    "https://x.com/listedcorp_inc/status/2076763655488864746",
+    "https://x.com/aHEPycHQvZBS6ty/status/2058745267491590296",
+    "https://x.com/__a_ts_o/status/2126522100567711750"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com タカギスチール 本社",
+   "results": [
+    "https://jp.linkedin.com/company/t&s-brass",
+    "https://www.linkedin.com/in/dieterbohn",
+    "https://jp.linkedin.com/company/（株）タカギセイコー",
+    "https://www.linkedin.com/",
+    "https://in.linkedin.com/in/ranjeevmalik",
+    "https://uk.linkedin.com/in/katie-stephens-84b62913",
+    "https://kz.linkedin.com/in/theshyngys"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com タカギスチール 本社",
+   "results": [
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/people/タカギスチール/100064243860341/",
+    "https://www.facebook.com/",
+    "https://www.facebook.com/takagi.jp.official/",
+    "https://www.facebook.com/mctakagi/",
+    "https://www.facebook.com/nagoya.atotsugi/posts/794218077871563/",
+    "https://www.facebook.com/profile.php/?id=100063781830367"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "タカギスチール 本社 note 社長",
+   "results": [
+    "http://takagi-steel.co.jp/",
+    "http://takagi-steel.co.jp/company/management_principles",
+    "https://www.youtube.com/@タカギスチール代表/videos",
+    "https://www.japanmetaldaily.com/articles/-/236372",
+    "https://note.com/nagoya_atotsugi/n/naf622b7a7c5c",
+    "https://www.data-max.co.jp/article/65000",
+    "https://www.takagi.co.jp/company/greeting.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "タカギスチール 本社 X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式20頁／PDF・画像2件／外部8頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式20頁／PDF・画像2件／外部8頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式20頁／PDF・画像2件／外部8頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式20頁／PDF・画像2件／外部8頁・検索9回）"
+ }
+}

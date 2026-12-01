@@ -1,0 +1,502 @@
+{
+ "name": "Deca Material Inc.",
+ "aliases": [],
+ "context": "旧営業リスト｜Carbon/CNT/Composite｜未接触",
+ "researched_at": "2026-12-01T13:49:28.137538+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "Deca Material Inc. — Talent We at Deca Material seek to recruit talents who want to pursue their dreams with passion. We ask for your determined interest. Read More",
+    "url": "https://decamaterial.com/en/index.php",
+    "pass": 3
+   },
+   {
+    "quote": "Deca Material Inc. — We at Deca Material seek to recruit talents who want to pursue their dreams with passion. We ask for your determined interest. go out into the world&look to the future.",
+    "url": "https://decamaterial.com/en/index.php",
+    "pass": 3
+   },
+   {
+    "quote": "Deca Material Inc. — Bulletproof Helmets/Vests Heating Cables Automotive Exterior Materials Battery Materials Sporting Goods Luxury Bags Contact us",
+    "url": "http://www.decamaterial.com/en/carbon.php",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Deca Material님 - Decamaterials | LinkedIn 경력: Decamaterials · 지역: 서울 · LinkedIn에서 Deca Material 프로필 조회, 10억 명의 회원이 있는 전문가 커뮤니티.",
+    "url": "https://kr.linkedin.com/in/deca-material-bb2412321",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.istellartech.com/en/launch/deca",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.istellartech.com/launch/deca",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://decamaterial.com/en/index.php",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://deca.marketing/cases/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%AB%E3%83%A1%E3%83%83%E3%83%88",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://partner-prop.com/lab/partner-business/agency/256/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.adeka.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dex.co/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://decamaterial.com/en/index.php",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "http://www.decamaterial.com/en/carbon.php",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.istellartech.com/en/launch/deca",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dekajapan.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://decamanufacturing.com/category/case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.deca.org/cases",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.decaco.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/635c470cc81318fc3e9c1e0e/64db8a026ba7f1f12a7150e9_DECA-Sample+Case+Studies.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://learn.g2.com/what-is-a-partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.seoreseller.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bartendersoftware.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/deca",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://incfact.com/company/deca-baltimore-md/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/345683-44",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/730856-08",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://kr.linkedin.com/in/deca-material-bb2412321",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Deca Material",
+   "results": [
+    "https://decamaterial.com/en/index.php",
+    "http://www.decamaterial.com/en/ci.php",
+    "https://www.deca.com/materials-and-geometry-heat-exchangers-fin-and-tubes",
+    "https://www.dentsplysirona.com/en-us/shop/R-BP-1000170126/aquasil-ultra-deca-i-tray-material.html",
+    "https://www.deca.org/",
+    "https://www.deca.org/brand",
+    "https://www.decra.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社Deca Material",
+   "results": [
+    "https://decamaterial.com/en/index.php",
+    "http://www.decamaterial.com/en/vision.php",
+    "https://www.opmtlaser.com/deca-material-inc/",
+    "https://www.decal.co.jp/",
+    "https://www.decal.co.jp/information.html",
+    "https://www.adeka.co.jp/",
+    "https://thinkdeca.com/about-us/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Deca Material 株式会社",
+   "results": [
+    "https://decamaterial.com/en/index.php",
+    "http://www.decamaterial.com/en/vision.php",
+    "https://www.denka.co.jp/",
+    "https://www.opmtlaser.com/deca-material-inc/",
+    "https://www.deca.com/materials-and-geometry-heat-exchangers-fin-and-tubes",
+    "https://www.deca.org/",
+    "https://www.adeka.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ｄｅｃａ　Ｍａｔｅｒｉａｌ",
+   "results": [
+    "https://decamaterial.com/en/index.php",
+    "http://www.decamaterial.com/en/ci.php",
+    "https://www.deca.org/",
+    "https://www.dentsplysirona.com/en-us/shop/R-BP-1000170126/aquasil-ultra-deca-i-tray-material.html",
+    "https://www.deca.org/resources",
+    "https://www.deca.com/",
+    "https://www.decadirect.org/articles/four-excellent-study-resources-to-use-for-the-deca-exam"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DecaMaterial",
+   "results": [
+    "https://thevc.kr/decamaterial",
+    "https://decamaterial.com/en/index.php",
+    "https://decamaterial.com/en/greet.php",
+    "https://thinkdeca.com/m-series/",
+    "https://www.deca.com/",
+    "https://www.deca.com/materials-and-geometry-heat-exchangers-fin-and-tubes",
+    "https://dexmat.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Deca Material Japan",
+   "results": [
+    "https://decamaterial.com/en/index.php",
+    "http://www.decamaterial.com/en/carbon.php",
+    "https://www.istellartech.com/en/launch/deca",
+    "http://www.dekajapan.jp/",
+    "https://japandeca.org/",
+    "https://www.deca.com/materials-and-geometry-heat-exchangers-fin-and-tubes",
+    "https://www.istellartech.com/en_news/7929"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Deca Material 日本",
+   "results": [
+    "https://ja.wikipedia.org/wiki/デカール",
+    "https://decamaterial.com/en/index.php",
+    "https://decalfactory.jp/about-decal/",
+    "http://www.decamaterial.com/en/carbon.php",
+    "https://www.decoluxe.co.jp/catalog/",
+    "https://dekajapan.jp/",
+    "http://decal.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Deca Material K.K.",
+   "results": [
+    "https://decamaterial.com/en/index.php",
+    "https://decamaterial.com/en/contact.php",
+    "https://www.thawilsonblock.com/2021/11/deca-goes-back-to-material.html",
+    "https://deca.bandcamp.com/album/source-material",
+    "https://www.deca.org/compete",
+    "https://www.discogs.com/release/22215856-Deca-Source-Material",
+    "https://earmilk.com/2021/11/25/deca-goes-back-to-the-source-material/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Deca Material 日本 導入",
+   "results": [
+    "https://www.istellartech.com/en/launch/deca",
+    "https://www.istellartech.com/launch/deca",
+    "https://decamaterial.com/en/index.php",
+    "https://deca.marketing/cases/",
+    "https://deca.marketing/news/",
+    "https://www.adeka.co.jp/",
+    "https://dekajapan.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Deca Material 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/バルメット",
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://www.adeka.co.jp/en/",
+    "https://www.dex.co/en/",
+    "https://www.decoluxe.co.jp/catalog/",
+    "https://www.denka.co.jp/eng/",
+    "https://www.anthropic.com/news/opening-our-tokyo-office"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Deca Material Japan",
+   "results": [
+    "https://decamaterial.com/en/index.php",
+    "http://www.decamaterial.com/en/carbon.php",
+    "https://www.istellartech.com/en/launch/deca",
+    "http://www.dekajapan.jp/",
+    "https://japandeca.org/",
+    "https://www.deca.com/materials-and-geometry-heat-exchangers-fin-and-tubes",
+    "https://www.istellartech.com/en_news/7929"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Deca Material manufacturing customer case study",
+   "results": [
+    "https://decamanufacturing.com/category/case-study/",
+    "https://www.deca.org/cases",
+    "https://www.decaco.com/case-studies",
+    "https://cdn.prod.website-files.com/635c470cc81318fc3e9c1e0e/64db8a026ba7f1f12a7150e9_DECA-Sample+Case+Studies.pdf",
+    "https://www.casestudies.com/customer/deca",
+    "https://www.decadirect.org/category/case-study-of-the-week",
+    "https://www.decadirect.org/articles/case-study-of-the-week-marketing-to-a-younger-demographic"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Deca Material white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://learn.g2.com/what-is-a-partner-program",
+    "https://www.seoreseller.com/",
+    "https://www.bartendersoftware.com/partners",
+    "https://www.sap.com/partners/partner-program",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.databricks.com/partners/partner-program"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Deca Material founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/deca",
+    "https://incfact.com/company/deca-baltimore-md/",
+    "https://pitchbook.com/profiles/company/345683-44",
+    "https://pitchbook.com/profiles/company/730856-08",
+    "https://incfact.com/company/decaenergy-washington-dc/",
+    "https://www.deca.org/????-????????-??????-",
+    "https://prospeo.io/c/deca-fabricators-revenue"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Deca Material",
+   "results": [
+    "https://note.com/alive_mango4490/n/nea5d34b2deca?hl=en",
+    "https://note.com/jinnnouchi/n/n7deca6145c6b?hl=en",
+    "https://note.com/todaishikaku/n/n26322b5deca2?hl=en",
+    "https://note.com/mute_rue460/n/n8993deca9024?hl=en",
+    "https://note.com/mushikou_ai_lab/n/n7a99971deca9?hl=en",
+    "https://note.com/fancy_fish2868/n/n0deca973b12b?hl=en",
+    "https://note.com/easy_quoll8115/n/ndb30044deca3?hl=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Deca Material",
+   "results": [
+    "https://x.com/deca_labs",
+    "https://x.com/decainc",
+    "https://x.com/NYDeca",
+    "https://x.com/legerdeca",
+    "https://x.com/_ba_oicangi/status/2124306208727179732",
+    "https://x.com/DECAInc/status/2048175219961954366",
+    "https://x.com/missatlasx"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Deca Material",
+   "results": [
+    "https://kr.linkedin.com/in/deca-material-bb2412321",
+    "https://www.linkedin.com/company/deca-global-llc",
+    "https://www.linkedin.com/company/co2materials",
+    "https://pr.linkedin.com/company/deca-analytics-llc",
+    "https://be.linkedin.com/in/tom-lievens-19322641",
+    "https://ca.linkedin.com/company/deca-industries",
+    "https://mx.linkedin.com/company/grupo-deca-mx"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Deca Material",
+   "results": [
+    "https://www.facebook.com/fb-answers/deca-exam-prep-materials/",
+    "https://www.facebook.com/DecaMusic/posts/source-material-out-today-i-had-the-opportunity-to-dig-through-the-legendary-kpm/4861930300523860/",
+    "https://www.facebook.com/DeCASEA/",
+    "https://www.facebook.com/YourCommissary/",
+    "https://www.facebook.com/JandZRoofmasters/videos/pick-up-materials-for-trusses-installation-deca-3-fyp-reels-roofing-trusses-colo/951737906900331/",
+    "https://www.facebook.com/BackseatMafia/posts/ep-review-deca-source-material-mining-the-library-crates-for-instrumental-breakz/4532724056835812/",
+    "https://business.facebook.com/groups/1585372374950674/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Deca Material note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://decamaterial.com/en/index.php",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.com/sadaaki",
+    "https://yokotablog.com/sadaaki-kato-profile/",
+    "https://decamaterial.com/en/greet.php"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Deca Material X 投稿",
+   "results": [
+    "https://x.com/deca_labs",
+    "https://x.com/DECA_mktg",
+    "https://decamaterial.com/en/index.php",
+    "https://www.deca.org/",
+    "https://materialx.org/docs/api/",
+    "https://sbe.decaregistration.com/",
+    "https://campaign.decaregistration.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）"
+ }
+}

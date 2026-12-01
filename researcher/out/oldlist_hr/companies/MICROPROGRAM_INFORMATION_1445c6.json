@@ -1,0 +1,657 @@
+{
+ "name": "MICROPROGRAM INFORMATION",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜AI送信済み",
+ "researched_at": "2026-12-01T13:41:45.398830+00:00",
+ "official_url": "https://www.program.com.tw/en/",
+ "identified_by": "given",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：1995",
+    "url": "https://craft.co/microprogram",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "HQ",
+    "value": "Taichung, TW | view all locations",
+    "url": "https://craft.co/microprogram",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "Revenue ( Q2, 2026 )",
+    "value": "NT$184.6M",
+    "url": "https://craft.co/microprogram",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Microprogram - IoT Technology Services",
+    "url": "https://www.program.com.tw/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Microprogram Information - SEMICON Japan 2026",
+    "url": "https://portal2026.semiconjapan.org/co/microprogram-information",
+    "pass": 3
+   },
+   {
+    "quote": "Microprogram Information",
+    "url": "https://portal2026.semiconjapan.org/co/microprogram-information",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.program.com.tw/zh-Hant/",
+    "url": "https://portal2026.semiconjapan.org/co/microprogram-information",
+    "pass": 3
+   },
+   {
+    "quote": "New Listed Company：Microprogram Information Co., Ltd. (7721) - TWSE｜Market Insights",
+    "url": "https://www.twse.com.tw/market_insights/en/detail/8a8216d697fc438f0198369036910117",
+    "pass": 3
+   },
+   {
+    "quote": "With three decades of dedicated development, Microprogram has built robust R&D capabilities and strong cross-disciplinary integration skills. The company continues to expand into international markets, marking a new chapter in its long-term corporate growth journey.",
+    "url": "https://www.twse.com.tw/market_insights/en/detail/8a8216d697fc438f0198369036910117",
+    "pass": 3
+   },
+   {
+    "quote": "Microprogram will enhance its R&D deployment in AIoT and low-carbon transportation solutions, integrating key technologies such as smart transportation, intelligent environments, and sensing and control systems. The company aims to become a key driver of industrial upgrading and sustainable urban development, advancing toward the global smart service application market.",
+    "url": "https://www.twse.com.tw/market_insights/en/detail/8a8216d697fc438f0198369036910117",
+    "pass": 3
+   },
+   {
+    "quote": "Microprogram Information Co., Ltd",
+    "url": "https://expo.semi.org/taiwan2026/Public/eBooth.aspx?BoothID=653645",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.program.com.tw/en",
+    "url": "https://expo.semi.org/taiwan2026/Public/eBooth.aspx?BoothID=653645",
+    "pass": 3
+   },
+   {
+    "quote": "804 Professional Services",
+    "url": "https://expo.semi.org/taiwan2026/Public/eBooth.aspx?BoothID=653645",
+    "pass": 3
+   },
+   {
+    "quote": "IT; Data Processing Services",
+    "url": "https://expo.semi.org/taiwan2026/Public/eBooth.aspx?BoothID=653645",
+    "pass": 3
+   },
+   {
+    "quote": "Type your information and click \"Send Email\" to send an email to this exhibitor. To return to the previous screen without saving, click \"Reset\".",
+    "url": "https://expo.semi.org/taiwan2026/Public/eBooth.aspx?BoothID=653645",
+    "pass": 3
+   },
+   {
+    "quote": "Microprogram Information Co., Ltd | SEMI",
+    "url": "https://www.semi.org/en/resources/member-directory/microprogram-information-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "noun_press release_995423_000000 copy",
+    "url": "https://www.semi.org/en/resources/member-directory/microprogram-information-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "noun_presentation_2096081_000000",
+    "url": "https://www.semi.org/en/resources/member-directory/microprogram-information-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Our nonprofit arm serving the industry's talent pipeline",
+    "url": "https://www.semi.org/en/resources/member-directory/microprogram-information-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Workforce Development",
+    "url": "https://www.semi.org/en/resources/member-directory/microprogram-information-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Representing members around the world on public policy",
+    "url": "https://www.semi.org/en/resources/member-directory/microprogram-information-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Workforce Development Programs",
+    "url": "https://www.semi.org/en/resources/member-directory/microprogram-information-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "K-12 Programs",
+    "url": "https://www.semi.org/en/resources/member-directory/microprogram-information-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Find your community from 20 Technology Communities, 4 Smart Initiatives, 150 committees and 15 partners offering a wealth of opportunities for business and professional growth",
+    "url": "https://www.semi.org/en/resources/member-directory/microprogram-information-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Join Data Collection Programs",
+    "url": "https://www.semi.org/en/resources/member-directory/microprogram-information-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Technical Semiconductor Training",
+    "url": "https://www.semi.org/en/resources/member-directory/microprogram-information-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Register for a Live Training",
+    "url": "https://www.semi.org/en/resources/member-directory/microprogram-information-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Premier regional microelectronics ecosystem expositions",
+    "url": "https://www.semi.org/en/resources/member-directory/microprogram-information-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Microprogram Information Co., Ltd",
+    "url": "https://www.semi.org/en/resources/member-directory/microprogram-information-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "http://www.program.com.tw",
+    "url": "https://www.semi.org/en/resources/member-directory/microprogram-information-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Primary Product Category",
+    "url": "https://www.semi.org/en/resources/member-directory/microprogram-information-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Primary Product Sub Category",
+    "url": "https://www.semi.org/en/resources/member-directory/microprogram-information-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Microprogram Company Profile - Office Locations, Competitors, Revenue, Financials, Employees, Subsidiaries | Craft.co",
+    "url": "https://craft.co/microprogram",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.program.com.tw/en",
+    "url": "https://craft.co/microprogram",
+    "pass": 3
+   },
+   {
+    "quote": "Share price data provided by IEX",
+    "url": "https://craft.co/microprogram",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Microprogram Information - SEMICON Japan 2026",
+    "url": "https://portal2026.semiconjapan.org/co/microprogram-information",
+    "pass": 3
+   },
+   {
+    "quote": "SEMICON Japan 2026",
+    "url": "https://www.semi.org/en/resources/member-directory/microprogram-information-co-ltd",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "微程式資訊 Microprogram - 物聯網科技服務 — Mar 5, 2025 · AI 產業應用 產業合作 關於我們 公司簡介 使命願景 品牌故事 發展歷程 永續發展 新聞中心 最新消息 媒體報導 活動訊息 微專欄 投資人專區 財務資訊 股東服務 公司治理 重大訊息 人才招募 聯絡我們 Copyright © 2026 Microprogram Information Co.,Ltd. v1.0.0 網站地圖 網站 ...",
+    "url": "https://www.program.com.tw/",
+    "pass": 3
+   },
+   {
+    "quote": "Microprogram Information - SEMICON Japan 2026 — Microprogram Information ブース #W2471 出展者プロフィール 出展者プロフィール 接触 出展者プロフィール 接触 名前 Microprogram Information Webサイト https://www.program.com.tw/zh-Hant/ 電話番号 04-236-926-99 住所 Xitun District,, Taichung [Cancel]",
+    "url": "https://portal2026.semiconjapan.org/?page_id=2424&boothId=boothId=706382",
+    "pass": 3
+   },
+   {
+    "quote": "Microprogram Information — 小間番号W1123 Copyright 2026, a2z, Inc. All rights reserved.",
+    "url": "https://expo.semi.org/japan2025/Public/eBooth.aspx?BoothID=663267",
+    "pass": 3
+   },
+   {
+    "quote": "New Listed Company：Microprogram Information Co., Ltd. (7721) — Jul 29, 2025 · Founded in 1995, Microprogram Information Co., Ltd. (stock code: 7721) is a professional supplier of ICT (Information and Communications Technology) design services. Guided by its core philosophy of “Connecting Industries, Co-Creating Value,” the company focuses on electronic payments, smart ...",
+    "url": "https://www.twse.com.tw/market_insights/en/detail/8a8216d697fc438f0198369036910117",
+    "pass": 3
+   },
+   {
+    "quote": "Microprogram Information Co.,Ltd (7721.TW) Stock Price, News ... — Find the latest Microprogram Information Co.,Ltd (7721.TW) stock quote, history, news and other vital information to help you with your stock trading and investing.",
+    "url": "https://finance.yahoo.com/quote/7721.TW/?fr=sycsrp_catchall",
+    "pass": 3
+   },
+   {
+    "quote": "Microprogram Information Co., Ltd | SEMI — Mar 31, 2021 · Microprogram Information Co., Ltd Connect and collaborate with SEMI's global network of ~3000 member companies.",
+    "url": "https://www.semi.org/en/resources/member-directory/microprogram-information-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "MICROPROGRAM INFORMATION CO.,LTD. - Dun & BradstreetMicroprogram Information Co., Ltd. - Production Companies ...MICROPROGRAM INFORMATION CO., LTD. Certification IDs — Find company research, competitor information, contact details & financial data for MICROPROGRAM INFORMATION CO.,LTD. of Taichung City, Taichung. Get the latest business insights from Dun & Bradstreet. Through cross-industry strateg",
+    "url": "https://www.dnb.com/business-directory/company-profiles.microprogram_information_coltd.b6c06c3a222bba46951c63f4f824be50.html",
+    "pass": 3
+   },
+   {
+    "quote": "Microprogram Information Co., Ltd. - Production Companies ... — Through cross-industry strategic cooperation with various leading brands, Microprogram Information endeavors to jointly build a more thriving business ecosystem and realize the globalization of industrial technology.",
+    "url": "https://www.ideas-hatch.com/en/production_detail.jsp?id=65",
+    "pass": 3
+   },
+   {
+    "quote": "Microprogram Information - Crunchbase Company Profile & Funding — Information Micro program was founded in 1995, is the industry networking service providers, and provide industrial innovation and technology services, and Taiwan's largest electronic payment terminal equipment suppliers, research from users, wisdom sensing terminal identification, action APP, cloud monitoring service platform to a ",
+    "url": "https://www.crunchbase.com/organization/microprogram-information",
+    "pass": 3
+   },
+   {
+    "quote": "Microprogram Company Profile - Office Locations, Competitors ...Microprogram - Products, Competitors, Financials, Employees ...Microprogram Stock Price, Funding, Valuation, Revenue ...Microprogram Information Co.,ltd. Company Profile - Taiwan ...Microprogram - IoT Technology ServicesMicroprogram Information — Funding, Valuation, Founders ... — Oct 29, 2024 · See insights on Microprogram including ",
+    "url": "https://craft.co/microprogram",
+    "pass": 3
+   },
+   {
+    "quote": "Microprogram Information Co.,ltd. Company Profile - Taiwan ... — Apr 11, 2026 · Report with financial data, key executives contacts, ownership details & and more for Microprogram Information Co.,ltd. in Taiwan, China. Report is available for immediate purchase & download from EMIS.",
+    "url": "https://www.emis.com/php/company-profile/TW/Microprogram_Information_Coltd__Microprogram_Information_Coltd__en_7204736.html",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Microprogram will enhance its R&D deployment in AIoT and low-carbon transportation solutions, integrating key technologies such as smart transportation, intelligent environments, and sensing and control systems. The company aims to become a key driver of industrial upgrading and sustainable urban development, advancing toward the global smart service application market.",
+    "url": "https://www.twse.com.tw/market_insights/en/detail/8a8216d697fc438f0198369036910117",
+    "pass": 3
+   },
+   {
+    "quote": "500 Factory Monitoring & Control Systems (FMCS)",
+    "url": "https://expo.semi.org/taiwan2026/Public/eBooth.aspx?BoothID=653645",
+    "pass": 3
+   },
+   {
+    "quote": "Semiconductor Manufacturing Cybersecurity (SMCC)",
+    "url": "https://www.semi.org/en/resources/member-directory/microprogram-information-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Reduce manufacturing complexity and accelerate time-to-market.",
+    "url": "https://www.semi.org/en/resources/member-directory/microprogram-information-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Aerospace and Defense",
+    "url": "https://craft.co/microprogram",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "New Listed Company：Microprogram Information Co., Ltd. (7721) - TWSE｜Market Insights",
+    "url": "https://www.twse.com.tw/market_insights/en/detail/8a8216d697fc438f0198369036910117",
+    "pass": 3
+   },
+   {
+    "quote": "Microprogram Company Profile - Office Locations, Competitors, Revenue, Financials, Employees, Subsidiaries | Craft.co",
+    "url": "https://craft.co/microprogram",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Type your information and click \"Send Email\" to send an email to this exhibitor. To return to the previous screen without saving, click \"Reset\".",
+    "url": "https://expo.semi.org/taiwan2026/Public/eBooth.aspx?BoothID=653645",
+    "pass": 3
+   },
+   {
+    "quote": "Please enter your email",
+    "url": "https://expo.semi.org/taiwan2026/Public/eBooth.aspx?BoothID=653645",
+    "pass": 3
+   },
+   {
+    "quote": "Please enter a valid email",
+    "url": "https://expo.semi.org/taiwan2026/Public/eBooth.aspx?BoothID=653645",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "微程式資訊 Microprogram | Taichung - Facebook微程式資訊股份有限公司-Microprogram Information Co., Ltd.Facebook - log in or sign upLog Into FacebookMicroprogramme en archéologie pour les Premiers Peuples【微程式 X SEMICON West 2025】 ... - 微程式資訊 Microprogram | Fa...【微程式資訊 x SEMICON Japan 2024】 ... - 微程式資訊 Microprogram... Sep 1, 2026 · 微程式資訊（Microprogram，股票代號：7721）於... 【2026 日本橫濱展覽】 我們將於 2026年4月8日至4月10日 參與在日本橫濱 PACIFICO",
+    "url": "https://www.facebook.com/microprogram/",
+    "pass": 3
+   },
+   {
+    "quote": "微程式資訊股份有限公司-Microprogram Information Co., Ltd. 微程式資訊股份有限公司-Microprogram Information Co., Ltd.",
+    "url": "https://www.facebook.com/微程式資訊股份有限公司-Microprogram-Information-Co-Ltd-464702760304403/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.program.com.tw/en/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0%E6%96%B9%E5%BC%8F",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://portal2026.semiconjapan.org/co/microprogram-information",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://expo.semi.org/japan2025/Public/eBooth.aspx?BoothID=663267",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.twse.com.tw/market_insights/en/detail/8a8216d697fc438f0198369036910117",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://finance.yahoo.com/quote/7721.TW/?fr=sycsrp_catchall",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mjc.co.jp/en/ir/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://expo.semi.org/taiwan2026/Public/eBooth.aspx?BoothID=653645",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://portal2026.semiconjapan.org/co/microprogram-information",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.semi.org/en/resources/member-directory/microprogram-information-co-ltd",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.microprogram_information_coltd.b6c06c3a222bba46951c63f4f824be50.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ainformat.com/case/997",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.geeksforgeeks.org/computer-organization-architecture/microprogramming-basics-1/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.microsoft.com/en-US/partnership/partner-benefits-guide",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/partner-center/enroll/indirect-reseller-eligibility-requirements",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/microprogram-information",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://craft.co/microprogram",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/microprogram-information",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/microprogram-information/financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/microprogram/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/微程式資訊股份有限公司-Microprogram-Information-Co-Ltd-464702760304403/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "MICROPROGRAM INFORMATION 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/マイクロプログラム方式",
+    "https://www.program.com.tw/",
+    "https://portal2026.semiconjapan.org/?page_id=2424&boothId=boothId=706382",
+    "https://expo.semi.org/japan2025/Public/eBooth.aspx?BoothID=663267",
+    "https://e-words.jp/w/マイクロプログラム.html",
+    "https://pedia.3rd-in.co.jp/wiki/マイクロプログラム方式",
+    "https://it-yougo.jp/fe/403"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MICROPROGRAM INFORMATION 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.twse.com.tw/market_insights/en/detail/8a8216d697fc438f0198369036910117",
+    "https://finance.yahoo.com/quote/7721.TW/?fr=sycsrp_catchall",
+    "https://www.mjc.co.jp/en/ir/",
+    "https://expo.semi.org/taiwan2026/Public/eBooth.aspx?BoothID=653645",
+    "https://www.smics.com/jp",
+    "https://www.mpi-corporation.jp/",
+    "https://midea-japan.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MICROPROGRAM INFORMATION Japan",
+   "results": [
+    "https://portal2026.semiconjapan.org/?page_id=2424&boothId=boothId=706382",
+    "https://www.program.com.tw/en/",
+    "https://www.semi.org/en/resources/member-directory/microprogram-information-co-ltd",
+    "https://www.dnb.com/business-directory/company-profiles.microprogram_information_coltd.b6c06c3a222bba46951c63f4f824be50.html",
+    "https://www.ideas-hatch.com/en/production_detail.jsp?id=65",
+    "https://fccid.io/company/Microprogram-Information-Co-Ltd",
+    "https://expo.semi.org/japan2025/Public/eBooth.aspx?BoothID=663267"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MICROPROGRAM INFORMATION manufacturing customer case study",
+   "results": [
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.ainformat.com/case/997",
+    "https://www.geeksforgeeks.org/computer-organization-architecture/microprogramming-basics-1/",
+    "https://www.mitsubishielectric.com/fa/solutions/digital-manufacturing/en/casestudy/5/index.html",
+    "https://aws.amazon.com/manufacturing/case-studies/",
+    "https://www.kingdee.com/global/2026/09/23/5-successful-erp-implementation-case-studies/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MICROPROGRAM INFORMATION white label OR reseller OR partner program",
+   "results": [
+    "https://partner.microsoft.com/en-US/partnership/partner-benefits-guide",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/",
+    "https://learn.microsoft.com/en-us/partner-center/enroll/indirect-reseller-eligibility-requirements",
+    "https://partner.vw.com/partner",
+    "https://thepartnermasters.com/",
+    "https://www.seoreseller.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MICROPROGRAM INFORMATION founded funding employees revenue",
+   "results": [
+    "https://www.crunchbase.com/organization/microprogram-information",
+    "https://craft.co/microprogram",
+    "https://www.cbinsights.com/company/microprogram-information",
+    "https://www.cbinsights.com/company/microprogram-information/financials",
+    "https://www.emis.com/php/company-profile/TW/Microprogram_Information_Coltd__Microprogram_Information_Coltd__en_7204736.html",
+    "https://www.program.com.tw/en/investor/financial/revenue/",
+    "https://startup.deeportal.tech/startups/microprogram-information"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com MICROPROGRAM INFORMATION",
+   "results": [
+    "https://note.com/beloved_tomoka/all",
+    "https://note.com/diparururun",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/seigo77",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/quruli/n/n35d2b6cdc37a",
+    "https://note.com/take1029tomar/n/necbf91c49751"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com MICROPROGRAM INFORMATION",
+   "results": [
+    "https://x.com/davidluhnow/status/2123761450250600595",
+    "https://x.com/hashtag/shraddha",
+    "https://x.com/hiscoraline/status/2117883148188909857",
+    "https://x.com/hashtag/apologies",
+    "https://x.com/RachelMcXe/status/2124981341225893903",
+    "https://x.com/ByRobertMurray/status/2126423613406691718",
+    "https://x.com/TheArchivistLC/status/2124685679187939650"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com MICROPROGRAM INFORMATION",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com MICROPROGRAM INFORMATION",
+   "results": [
+    "https://www.facebook.com/microprogram/",
+    "https://www.facebook.com/微程式資訊股份有限公司-Microprogram-Information-Co-Ltd-464702760304403/",
+    "https://secure.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/MicroArcheoPP/",
+    "https://www.facebook.com/microprogram/posts/微程式-x-semicon-west-2025微程式在美國利桑那州鳳凰城參加國際半導體展啦10071009為期三天此次展出半導體感測控制相關解決方案與產品歡迎蒞/1239342991541007/",
+    "https://www.facebook.com/microprogram/posts/微程式資訊-x-semicon-japan-20242024日本國際半導體展-開展啦微程式展出半導體感測控制相關解決方案與產品包含️semisensor半導體感/1003158025159506/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MICROPROGRAM INFORMATION note 社長",
+   "results": [
+    "https://www.program.com.tw/",
+    "https://www.twincn.com/89798198",
+    "https://www.program.com.tw/en/about-us/history/",
+    "https://www.sme.gov.tw/smeaward/files/13782/28CC2CF9-EEEE-407F-925C-9E677AB6B9C0",
+    "https://markets.ft.com/data/equities/tearsheet/profile?s=7721:TAI",
+    "https://www.findcompany.com.tw/en/微程式資訊股份有限公司",
+    "https://www.findcompany.com.tw/en/MICROPROGRAM+INFORMATION+CO.,+LTD."
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MICROPROGRAM INFORMATION X 投稿",
+   "results": [
+    "https://www.program.com.tw/",
+    "https://x.com/hashtag/Microprogram",
+    "https://www.program.com.tw/en/product/",
+    "https://www.asmag.com/program.co",
+    "https://expo.semi.org/japan2025/Public/eBooth.aspx?BoothID=663267",
+    "https://www.asmag.com.tw/program.co",
+    "https://www.104.com.tw/company/1593j10w"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

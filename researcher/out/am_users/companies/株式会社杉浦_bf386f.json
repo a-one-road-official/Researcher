@@ -1,0 +1,1334 @@
+{
+ "name": "株式会社杉浦",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T13:19:22.773414+00:00",
+ "official_url": "http://sugiura.co",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "量産で培った経験を、製品開発に",
+    "url": "https://sugiura.co/",
+    "pass": 1
+   },
+   {
+    "quote": "設計・試作・製造の各部門が連携し、製品開発を支えています",
+    "url": "https://sugiura.co/",
+    "pass": 1
+   },
+   {
+    "quote": "強度・安全性・生産性を見据え、製品構想から構造設計まで対応します",
+    "url": "https://sugiura.co/",
+    "pass": 1
+   },
+   {
+    "quote": "シミュレーターや自社開発製品、外国人材支援など、関連事業を展開しています",
+    "url": "https://sugiura.co/",
+    "pass": 1
+   },
+   {
+    "quote": "それぞれの専門性を持ち寄り、量産の現場から新しい製品づくりまで取り組んでいます",
+    "url": "https://sugiura.co/",
+    "pass": 1
+   },
+   {
+    "quote": "培った開発・製作力を活かし、ドライビングシミュレーター、自社開発製品、外国人材支援など多様な事業を展開しています",
+    "url": "https://sugiura.co/related-business/",
+    "pass": 1
+   },
+   {
+    "quote": "開発・製作で培った技術と発想を、製品やサービスとして新しい領域へ広げています",
+    "url": "https://sugiura.co/related-business/",
+    "pass": 1
+   },
+   {
+    "quote": "試作・量産から、設備・治具・自社製品まで",
+    "url": "https://sugiura.co/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品の量産から、自社製品の開発まで",
+    "url": "https://sugiura.co/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品の製造で培った経験を活かし、研究開発と自社製品の開発に取り組んでいます",
+    "url": "https://sugiura.co/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "加工しやすい形状や安定した加工条件、精度の確認方法など、製造・品質・技術の仕事で得た知識を製品開発に活かします",
+    "url": "https://sugiura.co/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "シミュレーターをはじめとする自社製品にも、さまざまな職種の社員が関わっています",
+    "url": "https://sugiura.co/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "新製品の企画から設計・試作・評価までを担います",
+    "url": "https://sugiura.co/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "シミュレーターや自社開発製品など、新しい価値を形にする仕事です",
+    "url": "https://sugiura.co/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "治具に製品をセットし、ロボット溶接で部品をつくります",
+    "url": "https://sugiura.co/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の状態を確認しながら、毎日の安定した生産を支えます",
+    "url": "https://sugiura.co/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "製造された製品を検査し、決められた品質を満たしているかを確認します",
+    "url": "https://sugiura.co/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "検査結果を記録し、製品の確かさを守ります",
+    "url": "https://sugiura.co/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "トヨタテクニカルディベロップメント株式会社（TTDC）様の製品を製作しています",
+    "url": "https://sugiura.co/engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の位置決め、加工・組付け、精度確認に使用する治具・検具を、用途や工程に合わせて設計・製作します",
+    "url": "https://sugiura.co/jigs-fixtures/",
+    "pass": 1
+   },
+   {
+    "quote": "製品形状や使用工程を確認し、必要な機能と精度を整理したうえで、治具・検具として形にしていきます",
+    "url": "https://sugiura.co/jigs-fixtures/",
+    "pass": 1
+   },
+   {
+    "quote": "製品形状や検査内容に合わせた樹脂検具を製作します",
+    "url": "https://sugiura.co/jigs-fixtures/",
+    "pass": 1
+   },
+   {
+    "quote": "対象製品の寸法や確認箇所、作業性を踏まえ、設計・製作・調整まで対応します",
+    "url": "https://sugiura.co/jigs-fixtures/",
+    "pass": 1
+   },
+   {
+    "quote": "製品や工程に合わせた設備・ラインづくりを支援します",
+    "url": "https://sugiura.co/equipment-line/",
+    "pass": 1
+   },
+   {
+    "quote": "製品形状、工程、作業性、必要なサイクルを確認し、設備構成やラインレイアウトを検討します",
+    "url": "https://sugiura.co/equipment-line/",
+    "pass": 1
+   },
+   {
+    "quote": "設備から、実際の製品へ",
+    "url": "https://sugiura.co/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "トヨタテクニカルディベロップメント株式会社（TTDC）様の製品を製作しています",
+    "url": "https://sugiura.co/engineering/?case=driving-robot",
+    "pass": 1
+   },
+   {
+    "quote": "お客様から依頼を受けて製作した製品の実績を紹介します",
+    "url": "https://sugiura.co/engineering/?case=driving-robot",
+    "pass": 1
+   },
+   {
+    "quote": "当社は1939年に創業し、主に自動車業界向けのナットを中心に小物鍛造製品を製造・販売しているメーカーです",
+    "url": "https://ssc-ltd.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "愛知県内だけでなく海外にも工場を展開しており、世界中で製品を製造しています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp83179/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "お客様から依頼を頂いた製品を全く形のないところから、社内の各部署やお客様と繰り返し打ち合わせなどをして、形にしていくところが面白いです",
+    "url": "https://job.mynavi.jp/27/pc/search/corp83179/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "新規の製品を作るが故に「試作品が上手くできない」、「生産納期が間に合わない」など、困難に直面する時も多くありますが、社内の人達、お客様と協力して、一緒に製品を作り上げられた時は、周囲の人への感謝とともに、大きな達成感を味わう事が出来ます！",
+    "url": "https://job.mynavi.jp/27/pc/search/corp83179/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "その中でも、将来、自動車が変化しても残る可能性が高い製品を製造している企業を探していました",
+    "url": "https://job.mynavi.jp/27/pc/search/corp83179/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "トヨタ自動車様の全車種に当社の製品が使われています！",
+    "url": "https://job.mynavi.jp/27/pc/search/corp83179/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "1台の車に、当社の製品が数百点以上も使われているのです",
+    "url": "https://job.mynavi.jp/27/pc/search/corp83179/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "車が安全・快適に走る上で、当社の製品が重要な役割を果たしています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp83179/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "製品を生み出す瞬間からアフターフォローまで、全ての技術・機能を社内で網羅することで、トヨタ自動車様をはじめとする大手自動車メーカーからの信頼も確かなものとなっています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp83179/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "お客様のニーズに合わせた様々な製品加工（主にナット）をしています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp83179/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 杉浦産業株式会社｜兵庫県神戸市の舶用及び産業用機器製品の製造会社",
+    "url": "https://sugiurasangyo.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "HW修正やハイテン材、樹脂・カーボン・チタンなどの難素材試作に対応します",
+    "url": "https://sugiura.co/",
+    "pass": 1
+   },
+   {
+    "quote": "複合材技術や次世代焼却炉など、材料・環境の分野にも挑戦します",
+    "url": "https://sugiura.co/",
+    "pass": 1
+   },
+   {
+    "quote": "製品形状や検査内容に合わせた樹脂検具を製作します",
+    "url": "https://sugiura.co/jigs-fixtures/",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "株式会社杉浦｜自動車部品の設計・解析・試作・量産",
+    "url": "https://sugiura.co/",
+    "pass": 1
+   },
+   {
+    "quote": "設計・解析・試作から生産準備まで、一貫して支援します",
+    "url": "https://sugiura.co/",
+    "pass": 1
+   },
+   {
+    "quote": "設計・試作・製造の各部門が連携し、製品開発を支えています",
+    "url": "https://sugiura.co/",
+    "pass": 1
+   },
+   {
+    "quote": "設計・解析から試作、量産の立ち上げまで対応します",
+    "url": "https://sugiura.co/",
+    "pass": 1
+   },
+   {
+    "quote": "試作前に、課題を見つける",
+    "url": "https://sugiura.co/",
+    "pass": 1
+   },
+   {
+    "quote": "1台の試作品から開発検証モデルまで",
+    "url": "https://sugiura.co/",
+    "pass": 1
+   },
+   {
+    "quote": "HW修正やハイテン材、樹脂・カーボン・チタンなどの難素材試作に対応します",
+    "url": "https://sugiura.co/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品のものづくりを土台に、設計・解析・試作の連携を強化しています",
+    "url": "https://sugiura.co/",
+    "pass": 1
+   },
+   {
+    "quote": "試作・量産から、設備・治具・自社製品まで",
+    "url": "https://sugiura.co/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "pass": 1
+   },
+   {
+    "quote": "設計・試作・評価をつなぎ、改良を重ねます",
+    "url": "https://sugiura.co/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "新製品の企画から設計・試作・評価までを担います",
+    "url": "https://sugiura.co/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "試作・生産準備から、量産・補給まで",
+    "url": "https://sugiura.co/mass-production/",
+    "pass": 1
+   },
+   {
+    "quote": "VA・VE提案で、機能・品質・コストのバランスを試作段階から検討します",
+    "url": "https://sugiura.co/mass-production/",
+    "pass": 1
+   },
+   {
+    "quote": "試作で見つかった課題を設備・治具や工程に反映し、品質を確認しながら量産体制を整えます",
+    "url": "https://sugiura.co/mass-production/",
+    "pass": 1
+   },
+   {
+    "quote": "試作部門の強化を目的に、有限会社エスジーケーを設立",
+    "url": "https://sugiura.co/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/%E6%B2%BF%E9%9D%A9/",
+    "pass": 1
+   },
+   {
+    "quote": "試作開発室を開設し、開発・試作体制を強化",
+    "url": "https://sugiura.co/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/%E6%B2%BF%E9%9D%A9/",
+    "pass": 1
+   },
+   {
+    "quote": "新規の製品を作るが故に「試作品が上手くできない」、「生産納期が間に合わない」など、困難に直面する時も多くありますが、社内の人達、お客様と協力して、一緒に製品を作り上げられた時は、周囲の人への感謝とともに、大きな達成感を味わう事が出来ます！",
+    "url": "https://job.mynavi.jp/27/pc/search/corp83179/outline.html",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "株式会社杉浦｜自動車部品の設計・解析・試作・量産",
+    "url": "https://sugiura.co/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボット溶接量産ラインの立ち上げから、製造・品質管理まで一貫して支えます",
+    "url": "https://sugiura.co/",
+    "pass": 1
+   },
+   {
+    "quote": "治具・検具、設備・ラインの設計製作、3Dプリンター、リバースエンジニアリングに対応します",
+    "url": "https://sugiura.co/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品のものづくりを土台に、設計・解析・試作の連携を強化しています",
+    "url": "https://sugiura.co/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車産業で培った知見を活かし、シミュレーターや車両開発、次世代モビリティに取り組みます",
+    "url": "https://sugiura.co/",
+    "pass": 1
+   },
+   {
+    "quote": "試作・量産から、設備・治具・自社製品まで",
+    "url": "https://sugiura.co/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "pass": 1
+   },
+   {
+    "quote": "スポット溶接ロボット 14台",
+    "url": "https://sugiura.co/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7/",
+    "pass": 1
+   },
+   {
+    "quote": "アーク溶接ロボット 18台",
+    "url": "https://sugiura.co/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7/",
+    "pass": 1
+   },
+   {
+    "quote": "TIG溶接ロボット 2台",
+    "url": "https://sugiura.co/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7/",
+    "pass": 1
+   },
+   {
+    "quote": "マテハンロボット 3台",
+    "url": "https://sugiura.co/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品の量産から、自社製品の開発まで",
+    "url": "https://sugiura.co/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品の製造で培った経験を活かし、研究開発と自社製品の開発に取り組んでいます",
+    "url": "https://sugiura.co/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "治具に製品をセットし、ロボット溶接で部品をつくります",
+    "url": "https://sugiura.co/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "治具や設備の設計・製作、加工、ラインの電気、保全まで幅広く担当します",
+    "url": "https://sugiura.co/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "量産を見据えた設計・工程づくりから、設備・治具、品質管理、補給まで一貫して対応します",
+    "url": "https://sugiura.co/mass-production/",
+    "pass": 1
+   },
+   {
+    "quote": "量産工程に合わせた設備・治具・検具の設計製作に対応し、安定した生産の仕組みを整えます",
+    "url": "https://sugiura.co/mass-production/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス金型の形状や構造を確認し、製作・調整を通じて量産時の品質を支えます",
+    "url": "https://sugiura.co/mass-production/",
+    "pass": 1
+   },
+   {
+    "quote": "試作で見つかった課題を設備・治具や工程に反映し、品質を確認しながら量産体制を整えます",
+    "url": "https://sugiura.co/mass-production/",
+    "pass": 1
+   },
+   {
+    "quote": "治具・設備から、生産の現場を支える",
+    "url": "https://sugiura.co/engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "治具・検具、設備・ラインの設計製作、切削加工、3Dプリンター、リバースエンジニアリングに対応します",
+    "url": "https://sugiura.co/engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "位置決め、加工・組付け、精度確認に使用する治具・検具を用途に合わせて設計・製作します",
+    "url": "https://sugiura.co/engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "ドライビングロボット ペダル操作アクチュエータ",
+    "url": "https://sugiura.co/engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "設備・治具の設計・製作 / レーザー加工 / 三次元測定",
+    "url": "https://sugiura.co/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "pass": 1
+   },
+   {
+    "quote": "設備・治具などの技術部門を強化するため、株式会社杉浦を設立",
+    "url": "https://sugiura.co/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/%E6%B2%BF%E9%9D%A9/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の位置決め、加工・組付け、精度確認に使用する治具・検具を、用途や工程に合わせて設計・製作します",
+    "url": "https://sugiura.co/jigs-fixtures/",
+    "pass": 1
+   },
+   {
+    "quote": "製品形状や使用工程を確認し、必要な機能と精度を整理したうえで、治具・検具として形にしていきます",
+    "url": "https://sugiura.co/jigs-fixtures/",
+    "pass": 1
+   },
+   {
+    "quote": "設計した治具・検具を製作し、完成後は実際の使用を想定しながら調整します",
+    "url": "https://sugiura.co/jigs-fixtures/",
+    "pass": 1
+   },
+   {
+    "quote": "治具や周辺機器を含め、実際に使える形へ仕上げます",
+    "url": "https://sugiura.co/equipment-line/",
+    "pass": 1
+   },
+   {
+    "quote": "TTDC様のドライビングロボットを構成する、ペダル操作アクチュエータです",
+    "url": "https://sugiura.co/engineering/?case=driving-robot",
+    "pass": 1
+   },
+   {
+    "quote": "当社は1939年に創業し、主に自動車業界向けのナットを中心に小物鍛造製品を製造・販売しているメーカーです",
+    "url": "https://ssc-ltd.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "現在の自動車業界は、電動化やカーボンニュートラルといった大きな変化の最中にあります",
+    "url": "https://ssc-ltd.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "創立からおよそ80年トヨタ自動車様を支え続ける自動車部品メーカー",
+    "url": "https://job.mynavi.jp/27/pc/search/corp83179/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "自動車業界において、多く使われているファスナー部品のひとつ、ナット生産において業界トップクラス",
+    "url": "https://job.mynavi.jp/27/pc/search/corp83179/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "国内最大手の自動車メーカーと連携したモノづくり体制が整っています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp83179/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "自動車部品を造り続けて80年以上、もの造りの好きな人はぜひ我が社に",
+    "url": "https://job.mynavi.jp/27/pc/search/corp83179/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "自動車用ファスナー部品の営業（新規開拓、販路拡大活動）をしています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp83179/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "トヨタグループを中心に自動車の様々な部位に使用されるファスナー部品（主にナット）の開発から、受注、生産までの窓口業務を行っています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp83179/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "トヨタ自動車様と直接取引をしており、風通しの良い雰囲気にひかれました",
+    "url": "https://job.mynavi.jp/27/pc/search/corp83179/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "就職活動を始めるとき、愛知生まれ、愛知育ちという事もあり、自動車メーカーへの就職を希望していました",
+    "url": "https://job.mynavi.jp/27/pc/search/corp83179/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "その中でも、将来、自動車が変化しても残る可能性が高い製品を製造している企業を探していました",
+    "url": "https://job.mynavi.jp/27/pc/search/corp83179/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "その中で、トヨタ自動車様向けに圧倒的なシェアを誇り、自動車の生産に必要不可欠なねじを製造している、杉浦製作所に魅力を感じました",
+    "url": "https://job.mynavi.jp/27/pc/search/corp83179/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "数ミリの小さなねじから、タイヤを止める重要なねじまで、同じねじでも使用される部位が幅広く、様々な観点から自動車作りに携われる点も他の自動車メーカーには無い面白さだと感じています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp83179/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "トヨタ自動車様の全車種に当社の製品が使われています！",
+    "url": "https://job.mynavi.jp/27/pc/search/corp83179/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "小さな部品ではありますが、自動車の各パーツを繋ぐ大変重要な役割を持っています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp83179/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "製品を生み出す瞬間からアフターフォローまで、全ての技術・機能を社内で網羅することで、トヨタ自動車様をはじめとする大手自動車メーカーからの信頼も確かなものとなっています",
+    "url": "https://job.mynavi.jp/27/pc/search/corp83179/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "・トヨタTier1企業（トヨタ自動車様の一次下請け企業）",
+    "url": "https://job.mynavi.jp/27/pc/search/corp83179/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "(名)杉浦製作所を創立 トヨタ自動車との取引を開始",
+    "url": "https://job.mynavi.jp/27/pc/search/corp83179/outline.html",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "治具・検具、設備・ラインの設計製作、3Dプリンター、リバースエンジニアリングに対応します",
+    "url": "https://sugiura.co/",
+    "pass": 1
+   },
+   {
+    "quote": "設計から加工、造形、測定まで",
+    "url": "https://sugiura.co/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7/",
+    "pass": 1
+   },
+   {
+    "quote": "03 造形・成形",
+    "url": "https://sugiura.co/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンター用データ処理",
+    "url": "https://sugiura.co/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7/",
+    "pass": 1
+   },
+   {
+    "quote": "汎用ラジアルボール盤 AMK-11C",
+    "url": "https://sugiura.co/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンター Agilista-3200",
+    "url": "https://sugiura.co/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンター / AM",
+    "url": "https://sugiura.co/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7/",
+    "pass": 1
+   },
+   {
+    "quote": "2台 / 金属造形",
+    "url": "https://sugiura.co/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7/",
+    "pass": 1
+   },
+   {
+    "quote": "1台 / 金属造形",
+    "url": "https://sugiura.co/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7/",
+    "pass": 1
+   },
+   {
+    "quote": "2台 / Carbon造形",
+    "url": "https://sugiura.co/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7/",
+    "pass": 1
+   },
+   {
+    "quote": "1台 / 光造形",
+    "url": "https://sugiura.co/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7/",
+    "pass": 1
+   },
+   {
+    "quote": "2台 / 光造形",
+    "url": "https://sugiura.co/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7/",
+    "pass": 1
+   },
+   {
+    "quote": "3台 / 粉末造形",
+    "url": "https://sugiura.co/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7/",
+    "pass": 1
+   },
+   {
+    "quote": "1台 / 粉末造形",
+    "url": "https://sugiura.co/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7/",
+    "pass": 1
+   },
+   {
+    "quote": "1台 / 3Dプリンター",
+    "url": "https://sugiura.co/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7/",
+    "pass": 1
+   },
+   {
+    "quote": "Amolsys M150",
+    "url": "https://sugiura.co/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7/",
+    "pass": 1
+   },
+   {
+    "quote": "治具・検具、設備・ラインの設計製作、切削加工、3Dプリンター、リバースエンジニアリングに対応します",
+    "url": "https://sugiura.co/engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンター",
+    "url": "https://sugiura.co/engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "粉末造形・インクジェット・FDM・金属造形・光造形の5方式に対応します",
+    "url": "https://sugiura.co/engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "生産拠点のSUNRIGHT AMERICA,Incを設立",
+    "url": "https://job.mynavi.jp/27/pc/search/corp83179/outline.html",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "仕事内容・募集条件についてのお問い合わせも受け付けています",
+    "url": "https://sugiura.co/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "E-mail： yusuke-odai@ssc-ltd.co.jp",
+    "url": "https://job.mynavi.jp/27/pc/search/corp83179/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 杉浦産業株式会社｜兵庫県神戸市の舶用及び産業用機器製品の製造会社",
+    "url": "https://sugiurasangyo.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "当サイトからのお問い合わせは、",
+    "url": "https://sugiurasangyo.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "担当者が確認し、メールまたはお電話にて、",
+    "url": "https://sugiurasangyo.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社概要 ｜愛知県西尾市のナット・ボルトメーカー株式会社 ... — 会社概要 ｜愛知県西尾市のナット・ボルトメーカー株式会社 ... 株式会社 杉浦製作所 https://ssc-ltd.co.jp > about",
+    "url": "https://ssc-ltd.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 株式会社杉浦 — 会社概要 - 株式会社杉浦 株式会社杉浦 https://sugiura.co > 会社概要",
+    "url": "https://sugiura.co/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "pass": 3
+   },
+   {
+    "quote": "(株) 杉浦 製作所の新卒採用・ 会社概要 | マイナビ2027 — (株) 杉浦 製作所の新卒採用・ 会社概要 | マイナビ2027 マイナビ https://job.mynavi.jp > search > corp83179 > outline",
+    "url": "https://job.mynavi.jp/27/pc/search/corp83179/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 杉浦 製作所の 会社概要 ・製品情報 | Metoree — 株式会社 杉浦 製作所の 会社概要 ・製品情報 | Metoree Metoree https://metoree.com > 会社一覧",
+    "url": "https://metoree.com/companies/7391/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社杉浦 の転職・企業 概要 - doda — 株式 会社杉浦 の転職・企業 概要 - doda doda https://doda.jp > View > Company > j_id__10007316148",
+    "url": "https://doda.jp/DodaFront/View/Company/j_id__10007316148/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社杉浦 — お問い合わせ - 株式会社杉浦 株式会社杉浦 https://sugiura.co > お問い合わせ",
+    "url": "https://sugiura.co/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 杉浦製陶株式会社 — お問い合わせ - 杉浦製陶株式会社 sugytile.com https://sugytile.com > inquiry",
+    "url": "https://sugytile.com/inquiry",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 杉浦 産業株式会社｜兵庫県神戸市の舶用及び ... — お問い合わせ - 杉浦 産業株式会社｜兵庫県神戸市の舶用及び ... sugiurasangyo.co.jp https://sugiurasangyo.co.jp > contact",
+    "url": "https://sugiurasangyo.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ ｜医療法人初音会 杉浦 医院 — お問い合わせ ｜医療法人初音会 杉浦 医院 医療法人初音会 杉浦医院 https://sugiura-iin.jp > pages",
+    "url": "https://sugiura-iin.jp/pages/7/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 愛櫻 | 三河みりん | 杉浦 味淋株式会社 — お問い合わせ | 愛櫻 | 三河みりん | 杉浦 味淋株式会社 杉浦味淋株式会社 https://www.mirinya.com > form_inquiry",
+    "url": "https://www.mirinya.com/form_inquiry/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "杉浦 真弓 SUZY - note 杉浦 真弓 SUZY - note note https://note.com > mayu02412",
+    "url": "https://note.com/mayu02412",
+    "pass": 3
+   },
+   {
+    "quote": "杉浦 圭 - note 杉浦 圭 - note note https://note.com > muchimuchi_bmen",
+    "url": "https://note.com/muchimuchi_bmen",
+    "pass": 3
+   },
+   {
+    "quote": "第1回 杉浦 さやかの 趣味は絵日記です - web TRIPPER 第1回 杉浦 さやかの 趣味は絵日記です - web TRIPPER note.com https://note.com > ...",
+    "url": "https://note.com/wt1995/n/ne477a3d0bec4",
+    "pass": 3
+   },
+   {
+    "quote": "杉浦 元（Hajime Sugiura） - note 杉浦 元（Hajime Sugiura） - note note https://note.com > hajime_sugiura",
+    "url": "https://note.com/hajime_sugiura",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "3/20.21 岡本佳子人生ギャラリー「今日も佳き日に」",
+    "url": "https://note.com/mayu02412",
+    "pass": 3
+   },
+   {
+    "quote": "【11月の月報】書き方も見せ方も、試行錯誤しまくった月",
+    "url": "https://note.com/muchimuchi_bmen",
+    "pass": 3
+   },
+   {
+    "quote": "「よくわからない人」と言われがちなので、自分の取扱説明書を書きました",
+    "url": "https://note.com/muchimuchi_bmen",
+    "pass": 3
+   },
+   {
+    "quote": "駄菓子屋で当てた謎のおもちゃを解明してください",
+    "url": "https://note.com/muchimuchi_bmen",
+    "pass": 3
+   },
+   {
+    "quote": "【10月の月報】フリーランス4年目にしてやっと本格的な「交流」を体験",
+    "url": "https://note.com/muchimuchi_bmen",
+    "pass": 3
+   },
+   {
+    "quote": "ネット検索だけで終わらせない、ビジネス記事のリサーチ実践法",
+    "url": "https://note.com/muchimuchi_bmen",
+    "pass": 3
+   },
+   {
+    "quote": "第1回 杉浦さやかの 趣味は絵日記です｜web TRIPPER",
+    "url": "https://webtripper.jp/n/ne477a3d0bec4?gs=7a854a91bd431927d9d603e7a42c1ef1",
+    "pass": 3
+   },
+   {
+    "quote": "人気イラストレーター・杉浦さやかさんの新連載です。",
+    "url": "https://webtripper.jp/n/ne477a3d0bec4?gs=7a854a91bd431927d9d603e7a42c1ef1",
+    "pass": 3
+   },
+   {
+    "quote": "日記歴40年超え、現在は5種類の日記をつける杉浦さんが、「絵日記」の楽しさを熱く語ります。イラストを描くポイントもお伝えします。",
+    "url": "https://webtripper.jp/n/ne477a3d0bec4?gs=7a854a91bd431927d9d603e7a42c1ef1",
+    "pass": 3
+   },
+   {
+    "quote": "10歳から日記をつけはじめ（不定期にだけど）、日記歴は40年超え。中一の娘を送り出して朝ドラを見て、デスクに座って前日の日記を書くことから、私の仕事はスタートします。",
+    "url": "https://webtripper.jp/n/ne477a3d0bec4?gs=7a854a91bd431927d9d603e7a42c1ef1",
+    "pass": 3
+   },
+   {
+    "quote": "ここ2年は ①スケジュール帳日記 ②食べもの日記 ③いいこと日記 ④買いもの日記 ⑤スクラップ日記 の５本立て。買いもの日記は買いものした時だけ（食品以外）、スクラップ日記も出かけた時に収集物をほぼ貼るだけで、毎日書くのは3冊。どれも書くスペースは小さいので、3冊で10分ほどで済むもの。全部絵日記で、読み返すときに楽しいので必ず色も入れます。これが、仕事のウォーミングアップのような感じになっています。",
+    "url": "https://webtripper.jp/n/ne477a3d0bec4?gs=7a854a91bd431927d9d603e7a42c1ef1",
+    "pass": 3
+   },
+   {
+    "quote": "今回はご挨拶がわりに私の日記帳をご紹介します。",
+    "url": "https://webtripper.jp/n/ne477a3d0bec4?gs=7a854a91bd431927d9d603e7a42c1ef1",
+    "pass": 3
+   },
+   {
+    "quote": "それぞれの日記の中身。スクラップ日記はお出かけの収集物をほぼ貼るだけ。",
+    "url": "https://webtripper.jp/n/ne477a3d0bec4?gs=7a854a91bd431927d9d603e7a42c1ef1",
+    "pass": 3
+   },
+   {
+    "quote": "買いもの日記は食べもの日記と同じノート。110円ノート、優秀。",
+    "url": "https://webtripper.jp/n/ne477a3d0bec4?gs=7a854a91bd431927d9d603e7a42c1ef1",
+    "pass": 3
+   },
+   {
+    "quote": "杉浦 元（Hajime Sugiura）｜note",
+    "url": "https://note.com/hajime_sugiura",
+    "pass": 3
+   },
+   {
+    "quote": "「ありがとう」で終わる設計を、27年後に検証してみた",
+    "url": "https://note.com/hajime_sugiura",
+    "pass": 3
+   },
+   {
+    "quote": "人は、なぜ誰かのために動くのか。「ありがとうラボ」をはじめます",
+    "url": "https://note.com/hajime_sugiura",
+    "pass": 3
+   },
+   {
+    "quote": "「コミュニティを制する会社が、次の時代のビジネスを制する」――なぜOKWEBは、Community Techという市場を自分たちで定義するのか",
+    "url": "https://note.com/hajime_sugiura",
+    "pass": 3
+   },
+   {
+    "quote": "「共創共同体を制する会社が、次の時代のビジネスを制する」 なぜOKWEBは、JINENと一緒になるのか",
+    "url": "https://note.com/hajime_sugiura",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Daisuke Sugiura 杉浦 大介 (@daisukesugiura) / X Daisuke Sugiura 杉浦 大介 (@daisukesugiura) / X X https://x.com > daisukesugiura",
+    "url": "https://x.com/daisukesugiura",
+    "pass": 3
+   },
+   {
+    "quote": "Sugiura.Daisuke 杉浦 大輔 (@DaisukeKoeln) / X Sugiura.Daisuke 杉浦 大輔 (@DaisukeKoeln) / X X https://x.com > DaisukeKoeln",
+    "url": "https://x.com/DaisukeKoeln",
+    "pass": 3
+   },
+   {
+    "quote": "杉浦 佑成 (@dtg8zdca) / X 杉浦 佑成 (@dtg8zdca) / X X https://x.com > ...",
+    "url": "https://x.com/dtg8zdca",
+    "pass": 3
+   },
+   {
+    "quote": "Replies by Daisuke Sugiura 杉浦 大介 (@daisukesugiura) / X Replies by Daisuke Sugiura 杉浦 大介 (@daisukesugiura) / X X https://x.com > daisukesugiura > with_replies",
+    "url": "https://x.com/daisukesugiura/with_replies",
+    "pass": 3
+   },
+   {
+    "quote": "Yayoi SUGIURA | 杉浦 弥生 (@yayoi_s) / X Yayoi SUGIURA | 杉浦 弥生 (@yayoi_s) / X X https://x.com > yayoi_s",
+    "url": "https://x.com/yayoi_s",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "杉浦 祥 - Blocq, Inc. 共同創業者兼CEO - LinkedIn 杉浦 祥 - Blocq, Inc. 共同創業者兼CEO - LinkedIn LinkedIn https://www.linkedin.com > ...",
+    "url": "https://www.linkedin.com/in/sho-sugiura-27608725b/ja",
+    "pass": 3
+   },
+   {
+    "quote": "杉浦 瑞紀 - KPMG Strategy/Deal Advisory - IT M&A Service 杉浦 瑞紀 - KPMG Strategy/Deal Advisory - IT M&A Service LinkedIn https://www.linkedin.com > ...",
+    "url": "https://www.linkedin.com/in/mizuki-sugiura-kaneko-601b1318a/ja",
+    "pass": 3
+   },
+   {
+    "quote": "杉浦 宏 - Global Finance Director - LinkedIn 杉浦 宏 - Global Finance Director - LinkedIn LinkedIn https://jp.linkedin.com > 宏-杉浦-256711161",
+    "url": "https://jp.linkedin.com/in/%E5%AE%8F-%E6%9D%89%E6%B5%A6-256711161",
+    "pass": 3
+   },
+   {
+    "quote": "70+ \" 杉浦 \" profiles - LinkedIn 70+ \" 杉浦 \" profiles - LinkedIn LinkedIn https://www.linkedin.com > pub > dir > 杉浦",
+    "url": "https://www.linkedin.com/pub/dir/%E6%9D%89%E6%B5%A6/+",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "杉浦 恵一 (@sugiurakeiichi) - Facebook 杉浦 恵一 (@sugiurakeiichi) - Facebook Facebook https://www.facebook.com > ... > コメディアン",
+    "url": "https://www.facebook.com/sugiurakeiichi/?locale=ja_JP",
+    "pass": 3
+   },
+   {
+    "quote": "Tsukasa 杉浦 司 (@tsukasa0420ff) - Facebook Tsukasa 杉浦 司 (@tsukasa0420ff) - Facebook Facebook https://www.facebook.com > Pages > Public figure > Athlete",
+    "url": "https://www.facebook.com/tsukasa0420ff/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://sugiura.co/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sugiura.co/related-business/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sugiura.co/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sugiura.co/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sugiura.co/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sugiura.co/mass-production/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sugiura.co/engineering/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sugiura.co/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sugiura.co/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/%E6%B2%BF%E9%9D%A9/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sugiura.co/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/%E8%A8%AD%E5%82%99%E4%B8%80%E8%A6%A7/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sugiura.co/jigs-fixtures/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sugiura.co/equipment-line/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sugiura.co/machining/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sugiura.co/engineering/?case=driving-robot",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sugiura.co/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://sugiura.co/wp-content/themes/sugiura-theme/assets/images/update-v530/slush-product-opt560.webp?v=5.76",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://sugiura.co/wp-content/themes/sugiura-theme/assets/images/mass-production/hero-flow-v492.svg?v=5.76",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://sugiura.co/wp-content/themes/sugiura-theme/assets/images/mass-production/startup-v415.webp?v=5.76",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://sugiura.co/wp-content/themes/sugiura-theme/assets/images/mass-production/equipment-v433.webp?v=5.76",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://sugiura.co/wp-content/themes/sugiura-theme/assets/images/mass-production/hero-v416.webp?v=5.76",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://sugiura.co/wp-content/themes/sugiura-theme/assets/images/mass-production/mold-die-v476-opt560.webp?v=5.76",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://sugiura.co/wp-content/themes/sugiura-theme/assets/images/mass-production/weld-macro-v415.webp?v=5.76",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/download/1955-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/10134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ssc-ltd.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://job.mynavi.jp/27/pc/search/corp83179/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sugytile.com/inquiry",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://sugiurasangyo.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/mayu02412",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/muchimuchi_bmen",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webtripper.jp/n/ne477a3d0bec4?gs=7a854a91bd431927d9d603e7a42c1ef1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/daisukesugiura",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/DaisukeKoeln",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/dtg8zdca",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/sho-sugiura-27608725b/ja",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/mizuki-sugiura-kaneko-601b1318a/ja",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/%E5%AE%8F-%E6%9D%89%E6%B5%A6-256711161",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/pub/dir/%E6%9D%89%E6%B5%A6/+",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/sugiurakeiichi/?locale=ja_JP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/tsukasa0420ff/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/hajime_sugiura",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/daisukesugiura",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/daisukesugiura/with_replies",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/yayoi_s",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "杉浦 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/download/1955-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.zen.co.jp/",
+    "https://shinko56.com/plastic.html",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://kakounosusume.com/product/epomold/",
+    "https://sugiura.co/prototype/",
+    "https://www.xeffect.com/small/",
+    "https://www.sugihara-s.co.jp/archives/1936"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "杉浦 会社概要 事業内容",
+   "results": [
+    "https://ssc-ltd.co.jp/about/",
+    "https://sugiura.co/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81/",
+    "https://job.mynavi.jp/27/pc/search/corp83179/outline.html",
+    "https://metoree.com/companies/7391/",
+    "https://doda.jp/DodaFront/View/Company/j_id__10007316148/",
+    "https://compalyze.co.jp/company/3180302001543",
+    "https://www.sugi-net.co.jp/company/profile.html",
+    "https://www.kamisugiura.co.jp/about/",
+    "https://mono.ipros.com/company/detail/2045159/",
+    "https://sugiura-kogyo.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "杉浦 お問い合わせ メール",
+   "results": [
+    "https://sugiura.co/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+    "https://sugytile.com/inquiry",
+    "https://sugiurasangyo.co.jp/contact/",
+    "https://sugiura-iin.jp/pages/7/",
+    "https://www.mirinya.com/form_inquiry/",
+    "https://www.junshoten.jp/inquiry.html",
+    "https://www.social-insurance.jp/inquiry",
+    "https://sugiura-kogyo.co.jp/contact/",
+    "https://www.sugiura.net/contact.html",
+    "https://www.sugiura-ltd.jp/inquiry/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com 杉浦",
+   "results": [
+    "https://note.com/totoshi",
+    "https://note.com/mayu02412",
+    "https://note.com/muchimuchi_bmen",
+    "https://note.com/wt1995/n/ne477a3d0bec4",
+    "https://note.com/hajime_sugiura",
+    "https://note.com/fkiutd_official/n/n4946c6546a23",
+    "https://note.com/sugiula",
+    "https://note.com/mike_osugi",
+    "https://note.com/hiro__0415",
+    "https://note.com/sznsz46/n/nb5bb87cc1c07"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:x.com 杉浦",
+   "results": [
+    "https://x.com/daisukesugiura",
+    "https://x.com/noah_sugiura",
+    "https://x.com/DaisukeKoeln",
+    "https://x.com/dtg8zdca",
+    "https://x.com/daisukesugiura/with_replies",
+    "https://x.com/sugiura_jirou",
+    "https://x.com/sugiura_nikkei",
+    "https://x.com/SugiuraMitsuru",
+    "https://x.com/kyonpei11zwe",
+    "https://x.com/sugiuratakao"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:linkedin.com 杉浦",
+   "results": [
+    "https://www.linkedin.com/in/sho-sugiura-27608725b/ja",
+    "https://www.linkedin.com/in/mizuki-sugiura-kaneko-601b1318a/ja",
+    "https://jp.linkedin.com/in/%E5%AE%8F-%E6%9D%89%E6%B5%A6-256711161",
+    "https://www.linkedin.com/pub/dir/%E6%9D%89%E6%B5%A6/+",
+    "https://jp.linkedin.com/in/%E6%9D%89%E6%B5%A6-%E5%AE%9C%E4%BF%AE-takanao-sugiura-b86005b6",
+    "https://ca.linkedin.com/in/dai-sugiura/ja",
+    "https://www.linkedin.com/pub/dir/Ai/Sugiura",
+    "https://jp.linkedin.com/in/masashi-sugiura",
+    "https://www.linkedin.com/in/kokoro-sugiura29/ja",
+    "https://jp.linkedin.com/in/杉浦-宜修-takanao-sugiura-b86005b6"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com 杉浦",
+   "results": [
+    "https://www.facebook.com/tomio.sugiura.50/",
+    "https://www.facebook.com/miyuki.sugiura.1/",
+    "https://www.facebook.com/sugiurakeiichi/?locale=ja_JP",
+    "https://www.facebook.com/tsukasa0420ff/",
+    "https://www.facebook.com/kiyotsumi.sugiura/",
+    "https://www.facebook.com/Robertico69/",
+    "https://www.facebook.com/cool.love.island/",
+    "https://www.facebook.com/shuntaro.sugiura/",
+    "https://www.facebook.com/sgiur/?locale=ja_JP",
+    "https://secure.facebook.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "杉浦 note 社長",
+   "results": [
+    "https://note.com/totoshi",
+    "https://note.com/totoshi/n/nedb30900eb27",
+    "https://note.com/hajime_sugiura",
+    "https://note.com/totoshi/n/n032fb75de567",
+    "https://note.jp/n/nd00afbc16c2c",
+    "https://agenda-note.com/brands/detail/id=8933",
+    "https://x.com/sugicham103",
+    "https://note.com/js2020",
+    "https://note.com/siva_hd",
+    "https://note.com/prophix"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "杉浦 X 投稿",
+   "results": [
+    "https://x.com/daisukesugiura",
+    "https://x.com/daisukesugiura/with_replies",
+    "https://www.instagram.com/sugiurataiyou_official/?hl=ja",
+    "https://x.com/yayoi_s",
+    "https://x.com/daisukesugiura/status/1841213004328694154",
+    "https://www.instagram.com/p/DKMp7RrBa2a/",
+    "https://ameblo.jp/miyuki-sugiura/",
+    "https://x.com/TakayukiSugiura/status/2127722275642450403",
+    "https://x.com/Sugiura3_jp",
+    "https://search.yahoo.co.jp/realtime/search/杉浦?ei=UTF-8"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式15頁／PDF・画像7件／外部23頁・検索9回）",
+  "事業内容": "記載なし（3回確認済み：公式15頁／PDF・画像7件／外部23頁・検索9回）",
+  "代表者": "記載なし（3回確認済み：公式15頁／PDF・画像7件／外部23頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式15頁／PDF・画像7件／外部23頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式15頁／PDF・画像7件／外部23頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式15頁／PDF・画像7件／外部23頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式15頁／PDF・画像7件／外部23頁・検索9回）"
+ }
+}

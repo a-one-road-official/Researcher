@@ -1,0 +1,516 @@
+{
+ "name": "Technofour",
+ "aliases": [],
+ "context": "旧営業リスト｜Inspection / Quality / NDT｜AI送信済み",
+ "researched_at": "2026-12-01T14:09:00.698813+00:00",
+ "official_url": "https://www.technofour.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Flagship Products from Technofour",
+    "url": "https://www.technofour.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Top-of-the-line Industry 4.0 ready system for inspection of metal tubes, bars and wires for surface defects. Simultaneous multi-frequency option and proprietary D3 signal processing make for enhanced inspection.",
+    "url": "https://www.technofour.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Specially designed to inspect bright or black bars or seamless tubes for longitudinal defects. Can be combined with an encircling channel for comprehensive inspection.",
+    "url": "https://www.technofour.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Finished components can be scanned by a probe as the components rotate, thus inspecting the entire surface helically. Automation can be customized.",
+    "url": "https://www.technofour.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Please visit Products Page for dozens of offerings in ECT, UT, MFL, MBE, MHL",
+    "url": "https://www.technofour.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Düsseldorf, 13 to 17 April",
+    "url": "https://www.technofour.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Visit us at Tube 2024, Düsseldorf, 15 to 19 April",
+    "url": "https://www.technofour.com/",
+    "pass": 1
+   },
+   {
+    "quote": "More than fifty years ago, four green youngsters fresh out of India’s premier engineering school, IIT Bombay, got their heads together and set forth on a daunting task. Their mission: to design and build a whole range of world class sophisticated Eddy Current non-destructive test systems.",
+    "url": "https://www.technofour.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Today the Technofour group takes pride in their products. Apart from arguably the best Eddy Current NDT systems in the world, the group has three other major lines of business: Highly sophisticated metal detectors for pharmaceutical, cosmetic, food and other industries; Check-weigher systems and mechanical handling systems and robotics.",
+    "url": "https://www.technofour.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Technofour have now diversified into Ultrasonic NDT systems, Magnetic Flux Leakage systems as well as Barkhausen Emission Analyzers. Technofour take pride in introducing the World’s smallest credit card sized Eddy Current instrument – the EddyUSB, Ultrasonic flaw detector UTUSB and the World’s first Bluetooth enabled instrument, the EddyBLU.",
+    "url": "https://www.technofour.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Technofour Group Presence Around the World",
+    "url": "https://www.technofour.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Technofour Group Presence",
+    "url": "https://www.technofour.com/about/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Industrial Applications",
+    "url": "https://www.technofour.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Aeronautics and Aerospace",
+    "url": "https://www.technofour.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Applications",
+    "url": "https://www.technofour.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Aeronautics and Aerospace",
+    "url": "https://www.technofour.com/about/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "This credit card sized instrument is a full-featured ultrasonic flaw detector, using a laptop for control and display. It boasts of a bipolar square pulser, Tone bursts, Time-compensated gain and much more.",
+    "url": "https://www.technofour.com/",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "株式会社テクノフォー［ Techno Four Ltd. ］",
+    "url": "https://www.techno4.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "導入事例 | 事例紹介｜株式会社テクノフォー［ Techno Four Ltd. ］",
+    "url": "https://www.techno4.jp/case/ca/case_study/",
+    "pass": 3
+   },
+   {
+    "quote": "【東京エレクトロンデバイス様】PCN業務の負担を軽減し、営業が本来の業務に集中できるように",
+    "url": "https://www.techno4.jp/case/ca/case_study/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Home TECHNOFOUR — From humble beginning in the year 1972, with a single frequency metal sorter, to a wall-to-wall range of Eddy Current non-destructive test systems, Ultrasonic systems, Magnetic Flux Leakage system, Magnetic Hysteresis Loop and Barkhausen Emission instrument: Technofour has come a long way.",
+    "url": "https://www.technofour.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Overview TECHNOFOUR — Primary Steel, Seamless and Welded Tubes Industry, Automotive Industry, Aeronautics and Aerospace Industry, Power Generation Industry etc.",
+    "url": "https://www.technofour.com/overview/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社テクノフォー[ Techno Four Ltd. ] — 業界に専門特化することで、各社様から得たノウハウを製品に細かく反映。 製品導入後も継続的に機能アップを続けます。 社内にノウハウが蓄積されているため業界慣習や用語の説明は不要です。 ダイレクトに開発スピードに反映します。",
+    "url": "https://www.techno4.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "導入事例 | 事例紹介｜株式会社テクノフォー[ Techno Four Ltd. ] — May 24, 2021 · 導入事例 | テクノフォーは、100%自社開発の統合計画システムを駆使し、エレクトロニクス商社＆半導体商社向け、組み立て型製造業向けのITソリューションを提供。 需要と供給のバランスはもちろん、経営全体の最適化を図ります。",
+    "url": "https://www.techno4.jp/case/ca/case_study/",
+    "pass": 3
+   },
+   {
+    "quote": "Home TECHNOFOUR — Technofour non-destructive test systems: Eddy Current, Ultrasonic, MFL, Barkhausen, Metal Sorting with Harmonic Analysis and more..",
+    "url": "https://www.technofour.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Kohichi Matsuoka - Business operation advisor - Technofour ... — Developped various business applicaton systems and fanned them out to Japan headquater and semiconductor plants. Some of the SCM related systems were installed globally.",
+    "url": "https://www.linkedin.com/pub/dir/kohichi/matsuoka",
+    "pass": 3
+   },
+   {
+    "quote": "Technofour — Company Profile | The Company Check — Technofour is identified as a manufacturer of switchgear products and a provider of solar rooftop installations, with a focus on maintaining high quality through ISO 9001:2015 certification.",
+    "url": "https://www.thecompanycheck.com/company/b/technofour/n2e7qhkhd7tfjdvat",
+    "pass": 3
+   },
+   {
+    "quote": "Overview TECHNOFOUR — Hands-on experience on Eddy Current, Ultrasonics, Magnetic Hysteresis Loop, Barkhausen Emission equipement.",
+    "url": "https://www.technofour.com/overview/",
+    "pass": 3
+   },
+   {
+    "quote": "Technofour Electronics Pvt. Ltd. — TEPL is a leading manufacturer and exporter of Metal Detection Systems, Pharmaceutical Dedusters and Checkweigher Systems in India.",
+    "url": "https://teplindia.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Technofour — Company Profile | The Company Check — From early-stage startups to large enterprises, discover ownership, leadership, funding, financials, acquisitions, and market signals — all in one powerful platform.",
+    "url": "https://www.thecompanycheck.com/company/b/technofour/n2e7qhkhd7tfjdvat",
+    "pass": 3
+   },
+   {
+    "quote": "Technofour - Crunchbase Company Profile & FundingTechnofour Electronics - Crunchbase Company Profile & FundingShift4 Payments (FOUR) Revenue 2018-2026 - Stock AnalysisTechnofour - Overview, News & Similar companies | ZoomInfo.comTechnofour Electronics Pvt Ltd Company Profile - India ... - EMISAI assistant startup Town nabs unicorn valuation 4 months ... — Technofour manufactures harmonic analysis,",
+    "url": "https://www.crunchbase.com/organization/technofour",
+    "pass": 3
+   },
+   {
+    "quote": "Technofour Electronics - Crunchbase Company Profile & Funding — IT Spend $8.8M This year, Technofour Electronics is projected to spend $8.8M on IT, according to Aberdeen.",
+    "url": "https://www.crunchbase.com/organization/technofour-electronics",
+    "pass": 3
+   },
+   {
+    "quote": "Technofour - Overview, News & Similar companies | ZoomInfo.com — View Technofour (www.technofour.com) location in Maharashtra, India , revenue, industry and description. Find related and similar companies as well as employees by title and much more.",
+    "url": "https://www.zoominfo.com/c/technofour/37716379",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Technofour - LinkedIn Technofour | 289 followers on LinkedIn. We are well-known manufacturer & supplier of Rotoprobe-EX Eddy Current Test System, INSIS-EX Eddy Current Test System, Multifect-EX Eddy Current Tester ...",
+    "url": "https://www.linkedin.com/company/technofour",
+    "pass": 3
+   },
+   {
+    "quote": "Technofour Electronics Pvt Ltd - LinkedIn Technofour Electronics Pvt. Ltd. is a Product Inspection solutions provider serving manufacturers across India, with expertise in improving product quality, safety, compliance, and production ...",
+    "url": "https://www.linkedin.com/company/technofour-electronics",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Technofour Electronics Pvt. Ltd. | Pune - Facebook Jan 27, 2026 · 🎉 What an amazing start to Day 1 at the Indian Ice Cream Expo 2025! 🍦 Team Technofour Electronics Pvt. Ltd. (TEPL) had a wonderful time connecting with so many passionate professionals and visitors today. We’re all set for two more exciting days to showcase our latest innovations – 💡 MD Conveyor | ⚙️ Checkweigher CW 1200 | 🌟 GF Syst",
+    "url": "https://www.facebook.com/p/Technofour-Electronics-Pvt-Ltd-100089133736972/",
+    "pass": 3
+   },
+   {
+    "quote": "Technofour Technofour - Facebook Technofour Technofour is on Facebook. Join Facebook to connect with Technofour Technofour and others you may know. Facebook gives people the power to share and makes the world more open and connected.",
+    "url": "https://www.facebook.com/61557618570547/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.technofour.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.technofour.com/about/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.techno4.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.techno4.jp/case/ca/case_study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner-prop.com/lab/partner-business/agency/256/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/t2_international_corp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://distymap.com/distributors",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/pub/dir/kohichi/matsuoka",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/technofour/n2e7qhkhd7tfjdvat",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://upcloud.com/global/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/technofour/n2e7qhkhd7tfjdvat",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/technofour",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/technofour-electronics",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://stockanalysis.com/stocks/four/revenue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/technofour",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/technofour-electronics",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Technofour-Electronics-Pvt-Ltd-100089133736972/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/61557618570547/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Technofour 日本 導入",
+   "results": [
+    "https://www.technofour.com/",
+    "https://www.technofour.com/overview/",
+    "https://www.techno4.jp/",
+    "https://www.techno4.jp/case/ca/case_study/",
+    "https://tier4.co.jp/updates",
+    "https://www.itmedia.co.jp/business/articles/2609/27/news009.html",
+    "https://www.nippon.com/ja/articles/-/58160"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Technofour 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.technofour.com/",
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://www.instagram.com/t2_international_corp/",
+    "https://distymap.com/distributors",
+    "https://metoree.com/companies/6153/distributors/",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=2028",
+    "https://www.jetro.go.jp/world/qa/04A-000912.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Technofour Japan",
+   "results": [
+    "https://www.technofour.com/",
+    "https://www.linkedin.com/pub/dir/kohichi/matsuoka",
+    "https://www.thecompanycheck.com/company/b/technofour/n2e7qhkhd7tfjdvat",
+    "https://www.technofour.com/overview/",
+    "https://teplindia.com/",
+    "https://www.techno4.jp/",
+    "https://www.techno4.jp/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Technofour manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Technofour white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://upcloud.com/partner-program/",
+    "https://www.logicmonitor.com/partners",
+    "https://partners.adobe.com/digitalexperience/",
+    "https://www.salesforce.com/partners/become-a-partner/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Technofour founded funding employees revenue",
+   "results": [
+    "https://www.thecompanycheck.com/company/b/technofour/n2e7qhkhd7tfjdvat",
+    "https://www.crunchbase.com/organization/technofour",
+    "https://www.crunchbase.com/organization/technofour-electronics",
+    "https://stockanalysis.com/stocks/four/revenue/",
+    "https://www.zoominfo.com/c/technofour/37716379",
+    "https://www.emis.com/php/company-profile/IN/Technofour_Electronics_Pvt_Ltd_en_6546521.html",
+    "https://techcrunch.com/2026/10/19/ai-assistant-startup-town-nabs-unicorn-valuation-four-months-after-launch/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Technofour",
+   "results": [
+    "https://note.com/diparururun",
+    "https://note.com/dashboard",
+    "https://note.com/winracingclub",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/yk7yuki/n/n07588411a2fa",
+    "https://note.com/hayakawagomi/n/n682bacc31330"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Technofour",
+   "results": [
+    "https://x.com/",
+    "https://jf.x.com/images/media-preview/2124004883745693996",
+    "https://blog.x.com/en/product/introducing-a-new-twitter-dot-com",
+    "https://about.x.com/en",
+    "https://help.x.com/en",
+    "https://x.com/9527NIMO",
+    "https://help.x.com/zh-cn/managing-your-account"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Technofour",
+   "results": [
+    "https://www.linkedin.com/company/technofour",
+    "https://www.linkedin.com/company/technofour-electronics",
+    "https://in.linkedin.com/company/techfourtechnologys",
+    "https://in.linkedin.com/company/techfourengineerings",
+    "https://www.linkedin.com/company/techfourengineerings",
+    "https://in.linkedin.com/in/uday-godbole-884422b0",
+    "https://www.linkedin.com/posts/technofour-electronics_leading-the-way-in-product-checking-solutions-activity-7244935927343566848-j0Lg"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Technofour",
+   "results": [
+    "https://www.facebook.com/p/Technofour-Electronics-Pvt-Ltd-100089133736972/",
+    "https://www.facebook.com/61557618570547/",
+    "https://secure.facebook.com/login/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/Technofour-Electronics-227469814078547/",
+    "https://www.facebook.com/100089133736972/photos/524358820545238/",
+    "https://www.facebook.com/100089133736972/posts/896117780036005/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Technofour note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/sadaaki",
+    "https://www.techno4.jp/company/",
+    "https://www.techno4.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Technofour X 投稿",
+   "results": [
+    "https://www.technofour.com/",
+    "https://teplindia.com/",
+    "https://www.indiamart.com/technofour/",
+    "https://www.instagram.com/techno4md/",
+    "https://www.technofour.com/overview/",
+    "https://www.techno4.jp/",
+    "https://photo-tools.tech/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）"
+ }
+}

@@ -1,0 +1,375 @@
+{
+ "name": "Index-Werke GmbH & Co. KG Hahn + Tessky",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜未接触",
+ "researched_at": "2026-12-01T13:15:15.422716+00:00",
+ "official_url": "https://index-werke.de",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {},
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://index-werke.de",
+    "status": "network_error:SSLError",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.index-group.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/7090981Z:GR",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://de.wikipedia.org/wiki/Index-Werke",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.industryarena.com/index-werke",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.index-group.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machinetools.com/en/companies/5051-index-werke-gmbh-and-co-kg-hahn-and-tessky",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.industryarena.com/index-werke",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fameta.de/en/index",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.index-group.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machinetools.com/en/companies/5051-index-werke-gmbh-and-co-kg-hahn-and-tessky",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/7090981Z:GR",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.index-group.com/en_us/company/facility-locations",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.index-group.com/fileadmin/user_upload/company/mag/INDEX_DREHmomente_11_2024_Layout_EN_WEB.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.fameta.de/en/index",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.index-group.com/en_us/company/about-us/the-index-group",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/index-werke-gmbh-co-kg-hahn-tessky-profile_b44760f9fad1a721",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.index-group.com/en_us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machinetools.com/en/companies/5051-index-werke-gmbh-and-co-kg-hahn-and-tessky",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.industryarena.com/index-werke",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/7090981Z:GR",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.index-group.com/en_us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/INDEX_Corporation",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machinetools.com/en/companies/5051-index-werke-gmbh-and-co-kg-hahn-and-tessky",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.industryarena.com/index-werke",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Index-Werke GmbH & Co. KG Hahn + Tessky 日本 導入",
+   "results": [
+    "https://www.index-group.com/en/",
+    "https://www.bloomberg.com/profile/company/7090981Z:GR",
+    "https://de.wikipedia.org/wiki/Index-Werke",
+    "https://en.industryarena.com/index-werke",
+    "https://www.machinetools.com/en/companies/5051-index-werke-gmbh-and-co-kg-hahn-and-tessky/models",
+    "https://www.index-group.com/en_us/company/facility-locations",
+    "https://www.fmb-messe.de/en/exhibitors/index-werke-gmbh-co-kg-hahn-tessky-235425/",
+    "https://www.fameta.de/en/index",
+    "https://catalog.expocentr.ru/catalog_e.php?wyst_id=133&stand_id=60939",
+    "https://www.index-group.com/en/company/contact/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Index-Werke GmbH & Co. KG Hahn + Tessky 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.index-group.com/en/",
+    "https://www.machinetools.com/en/companies/5051-index-werke-gmbh-and-co-kg-hahn-and-tessky",
+    "https://en.industryarena.com/index-werke",
+    "https://www.fameta.de/en/index",
+    "https://www.index-group.com/en_us/company/facility-locations",
+    "https://www.index-group.com/en_us/company/about-us/the-index-group",
+    "https://www.index-group.com/en_us/imprint",
+    "https://www.machinetools.com/ja/companies/5051-index-werke-gmbh-i-co-kg-hahn-i-tessky/models",
+    "https://www.jmtia.gr.jp/directory/member/category.php?categoryID=29"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Index-Werke GmbH & Co. KG Hahn + Tessky Japan",
+   "results": [
+    "https://www.index-group.com/en/",
+    "https://www.machinetools.com/en/companies/5051-index-werke-gmbh-and-co-kg-hahn-and-tessky",
+    "https://www.bloomberg.com/profile/company/7090981Z:GR",
+    "https://www.index-group.com/en_us/company/facility-locations",
+    "https://en.industryarena.com/index-werke",
+    "https://www.linkedin.com/company/indextraub",
+    "https://www.index-group.com/en_us/company/about-us/the-index-group",
+    "https://www.aeodirectory.com/aeo/dettaglio/AEO000012474/",
+    "https://www.cnc-outlet.com/en/exhibitors/index",
+    "https://www.index-group.com/en/company/contact/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Index-Werke GmbH & Co. KG Hahn + Tessky manufacturing customer case study",
+   "results": [
+    "https://www.index-group.com/fileadmin/user_upload/company/mag/INDEX_DREHmomente_11_2024_Layout_EN_WEB.pdf",
+    "https://www.fameta.de/en/index",
+    "https://www.index-group.com/en_us/company/about-us/the-index-group",
+    "https://rocketreach.co/index-werke-gmbh-co-kg-hahn-tessky-profile_b44760f9fad1a721",
+    "https://en.industryarena.com/index-werke",
+    "https://www.lathes.co.uk/indexauto/",
+    "https://www.hahnautomation.group/industries/case-studies/",
+    "https://staubinc.com/resources/case-studies/",
+    "https://pilsenimports.com/case-studies/",
+    "https://www.fmb-messe.de/en/exhibitors/index-werke-gmbh-co-kg-hahn-tessky-235425/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Index-Werke GmbH & Co. KG Hahn + Tessky white label OR reseller OR partner program",
+   "results": [
+    "https://www.index-group.com/en_us/",
+    "https://www.machinetools.com/en/companies/5051-index-werke-gmbh-and-co-kg-hahn-and-tessky",
+    "https://en.industryarena.com/index-werke",
+    "https://www.bloomberg.com/profile/company/7090981Z:GR",
+    "https://www.index-group.com/en_us/company/facility-locations",
+    "https://www.linkedin.com/company/indextraub",
+    "https://ixshop.ixworld.com/gb/en",
+    "https://www.fameta.de/en/index",
+    "https://www.aeodirectory.com/aeo/dettaglio/AEO000012474/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Index-Werke GmbH & Co. KG Hahn + Tessky founded funding employees revenue",
+   "results": [
+    "https://www.index-group.com/en_us/",
+    "https://growjo.com/company/INDEX_Corporation",
+    "https://www.machinetools.com/en/companies/5051-index-werke-gmbh-and-co-kg-hahn-and-tessky",
+    "https://en.industryarena.com/index-werke",
+    "https://www.zoominfo.com/c/index-werke-gmbh--co-kg-hahn--tessky/429987284",
+    "https://lightsource.ai/m/suppliers/index",
+    "https://www.bloomberg.com/profile/company/7090981Z:GR",
+    "https://www.fameta.de/en/index",
+    "https://www.linkedin.com/company/indextraub",
+    "https://de.wikipedia.org/wiki/Index-Werke"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com Index-Werke GmbH & Co. KG Hahn + Tessky",
+   "results": [
+    "https://note.com/uq0820",
+    "https://note.com/lithe_allium4803",
+    "https://note.com/ddon8695/n/nb4c2c3f6cea4",
+    "https://note.com/fond_clam2634/n/nc5d92c344f1d",
+    "https://note.com/utashima/n/ndccfa8b9514b",
+    "https://note.com/camcamdaichi/n/n1cfdc1c4333a",
+    "https://note.com/draft_candidate/n/nbbf8ff8c99f3"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Index-Werke GmbH & Co. KG Hahn + Tessky",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Index-Werke GmbH & Co. KG Hahn + Tessky",
+   "results": [
+    "https://www.linkedin.com/company/indextraub",
+    "https://de.linkedin.com/company/indextraub",
+    "https://www.linkedin.com/in/bernd-walker-5a8907ab",
+    "https://www.linkedin.com/posts/german-thai-chamber-of-commerce_gtcc-ahkthailand-partnerforsuccess-activity-7439573767972069376-Z3Ft",
+    "https://de.linkedin.com/in/stefan-stifter-7ba06b334",
+    "https://www.linkedin.com/pub/dir/Sven/Staiger",
+    "https://in.linkedin.com/in/rajesh-u-gaikwad-4b398a18",
+    "https://de.linkedin.com/in/harald-klaiber-13139314",
+    "https://at.linkedin.com/in/mario-pichler-425056146",
+    "https://de.linkedin.com/in/mert-turan-954922135"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com Index-Werke GmbH & Co. KG Hahn + Tessky",
+   "results": [
+    "https://www.facebook.com/kevin.jakob.98/",
+    "https://www.facebook.com/indexwerke/photos/%C3%A4nderung-in-der-gesch%C3%A4ftsleitungmit-dem-jahreswechsel-trat-dr-ing-dirk-prust-als/899913813376196/?locale=de_DE",
+    "https://www.facebook.com/nachwuchsstiftung.maschinenbau/",
+    "https://www.facebook.com/JuliusKlinkeGmbHundCoKG/",
+    "https://www.facebook.com/INDEX-Werke-GmbH-Co-KG-Hahn-Tessky-534803090235013/",
+    "https://www.facebook.com/314786669455472/posts/index-werke-gmbh-co-kg-hahn-tessky-will-dich-du-bist-motiviert-und-hast-lust-auf/1184302075837256/",
+    "https://www.facebook.com/INDEX-Werke-Hahn-Tessky-GmbH-538359922944386/",
+    "https://www.facebook.com/jobs.dresden/posts/index-werke-gmbh-co-kg-hahn-tessky-sucht-servicetechniker-elektrik-im-außendiens/4685601174861212/",
+    "https://www.facebook.com/indexwerke/about/",
+    "https://www.facebook.com/INDEX-Werke-GmbH-Co-1839559012970687/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "Index-Werke GmbH & Co. KG Hahn + Tessky note 社長",
+   "results": [
+    "https://www.index-group.com/en/imprint",
+    "https://www.machinetools.com/en/companies/5051-index-werke-gmbh-and-co-kg-hahn-and-tessky",
+    "https://www.bloomberg.com/profile/company/7090981Z:GR",
+    "https://www.fameta.de/en/index",
+    "https://de.wikipedia.org/wiki/Index-Werke",
+    "https://www.index-group.com/en/",
+    "https://www.aeodirectory.com/aeo/dettaglio/AEO000012474/",
+    "https://ixshop.ixworld.com/gb/en",
+    "https://www.lathes.co.uk/indexauto/",
+    "https://www.bloomberg.com/profile/person/17713342"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Index-Werke GmbH & Co. KG Hahn + Tessky X 投稿",
+   "results": [
+    "https://www.index-group.com/en/imprint",
+    "https://www.machinetools.com/en/companies/5051-index-werke-gmbh-and-co-kg-hahn-and-tessky",
+    "https://en.industryarena.com/index-werke",
+    "https://www.bloomberg.com/profile/company/7090981Z:GR",
+    "https://www.fameta.de/en/index",
+    "https://www.index-group.com/en/company/about-us/the-index-group",
+    "https://de.wikipedia.org/wiki/Index-Werke",
+    "https://www.linkedin.com/company/indextraub",
+    "https://www.index-group.com/en/company/locations",
+    "https://www.index-group.com/en/company/contact/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

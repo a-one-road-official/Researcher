@@ -1,0 +1,540 @@
+{
+ "name": "有限会社一邦電機",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T13:34:23.860485+00:00",
+ "official_url": "http://www.denki-ippo.com",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表",
+    "value": "竹田　邦男",
+    "url": "https://www.denki-ippo.com/pc/company.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒490-1143 愛知県海部郡大治町砂子柳原49",
+    "url": "https://www.denki-ippo.com/pc/company.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "営業品目",
+    "value": "・回路設計 （ラダー設計・タッチパネル設計・マイコン設計） ・現地での調査、立上げ工事 ・機内工事　全般 ・データロガー各種 ・組込型、量産品の設計から調整まで ・下記、制御盤などの設計、製作、調整、改修 （PC制御盤、NC制御盤、動力盤、操作盤、分電盤、ロボット制御盤、 空調制御盤、生産管理盤、各種試験装置、内圧式安全防爆盤、 リモコン式操作盤、各種監視装置、アンドン装置） ・機械治具　設計、制作 ・電動カーの試作、開発 ・機械修理全般 ・その他、各種センサーの開発、設計、試作にも対応致します。 どんな疑問、質問でもお気軽に！",
+    "url": "https://www.denki-ippo.com/pc/company.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "6名",
+    "url": "https://www.denki-ippo.com/pc/company.html",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "株式会社　明電舎 株式会社　稲沢機械製作所 中京油研　株式会社 株式会社　丸由製作所 株式会社　ホカムラ 日伸制御　株式会社 有限会社　協和システム 三菱ビルテクノサービス　株式会社 ミワ精機　株式会社 株式会社　東洋製作所",
+    "url": "https://www.denki-ippo.com/pc/company.html",
+    "pass": 1
+   },
+   {
+    "label": "主要仕入先",
+    "value": "株式会社　キーエンス 常盤電機　株式会社 株式会社　共栄金属工芸社 株式会社　同和 株式会社　フジデン 東栄端子　株式会社 株式会社　イカイ 中西電機　株式会社 株式会社　ミスミ エスユーエス　株式会社 アールエスコンポーネンツ　株式会社 三和電材　株式会社 有限会社　ムライ製作所",
+    "url": "https://www.denki-ippo.com/pc/company.html",
+    "pass": 1
+   },
+   {
+    "label": "取引先銀行",
+    "value": "名古屋銀行　大治支店 瀬戸信用金庫　岩塚支店 岐阜信用金庫　稲葉地支店",
+    "url": "https://www.denki-ippo.com/pc/company.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "・電動カーの試作、開発",
+    "url": "https://www.denki-ippo.com/pc/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "・その他、各種センサーの開発、設計、試作にも対応致します",
+    "url": "https://www.denki-ippo.com/pc/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "・電動カーの試作、開発",
+    "url": "https://www.denki-ippo.com/pc/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "・その他、各種センサーの開発、設計、試作にも対応致します",
+    "url": "https://www.denki-ippo.com/pc/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "・電動カーの試作、開発",
+    "url": "https://www.denki-ippo.com/pc/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "・その他、各種センサーの開発、設計、試作にも対応致します",
+    "url": "https://www.denki-ippo.com/pc/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "・電動カーの試作、開発",
+    "url": "https://www.denki-ippo.com/pc/equipment.html",
+    "pass": 1
+   },
+   {
+    "quote": "・その他、各種センサーの開発、設計、試作にも対応致します",
+    "url": "https://www.denki-ippo.com/pc/equipment.html",
+    "pass": 1
+   },
+   {
+    "quote": "・電動カーの試作、開発",
+    "url": "https://www.denki-ippo.com/pc/sample.html",
+    "pass": 1
+   },
+   {
+    "quote": "・その他、各種センサーの開発、設計、試作にも対応致します",
+    "url": "https://www.denki-ippo.com/pc/sample.html",
+    "pass": 1
+   },
+   {
+    "quote": "・電動カーの試作、開発",
+    "url": "https://www.denki-ippo.com/pc/map.html",
+    "pass": 1
+   },
+   {
+    "quote": "・その他、各種センサーの開発、設計、試作にも対応致します",
+    "url": "https://www.denki-ippo.com/pc/map.html",
+    "pass": 1
+   },
+   {
+    "quote": "■電動カー 試作、開発",
+    "url": "https://mono.ipros.com/company/detail/2082656/",
+    "pass": 3
+   },
+   {
+    "quote": "■その他、各種センサーの開発、設計、試作にも対応可能",
+    "url": "https://mono.ipros.com/company/detail/2082656/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "（PC制御盤、NC制御盤、動力盤、操作盤、分電盤、ロボット制御盤、空調制御盤、生産管理盤、各種試験装置、内圧式安全防爆盤、リモコン式操作盤、各種監視装置、アンドン装置）",
+    "url": "https://www.denki-ippo.com/pc/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "・機械治具 設計、制作",
+    "url": "https://www.denki-ippo.com/pc/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "制御盤製作の種類はPC制御盤製作、NC制御盤製作、ロボット制御盤製作、空調制御盤製作など様々なものを扱っており、簡単なものから複雑なものまで幅広くご提供することが可能です",
+    "url": "https://www.denki-ippo.com/pc/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "（PC制御盤、NC制御盤、動力盤、操作盤、分電盤、ロボット制御盤、空調制御盤、生産管理盤、各種試験装置、内圧式安全防爆盤、リモコン式操作盤、各種監視装置、アンドン装置）",
+    "url": "https://www.denki-ippo.com/pc/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "・機械治具 設計、制作",
+    "url": "https://www.denki-ippo.com/pc/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "（PC制御盤、NC制御盤、動力盤、操作盤、分電盤、ロボット制御盤、",
+    "url": "https://www.denki-ippo.com/pc/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "（PC制御盤、NC制御盤、動力盤、操作盤、分電盤、ロボット制御盤、空調制御盤、生産管理盤、各種試験装置、内圧式安全防爆盤、リモコン式操作盤、各種監視装置、アンドン装置）",
+    "url": "https://www.denki-ippo.com/pc/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "・機械治具 設計、制作",
+    "url": "https://www.denki-ippo.com/pc/business.html",
+    "pass": 1
+   },
+   {
+    "quote": "（PC制御盤、NC制御盤、動力盤、操作盤、分電盤、ロボット制御盤、空調制御盤、生産管理盤、各種試験装置、内圧式安全防爆盤、リモコン式操作盤、各種監視装置、アンドン装置）",
+    "url": "https://www.denki-ippo.com/pc/equipment.html",
+    "pass": 1
+   },
+   {
+    "quote": "・機械治具 設計、制作",
+    "url": "https://www.denki-ippo.com/pc/equipment.html",
+    "pass": 1
+   },
+   {
+    "quote": "（PC制御盤、NC制御盤、動力盤、操作盤、分電盤、ロボット制御盤、空調制御盤、生産管理盤、各種試験装置、内圧式安全防爆盤、リモコン式操作盤、各種監視装置、アンドン装置）",
+    "url": "https://www.denki-ippo.com/pc/sample.html",
+    "pass": 1
+   },
+   {
+    "quote": "・機械治具 設計、制作",
+    "url": "https://www.denki-ippo.com/pc/sample.html",
+    "pass": 1
+   },
+   {
+    "quote": "（PC制御盤、NC制御盤、動力盤、操作盤、分電盤、ロボット制御盤、空調制御盤、生産管理盤、各種試験装置、内圧式安全防爆盤、リモコン式操作盤、各種監視装置、アンドン装置）",
+    "url": "https://www.denki-ippo.com/pc/map.html",
+    "pass": 1
+   },
+   {
+    "quote": "・機械治具 設計、制作",
+    "url": "https://www.denki-ippo.com/pc/map.html",
+    "pass": 1
+   },
+   {
+    "quote": "（PC制御盤、NC制御盤、動力盤、操作盤、分電盤、ロボット制御盤、",
+    "url": "https://mono.ipros.com/company/detail/2082656/",
+    "pass": 3
+   },
+   {
+    "quote": "■機械治具 設計、製作",
+    "url": "https://mono.ipros.com/company/detail/2082656/",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "その制御盤を製造できることに誇りを持ち、これからも皆様にご満足していただける製品づくりを徹底致しますので、今後とも有限会社 一邦電機を何卒宜しくお願い致します",
+    "url": "https://www.denki-ippo.com/pc/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "制御盤設計 製作 回路設計 電装工事 FA シーケンス制御 ラダープログラム一邦電機 製品紹介",
+    "url": "https://www.denki-ippo.com/pc/sample.html",
+    "pass": 1
+   },
+   {
+    "quote": "こちらのページでは当社で製作した製品例をご紹介致します",
+    "url": "https://www.denki-ippo.com/pc/sample.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2082656/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/2082656/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "制御盤の設計、製作など、自動制御は、愛知県海部郡の有限会社一邦電...制御盤、操作盤の設計、製作、改造など、自動制御に関しては、一邦電...プリント基板実装は、試作ロットから製造｜ 第一電機製作所 | 小中ロ...事業内容 | プリント基板実装は、試作ロットから製造｜ 第一電機製作...試作・小ロットでの対応試作・小ロットでの対応 - denken-inverter.com基板実装・組立｜小ロット・多品種少量対応｜双和電機株式会社 — 制御盤は、空調機器などの安全かつ正確な作業の為に欠かせないものです。 その制御盤を製造できることに誇りを持ち、これからも皆様にご満足していただける製品づくりを徹底致しますので、今後とも有限会社 一邦電機を何卒宜しくお願い致します。 制御盤、操作盤の設計、製作、改造、修理、メンテナンスなど、自動制御に関しては、愛知県の一邦電機にお任せ下さい。 これまで、多数の",
+    "url": "https://www.denki-ippo.com/pc/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "制御盤、操作盤の設計、製作、改造など、自動制御に関しては、一邦電... — 制御盤、操作盤の設計、製作、改造、修理、メンテナンスなど、自動制御に関しては、愛知県の一邦電機にお任せ下さい。 これまで、多数の実績があります。 内圧防爆盤の設計製作の実績もありますので、まずは、お問い合わせ下さい。",
+    "url": "https://www.denki-ippo.com/pc/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "制御盤の設計、製作など、自動制御は、愛知県海部郡の有限会社一邦電...有限会社南邦電機一邦電機 | 企業情報 | イプロスものづくり会社概要｜有限会社南邦電機 - nanpodenki.com有限会社一邦電機（愛知県）の会社概要・役員 | Compalyze会社概要 | 株式会社Bond — 会社案内 ご挨拶 当社のホームページをご覧頂きありがとうございます。 社長の竹田です。 当社は創業以来、制御盤の設計・製作・電機工事を行ってまいりました。 制御盤は、空調機器などの安全かつ正確な作業の為に欠かせないものです。 南邦電機は自動制御盤・動力盤・分電盤の設計、製作及び改造工事などの電気工事業をおこなう企業です。 Oct 3, 2019 · 一邦電機の企業情報や製品・サービス、関連カタログをご紹介。 制御盤、操作盤の設計、製作、改造など、自動制御に関しては当社へ！ イプロスものづくりでは、その",
+    "url": "https://www.denki-ippo.com/pc/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "一邦電機 | 企業情報 | イプロスものづくり — Oct 3, 2019 · 一邦電機の企業情報や製品・サービス、関連カタログをご紹介。 制御盤、操作盤の設計、製作、改造など、自動制御に関しては当社へ！ イプロスものづくりでは、その他製造など製造業向けの情報を多数掲載。",
+    "url": "https://mono.ipros.com/company/detail/2082656/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社一邦電機（愛知県）の会社概要・役員 | Compalyze — 自動車、電機、搬送機器、油圧機器、医療機器、食品などの製造事業者を顧客とし、デンソー、トヨタ自動車、三菱電機、ブラザー工業、パナソニックなどへの納入実績を持つ。",
+    "url": "https://compalyze.co.jp/company/6180002091931",
+    "pass": 3
+   },
+   {
+    "quote": "制御盤の設計、製作など、自動制御は、愛知県海部郡の有限会社一邦電...お問合せ | 一弘電機株式会社お問い合わせ | 第一電機工業株式会社本社・営業部へのお問い合わせ｜第一電機株式会社（公式ホームページ...お問い合わせ - 株式会社一宮電機金邦電気株式会社 - kinpo.co.jp — 制御盤は、空調機器などの安全かつ正確な作業の為に欠かせないものです。 その制御盤を製造できることに誇りを持ち、これからも皆様にご満足していただける製品づくりを徹底致しますので、今後とも有限会社 一邦電機を何卒宜しくお願い致します。 必須 お名前 郵便番号 都道府県 ご住所 お電話番号 FAX番号 必須 メールアドレス 必須 ご意見、ご要望 お問合せはこちら アクセスマップ 本 社 〒460-0017 名古屋市中区松原3丁目2番13号 第一電機工業は、豊富なノウハウと明日を見据えた躍進力で企画から設計・施",
+    "url": "https://www.denki-ippo.com/pc/company.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "竹田 邦男 - -- | LinkedIn -- · 職歴: 一邦電機 · 場所: 1000001。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで竹田 邦男さんのプロフィールを閲覧しましょう。",
+    "url": "https://jp.linkedin.com/in/邦男-竹田-a19a9b334",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.denki-ippo.com/pc/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.denki-ippo.com/pc/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.denki-ippo.com/pc/business.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.denki-ippo.com/pc/equipment.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.denki-ippo.com/pc/sample.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.denki-ippo.com/pc/map.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.denki-ippo.com/pc/image/nc_gps01Photo0920120605110950.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.denki-ippo.com/pc/image/nc_gpt03Photo0120120605111741.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.denki-ippo.com/pc/image/nc_gpt03Photo0220120605111339.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.denki-ippo.com/pc/image/nc_gpt03Photo0320120605111741.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.denki-ippo.com/pc/image/nc_gpt05Photo0120090117113949.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.denki-ippo.com/pc/image/nc_gpt05Photo0220090117113949.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.denki-ippo.com/pc/image/nc_gpt05Photo0320090117031009.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.sowa-denki.co.jp/service/mounting/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://denken-ih.com/trial/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2082656/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nanpodenki.com/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.j-dec.co.jp/pages/57/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/in/邦男-竹田-a19a9b334",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "一邦電機 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.denki-ippo.com/pc/company.html",
+    "https://www.sowa-denki.co.jp/service/mounting/",
+    "https://denken-ih.com/trial/",
+    "https://denken-inverter.com/trial/",
+    "https://www.denki-ippo.com/pc/index.html",
+    "https://www.daiichidenki.com/service/",
+    "https://www.daiichidenki.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "一邦電機 会社概要 事業内容",
+   "results": [
+    "https://www.denki-ippo.com/pc/company.html",
+    "https://mono.ipros.com/company/detail/2082656/",
+    "https://nanpodenki.com/company.html",
+    "https://www.bond-de.com/概要",
+    "https://compalyze.co.jp/company/6180002091931",
+    "https://www.denki-ippo.com/pc/business.html",
+    "https://nanpodenki.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "一邦電機 お問い合わせ メール",
+   "results": [
+    "https://www.denki-ippo.com/pc/contact.html",
+    "https://www.denki-ippo.com/pc/company.html",
+    "https://www.j-dec.co.jp/pages/57/",
+    "https://www.ime-group.co.jp/contact/",
+    "https://www.daiichi-ec.co.jp/inquiry/",
+    "https://ikkodenki.co.jp/お問合せ/",
+    "http://kinpo.co.jp/contact"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 一邦電機",
+   "results": [
+    "https://note.com/w_denki",
+    "https://note.com/waganugeru/n/n6454a049a6a4",
+    "https://note.com/cute_roses482/n/n33993891cb2f",
+    "https://tales.note.com/broccoli_boy",
+    "https://tales.note.com/top/isekai",
+    "https://note.com/company_scope/n/n4111cc625693",
+    "https://note.com/clipcorporation/n/na88c6b393227"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 一邦電機",
+   "results": [
+    "https://x.com/toho_denki",
+    "https://x.com/sekonic_jp_lm/status/2108461825880895555",
+    "https://x.com/0xMalingshu",
+    "https://x.com/sekai_Czu/status/2126927279624172030",
+    "https://x.com/bxuanxfan/status/2127428508439957843",
+    "https://x.com/hanakobu8700",
+    "https://x.com/Shesalilmonster"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 一邦電機",
+   "results": [
+    "https://jp.linkedin.com/in/邦男-竹田-a19a9b334",
+    "https://jp.linkedin.com/in/一邦-米村-b882a0295",
+    "https://www.linkedin.com/pub/dir/邦男/+",
+    "https://tw.linkedin.com/in/立夫-吳-340422155",
+    "https://tw.linkedin.com/in/frankie-liao-廖芳松-205414a3",
+    "https://www.linkedin.com/company/yibangdesign",
+    "https://cn.linkedin.com/company/yibangdesign"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 一邦電機",
+   "results": [
+    "https://www.facebook.com/100009084286017/",
+    "https://www.facebook.com/bonli.tw/",
+    "https://www.facebook.com/profile.php/?id=100779091708345",
+    "https://business.facebook.com/groups/928619455299919/",
+    "https://business.facebook.com/groups/love.deepspace.tw/",
+    "https://www.facebook.com/日邦電機-102369721609576/",
+    "https://www.facebook.com/profile.php/?id=100064250433409"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "一邦電機 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.denki-ippo.com/pc/company.html",
+    "https://compalyze.co.jp/company/6180002091931",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://www.denki-ippo.com/pc/index.html",
+    "http://www.nippo-d.co.jp/",
+    "https://tohodenki.net/company/greeting/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "一邦電機 X 投稿",
+   "results": [
+    "https://www.denki-ippo.com/pc/company.html",
+    "https://www.denki-ippo.com/pc/index.html",
+    "https://x.com/w_denki/status/2119807112964640950",
+    "https://x.com/w_denki/status/2111830118750683162",
+    "http://www.nippo-d.co.jp/",
+    "https://nanpodenki.com/",
+    "https://evolvingvillage.com/personal-brand-submit/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像7件／外部6頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式6頁／PDF・画像7件／外部6頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式6頁／PDF・画像7件／外部6頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式6頁／PDF・画像7件／外部6頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式6頁／PDF・画像7件／外部6頁・検索9回）"
+ }
+}

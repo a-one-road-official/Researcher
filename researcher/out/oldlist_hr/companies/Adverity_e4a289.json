@@ -1,0 +1,1582 @@
+{
+ "name": "Adverity",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜リマイン1",
+ "researched_at": "2026-12-01T13:49:51.953061+00:00",
+ "official_url": "https://www.adverity.com",
+ "identified_by": "given",
+ "profile": {
+  "株主": [
+   {
+    "label": "4. Seed Round",
+    "value": "06-Jul-2017    Completed Generating Revenue",
+    "url": "https://pitchbook.com/profiles/company/55803-43",
+    "pass": 3
+   },
+   {
+    "label": "3. Seed Round",
+    "value": "01-Jul-2016    Completed Generating Revenue",
+    "url": "https://pitchbook.com/profiles/company/55803-43",
+    "pass": 3
+   },
+   {
+    "label": "1. Seed Round",
+    "value": "01-Sep-2013    Completed Startup",
+    "url": "https://pitchbook.com/profiles/company/55803-43",
+    "pass": 3
+   },
+   {
+    "label": "Total raised",
+    "value": "$167M",
+    "url": "https://getlatka.com/companies/adverity",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Adverity: know which half of your marketing spend works",
+    "url": "https://www.adverity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Make your marketing spend work harder",
+    "url": "https://www.adverity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“Half the money I spend on advertising is wasted. The trouble is I don’t know which half.”",
+    "url": "https://www.adverity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The data team’s time went to value-driven projects.",
+    "url": "https://www.adverity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Broken tracking, media that never ran, ads for products you can’t sell, and a different ROAS in every report. Adverity Atlas watches all of it around the clock, and brings you the fix the moment it finds a problem.",
+    "url": "https://www.adverity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "THE MARKETING KNOWLEDGE LAYER",
+    "url": "https://www.adverity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Marketing knowledge layer",
+    "url": "https://www.adverity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore the marketing knowledge layer",
+    "url": "https://www.adverity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Pause ads on out-of-stock products until stock is back.",
+    "url": "https://www.adverity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Approved. Ads paused.",
+    "url": "https://www.adverity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Use the LLM you’ve approved",
+    "url": "https://www.adverity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Adverity is a marketing intelligence company that makes marketing data trusted and AI-ready for enterprise brands and agencies. It has two products that work on their own or together: Adverity Atlas makes marketing AI trustworthy, and Adverity Connect makes sure it runs on complete, current data.",
+    "url": "https://www.adverity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Hundreds of enterprise brands and agencies use Adverity, from IKEA, Barilla and Vodafone to Mediahub and Wavemaker. Brands use it to put budget where it pays. Agencies use it to add value and prove what’s working for every client.",
+    "url": "https://www.adverity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "What is the marketing knowledge layer?",
+    "url": "https://www.adverity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Can AI be trusted with marketing decisions?",
+    "url": "https://www.adverity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Marketing analytics and reporting for agencies | Adverity",
+    "url": "https://www.adverity.com/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Walk in knowing the prospect’s market and what competitors are doing. Then offer what rivals can’t: budget modeling, always-on agents and an AI analyst for every client.",
+    "url": "https://www.adverity.com/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Client retention, margin per account, and services competitors can’t match.",
+    "url": "https://www.adverity.com/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Clients expecting enterprise data capability, without the budget.",
+    "url": "https://www.adverity.com/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Clients asking for proof of value, and reporting eating analyst time.",
+    "url": "https://www.adverity.com/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Google Ads, Meta, GA4",
+    "url": "https://www.adverity.com/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Adverity Connect brings each new client’s data into your warehouse without an engineering project.",
+    "url": "https://www.adverity.com/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "From Northwind’s marketing mix model",
+    "url": "https://www.adverity.com/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "One price for the agency",
+    "url": "https://www.adverity.com/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "See how we protect your clients’ data",
+    "url": "https://www.adverity.com/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "How is pricing worked out for Adverity Atlas?",
+    "url": "https://www.adverity.com/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Pricing is per agency. Standard covers up to 10 client workspaces; Enterprise removes the limit.",
+    "url": "https://www.adverity.com/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Adverity Partners are technology and service companies that supply marketing, sales, and eCommerce teams with infrastructure, platforms, and the consulting and implementation services required to expertly deliver successful projects.",
+    "url": "https://www.adverity.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Service partners include business and marketing consultants, digital agencies, analytics specialists, IT architects, and system integrators, bringing the benefits of Adverity’s integrated data platform to their clients.",
+    "url": "https://www.adverity.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Adverity partners with all major cloud, storage, BI, analytics and big data platforms, as well as marketing, advertising, sales and eCommerce, in order to offer end clients with seamless and complete integration into their chosen ecosystem.",
+    "url": "https://www.adverity.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Consultancies, SIs, GSIs and digital agencies combine their know-how and professional services with Adverity’s leading analytics technology in order to deliver successful projects and drive customer growth.",
+    "url": "https://www.adverity.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Adverity Resellers are part of an invite-only program for companies selling the Adverity platform to their clients as a stand-alone solution, or as part of a larger project. Success as a Service partner, strong local presence or strong industry knowledge are criteria for acceptance.",
+    "url": "https://www.adverity.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "By becoming a partner of Adverity you will be able to confidently provide your customers and prospects with a best-in-class integrated data platform for their marketing, sales, and eCommerce teams that allows them to become data-driven in their decisions.",
+    "url": "https://www.adverity.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "With Adverity you will be able to offer new products and services, as well as open up new lines of business and drive growth by delivering a market-leading integrated data platform.",
+    "url": "https://www.adverity.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Our partner programs offer different levels of financial rewards for our partners, on top of the professional services most partners are able to bill to the client.",
+    "url": "https://www.adverity.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Education and training",
+    "url": "https://www.adverity.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Specifically designed for our partners to support you when talking to your customers about Adverity. It will allow you and you team to confidently talk about Adverity and implement the platform in your projects.",
+    "url": "https://www.adverity.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "The most appropriate type of partnership, and next steps.",
+    "url": "https://www.adverity.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Who is the Referral program for?",
+    "url": "https://www.adverity.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "The Referral Partner program is for companies that understand marketing analytics and eCommerce, and can introduce Adverity to other companies (clients, prospects, etc.) that will benefit from using our platform. Referral Partners earn a commission for any successful referral that generates new business for Adverity.",
+    "url": "https://www.adverity.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Who is the Reseller program for?",
+    "url": "https://www.adverity.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "The Reseller program is for selected partners only at the moment. It enables Resellers to do business on their papers, meaning that they hold the contractual relationship with the end client, while buying from Adverity at preferential rates. Please contact us if you have experience working as a Reseller for similar technologies and would like to understand more about our acceptance criteria.",
+    "url": "https://www.adverity.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Service partners and Resellers are eligible to implement those projects they introduce Adverity into. Adverity will take care of training and certifying partners, with a mix of classroom, on-demand and on the job training, so they can confidently implement the platform to the same standards as Adverity's own implementation team.",
+    "url": "https://www.adverity.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Partners that demonstrate great ability and success in implementing Adverity will qualify to receive implementation projects from Adverity too, but please note that at present we are only looking for partners that can introduce Adverity to their customers/projects.",
+    "url": "https://www.adverity.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "or simply scroll down and fill the form below. One of our Partner Managers will be in touch to arrange a call to discuss how our businesses fit together and decide on the most appropriate type of partnership and next steps.",
+    "url": "https://www.adverity.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "I have a potential lead/project. How do I register it?",
+    "url": "https://www.adverity.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "What kind of partner support do you provide?",
+    "url": "https://www.adverity.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "We have a dedicated team of partner managers who will be your main point of contact and can give you the support needed. We also have dedicated marketing resources that can help with outreach and joint activities. We will soon introduce a range of certifications for partners that want to get more technical with Adverity.",
+    "url": "https://www.adverity.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Prove which spend works | Adverity",
+    "url": "https://www.adverity.com/solutions/marketing-roi",
+    "pass": 1
+   },
+   {
+    "quote": "Prove which spend works",
+    "url": "https://www.adverity.com/solutions/marketing-roi",
+    "pass": 1
+   },
+   {
+    "quote": "The questions behind proving which spend works, answered with sources.",
+    "url": "https://www.adverity.com/solutions/marketing-roi",
+    "pass": 1
+   },
+   {
+    "quote": "Teams proving what their spend returns",
+    "url": "https://www.adverity.com/solutions/marketing-roi",
+    "pass": 1
+   },
+   {
+    "quote": "Sales and marketing data in one place, and TikTok return maximized.",
+    "url": "https://www.adverity.com/solutions/marketing-roi",
+    "pass": 1
+   },
+   {
+    "quote": "Fast campaign changes, and quicker progress to return goals.",
+    "url": "https://www.adverity.com/solutions/marketing-roi",
+    "pass": 1
+   },
+   {
+    "quote": "They use finance’s definitions, so marketing and finance report the same return, and every figure traces back to its source.",
+    "url": "https://www.adverity.com/solutions/marketing-roi",
+    "pass": 1
+   },
+   {
+    "quote": "Does it work with our attribution or marketing mix model?",
+    "url": "https://www.adverity.com/solutions/marketing-roi",
+    "pass": 1
+   },
+   {
+    "quote": "Every campaign checked each morning, with the reason behind each change and the next step ready to approve.",
+    "url": "https://www.adverity.com/solutions/campaign-monitoring",
+    "pass": 1
+   },
+   {
+    "quote": "Three things. Paid social is pacing 18% over plan in Germany. Two prospecting creatives have halved their click-through since Monday. Branded search cost per click rose 22% after a new competitor joined the auction. Fixes are ready for your approval.",
+    "url": "https://www.adverity.com/solutions/campaign-monitoring",
+    "pass": 1
+   },
+   {
+    "quote": "Approve and it goes live",
+    "url": "https://www.adverity.com/solutions/campaign-monitoring",
+    "pass": 1
+   },
+   {
+    "quote": "Each suggestion comes with its reason, and goes into your ad platforms once you approve it.",
+    "url": "https://www.adverity.com/solutions/campaign-monitoring",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by leading brands and agencies",
+    "url": "https://www.adverity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "In your warehouse and your platforms",
+    "url": "https://www.adverity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by leading agencies",
+    "url": "https://www.adverity.com/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Adverity Connect brings each new client’s data into your warehouse without an engineering project.",
+    "url": "https://www.adverity.com/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "No. Adverity Atlas works with the warehouse you already have, such as Snowflake, BigQuery, Databricks or Redshift, and connects directly to your platforms, whatever pipeline put the data there. Using both has its advantages: Adverity Connect brings in every source, including TV, out-of-home and agency fees, already cleaned and consistent, so Adverity Atlas starts from complete spend.",
+    "url": "https://www.adverity.com/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Ad platforms, TV, out of home, agency fees and sales, connected with Adverity Connect or read from your warehouse.",
+    "url": "https://www.adverity.com/solutions/marketing-roi",
+    "pass": 1
+   },
+   {
+    "quote": "Each client’s data connected with Adverity Connect or read from their warehouse, in its own space.",
+    "url": "https://www.adverity.com/solutions/agency-ai-governance",
+    "pass": 1
+   },
+   {
+    "quote": "Cars.com case study | Adverity",
+    "url": "https://www.adverity.com/case-studies/cars",
+    "pass": 1
+   },
+   {
+    "quote": "Connect your warehouse and see it work on your own data.",
+    "url": "https://www.adverity.com/case-studies/cars",
+    "pass": 1
+   },
+   {
+    "quote": "Mediahub case study | Adverity",
+    "url": "https://www.adverity.com/case-studies/mediahub",
+    "pass": 1
+   },
+   {
+    "quote": "Connect your warehouse and see it work on your own data.",
+    "url": "https://www.adverity.com/case-studies/mediahub",
+    "pass": 1
+   },
+   {
+    "quote": "Check out our case study library below and learn how Adverity has helped solve our clients’ data and analytics challenges.",
+    "url": "https://www.adverity.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Connect your warehouse and see it work on your own data.",
+    "url": "https://www.adverity.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by leading brands and agencies",
+    "url": "https://www.adverity.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Connect your warehouse and see it work on your own data.",
+    "url": "https://www.adverity.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Is your marketing data in a warehouse yet?",
+    "url": "https://www.adverity.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Adverity Atlas works on the data in your warehouse. If it isn't there yet, Adverity Connect gets it there.",
+    "url": "https://www.adverity.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Governed marketing data in your own warehouse. Live in days, depending on how much setup you hand to us.",
+    "url": "https://www.adverity.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by leading brands and agencies",
+    "url": "https://www.adverity.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "No. Adverity Atlas works with the warehouse you already have, such as Snowflake, BigQuery, Databricks or Redshift, and connects directly to your platforms, whatever pipeline put the data there. Using both has its advantages: Adverity Connect brings in every source, including TV, out-of-home and agency fees, already cleaned and consistent, so Adverity Atlas starts from complete spend.",
+    "url": "https://www.adverity.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "IKEA case study | Adverity",
+    "url": "https://www.adverity.com/case-studies/ikea",
+    "pass": 1
+   },
+   {
+    "quote": "Connect your warehouse and see it work on your own data.",
+    "url": "https://www.adverity.com/case-studies/ikea",
+    "pass": 1
+   },
+   {
+    "quote": "Adore Me case study | Adverity",
+    "url": "https://www.adverity.com/case-studies/adore-me",
+    "pass": 1
+   },
+   {
+    "quote": "Connect your warehouse and see it work on your own data.",
+    "url": "https://www.adverity.com/case-studies/adore-me",
+    "pass": 1
+   },
+   {
+    "quote": "Barilla case study | Adverity",
+    "url": "https://www.adverity.com/case-studies/barilla",
+    "pass": 1
+   },
+   {
+    "quote": "Connect your warehouse and see it work on your own data.",
+    "url": "https://www.adverity.com/case-studies/barilla",
+    "pass": 1
+   },
+   {
+    "quote": "ODLO case study | Adverity",
+    "url": "https://www.adverity.com/case-studies/odlo",
+    "pass": 1
+   },
+   {
+    "quote": "Connect your warehouse and see it work on your own data.",
+    "url": "https://www.adverity.com/case-studies/odlo",
+    "pass": 1
+   },
+   {
+    "quote": "Hotspex case study | Adverity",
+    "url": "https://www.adverity.com/case-studies/hotspex",
+    "pass": 1
+   },
+   {
+    "quote": "Adverity offers one of the best ETL solutions, allowing seamless aggregation of data from multiple ad platforms into a single data warehouse.",
+    "url": "https://www.adverity.com/case-studies/hotspex",
+    "pass": 1
+   },
+   {
+    "quote": "Connect your warehouse and see it work on your own data.",
+    "url": "https://www.adverity.com/case-studies/hotspex",
+    "pass": 1
+   },
+   {
+    "quote": "ADVERITY CASE STUDY BY SUPERDEVS",
+    "url": "https://superdevs.com/Adverity-Case-Study.pdf",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Trusted by leading brands and agencies",
+    "url": "https://www.adverity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "bidding on your brand name",
+    "url": "https://www.adverity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Adverity is a marketing intelligence company that makes marketing data trusted and AI-ready for enterprise brands and agencies. It has two products that work on their own or together: Adverity Atlas makes marketing AI trustworthy, and Adverity Connect makes sure it runs on complete, current data.",
+    "url": "https://www.adverity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Hundreds of enterprise brands and agencies use Adverity, from IKEA, Barilla and Vodafone to Mediahub and Wavemaker. Brands use it to put budget where it pays. Agencies use it to add value and prove what’s working for every client.",
+    "url": "https://www.adverity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Marketing analytics and reporting for agencies | Adverity",
+    "url": "https://www.adverity.com/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by leading agencies",
+    "url": "https://www.adverity.com/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Agencies achieving more for every client",
+    "url": "https://www.adverity.com/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Service partners include business and marketing consultants, digital agencies, analytics specialists, IT architects, and system integrators, bringing the benefits of Adverity’s integrated data platform to their clients.",
+    "url": "https://www.adverity.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Consultancies, SIs, GSIs and digital agencies combine their know-how and professional services with Adverity’s leading analytics technology in order to deliver successful projects and drive customer growth.",
+    "url": "https://www.adverity.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Adverity Resellers are part of an invite-only program for companies selling the Adverity platform to their clients as a stand-alone solution, or as part of a larger project. Success as a Service partner, strong local presence or strong industry knowledge are criteria for acceptance.",
+    "url": "https://www.adverity.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Why become a partner?",
+    "url": "https://www.adverity.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Our partner programs offer different levels of financial rewards for our partners, on top of the professional services most partners are able to bill to the client.",
+    "url": "https://www.adverity.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "How to become a partner",
+    "url": "https://www.adverity.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Who is the Referral program for?",
+    "url": "https://www.adverity.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "The Referral Partner program is for companies that understand marketing analytics and eCommerce, and can introduce Adverity to other companies (clients, prospects, etc.) that will benefit from using our platform. Referral Partners earn a commission for any successful referral that generates new business for Adverity.",
+    "url": "https://www.adverity.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Who is the Reseller program for?",
+    "url": "https://www.adverity.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "The Reseller program is for selected partners only at the moment. It enables Resellers to do business on their papers, meaning that they hold the contractual relationship with the end client, while buying from Adverity at preferential rates. Please contact us if you have experience working as a Reseller for similar technologies and would like to understand more about our acceptance criteria.",
+    "url": "https://www.adverity.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Service partners and Resellers are eligible to implement those projects they introduce Adverity into. Adverity will take care of training and certifying partners, with a mix of classroom, on-demand and on the job training, so they can confidently implement the platform to the same standards as Adverity's own implementation team.",
+    "url": "https://www.adverity.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "How do I become a partner of Adverity?",
+    "url": "https://www.adverity.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "For agencies and brands",
+    "url": "https://www.adverity.com/solutions/data-quality",
+    "pass": 1
+   },
+   {
+    "quote": "Agencies giving analysts their time back",
+    "url": "https://www.adverity.com/solutions/client-reporting",
+    "pass": 1
+   },
+   {
+    "quote": "Case studies from brands and agencies | Adverity",
+    "url": "https://www.adverity.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Agencies · North America",
+    "url": "https://www.adverity.com/case-studies",
+    "pass": 1
+   },
+   {
+    "quote": "Find out how Adverity enables insight-driven outcomes for global brands and agencies.",
+    "url": "https://www.adverity.com/about/customer-reviews",
+    "pass": 1
+   },
+   {
+    "quote": "Today, Adverity is a thriving workplace with offices across the globe working to improve the connectivity, transformation, utilization, and governance of data for hundreds of renowned brands, agencies, and businesses.",
+    "url": "https://www.adverity.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Our mission is to be the growth engine for agencies and brands to transform their data into intelligent action at scale.",
+    "url": "https://www.adverity.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by leading brands and agencies",
+    "url": "https://www.adverity.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by leading brands and agencies",
+    "url": "https://www.adverity.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "The team at IKEA believes facts from data dictates worthwhile decisions. Given the labor-intensiveness of how they processed their data, however, it was difficult to turn this belief into reality. The group manually managed large amounts of data into spreadsheets from various sources, services, and agencies.",
+    "url": "https://www.adverity.com/case-studies/ikea",
+    "pass": 1
+   },
+   {
+    "quote": "brands and agencies, for the modern",
+    "url": "https://superdevs.com/Adverity-Case-Study.pdf",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "lower cost per acquisition",
+    "url": "https://www.adverity.com/",
+    "pass": 1
+   },
+   {
+    "quote": "$40k move to search, 9–12% more revenue expected",
+    "url": "https://www.adverity.com/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Shift $40k to search: 9–12% more revenue expected.",
+    "url": "https://www.adverity.com/agencies",
+    "pass": 1
+   },
+   {
+    "quote": "Adverity Resellers are part of an invite-only program for companies selling the Adverity platform to their clients as a stand-alone solution, or as part of a larger project. Success as a Service partner, strong local presence or strong industry knowledge are criteria for acceptance.",
+    "url": "https://www.adverity.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Referral partners are companies of all sizes that introduce new business to Adverity thanks to their experience and knowledge of the market. Successful referrals are awarded a set referral fee and Referral partners can also be Service partners, therefore benefiting for more revenue streams.",
+    "url": "https://www.adverity.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue growth via referral fees",
+    "url": "https://www.adverity.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "or simply scroll down and fill the form below. One of our Partner Managers will be in touch to arrange a call to discuss how our businesses fit together and decide on the most appropriate type of partnership and next steps.",
+    "url": "https://www.adverity.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Search and TV drove 71% of new revenue on 54% of spend. Paid social to existing customers returned least, $0.40 per dollar. Moving $180k from social to search is expected to add about $310k next quarter.",
+    "url": "https://www.adverity.com/solutions/marketing-roi",
+    "pass": 1
+   },
+   {
+    "quote": "Finance's revenue definition",
+    "url": "https://www.adverity.com/solutions/marketing-roi",
+    "pass": 1
+   },
+   {
+    "quote": "Rank every channel on finance’s revenue",
+    "url": "https://www.adverity.com/solutions/marketing-roi",
+    "pass": 1
+   },
+   {
+    "quote": "The reason arrives with the number, in time to act on it.",
+    "url": "https://www.adverity.com/solutions/marketing-roi",
+    "pass": 1
+   },
+   {
+    "quote": "Adverity Atlas applies how finance counts revenue and your own targets, and brings in the results of the measurement you already run.",
+    "url": "https://www.adverity.com/solutions/marketing-roi",
+    "pass": 1
+   },
+   {
+    "quote": "Each channel is ranked by return with a confidence level, and data still arriving is flagged so you know what to wait for.",
+    "url": "https://www.adverity.com/solutions/marketing-roi",
+    "pass": 1
+   },
+   {
+    "quote": "Each channel shows a confidence level, based on how complete and consistent its data is. Data still arriving is flagged, so you know what to wait for.",
+    "url": "https://www.adverity.com/solutions/marketing-roi",
+    "pass": 1
+   },
+   {
+    "quote": "Is every data feed arriving on time?",
+    "url": "https://www.adverity.com/solutions/campaign-monitoring",
+    "pass": 1
+   },
+   {
+    "quote": "A stream that pauses or arrives short is flagged with what it affects.",
+    "url": "https://www.adverity.com/solutions/data-quality",
+    "pass": 1
+   },
+   {
+    "quote": "Do all markets count revenue the same way?",
+    "url": "https://www.adverity.com/solutions/data-quality",
+    "pass": 1
+   },
+   {
+    "quote": "Done. Revenue is up 8% week on week, led by retail media. Display softened after Tuesday's creative change, so slide 3 recommends the previous version. Ready to send.",
+    "url": "https://www.adverity.com/solutions/client-reporting",
+    "pass": 1
+   },
+   {
+    "quote": "Client knowledge that carries over",
+    "url": "https://www.adverity.com/solutions/client-reporting",
+    "pass": 1
+   },
+   {
+    "quote": "Reports arrive ready, and the analyst checks the story before it goes out.",
+    "url": "https://www.adverity.com/solutions/client-reporting",
+    "pass": 1
+   },
+   {
+    "quote": "Your analyst. Reports arrive ready to review, with every number linked to its source.",
+    "url": "https://www.adverity.com/solutions/client-reporting",
+    "pass": 1
+   },
+   {
+    "quote": "Account teams ask in plain English, and every answer carries its sources.",
+    "url": "https://www.adverity.com/solutions/agency-ai-governance",
+    "pass": 1
+   },
+   {
+    "quote": "Now, they were in a much better position to confidently make decisions that would positively impact revenue, growth, and continued innovation—a huge win for Cars.com.",
+    "url": "https://www.adverity.com/case-studies/cars",
+    "pass": 1
+   },
+   {
+    "quote": "Chief Revenue Officer",
+    "url": "https://www.adverity.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "lower cost per acquisition",
+    "url": "https://www.adverity.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Mediocrity is not our thing, so we set high standards for ourselves and each other. Accountability is key; we deliver what we promise, and always go the extra mile for our customers and employees to guarantee the best experience possible at every touch point.",
+    "url": "https://www.adverity.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "“What drew me to Adverity is the sophisticated product, but what sealed the deal is the people; seeing the resilience, intelligence, thoughtfulness, and happiness of the employees I connect with.”",
+    "url": "https://www.adverity.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "The first phase of the interview will typically consist of a phone interview with one of our talent acquisition colleagues.",
+    "url": "https://www.adverity.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Everything you build carries straight into your paid plan",
+    "url": "https://www.adverity.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "More granular data allowed for better visibility behind the cost of each customer acquired",
+    "url": "https://www.adverity.com/case-studies/adore-me",
+    "pass": 1
+   },
+   {
+    "quote": "Integrating the company’s huge data sets into BigQuery ensured Adore Me’s staff made the best business decisions to increase revenue and growth. Now that the data part of the business is intact and running smoothly with Adverity, Attyasse says the next step will be the creation of an in-house attribution model to predict future performance.",
+    "url": "https://www.adverity.com/case-studies/adore-me",
+    "pass": 1
+   },
+   {
+    "quote": "Barilla's campaign aimed to transform the narrative around traditional pasta recipes, turning them into a symbol of inclusivity and shared moments. The challenge lay in counteracting negative sentiment that emerged in certain markets, threatening to overshadow the campaign's true impact.",
+    "url": "https://www.adverity.com/case-studies/barilla",
+    "pass": 1
+   },
+   {
+    "quote": "internal employees of Adverity.",
+    "url": "https://superdevs.com/Adverity-Case-Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Adverity 2026 Company Profile: Valuation, Investors, Acquisition | PitchBook",
+    "url": "https://pitchbook.com/profiles/company/55803-43",
+    "pass": 3
+   },
+   {
+    "quote": "2. Merger/Acquisition",
+    "url": "https://pitchbook.com/profiles/company/55803-43",
+    "pass": 3
+   },
+   {
+    "quote": "Adverity has 337 total employees.",
+    "url": "https://pitchbook.com/profiles/company/55803-43",
+    "pass": 3
+   },
+   {
+    "quote": "What is Adverity’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/55803-43",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Adverity is",
+    "url": "https://pitchbook.com/profiles/company/55803-43",
+    "pass": 3
+   },
+   {
+    "quote": "When was Adverity acquired?",
+    "url": "https://pitchbook.com/profiles/company/55803-43",
+    "pass": 3
+   },
+   {
+    "quote": "Adverity was acquired on 16-Aug-2021.",
+    "url": "https://pitchbook.com/profiles/company/55803-43",
+    "pass": 3
+   },
+   {
+    "quote": "Who acquired Adverity?",
+    "url": "https://pitchbook.com/profiles/company/55803-43",
+    "pass": 3
+   },
+   {
+    "quote": "Adverity was acquired by",
+    "url": "https://pitchbook.com/profiles/company/55803-43",
+    "pass": 3
+   },
+   {
+    "quote": "Adverity Revenue 2020: $15.7M, $167M Raised",
+    "url": "https://getlatka.com/companies/adverity",
+    "pass": 3
+   },
+   {
+    "quote": "Adverity's annual revenue was $15.7M in August 2020 (source not recorded), the most recent figure on record.",
+    "url": "https://getlatka.com/companies/adverity",
+    "pass": 3
+   },
+   {
+    "quote": "Adverity CEO, founders & employees",
+    "url": "https://getlatka.com/companies/adverity",
+    "pass": 3
+   },
+   {
+    "quote": "Martin Brunthaler and Vlad Gozman founded Adverity in 2015. Alexander Igelsbock is CEO. Adverity had 286 employees (December 2024, LinkedIn), down from 324 a year earlier.",
+    "url": "https://getlatka.com/companies/adverity",
+    "pass": 3
+   },
+   {
+    "quote": "What is Adverity's revenue?",
+    "url": "https://getlatka.com/companies/adverity",
+    "pass": 3
+   },
+   {
+    "quote": "Adverity's annual revenue was",
+    "url": "https://getlatka.com/companies/adverity",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Adverity have?",
+    "url": "https://getlatka.com/companies/adverity",
+    "pass": 3
+   },
+   {
+    "quote": "employees in December 2024, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/adverity",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/adverity",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/adverity",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Fill in the form below or email",
+    "url": "https://www.adverity.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Still have a question? Email",
+    "url": "https://www.adverity.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "The Reseller program is for selected partners only at the moment. It enables Resellers to do business on their papers, meaning that they hold the contractual relationship with the end client, while buying from Adverity at preferential rates. Please contact us if you have experience working as a Reseller for similar technologies and would like to understand more about our acceptance criteria.",
+    "url": "https://www.adverity.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Becoming a partner is easy, just email",
+    "url": "https://www.adverity.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "If you have a lead and are already an Adverity Partner you can email your Partner Manager directly, or if you are not yet set up as a partner, email",
+    "url": "https://www.adverity.com/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. In any case, you will be informed as soon as possible whether you are invited for an interview or not. We will do our best to contact you quickly, but in rare cases it may take a little longer. If you have not heard back after some time, please check your spam folder or contact us and let us know.",
+    "url": "https://www.adverity.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/55803-43",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "マーケティング分析ツールAdverityの価格と競合比較ガイド | 株式会社アクロビジョン",
+    "url": "https://www.acrovision.jp/adverity-pricing-comparison/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社アクロビジョン 代表取締役の末光正志です",
+    "url": "https://www.acrovision.jp/adverity-pricing-comparison/",
+    "pass": 3
+   },
+   {
+    "quote": "東京都豊島区東池袋1-35-3 池袋センタービル 8階",
+    "url": "https://www.acrovision.jp/adverity-pricing-comparison/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Adverity | Microsoft Marketplace — Through automated connectivity to hundreds of data sources and destinations, unrivaled data transformation options, and powerful data governance features, Adverity is the easiest way to get your data how you want it, where you want it, and when you need it.",
+    "url": "https://marketplace.microsoft.com/ja-jp/product/adverity.adverity",
+    "pass": 3
+   },
+   {
+    "quote": "Adverityとは？ | 機能や料金、導入事例をご紹介【キャプテラ】 — Adverityを実際に使用したユーザーのレビューから、製品の機能や価格、メリットデメリットをご覧いただけます。 類似製品との比較も簡単、ぴったりのSaaSが見つかるはず！",
+    "url": "https://www.capterra.jp/software/162524/datatap",
+    "pass": 3
+   },
+   {
+    "quote": "マーケティング分析ツールAdverityの価格と競合比較ガイド | 株式会社... — Aug 7, 2026 · Adverityは、マーケティングデータ統合・分析プラットフォームとして世界中の大手企業に採用されているツールです。 本記事では、Adverityの料金プラン体系・主要機能・競合ツールとの比較など、導入検討に役立つ情報を整理して解説します。 1. 料金プラン ...",
+    "url": "https://www.acrovision.jp/adverity-pricing-comparison/",
+    "pass": 3
+   },
+   {
+    "quote": "Adverity — Through automated connectivity to hundreds of data sources and destinations, unrivaled data transformation options, and powerful data governance features, Adverity is the easiest way to get your data how you want it, where you want it, and when you need it.",
+    "url": "https://marketplace.microsoft.com/ja-jp/product/saas/adverity.adverity?tab=overview",
+    "pass": 3
+   },
+   {
+    "quote": "Adverity: know which half of your marketing spend works — It has two products that work on their own or together: Adverity Atlas makes marketing AI trustworthy, and Adverity Connect makes sure it runs on complete, current data.",
+    "url": "https://www.adverity.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Adverity: know which half of your marketing spend works — Adverity is a marketing intelligence company that makes marketing data trusted and AI-ready for enterprise brands and agencies.",
+    "url": "https://www.adverity.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Adverity: know which half of your marketing spend works — Adverity is a marketing intelligence company that makes marketing data trusted and AI-ready for enterprise brands and agencies. It has two products that work on their own or together: Adverity Atlas makes marketing AI trustworthy, and Adverity Connect makes sure it runs on complete, current data.",
+    "url": "https://www.adverity.com/",
+    "pass": 3
+   },
+   {
+    "quote": "About Adverity | Our mission, team and founders — Today, Adverity is a thriving workplace with offices across the globe working to improve the connectivity, transformation, utilization, and governance of data for hundreds of renowned brands, agencies, and businesses.",
+    "url": "https://www.adverity.com/about",
+    "pass": 3
+   },
+   {
+    "quote": "Companies that use Adverity in Japan (1) | TheirStack.com — Download a list of 1 companies that use Adverity in Japan with enriched data including industry, company size, location, funding rounds, and revenue figures.",
+    "url": "https://theirstack.com/en/technology/adverity/jp",
+    "pass": 3
+   },
+   {
+    "quote": "Case studies from brands and agencies | Adverity — Check out our case study library below and learn how Adverity has helped solve our clients’ data and analytics challenges. We found that many tools were not truly all-in-one like Adverity, and did not offer the same breadth of marketing data.",
+    "url": "https://www.adverity.com/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Carter's - Adverity Case Study — Learn how Carter's, the leading brand of children’s clothing, gifts and accessories in America, talks about the benefits of using Adverity as an important tool in automating operations with marketing data and moving towards more efficient, insights-driven campaigns.",
+    "url": "https://www.adverity.com/case-studies/carters",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Carter’s automates marketing data and gains ... — Using Adverity, Carter’s automated routine data collection and reporting, with data flowing to destinations like Snowflake and Amazon S3. As a result, the team gained near-real-time visibility into marketing performance, spent less time on low-value tasks, and was able to make more informed decisions about budget allocation, customer ..",
+    "url": "https://www.casestudies.com/company/adverity/case-study/from-low-value-data-tasks-to-high-value-insights",
+    "pass": 3
+   },
+   {
+    "quote": "Adverity Case Study - superdevs.com — About Adverity faster and easier. Through automated data integration from hundreds of sources, data visualization and augmented analytics, this SaaS solution reveals the tangible business impact of marketing activities and uncovers optimiz arilla, and Forbes. The company is headquartered in Vienna, and has offices in Frankfurt,",
+    "url": "https://superdevs.com/Adverity-Case-Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies: How Adverity Uses Software & Services — Explore case studies featuring Adverity as the customer — learn how vendors and partners helped Adverity solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/adverity",
+    "pass": 3
+   },
+   {
+    "quote": "Adverity – Company Profile & Market Insights – 2026 — Adverity is currently estimating its annual revenue to be $62.1M. Per employee, Adverity is estimated to generate $177.8K in revenue. So far, investors have poured $166.3M into Adverity. Adverity's workforce currently comprises over 300+ employees. Adverity experienced a 2% growth in employee count over the past year.",
+    "url": "https://compworth.com/company/adverity",
+    "pass": 3
+   },
+   {
+    "quote": "Adverity — Company Profile | The Company Check — Oct 15, 2026 · Adverity is a company based in Vienna (Austria) founded in 2015 by Alexander Igelsbock and Martin Brunthaler. Adverity has raised $166.36 million across 4 funding rounds from investors including Speedinvest, SoftBank Vision Fund and Sapphire Ventures.",
+    "url": "https://www.thecompanycheck.com/company/b/adverity/ko2xsjvgnwow75gko",
+    "pass": 3
+   },
+   {
+    "quote": "Adverity 2026 Company Profile: Valuation, Investors ...Adverity Revenue 2020: $15.7M, $167M Raised - LATKAAdverity Funding History: $162.4M | Indexed.vcAdverity — Funding, Investors & Signals 2026 - Bounce WatchAdverity: Funding, Investors & Team (Nov 2026) | FundedIQ — Information on acquisition, funding, cap tables, investors, and executives for Adverity. Use the PitchBook Platform to explore th",
+    "url": "https://pitchbook.com/profiles/company/55803-43",
+    "pass": 3
+   },
+   {
+    "quote": "Adverity Revenue 2020: $15.7M, $167M Raised - LATKA — Oct 30, 2026 · Adverity 2020 revenue: $15.7M. Total funding: $167M across 4 rounds. 100 customers, 286 employees. Founded 2015. HQ: Austria. Updated Oct 30, 2026.",
+    "url": "https://getlatka.com/companies/adverity",
+    "pass": 3
+   },
+   {
+    "quote": "Adverity Funding History: $162.4M | Indexed.vc — Nov 19, 2026 · Adverity is a data & analytics company in Vienna, Austria, founded in 2015. It has raised $162.4M across 3 rounds, most recently a $120.0M Series D in August 2021.",
+    "url": "https://indexed.vc/companies/adverity",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Adverity (@myadverity) / Posts / X From data to intelligence. Adverity is the essential marketing data and intelligence platform.",
+    "url": "https://x.com/myadverity",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Adverity - LinkedIn Adverity Software Development Adverity is a marketing intelligence company that makes marketing data trusted and AI-ready. About us Adverity is a marketing intelligence company.",
+    "url": "https://www.linkedin.com/company/myadverity/",
+    "pass": 3
+   },
+   {
+    "quote": "Adverity - LinkedIn The data foundation for marketing. Adverity Atlas is a marketing knowledge layer. It sits on top of any data warehouse and gives AI the knowledge and context to work accurately on marketing data.",
+    "url": "https://www.linkedin.com/products/myadverity-adverity",
+    "pass": 3
+   },
+   {
+    "quote": "Adverity - LinkedIn Adverity is a marketing intelligence company. It makes marketing data trusted and AI-ready for enterprise brands and agencies, including Unilever, American Express, Barilla, IPG Mediabrands, WPP...",
+    "url": "https://ca.linkedin.com/company/myadverity",
+    "pass": 3
+   },
+   {
+    "quote": "Adverity - LinkedIn Through smart, seamless integration, transformation, and governance of data from hundreds of sources, combined with AI tools that equip marketers, analysts, and decision-makers with instant...",
+    "url": "https://uk.linkedin.com/company/myadverity",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "adverity - FacebookAdverity GmbH | London - FacebookAdverity | Vienna - Facebookadverity | London - FacebookAdverity Atlas (@adverity.atlas) • Facebook, Connect with friendsadverity - FacebookAdversity Volleyball Club | Wood Dale IL - Facebook May 29, 2026 · With Adverity, your data pipeline is so much more than just getting data from point A to point B. Adverity works directly with the data in yo",
+    "url": "https://www.facebook.com/myadverity/",
+    "pass": 3
+   },
+   {
+    "quote": "Adverity GmbH | London - Facebook May 29, 2026 · Adverity GmbH, London. 105 likes · 2 talking about this. Adverity is the integrated data platform for connecting, managing, and using your data at scale.",
+    "url": "https://www.facebook.com/profile.php/?id=100088565382037",
+    "pass": 3
+   },
+   {
+    "quote": "Adverity | Vienna - Facebook May 29, 2026 · Adverity, Vienna. 124 followers · 18 talking about this. Adverity is the marketing data intelligence company behind enterprise marketing AI. Connect...",
+    "url": "https://www.facebook.com/p/Adverity-100088565382037/",
+    "pass": 3
+   },
+   {
+    "quote": "adverity | London - Facebook Feb 20, 2026 · Read our AI vision for making data truly accessible: Adverity’s AI Vision: Turning Data Into a Language Everyone Can Speak adverity 42w · Public",
+    "url": "https://www.facebook.com/p/adverity-100089325685566/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.adverity.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.adverity.com/agencies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.adverity.com/partner",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.adverity.com/solutions/marketing-roi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.adverity.com/solutions/campaign-monitoring",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.adverity.com/solutions/data-quality",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.adverity.com/solutions/client-reporting",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.adverity.com/solutions/agency-ai-governance",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.adverity.com/case-studies/cars",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.adverity.com/case-studies/mediahub",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.adverity.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.adverity.com/about/customer-reviews",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.adverity.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.adverity.com/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.adverity.com/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.adverity.com/case-studies/ikea",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.adverity.com/case-studies/adore-me",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.adverity.com/case-studies/barilla",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.adverity.com/case-studies/odlo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.adverity.com/case-studies/hotspex",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.adverity.com/marketing/client-logos/rtl-germany-cutout.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.adverity.com/marketing/client-logos/liberty-cutout.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.adverity.com/marketing/redesign-images/b85725870ab911f24bf1c291cd6d7fcf58153a0fa3043e9b76055f62d1bc6f01.svg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://marketplace.microsoft.com/ja-jp/product/adverity.adverity",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.capterra.jp/software/162524/datatap",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.acrovision.jp/adverity-pricing-comparison/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://marketplace.microsoft.com/ja-jp/product/adverity.adverity?tab=overview",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%80%E3%82%B9%E3%83%88%E3%83%AA%E3%82%A2",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://partner-prop.com/lab/partner-business/agency/256/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ad-value.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://marketplace.microsoft.com/ja-jp/product/adverity.adverity",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://marketplace.microsoft.com/ja-jp/product/adverity.adverity?tab=overview",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/adverity/case-study/from-low-value-data-tasks-to-high-value-insights",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://superdevs.com/Adverity-Case-Study.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/partner-center/enroll/indirect-reseller-eligibility-requirements",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.t-mobile.com/business/partner-recruitment",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/adverity",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/adverity/ko2xsjvgnwow75gko",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/55803-43",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://getlatka.com/companies/adverity",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/myadverity",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/myadverity/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/products/myadverity-adverity",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/company/myadverity",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/company/myadverity",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/myadverity/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/profile.php/?id=100088565382037",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Adverity-100088565382037/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/adverity-100089325685566/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Adverity 日本 導入",
+   "results": [
+    "https://marketplace.microsoft.com/ja-jp/product/adverity.adverity",
+    "https://www.capterra.jp/software/162524/datatap",
+    "https://www.acrovision.jp/adverity-pricing-comparison/",
+    "https://marketplace.microsoft.com/ja-jp/product/saas/adverity.adverity?tab=overview",
+    "https://www.adverity.com/",
+    "https://ecosystem.hubspot.com/ja/marketplace/listing/adverity",
+    "https://free-ai-tools.jp/business/service/adverity"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Adverity 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/アダストリア",
+    "https://www.adverity.com/",
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://www.ad-value.jp/",
+    "https://www.adm.com/en-us/standalone-pages/adm-japan/",
+    "https://www.adcmt.com/",
+    "https://www.u-blox.com/en/about-us/sales-network-offices/japan-2"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Adverity Japan",
+   "results": [
+    "https://www.adverity.com/",
+    "https://marketplace.microsoft.com/ja-jp/product/adverity.adverity",
+    "https://marketplace.microsoft.com/ja-jp/product/saas/adverity.adverity?tab=overview",
+    "https://www.adverity.com/about",
+    "https://theirstack.com/en/technology/adverity/jp",
+    "https://docs.adverity.com/getting-started/adverity-introduction.html",
+    "https://jp.linkedin.com/company/myadverity"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Adverity manufacturing customer case study",
+   "results": [
+    "https://www.adverity.com/case-studies",
+    "https://www.adverity.com/case-studies/carters",
+    "https://www.casestudies.com/company/adverity/case-study/from-low-value-data-tasks-to-high-value-insights",
+    "https://superdevs.com/Adverity-Case-Study.pdf",
+    "https://www.casestudies.com/customer/adverity",
+    "https://www.sirkinresearch.com/case-study/adverity",
+    "https://www.featuredcustomers.com/vendor/adverity/case-studies"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Adverity white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.databricks.com/partners/partner-program",
+    "https://learn.microsoft.com/en-us/partner-center/enroll/indirect-reseller-eligibility-requirements",
+    "https://www.t-mobile.com/business/partner-recruitment",
+    "https://www.autodesk.com/support/partners",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.canva.com/partners/reseller/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Adverity founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/adverity",
+    "https://www.thecompanycheck.com/company/b/adverity/ko2xsjvgnwow75gko",
+    "https://pitchbook.com/profiles/company/55803-43",
+    "https://getlatka.com/companies/adverity",
+    "https://indexed.vc/companies/adverity",
+    "https://bouncewatch.com/company/adverity",
+    "https://fundediq.co/adverity-adverity-com-funding/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Adverity",
+   "results": [
+    "https://note.com/kiitehakase_2024/n/nc0ff446f777a?hl=en",
+    "https://note.com/hirokimiyano",
+    "https://note.com/dashboard",
+    "https://note.com/seigo77",
+    "https://note.com/nasuman2709/n/nee017ded2560?hl=en",
+    "https://note.com/kuwata18/n/nc195f7f0f392?hl=en",
+    "https://note.com/kobari_english/n/n99a6a5f36907"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Adverity",
+   "results": [
+    "https://x.com/myadverity",
+    "https://x.com/",
+    "https://x.com/DesignAdversity",
+    "https://x.com/Jaguars/status/2127503150479511657",
+    "https://x.com/madversity",
+    "https://x.com/PopEridu/status/2088194340137136597",
+    "https://x.com/KevinSpacey/status/2072349167960178934"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Adverity",
+   "results": [
+    "https://www.linkedin.com/company/myadverity/",
+    "https://www.linkedin.com/products/myadverity-adverity",
+    "https://ca.linkedin.com/company/myadverity",
+    "https://uk.linkedin.com/company/myadverity",
+    "https://pl.linkedin.com/company/myadverity",
+    "https://business.linkedin.com/advertise/partners/find-a-partner/adverity",
+    "https://uk.linkedin.com/company/myadverity/jobs"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Adverity",
+   "results": [
+    "https://www.facebook.com/myadverity/",
+    "https://www.facebook.com/profile.php/?id=100088565382037",
+    "https://www.facebook.com/p/Adverity-100088565382037/",
+    "https://www.facebook.com/p/adverity-100089325685566/",
+    "https://www.facebook.com/adverity.atlas/",
+    "https://www.facebook.com/myadverity/menu/",
+    "https://www.facebook.com/AdversityVBC/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Adverity note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://www.adverity.com/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/sadaaki",
+    "https://x.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Adverity X 投稿",
+   "results": [
+    "https://x.com:2096/myadverity",
+    "https://docs.adverity.com/guides/authorizations/setting-up-an-authorization.html",
+    "https://www.adverity.com/",
+    "https://www.adverity.com/docs/guides/collect/authorizations/create-authorization.html",
+    "https://app.adverity.com/login/auth",
+    "https://docs.adverity.com/guides/authorizations/x-oauth2-authorization.html",
+    "https://www.adverity.com/docs/guides/authorizations/x-oauth2-authorization.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式20頁／PDF・画像3件／外部28頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像3件／外部28頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式20頁／PDF・画像3件／外部28頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式20頁／PDF・画像3件／外部28頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像3件／外部28頁・検索12回）"
+ }
+}

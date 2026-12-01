@@ -1,0 +1,472 @@
+{
+ "name": "株式会社大光製作所",
+ "aliases": [],
+ "context": "ipros_all:少量",
+ "researched_at": "2026-12-01T13:36:37.268194+00:00",
+ "official_url": "http://www.daiko112.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "天野　達巳",
+    "url": "http://www.daiko112.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "label": "社長",
+    "value": "代表取締役　天野　達巳",
+    "url": "http://www.daiko112.co.jp/crystal/company.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "20名",
+    "url": "http://www.daiko112.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "25名",
+    "url": "http://www.daiko112.co.jp/crystal/company.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒438−0801 静岡県磐田市高見丘1229番地",
+    "url": "http://www.daiko112.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒438-0801 静岡県磐田市高見丘1229",
+    "url": "http://www.daiko112.co.jp/crystal/company.html",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "業務内容",
+    "value": "電子機器、シャーシ精密板金加工、 YAGレーザー(溶接、マーキング、彫刻)、その他一般板金加工",
+    "url": "http://www.daiko112.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "label": "業務内容",
+    "value": "電子機器・シャーシ精密板金加工 YAGレーザー（溶接・マーキング・彫刻） その他、一般板金加工",
+    "url": "http://www.daiko112.co.jp/crystal/company.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "私たちは無限の力「光エネルギー」を使った技術で、高品質な製品をお客様に提案します",
+    "url": "http://www.daiko112.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社の製品は高精度な板金機械を用いて、半導体・液晶露光装置、医療、各種ＩＴ機器等の少量多品種の精密板金加工を行っております",
+    "url": "http://www.daiko112.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社の製品はIT関係の精密装置や測定機器、通信衛星、自動車関連と幅広い製品に使われています",
+    "url": "http://www.daiko112.co.jp/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社の製品は高精度な板金機械を用いて少量多品種の精度の高い板金加工を行なっております",
+    "url": "http://www.daiko112.co.jp/equipment.html",
+    "pass": 1
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "当社の製品は高精度な板金機械を用いて、半導体・液晶露光装置、医療、各種ＩＴ機器等の少量多品種の精密板金加工を行っております",
+    "url": "http://www.daiko112.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社の製品は高精度な板金機械を用いて少量多品種の精度の高い板金加工を行なっております",
+    "url": "http://www.daiko112.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "quote": "小ロット・多品種生産や短納期、特殊形状加工にも柔軟に対応可能です",
+    "url": "https://daiko-seisakusho.website/",
+    "pass": 3
+   },
+   {
+    "quote": "そのため、小ロット・多品種生産や、短納期、特殊形状加工にも柔軟に対応できます",
+    "url": "http://daikoh-works.co.jp/feature/index.html",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "当社の製品は高精度な板金機械を用いて、半導体・液晶露光装置、医療、各種ＩＴ機器等の少量多品種の精密板金加工を行っております",
+    "url": "http://www.daiko112.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社の製品はIT関係の精密装置や測定機器、通信衛星、自動車関連と幅広い製品に使われています",
+    "url": "http://www.daiko112.co.jp/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "半導体・液晶・医療などのク リーンな環境で使用される部品製作には最適な環境となっております",
+    "url": "http://www.daiko112.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "quote": "溶接加工はロボットと発振器との組み合わせによって行なわれます",
+    "url": "http://www.daiko112.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "quote": "又、当社ではトルンプ株式会社の出力3kwの発振器(CW)と出力6kwの発振器(パルス)によるロボットの組み合わせにより、レーザー溶接加工を 行なっております",
+    "url": "http://www.daiko112.co.jp/equipment.html",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "大光製作所レーザアート事業部-クリスタルアートに関する情報・お問い合わせはこちら",
+    "url": "http://www.daiko112.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "大光製作所レーザアート事業部-クリスタルアートに関する情報・お問い合わせはこちら",
+    "url": "http://www.daiko112.co.jp/product.html",
+    "pass": 1
+   },
+   {
+    "quote": "大光製作所レーザアート事業部-クリスタルアートに関する情報・お問い合わせはこちら",
+    "url": "http://www.daiko112.co.jp/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "大光製作所レーザアート事業部-クリスタルアートに関する情報・お問い合わせはこちら",
+    "url": "http://www.daiko112.co.jp/equipment.html",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "当社発振器(CW・パルス)での溶接可能な材質・板厚は下記の通りです",
+    "url": "http://www.daiko112.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "quote": "その他の材質・板厚についてはお問合せ下さい",
+    "url": "http://www.daiko112.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "quote": "形状や材質などの異なる豊富なダイスで、",
+    "url": "https://daiko-seisakusho.website/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "名古屋市のネジ転造用ダイスの専門メーカー - 株式会社大光製作所 — 名古屋市の「株式会社大光製作所」は、ネジ転造用ダイスの専門メーカー。 当社は、材料調達から加工、処理、納品まで行う一貫生産体制。 小ロット・多品種生産や短納期、特殊形状加工にも柔軟に対応可能です。",
+    "url": "https://daiko-seisakusho.website/",
+    "pass": 3
+   },
+   {
+    "quote": "トップ - 株式会社大光製作所 — 当社独自の加工開発プログラムにより、高精度の規格品はもちろん、お客様のニーズに合わせた転造ダイスの作成を致します。 材料調達から加工、発送まで自社で行う一貫生産により、小ロット・多品種生産、短納期、特殊形状加工にも柔軟に対応できます。",
+    "url": "http://www.daikoh-works.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "特長 - 株式会社大光製作所 — 当社独自の加工開発プログラムにより、高精度の規格品はもちろん、お客様のニーズに合わせた転造ダイスの作成を致します。 材料調達から加工、発送まで自社で行う一貫生産により、小ロット・多品種生産、短納期、特殊形状加工にも柔軟に対応できます。",
+    "url": "http://daikoh-works.co.jp/feature/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "精密板金加工、YAGレーザー加工の大光製作所株式会社大光製作所 | 公式サイト精密板金加工、YAGレーザー加工の大光製作所事業内容 - 株式会社大光製作所株式会社 大光 ： 会社概要株式会社 大光 ： 会社概要 - oomitsu.comトップ - 株式会社大光製作所 — 1・圧倒的技術力と高品質で感動を与える会社を目指します。 2・あくなき向上心とチャレンジ精神を持ち高い発想力を発揮し、妥協を許さない会社を目指します。 3・『絆』お互いの信頼関係のもと、自己実現の達成、組織力の強化を目指します。 全てを担う 長年培ってきた技術を駆使して、お客様の要望を叶えます。 私たちは、建築製作金物における企画・設計・制作・施工 すべてのフェーズを一貫して対応。 全てをやるからこその、クオリティとスピードが 私たち独自の強みです。 事業内容に ... 大光製作所はハイテク産業向けの精密板金、レーザー加",
+    "url": "http://www.daiko112.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社大光製作所 | 公式サイト — 全てを担う 長年培ってきた技術を駆使して、お客様の要望を叶えます。 私たちは、建築製作金物における企画・設計・制作・施工 すべてのフェーズを一貫して対応。 全てをやるからこその、クオリティとスピードが 私たち独自の強みです。 事業内容に ...",
+    "url": "https://www.taiko-ss.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "精密板金加工、YAGレーザー加工の大光製作所 — 大光製作所はハイテク産業向けの精密板金、レーザー加工をメイン事業としております。 私たちは無限の力「光エネルギー」を使った技術で、高品質な製品をお客様に提案します。",
+    "url": "http://www.daiko112.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "精密板金加工、YAGレーザー加工の大光製作所 — お問い合わせ 【ご注意】 ※下記のお問い合わせは、精密板金加工の部署へ送信されます※ ※レーザアート事業部（レーザーによるクリスタル内部への彫刻加工）のお問い合わせは こちらから お願いします※",
+    "url": "http://www.daiko112.co.jp/contact.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 大光製作所 株式会社 大光製作所",
+    "url": "https://www.facebook.com/株式会社-大光製作所-100129725066915/",
+    "pass": 3
+   },
+   {
+    "quote": "大光製作所 大光製作所 ... 大光製作所",
+    "url": "https://www.facebook.com/大光製作所-403696017025704/",
+    "pass": 3
+   },
+   {
+    "quote": "大光製作所 大光製作所 is on Facebook. Join Facebook to connect with 大光製作所 and others you may know. Facebook gives people the power to share and makes the world more open...",
+    "url": "https://www.facebook.com/people/大光製作所/100083830908270/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.daiko112.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.daiko112.co.jp/product.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.daiko112.co.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.daiko112.co.jp/equipment.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.daiko112.co.jp/crystal/index.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "http://www.daiko112.co.jp/crystal/company.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://www.daiko112.co.jp/images/gnav_02.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.daiko112.co.jp/images/gnav_05.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://daiko-seisakusho.website/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.daikoh-works.co.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "http://daikoh-works.co.jp/feature/index.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.taiko-ss.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daikoh-e.net/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://daiko-inc.jp/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www2.lighting-daiko.co.jp/support/inquiry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/株式会社-大光製作所-100129725066915/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/大光製作所-403696017025704/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/people/大光製作所/100083830908270/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "大光製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://daiko-seisakusho.website/",
+    "http://www.daikoh-works.co.jp/",
+    "http://daikoh-works.co.jp/feature/index.html",
+    "https://koshun.co.jp/prototypes_smalllots/",
+    "https://www.dne.co.jp/technology/odm/trial/",
+    "https://www.taiko-ss.co.jp/",
+    "https://daiko-seisakusho.website/flow/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "大光製作所 会社概要 事業内容",
+   "results": [
+    "http://www.daiko112.co.jp/company.html",
+    "https://www.taiko-ss.co.jp/",
+    "http://www.daiko112.co.jp/",
+    "https://oomitsu.com/company/gaiyo.html",
+    "https://www.oomitsu.com/company2017/gaiyo.html",
+    "http://daikoh-works.co.jp/activitie/",
+    "http://www.daikoh-works.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "大光製作所 お問い合わせ メール",
+   "results": [
+    "https://daikoh-e.net/contact",
+    "https://daiko-inc.jp/contact",
+    "https://www2.lighting-daiko.co.jp/support/inquiry/",
+    "https://daiko-seisakusho.website/",
+    "http://www.daiko112.co.jp/contact.html",
+    "https://www2.lighting-daiko.co.jp/support/repair/",
+    "http://daikoh-works.co.jp/inquiry/index.php?step=recieved"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 大光製作所",
+   "results": [
+    "https://note.com/archnote/n/n26877701a175",
+    "https://note.com/ai_brochure/n/n7590d26121e1",
+    "https://tales.note.com/",
+    "https://note.com/sane_crow7565/n/n78c9764fb29b",
+    "https://note.com/atelier_noki/n/n5c0c139f575e",
+    "https://note.com/fujiwaramuro/n/n942360cc6c1c",
+    "https://note.com/homes_interior/n/n6990a3e46d78"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 大光製作所",
+   "results": [
+    "https://x.com/",
+    "https://x.com/ds_5710007",
+    "https://x.com/Ramen_Daikou",
+    "https://x.com/netatank",
+    "https://x.com/daikofoods",
+    "https://x.com/daikofoods/highlights",
+    "https://x.com/daikofoods/status/2111277767597908175"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 大光製作所",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 大光製作所",
+   "results": [
+    "https://www.facebook.com/株式会社-大光製作所-100129725066915/",
+    "https://www.facebook.com/大光製作所-403696017025704/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/people/大光製作所/100083830908270/",
+    "https://www.facebook.com/mickeystopsirloin/",
+    "https://www.facebook.com/大光電機製作所-610821455619243/",
+    "https://www.facebook.com/PalmaryMachine/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "大光製作所 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://compalyze.co.jp/company/5180001019892",
+    "https://compalyze.co.jp/company/1080401017007",
+    "https://www.taiko-ss.co.jp/",
+    "https://the-shashi.com/tse/3160/ceo/",
+    "https://the-shashi.com/tse/3160/executives/",
+    "https://kigyo-scope.jp/company/3160/ceo/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "大光製作所 X 投稿",
+   "results": [
+    "http://www.daiko112.co.jp/crystal/index.html",
+    "https://x.com/tainya__n/status/2109816682223112499",
+    "https://x.com/KEYTOLIT_ouen/status/2127015656596160921",
+    "https://x.com/itoshishamoon/status/2020986743575757175",
+    "https://x.com/shinosaku20/status/2105969402487463955",
+    "https://x.com/R6582109946408/status/2112026759566881071",
+    "https://x.com/mato_forswan/status/2099124722843918540"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像2件／外部10頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式6頁／PDF・画像2件／外部10頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式6頁／PDF・画像2件／外部10頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式6頁／PDF・画像2件／外部10頁・検索9回）"
+ }
+}

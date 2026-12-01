@@ -1,0 +1,742 @@
+{
+ "name": "メカトロ・アソシエーツ株式会社",
+ "aliases": [],
+ "context": "ipros_all:オーダーメイド",
+ "researched_at": "2026-12-01T13:25:58.639703+00:00",
+ "official_url": "http://www.mec-as.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "住所 ※必須",
+    "value": "〒",
+    "url": "https://www.mec-as.co.jp/pages/3/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒923-0043 石川県小松市一針町ヌ５７番地１",
+    "url": "https://www.mec-as.co.jp/pages/50/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役 酒井良明",
+    "url": "https://www.mec-as.co.jp/pages/50/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "製品分野": [
+   {
+    "quote": "メカトロ・アソシエーツ株式会社｜ロボットシステム｜生産合理化｜ファクトリーオートメーション｜石川県小松市",
+    "url": "https://www.mec-as.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "産業用ロボットの中古買取・リユース事業のご案内",
+    "url": "https://www.mec-as.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "メカトロ・アソシエーツは産業用ロボットに特化した技術で付加価値の高いサービスを提供します",
+    "url": "https://www.mec-as.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "初心者でも熟練ロボット操作可能にするソフトを自社開発",
+    "url": "https://www.mec-as.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットに工具を搭載し、研削・研磨回数、速度等を入力するだけで自動で研削・研磨をするシステム",
+    "url": "https://www.mec-as.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "PCによるオフラインロボットの教示（ティーチング）を提供",
+    "url": "https://www.mec-as.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボット導入の最適化をPC上の３Dバーチャルシステムにて検討",
+    "url": "https://www.mec-as.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "6軸力学センサーとロボットの連結",
+    "url": "https://www.mec-as.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "6軸力学センサーによる倣い制御にてロボットツールとワークの接触力を繊細にコントロール",
+    "url": "https://www.mec-as.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dデータによりロボットの自動軌跡作成",
+    "url": "https://www.mec-as.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dデータをロボット座標に変換、ロボットの軌跡を自動作成",
+    "url": "https://www.mec-as.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "3D CAD/CAM磨きロボットシステム ワークにそって『ナラウーノ』",
+    "url": "https://www.mec-as.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "溶接ビード加工ロボットシステム 『ケズルーノ』",
+    "url": "https://www.mec-as.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "対話式 2D CAD/CAM プラズマ切断ロボットシステム『カットリーナ』",
+    "url": "https://www.mec-as.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ｜メカトロ・アソシエーツ株式会社｜ロボットシステム｜生産合理化｜ファクトリーオートメーション｜石川県小松市",
+    "url": "https://www.mec-as.co.jp/pages/3/",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要｜メカトロ・アソシエーツ株式会社｜ロボットシステム｜生産合理化｜ファクトリーオートメーション｜石川県小松市",
+    "url": "https://www.mec-as.co.jp/pages/50/",
+    "pass": 1
+   },
+   {
+    "quote": "石川ブランド認定「3D CAD/CAM対話式プラズマロボットシステム カットリーナ」銅賞受賞",
+    "url": "https://www.mec-as.co.jp/pages/50/",
+    "pass": 1
+   },
+   {
+    "quote": "採用情報｜メカトロ・アソシエーツ株式会社｜ロボットシステム｜生産合理化｜ファクトリーオートメーション｜石川県小松市",
+    "url": "https://www.mec-as.co.jp/pages/51/",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介｜メカトロ・アソシエーツ株式会社｜ロボットシステム｜生産合理化｜ファクトリーオートメーション｜石川県小松市",
+    "url": "https://www.mec-as.co.jp/pages/10/",
+    "pass": 1
+   },
+   {
+    "quote": "アシュラ・インフィニティは、ユーザーが思い描く「すべてのツール」を自動搭載することを想定した作業者に代わる進化系ロボットアプリケーションです",
+    "url": "https://www.mec-as.co.jp/pages/10/",
+    "pass": 1
+   },
+   {
+    "quote": "溶接ビード加工ロボットシステム ケズルーノ",
+    "url": "https://www.mec-as.co.jp/pages/10/",
+    "pass": 1
+   },
+   {
+    "quote": "従来NC工作機械や専用機にて行っていたフェイス面加工を、ロボットに搭載可能なスピンドルユニットを開発し、溶接ビードの荒削りを可能としました",
+    "url": "https://www.mec-as.co.jp/pages/10/",
+    "pass": 1
+   },
+   {
+    "quote": "川崎重工業（株）製産業用ロボットBX200Lを活用した溶接ビード加工用システムです",
+    "url": "https://www.mec-as.co.jp/pages/10/",
+    "pass": 1
+   },
+   {
+    "quote": "3D CAD/CAM磨きロボットシステム ワークにそって『ナラウーノ』",
+    "url": "https://www.mec-as.co.jp/pages/10/",
+    "pass": 1
+   },
+   {
+    "quote": "熟練者の「技」をデジタル化！3次元曲面形状に追従する次世代型磨きロボット",
+    "url": "https://www.mec-as.co.jp/pages/10/",
+    "pass": 1
+   },
+   {
+    "quote": "「ナラウーノ」は技術伝承が困難な熟練者の技術をデジタル化した、3D CAD/CAM磨きロボットシステム",
+    "url": "https://www.mec-as.co.jp/pages/10/",
+    "pass": 1
+   },
+   {
+    "quote": "CAD/CAM技術・ロボット制御技術・倣い制御技術を集結し開発されました",
+    "url": "https://www.mec-as.co.jp/pages/10/",
+    "pass": 1
+   },
+   {
+    "quote": "ティーチングレスにて加工可能！低価格・高精度な3Dトリミングロボットシステム",
+    "url": "https://www.mec-as.co.jp/pages/10/",
+    "pass": 1
+   },
+   {
+    "quote": "「シュシカットスルー」は、樹脂複合材(CFRP/GFRP)の歪などのバラつきを考慮し、3D CADデータから自動でロボットプログラムを作成します",
+    "url": "https://www.mec-as.co.jp/pages/10/",
+    "pass": 1
+   },
+   {
+    "quote": "3D CAD/CAMソフトからロボットの軌跡データを作成",
+    "url": "https://www.mec-as.co.jp/pages/10/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットシステムならではの多彩な治具検討が可能",
+    "url": "https://www.mec-as.co.jp/pages/10/",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットスライダーとロボットポジショナーをご紹介します",
+    "url": "https://www.mec-as.co.jp/pages/10/",
+    "pass": 1
+   },
+   {
+    "quote": "現状の産業用ロボットの動作をプログラミングする際、様々な条件を設定したり専門知識や特殊な技術を必要としていました",
+    "url": "https://www.mec-as.co.jp/pages/10/",
+    "pass": 1
+   },
+   {
+    "quote": "新事業発進！ (株)サンキョー金型とコラボレーション",
+    "url": "https://www.mec-as.co.jp/pages/10/",
+    "pass": 1
+   },
+   {
+    "quote": "金型メーカ 株式会社 サンキョーとコラボレーションすることにより",
+    "url": "https://www.mec-as.co.jp/pages/10/",
+    "pass": 1
+   },
+   {
+    "quote": "現在、新機種導入時には金型を設計・製作するメーカと治具・溶接システムを設計・製作するメーカに分割発注しています",
+    "url": "https://www.mec-as.co.jp/pages/10/",
+    "pass": 1
+   },
+   {
+    "quote": "またその他に、お客様が安心・安全にロボットをご利用いただくために弊社の熟練した技術を生かし、",
+    "url": "https://www.mec-as.co.jp/pages/10/",
+    "pass": 1
+   },
+   {
+    "quote": "産業用ロボットの中古買取・リユース事業のご案内",
+    "url": "https://www.mec-as.co.jp/pages/71?detail=1&b_id=311&r_id=94",
+    "pass": 1
+   },
+   {
+    "quote": "溶接ビード加エロボットシステム “ケズルーノ\"は、川崎重工業 (株)",
+    "url": "https://www.mec-as.co.jp/relays/download/10/147/5/0/?file=/files/libs/48/201412161518083595.pdf",
+    "pass": 1
+   },
+   {
+    "quote": "産業用ロボットBX200Lを活用した溶接ビード加工用システムですむ",
+    "url": "https://www.mec-as.co.jp/relays/download/10/147/5/0/?file=/files/libs/48/201412161518083595.pdf",
+    "pass": 1
+   },
+   {
+    "quote": "川崎重工業 (株)製ケーブルホース内蔵型ロボット",
+    "url": "https://www.mec-as.co.jp/relays/download/10/147/5/0/?file=/files/libs/48/201412161518083595.pdf",
+    "pass": 1
+   },
+   {
+    "quote": "ベースエレメント 800x1500x100 その他、ボポジショナー・スライダー・治具etc",
+    "url": "https://www.mec-as.co.jp/relays/download/10/147/5/0/?file=/files/libs/48/201412161518083595.pdf",
+    "pass": 1
+   },
+   {
+    "quote": "ロボット自動プログラムソフト標準装備 eteニーーーーー",
+    "url": "https://www.mec-as.co.jp/relays/download/10/145/4/0/?file=/files/libs/46/201412161502461040.pdf",
+    "pass": 1
+   },
+   {
+    "quote": "yxy [ナラウーノ」 専用3D/CAD/CAMにてロボット軌跡プログラム ご",
+    "url": "https://www.mec-as.co.jp/relays/download/10/145/4/0/?file=/files/libs/46/201412161502461040.pdf",
+    "pass": 1
+   },
+   {
+    "quote": "通常時間を要するロボットティーチング作業が不要 (ロボット教示作業) =",
+    "url": "https://www.mec-as.co.jp/relays/download/10/145/4/0/?file=/files/libs/46/201412161502461040.pdf",
+    "pass": 1
+   },
+   {
+    "quote": "ロボットに搭載した6軸力覚センサーによる",
+    "url": "https://www.mec-as.co.jp/relays/download/10/145/4/0/?file=/files/libs/46/201412161502461040.pdf",
+    "pass": 1
+   },
+   {
+    "quote": "ロボット3D自動他いソフト標準装備",
+    "url": "https://www.mec-as.co.jp/relays/download/10/145/4/0/?file=/files/libs/46/201412161502461040.pdf",
+    "pass": 1
+   },
+   {
+    "quote": "「ロボット」 に技術絡承を可能とした未来型ロボットシステム 半生",
+    "url": "https://www.mec-as.co.jp/relays/download/10/145/4/0/?file=/files/libs/46/201412161502461040.pdf",
+    "pass": 1
+   },
+   {
+    "quote": "デンソーロボットコントローラ「b-CAPスレーブ和機能」と",
+    "url": "https://www.mec-as.co.jp/relays/download/10/145/4/0/?file=/files/libs/46/201412161502461040.pdf",
+    "pass": 1
+   },
+   {
+    "quote": "「ロボット3D自動他いソフト」のマッチングによる |",
+    "url": "https://www.mec-as.co.jp/relays/download/10/145/4/0/?file=/files/libs/46/201412161502461040.pdf",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "3D CAD/CAM磨きロボットシステム ワークにそって『ナラウーノ』",
+    "url": "https://www.mec-as.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "3D CAD/CAMトリミングシステム",
+    "url": "https://www.mec-as.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "対話式 2D CAD/CAM プラズマ切断ロボットシステム『カットリーナ』",
+    "url": "https://www.mec-as.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "石川ブランド認定「3D CAD/CAM対話式プラズマロボットシステム カットリーナ」銅賞受賞",
+    "url": "https://www.mec-as.co.jp/pages/50/",
+    "pass": 1
+   },
+   {
+    "quote": "3D CAD/CAM磨きロボットシステム ワークにそって『ナラウーノ』",
+    "url": "https://www.mec-as.co.jp/pages/10/",
+    "pass": 1
+   },
+   {
+    "quote": "「ナラウーノ」は技術伝承が困難な熟練者の技術をデジタル化した、3D CAD/CAM磨きロボットシステム",
+    "url": "https://www.mec-as.co.jp/pages/10/",
+    "pass": 1
+   },
+   {
+    "quote": "CAD/CAM技術・ロボット制御技術・倣い制御技術を集結し開発されました",
+    "url": "https://www.mec-as.co.jp/pages/10/",
+    "pass": 1
+   },
+   {
+    "quote": "3D CAD/CAMトリミングシステム ジュシカットスルー",
+    "url": "https://www.mec-as.co.jp/pages/10/",
+    "pass": 1
+   },
+   {
+    "quote": "3D CAD/CAMにて工具方向・トリミングラインを設定することにより、ティーチングレスにて加工できます",
+    "url": "https://www.mec-as.co.jp/pages/10/",
+    "pass": 1
+   },
+   {
+    "quote": "3D CAD/CAMソフトからロボットの軌跡データを作成",
+    "url": "https://www.mec-as.co.jp/pages/10/",
+    "pass": 1
+   },
+   {
+    "quote": "オリジナルスピンドルユニット (wc-grso) ツールチェンジャヤ 一 xamnmars—te",
+    "url": "https://www.mec-as.co.jp/relays/download/10/147/5/0/?file=/files/libs/48/201412161518083595.pdf",
+    "pass": 1
+   },
+   {
+    "quote": "[OCR] 3D)CAD/CAMI磨きロボツ|ドシステム",
+    "url": "https://www.mec-as.co.jp/relays/download/10/145/4/0/?file=/files/libs/46/201412161502461040.pdf",
+    "pass": 1
+   },
+   {
+    "quote": "yxy [ナラウーノ」 専用3D/CAD/CAMにてロボット軌跡プログラム ご",
+    "url": "https://www.mec-as.co.jp/relays/download/10/145/4/0/?file=/files/libs/46/201412161502461040.pdf",
+    "pass": 1
+   },
+   {
+    "quote": "※SOLID CAMベースにて専用ソフトを作成 =",
+    "url": "https://www.mec-as.co.jp/relays/download/10/145/4/0/?file=/files/libs/46/201412161502461040.pdf",
+    "pass": 1
+   },
+   {
+    "quote": "+ RBH AM (CFRP) ・アルミ 平面",
+    "url": "https://www.mec-as.co.jp/relays/download/10/145/4/0/?file=/files/libs/46/201412161502461040.pdf",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ｜メカトロ・アソシエーツ株式会社｜ロボットシステム｜生産合理化｜ファクトリーオートメーション｜石川県小松市",
+    "url": "https://www.mec-as.co.jp/pages/3/",
+    "pass": 1
+   },
+   {
+    "quote": "なお、お電話（証券・M&A・リクルート関係の企業など）と当サイトのお問い合わせフォームを利用した当社への売り込み、営業メールの送信は一切お断りしております",
+    "url": "https://www.mec-as.co.jp/pages/3/",
+    "pass": 1
+   },
+   {
+    "quote": "売り込み、営業メールをいただいても、一切返信いたしませんので、予めご了承ください",
+    "url": "https://www.mec-as.co.jp/pages/3/",
+    "pass": 1
+   },
+   {
+    "quote": "E-mail mec-service@mec-as.co.jp",
+    "url": "https://www.mec-as.co.jp/relays/download/10/147/5/0/?file=/files/libs/48/201412161518083595.pdf",
+    "pass": 1
+   },
+   {
+    "quote": "@このカタログ内容についてのお問い合わせは下記の販売店、",
+    "url": "https://www.mec-as.co.jp/relays/download/10/147/5/0/?file=/files/libs/48/201412161518083595.pdf",
+    "pass": 1
+   },
+   {
+    "quote": "E-mail mec-service@mec-as.co.jp HP http://www.mec-as.co jp/",
+    "url": "https://www.mec-as.co.jp/relays/download/10/145/4/0/?file=/files/libs/46/201412161502461040.pdf",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "製品紹介｜メカトロ・アソシエーツ株式会社｜ロボットシステム｜生産合理化｜ファクトリーオートメーション｜石川県小松市",
+    "url": "https://www.mec-as.co.jp/pages/10/",
+    "pass": 1
+   },
+   {
+    "quote": "検討がスピーディ！コストダウン！高品質製品の提供！",
+    "url": "https://www.mec-as.co.jp/pages/10/",
+    "pass": 1
+   },
+   {
+    "quote": "ナラウーノ]」 は中部経済産業局の「異分野連携新事業分野開岳計画 (新連携事業)] に認定された製品です",
+    "url": "https://www.mec-as.co.jp/relays/download/10/145/4/0/?file=/files/libs/46/201412161502461040.pdf",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "「シュシカットスルー」は、樹脂複合材(CFRP/GFRP)の歪などのバラつきを考慮し、3D CADデータから自動でロボットプログラムを作成します",
+    "url": "https://www.mec-as.co.jp/pages/10/",
+    "pass": 1
+   },
+   {
+    "quote": "+ RBH AM (CFRP) ・アルミ 平面",
+    "url": "https://www.mec-as.co.jp/relays/download/10/145/4/0/?file=/files/libs/46/201412161502461040.pdf",
+    "pass": 1
+   },
+   {
+    "quote": "・ガラス繊維複合材 (GRRP) ・スチール ・ 自由曲面",
+    "url": "https://www.mec-as.co.jp/relays/download/10/145/4/0/?file=/files/libs/46/201412161502461040.pdf",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "メカトロ・アソシエーツ株式会社｜ロボットシステム｜生産合理化｜フ... — Feb 4, 2025 · ロボットソリューション メカトロ・アソシエーツは産業用ロボットに特化した技術で付加価値の高いサービスを提供します。 ロボットメカニカルサービス ROBOT MECHANICAL SERVICE ロボットシステム製作 お客様の満足度100％の設備を提供。 ロボットシステム設計",
+    "url": "https://www.mec-as.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "製品紹介｜メカトロ・アソシエーツ株式会社｜ロボットシステム｜生産... — 満足してご使用いただけるよう、真心込めてお届けします！ 中古ロボット事業 メカトロ・アソシエーツでは、様々なメーカ・用途の中古ロボットの販売・ロボットの買取・当社所有の中古ロボットを活用しての中古ロボットのレンタルを行っております。",
+    "url": "https://www.mec-as.co.jp/pages/10/",
+    "pass": 3
+   },
+   {
+    "quote": "メカトロ・アソシエーツ株式会社 石川県産業創出支援機構 | イプロス... — Sep 27, 2025 · 最適なロボットを活用した生産性向上設備をご提案いたします メカトロ・アソシエーツ株式会社は、産業用ロボットシステムの設計・製作や協働ロボットシステムの構築、ロボットオフラインシミュレーションなどを主要製品としています。",
+    "url": "https://mono.ipros.com/product/detail/2001542919/",
+    "pass": 3
+   },
+   {
+    "quote": "メカトロ・アソシエーツの産業用ロボット5製品 ・人気ランキング | Me... — メカトロ・アソシエーツの産業用ロボット 企業: メカトロ・アソシエーツ 5 点の製品がみつかりました メカトロ・アソシエーツ株式会社 進化系ロボットアプリケーション アシュラ・インフィニティ 110人以上が見ています",
+    "url": "https://metoree.com/categories/8577/11251/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜メカトロ・アソシエーツ株式会社｜ロボットシステム｜生産...会社案内 - 株式会社 メカトロニクスメカトロ・アソシエーツ株式会社の会社概要・求人情報【2026年時点】|...メカトロ・アソシエーツ株式会社の会社概要とプレスリリースメカトロ・アソシエーツ | 企業情報 | イプロスものづくりメカトロ・アソシエーツ株式会社（石川県）の会社概要・役員 | Compal... — Oct 16, 2006 · ISO9001 古物営業許可（機械工具等） 建設業許可（機械器具設置工事業）取得 高山支店 〒506-0101 岐阜県高山市清見町牧ヶ洞4409-147 （株式会社 高山ロボットセンター 内） TEL 0577-68-0012 FAX 0577-68-0025 Sep 29, 2026 · メカトロ・アソシエーツ株式会社の会社概要・法人情報。 求人情報も確認できます。 所在地は石川",
+    "url": "https://www.mec-as.co.jp/pages/50/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 - 株式会社 メカトロニクスメカトロ・アソシエーツ株式会社の会社概要・求人情報【2026年時点】|...メカトロ・アソシエーツ株式会社の会社概要とプレスリリースメカトロ・アソシエーツ | 企業情報 | イプロスものづくりメカトロ・アソシエーツ株式会社（石川県）の会社概要・役員 | Compal... — 高山支店 〒506-0101 岐阜県高山市清見町牧ヶ洞4409-147 （株式会社 高山ロボットセンター 内） TEL 0577-68-0012 FAX 0577-68-0025 Sep 29, 2026 · メカトロ・アソシエーツ株式会社の会社概要・法人情報。 求人情報も確認できます。 所在地は石川県小松市、正社員規模（推定）は約16名。 SalesNow DBで企業データを無料で確認。 Apr 25, 2026 · 法人概要 メカトロ・アソシエーツ株式会社（メカトロアソシエー",
+    "url": "https://www.mechatronics.ne.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "メカトロ・アソシエーツ株式会社の会社概要・求人情報【2026年時点】|... — Sep 29, 2026 · メカトロ・アソシエーツ株式会社の会社概要・法人情報。 求人情報も確認できます。 所在地は石川県小松市、正社員規模（推定）は約16名。 SalesNow DBで企業データを無料で確認。",
+    "url": "https://salesnow.jp/db/companies/jcbkvux24077b4vy",
+    "pass": 3
+   },
+   {
+    "quote": "メカトロ・アソシエーツ株式会社の会社概要とプレスリリース — Apr 25, 2026 · 法人概要 メカトロ・アソシエーツ株式会社（メカトロアソシエーツ）は、2015年設立の石川県小松市一針町ヌ57番地1に所在する法人です（法人番号: 1220001013820）。 産業用機械器具製造。 最終登記更新は2026/09/28で、新規を実施しました。",
+    "url": "https://companydata.tsujigawa.com/company2/1220001013820/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜メカトロ・アソシエーツ株式会社｜ロボットシステム｜... — お問い合わせいただくにあたり お問い合わせの際は「個人情報保護方針」をお読みになり、同意のうえご記入ください。 電話番号欄には、必ず連絡の取れる電話番号（自宅もしくは携帯電話）をご入力ください。",
+    "url": "https://www.mec-as.co.jp/pages/3/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - mec-as.co.jp — TOP 会社概要 採用情報 製品紹介 mec News 動画 お問い合わせ ロボットの中古販売 ロボットの中古買取 ロボットのレンタル メカトロ・アソシエーツ株式会社 Mechatro Associates Co.,Ltd 〒 923-0043 石川県小松市一針町ヌ57−1 TEL：0761-21-6166 FAX：0761-21-6388",
+    "url": "https://www.mec-as.co.jp/pages/3/?b_id=7&r_id=2",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "メカトロ・アソシエーツ(株) 産業ロボットの中古買取・リユース事業の... リユースIT総研 (@reuse_it_soken). 4 views. メカトロ・アソシエーツ (株) 産業ロボットの中古買取・リユース事業の開始 ... みんかぶ https://t.co/CMtagWBX6a #リサイクル #リユース",
+    "url": "https://x.com/reuse_it_soken/status/1658118219389890560",
+    "pass": 3
+   },
+   {
+    "quote": "リユースIT総研 on X: \"メカトロ・アソシエーツ 産業ロボットの中古買... メカトロ・アソシエーツ 産業ロボットの中古買取・リユース事業の ... PR TIMES https://t.co/XKCkJQMp8c #リサイクル #リユース",
+    "url": "https://x.com/reuse_it_soken/status/1657996914993008640",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "メカトロ・アソシエーツ (株) - Facebook メカトロ・アソシエーツ(株). Product/service",
+    "url": "https://www.facebook.com/people/メカトロアソシエーツ株/100066719361187/",
+    "pass": 3
+   },
+   {
+    "quote": "メカトロ・アソシエーツ株式会社 ー酒井 良明 代表取締役ー... - J-Go... Sep 17, 2019 · メカトロ・アソシエーツ株式会社 ー酒井 良明 代表取締役ー ----------------------------------------------------------- 自由な発想で独自のロボットシステムを開発 人手不足の解消や働き方改革を推進する...",
+    "url": "https://www.facebook.com/JGoodTech.SMRJ/posts/メカトロアソシエーツ株式会社ー酒井-良明-代表取締役ー-自由な発想で独自のロボットシステムを開発人手不足の解消や働き方改革を推進する-ロボットシステムや治工具な/2106416622993245/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.mec-as.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mec-as.co.jp/pages/3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mec-as.co.jp/pages/50/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mec-as.co.jp/pages/51/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mec-as.co.jp/pages/10/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mec-as.co.jp/pages/71?detail=1&b_id=311&r_id=94",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mec-as.co.jp/relays/download/10/226/7/0/?file=/files/libs/505/202212201700371860.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.mec-as.co.jp/relays/download/10/147/5/0/?file=/files/libs/48/201412161518083595.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.mec-as.co.jp/relays/download/10/145/4/0/?file=/files/libs/46/201412161502461040.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.mec-as.co.jp/files/libs/886/202507101652471102.png?1752133967",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.n-mechatro.co.jp/strengths/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mechatronics.ne.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mect-japan.com/2027/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/reuse_it_soken/status/1658118219389890560",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/reuse_it_soken/status/1657996914993008640",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/people/メカトロアソシエーツ株/100066719361187/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/JGoodTech.SMRJ/posts/メカトロアソシエーツ株式会社ー酒井-良明-代表取締役ー-自由な発想で独自のロボットシステムを開発人手不足の解消や働き方改革を推進する-ロボットシステムや治工具な/2106416622993245/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "メカトロ・アソシエーツ 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.mec-as.co.jp/",
+    "https://www.mec-as.co.jp/pages/10/",
+    "https://www.n-mechatro.co.jp/strengths/",
+    "https://mono.ipros.com/product/detail/2001542919/",
+    "https://metoree.com/categories/8577/11251/",
+    "https://mono.ipros.com/company/detail/248249/category/",
+    "https://mechatrax.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "メカトロ・アソシエーツ 会社概要 事業内容",
+   "results": [
+    "https://www.mec-as.co.jp/",
+    "https://www.mec-as.co.jp/pages/50/",
+    "https://www.mechatronics.ne.jp/company/",
+    "https://salesnow.jp/db/companies/jcbkvux24077b4vy",
+    "https://companydata.tsujigawa.com/company2/1220001013820/",
+    "https://mono.ipros.com/company/detail/248249/",
+    "https://compalyze.co.jp/company/1220001013820"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "メカトロ・アソシエーツ お問い合わせ メール",
+   "results": [
+    "https://www.mec-as.co.jp/pages/3/",
+    "https://www.mec-as.co.jp/pages/3/?b_id=7&r_id=2",
+    "https://mect-japan.com/2027/contact/",
+    "https://www.kme.jp/contact/",
+    "https://www.e-mechatronics.com/contact/index.html/",
+    "https://www.mee.co.jp/contact2/",
+    "https://www.shibaura.co.jp/inquiry/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com メカトロ・アソシエーツ",
+   "results": [
+    "https://note.com/keity717/n/n6fdbaa79bedd",
+    "https://note.com/famous_prawn2009/n/nb8d4ac785ee4",
+    "https://note.com/keity717/n/ncba7adc5f5bc",
+    "https://note.com/keity717/n/nd677b155dc17",
+    "https://note.com/keity717/n/n48dd4835ee92",
+    "https://note.com/iwatatool_mgzn/n/n33a362805f70",
+    "https://note.com/fasmcckd/n/nabb30d694401"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com メカトロ・アソシエーツ",
+   "results": [
+    "https://x.com/reuse_it_soken/status/1658118219389890560",
+    "https://x.com/reuse_it_soken/status/1657996914993008640",
+    "https://x.com/",
+    "https://x.com/micassoc",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://x.com/MechAssemble_JP",
+    "https://x.com/metrois_jp"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com メカトロ・アソシエーツ",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com メカトロ・アソシエーツ",
+   "results": [
+    "https://www.facebook.com/people/メカトロアソシエーツ株/100066719361187/",
+    "https://www.facebook.com/satoshi.yokoyama.98/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/JGoodTech.SMRJ/posts/メカトロアソシエーツ株式会社ー酒井-良明-代表取締役ー-自由な発想で独自のロボットシステムを開発人手不足の解消や働き方改革を推進する-ロボットシステムや治工具な/2106416622993245/",
+    "https://www.facebook.com/isico.dgnet/posts/今回ご紹介するのはプログラム変更が簡単に行えるロボット式の鋼材切断システムを開発した小松市のメカトロアソシエーツロボット操作初心者でも短時間で操作可能となるプラ/205258539525724/",
+    "https://www.facebook.com/kagahakusan/posts/1554854201379106/",
+    "https://www.facebook.com/MechaTracks/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "メカトロ・アソシエーツ note 社長",
+   "results": [
+    "https://www.mec-as.co.jp/pages/50/",
+    "https://www.mec-as.co.jp/",
+    "https://compalyze.co.jp/company/1220001013820",
+    "https://www.awi.co.jp/ja/public_notice/435.html",
+    "https://jgoodtech.smrj.go.jp/pub/ja/journal/documentary/documentary-034/",
+    "https://www.kme.jp/company/message/",
+    "https://tsukitotaiyou.com/酒井良明-酒井良明-インタビュー/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "メカトロ・アソシエーツ X 投稿",
+   "results": [
+    "https://www.mec-as.co.jp/",
+    "https://x.com/nd_mect/status/2126243597913903318",
+    "https://www.mec-as.co.jp/pages/43/",
+    "https://www.youtube.com/@メカトロアソシエーツ",
+    "https://www.icnet.or.jp/mono-jirei/contents/mec-as.html",
+    "https://www.isico.or.jp/virtual/vkogyo/mechatro.html",
+    "https://x.com/MechAssemble_JP"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式9頁／PDF・画像1件／外部7頁・検索9回）",
+  "従業員数": "記載なし（3回確認済み：公式9頁／PDF・画像1件／外部7頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式9頁／PDF・画像1件／外部7頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式9頁／PDF・画像1件／外部7頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式9頁／PDF・画像1件／外部7頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式9頁／PDF・画像1件／外部7頁・検索9回）"
+ }
+}

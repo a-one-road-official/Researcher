@@ -1,0 +1,781 @@
+{
+ "name": "株式会社小林製作所",
+ "aliases": [],
+ "context": "ipros_all:少量",
+ "researched_at": "2026-12-01T13:29:23.904486+00:00",
+ "official_url": "https://team-kobayashi.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "水島本社工場 〒924-0855 石川県白山市水島町429-17 TEL : 076-277-7330 / FAX : 076-277-7331 能美工場 〒923-1104 石川県能美市湯谷町ホ55 水澄工場 〒924-0053 石川県白山市水澄町388番3 本社 〒920-0355 石川県金沢市稚日野町南317番地3",
+    "url": "https://team-kobayashi.com/company.php",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "小林 靖典",
+    "url": "https://team-kobayashi.com/company.php",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "168名 (2024/04/01)",
+    "url": "https://team-kobayashi.com/company.php",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "精密板金・組立・塗装・提案型設計 システム開発・販売",
+    "url": "https://team-kobayashi.com/company.php",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "製品分野": [
+   {
+    "quote": "半導体製造や医療機器をはじめ、幅広い分野のお客様のニーズにお応えします",
+    "url": "https://team-kobayashi.com/",
+    "pass": 1
+   },
+   {
+    "quote": "溶接工場増設およびファイバーレーザー溶接ロボットを導入により溶接部門拡充",
+    "url": "https://team-kobayashi.com/company.php",
+    "pass": 1
+   },
+   {
+    "quote": "北側工場増設、ハイブリッド溶接機、曲げロボットの導入など生産設備を拡充",
+    "url": "https://team-kobayashi.com/company.php",
+    "pass": 1
+   },
+   {
+    "quote": "IT・ロボットを活用した、ちょっとイケてるものづくり",
+    "url": "https://team-kobayashi.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "当社は『製造業・金属加工業』の中でも、特に最先端テクノロジー、ITやロボットなどの導入に力を入れている会社です",
+    "url": "https://team-kobayashi.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "また、工場は、最先端ロボットがあちらこちらで動いているハイテク工場になっています",
+    "url": "https://team-kobayashi.com/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器、工場の中に置かれる機械、鉄道とかバスなどの輸送機械など",
+    "url": "https://team-kobayashi.com/about_bankin.php",
+    "pass": 1
+   },
+   {
+    "quote": "特に近年では半導体製造装置向けの板金が多くなってきました",
+    "url": "https://team-kobayashi.com/about_bankin.php",
+    "pass": 1
+   },
+   {
+    "quote": "IT・ロボットを活用した、ちょっとイケてるものづくり",
+    "url": "https://team-kobayashi.com/recruit/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "当社は『製造業・金属加工業』の中でも、特に最先端テクノロジー、ITやロボットなどの導入に力を入れている会社です",
+    "url": "https://team-kobayashi.com/recruit/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "また、工場は、最先端ロボットがあちらこちらで動いているハイテク工場になっています",
+    "url": "https://team-kobayashi.com/recruit/index.php",
+    "pass": 1
+   },
+   {
+    "quote": "軽量で耐食性に優れているため、操作性や安全性を重視する光学機器・医療機器に重用されています",
+    "url": "https://kobayashi-up.co.jp/pages/6/",
+    "pass": 3
+   },
+   {
+    "quote": "主にOA機器関連や家電製品関連、自動車関連の各種板バネなど精密かつ繊細な板ばねを得意としております",
+    "url": "http://www.kobasei.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "□事業内容 金型設計・製作・射出成形（プラスチック）",
+    "url": "https://www.kobayasi-ss.co.jp/company2.html",
+    "pass": 3
+   },
+   {
+    "quote": "金型用３次元CAD/CAM（VISI Machining3D）１台追加",
+    "url": "https://www.kobayasi-ss.co.jp/company2.html",
+    "pass": 3
+   },
+   {
+    "quote": "第3工場（金型メンテナンス用）増築",
+    "url": "https://www.kobayasi-ss.co.jp/company2.html",
+    "pass": 3
+   },
+   {
+    "quote": "お客様に安心していただける体制づくりの1つとして、大型金型製作の海外依存体制から地場の事業所と協力して『国内・社内での内製化』を進めています",
+    "url": "https://www.kobayasi-ss.co.jp/company2.html",
+    "pass": 3
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "そして「TEAM KOBAYASHI」のチームワークで",
+    "url": "https://team-kobayashi.com/about.php",
+    "pass": 1
+   },
+   {
+    "quote": "HDS8025NT、BEND/CAM導入",
+    "url": "https://team-kobayashi.com/company.php",
+    "pass": 1
+   },
+   {
+    "quote": "森精機、オークマ、HAMAI、ワドー",
+    "url": "https://kobayashi-up.co.jp/pages/6/",
+    "pass": 3
+   },
+   {
+    "quote": "水中ワイヤ放電加工機導入 VISI(CAD/CAM)導入",
+    "url": "https://www.kobayasi-ss.co.jp/company2.html",
+    "pass": 3
+   },
+   {
+    "quote": "金型用３次元CAD/CAM（VISI Machining3D）１台追加",
+    "url": "https://www.kobayasi-ss.co.jp/company2.html",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "プレミアム石川ブランド製品認定（SopakLite）",
+    "url": "https://team-kobayashi.com/company.php",
+    "pass": 1
+   },
+   {
+    "quote": "石川ブランド優秀新製品 情報部門 金賞受賞（全自動コマ撮りシステムSopak-C）",
+    "url": "https://team-kobayashi.com/company.php",
+    "pass": 1
+   },
+   {
+    "quote": "石川ブランド優秀新製品賞受賞(生産管理ソフトSopaK)",
+    "url": "https://team-kobayashi.com/company.php",
+    "pass": 1
+   },
+   {
+    "quote": "石川県知事より石川ブランド優秀新製品賞受賞(生産管理ソフトSopaK)",
+    "url": "https://team-kobayashi.com/company.php",
+    "pass": 1
+   },
+   {
+    "quote": "平成23年度石川ブランド優秀新製品 情報産業部門 金賞受賞",
+    "url": "https://team-kobayashi.com/company.php",
+    "pass": 1
+   },
+   {
+    "quote": "「Sopak Lite」がプレミアム石川ブランド製品認定を受ける",
+    "url": "https://team-kobayashi.com/company.php",
+    "pass": 1
+   },
+   {
+    "quote": "製品情報｜株式会社小林製作所（公式ホームページ）",
+    "url": "https://kobayashi-up.co.jp/pages/6/",
+    "pass": 3
+   },
+   {
+    "quote": "切削加工から各工程及び表面処理（塗装）まで製品を一元加工生産し、高精度加工品を多品種・小ロットでご提供致しております",
+    "url": "https://kobayashi-up.co.jp/pages/6/",
+    "pass": 3
+   },
+   {
+    "quote": "主にOA機器関連や家電製品関連、自動車関連の各種板バネなど精密かつ繊細な板ばねを得意としております",
+    "url": "http://www.kobasei.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "１個の発注でも経験豊富な弊社担当者がしっかりサポート致しますので、お客さまが手軽に、納得のいく製品を受け取って頂けます",
+    "url": "http://www.kobasei.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "四輪車、二輪車、汎用製品、その他の部品",
+    "url": "https://www.kobayashicorp.co.jp/profile.html",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "切削加工から各工程及び表面処理（塗装）まで製品を一元加工生産し、高精度加工品を多品種・小ロットでご提供致しております",
+    "url": "https://kobayashi-up.co.jp/pages/6/",
+    "pass": 3
+   },
+   {
+    "quote": "開発試作品から本生産部品まで、お客様との共同開発・技術開発に自信と経験と技術の蓄積があります",
+    "url": "https://kobayashi-up.co.jp/pages/6/",
+    "pass": 3
+   },
+   {
+    "quote": "試作品・オリジナル品・小ロット品・本生産部品まで、どんなことでも誠意を持って対応させていただきますので、ぜひご相談ください",
+    "url": "https://kobayashi-up.co.jp/pages/6/",
+    "pass": 3
+   },
+   {
+    "quote": "成形前の試作品、成形品の加工",
+    "url": "https://kobayashi-up.co.jp/pages/6/",
+    "pass": 3
+   },
+   {
+    "quote": "TIG溶接・精密溶接 試作、小ロットなら(有)小林製作所",
+    "url": "https://www.kobayashi-weld.com/",
+    "pass": 3
+   },
+   {
+    "quote": "精密板バネ設計、加工、試作なら埼玉の小林製作所",
+    "url": "http://www.kobasei.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "埼玉・越谷の精密板バネ設計、加工、試作",
+    "url": "http://www.kobasei.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "板ばねのことならおまかせください！！弊社は創業３０年の薄板ばね試作専門メーカーです",
+    "url": "http://www.kobasei.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "1個の試作から高精度に製作し、量産へ向けてのお手伝いさせて頂いており、ステンレス系とリン青銅系の板ばねを中心に製造しています",
+    "url": "http://www.kobasei.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "小林製作所では、多品種・小ロット生産を得意としておりますので、",
+    "url": "http://www.kobasei.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "板ばね試作の件でお見積りやお困りのことがあればご相談ください",
+    "url": "http://www.kobasei.jp/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "製品情報｜株式会社小林製作所（公式ホームページ） — 切削加工から各工程及び表面処理（塗装）まで製品を一元加工生産し、高精度加工品を多品種・小ロットでご提供致しております。 開発試作品から本生産部品まで、お客様との共同開発・技術開発に自信と経験と技術の蓄積があります。",
+    "url": "https://kobayashi-up.co.jp/pages/6/",
+    "pass": 3
+   },
+   {
+    "quote": "TIG溶接・精密溶接 試作、小ロットなら (有)小林製作所 — Mar 2, 2020 · 金属加工の試作や小ロットの溶接 (レーザー・TIG・YAG)・精密溶接など、他の会社に断られた難しい加工を得意としています。 低歪み・高品質の薄板溶接・精密溶接・精密板金・切削加工を金属加工のトータルコーディネーターとしてまるごと対応いたします。",
+    "url": "https://www.kobayashi-weld.com/",
+    "pass": 3
+   },
+   {
+    "quote": "精密板バネ設計、加工、試作なら埼玉の小林製作所 — 精密板バネの設計・加工・製作なら、ステレンスやリン青銅を中心にさまざな材質、加工法を用いた試作の製造を得意とする有限会社小林製作所へどうぞ。 小ロット・多品種も対応可能ですので、まずはお気軽にお問合せください。",
+    "url": "http://www.kobasei.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 小林製作所 — 高精度・短納期・小ロット試作 高精度・短納期・小ロット試作、お問い合わせください。 板金、溶接、絞り、切削、プレスほか各種加工 生産管理体制に万全を期しております。 リバース作成も可能です。 ぜひお問い合わせください。 。",
+    "url": "https://www.kss-s.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "有限会社小林製作所 ｜ 高精度 金属部品加工 — 群馬県安中市で操業している1984年創業の金属部品メーカーです。 汎用旋盤による多品種・小ロット製品の製造技術に強みがあります。 長年培ってきた技術を活かして、お客様のご要望に応え続けています。",
+    "url": "https://kb-fac.com/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜会社案内｜株式会社小林製作所会社案内｜株式会社小林製作所小林製作所 | 会社概要事業内容 - 小林製作所会社案内 | Kobayashi MFG.株式会社小林製作所 -会社情報 (会社概要)- — 会社概要 Company Guide プロフィール ... 経営理念 創業の精神である「和」を基に、「ユーザーのニーズに応え、利益をもたらす機械づくり」を モットーに常に 邁進・飛躍していく企業を目指しています。 アクセスマップ 会社案内 Company Guide 1947年の創立以来、製紙産業並びにフィルム産業などへの製造機械のサプライヤーとして、 技術開発を進め、設計技術を深め、製造技術を磨き、顧客のニーズを満たす最高の製造機械をオーダメイドで提供してきました。 金属機械加工のあらゆるニーズに挑戦する 株式会社小林製作所 最新技術・製品事例はこちらをクリック Copyright ",
+    "url": "https://www.kobayashieng.co.jp/company/profile.html",
+    "pass": 3
+   },
+   {
+    "quote": "小林製作所 | 会社概要事業内容 - 小林製作所会社案内 | Kobayashi MFG.株式会社小林製作所 -会社情報 (会社概要)- — 金属機械加工のあらゆるニーズに挑戦する 株式会社小林製作所 最新技術・製品事例はこちらをクリック Copyright © 2003-2026 KOBAYASHI CORPORATION. All Rights Reserved. 弊社は、創業以来60年にわたってチタン・ステンレス・アルミといった材料を中心とした精密部品加工を行っております。 中小ロットの精密機械部品加工を得意としており、自社内で治具等を製作することにより、ステンレスやチタン等の難削材と呼ばれる材料の製品をミクロンオーダーで加工 ... 会社概要 PROFILE 会社名 ： 株式会社小林製作所 事業内容 ： 自社ブランド「ウインク印」 家具金物製品の製造販売 他社ブランド製品のOEM製",
+    "url": "https://www.kobayashicorp.co.jp/profile.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社小林製作所 -会社情報 (会社概要)- — 所在地 岐阜県関市池尻897番地5 電話 0575-29-3181 FAX 0575-29-3182 代表取締役 小林 一彦 資本金 1,000万円 設立 平成元年7月 事業内容 金型設計・製作・射出成形（プラスチック）",
+    "url": "https://www.kobayasi-ss.co.jp/company2.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜小林製作所 — 戦後になりボルト需要が減少する中で、板金・塗装の事業を立ち上げ生産を開始し、 その後、生産設備などの需要の高まりに合わせて、減少傾向にあったねじ部門は廃止し板金塗装事業を主軸としました。",
+    "url": "https://team-kobayashi.com/company.php",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内｜株式会社小林製作所 — 会社案内 Company Guide 1947年の創立以来、製紙産業並びにフィルム産業などへの製造機械のサプライヤーとして、 技術開発を進め、設計技術を深め、製造技術を磨き、顧客のニーズを満たす最高の製造機械をオーダメイドで提供してきました。",
+    "url": "https://www.kobayashieng.co.jp/company/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせフォーム｜株式会社小林製作所 — お問い合わせフォーム Inquiry 以下の各項目をご記入し、入力内容を確認後「送信」ボタンをクリックしてください。 回答までに時間をいただく場合がございますので、あらかじめご了承ください。",
+    "url": "https://www.kobayashieng.co.jp/contact/contact.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社 小林製作所 — メールでのお問い合わせは、必要事項をご記入の上、下記メールアドレス宛にお送り願います。 お名前、連絡先 (メールアドレス、電話番号など) 送付先住所 (資料送付の場合) お問い合わせ内容 ※ クリックするとメールウィンドウが立ち上がります。",
+    "url": "https://kobayashiss.jp/contact/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社小林製作所 — フォームからの お問い合わせ 小林製作所へのお問い合わせは、下記フォームへ必要事項をご記入いただき送信してください。 営業時間、休業日などの都合により、ご返信までにお時間をいただく場合がございます。",
+    "url": "https://www.hanabishi7.co.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜小林製作所お問い合わせ｜小林製作所｜精密板金・金属加工・設計から設置までお問い合わせ 小林製作所お問い合わせ│小林製作所 — 電話でのお問い合わせ ... お問い合わせフォーム FAXまたはメールで図面をお送りいただけましたら、すぐにお見積りいたします。 また、板金でこういうものを作ってみたいという場合や、個人オーダーについてもお気軽にお問い合わせ下さい。 精密板金をはじめ各金属の加工はお任せください。 小ロット、オーダーメイドのみの受付で設計・組立・運送・設置までをワンストップで行います。 納期などの関係で他社で断られた際も、遠慮なくお問い合わせください。 製品全般に関するお問い合わせ、試作品の依頼、サンプルのご提供についてはこちらのフォーム、またはお電話にて承っております。 項目の入力に不備がある場合は返信しかねる場合がございます。 あらかじめご了承ください。 金属機械加",
+    "url": "https://team-kobayashi.com/inquiry.php",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜小林製作所｜精密板金・金属加工・設計から設置までお問い合わせ 小林製作所お問い合わせ│小林製作所 — 精密板金をはじめ各金属の加工はお任せください。 小ロット、オーダーメイドのみの受付で設計・組立・運送・設置までをワンストップで行います。 納期などの関係で他社で断られた際も、遠慮なくお問い合わせください。 製品全般に関するお問い合わせ、試作品の依頼、サンプルのご提供についてはこちらのフォーム、またはお電話にて承っております。 項目の入力に不備がある場合は返信しかねる場合がございます。 あらかじめご了承ください。 金属機械加工のあらゆるニーズに挑戦する 株式会社小林製作所",
+    "url": "https://kb-ss.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お電話でのお問い合わせは、原則として平日(月～金)の午前 8時から、午後 5時の間承っております",
+    "url": "https://kobayashiss.jp/contact/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "メールでのお問い合わせは、必要事項をご記入の上、下記メールアドレス宛にお送り願います",
+    "url": "https://kobayashiss.jp/contact/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "お名前、連絡先 (メールアドレス、電話番号など)",
+    "url": "https://kobayashiss.jp/contact/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "※ クリックするとメールウィンドウが立ち上がります",
+    "url": "https://kobayashiss.jp/contact/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "小林製作所へのお問い合わせは、下記フォームへ必要事項をご記入いただき送信してください",
+    "url": "https://www.hanabishi7.co.jp/contact",
+    "pass": 3
+   },
+   {
+    "quote": "※営業を目的としたお問い合わせはご遠慮ください",
+    "url": "https://www.hanabishi7.co.jp/contact",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "「楽しむことで生まれる、子どもたちの笑顔」：有限会社小林製作所／... Mar 31, 2025 · インタビューを終えて 当会の未来会議で、毎回学生メンバーに寄り添ってお話をしてくださる小林様。 今回、あらためて小林様とお話させていただいたことで、なないろでの活動への取り組み方を見直す機会となりました。",
+    "url": "https://note.com/ouennnanairo/n/n9a3801d9a6b0",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "「楽しむことで生まれる、子どもたちの笑顔」：有限会社小林製作所／代表取締役・小林信作様インタビュー【なないろインタビュープロジェクト＃19】｜NPO法人栃木県こども応援なないろ インタビュープロジェクト",
+    "url": "https://note.com/ouennnanairo/n/n9a3801d9a6b0",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "有限会社小林製作所 (@kobass_1984) / X Mention Follow Posts Posts RepliesReplies RepostsReposts MediaMedia 有限会社小林製作所 @kobass_1984 4h",
+    "url": "https://x.com/kobass_1984",
+    "pass": 3
+   },
+   {
+    "quote": "\"#小林製作所\" - Results on X | Live Posts & Updates #小林製作所 は創業以来、富士市の本社工場を拠点に、受注・開発・設計から製造まで一気通貫で大型の生産設備を提供🗻子育てサポートの充実や、「働き続けるための環境づくり・制度」の充実と「コミュニケーション活性」への取り組みを進めています ...",
+    "url": "https://x.com/hashtag/小林製作所",
+    "pass": 3
+   },
+   {
+    "quote": "小林製作所 on X: \"ホンダ トゥデイ JA2 フロントピラー ゲージポッド... Conversation 小林製作所 @kbmodjp65023 Show translation ホンダ トゥデイ JA2 フロントピラー ゲージポッド 60mm 1連 追加メーターホルダー パネル カバー JA3 JW2 JW3 JW4 Ol kbmod.jp/2983511?utm_ca… ¥5,100 (税込) 10:38 PM · Nov 29, 2026 ·",
+    "url": "https://x.com/kbmodjp65023/status/2127170247195074660",
+    "pass": 3
+   },
+   {
+    "quote": "小林製作所 on X: \"ホンダ シビック EG6 ゲージポッド 52mm 3連 追加... ホンダ シビック EG6 ゲージポッド 52mm 3連 追加メーターホルダー センター エアコン レス パネル EG3 EG4 EG5 フェリオ EG9 EG7 GZ ...",
+    "url": "https://x.com/kbmodjp65023/status/2127187862508495154",
+    "pass": 3
+   },
+   {
+    "quote": "\"#小林製作所\" - Results on X | Live Posts & Updates Results for \"#小林製作所\" on X (Twitter). Find the latest posts, discussions, and updates about #小林製作所. 19 results found.",
+    "url": "https://x.com/hashtag/小林製作所",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Hiroshi Kobayashi - CEO at Kobayashi Seisakujo | 株式会社 小林製...小林 靖弘 - メディア・インキュベーション（LinkedIn） | LinkedIn30+ \"Toshio Kobayashi\" profiles | LinkedInKobayashi Pharmaceutical Co., Ltd. | LinkedInJudit Csenge Vizi - AI Enablement Coach | Change Management ...MIBFA - LinkedInDirector, Business Development, Capital Markets at Equinix ... CEO at Kobayashi Seisakujo | 株式会社 小林製作所 社長 · Dynamic entrepreneur an",
+    "url": "https://jp.linkedin.com/in/kobayashi-hiroshi",
+    "pass": 3
+   },
+   {
+    "quote": "小林 靖弘 - メディア・インキュベーション（LinkedIn） | LinkedIn30+ \"Toshio Kobayashi\" profiles | LinkedInKobayashi Pharmaceutical Co., Ltd. | LinkedInJudit Csenge Vizi - AI Enablement Coach | Change Management ...MIBFA - LinkedInDirector, Business Development, Capital Markets at Equinix ... メディア・インキュベーション（LinkedIn） · テストテストテスト Specialties: テストテスト · 職歴: 株式会社小林製作所 · 学歴: 慶應義塾大学大学院医学研究科 · 場所: 東京 · LinkedInのつながり154人。 View",
+    "url": "https://jp.linkedin.com/in/yasuhirokobayashi/ja",
+    "pass": 3
+   },
+   {
+    "quote": "Hiroshi Kobayashi - CEO at Kobayashi Seisakujo | 株式会社 小林製...Hiroshi Kobayashi - Kobayashi Seisakujo Inc. CEO | (株) 小林製作...会社概要｜小林製作所代表メッセージ｜会社を知る｜採用サイト｜株式会社 小林製作所社長挨拶｜株式会社小林製作所（公式ホームページ）小林製作所 | 会社概要 CEO at Kobayashi Seisakujo | 株式会社 小林製作所 社長 · Dynamic entrepreneur and owner of a precision parts manufacturing company, specializing in delivering high-quality, custom-engineered components for... Koba",
+    "url": "https://jp.linkedin.com/in/kobayashi-hiroshi",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 小林製作所 | Midori-shi Gunma - Facebook株式会社 小林工具製作所株式会社小林工具製作所株式会社 小林工具製作所株式会社 小林工具製作所 本社 | Sanjo-shi Niigata（有）小林製作所 | Kanuma-shi Tochigi - FacebookYasuhiro Kobayashi - Facebook May 15, 2013 · 株式会社 小林製作所, Midori. 36 followers · 7 were here. 豊かな暮らしと住みよい環境のために Oct 19, 2026 · キャンプの夜、焚き火の傍らで手にするのは、単なる 道具か、それとも伝説の一振りか 新潟・燕三条の老舗、小林工具製作所が放つブランド 「MUTHOS HOMURA（ミュートス・ホムラ）」 特許技術の「左右非対称刃」が、薪割り（バトニング ）の力強さと",
+    "url": "https://www.facebook.com/kobacom/",
+    "pass": 3
+   },
+   {
+    "quote": "（有）小林製作所 | Kanuma-shi Tochigi - Facebook Apr 3, 2026 · （有）小林製作所, Kanuma-shi. 155 followers. 金属を中心とした材料を加工する仕事をしております。 設計・製作・付帯処理・組立まで一貫して対応しております。",
+    "url": "https://www.facebook.com/ksx1016/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://team-kobayashi.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://team-kobayashi.com/about.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://team-kobayashi.com/company.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://team-kobayashi.com/bankin.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://team-kobayashi.com/itsystem.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://team-kobayashi.com/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://team-kobayashi.com/products.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://team-kobayashi.com/equipments.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://team-kobayashi.com/about_bankin.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://team-kobayashi.com/recruit/new_career.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://team-kobayashi.com/recruit/mid_career.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://team-kobayashi.com/recruit/index.php",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://team-kobayashi.com/assets/images/fukidashi_bankin/products_white.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://team-kobayashi.com/assets/images/about_bankin1.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://kobayashi-up.co.jp/pages/6/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kobayashi-weld.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.kobasei.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kobayashieng.co.jp/company/profile.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kobayashicorp.co.jp/profile.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kobayasi-ss.co.jp/company2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kobayashieng.co.jp/contact/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kobayashiss.jp/contact/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hanabishi7.co.jp/contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ouennnanairo/n/n9a3801d9a6b0",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://x.com/kobass_1984",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/小林製作所",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kbmodjp65023/status/2127170247195074660",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kbmodjp65023/status/2127187862508495154",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/kobayashi-hiroshi",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/yasuhirokobayashi/ja",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kobacom/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ksx1016/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/kobayashi-hiroshi",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/小林製作所",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "小林製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://kobayashi-up.co.jp/pages/6/",
+    "https://www.kobayashi-weld.com/",
+    "http://www.kobasei.jp/",
+    "https://www.kss-s.jp/",
+    "https://kb-fac.com/",
+    "https://www.ksx.jp/shisaku/",
+    "https://www.kobayashicorp.co.jp/products.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "小林製作所 会社概要 事業内容",
+   "results": [
+    "https://www.kobayashieng.co.jp/company/profile.html",
+    "https://www.kobayashicorp.co.jp/profile.html",
+    "https://www.kobayasi-ss.co.jp/company2.html",
+    "https://team-kobayashi.com/company.php",
+    "https://www.kobayashieng.co.jp/company/index.html",
+    "https://www.kseisaku.com/business/",
+    "https://www.wink-jp.com/company-1"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "小林製作所 お問い合わせ メール",
+   "results": [
+    "https://www.kobayashieng.co.jp/contact/contact.html",
+    "https://kobayashiss.jp/contact/index.html",
+    "https://www.hanabishi7.co.jp/contact",
+    "https://team-kobayashi.com/inquiry.php",
+    "https://kb-ss.jp/contact/",
+    "https://tweezerskobayashi.jp/contact/",
+    "https://www.kobayashicorp.co.jp/inquiry.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 小林製作所",
+   "results": [
+    "https://note.com/kobayashitool",
+    "https://note.com/ouennnanairo/n/n9a3801d9a6b0",
+    "https://note.com/kobayashitool/n/nbf7a61db7415",
+    "https://note.com/kobayashitool/n/n4b93574937ce",
+    "https://note.com/kobayashitool/n/n5349a328607b",
+    "https://note.com/kobayashitool/n/na7a81f9ecc72",
+    "https://note.com/kobayashitool/n/nc9099f52a7c6"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 小林製作所",
+   "results": [
+    "https://x.com/kobass_1984",
+    "https://x.com/hashtag/小林製作所",
+    "https://x.com/kbmodjp65023/status/2127170247195074660",
+    "https://x.com/kbmodjp65023/status/2127187862508495154",
+    "https://x.com/kbmodjp65023/status/2127317719338848422",
+    "https://x.com/kbmodjp65023/status/2127700238718611553",
+    "https://x.com/kobayashitools"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 小林製作所",
+   "results": [
+    "https://jp.linkedin.com/in/kobayashi-hiroshi",
+    "https://jp.linkedin.com/in/yasuhirokobayashi/ja",
+    "https://www.linkedin.com/pub/dir/toshio/kobayashi",
+    "https://za.linkedin.com/company/mibfa",
+    "https://www.linkedin.com/company/kobayashi-pharmaceutical",
+    "https://sg.linkedin.com/jobs/view/director-business-development-capital-markets-at-equinix-4482284097",
+    "https://hu.linkedin.com/in/judit-csenge-vizi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 小林製作所",
+   "results": [
+    "https://www.facebook.com/kobacom/",
+    "https://www.facebook.com/ksx1016/",
+    "https://www.facebook.com/kobayasuuu/",
+    "https://www.facebook.com/p/株式会社-小林工具製作所-100054291410753/",
+    "https://www.facebook.com/p/株式会社小林工具製作所-100063488475010/",
+    "https://www.facebook.com/100054291410753/",
+    "https://www.facebook.com/100054253251407/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "小林製作所 note 社長",
+   "results": [
+    "https://jp.linkedin.com/in/kobayashi-hiroshi",
+    "https://team-kobayashi.com/company.php",
+    "https://saiyo.kobayashieng.co.jp/company/topmessage/",
+    "https://kobayashi-up.co.jp/pages/5/",
+    "https://www.kobayashicorp.co.jp/profile.html",
+    "https://www.kobayashicorp.co.jp/aisatsu.html",
+    "https://jp.linkedin.com/in/hiroshi-kobayashi-ab88ab344"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "小林製作所 X 投稿",
+   "results": [
+    "https://x.com/hashtag/小林製作所",
+    "https://www.kobayashieng.co.jp/",
+    "https://www.instagram.com/kobayashieng/",
+    "https://kobayashi-seisakusyo.co.jp/公式instagram・x旧twitterを開設しました/",
+    "https://www.youtube.com/@KobaWorks",
+    "https://www.wink-jp.com/",
+    "https://x.com/kobasaya0313/status/2126679366516232678"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式12頁／PDF・画像2件／外部20頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式12頁／PDF・画像2件／外部20頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式12頁／PDF・画像2件／外部20頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式12頁／PDF・画像2件／外部20頁・検索9回）"
+ }
+}

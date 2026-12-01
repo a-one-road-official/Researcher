@@ -92,6 +92,8 @@
 ## 複数の情報源を突き合わせる三角測量（トライアンギュレーション）（triangulation multiple sources research）
 - 文脈：突き合わせ
 - 手順・やり方：
+  - 「方法論のセクションでそう述べることは、あなたがその違いを理解していることを示します」（https://jenni.ai/ja/blog/why-use-triangulation-qualitative-research）
+  - 「もしタイプの選択に迷っているなら、関連する「データ対方法論の三角測量」の記事で、どの軸をいつ変化させるべきかを解説しています」（https://jenni.ai/ja/blog/why-use-triangulation-qualitative-research）
   - 「・業務改革におけるステークホルダーを、役職だけでなく「業務・知識・影響・決裁」の観点から特定する方法」（https://note.com/jgiajfid_5293/n/n5b8998020fdd）
   - 「・関係者の関心・影響力・協力度・必要情報に応じて、調査・合意形成の方法を変える方法」（https://note.com/jgiajfid_5293/n/n5b8998020fdd）
   - 「・ヒアリング、現場観察、資料、システムログを組み合わせて調査計画を作る実務手順」（https://note.com/jgiajfid_5293/n/n5b8998020fdd）
@@ -105,9 +107,9 @@
   - 「【ステップ3】各工程の実行者・管理者・連携先を挙げる」（https://note.com/jgiajfid_5293/n/n5b8998020fdd）
   - 「組織図、役割分担表、手順書、会議体、業務システムの管理部門から候補者を抽出する」（https://note.com/jgiajfid_5293/n/n5b8998020fdd）
   - 「【ステップ4】役割・関心・必要情報・影響を整理する」（https://note.com/jgiajfid_5293/n/n5b8998020fdd）
-  - 「【ステップ5】関係者の参加方法と優先順位を定める」（https://note.com/jgiajfid_5293/n/n5b8998020fdd）
-  - 「意思決定者には目的・判断条件の確認、実行担当者にはインタビューと操作観察、IT担当にはデータ定義・抽出条件の確認など、目的に合わせた方法を採用する」（https://note.com/jgiajfid_5293/n/n5b8998020fdd）
 - 突き合わせ・推定：
+  - 「Jenniは、すべての主張がデータに裏付けられているかどうか、下書き、引用、検証をサポートします」（https://jenni.ai/ja/blog/why-use-triangulation-qualitative-research）
+  - 「もし2つ目の情報源も同じ盲点を共有しているなら、それは三角測量ではなく、単に音量を大きくしただけにすぎません」（https://jenni.ai/ja/blog/why-use-triangulation-qualitative-research）
   - 「各概念の詳細はこれから説明するわけだが、ざっくりと、仮説生成型の...」（https://clitama.human-relation.net/triangulation/）
   - 「研究者は、三角測量を用いることで、単一の方法やデータソースに存在する欠点や偏りを減らそうとする」（https://mindthegraph.com/blog/ja/%E7%A0%94%E7%A9%B6%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E4%B8%89%E8%A7%92%E6%B8%AC%E9%87%8F%E3%81%A8%E3%81%AF%E4%BD%95%E3%81%8B%EF%BC%9F/）
   - 「結果を相互検証し、パターンや矛盾を発見し、研究テーマをより包括的に把握するために三角法を用いることもある」（https://mindthegraph.com/blog/ja/%E7%A0%94%E7%A9%B6%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E4%B8%89%E8%A7%92%E6%B8%AC%E9%87%8F%E3%81%A8%E3%81%AF%E4%BD%95%E3%81%8B%EF%BC%9F/）
@@ -121,9 +123,8 @@
   - 「異なる方法で得た情報を突き合わせることを、ここでは三角測量という」（https://note.com/jgiajfid_5293/n/n5b8998020fdd）
   - 「例えば「管理者は処理を3分と認識」「現場では決済エラー時に15分かかる」「ログには手動確認の時間が残らない」という違いがあった場合、それを矛盾のまま捨てない」（https://note.com/jgiajfid_5293/n/n5b8998020fdd）
   - 「調査論点・仮説を整理する：工数、手戻り、例外、権限、システム連携などに分解する」（https://note.com/jgiajfid_5293/n/n5b8998020fdd）
-  - 「論点と必要証拠を結びつける：「確認したい」だけでなく、何で検証するかを書く」（https://note.com/jgiajfid_5293/n/n5b8998020fdd）
-  - 「Q-02：在庫引当失敗／発生率と再確認の原因／EC・物流・IT／ログ定義確認＋例外観察／第1〜2週／結果は原因仮説台帳へ反映／ステータス：取得条件確認中」（https://note.com/jgiajfid_5293/n/n5b8998020fdd）
 - 一次情報の探し方：
+  - 「統計的な一般化とは、サンプルから母集団全体の結論を導き出すことを指します」（https://ballparkhq.com/ja/%E3%83%AA%E3%82%B5%E3%83%BC%E3%83%81-%E7%94%A8%E8%AA%9E%E9%9B%86/%E6%B1%8E%E7%94%A8%E6%80%A7）
   - 「疫学や統計学では，因果関」（https://www.jstage.jst.go.jp/article/tmjutmed/35/1/35_19/_pdf）
   - 「疫学や統計学では因果関係を立証するための方」（https://www.jstage.jst.go.jp/article/tmjutmed/35/1/35_19/_pdf）
   - 「から検証不可能な統計的仮定によって成り立っているた」（https://www.jstage.jst.go.jp/article/tmjutmed/35/1/35_19/_pdf）
@@ -138,8 +139,9 @@
   - 「最新の一次情報を持つ「人間の専門家」にも相談」（https://note.com/tomohiko_naba/n/n45c8146428ce）
   - 「1990年代に統計学者レオ・ブライマン（Leo Breiman）が提唱したバギング（Bagging）が祖先的概念です」（https://note.com/tomohiko_naba/n/n45c8146428ce）
   - 「最もシンプルな実装は多数決（Majority Voting / メジャリティ・ボーティング）で、３つのAIに同じ質問を投げ、多数派の判断を採用します」（https://note.com/tomohiko_naba/n/n45c8146428ce）
-  - 「（コンテキスト長増加による応答品質の劣化）も避け、AI同士の議論が統計的に安定したと判定された時点で停止します」（https://note.com/tomohiko_naba/n/n45c8146428ce）
 - 失敗・落とし穴：
+  - 「逆に不一致が生じた場合は、調査の失敗というよりも、結果が適用できる「境界線」が明らかになったと捉えることができます」（https://ballparkhq.com/ja/%E3%83%AA%E3%82%B5%E3%83%BC%E3%83%81-%E7%94%A8%E8%AA%9E%E9%9B%86/%E6%B1%8E%E7%94%A8%E6%80%A7）
+  - 「I've been using Scribbr for years now and I know it's a service that won't disappoint. It does a good job spotting mistakes”」（https://www.scribbr.com/methodology/triangulation/）
   - 「おいてデータは交絡等によるバイアスの影響を受けるた」（https://www.jstage.jst.go.jp/article/tmjutmed/35/1/35_19/_pdf）
   - 「いが，バイアスを発生させることになる」（https://www.jstage.jst.go.jp/article/tmjutmed/35/1/35_19/_pdf）
   - 「め，分析においてはこれらのバイアスに対して，データ」（https://www.jstage.jst.go.jp/article/tmjutmed/35/1/35_19/_pdf）
@@ -153,9 +155,10 @@
   - 「Ｅ． 各アプローチにおいて，潜在的なバイアスの主要なすべての要因は，予想される影響の方向が明示され」（https://www.jstage.jst.go.jp/article/tmjutmed/35/1/35_19/_pdf）
   - 「ている，理想的には，比較する一連の研究のアプローチにおいて，潜在的なバイアスの方向が正反対で」（https://www.jstage.jst.go.jp/article/tmjutmed/35/1/35_19/_pdf）
   - 「Ｆ． 少なくとも 2 つ，理想的にはそれ以上，潜在的なバイアスの主な原因が異なり，関連性のない異なるア」（https://www.jstage.jst.go.jp/article/tmjutmed/35/1/35_19/_pdf）
-  - 「よるバイアスを軽減するために，遺伝子変異を操作」（https://www.jstage.jst.go.jp/article/tmjutmed/35/1/35_19/_pdf）
-  - 「研究のバイアスを反映していると思われ ，リスク比」（https://www.jstage.jst.go.jp/article/tmjutmed/35/1/35_19/_pdf）
 - 実例：
+  - 「一方で「調査結果を三角測量した」という曖昧な記述は検証不可能であり、審査員はそのような曖昧な表現を単なる飾り（装飾）として受け取ります」（https://jenni.ai/ja/blog/why-use-triangulation-qualitative-research）
+  - 「一般化可能性とは、研究結果が実際に調査された対象者、条件、期間を越えてどの程度適用できるかを意味します」（https://ballparkhq.com/ja/%E3%83%AA%E3%82%B5%E3%83%BC%E3%83%81-%E7%94%A8%E8%AA%9E%E9%9B%86/%E6%B1%8E%E7%94%A8%E6%80%A7）
+  - 「ある調査の中で説得力がある結果であっても、別の場面では不確かになることがあります」（https://ballparkhq.com/ja/%E3%83%AA%E3%82%B5%E3%83%BC%E3%83%81-%E7%94%A8%E8%AA%9E%E9%9B%86/%E6%B1%8E%E7%94%A8%E6%80%A7）
   - 「研究結果を解釈するために、理論の三角測量では、複数の理論的枠組みや視点を用いる必要がある」（https://mindthegraph.com/blog/ja/%E7%A0%94%E7%A9%B6%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E4%B8%89%E8%A7%92%E6%B8%AC%E9%87%8F%E3%81%A8%E3%81%AF%E4%BD%95%E3%81%8B%EF%BC%9F/）
   - 「研究における三角測量は、研究結果の全体的な質と信頼性に貢献する、いくつかの重要な目的を果たす」（https://mindthegraph.com/blog/ja/%E7%A0%94%E7%A9%B6%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E4%B8%89%E8%A7%92%E6%B8%AC%E9%87%8F%E3%81%A8%E3%81%AF%E4%BD%95%E3%81%8B%EF%BC%9F/）
   - 「バイアスの可能性を低くし、調査結果の信頼性を高めることで、三角測量は研究の妥当性に貢献する」（https://mindthegraph.com/blog/ja/%E7%A0%94%E7%A9%B6%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E4%B8%89%E8%A7%92%E6%B8%AC%E9%87%8F%E3%81%A8%E3%81%AF%E4%BD%95%E3%81%8B%EF%BC%9F/）
@@ -168,9 +171,6 @@
   - 「対象期間・サンプル条件を決める：平日／休日、通常／繁忙期、チャネル、例外ケースを考慮する」（https://note.com/jgiajfid_5293/n/n5b8998020fdd）
   - 「実施日程・調査担当・レビューを決める：誰がいつ質問し、誰が結果を確認するか設定する」（https://note.com/jgiajfid_5293/n/n5b8998020fdd）
   - 「Q-01：受注確認の作業工程／通常注文と例外注文の処理差／EC運用担当・業務ログ／インタビュー＋作業観察／第1週／結果はAs-Is工程一覧へ反映／ステータス：未実施」（https://note.com/jgiajfid_5293/n/n5b8998020fdd）
-  - 「Q-02：在庫引当失敗／発生率と再確認の原因／EC・物流・IT／ログ定義確認＋例外観察／第1〜2週／結果は原因仮説台帳へ反映／ステータス：取得条件確認中」（https://note.com/jgiajfid_5293/n/n5b8998020fdd）
-  - 「Q-03：顧客連絡／問い合わせ理由と再処理／CS担当・問い合わせ履歴／ヒアリング＋分類集計／第2週／結果は例外分類へ反映／ステータス：未実施」（https://note.com/jgiajfid_5293/n/n5b8998020fdd）
-  - 「インタビューは、例えばEC責任者1人、運用管理者2人、実行担当者4人、物流担当者2人、CS担当者1人、IT担当者1人、決済・経理担当者1人の計12人を仮の候補として設定できる」（https://note.com/jgiajfid_5293/n/n5b8998020fdd）
 - 検索結果の抜粋：
   - 「【わかりやすく】トライアンギュレーションとは？～具体例も交えて～ ... — Jan 14, 2024 · この情報を文脈のなかで見るために、現場を越えて他の分析レベルで見る必要がある。 企業の水準でいえば、人員削減が他の職場ではなされており、もっと広い社会の文脈で見れば、失業の問題はたしかに重要な要素なのである。」（https://clitama.human-relation.net/triangulation/）
   - 「Triangulation in Research: Definition, Types, Examples, and StepsTriangulation in Research: The 4 Types — CASRAI(PDF) The Role of Triangulation in Qualitative Research ...Triangulation: Enhancing Research Validity Through ...(PDF) Triangulation in ResearchTriangulation in Research | Guide, Types, Examples - Scribbr — See full list on researchmethod.net 1. Data Triangulation This type involves usin」（https://researchmethod.net/triangulation/）
@@ -422,22 +422,26 @@
 ## 業界分析・業界構造の調べ方（一次情報から）（industry analysis primary sources method）
 - 文脈：業界
 - 手順・やり方：
-  - 「すぐできる！業界研究のやり方・徹底解説｜就活＜28卒/29卒＞ | type就活」（https://typeshukatsu.jp/s/article/step/research/57960/）
-  - 「すぐできる！業界研究のやり方・徹底解説｜就活＜28卒/29卒＞」（https://typeshukatsu.jp/s/article/step/research/57960/）
-  - 「How to Research an Industry: Free Data Guide (2026) | VantaInsights」（https://vantainsights.com/insights/how-to-research-an-industry）
-  - 「How To Research An Industry: 2026 Methods & Data」（https://vantainsights.com/insights/how-to-research-an-industry）
-  - 「collectively cover employment, wages, revenue, pricing, and competitive structure across virtually every US industry. The challenge is knowing which source to use, when, and how to combine them into a coherent picture.」（https://vantainsights.com/insights/how-to-research-an-industry）
-  - 「This guide walks through a repeatable four-step methodology for industry research: define your industry scope, pull structural data, layer in wage and price context, and map the competitive landscape. Each step builds on the last. By the end, you'll have a sourced, cited, NAICS-classified view of any industry you're analyzing.」（https://vantainsights.com/insights/how-to-research-an-industry）
-  - 「Step 1: Define Your Industry Using NAICS Codes」（https://vantainsights.com/insights/how-to-research-an-industry）
-  - 「Why This Step Cannot Be Skipped」（https://vantainsights.com/insights/how-to-research-an-industry）
-  - 「(Other Services to Buildings). Document every relevant code before you start pulling data — it will save significant rework later. An industry research guide that skips this step isn't a guide; it's a liability.」（https://vantainsights.com/insights/how-to-research-an-industry）
-  - 「効率的なやり方って、結局どうすればいいの？」（https://note.com/akatsukikaname7/n/n07b57c8b129d）
-  - 「それは、従来のやり方があまりにも時代遅れで、非効率の塊だからです」（https://note.com/akatsukikaname7/n/n07b57c8b129d）
-  - 「次章からは、いよいよ具体的な「やり方」に入っていきます」（https://note.com/akatsukikaname7/n/n07b57c8b129d）
-  - 「第2章: もう迷わない！「業界研究の地図」を手に入れる最初の3ステップ【準備編】」（https://note.com/akatsukikaname7/n/n07b57c8b129d）
-  - 「たった3つのステップを踏むだけで、あなたの業界研究は驚くほどスムーズに進み始めます」（https://note.com/akatsukikaname7/n/n07b57c8b129d）
-  - 「ステップ1: 「ざっくり自己分析」を全ての始まりのコンパスにする」（https://note.com/akatsukikaname7/n/n07b57c8b129d）
+  - 「3．業界研究の整理表を作る3ステップ」（https://note.com/clean_hound9453/n/n810825ede847）
+  - 「STEP 1｜調べたい業界と情報源を決める」（https://note.com/clean_hound9453/n/n810825ede847）
+  - 「・検索方法：業界名や産業分類を調べ、対象となる統計表を探す」（https://note.com/clean_hound9453/n/n810825ede847）
+  - 「・検索方法：サイト内で「経済構造実態調査」や関連する業界名を検索する」（https://note.com/clean_hound9453/n/n810825ede847）
+  - 「・検索方法：企業名から書類を探し、「事業の内容」「事業等のリスク」などを確認する」（https://note.com/clean_hound9453/n/n810825ede847）
+  - 「・検索方法：法律名やキーワードから該当する法令を探す」（https://note.com/clean_hound9453/n/n810825ede847）
+  - 「・検索方法：「統計・資料」から必要な統計を探す」（https://note.com/clean_hound9453/n/n810825ede847）
+  - 「STEP 2｜ChatGPTで資料を整理する」（https://note.com/clean_hound9453/n/n810825ede847）
+  - 「使い方は大きく2つです」（https://note.com/clean_hound9453/n/n810825ede847）
+  - 「方法A：ChatGPTでWeb検索・閲覧が使える場合」（https://note.com/clean_hound9453/n/n810825ede847）
+  - 「STEP 3｜出典を確認して、業界同士を比較する」（https://note.com/clean_hound9453/n/n810825ede847）
+  - 「整理表の使い方をイメージできるよう、2つの架空業界を比較します」（https://note.com/clean_hound9453/n/n810825ede847）
+  - 「それが、今回の業界研究の整理表で目指した使い方です」（https://note.com/clean_hound9453/n/n810825ede847）
+  - 「この図鑑の使い方：10本読めば銘柄の見え方が変わるロードマップ｜日本個別株デューデリジェンスセンター」（https://note.com/tatsuya_sabato/n/na08c7463d0fc）
+  - 「この図鑑の使い方：10本読めば銘柄の見え方が変わるロードマップ」（https://note.com/tatsuya_sabato/n/na08c7463d0fc）
 - 突き合わせ・推定：
+  - 「整理表ができたら、出典と内容を照合します」（https://note.com/clean_hound9453/n/n810825ede847）
+  - 「とし、人間による照合後にのみ」（https://note.com/clean_hound9453/n/n810825ede847）
+  - 「実際の業界研究では、この表の各情報に一次情報の出典と対象年度を付け、元資料との照合後に確認状態を記録します」（https://note.com/clean_hound9453/n/n810825ede847）
+  - 「雰囲気に流されず、数字とロジックに基づいた仮説を持てるようになる」（https://note.com/tatsuya_sabato/n/na08c7463d0fc）
   - 「Federal data sources give you the defensible foundation that proprietary research estimates cannot — and they're publicly available at no cost.」（https://vantainsights.com/insights/how-to-research-an-industry）
   - 「「（自分の分析や仮説）を踏まえた上で、（企業の未来や戦略に関する）質問をする」」（https://note.com/akatsukikaname7/n/n07b57c8b129d）
   - 「最低でも3つは、このような「自分なりの仮説に基づいた未来への質問」を準備して、面接に臨みましょう」（https://note.com/akatsukikaname7/n/n07b57c8b129d）
@@ -449,27 +453,26 @@
   - 「論理矛盾が起こらない志望動機を書くためには、必ず大枠の論理、志望動機で言えば「どんな仕事をしたいのか」という大きな枠から整理して、徐々に「この業界・この企業で働きたい」という小さな枠に落とし込むことが重要になります」（https://unistyleinc.com/techniques/1404）
   - 「多くの創業者が、事業アイデアを思いついた段階で「自分のサービスを誰が買うか」を十分に検証しないまま走り始めてしまいます」（https://www.speranzapt.com/insight/articles/startup-market-research-ai.html）
   - 「AIの分析はあくまで「仮説」——現実の顧客の声で検証することが不可欠です」（https://www.speranzapt.com/insight/articles/startup-market-research-ai.html）
-  - 「まずAIで仮説を作り、すぐに顧客ヒアリングで検証する流れを意識してください」（https://www.speranzapt.com/insight/articles/startup-market-research-ai.html）
-  - 「Don't spend $15K on a customer survey to learn your industry's market size — that data exists for free in Census SUSB. Don't commission focus groups to estimate industry growth rates — Census CBP historical data calculates that directly. Primary research earns its ROI only when it answers questions that existing data can't.」（https://vantainsights.com/insights/primary-vs-secondary-research）
-  - 「この2つの目的から逆算すると、調べるべき情報はある程度絞れます」（https://note.com/4kodai_student/n/n298d2518aad8）
-  - 「全体を俯瞰する業界地図、企業のデータを突き合わせる就職四季報、志望業界を掘り下げる業界別の専門書、そして業界の稼ぎ方そのものを読み解くビジネスモデル本まで、就活のフェーズに合わせて選べるように並べました」（https://note.com/tasuto11/n/n3d32991f6192）
 - 一次情報の探し方：
-  - 「's County Business Patterns (CBP) program is your first data pull. CBP reports annual data on the number of establishments, paid employees, and total annual payroll — broken down by industry, state, county, and metro area. It is sourced directly from IRS tax records and employer filings, making it among the most reliable structural datasets available (Census CBP, 2022).」（https://vantainsights.com/insights/how-to-research-an-industry）
-  - 「Step 4: Identify Competitors via SEC EDGAR Filings」（https://vantainsights.com/insights/how-to-research-an-industry）
-  - 「To find competitors systematically, use EDGAR's company search by SIC code (EDGAR classifies filers by SIC, not NAICS). Pull 10-K filings for the three to five largest players by revenue, then cross-reference their segment disclosures. Many conglomerates report revenue by business unit, giving you implied market share data that doesn't exist in any federal statistical release.」（https://vantainsights.com/insights/how-to-research-an-industry）
-  - 「SEC EDGAR turns public filings into competitive intelligence — management's own words on market dynamics, risk exposure, and strategic positioning, at zero cost.」（https://vantainsights.com/insights/how-to-research-an-industry）
-  - 「そんな、採用サイトからコピペしたような言葉では、百戦錬磨の面接官の心には響きません」（https://note.com/akatsukikaname7/n/n07b57c8b129d）
-  - 「企業の公式ウェブサイト（特に採用ページ、IR情報）」（https://note.com/akatsukikaname7/n/n07b57c8b129d）
-  - 「業界団体が発表している統計データやレポート」（https://note.com/akatsukikaname7/n/n07b57c8b129d）
-  - 「あくまで、一次情報や二次情報で得た知識を補完するための「参考情報」として捉えましょう」（https://note.com/akatsukikaname7/n/n07b57c8b129d）
-  - 「特に注目すべきは「決算説明会資料」や「中期経営計画」といったドキュメントです」（https://note.com/akatsukikaname7/n/n07b57c8b129d）
-  - 「最初は、業界のリーディングカンパニー（1位～3位くらい）の決算説明会資料をいくつか見てみるのがおすすめです」（https://note.com/akatsukikaname7/n/n07b57c8b129d）
-  - 「一次情報で企業の「公式見解」をインプットしたら、次は二次情報で、より客観的・俯瞰的な視点を取り入れます」（https://note.com/akatsukikaname7/n/n07b57c8b129d）
-  - 「公的なデータやレポートを見つけたい時に非常に便利です」（https://note.com/akatsukikaname7/n/n07b57c8b129d）
-  - 「それは、決算説明会資料の無機質な数字の羅列からは決して感じることのできない、リアルな「手触り感」のある情報です」（https://note.com/akatsukikaname7/n/n07b57c8b129d）
-  - 「企業の採用ページにある「社員紹介」のコーナーも、宝の山です」（https://note.com/akatsukikaname7/n/n07b57c8b129d）
-  - 「そうしたら、今度は業界団体のレポートや、新聞記事で、業界全体のサステナビリティに関する動向を調べてみるのです」（https://note.com/akatsukikaname7/n/n07b57c8b129d）
+  - 「それぞれ「業界名＋統計」「業界名＋市場動向」などで検索する」（https://note.com/clean_hound9453/n/n810825ede847）
+  - 「官公庁や業界団体の公式資料を1つずつ探す」（https://note.com/clean_hound9453/n/n810825ede847）
+  - 「ここで使いたいのが、官公庁・業界団体・企業が直接公表している「一次情報」です」（https://note.com/clean_hound9453/n/n810825ede847）
+  - 「https://www.e-stat.go.jp/」（https://note.com/clean_hound9453/n/n810825ede847）
+  - 「・検索方法：業界名や産業分類を調べ、対象となる統計表を探す」（https://note.com/clean_hound9453/n/n810825ede847）
+  - 「⑤ 業界団体の統計（例：日本自動車工業会）」（https://note.com/clean_hound9453/n/n810825ede847）
+  - 「・資料例：四輪車・二輪車の生産、販売、輸出に関する統計」（https://note.com/clean_hound9453/n/n810825ede847）
+  - 「・検索方法：「統計・資料」から必要な統計を探す」（https://note.com/clean_hound9453/n/n810825ede847）
+  - 「※業界団体の統計は、調査対象や集計範囲を確認してください」（https://note.com/clean_hound9453/n/n810825ede847）
+  - 「業界名と調べたい項目を指定して、一次情報源の候補を探してもらいます」（https://note.com/clean_hound9453/n/n810825ede847）
+  - 「公式サイトから入手したPDFや文章をChatGPTに渡し、指定した項目に整理してもらいます」（https://note.com/clean_hound9453/n/n810825ede847）
+  - 「官公庁統計、業界団体の統計、」（https://note.com/clean_hound9453/n/n810825ede847）
+  - 「有価証券報告書、企業IRを優先してください」（https://note.com/clean_hound9453/n/n810825ede847）
+  - 「5. 異なる統計分類を比較していないか」（https://note.com/clean_hound9453/n/n810825ede847）
+  - 「以下の設定はすべて創作であり、実在する統計・市場予測・企業情報ではありません」（https://note.com/clean_hound9453/n/n810825ede847）
 - 失敗・落とし穴：
+  - 「6．AIで業界研究をするときの注意点」（https://note.com/clean_hound9453/n/n810825ede847）
+  - 「便利なChatGPTですが、業界研究では次の点に注意しましょう」（https://note.com/clean_hound9453/n/n810825ede847）
+  - 「また、対象地域、年度、統計分類、名目値・実質値、実績値・予測値の違いにも注意が必要です」（https://note.com/clean_hound9453/n/n810825ede847）
   - 「しかし、中には個人の主観や憶測、古い情報、あるいは誤った情報も多く含まれているため、鵜呑みにするのは非常に危険です」（https://note.com/akatsukikaname7/n/n07b57c8b129d）
   - 「→本当に？電子書籍じゃダメなの？オーディオブックは？そもそも、なぜ「書店」という場所が必要なんだろう？」（https://note.com/akatsukikaname7/n/n07b57c8b129d）
   - 「→本当に？一生賃貸じゃダメ？サブスクリプション（定額制）で、いろんな家に住み替えられるサービスがあったら？」（https://note.com/akatsukikaname7/n/n07b57c8b129d）
@@ -482,10 +485,14 @@
   - 「真面目で優秀なあなたほど、この罠にハマりやすい傾向があります」（https://note.com/akatsukikaname7/n/n07b57c8b129d）
   - 「罠2: 木を見て森を見ずの罠 -「企業研究」が目的になっていないか？-」（https://note.com/akatsukikaname7/n/n07b57c8b129d）
   - 「これも、よくある罠の一つです」（https://note.com/akatsukikaname7/n/n07b57c8b129d）
-  - 「罠3: 情報収集だけで満足する罠 -「インプット過多」になっていないか？-」（https://note.com/akatsukikaname7/n/n07b57c8b129d）
-  - 「罠4: 手段の目的化の罠 -「なぜ」やっているのかを忘れない-」（https://note.com/akatsukikaname7/n/n07b57c8b129d）
-  - 「罠5: モチベーションが続かない時の罠 - 完璧な人間なんていない-」（https://note.com/akatsukikaname7/n/n07b57c8b129d）
 - 実例：
+  - 「例えば、ある業界では市場規模を調べ、別の業界では平均年収を調べていても、比較するのは難しいですよね」（https://note.com/clean_hound9453/n/n810825ede847）
+  - 「ただし、検索結果の要約だけで判断せず、元資料まで確認しましょう」（https://note.com/clean_hound9453/n/n810825ede847）
+  - 「・企業の事例を業界全体の特徴としていないか」（https://note.com/clean_hound9453/n/n810825ede847）
+  - 「得られる結果：情報源候補と調べる項目の一覧」（https://note.com/clean_hound9453/n/n810825ede847）
+  - 「得られる結果：共通点・相違点・追加調査事項」（https://note.com/clean_hound9453/n/n810825ede847）
+  - 「例えば、次のように振り返ります」（https://note.com/clean_hound9453/n/n810825ede847）
+  - 「企業の事例と業界全体の動向は分けて考えましょう」（https://note.com/clean_hound9453/n/n810825ede847）
   - 「One practical note: some industries span multiple NAICS codes. A commercial cleaning franchise, for example, might compete across NAICS」（https://vantainsights.com/insights/how-to-research-an-industry）
   - 「BLS wage and PPI data transforms a static industry snapshot into a dynamic cost and pricing picture — essential context for any forward-looking business case.」（https://vantainsights.com/insights/how-to-research-an-industry）
   - 「Analyze any industry with Porter's Five Forces, PESTEL, and the industry life cycle, paired with verified federal data and a worked example.」（https://vantainsights.com/insights/how-to-research-an-industry）
@@ -494,13 +501,6 @@
   - 「例えば、トヨタ自動車は「メーカー」」（https://note.com/akatsukikaname7/n/n07b57c8b129d）
   - 「例えば、IT業界にとっての「追い風」はDX（デジタルトランスフォーメーション）の加速かもしれません」（https://note.com/akatsukikaname7/n/n07b57c8b129d）
   - 「例えば、興味のある業界の企業の公式アカウントや、そこで働く著名な人のアカウントをフォローしてみましょう」（https://note.com/akatsukikaname7/n/n07b57c8b129d）
-  - 「例えば、牛丼業界で考えてみましょう」（https://note.com/akatsukikaname7/n/n07b57c8b129d）
-  - 「例えば、「ゲーム業界」を考えてみましょう」（https://note.com/akatsukikaname7/n/n07b57c8b129d）
-  - 「例えば、「1時間リサーチ（インプット）したら、次の30分は必ずノートにまとめる（アウトプット）」といったルールを自分に課すのです」（https://note.com/akatsukikaname7/n/n07b57c8b129d）
-  - 「記事の内容やAIの分析結果・推論に対するご意見・ご指摘・ご要望はお受けしておりません」（https://note.com/aruaruteitei/n/n5a56033bc157）
-  - 「面接日程の調整術・ES締切後の対処法・X就活垢の活用法・時短の志望動機作成術など、時間がない中で納得のいく結果を出すための実践集です」（https://note.com/aruaruteitei/n/n5a56033bc157）
-  - 「：テストケース作成→ テスト実施→ バグ報告・追跡」（https://note.com/aruaruteitei/n/n5a56033bc157）
-  - 「：SIer初年度は「開発・テストフェーズで初めて激務を経験する」ケースが多く、メンタルヘルス不調の報告例が少なくありません」（https://note.com/aruaruteitei/n/n5a56033bc157）
 - 検索結果の抜粋：
   - 「業界研究のやり方｜業界の絞り方と企業研究との違い | 就活Pass — この記事でわかること 1 業界研究と企業研究は、見ている距離が違う 2 何のために業界研究をするのか 3 業界研究の手順 — 俯瞰してから、一つに潜る 4 業界研究ノートの項目 早見表 5 情報源の選び方 — 一次情報から確かめる 6 調べたことを、比較できる ...」（https://www.shupass.jp/guides/gyokai-kenkyu-yarikata）
   - 「市場・業界の調べ方——AIで業界構造と参入機会を把握する | Speranza P... — Apr 16, 2026 · 市場調査をAIで効率化する具体的な方法を、中小企業診断士が解説します。ChatGPT・Claudeとの対話で業界規模・競合構造・顧客層・参入障壁など5つの要素を整理し、1〜2日で市場全体像を把握。大手が手を出しにくい参入機会（ニッチ）の見つけ方や、統計データで補完する方法、よくある ...」（https://www.speranzapt.com/insight/articles/startup-market-research-ai.html）
@@ -682,22 +682,23 @@
 ## OSINT（公開情報調査）の手法（OSINT open source intelligence business research）
 - 文脈：探し方
 - 手順・やり方：
-  - 「OSINT調査の基本的なやり方3選｜初心者でも今日から実践できる公開情報収集の手順 - 総合調査コンシェルジュ」（https://general-survey-concierge.com/investigation-skills/osint/osint-kihon-yarikata-3sen/）
-  - 「OSINT調査の基本的なやり方3選｜初心者でも今日から実践できる公開情報収集の手順」（https://general-survey-concierge.com/investigation-skills/osint/osint-kihon-yarikata-3sen/）
-  - 「この記事では、初心者でも今日から実践できるOSINT調査の基本的な手順を3つ紹介します」（https://general-survey-concierge.com/investigation-skills/osint/osint-kihon-yarikata-3sen/）
-  - 「やり方1：Google検索演算子を使った情報収集」（https://general-survey-concierge.com/investigation-skills/osint/osint-kihon-yarikata-3sen/）
-  - 「やり方2：SNSの公開情報を体系的に収集する」（https://general-survey-concierge.com/investigation-skills/osint/osint-kihon-yarikata-3sen/）
-  - 「やり方3：公的記録・データベースを活用する」（https://general-survey-concierge.com/investigation-skills/osint/osint-kihon-yarikata-3sen/）
-  - 「OSINT基本手順は「Google検索演算子」「SNS公開情報収集」「公的記録データベース活用」の3つ」（https://general-survey-concierge.com/investigation-skills/osint/osint-kihon-yarikata-3sen/）
-  - 「OSINTのメリット5つ｜HUMINTとの違いと今すぐ始められる入門ステップ」（https://general-survey-concierge.com/investigation-skills/osint/osint-kihon-yarikata-3sen/）
-  - 「MaltegoでOSINT調査｜人物・企業・ネットワークの関係性を可視化する使い方入門」（https://general-survey-concierge.com/investigation-skills/osint/osint-kihon-yarikata-3sen/）
-  - 「Collection methodologies」（https://en.wikipedia.org/wiki/Open-source_intelligence）
-  - 「Ethical Frameworks in Open Source Intelligence」（https://en.wikipedia.org/wiki/Open-source_intelligence）
-  - 「PHP2Shell：今知っておくべきことと、次に備える方法」（https://www.crowdstrike.com/ja-jp/cybersecurity-101/threat-intelligence/open-source-intelligence-osint/）
-  - 「攻撃対象領域分析のポイントは、アプリケーションのリスク領域を把握し、開発者やセキュリティ専門家にアプリケーションのどの部分が攻撃を受けやすいかを認識させ、これを最小限に抑える方法を見つけて、攻撃対象領域がいつ、どのように変化し、それがリスクの観点からどのような意味があるかに注意することです」（https://www.crowdstrike.com/ja-jp/cybersecurity-101/threat-intelligence/open-source-intelligence-osint/）
-  - 「ただし、より広範な収集と脅威インテリジェンスのフレームワークのコンテキスト内でこのアクティビティを見ることで、アクティビティを既知の攻撃者グループに帰属させることができるため、この特定の脅威アクターから組織を防御するために使用できるプロファイルに詳細性と具体性を与えることができます」（https://www.crowdstrike.com/ja-jp/cybersecurity-101/threat-intelligence/open-source-intelligence-osint/）
-  - 「例えば、公開されているインテリジェンスを確認することで、脅威アクターは組織が防御ラインを張る可能性のある場所を把握し、別の攻撃方法を探すことができます」（https://www.crowdstrike.com/ja-jp/cybersecurity-101/threat-intelligence/open-source-intelligence-osint/）
+  - 「AI NOBODY ｜ ＡＩ関連ニュースやＡＩを活用した音楽・映像作品、ツール使用方法をご紹介」（https://note.com/tag/OSINT）
+  - 「本記事では、OSINTの概要やインテリジェンス全体における位置付けから、歴史、情報ソースの例、サイバーセキュリティおよびその他の分野における活用例、ツール類、実施するためのフレームワーク、OSINTにまつわる問題まで、わかりやすく解説します」（https://codebook.machinarecord.com/cyber-intelligence/osint/15117/）
+  - 「OSINTのやり方・調べ方：技法とベストプラクティス」（https://codebook.machinarecord.com/cyber-intelligence/osint/15117/）
+  - 「OSINTを通じて得られる知見は、例えば脅威アクターが用いる戦術・技術・手順（TTP）に関する理解を深めたり、攻撃の前兆を検知して先手を打った対策を講じたりする上で役立ちます」（https://codebook.machinarecord.com/cyber-intelligence/osint/15117/）
+  - 「オンラインフォーラム（掲示板）、SNSプラットフォーム、その他誰でもアクセスできるソースを監視することで、悪意のアクターが用いる戦術・技術・手順（TTP）が見つかることがあります」（https://codebook.machinarecord.com/cyber-intelligence/osint/15117/）
+  - 「OSINTの進め方をまとめた概念に、「OSINTフレームワーク」というものがあります」（https://codebook.machinarecord.com/cyber-intelligence/osint/15117/）
+  - 「OSINTフレームワークとは、オープンソースの情報を収集、分析、活用するために用いられる体系的手法です」（https://codebook.machinarecord.com/cyber-intelligence/osint/15117/）
+  - 「OSINTフレームワークは、組織の具体的なニーズや目標に基づいて、改変したりカスタマイズしたりすることが可能です」（https://codebook.machinarecord.com/cyber-intelligence/osint/15117/）
+  - 「OSINTの調べ方・やり方：技法とベストプラクティス」（https://codebook.machinarecord.com/cyber-intelligence/osint/15117/）
+  - 「以下に挙げるような問題に対処するには、熟練のアナリスト、確かな方法論、適切なツールによって、取得したOSINTの信頼性と重要性を確認することが必要です」（https://codebook.machinarecord.com/cyber-intelligence/osint/15117/）
+  - 「BECや標的型攻撃メールなどリアルな偽メールの作成に悪用可能な、組織構造・業務プロセスに関する情報」（https://codebook.machinarecord.com/cyber-intelligence/osint/15117/）
+  - 「脅威インテリジェンス・ライフサイクルの全ての手順が、Silobreaker内部で完結」（https://codebook.machinarecord.com/cyber-intelligence/osint/15117/）
+  - 「AIペネトレーションテストフレームワークがサイバー犯罪者のツールに」（https://codebook.machinarecord.com/cyber-intelligence/osint/15117/）
+  - 「. A thorough examination of the various OSINT tools and methodologies, as well as suggestions on how to select the right option for a particular task, are covered in Sect.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC10014398/）
+  - 「Military groups use open data to carry out efficient investigations and as counter-espionage. National security agencies use OSINT methods to detect threat groups like terror cells, maintain efficient incident response for riots and natural disasters, perform sentiment analysis, disprove rumors, and conduct many other civic responsibilities.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC10014398/）
 - 突き合わせ・推定：
+  - 「公開情報だけで人も組織も丸裸に？「OSINT」の怖さと、守る側が持つべき攻撃者の視点をまとめた記録【検証アーカイブ】2026/11/1」（https://note.com/tag/OSINT）
   - 「調査などで用いられ、その有用性は情報量だけでなく、取得時の来歴、検証、分析過程と限界を追跡できるかにも左右される」（https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%BB%E3%82%BD%E3%83%BC%E3%82%B9%E3%83%BB%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9）
   - 「実務では、公開映像に写った地形を衛星画像で照合したり、公開報道を証言や通信資料と組み合わせたりするため、規律の境界は入力の由来を示しても、分析成果が一種類の情報だけで作られるとは限らない」（https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%BB%E3%82%BD%E3%83%BC%E3%82%B9%E3%83%BB%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9）
   - 「ODNIの分析基準は、反対情報と代替仮説を検討し、情報の空白と不確実性を明示し、主要判断を論理と根拠で支えることを定めている」（https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%BB%E3%82%BD%E3%83%BC%E3%82%B9%E3%83%BB%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9）
@@ -712,8 +713,11 @@
   - 「内容の検証では、写っている場所、時刻、出来事、人物・物体と説明文が一致するかを、独立した資料で照合する」（https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%BB%E3%82%BD%E3%83%BC%E3%82%B9%E3%83%BB%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9）
   - 「分析者は、根拠から直接分かることと推論を分け、代替仮説、反証、欠けている情報、確信度を明示する」（https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%BB%E3%82%BD%E3%83%BC%E3%82%B9%E3%83%BB%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9）
   - 「報告では、主要な結論を先に示し、調査目的、方法、用いた資料、検証手順、限界、未解決点を読者が追える形にする」（https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%BB%E3%82%BD%E3%83%BC%E3%82%B9%E3%83%BB%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9）
-  - 「のような調査集団は、公開された画像・動画の検証方法を記事とともに提示してきた」（https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%BB%E3%82%BD%E3%83%BC%E3%82%B9%E3%83%BB%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9）
 - 一次情報の探し方：
+  - 「戦略の成否は会議室ではなく「一次情報の解像度」で決まる――古典兵法『百戦奇略』に学ぶ、経営インテリジェンスの本質」（https://note.com/tag/OSINT）
+  - 「【滝沢玲のアーカイブ査定】求人票から会社の「見えない問題」を読み解く」（https://note.com/tag/OSINT）
+  - 「Threat Actor Profiling:」（https://www.group-ib.com/resources/knowledge-hub/osint/）
+  - 「Join Group-IB's 2-day OSINT Specialist Course for Law Enforcement. From anonymity techniques and dark web analysis to cryptocurrency tracking and digital profiling, the course is taught by Group-IB's cybercrime investigators with extensive hands-on experience」（https://www.group-ib.com/resources/knowledge-hub/osint/）
   - 「やり方3：公的記録・データベースを活用する」（https://general-survey-concierge.com/investigation-skills/osint/osint-kihon-yarikata-3sen/）
   - 「SNS・ウェブサイト・公的記録・地図・画像など、あらゆる公開情報がOSINTの対象になります」（https://general-survey-concierge.com/investigation-skills/osint/osint-kihon-yarikata-3sen/）
   - 「日本では、多くの公的情報がオンラインで確認できます」（https://general-survey-concierge.com/investigation-skills/osint/osint-kihon-yarikata-3sen/）
@@ -725,11 +729,8 @@
   - 「Berkeley Protocolは、内部作業ならスクリーンショットやPDF化で足りる場合もある一方、証拠価値を持ち得る資料には、より確実な取得方法を用い、可能な限り元の形式、URL、ソースコード、埋め込み媒体・メタデータ、取得情報とハッシュを保存するよう区別している」（https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%BB%E3%82%BD%E3%83%BC%E3%82%B9%E3%83%BB%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9）
   - 「政策調査では、公的機関や国際機関が公表する規制案、会議資料、意見募集や決定を時系列で追うことがある」（https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%BB%E3%82%BD%E3%83%BC%E3%82%B9%E3%83%BB%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9）
   - 「』では、会社・不動産の登記、新聞・雑誌記事などの公開資料を多数の取材者が整理し、人物、企業、土地取引の関係を追った」（https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%BB%E3%82%BD%E3%83%BC%E3%82%B9%E3%83%BB%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9）
-  - 「大宅壮一文庫は、約20人のチームが雑誌記事を調べた後に取材へ進んだと説明し、取材日誌の紹介も登記・会社資料の確認と対人取材の双方を記録している」（https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%BB%E3%82%BD%E3%83%BC%E3%82%B9%E3%83%BB%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9）
-  - 「は政府統計、」（https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%BB%E3%82%BD%E3%83%BC%E3%82%B9%E3%83%BB%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9）
-  - 「で有価証券報告書、臨時報告書、訂正報告書などを検索でき、APIから書類一覧と開示書類を取得できる」（https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%BB%E3%82%BD%E3%83%BC%E3%82%B9%E3%83%BB%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9）
-  - 「単独では平凡な公開情報も、位置履歴、購買、勤務、家族、SNS、登記等を結合すると、個人の生活や機微な属性を推定できる」（https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%BB%E3%82%BD%E3%83%BC%E3%82%B9%E3%83%BB%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9）
 - 失敗・落とし穴：
+  - 「【閲覧注意】その自撮り、実は「表札」より雄弁です」（https://note.com/tag/OSINT）
   - 「暗号資産（仮想通貨）の送金を追跡する方法｜Etherscanの使い方から専門ツール・詐欺被害時の注意点まで」（https://yasashii-cybersecurity.com/osint-open-source-intelligence-beginners-guide/）
   - 「仮想通貨の送金は本当に追跡できるのか？Etherscanなど無料の追跡サイトの使い方から、警察も使う専門ツール、追跡できても取り戻せない理由、詐欺被害に遭った際の正しい相談先や二次被害への注意点まで、初心者にもわかりやすく丁寧に解説します」（https://yasashii-cybersecurity.com/osint-open-source-intelligence-beginners-guide/）
   - 「NISTの報告によれば、合成画像検出器の精度は、評価データの圧縮や破損、画像の様式や被写体、学習に用いた生成器によって変わり、未知の生成器や圧縮・縮小後の画像では誤りが増える」（https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%BB%E3%82%BD%E3%83%BC%E3%82%B9%E3%83%BB%E3%82%A4%E3%83%B3%E3%83%86%E3%83%AA%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9）
@@ -744,8 +745,13 @@
   - 「： 「ググってみました」レベルの不確実な報告を鵜呑みにしてはいけません」（https://note.com/terueda/n/n5707498651c3）
   - 「OSINTの注意点」（https://note.com/subland_/n/nd946aa4f734d）
   - 「多くの場合、非常に有益な情報を取得できますが、注意すべき点もあるということを頭に入れておく必要があります」（https://note.com/subland_/n/nd946aa4f734d）
-  - 「下記に注意点をあげます」（https://note.com/subland_/n/nd946aa4f734d）
 - 実例：
+  - 「For example, security analysts may identify a newly registered domain that closely resembles a known brand’s website. Paired with discussions on underground forums about phishing campaigns, this insight can help security teams flag the domain, notify the brand, and block associated activity before users fall victim.」（https://www.group-ib.com/resources/knowledge-hub/osint/）
+  - 「improves the effectiveness of training simulations. Employees learn to identify threats based on current tactics, not outdated examples.」（https://www.group-ib.com/resources/knowledge-hub/osint/）
+  - 「Real-World OSINT Use Cases」（https://www.group-ib.com/resources/knowledge-hub/osint/）
+  - 「OSINT produces measurable results when it drives action rather than merely informing reports. Two cases from 2025 illustrate this pattern.」（https://www.group-ib.com/resources/knowledge-hub/osint/）
+  - 「The second case demonstrates the same discipline applied to attribution. In February 2025,」（https://www.group-ib.com/resources/knowledge-hub/osint/）
+  - 「However, before data collection from OSINT sources begin, a clear objective should be established. For example, security professionals who use OSINT first determine which insights they seek to uncover, and which public data will yield the wanted results.」（https://www.ibm.com/think/topics/osint）
   - 「site:example.com キーワード」（https://general-survey-concierge.com/investigation-skills/osint/osint-kihon-yarikata-3sen/）
   - 「Actual Intelligence Case Studies Leveraging Open Source Intelligence (OSINT)」（https://en.wikipedia.org/wiki/Open-source_intelligence）
   - 「). OSINT is becoming a more important discipline in current criminal investigations as a technique for resolving several types of cases. LEAs and investigation agencies rely primarily on open data for information verification, evidence gathering, and intel generation for various investigations, including money laundering, fraud detection, human and arms trafficking, etc.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC10014398/）
@@ -755,13 +761,8 @@
   - 「The technologies which are used for national security surveillance (like location monitoring, facial recognition, and social media intelligence) are deployed to combat the covid-19 pandemic. For example, The United States, developed technology using social media intelligence (like blogs, news, social networks, and government sources) to counter the spread of the Covid-19 pandemic (Berman et al.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC10014398/）
   - 「Aslan ÇB, Sağlam RB, Li S (2018) Automatic detection of cyber security related accounts on online social networks: Twitter as an example. In: Proceedings of the 9th international conference on social media and society. pp 236–240」（https://pmc.ncbi.nlm.nih.gov/articles/PMC10014398/）
   - 「Celestini A, Me G, Mignone M (2017) Tor marketplaces exploratory data analysis: the drugs case. In: International conference on global security, safety, and sustainability. Springer, pp 218–229」（https://pmc.ncbi.nlm.nih.gov/articles/PMC10014398/）
-  - 「Sinha T, Chowdhury T, Shaw RN et al (2022) Analysis and prediction of covid-19 confirmed cases using deep learning models: a comparative study. In: Advanced computing and intelligent technologies. Springer, pp 207–218」（https://pmc.ncbi.nlm.nih.gov/articles/PMC10014398/）
-  - 「Soomro ZT, Ilyas SHW, Yaqub U (2020) Sentiment, count and cases: analysis of twitter discussions during covid-19 pandemic. In: 2020 7th international conference on behavioural and social computing (BESC), IEEE. pp 1–4」（https://pmc.ncbi.nlm.nih.gov/articles/PMC10014398/）
-  - 「- Limited free searches, premium data upsell. Nationwide search of 100 million+ United States court cases.」（https://github.com/jwbizz08/OSINT-Projects-and-Tools）
-  - 「Caselaw Access Project」（https://github.com/jwbizz08/OSINT-Projects-and-Tools）
-  - 「- Collection of full text of historical (not up-to-date) cases from United States state appellate courts.」（https://github.com/jwbizz08/OSINT-Projects-and-Tools）
-  - 「A collection of tools, scripts, and projects for open-source intelligence (OSINT). This repository includes automation scripts, data collection tools, visualization dashboards, and practical examples for OSINT research and analysis.」（https://github.com/jwbizz08/OSINT-Projects-and-Tools）
 - 検索結果の抜粋：
+  - 「OSINT（公開情報調査）入門｜個人でも使える基本ツール5選 — Jul 28, 2026 · OSINT（公開情報調査）は、公開されている情報源を体系的に集めて分析する手法です。公的データベース・報道アーカイブ・Wayback Machine・地図と衛星画像・画像逆引き検索の基本ツール5つの使い方と、目的の正当性・手段の適法性・比例性という守るべき原則を解説します。」（https://shiraberu-note.com/osint-basic-tools-guide/）
   - 「【2026年最新版】OSINT Framework JP 公開情報調査ツール一覧 — ユーザー名調査 Username 19件 公開されているユーザー名情報を調べるためのOSINTツールをまとめています。 Webでユーザー名を横断検索。 ユーザー名を複数サイトで横断検索（要ローカル導入）。 ユーザー名を複数サイトで横断検索（要ローカル導入）。」（https://mikiya-webdesign.com/osint-tools/）
   - 「Open Source Intelligence (OSINT) Market (2026 – 2035)Open-Source Intelligence (OSINT) for Researchers and ...Open-Source Intelligence (OSINT) - Global Strategic Business ...GitHub - jwbizz08/OSINT-Projects-and-Tools: A collection of ...OSINT Methodology: How Open Source Intelligence WorksTop 15 OSINT Tools for Business Intelligence - salesfuel.com — Open-Source Intelligence (OSINT) Type Insights B」（https://www.marketresearchfuture.com/reports/open-source-intelligence-market-4545）
   - 「【2026年最新版】OSINT Framework JP 公開情報調査ツール一覧 — OSINT Frameworkを日本語で利用できる公開情報調査ツール一覧。1168件のOSINTツールを33カテゴリに整理し、ユーザー名・SNS・メール・ドメイン・IP・位置情報など目的別に検索できます。初心者向けQ&Aも掲載。」（https://mikiya-webdesign.com/osint-tools/）
@@ -776,7 +777,6 @@
   - 「Open-Source Intelligence (OSINT) - Global Strategic Business ...Open Source Intelligence Market Trends Anaysis Report 2026-2030Top 15 OSINT Tools for Business Intelligence - salesfuel.comOpen-Source Intelligence (OSINT) for Researchers and ...Open-Source Intelligence (Osint) Market Size, Share | Growth ... — The Open-Source Intelligence (OSINT) Market, valued at USD 12.4B in 2025, is projected to 」（https://www.researchandmarkets.com/reports/6236083/open-source-intelligence-osint-global）
   - 「Open-Source Intelligence (OSINT) - Global Strategic Business ...Open Source Intelligence (OSINT) Market (2026 – 2035)Open Source Intelligence Market Trends Anaysis Report 2026-2030Top 15 OSINT Tools for Business Intelligence - salesfuel.comOpen-Source Intelligence (OSINT) for Researchers and ...Open-Source Intelligence (Osint) Market Size, Share | Growth ... — The Open-Source Intelligence (OSINT) 」（https://www.researchandmarkets.com/reports/6236083/open-source-intelligence-osint-global）
   - 「Open Source Intelligence (OSINT) Market (2026 – 2035)Open Source Intelligence Market Trends Anaysis Report 2026-2030Top 15 OSINT Tools for Business Intelligence - salesfuel.comOpen-Source Intelligence (OSINT) for Researchers and ...Open-Source Intelligence (Osint) Market Size, Share | Growth ... — Open-Source Intelligence (OSINT) Type Insights Based on technique, the Open-Source Intelligence (OSIN」（https://www.marketresearchfuture.com/reports/open-source-intelligence-market-4545）
-  - 「公開情報という武器――OSINT入門｜red_structure — Mar 18, 2026 · OSINTとは何か——諜報活動との違い OSINT（Open Source Intelligence） とは、インターネット上や公的機関が公開している情報源から情報を収集・分析する手法の総称だ。「オープンソース」という言葉は、ソフトウェアのオープンソースではなく 「公開されている情報源」 を意味する。 もともとは軍 ...」（https://note.com/red_structure/n/na2c79b00d217）
 
 ## コンサル・アナリストのリサーチの型（consultant research methodology）
 - 文脈：型
@@ -2221,22 +2221,24 @@
 ## 決算公告・官報から中小企業の実力を読む（純資産・当期純利益の推移）（reading Japanese public financial notices small companies net assets net income）
 - 文脈：決算公告
 - 手順・やり方：
-  - 「官報の決算公告の見方を徹底解説｜貸借対照表要旨から財務状況を読み取る方法【2026年版】」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/）
-  - 「中小企業が官報で決算公告する費用・記載項目・申込手順を解説」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/）
-  - 「電子公告と決算公告の違いとは？関係性・3つの公告方法の費用を徹底比較」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
-  - 「公告の「方法」と「内容」という関係性、Web開示との使い分け、官報・新聞との費用比較まで専門メディアが整理します」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
-  - 「決算公告をホームページで行うには？定款変更の要否と手順を5ステップで解説」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
-  - 「決算公告をホームページで行う方法を5ステップで解説」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
-  - 「決算公告の官報閲覧ガイド｜無料で他社の公告を調べる5つの方法【2026年版】」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/）
-  - 「決算公告を官報で閲覧する5つの方法を徹底解説」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/）
-  - 「官報に決算公告を載せるのはなぜ？会社法440条が定める3つの目的・歴史的背景・費用約7万5千円の実態と、電子公告への移行手順をわかりやすく解説します」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
-  - 「官報の決算公告を訂正するには？誤記発覚後の手順・費用・リスクを徹底解説」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
-  - 「訂正公告・取消公告の手順、費用（2枠7万円台〜）、会社法976条のリスクをわかりやすく解説します」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
-  - 「内容・調べ方・合同会社USJとの違いを実例で解説し、自分で調べる手順も紹介します」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/）
-  - 「帝国データバンクの決算公告を無料で検索する方法｜有料サービスとの違いも解説」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
-  - 「帝国データバンクで決算公告を無料検索する方法を解説」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
-  - 「TDB企業サーチの使い方、COSMOS有料データとの違い、見つからない場合の官報・EDINETでの代替手段まで紹介します」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
+  - 「大型トラックのタイヤ脱落事故に関する欠陥隠蔽が再発覚」（https://note.com/ib_pe_hf/n/n91f16945e33e）
+  - 「上表の通り、国内PEで4社以上をロールアップしたのはエンデバーのUNICONとJ-STARのJステップの2件だけで、残りは単体の事業承継か非公開化」（https://note.com/ib_pe_hf/n/n91f16945e33e）
+  - 「人手不足倒産は2025年に113件で、労働集約型の工種（とび、解体、塗装・防水）で急増している」（https://note.com/ib_pe_hf/n/n91f16945e33e）
+  - 「2024年4月の企業集団制度改正で、親子間だけでなく連結子会社間の出向技術者も配置できるようになり、持株会社の下に複数社を並べる型の稼働率メリットが増した」（https://note.com/ib_pe_hf/n/n91f16945e33e）
+  - 「6-3. 今後の見立て：統合が進む領域とUNICON型の再現性」（https://note.com/ib_pe_hf/n/n91f16945e33e）
+  - 「UNICON型は南東北に限らず再現できるが、次にやる者が同じリターンを取れるかは別問題」（https://note.com/ib_pe_hf/n/n91f16945e33e）
+  - 「①地方の公共土木（地域要件で守られ、後継者不在が最も深刻）②足場・鉄骨・設備工事などの専門工事（労働集約で人手不足倒産が集中し、JステップやヤマネHDのように元請への技術供給を軸に統合しやすい）③住宅ビルダー（ロゴス・イエリスタの型」（https://note.com/ib_pe_hf/n/n91f16945e33e）
+  - 「標準品を海外拠点に移した後の国内向け数量では、岡崎の大型成形機の固定費を吸収できない」（https://note.com/ib_pe_hf/n/n91f16945e33e）
+  - 「金型、樹脂調達、海外工場の管理を1つにまとめる余地がある」（https://note.com/ib_pe_hf/n/n91f16945e33e）
+  - 「「どこで探すか」から「何を見るか」「どう判断するか」まで、一通りの手順をカバーしています」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/）
+  - 「方法A：企業のホームページで探す（電子公告）」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/）
+  - 「方法C：信用調査データベースで探す（有料）」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/）
+  - 「一方、非上場企業には同等の開示義務はなく、外部から財務の全容を知る方法は限られています」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/）
+  - 「就活で使いたい企業の決算公告を探す方法は3つあります」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/）
+  - 「官報に掲載された決算公告は、以下の手順で無料検索できます」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/）
 - 突き合わせ・推定：
+  - 「安東氏の“2.5倍”と整合する単価で、2005年11月の株価300円台と矛盾しない」（https://note.com/ib_pe_hf/n/n91f16945e33e）
+  - 「決算公告の官報掲載期限｜いつまでに申し込めばいい？逆算スケジュール完全ガイド」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/）
   - 「決算公告の官報掲載期限｜いつまでに申し込めばいい？逆算スケジュール完全ガイド」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/）
   - 「会社法の「遅滞なく」の実務解釈、総会後2〜6週間が目安の申込締切、繁忙期の注意点、3月・12月決算など決算期別の逆算スケジュール表を網羅」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/）
   - 「決算公告ニュース:10/19〜10/25は、取引先の官報決算公告・倒産情報などを一括照合できるサービス「天羅Pro」の機能強化を取り上げます」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/）
@@ -2250,25 +2252,28 @@
   - 「ファクト収集・検証やドラフトにはAIの力を多大に借りるが、」（https://note.com/ib_pe_hf/n/n91f16945e33e）
   - 「2. iB考察による投資仮説」（https://note.com/ib_pe_hf/n/n91f16945e33e）
   - 「5. 投資リターン、投資仮説の答え合わせ」（https://note.com/ib_pe_hf/n/n91f16945e33e）
-  - 「以下は、公開情報からiBが考察した当時の投資仮説」（https://note.com/ib_pe_hf/n/n91f16945e33e）
-  - 「仮説1：御三家は三菱自動車を潰さない」（https://note.com/ib_pe_hf/n/n91f16945e33e）
 - 一次情報の探し方：
-  - 「決算公告に売上高が載っていないのはなぜ？理由と調べ方を解説 | 電子決算公告ドットコムMagazine」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/）
-  - 「決算公告に売上高が載っていないのはなぜ？理由と調べ方を解説」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/）
-  - 「取引先の決算公告をせっかく探し当てたのに、肝心の売上高がどこにも書かれていない」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/）
-  - 「会社法上の「大会社」（資本金5億円以上または負債総額200億円以上）に該当しない限り、決算公告に売上高を載せる義務はそもそもないのです」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/）
-  - 「日本の株式会社の大多数は大会社に該当しないため、世の中の決算公告のほとんどには売上高が記載されていません」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/）
-  - 「この記事を読めば、決算公告に売上高が載らない法的な理由、売上高なしでも決算公告から企業の実力を読み取るコツ、そして非上場企業の売上高を調べる5つの代替手段まで、一通り理解できます」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/）
-  - 「その後、決算公告から読み取れる情報の活用法と代替調査手段を解説し、最後に自社が公告する側になった場合の売上高の扱いにも触れます」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/）
-  - 「決算公告に売上高が載っていない理由は会社法440条にある」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/）
-  - 「官報・新聞の公告は「要旨」でよいため情報量がさらに絞られる」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/）
-  - 「売上高がなくても決算公告から読み取れる情報は多い」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/）
-  - 「EDINET：非上場でも有価証券報告書の提出企業なら無料で全開示」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/）
-  - 「自社が決算公告を出す側になったら：売上高は載せなくてよい」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/）
-  - 「Q1. 決算公告に売上高が載っていないのは違法ではないのですか？」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/）
-  - 「Q2. 大会社かどうかは決算公告のどこで見分けられますか？」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/）
-  - 「Q3. 決算公告の当期純利益から売上高を推定できますか？」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/）
+  - 「日清紡の2026/12期決算（2027年2月）に出る譲渡損益で、簿価との差から価額の水準が読める」（https://note.com/ib_pe_hf/n/n91f16945e33e）
+  - 「答え合わせは2027年2月の日清紡決算から始まる」（https://note.com/ib_pe_hf/n/n91f16945e33e）
+  - 「⑤の譲渡損益が出る日清紡の2026年12月期決算（2027年2月発表）、④の残り約23%の出口、そして2026年10月に組成した10号ファンド（850億円、9号の1.6倍）で1件の投資額をどこまで大きくするか」（https://note.com/ib_pe_hf/n/n91f16945e33e）
+  - 「決算公告の見方【就活生必見】非上場企業の財務を読み解く完全ガイド | 電子決算公告ドットコムMagazine」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/）
+  - 「決算公告の見方【就活生必見】非上場企業の財務を読み解く完全ガイド」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/）
+  - 「上場企業なら有価証券報告書やIR情報が充実していますが、就活生が受ける企業の多くは非上場企業です」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/）
+  - 「決算公告は、会社法第440条によってすべての株式会社に義務付けられた財務情報の開示制度です」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/）
+  - 「本記事では、決算公告を就活・転職活動に活かすための読み方を、財務の専門知識がなくてもわかるよう実践的に解説します」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/）
+  - 「就活で決算公告が重要な理由——非上場企業の情報はここだけ」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/）
+  - 「就活生が決算公告で確認すべき3つの財務指標」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/）
+  - 「まとめ——決算公告を武器にした就活の財務チェックリスト」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/）
+  - 「上場企業には金融商品取引法による情報開示義務があるため、有価証券報告書・決算短信・決算説明会資料など豊富な財務情報が入手できます」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/）
+  - 「この情報格差の中で、唯一全株式会社に義務付けられているのが「決算公告」です」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/）
+  - 「会社法上、決算公告の内容は会社の規模によって異なります」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/）
+  - 「就活で使う前に、決算公告の「射程」を正確に把握しておくことが重要です」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/）
 - 失敗・落とし穴：
+  - 「100%を下回っていたら、短期的な資金繰りに注意が必要です」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/）
+  - 「同じ30%でも、業種によって「良好」にも「要注意」にもなります」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/）
+  - 「一方で、純資産がマイナス（債務超過）のスタートアップは、追加調達に失敗した場合に即座に経営危機となるリスクがあります」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/）
+  - 「合併で消滅する会社の決算公告義務｜存続会社が引き継ぐ手続きと注意点」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/）
+  - 「2. 純資産（マイナス＝債務超過は要注意）」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/）
   - 「合併で消滅する会社の決算公告義務｜存続会社が引き継ぐ手続きと注意点」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
   - 「会社法の「遅滞なく」の実務解釈、総会後2〜6週間が目安の申込締切、繁忙期の注意点、3月・12月決算など決算期別の逆算スケジュール表を網羅」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/）
   - 「社長交代時に官報への決算公告は必要か？役員変更登記と決算公告の制度的違いから電子公告の実務注意点まで、会社法に沿って解説します」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
@@ -2279,12 +2284,14 @@
   - 「見落としがちなポイントですが、単位を確認せずに数字を読むと100倍・1,000倍の誤解につながるため注意が必要です」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
   - 「官報のスペース制約上、詳細な数値はすべて記載されているわけではない点に注意が必要です」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
   - 「合同会社は決算公告が不要？義務の有無・法的根拠・注意点を徹底解説」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
-  - 「中小企業の経営者や経理担当者が陥りやすい落とし穴が2つあります」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/）
-  - 「20〜40%が一般的な目安（業種によって異なる）、10%未満は要注意」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/）
-  - 「流動比率が100%を下回る場合、短期的な支払い義務が短期間に現金化できる資産を上回っていることを意味し、資金繰りの悪化サインとして注意が必要です」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/）
-  - 「ただし、中小企業の決算公告はB/Sのみのため、売上成長率や利益率の比較はできない点に注意が必要です」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/）
-  - 「株式会社の決算公告を調べる際と対象を混同しないようご注意ください」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/）
 - 実例：
+  - 「ただし連続買収まで進めた事例はまだ少なく、最も多くの会社を買っているのはファンドではなく地場の事業会社」（https://note.com/ib_pe_hf/n/n91f16945e33e）
+  - 「官報の過去分は有料データベース（官報情報検索サービスの有料会員）でしか閲覧できない場合もありますが、直近の公告は無料で見られるケースがあります」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/）
+  - 「創業から数年の成長期のベンチャー企業は、VC（ベンチャーキャピタル）から調達した資金で事業拡大中のため、赤字であっても純資産がプラスのケースが多くあります」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/）
+  - 「創業数十年の老舗中小企業では、長年の黒字で利益剰余金が積み上がり、自己資本比率が60〜80%に達するケースも珍しくありません」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/）
+  - 「ただし、実際に過料が課された事例はほとんどなく、中小企業では慣行的に未実施のケースも多いのが実態です」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/）
+  - 「例えば「純資産 50,000（千円単位）」なら純資産は5,000万円です」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/）
+  - 「決算公告での当期純損失・貸倒引当金の表記例、由来となった大正時代の慣習、（）表記との違いまで実例つきで解説します」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/）
   - 「分割公告と決算公告の同時掲載が必要なケース、費用・スケジュール・電子公告への切替まで」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/）
   - 「定款変更が必要なケースと不要なケース、登記手続き、費用比較まで網羅」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
   - 「必要になるケースの判定基準、会社法789条・799条の根拠、官報費用の目安から申込期限までを一括で確認できます」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/）
@@ -2293,13 +2300,6 @@
   - 「スターバックスの決算公告はなぜ官報にないのか｜2004年から続くWeb開示の実例」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-guide/）
   - 「まず会社法の仕組みから確認し、次に「会社の規模×公告方法」別の早見表で売上高がわかるケースを整理します」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/）
   - 「中小企業の取引先を調べる場面では、相手が大会社に該当しないケースが大半であり、決算公告に売上高が載っていないのはむしろ標準的な状態といえます」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/）
-  - 「筆者が実際に取引先候補の決算公告を官報検索で調べた際も、売上高がわからないことに最初は戸惑いましたが、純資産と当期純利益の2つを数期分並べて見るだけで「純資産が毎期着実に増えている＝利益を出し続けている会社」だと判断でき、結果的に与信判断には十分でした」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/）
-  - 「決算書を開示していない企業でも、取材に基づく売上高（推定値を含む）が収録されているケースが多く、与信調査の定番手段です」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/）
-  - 「合併公告と決算公告の同時掲載が必要なケース・費用・スケジュールを解説」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
-  - 「P/L全体は見えなくても、最終的な収益性の結果は確認できる仕組みになっています」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
-  - 「特に中小企業同士のビジネスでは、取引先が決算書を開示しないケースが多く、官報公告が唯一の財務情報源になることもあります」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
-  - 「決算公告の罰則は実際に適用される？過料の実例と5つのリスク【2026年最新】」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
-  - 「過料100万円の適用事例、実施率1.8%の裏事情、M&Aや融資審査への影響まで具体的に解説します」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-mikata/）
 
 ## 非上場企業の売上の調べ方（イノベーション総研・調査会社のナレッジ）（how to find private company revenue Japan consulting knowledge base）
 - 文脈：探し先
@@ -8502,25 +8502,38 @@
 ## 本文と定型文（メニュー・サイドバーの記事一覧・関連記事）を中身の手がかりで分ける抽出の方法と失敗の型（boilerplate removal main content extraction heuristics link density evaluation trafilatura readability）
 - 文脈：失敗
 - 手順・やり方：
-  - 「If you build data pipelines, the extraction quality predictor lets you run confidence-gated processing at crawl scale. Instead of manually checking outputs, you get a score that flags suspect pages for review or routes them to a heavier extraction method.」（https://webcontentextraction.org/）
-  - 「Boilerplate removal is the step that strips a page's repeated surroundings (navigation, footers, ads, consent notices, related-article panels) and keeps the main content. Every method does this by guessing, so every method has failure modes. Below: what gets removed, how the main approaches decide, what they wrongly discard, and how to test one before it feeds a RAG or LLM pipeline.」（https://blog.gyrence.com/blog/boilerplate-removal）
-  - 「Methods fall into three groups: rule-based cascades, tree and text-density heuristics, and trained block classifiers. None is right on every page.」（https://blog.gyrence.com/blog/boilerplate-removal）
-  - 「How tools tell content from clutter」（https://blog.gyrence.com/blog/boilerplate-removal）
-  - 「How to evaluate and integrate it in a pipeline」（https://blog.gyrence.com/blog/boilerplate-removal）
-  - 「This is the part most guides skip. The IPN study found that the method wrongly discards summaries and quotes, and that Boilerpipe frequently drops tables. It also struggles with forums, mailing lists, blog covers and section pages, where relevant content is spread across distant branches of the tree.」（https://blog.gyrence.com/blog/boilerplate-removal）
-  - 「cover the steps before and after cleaning.」（https://blog.gyrence.com/blog/boilerplate-removal）
-  - 「Online order: https://classic.ntis.gov/help/order-methods/」（https://www.osti.gov/servlets/purl/2429881）
-  - 「Main content extraction is a method to isolate the relevant content from a webpage and remove」（https://www.osti.gov/servlets/purl/2429881）
-  - 「several methods that have been developed to do this, including several Python and Java libraries.」（https://www.osti.gov/servlets/purl/2429881）
-  - 「How to turn the comparison into a selection test」（https://thunderbit.com/blog/trafilatura）
-  - 「How to Scrape Emails from a Website」（https://thunderbit.com/blog/trafilatura）
+  - 「The primary obstacle lies in the failure of traditional extraction methods to handle the web’s inherent complexity. While HTML standards provide semantic tags with clear intended uses—such as」（https://arxiv.org/html/2511.23119v1）
+  - 「, rendering simple tag-based rules unreliable. Similarly, heuristic methods based on statistical properties like text or link density often falter. Even pages built from the same template can exhibit vast statistical variations simply due to differences in their core content, undermining the stability of these metrics. Furthermore, vision-based approaches like diffbot」（https://arxiv.org/html/2511.23119v1）
+  - 「, a novel framework that reframes web content extraction as an efficient Sequential Block Classification task, specifically designed for Small Language Models (SLMs). Our three-stage pipeline begins with a pre-processing step that simplifies the raw HTML, making it tractable for a compact model. We then employ a 0.6B parameter SLM,」（https://arxiv.org/html/2511.23119v1）
+  - 「Main text extraction aims to extract main content from raw HTML while filtering out boilerplate elements such as navigation and advertisements, a critical technique for building high-quality web corpora. The methods for accomplishing this task have evolved through several distinct paradigms, each addressing the limitations of its predecessor.」（https://arxiv.org/html/2511.23119v1）
+  - 「Heuristic and rule-based Methods」（https://arxiv.org/html/2511.23119v1）
+  - 「. Early approaches predominantly relied on manually engineered heuristics to distinguish main content from boilerplate. These methods operate on the observation that content-rich regions differ structurally from noisy elements, using features like text-to-tag ratios (CETR)」（https://arxiv.org/html/2511.23119v1）
+  - 「). While computationally efficient, these methods are often brittle and require continuous maintenance to adapt to evolving web design patterns.」（https://arxiv.org/html/2511.23119v1）
+  - 「Supervised Learning Methods」（https://arxiv.org/html/2511.23119v1）
+  - 「. To move beyond handcrafted rules, subsequent work approached body text extraction as a supervised machine learning problem. This paradigm shift began with classic methods like Boilerpipe」（https://arxiv.org/html/2511.23119v1）
+  - 「, focus on simplifying complex HTML structures before extraction, often as part of larger document AI ecosystems. More recently, frameworks such as crawl4ai」（https://arxiv.org/html/2511.23119v1）
+  - 「Generative-Language-based Methods」（https://arxiv.org/html/2511.23119v1）
+  - 「In this section, we detail the methodology of our Dripper framework. We begin in §」（https://arxiv.org/html/2511.23119v1）
+  - 「An overview of the Dripper framework, which operates as a three-stage pipeline. (1) Pre-processing: A raw HTML document is converted into two parallel representations:」（https://arxiv.org/html/2511.23119v1）
+  - 「The Dripper framework operates through a three-stage pipeline: pre-processing, SLM-based extraction, and post-processing. As illustrated in Figure」（https://arxiv.org/html/2511.23119v1）
+  - 「model for language identification. This step produced a balanced 10-million-page subset (4.75M English, 4.75M Chinese, 0.5M other languages). To further enhance diversity, we categorize these pages using the format classifier proposed by」（https://arxiv.org/html/2511.23119v1）
 - 突き合わせ・推定：
+  - 「To quantify the efficiency gains of our approach, we compare its cost against a naive generative baseline. The baseline cost is estimated by using」（https://arxiv.org/html/2511.23119v1）
+  - 「Cost estimate (flops)」（https://arxiv.org/html/2511.23119v1）
+  - 「After extraction, an ML quality predictor estimates how reliable the result is. It's a 27-feature XGBoost regression model that predicts the expected F1 score. Pages scoring below 0.80 are candidates for LLM fallback — you can route them to MinerU-HTML or another neural extractor while keeping the fast heuristic path for the 92% of pages where it works well.」（https://dev.to/murroughfoley/rs-trafilatura-page-type-aware-web-content-extraction-in-rust-2ppf）
   - 「For an external cross-check that isn't this base's own work, trafilatura's」（https://thunderbit.com/blog/trafilatura）
 - 一次情報の探し方：
+  - 「The World Wide Web forms the foundational data repository for modern AI, serving as the primary source for training corpora like C4」（https://arxiv.org/html/2511.23119v1）
   - 「https://readability.readthedocs.io/_/downloads/en/latest/pdf/」（https://www.osti.gov/servlets/purl/2429881）
 - 失敗・落とし穴：
   - 「Top 10 Common AI Agent Scraping Mistakes to Avoid」（https://blog.gyrence.com/blog/boilerplate-removal）
 - 実例：
+  - 「document—we establish a standardized evaluation protocol. For the latter case, all」（https://arxiv.org/html/2511.23119v1）
+  - 「Example data from WebMainBench」（https://arxiv.org/html/2511.23119v1）
+  - 「An example data from WebMainBench. It includes the raw source, the ground-truth main HTML, its Markdown conversion, and a rich set of metadata for fine-grained analysis.」（https://arxiv.org/html/2511.23119v1）
+  - 「These aren't edge cases. In the WCXB dataset, 47% of pages are non-articles. And the failures are architectural — no amount of parameter tuning within an article-focused extractor can fix them. You need a different extraction strategy for each page type.」（https://dev.to/murroughfoley/rs-trafilatura-page-type-aware-web-content-extraction-in-rust-2ppf）
+  - 「This is the basis for hybrid extraction pipelines: heuristic speed on most pages, neural quality on the hard cases.」（https://dev.to/murroughfoley/rs-trafilatura-page-type-aware-web-content-extraction-in-rust-2ppf）
+  - 「"https://example.com"」（https://dev.to/murroughfoley/rs-trafilatura-page-type-aware-web-content-extraction-in-rust-2ppf）
   - 「try to get the best of both worlds. A heuristic extractor handles every page first. An ML confidence predictor flags the ones it is unsure about, and those get routed to a neural model for a second pass. You get heuristic speed on the 90%+ of pages where it works well, and neural quality on the hard cases.」（https://webcontentextraction.org/）
   - 「warns that indiscriminately deleting repeated content in contracts or reports can destroy meaning, such as section identity or page order. UnRAG's rule of thumb is to keep headings, lists, code blocks, warnings, notes, examples, FAQ labels and freshness or scope metadata whenever they change meaning. Do not remove anything whose loss changes usefulness to a reader.」（https://blog.gyrence.com/blog/boilerplate-removal）
   - 「allow you to control which elements of the webpage are extracted. For example, you can select for」（https://www.osti.gov/servlets/purl/2429881）
@@ -11552,6 +11565,12 @@
 ## 調査報道の記者が会社を別名・旧社名・屋号で記録を引く手順（Media Helping Media の Don Ray の書き方・GIJN の会社記録の手引き）（investigative journalism company records former names aliases checklist Don Ray dossier GIJN corporate records）
 - 文脈：同一性
 - 手順・やり方：
+  - 「International Research Guide: How to Find Experts and Hidden Documents on Any Topic」（https://gijn.org/resource/guide/）
+  - 「A step-by-step guide to investigating online across the world, including how to find material from dead government links, and tracking down material in languages that you do not speak.」（https://gijn.org/resource/guide/）
+  - 「This reporting guide helps investigative journalists understand some of the nitty-gritty of the technology underlying AI and to give them a framework through which they can examine it.」（https://gijn.org/resource/guide/）
+  - 「This guide introduces journalists to valuable information sources for China-focused investigations and demonstrates practical methods for accessing and utilizing key reporting tools.」（https://gijn.org/resource/guide/）
+  - 「This guide offers reporting best practices, key resources as well as what questions to ask when investigating methane emissions from landfills and how to reduce them.」（https://gijn.org/resource/guide/）
+  - 「Online research expert Henk van Ess has created a seven-chapter guide that offers reporters step-by-step instructions on how to use social media search to perform investigations of people and subjects and he’s also created a detailed tutorial on using facial recognition technology and best practices for putting these tools together in verifying claims online.」（https://gijn.org/resource/guide/）
   - 「Stephen Doig, Knight Chair of Journalism, Arizona State University (US), recommends:」（https://gijn.org/stories/resources-a-guide-to-investigative-books-and-films/）
   - 「by Phil Meyer (1972): a call for reporters to use social science methods, which touched off the data journalism revolution. Still a valuable and useful read.」（https://gijn.org/stories/resources-a-guide-to-investigative-books-and-films/）
   - 「Stephen Grey, Reuters journalist and author (UK), recommends:」（https://gijn.org/stories/resources-a-guide-to-investigative-books-and-films/）
@@ -11561,12 +11580,6 @@
   - 「OSINT Chinese Companies: How to Investigate Corporate Networks Beyond the Great Firewall」（https://projectosint.com/osint-chinese-companies-investigation-guide/）
   - 「Practical OSINT Workflow: Step-by-Step」（https://projectosint.com/osint-chinese-companies-investigation-guide/）
   - 「Step 1: Identify Core Entity」（https://projectosint.com/osint-chinese-companies-investigation-guide/）
-  - 「Step 2: Pull Official Registration」（https://projectosint.com/osint-chinese-companies-investigation-guide/）
-  - 「Step 3: Map Equity via Aggregators」（https://projectosint.com/osint-chinese-companies-investigation-guide/）
-  - 「Step 4: Search Judicial Records」（https://projectosint.com/osint-chinese-companies-investigation-guide/）
-  - 「Step 5: Search Bond and Financial Filings」（https://projectosint.com/osint-chinese-companies-investigation-guide/）
-  - 「Step 6: Expand Internationally」（https://projectosint.com/osint-chinese-companies-investigation-guide/）
-  - 「Step 7: Archive and Preserve」（https://projectosint.com/osint-chinese-companies-investigation-guide/）
 - 突き合わせ・推定：
   - 「Cross-check ownership percentages. Contradictions often expose hidden layers.」（https://projectosint.com/osint-chinese-companies-investigation-guide/）
   - 「Methodological Discipline: Triangulation」（https://projectosint.com/osint-chinese-companies-investigation-guide/）
@@ -11595,7 +11608,7 @@
   - 「The guide warns that cases can disappear without notice .」（https://projectosint.com/osint-chinese-companies-investigation-guide/）
   - 「Following the Waste Back to Italy: An OSINT Case Study from Croatia」（https://projectosint.com/osint-chinese-companies-investigation-guide/）
   - 「AI-Designed Viral Genomes: What the First Functional Phage Case Changes」（https://projectosint.com/osint-chinese-companies-investigation-guide/）
-- 失敗・落とし穴：記載なし（読んだ23頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
 
 ## 統計の利用上の注意を数字の前に読む手順（抽出推計か全数か・付加価値の算式・消費税の込み抜き・秘匿の扱い・都道府県の統計課の解説）（how to read statistical survey methodology notes before using numbers sampling estimation suppression tax inclusive）
 - 文脈：裏取り
@@ -14183,7 +14196,7 @@
   - 「estimation accuracy in such cases.」（https://arxiv.org/pdf/2210.01230）
   - 「This section provides more information on example 1.」（https://arxiv.org/pdf/2210.01230）
   - 「For this example, we considered the RLdata10000 dataset from Sariyar and Borg (2022). This is a」（https://arxiv.org/pdf/2210.01230）
-- 一次情報の探し方：記載なし（読んだ29頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ27頁・検索12回）
 
 ## 統計の系列の断層（調査の切り替え・対象範囲の変更・新規事業所の繰り入れ）を見つけて接続する実務と、固定基準の指数が基準から遠いほど偏る点の扱い（鉱工業指数の作り方の解説・統計の利用者の書き手）（statistical series break linking coverage change fixed base index bias practice）
 - 文脈：突き合わせ
@@ -16114,53 +16127,53 @@
 ## 統計調査の審査（レンジチェック・エディティング）の実務（統計センター・統計研究彙報・対数変換してからの範囲・外れ値は誤りとは限らない・公的統計の製表）（statistical data editing range check skewed distribution log transform official statistics）
 - 文脈：集計
 - 手順・やり方：
+  - 「第２ 多変量外れ値の検出方法の研究」（https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf）
+  - 「そのため、外れ値を数学的理論により検出する方法について研究を行って いる」（https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf）
+  - 「第３ 事業所・企業調査におけるデータエディティング方法の研究」（https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf）
+  - 「事業所・企業を対象とする調査における経理項目に対するデータエディティングの方法につい」（https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf）
+  - 「平成25年度は、多重代入法を用いた補定方法について24年度に引き続き実務に適用可能なアル」（https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf）
+  - 「第１ 統計情報の提供方法の強化に関する研究」（https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf）
+  - 「見・要望を踏まえた作成方法及び利活用方法の検討を継続中である」（https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf）
+  - 「似ミクロデータの作成方法の研究については、検証結果を統計技術研究会において報告した」（https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf）
+  - 「第４ 各種匿名化技法による有用性と秘匿性の評価方法に関する研究」（https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf）
+  - 「匿名化技法の違いが匿名データの有用性と秘匿性に与える影響の評価方法に関し、定量的な分」（https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf）
+  - 「析に基づく相対的評価方法について、平成25年度は、諸外国における先行研究の調査を行うとと」（https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf）
+  - 「の効率化の研究、匿名データの有用性と秘匿性の評価方法などの研究を行った」（https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf）
+  - 「Limitation Methods for Census Microdata in」（https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf）
+  - 「･統計調査における経理項目の欠測値補定方法について」（https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf）
   - 「統計実務におけるレンジチェックのための外れ値検出方法」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
-  - 「用いた外れ値検出の適切な方法を解説するとともに、サービス産業動向調査のデータを用いてレンジ」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
-  - 「In this paper, we explain how to prepare the editing bounds by means of robust statistics for data with a」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
-  - 「野呂竜夫、和田かず美：統計実務におけるレンジチェックのための外れ値検出方法」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
-  - 「めの方法論はこれまで整備されておらず、（算術）平均値と標準偏差を用いて上限値及び下」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
-  - 「限値を設定するような、検出漏れを起こしやすい方法が使用される場合もある」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
-  - 「このようなデータにおける外れ値検出のためのレンジの設定方法について、実務担当者に向」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
-  - 「第４章では、第３章の外れ値検出方法を、サー」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
-  - 「後に第５章では、本稿で述べる外れ値検出方法の可能性についてまとめている」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
-  - 「質管理における、平均値から標準偏差の２倍・３倍といった管理基準の設定方法は広く知ら」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
-  - 「倍あるいは３倍離れた値をレンジと考えることは、統計学的に自然な方法である」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
-  - 「実際の統計調査において、そのような方法を適用するには二つの問題がある」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
-  - 「め、さらにそれを可視化する方法として箱ひげ図（box plot またはbox-and-whisker plot）を」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
-  - 「正規分布の前提を置くパラメトリックな方法は適用が限られる」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
-  - 「本稿で提案する方法は、分」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
 - 突き合わせ・推定：
+  - 「下でテストを行い、認識結果を検証することにより技法を高めた」（https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf）
+  - 「同審査の効率化を図るため、平成22年 国勢調査人口等基本集計のデータを用いて検証を行」（https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf）
+  - 「適用について検証を行ったほか、多変量外れ値検出手法の一つであるＭＳＤ(modified」（https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf）
+  - 「平成24年度には、欠測値補定における多重代入法の有用性を検証した」（https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf）
+  - 「エディティング事情～混淆正規分布モデルによる多変量外れ値検出 法の検証～」 を刊行するなど、」（https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf）
+  - 「似ミクロデータの作成方法の研究については、検証結果を統計技術研究会において報告した」（https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf）
+  - 「のデータに対する有用性と秘匿性の定量的評価による検証を、平成24年度に引き続き実施した」（https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf）
+  - 「(邦題 ： 多変量外れ値検出のためのMSD推定量」（https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf）
+  - 「25. 8 製表技術参考資料23 ･諸外国における最新のデータエディティング事情 －混淆正規分布モデルによる多変量外れ値検出法の検証－」（https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf）
+  - 「･ミクロデータにおける匿名化技法の適用可能性の検証」（https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf）
   - 「ビス産業動向調査の調査票データを用いて実際に検証を行った結果について示している」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
   - 「りの可能性のあるデータを検出・修正して推計値が真値と乖離しないようにしている」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
   - 「数値データを用いた検証例を、第３章３節及び第４章１節で紹介する」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
   - 「案し、データの分布があらかじめ想定できない場合、順序統計量を基礎とした統計量（推定」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
   - 「値を採用することも避けながら、外れ値の影響を緩和することのできる頑健な推定手法を利」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
-  - 「外れ値に頑健な中央値と四分位範囲を用いて、平均値と標準偏差を推定してレンジ設定す」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
-  - 「て、第３章３節で示したレンジチェック方法の適用と検証を行う」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
-  - 「4.1 検証方法」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
-  - 「② 頑健な推定量（中央値及び四分位範囲）に基づくレンジ（対称分布用）」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
-  - 「4.2 検証結果」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
-  - 「Ｂ. ②の方法での分布の対称化による効果の検証」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
-  - 「本稿で提案している方法は、 サービス産業動向調査を事例として検証を行ったが、この方」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
-  - 「 高橋(2013)にて検証」（https://www.nstac.go.jp/files/static/services/society_paper/25_02_01.pdf）
-  - 「 最終的な実用性検証として、経済センサ」（https://www.nstac.go.jp/files/static/services/society_paper/25_02_01.pdf）
-  - 「させ、EMによりパラメータを推定し、補」（https://www.nstac.go.jp/files/static/services/society_paper/25_02_01.pdf）
 - 一次情報の探し方：
-  - 「統計研究彙報 第 72 号 2015 年 3 月 （41～54）」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
-  - 「統計実務におけるレンジチェックのための外れ値検出方法」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
-  - 「統計調査における調査データは、調査対象から得た情報が調査票等に記入される」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
-  - 「府が実施する統計調査はデータ量が多いので、確認すべきデータの基準（レンジ：人手による審査を」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
-  - 「†独立行政法人統計センター統計情報・技術部統計技術研究課」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
-  - 「野呂竜夫、和田かず美：統計実務におけるレンジチェックのための外れ値検出方法」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
-  - 「統計調査データにおいては、 記入誤りや入力誤りあるいは間違いではないが特異な値など、」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
-  - 「公的統計調査の製表業務においては、収集された調査票情報を電子化し、その後集計作業」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
-  - 「統計調査データは大抵の場合、 正規分布などの理論上の分布には従わない」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
-  - 「れており、これが統計調査データにおける外れ値検出に流用されるケースがよくみられるが、」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
-  - 「出するためのものであり、最初から外れ値の存在が想定される統計調査データの外れ値検出」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
-  - 「統計研究彙報 第 72 号 2015 年３月」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
-  - 「倍あるいは３倍離れた値をレンジと考えることは、統計学的に自然な方法である」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
-  - 「実際の統計調査において、そのような方法を適用するには二つの問題がある」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
-  - 「まり頑健性のない統計量を使えば、その検出法は信頼できるものにはならない」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
+  - 「統計センターでは、製表業務の高度化や製表結果の品質の向上、統計ニーズの多様化への対応」（https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf）
+  - 「平成25年度は、統計分類の格付支援システムの研究、データエディティングに関する研究、統」（https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf）
+  - 「ラーとなったデータの特性をロジスティック回帰分析による統計的手法を用いてデータチェック」（https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf）
+  - 「学会連合大会、経済統計学会、 科学研究費シンポジウムで報告したほか、「統計研究彙報」に論」（https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf）
+  - 「第３節 統計データの提供に関する研究」（https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf）
+  - 「第１ 統計情報の提供方法の強化に関する研究」（https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf）
+  - 「統計センターでは、公的統計の利用可能性の拡充及び統計利用者の利便性向上を図るため次世」（https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf）
+  - 「代統計利用システム開発計画構想プロジェクトを平成23年４月に立ち上げ研究開発を進めている」（https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf）
+  - 「匿名データの提供等統計の二次的利用を推進するため、 大学などで統計演習等に利用可能な 「擬」（https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf）
+  - 「似ミクロデータ 20」の作成について、統計委員会等の意見・要望があった」（https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf）
+  - 「これを受けて、統計」（https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf）
+  - 「似ミクロデータの作成方法の研究については、検証結果を統計技術研究会において報告した」（https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf）
+  - 「また、 中国マカオで開催された 「国際統計教育協会(IASE)/国際公的統計協会(IAOS)合同サテラ」（https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf）
+  - 「20 擬似ミクロデータ：統計調査を特別集計した統計表から乱数を発生させて生成した擬似的なデータ」（https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf）
+  - 「また、統計局との共同研究により、平成25年度は社会生活基本調査Ｂ票の匿名データの作成方」（https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf）
 - 失敗・落とし穴：
   - 「施者が集計を行うが、集計前に調査票等の記入内容に誤りがないかなどの様々な審査が行われる」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
   - 「統計調査データにおいては、 記入誤りや入力誤りあるいは間違いではないが特異な値など、」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
@@ -16171,6 +16184,14 @@
   - 「経理項目の記入漏れ、記入誤りが発生」（https://www.nstac.go.jp/files/static/services/society_paper/25_02_01.pdf）
   - 「セットを統合するには、バイアスを修正」（https://www.nstac.go.jp/files/static/services/society_paper/25_02_01.pdf）
 - 実例：
+  - 「統計センターでは、製表業務の高度化や製表結果の品質の向上、統計ニーズの多様化への対応」（https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf）
+  - 「査票に記入された文字（イメージデータ）を認識し、その結果を用い、格付ルールによる格付支」（https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf）
+  - 「平成25年度は、現行ＯＣＲ機を用いて、平成27年国勢調査第１次及び第２次試験調査結果のう」（https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf）
+  - 「下でテストを行い、認識結果を検証することにより技法を高めた」（https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf）
+  - 「似ミクロデータの作成方法の研究については、検証結果を統計技術研究会において報告した」（https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf）
+  - 「製表業務の高度化や製表結果の品質の向上、統計ニーズの多様化への対応などに資するため、」（https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf）
+  - 「第51回 25. 6.12 ･ＯＣＲ機による文字認識結果を利用した格付支援システムの研究」（https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf）
+  - 「第54回 25. 9.11 ･平成24年就業構造基本調査 結果表審査を終えて ･小地域人口統計データの活用とその未来」（https://www.nstac.go.jp/files/static/release/pdf/25nen_2-5.pdf）
   - 「チェックのレンジの設定を行った事例を紹介する」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
   - 「unimodal and symmetric distribution (after transformation, if necessary). We also show the case of monthly sales」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
   - 「ビス産業動向調査の調査票データを用いて実際に検証を行った結果について示している」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
@@ -16178,14 +16199,6 @@
   - 「る調査結果を公表するためには、外れ値の影響を受けにくい適切な外れ値検出手法を用いな」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
   - 「上高データについて、この方法の事例として第４章で紹介する」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
   - 「いが、データ集計や分析の際にその存在が結果の精度を悪化させる可能性があるものを指す」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
-  - 「例えば、上の９つのデータでは、６，７，８，９」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
-  - 「実際の統計調査データ、例えば売上高や資本金等の金額データは、右裾が長い歪んだ分布」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
-  - 「実例として、事業従事者１人当たりの売上高データを図７に示す」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
-  - 「4.2 検証結果」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
-  - 「この二つの結果を比較すると、第３章２節で説明したように、図８に示す①の方法では、」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
-  - 「ここでは上述Ａの結果を踏まえ、同じデータを使用して、分布の対称性を確保するために」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
-  - 「修正された結果、このデータの場合は検出される外れ値は変わらないが、レンジの位置が上」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
-  - 「本稿で提案している方法は、 サービス産業動向調査を事例として検証を行ったが、この方」（https://www.stat.go.jp/training/2kenkyu/ihou/72/pdf/2-2-723.pdf）
 
 ## データ報道の手順と失敗例（分子と分母の年をそろえる・最新の版を使う・確かめた範囲を書く・GIJN・日本のデータジャーナリズム）（data journalism workflow mistakes denominator year latest data verification）
 - 文脈：突き合わせ
@@ -16220,58 +16233,65 @@
 ## 統計調査の承認・届出の記録（総務省 統計法令に基づく統計調査の承認及び届出の状況・全数か抽出か・客体数と母集団数・調べ方の変更・4-123）（statistical survey approval records sampling frame sample size population Japan MIC）
 - 文脈：一次情報
 - 手順・やり方：
-  - 「【調査方法】 （選定） 無作為抽出、 有意抽出 （客体数） （事業所） ２８０００、 （世帯）」（https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345）
-  - 「【調査方法】 （選定）有意抽出 （客体数）５００ （配布）調査員調査 （取集）調」（https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345）
-  - 「【調査方法】 （選定） 有意抽出 （客体数） １， ０００ （配布） 調査員調査 （取集）」（https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345）
-  - 「【調査方法】 （選定）有意抽出 （客体数）１５ （配布）調査員調査 （取集）調査」（https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345）
-  - 「【公 表】 インターネットへの掲載又は結果表を閲覧に供する方法（集計区分に応じ、」（https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345）
-  - 「【調査方法】 （選定） 全数 （客体数） １２８００００００ （約５２００万世帯） （配」（https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345）
-  - 「【調査方法】 （選定）全数 （客体数）２，０００，０００ （配布）調査員・オンラ」（https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345）
-  - 「【調査方法】 （選定）全数 （客体数）２，０３０，０００ （配布）調査員・オンラ」（https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345）
-  - 「【調査方法】 （選定）全数 （客体数）４００，０００ （配布）調査員・オンライン」（https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345）
-  - 「【調査方法】 （選定）全数 （客体数）２７０，０００ （配布）郵送・オンライン・」（https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345）
-  - 「【調査方法】 （選定）全数 （客体数）１，５７０，０００ （配布）郵送・オンライ」（https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345）
-  - 「【調査方法】 （選定）無作為抽出 （客体数）６４，７６８ ５７９，１１４ （配」（https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345）
-  - 「型認定こども園調査票 ４－地方裁量型認定こども園調査票 ５－家庭的」（https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345）
-  - 「保育事業調査票 ６－居宅訪問型保育事業調査票 ７－事業所内保育事業」（https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345）
-  - 「【調査方法】 （選定） 無作為抽出 （客体数） １６， ８５０／１， ７３０， ０００ （配」（https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345）
+  - 「【公 表】 インターネットへの掲載又は結果表を閲覧に供する方法（集計区分に応じ、」（https://www.soumu.go.jp/main_content/000324734.pdf）
+  - 「【調査方法】 （選定） 全数 （客体数） １２８００００００ （約５２００万世帯） （配」（https://www.soumu.go.jp/main_content/000324734.pdf）
+  - 「【調査方法】 （選定） 全数 （客体数） ４５６ （配布） 郵送 （取集） 郵送 （記入）」（https://www.soumu.go.jp/main_content/000324734.pdf）
+  - 「【調査方法】 （選定） 全数 （客体数） １７０ （配布） 郵送 （取集） 郵送 （記入）」（https://www.soumu.go.jp/main_content/000324734.pdf）
+  - 「【調査方法】 （選定） 全数 （客体数） ８４４ （配布） 郵送 （取集） 郵送 （記入）」（https://www.soumu.go.jp/main_content/000324734.pdf）
+  - 「【調査方法】 （選定） 全数 （客体数） １６７ （配布） 郵送 （取集） 郵送 （記入）」（https://www.soumu.go.jp/main_content/000324734.pdf）
+  - 「従業者数、 （４）仕入方法、 （５）兼業の状況、 （６）事業所状況、２．医療」（https://www.soumu.go.jp/main_content/000324734.pdf）
+  - 「【調査方法】 （選定）無作為抽出 （客体数）６，０００／４２０，０００ （配布）」（https://www.soumu.go.jp/main_content/000324734.pdf）
+  - 「【調査方法】 （選定）無作為抽出 （客体数）６，０００／１，６１０，０００ （配」（https://www.soumu.go.jp/main_content/000324734.pdf）
+  - 「【調査方法】 （選定） 有意抽出 （客体数） ３２／２， １７７ （配布） 郵送 （取集）」（https://www.soumu.go.jp/main_content/000324734.pdf）
+  - 「【調査方法】 （選定）有意抽出 （客体数）５２７／５，８７０ （配布）郵送 （取」（https://www.soumu.go.jp/main_content/000324734.pdf）
+  - 「【調査方法】 （選定）有意抽出 （客体数）３，７００／８，５００ （配布）郵送・」（https://www.soumu.go.jp/main_content/000324734.pdf）
+  - 「【調査方法】 （選定）無作為抽出（一部全数） （客体数）３９７／１，４００ （配」（https://www.soumu.go.jp/main_content/000324734.pdf）
+  - 「【調査方法】 （選定）無作為抽出 （客体数）１１，９４４／４９，９７０ （配布）」（https://www.soumu.go.jp/main_content/000324734.pdf）
+  - 「【調査方法】 （選定） 無作為抽出 （客体数） １０， ０００／２， ９００， ０００ （配」（https://www.soumu.go.jp/main_content/000324734.pdf）
 - 突き合わせ・推定：
+  - 「処理量等を調査・推計することにより、 処理状況を把握し、 東京都の産業廃棄物」（https://www.soumu.go.jp/main_content/000324734.pdf）
+  - 「A ratio estimation method is used to estimate the sales amount for each industrial category. (For」（https://www.soumu.go.jp/main_content/000327471.pdf）
+  - 「the total sales of the current month are estimated as follows:」（https://www.soumu.go.jp/main_content/000327471.pdf）
+  - 「3. Multiplying the estimated sales amount of the previous month by this ratio.」（https://www.soumu.go.jp/main_content/000327471.pdf）
+  - 「estimated by multiplying the value by the multiplier (the reciprocal of the sampling ratio) for each」（https://www.soumu.go.jp/main_content/000327471.pdf）
+  - 「1. The figures for establishments with less than 30 persons engaged are estimated by multiplying」（https://www.soumu.go.jp/main_content/000327471.pdf）
+  - 「establishments with less than 30 persons engaged are separately estimated and summed up.」（https://www.soumu.go.jp/main_content/000327471.pdf）
   - 「率改定を踏まえた報酬改定に向けた検証のための基礎データとして、 直近の活動」（https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345）
   - 「79号）に基づく関係施策の実施状況を検証する と」（https://www.soumu.go.jp/main_content/000668667.pdf）
   - 「興施策の展開や施策効果を検証するための基礎資料」（https://www.soumu.go.jp/main_content/000668667.pdf）
 - 一次情報の探し方：
-  - 「統計法令に基づく統計調査の承認及び届出の状況」（https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345）
-  - 「１ 統計調査の承認等の状況（総括表） ‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥ 1」（https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345）
-  - 「基幹統計調査の承認 ‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥1」（https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345）
-  - 「一般統計調査の承認 ‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥2」（https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345）
-  - 「届出統計調査の受理 ‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥3」（https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345）
-  - 「２ 基幹統計調査の承認 ‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥ 5」（https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345）
-  - 「小売物価統計調査（平成２７年承認） （総務省） ‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥ 5」（https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345）
-  - 「３ 一般統計調査の承認 ‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥ 13」（https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345）
-  - 「食品ロス統計調査（外食調査） （平成２７年承認） （農林水産省） ‥‥‥‥‥‥‥ 24」（https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345）
-  - 「４ 届出統計調査の受理 ‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥ 28」（https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345）
-  - 「高知県工業統計補完調査（平成２７年届出） （高知県） ‥‥‥‥‥‥‥‥‥‥‥‥ 43」（https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345）
-  - 「１ 「統計法令に基づく統計調査の承認及び届出の状況」 （以下、 「本月報」という」（https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345）
-  - 「統計」とは、改正前の統計法（昭和 22年法律第 18号」（https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345）
-  - 「規定に基づき、総務大臣が指定した統計をいう」（https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345）
-  - 「２ 本月報中で「指定統計調査」とは、旧統計法下において、指定統計を作成するために行われ」（https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345）
+  - 「統計法令に基づく統計調査の承認及び届出の状況」（https://www.soumu.go.jp/main_content/000324734.pdf）
+  - 「１ 統計調査の承認等の状況（総括表） ‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥1」（https://www.soumu.go.jp/main_content/000324734.pdf）
+  - 「基幹統計調査の承認 ‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥1」（https://www.soumu.go.jp/main_content/000324734.pdf）
+  - 「一般統計調査の承認 ‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥2」（https://www.soumu.go.jp/main_content/000324734.pdf）
+  - 「届出統計調査の受理 ‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥3」（https://www.soumu.go.jp/main_content/000324734.pdf）
+  - 「２ 基幹統計調査の承認 ‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥ 5」（https://www.soumu.go.jp/main_content/000324734.pdf）
+  - 「３ 一般統計調査の承認 ‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥ 6」（https://www.soumu.go.jp/main_content/000324734.pdf）
+  - 「４ 届出統計調査の受理 ‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥19」（https://www.soumu.go.jp/main_content/000324734.pdf）
+  - 「１ 「統計法令に基づく統計調査の承認及び届出の状況」 （以下、 「本月報」 という」（https://www.soumu.go.jp/main_content/000324734.pdf）
+  - 「定統計」とは、改正前の統計法（昭和 22年法律第 18号」（https://www.soumu.go.jp/main_content/000324734.pdf）
+  - 「条の規定に基づき、総務大臣が指定した統計をいう」（https://www.soumu.go.jp/main_content/000324734.pdf）
+  - 「２ 本月報中で「指定統計調査」とは、旧統計法下において、指定統計を作成するために行」（https://www.soumu.go.jp/main_content/000324734.pdf）
+  - 「３ 本月報中で「承認統計調査」とは、改正後の統計法（平成 19年法律第 53号」（https://www.soumu.go.jp/main_content/000324734.pdf）
+  - 「）により廃止された統計報告調整法（昭和27年法律第 148号）の規定に」（https://www.soumu.go.jp/main_content/000324734.pdf）
+  - 「基づく総務大臣の承認を受けて実施された「統計報告の徴集」の通称をいう」（https://www.soumu.go.jp/main_content/000324734.pdf）
 - 実例：
-  - 「【公 表】 調査の結果は、集計完了の都度、インターネット（ e-Stat）への掲載、閲覧」（https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345）
-  - 「【公 表】 インターネットへの掲載又は結果表を閲覧に供する方法（集計区分に応じ、」（https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345）
-  - 「【公 表】 インターネット及び印刷物（速報集計結果：調査実施年の翌年５月末、確報」（https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345）
-  - 「集計結果：調査実施年の翌年９月頃から順次）」（https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345）
-  - 「年経済センサス－活動調査の結果から作成 した事業所リス ト」（https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345）
-  - 「また、 調査結果は県の健康増進計画等の評価に」（https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345）
-  - 「出枠） 平成２６年経済センサス－基礎調査の結果から作成 した事業所リス」（https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345）
-  - 「出事業所を除く） （抽出枠）平成２６年経済センサス－基礎調査の結果か」（https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345）
-  - 「（抽出枠） 平成２６年経済センサス－基礎調査の結果から作成 した事業所」（https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345）
-  - 「所を除く） （抽出枠）平成２６年経済センサス－基礎調査の結果から作成」（https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/11042345）
-  - 「属性が異なる場合（例えば、調査対象が一定の財で、それを使用する者が報告者であるよ」（https://www.soumu.go.jp/main_content/000668667.pdf）
-  - 「母集団 情報 前年の調査結果から作成された海面漁業漁獲統計調査の水揚機関名簿及び水揚機関で把握でき」（https://www.soumu.go.jp/main_content/000668667.pdf）
-  - 「母集団 情報 前年の調査結果から作成された海面養殖業収獲統計調査の水揚機関名簿及び水揚機関で把握で」（https://www.soumu.go.jp/main_content/000668667.pdf）
-  - 「公 表 インターネットへの掲載又は結果表を閲覧に供する方法（集計区分に応じ、集計の完了した」（https://www.soumu.go.jp/main_content/000668667.pdf）
-  - 「備 考 今回の主な承認内容は、平成30 年調査結果の年報 （確定数） の公表期日を令和元年９月から」（https://www.soumu.go.jp/main_content/000668667.pdf）
-- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
+  - 「児童虐待事例調査（平成２６年届出） （奈良県） ‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥ 28」（https://www.soumu.go.jp/main_content/000324734.pdf）
+  - 「H26.10.10児童虐待事例調査 奈 良 県 知 事」（https://www.soumu.go.jp/main_content/000324734.pdf）
+  - 「【公 表】 インターネットへの掲載又は結果表を閲覧に供する方法（集計区分に応じ、」（https://www.soumu.go.jp/main_content/000324734.pdf）
+  - 「【公 表】 「調査結果報告書」及びＨＰにて公表（調査年翌年３月）」（https://www.soumu.go.jp/main_content/000324734.pdf）
+  - 「その結果、 従前の年次ロ」（https://www.soumu.go.jp/main_content/000324734.pdf）
+  - 「【調査名】 児童虐待事例調査（平成２６年届出）」（https://www.soumu.go.jp/main_content/000324734.pdf）
+  - 「【目 的】 本調査は、効果的な児童虐待対策を実施するために、児童虐待事例を調査す」（https://www.soumu.go.jp/main_content/000324734.pdf）
+  - 「【調査の構成】 １－児童虐待事例調票」（https://www.soumu.go.jp/main_content/000324734.pdf）
+  - 「【調査票名】 １－児童虐待事例調票」（https://www.soumu.go.jp/main_content/000324734.pdf）
+  - 「に対応した児童虐待相談事例を持つ県こども家庭相談センター及び県内市」（https://www.soumu.go.jp/main_content/000324734.pdf）
+  - 「町村 （抽出枠） 「奈良県における児童虐待対応事例リスト」から児童虐待」（https://www.soumu.go.jp/main_content/000324734.pdf）
+  - 「月３１日時点又は事例の相談終結の時点 （系統）奈良県－民間事業者－報」（https://www.soumu.go.jp/main_content/000324734.pdf）
+  - 「６．対応後の事例の変化 等」（https://www.soumu.go.jp/main_content/000324734.pdf）
+  - 「Ｉターンへの意識を把握し、 調査結果を今後の施策につなげる資料の一つとして」（https://www.soumu.go.jp/main_content/000324734.pdf）
+  - 「帳等で確認の上、無作為に抽出した結果をもとに実施する」（https://www.soumu.go.jp/main_content/000324734.pdf）
+- 失敗・落とし穴：記載なし（読んだ27頁・検索12回）
 
 ## 仮説の確率予測と採点（Brier Score・尤度比での更新・基準率から置く最初の確率・競合仮説分析・インテリジェンス分析の失敗）（forecast calibration Brier score analyst likelihood ratio base rate intelligence analysis）
 - 文脈：推定

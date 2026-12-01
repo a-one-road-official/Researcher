@@ -1,0 +1,671 @@
+{
+ "name": "株式会社協立製作所",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T13:33:35.045570+00:00",
+ "official_url": "http://www.kyoritsuseisakusyo.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "三重県鈴鹿市末広西8-1",
+    "url": "http://www.kyoritsuseisakusyo.co.jp/about.html",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "豊田　秀行",
+    "url": "http://www.kyoritsuseisakusyo.co.jp/about.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "24名",
+    "url": "http://www.kyoritsuseisakusyo.co.jp/about.html",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "合志技研工業株式会社 トリックス株式会社 マザーサンヤチヨ・オートモーティブシステムズ株式会社 東プレ東海株式会社 株式会社榛葉鉄工所 ホンダオートボディー株式会社 クボタ空調株式会社 平岡ボディー株式会社 順不同",
+    "url": "http://www.kyoritsuseisakusyo.co.jp/about.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "株式会社 協立製作所｜試作｜短納期｜検査治具｜プレス｜レーザー｜溶接｜三重県｜鈴鹿市",
+    "url": "http://www.kyoritsuseisakusyo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "小回りの利く柔軟さで単品から約1,000個まで対応します",
+    "url": "http://www.kyoritsuseisakusyo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "同社に携わる数多くの協力企業の中から、旧型部品及び少量生産部品において、加工治具の改良や工数の最適化、品質不具合ゼロの継続により賜った大変名誉ある賞です",
+    "url": "http://www.kyoritsuseisakusyo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "会社案内｜株式会社協立製作所では、一般板金試作、板金加工やプレス加工、マシニング加工を中心に自動車部品加工を行っております",
+    "url": "http://www.kyoritsuseisakusyo.co.jp/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介｜株式会社協立製作所では、一般板金試作、板金加工やプレス加工、マシニング加工を中心に自動車部品加工を行っております",
+    "url": "http://www.kyoritsuseisakusyo.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "事業内容｜株式会社協立製作所では、一般板金試作、板金加工やプレス加工、マシニング加工を中心に自動車部品加工を行っております",
+    "url": "http://www.kyoritsuseisakusyo.co.jp/works.html",
+    "pass": 1
+   },
+   {
+    "quote": "非常に小回りの利く柔軟さを備え、単品から1,000個ほどまで対応しております",
+    "url": "http://www.kyoritsuseisakusyo.co.jp/works.html",
+    "pass": 1
+   },
+   {
+    "quote": "単品から1,000個ほどのロット数まで、対応が可能です",
+    "url": "http://www.kyoritsuseisakusyo.co.jp/works.html",
+    "pass": 1
+   },
+   {
+    "quote": "加工の流れ｜株式会社協立製作所では、一般板金試作、板金加工やプレス加工、マシニング加工を中心に自動車部品加工を行っております",
+    "url": "http://www.kyoritsuseisakusyo.co.jp/flow.html",
+    "pass": 1
+   },
+   {
+    "quote": "現在、鉄、ステンレスを中心に自動車部品関連の試作品をお客様に提供しておりますが、お客様よりご要望があればあらゆる材料の自動車部品加工を承ります",
+    "url": "http://www.kyoritsuseisakusyo.co.jp/flow.html",
+    "pass": 1
+   },
+   {
+    "quote": "単品から1,000個ほどのロット数まで、対応が可能です",
+    "url": "http://www.kyoritsuseisakusyo.co.jp/flow.html",
+    "pass": 1
+   },
+   {
+    "quote": "設備紹介｜株式会社協立製作所では、一般板金試作、板金加工やプレス加工、マシニング加工を中心に自動車部品加工を行っております",
+    "url": "http://www.kyoritsuseisakusyo.co.jp/equipment.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、実験作業に適合する各種ドラフトチャンバーを規格化し、また特殊寸法や、SUS、PVC、PP製等の特注製品に対しても設計・製作から設置施工まで一貫した体制を整えております",
+    "url": "https://www.kyoritsu-yes.co.jp/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "株式会社 協立製作所｜試作｜短納期｜検査治具｜プレス｜レーザー｜溶接｜三重県｜鈴鹿市",
+    "url": "http://www.kyoritsuseisakusyo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "あらゆる材料の自動車部品をご要望に合わせて加工します",
+    "url": "http://www.kyoritsuseisakusyo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "同社に携わる数多くの協力企業の中から、旧型部品及び少量生産部品において、加工治具の改良や工数の最適化、品質不具合ゼロの継続により賜った大変名誉ある賞です",
+    "url": "http://www.kyoritsuseisakusyo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "会社案内｜株式会社協立製作所では、一般板金試作、板金加工やプレス加工、マシニング加工を中心に自動車部品加工を行っております",
+    "url": "http://www.kyoritsuseisakusyo.co.jp/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "製品紹介｜株式会社協立製作所では、一般板金試作、板金加工やプレス加工、マシニング加工を中心に自動車部品加工を行っております",
+    "url": "http://www.kyoritsuseisakusyo.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "事業内容｜株式会社協立製作所では、一般板金試作、板金加工やプレス加工、マシニング加工を中心に自動車部品加工を行っております",
+    "url": "http://www.kyoritsuseisakusyo.co.jp/works.html",
+    "pass": 1
+   },
+   {
+    "quote": "検査治具、各種ゲージの製作",
+    "url": "http://www.kyoritsuseisakusyo.co.jp/works.html",
+    "pass": 1
+   },
+   {
+    "quote": "最大金型サイズは、次工程であるマシニングセンタの最大の大きさである縦1,600ｍｍ横600ｍｍ高さ400ｍｍとなっております",
+    "url": "http://www.kyoritsuseisakusyo.co.jp/works.html",
+    "pass": 1
+   },
+   {
+    "quote": "自社にて金型素材を製作していますので、受注時に加工工程を設定し、型サイズの構想ができれば、即座に製作を開始できます",
+    "url": "http://www.kyoritsuseisakusyo.co.jp/works.html",
+    "pass": 1
+   },
+   {
+    "quote": "ベッドサイズは、横1,600ｍｍ奥行600ｍｍあり、最大金型サイズも横1,600ｍｍ奥行600ｍｍ高さ400ｍｍです",
+    "url": "http://www.kyoritsuseisakusyo.co.jp/works.html",
+    "pass": 1
+   },
+   {
+    "quote": "木型ゲージ、樹脂ゲージ等、検査治具の製作を行っています",
+    "url": "http://www.kyoritsuseisakusyo.co.jp/works.html",
+    "pass": 1
+   },
+   {
+    "quote": "精度の求められる検査治具だからこそ、熟練の技術者と最新の設計・製作システムを駆使し、お客様に満足して頂けるゲージ作りを心がけております",
+    "url": "http://www.kyoritsuseisakusyo.co.jp/works.html",
+    "pass": 1
+   },
+   {
+    "quote": "加工の流れ｜株式会社協立製作所では、一般板金試作、板金加工やプレス加工、マシニング加工を中心に自動車部品加工を行っております",
+    "url": "http://www.kyoritsuseisakusyo.co.jp/flow.html",
+    "pass": 1
+   },
+   {
+    "quote": "現在、鉄、ステンレスを中心に自動車部品関連の試作品をお客様に提供しておりますが、お客様よりご要望があればあらゆる材料の自動車部品加工を承ります",
+    "url": "http://www.kyoritsuseisakusyo.co.jp/flow.html",
+    "pass": 1
+   },
+   {
+    "quote": "また、COMP治具の設計も同時に行います",
+    "url": "http://www.kyoritsuseisakusyo.co.jp/flow.html",
+    "pass": 1
+   },
+   {
+    "quote": "設備紹介｜株式会社協立製作所では、一般板金試作、板金加工やプレス加工、マシニング加工を中心に自動車部品加工を行っております",
+    "url": "http://www.kyoritsuseisakusyo.co.jp/equipment.html",
+    "pass": 1
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "製品紹介｜株式会社協立製作所では、一般板金試作、板金加工やプレス加工、マシニング加工を中心に自動車部品加工を行っております",
+    "url": "http://www.kyoritsuseisakusyo.co.jp/products.html",
+    "pass": 1
+   },
+   {
+    "quote": "加工タクトを短縮するため、粗加工を行い、製品要求にマッチした仕上げ加工をしています",
+    "url": "http://www.kyoritsuseisakusyo.co.jp/works.html",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、実験作業に適合する各種ドラフトチャンバーを規格化し、また特殊寸法や、SUS、PVC、PP製等の特注製品に対しても設計・製作から設置施工まで一貫した体制を整えております",
+    "url": "https://www.kyoritsu-yes.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ショベルカーの部品など、機械になくてはならない重要な製品を製造している会社です！",
+    "url": "https://job.mynavi.jp/28/pc/search/corp239704/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "これらの製品はお客様を通じて世界中に輸出され、メイドインＪＡＰＡＮの一翼を担っています",
+    "url": "https://job.mynavi.jp/28/pc/search/corp239704/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "『お客様満足度の高い品質の製品を作ろう！！』をモットーに、一貫加工体制を構築し、お客様に求められている製品を、お客様に求められる納期に、高い品質で提供することを目指しています",
+    "url": "https://job.mynavi.jp/28/pc/search/corp239704/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "組立工場完成、バルブAssy製品納入開始",
+    "url": "https://job.mynavi.jp/28/pc/search/corp239704/outline.html",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "木型ゲージ、樹脂ゲージ等、検査治具の製作を行っています",
+    "url": "http://www.kyoritsuseisakusyo.co.jp/works.html",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社 協立製作所 | ドラフトチャンバーとスクラバーの設計 ... — 株式会社 協立製作所 | ドラフトチャンバーとスクラバーの設計 ... 株式会社協立製作所 https://www.kyoritsu-yes.co.jp",
+    "url": "https://www.kyoritsu-yes.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "企業 情報 | 株式 会社協立製作所 — 企業 情報 | 株式 会社協立製作所 株式会社協立製作所 https://www.kyoritsu-yes.co.jp > company",
+    "url": "https://www.kyoritsu-yes.co.jp/company.html",
+    "pass": 3
+   },
+   {
+    "quote": "(株) 協立製作所 の 会社概要 | マイナビ2028 — (株) 協立製作所 の 会社概要 | マイナビ2028 マイナビ https://job.mynavi.jp > search > corp239704 > outline",
+    "url": "https://job.mynavi.jp/28/pc/search/corp239704/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "油圧機器・油圧機器部品の株式 会社協立製作所 茨城県筑西市 — 油圧機器・油圧機器部品の株式 会社協立製作所 茨城県筑西市 kyoritsu-ss.co.jp http://www.kyoritsu-ss.co.jp > company",
+    "url": "http://www.kyoritsu-ss.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "株式 会社協立製作所 の企業 情報 - キャリタス就活 — 株式 会社協立製作所 の企業 情報 - キャリタス就活 キャリタス就活 https://job.career-tasu.jp > corp > detail-uc",
+    "url": "https://job.career-tasu.jp/corp/00056238/detail-uc/",
+    "pass": 3
+   },
+   {
+    "quote": "協立製作所 | 企業 情報 | イプロスものづくり — 協立製作所 | 企業 情報 | イプロスものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 産業用機械",
+    "url": "https://mono.ipros.com/company/detail/7155/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社協立製作所（公式ホームページ） — お問い合わせ - 株式会社協立製作所（公式ホームページ） krs-kyouritsu.co.jp https://krs-kyouritsu.co.jp > smarts > index",
+    "url": "https://krs-kyouritsu.co.jp/smarts/index/5/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ ｜株式会社 協立製作所 では — お問い合わせ ｜株式会社 協立製作所 では kyoritsuseisakusyo.co.jp http://www.kyoritsuseisakusyo.co.jp > contact",
+    "url": "http://www.kyoritsuseisakusyo.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 株式会社 協立製作所 — お問い合わせ | 株式会社 協立製作所 株式会社協立製作所 https://www.kyoritsu-yes.co.jp > form",
+    "url": "https://www.kyoritsu-yes.co.jp/form.html",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ Contact - 協立製作所 — お問い合わせ Contact - 協立製作所 kyoritsu-jp.net http://www.kyoritsu-jp.net > contact",
+    "url": "http://www.kyoritsu-jp.net/contact/index.html",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ｜株式会社協立製作所（公式ホームページ）",
+    "url": "https://krs-kyouritsu.co.jp/publics/index/5/",
+    "pass": 3
+   },
+   {
+    "quote": "■返信メールをお受け取りいただけるよう、受信設定（迷惑メール設定）等をお確かめください",
+    "url": "https://krs-kyouritsu.co.jp/publics/index/5/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 協立製作所 （栃木県宇都宮市） (@kyoritsu_ss) / X 株式会社 協立製作所 （栃木県宇都宮市） (@kyoritsu_ss) / X X https://x.com > kyoritsu_ss",
+    "url": "https://x.com/kyoritsu_ss",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社 協立製作所 （栃木県宇都宮市） 株式会社 協立製作所 （栃木県宇都宮市） Facebook https://www.facebook.com > kyoritsu",
+    "url": "https://www.facebook.com/kyoritsu.ss/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 協立製作所 - Halaman Utama | Facebook 株式会社 協立製作所 - Halaman Utama | Facebook Facebook https://ms-my.facebook.com > 株式会社協立製作所",
+    "url": "https://ms-my.facebook.com/pages/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E5%8D%94%E7%AB%8B%E8%A3%BD%E4%BD%9C%E6%89%80/226980834030257",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.kyoritsuseisakusyo.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.kyoritsuseisakusyo.co.jp/about.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.kyoritsuseisakusyo.co.jp/products.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.kyoritsuseisakusyo.co.jp/works.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.kyoritsuseisakusyo.co.jp/flow.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.kyoritsuseisakusyo.co.jp/equipment.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "http://www.kyoritsuseisakusyo.co.jp/images/g_navi05_out.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.kyoritsuseisakusyo.co.jp/images/about_h3_img01.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.kyoritsuseisakusyo.co.jp/images/s_nav01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.kyoritsuseisakusyo.co.jp/images/products_h2_img.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.kyoritsuseisakusyo.co.jp/images/products_h3_img01.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.kyoritsuseisakusyo.co.jp/pg/products1/upfile/1388051690.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.kyoritsuseisakusyo.co.jp/pg/products1/upfile/1388051674.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.kyoritsuseisakusyo.co.jp/pg/products1/upfile/1388051655.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.kyoritsuseisakusyo.co.jp/pg/products1/upfile/1388051643.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.kyoritsuseisakusyo.co.jp/pg/products1/upfile/1388051628.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.kyoritsuseisakusyo.co.jp/pg/products1/upfile/1388051610.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.kyoritsuseisakusyo.co.jp/images/products_h3_img02.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/download/1955-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mfg-hack.com/plastic/10134/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyoritsu-yes.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyoritsu-yes.co.jp/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://job.mynavi.jp/28/pc/search/corp239704/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.kyoritsu-ss.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://krs-kyouritsu.co.jp/publics/index/5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyoritsu-yes.co.jp/form.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/kyoritsu_ss",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kyoritsu.ss/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ms-my.facebook.com/pages/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E5%8D%94%E7%AB%8B%E8%A3%BD%E4%BD%9C%E6%89%80/226980834030257",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kyoritsu_ss",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kyoritsu_ss",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "協立製作所 取扱製品 試作 小ロット",
+   "results": [
+    "https://injection-lab.com/download/1955-2.html",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.kyoritsu-yes.co.jp/",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://www.u-topia.co.jp/products/low-volume-series.html",
+    "https://www.xeffect.com/small/",
+    "https://formlabs.com/jp/blog/low-volume-injection-molding/",
+    "https://kyoeidesign.co.jp/lot-production/",
+    "http://www.kyoritsuseisakusyo.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "協立製作所 会社概要 事業内容",
+   "results": [
+    "https://www.kyoritsu-yes.co.jp/company.html",
+    "https://job.mynavi.jp/28/pc/search/corp239704/outline.html",
+    "http://www.kyoritsu-ss.co.jp/company/",
+    "https://job.career-tasu.jp/corp/00056238/detail-uc/",
+    "https://mono.ipros.com/company/detail/7155/",
+    "https://krs-kyouritsu.co.jp/smarts/index/3/",
+    "http://www.kyoritsu-jp.net/corp/index.html",
+    "https://baseconnect.in/companies/3910a35d-0435-4866-97f8-e00c8c5f1a0f",
+    "https://job.mynavi.jp/27/pc/search/corp239704/outline.html",
+    "http://www.kyoritsu-jp.net/corp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "協立製作所 お問い合わせ メール",
+   "results": [
+    "https://krs-kyouritsu.co.jp/smarts/index/5/",
+    "http://www.kyoritsuseisakusyo.co.jp/contact/",
+    "https://www.kyoritsu-yes.co.jp/form.html",
+    "http://www.kyoritsu-jp.net/contact/index.html",
+    "https://www.kyoritsu-press.jp/contact",
+    "https://www.kyoritsu-ss.com/privacy.html",
+    "https://www.kyoritsu-chem.com/contact/",
+    "https://kyoritsukogyo.co.jp/contactus/",
+    "https://www.kyoritsu-sol.co.jp/contact/",
+    "http://www.kyoritsu-jp.net/contact/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com 協立製作所",
+   "results": [
+    "https://note.com/sankituushin/n/n640f41beed0e",
+    "https://note.com/sankituushin/n/na89f612ce6a5",
+    "https://note.com/threedaysboy/n/nc72da8982c10",
+    "https://note.com/kyowa_ss/n/nb801cf60b20a",
+    "https://note.com/tag/vm/investment_money/company-5946",
+    "https://note.com/kyowa_shinro/n/n395019d08aef",
+    "https://note.com/castem/n/n643bacc3c750?hl=en",
+    "https://note.com/umaki11/n/na6f864945da7",
+    "https://note.com/kobe_wonders/n/n19b5df592884",
+    "https://note.com/aoba_warashi/n/nbfe8bce4dc9b"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com 協立製作所",
+   "results": [
+    "https://x.com/kyoritsu_ss",
+    "https://x.com/kabusuru5/status/2105060054160564547",
+    "https://x.com/htoshi370/status/2124820351607799851",
+    "https://x.com/kabunattu/status/2039019792108281864",
+    "https://x.com/company_hack/status/2015587552842195183",
+    "https://x.com/quickdisclosure/status/2054320920983113854",
+    "https://x.com/kabudev_gc/status/2098581955801743647",
+    "https://x.com/white_career/status/1767657795468595637",
+    "https://x.com/ATHLETE__news/with_replies",
+    "https://x.com/4ki4/status/2039005767085531136"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com 協立製作所",
+   "results": [
+    "https://jp.linkedin.com/posts/masayasu-ishikawa-015b8684_%E6%97%A5%E6%9C%AC%E3%81%AE%E6%96%B0%E3%81%97%E3%81%84%E3%83%81%E3%83%A3%E3%83%8D%E3%83%AB%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC-%E6%97%A5%E6%9C%AC%E5%9B%BD%E5%86%85%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E5%A4%A7%E8%A6%8F%E6%A8%A1%E6%96%BD%E8%A8%AD%E9%96%8B%E7%99%BA%E3%81%8C%E6%80%A5%E5%A2%97%E3%81%99%E3%82%8B%E4%B8%ADabb-activity-7414572081155325952-d3Zl",
+    "https://jp.linkedin.com/in/masayasu-ishikawa-015b8684/en",
+    "https://www.linkedin.com/pub/dir/%E6%98%A5%E5%A4%AB/+",
+    "https://www.linkedin.com/pub/dir/%E4%BD%B3%E4%B9%9F/+",
+    "https://www.linkedin.com/pub/dir/+/Takemura/jp-7657-Nagano,-Japan",
+    "https://www.linkedin.com/pub/dir/%E4%BF%A1%E4%B8%80%E9%83%8E/+",
+    "https://www.linkedin.com/pub/dir/%E3%81%82%E3%81%8D/%E9%BD%8B%E8%97%A4",
+    "https://jp.linkedin.com/jobs/view/1795-2%E8%BC%AA%E8%BB%8A%E7%94%A8-%E9%9B%BB%E5%AD%90%E3%83%A6%E3%83%8B%E3%83%83%E3%83%88%E8%A3%BD%E5%93%81%E3%81%B8%E3%81%AE%E9%87%8F%E7%94%A3%E3%83%A9%E3%82%A4%E3%83%B3%E6%A7%8B%E7%AF%89-%E7%94%9F%E7%94%A3%E6%8A%80%E8%A1%93-%E6%A5%AD%E5%8B%99%E3%80%90%E5%AE%AE%E5%9F%8E%E3%80%91-at-astemo-ltd-4484298966",
+    "https://jp.linkedin.com/jobs/view/me776-%E7%94%9F%E7%94%A3%E6%8A%80%E8%A1%93-%E6%A4%9C%E6%9F%BB%E5%B7%A5%E7%A8%8B%E3%81%AE%E4%BB%95%E6%A7%98%E7%AD%96%E5%AE%9A%E3%83%BB%E6%A4%9C%E6%9F%BB%E6%A9%9F%E3%81%AE%E9%9B%BB%E6%B0%97%E3%83%BB%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E9%96%8B%E7%99%BA-%E3%80%90%E5%AE%AE%E5%9F%8E%E3%80%91-xev-at-astemo-4271004229",
+    "https://jp.linkedin.com/in/kenji-okabe-34463958"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com 協立製作所",
+   "results": [
+    "https://www.facebook.com/kyoritsu.ss/",
+    "https://ms-my.facebook.com/pages/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E5%8D%94%E7%AB%8B%E8%A3%BD%E4%BD%9C%E6%89%80/226980834030257",
+    "https://www.facebook.com/kyoritsu.ss/photos/%E3%82%82%E3%81%AE%E3%81%A5%E3%81%8F%E3%82%8A%E4%BC%81%E6%A5%AD%E5%B1%95%E7%A4%BA%E5%95%86%E8%AB%87%E4%BC%9A2016-%E3%81%AB%E5%87%BA%E5%B1%95%E4%B8%AD%E3%81%A7%E3%81%99%E3%81%8A%E8%BF%91%E3%81%8F%E3%81%AB%E3%81%8A%E8%B6%8A%E3%81%97%E3%81%AE%E9%9A%9B%E3%81%AF%E3%81%9C%E3%81%B2%E3%81%8A%E7%AB%8B%E3%81%A1%E5%AF%84%E3%82%8A%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84/1141910279189325/",
+    "https://www.facebook.com/hiroshi.higuchi.752/",
+    "https://www.facebook.com/shizukyonet/posts/%E3%81%84%E3%82%88%E3%81%84%E3%82%88%E4%BB%8A%E9%80%B1%E6%9C%AB%EF%B8%8F%E5%89%8D%E5%A3%B2%E3%81%AF115%E3%81%BE%E3%81%A7118%E9%96%8B%E5%82%AC%E6%96%B0%E6%98%A5%E5%AF%8C%E5%A3%AB%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%A4%E3%83%A4%E3%83%BC%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%BC%E3%83%88%E9%9F%BF%E3%81%91%E3%82%AA%E3%83%BC%E3%82%B1%E3%82%B9%E3%83%88%E3%83%A9-%E5%AF%8C%E5%A3%AB%E5%B1%B1%E3%81%AE%E3%81%B5%E3%82%82%E3%81%A8%E6%8C%87%E6%8F%AE%E3%81%AFbs%E3%83%86%E3%83%AC%E6%9D%B1%E3%82%A8%E3%83%B3%E3%82%BF%E3%83%BC%E3%82%B6%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%83%83%E3%82%AF%E3%81%AE%E5%8F%B8%E4%BC%9A%E3%81%A7%E3%82%82%E3%81%8A%E3%81%AA%E3%81%98%E3%81%BF/1450130110453880/",
+    "https://www.facebook.com/satisfactioncurry/posts/%E3%81%8A%E3%81%AF%E3%82%88%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99-23%E6%97%A5%E6%97%A5%E6%9B%9C%E6%97%A5%E3%81%AF%E5%8D%94%E7%AB%8B%E7%97%85%E9%99%A2%E3%81%A7%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%81%A7%E3%81%99-%E7%B4%A0%E6%95%B5%E3%81%AA%E3%81%8A%E5%BA%97%E3%82%82%E3%81%9F%E3%81%8F%E3%81%95%E3%82%93%E5%87%BA%E3%82%8B%E3%81%97%E3%83%97%E3%83%AA%E3%82%AD%E3%83%A5%E3%82%A2%E3%82%B7%E3%83%A7%E3%83%BC%E3%81%8C%E3%81%82%E3%81%A3%E3%81%9F%E3%82%8A%E3%82%AC%E3%83%A9%E3%83%9D%E3%83%B3%E6%8A%BD%E9%81%B8%E4%BC%9A%E3%81%AB%E3%81%AFswitch2%E3%82%82%E3%81%82%E3%82%8B%E3%82%89%E3%81%97%E3%81%84%E3%81%A7%E3%81%99/1456305456317953/",
+    "https://www.facebook.com/ibakira/videos/%E3%81%84%E3%81%B0%E3%82%AD%E3%83%A9%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9r8729-%E3%83%95%E3%82%A3%E3%82%B7%E3%82%99%E3%82%AB%E3%83%ABai-%E6%9C%80%E6%96%B0%E6%8A%80%E8%A1%93%E5%AD%A6%E3%81%B5%E3%82%99-%E4%BA%BA%E5%B7%A5%E7%9F%A5%E8%83%BDai%E3%81%A7%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%E3%82%84%E5%B7%A5%E5%A0%B4%E8%A8%AD%E5%82%99%E3%81%AA%E3%81%A9%E3%82%92%E8%87%AA%E5%BE%8B%E7%9A%84%E3%81%AB%E5%8B%95%E3%81%8B%E3%81%99%E3%83%95%E3%82%A3%E3%82%B8%E3%82%AB%E3%83%ABai%E5%88%86%E9%87%8E%E3%81%AE%E7%94%A3%E6%A5%AD%E5%89%B5%E5%87%BA%E3%82%92%E4%BF%83%E3%81%99%E3%81%84%E3%81%B0%E3%82%89%E3%81%8D%E3%83%95%E3%82%A3/2226533501413575/",
+    "https://www.facebook.com/okuyama0452310423/posts/1093208940142021/",
+    "https://www.facebook.com/TSURUMIPUMP1924/videos/%E3%83%84%E3%83%AB%E3%83%9F%E3%81%AE%E3%82%82%E3%81%AE%E3%81%A5%E3%81%8F%E3%82%8A-%E3%83%84%E3%83%AB%E3%83%9F%E3%83%9D%E3%83%B3%E3%83%97%E3%81%A7%E3%81%AF%E9%AB%98%E5%93%81%E8%B3%AA%E3%81%AA%E8%A3%BD%E5%93%81%E3%82%92%E5%AE%89%E5%AE%9A%E3%81%97%E3%81%9F%E7%B4%8D%E6%9C%9F%E3%81%A7%E3%81%8A%E5%B1%8A%E3%81%91%E3%81%99%E3%82%8B%E3%81%9F%E3%82%81%E6%97%A5%E3%80%85%E8%A8%AD%E8%A8%88%E3%81%AE%E6%9C%80%E9%81%A9%E5%8C%96%E3%81%A8%E3%82%B5%E3%83%97%E3%83%A9%E3%82%A4%E3%83%81%E3%82%A7%E3%83%BC%E3%83%B3%E3%81%AE%E5%BC%B7%E5%8C%96%E3%81%AB%E5%8F%96%E3%82%8A%E7%B5%84%E3%82%93%E3%81%A7%E3%81%84%E3%81%BE%E3%81%99-%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA%E6%AC%A1%E4%B8%96%E4%BB%A3%E3%81%AB%E3%81%A4%E3%81%AA%E3%81%90/1499216078537071/",
+    "https://www.facebook.com/kyoritsu1116paint/?locale=ja_JP"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "協立製作所 note 社長",
+   "results": [
+    "https://www.monoasu.jp/interview/7791",
+    "https://syukatsu-kaigi.jp/companies/59810/post_items/2/word_mouths",
+    "http://www.kyoritsu-ss.co.jp/recruit/president/what.php",
+    "https://x.com/kyoritsu_ss",
+    "https://note.com/sankituushin/n/na89f612ce6a5",
+    "https://www.nikkan.co.jp/articles/view/00550777",
+    "https://note.com/jtekt_kondou",
+    "https://doda.jp/DodaFront/View/Company/j_id__10012473491/",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/ceo/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "協立製作所 X 投稿",
+   "results": [
+    "https://www.kyoritsu-yes.co.jp/",
+    "https://x.com/kyoritsu_ss",
+    "https://www.kyoritsu-ss.com/",
+    "http://www.kyoritsuseisakusyo.co.jp/",
+    "http://www.kyoritsu-jp.net/",
+    "https://mono.ipros.com/company/detail/7155/",
+    "http://www.city.chikusei.lg.jp/data/doc/1711159614_doc_44_0.pdf",
+    "https://krs-kyouritsu.co.jp/smarts/index/5/",
+    "https://syukatsu-kaigi.jp/companies/59810/word_mouths",
+    "http://www.kyoritsu-ss.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式6頁／PDF・画像12件／外部13頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像12件／外部13頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式6頁／PDF・画像12件／外部13頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式6頁／PDF・画像12件／外部13頁・検索9回）"
+ }
+}

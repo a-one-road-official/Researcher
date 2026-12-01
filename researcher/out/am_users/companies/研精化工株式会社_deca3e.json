@@ -1,0 +1,551 @@
+{
+ "name": "研精化工株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T13:24:11.812885+00:00",
+ "official_url": "https://www.kensei-kakou.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社工場",
+    "value": "〒494-0001 愛知県一宮市開明字北西沼10 TEL：0586-52-4877 FAX：0586-52-3366",
+    "url": "https://www.kensei-kakou.co.jp/about",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "成形工場",
+    "value": "〒491-0121 愛知県一宮市島村字下老光寺106 TEL：0586-51-5167 FAX：0586-51-5338",
+    "url": "https://www.kensei-kakou.co.jp/about",
+    "pass": 1
+   },
+   {
+    "label": "島村工場",
+    "value": "〒491-0121 愛知県一宮市島村字上深田11 TEL:0586-78-2338",
+    "url": "https://www.kensei-kakou.co.jp/about",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表取締役",
+    "value": "森 雄一",
+    "url": "https://www.kensei-kakou.co.jp/about",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "43名（男性：28名、女性：15名）",
+    "url": "https://www.kensei-kakou.co.jp/about",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "業務内容",
+    "value": "金型設計/製作、射出成形（試作/量産）、樹脂/金属切削加工、 木型/樹脂型の製作、二次加工、組付、粉末/光造形、塗装/印刷、 真空注型、治具作製（試作/量産）",
+    "url": "https://www.kensei-kakou.co.jp/about",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主な取引先",
+    "value": "豊田合成(株)、(株)東海理化、小島プレス工業(株)、TGAP(株)、大和化成工業(株)、プラマック(株)、豊和化成(株)内浜化成(株)、ハマプロト(株)、東信化成(株)、(株)プラセス、神星工機(株)",
+    "url": "https://www.kensei-kakou.co.jp/about",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "昨今、あらゆる産業・工業会で技術革新が推し量られるなか、製品開発の根源を支える試作モデル製造も一層重要性を増しております",
+    "url": "https://www.kensei-kakou.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "研精化工では「研精にして倦まず」の企業理念のもと、これまで以上の革新路線で技術と信頼のポテンシャルアップを図り、次世代の製品開発に全力でチャレンジしていきたいと考えています",
+    "url": "https://www.kensei-kakou.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "何卒弊社の情熱と技術を製品開発のパートナーとしてお役立ていただきますよう、心からお願い申しあげます",
+    "url": "https://www.kensei-kakou.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "異なる材質を使用し1つの製品にする2色成形や、樹脂と金属部品などを一体化するインサート成形も可能です",
+    "url": "https://www.kensei-kakou.co.jp/menu/",
+    "pass": 1
+   },
+   {
+    "quote": "お客様のニーズに沿った製品が出来ているかどうかを各種検査機器を用いて製品検査し、品質保証しております",
+    "url": "https://www.kensei-kakou.co.jp/menu/",
+    "pass": 1
+   },
+   {
+    "quote": "製品・サービス(1)",
+    "url": "https://mono.ipros.com/company/detail/2094531/",
+    "pass": 3
+   },
+   {
+    "quote": "次世代の製品開発に全力でチャレンジしてまいります",
+    "url": "https://mono.ipros.com/company/detail/2094531/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス (1)",
+    "url": "https://mono.ipros.com/company/detail/2094531/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "樹脂切削・真空注型・光造形・粉末造形・射出成形等で1点試作・小ロット量産のご要望にお応えします",
+    "url": "https://www.kensei-kakou.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社、研精化工株式会社は、昭和51年の創業以来、樹脂部品の試作・開発品を製造するメーカとして、自動車産業をはじめとするお客様から厚い信頼を頂いております",
+    "url": "https://www.kensei-kakou.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "企業情報｜樹脂切削・真空注型・光造形・粉末造形・射出成形等で1点試作・小ロット量産のご要望にお応えします",
+    "url": "https://www.kensei-kakou.co.jp/about",
+    "pass": 1
+   },
+   {
+    "quote": "本質を見極めた技術革新で、樹脂試作の真価を追求します",
+    "url": "https://www.kensei-kakou.co.jp/about",
+    "pass": 1
+   },
+   {
+    "quote": "金型設計/製作、射出成形（試作/量産）、樹脂/金属切削加工、",
+    "url": "https://www.kensei-kakou.co.jp/about",
+    "pass": 1
+   },
+   {
+    "quote": "木型/樹脂型の製作、二次加工、組付、粉末/光造形、塗装/印刷、",
+    "url": "https://www.kensei-kakou.co.jp/about",
+    "pass": 1
+   },
+   {
+    "quote": "製造業務｜事業案内｜樹脂切削・真空注型・光造形・粉末造形・射出成形等で1点試作・小ロット量産のご要望にお応えします",
+    "url": "https://www.kensei-kakou.co.jp/menu/",
+    "pass": 1
+   },
+   {
+    "quote": "異なる材質を使用し1つの製品にする2色成形や、樹脂と金属部品などを一体化するインサート成形も可能です",
+    "url": "https://www.kensei-kakou.co.jp/menu/",
+    "pass": 1
+   },
+   {
+    "quote": "また、材質の変更や成形条件の変更といった成形トライのご要望にもお応えしております",
+    "url": "https://www.kensei-kakou.co.jp/menu/",
+    "pass": 1
+   },
+   {
+    "quote": "設備紹介｜樹脂切削・真空注型・光造形・粉末造形・射出成形等で1点試作・小ロット量産のご要望にお応えします",
+    "url": "https://www.kensei-kakou.co.jp/facility",
+    "pass": 1
+   },
+   {
+    "quote": "本質を見極めた技術革新で、樹脂試作の真価を追求します！",
+    "url": "https://mono.ipros.com/company/detail/2094531/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、昭和51年の創業以来、樹脂部品の試作・開発品を製造しております",
+    "url": "https://mono.ipros.com/company/detail/2094531/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "樹脂切削・真空注型・光造形・粉末造形・射出成形等で1点試作・小ロット量産のご要望にお応えします",
+    "url": "https://www.kensei-kakou.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社、研精化工株式会社は、昭和51年の創業以来、樹脂部品の試作・開発品を製造するメーカとして、自動車産業をはじめとするお客様から厚い信頼を頂いております",
+    "url": "https://www.kensei-kakou.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "昨今、あらゆる産業・工業会で技術革新が推し量られるなか、製品開発の根源を支える試作モデル製造も一層重要性を増しております",
+    "url": "https://www.kensei-kakou.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "企業情報｜樹脂切削・真空注型・光造形・粉末造形・射出成形等で1点試作・小ロット量産のご要望にお応えします",
+    "url": "https://www.kensei-kakou.co.jp/about",
+    "pass": 1
+   },
+   {
+    "quote": "本質を見極めた技術革新で、樹脂試作の真価を追求します",
+    "url": "https://www.kensei-kakou.co.jp/about",
+    "pass": 1
+   },
+   {
+    "quote": "金型設計/製作、射出成形（試作/量産）、樹脂/金属切削加工、",
+    "url": "https://www.kensei-kakou.co.jp/about",
+    "pass": 1
+   },
+   {
+    "quote": "真空注型、治具作製（試作/量産）",
+    "url": "https://www.kensei-kakou.co.jp/about",
+    "pass": 1
+   },
+   {
+    "quote": "製造業務｜事業案内｜樹脂切削・真空注型・光造形・粉末造形・射出成形等で1点試作・小ロット量産のご要望にお応えします",
+    "url": "https://www.kensei-kakou.co.jp/menu/",
+    "pass": 1
+   },
+   {
+    "quote": "設備紹介｜樹脂切削・真空注型・光造形・粉末造形・射出成形等で1点試作・小ロット量産のご要望にお応えします",
+    "url": "https://www.kensei-kakou.co.jp/facility",
+    "pass": 1
+   },
+   {
+    "quote": "本質を見極めた技術革新で、樹脂試作の真価を追求します！",
+    "url": "https://mono.ipros.com/company/detail/2094531/",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、昭和51年の創業以来、樹脂部品の試作・開発品を製造しております",
+    "url": "https://mono.ipros.com/company/detail/2094531/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "弊社、研精化工株式会社は、昭和51年の創業以来、樹脂部品の試作・開発品を製造するメーカとして、自動車産業をはじめとするお客様から厚い信頼を頂いております",
+    "url": "https://www.kensei-kakou.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金型設計/製作、射出成形（試作/量産）、樹脂/金属切削加工、",
+    "url": "https://www.kensei-kakou.co.jp/about",
+    "pass": 1
+   },
+   {
+    "quote": "真空注型、治具作製（試作/量産）",
+    "url": "https://www.kensei-kakou.co.jp/about",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では、金型成形品・切削加工品・真空注型品などを三次元座標測定器をはじめ画像測定器、レイアウトマシン、真円度測定器、表面粗さ計を用いて寸法や形状の評価をしております",
+    "url": "https://www.kensei-kakou.co.jp/menu/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "樹脂切削・真空注型・光造形・粉末造形・射出成形等で1点試作・小ロット量産のご要望にお応えします",
+    "url": "https://www.kensei-kakou.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "企業情報｜樹脂切削・真空注型・光造形・粉末造形・射出成形等で1点試作・小ロット量産のご要望にお応えします",
+    "url": "https://www.kensei-kakou.co.jp/about",
+    "pass": 1
+   },
+   {
+    "quote": "木型/樹脂型の製作、二次加工、組付、粉末/光造形、塗装/印刷、",
+    "url": "https://www.kensei-kakou.co.jp/about",
+    "pass": 1
+   },
+   {
+    "quote": "製造業務｜事業案内｜樹脂切削・真空注型・光造形・粉末造形・射出成形等で1点試作・小ロット量産のご要望にお応えします",
+    "url": "https://www.kensei-kakou.co.jp/menu/",
+    "pass": 1
+   },
+   {
+    "quote": "設備紹介｜樹脂切削・真空注型・光造形・粉末造形・射出成形等で1点試作・小ロット量産のご要望にお応えします",
+    "url": "https://www.kensei-kakou.co.jp/facility",
+    "pass": 1
+   },
+   {
+    "quote": "Amolsys M150",
+    "url": "https://www.kensei-kakou.co.jp/facility",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "研精化工 | 企業情報 - イプロス ものづくり — 研精化工 | 企業情報 - イプロス ものづくり 製造業向け情報検索サイト イプロスものづくり https://mono.ipros.com > 製造・加工受託",
+    "url": "https://mono.ipros.com/company/detail/2094531/",
+    "pass": 3
+   },
+   {
+    "quote": "研精化工 株式会社（愛知県）の 会社概要 ・役員 | Compalyze — 研精化工 株式会社（愛知県）の 会社概要 ・役員 | Compalyze Compalyze https://compalyze.co.jp > 企業検索 > 化学・素材",
+    "url": "https://compalyze.co.jp/company/3180001082620",
+    "pass": 3
+   },
+   {
+    "quote": "研精化工 「社員クチコミ」 就職・転職の採用企業 ... - OpenWork — 研精化工 「社員クチコミ」 就職・転職の採用企業 ... - OpenWork OpenWork https://www.openwork.jp > company",
+    "url": "https://www.openwork.jp/company.php?m_id=a0C1000001Svm0q",
+    "pass": 3
+   },
+   {
+    "quote": "研精化工 株式 会社 - 転職会議 — 研精化工 株式 会社 - 転職会議 転職会議 https://jobtalk.jp > 化学・素材業界ランキング",
+    "url": "https://jobtalk.jp/companies/198127",
+    "pass": 3
+   },
+   {
+    "quote": "研精化工 の企業情報 - バフェット・コード — 研精化工 の企業情報 - バフェット・コード バフェット・コード https://www.buffett-code.com > company",
+    "url": "https://www.buffett-code.com/company/47zbtt32w7/",
+    "pass": 3
+   },
+   {
+    "quote": "研精化工 株式会社（愛知県）の会社概要・役員 | Compalyze — 研精化工 株式会社（愛知県）の会社概要・役員 | Compalyze Compalyze https://compalyze.co.jp > 企業検索 > 化学・素材",
+    "url": "https://compalyze.co.jp/company/3180001082620",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.kensei-kakou.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kensei-kakou.co.jp/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kensei-kakou.co.jp/menu/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kensei-kakou.co.jp/facility",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://injection-lab.com/download/1955-2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2094531/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compalyze.co.jp/company/3180001082620",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2094531/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "研精化工 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.kensei-kakou.co.jp/menu/",
+    "https://injection-lab.com/download/1955-2.html",
+    "https://www.youtube.com/watch?v=rL1D8Ah3h3g",
+    "https://mfg-hack.com/plastic/10134/",
+    "https://www.zen.co.jp/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://kakounosusume.com/product/epomold/",
+    "https://www.xeffect.com/small/",
+    "https://kishimotokogyo.co.jp/archives/prototype/",
+    "https://mono.ipros.com/product/detail/2000637095/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "研精化工 会社概要 事業内容",
+   "results": [
+    "https://mono.ipros.com/company/detail/2094531/",
+    "https://www.kensei-kakou.co.jp/about",
+    "https://compalyze.co.jp/company/3180001082620",
+    "https://www.openwork.jp/company.php?m_id=a0C1000001Svm0q",
+    "https://jobtalk.jp/companies/198127",
+    "https://www.buffett-code.com/company/47zbtt32w7/",
+    "https://en-gage.net/kensei-kakou_saiyo/",
+    "https://baseconnect.in/companies/64d63bf4-0671-417d-9dce-0a538220a25f",
+    "https://ja.nc-net.or.jp/company/92760/product/detail/75758/",
+    "https://eigyo-mfg.com/service/navi/company/DhMifp72jjKX"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "研精化工 お問い合わせ メール",
+   "results": [
+    "https://www.kensei-kakou.co.jp/contact/",
+    "https://mono.ipros.com/company/detail/2094531/",
+    "https://www.kensei-kakou.co.jp/pp",
+    "https://www.buffett-code.com/company/47zbtt32w7/",
+    "https://compalyze.co.jp/company/3180001082620",
+    "https://baseconnect.in/companies/64d63bf4-0671-417d-9dce-0a538220a25f",
+    "https://cutting-environment-improvement.com/contact/",
+    "https://www.kenseikai-group.or.jp/contact/",
+    "https://ja.nc-net.or.jp/company/92760/product/detail/75758/",
+    "https://seikenn.co.jp/contact-list/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com 研精化工",
+   "results": [
+    "https://note.com/clipcorporation/n/n1c9bfdb464b5",
+    "https://note.com/kabu_times/n/n26fea5e53ddd?hl=en",
+    "https://note.com/sms_gi/n/n910906ed6950",
+    "https://note.com/tag/%E6%96%B0%E5%95%86%E5%93%81%E9%96%8B%E7%99%BA",
+    "https://note.com/sankituushin/n/nb26d216ed034",
+    "https://note.com/chikama_teppei/n/nd5b65fb5e514",
+    "https://note.com/yasa_shukatsu27/n/n41762e324379",
+    "https://note.com/clipcorporation/n/nd98b7a21782b",
+    "https://note.com/zwkuu/n/nf2a4f85bc351",
+    "https://note.com/clipcorporation/n/n265f7fe4f42f"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com 研精化工",
+   "results": [
+    "https://x.com/aiwangupiao/status/2085322888207327553",
+    "https://x.com/Shonan_iPark",
+    "https://x.com/LMDFinance/status/2070134525024424382",
+    "https://x.com/quickdisclosure/status/2054320920983113854",
+    "https://x.com/t_ryoma1985/status/2019610165964833116",
+    "https://x.com/t_ryoma1985/status/2024763310001016949",
+    "https://x.com/kindai_techmilu",
+    "https://x.com/sabonon/status/2115934615785660597",
+    "https://x.com/yutai_samurai/status/2038443777711607913",
+    "https://x.com/bbcchinese/status/1909187193203224897"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com 研精化工",
+   "results": [
+    "https://cn.linkedin.com/company/yjbzr",
+    "https://cn.linkedin.com/company/infsci",
+    "https://tw.linkedin.com/in/roger-chen-72a92137",
+    "https://www.linkedin.com/jobs/richtek-jobs-worldwide",
+    "https://tw.linkedin.com/company/generalbiologicals",
+    "https://cn.linkedin.com/in/%E5%A7%9C%E6%96%87%E5%BD%AC-wenbin-jiang-1b239b185",
+    "https://tw.linkedin.com/in/lee-li-05b9412b5",
+    "https://cn.linkedin.com/in/%E6%B4%8B-%E6%9C%B1-05535696",
+    "https://www.linkedin.com/company/bofu-talent-group",
+    "https://jp.linkedin.com/in/语涵-蒋-12841a15b"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com 研精化工",
+   "results": [
+    "https://www.facebook.com/CL.iruka123/posts/%E3%82%86%E3%81%8B%E3%81%9F%E6%B4%97%E3%81%84%E3%81%8A%E3%81%BE%E3%81%A4%E3%82%8A%E8%A1%A3%E8%A3%85%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0%E3%81%AF%E9%95%B7%E5%B9%B4%E3%81%AE%E5%AE%9F%E7%B8%BE%E3%81%A8%E4%BF%A1%E9%A0%BC%E3%81%AE%E5%BA%97%E3%81%9C%E3%81%B2%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0%E3%82%A4%E3%83%AB%E3%82%AB%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0%EF%BC%91%EF%BC%92%EF%BC%93%E3%81%B8%E3%81%94%E4%BE%9D%E9%A0%BC%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E5%BD%93%E5%BA%97%E3%81%AF%E5%85%A8%E6%97%A5%E6%9C%AC%E3%81%BF%E3%81%91%E3%81%97%E6%B4%97%E7%A0%94%E7%B2%BE%E4%BC%9A-%E4%BC%9A%E5%93%A1%E5%BA%97%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%9F%93%E8%89%B2%E8%A3%9C%E6%AD%A3/1047153564731648/",
+    "https://www.facebook.com/p/%E6%A3%AE%E6%B8%85%E5%8C%96%E5%B7%A5-%E3%83%A2%E3%83%AA%E3%82%BB%E3%82%A4O%E3%83%AA%E3%83%B3%E3%82%B0-100063547452052/",
+    "https://www.facebook.com/TPCYSHAA/posts/%E4%BB%8A%E6%97%A5817%E5%8A%89%E6%B0%B8%E5%A0%82%E6%A0%A1%E9%95%B7%E7%82%BA%E7%A9%8D%E6%A5%B5%E7%B1%8C%E8%BE%A6%E6%88%90%E7%AB%8B%E5%8D%97%E9%83%A8%E6%A0%A1%E5%8F%8B%E6%9C%83%E7%8E%87%E8%91%89%E5%9C%8B%E5%AE%97%E4%B8%BB%E4%BB%BB%E9%83%AD%E6%9F%B3%E6%9E%9D%E4%B8%BB%E4%BB%BB%E7%AD%89%E4%B8%80%E8%A1%8C%E4%BA%BA%E6%8B%9C%E8%A8%AA%E5%8F%B0%E7%B2%BE%E5%8C%96%E5%B7%A5%E8%91%A3%E4%BA%8B%E9%95%B7%E7%8E%8B%E5%8B%9D%E5%BD%A5%E5%AD%B8%E9%95%B753%E5%B9%B4%E7%95%A2%E6%84%9F%E8%AC%9D%E9%BB%83%E6%8C%AF%E6%BA%90%E5%AD%B8%E9%95%B753%E5%B9%B4%E7%95%A2%E7%89%B9%E5%88%A5%E5%BE%9E%E6%96%B0%E7%AB%B9%E5%8D%97%E4%B8%8B%E9%99%AA%E5%90%8C%E7%8E%8B%E5%8B%9D%E5%BD%A5%E5%AD%B8%E9%95%B7/1271030749894528/",
+    "https://www.facebook.com/nankaigolf/posts/%EF%BC%99%E6%9C%88%EF%BC%91%E6%97%A5-%E4%BA%88%E9%81%B8%E4%BA%8C%E6%97%A5%E7%9B%AE%E6%B1%BA%E5%8B%9D%E9%80%B2%E5%87%BA%E3%83%81%E3%83%BC%E3%83%A0%E6%B1%BA%E5%AE%9A%E3%82%B9%E3%82%AF%E3%83%A9%E3%83%83%E3%83%81%E3%81%AE%E9%83%A81%E4%BD%8D-%E5%8E%9F%E4%BA%95%E6%9E%97%E6%A5%AD-3102%E4%BD%8D-%E5%A4%A7%E5%A1%9A%E8%A3%BD%E8%96%AC%E5%B7%A5%E5%A0%B4%EF%BD%81-3123%E4%BD%8D-%E5%9B%9B%E5%9B%BD%E5%8C%96%E5%B7%A5%E6%A9%9F%EF%BD%81-3204%E4%BD%8D-jr%E5%9B%9B%E5%9B%BD-3295%E4%BD%8D-%E5%A4%A7%E5%A1%9A/1048815280579009/",
+    "https://www.facebook.com/XMU1921/videos/from-germany-to-xiamen-prof-pavlo-dral-chose-xmu-to-advance-ai-powered-chemistry/984045797303041/",
+    "https://www.facebook.com/hailunmalaysia/videos/hailun-piano-is-a-respected-chinese-piano-manufacturer-founded-in-2001-known-for/1528314651966421/",
+    "https://www.facebook.com/babecjfjd/videos/welcome-to-visit-cncd-factory-dm-me-for-catalog-price-whatsapp-86-18836233893-em/951143140915850/",
+    "https://www.facebook.com/groups/265763383605892/posts/2964008107114726/",
+    "https://www.facebook.com/narlitrc/posts/%E6%B3%B0%E5%9C%8B%E5%90%8C%E6%AD%A5%E5%8A%A0%E9%80%9F%E5%99%A8%E5%85%89%E6%BA%90%E7%A0%94%E7%A9%B6%E6%89%80%E5%9C%98%E9%9A%8A%E8%88%87%E6%B8%85%E5%A4%A7%E5%8C%96%E5%B7%A5%E5%91%A8%E9%B6%B4%E4%BF%AE%E6%95%99%E6%8E%88%E7%AD%89%E5%88%B0%E8%A8%AA%E5%9C%8B%E5%84%80%E4%B8%AD%E5%BF%83-20261013-%E6%B3%B0%E5%9C%8B%E5%90%8C%E6%AD%A5%E5%8A%A0%E9%80%9F%E5%99%A8%E5%85%89%E6%BA%90%E7%A0%94%E7%A9%B6%E6%89%80-synchrotron-light-research/1459332093052295/",
+    "https://www.facebook.com/yuenlongpropertyagency/videos/%E6%B7%B1%E5%9C%B3%E5%A4%A7%E5%AD%B8%E5%9F%8E200%E5%A4%9A%E9%96%93%E4%BC%81%E6%A5%AD%E4%BD%9C%E6%8B%9B%E8%81%98-%E7%89%87%E6%AE%B5%E6%9C%89%E4%BA%9B%E9%95%B7%E5%AF%A9%E5%85%A5-%E5%9F%BA%E6%9C%AC%E4%B8%8A%E6%9C%89190%E9%96%93%E5%85%AC%E5%8F%B8%E6%98%AF%E5%9C%8B%E5%85%A7%E5%85%AC%E5%8F%B8%E6%8B%9B%E8%81%98%E8%BF%94-%E5%9C%A8%E5%85%A7%E5%9C%B0%E5%B7%A5%E4%BD%9C-%E6%88%91%E5%80%91%E9%A6%99%E6%B8%AF%E5%85%AC%E5%8F%B8%E7%B4%84%E4%BD%9410%E9%96%93-%E4%BB%96%E5%80%91%E5%95%8F%E5%BE%97%E6%9C%80%E5%A4%9A%E5%95%8F%E9%A1%8C%E6%98%AF%E6%80%8E%E6%A8%A3%E4%BE%86%E9%A6%99%E6%B8%AF%E5%B7%A5%E4%BD%9C-%E4%B8%BB%E8%A6%81/1416634337057568/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "研精化工 note 社長",
+   "results": [
+    "https://syukatsu-kaigi.jp/companies/134705/word_mouths/employee/employments/regular_employee",
+    "https://note.com/sankituushin/n/nab4c887b618f",
+    "https://note.com/kyushu_catalyst/n/n21f6bb4b7aec",
+    "https://note.com/mobio_osaka/n/n3ab4f1a724e6",
+    "https://note.com/mirai_genba715/n/ne5fc0e9137be",
+    "https://note.jp/n/n51b6ea4b0bd6",
+    "https://www.kenseido.co.jp/case_study/%E3%83%8F%E3%83%BC%E3%83%89%E3%82%AB%E3%83%90%E3%83%BC%E3%83%8E%E3%83%BC%E3%83%88/",
+    "https://note.com/resonac/n/nc662090a80e4",
+    "https://note.com/compturn/n/na462c0068773",
+    "https://www.kensei-kakou.co.jp/about"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "研精化工 X 投稿",
+   "results": [
+    "https://www.kensei-kakou.co.jp/",
+    "https://syukatsu-kaigi.jp/companies/134705/word_mouths/employee/employments/regular_employee",
+    "https://www.kensei-kakou.co.jp/about",
+    "https://ja.nc-net.or.jp/company/92760/",
+    "https://x.com/nisseijushi",
+    "https://www.shinkin.co.jp/ichii/marche-d2.html",
+    "https://www.cnki.net/",
+    "https://www.kensei-kakou.co.jp/index.php",
+    "https://www.kensei-kakou.co.jp/news/",
+    "https://www.finechemicals.com.cn/jxhg/site/menu/20130902044622001"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部5頁・検索9回）",
+  "連絡先": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部5頁・検索9回）"
+ }
+}

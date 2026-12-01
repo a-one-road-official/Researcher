@@ -1,0 +1,351 @@
+{
+ "name": "222",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-01T14:01:51.154020+00:00",
+ "official_url": "https://222.place",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {},
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://222.place/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E7%AC%AC222%E5%9B%9E%E5%9B%BD%E4%BC%9A",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/JR%E8%A5%BF%E6%97%A5%E6%9C%AC223%E7%B3%BB%E9%9B%BB%E8%BB%8A",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.care222.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nishinippon.co.jp/item/1548823/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://biz.moneyforward.com/contract/basic/8378/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dairitenboshu.com/column/detail/soudairiten",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/24_JAPAN",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Japan_National_Route_222",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/222nd_Infantry_Regiment",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lexisrex.com/Japanese-Numbers/222",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.studocu.com/en-us/document/southern-new-hampshire-university/principles-of-retailing/case-study-enhancing-the-in-store-experience-through-facial-recognition-software/16777054",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.studocu.com/en-us/document/southern-new-hampshire-university/principles-of-retailing/case-study-1-mkt-222/98205499",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.coursehero.com/file/44860917/MKT-222-6-2-Case-studydocx/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://learn.g2.com/what-is-a-partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.seoreseller.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/513298-81",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/222/__HKs90KhZgAv8syrz8wOHdJSlPCvO666tM5EL4fAysyA",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://compworth.com/company/222-place",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://fundediq.co/222-222-place-funding/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "222 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/第222回国会",
+    "https://ja.wikipedia.org/wiki/JR西日本223系電車",
+    "https://jp.care222.com/",
+    "https://www.nishinippon.co.jp/item/1548823/",
+    "https://akatsuki.gozaru.jp/9420685/",
+    "https://whiteorder.net/f-22-raptor-guide/",
+    "https://car.watch.impress.co.jp/docs/news/2158379.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "222 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://biz.moneyforward.com/contract/basic/8378/",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://www.kkhashi.com/blogs/detail/145/",
+    "https://ejje.weblio.jp/content/日本法人",
+    "https://www.linguee.com/japanese-english/translation/総代理店.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "222 Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/24_JAPAN",
+    "https://en.wikipedia.org/wiki/Japan_National_Route_222",
+    "https://en.wikipedia.org/wiki/222nd_Infantry_Regiment",
+    "https://www.lexisrex.com/Japanese-Numbers/222",
+    "https://wiki.aaroads.com/wiki/National_Route_222_(Japan)",
+    "https://en-academic.com/dic.nsf/enwiki/10712284",
+    "https://www.wikidata.org/wiki/Q6156968",
+    "https://en.namu.wiki/w/일본+222번+국도"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "222 manufacturing customer case study",
+   "results": [
+    "https://www.studocu.com/en-us/document/southern-new-hampshire-university/principles-of-retailing/case-study-enhancing-the-in-store-experience-through-facial-recognition-software/16777054",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.studocu.com/en-us/document/southern-new-hampshire-university/principles-of-retailing/case-study-1-mkt-222/98205499",
+    "https://www.coursehero.com/file/44860917/MKT-222-6-2-Case-studydocx/",
+    "https://www.cliffsnotes.com/study-notes/31796543",
+    "https://www.cliffsnotes.com/study-notes/6877437",
+    "https://www.coursehero.com/file/44860981/MKT-222-3-2-Case-Studydocx/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "222 white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://learn.g2.com/what-is-a-partner-program",
+    "https://www.seoreseller.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://partner.vw.com/",
+    "https://www.t-mobile.com/business/partner-recruitment"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "222 founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/513298-81",
+    "https://tracxn.com/d/companies/222/__HKs90KhZgAv8syrz8wOHdJSlPCvO666tM5EL4fAysyA",
+    "https://compworth.com/company/222-place",
+    "https://fundediq.co/222-222-place-funding/",
+    "https://aventure.vc/companies/222-new-york-city-ny-us",
+    "https://www.cbinsights.com/company/222",
+    "https://craft.co/222place"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 222",
+   "results": [
+    "https://note.com/kaiun_walker/n/n5ee4791450ee?hl=en",
+    "https://note.com/sora_tarot_note/n/n5e933208430a?hl=en",
+    "https://note.com/ripe_hosta4961/n/n8432beb7fd64?hl=en",
+    "https://note.com/myshiru/n/n54f6ba2512eb",
+    "https://note.com/runami_spi/n/n01d8b501d419",
+    "https://tales.note.com/family_whistling/board/threads/tym6e222twsbe?from=community-board",
+    "https://tales.note.com/8cardboard8"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 222",
+   "results": [
+    "https://x.com/222place",
+    "https://x.com/222aghoststory",
+    "https://x.com/222_mottainai",
+    "https://x.com/yuckgal",
+    "https://x.com/wildfairydom",
+    "https://x.com/222Minutes",
+    "https://x.com/itsmarsworld222"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 222",
+   "results": [
+    "https://www.linkedin.com/company/222place",
+    "https://www.linkedin.com/company/222agency",
+    "https://br.linkedin.com/in/leaorodrigo",
+    "https://sg.linkedin.com/jobs/short-film-co-produced-by-mizu-company-producer-fox-studio-level-up-actress-surname-wisdom-festival-nomination-jobs",
+    "https://www.linkedin.com/company/insight222",
+    "https://www.linkedin.com/company/the-222",
+    "https://www.linkedin.com/pulse/unlocking-destiny-understanding-profound-meaning-222-angel-susan-nmhaf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 222",
+   "results": [
+    "https://www.facebook.com/222jdband/",
+    "https://www.facebook.com/222AGhostStory/",
+    "https://business.facebook.com/groups/ButlercountyOHclassifieds/",
+    "https://business.facebook.com/groups/nashuzhgorod/",
+    "https://www.facebook.com/caravan222/",
+    "https://www.facebook.com/profile.php/?id=100090543102450",
+    "https://www.facebook.com/222music/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "222 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.com/sadaaki",
+    "https://yokotablog.com/sadaaki-kato-profile/",
+    "https://x.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "222 X 投稿",
+   "results": [
+    "https://x.com/222nushi/status/2119804979838156887",
+    "https://www.instagram.com/222x/",
+    "https://www.youtube.com/@TO_222x",
+    "https://x.com/222nushi",
+    "https://x.com/ni_222X",
+    "https://x.com/AnzuAmE_222x",
+    "https://x.com/aicya222/status/2121905891419255063"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

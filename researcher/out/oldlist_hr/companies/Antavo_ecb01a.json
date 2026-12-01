@@ -1,0 +1,1554 @@
+{
+ "name": "Antavo",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜AI送信失敗",
+ "researched_at": "2026-12-01T13:33:09.045652+00:00",
+ "official_url": "https://antavo.com",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue (turnover)",
+    "value": "£6.9M $9.1M",
+    "url": "https://getlatka.com/companies/antavo-loyalty-management-platform",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total raised",
+    "value": "$1.7M",
+    "url": "https://getlatka.com/companies/antavo-loyalty-management-platform",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Antavo | AI loyalty program software & promotion technology",
+    "url": "https://antavo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Loyalty program software that",
+    "url": "https://antavo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "promotions and loyalty platform built for results.",
+    "url": "https://antavo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Antavo's loyalty program software makes",
+    "url": "https://antavo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Design flexible customer loyalty programs that adapt as your customers evolve",
+    "url": "https://antavo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Increase lifetime value with general promotions and targeted loyalty campaigns",
+    "url": "https://antavo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Spark excitement with gamified experiences like quizzes, prize wheels, challenges and more!",
+    "url": "https://antavo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Promotions & Campaigns",
+    "url": "https://antavo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Run your loyalty program by asking. The Antavo loyalty MCP server connects to Claude, ChatGPT and any other you may prefer straight into our platform.",
+    "url": "https://antavo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "With Antavo’s AI loyalty programs, let AI handle recurring tasks like reporting, so teams can focus on strategy",
+    "url": "https://antavo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect seamlessly with CRM, ecommerce, and marketing tools",
+    "url": "https://antavo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Hear why leading brands choose Antavo’s loyalty program software to drive engagement, retention, and revenue",
+    "url": "https://antavo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Senior Marketing Technology Manager",
+    "url": "https://antavo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“Antavo’s flexible platform helped us launch a fully connected loyalty program in record time.”",
+    "url": "https://antavo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Bring customers back for reasons that go deeper than price.",
+    "url": "https://antavo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Loyalty Program Vendors 2026",
+    "url": "https://antavo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our experts can answer all your burning questions, lead you through specific features, and provide more information on pricing.",
+    "url": "https://antavo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Design, run, and grow the loyalty program your brand needs. Tiers, rewards, gamification, and more.",
+    "url": "https://antavo.com/solution-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Promotions and Incentives",
+    "url": "https://antavo.com/solution-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Run personalized promotions that go beyond the discount. Targeted, measurable, and built around your brand.",
+    "url": "https://antavo.com/solution-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Plan, optimize, and evolve your program with AI built for loyalty from the ground up.",
+    "url": "https://antavo.com/solution-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Replatforming your loyalty program",
+    "url": "https://antavo.com/solution-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Launching your first loyalty program",
+    "url": "https://antavo.com/solution-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Browse our solution partners below to see who’s helping us build the future of loyalty so you can find the right partner for your project",
+    "url": "https://antavo.com/solution-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Acxiom is a customer intelligence company that provides data-driven solutions and customer-centric journeys.",
+    "url": "https://antavo.com/solution-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "EPAM Systems Inc. is a leading digital transformation services and product engineering company.",
+    "url": "https://antavo.com/solution-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Learn more about Private: EPAM",
+    "url": "https://antavo.com/solution-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "GALE is a Business Agency blending strategy, creative, and technology to fuel enterprise value.",
+    "url": "https://antavo.com/solution-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Interactive Rewards specializes in Customer Engagement and Loyalty Marketing.",
+    "url": "https://antavo.com/solution-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Stedion is a global company with resources in US, LATAM, and Europe, specializing in loyalty and marketing.",
+    "url": "https://antavo.com/solution-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Ascendant Loyalty Marketing",
+    "url": "https://antavo.com/solution-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Top ranked loyalty marketing strategy experts helping companies design, redesign and manage loyalty programs.",
+    "url": "https://antavo.com/solution-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Learn more about Ascendant Loyalty Marketing",
+    "url": "https://antavo.com/solution-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Bas Kommunikasjon AS (Bas) is Norway's largest Marketing Service Provider (MSP).",
+    "url": "https://antavo.com/solution-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Learn more about Private: Carlton One",
+    "url": "https://antavo.com/solution-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Engineering modern business to improve everyday lives. Cognizant helps to discover new ways of operating.",
+    "url": "https://antavo.com/solution-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "CultureKey solves problems, foster collaboration and ignite growth. They are agile, adaptive, and resilient.",
+    "url": "https://antavo.com/solution-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "CSN designs market leading loyalty programs and CRM strategies.",
+    "url": "https://antavo.com/solution-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Defacto supports companies in the digitalization of customer, data and process management.",
+    "url": "https://antavo.com/solution-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Deloitte is the largest professional services network by revenue and number of employees in the world.",
+    "url": "https://antavo.com/solution-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Divide by Zero is a specialists who guides marketing leaders, bringing clarity, practicality, and action.",
+    "url": "https://antavo.com/solution-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Emakina creates and develops growth strategies for e-businesses. International firm with a human approach.",
+    "url": "https://antavo.com/solution-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Design, run, and grow the loyalty program your brand needs. Tiers, rewards, gamification, and more.",
+    "url": "https://antavo.com/technology-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Promotions and Incentives",
+    "url": "https://antavo.com/technology-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Run personalized promotions that go beyond the discount. Targeted, measurable, and built around your brand.",
+    "url": "https://antavo.com/technology-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Plan, optimize, and evolve your program with AI built for loyalty from the ground up.",
+    "url": "https://antavo.com/technology-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Replatforming your loyalty program",
+    "url": "https://antavo.com/technology-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Launching your first loyalty program",
+    "url": "https://antavo.com/technology-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Check out all the technology partners we have established a partnership with to see how your loyalty program can be part of a larger tech ecosystem",
+    "url": "https://antavo.com/technology-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Pay the Apple way. Replace physical cards and cash with an easier, more secure, & private method of payment.",
+    "url": "https://antavo.com/technology-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "The only unified OS for personalization, testing, product recommendations and CX.",
+    "url": "https://antavo.com/technology-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "A leading provider of marketing software one-to-one interactions between marketers and consumers.",
+    "url": "https://antavo.com/technology-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Include Instagram surveys and quizzes in your loyalty program as a fun way to reward.",
+    "url": "https://antavo.com/technology-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Drive more results from onsite, mobile, in-app, web push, email, and advertising channels.",
+    "url": "https://antavo.com/technology-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Klippa provides AI-powered automated document processing solution.",
+    "url": "https://antavo.com/technology-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Enterprise platform designed for endless growth. Quickly build custom apps and extend native capabilities.",
+    "url": "https://antavo.com/technology-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Use AI for benchmarking, creating segments, recommending products, & generating content.",
+    "url": "https://antavo.com/technology-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "A personal approach to marketing automation. At Maileon we build smart software & real relationships.",
+    "url": "https://antavo.com/technology-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "The smarter choice for personalization, AI-powered predictions, and automation.",
+    "url": "https://antavo.com/technology-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Activate data into personalized content in any customer engagement. Data-inspired creativity.",
+    "url": "https://antavo.com/technology-partners/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Antavo’s loyalty management software is trusted by global brands",
+    "url": "https://antavo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Download the case study",
+    "url": "https://antavo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "An award-winning case study",
+    "url": "https://antavo.com/customers/kfc/",
+    "pass": 1
+   },
+   {
+    "quote": "Download the KFC Case Study to explore how to",
+    "url": "https://antavo.com/customers/kfc/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by global brands and businesses",
+    "url": "https://antavo.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Check out the case study",
+    "url": "https://antavo.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "category with a shared case study with LuisaViaRoma, proving the capability of the loyalty program solution and the flexibility of LVR’s customer engagement strategy.",
+    "url": "https://antavo.com/industries/fashion/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by global brands and businesses",
+    "url": "https://antavo.com/career/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by global brands to create customer loyalty",
+    "url": "https://antavo.com/career/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by global brands and businesses",
+    "url": "https://antavo.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by global brands like KFC, Skims, C&A, Paul Smith, Flying Tiger, Hyatt, Scandic Hotels, Kathmandu, and Benefit Cosmetics, Antavo empowers businesses across fashion, retail, beauty, health, hospitality, and QSR to build long-term customer relationships that drive measurable commercial impact.",
+    "url": "https://www.youtube.com/channel/UCxqjNyX6Dye-4wBD-yWBKqQ",
+    "pass": 3
+   },
+   {
+    "quote": "Read the ARDEX/BAL case study",
+    "url": "https://whitelabel-loyalty.com/compare/white-label-loyalty-vs-antavo/",
+    "pass": 3
+   },
+   {
+    "quote": "A manufacturer rewarding installers, tradespeople or shoppers who buy through distributors and retailers",
+    "url": "https://whitelabel-loyalty.com/compare/white-label-loyalty-vs-antavo/",
+    "pass": 3
+   },
+   {
+    "quote": "White Label Loyalty is a white-label loyalty platform and an Antavo alternative for brands that want a ready-made member app, built-in receipt scanning, SAP certification, a free API trial or a team to build and run their program. It's also a strong fit for manufacturers that sell through retailers and distributors.",
+    "url": "https://whitelabel-loyalty.com/compare/white-label-loyalty-vs-antavo/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Cut acquisition costs, increase lifetime value, and fuel revenue growth with Antavo, the leading",
+    "url": "https://antavo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "lower acquisition costs",
+    "url": "https://antavo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Hear why leading brands choose Antavo’s loyalty program software to drive engagement, retention, and revenue",
+    "url": "https://antavo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“With Antavo, we connected every part of the customer experience both online and in-store.”",
+    "url": "https://antavo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Deloitte is the largest professional services network by revenue and number of employees in the world.",
+    "url": "https://antavo.com/solution-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Frog is a leading global creative consultancy, part of Capgemini Invent.",
+    "url": "https://antavo.com/solution-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Nagarro is a global engineering and consulting leader with a full-service offering, present across 39 countries.",
+    "url": "https://antavo.com/solution-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Learn more about Nagarro",
+    "url": "https://antavo.com/solution-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Check out all the technology partners we have established a partnership with to see how your loyalty program can be part of a larger tech ecosystem",
+    "url": "https://antavo.com/technology-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Loyalty programs can only be successful if they are recognized as part of a larger tech ecosystem. That’s why we make sure to seamlessly integrate with industry-leading martech brands.",
+    "url": "https://antavo.com/partnership-newsletter/",
+    "pass": 1
+   },
+   {
+    "quote": "YoY revenue increase through the Confidant Rewards (Hyatt) program",
+    "url": "https://antavo.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "42% YoY revenue increase through the Confidant Rewards program",
+    "url": "https://antavo.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "22.89% of total revenue generated by the app users",
+    "url": "https://antavo.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "lower acquisition costs",
+    "url": "https://antavo.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Build your business case with our loyalty program ROI calculator: see the revenue loyalty could add, counting only what it causes, and share it with your team.",
+    "url": "https://antavo.com/pricing/",
+    "pass": 1
+   },
+   {
+    "quote": "Turning guest shoppers into contactable customers is only possible if you have a means of identifying them when they arrive in your stores.",
+    "url": "https://antavo.com/industries/retail/",
+    "pass": 1
+   },
+   {
+    "quote": "€16m increase in revenue,",
+    "url": "https://antavo.com/industries/ecommerce/",
+    "pass": 1
+   },
+   {
+    "quote": "Make acquisition easier with referrals",
+    "url": "https://antavo.com/industries/ecommerce/",
+    "pass": 1
+   },
+   {
+    "quote": "Selling through retailers is a barrier to data collection. Coupon codes in the packaging could be the answer, but customers aren't keen on uploading coupon codes.",
+    "url": "https://antavo.com/industries/cpg-consumer-packaged-goods/",
+    "pass": 1
+   },
+   {
+    "quote": "Member-driven revenue lift across the loyalty base",
+    "url": "https://antavo.com/solutions/use-cases/evolving-beyond-points-and-discounts/",
+    "pass": 1
+   },
+   {
+    "quote": "LOWER ACQUISITION COST",
+    "url": "https://antavo.com/solutions/use-cases/evolving-beyond-points-and-discounts/",
+    "pass": 1
+   },
+   {
+    "quote": "A program built on recognition, not markdowns. Discounting is not part of the brand.",
+    "url": "https://antavo.com/solutions/use-cases/evolving-beyond-points-and-discounts/",
+    "pass": 1
+   },
+   {
+    "quote": "Earn rules can key off product margin, non-monetary rewards carry near-zero markdown cost, and points expiry keeps liability under control.",
+    "url": "https://antavo.com/solutions/use-cases/evolving-beyond-points-and-discounts/",
+    "pass": 1
+   },
+   {
+    "quote": "Member-driven revenue lift across the loyalty base",
+    "url": "https://antavo.com/solutions/use-cases/replatform-your-loyalty-program-to-antavo/",
+    "pass": 1
+   },
+   {
+    "quote": "LOWER ACQUISITION COST",
+    "url": "https://antavo.com/solutions/use-cases/replatform-your-loyalty-program-to-antavo/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. You can carry balances across as they are, or introduce new earn logic and recalculate historically earned points against it, and re-derive tier status from members' past behavior. You can also set different rules for migrated members versus people who join after launch.",
+    "url": "https://antavo.com/solutions/use-cases/replatform-your-loyalty-program-to-antavo/",
+    "pass": 1
+   },
+   {
+    "quote": "Antavo is API-first and headless, with native connectors for tools you likely already run, including Shopify, Salesforce, Bloomreach, Klaviyo and Braze. Many brands replatform as part of a wider stack upgrade for exactly this reason.",
+    "url": "https://antavo.com/solutions/use-cases/replatform-your-loyalty-program-to-antavo/",
+    "pass": 1
+   },
+   {
+    "quote": "Member-driven revenue lift across the loyalty base",
+    "url": "https://antavo.com/solutions/use-cases/driving-sales-in-your-quiet-periods/",
+    "pass": 1
+   },
+   {
+    "quote": "LOWER ACQUISITION COST",
+    "url": "https://antavo.com/solutions/use-cases/driving-sales-in-your-quiet-periods/",
+    "pass": 1
+   },
+   {
+    "quote": "Triple points evenings in Stockholm, Gothenburg and online, with the revenue lift to show for it.",
+    "url": "https://antavo.com/solutions/use-cases/driving-sales-in-your-quiet-periods/",
+    "pass": 1
+   },
+   {
+    "quote": "Member-driven revenue lift across the loyalty base",
+    "url": "https://antavo.com/solutions/use-cases/scaling-across-markets-and-brands/",
+    "pass": 1
+   },
+   {
+    "quote": "LOWER ACQUISITION COST",
+    "url": "https://antavo.com/solutions/use-cases/scaling-across-markets-and-brands/",
+    "pass": 1
+   },
+   {
+    "quote": "In the EU or APAC, on regional infrastructure, with EU datasets held in-region for GDPR. Data residency is chosen as part of your deployment.",
+    "url": "https://antavo.com/solutions/use-cases/scaling-across-markets-and-brands/",
+    "pass": 1
+   },
+   {
+    "quote": "Member-driven revenue lift across the loyalty base",
+    "url": "https://antavo.com/solutions/use-cases/launching-your-first-loyalty-program/",
+    "pass": 1
+   },
+   {
+    "quote": "LOWER ACQUISITION COST",
+    "url": "https://antavo.com/solutions/use-cases/launching-your-first-loyalty-program/",
+    "pass": 1
+   },
+   {
+    "quote": "Program dashboards track members, earn and burn, and revenue contribution from day one, so the program's impact is visible from the first month.",
+    "url": "https://antavo.com/solutions/use-cases/launching-your-first-loyalty-program/",
+    "pass": 1
+   },
+   {
+    "quote": "Antavo is an AI-powered loyalty platform that helps brands grow customer lifetime value through loyalty programs, promotions, and personalization. By enabling engagement-led execution, Antavo increases retention, purchase frequency, and long-term revenue.",
+    "url": "https://www.youtube.com/channel/UCxqjNyX6Dye-4wBD-yWBKqQ",
+    "pass": 3
+   },
+   {
+    "quote": "A loyalty program has one job that sounds embarrassingly simple: give a customer a reason to come back. Then the committee arrives. Finance wants breakage forecasts. Marketing wants a prize wheel by Friday. The ecommerce team wants points at checkout. A hotel group needs seven tiers in several countries. Legal wants consent recorded. Engineering has a sprint plan and none of this is on it.",
+    "url": "https://yespress.io/antavo-ai-loyalty-cloud",
+    "pass": 3
+   },
+   {
+    "quote": "Hyatt program revenue growth, year on year",
+    "url": "https://yespress.io/antavo-ai-loyalty-cloud",
+    "pass": 3
+   },
+   {
+    "quote": "03 / The AI arrives",
+    "url": "https://yespress.io/antavo-ai-loyalty-cloud",
+    "pass": 3
+   },
+   {
+    "quote": "Our API and SDKs, SAP certified (listed on the SAP Store), a Shopify app and 3,000+ integrations",
+    "url": "https://whitelabel-loyalty.com/compare/white-label-loyalty-vs-antavo/",
+    "pass": 3
+   },
+   {
+    "quote": "From startups to Fortune 500s, businesses trust us to deliver real, measurable growth. Here’s what they’ve accomplished with us.",
+    "url": "https://whitelabel-loyalty.com/compare/white-label-loyalty-vs-antavo/",
+    "pass": 3
+   },
+   {
+    "quote": "Yes. White Label Loyalty is SAP certified and listed on the SAP Store. It connects with SAP S/4HANA, SAP ECC, SAP CRM and SAP Commerce Cloud.",
+    "url": "https://whitelabel-loyalty.com/compare/white-label-loyalty-vs-antavo/",
+    "pass": 3
+   },
+   {
+    "quote": "Antavo AI Loyalty Cloud Revenue 2025: $9.1M, $1.7M Raised",
+    "url": "https://getlatka.com/companies/antavo-loyalty-management-platform",
+    "pass": 3
+   },
+   {
+    "quote": "Antavo AI Loyalty Cloud revenue",
+    "url": "https://getlatka.com/companies/antavo-loyalty-management-platform",
+    "pass": 3
+   },
+   {
+    "quote": "Antavo AI Loyalty Cloud's annual revenue was $9.1M in December 2025 (UK Companies House; converted from pounds).",
+    "url": "https://getlatka.com/companies/antavo-loyalty-management-platform",
+    "pass": 3
+   },
+   {
+    "quote": "All 4 revenue readings, with sources",
+    "url": "https://getlatka.com/companies/antavo-loyalty-management-platform",
+    "pass": 3
+   },
+   {
+    "quote": "Filed revenue, fiscal year ending Dec 2025: $9.1M (source:",
+    "url": "https://getlatka.com/companies/antavo-loyalty-management-platform",
+    "pass": 3
+   },
+   {
+    "quote": "). Antavo AI Loyalty Cloud's group accounts for that year report revenue of £6.9M, up 26% from £5.5M the year before; they were filed in September 2026.",
+    "url": "https://getlatka.com/companies/antavo-loyalty-management-platform",
+    "pass": 3
+   },
+   {
+    "quote": "Antavo AI Loyalty Cloud CEO & employees",
+    "url": "https://getlatka.com/companies/antavo-loyalty-management-platform",
+    "pass": 3
+   },
+   {
+    "quote": "Attila Kecsmar is CEO of Antavo AI Loyalty Cloud. Antavo AI Loyalty Cloud had 101 employees (December 2024, LinkedIn).",
+    "url": "https://getlatka.com/companies/antavo-loyalty-management-platform",
+    "pass": 3
+   },
+   {
+    "quote": "What is Antavo AI Loyalty Cloud's revenue?",
+    "url": "https://getlatka.com/companies/antavo-loyalty-management-platform",
+    "pass": 3
+   },
+   {
+    "quote": "Antavo AI Loyalty Cloud's annual revenue was",
+    "url": "https://getlatka.com/companies/antavo-loyalty-management-platform",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Antavo AI Loyalty Cloud have?",
+    "url": "https://getlatka.com/companies/antavo-loyalty-management-platform",
+    "pass": 3
+   },
+   {
+    "quote": "employees in December 2024, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/antavo-loyalty-management-platform",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/antavo-loyalty-management-platform",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/antavo-loyalty-management-platform",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Design, run, and grow the loyalty program your brand needs. Tiers, rewards, gamification, and more.",
+    "url": "https://antavo.com/solution-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Run personalized promotions that go beyond the discount. Targeted, measurable, and built around your brand.",
+    "url": "https://antavo.com/solution-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Design, run, and grow the loyalty program your brand needs. Tiers, rewards, gamification, and more.",
+    "url": "https://antavo.com/technology-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Run personalized promotions that go beyond the discount. Targeted, measurable, and built around your brand.",
+    "url": "https://antavo.com/technology-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Design, run, and grow the loyalty program your brand needs. Tiers, rewards, gamification, and more.",
+    "url": "https://antavo.com/partnership-newsletter/",
+    "pass": 1
+   },
+   {
+    "quote": "Run personalized promotions that go beyond the discount. Targeted, measurable, and built around your brand.",
+    "url": "https://antavo.com/partnership-newsletter/",
+    "pass": 1
+   },
+   {
+    "quote": "Channel Partnership Team Lead - UKI at Bloomreach",
+    "url": "https://antavo.com/partnership-newsletter/",
+    "pass": 1
+   },
+   {
+    "quote": "Technologies and agencies powering",
+    "url": "https://antavo.com/customers/kfc/",
+    "pass": 1
+   },
+   {
+    "quote": "Design, run, and grow the loyalty program your brand needs. Tiers, rewards, gamification, and more.",
+    "url": "https://antavo.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Run personalized promotions that go beyond the discount. Targeted, measurable, and built around your brand.",
+    "url": "https://antavo.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Standing out is only possible with a customer retention tool that engages customers and communicates your brand values.",
+    "url": "https://antavo.com/industries/fashion/",
+    "pass": 1
+   },
+   {
+    "quote": "eCommerce customers can be loyal, but you need to give them a reason to stay in touch with your brand on a regular basis.",
+    "url": "https://antavo.com/industries/ecommerce/",
+    "pass": 1
+   },
+   {
+    "quote": "The food & beverage industry is characterized by small yet frequent purchases and cutthroat competition. In order to stay afloat, you need to foster a dedicated community who buys from your brand no matter what.",
+    "url": "https://antavo.com/industries/food-and-beverages/",
+    "pass": 1
+   },
+   {
+    "quote": "Help customers become invested in engaging with your brand by creating a thrilling reward catalog and partner offers that feature a wide variety of incentives.",
+    "url": "https://antavo.com/industries/cpg-consumer-packaged-goods/",
+    "pass": 1
+   },
+   {
+    "quote": "White Label Loyalty vs Antavo: Loyalty Platform Comparison",
+    "url": "https://whitelabel-loyalty.com/compare/white-label-loyalty-vs-antavo/",
+    "pass": 3
+   },
+   {
+    "quote": "White Label Loyalty vs Antavo",
+    "url": "https://whitelabel-loyalty.com/compare/white-label-loyalty-vs-antavo/",
+    "pass": 3
+   },
+   {
+    "quote": "How White Label Loyalty and Antavo compare",
+    "url": "https://whitelabel-loyalty.com/compare/white-label-loyalty-vs-antavo/",
+    "pass": 3
+   },
+   {
+    "quote": "Consumer, B2B, B2B2C and channel partner loyalty in any industry, including brands that sell via third-party retailers or distributors",
+    "url": "https://whitelabel-loyalty.com/compare/white-label-loyalty-vs-antavo/",
+    "pass": 3
+   },
+   {
+    "quote": "A ready-made mobile app or microsite, fully customizable to your brand. Or use our SDK components, or build your own",
+    "url": "https://whitelabel-loyalty.com/compare/white-label-loyalty-vs-antavo/",
+    "pass": 3
+   },
+   {
+    "quote": "Embeddable member hub and widgets for your own website or app. Your team or an agency partner builds the app itself",
+    "url": "https://whitelabel-loyalty.com/compare/white-label-loyalty-vs-antavo/",
+    "pass": 3
+   },
+   {
+    "quote": "The 3 biggest differences between White Label Loyalty and Antavo",
+    "url": "https://whitelabel-loyalty.com/compare/white-label-loyalty-vs-antavo/",
+    "pass": 3
+   },
+   {
+    "quote": "ARDEX's GivBax Rewards app, built by White Label Loyalty, works this way. Customers buy ARDEX or BAL products from any UK distributor, scan the receipt and earn points on every product, then withdraw cash rewards at 18,000+ UK ATMs. 17% of the market signed up within 6 months, the program has a 73% engagement rate, and 8.8% of ARDEX Group UK's sales came through it.",
+    "url": "https://whitelabel-loyalty.com/compare/white-label-loyalty-vs-antavo/",
+    "pass": 3
+   },
+   {
+    "quote": "White Label Loyalty or Antavo: the better fit by use case",
+    "url": "https://whitelabel-loyalty.com/compare/white-label-loyalty-vs-antavo/",
+    "pass": 3
+   },
+   {
+    "quote": "White Label Loyalty ready-made program (Activate)",
+    "url": "https://whitelabel-loyalty.com/compare/white-label-loyalty-vs-antavo/",
+    "pass": 3
+   },
+   {
+    "quote": "White Label Loyalty API (Dynamo)",
+    "url": "https://whitelabel-loyalty.com/compare/white-label-loyalty-vs-antavo/",
+    "pass": 3
+   },
+   {
+    "quote": "Getting started with White Label Loyalty",
+    "url": "https://whitelabel-loyalty.com/compare/white-label-loyalty-vs-antavo/",
+    "pass": 3
+   },
+   {
+    "quote": "What White Label Loyalty customers say",
+    "url": "https://whitelabel-loyalty.com/compare/white-label-loyalty-vs-antavo/",
+    "pass": 3
+   },
+   {
+    "quote": "\"From a technical perspective, working with White Label Loyalty was seamless. Their team demonstrated exceptional professionalism, and their expertise made the entire experience smooth and efficient.\"",
+    "url": "https://whitelabel-loyalty.com/compare/white-label-loyalty-vs-antavo/",
+    "pass": 3
+   },
+   {
+    "quote": "\"White Label Loyalty helped us connect directly with our end customers, driving engagement, insights, and a 10% increase in annual spend across our customers.\"",
+    "url": "https://whitelabel-loyalty.com/compare/white-label-loyalty-vs-antavo/",
+    "pass": 3
+   },
+   {
+    "quote": "White Label Loyalty vs Antavo: common questions",
+    "url": "https://whitelabel-loyalty.com/compare/white-label-loyalty-vs-antavo/",
+    "pass": 3
+   },
+   {
+    "quote": "White Label Loyalty is priced by monthly active users and the features you need (see",
+    "url": "https://whitelabel-loyalty.com/compare/white-label-loyalty-vs-antavo/",
+    "pass": 3
+   },
+   {
+    "quote": "What is the difference between White Label Loyalty and Antavo?",
+    "url": "https://whitelabel-loyalty.com/compare/white-label-loyalty-vs-antavo/",
+    "pass": 3
+   },
+   {
+    "quote": "White Label Loyalty is a white-label loyalty platform and an Antavo alternative for brands that want a ready-made member app, built-in receipt scanning, SAP certification, a free API trial or a team to build and run their program. It's also a strong fit for manufacturers that sell through retailers and distributors.",
+    "url": "https://whitelabel-loyalty.com/compare/white-label-loyalty-vs-antavo/",
+    "pass": 3
+   },
+   {
+    "quote": "Does White Label Loyalty offer gamification like Antavo?",
+    "url": "https://whitelabel-loyalty.com/compare/white-label-loyalty-vs-antavo/",
+    "pass": 3
+   },
+   {
+    "quote": "Yes. White Label Loyalty supports missions, challenges, leaderboards, badges and referrals within your loyalty program. If experiential mechanics like treasure hunts, scratch cards and rewards for wearable activity are your main need, Antavo specializes in that.",
+    "url": "https://whitelabel-loyalty.com/compare/white-label-loyalty-vs-antavo/",
+    "pass": 3
+   },
+   {
+    "quote": "Can we move from Antavo to White Label Loyalty?",
+    "url": "https://whitelabel-loyalty.com/compare/white-label-loyalty-vs-antavo/",
+    "pass": 3
+   },
+   {
+    "quote": "Yes. White Label Loyalty is API-first, so member data and points balances come across through our API. We set up your rules and rewards, then test everything before you switch over.",
+    "url": "https://whitelabel-loyalty.com/compare/white-label-loyalty-vs-antavo/",
+    "pass": 3
+   },
+   {
+    "quote": "Is White Label Loyalty secure enough for regulated industries?",
+    "url": "https://whitelabel-loyalty.com/compare/white-label-loyalty-vs-antavo/",
+    "pass": 3
+   },
+   {
+    "quote": "Yes. White Label Loyalty holds SOC 2 Type II, is GDPR compliant and works with clients in financial services and FMCG.",
+    "url": "https://whitelabel-loyalty.com/compare/white-label-loyalty-vs-antavo/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Drive more results from onsite, mobile, in-app, web push, email, and advertising channels.",
+    "url": "https://antavo.com/technology-partners/",
+    "pass": 1
+   },
+   {
+    "quote": "‘Best Email Marketing Campaign’",
+    "url": "https://antavo.com/industries/ecommerce/",
+    "pass": 1
+   },
+   {
+    "quote": "Build emotional ties by pleasantly surprising customers with new flavors of monthly reward campaigns and special birthday emails.",
+    "url": "https://antavo.com/industries/food-and-beverages/",
+    "pass": 1
+   },
+   {
+    "quote": "Antavo empowers you to use the channel(s) of your choice. With it, you can connect your website, native phone app, email campaigns, and printed media.",
+    "url": "https://antavo.com/industries/cpg-consumer-packaged-goods/",
+    "pass": 1
+   },
+   {
+    "quote": "We only email from @antavo.com and follow a complete hiring process.",
+    "url": "https://antavo.com/career/",
+    "pass": 1
+   },
+   {
+    "quote": "How to Boost Dotdigital Emails w/ Loyalty Program Capabilities [Dotdigital - Antavo Integration]",
+    "url": "https://www.youtube.com/channel/UCxqjNyX6Dye-4wBD-yWBKqQ",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Antavo | AI loyalty program software & promotion technology — Antavo | AI loyalty program software & promotion technology Antavo https://antavo.com",
+    "url": "https://antavo.com/",
+    "pass": 3
+   },
+   {
+    "quote": "How Antavo Engineers a Loyalty Platform for Massive Scale — How Antavo Engineers a Loyalty Platform for Massive Scale YouTube https://www.youtube.com > watch",
+    "url": "https://www.youtube.com/watch?v=MzFnhhA4Vkw",
+    "pass": 3
+   },
+   {
+    "quote": "Antavo - Loyalty Software (@antavo_hq) · London - Instagram — Antavo - Loyalty Software (@antavo_hq) · London - Instagram Instagram https://www.instagram.com > antavo_...",
+    "url": "https://www.instagram.com/antavo_hq/",
+    "pass": 3
+   },
+   {
+    "quote": "Antavo AI Loyalty Cloud Reviews & Product Details - G2 — Antavo AI Loyalty Cloud Reviews & Product Details - G2 G2 https://www.g2.com > reviews",
+    "url": "https://www.g2.com/products/antavo-ai-loyalty-cloud/reviews",
+    "pass": 3
+   },
+   {
+    "quote": "Antavo Keynote 2026: Loyalty, Unfinished. - YouTube — Antavo Keynote 2026: Loyalty, Unfinished. - YouTube YouTube https://www.youtube.com > watch",
+    "url": "https://www.youtube.com/watch?v=bcTE6bWXCv0",
+    "pass": 3
+   },
+   {
+    "quote": "Antavo とは？ | 機能や料金、導入事例をご紹介【キャプテラ】 — Antavo とは？ | 機能や料金、導入事例をご紹介【キャプテラ】 capterra.jp https://www.capterra.jp > ... > Antavo",
+    "url": "https://www.capterra.jp/software/149042/antavo-loyalty-software",
+    "pass": 3
+   },
+   {
+    "quote": "Antavo Loyalty for Salesforce B2C Commerce: Points, Tiers ... — Antavo Loyalty for Salesforce B2C Commerce: Points, Tiers ... Salesforce AppExchange https://appexchange.salesforce.com > ...",
+    "url": "https://appexchange.salesforce.com/appxListingDetail?listingId=d404dabe-a5b2-427e-bdda-53fee2c7416f",
+    "pass": 3
+   },
+   {
+    "quote": "Antavo AI Loyalty Cloud - YouTube — Antavo AI Loyalty Cloud - YouTube YouTube https://www.youtube.com > channel",
+    "url": "https://www.youtube.com/channel/UCxqjNyX6Dye-4wBD-yWBKqQ",
+    "pass": 3
+   },
+   {
+    "quote": "Antavo - Wikipedia — Antavo - Wikipedia Wikipedia https://en.wikipedia.org > Antavo",
+    "url": "https://en.wikipedia.org/wiki/Antavo",
+    "pass": 3
+   },
+   {
+    "quote": "Customers | Antavo — Customers | Antavo Antavo https://antavo.com > customers",
+    "url": "https://antavo.com/customers/",
+    "pass": 3
+   },
+   {
+    "quote": "Enterprise Loyalty Program Case Studies - Antavo — Enterprise Loyalty Program Case Studies - Antavo Antavo https://antavo.com > blog > loyalty-pr...",
+    "url": "https://antavo.com/blog/loyalty-program-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Antavo Wants to Make the Loyalty Card Feel Less ... - YesPress — Antavo Wants to Make the Loyalty Card Feel Less ... - YesPress yespress.io https://yespress.io > Companies",
+    "url": "https://yespress.io/antavo-ai-loyalty-cloud",
+    "pass": 3
+   },
+   {
+    "quote": "White Label Loyalty vs Antavo — White Label Loyalty vs Antavo White Label Loyalty https://whitelabel-loyalty.com > white...",
+    "url": "https://whitelabel-loyalty.com/compare/white-label-loyalty-vs-antavo/",
+    "pass": 3
+   },
+   {
+    "quote": "Compare Antavo vs. White Label Loyalty in 2026 - Slashdot — Compare Antavo vs. White Label Loyalty in 2026 - Slashdot Slashdot https://slashdot.org > comparison > A...",
+    "url": "https://slashdot.org/software/comparison/Antavo-vs-White-Label-Loyalty/",
+    "pass": 3
+   },
+   {
+    "quote": "Antavo | Dotdigital Tech Partner Directory — Antavo | Dotdigital Tech Partner Directory Dotdigital https://partners.dotdigital.com > antavo",
+    "url": "https://partners.dotdigital.com/integrations/partner/antavo",
+    "pass": 3
+   },
+   {
+    "quote": "Antavo AI Loyalty Cloud Revenue 2025: $9.1M, $1.7M Raised — Antavo AI Loyalty Cloud Revenue 2025: $9.1M, $1.7M Raised GetLatka https://getlatka.com > companies > an...",
+    "url": "https://getlatka.com/companies/antavo-loyalty-management-platform",
+    "pass": 3
+   },
+   {
+    "quote": "Antavo Sees 40% Yoy Growth With New Products & Customers — Antavo Sees 40% Yoy Growth With New Products & Customers Antavo https://antavo.com > news > antavo-m...",
+    "url": "https://antavo.com/news/antavo-milestones-2025/",
+    "pass": 3
+   },
+   {
+    "quote": "Antavo 2026 Company Profile: Valuation, Funding & Investors — Antavo 2026 Company Profile: Valuation, Funding & Investors PitchBook https://pitchbook.com > company",
+    "url": "https://pitchbook.com/profiles/company/54719-56",
+    "pass": 3
+   },
+   {
+    "quote": "Antavo AI Loyalty Cloud - Crunchbase Company Profile ... — Antavo AI Loyalty Cloud - Crunchbase Company Profile ... Crunchbase https://www.crunchbase.com > antavo",
+    "url": "https://www.crunchbase.com/organization/antavo",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Antavo AI Loyalty Cloud - LinkedIn Antavo AI Loyalty Cloud - LinkedIn LinkedIn https://uk.linkedin.com > antavo",
+    "url": "https://uk.linkedin.com/company/antavo",
+    "pass": 3
+   },
+   {
+    "quote": "Antavo AI Loyalty Cloud | LinkedIn Antavo AI Loyalty Cloud | LinkedIn LinkedIn https://www.linkedin.com > products",
+    "url": "https://www.linkedin.com/products/antavo-loyalty-management-platform/",
+    "pass": 3
+   },
+   {
+    "quote": "Zsuzsa Kecsmar - Antavo AI Loyalty Cloud - LinkedIn Zsuzsa Kecsmar - Antavo AI Loyalty Cloud - LinkedIn LinkedIn https://uk.linkedin.com > zsuzsakecs...",
+    "url": "https://uk.linkedin.com/in/zsuzsakecsmar",
+    "pass": 3
+   },
+   {
+    "quote": "Attila Kecsmar - CEO and Co-founder @ Antavo | LinkedIn Attila Kecsmar - CEO and Co-founder @ Antavo | LinkedIn LinkedIn https://uk.linkedin.com > attila-kecsmar",
+    "url": "https://uk.linkedin.com/in/attila-kecsmar",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Antavo Loyalty Cloud | London - Facebook Antavo Loyalty Cloud | London - Facebook Facebook https://www.facebook.com > ... > Software Company",
+    "url": "https://www.facebook.com/antavo/",
+    "pass": 3
+   },
+   {
+    "quote": "Antavo Loyalty Cloud - Facebook Antavo Loyalty Cloud - Facebook Facebook https://www.facebook.com > ... > Antavo Loyalty Cloud",
+    "url": "https://www.facebook.com/antavo/mentions/",
+    "pass": 3
+   },
+   {
+    "quote": "Hotel loyalty programs are evolving fast, and the brands that ... Hotel loyalty programs are evolving fast, and the brands that ... Facebook https://www.facebook.com > antavo > posts > hotel-loyalt...",
+    "url": "https://www.facebook.com/antavo/posts/hotel-loyalty-programs-are-evolving-fast-and-the-brands-that-adapt-will-win-gues/1583269280474553/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://antavo.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://antavo.com/solution-partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://antavo.com/technology-partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://antavo.com/partnership-newsletter/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://antavo.com/customers/kfc/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://antavo.com/customers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://antavo.com/pricing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://antavo.com/industries/retail/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://antavo.com/industries/shopping-malls/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://antavo.com/industries/fashion/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://antavo.com/industries/ecommerce/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://antavo.com/industries/food-and-beverages/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://antavo.com/industries/cpg-consumer-packaged-goods/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://antavo.com/solutions/use-cases/evolving-beyond-points-and-discounts/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://antavo.com/solutions/use-cases/replatform-your-loyalty-program-to-antavo/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://antavo.com/solutions/use-cases/driving-sales-in-your-quiet-periods/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://antavo.com/career/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://antavo.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://antavo.com/solutions/use-cases/scaling-across-markets-and-brands/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://antavo.com/solutions/use-cases/launching-your-first-loyalty-program/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNzkwIDU1MCIgd2lkdGg9Ijc5MCIgaGVpZ2h0PSI1NTAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PC9zdmc+",
+    "status": "error",
+    "method": ""
+   },
+   {
+    "url": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNzkwIDU1MCIgd2lkdGg9Ijc5MCIgaGVpZ2h0PSI1NTAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PC9zdmc+",
+    "status": "error",
+    "method": ""
+   },
+   {
+    "url": "https://antavo.com/_pagesmith/media/components-26f2290e098030476337/images/logos/flying-tiger.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNjg1IDE0ODAiIHdpZHRoPSI2ODUiIGhlaWdodD0iMTQ4MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48L3N2Zz4=",
+    "status": "error",
+    "method": ""
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.youtube.com/watch?v=MzFnhhA4Vkw",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.instagram.com/antavo_hq/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.g2.com/products/antavo-ai-loyalty-cloud/reviews",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.capterra.jp/software/149042/antavo-loyalty-software",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://dairiten-cloud.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://dairitenboshu.com/search/oubos_101",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://appexchange.salesforce.com/appxListingDetail?listingId=d404dabe-a5b2-427e-bdda-53fee2c7416f",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.capterra.jp/software/149042/antavo-loyalty-software",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/channel/UCxqjNyX6Dye-4wBD-yWBKqQ",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.youtube.com/channel/UCxqjNyX6Dye-4wBD-yWBKqQ",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://yespress.io/antavo-ai-loyalty-cloud",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://whitelabel-loyalty.com/compare/white-label-loyalty-vs-antavo/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.quora.com/What-are-the-white-label-loyalty-software-available",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://slashdot.org/software/comparison/Antavo-vs-White-Label-Loyalty/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/antavo-loyalty-management-platform",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/54719-56",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/antavo",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://uk.linkedin.com/company/antavo",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/products/antavo-loyalty-management-platform/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/in/zsuzsakecsmar",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/in/attila-kecsmar",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/antavo/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/antavo/mentions/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/antavo/posts/hotel-loyalty-programs-are-evolving-fast-and-the-brands-that-adapt-will-win-gues/1583269280474553/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/company/antavo",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Antavo 日本 導入",
+   "results": [
+    "https://antavo.com/",
+    "https://www.youtube.com/watch?v=MzFnhhA4Vkw",
+    "https://www.instagram.com/antavo_hq/",
+    "https://www.g2.com/products/antavo-ai-loyalty-cloud/reviews",
+    "https://www.youtube.com/watch?v=bcTE6bWXCv0",
+    "https://antavo.com/reports/global-customer-loyalty-report-2026/",
+    "https://www.capterra.jp/software/149042/antavo-loyalty-software",
+    "https://www.youtube.com/watch?v=t64TqvuoebI",
+    "https://forbesjapan.com/articles/detail/89844",
+    "https://antavo.com/news/matsuya-ginza-new-customer/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Antavo 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://antavo.com/",
+    "https://www.capterra.jp/software/149042/antavo-loyalty-software",
+    "https://dairiten-cloud.jp/",
+    "https://dairitenboshu.com/search/oubos_101",
+    "https://www.fortunebusinessinsights.com/jp/%E3%83%96%E3%83%AD%E3%82%B0/%E3%83%88%E3%83%83%E3%83%97%E3%83%AD%E3%82%A4%E3%83%A4%E3%83%AB%E3%83%86%E3%82%A3%E7%AE%A1%E7%90%86%E4%BC%9A%E7%A4%BE-10898",
+    "https://socialhub.ai/ja/resources/guides/best-ai-loyalty-platforms",
+    "https://and-pro.jp/company-info-40605/",
+    "https://www.zebra.com/jp/ja/partners/partner-application-locator/partner-details.html?id=001i000000zMYWiAAO&viewType=nav",
+    "https://rsv.nta.co.jp/Affiliate/set/AF100101.aspx",
+    "https://ja.wikipedia.org/wiki/日本サムスン"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Antavo Japan",
+   "results": [
+    "https://antavo.com/",
+    "https://appexchange.salesforce.com/appxListingDetail?listingId=d404dabe-a5b2-427e-bdda-53fee2c7416f",
+    "https://www.capterra.jp/software/149042/antavo-loyalty-software",
+    "https://www.youtube.com/channel/UCxqjNyX6Dye-4wBD-yWBKqQ",
+    "https://en.wikipedia.org/wiki/Antavo",
+    "https://www.instagram.com/antavo_hq/",
+    "https://mapp.com/integration/antavo-loyalty-management-platform/",
+    "https://www.youtube.com/watch?v=MzFnhhA4Vkw",
+    "https://uk.linkedin.com/company/antavo",
+    "https://antavo.com/news/matsuya-ginza-new-customer/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Antavo manufacturing customer case study",
+   "results": [
+    "https://antavo.com/customers/",
+    "https://antavo.com/blog/loyalty-program-case-study/",
+    "https://www.youtube.com/channel/UCxqjNyX6Dye-4wBD-yWBKqQ",
+    "https://yespress.io/antavo-ai-loyalty-cloud",
+    "https://www.youtube.com/watch?v=MzFnhhA4Vkw",
+    "https://www.g2.com/products/antavo-ai-loyalty-cloud/reviews",
+    "https://www.valantic.com/en/cx/technologies/customer-engagement-technology/antavo/",
+    "https://www.prnewswire.com/nl/persberichten/new-research-from-antavo-proves-customer-loyalty-is-the-lifeline-companies-need-301716907.html",
+    "https://www.featuredcustomers.com/vendor/antavo/case-studies?p=3",
+    "https://www.casestudies.com/company/antavo/case-study/yeo-valley-organic-boosts-redemption-behavior-51-with-antavo"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Antavo white label OR reseller OR partner program",
+   "results": [
+    "https://whitelabel-loyalty.com/compare/white-label-loyalty-vs-antavo/",
+    "https://antavo.com/",
+    "https://www.quora.com/What-are-the-white-label-loyalty-software-available",
+    "https://slashdot.org/software/comparison/Antavo-vs-White-Label-Loyalty/",
+    "https://partners.dotdigital.com/integrations/partner/antavo",
+    "https://www.braze.com/docs/partners/data_and_analytics/loyalty/antavo",
+    "https://appexchange.salesforce.com/appxListingDetail?listingId=a0N3A00000FeFaRUAV",
+    "https://www.youtube.com/watch?v=MzFnhhA4Vkw",
+    "https://www.preferredpatron.com/reseller-loyalty-programs",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Antavo founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/antavo-loyalty-management-platform",
+    "https://antavo.com/news/antavo-milestones-2025/",
+    "https://pitchbook.com/profiles/company/54719-56",
+    "https://www.crunchbase.com/organization/antavo",
+    "https://en.wikipedia.org/wiki/Antavo",
+    "https://www.tamtam.ai/c/antavo-ai-loyalty-cloud",
+    "https://uk.linkedin.com/company/antavo",
+    "https://www.zoominfo.com/c/antavo-ltd/348083984",
+    "https://www.prnewswire.com/nl/persberichten/enterprise-loyalty-cloud-antavo-closes-10m-series-a-giving-rise-to-next-gen-omnichannel-loyalty-programs-301672582.html"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com Antavo",
+   "results": [
+    "https://note.com/shopvalue/n/n73a9230e6297",
+    "https://note.com/shopvalue/n/nfd30662409c8?hl=en",
+    "https://note.com/shopvalue/n/naac0fc8f5f69",
+    "https://note.com/shopvalue/n/n02f5890dfc25",
+    "https://note.com/shopvalue/n/nc937f6bdc5f3",
+    "https://note.com/shopvalue/n/n68dbf7f8df8e",
+    "https://note.com/vc_startup/n/n208341eed1e1",
+    "https://note.com/bright_mango111/n/n09aaa4d6749e",
+    "https://note.com/miraikan/n/n59ead1017e0f",
+    "https://note.com/fab_kanano"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com Antavo",
+   "results": [
+    "https://x.com/HeatherH_NJ",
+    "https://x.com/dizzysparkles?lang=en-GB",
+    "https://x.com/wlaine/header_photo",
+    "https://x.com/thewisemarketer",
+    "https://x.com/bobmarleybitch",
+    "https://x.com/kennababyyy",
+    "https://x.com/egyedfruzsi",
+    "https://x.com/FlorenceRapati",
+    "https://x.com/SaioaOtxandoren",
+    "https://x.com/antavo?ref=remoteweekly"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com Antavo",
+   "results": [
+    "https://uk.linkedin.com/company/antavo",
+    "https://www.linkedin.com/products/antavo-loyalty-management-platform/",
+    "https://uk.linkedin.com/in/zsuzsakecsmar",
+    "https://uk.linkedin.com/in/attila-kecsmar",
+    "https://uk.linkedin.com/in/miles-millward",
+    "https://hu.linkedin.com/in/eva-bacsi-870120",
+    "https://www.linkedin.com/in/jason-panici",
+    "https://www.linkedin.com/posts/antavo_loyalty-program-trends-global-customer-loyalty-activity-7440373822039572482-1wCr",
+    "https://hu.linkedin.com/jobs/view/engineering-manager-at-antavo-ai-loyalty-cloud-3925214621",
+    "https://www.linkedin.com/company/antavo"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com Antavo",
+   "results": [
+    "https://www.facebook.com/antavo/",
+    "https://www.facebook.com/antavo/mentions/",
+    "https://www.facebook.com/antavo/posts/hotel-loyalty-programs-are-evolving-fast-and-the-brands-that-adapt-will-win-gues/1583269280474553/",
+    "https://www.facebook.com/startuphungary.io/posts/zsuzsa-kecsmar-co-founder-and-chief-strategy-officer-antavo-loyalty-management-p/470894341916658/",
+    "https://www.facebook.com/innovationnest/",
+    "https://www.facebook.com/CardsPrintdoo/posts/sarajevo-here-we-come-cards-print-is-heading-to-the-13th-sarajevo-marketing-summ/1585438310290787/",
+    "https://www.facebook.com/SzegedTV/videos/%C3%ADgy-vette-%C3%A1t-pro-urbe-d%C3%ADj%C3%A1t-kecsm%C3%A1r-zsuzsanna-az-antavo-loyalty-cloud-t%C3%A1rsalap%C3%ADt/1281771890055899/",
+    "https://www.facebook.com/giulia.filoso/",
+    "https://www.facebook.com/radishaapp/",
+    "https://www.facebook.com/antavo.inmobiliaria/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Antavo note 社長",
+   "results": [
+    "https://x.com/sadaaki",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://diamond.jp/articles/-/388572",
+    "https://note.com/sadaaki",
+    "https://kitaishihon.com/company/5243/board-of-director",
+    "https://note.jp/n/n51b6ea4b0bd6",
+    "https://www.youtube.com/watch?v=6cz4NR5yvwU",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Antavo X 投稿",
+   "results": [
+    "https://antavo.com/",
+    "https://www.youtube.com/channel/UCxqjNyX6Dye-4wBD-yWBKqQ",
+    "https://www.youtube.com/watch?v=MzFnhhA4Vkw",
+    "https://uk.linkedin.com/company/antavo",
+    "https://www.instagram.com/antavo_hq/",
+    "https://www.facebook.com/antavo/",
+    "https://www.braze.com/docs/ja/partners/data_and_analytics/loyalty/antavo",
+    "https://hightouch.com/integrations/destinations/antavo",
+    "https://x.com/antavo/status/2103059920987803936",
+    "https://x.com/antavo/status/2102671668946600087"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部25頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部25頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部25頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部25頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部25頁・検索12回）"
+ }
+}

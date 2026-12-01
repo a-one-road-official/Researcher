@@ -2834,10 +2834,17 @@
 - 「Professor Treon Invited to Speak at the JSH Meeting in Tokyo, Japan on Waldenstrom’s Macroglobulinemia」（https://waldenstroms.bingcenterforwm.org/news/471-professor-treon-invited-to-speak-at-the-jsh-meeting-in-tokyo-japan-on-waldenstrom-s-macroglobulinemia）
 - 「Cision Ltd.の子会社として、Cisionクラウドベースコミュニケーション製品、世界最大のマルチチャネル、多文化コンテンツ普及ネットワークと包括的なワークフローツールおよびプラットフォームを組み合わせることで、様々な組織のストーリーを支えています」（https://kyodonewsprwire.jp/release/202608204458）
 
+## Sensoteq（https://www.sensoteq.com/）
+- 「世界全体に加え、本レポートが対象とする50か国・地域すべてを個別に取り上げます：アメリカ合衆国、中国、日本、ドイツ、イギリス、フランス、ブラジル、イタリア、ロシア、インド、カナダ、オーストラリア、韓国、スペイン、メキシコ、インドネシア、オランダ、トルコ、サウジアラビア、スイス、スウェーデン、ナイジェリア、ポーランド、ベルギー、アルゼンチン、ノルウェー、オーストリア、タイ、アラブ首長国連邦、コロンビア、デンマーク、南アフリカ、マレーシア、イスラエル、シンガポール、エジプト、フィリピン、フィンランド、チリ、アイルランド、パキスタン、ギリシャ、ポルトガル、カザフスタン、アルジェリア、チェコ、カタール」（https://www.indexbox.io/ja/blog/sensoteq-wireless-condition-monitoring-for-quarries-and-aggregates/）
+
 ## Disruptive Technologies（https://www.disruptive-technologies.com/）
 - 「Japan’s Seeds of Disruption - Disrupting Japan」（https://www.disruptingjapan.com/the-seeds-of-disruption-in-japanese-startups/）
 - 「Uniquely Japanese Startups」（https://www.disruptingjapan.com/the-seeds-of-disruption-in-japanese-startups/）
 - 「Japan Venture Capital」（https://www.disruptingjapan.com/the-seeds-of-disruption-in-japanese-startups/）
+
+## MICROPROGRAM INFORMATION（https://www.program.com.tw/en/）
+- 「Microprogram Information - SEMICON Japan 2026」（https://portal2026.semiconjapan.org/co/microprogram-information）
+- 「SEMICON Japan 2026」（https://www.semi.org/en/resources/member-directory/microprogram-information-co-ltd）
 
 ## Droppoint（https://www.droppoint.com.au/）
 - 「Japanese kitchen knives」（https://en.wikipedia.org/wiki/Drop_point）
@@ -2860,6 +2867,11 @@
 - 「InterSpiN-Projekt Japan」（https://www.composites-united.com/en/airtech-advanced-materials-group-celebrates-50th-anniversary-with-a-new-location-in-india/）
 - 「Composites United e.V. is a network of companies and research institutions that covers the entire value chain for fiber-based high-performance applicationsn in Germany, Austria and Switzerland. There are also international representations in Japan and China.」（https://www.composites-united.com/en/airtech-advanced-materials-group-celebrates-50th-anniversary-with-a-new-location-in-india/）
 
+## Tech Met, Inc.（https://www.techmetinc.com/）
+- 「Takeo is the President of the Research Institute for Strategy of Natural Resources at Waseda University and served as a Special Advisor to the Japanese Cabinet for Natural Resources Policy for over eight years.」（https://www.techmet.com/about-us/）
+- 「Previous notable roles include serving as the Director of the PNG Division in the Agency for Natural Resources and Energy at the Ministry of Economy, Trade and Industry, as well as the Director of the Financial Cooperation Division at the Ministry of International Trade and Industry. He has also hel」（https://www.techmet.com/about-us/）
+- 「Legal Counsel at PruProtect (a subsidiary of Prudential and later, Discovery) and a senior legal position as Associate Director at Salamanca, a financially regulated international private equity and risk management group.」（https://www.techmet.com/about-us/）
+
 ## 3DEUS DYNAMICS（https://3deusdynamics.com/en/home/）
 - 「Lynxter社が3Deus Dynamics社との戦略的提携を発表 | CAD Japan.com（大塚商会）」（https://www.cadjapan.com/news/2025/d20250114_03.html）
 
@@ -2867,6 +2879,27 @@
 - 「4020-23, Wada, Matsumoto-shi, Nagano, 390-1242, Japan」（https://mmptechnology.com/about-us/）
 - 「BinC Industries has expanded through partnerships in Germany (First Surface), India (Infini Precision), Japan (Infini Japan), and China (Bridge Fine Works). Our joint ventures represent our commitment to global growth and superior products and services for customers.」（https://mmptechnology.com/about-us/）
 - 「4020-23, Wada, Matsumoto-shi, Nagano, 390-1242, Japan」（https://mmptechnology.com/contact/）
+
+## LOTTE Chemical Corporation（https://lottechemusa.com/）
+- 「Japan, Hong Kong, Russia, Germany, Peru and Turkey, to export its excellent products to over 120 countries worldwide.」（https://www.lotte.co.kr/global/en/business/compDetail.do?compCd=L308）
+- 「Lotte Group, parent company to LCC, has been listed on the Korean stock exchange since 1991. Lotte Group has multiple business units, LCC being one of them. Lotte Group, South Korea’s fifth largest company, has more than $80 billion in annual revenue and more than 180,000 employees worldwide.」（https://lottechemusa.com/about-us/our-parent-company/）
+
+## NANOINTECH CO., LTD.（https://ballmill.com/）
+- 「Comprehensive Japanese Company Reports」（https://kor.bizdirlib.com/node/36849）
+- 「Extensive Domestic and International Export Experience and Market Expansion: Exporting equipment to overseas markets including the US, Japan, China, Taiwan, and Europe, strengthening global competitiveness, and pursuing diversified overseas expansion strategies through the establishment of a local s」（https://www.komachine.com/en/companies/nanointech）
+- 「China, Taiwan, Japan」（https://www.komachine.com/en/companies/nanointech）
+
+## DACC Carbon（https://dacc21.com/）
+- 「July 29, 2020 NITE Corporation (Headquarters: Muroran, Japan）joins a large scale production of C/SiC and SiC/SiC Prepregs at Axiom Materials (Headquarters: California, USA) under the technical cooperation agreement」（https://nite.co.jp/2024/09/24/agreed-to-build-a-large-scale-production-line-in-korea-and-manufacture-and-sell-nite-products/）
+
+## Dongwonroll Co.,Ltd（）
+- 「Comprehensive Japanese Company Reports」（https://kor.bizdirlib.com/ja/node/66506）
+- 「Comprehensive Japanese Company Reports」（https://kor.bizdirlib.com/node/66506）
+
+## UNICAMP（https://www.unicamp.br/）
+- 「Universal Campus Japan (UNICAMP)」（https://www.unicamp-japan.com/）
+- 「Study in Japan | UNIcamp S」（https://unicampsca.com/en/japan）
+- 「Japan suits students looking for a distinctive academic experience with strong institutional quality.」（https://unicampsca.com/en/japan）
 
 ## Metalpine GmbH（https://www.metalpine.at）
 - 「METALPINE is part of the internationally represented htm Group (hightech metal invest) with locations in Germany, Austria, Bahrain and Japan.」（https://metalpine.at/）

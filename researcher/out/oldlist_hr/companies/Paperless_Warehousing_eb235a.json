@@ -1,0 +1,418 @@
+{
+ "name": "Paperless Warehousing",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜返信あり",
+ "researched_at": "2026-12-01T13:19:26.871738+00:00",
+ "official_url": "https://www.paperlesswms.com.au/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Mark Clinch - Operations Manager at Paperless Warehousing ... Mark Clinch - Operations Manager at Paperless Warehousing ... LinkedIn Australia https://au.linkedin.com > ...",
+    "url": "https://au.linkedin.com/in/mark-clinch-08ba8a13",
+    "pass": 3
+   },
+   {
+    "quote": "Daniel Maciejewski - Paperless Warehousing Group - LinkedIn Daniel Maciejewski - Paperless Warehousing Group - LinkedIn LinkedIn Australia https://au.linkedin.com > ...",
+    "url": "https://au.linkedin.com/in/daniel-maciejewski-6658a194",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.paperlesswms.com.au/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://hako-flo.com/ja/tag/paperless/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hitachi-solutions.co.jp/katsubun/pltb/column/col4.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kappstore.exbridge.jp/app.php?id=2c8193abe130c90c",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pasona-ns.co.jp/service/detail/paperless.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.glinx.co.jp/case/case02/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/categories/7903/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.wadax.ne.jp/company/agent/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asahi-wh.co.jp/en/storage/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.marketsandmarkets.com/Market-Reports/geography/smart-warehousing-market/japan",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=1cRA7HkggbA",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.daifuku.com/solution/technology/automatedwarehouse/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://au.linkedin.com/company/paperless-wms-pty-ltd",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.endava.com/case-studies/international-warehousing-and-logistics-company-creates-its-first-automated-warehouse-in-the-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.paperlessparts.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sutherlandglobal.com/insights/case-study/warehouse-management-system-automation",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shipsage.com/fulfillment-partnerships/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.paperlessparts.com/alliance-partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/paperless.io",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/paperless-parts",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.paperlessparts.com/press/paperless-parts-announces-30m-series-b-funding-led-by-openview-partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/Paperless_Parts",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://au.linkedin.com/in/mark-clinch-08ba8a13",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://au.linkedin.com/in/daniel-maciejewski-6658a194",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Paperless Warehousing 日本 導入",
+   "results": [
+    "https://hako-flo.com/ja/tag/paperless/",
+    "https://www.hitachi-solutions.co.jp/katsubun/pltb/column/col4.html",
+    "https://kappstore.exbridge.jp/app.php?id=2c8193abe130c90c",
+    "https://www.pasona-ns.co.jp/service/detail/paperless.html",
+    "https://www.hello-aioi.com/case_tag/paperless/",
+    "https://www.youtube.com/watch?v=zIiRP6R7cmY",
+    "https://www.fujifilm.com/fb/ja/solutions/theme/paperless",
+    "https://www.mitsui-soko.com/news/2025031103",
+    "https://sundrug-online.com/en/products/4976075911045?srsltid=AY6E9608r5-4iDy7UFwBSzhYQA6j7INLlm9KqLD_NK3IG2mnczglcqGk",
+    "https://business.ntt-east.co.jp/column/service/ohs/paperless-method.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Paperless Warehousing 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.glinx.co.jp/case/case02/",
+    "https://metoree.com/categories/7903/",
+    "https://www.wadax.ne.jp/company/agent/",
+    "https://www.asahi-wh.co.jp/en/storage/",
+    "https://eaze-it-japan.com/ja/service/secured-warehousing/",
+    "https://jptw.co.jp/service/",
+    "https://www.zebra.com/jp/ja/partners/partner-application-locator/partner-details.html?id=001i000000zMYWiAAO&viewType=nav",
+    "https://hubs.la/Q03Kt78K0",
+    "https://www.jfwms.com/ja",
+    "https://www.tensojapan.com/en/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "Paperless Warehousing Japan",
+   "results": [
+    "https://www.marketsandmarkets.com/Market-Reports/geography/smart-warehousing-market/japan",
+    "https://www.youtube.com/watch?v=1cRA7HkggbA",
+    "https://www.daifuku.com/solution/technology/automatedwarehouse/",
+    "https://au.linkedin.com/company/paperless-wms-pty-ltd",
+    "https://ufishipping.com/warehousing-in-japan-complete-guide/",
+    "https://yourjapancareer.jp/ssw-logistics-warehousing/",
+    "https://medium.com/flagshipblog/a-guide-to-local-warehouses-and-3pls-in-japan-9946a0de8486",
+    "https://www.paperlesswms.com.au/",
+    "https://www.youtube.com/watch?v=LiEPuW-FLD4",
+    "https://www.rydoo.com/compliance/japan/japan-paperless/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Paperless Warehousing manufacturing customer case study",
+   "results": [
+    "https://www.endava.com/case-studies/international-warehousing-and-logistics-company-creates-its-first-automated-warehouse-in-the-us",
+    "https://www.paperlessparts.com/case-studies/",
+    "https://www.paperlesswms.com.au/resources/",
+    "https://www.sutherlandglobal.com/insights/case-study/warehouse-management-system-automation",
+    "https://www.dematic.com/en-us/insights/case-studies/",
+    "https://taylorlogistics.com/case-studies/",
+    "https://www.supplychainbrain.com/blogs/1-think-tank/post/29248-turning-the-page-on-paper-perspectives-on-going-paperless-with-a-wms",
+    "https://blog.pulpowms.com/the-benefits-of-going-paperless-in-warehouse-operations",
+    "https://www.inpixon.com/case-studies/powder-manufacturing-paperless-factory-rtls-e-ink-labels",
+    "https://www.checkster.app/blog/article/Paperless-Warehouse-Logistics-Manufacturing-Case-Study"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Paperless Warehousing white label OR reseller OR partner program",
+   "results": [
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://shipsage.com/fulfillment-partnerships/",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.paperlessparts.com/alliance-partner-program/",
+    "https://help.salesplay.com/help/introducing-the-salesplay-partner-white-label-program/",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://www.paperlesswms.com.au/",
+    "https://paperlessenvironments.com/careers/resellers/",
+    "https://www.shipbob.com/white-labeled-3pl-fulfillment/",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Paperless Warehousing founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/paperless.io",
+    "https://www.crunchbase.com/organization/paperless-parts",
+    "https://www.paperlessparts.com/press/paperless-parts-announces-30m-series-b-funding-led-by-openview-partners/",
+    "https://growjo.com/company/Paperless_Parts",
+    "https://www.abiresearch.com/press/warehouse-management-system-revenues-reach-us10-billion-in-2030-as-companies-integrate-advanced-planning-capabilities",
+    "https://startupsavant.com/news/paperless-parts",
+    "https://dealroom.co/lists/warehousing-startups/",
+    "https://ongoingwarehouse.com/news/ongoing-warehouse-continues-to-grow-sek-152-million-in-revenue-and-earns-iso-27001-certification/",
+    "https://tracxn.com/d/companies/warehousing-express/__yzOZxJ6TChmh2z_ensYCYlj1BSrKALfKtmpd6WiB47k",
+    "https://pitchbook.com/profiles/company/181087-30"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  },
+  {
+   "query": "site:note.com Paperless Warehousing",
+   "results": [
+    "https://note.com/pc_article/n/n08f6b989078d?hl=en",
+    "https://note.com/skaneko414/n/n7032983f676b?hl=en",
+    "https://note.com/selvanakayama/n/n16d0959114cc?hl=en",
+    "https://note.com/yamatotransport/n/ne6ed11632110?hl=en",
+    "https://note.com/hacobell/n/n1ff69074b10e?hl=en",
+    "https://note.com/itworklab/n/n41f3cf131f7d?hl=en",
+    "https://note.com/skaneko414/n/n16756fbe8c91?hl=en",
+    "https://note.com/mitashojiro/n/n487fe0bb980d?hl=en",
+    "https://note.com/y44901726/n/nb8f877febaab?hl=en",
+    "https://note.com/gpt_study_manga/n/n0e524b93cc4d?hl=en"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com Paperless Warehousing",
+   "results": [
+    "https://x.com/nwcc_india",
+    "https://x.com/onpalms1",
+    "https://x.com/metro_india/status/1532629878004076545",
+    "https://x.com/Logistics__ME",
+    "https://x.com/CanBorder",
+    "https://x.com/LouisianaWorks",
+    "https://x.com/EntergyArk",
+    "https://x.com/transvirtual1",
+    "https://x.com/UPSPolicy",
+    "https://x.com/m_clinchy"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com Paperless Warehousing",
+   "results": [
+    "https://au.linkedin.com/company/paperless-wms-pty-ltd",
+    "https://au.linkedin.com/in/mark-clinch-08ba8a13",
+    "https://au.linkedin.com/in/daniel-maciejewski-6658a194",
+    "https://au.linkedin.com/in/flavia-marino-08881390",
+    "https://www.linkedin.com/products/apero-solutions-inc--pinpoint-wms/",
+    "https://au.linkedin.com/in/harry-poniman-01685a11",
+    "https://www.linkedin.com/pulse/software-intelligence-insights-warehouse-becoming-system-thinks-dkupe",
+    "https://www.linkedin.com/company/3pl-central",
+    "https://fj.linkedin.com/in/amitesh-narayan-a39710b3",
+    "https://www.linkedin.com/advice/3/what-best-practices-implementing-paperless-s93de"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com Paperless Warehousing",
+   "results": [
+    "https://www.facebook.com/fb-answers/paperless-warehouse-solution-options/",
+    "https://www.facebook.com/fb-answers/evaluate-the-warehouse-management-systems-company-deposco-on-mobile-warehouse-management-software/",
+    "https://www.facebook.com/mitchellcottske/posts/%F0%9D%90%92%F0%9D%90%A1%F0%9D%90%A8%F0%9D%90%B0%F0%9D%90%9C%F0%9D%90%9A%F0%9D%90%AC%F0%9D%90%A2%F0%9D%90%A7%F0%9D%90%A0-%F0%9D%90%8B%F0%9D%90%A8%F0%9D%90%A0%F0%9D%90%A2%F0%9D%90%AC%F0%9D%90%AD%F0%9D%90%A2%F0%9D%90%9C%F0%9D%90%AC-%F0%9D%90%88%F0%9D%90%A7-%F0%9D%90%80%F0%9D%90%9C%F0%9D%90%AD%F0%9D%90%A2%F0%9D%90%A8%F0%9D%90%A7-last-week-mitchell-cotts-was-pleased-to-host-keny/1551597707003016/",
+    "https://www.facebook.com/APECnews/videos/did-you-know-around-four-billion-paper-documents-still-circulate-through-global/1314416287299337/",
+    "https://www.facebook.com/documentwarehouse/videos/one-of-the-goals-at-the-document-warehouse-is-to-make-the-process-of-managing-do/1888332368283003/",
+    "https://www.facebook.com/hashmicro/posts/warehouse-management-software-wms-is-an-integrated-solution-that-helps-businesse/1476603684470597/",
+    "https://www.facebook.com/fb-answers/what-are-the-top-warehouse-management-systems-wms-for-online-sellers/",
+    "https://www.facebook.com/CWCwarehouse/posts/cwc-has-launched-weecwc-warehousing-for-everyone-everywhere-a-warehousing-aggreg/4174017226044371/",
+    "https://www.facebook.com/documentwarehouse/posts/every-day-at-the-document-warehouse-is-a-step-toward-perfect-organisationfrom-th/1182945607164536/",
+    "https://www.facebook.com/paperless.warehousing/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Paperless Warehousing note 社長",
+   "results": [
+    "https://note.com/shibusawa_tribox/n/nfe686f80597b",
+    "https://peachsoftware.com/paperless-warehousing/",
+    "https://www.vinculumgroup.com/5-reasons-why-should-go-for-paperless-warehousing/",
+    "https://storefeeder.com/solutions/paperless-warehousing",
+    "https://note.com/taropaperless/n/nf160915c5b96?hl=en",
+    "https://blog.tracktracerx.com/is-a-paperless-warehouse-possible",
+    "https://podsync.co.za/paperless-delivery-notes",
+    "https://x.com/sadaaki",
+    "https://ninox.com/en/resources/blog/digitize-delivery-notes",
+    "https://www.youtube.com/watch?v=tUQkoXZtyG4"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Paperless Warehousing X 投稿",
+   "results": [
+    "https://www.tracktracerx.com/paperless-is-a-paperless-warehouse-possible/",
+    "https://storefeeder.com/solutions/paperless-warehousing",
+    "https://docs.paperless-ngx.com/",
+    "https://github.com/paperless-ngx/paperless-ngx/discussions/2415",
+    "https://www.redwoodlogistics.com/insights/is-a-completely-paperless-warehouse-possible",
+    "https://tasarr.com/blog/everything-you-need-to-know-about-paperless-packing",
+    "https://www.youtube.com/watch?v=NcpOnOcMoA0",
+    "https://paperless-home.com/",
+    "https://www.shipbob.com/blog/paperless-picking/",
+    "https://www.paperlesswms.com.au/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）"
+ }
+}

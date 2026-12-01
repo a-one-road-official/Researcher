@@ -1,0 +1,464 @@
+{
+ "name": "株式会社加藤製作所 本社工場",
+ "aliases": [],
+ "context": "ipros_all:多品種",
+ "researched_at": "2026-12-01T13:46:26.621562+00:00",
+ "official_url": "http://ksj-group.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社",
+    "value": "〒461-0026 名古屋市東区赤塚町１番20号 TEL (052)939-1361 (代表) FAX (052)939-1360",
+    "url": "https://ksj-group.com/overvie/",
+    "pass": 1
+   },
+   {
+    "label": "本社工場",
+    "value": "〒509-0249 岐阜県可児市姫ｹ丘二丁目6番地 (可児工業団地内) TEL (0574)60-0006 FAX (0574)60-0008",
+    "url": "https://ksj-group.com/overvie/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "〒461-0026　名古屋市東区赤塚町１番５号 TEL (052)939-1361（代） TEL (052)931-6751 FAX (052)939-1360",
+    "url": "https://ksj-group.com/overvie/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "265, K.S.OF WV ROAD, RAVENSWOOD, WEST VIRGINIA, 26164, U.S.A. TEL 010-1-304-273-5500 FAX 010-1-304-273-5400 E-mail;jeaster@kswv.us",
+    "url": "https://ksj-group.com/overvie/",
+    "pass": 1
+   },
+   {
+    "label": "住所",
+    "value": "大韓民国仁川直轄市南洞区古棧洞670-2　南洞工業二団地　91BLOCK　3LOT TEL 010-82-32-811-3651～5 FAX 010-82-32-811-3650 E-mail ; lkp@lkpkorea.co.kr",
+    "url": "https://ksj-group.com/overvie/",
+    "pass": 1
+   },
+   {
+    "label": "本社",
+    "value": "348.54 m² 279.83 m²",
+    "url": "https://ksj-group.com/facility/",
+    "pass": 1
+   },
+   {
+    "label": "本社工場",
+    "value": "10,386.00 m² 6,506.01 m²",
+    "url": "https://ksj-group.com/facility/",
+    "pass": 1
+   }
+  ],
+  "拠点": [
+   {
+    "label": "可児工場",
+    "value": "〒509-0249 岐阜県可児市姫ｹ丘一丁目25番地 (可児工業団地内）",
+    "url": "https://ksj-group.com/overvie/",
+    "pass": 1
+   },
+   {
+    "label": "新工場新設移転",
+    "value": "平成5年2月（1993年2月）",
+    "url": "https://ksj-group.com/overvie/",
+    "pass": 1
+   },
+   {
+    "label": "可児工場",
+    "value": "5,811.03 m² 4,343.90 m²",
+    "url": "https://ksj-group.com/facility/",
+    "pass": 1
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "代表取締役会長　加藤千尋 代表取締役副会長　加藤千之",
+    "url": "https://ksj-group.com/overvie/",
+    "pass": 1
+   },
+   {
+    "label": "代表取締役",
+    "value": "加藤千尋　（当社　代表取締役会長）",
+    "url": "https://ksj-group.com/overvie/",
+    "pass": 1
+   },
+   {
+    "label": "代表理事",
+    "value": "李　鳳烈",
+    "url": "https://ksj-group.com/overvie/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "93名（男性62名、女性31名）",
+    "url": "https://ksj-group.com/overvie/",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "2名",
+    "url": "https://ksj-group.com/overvie/",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "75名",
+    "url": "https://ksj-group.com/overvie/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "〇お客様のニーズをいち早く捉え、お客様に満足頂ける製品・サービスを提供します",
+    "url": "https://ksj-group.com/",
+    "pass": 1
+   },
+   {
+    "quote": "〇品質目標を定め、定期的な改善活動により、製品歩留り向上を目指します",
+    "url": "https://ksj-group.com/",
+    "pass": 1
+   },
+   {
+    "quote": "加藤製作所では、お客様のニーズに応じて様々な製品・部品の開発に取り組んでおります",
+    "url": "https://ksj-group.com/press/",
+    "pass": 1
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "私たち加藤製作所は、燃料配管部品、エアバック部品、モーター部品といった、自動車部品を中心とした金属プレス加工を行っております",
+    "url": "https://ksj-group.com/",
+    "pass": 1
+   },
+   {
+    "quote": "精密小物プレス加工（主に自動車用酸素センサー部品）",
+    "url": "https://ksj-group.com/overvie/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック成形・加工（自動車用スイッチ等）",
+    "url": "https://ksj-group.com/overvie/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス加工、真空炉熱処理、金型設計・製作、組立、ガス器具、自動車部品、家電および同等部品の製造・販売",
+    "url": "https://ksj-group.com/overvie/",
+    "pass": 1
+   },
+   {
+    "quote": "現取締役社長祖父 加藤喜久寿 オモチャ自動車プレスメーカーとして創業",
+    "url": "https://ksj-group.com/history/",
+    "pass": 1
+   },
+   {
+    "quote": "登記上本社地にて現取締役社長祖父 加藤喜久寿 オモチャ自動車メーカーとして創業",
+    "url": "https://ksj-group.com/history/",
+    "pass": 1
+   },
+   {
+    "quote": "TÜV Industrie Service GmbH より ISO9001:2000 自動車用金属部品及びプラスチック部品の製造及び販売として認証を取得する",
+    "url": "https://ksj-group.com/history/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "人とくるまのテクノロジー展2026 YOKOHAMA（2026年5月27日～29日）に出展します",
+    "url": "https://ksj-group.com/",
+    "pass": 1
+   },
+   {
+    "quote": "CAD,CAMソフトウエア",
+    "url": "https://ksj-group.com/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "CAD,CAM",
+    "url": "https://ksj-group.com/facility/",
+    "pass": 1
+   },
+   {
+    "quote": "JSTAMP,Fusion360",
+    "url": "https://ksj-group.com/facility/",
+    "pass": 1
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "パイプ・切削・樹脂成形加工の代替技術として卓越したコストパフォーマンスを発揮します",
+    "url": "https://ksj-group.com/press/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "技術的なご相談やお問い合わせなどもお気軽にご連絡ください",
+    "url": "https://ksj-group.com/press/",
+    "pass": 1
+   },
+   {
+    "quote": "E-mail;jeaster@kswv.us",
+    "url": "https://ksj-group.com/overvie/",
+    "pass": 1
+   },
+   {
+    "quote": "E-mail ; lkp@lkpkorea.co.kr",
+    "url": "https://ksj-group.com/overvie/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "お問い合わせ｜加藤製作所 — 本社工場 〒509-0103 岐阜県各務原市各務東町5丁目82番地の20 TEL. 058-379-0111 / FAX. 058-370-1093 テクノプラザⅢ工場 〒509-0109 岐阜県各務原市テクノプラザ3丁目12番地1 松阪工場 航空機部品生産協同組合 〒515-0053 三重県松阪市広陽町22番地",
+    "url": "https://katoseisakusho.co.jp/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "KGK-KaTo（株）ギフ加藤製作所 本社工場 - Facebook KGK-KaTo（株）ギフ加藤製作所 本社工場",
+    "url": "https://www.facebook.com/KGK-KaTo株ギフ加藤製作所-本社工場-2193136427582328/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://ksj-group.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ksj-group.com/press/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ksj-group.com/overvie/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ksj-group.com/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ksj-group.com/facility/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ksj-group.com/access/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ksj-group.com/application-form/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://kato-seisakusho.net/original/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kato-seisakusho.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E5%8A%A0%E8%97%A4%E8%A3%BD%E4%BD%9C%E6%89%80",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kato-works.co.jp/profile/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kato-works.co.jp/others/contact.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://katoseisakusho.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/KGK-KaTo株ギフ加藤製作所-本社工場-2193136427582328/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "加藤製作所 本社工場 取扱製品 試作 小ロット",
+   "results": [
+    "https://kato-seisakusho.net/original/",
+    "https://kato-seisakusho.net/",
+    "https://kanto-seisakusyo.jp/service/prototypes.html",
+    "https://www.kato-works.co.jp/service/index.html",
+    "http://katog.co.jp/",
+    "https://kato-suubutu.com/",
+    "https://www.katocam.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "加藤製作所 本社工場 会社概要 事業内容",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤製作所",
+    "https://www.kato-works.co.jp/profile/index.html",
+    "https://ksj-group.com/overvie/",
+    "https://katoseisakusho.co.jp/company/",
+    "http://www.katoseisakusyo.co.jp/about.html",
+    "https://katoseisakusho.co.jp/",
+    "https://www.kato-works.co.jp/profile/management.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "加藤製作所 本社工場 お問い合わせ メール",
+   "results": [
+    "https://www.kato-works.co.jp/others/contact.html",
+    "https://katoseisakusho.co.jp/contact/",
+    "https://ksj-group.com/contact/",
+    "http://www.katoseisakusyo.co.jp/contacts.html",
+    "https://www.kato-works.co.jp/profile/news/form/form.html",
+    "https://www.katog.co.jp/contact/",
+    "http://katochain.jp/contact.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 加藤製作所 本社工場",
+   "results": [
+    "https://note.com/sankituushin/n/n9f757caaccf7",
+    "https://note.com/sankituushin/n/n29182a8a3a55",
+    "https://note.com/sankituushin/n/n023fd4e8a019",
+    "https://note.com/tatsuya_sabato/n/nb0f71add0917",
+    "https://note.com/keiei_riaru/n/n36eed98b55ba",
+    "https://note.com/honmotoei/n/nc2af06655b31",
+    "https://note.com/kato_suubutsu/n/n85b520800092"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 加藤製作所 本社工場",
+   "results": [
+    "https://x.com/Crane_Info_X/status/2127392445579379079",
+    "https://x.com/kikaku44234029",
+    "https://x.com/kato_team/status/1956257321656738252",
+    "https://x.com/shigemon1227/status/1936044665079579083",
+    "https://x.com/kato_team/status/1531166248415154176",
+    "https://x.com/kato_team/status/2101869030713798894",
+    "https://x.com/kato_team"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 加藤製作所 本社工場",
+   "results": [
+    "https://jp.linkedin.com/company/kato-mfg",
+    "https://jp.linkedin.com/in/一世-神谷-36a572121",
+    "https://www.linkedin.com/pub/dir/勇樹/加藤",
+    "https://www.linkedin.com/in/shinobukato",
+    "https://mx.linkedin.com/in/tetsuya-takebe-91120462",
+    "https://api.linkedin.com/checkpoint/rp/request-password-reset?trk=reset_password",
+    "https://aq.linkedin.com/jobs/view/【東京・ファシリティマネジメント】企画・戦略推進ポジション／独立系総合商社-海外44ヶ国・国内18拠点のグローバル事業展開-at-hanwa-co-ltd-4464500621"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 加藤製作所 本社工場",
+   "results": [
+    "https://www.facebook.com/KGK-KaTo株ギフ加藤製作所-本社工場-2193136427582328/",
+    "https://www.facebook.com/加藤製作所-本社-100421683630495/",
+    "https://www.facebook.com/faclab.kato/",
+    "https://www.facebook.com/public/加藤-製作所/",
+    "https://www.facebook.com/triplek.duralumin/",
+    "https://www.facebook.com/triplek.duralumin/reels/",
+    "https://www.facebook.com/tsdrexp/posts/先日の-公開練習-に行ってきましたエクセレンス専用練習場-kato-factry-arena-を見学できたことも嬉しかったです重厚な造りの建屋にピッカピカの床選/579817905825321/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "加藤製作所 本社工場 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://ja.wikipedia.org/wiki/加藤製作所",
+    "https://kigyo-scope.jp/company/6390/ceo/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://shachojp.com/p/note/",
+    "https://www.kato-works.co.jp/profile/index.html",
+    "https://www.katog.co.jp/news/102/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "加藤製作所 本社工場 X 投稿",
+   "results": [
+    "https://katoseisakusho.co.jp/",
+    "https://www.kato-s.co.jp/",
+    "https://www.kato-works.co.jp/profile/announce.html",
+    "https://www.instagram.com/kato_works_official/",
+    "https://www.kato-works.co.jp/",
+    "https://www.instagram.com/p/CnUlX8DP3U0/",
+    "https://x.com/katoshingo55/status/2127576884062167341"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "事業内容": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部8頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部8頁・検索9回）",
+  "取引先": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部8頁・検索9回）",
+  "一点物・少量多品種": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部8頁・検索9回）"
+ }
+}

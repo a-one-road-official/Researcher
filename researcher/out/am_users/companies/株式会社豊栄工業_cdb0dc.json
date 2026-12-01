@@ -1,0 +1,1307 @@
+{
+ "name": "株式会社豊栄工業",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T13:44:12.887784+00:00",
+ "official_url": "http://www.hoic.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "〒441-1346　愛知県新城市川田字新間平1-369 アクセスマップ",
+    "url": "https://www.hoic.co.jp/company/profile/",
+    "pass": 1
+   },
+   {
+    "label": "本社電話番号",
+    "value": "0536-22-0696",
+    "url": "https://www.hoic.co.jp/company/profile/",
+    "pass": 1
+   },
+   {
+    "label": "本社FAX",
+    "value": "0536-22-0896",
+    "url": "https://www.hoic.co.jp/company/profile/",
+    "pass": 1
+   },
+   {
+    "label": "本社工場",
+    "value": "100t～230t：4台（160t：MuCell仕様）",
+    "url": "https://www.hoic.co.jp/solution/machining/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒441-1346 愛知県新城市川田字新間平1-369",
+    "url": "https://ja.nc-net.or.jp/company/53062/product/detail/264720/",
+    "pass": 3
+   }
+  ],
+  "代表者": [
+   {
+    "label": "代表者名",
+    "value": "代表取締役　社長　美和敬二",
+    "url": "https://www.hoic.co.jp/company/profile/",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "63名（2023年12月現在）",
+    "url": "https://www.hoic.co.jp/company/profile/",
+    "pass": 1
+   },
+   {
+    "label": "社員数",
+    "value": "64人 担当者 美和　敬弘",
+    "url": "https://ja.nc-net.or.jp/company/53062/product/detail/264720/",
+    "pass": 3
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業所",
+    "value": "豊川工場 〒442-0008　愛知県豊川市南千両2丁目26 TEL：0533-56-7037　FAX：0533-56-7038 アクセスマップ 安来工場 〒692-0412　島根県安来市広瀬町下山佐345-15 TEL：0854-26-4350　FAX：0854-26-4094 アクセスマップ",
+    "url": "https://www.hoic.co.jp/company/profile/",
+    "pass": 1
+   },
+   {
+    "label": "事業内容",
+    "value": "・精密金属部品加工 ・医療機器製造 ・金型設計製作 ・バイオプラスチック製品製造",
+    "url": "https://www.hoic.co.jp/company/profile/",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "主要取引先",
+    "value": "・自動車部品メーカー ・電機メーカー ・医療機器メーカー ・産業機械メーカー ・建材・農業資材メーカー ・商社",
+    "url": "https://www.hoic.co.jp/company/profile/",
+    "pass": 1
+   },
+   {
+    "label": "主要取引先",
+    "value": "自動車部品メーカー,医療機器メーカー,工作機械メーカー,建築・農業資材メーカー 自動車部品メーカー 医療機器メーカー 工作機械メーカー 建築・農業資材メーカー",
+    "url": "https://ja.nc-net.or.jp/company/53062/product/detail/264720/",
+    "pass": 3
+   }
+  ],
+  "拠点": [
+   {
+    "label": "安来工場",
+    "value": "3t～360t：7台（3t：竪型、360t：バイオプラスチック専用機）",
+    "url": "https://www.hoic.co.jp/solution/machining/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "取扱製品": [
+   {
+    "quote": "「図面が無い」「現物からの再製作」「製品のCAD化」など、リバースエンジニアリング技術を用いて、お客様の課題を解決します",
+    "url": "https://www.hoic.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "バイオプラスチック原料を適用した製品の開発から生産までの受託支援を行っています",
+    "url": "https://www.hoic.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "（「植物由来生分解性樹脂製品及び射出成形技術の開発」）",
+    "url": "https://www.hoic.co.jp/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "案件名「植物由来生分解性樹脂の世界的普及の端緒となる日本発の射出成形技術群の開発と応用製品」",
+    "url": "https://www.hoic.co.jp/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "本社先端工場稼働（医療機器OEM、バイオプラスチック製品加工）",
+    "url": "https://www.hoic.co.jp/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "製品試作品、製品量産品",
+    "url": "https://www.hoic.co.jp/solution/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "担当：金型部品加工、金型組立て、製品加工、試作支援",
+    "url": "https://www.hoic.co.jp/solution/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "本サービスは、お客様の開発製品の試作やモデリング、および試作金型製作に関する支援を行っています",
+    "url": "https://www.hoic.co.jp/solution/prototype/",
+    "pass": 1
+   },
+   {
+    "quote": "製品データ、若しくは製品図からの試作を行っております",
+    "url": "https://www.hoic.co.jp/solution/prototype/",
+    "pass": 1
+   },
+   {
+    "quote": "製品設計後の本型製作に進む前、つまりは検討段階における仮型等を製作し、お客様と検討・評価を行う支援です",
+    "url": "https://www.hoic.co.jp/solution/prototype/",
+    "pass": 1
+   },
+   {
+    "quote": "過去の実績には、プレス金型の工程集約や条件変更に伴うレイアウト変更や別工法でのご提案、プラスチック金型における取り数変更のための金型改造、現行の流動製品に対してリバースエンジニアリングを活用した金型製作・改造などがございます",
+    "url": "https://www.hoic.co.jp/solution/prototype/",
+    "pass": 1
+   },
+   {
+    "quote": "本サービスは、お客様の製品開発や品質評価・検査部門における製品測定のアウトソース先として、当社がご支援致します",
+    "url": "https://www.hoic.co.jp/solution/evaluation/",
+    "pass": 1
+   },
+   {
+    "quote": "また、設計モデルと現物製品との比較データをフィードバックし、金型修正や改造への展開を支援します",
+    "url": "https://www.hoic.co.jp/solution/evaluation/",
+    "pass": 1
+   },
+   {
+    "quote": "私どもは、２０１２年よりお取引先企業さまの製品寸法測定から形状測定など、幅広い測定で、品質保証のお手伝いをしています",
+    "url": "https://www.hoic.co.jp/solution/evaluation/",
+    "pass": 1
+   },
+   {
+    "quote": "バイオプラ製品OEM | 株式会社豊栄工業",
+    "url": "https://www.hoic.co.jp/solution/bioplastic/",
+    "pass": 1
+   },
+   {
+    "quote": "本サービスは、バイオプラスチック原料を適用した製品の開発から生産までの受託支援が可能です",
+    "url": "https://www.hoic.co.jp/solution/bioplastic/",
+    "pass": 1
+   },
+   {
+    "quote": "バイオマス素材のポリ乳酸は、これまでの国内外の研究実績、ならびに製品化による市場からの評価も一巡して信頼性も高く、安全に活用できるバイオマス素材の筆頭と言えます",
+    "url": "https://www.hoic.co.jp/solution/bioplastic/",
+    "pass": 1
+   },
+   {
+    "quote": "豊栄工業では、製品化のニーズに応じて非耐熱グレードと耐熱グレードの両方に対応が可能です",
+    "url": "https://www.hoic.co.jp/solution/bioplastic/",
+    "pass": 1
+   },
+   {
+    "quote": "弊社では、非耐熱グレードの薄肉製品から耐熱ポリ乳酸の大サイズ製品まで幅広い対応が可能です",
+    "url": "https://www.hoic.co.jp/solution/bioplastic/",
+    "pass": 1
+   },
+   {
+    "quote": "・製品の組み立てから品質検査、梱包出荷対応など",
+    "url": "https://www.hoic.co.jp/solution/bioplastic/",
+    "pass": 1
+   },
+   {
+    "quote": "豊栄工業では、既存プラスチック製品からの代替や新規開発の事業化支援を行っております",
+    "url": "https://www.hoic.co.jp/solution/bioplastic/",
+    "pass": 1
+   },
+   {
+    "quote": "豊栄工業では、バイオプラスチック製品のOEMや自社商品の事業化で得た経験をもとに連携のご相談を承ります",
+    "url": "https://www.hoic.co.jp/solution/bioplastic/",
+    "pass": 1
+   },
+   {
+    "quote": "豊栄工業では、手加工品や現行品などの現物から測定・モデリング・3Dプリンティング・製品試作・金型製作といったリバースエンジニアリング技術を活用した開発支援を行っています",
+    "url": "https://www.hoic.co.jp/solution/bioplastic/",
+    "pass": 1
+   },
+   {
+    "quote": "第14回（平成27年度）中部科学技術センター顕彰 振興賞受賞（「植物由来生分解性樹脂製品及び射出成型技術の開発」）",
+    "url": "https://www.hoic.co.jp/solution/bioplastic/",
+    "pass": 1
+   },
+   {
+    "quote": "平成29年度 文部科学大臣表彰 科学技術賞（技術部門）受賞（「植物由来生分解性樹脂製品及び射出成型技術の開発」）",
+    "url": "https://www.hoic.co.jp/solution/bioplastic/",
+    "pass": 1
+   },
+   {
+    "quote": "第7回ものづくり日本大賞 内閣総理大臣賞受賞（「植物由来生分解性樹脂の世界的普及の端緒となる日本初の射出成型技術群の開発と応用製品」）",
+    "url": "https://www.hoic.co.jp/solution/bioplastic/",
+    "pass": 1
+   },
+   {
+    "quote": "製品の機能性を損なうことなく使用材料の削減や軽量化によるエネルギー効率向上などの開発支援等を行っています",
+    "url": "https://www.hoic.co.jp/company/value/",
+    "pass": 1
+   },
+   {
+    "quote": "豊栄工業の金属加工は、自動車・電気機器・医療機器・産業機械・建築など多方面のお客さまに、製品の試作から金型、治工具、部品、製品加工をサービスとして提供しています",
+    "url": "https://www.hoic.co.jp/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "お取り引きするお客さまは、サステナビリティに積極的に取り組まれており、新たな製品や技術の実現に対しモノづくりを通して社会的な貢献を果たすことが出来ます",
+    "url": "https://www.hoic.co.jp/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちのつくる製品がより良い人生を歩むための機会になること、それはモノづくりを通して実現できる社会貢献です",
+    "url": "https://www.hoic.co.jp/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "顧客からの設計図面や3Dデータをもとに、汎用工作機・NC工作機および手加工仕上げなどをおりまぜ高精度な仕様を満たす製品や部品加工を行う",
+    "url": "https://www.hoic.co.jp/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "・金属製品・プラスチック製品の金型設計製作担当",
+    "url": "https://www.hoic.co.jp/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "通常、新規製品の立ち上げは製品試作の段階から様々な加工や品質上の作り込みが必要となるため、必要な知識や経験を段階的に習得して行きます",
+    "url": "https://www.hoic.co.jp/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "社内製作の製品および部品の品質管理、顧客から依頼の製品評価ならびにリバースエンジニアリング支援を行う",
+    "url": "https://www.hoic.co.jp/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "自社の加工技術、製品等のマーケテイング・営業販売戦略を立案し実施する",
+    "url": "https://www.hoic.co.jp/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "特に、製品が狙い通りの寸法で、仕上がりもよく、納期が間に合ったときはお客様に喜んでもらえるので嬉しい気持ちになります",
+    "url": "https://www.hoic.co.jp/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "また、誰が組んでも同じ製品になるよう、品質管理の仕組みづくりにも力を入れています",
+    "url": "https://www.hoic.co.jp/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "無料DL バイオプラスチック導入の不安を解消‼ 小ロットから始める試作重視開発アプローチ 〔生分解性プラスチック製品〕 - 株式会社 豊栄工業",
+    "url": "https://ja.nc-net.or.jp/company/53062/product/detail/264720/",
+    "pass": 3
+   },
+   {
+    "quote": "技術・製品情報(92)",
+    "url": "https://ja.nc-net.or.jp/company/53062/product/detail/264720/",
+    "pass": 3
+   },
+   {
+    "quote": "バイオプラスチック導入の不安を解消‼ 小ロットから始める試作重視開発アプローチ 〔生分解性プラスチック製品〕",
+    "url": "https://ja.nc-net.or.jp/company/53062/product/detail/264720/",
+    "pass": 3
+   },
+   {
+    "quote": "しかし実際には、小ロット試作や少量生産から段階的に進めることで、リスクを抑えながら製品開発を前進させることが可能です",
+    "url": "https://ja.nc-net.or.jp/company/53062/product/detail/264720/",
+    "pass": 3
+   },
+   {
+    "quote": "耐熱性や流動性、結晶化挙動などが製品品質に直結するため、従来と同じ設計や成形条件では不具合が生じることもあります",
+    "url": "https://ja.nc-net.or.jp/company/53062/product/detail/264720/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットでの試作や少量生産は、単なる確認工程ではなく、製品価値を高める重要なプロセスです",
+    "url": "https://ja.nc-net.or.jp/company/53062/product/detail/264720/",
+    "pass": 3
+   },
+   {
+    "quote": "バイオプラスチック製品を事業として成立させるためには、生産技術力だけでなく、段階的に伴走する支援体制が重要です",
+    "url": "https://ja.nc-net.or.jp/company/53062/product/detail/264720/",
+    "pass": 3
+   },
+   {
+    "quote": "バイオプラスチック製品づくりは、必ずしも最初から大量生産を目指す必要はありません",
+    "url": "https://ja.nc-net.or.jp/company/53062/product/detail/264720/",
+    "pass": 3
+   },
+   {
+    "quote": "素材理解に基づく生産技術力と、柔軟な事業支援体制を活用しながら、小さな一歩から持続可能な製品開発を始めることが、これからのものづくりに求められています",
+    "url": "https://ja.nc-net.or.jp/company/53062/product/detail/264720/",
+    "pass": 3
+   },
+   {
+    "quote": "豊栄工業は、植物由来のバイオマスプラスチックや生分解性プラスチックを用いた製品開発に長年取り組み、材料特性を踏まえた射出成形技術や金型設計技術を蓄積してきました",
+    "url": "https://ja.nc-net.or.jp/company/53062/product/detail/264720/",
+    "pass": 3
+   },
+   {
+    "quote": "ポリ乳酸をはじめとするバイオプラスチックは成形条件の難易度が高い素材ですが、試作金型の製作から小ロット成形、評価測定、改良提案までを一貫して支援できる体制により、企画段階から量産検討まで段階的な製品づくりを可能にしています",
+    "url": "https://ja.nc-net.or.jp/company/53062/product/detail/264720/",
+    "pass": 3
+   }
+  ],
+  "取扱材料": [
+   {
+    "quote": "金型設計製作、精密部品加工、板金加工、プレス加工、樹脂成型、組立までハイレベルな要素技術が弊社の強みです",
+    "url": "https://www.hoic.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "（「植物由来生分解性樹脂製品及び射出成形技術の開発」）",
+    "url": "https://www.hoic.co.jp/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "案件名「植物由来生分解性樹脂の世界的普及の端緒となる日本発の射出成形技術群の開発と応用製品」",
+    "url": "https://www.hoic.co.jp/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "SPCC、SPHC、ハイテン鋼、SUS303・304・440、リン青銅、アルミ、紙、ガラス繊維、CFRP、Cu（銅）",
+    "url": "https://www.hoic.co.jp/solution/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "純チタン、6-4チタン合金、コバルト合金、SUS630、SUS316、SUS304、SUS440、A5052、A7075、C1202、HAP40、SKH、SKD、S50C、CFRP、焼入れ後高硬度材など",
+    "url": "https://www.hoic.co.jp/solution/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "SPCC、SECC、SS400、ハイテン材、SUS630、SUS316、SUS304、SUS440、A5052、A1085、A370、C1202、CFRPなど",
+    "url": "https://www.hoic.co.jp/solution/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "・2材質（生分解性プラスチック）射出成形金型技術",
+    "url": "https://www.hoic.co.jp/solution/bioplastic/",
+    "pass": 1
+   },
+   {
+    "quote": "第14回（平成27年度）中部科学技術センター顕彰 振興賞受賞（「植物由来生分解性樹脂製品及び射出成型技術の開発」）",
+    "url": "https://www.hoic.co.jp/solution/bioplastic/",
+    "pass": 1
+   },
+   {
+    "quote": "平成29年度 文部科学大臣表彰 科学技術賞（技術部門）受賞（「植物由来生分解性樹脂製品及び射出成型技術の開発」）",
+    "url": "https://www.hoic.co.jp/solution/bioplastic/",
+    "pass": 1
+   },
+   {
+    "quote": "第7回ものづくり日本大賞 内閣総理大臣賞受賞（「植物由来生分解性樹脂の世界的普及の端緒となる日本初の射出成型技術群の開発と応用製品」）",
+    "url": "https://www.hoic.co.jp/solution/bioplastic/",
+    "pass": 1
+   },
+   {
+    "quote": "チタン合金製の人工関節加工からスタートした事業は、現在は豊栄の加工技術を結集し、医療機器のOEMへと発展して参りました",
+    "url": "https://www.hoic.co.jp/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "バイオマスプラスチックや生分解性プラスチックは、石油由来樹脂と比べて材料特性が大きく異なります",
+    "url": "https://ja.nc-net.or.jp/company/53062/product/detail/264720/",
+    "pass": 3
+   }
+  ],
+  "一点物・少量多品種": [
+   {
+    "quote": "開発中の試作品製作から量産まで一貫生産でご提供いたします",
+    "url": "https://www.hoic.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック試作アルミ金型、プレス簡易積層金型",
+    "url": "https://www.hoic.co.jp/solution/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "量産加工、特注部品加工、試作加工",
+    "url": "https://www.hoic.co.jp/solution/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "製品試作品、製品量産品",
+    "url": "https://www.hoic.co.jp/solution/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "工場には、多数の加工機を保有しており、試作から量産までの一気通貫対応が可能です",
+    "url": "https://www.hoic.co.jp/solution/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "担当：金型部品加工、金型組立て、製品加工、試作支援",
+    "url": "https://www.hoic.co.jp/solution/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "安来工場では、射出成形の試作から量産立上げを行っています",
+    "url": "https://www.hoic.co.jp/solution/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "本サービスは、お客様の開発製品の試作やモデリング、および試作金型製作に関する支援を行っています",
+    "url": "https://www.hoic.co.jp/solution/prototype/",
+    "pass": 1
+   },
+   {
+    "quote": "製品データ、若しくは製品図からの試作を行っております",
+    "url": "https://www.hoic.co.jp/solution/prototype/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車（試作）、OA機器、医療機器",
+    "url": "https://www.hoic.co.jp/solution/evaluation/",
+    "pass": 1
+   },
+   {
+    "quote": "豊栄工業では、手加工品や現行品などの現物から測定・モデリング・3Dプリンティング・製品試作・金型製作といったリバースエンジニアリング技術を活用した開発支援を行っています",
+    "url": "https://www.hoic.co.jp/solution/bioplastic/",
+    "pass": 1
+   },
+   {
+    "quote": "豊栄工業の金属加工は、自動車・電気機器・医療機器・産業機械・建築など多方面のお客さまに、製品の試作から金型、治工具、部品、製品加工をサービスとして提供しています",
+    "url": "https://www.hoic.co.jp/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "通常、新規製品の立ち上げは製品試作の段階から様々な加工や品質上の作り込みが必要となるため、必要な知識や経験を段階的に習得して行きます",
+    "url": "https://www.hoic.co.jp/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "豊栄工業では特注品のような1点物や数量限定の試作品、および量産品も対応しており、その時の市場動向を分析しながらタイムリーに展開しています",
+    "url": "https://www.hoic.co.jp/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "技術的にまだまだと思うことが沢山あるので、出来上がった試作品を見て自信を持てるように、そして、ちゃんと一人前として業務ができるように、モノづくりを極めていきたいです",
+    "url": "https://www.hoic.co.jp/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "無料DL バイオプラスチック導入の不安を解消‼ 小ロットから始める試作重視開発アプローチ 〔生分解性プラスチック製品〕 - 株式会社 豊栄工業",
+    "url": "https://ja.nc-net.or.jp/company/53062/product/detail/264720/",
+    "pass": 3
+   },
+   {
+    "quote": "バイオプラスチック導入の不安を解消‼ 小ロットから始める試作重視開発アプローチ 〔生分解性プラスチック製品〕",
+    "url": "https://ja.nc-net.or.jp/company/53062/product/detail/264720/",
+    "pass": 3
+   },
+   {
+    "quote": "しかし実際には、小ロット試作や少量生産から段階的に進めることで、リスクを抑えながら製品開発を前進させることが可能です",
+    "url": "https://ja.nc-net.or.jp/company/53062/product/detail/264720/",
+    "pass": 3
+   },
+   {
+    "quote": "ここで重要になるのが試作による検証であり、実物を通じて初めて見える課題が、後工程の大きな手戻りを防ぎます",
+    "url": "https://ja.nc-net.or.jp/company/53062/product/detail/264720/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロットでの試作や少量生産は、単なる確認工程ではなく、製品価値を高める重要なプロセスです",
+    "url": "https://ja.nc-net.or.jp/company/53062/product/detail/264720/",
+    "pass": 3
+   },
+   {
+    "quote": "近年では、3Dプリントによる形状検討と簡易金型を組み合わせる手法も一般化し、試作のスピードと柔軟性は大きく向上しています",
+    "url": "https://ja.nc-net.or.jp/company/53062/product/detail/264720/",
+    "pass": 3
+   },
+   {
+    "quote": "材料選定、試作成形、評価試験、金型の改良、小ロット生産から量産移行までを一連の流れとして捉えることで、開発は格段に進めやすくなります",
+    "url": "https://ja.nc-net.or.jp/company/53062/product/detail/264720/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロット試作と少量生産を活用し、技術検証と市場確認を繰り返すことで、無理のない形で事業化への道が開けます",
+    "url": "https://ja.nc-net.or.jp/company/53062/product/detail/264720/",
+    "pass": 3
+   },
+   {
+    "quote": "ポリ乳酸をはじめとするバイオプラスチックは成形条件の難易度が高い素材ですが、試作金型の製作から小ロット成形、評価測定、改良提案までを一貫して支援できる体制により、企画段階から量産検討まで段階的な製品づくりを可能にしています",
+    "url": "https://ja.nc-net.or.jp/company/53062/product/detail/264720/",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "株式会社豊栄工業 | 総合金属加工・医療機器OEM・バイオプラスチックOEM",
+    "url": "https://www.hoic.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "金型設計製作、精密部品加工、板金加工、プレス加工、樹脂成型、組立までハイレベルな要素技術が弊社の強みです",
+    "url": "https://www.hoic.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器の受託製造や医療グレード材料による精密部品加工を行っています",
+    "url": "https://www.hoic.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "ISO13485等の認証を取得し、高品質な医療機器を製造します",
+    "url": "https://www.hoic.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "医療機器製造業（一般）、第二種製造販売業",
+    "url": "https://www.hoic.co.jp/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "同時に金型製作、保守を始める",
+    "url": "https://www.hoic.co.jp/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "受託寸法測定、リバースエンジニアリング支援事業開始、医療機器製造業（一般）許可取得",
+    "url": "https://www.hoic.co.jp/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "安来工場稼働（島根県安来市）医療機器部品加工、PLA射出成形加工",
+    "url": "https://www.hoic.co.jp/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "本社先端工場稼働（医療機器OEM、バイオプラスチック製品加工）",
+    "url": "https://www.hoic.co.jp/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "指定管理医療機器 内視鏡洗浄消毒器認証 製造販売開始",
+    "url": "https://www.hoic.co.jp/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "・金型保全、修理、改造",
+    "url": "https://www.hoic.co.jp/solution/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック内装部品金型、プレス（順送、曲げ、絞り）金型",
+    "url": "https://www.hoic.co.jp/solution/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック部品金型、プレス（順送、曲げ、絞り）金型",
+    "url": "https://www.hoic.co.jp/solution/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "プラスチック試作アルミ金型、プレス簡易積層金型",
+    "url": "https://www.hoic.co.jp/solution/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形用金型製作、成形トライ",
+    "url": "https://www.hoic.co.jp/solution/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "射出成形金型設計製作、成形トライ",
+    "url": "https://www.hoic.co.jp/solution/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "金型設計製作を担当しています河合と申します",
+    "url": "https://www.hoic.co.jp/solution/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "現在は、プラスチック金型製作がメインですが、企業さまの開発支援も行っています",
+    "url": "https://www.hoic.co.jp/solution/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "金型のことでお困りの際は、一度ご連絡ください",
+    "url": "https://www.hoic.co.jp/solution/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "担当：プラスチック射出成形金型、MuCell成形、リバースエンジニアリング支援など",
+    "url": "https://www.hoic.co.jp/solution/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "車輌部品加工、航空機部品加工、自動車部品加工、医療機器部品加工",
+    "url": "https://www.hoic.co.jp/solution/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "担当：金属加工全般、プレス金型、金属コーティング",
+    "url": "https://www.hoic.co.jp/solution/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "プレス金型製作、プレス加工を担当しています黒田と申します",
+    "url": "https://www.hoic.co.jp/solution/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "創業からの基盤事業ですが、現在は金型製作がメインとなっています",
+    "url": "https://www.hoic.co.jp/solution/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "金型の組付けからトライ立ち合いのなか気づいた知見等をお客さまと共有し、より良い完成を目指して参ります",
+    "url": "https://www.hoic.co.jp/solution/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "担当：金型部品加工、金型組立て、製品加工、試作支援",
+    "url": "https://www.hoic.co.jp/solution/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "量産加工（医療機器OEM/産業機器/自社商品）",
+    "url": "https://www.hoic.co.jp/solution/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "担当：金型設計、精密金属加工・プレス・射出成形加工技術",
+    "url": "https://www.hoic.co.jp/solution/machining/",
+    "pass": 1
+   },
+   {
+    "quote": "・山陰自動車道「安来I.C.出口」より「広瀬方面」へ約20分",
+    "url": "https://www.hoic.co.jp/company/access/",
+    "pass": 1
+   },
+   {
+    "quote": "本サービスは、お客様の開発製品の試作やモデリング、および試作金型製作に関する支援を行っています",
+    "url": "https://www.hoic.co.jp/solution/prototype/",
+    "pass": 1
+   },
+   {
+    "quote": "仮型製作によるプレス加工評価、積層簡易金型による絞り加工評価（板金対応）、アルミ型によるプラスチック射出成形評価などがございます",
+    "url": "https://www.hoic.co.jp/solution/prototype/",
+    "pass": 1
+   },
+   {
+    "quote": "過去の実績には、プレス金型の工程集約や条件変更に伴うレイアウト変更や別工法でのご提案、プラスチック金型における取り数変更のための金型改造、現行の流動製品に対してリバースエンジニアリングを活用した金型製作・改造などがございます",
+    "url": "https://www.hoic.co.jp/solution/prototype/",
+    "pass": 1
+   },
+   {
+    "quote": "また、設計モデルと現物製品との比較データをフィードバックし、金型修正や改造への展開を支援します",
+    "url": "https://www.hoic.co.jp/solution/evaluation/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車（試作）、OA機器、医療機器",
+    "url": "https://www.hoic.co.jp/solution/evaluation/",
+    "pass": 1
+   },
+   {
+    "quote": "2. 金型製作",
+    "url": "https://www.hoic.co.jp/solution/bioplastic/",
+    "pass": 1
+   },
+   {
+    "quote": "ポリ乳酸の金型製作は、既存プラスチックとは違うポイントを押えることが重要です",
+    "url": "https://www.hoic.co.jp/solution/bioplastic/",
+    "pass": 1
+   },
+   {
+    "quote": "えた金型設計を既に見出されており、弊社はその基本思想のもと、ポリ乳酸に特化した金型設計製作の実践を重ねて",
+    "url": "https://www.hoic.co.jp/solution/bioplastic/",
+    "pass": 1
+   },
+   {
+    "quote": "・CO2 / N2 – 超臨界微細発泡射出成形用金型技術 + 型内可視化技術",
+    "url": "https://www.hoic.co.jp/solution/bioplastic/",
+    "pass": 1
+   },
+   {
+    "quote": "・多数個取り用バルブゲートホットランナー方式射出成形金型技術",
+    "url": "https://www.hoic.co.jp/solution/bioplastic/",
+    "pass": 1
+   },
+   {
+    "quote": "・2材質（生分解性プラスチック）射出成形金型技術",
+    "url": "https://www.hoic.co.jp/solution/bioplastic/",
+    "pass": 1
+   },
+   {
+    "quote": "・薄肉多数個取りCO2 – 超臨界微細発泡射出成形金型技術",
+    "url": "https://www.hoic.co.jp/solution/bioplastic/",
+    "pass": 1
+   },
+   {
+    "quote": "・専用金型、射出成形機、付帯設備の保守管理",
+    "url": "https://www.hoic.co.jp/solution/bioplastic/",
+    "pass": 1
+   },
+   {
+    "quote": "豊栄工業では、手加工品や現行品などの現物から測定・モデリング・3Dプリンティング・製品試作・金型製作といったリバースエンジニアリング技術を活用した開発支援を行っています",
+    "url": "https://www.hoic.co.jp/solution/bioplastic/",
+    "pass": 1
+   },
+   {
+    "quote": "x750 y450 z350、高剛性金型加工仕様",
+    "url": "https://www.hoic.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "x900 y550 z450、軸回転数:20,000/min、金型部品加工仕様",
+    "url": "https://www.hoic.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "人々の健康維持に寄与できる医療機器の開発から製造までを支援しています",
+    "url": "https://www.hoic.co.jp/company/value/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは、自動車や産業用機械部品、これらの部品を造るための金型などを製造しています",
+    "url": "https://www.hoic.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "また私たちは、これまでの加工技術を応用し、医療機器の製造や、植物由来素材を活用した自社商品の製造・販売を手掛るなど新しい挑戦をしています",
+    "url": "https://www.hoic.co.jp/recruit/",
+    "pass": 1
+   },
+   {
+    "quote": "豊栄工業の金属加工は、自動車・電気機器・医療機器・産業機械・建築など多方面のお客さまに、製品の試作から金型、治工具、部品、製品加工をサービスとして提供しています",
+    "url": "https://www.hoic.co.jp/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "豊栄工業は、2006年より医療機器製造へ参入しました",
+    "url": "https://www.hoic.co.jp/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "チタン合金製の人工関節加工からスタートした事業は、現在は豊栄の加工技術を結集し、医療機器のOEMへと発展して参りました",
+    "url": "https://www.hoic.co.jp/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "現場における医療では問題や課題は多く堆積しており、それらはまさに社会課題の縮図と言えます",
+    "url": "https://www.hoic.co.jp/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車内装品サプライヤー、電気機器メーカー、医療機器メーカー、産業機械部品サプライヤー、建築メーカーなど",
+    "url": "https://www.hoic.co.jp/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "・3DCADを活用した金型/治工具設計の基礎知識、経験",
+    "url": "https://www.hoic.co.jp/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "・金属製品・プラスチック製品の金型設計製作担当",
+    "url": "https://www.hoic.co.jp/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "顧客支給の金型および自社製作の金型を用いた量産加工を行う",
+    "url": "https://www.hoic.co.jp/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "・ロボット、制御、プログラミングなどの工学・機械系基礎知識",
+    "url": "https://www.hoic.co.jp/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "自動車内装品サプライヤー、電気機器メーカー、医療機器メーカー、産業機械部品サプライヤー、建築メーカー、百貨店、セレクトショップ、ホテルなど",
+    "url": "https://www.hoic.co.jp/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "複合旋盤、マシニングオペレーション、一部治具・CAM設計を担当しています",
+    "url": "https://www.hoic.co.jp/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "クリーンルームで医療機器の組み立てを行っています",
+    "url": "https://www.hoic.co.jp/recruit/about/",
+    "pass": 1
+   }
+  ],
+  "AM関連": [
+   {
+    "quote": "3次元CAD/CAMシステムを導入",
+    "url": "https://www.hoic.co.jp/company/profile/",
+    "pass": 1
+   },
+   {
+    "quote": "3Dプリンタ",
+    "url": "https://www.hoic.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "FF/cam （株式会社牧野フライス製作所）",
+    "url": "https://www.hoic.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "CamMagic （三菱電機メカトロニクスソフトウエア株式会社）",
+    "url": "https://www.hoic.co.jp/equipment/",
+    "pass": 1
+   },
+   {
+    "quote": "・CADによる設計やCAMによる加工データ作成の基礎知識、経験",
+    "url": "https://www.hoic.co.jp/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "複合旋盤、マシニングオペレーション、一部治具・CAM設計を担当しています",
+    "url": "https://www.hoic.co.jp/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "そのために、一年後にはGコードやCAMなどの知識を身につけ、一通り操作できるようになっていたいです",
+    "url": "https://www.hoic.co.jp/recruit/about/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "まずは、メールチェック",
+    "url": "https://www.hoic.co.jp/recruit/about/",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ | 豊栄工業株式会社 - 大阪府豊中市",
+    "url": "https://www.houei-k.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 豊栄工業株式会社 - 大阪府豊中市 読み込まれました",
+    "url": "https://www.houei-k.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "弊社へのお問い合わせや見積依頼は、お電話または下記フォームよりお願いいたします",
+    "url": "https://www.houei-k.com/contact",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "豊栄工業株式会社 — ・マニシングによる小ロットの金属の部品加工に対応 ・金型設計製作 試作型～量産型まで対応 品質・納期・低コストには自信があります 小部品の金型設計製作から量産プレス加工・表面処理までを行い お客様のニーズに合った製品をお届けします",
+    "url": "https://www.houei-kanagata-puresu1616.com/",
+    "pass": 3
+   },
+   {
+    "quote": "製品／金型試作 - 株式会社豊栄工業 — 本サービスは、お客様の開発製品の試作やモデリング、および試作金型製作に関する支援を行っています。 また、コストダウンを目的としたVA / VEのご相談も承ります。",
+    "url": "https://www.hoic.co.jp/solution/prototype/",
+    "pass": 3
+   },
+   {
+    "quote": "製品加工／金型製作 - 株式会社豊栄工業 — 試作開発向け保有技術 ... 精密金属加工事業を統括しています美和と申します。 これまで、お客様の加工課題解決に多く携わって参りました。 これらの貴重な経験をもとに、お客さまと共にアイデアを重ね新しい価値の創出に取り組んで参りたいと存じます。",
+    "url": "https://www.hoic.co.jp/solution/machining/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 株式会社豊栄工業株式会社豊栄工業 | 総合金属加工・医療機器OEM・バイオプラスチックO...会社概要 - 豊栄工業株式会社会社概要 - 豊栄工業株式会社豊栄工業株式会社 ｜プラスティック成形|三重県｜多気郡豊栄工業株式会社豊栄工業株式会社 — 豊栄工業の会社概要や沿革に関する情報です。会社名: 株式会社豊栄工業. 創立: 1973年8月21日. 事業内容：精密金属部品加工.医療機器製造.金型設計製作 豊栄工業は金型設計製作、精密部品加工、医療機器製造、受託製品測定、バイオプラスチック製品製造を行い、お客様と共に、持続可能な社会に向けた新しい価値の共創を目指します。 75名（2020年10月現在） 事業内容 産業機械の設計・開発・製作 浄油装置・各種洗浄装置の開発製造・販売・メンテナンス 工場規模 土地面積3.300㎡・建物面積2.150㎡ TEL 0586-76-6111 ",
+    "url": "https://www.hoic.co.jp/company/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社豊栄工業 | 総合金属加工・医療機器OEM・バイオプラスチックO... — 豊栄工業は金型設計製作、精密部品加工、医療機器製造、受託製品測定、バイオプラスチック製品製造を行い、お客様と共に、持続可能な社会に向けた新しい価値の共創を目指します。",
+    "url": "https://www.hoic.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 豊栄工業株式会社 — 75名（2020年10月現在） 事業内容 産業機械の設計・開発・製作 浄油装置・各種洗浄装置の開発製造・販売・メンテナンス 工場規模 土地面積3.300㎡・建物面積2.150㎡ TEL 0586-76-6111 FAX 0586-76-6114 E-mail info@hoei-kogyo.co.jp 主要取引先 （株）フジキカイ、他多数 ※敬称略",
+    "url": "http://www.hoei-kogyo.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 - 豊栄工業株式会社豊栄工業株式会社 ｜プラスティック成形|三重県｜多気郡豊栄工業株式会社豊栄工業株式会社 — 会社案内 主要取引先 代表者あいさつ・社是 会社概要 歴史・沿革 製品・サービス 受注の流れ 加工製品紹介 設備紹介 第一工場（中型製品） 第二工場（大型製品・プレス品Assy） 第三工場（小型製品） 設備一覧 資材の調達から組立・印刷など、 製品製造に必要な工程を自社で一貫して行っています。 豊栄工業は、自由な研究・開発を推奨し、主体的に思考し、行動できる環境を整えています。 お客様の課題や相談を柔軟に解決し、提案できる人材を育成します。 常にチャレンジ精神を持って いつまでも走り続ける会社でありたい 私どもはお客様に信頼される会社である事を目標としております。 昭和53年の創業以来様々な製品を作らせて頂き、多くの信頼を頂いてまいりました。 会社概要 メッセージ 豊栄",
+    "url": "http://hoei-kogyo.com/about/company/",
+    "pass": 3
+   },
+   {
+    "quote": "豊栄工業株式会社 ｜プラスティック成形|三重県｜多気郡 — 資材の調達から組立・印刷など、 製品製造に必要な工程を自社で一貫して行っています。 豊栄工業は、自由な研究・開発を推奨し、主体的に思考し、行動できる環境を整えています。 お客様の課題や相談を柔軟に解決し、提案できる人材を育成します。",
+    "url": "https://houeikk.com/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 株式会社豊栄工業 — メールでのお問い合わせ 必要事項をご記入の上、下記確認ボタンを押して下さい。 ※お問い合せの内容によっては、ご連絡しかねる場合もございます。 何卒ご理解を賜わりますようお願い申し上げます。",
+    "url": "https://www.hoic.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ | 豊栄工業株式会社 - 大阪府豊中市 — 採用情報 社員の声 募集要項 よくある質問 応募フォーム お問い合わせ 豊栄工業株式会社 本社 大阪工場 〒561-0805 大阪府豊中市原田南1丁目14番2号 pin_drop TEL:06-6864-1733 phone_iphone",
+    "url": "https://www.houei-k.com/contact",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ - 豊栄工業株式会社 — 会社概要 メッセージ 豊栄工業の技術力 製品情報 プライバシーポリシー お問い合わせ 採用情報 〒491-0813 愛知県一宮市千秋町町屋字五反畑30 TEL. 0586-76-6111 FAX. 0586-76-6114",
+    "url": "http://www.hoei-kogyo.co.jp/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問合せ - 豊栄工業株式会社 — メールフォームからのお問合せ * は必須項目です。 お名前 * メールアドレス * お問合せ内容 * 興味を持たれたポイント、ご希望・質問などをお書きください。 例：「 を××までに製作する事は可能か？ 」「 をもう少し詳しく知りたい」など",
+    "url": "http://hoei-kogyo.com/contact/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "うずらフレンズ☀ on X: \"土に返る防獣ネット、愛知・新城の豊栄工業が... 土に返る防獣ネット、愛知・新城の豊栄工業が開発 撤去いらずで森林保全活動の負担軽減 シカやイノシシなどの獣害が深刻化する中、新城市の金属加工メーカー「豊栄工業」が土に返る生分解性プラスチック資材のみによる防獣ネット設備を国内で初めて ...",
+    "url": "https://x.com/Friends_quail/status/2117950587694350806",
+    "pass": 3
+   },
+   {
+    "quote": "インターモールド振興会 on X: \"【特別講演紹介】ただいま事前聴講登... 医療機器OEMを成功に導く“金属加工×金型×成形”──現場が語る参入のリアルと未来展望 株式会社豊栄工業 代表取締役副社長 美和 敬弘 氏 5月20日 (水)15:00～16:00 本講演では、医療機器OEMを成功に導くために不可欠な「金属加工・金型製作・射出成形」を ...",
+    "url": "https://x.com/intermold_jp/status/2056570456824787347",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "豊栄工業株式会社 - Facebook Mar 27, 2025 · 豊栄工業株式会社 Oct 26, 2023 令和5年防衛産業参入促進展in大阪にリキッドジェット が展示されました。 豊栄工業株式会社 Jan 1, 2023 豊栄工業株式会社 Jun 17, 2022 神戸ものづくり展示会商談会会場 リキッドジェットC+3 ...",
+    "url": "https://www.facebook.com/豊栄工業株式会社-102124035148041/",
+    "pass": 3
+   },
+   {
+    "quote": "豊栄工業株式会社 - Facebook Mar 27, 2025 · 豊栄工業株式会社. 10 likes · 23 were here. 豊栄工業は、製品や金型の製造から製作・組立など、製品製造に関わる会社です。",
+    "url": "https://www.facebook.com/p/豊栄工業株式会社-100063838968378/",
+    "pass": 3
+   },
+   {
+    "quote": "豊栄工業株式会社 | Narashino-shi Chiba - Facebook May 18, 2020 · 豊栄工業株式会社 都市ガス工事、水道工事 Construction Company Follow All Photos Mentions",
+    "url": "https://www.facebook.com/profile.php/?id=100057701138178",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社豊栄工業 - Facebook 株式会社豊栄工業",
+    "url": "https://www.facebook.com/株式会社豊栄工業-493284230811875/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.hoic.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hoic.co.jp/company/profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hoic.co.jp/solution/machining/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hoic.co.jp/company/access/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hoic.co.jp/solution/prototype/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hoic.co.jp/solution/evaluation/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hoic.co.jp/solution/bioplastic/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hoic.co.jp/equipment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hoic.co.jp/company/message/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hoic.co.jp/company/brand/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hoic.co.jp/company/value/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hoic.co.jp/recruit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hoic.co.jp/recruit/about/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.hoic.co.jp/wp/wp-content/themes/hoic/assets/images/commons/com-header-menu-solution-prototype.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.hoic.co.jp/wp/wp-content/themes/hoic/assets/images/commons/com-header-menu-solution-machining.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.hoic.co.jp/wp/wp-content/themes/hoic/assets/images/commons/com-header-menu-solution-evaluation.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.hoic.co.jp/wp/wp-content/themes/hoic/assets/images/commons/com-header-menu-solution-bioplastic.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.hoic.co.jp/wp/wp-content/themes/hoic/assets/images/commons/com-header-menu-company-profile.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.hoic.co.jp/wp/wp-content/themes/hoic/assets/images/pages/company/profile/profile-page-head-photo.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.hoic.co.jp/wp/wp-content/themes/hoic/assets/images/pages/solution/machining/machining-page-head-photo.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.hoic.co.jp/wp/wp-content/themes/hoic/assets/images/pages/solution/machining/machining-photo-5.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.hoic.co.jp/wp/wp-content/themes/hoic/assets/images/pages/solution/prototype/prototype-page-head-photo.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.hoic.co.jp/wp/wp-content/themes/hoic/assets/images/pages/solution/prototype/prototype-photo-6.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.hoic.co.jp/wp/wp-content/themes/hoic/assets/images/pages/solution/prototype/prototype-photo-7.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.hoic.co.jp/wp/wp-content/themes/hoic/assets/images/pages/solution/evaluation/evaluation-page-head-photo.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.houei-kanagata-puresu1616.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ja.nc-net.or.jp/company/53062/product/detail/264720/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://howay.com/wp/sp/tag/%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.hoei-kogyo.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.houei-k.com/contact",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "http://www.hoei-kogyo.co.jp/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Friends_quail/status/2117950587694350806",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/intermold_jp/status/2056570456824787347",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/豊栄工業株式会社-102124035148041/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/豊栄工業株式会社-100063838968378/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/profile.php/?id=100057701138178",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/株式会社豊栄工業-493284230811875/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "豊栄工業 取扱製品 試作 小ロット",
+   "results": [
+    "https://www.houei-kanagata-puresu1616.com/",
+    "https://ja.nc-net.or.jp/company/53062/product/detail/264720/",
+    "https://howay.com/wp/sp/tag/小ロット/",
+    "https://www.hoic.co.jp/solution/prototype/",
+    "https://www.hoic.co.jp/solution/machining/",
+    "https://ja.nc-net.or.jp/company/53062/product/detail/59543/",
+    "https://houei.net/試作型"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "豊栄工業 会社概要 事業内容",
+   "results": [
+    "https://www.hoic.co.jp/company/profile/",
+    "https://www.hoic.co.jp/",
+    "http://www.hoei-kogyo.co.jp/about/",
+    "http://hoei-kogyo.com/about/company/",
+    "https://houeikk.com/",
+    "http://www.hoei-kogyo.co.jp/",
+    "http://hoei-kogyo.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "豊栄工業 お問い合わせ メール",
+   "results": [
+    "https://www.hoic.co.jp/contact/",
+    "https://www.houei-k.com/contact",
+    "http://www.hoei-kogyo.co.jp/contact/",
+    "http://hoei-kogyo.com/contact/",
+    "https://houeikougyo.jp/contact/thanks",
+    "https://www.houei-i.com/contact",
+    "https://houeikk.com/contact/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 豊栄工業",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com 豊栄工業",
+   "results": [
+    "https://x.com/Friends_quail/status/2117950587694350806",
+    "https://x.com/intermold_jp/status/2056570456824787347",
+    "https://x.com/HOUEI_NEWS",
+    "https://x.com/gutty_oil",
+    "https://x.com/HOUEI_official",
+    "https://x.com/Tokimekinosan",
+    "https://x.com/hoei999"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 豊栄工業",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 豊栄工業",
+   "results": [
+    "https://www.facebook.com/豊栄工業株式会社-102124035148041/",
+    "https://www.facebook.com/p/豊栄工業株式会社-100063838968378/",
+    "https://www.facebook.com/profile.php/?id=100057701138178",
+    "https://www.facebook.com/株式会社豊栄工業-493284230811875/",
+    "https://www.facebook.com/豊栄工業株式会社-1375960639129665/",
+    "https://www.facebook.com/houeikinzoku1204/",
+    "https://www.facebook.com/houeikinzoku1204/photos/豊栄金属工業は小物の板金加工メーカーとして58年の歴史を持ち弱電気及び自動車など様々な分野の部品を製造しております今日では1個から100万個の小物また大物のご注/248562479191680/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "豊栄工業 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.hoic.co.jp/company/message/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://www.hoic.co.jp/company/profile/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.com/we_are_shinei",
+    "http://hoei-kogyo.com/about/greeting/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "豊栄工業 X 投稿",
+   "results": [
+    "https://www.houei-i.com/blog",
+    "https://www.hoic.co.jp/news/",
+    "https://www.hoei-kk.co.jp/",
+    "https://www.hoic.co.jp/",
+    "http://hoei-kogyo.com/",
+    "https://x.com/hashtag/豊栄産業",
+    "https://x.com/hoei999"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式13頁／PDF・画像12件／外部12頁・検索9回）"
+ }
+}

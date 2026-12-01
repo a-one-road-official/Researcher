@@ -1,0 +1,1330 @@
+{
+ "name": "Sensoteq",
+ "aliases": [],
+ "context": "旧営業リスト｜既存設備に追加できる軽量IoT｜AI送信済み",
+ "researched_at": "2026-12-01T13:26:14.138335+00:00",
+ "official_url": "https://www.sensoteq.com/",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$971,000",
+    "url": "https://prospeo.io/c/sensoteq-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "$3,900,000",
+    "url": "https://prospeo.io/c/sensoteq-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Ormeau Business Park, Belfast, Antrim BT7 2JA, GB",
+    "url": "https://prospeo.io/c/sensoteq-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2016",
+    "url": "https://prospeo.io/c/sensoteq-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Wireless Sensor Solutions for Predictive Maintenance",
+    "url": "https://www.sensoteq.com/",
+    "pass": 1
+   },
+   {
+    "quote": "At Sensoteq, we specialise in wireless sensor solutions for remote machine health monitoring. Our technology enables predictive maintenance of industrial applications, preventing costly downtime and increasing efficiency.",
+    "url": "https://www.sensoteq.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our cloud platform allows for real-time data analysis, providing you with the information you need to make informed decisions.",
+    "url": "https://www.sensoteq.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our team of experts provides data science acceleration, allowing you to gain insights and optimise your operations.",
+    "url": "https://www.sensoteq.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We are committed to providing full customer experience service, ensuring that you receive the support you need to make the most out of our technology.",
+    "url": "https://www.sensoteq.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"We use the Kappa X for all our wireless vibration applications. Great fmax at 10kHz for those high frequency problems. Short term data collected every minute, works well on batch processes but also detailed root cause analysis when fault finding. Reliable product with excellent battery life and good range from the gateway to sensor. Highly recommended.\"",
+    "url": "https://www.sensoteq.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Optimising vehicle assembly lines and enhanced production quality in the automotive industry",
+    "url": "https://www.sensoteq.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Improving equipment reliability and safety in the challenging environments of mining and aggregate processing",
+    "url": "https://www.sensoteq.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Ensuring precision and compliance in critical pharmaceutical manufacturing processes",
+    "url": "https://www.sensoteq.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Enhance productivity and reduce downtime on diverse manufacturing floors",
+    "url": "https://www.sensoteq.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Predictive Maintenance",
+    "url": "https://www.sensoteq.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Integrated AI-driven predictive maintenance algorithms identify potential issues before they lead to failures, allowing businesses to schedule maintenance at optimal times, minimising costs and maximising uptime.",
+    "url": "https://www.sensoteq.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "All of our licensed professionals have been carefully selected and rigorously trained, ensuring that you receive the best experience. When you choose to work with us, know that you are consistently choosing quality and excellence. Contact us to learn more.",
+    "url": "https://www.sensoteq.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Sensoteq offers advanced wireless sensors that are quick to install and maintain, eliminating the need for complex wiring systems. This makes condition monitoring more flexible, cost-effective, and suitable for industries with hard-to-reach or remote equipment, improving overall operational efficiency.",
+    "url": "https://www.sensoteq.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "We use a sub-1GHz wireless communication protocol, which ensures extended range and reliable signal penetration through obstacles, reduces interference from other wireless devices and lowers power consumption for longer sensor battery life. The result is stable, real-time data transmission that enables timely analysis and quick decision-making in large or complex industrial environments.",
+    "url": "https://www.sensoteq.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Sensoteq’s sensors are designed to monitor high-frequency vibration data up to 10kHz FMax, providing industry-leading precision in detecting early signs of machinery wear, imbalance, and misalignment. This capability ensures that even subtle issues are identified before they escalate, enhancing reliability and reducing unplanned downtime.",
+    "url": "https://www.sensoteq.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Sensoteq’s products are built for top safety and reliability, featuring ATEX and IECEX Zone 0 ratings for hazardous environments, a NEMA Type 4 rating for protection against dust and water, and compliance with IEC61010 standards for rigorous safety and performance. These certifications ensure our sensors are durable and reliable across various industrial applications.",
+    "url": "https://www.sensoteq.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Founded in 2016 by two highly experienced innovators, Alan McCall and Idir Boudaoud, Sensoteq is the product of 50 years of combined expertise in new product development in sensing systems for the automotive industry. Together, Alan and Idir saw a unique opportunity to bring to market wireless sensing technologies suitable for application in heavy duty industrial environments.",
+    "url": "https://www.sensoteq.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Sensoteq is a market leader in industrial wireless sensing for condition monitoring, promoting a highly innovative and boundaryless ethos founded upon 50 years of new product development expertise in electronics engineering.",
+    "url": "https://www.sensoteq.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We design and manufacture low-powered wireless sensors for remote machine health monitoring, providing continuous measurements of critical parameters on high wear components in a wide-range of industrial applications.",
+    "url": "https://www.sensoteq.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Headquartered in Belfast, Northern Ireland, we have a world class team of technical engineers. Our products are designed and built in the UK, and tried and tested around the globe.",
+    "url": "https://www.sensoteq.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Our solutions promote safer workplaces while ensuring machine longevity and reducing energy wastage and unplanned downtime, helping to make our world more sustainable.",
+    "url": "https://www.sensoteq.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "From seasoned engineers to creative minds driving product design, our collaborative spirit fuels the cutting-edge solutions we provide. United by a shared commitment to excellence, our team is at the heart of Sensoteq's mission to revolutionise the world of reliability technology.",
+    "url": "https://www.sensoteq.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Our values form the foundation of our identity, steering our actions and decisions. They encapsulate our dedication to excellence, continuous improvement, and the shared pursuit of victories that define our dynamic and forward-thinking organisation.",
+    "url": "https://www.sensoteq.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We set the standard in every task we undertake. We pioneer reliability. We innovate and set new industry standards. We are uncompromising in product quality. We satisfy our customers. We take pride and ownership in our work. ​",
+    "url": "https://www.sensoteq.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "When it comes to our goals we think big. We set a plan and execute it. If we meet roadblocks, we find new ways to move forward. We are not afraid to fail, but learn and progress from our mistakes. We share knowledge so that together we can achieve big things!​",
+    "url": "https://www.sensoteq.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Through strengthening the operational performance of our clients, we help them to ensure future viability and competitiveness while continuously improving productivity through initiatives such as automation and digitalisation across their production environments.",
+    "url": "https://www.sensoteq.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "By ensuring machines run efficiently, we help to minimise our collective impact on the environment, preventing hazardous and costly failure incidentsby monitoring the heartbeat of industrial machines.",
+    "url": "https://www.sensoteq.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Sensoteq intertwines innovation with environmental responsibility. With a keen focus on reducing our carbon footprint and promoting ethical sourcing, Sensoteq strives to contribute positively to the planet. Our sustainability initiatives extend beyond compliance, embodying a holistic approach that reflects our dedication to a greener future.",
+    "url": "https://www.sensoteq.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Based in Belfast, we're a team of multi-disciplinary engineers and sales professionals with a customer footprint that spans over 20 countries and 5 continents globally, including some of the biggest household names & fortune 500 automotive and pharmaceutical companies.",
+    "url": "https://www.sensoteq.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We take pride in fostering a vibrant and inclusive workplace culture that empowers our employees to thrive both personally and professionally. Our commitment to creating a positive and supportive environment is reflected in the comprehensive range of benefits we offer to our dedicated team.",
+    "url": "https://www.sensoteq.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Recognising the diverse needs of our employees, we embrace a flexible and hybrid working policy. We believe that a healthy work-life balance is essential for personal well-being and enhanced productivity. This flexibility allows our employees to manage their time effectively and achieve a harmonious blend of work and personal commitments.",
+    "url": "https://www.sensoteq.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Your well-being is our priority. Sensoteq provides comprehensive private health cover and life assurance to all employees, which will bring security and peace of mind to you and your family. We understand the importance of a healthy workforce and are committed to supporting your overall wellness.",
+    "url": "https://www.sensoteq.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We believe in continuous learning and development for everyone. Sensoteq invests in the development of our employees by providing training opportunities and resources. Our goal is to empower you with the skills and knowledge needed to succeed in your current role and towards career progression.",
+    "url": "https://www.sensoteq.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We offer free off-street city centre parking that can also be used during weekends, providing a convenient and secure parking solution for our employees.",
+    "url": "https://www.sensoteq.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Step into a thriving community at Sensoteq as we showcase initiatives that extend beyond the professional realm, prioritising employee well-being, fostering professional growth, and cultivating a positive, inclusive environment for all.",
+    "url": "https://www.sensoteq.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Meet the people behind the innovation and get a glimpse of our day-to-day life. Our videos showcase the heart of Sensoteq – our passionate employees. See how we work, grow, and make an impact every day.",
+    "url": "https://www.sensoteq.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Sensoteq's Diverse Global Team! 🌎 | Interviewing Our Multilingual Employees",
+    "url": "https://www.sensoteq.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Sensoteq Founders' Vision for a more Sustainable Industrial World | Wireless Predictive Maintenance",
+    "url": "https://www.sensoteq.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Our Recruitment Privacy Notice",
+    "url": "https://www.sensoteq.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Ensuring Precision and Compliance in Pharmaceuticals",
+    "url": "https://www.sensoteq.com/solutions/pharmaceutical",
+    "pass": 1
+   },
+   {
+    "quote": "Sensoteq’s ATEX-approved sensors ensure safe operation in potentially explosive environments, helping pharmaceutical plants meet strict regulatory and safety requirements.",
+    "url": "https://www.sensoteq.com/solutions/pharmaceutical",
+    "pass": 1
+   },
+   {
+    "quote": "Product Quality Assurance",
+    "url": "https://www.sensoteq.com/solutions/pharmaceutical",
+    "pass": 1
+   },
+   {
+    "quote": "Real-time monitoring of critical equipment, such as mixers, pumps, and conveyors, ensures consistent performance and reduces the risk of contamination or production errors, maintaining high product quality standards.",
+    "url": "https://www.sensoteq.com/solutions/pharmaceutical",
+    "pass": 1
+   },
+   {
+    "quote": "By providing predictive maintenance insights, our solutions help detect equipment issues early, preventing unexpected breakdowns and minimising costly downtime during pharmaceutical production.",
+    "url": "https://www.sensoteq.com/solutions/pharmaceutical",
+    "pass": 1
+   },
+   {
+    "quote": "With real-time data and predictive analytics, maintenance can be scheduled proactively and only when necessary, reducing unnecessary interventions and improving plant efficiency.",
+    "url": "https://www.sensoteq.com/solutions/pharmaceutical",
+    "pass": 1
+   },
+   {
+    "quote": "Sensoteq’s wireless sensors are designed to operate safely in sensitive environments, reducing the need for physical inspections and improving overall safety for workers in pharmaceutical plants.",
+    "url": "https://www.sensoteq.com/solutions/pharmaceutical",
+    "pass": 1
+   },
+   {
+    "quote": "Products & Technology",
+    "url": "https://www.sensoteq.com/solutions/pharmaceutical",
+    "pass": 1
+   },
+   {
+    "quote": "Remotely monitor various parameters such as vibration and temperature with high precision to deliver real-time data",
+    "url": "https://www.sensoteq.com/solutions/pharmaceutical",
+    "pass": 1
+   },
+   {
+    "quote": "Leverage predictive analytics to forecast maintenance needs and avoid unexpected downtime",
+    "url": "https://www.sensoteq.com/solutions/pharmaceutical",
+    "pass": 1
+   },
+   {
+    "quote": "Instant insights into the health of your assets in a practical kit with sensors and tablet. No gateway necessary",
+    "url": "https://www.sensoteq.com/solutions/pharmaceutical",
+    "pass": 1
+   },
+   {
+    "quote": "Sensoteq’s real-time monitoring and predictive analytics help detect potential equipment failures early, reducing unexpected downtime and keeping production lines running smoothly.",
+    "url": "https://www.sensoteq.com/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Enhanced Production Quality",
+    "url": "https://www.sensoteq.com/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Continuous monitoring ensures that machinery operates within optimal parameters, preventing deviations that could affect product quality and consistency.",
+    "url": "https://www.sensoteq.com/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Predictive maintenance insights enable precise scheduling of repairs and replacements, avoiding unnecessary maintenance and reducing overall maintenance costs.",
+    "url": "https://www.sensoteq.com/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Detailed data on equipment performance allows for better process optimisation and resource management, improving overall operational efficiency and productivity in manufacturing facilities.",
+    "url": "https://www.sensoteq.com/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Products & Technology",
+    "url": "https://www.sensoteq.com/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Remotely monitor various parameters such as vibration and temperature with high precision to deliver real-time data",
+    "url": "https://www.sensoteq.com/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Leverage predictive analytics to forecast maintenance needs and avoid unexpected downtime",
+    "url": "https://www.sensoteq.com/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Instant insights into the health of your assets in a practical kit with sensors and tablet. No gateway necessary",
+    "url": "https://www.sensoteq.com/solutions/manufacturing",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Sensoteq | Wireless Industrial Sensing Solutions",
+    "url": "https://www.sensoteq.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Remote Machine Health Monitoring for Industrial Applications",
+    "url": "https://www.sensoteq.com/",
+    "pass": 1
+   },
+   {
+    "quote": "At Sensoteq, we specialise in wireless sensor solutions for remote machine health monitoring. Our technology enables predictive maintenance of industrial applications, preventing costly downtime and increasing efficiency.",
+    "url": "https://www.sensoteq.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our wireless sensor solutions can be applied to a variety of industrial applications, making them versatile and adaptable to your specific needs.",
+    "url": "https://www.sensoteq.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Applications",
+    "url": "https://www.sensoteq.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Optimising vehicle assembly lines and enhanced production quality in the automotive industry",
+    "url": "https://www.sensoteq.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Ensuring precision and compliance in critical pharmaceutical manufacturing processes",
+    "url": "https://www.sensoteq.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Enhance productivity and reduce downtime on diverse manufacturing floors",
+    "url": "https://www.sensoteq.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "We use a sub-1GHz wireless communication protocol, which ensures extended range and reliable signal penetration through obstacles, reduces interference from other wireless devices and lowers power consumption for longer sensor battery life. The result is stable, real-time data transmission that enables timely analysis and quick decision-making in large or complex industrial environments.",
+    "url": "https://www.sensoteq.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Sensoteq’s products are built for top safety and reliability, featuring ATEX and IECEX Zone 0 ratings for hazardous environments, a NEMA Type 4 rating for protection against dust and water, and compliance with IEC61010 standards for rigorous safety and performance. These certifications ensure our sensors are durable and reliable across various industrial applications.",
+    "url": "https://www.sensoteq.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Founded in 2016 by two highly experienced innovators, Alan McCall and Idir Boudaoud, Sensoteq is the product of 50 years of combined expertise in new product development in sensing systems for the automotive industry. Together, Alan and Idir saw a unique opportunity to bring to market wireless sensing technologies suitable for application in heavy duty industrial environments.",
+    "url": "https://www.sensoteq.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Sensoteq is a market leader in industrial wireless sensing for condition monitoring, promoting a highly innovative and boundaryless ethos founded upon 50 years of new product development expertise in electronics engineering.",
+    "url": "https://www.sensoteq.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We design and manufacture low-powered wireless sensors for remote machine health monitoring, providing continuous measurements of critical parameters on high wear components in a wide-range of industrial applications.",
+    "url": "https://www.sensoteq.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "By ensuring machines run efficiently, we help to minimise our collective impact on the environment, preventing hazardous and costly failure incidentsby monitoring the heartbeat of industrial machines.",
+    "url": "https://www.sensoteq.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Based in Belfast, we're a team of multi-disciplinary engineers and sales professionals with a customer footprint that spans over 20 countries and 5 continents globally, including some of the biggest household names & fortune 500 automotive and pharmaceutical companies.",
+    "url": "https://www.sensoteq.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Sensoteq Founders' Vision for a more Sustainable Industrial World | Wireless Predictive Maintenance",
+    "url": "https://www.sensoteq.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Sensoteq’s ATEX-approved sensors ensure safe operation in potentially explosive environments, helping pharmaceutical plants meet strict regulatory and safety requirements.",
+    "url": "https://www.sensoteq.com/solutions/pharmaceutical",
+    "pass": 1
+   },
+   {
+    "quote": "With real-time data and predictive analytics, maintenance can be scheduled proactively and only when necessary, reducing unnecessary interventions and improving plant efficiency.",
+    "url": "https://www.sensoteq.com/solutions/pharmaceutical",
+    "pass": 1
+   },
+   {
+    "quote": "Sensoteq’s wireless sensors are designed to operate safely in sensitive environments, reducing the need for physical inspections and improving overall safety for workers in pharmaceutical plants.",
+    "url": "https://www.sensoteq.com/solutions/pharmaceutical",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Condition Monitoring | Sensoteq",
+    "url": "https://www.sensoteq.com/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Transforming Manufacturing Efficiency with Condition Monitoring",
+    "url": "https://www.sensoteq.com/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Sensoteq’s real-time monitoring and predictive analytics help detect potential equipment failures early, reducing unexpected downtime and keeping production lines running smoothly.",
+    "url": "https://www.sensoteq.com/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "By identifying and addressing issues before they escalate, Sensoteq’s solutions help extend the lifespan of critical manufacturing equipment, leading to long-term savings on capital expenditures.",
+    "url": "https://www.sensoteq.com/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Detailed data on equipment performance allows for better process optimisation and resource management, improving overall operational efficiency and productivity in manufacturing facilities.",
+    "url": "https://www.sensoteq.com/solutions/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "did exactly that when producing their range of machine monitoring equipment for materials handling, mining, and other industrial sectors.",
+    "url": "https://www.innovateni.com/case-studies/sensoteq-innovate-their-way-success",
+    "pass": 3
+   },
+   {
+    "quote": "‘We had discussions with people from the manufacturing industry: managers, operators, engineers, to understand their issues, and what would make their life easier.’",
+    "url": "https://www.innovateni.com/case-studies/sensoteq-innovate-their-way-success",
+    "pass": 3
+   },
+   {
+    "quote": "(IIoT) – where industrial devices and computers are linked allowing for data collection and analysis -",
+    "url": "https://www.innovateni.com/case-studies/sensoteq-innovate-their-way-success",
+    "pass": 3
+   },
+   {
+    "quote": "Sensoteq is a market leader in industrial wireless sensing for condition monitoring, specialising in wireless sensor solutions for remote machine health monitoring. Their technology enables predictive maintenance of industrial applications.",
+    "url": "https://getlatka.com/companies/sensoteq.com",
+    "pass": 3
+   },
+   {
+    "quote": "Appliances, Electrical, and Electronics Manufacturing",
+    "url": "https://prospeo.io/c/sensoteq-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Our industry leading solutions make your machines work smarter, preventing energy wastage and ensuring machine longevity, even in the harshest of industrial environments.",
+    "url": "https://prospeo.io/c/sensoteq-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Sensoteq provides advanced wireless condition monitoring technologies for IIOT fault diagnosis and predictive maintenance. Designed and manufactured in the UK, our systems are deployed across high-volume industrial applications worldwide. Our vision is to provide the world's best machine reliability solutions, making costly downtime incidents a thing of the past.",
+    "url": "https://prospeo.io/c/sensoteq-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Advanced Manufacturing",
+    "url": "https://pitchbook.com/profiles/company/232519-33",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "All of our licensed professionals have been carefully selected and rigorously trained, ensuring that you receive the best experience. When you choose to work with us, know that you are consistently choosing quality and excellence. Contact us to learn more.",
+    "url": "https://www.sensoteq.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Does Sensoteq sound like the place for you? We're continuously seeking new talent, so even if you don't see the specific job title you're seeking, we encourage you to reach out. Click below or email",
+    "url": "https://www.sensoteq.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Receive alerts by text message or e-mail when critical parameters are exceeded – allowing you to take corrective action before a major failure or health and safety incident.",
+    "url": "https://prospeo.io/c/sensoteq-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/sensoteq-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/232519-33",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Sustainability is an integral part of our company purpose. This means having a positive impact on society and reducing negative impacts of business operations.",
+    "url": "https://www.sensoteq.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Based in Belfast, we're a team of multi-disciplinary engineers and sales professionals with a customer footprint that spans over 20 countries and 5 continents globally, including some of the biggest household names & fortune 500 automotive and pharmaceutical companies.",
+    "url": "https://www.sensoteq.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We take pride in fostering a vibrant and inclusive workplace culture that empowers our employees to thrive both personally and professionally. Our commitment to creating a positive and supportive environment is reflected in the comprehensive range of benefits we offer to our dedicated team.",
+    "url": "https://www.sensoteq.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Recognising the diverse needs of our employees, we embrace a flexible and hybrid working policy. We believe that a healthy work-life balance is essential for personal well-being and enhanced productivity. This flexibility allows our employees to manage their time effectively and achieve a harmonious blend of work and personal commitments.",
+    "url": "https://www.sensoteq.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Your well-being is our priority. Sensoteq provides comprehensive private health cover and life assurance to all employees, which will bring security and peace of mind to you and your family. We understand the importance of a healthy workforce and are committed to supporting your overall wellness.",
+    "url": "https://www.sensoteq.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We are committed to encouraging our employees to maintain a healthy work-life balance. We know that specific milestones within your family are an important and an exciting time and we want to support our employees that will be taking Adoption, Maternity, and Paternity leave with our enhanced parental leave pay scheme.",
+    "url": "https://www.sensoteq.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We believe in continuous learning and development for everyone. Sensoteq invests in the development of our employees by providing training opportunities and resources. Our goal is to empower you with the skills and knowledge needed to succeed in your current role and towards career progression.",
+    "url": "https://www.sensoteq.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We are committed to recognising and rewarding our employees for their exceptional efforts, valuable contributions and the positive impact that they bring to our company. Our bonus scheme is designed to acknowledge outstanding performance and hard work demonstrated by our employees.",
+    "url": "https://www.sensoteq.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "As part of our commitment to sustainability and employee well-being, we offer a cycle scheme that encourage eco-friendly commuting. Additionally, our employees benefit from exclusive discounts, including free eye testing and car insurance savings.",
+    "url": "https://www.sensoteq.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "We offer free off-street city centre parking that can also be used during weekends, providing a convenient and secure parking solution for our employees.",
+    "url": "https://www.sensoteq.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Our team members share their unique experiences and perspectives on what makes Sensoteq a remarkable place to work. Join us as we showcase the vibrant narratives that contribute to our dynamic and innovative culture, shaping the success of our company.",
+    "url": "https://www.sensoteq.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Meet the people behind the innovation and get a glimpse of our day-to-day life. Our videos showcase the heart of Sensoteq – our passionate employees. See how we work, grow, and make an impact every day.",
+    "url": "https://www.sensoteq.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Sensoteq's Diverse Global Team! 🌎 | Interviewing Our Multilingual Employees",
+    "url": "https://www.sensoteq.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": ". The company says initial validation and feedback were a vital part of the process:",
+    "url": "https://www.innovateni.com/case-studies/sensoteq-innovate-their-way-success",
+    "pass": 3
+   },
+   {
+    "quote": "Sensoteq Revenue 2025: $12.4M Est.",
+    "url": "https://getlatka.com/companies/sensoteq.com",
+    "pass": 3
+   },
+   {
+    "quote": "Sensoteq has not published its revenue. Growjo puts it at about $12.4M a year (September 2025).",
+    "url": "https://getlatka.com/companies/sensoteq.com",
+    "pass": 3
+   },
+   {
+    "quote": ", state no revenue: smaller UK companies may leave the profit and loss account out of the accounts they file.",
+    "url": "https://getlatka.com/companies/sensoteq.com",
+    "pass": 3
+   },
+   {
+    "quote": "Sensoteq has 58 employees (September 2025, LinkedIn).",
+    "url": "https://getlatka.com/companies/sensoteq.com",
+    "pass": 3
+   },
+   {
+    "quote": "What is Sensoteq's revenue?",
+    "url": "https://getlatka.com/companies/sensoteq.com",
+    "pass": 3
+   },
+   {
+    "quote": "Growjo estimates Sensoteq's revenue at about",
+    "url": "https://getlatka.com/companies/sensoteq.com",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Sensoteq have?",
+    "url": "https://getlatka.com/companies/sensoteq.com",
+    "pass": 3
+   },
+   {
+    "quote": "employees as of September 2025, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/sensoteq.com",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/sensoteq.com",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/sensoteq.com",
+    "pass": 3
+   },
+   {
+    "quote": "Sensoteq Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/sensoteq-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Sensoteq",
+    "url": "https://prospeo.io/c/sensoteq-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/sensoteq-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/sensoteq-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/sensoteq-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Sensoteq?",
+    "url": "https://prospeo.io/c/sensoteq-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Sensoteq generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/sensoteq-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/sensoteq-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/sensoteq-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Sensoteq have?",
+    "url": "https://prospeo.io/c/sensoteq-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/sensoteq-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/232519-33",
+    "pass": 3
+   },
+   {
+    "quote": "Sensoteq has 58 total employees.",
+    "url": "https://pitchbook.com/profiles/company/232519-33",
+    "pass": 3
+   },
+   {
+    "quote": "What is Sensoteq’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/232519-33",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Sensoteq is",
+    "url": "https://pitchbook.com/profiles/company/232519-33",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Sensoteq、骨材向けワイヤレス状態監視でOEM連携を拡大",
+    "url": "https://www.indexbox.io/ja/blog/sensoteq-wireless-condition-monitoring-for-quarries-and-aggregates/",
+    "pass": 3
+   },
+   {
+    "quote": "同社はエンドユーザーに直接販売する一方、業界の主要企業とのOEMチャネルを通じても広く事業を展開しています",
+    "url": "https://www.indexbox.io/ja/blog/sensoteq-wireless-condition-monitoring-for-quarries-and-aggregates/",
+    "pass": 3
+   },
+   {
+    "quote": "OEMは初回販売にとどまらず、資産のライフサイクル全体で付加価値を加えようとしています",
+    "url": "https://www.indexbox.io/ja/blog/sensoteq-wireless-condition-monitoring-for-quarries-and-aggregates/",
+    "pass": 3
+   },
+   {
+    "quote": "Boudaoud氏は、OEMは納品後も長く顧客を支援したいと考えており、状態監視によって現場での性能を可視化し、進行中の問題を早期に特定して保全をより効果的に計画できると述べました",
+    "url": "https://www.indexbox.io/ja/blog/sensoteq-wireless-condition-monitoring-for-quarries-and-aggregates/",
+    "pass": 3
+   },
+   {
+    "quote": "OEMが年間に製造するスクリーンは数百台かもしれませんが、世界中では数万台の機械がすでに稼働しています",
+    "url": "https://www.indexbox.io/ja/blog/sensoteq-wireless-condition-monitoring-for-quarries-and-aggregates/",
+    "pass": 3
+   },
+   {
+    "quote": "Sensoteqにとって、OEMを通じた事業は予測可能な生産量をもたらし、既存の保有設備全体における後付けの機会への扉を開きます",
+    "url": "https://www.indexbox.io/ja/blog/sensoteq-wireless-condition-monitoring-for-quarries-and-aggregates/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "：鉱山機械メーカー、部品・摩耗部品サプライヤー、販売代理店・ディーラー、鉱山会社および採石場運営者、建設会社およびアスファルトプラント、保守・修理サービス事業者",
+    "url": "https://www.indexbox.io/ja/blog/sensoteq-wireless-condition-monitoring-for-quarries-and-aggregates/",
+    "pass": 3
+   },
+   {
+    "quote": "世界全体に加え、本レポートが対象とする50か国・地域すべてを個別に取り上げます：アメリカ合衆国、中国、日本、ドイツ、イギリス、フランス、ブラジル、イタリア、ロシア、インド、カナダ、オーストラリア、韓国、スペイン、メキシコ、インドネシア、オランダ、トルコ、サウジアラビア、スイス、スウェーデン、ナイジェリア、ポーランド、ベルギー、アルゼンチン、ノルウェー、オーストリア、タイ、アラブ首長国連邦、コロンビア、デンマーク、南アフリカ、マレーシア、イスラエル、シンガポール、エジプト、フィリピン、フィンランド、チリ、アイルランド、パキスタン、ギリシャ、ポルトガル、カザフスタン、アルジェリア、チェコ、カタール、ペルー、ルーマニア、ベトナム",
+    "url": "https://www.indexbox.io/ja/blog/sensoteq-wireless-condition-monitoring-for-quarries-and-aggregates/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Sensoteqの状態監視：骨材向け予知保全 - ニュースと統計 — IndexBox — Nov 16, 2026 · Sensoteqのワイヤレス状態監視センサーと診断プラットフォームは、採石場や骨材事業者が故障を早期に検知し、計画外停止を削減し、資産寿命を延ばすことを支援します。 OEM統合と後付けの可能性も拡大しています。",
+    "url": "https://www.indexbox.io/ja/blog/sensoteq-wireless-condition-monitoring-for-quarries-and-aggregates/",
+    "pass": 3
+   },
+   {
+    "quote": "Sensoteq | Wireless Industrial Sensing Solutions — At Sensoteq, we specialise in wireless sensor solutions for remote machine health monitoring. Our technology enables predictive maintenance of industrial applications, preventing costly downtime and increasing efficiency.",
+    "url": "https://www.sensoteq.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Sensoteq Install」をApp Storeで温度モニタ | SensitechSensoteqの資金調達・投資家情報 | 海外スタートアップ | FIRST CVCSolutions | Sensoteq日本導入が決定したホンダ「インテグラ Type S」最速試乗 シビック Ty... — The Sensoteq Install app will guide you through the short process of installing our range of sensors and gateways. The wizard will capture all the required photos and information needed for a successful installation and subsequent analysis of measu",
+    "url": "https://apps.apple.com/jp/app/sensoteq-install/id1608620418",
+    "pass": 3
+   },
+   {
+    "quote": "Sensoteqの資金調達・投資家情報 | 海外スタートアップ | FIRST CVC — 海外スタートアップSensoteqの企業プロフィール。 Sensoteqは2016年にAlan McCallとIdir Boudaoudが創業した、北アイルランドのベルファストに本社を置く企業である。",
+    "url": "https://www.firstcvc.jp/global/sensoteq.com",
+    "pass": 3
+   },
+   {
+    "quote": "Solutions | Sensoteq — From monitoring a single machine to overseeing an entire operation, Sensoteq’s solutions are built to scale with your business needs. Our platform allows for easy expansion, accommodating additional assets as your operations grow.",
+    "url": "https://www.sensoteq.com/solutions",
+    "pass": 3
+   },
+   {
+    "quote": "Locations - Sensoteq — Explore our worldwide network and find your nearest Sensoteq hub for personalised assistance. Our global presence ensures seamless service and dedicated support for our industrial IoT solutions.",
+    "url": "https://www.sensoteq.com/locations",
+    "pass": 3
+   },
+   {
+    "quote": "Industries - Sensoteq — Sensoteq stands as a versatile leader, delivering cutting-edge condition monitoring solutions across a spectrum of industries.",
+    "url": "https://www.sensoteq.com/industries",
+    "pass": 3
+   },
+   {
+    "quote": "Products - Sensoteq — Remote health diagnostics tool allowing for both manual and automatic analysis from anywhere in the world.",
+    "url": "https://www.sensoteq.com/products",
+    "pass": 3
+   },
+   {
+    "quote": "All Products - Sensoteq — Elevate your machinery assessment capabilities with Chi - the ultimate companion for technicians, installers, and manufacturers, offering instant feedback on machine efficiency and health.",
+    "url": "https://www.sensoteq.com/category/all-products",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies - Sensoteq — From construction to pharmaceuticals, automotive, and mineral processing, Sensoteq's innovative technology equips businesses with the tools needed to maintain quality, reliability, and efficiency.",
+    "url": "https://www.sensoteq.com/blog/categories/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies 2/0 - sensoteq.com — From construction to pharmaceuticals, automotive, and mineral processing, Sensoteq's innovative technology equips businesses with the tools needed to maintain quality, reliability, and efficiency.",
+    "url": "https://www.sensoteq.com/blog/categories/case-studies/page/2",
+    "pass": 3
+   },
+   {
+    "quote": "Sensoteq innovate their way to success | Innovate NISensotech Case Study | SparkleoSensoteq Customers - CB InsightsKAPPA X Case Study: Preventing Catastrophic Failure and ...Sensoteq Wireless Sensor Installation - ctconline.com — Belfast-based company Sensoteq did exactly that when producing their range of machine monitoring equipment for materials handling, mining, and other industrial sectors. S",
+    "url": "https://www.innovateni.com/case-studies/sensoteq-innovate-their-way-success",
+    "pass": 3
+   },
+   {
+    "quote": "Sensoteq Customers - CB Insights — Waites serves sectors that use industrial equipment, such as manufacturing and processing industries, by providing predictive maintenance solutions. It was founded in 2006 and is based in Covington, Kentucky.",
+    "url": "https://www.cbinsights.com/company/sensoteq/customers",
+    "pass": 3
+   },
+   {
+    "quote": "KAPPA X Case Study: Preventing Catastrophic Failure and ... — Jan 16, 2024 · To avoid a complete failure that would halt power generation, the plant implemented continuous monitoring using Sensoteq’s KAPPA X wireless vibration sensor from LUDECA on one of the recirculation pumps.",
+    "url": "https://ludeca.com/blog/condition-monitoring-2/11620/preventing-catastrophic-failure-and-costly-replacement-at-a-power-plant/",
+    "pass": 3
+   },
+   {
+    "quote": "Sensoteq Revenue 2025: $12.4M Est. - getlatka.com — Nov 19, 2026 · Sensoteq has not published its revenue. Growjo puts it at about $12.4M a year (September 2025). Sensoteq's accounts for the fiscal year ending Mar 2026, filed with UK Companies House, state no revenue: smaller UK companies may leave the profit and loss account out of the accounts they file.",
+    "url": "https://getlatka.com/companies/sensoteq.com",
+    "pass": 3
+   },
+   {
+    "quote": "Sensoteq Revenue, Funding & Valuation - prospeo.io — Sensoteq has revenue of $56,300,000, estimated valuation of $180,200,000, $3,900,000 in total funding. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/sensoteq-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Sensoteq – Business Snapshot & Rival Analysis – 2026 — Discover Sensoteq's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/sensoteqcom",
+    "pass": 3
+   },
+   {
+    "quote": "Sensoteq 2026 Company Profile: Valuation, Funding & Investors ...Sensoteq - 2026 Company Profile, Funding & Investors | The ...Sensoteq - 2026 Company Profile, Team, Funding, Competitors ...Sensoteq - 2026 Company Profile, Team, Funding & Competitors ... — Information on valuation, funding, cap tables, investors, and executives for Sensoteq. Use the PitchBook Platform to explore the full profile. ",
+    "url": "https://pitchbook.com/profiles/company/232519-33",
+    "pass": 3
+   },
+   {
+    "quote": "Sensoteq - 2026 Company Profile, Funding & Investors | The ... — Sensoteq is an Industrial Goods & Manufacturing company based in Belfast, United Kingdom, founded in 2016. It has raised $5.6M across 6 funding rounds.",
+    "url": "https://www.thecompanycheck.com/company/b/sensoteq/eibguqry19krs0ivx",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Sensoteq | smart sensing solutions on X: \"Thank you to our ... Sensoteq | smart sensing solutions on X: \"Thank you to our loyal customers, distributors, supporters and employees for an amazing 4 years in business. Here's to many more! #birthday #anniversary #celebration\"",
+    "url": "https://x.com/sensoteq/status/1250377907802906632",
+    "pass": 3
+   },
+   {
+    "quote": "Sensoteq | smart sensing solutions on X: \"Ready to start ... Sensoteq | smart sensing solutions on X: \"Ready to start @conexpoconagg Come and visit us at booth C22705 to see our #sensor solutions on show #CONEXPOCONAGG #IoT\"",
+    "url": "https://x.com/sensoteq/status/839021840542609408",
+    "pass": 3
+   },
+   {
+    "quote": "Sensoteq | smart sensing solutions on X: \"\"I was proud today ... @sensoteq \"I was proud today to join these Northern Ireland companies at the Dubai Mining Show and support them as they showcase their products and services\" - Economy Minister, Gordon Lyons Read the full article: buff.ly/3ntVKLk",
+    "url": "https://x.com/sensoteq/status/1461348652400590858",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Sensoteq - LinkedIn Sensoteq provides advanced wireless condition monitoring technologies for IIOT fault diagnosis and predictive maintenance.",
+    "url": "https://www.linkedin.com/company/sensoteq/",
+    "pass": 3
+   },
+   {
+    "quote": "Sensoteq Chi - LinkedIn About The Sensoteq Chi sensor provides instant feedback on a machine’s efficiency and health direct to our Android app, with advanced analysis options in the cloud.",
+    "url": "https://www.linkedin.com/products/sensoteq-chi/",
+    "pass": 3
+   },
+   {
+    "quote": "Idir Boudaoud - Sensoteq | LinkedInAlan McCall - Founder and CTO at Sensoteq Ltd | LinkedInSensoteq Analytix - LinkedInSensoteq Tau E - LinkedInGraeme M. - Sensoteq | LinkedIn Talent for innovation and business growth, dedicating the majority of the last 20 year… · Experience: Sensoteq · Location: Belfast Metropolitan Area · 500+ connections on LinkedIn. View Idir... Founder and CTO at Sensoteq Lt",
+    "url": "https://uk.linkedin.com/in/idir-boudaoud-6524035",
+    "pass": 3
+   },
+   {
+    "quote": "Alan McCall - Founder and CTO at Sensoteq Ltd | LinkedInSensoteq Analytix - LinkedInSensoteq Tau E - LinkedInGraeme M. - Sensoteq | LinkedIn Founder and CTO at Sensoteq Ltd · Experience: Sensoteq Ltd · Education: University of Ulster · Location: Belfast Metropolitan Area · 500+ connections on LinkedIn. View Alan McCall’s profile... About The Sensoteq Analytix platform provides a clean interface fr",
+    "url": "https://uk.linkedin.com/in/alan-mccall-74480222",
+    "pass": 3
+   },
+   {
+    "quote": "Idir Boudaoud - Founder and CEO at Sensoteq Ltd | Export ... Founder and CEO at Sensoteq Ltd | Export Champion for the Department of Business and Trade · Talent for innovation and business growth, dedicating the majority of the last 20 year career to ...",
+    "url": "https://www.linkedin.com/pub/dir/idir/boudaoud",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Sensoteq | Belfast - FacebookSensoteq | FacebookW Rippetoe, our US Regional Sales Manager, recently visited ...Sensoteq - North American Sales Manager for Sensoteq W...️SENSOR MOUNTING OPTIONS ️Kappa X has a heavy ... - FacebookSensoteq - Our wireless sensing solutions are epic, and ...Sensoteq - W Rippetoe, our US Regional Sales Manager ... Alan and Idir saw a unique opportunity to create a more ",
+    "url": "https://www.facebook.com/sensoteq/",
+    "pass": 3
+   },
+   {
+    "quote": "Sensoteq | Facebook Apr 28, 2021 · Sensoteq are proud supporters of all front line workers. We've donated 300 x FFP2 masks to Belfast's new Nightingale critical care hospital to assist doctors and nurses in their fight against Covid-19. Sensoteq continue to work from home to support our customers worldwide. Save lives - stay home 💙 Stéphane Gnizako and 3 others 4",
+    "url": "https://www.facebook.com/sensoteq/posts/1158214504651651/",
+    "pass": 3
+   },
+   {
+    "quote": "W Rippetoe, our US Regional Sales Manager, recently visited ...Sensoteq - North American Sales Manager for Sensoteq W...️SENSOR MOUNTING OPTIONS ️Kappa X has a heavy ... - FacebookSensoteq - Our wireless sensing solutions are epic, and ...Sensoteq - W Rippetoe, our US Regional Sales Manager ... Jan 13, 2025 · W Rippetoe, our US Regional Sales Manager, recently visited an automotive site to help so",
+    "url": "https://www.facebook.com/sensoteq/videos/w-rippetoe-our-us-regional-sales-manager-recently-visited-an-automotive-site-to-/1345233719826512/",
+    "pass": 3
+   },
+   {
+    "quote": "Sensoteq - North American Sales Manager for Sensoteq W... Aug 4, 2022 · North American Sales Manager for Sensoteq W Rippetoe provides a detailed insight into Sensoteq's remote machine monitoring solutions, including the new Kappa X 10kHz sensors, with Craig and Olivia from MMKL Group",
+    "url": "https://www.facebook.com/sensoteq/posts/north-american-sales-manager-for-sensoteq-w-rippetoe-provides-a-detailed-insight/485875830205232/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.sensoteq.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sensoteq.com/solutions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sensoteq.com/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sensoteq.com/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sensoteq.com/solutions/pharmaceutical",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sensoteq.com/solutions/manufacturing",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://static.wixstatic.com/media/5f8666_21ba2681493548e2a3af5101839c01b7~mv2.png/v1/fill/w_333,h_250,fp_0.50_0.50,q_35,blur_30,enc_avif,quality_auto/5f8666_21ba2681493548e2a3af5101839c01b7~mv2.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://static.wixstatic.com/media/5f8666_21ba2681493548e2a3af5101839c01b7~mv2.png/v1/fill/w_405,h_304,fp_0.50_0.50,q_95,enc_avif,quality_auto/5f8666_21ba2681493548e2a3af5101839c01b7~mv2.webp",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.indexbox.io/ja/blog/sensoteq-wireless-condition-monitoring-for-quarries-and-aggregates/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://apps.apple.com/jp/app/sensoteq-install/id1608620418",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.firstcvc.jp/global/sensoteq.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner-prop.com/lab/partner-business/agency/256/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.weblio.jp/content/%E7%B7%8F%E4%BB%A3%E7%90%86%E5%BA%97",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.toshin-dental.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kkhashi.com/blogs/detail/145/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.innovateni.com/case-studies/sensoteq-innovate-their-way-success",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/sensoteq/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/sensoteq.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/sensoteq-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/sensoteqcom",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/232519-33",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://x.com/sensoteq/status/1250377907802906632",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/sensoteq/status/839021840542609408",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/sensoteq/status/1461348652400590858",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/sensoteq/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/products/sensoteq-chi/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/in/idir-boudaoud-6524035",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/in/alan-mccall-74480222",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/sensoteq/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/sensoteq/posts/1158214504651651/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/sensoteq/videos/w-rippetoe-our-us-regional-sales-manager-recently-visited-an-automotive-site-to-/1345233719826512/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/sensoteq/posts/north-american-sales-manager-for-sensoteq-w-rippetoe-provides-a-detailed-insight/485875830205232/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/pub/dir/idir/boudaoud",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Sensoteq 日本 導入",
+   "results": [
+    "https://www.indexbox.io/ja/blog/sensoteq-wireless-condition-monitoring-for-quarries-and-aggregates/",
+    "https://www.sensoteq.com/",
+    "https://apps.apple.com/jp/app/sensoteq-install/id1608620418",
+    "https://www.firstcvc.jp/global/sensoteq.com",
+    "https://www.sensoteq.com/solutions",
+    "https://www.sensitech.com/jp/products/monitors/",
+    "https://car.watch.impress.co.jp/docs/news/impression/2159046.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Sensoteq 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://www.weblio.jp/content/総代理店",
+    "https://www.toshin-dental.com/",
+    "https://www.kkhashi.com/blogs/detail/145/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.unival.jp/",
+    "https://www.smith-nephew.com/contact-us/companyinfo"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Sensoteq Japan",
+   "results": [
+    "https://www.sensoteq.com/",
+    "https://www.sensoteq.com/locations",
+    "https://www.sensoteq.com/industries",
+    "https://www.sensoteq.com/products",
+    "https://www.sensoteq.com/category/all-products",
+    "https://www.sensoteq.com/contact",
+    "https://www.sensotech.com/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Sensoteq manufacturing customer case study",
+   "results": [
+    "https://www.sensoteq.com/blog/categories/case-studies",
+    "https://www.sensoteq.com/blog/categories/case-studies/page/2",
+    "https://www.innovateni.com/case-studies/sensoteq-innovate-their-way-success",
+    "https://www.cbinsights.com/company/sensoteq/customers",
+    "https://ludeca.com/blog/condition-monitoring-2/11620/preventing-catastrophic-failure-and-costly-replacement-at-a-power-plant/",
+    "https://www.ctconline.com/media/tfkitfvj/jettech-mechanical-quick-disconnects-case-study.pdf",
+    "https://www.sparkleo.io/our-work/sensotech"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Sensoteq white label OR reseller OR partner program",
+   "results": [
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://upcloud.com/partner-program/",
+    "https://www.superantispyware.com/reseller-program"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Sensoteq founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/sensoteq.com",
+    "https://prospeo.io/c/sensoteq-revenue",
+    "https://compworth.com/company/sensoteqcom",
+    "https://pitchbook.com/profiles/company/232519-33",
+    "https://www.thecompanycheck.com/company/b/sensoteq/eibguqry19krs0ivx",
+    "https://tracxn.com/d/companies/sensoteq/__ZnmPCMjIIYPDpQW7h-f4A3b0USG3SD7WZTWGYDv7aRM",
+    "https://tracxn.com/d/companies/sensoteq/__4tiaWg_Eh1f1POkBRgUGqu_aGwqComd_eeotf_dnhrs"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Sensoteq",
+   "results": [
+    "https://note.com/seigo77",
+    "https://note.com/",
+    "https://note.com/kogolab",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/gusaoyukkuri/n/na20719adee3f",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/kouga_yun/n/n73a8360976fc"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Sensoteq",
+   "results": [
+    "https://x.com/sensoteq/status/1250377907802906632",
+    "https://x.com/sensoteq/status/839021840542609408",
+    "https://x.com/sensoteq/status/1461348652400590858",
+    "https://x.com/",
+    "https://x.com/katelmick",
+    "https://x.com/simbeckhampson",
+    "https://x.com/ludecainc"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Sensoteq",
+   "results": [
+    "https://www.linkedin.com/company/sensoteq/",
+    "https://www.linkedin.com/products/sensoteq-chi/",
+    "https://uk.linkedin.com/in/idir-boudaoud-6524035",
+    "https://uk.linkedin.com/in/alan-mccall-74480222",
+    "https://www.linkedin.com/products/sensoteq-analytix/",
+    "https://www.linkedin.com/products/sensoteq-tau/",
+    "https://www.linkedin.com/in/graememorgan1"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Sensoteq",
+   "results": [
+    "https://www.facebook.com/sensoteq/",
+    "https://www.facebook.com/sensoteq/posts/1158214504651651/",
+    "https://www.facebook.com/sensoteq/videos/w-rippetoe-our-us-regional-sales-manager-recently-visited-an-automotive-site-to-/1345233719826512/",
+    "https://www.facebook.com/sensoteq/posts/north-american-sales-manager-for-sensoteq-w-rippetoe-provides-a-detailed-insight/485875830205232/",
+    "https://www.facebook.com/17841455592029061/videos/198323826451630/",
+    "https://www.facebook.com/sensoteq/posts/our-wireless-sensing-solutions-are-epic-and-our-people-are-even-betterthe-highli/681072107352269/",
+    "https://www.facebook.com/sensoteq/posts/w-rippetoe-our-us-regional-sales-manager-recently-visited-an-automotive-site-to-/1142618581197617/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Sensoteq note 社長",
+   "results": [
+    "https://www.sensoteq.com/",
+    "https://www.linkedin.com/pub/dir/idir/boudaoud",
+    "https://www.crunchbase.com/person/idir-boudaoud-cb21",
+    "https://www.sensoteq.com/about-us",
+    "https://www.thecompanycheck.com/company/b/sensoteq/eibguqry19krs0ivx",
+    "https://www.cbinsights.com/company/sensoteq/people",
+    "https://tracxn.com/d/companies/sensoteq/__4tiaWg_Eh1f1POkBRgUGqu_aGwqComd_eeotf_dnhrs"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Sensoteq X 投稿",
+   "results": [
+    "https://www.sensoteq.com/products/kappa-x",
+    "https://www.sensoteq.com/",
+    "https://analytix.sensoteq.com/",
+    "https://nexus.sensoteq.com/",
+    "https://x.com/hoshi_deesu/status/2125879482561003732",
+    "https://note.com/aishikumi_lab/n/n7f85f36e302b",
+    "https://www.sensotech.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式6頁／PDF・画像2件／外部29頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式6頁／PDF・画像2件／外部29頁・検索12回）"
+ }
+}

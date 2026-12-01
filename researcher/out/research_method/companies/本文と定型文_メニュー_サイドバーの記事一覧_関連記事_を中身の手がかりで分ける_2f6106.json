@@ -8,9 +8,15 @@
  ],
  "context": "失敗",
  "kind": "market",
- "researched_at": "2026-11-10T14:28:31.465544+00:00",
+ "researched_at": "2026-12-01T13:23:47.378870+00:00",
  "evidence": {
   "一次情報の探し方": [
+   {
+    "quote": "The World Wide Web forms the foundational data repository for modern AI, serving as the primary source for training corpora like C4",
+    "url": "https://arxiv.org/html/2511.23119v1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
    {
     "quote": "https://readability.readthedocs.io/_/downloads/en/latest/pdf/",
     "url": "https://www.osti.gov/servlets/purl/2429881",
@@ -18,7 +24,111 @@
     "first_seen": "2026-11-06"
    }
   ],
+  "失敗・落とし穴": [
+   {
+    "quote": "Top 10 Common AI Agent Scraping Mistakes to Avoid",
+    "url": "https://blog.gyrence.com/blog/boilerplate-removal",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
+  ],
   "手順・やり方": [
+   {
+    "quote": "The primary obstacle lies in the failure of traditional extraction methods to handle the web’s inherent complexity. While HTML standards provide semantic tags with clear intended uses—such as",
+    "url": "https://arxiv.org/html/2511.23119v1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": ", rendering simple tag-based rules unreliable. Similarly, heuristic methods based on statistical properties like text or link density often falter. Even pages built from the same template can exhibit vast statistical variations simply due to differences in their core content, undermining the stability of these metrics. Furthermore, vision-based approaches like diffbot",
+    "url": "https://arxiv.org/html/2511.23119v1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": ", a novel framework that reframes web content extraction as an efficient Sequential Block Classification task, specifically designed for Small Language Models (SLMs). Our three-stage pipeline begins with a pre-processing step that simplifies the raw HTML, making it tractable for a compact model. We then employ a 0.6B parameter SLM,",
+    "url": "https://arxiv.org/html/2511.23119v1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Main text extraction aims to extract main content from raw HTML while filtering out boilerplate elements such as navigation and advertisements, a critical technique for building high-quality web corpora. The methods for accomplishing this task have evolved through several distinct paradigms, each addressing the limitations of its predecessor.",
+    "url": "https://arxiv.org/html/2511.23119v1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Heuristic and rule-based Methods",
+    "url": "https://arxiv.org/html/2511.23119v1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": ". Early approaches predominantly relied on manually engineered heuristics to distinguish main content from boilerplate. These methods operate on the observation that content-rich regions differ structurally from noisy elements, using features like text-to-tag ratios (CETR)",
+    "url": "https://arxiv.org/html/2511.23119v1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "). While computationally efficient, these methods are often brittle and require continuous maintenance to adapt to evolving web design patterns.",
+    "url": "https://arxiv.org/html/2511.23119v1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Supervised Learning Methods",
+    "url": "https://arxiv.org/html/2511.23119v1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": ". To move beyond handcrafted rules, subsequent work approached body text extraction as a supervised machine learning problem. This paradigm shift began with classic methods like Boilerpipe",
+    "url": "https://arxiv.org/html/2511.23119v1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": ", focus on simplifying complex HTML structures before extraction, often as part of larger document AI ecosystems. More recently, frameworks such as crawl4ai",
+    "url": "https://arxiv.org/html/2511.23119v1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Generative-Language-based Methods",
+    "url": "https://arxiv.org/html/2511.23119v1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "In this section, we detail the methodology of our Dripper framework. We begin in §",
+    "url": "https://arxiv.org/html/2511.23119v1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "An overview of the Dripper framework, which operates as a three-stage pipeline. (1) Pre-processing: A raw HTML document is converted into two parallel representations:",
+    "url": "https://arxiv.org/html/2511.23119v1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "The Dripper framework operates through a three-stage pipeline: pre-processing, SLM-based extraction, and post-processing. As illustrated in Figure",
+    "url": "https://arxiv.org/html/2511.23119v1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "model for language identification. This step produced a balanced 10-million-page subset (4.75M English, 4.75M Chinese, 0.5M other languages). To further enhance diversity, we categorize these pages using the format classifier proposed by",
+    "url": "https://arxiv.org/html/2511.23119v1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Documentation gets framework-specific boilerplate removal for Sphinx, Rustdoc, MDN, and ReadTheDocs.",
+    "url": "https://dev.to/murroughfoley/rs-trafilatura-page-type-aware-web-content-extraction-in-rust-2ppf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
    {
     "quote": "If you build data pipelines, the extraction quality predictor lets you run confidence-gated processing at crawl scale. Instead of manually checking outputs, you get a score that flags suspect pages for review or routes them to a heavier extraction method.",
     "url": "https://webcontentextraction.org/",
@@ -92,23 +202,43 @@
     "first_seen": "2026-11-06"
    }
   ],
-  "突き合わせ・推定": [
-   {
-    "quote": "For an external cross-check that isn't this base's own work, trafilatura's",
-    "url": "https://thunderbit.com/blog/trafilatura",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "Top 10 Common AI Agent Scraping Mistakes to Avoid",
-    "url": "https://blog.gyrence.com/blog/boilerplate-removal",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
-  ],
   "実例": [
+   {
+    "quote": "document—we establish a standardized evaluation protocol. For the latter case, all",
+    "url": "https://arxiv.org/html/2511.23119v1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Example data from WebMainBench",
+    "url": "https://arxiv.org/html/2511.23119v1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "An example data from WebMainBench. It includes the raw source, the ground-truth main HTML, its Markdown conversion, and a rich set of metadata for fine-grained analysis.",
+    "url": "https://arxiv.org/html/2511.23119v1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "These aren't edge cases. In the WCXB dataset, 47% of pages are non-articles. And the failures are architectural — no amount of parameter tuning within an article-focused extractor can fix them. You need a different extraction strategy for each page type.",
+    "url": "https://dev.to/murroughfoley/rs-trafilatura-page-type-aware-web-content-extraction-in-rust-2ppf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "This is the basis for hybrid extraction pipelines: heuristic speed on most pages, neural quality on the hard cases.",
+    "url": "https://dev.to/murroughfoley/rs-trafilatura-page-type-aware-web-content-extraction-in-rust-2ppf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "\"https://example.com\"",
+    "url": "https://dev.to/murroughfoley/rs-trafilatura-page-type-aware-web-content-extraction-in-rust-2ppf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
    {
     "quote": "try to get the best of both worlds. A heuristic extractor handles every page first. An ML confidence predictor flags the ones it is unsure about, and those get routed to a neural model for a second pass. You get heuristic speed on the 90%+ of pages where it works well, and neural quality on the hard cases.",
     "url": "https://webcontentextraction.org/",
@@ -151,63 +281,144 @@
     "pass": 3,
     "first_seen": "2026-11-06"
    }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "To quantify the efficiency gains of our approach, we compare its cost against a naive generative baseline. The baseline cost is estimated by using",
+    "url": "https://arxiv.org/html/2511.23119v1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Cost estimate (flops)",
+    "url": "https://arxiv.org/html/2511.23119v1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "After extraction, an ML quality predictor estimates how reliable the result is. It's a 27-feature XGBoost regression model that predicts the expected F1 score. Pages scoring below 0.80 are candidates for LLM fallback — you can route them to MinerU-HTML or another neural extractor while keeping the fast heuristic path for the 92% of pages where it works well.",
+    "url": "https://dev.to/murroughfoley/rs-trafilatura-page-type-aware-web-content-extraction-in-rust-2ppf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "For an external cross-check that isn't this base's own work, trafilatura's",
+    "url": "https://thunderbit.com/blog/trafilatura",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/kida_lw/n/nb6a199831026",
+    "url": "https://note.com/taotao_marudora/n/n2647aa6a0dc1",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/komarase/n/n6c78ad947672",
+    "url": "https://note.com/sakamototakuma/n/nacb12b87af18",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://biz.note.com/n/na4e823bc16bc",
+    "url": "https://note.com/lihaku_man/n/ne9f293e62b24",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/tejun/n/n2f7bfda9b530",
+    "url": "https://note.com/dotai/n/n4cabc7d851ca",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/3104webwriter/n/n43d5b05500b2",
+    "url": "https://note.com/dotai/n/n2823cc901c1a",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/koroomi0v0/n/n5f645415c42f",
+    "url": "https://note.com/llmoo/n/n61f9963e7c7e",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://contentai.jp/blog/note-article-writing-guide-2026",
+    "url": "https://www.freee.co.jp/kb/kb-ai/notebooklm/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.sungrove.co.jp/note-writing-guide/",
+    "url": "https://fullswing.dena.com/pdf/AI_100tips_slide.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://zenn.dev/unsoluble_sugar/articles/beaac7bbf9ee7a",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://notematic.tech/article/note-footer-design/",
+    "url": "https://note.com/mir4545/n/n84e34b6c7747",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://help.hatenablog.com/entry/sidebarmodules/advanced",
+    "url": "https://biz.moneyforward.com/work-efficiency/basic/24010/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://learn.microsoft.com/ja-jp/officeupdates/semi-annual-enterprise-channel",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://iamtamatama.hatenadiary.jp/entry/2025/02/21/074000",
+    "url": "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://xinobix.jp/blog/article-structure/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hebochans.xsrv.jp/blog-structure/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siteengine.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ferret-one.com/blog/article-structure",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.xserver.ne.jp/blog/blog-template/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://leosophia.co.jp/marketing/seo-article/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://staff.hatenablog.com/entry/2014/05/01/163941",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cone-c-slide.com/see-sla/blog/seo-structure/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hostinger.com/jp/tutorials/wordpress-seo-tips/",
     "status": "ok",
     "method": "http"
    },
@@ -217,42 +428,7 @@
     "method": "browser"
    },
    {
-    "url": "https://qiita.com/yun_bow/items/155d53eab9c5f1671515",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://0forest.com/blog/ameblo-teikeibun/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://seory.co.jp/layout/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.movabletype.jp/documentation/mt9/users-guide/manage-content/manage-entries/manage-boilerplate/create-entry-with-boilerplate/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://trafilatura.readthedocs.io/en/latest/evaluation.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://trafilatura.readthedocs.io/en/latest/extraction-overview.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.trafilaturacore.com/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://mdisbetter.com/blog/web-content-extraction-readability-vs-trafilatura",
+    "url": "https://help.hatenablog.com/entry/sidebarmodules/advanced",
     "status": "ok",
     "method": "http"
    },
@@ -262,7 +438,27 @@
     "method": "pdf"
    },
    {
-    "url": "https://www.trafilaturacore.com/comparison/",
+    "url": "https://trafilatura.readthedocs.io/en/latest/evaluation.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://chuniversiteit.nl/blog/science/comparison-of-web-content-extraction-algorithms",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arxiv.org/html/2511.23119v1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reddit.com/r/LLMDevs/comments/1t203ai/i_made_the_most_accurate_html_content_extraction/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://dev.to/murroughfoley/rs-trafilatura-page-type-aware-web-content-extraction-in-rust-2ppf",
     "status": "ok",
     "method": "http"
    }
@@ -272,125 +468,151 @@
   {
    "query": "本文と定型文（メニュー・サイドバーの記事一覧・関連記事）を中身の手がかりで分ける抽出の方法と失敗の型 site:note.com",
    "results": [
+    "https://note.com/taotao_marudora/n/n2647aa6a0dc1",
+    "https://note.com/sakamototakuma/n/nacb12b87af18",
+    "https://note.com/lihaku_man/n/ne9f293e62b24",
+    "https://note.com/dotai/n/n4cabc7d851ca",
+    "https://note.com/dotai/n/n2823cc901c1a",
+    "https://note.com/llmoo/n/n61f9963e7c7e",
     "https://note.com/kida_lw/n/nb6a199831026",
-    "https://note.com/komarase/n/n6c78ad947672",
     "https://biz.note.com/n/na4e823bc16bc",
-    "https://note.com/tejun/n/n2f7bfda9b530",
-    "https://note.com/3104webwriter/n/n43d5b05500b2",
-    "https://note.com/koroomi0v0/n/n5f645415c42f",
-    "https://note.com/osatouhitosaji/n/ncb53aeea332b"
+    "https://biz.note.com/n/n0b4ae029e6c8",
+    "https://note.com/hearty_tapir2395/n/n67e9b218dc79"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 13
   },
   {
    "query": "本文と定型文（メニュー・サイドバーの記事一覧・関連記事）を中身の手がかりで分ける抽出の方法と失敗の型 note",
    "results": [
-    "https://note.com/kida_lw/n/nb6a199831026",
-    "https://note.com/komarase/n/n6c78ad947672",
-    "https://contentai.jp/blog/note-article-writing-guide-2026",
-    "https://www.sungrove.co.jp/note-writing-guide/",
-    "https://notematic.tech/article/note-footer-design/",
-    "https://help.hatenablog.com/entry/sidebarmodules/advanced",
-    "https://iamtamatama.hatenadiary.jp/entry/2025/02/21/074000"
+    "https://www.freee.co.jp/kb/kb-ai/notebooklm/",
+    "https://fullswing.dena.com/pdf/AI_100tips_slide.pdf",
+    "https://zenn.dev/unsoluble_sugar/articles/beaac7bbf9ee7a",
+    "https://note.com/mir4545/n/n84e34b6c7747",
+    "https://biz.moneyforward.com/work-efficiency/basic/24010/",
+    "https://learn.microsoft.com/ja-jp/officeupdates/semi-annual-enterprise-channel",
+    "https://www.canva.com/ja_jp/learn/how-to-use-claude/",
+    "https://qiita.com/yun_bow/items/155d53eab9c5f1671515",
+    "https://zen-p.net/sict/zoom5.html",
+    "https://note.com/kida_lw/n/nb6a199831026"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "本文と定型文（メニュー・サイドバーの記事一覧・関連記事）を中身の手がかりで分ける抽出の方法と失敗の型 やり方",
    "results": [
-    "https://help.hatenablog.com/entry/sidebarmodules/advanced",
-    "https://hatenablogmedia.zendesk.com/hc/ja/articles/360031014172-記事一覧モジュールの-高度なカスタマイズ",
-    "https://qiita.com/yun_bow/items/155d53eab9c5f1671515",
-    "https://note.com/kida_lw/n/nb6a199831026",
-    "https://note.com/komarase/n/n6c78ad947672",
-    "https://0forest.com/blog/ameblo-teikeibun/",
-    "https://iamtamatama.hatenadiary.jp/entry/2025/02/21/074000"
+    "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
+    "https://xinobix.jp/blog/article-structure/",
+    "https://hebochans.xsrv.jp/blog-structure/",
+    "https://www.siteengine.co.jp/",
+    "https://ferret-one.com/blog/article-structure",
+    "https://www.xserver.ne.jp/blog/blog-template/",
+    "https://cone-c-slide.com/see-sla/blog/seo-structure/",
+    "https://www.hostinger.com/jp/tutorials/wordpress-seo-tips/",
+    "https://writer-package.com/article-structure/"
    ],
    "engines": [
-    "ddgs:google"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 9
   },
   {
    "query": "本文と定型文（メニュー・サイドバーの記事一覧・関連記事）を中身の手がかりで分ける抽出の方法と失敗の型 事例",
    "results": [
-    "https://help.hatenablog.com/entry/sidebarmodules/advanced",
-    "https://qiita.com/yun_bow/items/155d53eab9c5f1671515",
-    "https://note.com/kida_lw/n/nb6a199831026",
-    "https://seory.co.jp/layout/",
-    "https://notematic.tech/article/note-footer-design/",
-    "https://www.movabletype.jp/documentation/mt9/users-guide/manage-content/manage-entries/manage-boilerplate/create-entry-with-boilerplate/",
-    "https://note.com/komarase/n/n6c78ad947672"
+    "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
+    "https://leosophia.co.jp/marketing/seo-article/",
+    "https://staff.hatenablog.com/entry/2014/05/01/163941",
+    "https://www.siteengine.co.jp/",
+    "https://xinobix.jp/blog/article-structure/",
+    "https://cone-c-slide.com/see-sla/blog/seo-structure/",
+    "https://hebochans.xsrv.jp/blog-structure/",
+    "https://ferret-one.com/blog/article-structure",
+    "https://www.hostinger.com/jp/tutorials/wordpress-seo-tips/",
+    "https://hatenablogmedia.zendesk.com/hc/ja/articles/360031014172-記事一覧モジュールの-高度なカスタマイズ"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "boilerplate removal main content extraction heuristics link density evaluation trafilatura readability",
    "results": [
-    "https://trafilatura.readthedocs.io/en/latest/evaluation.html",
-    "https://trafilatura.readthedocs.io/en/latest/extraction-overview.html",
-    "https://www.trafilaturacore.com/",
-    "https://mdisbetter.com/blog/web-content-extraction-readability-vs-trafilatura",
     "https://www.osti.gov/servlets/purl/2429881",
-    "https://www.trafilaturacore.com/comparison/",
-    "https://github.com/adbar/trafilatura"
+    "https://trafilatura.readthedocs.io/en/latest/evaluation.html",
+    "https://chuniversiteit.nl/blog/science/comparison-of-web-content-extraction-algorithms",
+    "https://arxiv.org/html/2511.23119v1",
+    "https://www.reddit.com/r/LLMDevs/comments/1t203ai/i_made_the_most_accurate_html_content_extraction/",
+    "https://dev.to/murroughfoley/rs-trafilatura-page-type-aware-web-content-extraction-in-rust-2ppf",
+    "https://central.yourtext.guru/main-content-extraction-from-web-pages/",
+    "https://medium.com/aimonks/web-content-extraction-with-heuristics-nlp-8e901875c8ed",
+    "https://murroughfoley.com/rs-trafilatura-rust-web-content-extraction/",
+    "https://stackoverflow.com/questions/3652657/what-algorithm-does-readability-use-for-extracting-text-from-urls"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 15
   },
   {
    "query": "site:note.com 本文と定型文（メニュー・サイドバーの記事一覧・関連記事）を中身の手がかりで分ける抽出の方法と失敗の型",
    "results": [
-    "https://note.com/kida_lw/n/nb6a199831026",
-    "https://note.com/komarase/n/n6c78ad947672",
-    "https://note.com/happy_hosta5785/n/ne1d414acc07c",
-    "https://note.com/masudamegumi/n/n500d524af46b",
-    "https://biz.note.com/n/na4e823bc16bc",
-    "https://note.com/hirokawa0709/n/n31c35270cc4d",
-    "https://note.com/grv691/n/na3fc08f70221"
+    "https://note.com/aramodo/n/n14b6b7aadfdd",
+    "https://note.com/kawaidesign/n/n3c528b932832",
+    "https://note.com/hckn_3104/n/n5d93ee59ab4f",
+    "https://note.com/tsunobuchi/n/n17982922130d",
+    "https://note.com/suzukiyuto/n/nf8d732e9dbe0",
+    "https://note.com/misaki_ai_work/n/ncf3719c7972c",
+    "https://note.com/mir4545/n/n76cd9e09c85d",
+    "https://note.com/hobbydevelop/n/n25b553742dcc",
+    "https://note.com/kajiken0630/n/n0bea8dd0d3d5?hl=en",
+    "https://note.com/yusukexz777/n/n9fbf99e16099"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "site:x.com 本文と定型文（メニュー・サイドバーの記事一覧・関連記事）を中身の手がかりで分ける抽出の方法と失敗の型",
    "results": [
-    "https://help.x.com/ja/using-x/top-articles",
-    "https://x.com/work_hack_lab/status/2117906812267589849",
-    "https://x.com/CannedText",
-    "https://help.x.com/ja/using-x/articles",
-    "https://x.com/tetsu_tetsu333/status/2102035483308023949",
-    "https://x.com/yosato_ikeike/status/2114852070138478760",
-    "https://x.com/kana__ah/status/2037273389983818084"
+    "https://x.com/shota7180/article/2088098521430073500",
+    "https://x.com/fujikawa/status/2126450320796774884",
+    "https://x.com/takabu_koiwa/status/2100064351973720164",
+    "https://x.com/keitowebai/article/2061222002921517346",
+    "https://x.com/ninjacodeee",
+    "https://x.com/swarm_japan/article/2060287955533738127",
+    "https://x.com/bar_Alstromeria",
+    "https://x.com/nobel_824/article/2036953599729950862",
+    "https://x.com/claudecode_lab/article/2078299319661137987",
+    "https://x.com/ai_ai_ailover/article/2078421184962572401"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "site:linkedin.com 本文と定型文（メニュー・サイドバーの記事一覧・関連記事）を中身の手がかりで分ける抽出の方法と失敗の型",
    "results": [
-    "https://jp.linkedin.com/pulse/understanding-differences-between-linkedin-posts-articles-luis-saro-0lwyf?tl=ja",
-    "https://jp.linkedin.com/pulse/linkedin-articles-vs-posts-when-use-each-your-business-dan-burner-b7ahe?tl=ja",
-    "https://www.linkedin.com/help/learning/answer/a522427?lang=ja-JP",
-    "https://www.linkedin.com/posts/康之-桃井-3012b547_長くromユーザーでしたが初投稿です-皆さんはメールの定型ってどうされてますか-activity-7060606157865816064-VVEf",
+    "https://jp.linkedin.com/learning/sharepoint-server-2016-essential-training/701683",
     "https://jp.linkedin.com/learning/business-etiquette-foundations-tools-and-documents/2896764",
-    "https://jp.linkedin.com/learning/word-2016-tips-tricks-techniques/540876",
-    "https://jp.linkedin.com/learning/word-2019-essential-training-the-basics-2/5004833"
+    "https://www.linkedin.com/help/linkedin/answer/a519819?lang=ja",
+    "https://jp.linkedin.com/pulse/linkedin-articles-vs-posts-when-use-each-your-business-dan-burner-b7ahe?tl=ja",
+    "https://www.linkedin.com/posts/康之-桃井-3012b547_長くromユーザーでしたが初投稿です-皆さんはメールの定型ってどうされてますか-activity-7060606157865816064-VVEf",
+    "https://jp.linkedin.com/learning/sharepoint-server-2016-essential-training/701681",
+    "https://jp.linkedin.com/learning/business-etiquette-foundations-tools-and-documents/3001682"
    ],
    "engines": [
     "ddgs:google"
@@ -399,51 +621,69 @@
   },
   {
    "query": "site:facebook.com 本文と定型文（メニュー・サイドバーの記事一覧・関連記事）を中身の手がかりで分ける抽出の方法と失敗の型",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.facebook.com/litera.web/",
+    "https://www.facebook.com/yapparisteak/posts/人気ランキング大公開サイドメニュー編-best3昨年-たくさんの方に食べていただいた人気サイドメニューランキングをご紹介します️ステーキの相棒的な存在のサイドメ/1148131477315771/",
+    "https://www.facebook.com/IHSiim1/posts/outlookpowershellで定型メールをたった数秒で作成出勤してpcを開くとまずは定例メールの作成毎回同じ挨拶文や社内案内を送る作業に面倒くささを感じて/1339514011409710/",
+    "https://www.facebook.com/faymermail/photos/メール本文一覧画面で下書きのメールにもタイトルが表示されるようになりました対象機能以下の機能のメール一覧画面メールマガジンステップメールダイレクトメールメール本/451543153194904/",
+    "https://www.facebook.com/gendaibusiness/posts/高級マンション外車子供の私立につぎ込む50代早慶エリート会社を辞めた翌朝に気づいた残酷な現実/1439075854689180/",
+    "https://www.facebook.com/holinicbasketball/posts/第109回記事サイドステップとサイドスキップの違いサイドステップとサイドスキップを簡単に見分けるには最初にどちらの足から動くのかその足の動く順序を見ますサイドス/714635275916402/",
+    "https://www.facebook.com/InfinityVenturesSummit/photos/ivs2025公式からも待望のサイドイベントmap機能が登場️日本全国のサイドイベント掲載日付指定で絞り込み可能早速使ってみるhttps4slinkjaeven/1028035419478232/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
   },
   {
    "query": "本文と定型文（メニュー・サイドバーの記事一覧・関連記事）を中身の手がかりで分ける抽出の方法と失敗の型 note 社長",
    "results": [
-    "https://note.com/kida_lw/n/nb6a199831026",
-    "https://note.com/komarase/n/n6c78ad947672",
-    "https://contentai.jp/blog/note-article-writing-guide-2026",
-    "https://www.sungrove.co.jp/note-writing-guide/",
-    "https://note.com/masudamegumi/n/n500d524af46b",
-    "https://notematic.tech/article/note-footer-design/",
-    "https://mossan-store.com/blog/reusable-text-copy/"
+    "https://note.com/recommend",
+    "https://note.com/stellar_guide/n/n8c66782b28df",
+    "https://note.com/tag/%E8%A8%98%E4%BA%8B%E3%81%AE%E5%9E%8B",
+    "https://note.jp/magazines",
+    "https://note.com/showtime_0409/n/nb349f65192ee",
+    "https://www.careerkoumei.jp/articles/note-ureteru-yuuryou-kiji-mitsukekata-ninki-kyoutsuuten-maneru",
+    "https://note.com/ogasawarahayato/n/ne2480bf2c13b",
+    "https://note.com/auto_tori33/n/n3e94acf6fda8",
+    "https://note.com/fumika_pen7/n/n93040ebd0f52",
+    "https://note.com/kida_lw/n/nb6a199831026"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "本文と定型文（メニュー・サイドバーの記事一覧・関連記事）を中身の手がかりで分ける抽出の方法と失敗の型 X 投稿",
    "results": [
-    "https://help.hatenablog.com/entry/sidebarmodules/advanced",
-    "https://hatenablogmedia.zendesk.com/hc/ja/articles/360031014172-記事一覧モジュールの-高度なカスタマイズ",
-    "https://note.com/kida_lw/n/nb6a199831026",
-    "https://www.movabletype.jp/documentation/mt9/users-guide/manage-content/manage-entries/manage-boilerplate/create-entry-with-boilerplate/",
-    "https://note.com/komarase/n/n6c78ad947672",
-    "https://iamtamatama.hatenadiary.jp/entry/2025/02/21/074000",
-    "https://www.powercms.jp/products/document/compose/boilerplate.html"
+    "https://help.x.com/ja/using-x/articles",
+    "https://qiita.com/sunstripe2011/items/e1c880fb4fe7f57e7a73",
+    "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
+    "https://www.ajsa.or.jp/kentei/sns/x/x-get-recommended.html",
+    "https://forbesjapan.com/articles/detail/66505",
+    "https://www.siteengine.co.jp/",
+    "https://www.youtube.com/watch?v=Sc3ewp_bN-0",
+    "https://note.com/niiko_design/n/n97716e0eea19",
+    "https://n2p.co.jp/blog/twitter-wiki/twitter-moment/",
+    "https://hatenablogmedia.zendesk.com/hc/ja/articles/360031014172-記事一覧モジュールの-高度なカスタマイズ"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "boilerplate removal main content extraction heuristics link density evaluation trafilatura readability site:linkedin.com",
    "results": [
+    "https://www.linkedin.com/posts/alexander-mccomas_deconstructing-domdistiller-how-chromes-activity-7375896777410977793-uJhv",
     "https://www.linkedin.com/posts/matthewedgar_technicalseo-technicalgeo-geo-activity-7371146624489857024-wM0O",
-    "https://www.linkedin.com/pulse/how-llm-tools-actually-read-your-website-joe-robson-v4gge",
-    "https://www.linkedin.com/posts/noureddine-ramdi_every-time-you-try-to-feed-web-content-into-activity-7484660011827290112-7A6s",
-    "https://www.linkedin.com/posts/nataliamak_ai-llm-machinelearning-activity-7444068293264568320-CQCK",
-    "https://uk.linkedin.com/in/m-foley-seo",
+    "https://www.linkedin.com/pulse/from-raw-web-text-training-ready-data-inside-nemo-sagar-shankaran-vf0xe/",
+    "https://www.linkedin.com/top-content/technology/llm-system-optimization/markdown-extraction-for-llm-readability/",
     "https://gq.linkedin.com/posts/pavithra-rajendran-ph-d-1094a675_github-brucewleelftk-text-analysis-through-activity-7068888408349122560-IN6V",
+    "https://www.linkedin.com/posts/rahulbot_weekend-read-for-media-researchers-recently-activity-7270889857504182276-mxdd",
     "https://www.linkedin.com/posts/liaichi-mustapha_aiengineering-llmsystems-machinelearning-activity-7441272768815513601-Myr4"
    ],
    "engines": [
@@ -453,7 +693,172 @@
   }
  ],
  "missing": {},
- "new_this_run": {},
- "runs": 12,
+ "new_this_run": {
+  "一次情報の探し方": [
+   {
+    "quote": "The World Wide Web forms the foundational data repository for modern AI, serving as the primary source for training corpora like C4",
+    "url": "https://arxiv.org/html/2511.23119v1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "The primary obstacle lies in the failure of traditional extraction methods to handle the web’s inherent complexity. While HTML standards provide semantic tags with clear intended uses—such as",
+    "url": "https://arxiv.org/html/2511.23119v1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": ", rendering simple tag-based rules unreliable. Similarly, heuristic methods based on statistical properties like text or link density often falter. Even pages built from the same template can exhibit vast statistical variations simply due to differences in their core content, undermining the stability of these metrics. Furthermore, vision-based approaches like diffbot",
+    "url": "https://arxiv.org/html/2511.23119v1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": ", a novel framework that reframes web content extraction as an efficient Sequential Block Classification task, specifically designed for Small Language Models (SLMs). Our three-stage pipeline begins with a pre-processing step that simplifies the raw HTML, making it tractable for a compact model. We then employ a 0.6B parameter SLM,",
+    "url": "https://arxiv.org/html/2511.23119v1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Main text extraction aims to extract main content from raw HTML while filtering out boilerplate elements such as navigation and advertisements, a critical technique for building high-quality web corpora. The methods for accomplishing this task have evolved through several distinct paradigms, each addressing the limitations of its predecessor.",
+    "url": "https://arxiv.org/html/2511.23119v1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Heuristic and rule-based Methods",
+    "url": "https://arxiv.org/html/2511.23119v1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": ". Early approaches predominantly relied on manually engineered heuristics to distinguish main content from boilerplate. These methods operate on the observation that content-rich regions differ structurally from noisy elements, using features like text-to-tag ratios (CETR)",
+    "url": "https://arxiv.org/html/2511.23119v1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "). While computationally efficient, these methods are often brittle and require continuous maintenance to adapt to evolving web design patterns.",
+    "url": "https://arxiv.org/html/2511.23119v1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Supervised Learning Methods",
+    "url": "https://arxiv.org/html/2511.23119v1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": ". To move beyond handcrafted rules, subsequent work approached body text extraction as a supervised machine learning problem. This paradigm shift began with classic methods like Boilerpipe",
+    "url": "https://arxiv.org/html/2511.23119v1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": ", focus on simplifying complex HTML structures before extraction, often as part of larger document AI ecosystems. More recently, frameworks such as crawl4ai",
+    "url": "https://arxiv.org/html/2511.23119v1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Generative-Language-based Methods",
+    "url": "https://arxiv.org/html/2511.23119v1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "In this section, we detail the methodology of our Dripper framework. We begin in §",
+    "url": "https://arxiv.org/html/2511.23119v1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "An overview of the Dripper framework, which operates as a three-stage pipeline. (1) Pre-processing: A raw HTML document is converted into two parallel representations:",
+    "url": "https://arxiv.org/html/2511.23119v1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "The Dripper framework operates through a three-stage pipeline: pre-processing, SLM-based extraction, and post-processing. As illustrated in Figure",
+    "url": "https://arxiv.org/html/2511.23119v1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "model for language identification. This step produced a balanced 10-million-page subset (4.75M English, 4.75M Chinese, 0.5M other languages). To further enhance diversity, we categorize these pages using the format classifier proposed by",
+    "url": "https://arxiv.org/html/2511.23119v1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Documentation gets framework-specific boilerplate removal for Sphinx, Rustdoc, MDN, and ReadTheDocs.",
+    "url": "https://dev.to/murroughfoley/rs-trafilatura-page-type-aware-web-content-extraction-in-rust-2ppf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "document—we establish a standardized evaluation protocol. For the latter case, all",
+    "url": "https://arxiv.org/html/2511.23119v1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Example data from WebMainBench",
+    "url": "https://arxiv.org/html/2511.23119v1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "An example data from WebMainBench. It includes the raw source, the ground-truth main HTML, its Markdown conversion, and a rich set of metadata for fine-grained analysis.",
+    "url": "https://arxiv.org/html/2511.23119v1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "These aren't edge cases. In the WCXB dataset, 47% of pages are non-articles. And the failures are architectural — no amount of parameter tuning within an article-focused extractor can fix them. You need a different extraction strategy for each page type.",
+    "url": "https://dev.to/murroughfoley/rs-trafilatura-page-type-aware-web-content-extraction-in-rust-2ppf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "This is the basis for hybrid extraction pipelines: heuristic speed on most pages, neural quality on the hard cases.",
+    "url": "https://dev.to/murroughfoley/rs-trafilatura-page-type-aware-web-content-extraction-in-rust-2ppf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "\"https://example.com\"",
+    "url": "https://dev.to/murroughfoley/rs-trafilatura-page-type-aware-web-content-extraction-in-rust-2ppf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "To quantify the efficiency gains of our approach, we compare its cost against a naive generative baseline. The baseline cost is estimated by using",
+    "url": "https://arxiv.org/html/2511.23119v1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Cost estimate (flops)",
+    "url": "https://arxiv.org/html/2511.23119v1",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "After extraction, an ML quality predictor estimates how reliable the result is. It's a 27-feature XGBoost regression model that predicts the expected F1 score. Pages scoring below 0.80 are candidates for LLM fallback — you can route them to MinerU-HTML or another neural extractor while keeping the fast heuristic path for the 92% of pages where it works well.",
+    "url": "https://dev.to/murroughfoley/rs-trafilatura-page-type-aware-web-content-extraction-in-rust-2ppf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ]
+ },
+ "runs": 13,
  "first_researched_at": "2026-11-06T15:55:02.475695+00:00"
 }

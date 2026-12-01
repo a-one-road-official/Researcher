@@ -1,0 +1,1045 @@
+{
+ "name": "イセ工業株式会社",
+ "aliases": [],
+ "context": "ipros_all:試作",
+ "researched_at": "2026-12-01T13:34:32.773351+00:00",
+ "official_url": "http://ise-kogyo.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "代表者": [
+   {
+    "label": "代表者",
+    "value": "秋庭 新吉",
+    "url": "https://ise-kogyo.co.jp/company.php",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "68人（2024年4月1日現在）",
+    "url": "https://ise-kogyo.co.jp/company.php",
+    "pass": 1
+   }
+  ],
+  "事業内容": [
+   {
+    "label": "事業内容",
+    "value": "自動車部品（試作開発用）製作 パイプ加工製品製作 治具・金型設計製作",
+    "url": "https://ise-kogyo.co.jp/company.php",
+    "pass": 1
+   }
+  ],
+  "取引先": [
+   {
+    "label": "取引先",
+    "value": "フタバ産業株式会社 / 三菱重工業株式会社 / アイシン高丘株式会社　（順不同・敬称略）",
+    "url": "https://ise-kogyo.co.jp/company.php",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "一点物・少量多品種": [
+   {
+    "quote": "トップページ｜愛知県安城市のパイプ加工・試作・治具製作のイセ工業",
+    "url": "https://ise-kogyo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "パイプ加工、試作製作、型・治具製作で",
+    "url": "https://ise-kogyo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "全工程一貫生産、量産、試作、単一工程でも承ります",
+    "url": "https://ise-kogyo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製作事例｜愛知県安城市のパイプ加工・試作・治具製作のイセ工業",
+    "url": "https://ise-kogyo.co.jp/product.php",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要｜愛知県安城市のパイプ加工・試作・治具製作のイセ工業",
+    "url": "https://ise-kogyo.co.jp/company.php",
+    "pass": 1
+   },
+   {
+    "quote": "設計・試作から、小ロット品製作まで多数のメーカーの開発に関わっている当社",
+    "url": "https://ise-kogyo.co.jp/company.php",
+    "pass": 1
+   },
+   {
+    "quote": "試作には新たな技術へ取り組む試行錯誤と、発想をカタチにするスピードが求められます",
+    "url": "https://ise-kogyo.co.jp/company.php",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品（試作開発用）製作 パイプ加工製品製作 治具・金型設計製作",
+    "url": "https://ise-kogyo.co.jp/company.php",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ｜愛知県安城市のパイプ加工・試作・治具製作のイセ工業",
+    "url": "https://ise-kogyo.co.jp/form.php",
+    "pass": 1
+   },
+   {
+    "quote": "設備紹介｜愛知県安城市のパイプ加工・試作・治具製作のイセ工業",
+    "url": "https://ise-kogyo.co.jp/equipment.php",
+    "pass": 1
+   },
+   {
+    "quote": "採用情報｜愛知県安城市のパイプ加工・試作・治具製作のイセ工業",
+    "url": "https://ise-kogyo.co.jp/recruit.php",
+    "pass": 1
+   },
+   {
+    "quote": "品質管理｜愛知県安城市のパイプ加工・試作・治具製作のイセ工業",
+    "url": "https://ise-kogyo.co.jp/quality.php",
+    "pass": 1
+   },
+   {
+    "quote": "試作を得意としてきた当社は、常に課題と向き合い新しい技術に挑戦してきました",
+    "url": "https://ise-kogyo.co.jp/quality.php",
+    "pass": 1
+   },
+   {
+    "quote": "機械加工｜愛知県安城市のパイプ加工・試作・治具製作のイセ工業",
+    "url": "https://ise-kogyo.co.jp/technology_detail.php?c=2",
+    "pass": 1
+   },
+   {
+    "quote": "パイプ加工｜愛知県安城市のパイプ加工・試作・治具製作のイセ工業",
+    "url": "https://ise-kogyo.co.jp/technology_detail.php?c=3",
+    "pass": 1
+   },
+   {
+    "quote": "絞り加工｜愛知県安城市のパイプ加工・試作・治具製作のイセ工業",
+    "url": "https://ise-kogyo.co.jp/technology_detail.php?c=4",
+    "pass": 1
+   },
+   {
+    "quote": "単発油圧プレスの為、多品種小ロットでの生産が可能",
+    "url": "https://ise-kogyo.co.jp/technology_detail.php?c=4",
+    "pass": 1
+   },
+   {
+    "quote": "イセ工業が試作パイプ加工に強い理由とは？ | ステンレス・アルミパイプ 受託加工センター",
+    "url": "https://www.sus-al-pipe.com/column/column250602/",
+    "pass": 3
+   },
+   {
+    "quote": "小ロット・短納期にも対応できるイセ工業の技術力",
+    "url": "https://www.sus-al-pipe.com/column/column250602/",
+    "pass": 3
+   },
+   {
+    "quote": "イセ工業では、1本からの試作に対応できる",
+    "url": "https://www.sus-al-pipe.com/column/column250602/",
+    "pass": 3
+   },
+   {
+    "quote": "また、熟練の職人による手作業での微調整や高度な加工技術、さらに小ロット・短納期といったご要望にも柔軟に対応できる体制を整えており、開発設計段階での試作パイプ加工を得意としています",
+    "url": "https://www.sus-al-pipe.com/column/column250602/",
+    "pass": 3
+   },
+   {
+    "quote": "こういった「試作ならではの悩み」に、スピード感を持って対応できるのが、私たちイセ工業の強みです",
+    "url": "https://www.sus-al-pipe.com/column/column250602/",
+    "pass": 3
+   },
+   {
+    "quote": "イセ工業では、試作と量産の間にある“すり合わせ工程”も見据えた加工提案を行っています",
+    "url": "https://www.sus-al-pipe.com/column/column250602/",
+    "pass": 3
+   },
+   {
+    "quote": "「この形状で曲げられる？」「試作だけ加工をお願いしたい」",
+    "url": "https://www.sus-al-pipe.com/column/column250602/",
+    "pass": 3
+   },
+   {
+    "quote": "試作パイプ加工に関するお悩みは、イセ工業にご相談ください",
+    "url": "https://www.sus-al-pipe.com/column/column250602/",
+    "pass": 3
+   },
+   {
+    "quote": "トップページ｜愛知県安城市のパイプ加工・試作・治具製作のイセ工業",
+    "url": "https://www.ise-kogyo.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "パイプ加工、試作製作、型・治具製作で",
+    "url": "https://www.ise-kogyo.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "全工程一貫生産、量産、試作、単一工程でも承ります",
+    "url": "https://www.ise-kogyo.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "社内一貫製作により多種多様なパイプ部品の製造を試作開発から量産までトータルサポートいたします",
+    "url": "https://www.sus-al-pipe.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "製造業の異業種進出・販路開拓をオカビズがサポート！配管パイプの小ロット超難加工サービス「究極のパイプ加工術」／H3ロケット部品も手掛けたイセ工業さん｜オカビズ｜岡崎のビジネス相談所",
+    "url": "https://note.com/okabiz/n/n3e1ed755c6cd",
+    "pass": 3
+   },
+   {
+    "quote": "製造業の異業種進出・販路開拓をオカビズがサポート！配管パイプの小ロット超難加工サービス「究極のパイプ加工術」／H3ロケット部品も手掛けたイセ工業さん",
+    "url": "https://note.com/okabiz/n/n3e1ed755c6cd",
+    "pass": 3
+   },
+   {
+    "quote": "お伺いする中で、イセ工業さんの加工技術がとても高く、配管パイプの加工の中でも難しいさまざまな加工ができること、また業界では珍しく小ロット対応できることがわかりました",
+    "url": "https://note.com/okabiz/n/n3e1ed755c6cd",
+    "pass": 3
+   },
+   {
+    "quote": "配管パイプの小ロット超難加工サービス「究極のパイプ加工術」",
+    "url": "https://note.com/okabiz/n/n3e1ed755c6cd",
+    "pass": 3
+   },
+   {
+    "quote": "名 称 ：配管パイプの小ロット超難加工サービス 「究極のパイプ加工術」",
+    "url": "https://note.com/okabiz/n/n3e1ed755c6cd",
+    "pass": 3
+   },
+   {
+    "quote": "・1本からの小ロット対応",
+    "url": "https://note.com/okabiz/n/n3e1ed755c6cd",
+    "pass": 3
+   },
+   {
+    "quote": "自在に曲げて高い性能と安全を保つアルミ製配管は、主力とする自動車用マフラーの試作技術から生まれた",
+    "url": "https://note.com/nsaccountstaff/n/nc4f72aedf25b",
+    "pass": 3
+   },
+   {
+    "quote": "2010年代に始まった部品の共通化や電気自動車（EV）の普及はマフラーの試作需要を減らし、10億円前後だったイセ工業の売上高は18年度以降、一時は6割まで落ち込んだ",
+    "url": "https://note.com/nsaccountstaff/n/nc4f72aedf25b",
+    "pass": 3
+   }
+  ],
+  "製品分野": [
+   {
+    "quote": "トップページ｜愛知県安城市のパイプ加工・試作・治具製作のイセ工業",
+    "url": "https://ise-kogyo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "パイプ加工、試作製作、型・治具製作で",
+    "url": "https://ise-kogyo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、治具や金型の設計・加工・溶接・組立・検査まで 一貫生産をしております",
+    "url": "https://ise-kogyo.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "製作事例｜愛知県安城市のパイプ加工・試作・治具製作のイセ工業",
+    "url": "https://ise-kogyo.co.jp/product.php",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要｜愛知県安城市のパイプ加工・試作・治具製作のイセ工業",
+    "url": "https://ise-kogyo.co.jp/company.php",
+    "pass": 1
+   },
+   {
+    "quote": "これらの実現のため、当社では治具や金型の設計・加工・溶接・組立・検査まで 一貫生産をしております",
+    "url": "https://ise-kogyo.co.jp/company.php",
+    "pass": 1
+   },
+   {
+    "quote": "CO2溶接ロボットを導入",
+    "url": "https://ise-kogyo.co.jp/company.php",
+    "pass": 1
+   },
+   {
+    "quote": "治具の精度保証、データ化を推進",
+    "url": "https://ise-kogyo.co.jp/company.php",
+    "pass": 1
+   },
+   {
+    "quote": "CO2溶接ロボットを増設",
+    "url": "https://ise-kogyo.co.jp/company.php",
+    "pass": 1
+   },
+   {
+    "quote": "JISQ9100:2016（ロケット用配管部品の製造）認証取得",
+    "url": "https://ise-kogyo.co.jp/company.php",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品（試作開発用）製作 パイプ加工製品製作 治具・金型設計製作",
+    "url": "https://ise-kogyo.co.jp/company.php",
+    "pass": 1
+   },
+   {
+    "quote": "ISO9001:2015（自動車・ロケット部品の製造、及び、治具・金型の設計と製造）",
+    "url": "https://ise-kogyo.co.jp/company.php",
+    "pass": 1
+   },
+   {
+    "quote": "JISQ9100:2016（ロケット用配管部品の製造）",
+    "url": "https://ise-kogyo.co.jp/company.php",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ｜愛知県安城市のパイプ加工・試作・治具製作のイセ工業",
+    "url": "https://ise-kogyo.co.jp/form.php",
+    "pass": 1
+   },
+   {
+    "quote": "設備紹介｜愛知県安城市のパイプ加工・試作・治具製作のイセ工業",
+    "url": "https://ise-kogyo.co.jp/equipment.php",
+    "pass": 1
+   },
+   {
+    "quote": "採用情報｜愛知県安城市のパイプ加工・試作・治具製作のイセ工業",
+    "url": "https://ise-kogyo.co.jp/recruit.php",
+    "pass": 1
+   },
+   {
+    "quote": "品質管理｜愛知県安城市のパイプ加工・試作・治具製作のイセ工業",
+    "url": "https://ise-kogyo.co.jp/quality.php",
+    "pass": 1
+   },
+   {
+    "quote": "（自動車・ロケット部品の製造、及び、治具・金型の設計と製造）",
+    "url": "https://ise-kogyo.co.jp/quality.php",
+    "pass": 1
+   },
+   {
+    "quote": "・JISQ9100:2016（ロケット用配管部品の製造）",
+    "url": "https://ise-kogyo.co.jp/quality.php",
+    "pass": 1
+   },
+   {
+    "quote": "手溶接、ロボット溶接、アルミ溶接",
+    "url": "https://ise-kogyo.co.jp/quality.php",
+    "pass": 1
+   },
+   {
+    "quote": "当社では、治具や金型の設計・加工・溶接・組立・検査まで 一貫生産をしております",
+    "url": "https://ise-kogyo.co.jp/quality.php",
+    "pass": 1
+   },
+   {
+    "quote": "機械加工｜愛知県安城市のパイプ加工・試作・治具製作のイセ工業",
+    "url": "https://ise-kogyo.co.jp/technology_detail.php?c=2",
+    "pass": 1
+   },
+   {
+    "quote": "2次元形状の精密加工や治具部品の形状切り出しに使用",
+    "url": "https://ise-kogyo.co.jp/technology_detail.php?c=2",
+    "pass": 1
+   },
+   {
+    "quote": "パイプ加工｜愛知県安城市のパイプ加工・試作・治具製作のイセ工業",
+    "url": "https://ise-kogyo.co.jp/technology_detail.php?c=3",
+    "pass": 1
+   },
+   {
+    "quote": "絞り加工｜愛知県安城市のパイプ加工・試作・治具製作のイセ工業",
+    "url": "https://ise-kogyo.co.jp/technology_detail.php?c=4",
+    "pass": 1
+   },
+   {
+    "quote": "自動車や産業機器など、パイプを使った部品開発に欠かせないのが",
+    "url": "https://www.sus-al-pipe.com/column/column250602/",
+    "pass": 3
+   },
+   {
+    "quote": "一般的に、パイプ加工は「量産前提」で治具や型を作りこむ必要があるため、",
+    "url": "https://www.sus-al-pipe.com/column/column250602/",
+    "pass": 3
+   },
+   {
+    "quote": "トップページ｜愛知県安城市のパイプ加工・試作・治具製作のイセ工業",
+    "url": "https://www.ise-kogyo.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "パイプ加工、試作製作、型・治具製作で",
+    "url": "https://www.ise-kogyo.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "当社では、治具や金型の設計・加工・溶接・組立・検査まで 一貫生産をしております",
+    "url": "https://www.ise-kogyo.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "製造業の異業種進出・販路開拓をオカビズがサポート！配管パイプの小ロット超難加工サービス「究極のパイプ加工術」／H3ロケット部品も手掛けたイセ工業さん｜オカビズ｜岡崎のビジネス相談所",
+    "url": "https://note.com/okabiz/n/n3e1ed755c6cd",
+    "pass": 3
+   },
+   {
+    "quote": "製造業の異業種進出・販路開拓をオカビズがサポート！配管パイプの小ロット超難加工サービス「究極のパイプ加工術」／H3ロケット部品も手掛けたイセ工業さん",
+    "url": "https://note.com/okabiz/n/n3e1ed755c6cd",
+    "pass": 3
+   },
+   {
+    "quote": "2024年2月、H3ロケットの打ち上げが成功したニュースはまだ記憶に新しいかと思います",
+    "url": "https://note.com/okabiz/n/n3e1ed755c6cd",
+    "pass": 3
+   },
+   {
+    "quote": "今日は、そんなH3ロケットの部品に採用されるほど高いパイプ加工技術をお持ちのイセ工業さんのオカビズサポート事例をご紹介したいと思います！",
+    "url": "https://note.com/okabiz/n/n3e1ed755c6cd",
+    "pass": 3
+   },
+   {
+    "quote": "この高い技術力とチャレンジ精神から、これまで製造してきた自動車部品とは全く異なるロケット部品の開発にも見事成功している実績を裏付けに、異分野でも十分に難しい加工が受けられると考えた髙嶋は、強みをアピールできる、",
+    "url": "https://note.com/okabiz/n/n3e1ed755c6cd",
+    "pass": 3
+   },
+   {
+    "quote": "H3ロケットにも採用された、高いパイプ加工技術を持つイセ工業さんの",
+    "url": "https://note.com/okabiz/n/n3e1ed755c6cd",
+    "pass": 3
+   },
+   {
+    "quote": "車から宇宙へ、挑戦を続ける企業｜nsaccountstaff",
+    "url": "https://note.com/nsaccountstaff/n/nc4f72aedf25b",
+    "pass": 3
+   },
+   {
+    "quote": "車から宇宙へ、挑戦を続ける企業",
+    "url": "https://note.com/nsaccountstaff/n/nc4f72aedf25b",
+    "pass": 3
+   },
+   {
+    "quote": "トヨタ経済圏を越えろ 愛知・三河、車から宇宙へ・ちくわは海外に",
+    "url": "https://note.com/nsaccountstaff/n/nc4f72aedf25b",
+    "pass": 3
+   },
+   {
+    "quote": "愛知県安城市にあるイセ工業には、国内の複数のロケットに関わるメーカーから、燃料配管の製作依頼が殺到している",
+    "url": "https://note.com/nsaccountstaff/n/nc4f72aedf25b",
+    "pass": 3
+   },
+   {
+    "quote": "自在に曲げて高い性能と安全を保つアルミ製配管は、主力とする自動車用マフラーの試作技術から生まれた",
+    "url": "https://note.com/nsaccountstaff/n/nc4f72aedf25b",
+    "pass": 3
+   },
+   {
+    "quote": "宇宙に目を向けたのは、自動車の電動化という波に見舞われたためだ",
+    "url": "https://note.com/nsaccountstaff/n/nc4f72aedf25b",
+    "pass": 3
+   },
+   {
+    "quote": "2010年代に始まった部品の共通化や電気自動車（EV）の普及はマフラーの試作需要を減らし、10億円前後だったイセ工業の売上高は18年度以降、一時は6割まで落ち込んだ",
+    "url": "https://note.com/nsaccountstaff/n/nc4f72aedf25b",
+    "pass": 3
+   },
+   {
+    "quote": "宇宙ビジネスへの参入で、主要顧客以外の売り上げは17年の5%から24年には25%に拡大した",
+    "url": "https://note.com/nsaccountstaff/n/nc4f72aedf25b",
+    "pass": 3
+   }
+  ],
+  "取扱製品": [
+   {
+    "quote": "お客様に感謝される製品を提供し、社会の進歩発展に貢献する",
+    "url": "https://ise-kogyo.co.jp/company.php",
+    "pass": 1
+   },
+   {
+    "quote": "自動車部品（試作開発用）製作 パイプ加工製品製作 治具・金型設計製作",
+    "url": "https://ise-kogyo.co.jp/company.php",
+    "pass": 1
+   },
+   {
+    "quote": "常に高品質な製品を提供し、",
+    "url": "https://ise-kogyo.co.jp/quality.php",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは、お客様の要求に適合した製品を提供するため、",
+    "url": "https://ise-kogyo.co.jp/quality.php",
+    "pass": 1
+   },
+   {
+    "quote": "作業した作業者自身により、製品の確認を実施します",
+    "url": "https://ise-kogyo.co.jp/quality.php",
+    "pass": 1
+   },
+   {
+    "quote": "図面の要求通りに製品が出来たかを確認します",
+    "url": "https://ise-kogyo.co.jp/quality.php",
+    "pass": 1
+   },
+   {
+    "quote": "引渡検査員により、製品全体の確認を実施します",
+    "url": "https://ise-kogyo.co.jp/quality.php",
+    "pass": 1
+   },
+   {
+    "quote": "製品が、図面の要求を満たしているかを確認します",
+    "url": "https://ise-kogyo.co.jp/quality.php",
+    "pass": 1
+   },
+   {
+    "quote": "受入検査員により、製品の確認を実施します",
+    "url": "https://ise-kogyo.co.jp/quality.php",
+    "pass": 1
+   },
+   {
+    "quote": "外注委託した製品が弊社の要求を満たしているかを確認します",
+    "url": "https://ise-kogyo.co.jp/quality.php",
+    "pass": 1
+   },
+   {
+    "quote": "1D曲げ製品",
+    "url": "https://ise-kogyo.co.jp/technology_detail.php?c=3",
+    "pass": 1
+   },
+   {
+    "quote": "③製品イメージの提案、見積もり ④発注 ⑤納品",
+    "url": "https://note.com/okabiz/n/n3e1ed755c6cd",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "お問い合わせ｜愛知県安城市のパイプ加工・試作・治具製作のイセ工業",
+    "url": "https://ise-kogyo.co.jp/form.php",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ内容によっては、お返事を差し上げるまでにお時間をいただく場合や、メールではなく、お電話やお手紙でご連絡させていただく場合もございます",
+    "url": "https://ise-kogyo.co.jp/form.php",
+    "pass": 1
+   },
+   {
+    "quote": "お問い合わせ | ステンレス・アルミパイプ 受託加工センター",
+    "url": "https://www.sus-al-pipe.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせには、営業時間内に対応させて頂きます",
+    "url": "https://www.sus-al-pipe.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ内容によっては、お返事を差し上げるまでにお時間をいただく場合や、メールではなく、お電話やお手紙でご連絡させていただく場合もございます",
+    "url": "https://www.sus-al-pipe.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "＊LINE公式でカンタン予約・お問い合わせ",
+    "url": "https://note.com/okabiz/n/n3e1ed755c6cd",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "会社概要｜愛知県安城市のパイプ加工・試作・治具製作のイセ工業 — 一貫製作の技術とスピードで皆様のビジネスを加速させ、共に未来を作ります 設計・試作から、小ロット品製作まで多数のメーカーの開発に関わっている当社。 試作には新たな技術へ取り組む試行錯誤と、発想をカタチにするスピードが求められます。",
+    "url": "https://ise-kogyo.co.jp/company.php",
+    "pass": 3
+   },
+   {
+    "quote": "イセ工業が試作パイプ加工に強い理由とは？ | ステンレス・アルミパイ... — Jun 9, 2025 · また、熟練の職人による手作業での微調整や高度な加工技術、さらに小ロット・短納期といったご要望にも柔軟に対応できる体制を整えており、開発設計段階での試作パイプ加工を得意としています。",
+    "url": "https://www.sus-al-pipe.com/column/column250602/",
+    "pass": 3
+   },
+   {
+    "quote": "愛知県安城市のパイプ加工・試作・治具製作のイセ工業 — 全工程一貫生産、量産、試作、単一工程でも承ります。 まずはご相談ください。 当社では、治具や金型の設計・加工・溶接・組立・検査まで 一貫生産をしております。 これにより、お客様のご要望にも細やかにご対応可能です STEP.1 設計",
+    "url": "http://www.ise-kogyo.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "パイプ加工・試作サービス イセ工業 | イプロスものづくり — 当社は、パイプ加工・試作の専門家集団です。 細径の1D曲げをはじめ、多曲げパイプ、偏芯高拡管パイプ、 スピニング製品など、ご希望通りの曲げ・成形でお応えします。 設計から測定まで、お任せ下さい。",
+    "url": "https://mono.ipros.com/product/detail/2000411232/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜愛知県安城市のパイプ加工・試作・治具製作のイセ工業 — 会社概要 社名/商号 イセ工業株式会社 代表者 秋庭 新吉 創業 1979年 6月 1日 資本金 1,200万円 従業員数 68人（2024年4月1日現在） 事業内容 自動車部品（試作開発用）製作 パイプ加工製品製作 治具・金型設計製作 取引先",
+    "url": "https://ise-kogyo.co.jp/company.php",
+    "pass": 3
+   },
+   {
+    "quote": "愛知県安城市のパイプ加工・試作・治具製作のイセ工業 — メールでのお問い合わせ お電話でのお問い合わせ 0566-73-8661 イセ工業株式会社 本社 〒446-0046 愛知県安城市赤松町的場190番地1 電話：0566-73-8661 FAX:0566-92-8085 小垣江工場",
+    "url": "http://www.ise-kogyo.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "CORPORATE|KAISE - 株式会社カイセ工業 — パイプ加工なら株式会社カイセ工業にお任せください。 量産はもとより、1本、2本のご注文であっても、お客様のニーズにオーダーメイドでお応えする基本方針を創業以来貫いております。",
+    "url": "https://kaise.co.jp/corporate/outline/",
+    "pass": 3
+   },
+   {
+    "quote": "お問い合わせ｜愛知県安城市のパイプ加工・試作・治具製作のイセ工業 — お電話番号の記載をお願い致します。 ご返答につきましては、当社営業日にご対応させていただきます。 メールによるお問い合わせ 下記項目に必要事項をご記入いただき、フォーム下部の「確認画面へ進む」ボタンを押して下さい。 (必須)は必須入力項目 ...",
+    "url": "https://ise-kogyo.co.jp/form.php",
+    "pass": 3
+   },
+   {
+    "quote": "愛知県安城市のパイプ加工・試作・治具製作のイセ工業 — メールでのお問い合わせ お電話でのお問い合わせ 0566-73-8661 イセ工業株式会社 本社 〒446-0046 愛知県安城市赤松町的場190番地1 電話：0566-73-8661 FAX:0566-92-8085",
+    "url": "http://www.ise-kogyo.co.jp/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "製造業の異業種進出・販路開拓をオカビズがサポート！配管パイプの小... Jun 10, 2024 · 2024年2月、H3ロケットの打ち上げが成功したニュースはまだ記憶に新しいかと思います。 今日は、そんなH3ロケットの部品に採用されるほど高いパイプ加工技術をお持ちのイセ工業さんのオカビズサポート事例をご紹介したいと思います！",
+    "url": "https://note.com/okabiz/n/n3e1ed755c6cd",
+    "pass": 3
+   },
+   {
+    "quote": "車から宇宙へ、挑戦を続ける企業｜nsaccountstaff Jul 27, 2026 · 『愛知県安城市にあるイセ工業には、国内の複数のロケットに関わるメーカーから、燃料配管の製作依頼が殺到している。 自在に曲げて高い性能と安全を保つアルミ製配管は、主力とする自動車用マフラーの試作技術から生まれた。",
+    "url": "https://note.com/nsaccountstaff/n/nc4f72aedf25b",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "製造業の異業種進出・販路開拓をオカビズがサポート！配管パイプの小ロット超難加工サービス「究極のパイプ加工術」／H3ロケット部品も手掛けたイセ工業さん｜オカビズ｜岡崎のビジネス相談所",
+    "url": "https://note.com/okabiz/n/n3e1ed755c6cd",
+    "pass": 3
+   },
+   {
+    "quote": "製造業の異業種進出・販路開拓をオカビズがサポート！配管パイプの小ロット超難加工サービス「究極のパイプ加工術」／H3ロケット部品も手掛けたイセ工業さん",
+    "url": "https://note.com/okabiz/n/n3e1ed755c6cd",
+    "pass": 3
+   },
+   {
+    "quote": "岡崎市が運営する完全無料のビジネス相談所、オカビズです。",
+    "url": "https://note.com/okabiz/n/n3e1ed755c6cd",
+    "pass": 3
+   },
+   {
+    "quote": "2024年2月、H3ロケットの打ち上げが成功したニュースはまだ記憶に新しいかと思います。",
+    "url": "https://note.com/okabiz/n/n3e1ed755c6cd",
+    "pass": 3
+   },
+   {
+    "quote": "今日は、そんなH3ロケットの部品に採用されるほど高いパイプ加工技術をお持ちのイセ工業さんのオカビズサポート事例をご紹介したいと思います！",
+    "url": "https://note.com/okabiz/n/n3e1ed755c6cd",
+    "pass": 3
+   },
+   {
+    "quote": "センター長の髙嶋が強みを見出し、新サービスをご提案",
+    "url": "https://note.com/okabiz/n/n3e1ed755c6cd",
+    "pass": 3
+   },
+   {
+    "quote": "イセ工業の秋庭さんがオカビズへお越しになったのは昨年の秋ごろ。",
+    "url": "https://note.com/okabiz/n/n3e1ed755c6cd",
+    "pass": 3
+   },
+   {
+    "quote": "これまで培った配管パイプの加工技術の新規顧客開拓をするため、展示会でのアピール方法についてご相談にいらっしゃいました。",
+    "url": "https://note.com/okabiz/n/n3e1ed755c6cd",
+    "pass": 3
+   },
+   {
+    "quote": "車から宇宙へ、挑戦を続ける企業｜nsaccountstaff",
+    "url": "https://note.com/nsaccountstaff/n/nc4f72aedf25b",
+    "pass": 3
+   },
+   {
+    "quote": "トヨタ経済圏を越えろ 愛知・三河、車から宇宙へ・ちくわは海外に",
+    "url": "https://note.com/nsaccountstaff/n/nc4f72aedf25b",
+    "pass": 3
+   },
+   {
+    "quote": "中小企業ほどチャンスが増えていく時代を象徴している。",
+    "url": "https://note.com/nsaccountstaff/n/nc4f72aedf25b",
+    "pass": 3
+   },
+   {
+    "quote": "記事の一部には、次のような内容が掲載されていた。",
+    "url": "https://note.com/nsaccountstaff/n/nc4f72aedf25b",
+    "pass": 3
+   },
+   {
+    "quote": "愛知県安城市にあるイセ工業には、国内の複数のロケットに関わるメーカーから、燃料配管の製作依頼が殺到している。自在に曲げて高い性能と安全を保つアルミ製配管は、主力とする自動車用マフラーの試作技術から生まれた。",
+    "url": "https://note.com/nsaccountstaff/n/nc4f72aedf25b",
+    "pass": 3
+   },
+   {
+    "quote": "宇宙に目を向けたのは、自動車の電動化という波に見舞われたためだ。2010年代に始まった部品の共通化や電気自動車（EV）の普及はマフラーの試作需要を減らし、10億円前後だったイセ工業の売上高は18年度以降、一時は6割まで落ち込んだ。",
+    "url": "https://note.com/nsaccountstaff/n/nc4f72aedf25b",
+    "pass": 3
+   },
+   {
+    "quote": "宇宙ビジネスへの参入で、主要顧客以外の売り上げは17年の5%から24年には25%に拡大した。秋庭新吉社長は「参入が5年遅ければ、現在とは会社の姿が違っていた」と振り返る。トヨタを超えたビジネスが、会社の屋台骨を支える",
+    "url": "https://note.com/nsaccountstaff/n/nc4f72aedf25b",
+    "pass": 3
+   },
+   {
+    "quote": "仕事がなくなるということは、危機なのだが、時代の変化の波のなかではどうしようもない現象だ。",
+    "url": "https://note.com/nsaccountstaff/n/nc4f72aedf25b",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "これってなんて呼んでますか？ 「でっか！」と思って、イセ工業さんで... 「でっか！ 」と思って、イセ工業さんで撮らせていただきました。 ただ「普通ですよ。 」って言われたので、そんなものなんだろうか・・・手のひらに乗りそうなサイズ（重い）はよく見ます。 どうなんだろ？ みなさんはなんて呼んでますか？ #イセ工業",
+    "url": "https://x.com/nokogiriyane/status/2019888363395006551",
+    "pass": 3
+   },
+   {
+    "quote": "三河地域、トヨタ依存脱却へ宇宙産業とちくわ輸出に挑む 三河地域、トヨタ依存脱却へ宇宙産業とちくわ輸出に挑む Last updated Jul 27, 2026 愛知県三河地域はトヨタ自動車中心の経済から脱却を目指し、安城市のイセ工業がJAXAのH3ロケット燃料配管を開発、非自動車売上を5%から25%に伸ばしました。",
+    "url": "https://x.com/i/trending/2081616649375850808",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Torii Susumu - イセ工業 株式会社 - なし | LinkedIn イセ工業 株式会社 - なし · 職歴: イセ工業 株式会社 · 場所: 日本 · LinkedInのつながり1人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInでTorii Susumuさんのプロフィールを閲覧しましょう。",
+    "url": "https://jp.linkedin.com/in/torii-susumu-744b95108",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "イセ工業株式会社 | Anjo-shi Aichi - Facebook イセ工業株式会社, Anjo, Aichi. Industrial Company",
+    "url": "https://www.facebook.com/people/イセ工業株式会社/100095019740915/",
+    "pass": 3
+   },
+   {
+    "quote": "イセ工業 - Facebook イセ工業 - Facebook ... イセ工業",
+    "url": "https://www.facebook.com/イセ工業-471212216303593/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://ise-kogyo.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ise-kogyo.co.jp/product.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ise-kogyo.co.jp/company.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ise-kogyo.co.jp/form.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ise-kogyo.co.jp/equipment.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ise-kogyo.co.jp/recruit.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ise-kogyo.co.jp/quality.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ise-kogyo.co.jp/technology_detail.php?c=2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ise-kogyo.co.jp/technology_detail.php?c=3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ise-kogyo.co.jp/technology_detail.php?c=4",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://ise-kogyo.co.jp/img/product/product_01_menu.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://ise-kogyo.co.jp/img/product/product_02_menu.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://ise-kogyo.co.jp/img/product/product_03_menu.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://ise-kogyo.co.jp/img/product/product_04_menu.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://ise-kogyo.co.jp/img/product/product_05_menu.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://ise-kogyo.co.jp/img/product/product_06_menu.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://ise-kogyo.co.jp/img/recruit_menu_01.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://ise-kogyo.co.jp/img/tech_detail/06_1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://ise-kogyo.co.jp/img/tech_detail/10_1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://ise-kogyo.co.jp/img/tech_detail/10_2.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://ise-kogyo.co.jp/img/tech_detail/10_3.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://ise-kogyo.co.jp/img/product/product_02_menu.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.sus-al-pipe.com/column/column250602/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://1hashi.co.jp/prototype",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ise-kogyo.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kaise.co.jp/corporate/outline/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.isechem.co.jp/inquiry/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sus-al-pipe.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/okabiz/n/n3e1ed755c6cd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/nsaccountstaff/n/nc4f72aedf25b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/nokogiriyane/status/2019888363395006551",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/i/trending/2081616649375850808",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/torii-susumu-744b95108",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/people/イセ工業株式会社/100095019740915/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/イセ工業-471212216303593/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "イセ工業 取扱製品 試作 小ロット",
+   "results": [
+    "https://ise-kogyo.co.jp/company.php",
+    "https://www.sus-al-pipe.com/column/column250602/",
+    "https://1hashi.co.jp/prototype",
+    "http://www.ise-kogyo.co.jp/",
+    "https://mono.ipros.com/product/detail/2000411232/",
+    "https://mono.ipros.com/company/detail/2073277/category/",
+    "https://www.sus-al-pipe.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "イセ工業 会社概要 事業内容",
+   "results": [
+    "https://ise-kogyo.co.jp/company.php",
+    "http://www.ise-kogyo.co.jp/",
+    "https://kaise.co.jp/corporate/outline/",
+    "https://www.isechem.co.jp/profile/outline/",
+    "http://isekou.co.jp/company/company.html",
+    "https://kyujinbu.com/ise-kogyo/profile.html",
+    "http://isekou.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "イセ工業 お問い合わせ メール",
+   "results": [
+    "https://www.isechem.co.jp/inquiry/",
+    "https://ise-kogyo.co.jp/form.php",
+    "https://www.sus-al-pipe.com/contact/",
+    "http://www.ise-kogyo.co.jp/",
+    "https://www.is-jp.com/toiawase.php",
+    "https://www.iseto.co.jp/contact.html",
+    "http://isekou.co.jp/company/inquiry.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com イセ工業",
+   "results": [
+    "https://note.com/okabiz/n/n3e1ed755c6cd",
+    "https://note.com/nsaccountstaff/n/nc4f72aedf25b",
+    "https://note.com/pocoa_420/n/nfa059cb5c705",
+    "https://note.com/amagami_lab/n/na0ca180a52dc",
+    "https://note.com/open_azalea2045/n/n31591a894031",
+    "https://note.com/goriochem/n/ne1ed6b4a5591",
+    "https://note.com/pocoa_420/n/n76ab37bfc51b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com イセ工業",
+   "results": [
+    "https://x.com/nokogiriyane/status/2019888363395006551",
+    "https://x.com/i/trending/2081616649375850808",
+    "https://x.com/umi_museum/status/2118942007154594228",
+    "https://x.com/hashtag/伊勢工業",
+    "https://x.com/umi_museum/status/2124669597597229425",
+    "https://x.com/isetecnical",
+    "https://x.com/isekai_kobo"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com イセ工業",
+   "results": [
+    "https://jp.linkedin.com/in/torii-susumu-744b95108",
+    "https://www.linkedin.com/company/イセ食品（株）",
+    "https://ch.linkedin.com/in/melissa-mulholland",
+    "https://in.linkedin.com/company/linkedin",
+    "https://jp.linkedin.com/company/伊勢化学工業（株）",
+    "https://www.linkedin.com/",
+    "https://bm.linkedin.com/in/slottimore"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com イセ工業",
+   "results": [
+    "https://www.facebook.com/people/イセ工業株式会社/100095019740915/",
+    "https://www.facebook.com/イセ工業-471212216303593/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/isekabu1968/",
+    "https://www.facebook.com/people/株式会社アイセス/61562125657327/",
+    "https://www.facebook.com/iset.co.jp/",
+    "https://www.facebook.com/isedoken.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "イセ工業 note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "イセ工業 X 投稿",
+   "results": [
+    "https://x.com/ijiisenoyatu/status/2120818970962067691",
+    "https://x.com/ijiisenoyatu/status/2063925609513000967",
+    "https://x.com/ijiisenoyatu/status/2070086825230905835",
+    "https://x.com/ijiisenoyatu/status/2085667380773167575",
+    "https://x.com/ijiisenoyatu/status/2061025483966611542",
+    "https://wolf-fun.secret.jp/?cmd=trader_stock&twid=3311769642&code=4107",
+    "https://x.com/_nanashina_/status/2085748364646465981"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "所在地": "記載なし（3回確認済み：公式10頁／PDF・画像12件／外部13頁・検索9回）",
+  "売上高": "記載なし（3回確認済み：公式10頁／PDF・画像12件／外部13頁・検索9回）",
+  "拠点": "記載なし（3回確認済み：公式10頁／PDF・画像12件／外部13頁・検索9回）",
+  "取扱材料": "記載なし（3回確認済み：公式10頁／PDF・画像12件／外部13頁・検索9回）",
+  "AM関連": "記載なし（3回確認済み：公式10頁／PDF・画像12件／外部13頁・検索9回）"
+ }
+}

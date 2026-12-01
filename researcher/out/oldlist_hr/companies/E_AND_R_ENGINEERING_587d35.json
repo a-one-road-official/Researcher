@@ -1,0 +1,535 @@
+{
+ "name": "E AND R ENGINEERING",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜AI送信済み",
+ "researched_at": "2026-12-01T13:38:34.473790+00:00",
+ "official_url": "https://en.enr.com.tw/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Recruitment Information",
+    "url": "https://en.enr.com.tw/",
+    "pass": 1
+   },
+   {
+    "quote": "Laser process development​",
+    "url": "https://en.enr.com.tw/",
+    "pass": 1
+   },
+   {
+    "quote": "Small scale production​",
+    "url": "https://en.enr.com.tw/",
+    "pass": 1
+   },
+   {
+    "quote": "Backend Process Solution",
+    "url": "https://en.enr.com.tw/",
+    "pass": 1
+   },
+   {
+    "quote": "Analysis Tool for Advanced Process",
+    "url": "https://en.enr.com.tw/",
+    "pass": 1
+   },
+   {
+    "quote": "E&R provides laser and plasma solution",
+    "url": "https://en.enr.com.tw/",
+    "pass": 1
+   },
+   {
+    "quote": "E&R ENGINEERING CORP: ADVANCED LASER & PLASMA INNOVATION PROVIDER FROM TAIWAN",
+    "url": "https://en.enr.com.tw/",
+    "pass": 1
+   },
+   {
+    "quote": "Recruitment Information",
+    "url": "https://en.enr.com.tw/list/cate-166088.htm",
+    "pass": 1
+   },
+   {
+    "quote": "Laser process development​",
+    "url": "https://en.enr.com.tw/list/cate-166088.htm",
+    "pass": 1
+   },
+   {
+    "quote": "Small scale production​",
+    "url": "https://en.enr.com.tw/list/cate-166088.htm",
+    "pass": 1
+   },
+   {
+    "quote": "Backend Process Solution",
+    "url": "https://en.enr.com.tw/list/cate-166088.htm",
+    "pass": 1
+   },
+   {
+    "quote": "Analysis Tool for Advanced Process",
+    "url": "https://en.enr.com.tw/list/cate-166088.htm",
+    "pass": 1
+   },
+   {
+    "quote": "Recruitment Information",
+    "url": "https://en.enr.com.tw/list/cate-166100.htm",
+    "pass": 1
+   },
+   {
+    "quote": "Laser process development​",
+    "url": "https://en.enr.com.tw/list/cate-166100.htm",
+    "pass": 1
+   },
+   {
+    "quote": "Small scale production​",
+    "url": "https://en.enr.com.tw/list/cate-166100.htm",
+    "pass": 1
+   },
+   {
+    "quote": "Backend Process Solution",
+    "url": "https://en.enr.com.tw/list/cate-166100.htm",
+    "pass": 1
+   },
+   {
+    "quote": "Analysis Tool for Advanced Process",
+    "url": "https://en.enr.com.tw/list/cate-166100.htm",
+    "pass": 1
+   },
+   {
+    "quote": ", April 6, 2017",
+    "url": "https://blog.x.com/engineering/en_us/topics/open-source/2017/how-we-built-twitter-lite",
+    "pass": 3
+   },
+   {
+    "quote": ". Relying on established open source software has allowed us to spend more time improving the user-experience, increasing our iteration speed, and working on Twitter-specific problems such as processing and manipulating Timeline and Tweet data.",
+    "url": "https://blog.x.com/engineering/en_us/topics/open-source/2017/how-we-built-twitter-lite",
+    "pass": 3
+   },
+   {
+    "quote": "Hundreds of millions of people visit mobile.twitter.com every month. We want Twitter Lite to be the best way to use Twitter when your connectivity is slow, unreliable, limited, or expensive. We have been able to achieve speed and reliability through a series of incremental performance improvements known as the",
+    "url": "https://blog.x.com/engineering/en_us/topics/open-source/2017/how-we-built-twitter-lite",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "How we built Twitter Lite - blog.x.com Apr 6, 2017 · Twitter Lite is built from a component-based responsive design system that allows the app to fit any form factor. Working with UI components has helped us established a shared vocabulary between design and engineering that encourages rapid iteration and reuse of existing building blocks.",
+    "url": "https://blog.x.com/engineering/en_us/topics/open-source/2017/how-we-built-twitter-lite",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・本文）": [
+   {
+    "quote": "How we built Twitter Lite",
+    "url": "https://blog.x.com/engineering/en_us/topics/open-source/2017/how-we-built-twitter-lite",
+    "pass": 3
+   },
+   {
+    "quote": "We’re excited to introduce you to",
+    "url": "https://blog.x.com/engineering/en_us/topics/open-source/2017/how-we-built-twitter-lite",
+    "pass": 3
+   },
+   {
+    "quote": "that is available at mobile.twitter.com. Twitter Lite is fast and responsive, uses less data, takes up less storage space, and supports push notifications and offline use in modern browsers. The web is becoming a platform for lightweight apps that can be accessed on-demand, installed without friction, and incrementally updated. Over the last year we’ve adopted new, open web APIs and significantly ",
+    "url": "https://blog.x.com/engineering/en_us/topics/open-source/2017/how-we-built-twitter-lite",
+    "pass": 3
+   },
+   {
+    "quote": "Architecture overview",
+    "url": "https://blog.x.com/engineering/en_us/topics/open-source/2017/how-we-built-twitter-lite",
+    "pass": 3
+   },
+   {
+    "quote": "Twitter Lite is a client-side JavaScript application and a small, simple",
+    "url": "https://blog.x.com/engineering/en_us/topics/open-source/2017/how-we-built-twitter-lite",
+    "pass": 3
+   },
+   {
+    "quote": "server. The server handles user authentication, constructs the initial state of the app, and renders the initial HTML application shell. Once loaded in the browser, the app requests data directly from the Twitter API. The simplicity of this basic architecture has helped us deliver exceptional service reliability and efficiency at scale – Twitter Lite an order of magnitude less expensive to run tha",
+    "url": "https://blog.x.com/engineering/en_us/topics/open-source/2017/how-we-built-twitter-lite",
+    "pass": 3
+   },
+   {
+    "quote": "The client-side JavaScript application is developed, built, and tested with many open source libraries including",
+    "url": "https://blog.x.com/engineering/en_us/topics/open-source/2017/how-we-built-twitter-lite",
+    "pass": 3
+   },
+   {
+    "quote": ". Relying on established open source software has allowed us to spend more time improving the user-experience, increasing our iteration speed, and working on Twitter-specific problems such as processing and manipulating Timeline and Tweet data.",
+    "url": "https://blog.x.com/engineering/en_us/topics/open-source/2017/how-we-built-twitter-lite",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "E&R Engineering USA | LinkedIn E&R Engineering Taiwan, established in 1994 and headquartered in Kaohsiung, Taiwan, specialize in manufacturer of semiconductor laser and plasma equipment.",
+    "url": "https://www.linkedin.com/company/e-r-engineering-usa",
+    "pass": 3
+   },
+   {
+    "quote": "Chao Vic - Chief Operating Officer / E&R Engineering ...Field Services Engineer (OR) at E&R Engineering Corporation ...Field Services Engineer at E&R Engineering Corporation ...10+ \"Er Engineering\" profiles | LinkedIn Chao Vic Chief Operating Officer / E&R Engineering Corporationn 台灣 高雄市 Kaohsiung City 27 人關注 24 位聯絡人 查看您的共同聯絡人 Apply for Field Services Engineer (OR) at E&R Engineering Corporation 鈦",
+    "url": "https://tw.linkedin.com/in/chao-vic-442881a5",
+    "pass": 3
+   },
+   {
+    "quote": "Field Services Engineer (OR) at E&R Engineering Corporation ... Apply for Field Services Engineer (OR) at E&R Engineering Corporation 鈦昇科技 in Phoenix, AZ. Full-time Mid-Senior level role. See responsibilities, qualifications, and similar jobs on...",
+    "url": "https://www.linkedin.com/jobs/view/field-services-engineer-or-at-e-r-engineering-corporation-鈦昇科技-4458321566",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "鈦昇科技 E&R Engineering corp - Laser Solution, Plasma, FPC, 雷射...E&R Engineering Corporation - FacebookER ENGINEERING, INC. - FacebookElixir Engineering | Phoenix AZ - FacebookFacebookERH-Engineering - FacebookPenn E&R | Hatfield PA - Facebook Oct 16, 2026 · Following the recent opening of its second North American operational site in Hillsboro, Oregon, E&R Engineering is intensifying its focus on th",
+    "url": "https://www.facebook.com/EnRTaiwan/",
+    "pass": 3
+   },
+   {
+    "quote": "E&R Engineering Corporation - Facebook Facebook is showing information to help you better understand the purpose of a Page. See actions taken by the people who manage and post content.",
+    "url": "https://www.facebook.com/ER-Engineering-Corporation-381651405307014/",
+    "pass": 3
+   },
+   {
+    "quote": "ER ENGINEERING, INC. - FacebookElixir Engineering | Phoenix AZ - FacebookFacebookERH-Engineering - FacebookPenn E&R | Hatfield PA - Facebook Nov 8, 2025 · 1y · Public Vivimos tiempos difíciles... Pero escrito está! Y Él, que lo dijo de antemano, es nuestra única seguridad. Cristo Jesús!!! ER ENGINEERING, INC. ER ENGINEERING, INC. Sep 8, 2025 · Elixir Engineering, Phoenix. 235 followers · 1 was her",
+    "url": "https://www.facebook.com/ER.ENGINEERING/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://en.enr.com.tw/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.enr.com.tw/list/cate-166088.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.enr.com.tw/list/cate-166100.htm",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://expo.semi.org/taiwan2026/Public/eBooth.aspx?BoothID=652774",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://portal2026.semiconjapan.org/co/e-r-engineering",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%8A%E3%83%8F%E3%83%BC",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/BMW_JAPAN",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner-prop.com/lab/partner-business/agency/256/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sr-engineering.co.jp/company/network.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ey.com/en_gl/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sterling-engineering.com/project_category/manufacturing-eng/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/partner-center/enroll/indirect-reseller-eligibility-requirements",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stockanalysis.com/quote/tpex/8027/revenue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stockanalysis.com/quote/tpex/8027/financials/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.investing.com/equities/e-r-engineering-income-statement",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.investing.com/equities/e-r-engineering-financial-summary",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://blog.x.com/engineering/en_us/topics/open-source/2017/how-we-built-twitter-lite",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.linkedin.com/company/e-r-engineering-usa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://tw.linkedin.com/in/chao-vic-442881a5",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/view/field-services-engineer-or-at-e-r-engineering-corporation-鈦昇科技-4458321566",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/EnRTaiwan/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ER-Engineering-Corporation-381651405307014/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ER.ENGINEERING/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "E AND R ENGINEERING 日本 導入",
+   "results": [
+    "https://en.enr.com.tw/",
+    "https://expo.semi.org/taiwan2026/Public/eBooth.aspx?BoothID=652774",
+    "https://en.enr.com.tw/news-detail/show-1686052.htm",
+    "https://portal2026.semiconjapan.org/co/e-r-engineering",
+    "https://www.atpress.ne.jp/b/QsQAU0rR",
+    "http://ereng.co.jp/",
+    "https://www.eandrjp.com/services"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "E AND R ENGINEERING 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ダナハー",
+    "https://ja.wikipedia.org/wiki/BMW_JAPAN",
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://sr-engineering.co.jp/company/network.html",
+    "https://www.anthropic.com/news/opening-our-tokyo-office",
+    "https://camera-wiki.org/wiki/Schmidt",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "E AND R ENGINEERING Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "E AND R ENGINEERING manufacturing customer case study",
+   "results": [
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://en.enr.com.tw/",
+    "https://www.ey.com/en_gl/case-studies",
+    "https://www.sterling-engineering.com/project_category/manufacturing-eng/",
+    "https://www.autodesk.com/customer-stories/case-studies",
+    "https://eandr.com/",
+    "https://plex.rockwellautomation.com/content/dam/plex/legacy/2022-07/10306_E-E_Manufacturing_CS.pdf"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "E AND R ENGINEERING white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://learn.microsoft.com/en-us/partner-center/enroll/indirect-reseller-eligibility-requirements",
+    "https://www.seoreseller.com/",
+    "https://www.salesforce.com/partners/become-a-partner/",
+    "https://www.logitech.com/en-us/resellers/find-a-reseller.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "E AND R ENGINEERING founded funding employees revenue",
+   "results": [
+    "https://stockanalysis.com/quote/tpex/8027/revenue/",
+    "https://stockanalysis.com/quote/tpex/8027/financials/",
+    "https://www.investing.com/equities/e-r-engineering-income-statement",
+    "https://www.investing.com/equities/e-r-engineering-financial-summary",
+    "https://pitchbook.com/profiles/company/164854-81",
+    "https://craft.co/e-r-engineering",
+    "https://en.enr.com.tw/show/show-1717001.htm"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com E AND R ENGINEERING",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/diparururun",
+    "https://note.com/hirokimiyano",
+    "https://note.com/veedbingo",
+    "https://note.com/tag/クレイフェイス",
+    "https://note.com/royal_vole835",
+    "https://note.com/prntopics/n/ne7751778b2ac"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com E AND R ENGINEERING",
+   "results": [
+    "https://x.com/ER_engineering",
+    "https://jf.x.com/images/media-preview/2124506547124638127",
+    "https://blog.x.com/engineering/en_us/topics/open-source/2017/how-we-built-twitter-lite",
+    "https://x.com/zeriqglobal",
+    "https://x.com/dnystedt/status/2051473722650018120",
+    "https://x.com/latent_value7/status/2048006650187899309",
+    "https://x.com/ER_engineering/status/2105276376051863990"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com E AND R ENGINEERING",
+   "results": [
+    "https://www.linkedin.com/company/e-r-engineering-usa",
+    "https://ma.linkedin.com/company/er-ingenierie",
+    "https://tw.linkedin.com/in/chao-vic-442881a5",
+    "https://www.linkedin.com/jobs/view/field-services-engineer-or-at-e-r-engineering-corporation-鈦昇科技-4458321566",
+    "https://www.linkedin.com/jobs/view/field-services-engineer-at-e-r-engineering-corporation-鈦昇科技-4419161468",
+    "https://www.linkedin.com/pub/dir/ER/Engineering",
+    "https://www.linkedin.com/company/e&r-engineering-corp"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com E AND R ENGINEERING",
+   "results": [
+    "https://www.facebook.com/EnRTaiwan/",
+    "https://www.facebook.com/ER-Engineering-Corporation-381651405307014/",
+    "https://www.facebook.com/ER.ENGINEERING/",
+    "https://www.facebook.com/elixireng/",
+    "https://www.facebook.com/groups/110876839470743/",
+    "https://www.facebook.com/pennEandR/",
+    "https://www.facebook.com/erengineeringdesign/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "E AND R ENGINEERING note 社長",
+   "results": [
+    "https://en.enr.com.tw/",
+    "https://stockanalysis.com/quote/tpex/8027/company/",
+    "https://www.globalbankingandfinance.com/markets/8027-two/company/",
+    "https://simplywall.st/ja/stocks/tw/semiconductors/tpex-8027/er-engineering-shares/management",
+    "https://www.bloomberg.com/profile/company/8027:TT",
+    "https://simplywall.st/stocks/tw/semiconductors/tpex-8027/er-engineering-shares/management",
+    "https://www.reuters.com/jp/markets/companies/8027.TWO/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "E AND R ENGINEERING X 投稿",
+   "results": [
+    "https://en.enr.com.tw/",
+    "https://onlinelibrary.wiley.com/page/journal/25778196/homepage/author_guidelines",
+    "https://onlinelibrary.wiley.com/page/journal/27705706/homepage/author-guidelines",
+    "https://engineeringx.raeng.org.uk/",
+    "https://www.engineering.org.cn/",
+    "https://www.egrengineering.com/",
+    "https://eandr.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

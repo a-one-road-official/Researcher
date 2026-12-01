@@ -1,0 +1,484 @@
+{
+ "name": "Lacomtech, INC",
+ "aliases": [],
+ "context": "旧営業リスト｜Carbon/CNT/Composite｜未接触",
+ "researched_at": "2026-12-01T13:58:15.652934+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "(주) 라컴텍 - lacomtech.com — [Dunggok] 5, International Science 12-ro, Yuseong-gu, Daejeon, South Korea [Dongtan] Room 3020, Building B, Kumkang Penterium IX Tower, 27, Dongtan Cheondam Industrial 1-ro, Hwaseong-si, Gyeonggi-do, South Korea ⓒ 2000- 2026 LACOMTECH, INC. All rights reserved. Contact Info Email support@lacomtech.com Phone [Sejong] 044-715-7282 FAX [Sejong ...",
+    "url": "http://www.lacomtech.com/?lang=en",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "http://www.lacomtech.com/?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "http://www.lacomtech.com/theme/lacomtech/html/aboutus/history.html?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000008.000189008.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://labotech.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kr.kompass.com/c/lacomtech-co-ltd/kr122161/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.importgenius.com/suppliers/lacomtech-co-ltd",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "http://lacomtech.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "http://www.lacomtech.com/?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "http://www.lacomtech.com/?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://jpn.bizdirlib.com/node/688077",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://discovery.patsnap.com/company/lacomtech/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "http://www.lacomtech.com/theme/lacomtech/html/business/business.html?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "http://www.lacomtech.com/?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "http://www.lacomtech.com/theme/lacomtech/html/business/business.html?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.hcltech.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bmtcorp.com/wp-content/uploads/2026/03/CaseStudies_Manufacturing_2026.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.logitech.com/en-us/resellers/find-a-reseller.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.spotify.com/us/creators/article/spotify-partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.t-mobile.com/business/partner-recruitment",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/KR/Lacomtech_CoLtd_en_13875129.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://craft.co/comtech-telecommunications",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://incfact.com/company/laco-livermore-ca/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/comtech",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Lacomtech, INC",
+   "results": [
+    "http://www.lacomtech.com/?lang=en",
+    "http://lacomtech.com/theme/lacomtech/html/aboutus/lacomtech.html?lang=en",
+    "https://www.emis.com/php/company-profile/KR/Lacomtech_CoLtd_en_13875129.html",
+    "https://discovery.patsnap.com/company/lacomtech/",
+    "https://kr.kompass.com/c/lacomtech-co-ltd/kr122161/",
+    "https://lacotech.com/",
+    "https://www.lacom.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社Lacomtech, INC",
+   "results": [
+    "http://www.lacomtech.com/?lang=en",
+    "http://lacomtech.com/theme/lacomtech/html/aboutus/lacomtech.html?lang=en",
+    "https://lacotech.com/",
+    "https://www.emis.com/php/company-profile/KR/Lacomtech_CoLtd_en_13875129.html",
+    "https://discovery.patsnap.com/company/lacomtech/",
+    "https://kor.bizdirlib.com/node/558367",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=168953"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Lacomtech, INC 株式会社",
+   "results": [
+    "http://www.lacomtech.com/?lang=en",
+    "https://www.emis.com/php/company-profile/KR/Lacomtech_CoLtd_en_13875129.html",
+    "https://discovery.patsnap.com/company/lacomtech/",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=168953",
+    "https://gb.kompass.com/c/lacomtech-co-ltd/kr122161/",
+    "https://kr.kompass.com/c/lacomtech-co-ltd/kr122161/",
+    "http://www.lacomtech.com/theme/lacomtech/html/aboutus/history.html?lang=en"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ｌａｃｏｍｔｅｃｈ，　ＩＮＣ",
+   "results": [
+    "http://www.lacomtech.com/?lang=en",
+    "http://lacomtech.com/",
+    "https://www.lamitech.com/",
+    "https://lacotech.com/",
+    "https://www.icomtechinc.com/",
+    "https://www.emis.com/php/company-profile/KR/Lacomtech_CoLtd_en_13875129.html",
+    "https://www.labtechus.com/products-1"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Lacomtech,INC",
+   "results": [
+    "https://discovery.patsnap.com/company/lacomtech/",
+    "https://www.dnb.com/business-directory/company-profiles.lacom_inc.76da461384f65f34641799dbe7d37e48.html",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=168953",
+    "http://www.lacomtech.com/?lang=en",
+    "http://lacomtech.com/",
+    "https://www.lacom.com/",
+    "https://en.industryarena.com/lacom",
+    "http://lacomtech.com/theme/lacomtech/html/aboutus/lacomtech.html?lang=en",
+    "https://www.emis.com/php/company-profile/KR/Lacomtech_CoLtd_en_13875129.html",
+    "https://www.icomtechinc.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "Lacomtech, INC Japan",
+   "results": [
+    "http://www.lacomtech.com/?lang=en",
+    "https://jpn.bizdirlib.com/node/688077",
+    "https://discovery.patsnap.com/company/lacomtech/",
+    "http://www.lacomtech.com/theme/lacomtech/html/business/business.html?lang=en",
+    "http://www.e-comtec.co.jp/",
+    "https://www.comtec-jpn.com/en/",
+    "http://la-tech.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Lacomtech, INC 日本",
+   "results": [
+    "http://www.lacomtech.com/?lang=en",
+    "http://lacomtech.com/theme/lacomtech/html/aboutus/lacomtech.html?lang=en",
+    "http://www.e-comtec.co.jp/",
+    "https://comtech.com/ja/",
+    "https://lacotech.com/",
+    "https://comtec-jpn.com/",
+    "https://comtech.com/ja/about/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Lacomtech, INC K.K.",
+   "results": [
+    "http://www.lacomtech.com/?lang=en",
+    "https://www.emis.com/php/company-profile/KR/Lacomtech_CoLtd_en_13875129.html",
+    "http://lacomtech.com/theme/lacomtech/html/aboutus/lacomtech.html?lang=en",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=168953",
+    "https://kor.bizdirlib.com/node/558367",
+    "https://sa.kompass.com/c/lacomtech-co-ltd/kr122161/",
+    "https://discovery.patsnap.com/company/lacomtech/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Lacomtech, INC 日本 導入",
+   "results": [
+    "http://www.lacomtech.com/?lang=en",
+    "http://www.lacomtech.com/theme/lacomtech/html/aboutus/history.html?lang=en",
+    "https://prtimes.jp/main/html/rd/p/000000008.000189008.html",
+    "https://labotech.jp/",
+    "http://la-tech.co.jp/",
+    "https://www.la-com.biz/",
+    "https://www.altech.co.jp/product/labtech/aboutus/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Lacomtech, INC 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://kr.kompass.com/c/lacomtech-co-ltd/kr122161/",
+    "https://www.importgenius.com/suppliers/lacomtech-co-ltd",
+    "http://lacomtech.com/",
+    "http://www.lacomtech.com/?lang=en",
+    "https://pactech.com/",
+    "https://www.e-comtec.co.jp/",
+    "https://en.industryarena.com/lacom"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Lacomtech, INC Japan",
+   "results": [
+    "http://www.lacomtech.com/?lang=en",
+    "https://jpn.bizdirlib.com/node/688077",
+    "https://discovery.patsnap.com/company/lacomtech/",
+    "http://www.lacomtech.com/theme/lacomtech/html/business/business.html?lang=en",
+    "http://www.e-comtec.co.jp/",
+    "https://www.comtec-jpn.com/en/",
+    "http://la-tech.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Lacomtech, INC manufacturing customer case study",
+   "results": [
+    "http://www.lacomtech.com/?lang=en",
+    "http://www.lacomtech.com/theme/lacomtech/html/business/business.html?lang=en",
+    "https://www.hcltech.com/case-studies",
+    "https://bmtcorp.com/wp-content/uploads/2026/03/CaseStudies_Manufacturing_2026.pdf",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.casestudies.com/",
+    "https://www.hcltech.com/all/case-study"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Lacomtech, INC white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.logitech.com/en-us/resellers/find-a-reseller.html",
+    "https://support.spotify.com/us/creators/article/spotify-partner-program/",
+    "https://www.t-mobile.com/business/partner-recruitment",
+    "https://www.techtarget.com/searchitchannel/definition/reseller",
+    "https://www.facebook.com/business/marketing-partners/",
+    "https://learn.microsoft.com/en-us/partner-center/enroll/indirect-reseller-eligibility-requirements"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Lacomtech, INC founded funding employees revenue",
+   "results": [
+    "https://www.emis.com/php/company-profile/KR/Lacomtech_CoLtd_en_13875129.html",
+    "https://craft.co/comtech-telecommunications",
+    "https://incfact.com/company/laco-livermore-ca/",
+    "https://compworth.com/company/comtech",
+    "https://www.sec.gov/edgar/search/",
+    "https://techcrunch.com/",
+    "https://stockanalysis.com/stocks/qcom/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Lacomtech, INC",
+   "results": [
+    "https://note.com/madayumiko_0516",
+    "https://note.com/tag/工藤公康",
+    "https://note.com/",
+    "https://note.com/dashboard",
+    "https://note.com/tag/ファーストボイス",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/dy543/n/ne932f59102a6"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Lacomtech, INC",
+   "results": [
+    "https://x.com/lacomtech",
+    "https://x.com/DasKinoCom",
+    "https://about.x.com/en",
+    "https://jf.x.com/images/media-preview/2122970622661886073",
+    "https://x.com/ComunidadAARSBL",
+    "https://x.com/a_locontelacom",
+    "https://help.x.com/en/using-x/about-grok"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Lacomtech, INC",
+   "results": [
+    "https://hr.linkedin.com/company/lacom-tech",
+    "https://www.linkedin.com/pub/dir/+/Lacom",
+    "https://ca.linkedin.com/company/lamcom-technologies",
+    "https://ca.linkedin.com/company/lacom-design",
+    "https://www.linkedin.com/company/lacomdigital/",
+    "https://nz.linkedin.com/company/lancom-technology",
+    "https://nl.linkedin.com/company/lacom-machinefabriek-b-v-"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Lacomtech, INC",
+   "results": [
+    "https://www.facebook.com/lapcomtechnology/",
+    "https://www.facebook.com/",
+    "https://www.facebook.com/lacomistc/",
+    "https://www.facebook.com/lacomdesign/",
+    "https://www.facebook.com/LamcomTechnologies/",
+    "https://www.facebook.com/LaserTechnologyInc/",
+    "https://www.facebook.com/lacomgroup/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Lacomtech, INC note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "http://www.lacomtech.com/?lang=en",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=168953",
+    "https://www.emis.com/php/company-profile/KR/Lacomtech_CoLtd_en_13875129.html",
+    "https://discovery.patsnap.com/company/lacomtech/",
+    "http://www.lacomtech.com/theme/lacomtech/html/aboutus/history.html?lang=en",
+    "https://www.jobplanet.co.kr/companies/99786/landing/라컴텍"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Lacomtech, INC X 投稿",
+   "results": [
+    "https://x.com/lacomtech",
+    "http://www.lacomtech.com/?lang=en",
+    "http://lacomtech.com/",
+    "https://x.com/ikotas00/status/2123071157083754677",
+    "https://www.icomtechinc.com/",
+    "https://www.instagram.com/p/DgYahUXk58N/",
+    "https://lacotech.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}
